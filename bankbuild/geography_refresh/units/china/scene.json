@@ -1,40 +1,4 @@
 {
- "b33cfc1fe5": {
-  "retell": "China's biggest region is in the far north-west by Kazakhstan and holds the point on land farthest from the sea. Which region?",
-  "guessed": [
-   "Nothing."
-  ],
-  "could_be": [
-   "Xinjiang"
-  ],
-  "fits": {
-   "Qinghai": "no, it borders no other country",
-   "Xinjiang": "could be: the far north-west, by Kazakhstan",
-   "Inner Mongolia": "no, that lies along the north and touches Mongolia and Russia",
-   "Tibet": "no, that is the south-west, by Nepal and India"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b01"
- },
- "2b08edcdbf": {
-  "retell": "A great river of northern China makes a huge loop round the Ordos and forms the border of Shanxi and Shaanxi. Which?",
-  "guessed": [],
-  "could_be": [
-   "the Yellow River (Huang He)"
-  ],
-  "fits": {
-   "the Pearl River (Zhu Jiang)": "no, that is in the south",
-   "the Yangtze (Chang Jiang)": "no, that crosses the middle of China",
-   "the Amur (Heilong Jiang)": "no, that is the border with Russia",
-   "the Huang He (Yellow River)": "yes, the great loop round the Ordos"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b01"
- },
  "5a0f571c22": {
   "retell": "Skyscrapers crowd a narrow shore under steep green hills; a cable railway of 1888, Asia's first, climbs the Peak; two-fifths of the land is park. Which city?",
   "guessed": [],
@@ -91,7 +55,24 @@
   "needs": "",
   "batch": "s2_b13"
  },
- "703cc59a16": {
+ "2b08edcdbf": {
+  "retell": "A great river of northern China makes a huge loop round the Ordos and forms the border of Shanxi and Shaanxi. Which?",
+  "guessed": [],
+  "could_be": [
+   "the Yellow River (Huang He)"
+  ],
+  "fits": {
+   "the Pearl River (Zhu Jiang)": "no, that is in the south",
+   "the Yangtze (Chang Jiang)": "no, that crosses the middle of China",
+   "the Amur (Heilong Jiang)": "no, that is the border with Russia",
+   "the Huang He (Yellow River)": "yes, the great loop round the Ordos"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "258145ed34": {
   "retell": "Spring gales carry Gobi dust to one of China's great cities, eight storms in early 2006; name it.",
   "guessed": [],
   "could_be": [
@@ -108,5 +89,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "3f2bb1e527": {
+  "retell": "China's biggest region is in the far north-west by Kazakhstan and holds the point on land farthest from the sea. Which region?",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "Xinjiang"
+  ],
+  "fits": {
+   "Qinghai": "no, it borders no other country",
+   "Xinjiang": "could be: the far north-west, by Kazakhstan",
+   "Inner Mongolia": "no, that lies along the north and touches Mongolia and Russia",
+   "Tibet": "no, that is the south-west, by Nepal and India"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
  }
 }

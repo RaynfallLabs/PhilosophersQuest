@@ -1,74 +1,4 @@
 {
- "4c9c2e8512": {
-  "first": {
-   "question": "Morocco's own name in Arabic, al-Maghrib, is also the name that Arab geographers of the Middle Ages gave a whole region of Africa: the Atlas Mountains and the plains along the Mediterranean coast, north of the Sahara. Today the Maghreb is counted as Morocco, Algeria and Tunisia, with Libya and Mauritania often added. What does the name mean?",
-   "answer": "the west",
-   "choices": [
-    "the west",
-    "the east",
-    "the mountains",
-    "the desert"
-   ],
-   "context": "Al-Maghrib means the west, the place where the sun sets: the westernmost lands the Arab conquests reached, and Morocco's official Arabic name is roughly 'the western kingdom'. The old Maghreb never took in what is now Mauritania, which only the wider modern use counts. The Arab lands from Egypt eastward are the Mashriq, 'the east', and Sahara is Arabic for deserts."
-  },
-  "first_hash": "656da7e74b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "656da7e74b",
-    "was": {
-     "question": "Morocco's own name in Arabic, al-Maghrib, is also the name that Arab geographers of the Middle Ages gave a whole region of Africa: the Atlas Mountains and the plains along the Mediterranean coast, north of the Sahara. Today the Maghreb is counted as Morocco, Algeria and Tunisia, with Libya and Mauritania often added. What does the name mean?",
-     "answer": "the west",
-     "choices": [
-      "the west",
-      "the east",
-      "the mountains",
-      "the desert"
-     ],
-     "context": "Al-Maghrib means the west, the place where the sun sets: the westernmost lands the Arab conquests reached, and Morocco's official Arabic name is roughly 'the western kingdom'. The old Maghreb never took in what is now Mauritania, which only the wider modern use counts. The Arab lands from Egypt eastward are the Mashriq, 'the east', and Sahara is Arabic for deserts."
-    },
-    "why": "The stem never said where the namers stood, and it put the Atlas Mountains first, so \"the mountains\" was fair: it now gives Damascus and says that the name is a direction, and the choices are four directions."
-   },
-   {
-    "round": "p2",
-    "from": "a35ee7da58",
-    "was": {
-     "question": "Morocco's own name in Arabic, al-Maghrib, was once the name of a whole region of Africa. In the 600s Arab armies pushed on from Egypt along the southern shore of the Mediterranean toward the Atlantic. Their rulers, the caliphs, sat in Damascus, in Syria, near the other end of that sea. The Arabs who settled in the new lands gave them one name, for the direction in which they lay from Damascus. Today the Maghreb takes in Morocco itself, Tunisia and Algeria, and often Libya and Mauritania as well. What does the name mean?",
-     "answer": "the west",
-     "choices": [
-      "the west",
-      "the north",
-      "the south",
-      "the east"
-     ],
-     "context": "The word also means the place where the sun sets. From Damascus, near the eastern end of the Mediterranean, the new lands ran away toward the sunset for more than 2,000 miles. Morocco's official name in Arabic is roughly \"the western kingdom\". The Arab lands from Egypt eastward have a name to match, al-Mashriq, the east. Like many names of regions, it tells where the people who gave it were standing."
-    },
-    "why": "caliphs in Damascus from 661"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say where the geographers stood when they named it: in Baghdad, Damascus or Arabia, far off at the other end of the Arab lands, or that the word is also used for sunset. The stem describes the region by its Atlas Mountains first, so 'the mountains' is a fair answer from what it says."
-  },
-  "check": {
-   "of": "e584c99157f4",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "The first Arab army to go west from Egypt, in 647, was sent by a caliph at Medina. The caliphs sat in Damascus from 661, and the campaigns that won the Maghreb ran from 665 to 709, so 'the later 600s' fits the next sentence.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Maghreb",
-    "https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Maghreb"
-   ],
-   "fix": [
-    [
-     "In the 600s Arab armies pushed on from Egypt",
-     "In the later 600s Arab armies pushed on from Egypt",
-     "caliphs in Damascus from 661"
-    ]
-   ]
-  }
- },
  "5616dc4480": {
   "first": {
    "question": "Some geographers draw the edge of the Mediterranean world along the farthest reach of one plant. It thrives where winters are mild and wet and summers hot and dry, and hard frost harms it, so its line runs close to the coasts of the sea, from Spain round to Greece and Türkiye (Turkey). Which plant draws the line?",
@@ -146,6 +76,76 @@
      "card: they ripen as far north as Germany's Mosel vineyards.",
      "they ripen well north of it, in Germany's Mosel vineyards.",
      "Germany is not the limit"
+    ]
+   ]
+  }
+ },
+ "4c9c2e8512": {
+  "first": {
+   "question": "Morocco's own name in Arabic, al-Maghrib, is also the name that Arab geographers of the Middle Ages gave a whole region of Africa: the Atlas Mountains and the plains along the Mediterranean coast, north of the Sahara. Today the Maghreb is counted as Morocco, Algeria and Tunisia, with Libya and Mauritania often added. What does the name mean?",
+   "answer": "the west",
+   "choices": [
+    "the west",
+    "the east",
+    "the mountains",
+    "the desert"
+   ],
+   "context": "Al-Maghrib means the west, the place where the sun sets: the westernmost lands the Arab conquests reached, and Morocco's official Arabic name is roughly 'the western kingdom'. The old Maghreb never took in what is now Mauritania, which only the wider modern use counts. The Arab lands from Egypt eastward are the Mashriq, 'the east', and Sahara is Arabic for deserts."
+  },
+  "first_hash": "656da7e74b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "656da7e74b",
+    "was": {
+     "question": "Morocco's own name in Arabic, al-Maghrib, is also the name that Arab geographers of the Middle Ages gave a whole region of Africa: the Atlas Mountains and the plains along the Mediterranean coast, north of the Sahara. Today the Maghreb is counted as Morocco, Algeria and Tunisia, with Libya and Mauritania often added. What does the name mean?",
+     "answer": "the west",
+     "choices": [
+      "the west",
+      "the east",
+      "the mountains",
+      "the desert"
+     ],
+     "context": "Al-Maghrib means the west, the place where the sun sets: the westernmost lands the Arab conquests reached, and Morocco's official Arabic name is roughly 'the western kingdom'. The old Maghreb never took in what is now Mauritania, which only the wider modern use counts. The Arab lands from Egypt eastward are the Mashriq, 'the east', and Sahara is Arabic for deserts."
+    },
+    "why": "The stem never said where the namers stood, and it put the Atlas Mountains first, so \"the mountains\" was fair: it now gives Damascus and says that the name is a direction, and the choices are four directions."
+   },
+   {
+    "round": "p2",
+    "from": "a35ee7da58",
+    "was": {
+     "question": "Morocco's own name in Arabic, al-Maghrib, was once the name of a whole region of Africa. In the 600s Arab armies pushed on from Egypt along the southern shore of the Mediterranean toward the Atlantic. Their rulers, the caliphs, sat in Damascus, in Syria, near the other end of that sea. The Arabs who settled in the new lands gave them one name, for the direction in which they lay from Damascus. Today the Maghreb takes in Morocco itself, Tunisia and Algeria, and often Libya and Mauritania as well. What does the name mean?",
+     "answer": "the west",
+     "choices": [
+      "the west",
+      "the north",
+      "the south",
+      "the east"
+     ],
+     "context": "The word also means the place where the sun sets. From Damascus, near the eastern end of the Mediterranean, the new lands ran away toward the sunset for more than 2,000 miles. Morocco's official name in Arabic is roughly \"the western kingdom\". The Arab lands from Egypt eastward have a name to match, al-Mashriq, the east. Like many names of regions, it tells where the people who gave it were standing."
+    },
+    "why": "caliphs in Damascus from 661"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say where the geographers stood when they named it: in Baghdad, Damascus or Arabia, far off at the other end of the Arab lands, or that the word is also used for sunset. The stem describes the region by its Atlas Mountains first, so 'the mountains' is a fair answer from what it says."
+  },
+  "check": {
+   "of": "e584c99157f4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The first Arab army to go west from Egypt, in 647, was sent by a caliph at Medina. The caliphs sat in Damascus from 661, and the campaigns that won the Maghreb ran from 665 to 709, so 'the later 600s' fits the next sentence.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maghreb",
+    "https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Maghreb"
+   ],
+   "fix": [
+    [
+     "In the 600s Arab armies pushed on from Egypt",
+     "In the later 600s Arab armies pushed on from Egypt",
+     "caliphs in Damascus from 661"
     ]
    ]
   }

@@ -1,23 +1,4 @@
 {
- "9f94826407": {
-  "retell": "From a Roman lighthouse in north-west Spain I bore through the center of the Earth. Where do I come out?",
-  "guessed": [],
-  "could_be": [
-   "New Zealand",
-   "Australia, if I am careless",
-   "China, as the old joke has it"
-  ],
-  "fits": {
-   "Argentina": "no, it is in the west like Spain, so not opposite",
-   "New Zealand": "yes, about as far south as this is north and half the world round",
-   "Madagascar": "no, not far enough round the globe nor far enough south",
-   "Australia": "no, too far north and west, though a careless reader would pick it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b02"
- },
  "c12d183b74": {
   "retell": "The north magnetic pole was found on Canada's Arctic coast in 1831 and has since moved over the islands and out onto the Arctic Ocean; toward which land is it going now?",
   "guessed": [
@@ -57,25 +38,6 @@
   "needs": "",
   "batch": "s2_b12"
  },
- "409dc7d5ca": {
-  "retell": "Yacht navigators measure distance by the latitude scale on the side of the chart, each degree in sixty minutes; how far is one minute?",
-  "guessed": [
-   "That a degree of latitude is the same length nearly everywhere"
-  ],
-  "could_be": [
-   "one nautical mile, about 1.85 km"
-  ],
-  "fits": {
-   "One ordinary mile": "no, because sailors use their own mile",
-   "One nautical league": "no, because a league is three nautical miles",
-   "One cable length": "no, because that is a tenth of a nautical mile",
-   "One nautical mile": "could be: that is how the nautical mile was set"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b13"
- },
  "815855f8bd": {
   "retell": "Harrison's sea watch kept almost perfect time on a voyage to Jamaica; which two things did it let navigators compare to get longitude?",
   "guessed": [
@@ -96,5 +58,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b13"
+ },
+ "d08f60edc1": {
+  "retell": "Yacht navigators measure distance by the latitude scale on the side of the chart, each degree in sixty minutes; how far is one minute?",
+  "guessed": [
+   "That a degree of latitude is the same length nearly everywhere"
+  ],
+  "could_be": [
+   "one nautical mile, about 1.85 km"
+  ],
+  "fits": {
+   "One ordinary mile": "no, because sailors use their own mile",
+   "One nautical league": "no, because a league is three nautical miles",
+   "One cable length": "no, because that is a tenth of a nautical mile",
+   "One nautical mile": "could be: that is how the nautical mile was set"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "0c01cd4ce4": {
+  "retell": "From a Roman lighthouse in north-west Spain I bore through the center of the Earth. Where do I come out?",
+  "guessed": [],
+  "could_be": [
+   "New Zealand",
+   "Australia, if I am careless",
+   "China, as the old joke has it"
+  ],
+  "fits": {
+   "Argentina": "no, it is in the west like Spain, so not opposite",
+   "New Zealand": "yes, about as far south as this is north and half the world round",
+   "Madagascar": "no, not far enough round the globe nor far enough south",
+   "Australia": "no, too far north and west, though a careless reader would pick it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

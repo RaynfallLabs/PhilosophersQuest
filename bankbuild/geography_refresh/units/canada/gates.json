@@ -57,7 +57,7 @@
    "info": [],
    "flag": []
   },
-  "a5c9a73256": {
+  "94ea204257": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.47 > 1.30"
@@ -73,12 +73,14 @@
    "info": [],
    "flag": []
   },
-  "62f67f2503": {
+  "ec3be36d38": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.60 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(78>70)"
+   ],
    "flag": []
   }
  },

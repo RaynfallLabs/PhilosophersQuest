@@ -2,7 +2,7 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "733a50cd46": {
+  "4adab989d8": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.50 > 1.30",
@@ -13,7 +13,7 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"bangkok\""
    ]
   },
-  "b8939c02a1": {
+  "0a93f29ca7": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.00 > 1.30"
@@ -29,10 +29,12 @@
    "info": [],
    "flag": []
   },
-  "1c546adce1": {
+  "55178c11e1": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(107>85)"
+   ],
    "flag": []
   },
   "028ddebf9b": {
@@ -51,19 +53,19 @@
    "info": [],
    "flag": []
   },
-  "37b5928e64": {
+  "b38007d534": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(94>85)"
+   ],
    "flag": []
   },
-  "a7f6992e60": {
+  "502184feff": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 2.17 > 1.30"
-   ],
+   "warn": [],
    "info": [
-    "voice: long(71>70)"
+    "voice: too_long(107>85)"
    ],
    "flag": []
   }

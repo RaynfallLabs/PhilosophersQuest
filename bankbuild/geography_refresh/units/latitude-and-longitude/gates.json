@@ -30,11 +30,11 @@
    "info": [],
    "flag": []
   },
-  "306ab0a9e7": {
+  "d91697e6cf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(26<30)"
+    "voice: long(68>55)"
    ],
    "flag": []
   },
@@ -61,10 +61,12 @@
    "info": [],
    "flag": []
   },
-  "bf9c4bfcd6": {
+  "990641a5e4": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(72>70)"
+   ],
    "flag": []
   }
  },

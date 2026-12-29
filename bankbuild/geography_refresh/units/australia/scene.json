@@ -1,21 +1,4 @@
 {
- "f24f84c947": {
-  "retell": "The Indian Pacific train crosses a flat dry limestone land by the Great Australian Bight on the longest straight track in the world; I name the land.",
-  "guessed": [],
-  "could_be": [
-   "the Nullarbor Plain"
-  ],
-  "fits": {
-   "the Barkly Tableland": "no, because it is in the north, in the Northern Territory",
-   "the Darling Downs": "no, because it is farmland in Queensland",
-   "the Hay Plains": "no, because it is in New South Wales, east of Adelaide",
-   "the Nullarbor Plain": "could be: the treeless limestone plain by the Bight"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
  "726229eeb6": {
   "retell": "Besides the Aboriginal peoples, Australia has a seafaring people from islands off its northern tip near Papua New Guinea. Which islands?",
   "guessed": [],
@@ -33,25 +16,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
- },
- "01dc010e7d": {
-  "retell": "Swimmers go out from Cairns and the Whitsundays to the Great Barrier Reef, which runs 2,300 km along a coast. Which part of Australia?",
-  "guessed": [
-   "Where Cairns and the Whitsundays are; that is what is tested"
-  ],
-  "could_be": [
-   "The north-east coast, Queensland"
-  ],
-  "fits": {
-   "the Northern Territory": "no, because Cairns is not there",
-   "Western Australia": "no, because the reef is on the Pacific side",
-   "Queensland": "could be: Cairns and the Whitsundays are there",
-   "New South Wales": "no, because it lies south of the reef; that is what is tested"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b05"
  },
  "93a0ed4042": {
   "retell": "Ships for Antarctica sail from Hobart on an island south of mainland Australia; which island?",
@@ -108,5 +72,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b10"
+ },
+ "01dc010e7d": {
+  "retell": "Swimmers go out from Cairns and the Whitsundays to the Great Barrier Reef, which runs 2,300 km along a coast. Which part of Australia?",
+  "guessed": [
+   "Where Cairns and the Whitsundays are; that is what is tested"
+  ],
+  "could_be": [
+   "The north-east coast, Queensland"
+  ],
+  "fits": {
+   "the Northern Territory": "no, because Cairns is not there",
+   "Western Australia": "no, because the reef is on the Pacific side",
+   "Queensland": "could be: Cairns and the Whitsundays are there",
+   "New South Wales": "no, because it lies south of the reef; that is what is tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "f24f84c947": {
+  "retell": "The Indian Pacific train crosses a flat dry limestone land by the Great Australian Bight on the longest straight track in the world; I name the land.",
+  "guessed": [],
+  "could_be": [
+   "the Nullarbor Plain"
+  ],
+  "fits": {
+   "the Barkly Tableland": "no, because it is in the north, in the Northern Territory",
+   "the Darling Downs": "no, because it is farmland in Queensland",
+   "the Hay Plains": "no, because it is in New South Wales, east of Adelaide",
+   "the Nullarbor Plain": "could be: the treeless limestone plain by the Bight"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
  }
 }

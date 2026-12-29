@@ -18,25 +18,6 @@
   "needs": "",
   "batch": "s2_b03"
  },
- "5acd88dbb2": {
-  "retell": "Ships sail from the Atlantic past Montreal to the Great Lakes on one river. I am to name it.",
-  "guessed": [
-   "Nothing"
-  ],
-  "could_be": [
-   "The St. Lawrence"
-  ],
-  "fits": {
-   "the Niagara River": "no, because it only joins two of the lakes",
-   "the Mackenzie River": "no, because it flows to the Arctic",
-   "the Hudson River": "no, because it runs to New York City",
-   "the St. Lawrence River": "could be, and it passes Montreal to the Atlantic"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b03"
- },
  "e77d759505": {
   "retell": "The second-largest country in the world has more lakes than any other and is split into provinces and territories. I am to name it.",
   "guessed": [
@@ -77,25 +58,6 @@
   "needs": "",
   "batch": "s2_b08"
  },
- "a9c11c307b": {
-  "retell": "A giant salt bay bites into the middle of Canada, touching Manitoba, Ontario and Quebec; name it.",
-  "guessed": [
-   "nothing"
-  ],
-  "could_be": [
-   "Hudson Bay"
-  ],
-  "fits": {
-   "Hudson Bay": "could be: the great bite in the middle of Canada",
-   "Baffin Bay": "no, up between Canada and Greenland",
-   "the Beaufort Sea": "no, off the north-west coast",
-   "the Bay of Fundy": "no, small and on the Atlantic side"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b08"
- },
  "b69d081847": {
   "retell": "A national capital in the Americas, very big, at 2,240 meters, with a smoking volcano in sight; name it.",
   "guessed": [],
@@ -112,23 +74,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b11"
- },
- "fff94ad08b": {
-  "retell": "One of the seven small Central American countries has a canal joining the Atlantic and the Pacific; name it.",
-  "guessed": [],
-  "could_be": [
-   "Panama"
-  ],
-  "fits": {
-   "Honduras": "no, because it has no such canal",
-   "Nicaragua": "no, because a canal there was only planned",
-   "Costa Rica": "no, because it has no such canal",
-   "Panama": "could be: the Panama Canal"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b13"
  },
  "5fa5bd10e3": {
   "retell": "A Canadian province is mostly French-speaking and makes most of the world's maple syrup; name it.",
@@ -163,5 +108,60 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "5acd88dbb2": {
+  "retell": "Ships sail from the Atlantic past Montreal to the Great Lakes on one river. I am to name it.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "The St. Lawrence"
+  ],
+  "fits": {
+   "the Niagara River": "no, because it only joins two of the lakes",
+   "the Mackenzie River": "no, because it flows to the Arctic",
+   "the Hudson River": "no, because it runs to New York City",
+   "the St. Lawrence River": "could be, and it passes Montreal to the Atlantic"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "a9c11c307b": {
+  "retell": "A giant salt bay bites into the middle of Canada, touching Manitoba, Ontario and Quebec; name it.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Hudson Bay"
+  ],
+  "fits": {
+   "Hudson Bay": "could be: the great bite in the middle of Canada",
+   "Baffin Bay": "no, up between Canada and Greenland",
+   "the Beaufort Sea": "no, off the north-west coast",
+   "the Bay of Fundy": "no, small and on the Atlantic side"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "3af502b302": {
+  "retell": "One of the seven small Central American countries has a canal joining the Atlantic and the Pacific; name it.",
+  "guessed": [],
+  "could_be": [
+   "Panama"
+  ],
+  "fits": {
+   "Honduras": "no, because it has no such canal",
+   "Nicaragua": "no, because a canal there was only planned",
+   "Costa Rica": "no, because it has no such canal",
+   "Panama": "could be: the Panama Canal"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
  }
 }

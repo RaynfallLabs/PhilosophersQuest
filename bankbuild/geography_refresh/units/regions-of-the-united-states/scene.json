@@ -55,26 +55,6 @@
   "needs": "",
   "batch": "s2_b01"
  },
- "e7fd46879a": {
-  "retell": "Honolulu, Hawaii's capital, lies along Waikiki with an old crater at one end. I am asked which island it is on.",
-  "guessed": [
-   "Nothing"
-  ],
-  "could_be": [
-   "Oahu",
-   "The Big Island, for a reader who mixes the state's name with the island"
-  ],
-  "fits": {
-   "Oahu": "could be, and Honolulu, Waikiki and Diamond Head are there",
-   "Maui": "no, because Honolulu is not there",
-   "the Big Island": "no, because Honolulu is not there",
-   "Kauai": "no, because Honolulu is not there"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b04"
- },
  "637c160033": {
   "retell": "A Midwest state shaped like a mitten touches four Great Lakes; which?",
   "guessed": [
@@ -146,5 +126,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b13"
+ },
+ "e7fd46879a": {
+  "retell": "Honolulu, Hawaii's capital, lies along Waikiki with an old crater at one end. I am asked which island it is on.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Oahu",
+   "The Big Island, for a reader who mixes the state's name with the island"
+  ],
+  "fits": {
+   "Oahu": "could be, and Honolulu, Waikiki and Diamond Head are there",
+   "Maui": "no, because Honolulu is not there",
+   "the Big Island": "no, because Honolulu is not there",
+   "Kauai": "no, because Honolulu is not there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
  }
 }

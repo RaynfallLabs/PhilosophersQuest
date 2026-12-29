@@ -18,7 +18,24 @@
   "needs": "",
   "batch": "s1_b03"
  },
- "2fb5c4a8a9": {
+ "2e0a6873d9": {
+  "retell": "Two newspapers map the same figure, share of people 65 and over, in five shades; one map is mostly dark, the other is not. What did they do differently?",
+  "guessed": [],
+  "could_be": [
+   "the cut-off numbers between the shades"
+  ],
+  "fits": {
+   "The colors each paper chose for its five shades": "no, five shades from pale to dark would still put the same states in the darkest",
+   "The values where one shade turns to the next": "could be: lower the last cut-off and most states turn dark",
+   "Whether each paper sized the states by land or by people": "no, that changes the size of a state and not its shade",
+   "The projection that draws each state's shape": "no, that changes the shape and not the shade"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "20f32c2f44": {
   "retell": "An Australian student tired of being teased made a world map in 1979 with south at the top and Australia near the middle. Where on it is the United States?",
   "guessed": [
    "That turning the map puts east on the left as well as north at the bottom"
@@ -38,22 +55,5 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
- },
- "2e0a6873d9": {
-  "retell": "Two newspapers map the same figure, share of people 65 and over, in five shades; one map is mostly dark, the other is not. What did they do differently?",
-  "guessed": [],
-  "could_be": [
-   "the cut-off numbers between the shades"
-  ],
-  "fits": {
-   "The colors each paper chose for its five shades": "no, five shades from pale to dark would still put the same states in the darkest",
-   "The values where one shade turns to the next": "could be: lower the last cut-off and most states turn dark",
-   "Whether each paper sized the states by land or by people": "no, that changes the size of a state and not its shade",
-   "The projection that draws each state's shape": "no, that changes the shape and not the shade"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b09"
  }
 }

@@ -1,23 +1,59 @@
 {
- "fa74f92123": {
-  "retell": "A low road through the mountains links the Kabul side with Peshawar. Which pass?",
-  "guessed": [
-   "Nothing."
-  ],
+ "026d5e72d5": {
+  "retell": "A crowded, watered valley ringed by mountains, shared by Uzbekistan, Kyrgyzstan and Tajikistan, where the Syr Darya forms; name the valley.",
+  "guessed": [],
   "could_be": [
-   "the Khyber Pass",
-   "the Bolan Pass to one who mixes them up"
+   "the Fergana Valley"
   ],
   "fits": {
-   "the Gomal Pass": "no, that is farther south, if one knows it",
-   "the Bolan Pass": "no, that is far south, by Quetta",
-   "the Khyber Pass": "could be: between Kabul and Peshawar",
-   "the Salang Pass": "no, that is a high pass inside Afghanistan"
+   "the Alay Valley": "no, because it is a high, thinly peopled valley",
+   "the Fergana Valley": "yes: shared by the three countries, crowded, the head of the Syr Darya",
+   "the Chu Valley": "no, because it lies between Kyrgyzstan and Kazakhstan",
+   "the Panjshir Valley": "no, because it is in Afghanistan"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s1_b01"
+  "batch": "s2_b11"
+ },
+ "0f817767f7": {
+  "retell": "A strip of oases 1,000 km long lies between mountains and the Gobi in Gansu, with the old road west and the Great Wall's western fort; what is it called?",
+  "guessed": [
+   "That the road was the Silk Road"
+  ],
+  "could_be": [
+   "the Hexi Corridor",
+   "the Gansu Corridor"
+  ],
+  "fits": {
+   "the Hexi Corridor": "could be: the strip through Gansu",
+   "the Ili Valley": "no, because it is far off in Xinjiang",
+   "the Dzungarian Gate": "no, because it is a gap on the border with Kazakhstan",
+   "the Wakhan Corridor": "no, because it is in Afghanistan"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
+ "d5e190442d": {
+  "retell": "Farmers of a desert oasis in far western China dug underground channels to bring mountain water without losing it to the sun; the oasis is in China's lowest basin and grows raisins; name it.",
+  "guessed": [
+   "that the province is Xinjiang"
+  ],
+  "could_be": [
+   "Turpan"
+  ],
+  "fits": {
+   "Turpan": "could be: the Turpan Depression is the lowest land in China in any atlas",
+   "Dunhuang": "no, known for its painted caves, and not in the lowest basin",
+   "Ürümqi": "no, a big city at the foot of the mountains, not below the sea",
+   "Aksu": "no, on the high Tarim side, though few would know it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
  },
  "11ac72e098": {
   "retell": "A British explorer in 1838 recorded that a Central Asian high land was called the Roof of the World; four great ranges meet there in high cold valleys.",
@@ -39,60 +75,24 @@
   "needs": "",
   "batch": "s1_b02"
  },
- "d5e190442d": {
-  "retell": "Farmers of a desert oasis in far western China dug underground channels to bring mountain water without losing it to the sun; the oasis is in China's lowest basin and grows raisins; name it.",
+ "fa74f92123": {
+  "retell": "A low road through the mountains links the Kabul side with Peshawar. Which pass?",
   "guessed": [
-   "that the province is Xinjiang"
+   "Nothing."
   ],
   "could_be": [
-   "Turpan"
+   "the Khyber Pass",
+   "the Bolan Pass to one who mixes them up"
   ],
   "fits": {
-   "Turpan": "could be: the Turpan Depression is the lowest land in China in any atlas",
-   "Dunhuang": "no, known for its painted caves, and not in the lowest basin",
-   "Ürümqi": "no, a big city at the foot of the mountains, not below the sea",
-   "Aksu": "no, on the high Tarim side, though few would know it"
+   "the Gomal Pass": "no, that is farther south, if one knows it",
+   "the Bolan Pass": "no, that is far south, by Quetta",
+   "the Khyber Pass": "could be: between Kabul and Peshawar",
+   "the Salang Pass": "no, that is a high pass inside Afghanistan"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s2_b07"
- },
- "026d5e72d5": {
-  "retell": "A crowded, watered valley ringed by mountains, shared by Uzbekistan, Kyrgyzstan and Tajikistan, where the Syr Darya forms; name the valley.",
-  "guessed": [],
-  "could_be": [
-   "the Fergana Valley"
-  ],
-  "fits": {
-   "the Alay Valley": "no, because it is a high, thinly peopled valley",
-   "the Fergana Valley": "yes: shared by the three countries, crowded, the head of the Syr Darya",
-   "the Chu Valley": "no, because it lies between Kyrgyzstan and Kazakhstan",
-   "the Panjshir Valley": "no, because it is in Afghanistan"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b11"
- },
- "0c4f149fb0": {
-  "retell": "A strip of oases 1,000 km long lies between mountains and the Gobi in Gansu, with the old road west and the Great Wall's western fort; what is it called?",
-  "guessed": [
-   "That the road was the Silk Road"
-  ],
-  "could_be": [
-   "the Hexi Corridor",
-   "the Gansu Corridor"
-  ],
-  "fits": {
-   "the Hexi Corridor": "could be: the strip through Gansu",
-   "the Ili Valley": "no, because it is far off in Xinjiang",
-   "the Dzungarian Gate": "no, because it is a gap on the border with Kazakhstan",
-   "the Wakhan Corridor": "no, because it is in Afghanistan"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b15"
+  "batch": "s1_b01"
  }
 }

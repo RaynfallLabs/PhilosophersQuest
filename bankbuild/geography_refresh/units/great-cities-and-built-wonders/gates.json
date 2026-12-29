@@ -16,10 +16,12 @@
    "info": [],
    "flag": []
   },
-  "95d1d8f0bd": {
+  "60c20500d6": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(76>70)"
+   ],
    "flag": []
   },
   "34f9ababe3": {
@@ -54,12 +56,14 @@
    ],
    "flag": []
   },
-  "609b5ba85f": {
+  "7ba7aa7520": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.35 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.72 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(74>70)"
+   ],
    "flag": []
   },
   "e8617fb67d": {

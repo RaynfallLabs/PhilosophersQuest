@@ -1,23 +1,4 @@
 {
- "fd3c9f5381": {
-  "retell": "The Yamal in Arctic Russia has reindeer herders, almost no trees, and long cold winters. Which kind of natural region is it?",
-  "guessed": [
-   "Nothing."
-  ],
-  "could_be": [
-   "tundra"
-  ],
-  "fits": {
-   "the taiga": "no, that is forest and the stem says hardly a tree",
-   "the ice cap": "no, plants grow and reindeer feed",
-   "the steppe": "no, that is dry grassland with warm summers, not moss and lichen",
-   "the tundra": "could be: treeless, mossy and cold"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b01"
- },
  "341c65caed": {
   "retell": "Space capsules land on the flat, dry, nearly treeless grassland of Kazakhstan with hot summers and bitter winters. What natural region is it?",
   "guessed": [],
@@ -97,23 +78,6 @@
   "needs": "",
   "batch": "s2_b12"
  },
- "099158527e": {
-  "retell": "The Serengeti is a warm plain with scattered thorn trees and grass that greens in the rains and dries from June to October; what natural region is it?",
-  "guessed": [],
-  "could_be": [
-   "savanna"
-  ],
-  "fits": {
-   "the prairie": "no, because prairies have cold winters and few trees",
-   "the desert": "no, because it has rainy months and grass",
-   "the steppe": "no, because it has cold winters and no thorn trees",
-   "the savanna": "could be: warm grassland with scattered trees and a dry season"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b14"
- },
  "80cd841da6": {
   "retell": "The South Pole never gets above freezing; which natural region covers nearly all of Antarctica?",
   "guessed": [],
@@ -130,5 +94,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "374a576a01": {
+  "retell": "The Serengeti is a warm plain with scattered thorn trees and grass that greens in the rains and dries from June to October; what natural region is it?",
+  "guessed": [],
+  "could_be": [
+   "savanna"
+  ],
+  "fits": {
+   "the prairie": "no, because prairies have cold winters and few trees",
+   "the desert": "no, because it has rainy months and grass",
+   "the steppe": "no, because it has cold winters and no thorn trees",
+   "the savanna": "could be: warm grassland with scattered trees and a dry season"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "9fc27624ea": {
+  "retell": "The Yamal in Arctic Russia has reindeer herders, almost no trees, and long cold winters. Which kind of natural region is it?",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "tundra"
+  ],
+  "fits": {
+   "the taiga": "no, that is forest and the stem says hardly a tree",
+   "the ice cap": "no, plants grow and reindeer feed",
+   "the steppe": "no, that is dry grassland with warm summers, not moss and lichen",
+   "the tundra": "could be: treeless, mossy and cold"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
  }
 }

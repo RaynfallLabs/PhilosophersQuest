@@ -2,28 +2,32 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "8129ead999": {
+  "69455b77d2": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.41 > 1.30"
    ],
    "info": [
-    "voice: long(46>45)"
+    "voice: too_long(76>60)"
    ],
    "flag": []
   },
-  "838b7d1236": {
+  "ea62bf9c20": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.41 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(65>60)"
+   ],
    "flag": []
   },
-  "955981b881": {
+  "1546f6355a": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(59>45)"
+   ],
    "flag": []
   },
   "7edd8ec617": {
@@ -70,7 +74,7 @@
    "info": [],
    "flag": []
   },
-  "14a6b18f47": {
+  "67c1223c78": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max deviation 17.6% > 15%",

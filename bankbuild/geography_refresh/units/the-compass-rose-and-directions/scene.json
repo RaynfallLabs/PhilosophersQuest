@@ -1,25 +1,4 @@
 {
- "1e280d9c99": {
-  "retell": "I fly from Orlando to Nassau. In which direction?",
-  "guessed": [
-   "That the Bahamas lie off the southeast coast of Florida: I have to know the map."
-  ],
-  "could_be": [
-   "southeast",
-   "east",
-   "south"
-  ],
-  "fits": {
-   "Northeast": "no, that is the open Atlantic",
-   "Northwest": "no, that is back over the land",
-   "Southeast": "could be: the Bahamas lie off Florida's southeast coast",
-   "Southwest": "no, that is the Gulf of Mexico"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b01"
- },
  "237ec396dc": {
   "retell": "A huge pavement circle in Lisbon points to the eight directions; the same drawing is on maps. What is the drawing called?",
   "guessed": [],
@@ -32,25 +11,6 @@
    "a map legend": "no, that explains the symbols",
    "a scale bar": "no, that shows distance",
    "a north arrow": "no, that points only north"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b01"
- },
- "a8287d9931": {
-  "retell": "Cape Flattery looks out on the Pacific where a strait divides the US from Canada. Which corner of the 48 states is it in?",
-  "guessed": [
-   "That the Makah Reservation is in Washington state: the Pacific and Canada tell me enough"
-  ],
-  "could_be": [
-   "the north-west"
-  ],
-  "fits": {
-   "Southwest": "no, that borders Mexico",
-   "Southeast": "no, that is Florida",
-   "Northeast": "no, that is on the Atlantic",
-   "Northwest": "yes, the Pacific and Canada meet there"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -145,5 +105,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "1e280d9c99": {
+  "retell": "I fly from Orlando to Nassau. In which direction?",
+  "guessed": [
+   "That the Bahamas lie off the southeast coast of Florida: I have to know the map."
+  ],
+  "could_be": [
+   "southeast",
+   "east",
+   "south"
+  ],
+  "fits": {
+   "Northeast": "no, that is the open Atlantic",
+   "Northwest": "no, that is back over the land",
+   "Southeast": "could be: the Bahamas lie off Florida's southeast coast",
+   "Southwest": "no, that is the Gulf of Mexico"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
+ },
+ "a8287d9931": {
+  "retell": "Cape Flattery looks out on the Pacific where a strait divides the US from Canada. Which corner of the 48 states is it in?",
+  "guessed": [
+   "That the Makah Reservation is in Washington state: the Pacific and Canada tell me enough"
+  ],
+  "could_be": [
+   "the north-west"
+  ],
+  "fits": {
+   "Southwest": "no, that borders Mexico",
+   "Southeast": "no, that is Florida",
+   "Northeast": "no, that is on the Atlantic",
+   "Northwest": "yes, the Pacific and Canada meet there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
  }
 }

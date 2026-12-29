@@ -1,51 +1,4 @@
 {
- "83980e22d6": {
-  "first": {
-   "question": "Along Shanghai's waterfront called the Bund, 52 old buildings line a riverside walk about 1.5 km long. Most were built between 1890 and 1930 as banks, trading houses and consulates for Britain, France, the United States and other powers. Across the water rise the skyscrapers of Pudong, among them the 632 m Shanghai Tower. Which river flows between the two?",
-   "answer": "the Huangpu River",
-   "choices": [
-    "the Huangpu River",
-    "the Yangtze River",
-    "the Qiantang River",
-    "the Pearl River"
-   ],
-   "context": "The Huangpu flows north through Shanghai, dividing Puxi, the old west bank, from Pudong, whose name means 'east of the Huangpu', and it joins the Yangtze's wide estuary at the city's northern edge. The Qiantang reaches the sea at Hangzhou Bay, south of Shanghai, and the Pearl River flows through Guangzhou in the far south."
-  },
-  "first_hash": "79ca897c57",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "79ca897c57",
-    "was": {
-     "question": "Along Shanghai's waterfront called the Bund, 52 old buildings line a riverside walk about 1.5 km long. Most were built between 1890 and 1930 as banks, trading houses and consulates for Britain, France, the United States and other powers. Across the water rise the skyscrapers of Pudong, among them the 632 m Shanghai Tower. Which river flows between the two?",
-     "answer": "the Huangpu River",
-     "choices": [
-      "the Huangpu River",
-      "the Yangtze River",
-      "the Qiantang River",
-      "the Pearl River"
-     ],
-     "context": "The Huangpu flows north through Shanghai, dividing Puxi, the old west bank, from Pudong, whose name means 'east of the Huangpu', and it joins the Yangtze's wide estuary at the city's northern edge. The Qiantang reaches the sea at Hangzhou Bay, south of Shanghai, and the Pearl River flows through Guangzhou in the far south."
-    },
-    "why": "A student is taught that Shanghai stands at the Yangtze's mouth, so the Yangtze fitted: the stem now says that this is a smaller river that joins it, and gives the clue in Pudong's name; the Han takes the Yangtze's place."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The one thing a grade 7 class teaches is that Shanghai stands at the mouth of the Yangtze, so the Yangtze fits. Say that this is a smaller river, which joins the Yangtze just before the sea."
-  },
-  "check": {
-   "of": "edfff63fc717",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Huangpu_River",
-    "https://en.wikipedia.org/wiki/The_Bund",
-    "https://en.wikipedia.org/wiki/Pudong"
-   ]
-  }
- },
  "9e0944b47d": {
   "first": {
    "question": "Between Baidicheng, in Chongqing, and Yichang, in Hubei, a great river squeezes between cliffs so sheer they look cut with an axe. For centuries teams of trackers on paths along the shore hauled boats upstream with ropes. The poet Li Bai, setting out downstream from Baidicheng, wrote of monkeys crying from both banks as his boat sped past. Which stretch of river is it?",
@@ -113,6 +66,53 @@
      "is the Yangtze's name far upstream, above the city of Yibin.",
      "Jinsha ends at Yibin"
     ]
+   ]
+  }
+ },
+ "ca8c2f5077": {
+  "first": {
+   "question": "Along Shanghai's waterfront called the Bund, 52 old buildings line a riverside walk about 1.5 km long. Most were built between 1890 and 1930 as banks, trading houses and consulates for Britain, France, the United States and other powers. Across the water rise the skyscrapers of Pudong, among them the 632 m Shanghai Tower. Which river flows between the two?",
+   "answer": "the Huangpu River",
+   "choices": [
+    "the Huangpu River",
+    "the Yangtze River",
+    "the Qiantang River",
+    "the Pearl River"
+   ],
+   "context": "The Huangpu flows north through Shanghai, dividing Puxi, the old west bank, from Pudong, whose name means 'east of the Huangpu', and it joins the Yangtze's wide estuary at the city's northern edge. The Qiantang reaches the sea at Hangzhou Bay, south of Shanghai, and the Pearl River flows through Guangzhou in the far south."
+  },
+  "first_hash": "79ca897c57",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "79ca897c57",
+    "was": {
+     "question": "Along Shanghai's waterfront called the Bund, 52 old buildings line a riverside walk about 1.5 km long. Most were built between 1890 and 1930 as banks, trading houses and consulates for Britain, France, the United States and other powers. Across the water rise the skyscrapers of Pudong, among them the 632 m Shanghai Tower. Which river flows between the two?",
+     "answer": "the Huangpu River",
+     "choices": [
+      "the Huangpu River",
+      "the Yangtze River",
+      "the Qiantang River",
+      "the Pearl River"
+     ],
+     "context": "The Huangpu flows north through Shanghai, dividing Puxi, the old west bank, from Pudong, whose name means 'east of the Huangpu', and it joins the Yangtze's wide estuary at the city's northern edge. The Qiantang reaches the sea at Hangzhou Bay, south of Shanghai, and the Pearl River flows through Guangzhou in the far south."
+    },
+    "why": "A student is taught that Shanghai stands at the Yangtze's mouth, so the Yangtze fitted: the stem now says that this is a smaller river that joins it, and gives the clue in Pudong's name; the Han takes the Yangtze's place."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The one thing a grade 7 class teaches is that Shanghai stands at the mouth of the Yangtze, so the Yangtze fits. Say that this is a smaller river, which joins the Yangtze just before the sea."
+  },
+  "check": {
+   "of": "99494f3d17d2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Huangpu_River",
+    "https://en.wikipedia.org/wiki/The_Bund",
+    "https://en.wikipedia.org/wiki/Pudong"
    ]
   }
  }

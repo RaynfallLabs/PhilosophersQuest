@@ -1,49 +1,4 @@
 {
- "938fbfd2f1": {
-  "first": {
-   "question": "Iceland's chieftains gathered each year, from about 930, in a rift valley where the long gorge of Almannagjá marks the edge of the North American plate. There the lawspeaker recited the laws aloud from the Law Rock, and Iceland's assembly met in the valley for more than eight centuries. Where did it meet?",
-   "answer": "Thingvellir",
-   "choices": [
-    "Thingvellir",
-    "Reykjavík",
-    "Haukadalur",
-    "Akureyri"
-   ],
-   "context": "Thingvellir (Þingvellir) lies on the crest of the Mid-Atlantic Ridge in south-western Iceland, and the Althing met there from 930 until 1798; the Republic of Iceland was established at a session held there on 17 June 1944. The Althing has met in Reykjavík since 1845, Haukadalur is the valley of the geyser Geysir, and Akureyri is the chief town of the north."
-  },
-  "first_hash": "02a35eace7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "02a35eace7",
-    "was": {
-     "question": "Iceland's chieftains gathered each year, from about 930, in a rift valley where the long gorge of Almannagjá marks the edge of the North American plate. There the lawspeaker recited the laws aloud from the Law Rock, and Iceland's assembly met in the valley for more than eight centuries. Where did it meet?",
-     "answer": "Thingvellir",
-     "choices": [
-      "Thingvellir",
-      "Reykjavík",
-      "Haukadalur",
-      "Akureyri"
-     ],
-     "context": "Thingvellir (Þingvellir) lies on the crest of the Mid-Atlantic Ridge in south-western Iceland, and the Althing met there from 930 until 1798; the Republic of Iceland was established at a session held there on 17 June 1944. The Althing has met in Reykjavík since 1845, Haukadalur is the valley of the geyser Geysir, and Akureyri is the chief town of the north."
-    },
-    "why": "The stem had already said where they met, and only a local name was left to guess. It now tells Thingvellir and the Althing and asks why that valley was chosen; no towns, no king and an inland valley rule out the other three. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem has already said where they met, so the question wants only a local name, and Haukadalur is a valley too. Name the assembly (the Althing), say that the valley lies about 45 km east of Reykjavík, and that its name comes from the old word for an assembly."
-  },
-  "check": {
-   "of": "5c6cb1b75079",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/%C3%9Eingvellir"
-   ]
-  }
- },
  "b7eb3d4450": {
   "first": {
    "question": "Three marble columns stand in the ruins of a Roman market at Pozzuoli, a port just west of Naples. A band of holes bored by sea creatures rings them up to almost 6 m above the floor, which shows that the ground sank below the sea and later rose out of it again. In the 1980s alone the town rose by about 1.8 m. Which volcano lies under Pozzuoli?",
@@ -406,6 +361,51 @@
      "is about 14 km long and about 3 km across at its widest.",
      "3.2 km at its widest"
     ]
+   ]
+  }
+ },
+ "938fbfd2f1": {
+  "first": {
+   "question": "Iceland's chieftains gathered each year, from about 930, in a rift valley where the long gorge of Almannagjá marks the edge of the North American plate. There the lawspeaker recited the laws aloud from the Law Rock, and Iceland's assembly met in the valley for more than eight centuries. Where did it meet?",
+   "answer": "Thingvellir",
+   "choices": [
+    "Thingvellir",
+    "Reykjavík",
+    "Haukadalur",
+    "Akureyri"
+   ],
+   "context": "Thingvellir (Þingvellir) lies on the crest of the Mid-Atlantic Ridge in south-western Iceland, and the Althing met there from 930 until 1798; the Republic of Iceland was established at a session held there on 17 June 1944. The Althing has met in Reykjavík since 1845, Haukadalur is the valley of the geyser Geysir, and Akureyri is the chief town of the north."
+  },
+  "first_hash": "02a35eace7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "02a35eace7",
+    "was": {
+     "question": "Iceland's chieftains gathered each year, from about 930, in a rift valley where the long gorge of Almannagjá marks the edge of the North American plate. There the lawspeaker recited the laws aloud from the Law Rock, and Iceland's assembly met in the valley for more than eight centuries. Where did it meet?",
+     "answer": "Thingvellir",
+     "choices": [
+      "Thingvellir",
+      "Reykjavík",
+      "Haukadalur",
+      "Akureyri"
+     ],
+     "context": "Thingvellir (Þingvellir) lies on the crest of the Mid-Atlantic Ridge in south-western Iceland, and the Althing met there from 930 until 1798; the Republic of Iceland was established at a session held there on 17 June 1944. The Althing has met in Reykjavík since 1845, Haukadalur is the valley of the geyser Geysir, and Akureyri is the chief town of the north."
+    },
+    "why": "The stem had already said where they met, and only a local name was left to guess. It now tells Thingvellir and the Althing and asks why that valley was chosen; no towns, no king and an inland valley rule out the other three. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem has already said where they met, so the question wants only a local name, and Haukadalur is a valley too. Name the assembly (the Althing), say that the valley lies about 45 km east of Reykjavík, and that its name comes from the old word for an assembly."
+  },
+  "check": {
+   "of": "4945305f1154",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%9Eingvellir"
    ]
   }
  }

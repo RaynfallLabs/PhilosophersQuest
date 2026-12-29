@@ -1,23 +1,4 @@
 {
- "d0a7cbeb84": {
-  "retell": "Drake's crew struck oil near Titusville in 1859 and started the first US oil boom; I name the state.",
-  "guessed": [
-   "where Titusville is; that is the question"
-  ],
-  "could_be": [
-   "Pennsylvania"
-  ],
-  "fits": {
-   "Texas": "no, because its boom came with Spindletop in 1901",
-   "California": "no, because its oil came later",
-   "Pennsylvania": "could be: Titusville and Oil Creek are there",
-   "Oklahoma": "no, because it was not yet a state and its oil came later"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
  "6a98af1cfd": {
   "retell": "Lowell, Massachusetts, was planned as a cotton-mill town, with canals taking water from above a river's falls to drive the machines. Which river?",
   "guessed": [
@@ -37,44 +18,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b05"
- },
- "35328f0e77": {
-  "retell": "Mark Twain first used his pen name in 1863 at the newspaper of a silver-mining town on a mountain not far from Lake Tahoe; which town?",
-  "guessed": [
-   "the state is not said, though Lake Tahoe hints at Nevada"
-  ],
-  "could_be": [
-   "Virginia City",
-   "Carson City",
-   "Tombstone or Leadville, for one who knows only silver towns"
-  ],
-  "fits": {
-   "Carson City": "no, near Lake Tahoe, but the capital down in a valley and not a mine town",
-   "Tombstone": "no, in Arizona and later",
-   "Leadville": "no, in Colorado and later",
-   "Virginia City": "could be: the Comstock silver town in Nevada"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b08"
- },
- "b18320aff1": {
-  "retell": "A swamp forest in north-western Ohio was drained by farmers between 1859 and 1885 and became rich farmland; name the swamp.",
-  "guessed": [],
-  "could_be": [
-   "the Great Black Swamp"
-  ],
-  "fits": {
-   "the Okefenokee Swamp": "no, because it is in Georgia and still a swamp",
-   "the Great Dismal Swamp": "no, because it is in Virginia and North Carolina",
-   "the Great Black Swamp": "yes: the swamp of north-western Ohio",
-   "the Kankakee Marsh": "no, because it was in Indiana, and a marsh rather than a forest swamp"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b11"
  },
  "b6920835db": {
   "retell": "Planters bought West Africans who knew rice, and enslaved workers made tidal rice fields in the swamps of one stretch of the East Coast; what is that region called?",
@@ -97,5 +40,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b13"
+ },
+ "d0a7cbeb84": {
+  "retell": "Drake's crew struck oil near Titusville in 1859 and started the first US oil boom; I name the state.",
+  "guessed": [
+   "where Titusville is; that is the question"
+  ],
+  "could_be": [
+   "Pennsylvania"
+  ],
+  "fits": {
+   "Texas": "no, because its boom came with Spindletop in 1901",
+   "California": "no, because its oil came later",
+   "Pennsylvania": "could be: Titusville and Oil Creek are there",
+   "Oklahoma": "no, because it was not yet a state and its oil came later"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ },
+ "c21343b193": {
+  "retell": "A swamp forest in north-western Ohio was drained by farmers between 1859 and 1885 and became rich farmland; name the swamp.",
+  "guessed": [],
+  "could_be": [
+   "the Great Black Swamp"
+  ],
+  "fits": {
+   "the Okefenokee Swamp": "no, because it is in Georgia and still a swamp",
+   "the Great Dismal Swamp": "no, because it is in Virginia and North Carolina",
+   "the Great Black Swamp": "yes: the swamp of north-western Ohio",
+   "the Kankakee Marsh": "no, because it was in Indiana, and a marsh rather than a forest swamp"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "35328f0e77": {
+  "retell": "Mark Twain first used his pen name in 1863 at the newspaper of a silver-mining town on a mountain not far from Lake Tahoe; which town?",
+  "guessed": [
+   "the state is not said, though Lake Tahoe hints at Nevada"
+  ],
+  "could_be": [
+   "Virginia City",
+   "Carson City",
+   "Tombstone or Leadville, for one who knows only silver towns"
+  ],
+  "fits": {
+   "Carson City": "no, near Lake Tahoe, but the capital down in a valley and not a mine town",
+   "Tombstone": "no, in Arizona and later",
+   "Leadville": "no, in Colorado and later",
+   "Virginia City": "could be: the Comstock silver town in Nevada"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
  }
 }

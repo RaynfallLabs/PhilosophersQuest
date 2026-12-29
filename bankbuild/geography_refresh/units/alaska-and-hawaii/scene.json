@@ -19,23 +19,6 @@
   "needs": "",
   "batch": "s1_b01"
  },
- "eb4a5f98ac": {
-  "retell": "A foggy treeless chain of volcanic islands curves from Alaska toward Russia and crosses the 180th meridian.",
-  "guessed": [],
-  "could_be": [
-   "the Aleutian Islands"
-  ],
-  "fits": {
-   "the Alexander Archipelago": "no, because it is in the wet forest of southeast Alaska",
-   "the Shumagin Islands": "no, because they are a small group near the Peninsula",
-   "the Pribilof Islands": "no, because they are a few islands out in the Bering Sea",
-   "the Aleutian Islands": "could be: the long chain toward Russia"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b03"
- },
  "1af63b21ee": {
   "retell": "A mountain range across northern Alaska has forest on its south side and only tundra on the north; Gates of the Arctic park is in it. Which range?",
   "guessed": [],
@@ -53,23 +36,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
- },
- "6666b30035": {
-  "retell": "People drive up a Hawaiian volcano before dawn to see the sun rise; its name means 'house of the sun'; name it.",
-  "guessed": [],
-  "could_be": [
-   "Haleakala"
-  ],
-  "fits": {
-   "Hualālai": "no, because its name is not 'house of the sun'",
-   "Mauna Loa": "no, because it means 'long mountain'",
-   "Haleakalā": "yes: 'house of the sun', where Maui snared it",
-   "Mauna Kea": "no, because it means 'white mountain'"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b12"
  },
  "2ec4f22a2d": {
   "retell": "Oil goes 800 miles south from Prudhoe Bay by pipeline to an ice-free, very snowy fjord harbor in Alaska; name the port.",
@@ -107,5 +73,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b13"
+ },
+ "eb4a5f98ac": {
+  "retell": "A foggy treeless chain of volcanic islands curves from Alaska toward Russia and crosses the 180th meridian.",
+  "guessed": [],
+  "could_be": [
+   "the Aleutian Islands"
+  ],
+  "fits": {
+   "the Alexander Archipelago": "no, because it is in the wet forest of southeast Alaska",
+   "the Shumagin Islands": "no, because they are a small group near the Peninsula",
+   "the Pribilof Islands": "no, because they are a few islands out in the Bering Sea",
+   "the Aleutian Islands": "could be: the long chain toward Russia"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b03"
+ },
+ "7a63a779d6": {
+  "retell": "People drive up a Hawaiian volcano before dawn to see the sun rise; its name means 'house of the sun'; name it.",
+  "guessed": [],
+  "could_be": [
+   "Haleakala"
+  ],
+  "fits": {
+   "Hualālai": "no, because its name is not 'house of the sun'",
+   "Mauna Loa": "no, because it means 'long mountain'",
+   "Haleakalā": "yes: 'house of the sun', where Maui snared it",
+   "Mauna Kea": "no, because it means 'white mountain'"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

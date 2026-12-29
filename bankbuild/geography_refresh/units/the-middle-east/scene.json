@@ -1,57 +1,4 @@
 {
- "97fe48f6fd": {
-  "retell": "A small country has snowy mountains over 3,000 m facing the Mediterranean, skiing an hour from its capital, beaches the same day and a cedar on its flag.",
-  "guessed": [],
-  "could_be": [
-   "Lebanon"
-  ],
-  "fits": {
-   "Cyprus": "no, because its flag shows its own map and its mountains are lower",
-   "Jordan": "no, because it has no Mediterranean coast",
-   "Morocco": "no, because its flag has a star",
-   "Lebanon": "could be: the cedar is on its flag"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
- "5c15c8f5c6": {
-  "retell": "The Tigris and Euphrates come down from Türkiye into Iraq, join near al-Qurna among reed marshes, and run on past Basra as one river; I name that river.",
-  "guessed": [
-   "that 'the sea' here is the Persian Gulf"
-  ],
-  "could_be": [
-   "the Shatt al-Arab"
-  ],
-  "fits": {
-   "the Shatt al-Arab": "could be: the joined river of southern Iraq",
-   "the Orontes": "no, because it is in Syria and flows to the Mediterranean",
-   "the Karun": "no, because it comes in from Iran",
-   "the Shatt al-Gharraf": "no, because it is an old side channel of the Tigris, though no kid would know the name"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b03"
- },
- "79ad002141": {
-  "retell": "Saudi Arabia's capital grew from a walled oasis town in the middle of the peninsula; its name means the gardens. Name it.",
-  "guessed": [],
-  "could_be": [
-   "Riyadh"
-  ],
-  "fits": {
-   "Dammam": "no, because it is a port on the Gulf",
-   "Riyadh": "could be: the capital, in the middle",
-   "Mecca": "no, because it is the holy city, not the capital",
-   "Jeddah": "no, because it is a Red Sea port"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b05"
- },
  "56b30774ad": {
   "retell": "A lake in a deep valley lies over 400 m below the sea, so its shores are the lowest dry land on Earth; which lake?",
   "guessed": [
@@ -66,25 +13,6 @@
    "the Salton Sea": "no, about 70 m below the sea",
    "the Caspian Sea": "no, only a little below the sea",
    "the Dead Sea": "could be: the lowest shore on Earth"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b08"
- },
- "a97057e9f9": {
-  "retell": "Afghanistan is mostly mountains; one range runs 800 km north-east into Pakistan with a tunnel road north of the capital; which range?",
-  "guessed": [
-   "nothing"
-  ],
-  "could_be": [
-   "the Hindu Kush"
-  ],
-  "fits": {
-   "the Hindu Kush": "could be: Afghanistan's great range",
-   "the Elburz": "no, in Iran",
-   "the Pamirs": "no, mostly in Tajikistan",
-   "the Zagros": "no, in Iran"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -124,5 +52,77 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b13"
+ },
+ "d8fc1dc752": {
+  "retell": "The Tigris and Euphrates come down from Türkiye into Iraq, join near al-Qurna among reed marshes, and run on past Basra as one river; I name that river.",
+  "guessed": [
+   "that 'the sea' here is the Persian Gulf"
+  ],
+  "could_be": [
+   "the Shatt al-Arab"
+  ],
+  "fits": {
+   "the Shatt al-Arab": "could be: the joined river of southern Iraq",
+   "the Orontes": "no, because it is in Syria and flows to the Mediterranean",
+   "the Karun": "no, because it comes in from Iran",
+   "the Shatt al-Gharraf": "no, because it is an old side channel of the Tigris, though no kid would know the name"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b03"
+ },
+ "8f676cd5d2": {
+  "retell": "Afghanistan is mostly mountains; one range runs 800 km north-east into Pakistan with a tunnel road north of the capital; which range?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the Hindu Kush"
+  ],
+  "fits": {
+   "the Hindu Kush": "could be: Afghanistan's great range",
+   "the Elburz": "no, in Iran",
+   "the Pamirs": "no, mostly in Tajikistan",
+   "the Zagros": "no, in Iran"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "10c88ff218": {
+  "retell": "Saudi Arabia's capital grew from a walled oasis town in the middle of the peninsula; its name means the gardens. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Riyadh"
+  ],
+  "fits": {
+   "Dammam": "no, because it is a port on the Gulf",
+   "Riyadh": "could be: the capital, in the middle",
+   "Mecca": "no, because it is the holy city, not the capital",
+   "Jeddah": "no, because it is a Red Sea port"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "97fe48f6fd": {
+  "retell": "A small country has snowy mountains over 3,000 m facing the Mediterranean, skiing an hour from its capital, beaches the same day and a cedar on its flag.",
+  "guessed": [],
+  "could_be": [
+   "Lebanon"
+  ],
+  "fits": {
+   "Cyprus": "no, because its flag shows its own map and its mountains are lower",
+   "Jordan": "no, because it has no Mediterranean coast",
+   "Morocco": "no, because its flag has a star",
+   "Lebanon": "could be: the cedar is on its flag"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
  }
 }

@@ -10,16 +10,20 @@
    "info": [],
    "flag": []
   },
-  "2fb5c4a8a9": {
+  "20f32c2f44": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "12350da7b8": {
+  "fee656dc7b": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: Total record cost 1056 chars > tier 5 hard cap 1050 (target 1000 + 5%)",
+    "length_budget: length_budget: T5 total 1056 > hard_cap 1050 (budget 1000 + 5% grace)",
+    "voice: too_long(166>85)"
+   ],
    "flag": []
   },
   "f2bd9f85cb": {
@@ -28,10 +32,12 @@
    "info": [],
    "flag": []
   },
-  "983c2be651": {
+  "f6bc237f43": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(108>85)"
+   ],
    "flag": []
   },
   "3cb26613ca": {
@@ -40,16 +46,20 @@
    "info": [],
    "flag": []
   },
-  "feb3324c51": {
+  "5fd4ba866c": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(100>85)"
+   ],
    "flag": []
   },
-  "5365208548": {
+  "9c4dd6c5a7": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(136>85)"
+   ],
    "flag": []
   },
   "6761addbe5": {

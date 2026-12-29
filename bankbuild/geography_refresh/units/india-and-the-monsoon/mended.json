@@ -46,54 +46,6 @@
    ]
   }
  },
- "c12fec2924": {
-  "first": {
-   "question": "Two hill towns of India about 15 km apart hold some of the greatest rain records on Earth. Sohra, long known as Cherrapunji, caught more than 26 meters of rain in twelve months of 1860 and 1861, the most ever measured, and Mawsynram averages nearly 12 meters a year, the most of any place in Asia. In which state do both towns stand?",
-   "answer": "Meghalaya",
-   "choices": [
-    "Meghalaya",
-    "Assam",
-    "Kerala",
-    "West Bengal"
-   ],
-   "context": "Sohra and Mawsynram stand in the Khasi Hills of Meghalaya, whose name means 'abode of clouds', where monsoon air off the Bay of Bengal is forced up the steep southern slopes and drops its rain. Assam lies just to the north, and until Meghalaya became a state of its own in 1972 the Khasi Hills were part of Assam."
-  },
-  "first_hash": "c954a2329e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c954a2329e",
-    "was": {
-     "question": "Two hill towns of India about 15 km apart hold some of the greatest rain records on Earth. Sohra, long known as Cherrapunji, caught more than 26 meters of rain in twelve months of 1860 and 1861, the most ever measured, and Mawsynram averages nearly 12 meters a year, the most of any place in Asia. In which state do both towns stand?",
-     "answer": "Meghalaya",
-     "choices": [
-      "Meghalaya",
-      "Assam",
-      "Kerala",
-      "West Bengal"
-     ],
-     "context": "Sohra and Mawsynram stand in the Khasi Hills of Meghalaya, whose name means 'abode of clouds', where monsoon air off the Bay of Bengal is forced up the steep southern slopes and drops its rain. Assam lies just to the north, and until Meghalaya became a state of its own in 1972 the Khasi Hills were part of Assam."
-    },
-    "why": "The stem did not say where in India: it now gives the far northeast, why the rain falls there, and the meaning of the state's name, which only one choice can carry; Kerala, dead once the northeast is told, gave way to Nagaland."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say where in India the hills are: in the far north-east, rising like a wall straight up from the plains of Bangladesh, where the wet monsoon winds strike them first. As told, Kerala and West Bengal also have rainy hill towns."
-  },
-  "check": {
-   "of": "55c1241102c3",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Mawsynram",
-    "https://wmo.int/asu-map?map=Rain_041",
-    "https://wmo.int/asu-map?map=Rain_043",
-    "https://grokipedia.com/page/Meghalaya"
-   ]
-  }
- },
  "171321eaab": {
   "first": {
    "question": "The Godavari and the Krishna, two of the great rivers of southern India, both rise high in the Western Ghats, the Godavari about 80 km from the Arabian Sea. Into which body of water do the two rivers flow?",
@@ -184,6 +136,54 @@
     "https://grokipedia.com/page/Indo-Gangetic_Plain",
     "https://en.wikipedia.org/wiki/Indo-Gangetic_Plain",
     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/57T_HSI30112026B372885658214167AA30CCC2FFB81803.PDF"
+   ]
+  }
+ },
+ "491d2a72ec": {
+  "first": {
+   "question": "Two hill towns of India about 15 km apart hold some of the greatest rain records on Earth. Sohra, long known as Cherrapunji, caught more than 26 meters of rain in twelve months of 1860 and 1861, the most ever measured, and Mawsynram averages nearly 12 meters a year, the most of any place in Asia. In which state do both towns stand?",
+   "answer": "Meghalaya",
+   "choices": [
+    "Meghalaya",
+    "Assam",
+    "Kerala",
+    "West Bengal"
+   ],
+   "context": "Sohra and Mawsynram stand in the Khasi Hills of Meghalaya, whose name means 'abode of clouds', where monsoon air off the Bay of Bengal is forced up the steep southern slopes and drops its rain. Assam lies just to the north, and until Meghalaya became a state of its own in 1972 the Khasi Hills were part of Assam."
+  },
+  "first_hash": "c954a2329e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c954a2329e",
+    "was": {
+     "question": "Two hill towns of India about 15 km apart hold some of the greatest rain records on Earth. Sohra, long known as Cherrapunji, caught more than 26 meters of rain in twelve months of 1860 and 1861, the most ever measured, and Mawsynram averages nearly 12 meters a year, the most of any place in Asia. In which state do both towns stand?",
+     "answer": "Meghalaya",
+     "choices": [
+      "Meghalaya",
+      "Assam",
+      "Kerala",
+      "West Bengal"
+     ],
+     "context": "Sohra and Mawsynram stand in the Khasi Hills of Meghalaya, whose name means 'abode of clouds', where monsoon air off the Bay of Bengal is forced up the steep southern slopes and drops its rain. Assam lies just to the north, and until Meghalaya became a state of its own in 1972 the Khasi Hills were part of Assam."
+    },
+    "why": "The stem did not say where in India: it now gives the far northeast, why the rain falls there, and the meaning of the state's name, which only one choice can carry; Kerala, dead once the northeast is told, gave way to Nagaland."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say where in India the hills are: in the far north-east, rising like a wall straight up from the plains of Bangladesh, where the wet monsoon winds strike them first. As told, Kerala and West Bengal also have rainy hill towns."
+  },
+  "check": {
+   "of": "9d76d1fe4c4c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mawsynram",
+    "https://wmo.int/asu-map?map=Rain_041",
+    "https://wmo.int/asu-map?map=Rain_043",
+    "https://grokipedia.com/page/Meghalaya"
    ]
   }
  }

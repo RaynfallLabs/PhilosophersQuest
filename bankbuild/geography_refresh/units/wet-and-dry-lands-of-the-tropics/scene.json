@@ -1,22 +1,4 @@
 {
- "de3056e784": {
-  "retell": "A dry dusty north-east wind from the Sahara blows over West Africa in the cool months, and people call it the doctor wind because it feels fresh. What is its proper name?",
-  "guessed": [],
-  "could_be": [
-   "the harmattan",
-   "the sirocco, if I only know that as the Sahara's wind"
-  ],
-  "fits": {
-   "the sirocco": "no, that blows north from the Sahara to the Mediterranean",
-   "the simoom": "no, that is a hot, choking wind of Arabia and the Sahara, not a fresh one on the Guinea coast, though I must know the word",
-   "the khamsin": "no, that is Egypt's wind",
-   "the harmattan": "yes, West Africa's dry season wind"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b01"
- },
  "d1a26e4eff": {
   "retell": "The second-largest rainforest is in central Africa, and more than half of it is in one country. I am to name the country.",
   "guessed": [
@@ -55,24 +37,25 @@
   "needs": "",
   "batch": "s2_b08"
  },
- "afc6b1c334": {
-  "retell": "A dry grassland belt crosses Africa below the Sahara from Senegal to Eritrea and is named from the Arabic for 'shore'; name it.",
+ "89f8099ee0": {
+  "retell": "A dry dusty north-east wind from the Sahara blows over West Africa in the cool months, and people call it the doctor wind because it feels fresh. What is its proper name?",
   "guessed": [],
   "could_be": [
-   "the Sahel"
+   "the harmattan",
+   "the sirocco, if I only know that as the Sahara's wind"
   ],
   "fits": {
-   "the Ogaden": "no, because it is only in eastern Ethiopia",
-   "the Sahel": "yes: the 'shore' of the Sahara",
-   "the Kalahari": "no, because it is in southern Africa",
-   "the Maghreb": "no, because it lies north of the Sahara and means 'west'"
+   "the sirocco": "no, that blows north from the Sahara to the Mediterranean",
+   "the simoom": "no, that is a hot, choking wind of Arabia and the Sahara, not a fresh one on the Guinea coast, though I must know the word",
+   "the khamsin": "no, that is Egypt's wind",
+   "the harmattan": "yes, West Africa's dry season wind"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s2_b12"
+  "batch": "s2_b01"
  },
- "5588b2654c": {
+ "e3cb38f270": {
   "retell": "The Serengeti runs into Kenya, where rain is heavier; what is that Kenyan end called, partly after 'spotted'?",
   "guessed": [],
   "could_be": [
@@ -88,5 +71,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b13"
+ },
+ "1f5cc1c9c0": {
+  "retell": "A dry grassland belt crosses Africa below the Sahara from Senegal to Eritrea and is named from the Arabic for 'shore'; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Sahel"
+  ],
+  "fits": {
+   "the Ogaden": "no, because it is only in eastern Ethiopia",
+   "the Sahel": "yes: the 'shore' of the Sahara",
+   "the Kalahari": "no, because it is in southern Africa",
+   "the Maghreb": "no, because it lies north of the Sahara and means 'west'"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

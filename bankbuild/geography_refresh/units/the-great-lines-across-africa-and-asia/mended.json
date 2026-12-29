@@ -93,77 +93,6 @@
    ]
   }
  },
- "258ad9d9dc": {
-  "first": {
-   "question": "The Tropic of Capricorn crosses an island near Toliara, a dry port city where the Vezo, whose name means 'the people who fish', sail dugout canoes out to a coral reef about 18 km long. Which island is it?",
-   "answer": "Madagascar",
-   "choices": [
-    "Madagascar",
-    "Mauritius",
-    "Réunion",
-    "Zanzibar"
-   ],
-   "context": "The Tropic of Capricorn crosses southern Madagascar near Toliara, a port on the Mozambique Channel. Mauritius and Réunion lie east of Madagascar, north of the Tropic and inside the tropics, and Zanzibar lies far to the north, off Tanzania, much nearer the equator."
-  },
-  "first_hash": "30bc830ad5",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "30bc830ad5",
-    "was": {
-     "question": "The Tropic of Capricorn crosses an island near Toliara, a dry port city where the Vezo, whose name means 'the people who fish', sail dugout canoes out to a coral reef about 18 km long. Which island is it?",
-     "answer": "Madagascar",
-     "choices": [
-      "Madagascar",
-      "Mauritius",
-      "Réunion",
-      "Zanzibar"
-     ],
-     "context": "The Tropic of Capricorn crosses southern Madagascar near Toliara, a port on the Mozambique Channel. Mauritius and Réunion lie east of Madagascar, north of the Tropic and inside the tropics, and Zanzibar lies far to the north, off Tanzania, much nearer the equator."
-    },
-    "why": "Gap: the island was not placed or sized. Said that it is one of the largest on Earth and lies off southeast Africa; put Sri Lanka, large but north of the equator, in place of Réunion."
-   },
-   {
-    "round": "p2",
-    "from": "258ad9d9dc",
-    "was": {
-     "question": "The Tropic of Capricorn, the line that marks the southern edge of the tropics, crosses one of the largest islands on Earth, off the southeast coast of Africa in the Indian Ocean. Near the line stands Toliara, a dry port city. There the Vezo, whose name means \"the people who fish\", sail dugout canoes out to a coral reef about 18 km long. Which island is it?",
-     "answer": "Madagascar",
-     "choices": [
-      "Madagascar",
-      "Mauritius",
-      "Zanzibar",
-      "Sri Lanka"
-     ],
-     "context": "Madagascar is the fourth-largest island in the world, and the Tropic of Capricorn crosses its southern part. Mauritius, a much smaller island to the east, lies a little north of the line. Zanzibar lies far to the north, off Tanzania, and Sri Lanka, a big island in the same ocean, lies off India, north of the equator."
-    },
-    "why": "over 300 km away"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Place it and give one fact that a 7th grader has met: 'one of the largest islands on Earth, off the south-east coast of Africa, home of the lemurs'. As told, 'an island near Toliara' could be a speck off the coast, and only Toliara and the Vezo part it from Réunion and Mauritius."
-  },
-  "check": {
-   "of": "afbdbc7f4b1b",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "Mauritius is about 325 km north of the Tropic even at its southern tip, measured from the coordinates, so not 'a little north'.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Toliara",
-    "https://en.wikipedia.org/wiki/Vezo_people",
-    "https://en.wikipedia.org/wiki/Mauritius"
-   ],
-   "fix": [
-    [
-     "lies a little north of the line.",
-     "lies north of the line, inside the tropics.",
-     "over 300 km away"
-    ]
-   ]
-  }
- },
  "6a4eacfdc6": {
   "first": {
    "question": "Each winter crowds skate on the frozen lakes of Shichahai, in central Beijing, China's capital. Which American city lies about as far north of the equator as Beijing?",
@@ -232,6 +161,77 @@
      "and Minneapolis, close to Canada, lies well to the north of it.",
      "and Minneapolis, in a state that touches Canada, lies well to the north of it.",
      "border is 240 miles off"
+    ]
+   ]
+  }
+ },
+ "79a14f8f3d": {
+  "first": {
+   "question": "The Tropic of Capricorn crosses an island near Toliara, a dry port city where the Vezo, whose name means 'the people who fish', sail dugout canoes out to a coral reef about 18 km long. Which island is it?",
+   "answer": "Madagascar",
+   "choices": [
+    "Madagascar",
+    "Mauritius",
+    "Réunion",
+    "Zanzibar"
+   ],
+   "context": "The Tropic of Capricorn crosses southern Madagascar near Toliara, a port on the Mozambique Channel. Mauritius and Réunion lie east of Madagascar, north of the Tropic and inside the tropics, and Zanzibar lies far to the north, off Tanzania, much nearer the equator."
+  },
+  "first_hash": "30bc830ad5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "30bc830ad5",
+    "was": {
+     "question": "The Tropic of Capricorn crosses an island near Toliara, a dry port city where the Vezo, whose name means 'the people who fish', sail dugout canoes out to a coral reef about 18 km long. Which island is it?",
+     "answer": "Madagascar",
+     "choices": [
+      "Madagascar",
+      "Mauritius",
+      "Réunion",
+      "Zanzibar"
+     ],
+     "context": "The Tropic of Capricorn crosses southern Madagascar near Toliara, a port on the Mozambique Channel. Mauritius and Réunion lie east of Madagascar, north of the Tropic and inside the tropics, and Zanzibar lies far to the north, off Tanzania, much nearer the equator."
+    },
+    "why": "Gap: the island was not placed or sized. Said that it is one of the largest on Earth and lies off southeast Africa; put Sri Lanka, large but north of the equator, in place of Réunion."
+   },
+   {
+    "round": "p2",
+    "from": "258ad9d9dc",
+    "was": {
+     "question": "The Tropic of Capricorn, the line that marks the southern edge of the tropics, crosses one of the largest islands on Earth, off the southeast coast of Africa in the Indian Ocean. Near the line stands Toliara, a dry port city. There the Vezo, whose name means \"the people who fish\", sail dugout canoes out to a coral reef about 18 km long. Which island is it?",
+     "answer": "Madagascar",
+     "choices": [
+      "Madagascar",
+      "Mauritius",
+      "Zanzibar",
+      "Sri Lanka"
+     ],
+     "context": "Madagascar is the fourth-largest island in the world, and the Tropic of Capricorn crosses its southern part. Mauritius, a much smaller island to the east, lies a little north of the line. Zanzibar lies far to the north, off Tanzania, and Sri Lanka, a big island in the same ocean, lies off India, north of the equator."
+    },
+    "why": "over 300 km away"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Place it and give one fact that a 7th grader has met: 'one of the largest islands on Earth, off the south-east coast of Africa, home of the lemurs'. As told, 'an island near Toliara' could be a speck off the coast, and only Toliara and the Vezo part it from Réunion and Mauritius."
+  },
+  "check": {
+   "of": "afbdbc7f4b1b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Mauritius is about 325 km north of the Tropic even at its southern tip, measured from the coordinates, so not 'a little north'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toliara",
+    "https://en.wikipedia.org/wiki/Vezo_people",
+    "https://en.wikipedia.org/wiki/Mauritius"
+   ],
+   "fix": [
+    [
+     "lies a little north of the line.",
+     "lies north of the line, inside the tropics.",
+     "over 300 km away"
     ]
    ]
   }

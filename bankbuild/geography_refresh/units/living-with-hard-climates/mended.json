@@ -46,51 +46,6 @@
    ]
   }
  },
- "8492f1bcba": {
-  "first": {
-   "question": "Tall domes of mud brick, their walls at least 2 m thick at the base, still stand in the deserts of Iran, each built over a deep pit. Beside each runs a long, high wall that shades shallow pools. What did the villagers keep inside the domes through the scorching summer?",
-   "answer": "Ice frozen on winter nights",
-   "choices": [
-    "Ice frozen on winter nights",
-    "Drinking water for the dry months",
-    "Wool shorn from the flocks",
-    "Charcoal for the winter fires"
-   ],
-   "context": "These are yakhchals, Persian for 'ice pits'. On winter nights water from the qanats froze in the shaded pools, and the ice was packed into the pit beneath the dome, whose thick walls of sarooj mortar kept it frozen through the summer for cooling food and drinks and for faloodeh, a frozen dessert. Drinking water was kept in other domed buildings, the underground cisterns called ab anbars."
-  },
-  "first_hash": "5df27c703f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "5df27c703f",
-    "was": {
-     "question": "Tall domes of mud brick, their walls at least 2 m thick at the base, still stand in the deserts of Iran, each built over a deep pit. Beside each runs a long, high wall that shades shallow pools. What did the villagers keep inside the domes through the scorching summer?",
-     "answer": "Ice frozen on winter nights",
-     "choices": [
-      "Ice frozen on winter nights",
-      "Drinking water for the dry months",
-      "Wool shorn from the flocks",
-      "Charcoal for the winter fires"
-     ],
-     "context": "These are yakhchals, Persian for 'ice pits'. On winter nights water from the qanats froze in the shaded pools, and the ice was packed into the pit beneath the dome, whose thick walls of sarooj mortar kept it frozen through the summer for cooling food and drinks and for faloodeh, a frozen dessert. Drinking water was kept in other domed buildings, the underground cisterns called ab anbars."
-    },
-    "why": "Pits, pools and thick walls fitted a store of drinking water as well. The stem now gives the freezing winter nights, the shade and the packing in straw, and the dead choices (wool, charcoal) became salt and clay, which a pool could give."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Deep pits, pools and thick walls fit a store of drinking water just as well, and the stem leaves out what the pools were for. Say that the desert sky is clear and that winter nights there fall below freezing, so that the wall kept the low sun off the thin sheets of water by day."
-  },
-  "check": {
-   "of": "d676175c35bd",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Yakhch%C4%81l"
-   ]
-  }
- },
  "ddc262fef2": {
   "first": {
    "question": "One city gets about 210 cm of snow a year, and its January days average about -10°C. Since 1962 it has joined its office towers, shops, hotels and universities with some 32 km of indoor walkways, best known as the Underground City, which hundreds of thousands of people use each winter day. Which city is it?",
@@ -183,6 +138,121 @@
    ]
   }
  },
+ "383f4fdfa6": {
+  "first": {
+   "question": "In the low wetlands of south-central Bangladesh, water lies on many fields for months each rainy season. Yet farmers there grow okra, gourds and other vegetables right through the flood, as their families have for generations. On what do they grow them?",
+   "answer": "Rafts of water hyacinth",
+   "choices": [
+    "Rafts of water hyacinth",
+    "Islands of piled-up reeds",
+    "Beds heaped up from the mud",
+    "Fields walled off by dikes"
+   ],
+   "context": "Farmers heap water hyacinth, a floating water plant, into thick beds held together with bamboo and plant on top; the rafts rise and fall with the water, and when the flood drains away the rotted beds go onto the winter fields. The United Nations' Food and Agriculture Organization (FAO) named these floating gardens a Globally Important Agricultural Heritage System in 2015."
+  },
+  "first_hash": "2fc729ede8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2fc729ede8",
+    "was": {
+     "question": "In the low wetlands of south-central Bangladesh, water lies on many fields for months each rainy season. Yet farmers there grow okra, gourds and other vegetables right through the flood, as their families have for generations. On what do they grow them?",
+     "answer": "Rafts of water hyacinth",
+     "choices": [
+      "Rafts of water hyacinth",
+      "Islands of piled-up reeds",
+      "Beds heaped up from the mud",
+      "Fields walled off by dikes"
+     ],
+     "context": "Farmers heap water hyacinth, a floating water plant, into thick beds held together with bamboo and plant on top; the rafts rise and fall with the water, and when the flood drains away the rotted beds go onto the winter fields. The United Nations' Food and Agriculture Organization (FAO) named these floating gardens a Globally Important Agricultural Heritage System in 2015."
+    },
+    "why": "Dikes, heaped beds and reed islands fitted a flooded field, and nothing spoke of the weed. The weed is now told in the stem, the fields stay under water, and the question asks how the farmers do it. The key says the same fact in new words."
+   },
+   {
+    "round": "p2",
+    "from": "383f4fdfa6",
+    "was": {
+     "question": "In the low wetlands of south-central Bangladesh, the rainy season floods many fields for months each year. A water weed with spongy stalks, the water hyacinth, spreads over the flood so thickly that it can stop a boat; it was brought from South America for its flowers more than a century ago. Yet farmers there have found a use for the weed. They grow okra, gourds and other vegetables while their fields still lie under water. How do they manage it?",
+     "answer": "They plant on rafts heaped up from the weed",
+     "choices": [
+      "They plant on rafts heaped up from the weed",
+      "They hold the flood back with walls of the weed",
+      "They sow under the water, among the weed's roots",
+      "They dig the weed into the soil before the rains"
+     ],
+     "context": "Water hyacinth floats by itself on its spongy stalks, so a thick heap of it makes a raft. Farmers lay it over bamboo, plant on top, and let the raft rise and fall with the flood, so the crops stay above the water. When the land drains, the rotted beds go onto the winter fields to feed them. The United Nations' Food and Agriculture Organization (FAO) named these floating gardens a Globally Important Agricultural Heritage System in 2015."
+    },
+    "why": "bamboo goes on the weed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Dikes, heaped beds and reed islands all fit a flooded field; nothing speaks of floating or of the weed. Add: 'The water is too deep there for raised beds, and a fast-growing weed with air-filled stems chokes the channels', or give the rafts and ask what lets them ride out the flood."
+  },
+  "check": {
+   "of": "b3d74a85f0b1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The FAO and Wageningen accounts have the bamboo laid on a first layer of floating hyacinth, with more of the weed heaped on it, not the weed laid over bamboo.",
+   "sources": [
+    "https://www.fao.org/giahs/around-the-world/designated-sites/asia-and-the-pacific/floating-garden-agricultural-practices/en",
+    "https://edepot.wur.nl/90992"
+   ],
+   "fix": [
+    [
+     "Farmers lay it over bamboo, plant on top, and let the raft rise and fall with the flood, so the crops stay above the water.",
+     "Farmers lay bamboo poles across the floating weed, heap more of it on them, and plant on top. The raft rises and falls with the flood, so the crops stay above the water.",
+     "bamboo goes on the weed"
+    ]
+   ]
+  }
+ },
+ "8492f1bcba": {
+  "first": {
+   "question": "Tall domes of mud brick, their walls at least 2 m thick at the base, still stand in the deserts of Iran, each built over a deep pit. Beside each runs a long, high wall that shades shallow pools. What did the villagers keep inside the domes through the scorching summer?",
+   "answer": "Ice frozen on winter nights",
+   "choices": [
+    "Ice frozen on winter nights",
+    "Drinking water for the dry months",
+    "Wool shorn from the flocks",
+    "Charcoal for the winter fires"
+   ],
+   "context": "These are yakhchals, Persian for 'ice pits'. On winter nights water from the qanats froze in the shaded pools, and the ice was packed into the pit beneath the dome, whose thick walls of sarooj mortar kept it frozen through the summer for cooling food and drinks and for faloodeh, a frozen dessert. Drinking water was kept in other domed buildings, the underground cisterns called ab anbars."
+  },
+  "first_hash": "5df27c703f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5df27c703f",
+    "was": {
+     "question": "Tall domes of mud brick, their walls at least 2 m thick at the base, still stand in the deserts of Iran, each built over a deep pit. Beside each runs a long, high wall that shades shallow pools. What did the villagers keep inside the domes through the scorching summer?",
+     "answer": "Ice frozen on winter nights",
+     "choices": [
+      "Ice frozen on winter nights",
+      "Drinking water for the dry months",
+      "Wool shorn from the flocks",
+      "Charcoal for the winter fires"
+     ],
+     "context": "These are yakhchals, Persian for 'ice pits'. On winter nights water from the qanats froze in the shaded pools, and the ice was packed into the pit beneath the dome, whose thick walls of sarooj mortar kept it frozen through the summer for cooling food and drinks and for faloodeh, a frozen dessert. Drinking water was kept in other domed buildings, the underground cisterns called ab anbars."
+    },
+    "why": "Pits, pools and thick walls fitted a store of drinking water as well. The stem now gives the freezing winter nights, the shade and the packing in straw, and the dead choices (wool, charcoal) became salt and clay, which a pool could give."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Deep pits, pools and thick walls fit a store of drinking water just as well, and the stem leaves out what the pools were for. Say that the desert sky is clear and that winter nights there fall below freezing, so that the wall kept the low sun off the thin sheets of water by day."
+  },
+  "check": {
+   "of": "b1582b5f8376",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yakhch%C4%81l"
+   ]
+  }
+ },
  "0b4ba77ebc": {
   "first": {
    "question": "Bedouin herders of the Arabian and Syrian deserts for centuries moved with their camels, goats and sheep between pastures and water a few times a year, carrying their homes on their camels. Curtains divide each long, low tent into a side for men and guests, a side for the family and a place to cook. What are the tents made of?",
@@ -250,76 +320,6 @@
      "which the women spun and wove themselves.",
      "which the women often spun and wove themselves.",
      "some bought it in towns"
-    ]
-   ]
-  }
- },
- "383f4fdfa6": {
-  "first": {
-   "question": "In the low wetlands of south-central Bangladesh, water lies on many fields for months each rainy season. Yet farmers there grow okra, gourds and other vegetables right through the flood, as their families have for generations. On what do they grow them?",
-   "answer": "Rafts of water hyacinth",
-   "choices": [
-    "Rafts of water hyacinth",
-    "Islands of piled-up reeds",
-    "Beds heaped up from the mud",
-    "Fields walled off by dikes"
-   ],
-   "context": "Farmers heap water hyacinth, a floating water plant, into thick beds held together with bamboo and plant on top; the rafts rise and fall with the water, and when the flood drains away the rotted beds go onto the winter fields. The United Nations' Food and Agriculture Organization (FAO) named these floating gardens a Globally Important Agricultural Heritage System in 2015."
-  },
-  "first_hash": "2fc729ede8",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2fc729ede8",
-    "was": {
-     "question": "In the low wetlands of south-central Bangladesh, water lies on many fields for months each rainy season. Yet farmers there grow okra, gourds and other vegetables right through the flood, as their families have for generations. On what do they grow them?",
-     "answer": "Rafts of water hyacinth",
-     "choices": [
-      "Rafts of water hyacinth",
-      "Islands of piled-up reeds",
-      "Beds heaped up from the mud",
-      "Fields walled off by dikes"
-     ],
-     "context": "Farmers heap water hyacinth, a floating water plant, into thick beds held together with bamboo and plant on top; the rafts rise and fall with the water, and when the flood drains away the rotted beds go onto the winter fields. The United Nations' Food and Agriculture Organization (FAO) named these floating gardens a Globally Important Agricultural Heritage System in 2015."
-    },
-    "why": "Dikes, heaped beds and reed islands fitted a flooded field, and nothing spoke of the weed. The weed is now told in the stem, the fields stay under water, and the question asks how the farmers do it. The key says the same fact in new words."
-   },
-   {
-    "round": "p2",
-    "from": "383f4fdfa6",
-    "was": {
-     "question": "In the low wetlands of south-central Bangladesh, the rainy season floods many fields for months each year. A water weed with spongy stalks, the water hyacinth, spreads over the flood so thickly that it can stop a boat; it was brought from South America for its flowers more than a century ago. Yet farmers there have found a use for the weed. They grow okra, gourds and other vegetables while their fields still lie under water. How do they manage it?",
-     "answer": "They plant on rafts heaped up from the weed",
-     "choices": [
-      "They plant on rafts heaped up from the weed",
-      "They hold the flood back with walls of the weed",
-      "They sow under the water, among the weed's roots",
-      "They dig the weed into the soil before the rains"
-     ],
-     "context": "Water hyacinth floats by itself on its spongy stalks, so a thick heap of it makes a raft. Farmers lay it over bamboo, plant on top, and let the raft rise and fall with the flood, so the crops stay above the water. When the land drains, the rotted beds go onto the winter fields to feed them. The United Nations' Food and Agriculture Organization (FAO) named these floating gardens a Globally Important Agricultural Heritage System in 2015."
-    },
-    "why": "bamboo goes on the weed"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Dikes, heaped beds and reed islands all fit a flooded field; nothing speaks of floating or of the weed. Add: 'The water is too deep there for raised beds, and a fast-growing weed with air-filled stems chokes the channels', or give the rafts and ask what lets them ride out the flood."
-  },
-  "check": {
-   "of": "b3d74a85f0b1",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "The FAO and Wageningen accounts have the bamboo laid on a first layer of floating hyacinth, with more of the weed heaped on it, not the weed laid over bamboo.",
-   "sources": [
-    "https://www.fao.org/giahs/around-the-world/designated-sites/asia-and-the-pacific/floating-garden-agricultural-practices/en",
-    "https://edepot.wur.nl/90992"
-   ],
-   "fix": [
-    [
-     "Farmers lay it over bamboo, plant on top, and let the raft rise and fall with the flood, so the crops stay above the water.",
-     "Farmers lay bamboo poles across the floating weed, heap more of it on them, and plant on top. The raft rises and falls with the flood, so the crops stay above the water.",
-     "bamboo goes on the weed"
     ]
    ]
   }

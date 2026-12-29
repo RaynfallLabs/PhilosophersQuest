@@ -46,99 +46,6 @@
    ]
   }
  },
- "28727716ed": {
-  "first": {
-   "question": "Towns across the United States once set their clocks by the Sun, each keeping its own time. A newspaper in Indianapolis grumbled that 'the sun is no longer to boss the job' the day before 18 November 1883. That day, remembered as the Day of Two Noons, many towns reset their clocks to four standard time zones. Who set up those zones?",
-   "answer": "The railroad companies",
-   "choices": [
-    "The railroad companies",
-    "The United States Congress",
-    "The state governments",
-    "The federal Post Office"
-   ],
-   "context": "The railroads of the United States and Canada, tired of running on about fifty different times, agreed on the zones in Chicago in October 1883 and reset their clocks together; where clocks were set back, noon came twice. Congress made the zones law only in 1918."
-  },
-  "first_hash": "60366906ae",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "60366906ae",
-    "was": {
-     "question": "Towns across the United States once set their clocks by the Sun, each keeping its own time. A newspaper in Indianapolis grumbled that 'the sun is no longer to boss the job' the day before 18 November 1883. That day, remembered as the Day of Two Noons, many towns reset their clocks to four standard time zones. Who set up those zones?",
-     "answer": "The railroad companies",
-     "choices": [
-      "The railroad companies",
-      "The United States Congress",
-      "The state governments",
-      "The federal Post Office"
-     ],
-     "context": "The railroads of the United States and Canada, tired of running on about fifty different times, agreed on the zones in Chicago in October 1883 and reset their clocks together; where clocks were set back, noon came twice. Congress made the zones law only in 1918."
-    },
-    "why": "The stem never said what trouble the local times made or that no law ordered the change; it now says both, and the wrong choices that a law would explain are replaced by other companies."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what trouble the many local times made, and that no law had ordered the change: 'A traveler could meet dozens of local times on one trip. No law ordered the change; Congress did not make the zones law until 1918.' As told, Congress or the Post Office could have done it."
-  },
-  "check": {
-   "of": "09748dbb3eb1",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.hmdb.org/m.asp?m=47759",
-    "https://www.environmentandsociety.org/exhibitions/railroad/adoption-railroad-time"
-   ]
-  }
- },
- "e37aa48269": {
-  "first": {
-   "question": "Delegates of more than twenty nations met in Washington, D.C., in October 1884 and chose the meridian through Greenwich, in London, as the zero line of longitude for the whole world. France would not vote for Greenwich. Why did Greenwich win?",
-   "answer": "Most sea charts already counted from it",
-   "choices": [
-    "Most sea charts already counted from it",
-    "Its observatory was the oldest in the world",
-    "Britain's delegates had the most votes",
-    "The calendar date already changed there"
-   ],
-   "context": "Most of the world's ships already sailed by charts that counted longitude from Greenwich, so choosing it changed the fewest maps. Each nation had one vote, the Paris Observatory is older than Greenwich's, and the date does not change at Greenwich."
-  },
-  "first_hash": "51c0694b2d",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "51c0694b2d",
-    "was": {
-     "question": "Delegates of more than twenty nations met in Washington, D.C., in October 1884 and chose the meridian through Greenwich, in London, as the zero line of longitude for the whole world. France would not vote for Greenwich. Why did Greenwich win?",
-     "answer": "Most sea charts already counted from it",
-     "choices": [
-      "Most sea charts already counted from it",
-      "Its observatory was the oldest in the world",
-      "Britain's delegates had the most votes",
-      "The calendar date already changed there"
-     ],
-     "context": "Most of the world's ships already sailed by charts that counted longitude from Greenwich, so choosing it changed the fewest maps. Each nation had one vote, the Paris Observatory is older than Greenwich's, and the date does not change at Greenwich."
-    },
-    "why": "The stem did not tell what sailors used before, that each nation had one vote, or that another observatory was older; it now does, and the date-line choice gives way to France's neutral line. The key says the same fact in words the new stem does not use."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say how things stood before: each seafaring nation had drawn its charts from a line of its own, and the delegates wanted the choice that would put the fewest captains to trouble. A student cannot know that other observatories were older, so 'the oldest in the world' fits what the stem says."
-  },
-  "check": {
-   "of": "c6335d896dcf",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/International_Meridian_Conference",
-    "https://en.wikipedia.org/wiki/Paris_Observatory",
-    "https://www.gutenberg.org/files/17759/17759-h/17759-h.htm"
-   ]
-  }
- },
  "bca5e144e7": {
   "first": {
    "question": "At the Wagah border, on the old Grand Trunk Road between Lahore and Amritsar, Pakistani and Indian guards lower their flags at sunset in a show of stamping boots and high kicks while crowds cheer on both sides. What must a traveler do to his watch when he crosses there from Pakistan into India?",
@@ -251,6 +158,99 @@
      "lies about 200 miles to its east by road.",
      "175 in a straight line"
     ]
+   ]
+  }
+ },
+ "28727716ed": {
+  "first": {
+   "question": "Towns across the United States once set their clocks by the Sun, each keeping its own time. A newspaper in Indianapolis grumbled that 'the sun is no longer to boss the job' the day before 18 November 1883. That day, remembered as the Day of Two Noons, many towns reset their clocks to four standard time zones. Who set up those zones?",
+   "answer": "The railroad companies",
+   "choices": [
+    "The railroad companies",
+    "The United States Congress",
+    "The state governments",
+    "The federal Post Office"
+   ],
+   "context": "The railroads of the United States and Canada, tired of running on about fifty different times, agreed on the zones in Chicago in October 1883 and reset their clocks together; where clocks were set back, noon came twice. Congress made the zones law only in 1918."
+  },
+  "first_hash": "60366906ae",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "60366906ae",
+    "was": {
+     "question": "Towns across the United States once set their clocks by the Sun, each keeping its own time. A newspaper in Indianapolis grumbled that 'the sun is no longer to boss the job' the day before 18 November 1883. That day, remembered as the Day of Two Noons, many towns reset their clocks to four standard time zones. Who set up those zones?",
+     "answer": "The railroad companies",
+     "choices": [
+      "The railroad companies",
+      "The United States Congress",
+      "The state governments",
+      "The federal Post Office"
+     ],
+     "context": "The railroads of the United States and Canada, tired of running on about fifty different times, agreed on the zones in Chicago in October 1883 and reset their clocks together; where clocks were set back, noon came twice. Congress made the zones law only in 1918."
+    },
+    "why": "The stem never said what trouble the local times made or that no law ordered the change; it now says both, and the wrong choices that a law would explain are replaced by other companies."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what trouble the many local times made, and that no law had ordered the change: 'A traveler could meet dozens of local times on one trip. No law ordered the change; Congress did not make the zones law until 1918.' As told, Congress or the Post Office could have done it."
+  },
+  "check": {
+   "of": "88365ca2e105",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.hmdb.org/m.asp?m=47759",
+    "https://www.environmentandsociety.org/exhibitions/railroad/adoption-railroad-time"
+   ]
+  }
+ },
+ "e37aa48269": {
+  "first": {
+   "question": "Delegates of more than twenty nations met in Washington, D.C., in October 1884 and chose the meridian through Greenwich, in London, as the zero line of longitude for the whole world. France would not vote for Greenwich. Why did Greenwich win?",
+   "answer": "Most sea charts already counted from it",
+   "choices": [
+    "Most sea charts already counted from it",
+    "Its observatory was the oldest in the world",
+    "Britain's delegates had the most votes",
+    "The calendar date already changed there"
+   ],
+   "context": "Most of the world's ships already sailed by charts that counted longitude from Greenwich, so choosing it changed the fewest maps. Each nation had one vote, the Paris Observatory is older than Greenwich's, and the date does not change at Greenwich."
+  },
+  "first_hash": "51c0694b2d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "51c0694b2d",
+    "was": {
+     "question": "Delegates of more than twenty nations met in Washington, D.C., in October 1884 and chose the meridian through Greenwich, in London, as the zero line of longitude for the whole world. France would not vote for Greenwich. Why did Greenwich win?",
+     "answer": "Most sea charts already counted from it",
+     "choices": [
+      "Most sea charts already counted from it",
+      "Its observatory was the oldest in the world",
+      "Britain's delegates had the most votes",
+      "The calendar date already changed there"
+     ],
+     "context": "Most of the world's ships already sailed by charts that counted longitude from Greenwich, so choosing it changed the fewest maps. Each nation had one vote, the Paris Observatory is older than Greenwich's, and the date does not change at Greenwich."
+    },
+    "why": "The stem did not tell what sailors used before, that each nation had one vote, or that another observatory was older; it now does, and the date-line choice gives way to France's neutral line. The key says the same fact in words the new stem does not use."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how things stood before: each seafaring nation had drawn its charts from a line of its own, and the delegates wanted the choice that would put the fewest captains to trouble. A student cannot know that other observatories were older, so 'the oldest in the world' fits what the stem says."
+  },
+  "check": {
+   "of": "cc820e3f2d64",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/International_Meridian_Conference",
+    "https://en.wikipedia.org/wiki/Paris_Observatory",
+    "https://www.gutenberg.org/files/17759/17759-h/17759-h.htm"
    ]
   }
  }

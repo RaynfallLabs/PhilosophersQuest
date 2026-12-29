@@ -1,43 +1,4 @@
 {
- "72b5e3d55b": {
-  "retell": "Victoria Falls in Africa throws up a cloud of spray seen for miles; I name the river that goes over it.",
-  "guessed": [
-   "which countries it lies in; only Africa is given"
-  ],
-  "could_be": [
-   "the Zambezi"
-  ],
-  "fits": {
-   "the Nile": "no, because it flows north to Egypt and has other falls",
-   "the Niger": "no, because it is in West Africa",
-   "the Zambezi": "could be: Victoria Falls is on it",
-   "the Congo": "no, because it flows through the rainforest farther north"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b03"
- },
- "199ccf26f5": {
-  "retell": "The world's longest unbroken waterfall drops off a flat mountain in a roadless rainforest; I name the country.",
-  "guessed": [
-   "which continent it is on; the stem never says"
-  ],
-  "could_be": [
-   "Venezuela",
-   "Brazil or Guyana, for a reader who knows only the flat-topped mountains"
-  ],
-  "fits": {
-   "Venezuela": "could be: Angel Falls is Venezuela's",
-   "Colombia": "no, because its falls are others",
-   "Guyana": "no, because its great fall is Kaieteur",
-   "Brazil": "no, because its great falls are at Iguaçu"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b03"
- },
  "2088b7e788": {
   "retell": "Northern lights glow over the north of one region of Europe, with Tromso on its coast. Which region?",
   "guessed": [
@@ -77,6 +38,23 @@
   "needs": "",
   "batch": "s2_b02"
  },
+ "5c293a0970": {
+  "retell": "Bathers float with no effort in water ten times as salty as the sea, fed by the Jordan with no way out; name it.",
+  "guessed": [],
+  "could_be": [
+   "the Dead Sea"
+  ],
+  "fits": {
+   "the Dead Sea": "could be: the Jordan's end, where bathers float",
+   "the Red Sea": "no, because it joins the ocean",
+   "the Sea of Galilee": "no, because it is fresh and the Jordan flows out of it",
+   "the Caspian Sea": "no, because the Jordan does not reach it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
  "11d7c9f166": {
   "retell": "The largest coral reef system on Earth, with thousands of reefs and hundreds of islands. I am to name it.",
   "guessed": [
@@ -96,6 +74,26 @@
   "needs": "",
   "batch": "s2_b03"
  },
+ "199ccf26f5": {
+  "retell": "The world's longest unbroken waterfall drops off a flat mountain in a roadless rainforest; I name the country.",
+  "guessed": [
+   "which continent it is on; the stem never says"
+  ],
+  "could_be": [
+   "Venezuela",
+   "Brazil or Guyana, for a reader who knows only the flat-topped mountains"
+  ],
+  "fits": {
+   "Venezuela": "could be: Angel Falls is Venezuela's",
+   "Colombia": "no, because its falls are others",
+   "Guyana": "no, because its great fall is Kaieteur",
+   "Brazil": "no, because its great falls are at Iguaçu"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b03"
+ },
  "d3a6cea716": {
   "retell": "The largest tropical rainforest on Earth spreads over nine countries; name it.",
   "guessed": [],
@@ -112,23 +110,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b13"
- },
- "5c293a0970": {
-  "retell": "Bathers float with no effort in water ten times as salty as the sea, fed by the Jordan with no way out; name it.",
-  "guessed": [],
-  "could_be": [
-   "the Dead Sea"
-  ],
-  "fits": {
-   "the Dead Sea": "could be: the Jordan's end, where bathers float",
-   "the Red Sea": "no, because it joins the ocean",
-   "the Sea of Galilee": "no, because it is fresh and the Jordan flows out of it",
-   "the Caspian Sea": "no, because the Jordan does not reach it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b15"
  },
  "52293b8c20": {
   "retell": "Sugarloaf rises at the mouth of Guanabara Bay with a great city on the western shore; name it.",
@@ -148,5 +129,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "c5594db2d1": {
+  "retell": "Victoria Falls in Africa throws up a cloud of spray seen for miles; I name the river that goes over it.",
+  "guessed": [
+   "which countries it lies in; only Africa is given"
+  ],
+  "could_be": [
+   "the Zambezi"
+  ],
+  "fits": {
+   "the Nile": "no, because it flows north to Egypt and has other falls",
+   "the Niger": "no, because it is in West Africa",
+   "the Zambezi": "could be: Victoria Falls is on it",
+   "the Congo": "no, because it flows through the rainforest farther north"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b03"
  }
 }

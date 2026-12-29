@@ -45,51 +45,6 @@
    ]
   }
  },
- "3552a59897": {
-  "first": {
-   "question": "Ships rounding Cape Horn, through the Drake Passage, sail through the largest current in any ocean, which carries more than 100 times as much water as all the world's rivers together. It flows from west to east. Which current is it?",
-   "answer": "the Antarctic Circumpolar Current",
-   "choices": [
-    "the Antarctic Circumpolar Current",
-    "the Humboldt Current",
-    "the Agulhas Return Current",
-    "the Benguela Current"
-   ],
-   "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current."
-  },
-  "first_hash": "6ab53ebf33",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "6ab53ebf33",
-    "was": {
-     "question": "Ships rounding Cape Horn, through the Drake Passage, sail through the largest current in any ocean, which carries more than 100 times as much water as all the world's rivers together. It flows from west to east. Which current is it?",
-     "answer": "the Antarctic Circumpolar Current",
-     "choices": [
-      "the Antarctic Circumpolar Current",
-      "the Humboldt Current",
-      "the Agulhas Return Current",
-      "the Benguela Current"
-     ],
-     "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current."
-    },
-    "why": "Neither Cape Horn nor the Drake Passage was placed, and the size of the current was left unexplained. The stem now places both and says that no land stands in its way; the Agulhas Return Current, a name nobody is taught, gives way to the South Equatorial, the honest wrong idea that the biggest current runs along the equator."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Neither Cape Horn nor the Drake Passage is placed, and the answer hangs on where they are. Say 'Cape Horn, the southern tip of South America', and that no land stands in the current's way anywhere round the globe."
-  },
-  "check": {
-   "of": "3ddae68bf4f5",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Antarctic_Circumpolar_Current"
-   ]
-  }
- },
  "ae279f2126": {
   "first": {
    "question": "Each spring and early summer, icebergs broken from the glaciers of Greenland drift south through the stretch of sea called Iceberg Alley. The town of Twillingate, which calls itself the Iceberg Capital of the World, sees them float past most often in late May and early June. Which current carries the icebergs south past the town?",
@@ -162,6 +117,51 @@
      "Twillingate, a fishing town off Newfoundland's northeast coast,",
      "it is on its own island"
     ]
+   ]
+  }
+ },
+ "3552a59897": {
+  "first": {
+   "question": "Ships rounding Cape Horn, through the Drake Passage, sail through the largest current in any ocean, which carries more than 100 times as much water as all the world's rivers together. It flows from west to east. Which current is it?",
+   "answer": "the Antarctic Circumpolar Current",
+   "choices": [
+    "the Antarctic Circumpolar Current",
+    "the Humboldt Current",
+    "the Agulhas Return Current",
+    "the Benguela Current"
+   ],
+   "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current."
+  },
+  "first_hash": "6ab53ebf33",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6ab53ebf33",
+    "was": {
+     "question": "Ships rounding Cape Horn, through the Drake Passage, sail through the largest current in any ocean, which carries more than 100 times as much water as all the world's rivers together. It flows from west to east. Which current is it?",
+     "answer": "the Antarctic Circumpolar Current",
+     "choices": [
+      "the Antarctic Circumpolar Current",
+      "the Humboldt Current",
+      "the Agulhas Return Current",
+      "the Benguela Current"
+     ],
+     "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current."
+    },
+    "why": "Neither Cape Horn nor the Drake Passage was placed, and the size of the current was left unexplained. The stem now places both and says that no land stands in its way; the Agulhas Return Current, a name nobody is taught, gives way to the South Equatorial, the honest wrong idea that the biggest current runs along the equator."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Neither Cape Horn nor the Drake Passage is placed, and the answer hangs on where they are. Say 'Cape Horn, the southern tip of South America', and that no land stands in the current's way anywhere round the globe."
+  },
+  "check": {
+   "of": "1e818f91decf",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antarctic_Circumpolar_Current"
    ]
   }
  }

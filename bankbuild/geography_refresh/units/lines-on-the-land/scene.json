@@ -16,26 +16,6 @@
   "needs": "",
   "batch": "s1_b02"
  },
- "605a78a6f0": {
-  "retell": "A bit of land in Lake of the Woods is the most northern part of the lower 48, cut off by a map mistake. Which state has it?",
-  "guessed": [
-   "Where Lake of the Woods is: the stem says only that Canada is round it"
-  ],
-  "could_be": [
-   "Minnesota",
-   "North Dakota, Maine or Washington at a guess"
-  ],
-  "fits": {
-   "Michigan": "no, it does not reach so far north-west",
-   "Minnesota": "yes, Lake of the Woods is on its border, and the bump on the map is well known",
-   "North Dakota": "no, its northern border is a straight line",
-   "Maine": "no, it lies farther south than this"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b02"
- },
  "14ffb12ad5": {
   "retell": "The Land Ordinance of 1785 cut the western land into square townships of 36 sections; Section 16 of each was set aside. For what?",
   "guessed": [
@@ -77,5 +57,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b10"
+ },
+ "605a78a6f0": {
+  "retell": "A bit of land in Lake of the Woods is the most northern part of the lower 48, cut off by a map mistake. Which state has it?",
+  "guessed": [
+   "Where Lake of the Woods is: the stem says only that Canada is round it"
+  ],
+  "could_be": [
+   "Minnesota",
+   "North Dakota, Maine or Washington at a guess"
+  ],
+  "fits": {
+   "Michigan": "no, it does not reach so far north-west",
+   "Minnesota": "yes, Lake of the Woods is on its border, and the bump on the map is well known",
+   "North Dakota": "no, its northern border is a straight line",
+   "Maine": "no, it lies farther south than this"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

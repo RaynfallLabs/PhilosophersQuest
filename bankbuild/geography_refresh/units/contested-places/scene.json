@@ -1,23 +1,4 @@
 {
- "8a3cecc931": {
-  "retell": "A cliff castle stands on the south shore of a Black Sea peninsula that a narrow neck joins to the mainland; Russia took hold of it in 2014 and Ukraine and most UN votes say it is still Ukraine's.",
-  "guessed": [
-   "that 'that year' means 2014"
-  ],
-  "could_be": [
-   "Crimea"
-  ],
-  "fits": {
-   "Abkhazia": "no, because it is a stretch of coast claimed by Georgia, not a peninsula claimed by Ukraine",
-   "Transnistria": "no, because it is an inland strip of Moldova with no Black Sea cliff",
-   "South Ossetia": "no, because it lies in the mountains with no sea",
-   "Crimea": "could be: the peninsula, the narrow neck, 2014 and Ukraine's claim all fit"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
  "e22b7f9025": {
   "retell": "A very long sand wall runs through Western Sahara. The country that built it holds the coast and claims everything; the Polisario holds the rest. I am to name the country.",
   "guessed": [
@@ -37,25 +18,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b03"
- },
- "a48116c875": {
-  "retell": "Kashmir is held in three parts. The line between the Indian and the Pakistani parts began as a ceasefire line and is not a recognized border. What is it called?",
-  "guessed": [
-   "That Kashmir is in the mountains north of India and Pakistan"
-  ],
-  "could_be": [
-   "The Line of Control"
-  ],
-  "fits": {
-   "the Line of Control": "could be: the India-Pakistan line in Kashmir",
-   "the McMahon Line": "no, because it is in the east, between India and Tibet",
-   "the Line of Actual Control": "no, because it is between India and China; a fair trap",
-   "the Radcliffe Line": "no, because it is the recognized border drawn in 1947"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b05"
  },
  "522900b415": {
   "retell": "The Falkland islanders, governed by Britain and claimed by Argentina, voted in 2013 almost all one way on their status; what way?",
@@ -97,7 +59,43 @@
   "needs": "",
   "batch": "s2_b09"
  },
- "8c4b8c8da1": {
+ "f6dda44f40": {
+  "retell": "Cyprus is divided by a UN buffer zone that cuts one walled city in half; name it.",
+  "guessed": [],
+  "could_be": [
+   "Nicosia"
+  ],
+  "fits": {
+   "Nicosia": "could be: the divided capital",
+   "Limassol": "no, because it is on the south coast",
+   "Famagusta": "no, because it is a walled port in the north, not cut in half",
+   "Kyrenia": "no, because it is on the north coast"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "a48116c875": {
+  "retell": "Kashmir is held in three parts. The line between the Indian and the Pakistani parts began as a ceasefire line and is not a recognized border. What is it called?",
+  "guessed": [
+   "That Kashmir is in the mountains north of India and Pakistan"
+  ],
+  "could_be": [
+   "The Line of Control"
+  ],
+  "fits": {
+   "the Line of Control": "could be: the India-Pakistan line in Kashmir",
+   "the McMahon Line": "no, because it is in the east, between India and Tibet",
+   "the Line of Actual Control": "no, because it is between India and China; a fair trap",
+   "the Radcliffe Line": "no, because it is the recognized border drawn in 1947"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "ff6776c261": {
   "retell": "Taiwan has its own government but China claims it; I am asked what name its athletes use at the Olympics.",
   "guessed": [
    "that Beijing's objection keeps them from using their own name; the stem leaves it to be drawn"
@@ -118,21 +116,23 @@
   "needs": "",
   "batch": "s2_b12"
  },
- "f6dda44f40": {
-  "retell": "Cyprus is divided by a UN buffer zone that cuts one walled city in half; name it.",
-  "guessed": [],
+ "8a3cecc931": {
+  "retell": "A cliff castle stands on the south shore of a Black Sea peninsula that a narrow neck joins to the mainland; Russia took hold of it in 2014 and Ukraine and most UN votes say it is still Ukraine's.",
+  "guessed": [
+   "that 'that year' means 2014"
+  ],
   "could_be": [
-   "Nicosia"
+   "Crimea"
   ],
   "fits": {
-   "Nicosia": "could be: the divided capital",
-   "Limassol": "no, because it is on the south coast",
-   "Famagusta": "no, because it is a walled port in the north, not cut in half",
-   "Kyrenia": "no, because it is on the north coast"
+   "Abkhazia": "no, because it is a stretch of coast claimed by Georgia, not a peninsula claimed by Ukraine",
+   "Transnistria": "no, because it is an inland strip of Moldova with no Black Sea cliff",
+   "South Ossetia": "no, because it lies in the mountains with no sea",
+   "Crimea": "could be: the peninsula, the narrow neck, 2014 and Ukraine's claim all fit"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s2_b14"
+  "batch": "s1_b02"
  }
 }

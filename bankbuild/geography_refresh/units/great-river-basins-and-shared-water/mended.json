@@ -1,51 +1,4 @@
 {
- "b6c7b9e0db": {
-  "first": {
-   "question": "Six great rivers of the Indus system flow down from Tibet, the Himalaya and the mountains of Kashmir, a region that three countries each administer in part, onto the plains of the Punjab, whose Persian name means 'five waters'. After nine years of talks, with the World Bank's help, India and Pakistan signed the Indus Waters Treaty in 1960. How did the treaty share out the rivers?",
-   "answer": "Three of the six rivers to each country, whole",
-   "choices": [
-    "Three of the six rivers to each country, whole",
-    "Half of every river's flow to each country",
-    "Every river's upper reaches to India, the lower to Pakistan",
-    "Shares of all six rivers set by each country's farmland"
-   ],
-   "context": "The treaty gave India the three eastern rivers, the Ravi, the Beas and the Sutlej, and Pakistan the three western ones, the Indus, the Jhelum and the Chenab, which carry about four-fifths of the system's water. Each country was allowed some uses of the other's rivers, such as power stations that let the water run on. The Punjab's five waters are the Jhelum, the Chenab, the Ravi, the Beas and the Sutlej."
-  },
-  "first_hash": "f14aa8caa7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "f14aa8caa7",
-    "was": {
-     "question": "Six great rivers of the Indus system flow down from Tibet, the Himalaya and the mountains of Kashmir, a region that three countries each administer in part, onto the plains of the Punjab, whose Persian name means 'five waters'. After nine years of talks, with the World Bank's help, India and Pakistan signed the Indus Waters Treaty in 1960. How did the treaty share out the rivers?",
-     "answer": "Three of the six rivers to each country, whole",
-     "choices": [
-      "Three of the six rivers to each country, whole",
-      "Half of every river's flow to each country",
-      "Every river's upper reaches to India, the lower to Pakistan",
-      "Shares of all six rivers set by each country's farmland"
-     ],
-     "context": "The treaty gave India the three eastern rivers, the Ravi, the Beas and the Sutlej, and Pakistan the three western ones, the Indus, the Jhelum and the Chenab, which carry about four-fifths of the system's water. Each country was allowed some uses of the other's rivers, such as power stations that let the water run on. The Punjab's five waters are the Jhelum, the Chenab, the Ravi, the Beas and the Sutlej."
-    },
-    "why": "The stem said nothing of the new border, or of why the rivers were not shared, so all four ways of sharing fitted. It now tells the scene and the division and asks the reason, with no verdict on either side. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that the new border of 1947 cut across the rivers, that the two countries would not trust each other to run any one river together, and that some of the six lie nearer to India's farms and some nearer to Pakistan's. Now all four ways of sharing fit the stem."
-  },
-  "check": {
-   "of": "dc0b38476fe1",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "Nothing to mend, for every line stands in the past tense. For the lead: India has held the treaty in abeyance since April 23, 2025, and on August 31, 2026 an arbitration court ruled that it may not; India rejects the court. The bank says nothing of it.",
-   "sources": [
-    "https://transboundarywaters.ceoas.oregonstate.edu/sites/transboundarywaters.ceoas.oregonstate.edu/files/Database/ResearchProjects/casestudies/indus.pdf",
-    "https://en.wikipedia.org/wiki/Indus_Waters_Treaty"
-   ]
-  }
- },
  "eee00182d0": {
   "first": {
    "question": "The Danube begins where two small streams meet in Germany's Black Forest and ends in a great delta on the Black Sea, the largest river delta in the European Union. On the way it touches even Moldova, whose whole share of its bank is only about 480 meters long. Through or along how many countries does the Danube flow?",
@@ -261,6 +214,53 @@
      "Nicolas Buache, the geographer in Paris, had called the link a monstrous error on a map of 1798, but",
      "Philippe died in 1773"
     ]
+   ]
+  }
+ },
+ "b6c7b9e0db": {
+  "first": {
+   "question": "Six great rivers of the Indus system flow down from Tibet, the Himalaya and the mountains of Kashmir, a region that three countries each administer in part, onto the plains of the Punjab, whose Persian name means 'five waters'. After nine years of talks, with the World Bank's help, India and Pakistan signed the Indus Waters Treaty in 1960. How did the treaty share out the rivers?",
+   "answer": "Three of the six rivers to each country, whole",
+   "choices": [
+    "Three of the six rivers to each country, whole",
+    "Half of every river's flow to each country",
+    "Every river's upper reaches to India, the lower to Pakistan",
+    "Shares of all six rivers set by each country's farmland"
+   ],
+   "context": "The treaty gave India the three eastern rivers, the Ravi, the Beas and the Sutlej, and Pakistan the three western ones, the Indus, the Jhelum and the Chenab, which carry about four-fifths of the system's water. Each country was allowed some uses of the other's rivers, such as power stations that let the water run on. The Punjab's five waters are the Jhelum, the Chenab, the Ravi, the Beas and the Sutlej."
+  },
+  "first_hash": "f14aa8caa7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f14aa8caa7",
+    "was": {
+     "question": "Six great rivers of the Indus system flow down from Tibet, the Himalaya and the mountains of Kashmir, a region that three countries each administer in part, onto the plains of the Punjab, whose Persian name means 'five waters'. After nine years of talks, with the World Bank's help, India and Pakistan signed the Indus Waters Treaty in 1960. How did the treaty share out the rivers?",
+     "answer": "Three of the six rivers to each country, whole",
+     "choices": [
+      "Three of the six rivers to each country, whole",
+      "Half of every river's flow to each country",
+      "Every river's upper reaches to India, the lower to Pakistan",
+      "Shares of all six rivers set by each country's farmland"
+     ],
+     "context": "The treaty gave India the three eastern rivers, the Ravi, the Beas and the Sutlej, and Pakistan the three western ones, the Indus, the Jhelum and the Chenab, which carry about four-fifths of the system's water. Each country was allowed some uses of the other's rivers, such as power stations that let the water run on. The Punjab's five waters are the Jhelum, the Chenab, the Ravi, the Beas and the Sutlej."
+    },
+    "why": "The stem said nothing of the new border, or of why the rivers were not shared, so all four ways of sharing fitted. It now tells the scene and the division and asks the reason, with no verdict on either side. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the new border of 1947 cut across the rivers, that the two countries would not trust each other to run any one river together, and that some of the six lie nearer to India's farms and some nearer to Pakistan's. Now all four ways of sharing fit the stem."
+  },
+  "check": {
+   "of": "a32f6d89fa96",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Nothing to mend, for every line stands in the past tense. For the lead: India has held the treaty in abeyance since April 23, 2025, and on August 31, 2026 an arbitration court ruled that it may not; India rejects the court. The bank says nothing of it.",
+   "sources": [
+    "https://transboundarywaters.ceoas.oregonstate.edu/sites/transboundarywaters.ceoas.oregonstate.edu/files/Database/ResearchProjects/casestudies/indus.pdf",
+    "https://en.wikipedia.org/wiki/Indus_Waters_Treaty"
    ]
   }
  }

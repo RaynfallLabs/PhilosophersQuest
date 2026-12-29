@@ -8,13 +8,11 @@
    "info": [],
    "flag": []
   },
-  "25c15bdec0": {
+  "a064743333": {
    "fail": [],
-   "warn": [
-    "wonder_bias_check: wonder_bias_check: stem lacks wonder signal (no geographic vocab, number, or comparative framing)"
-   ],
+   "warn": [],
    "info": [
-    "voice: short(36<40)"
+    "voice: too_long(86>85)"
    ],
    "flag": []
   },
@@ -26,16 +24,20 @@
    ],
    "flag": []
   },
-  "f47ceaac4c": {
+  "b0c712f7a6": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(107>85)"
+   ],
    "flag": []
   },
-  "65a68d4d15": {
+  "7c54a99377": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(97>85)"
+   ],
    "flag": []
   },
   "459e17f631": {
@@ -55,10 +57,12 @@
    "info": [],
    "flag": []
   },
-  "473cd53b5a": {
+  "0b5c2068f5": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(94>85)"
+   ],
    "flag": []
   }
  },

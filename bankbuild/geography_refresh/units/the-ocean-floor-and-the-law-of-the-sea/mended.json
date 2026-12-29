@@ -1,49 +1,4 @@
 {
- "fac33e5b34": {
-  "first": {
-   "question": "A slab of continental crust of about 4.9 million square kilometers, more than half the size of Australia, lies about 94 percent under the sea, with only its highest ground above the waves. New Caledonia, a French island chain famous for its nickel, is one of those high points. Eleven geologists argued in 2017 that this sunken land is a continent of its own. What is it called?",
-   "answer": "Zealandia",
-   "choices": [
-    "Zealandia",
-    "Sahul",
-    "Lemuria",
-    "Mauritia"
-   ],
-   "context": "Zealandia's largest piece above water is New Zealand and its second is New Caledonia; the 2017 paper, 'Zealandia: Earth's Hidden Continent', argued that it meets the tests of a continent, and its Māori name is Te Riu-a-Māui. Sahul was the ice-age land that joined Australia and New Guinea, Lemuria a sunken land in the Indian Ocean proposed in 1864 and dropped once plate tectonics was understood, and Mauritia a small piece of an old continent now buried under Mauritius and Réunion."
-  },
-  "first_hash": "fb2e372457",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "fb2e372457",
-    "was": {
-     "question": "A slab of continental crust of about 4.9 million square kilometers, more than half the size of Australia, lies about 94 percent under the sea, with only its highest ground above the waves. New Caledonia, a French island chain famous for its nickel, is one of those high points. Eleven geologists argued in 2017 that this sunken land is a continent of its own. What is it called?",
-     "answer": "Zealandia",
-     "choices": [
-      "Zealandia",
-      "Sahul",
-      "Lemuria",
-      "Mauritia"
-     ],
-     "context": "Zealandia's largest piece above water is New Zealand and its second is New Caledonia; the 2017 paper, 'Zealandia: Earth's Hidden Continent', argued that it meets the tests of a continent, and its Māori name is Te Riu-a-Māui. Sahul was the ice-age land that joined Australia and New Guinea, Lemuria a sunken land in the Indian Ocean proposed in 1864 and dropped once plate tectonics was understood, and Mauritia a small piece of an old continent now buried under Mauritius and Réunion."
-    },
-    "why": "The land was never placed, so Sahul and Mauritia fit too. The stem now puts it in the southwest Pacific, east of Australia, and says when it broke away and sank."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that it lies in the south-west Pacific, east of Australia; without the ocean a reader who does not know New Caledonia cannot tell Zealandia from Mauritia or Sahul."
-  },
-  "check": {
-   "of": "4101e1e97e21",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Zealandia"
-   ]
-  }
- },
  "f08f28d2d7": {
   "first": {
    "question": "When ice-age seas stood about 120 meters lower than today, the whole Sunda Shelf lay bare as a marshy plain, and great rivers wound across it to the sea. Now shallow water covers it again, rarely more than 50 meters deep. Which islands did that dry land once join to mainland Asia?",
@@ -349,6 +304,51 @@
      "argued in a draft paper of 2026 that the swell bends",
      "a preprint, still under review"
     ]
+   ]
+  }
+ },
+ "fac33e5b34": {
+  "first": {
+   "question": "A slab of continental crust of about 4.9 million square kilometers, more than half the size of Australia, lies about 94 percent under the sea, with only its highest ground above the waves. New Caledonia, a French island chain famous for its nickel, is one of those high points. Eleven geologists argued in 2017 that this sunken land is a continent of its own. What is it called?",
+   "answer": "Zealandia",
+   "choices": [
+    "Zealandia",
+    "Sahul",
+    "Lemuria",
+    "Mauritia"
+   ],
+   "context": "Zealandia's largest piece above water is New Zealand and its second is New Caledonia; the 2017 paper, 'Zealandia: Earth's Hidden Continent', argued that it meets the tests of a continent, and its Māori name is Te Riu-a-Māui. Sahul was the ice-age land that joined Australia and New Guinea, Lemuria a sunken land in the Indian Ocean proposed in 1864 and dropped once plate tectonics was understood, and Mauritia a small piece of an old continent now buried under Mauritius and Réunion."
+  },
+  "first_hash": "fb2e372457",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fb2e372457",
+    "was": {
+     "question": "A slab of continental crust of about 4.9 million square kilometers, more than half the size of Australia, lies about 94 percent under the sea, with only its highest ground above the waves. New Caledonia, a French island chain famous for its nickel, is one of those high points. Eleven geologists argued in 2017 that this sunken land is a continent of its own. What is it called?",
+     "answer": "Zealandia",
+     "choices": [
+      "Zealandia",
+      "Sahul",
+      "Lemuria",
+      "Mauritia"
+     ],
+     "context": "Zealandia's largest piece above water is New Zealand and its second is New Caledonia; the 2017 paper, 'Zealandia: Earth's Hidden Continent', argued that it meets the tests of a continent, and its Māori name is Te Riu-a-Māui. Sahul was the ice-age land that joined Australia and New Guinea, Lemuria a sunken land in the Indian Ocean proposed in 1864 and dropped once plate tectonics was understood, and Mauritia a small piece of an old continent now buried under Mauritius and Réunion."
+    },
+    "why": "The land was never placed, so Sahul and Mauritia fit too. The stem now puts it in the southwest Pacific, east of Australia, and says when it broke away and sank."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that it lies in the south-west Pacific, east of Australia; without the ocean a reader who does not know New Caledonia cannot tell Zealandia from Mauritia or Sahul."
+  },
+  "check": {
+   "of": "2d2bc2979730",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zealandia"
    ]
   }
  }

@@ -2,16 +2,20 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "64cb6265bf": {
+  "a4b3007671": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(85>70)"
+   ],
    "flag": []
   },
-  "8a2250c68d": {
+  "11ac95ae20": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(94>85)"
+   ],
    "flag": []
   },
   "12e2fa4fce": {
@@ -44,11 +48,11 @@
    "info": [],
    "flag": []
   },
-  "40cb2d185d": {
+  "1ef93a392f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(37<40)"
+    "voice: long(76>70)"
    ],
    "flag": []
   },

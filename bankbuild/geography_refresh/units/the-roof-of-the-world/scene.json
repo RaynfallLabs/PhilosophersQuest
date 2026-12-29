@@ -1,42 +1,4 @@
 {
- "0454408776": {
-  "retell": "Two Frenchmen in 1950 were first to climb any peak over 8,000 m, one in Nepal named for a goddess of food. Which?",
-  "guessed": [],
-  "could_be": [
-   "Annapurna",
-   "Dhaulagiri",
-   "Manaslu"
-  ],
-  "fits": {
-   "Annapurna": "yes, an Indian goddess's name, and the first 8,000 m peak climbed",
-   "Mount Everest": "no, that was in 1953 and is named after an Englishman",
-   "Cho Oyu": "no, a Tibetan name",
-   "Manaslu": "no, first climbed by a Japanese party in 1956"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b02"
- },
- "dd8e1f1a5f": {
-  "retell": "A mountain at the western end of the Himalaya, whose name means naked mountain, has a huge face and killed many climbers. Which?",
-  "guessed": [
-   "That it is in Pakistan"
-  ],
-  "could_be": [
-   "Nanga Parbat"
-  ],
-  "fits": {
-   "Rakaposhi": "no, because it is in the Karakoram",
-   "Nanga Parbat": "could be: the Killer Mountain",
-   "Tirich Mir": "no, because it is in the Hindu Kush",
-   "Manaslu": "no, because it is in Nepal, not at the western end"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b05"
- },
  "ce2a7d0bfe": {
   "retell": "One high land of Asia is covered in glaciers, called the Third Pole; the Yangtze, Yellow and Mekong rivers begin there. Which?",
   "guessed": [],
@@ -54,6 +16,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b06"
+ },
+ "1f72a7c189": {
+  "retell": "The Potala Palace stands on a hill in a very high, sunny city; name it.",
+  "guessed": [
+   "The country and region are not given"
+  ],
+  "could_be": [
+   "Lhasa"
+  ],
+  "fits": {
+   "Kathmandu": "no, because it is much lower and in Nepal",
+   "Xigaze": "no, because the Potala is not there",
+   "Lhasa": "could be: the Potala Palace",
+   "Thimphu": "no, because it is in Bhutan and lower"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
  },
  "aa1fdbd3cf": {
   "retell": "K2, second-highest and deadlier than Everest, stands in a range with four of the fourteen 8,000 m peaks, not in the Himalaya with the other ten; name that range.",
@@ -75,7 +56,26 @@
   "needs": "",
   "batch": "s2_b07"
  },
- "761ad51885": {
+ "9d09a46c71": {
+  "retell": "A mountain at the western end of the Himalaya, whose name means naked mountain, has a huge face and killed many climbers. Which?",
+  "guessed": [
+   "That it is in Pakistan"
+  ],
+  "could_be": [
+   "Nanga Parbat"
+  ],
+  "fits": {
+   "Rakaposhi": "no, because it is in the Karakoram",
+   "Nanga Parbat": "could be: the Killer Mountain",
+   "Tirich Mir": "no, because it is in the Hindu Kush",
+   "Manaslu": "no, because it is in Nepal, not at the western end"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "4e76fa8016": {
   "retell": "The third-highest mountain is on the border of Nepal and Sikkim, and its first climbers stopped short of the sacred top; name it.",
   "guessed": [],
   "could_be": [
@@ -92,23 +92,23 @@
   "needs": "",
   "batch": "s2_b15"
  },
- "1f72a7c189": {
-  "retell": "The Potala Palace stands on a hill in a very high, sunny city; name it.",
-  "guessed": [
-   "The country and region are not given"
-  ],
+ "0454408776": {
+  "retell": "Two Frenchmen in 1950 were first to climb any peak over 8,000 m, one in Nepal named for a goddess of food. Which?",
+  "guessed": [],
   "could_be": [
-   "Lhasa"
+   "Annapurna",
+   "Dhaulagiri",
+   "Manaslu"
   ],
   "fits": {
-   "Kathmandu": "no, because it is much lower and in Nepal",
-   "Xigaze": "no, because the Potala is not there",
-   "Lhasa": "could be: the Potala Palace",
-   "Thimphu": "no, because it is in Bhutan and lower"
+   "Annapurna": "yes, an Indian goddess's name, and the first 8,000 m peak climbed",
+   "Mount Everest": "no, that was in 1953 and is named after an Englishman",
+   "Cho Oyu": "no, a Tibetan name",
+   "Manaslu": "no, first climbed by a Japanese party in 1956"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s2_b15"
+  "batch": "s2_b02"
  }
 }

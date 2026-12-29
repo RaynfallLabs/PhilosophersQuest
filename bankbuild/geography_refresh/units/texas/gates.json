@@ -8,12 +8,14 @@
    "info": [],
    "flag": []
   },
-  "691a4133fd": {
+  "04247cc01d": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.50 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: long(85>70)"
+   ],
    "flag": []
   },
   "2709f9ab10": {
@@ -24,12 +26,12 @@
    "info": [],
    "flag": []
   },
-  "b4d6df72eb": {
+  "8cfc56e1a7": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   "warn": [],
+   "info": [
+    "voice: too_long(88>85)"
    ],
-   "info": [],
    "flag": []
   },
   "312d0a115b": {
@@ -48,7 +50,7 @@
    "info": [],
    "flag": []
   },
-  "de0a503938": {
+  "09b56d4b3c": {
    "fail": [],
    "warn": [],
    "info": [],

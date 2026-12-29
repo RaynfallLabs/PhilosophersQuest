@@ -1,40 +1,4 @@
 {
- "a8cb1ec46c": {
-  "first": {
-   "question": "James Wallace Black, a photographer, rose with the balloonist Samuel Archer King in King's balloon, the Queen of the Air, in October 1860 and photographed the city below: its streets, rooftops and wharves. One good print came of it, the oldest aerial photograph known to survive anywhere, and Black's title for it shows the city 'as the Eagle and the Wild Goose See It'. Which city is it?",
-   "answer": "Boston",
-   "choices": [
-    "Boston",
-    "Paris",
-    "New York City",
-    "Philadelphia"
-   ],
-   "context": "Black's print, 'Boston, as the Eagle and the Wild Goose See It', looks down on the streets round Milk Street and the wharves of Boston's waterfront. Nadar had photographed Paris from a balloon two years before, but none of his pictures survive, so Boston's is the oldest aerial photograph left."
-  },
-  "first_hash": "2d449abe09",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2d449abe09",
-    "was": {
-     "question": "James Wallace Black, a photographer, rose with the balloonist Samuel Archer King in King's balloon, the Queen of the Air, in October 1860 and photographed the city below: its streets, rooftops and wharves. One good print came of it, the oldest aerial photograph known to survive anywhere, and Black's title for it shows the city 'as the Eagle and the Wild Goose See It'. Which city is it?",
-     "answer": "Boston",
-     "choices": [
-      "Boston",
-      "Paris",
-      "New York City",
-      "Philadelphia"
-     ],
-     "context": "Black's print, 'Boston, as the Eagle and the Wild Goose See It', looks down on the streets round Milk Street and the wharves of Boston's waterfront. Nadar had photographed Paris from a balloon two years before, but none of his pictures survive, so Boston's is the oldest aerial photograph left."
-    },
-    "why": "KEY CHANGED. Streets, roofs and wharves fit any port, and only the photograph's own name decided: the stem now names Boston, sets its winding streets beside Philadelphia's straight ones, and asks what made the difference."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Give one fact that marks the city, such as the harbor where the Sons of Liberty threw the tea overboard, or the Old South Meeting House seen in the photograph; and say that it is in the United States."
-  }
- },
  "a49b48b019": {
   "first": {
    "question": "The crew of Apollo 17 photographed the whole sunlit Earth on their way to the Moon in December 1972, with Africa, Arabia, Madagascar, the Mediterranean Sea and the Antarctic ice cap all in view. Their picture, the Blue Marble, became one of the most reproduced photographs in history. Which part of the Earth lay at the top of the picture as the crew took it?",
@@ -213,6 +177,42 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem tells how the clearing is measured but not who clears or whence they come, so the river or the northern edge is a fair guess. Say that cattle ranchers and soybean farmers push in along new roads from the parts of Brazil already settled."
+  }
+ },
+ "a8cb1ec46c": {
+  "first": {
+   "question": "James Wallace Black, a photographer, rose with the balloonist Samuel Archer King in King's balloon, the Queen of the Air, in October 1860 and photographed the city below: its streets, rooftops and wharves. One good print came of it, the oldest aerial photograph known to survive anywhere, and Black's title for it shows the city 'as the Eagle and the Wild Goose See It'. Which city is it?",
+   "answer": "Boston",
+   "choices": [
+    "Boston",
+    "Paris",
+    "New York City",
+    "Philadelphia"
+   ],
+   "context": "Black's print, 'Boston, as the Eagle and the Wild Goose See It', looks down on the streets round Milk Street and the wharves of Boston's waterfront. Nadar had photographed Paris from a balloon two years before, but none of his pictures survive, so Boston's is the oldest aerial photograph left."
+  },
+  "first_hash": "2d449abe09",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2d449abe09",
+    "was": {
+     "question": "James Wallace Black, a photographer, rose with the balloonist Samuel Archer King in King's balloon, the Queen of the Air, in October 1860 and photographed the city below: its streets, rooftops and wharves. One good print came of it, the oldest aerial photograph known to survive anywhere, and Black's title for it shows the city 'as the Eagle and the Wild Goose See It'. Which city is it?",
+     "answer": "Boston",
+     "choices": [
+      "Boston",
+      "Paris",
+      "New York City",
+      "Philadelphia"
+     ],
+     "context": "Black's print, 'Boston, as the Eagle and the Wild Goose See It', looks down on the streets round Milk Street and the wharves of Boston's waterfront. Nadar had photographed Paris from a balloon two years before, but none of his pictures survive, so Boston's is the oldest aerial photograph left."
+    },
+    "why": "KEY CHANGED. Streets, roofs and wharves fit any port, and only the photograph's own name decided: the stem now names Boston, sets its winding streets beside Philadelphia's straight ones, and asks what made the difference."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give one fact that marks the city, such as the harbor where the Sons of Liberty threw the tea overboard, or the Old South Meeting House seen in the photograph; and say that it is in the United States."
   }
  }
 }

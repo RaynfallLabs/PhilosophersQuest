@@ -18,28 +18,6 @@
   "needs": "",
   "batch": "s2_b01"
  },
- "5d52e5735a": {
-  "retell": "Germany got a thin strip of land in 1890 so that its colony in what is now Namibia could reach a great river to the east. Which river?",
-  "guessed": [
-   "Nothing in the scene; I need the river near Botswana, Angola and Zambia"
-  ],
-  "could_be": [
-   "the Zambezi",
-   "the Okavango",
-   "the Congo",
-   "the Limpopo"
-  ],
-  "fits": {
-   "the Limpopo": "no, that is on the South African border, south-east of Botswana",
-   "the Orange": "no, that is Namibia's southern border",
-   "the Congo": "no, that is far to the north, beyond Angola",
-   "the Zambezi": "yes, it flows by where Botswana, Zambia and Namibia meet"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b01"
- },
  "19a3cdecc4": {
   "retell": "Cabinda is an oil-rich piece of a country cut off from the rest by a strip of a neighbor's land just north of the Congo's mouth. Which country?",
   "guessed": [],
@@ -111,5 +89,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "5d52e5735a": {
+  "retell": "Germany got a thin strip of land in 1890 so that its colony in what is now Namibia could reach a great river to the east. Which river?",
+  "guessed": [
+   "Nothing in the scene; I need the river near Botswana, Angola and Zambia"
+  ],
+  "could_be": [
+   "the Zambezi",
+   "the Okavango",
+   "the Congo",
+   "the Limpopo"
+  ],
+  "fits": {
+   "the Limpopo": "no, that is on the South African border, south-east of Botswana",
+   "the Orange": "no, that is Namibia's southern border",
+   "the Congo": "no, that is far to the north, beyond Angola",
+   "the Zambezi": "yes, it flows by where Botswana, Zambia and Namibia meet"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
  }
 }

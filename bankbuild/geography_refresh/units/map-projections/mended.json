@@ -1,96 +1,4 @@
 {
- "efb3c4ea27": {
-  "first": {
-   "question": "National Geographic drew its world maps on the Robinson projection from 1988, then switched to the Winkel tripel in 1998. What do both projections do to the sizes and shapes of the lands?",
-   "answer": "Sizes bent, shapes bent",
-   "choices": [
-    "Sizes bent, shapes bent",
-    "Sizes true, shapes bent",
-    "Sizes bent, shapes true",
-    "Sizes true, shapes true"
-   ],
-   "context": "The Robinson and the Winkel tripel are compromise maps: neither keeps sizes nor shapes exactly true, but each bends both only a little, so the whole world looks about right. Oswald Winkel named his map 'tripel', German for triple, for the three kinds of distortion he tried to keep small."
-  },
-  "first_hash": "0d79396863",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0d79396863",
-    "was": {
-     "question": "National Geographic drew its world maps on the Robinson projection from 1988, then switched to the Winkel tripel in 1998. What do both projections do to the sizes and shapes of the lands?",
-     "answer": "Sizes bent, shapes bent",
-     "choices": [
-      "Sizes bent, shapes bent",
-      "Sizes true, shapes bent",
-      "Sizes bent, shapes true",
-      "Sizes true, shapes true"
-     ],
-     "context": "The Robinson and the Winkel tripel are compromise maps: neither keeps sizes nor shapes exactly true, but each bends both only a little, so the whole world looks about right. Oswald Winkel named his map 'tripel', German for triple, for the three kinds of distortion he tried to keep small."
-    },
-    "why": "The stem did not say that no flat map can keep both, or what the magazine wanted, so the choices could not be told apart. It now does, and the key says that neither is bent badly."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that no flat map of the round Earth can keep both sizes and shapes true, that some maps keep one and badly spoil the other, and that the magazine wanted a map with no great error anywhere. The answer should say 'both bent, but only a little'."
-  },
-  "check": {
-   "of": "d84471c1423f",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://grokipedia.com/page/Winkel_tripel_projection",
-    "https://en.wikipedia.org/wiki/Robinson_projection"
-   ]
-  }
- },
- "79a9815017": {
-  "first": {
-   "question": "Buckminster Fuller unfolded the globe onto the twenty triangles of an icosahedron for his Dymaxion map, a map with no right way up. Laid out as Fuller chose in 1954, how do the continents lie?",
-   "answer": "Almost as one island in one ocean",
-   "choices": [
-    "Almost as one island in one ocean",
-    "As seven pieces scattered far apart",
-    "As a ring of land around the South Pole",
-    "As two halves, the Old World and the New"
-   ],
-   "context": "Fuller laid the cuts of his map in the oceans, so the continents form one nearly unbroken island in a single world ocean. He claimed it bent sizes less than Mercator's map and shapes less than the Gall-Peters."
-  },
-  "first_hash": "ad92a8c2d7",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "ad92a8c2d7",
-    "was": {
-     "question": "Buckminster Fuller unfolded the globe onto the twenty triangles of an icosahedron for his Dymaxion map, a map with no right way up. Laid out as Fuller chose in 1954, how do the continents lie?",
-     "answer": "Almost as one island in one ocean",
-     "choices": [
-      "Almost as one island in one ocean",
-      "As seven pieces scattered far apart",
-      "As a ring of land around the South Pole",
-      "As two halves, the Old World and the New"
-     ],
-     "context": "Fuller laid the cuts of his map in the oceans, so the continents form one nearly unbroken island in a single world ocean. He claimed it bent sizes less than Mercator's map and shapes less than the Gall-Peters."
-    },
-    "why": "KEY CHANGED. Nothing in the stem led to the layout: the stem now tells what Fuller wanted and what the map shows, and asks how he kept the lands whole."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing in the stem leads to the layout, so all four choices are guesses. Say what Fuller was after: he made his cuts through the oceans so that no continent was split, and set the triangles round the Arctic, where the great lands come closest together."
-  },
-  "check": {
-   "of": "c030826e10fb",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Dymaxion_map",
-    "https://grokipedia.com/page/Dymaxion_map"
-   ]
-  }
- },
  "c39567e77f": {
   "first": {
    "question": "The North Pole lies on shifting sea ice in the middle of the Arctic Ocean, at the one spot on Earth where every direction is south. Where does a Mercator map of the world draw it?",
@@ -234,6 +142,98 @@
      "It is a flat rectangle, and its meridians, the north-south lines, stay the same distance apart from top to bottom. On a globe they spread widest apart at the equator and close up toward the poles.",
      "globe's are evenly spaced too"
     ]
+   ]
+  }
+ },
+ "efb3c4ea27": {
+  "first": {
+   "question": "National Geographic drew its world maps on the Robinson projection from 1988, then switched to the Winkel tripel in 1998. What do both projections do to the sizes and shapes of the lands?",
+   "answer": "Sizes bent, shapes bent",
+   "choices": [
+    "Sizes bent, shapes bent",
+    "Sizes true, shapes bent",
+    "Sizes bent, shapes true",
+    "Sizes true, shapes true"
+   ],
+   "context": "The Robinson and the Winkel tripel are compromise maps: neither keeps sizes nor shapes exactly true, but each bends both only a little, so the whole world looks about right. Oswald Winkel named his map 'tripel', German for triple, for the three kinds of distortion he tried to keep small."
+  },
+  "first_hash": "0d79396863",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0d79396863",
+    "was": {
+     "question": "National Geographic drew its world maps on the Robinson projection from 1988, then switched to the Winkel tripel in 1998. What do both projections do to the sizes and shapes of the lands?",
+     "answer": "Sizes bent, shapes bent",
+     "choices": [
+      "Sizes bent, shapes bent",
+      "Sizes true, shapes bent",
+      "Sizes bent, shapes true",
+      "Sizes true, shapes true"
+     ],
+     "context": "The Robinson and the Winkel tripel are compromise maps: neither keeps sizes nor shapes exactly true, but each bends both only a little, so the whole world looks about right. Oswald Winkel named his map 'tripel', German for triple, for the three kinds of distortion he tried to keep small."
+    },
+    "why": "The stem did not say that no flat map can keep both, or what the magazine wanted, so the choices could not be told apart. It now does, and the key says that neither is bent badly."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that no flat map of the round Earth can keep both sizes and shapes true, that some maps keep one and badly spoil the other, and that the magazine wanted a map with no great error anywhere. The answer should say 'both bent, but only a little'."
+  },
+  "check": {
+   "of": "cb136ee06217",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Winkel_tripel_projection",
+    "https://en.wikipedia.org/wiki/Robinson_projection"
+   ]
+  }
+ },
+ "79a9815017": {
+  "first": {
+   "question": "Buckminster Fuller unfolded the globe onto the twenty triangles of an icosahedron for his Dymaxion map, a map with no right way up. Laid out as Fuller chose in 1954, how do the continents lie?",
+   "answer": "Almost as one island in one ocean",
+   "choices": [
+    "Almost as one island in one ocean",
+    "As seven pieces scattered far apart",
+    "As a ring of land around the South Pole",
+    "As two halves, the Old World and the New"
+   ],
+   "context": "Fuller laid the cuts of his map in the oceans, so the continents form one nearly unbroken island in a single world ocean. He claimed it bent sizes less than Mercator's map and shapes less than the Gall-Peters."
+  },
+  "first_hash": "ad92a8c2d7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ad92a8c2d7",
+    "was": {
+     "question": "Buckminster Fuller unfolded the globe onto the twenty triangles of an icosahedron for his Dymaxion map, a map with no right way up. Laid out as Fuller chose in 1954, how do the continents lie?",
+     "answer": "Almost as one island in one ocean",
+     "choices": [
+      "Almost as one island in one ocean",
+      "As seven pieces scattered far apart",
+      "As a ring of land around the South Pole",
+      "As two halves, the Old World and the New"
+     ],
+     "context": "Fuller laid the cuts of his map in the oceans, so the continents form one nearly unbroken island in a single world ocean. He claimed it bent sizes less than Mercator's map and shapes less than the Gall-Peters."
+    },
+    "why": "KEY CHANGED. Nothing in the stem led to the layout: the stem now tells what Fuller wanted and what the map shows, and asks how he kept the lands whole."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem leads to the layout, so all four choices are guesses. Say what Fuller was after: he made his cuts through the oceans so that no continent was split, and set the triangles round the Arctic, where the great lands come closest together."
+  },
+  "check": {
+   "of": "902d3dc208e4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dymaxion_map",
+    "https://grokipedia.com/page/Dymaxion_map"
    ]
   }
  }

@@ -1,21 +1,4 @@
 {
- "312d0a115b": {
-  "retell": "A desert national park where the Rio Grande cuts a 1,500-foot canyon with Mexico on the other side, and very dark nights.",
-  "guessed": [],
-  "could_be": [
-   "Big Bend"
-  ],
-  "fits": {
-   "Carlsbad Caverns": "no, because it is in New Mexico, away from the Rio Grande",
-   "Big Bend": "could be: it is named for the bend of the Rio Grande on the border",
-   "Guadalupe Mountains": "no, because it is a mountain park north of the river",
-   "White Sands": "no, because it is dunes in New Mexico"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s1_b02"
- },
  "fde18a5f68": {
   "retell": "A long thin sand island lies along the Texas coast from Corpus Christi to near the Rio Grande with a very salty lagoon behind it.",
   "guessed": [],
@@ -50,6 +33,40 @@
   "needs": "",
   "batch": "s2_b06"
  },
+ "2709f9ab10": {
+  "retell": "The deadliest hurricane in US history hit the chief port of Texas in 1900; name the city.",
+  "guessed": [],
+  "could_be": [
+   "Galveston"
+  ],
+  "fits": {
+   "Houston": "no, because it stands inland and was not yet the chief port",
+   "Port Arthur": "no, because it was small",
+   "Galveston": "could be: the chief port in 1900, on the open Gulf",
+   "Corpus Christi": "no, because it was not the chief port"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "312d0a115b": {
+  "retell": "A desert national park where the Rio Grande cuts a 1,500-foot canyon with Mexico on the other side, and very dark nights.",
+  "guessed": [],
+  "could_be": [
+   "Big Bend"
+  ],
+  "fits": {
+   "Carlsbad Caverns": "no, because it is in New Mexico, away from the Rio Grande",
+   "Big Bend": "could be: it is named for the bend of the Rio Grande on the border",
+   "Guadalupe Mountains": "no, because it is a mountain park north of the river",
+   "White Sands": "no, because it is dunes in New Mexico"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ },
  "a63b4282bb": {
   "retell": "Hikers climb to a steel pyramid on the highest point of Texas, in the far west. Which peak?",
   "guessed": [],
@@ -68,17 +85,18 @@
   "needs": "",
   "batch": "s2_b06"
  },
- "2709f9ab10": {
-  "retell": "The deadliest hurricane in US history hit the chief port of Texas in 1900; name the city.",
+ "09b56d4b3c": {
+  "retell": "A huge high plain in north-western Texas and eastern New Mexico, crossed by Coronado, ends at the Caprock cliff; name it.",
   "guessed": [],
   "could_be": [
-   "Galveston"
+   "the Llano Estacado",
+   "the Staked Plain"
   ],
   "fits": {
-   "Houston": "no, because it stands inland and was not yet the chief port",
-   "Port Arthur": "no, because it was small",
-   "Galveston": "could be: the chief port in 1900, on the open Gulf",
-   "Corpus Christi": "no, because it was not the chief port"
+   "the Edwards Plateau": "no, because it is in central Texas",
+   "the Llano Estacado": "could be: the Staked Plain above the Caprock",
+   "the Rolling Plains": "no, because they are the lower land east of the Caprock",
+   "the Colorado Plateau": "no, because it is by the Four Corners"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -97,24 +115,6 @@
    "the Brazos River": "no, because it runs through Waco, not Austin",
    "the Colorado River": "could be: it runs through Austin",
    "the Trinity River": "no, because it runs through Dallas"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b13"
- },
- "de0a503938": {
-  "retell": "A huge high plain in north-western Texas and eastern New Mexico, crossed by Coronado, ends at the Caprock cliff; name it.",
-  "guessed": [],
-  "could_be": [
-   "the Llano Estacado",
-   "the Staked Plain"
-  ],
-  "fits": {
-   "the Edwards Plateau": "no, because it is in central Texas",
-   "the Llano Estacado": "could be: the Staked Plain above the Caprock",
-   "the Rolling Plains": "no, because they are the lower land east of the Caprock",
-   "the Colorado Plateau": "no, because it is by the Four Corners"
   },
   "left_asking": "none",
   "verdict": "clear",

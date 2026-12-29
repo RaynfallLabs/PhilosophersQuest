@@ -18,12 +18,14 @@
    "info": [],
    "flag": []
   },
-  "a3eddce78e": {
+  "d9c1ef03ea": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.67 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(96>85)"
+   ],
    "flag": []
   },
   "ba94c0a833": {

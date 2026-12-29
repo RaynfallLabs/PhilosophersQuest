@@ -59,6 +59,26 @@
   "needs": "",
   "batch": "s2_b05"
  },
+ "87a9452eed": {
+  "retell": "Mongolia holds its Naadam festival of wrestling, archery and horse racing. Which world region is Mongolia in on most maps?",
+  "guessed": [
+   "Where Mongolia is; that is what is tested"
+  ],
+  "could_be": [
+   "East Asia",
+   "Central Asia, where some maps put it"
+  ],
+  "fits": {
+   "Southeast Asia": "no, because Mongolia is far to the north",
+   "Southwest Asia and North Africa": "no, because it is far to the west",
+   "East Asia": "could be: beside China",
+   "South Asia": "no, because that is India and its neighbors"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ },
  "04d7300ff8": {
   "retell": "Firewalkers on an island of Fiji walk over hot stones. Which world region is Fiji in?",
   "guessed": [
@@ -79,25 +99,5 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b05"
- },
- "87a9452eed": {
-  "retell": "Mongolia holds its Naadam festival of wrestling, archery and horse racing. Which world region is Mongolia in on most maps?",
-  "guessed": [
-   "Where Mongolia is; that is what is tested"
-  ],
-  "could_be": [
-   "East Asia",
-   "Central Asia, where some maps put it"
-  ],
-  "fits": {
-   "Southeast Asia": "no, because Mongolia is far to the north",
-   "Southwest Asia and North Africa": "no, because it is far to the west",
-   "East Asia": "could be: beside China",
-   "South Asia": "no, because that is India and its neighbors"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b06"
  }
 }

@@ -33,7 +33,24 @@
   "needs": "",
   "batch": "s2_b02"
  },
- "269f3498b5": {
+ "d4e6021274": {
+  "retell": "Arizona's hot desert capital in the Valley of the Sun has more people than any other state capital; name it.",
+  "guessed": [],
+  "could_be": [
+   "Phoenix"
+  ],
+  "fits": {
+   "Flagstaff": "no, because it is cool and high and not the capital",
+   "Prescott": "no, because it is a small mountain town",
+   "Phoenix": "yes: the capital, in the Valley of the Sun",
+   "Tucson": "no, because it is not the capital"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "c4dd54fb09": {
   "retell": "Visitors ride a lift 750 feet down to a giant cave room in a New Mexico national park; which cave?",
   "guessed": [
    "nothing"
@@ -53,39 +70,22 @@
   "needs": "",
   "batch": "s2_b08"
  },
- "d4e6021274": {
-  "retell": "Arizona's hot desert capital in the Valley of the Sun has more people than any other state capital; name it.",
+ "6af31baf17": {
+  "retell": "NASA's Mission Control is in the biggest city in Texas; name it.",
   "guessed": [],
   "could_be": [
-   "Phoenix"
+   "Houston"
   ],
   "fits": {
-   "Flagstaff": "no, because it is cool and high and not the capital",
-   "Prescott": "no, because it is a small mountain town",
-   "Phoenix": "yes: the capital, in the Valley of the Sun",
-   "Tucson": "no, because it is not the capital"
+   "Dallas": "no, because it is smaller",
+   "Houston": "could be: 'Houston' is what astronauts call Mission Control",
+   "San Antonio": "no, because it is smaller",
+   "Austin": "no, because it is smaller"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s2_b11"
- },
- "88996a16d8": {
-  "retell": "A state's name is Choctaw for 'red people' and nearly 40 Native nations have their headquarters there; name it.",
-  "guessed": [],
-  "could_be": [
-   "Oklahoma"
-  ],
-  "fits": {
-   "Oklahoma": "yes: the state of the Choctaw removal and of the most tribal headquarters",
-   "Kansas": "no, because it is named from the Kansa",
-   "Arkansas": "no, because it is named from the Quapaw",
-   "Nebraska": "no, because its name means flat water"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b12"
+  "batch": "s2_b14"
  },
  "f2290bf132": {
   "retell": "New Mexico's capital is the oldest and highest state capital; name it.",
@@ -104,21 +104,21 @@
   "needs": "",
   "batch": "s2_b13"
  },
- "6af31baf17": {
-  "retell": "NASA's Mission Control is in the biggest city in Texas; name it.",
+ "07ccd8c7fa": {
+  "retell": "A state's name is Choctaw for 'red people' and nearly 40 Native nations have their headquarters there; name it.",
   "guessed": [],
   "could_be": [
-   "Houston"
+   "Oklahoma"
   ],
   "fits": {
-   "Dallas": "no, because it is smaller",
-   "Houston": "could be: 'Houston' is what astronauts call Mission Control",
-   "San Antonio": "no, because it is smaller",
-   "Austin": "no, because it is smaller"
+   "Oklahoma": "yes: the state of the Choctaw removal and of the most tribal headquarters",
+   "Kansas": "no, because it is named from the Kansa",
+   "Arkansas": "no, because it is named from the Quapaw",
+   "Nebraska": "no, because its name means flat water"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s2_b14"
+  "batch": "s2_b12"
  }
 }

@@ -51,40 +51,6 @@
   "needs": "",
   "batch": "s2_b05"
  },
- "ee3dddf95c": {
-  "retell": "A language of eastern Europe grew from Latin, spoken by over 20 million people from the Carpathians to the Danube Delta. Which?",
-  "guessed": [],
-  "could_be": [
-   "Romanian"
-  ],
-  "fits": {
-   "Hungarian": "no, because it is not from Latin and Hungary has no Black Sea coast",
-   "Romani": "no, because it came from India and has no land of its own; a fair trap by its name",
-   "Bulgarian": "no, because it is Slavic",
-   "Romanian": "could be: Carpathians to the Danube Delta"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b06"
- },
- "74cfea5366": {
-  "retell": "Reykjavik's tall basalt-like church belongs to Iceland's national church, of the same branch of Christianity as the big churches of the other Nordic lands; name the branch.",
-  "guessed": [],
-  "could_be": [
-   "Lutheran (Protestant)"
-  ],
-  "fits": {
-   "Catholic": "no, because the Nordic national churches broke with Rome at the Reformation",
-   "Lutheran": "yes: the branch of all the Nordic national churches",
-   "Orthodox": "no, because that is the branch of Greece and Russia",
-   "Anglican": "no, because that is England's"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b11"
- },
  "7f79f5a580": {
   "retell": "In one South American country most people of every background speak a Native language too, and the money is called the guarani as well; name the country.",
   "guessed": [],
@@ -101,23 +67,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b11"
- },
- "ac0696f197": {
-  "retell": "A small town in the Pyrenean foothills draws millions of pilgrims to a grotto and a spring where the sick bathe; name it.",
-  "guessed": [],
-  "could_be": [
-   "Lourdes"
-  ],
-  "fits": {
-   "Lourdes": "yes: the grotto and spring in the Pyrenees",
-   "Assisi": "no, because it is in Italy",
-   "Fátima": "no, because it is in Portugal, far from the Pyrenees",
-   "Canterbury": "no, because it is in England"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b12"
  },
  "485dd6c659": {
   "retell": "Brazil speaks the language of the small European country that ruled it until 1822; which language?",
@@ -152,5 +101,56 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b14"
+ },
+ "ee3dddf95c": {
+  "retell": "A language of eastern Europe grew from Latin, spoken by over 20 million people from the Carpathians to the Danube Delta. Which?",
+  "guessed": [],
+  "could_be": [
+   "Romanian"
+  ],
+  "fits": {
+   "Hungarian": "no, because it is not from Latin and Hungary has no Black Sea coast",
+   "Romani": "no, because it came from India and has no land of its own; a fair trap by its name",
+   "Bulgarian": "no, because it is Slavic",
+   "Romanian": "could be: Carpathians to the Danube Delta"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ },
+ "74cfea5366": {
+  "retell": "Reykjavik's tall basalt-like church belongs to Iceland's national church, of the same branch of Christianity as the big churches of the other Nordic lands; name the branch.",
+  "guessed": [],
+  "could_be": [
+   "Lutheran (Protestant)"
+  ],
+  "fits": {
+   "Catholic": "no, because the Nordic national churches broke with Rome at the Reformation",
+   "Lutheran": "yes: the branch of all the Nordic national churches",
+   "Orthodox": "no, because that is the branch of Greece and Russia",
+   "Anglican": "no, because that is England's"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "ac0696f197": {
+  "retell": "A small town in the Pyrenean foothills draws millions of pilgrims to a grotto and a spring where the sick bathe; name it.",
+  "guessed": [],
+  "could_be": [
+   "Lourdes"
+  ],
+  "fits": {
+   "Lourdes": "yes: the grotto and spring in the Pyrenees",
+   "Assisi": "no, because it is in Italy",
+   "Fátima": "no, because it is in Portugal, far from the Pyrenees",
+   "Canterbury": "no, because it is in England"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
  }
 }

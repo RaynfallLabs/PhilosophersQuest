@@ -1,50 +1,4 @@
 {
- "a5b046a2df": {
-  "first": {
-   "question": "Roaring rapids on the St. Lawrence River beside the island of Montreal stopped Jacques Cartier's journey upstream in 1535. More than a century later, the story goes, when La Salle, who owned the land above the rapids, set off to find a way west to Asia, people mocked his dream with a French name for the place, and the rapids still carry it. Which land does the name mean?",
-   "answer": "China",
-   "choices": [
-    "China",
-    "India",
-    "Japan",
-    "Persia"
-   ],
-   "context": "Lachine is French 'la Chine', China, and the rapids, the town beside them and the Lachine Canal, opened in 1825 to carry boats around them, all keep the name; the Mohawk community of Kahnawake faces Montreal across the rapids. In 1674 Louis Jolliet's canoe overturned here, and the map he had drawn of the Mississippi was lost."
-  },
-  "first_hash": "493db95787",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "493db95787",
-    "was": {
-     "question": "Roaring rapids on the St. Lawrence River beside the island of Montreal stopped Jacques Cartier's journey upstream in 1535. More than a century later, the story goes, when La Salle, who owned the land above the rapids, set off to find a way west to Asia, people mocked his dream with a French name for the place, and the rapids still carry it. Which land does the name mean?",
-     "answer": "China",
-     "choices": [
-      "China",
-      "India",
-      "Japan",
-      "Persia"
-     ],
-     "context": "Lachine is French 'la Chine', China, and the rapids, the town beside them and the Lachine Canal, opened in 1825 to carry boats around them, all keep the name; the Mohawk community of Kahnawake faces Montreal across the rapids. In 1674 Louis Jolliet's canoe overturned here, and the map he had drawn of the Mississippi was lost."
-    },
-    "why": "The stem kept back the name that would settle it, so India and Japan fitted. The name and its meaning are now told, and the question asks why people mocked La Salle with China. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Give the name, Lachine, or a mark of the land he sought, such as its silk and porcelain or its emperor in Beijing. The stem says there is a French name and keeps it back, so India and Japan, which are also in Asia, fit as well."
-  },
-  "check": {
-   "of": "cb35a94014f2",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "http://www.biographi.ca/en/bio/cavelier_de_la_salle_rene_robert_1E.html",
-    "https://en.wikipedia.org/wiki/Lachine,_Quebec"
-   ]
-  }
- },
  "1cb41a776e": {
   "first": {
    "question": "Sailors of Genoa, Venice and Majorca carried portolan charts, drawn in ink on vellum, that traced the coasts of the Mediterranean and the Black Sea in close detail, with the names of harbors written in along the shore. Webs of straight lines fan out from wind roses painted across the open sea. What were those lines for?",
@@ -188,6 +142,52 @@
      "looking for gold and, in time, for a sea road to India.",
      "gold was the first aim"
     ]
+   ]
+  }
+ },
+ "a5b046a2df": {
+  "first": {
+   "question": "Roaring rapids on the St. Lawrence River beside the island of Montreal stopped Jacques Cartier's journey upstream in 1535. More than a century later, the story goes, when La Salle, who owned the land above the rapids, set off to find a way west to Asia, people mocked his dream with a French name for the place, and the rapids still carry it. Which land does the name mean?",
+   "answer": "China",
+   "choices": [
+    "China",
+    "India",
+    "Japan",
+    "Persia"
+   ],
+   "context": "Lachine is French 'la Chine', China, and the rapids, the town beside them and the Lachine Canal, opened in 1825 to carry boats around them, all keep the name; the Mohawk community of Kahnawake faces Montreal across the rapids. In 1674 Louis Jolliet's canoe overturned here, and the map he had drawn of the Mississippi was lost."
+  },
+  "first_hash": "493db95787",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "493db95787",
+    "was": {
+     "question": "Roaring rapids on the St. Lawrence River beside the island of Montreal stopped Jacques Cartier's journey upstream in 1535. More than a century later, the story goes, when La Salle, who owned the land above the rapids, set off to find a way west to Asia, people mocked his dream with a French name for the place, and the rapids still carry it. Which land does the name mean?",
+     "answer": "China",
+     "choices": [
+      "China",
+      "India",
+      "Japan",
+      "Persia"
+     ],
+     "context": "Lachine is French 'la Chine', China, and the rapids, the town beside them and the Lachine Canal, opened in 1825 to carry boats around them, all keep the name; the Mohawk community of Kahnawake faces Montreal across the rapids. In 1674 Louis Jolliet's canoe overturned here, and the map he had drawn of the Mississippi was lost."
+    },
+    "why": "The stem kept back the name that would settle it, so India and Japan fitted. The name and its meaning are now told, and the question asks why people mocked La Salle with China. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the name, Lachine, or a mark of the land he sought, such as its silk and porcelain or its emperor in Beijing. The stem says there is a French name and keeps it back, so India and Japan, which are also in Asia, fit as well."
+  },
+  "check": {
+   "of": "e641440245b6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "http://www.biographi.ca/en/bio/cavelier_de_la_salle_rene_robert_1E.html",
+    "https://en.wikipedia.org/wiki/Lachine,_Quebec"
    ]
   }
  },

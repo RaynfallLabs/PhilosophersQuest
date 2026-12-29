@@ -1,21 +1,4 @@
 {
- "7ee2ecd246": {
-  "retell": "Lego's home town of Billund is on the peninsula that is mainland Denmark. Which peninsula?",
-  "guessed": [],
-  "could_be": [
-   "Jutland"
-  ],
-  "fits": {
-   "the Brittany Peninsula": "no, in France",
-   "the Kola Peninsula": "no, in Russia",
-   "the Scandinavian Peninsula": "no, that is Norway and Sweden",
-   "the Jutland Peninsula": "yes, mainland Denmark"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b02"
- },
  "6bc0f2c796": {
   "retell": "A people who live in the far north of Norway, Sweden and Finland, some herding reindeer and camping in lavvus, elect their own parliaments. Name the people.",
   "guessed": [],
@@ -51,23 +34,6 @@
   "needs": "",
   "batch": "s2_b09"
  },
- "983eabb6e3": {
-  "retell": "Kyiv, with golden domes and a cave monastery, is the capital of a land of plains and sunflowers; name the country.",
-  "guessed": [],
-  "could_be": [
-   "Ukraine"
-  ],
-  "fits": {
-   "Romania": "no, because its capital is Bucharest",
-   "Ukraine": "yes: Kyiv is its capital",
-   "Poland": "no, because its capital is Warsaw",
-   "Belarus": "no, because its capital is Minsk"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b12"
- },
  "28758c0696": {
   "retell": "The word geyser comes from Geysir, a spring in Haukadalur, with Strokkur beside it; name the island they are on.",
   "guessed": [],
@@ -85,5 +51,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b12"
+ },
+ "983eabb6e3": {
+  "retell": "Kyiv, with golden domes and a cave monastery, is the capital of a land of plains and sunflowers; name the country.",
+  "guessed": [],
+  "could_be": [
+   "Ukraine"
+  ],
+  "fits": {
+   "Romania": "no, because its capital is Bucharest",
+   "Ukraine": "yes: Kyiv is its capital",
+   "Poland": "no, because its capital is Warsaw",
+   "Belarus": "no, because its capital is Minsk"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
+ },
+ "7ee2ecd246": {
+  "retell": "Lego's home town of Billund is on the peninsula that is mainland Denmark. Which peninsula?",
+  "guessed": [],
+  "could_be": [
+   "Jutland"
+  ],
+  "fits": {
+   "the Brittany Peninsula": "no, in France",
+   "the Kola Peninsula": "no, in Russia",
+   "the Scandinavian Peninsula": "no, that is Norway and Sweden",
+   "the Jutland Peninsula": "yes, mainland Denmark"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

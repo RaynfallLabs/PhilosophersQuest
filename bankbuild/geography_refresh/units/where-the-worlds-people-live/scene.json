@@ -1,22 +1,4 @@
 {
- "6aa32d8ead": {
-  "retell": "I draw a dot map of where Australians live. Where are the dots thickest?",
-  "guessed": [],
-  "could_be": [
-   "along the south-east coast, round Sydney and Melbourne",
-   "along the coasts in general"
-  ],
-  "fits": {
-   "near the west and south-west coasts": "no, Perth is there but it is one city",
-   "near the north and north-west coasts": "no, thinly peopled",
-   "near the east and south-east coasts": "yes, Sydney, Melbourne and Brisbane",
-   "in the Outback, far from the sea": "no, nearly empty"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b01"
- },
  "334d2d0b59": {
   "retell": "Kakadu National Park lies in a big, almost empty part of Australia. I am to name that part.",
   "guessed": [
@@ -56,23 +38,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b03"
- },
- "af6b2a3fc0": {
-  "retell": "Drought and poverty in the dry backland of one region of Brazil sent millions to São Paulo between the 1940s and the 1980s. Which region?",
-  "guessed": [],
-  "could_be": [
-   "The Northeast"
-  ],
-  "fits": {
-   "the South": "no, because it is mild and well watered",
-   "the Northeast": "could be: the drought region",
-   "the North": "no, because it is the wet Amazon",
-   "the Central-West": "no, because it is savanna and people moved into it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b06"
  },
  "8265aeb184": {
   "retell": "Most Swiss live on three-tenths of the land, where Zurich and Bern are, and not in the Alps. Where is that?",
@@ -156,5 +121,40 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b10"
+ },
+ "6aa32d8ead": {
+  "retell": "I draw a dot map of where Australians live. Where are the dots thickest?",
+  "guessed": [],
+  "could_be": [
+   "along the south-east coast, round Sydney and Melbourne",
+   "along the coasts in general"
+  ],
+  "fits": {
+   "near the west and southwest coasts": "no, Perth is there but it is one city",
+   "near the north and northwest coasts": "no, thinly peopled",
+   "near the east and southeast coasts": "yes, Sydney, Melbourne and Brisbane",
+   "in the Outback, far from the sea": "no, nearly empty"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "4fa2279ecb": {
+  "retell": "Drought and poverty in the dry backland of one region of Brazil sent millions to São Paulo between the 1940s and the 1980s. Which region?",
+  "guessed": [],
+  "could_be": [
+   "The Northeast"
+  ],
+  "fits": {
+   "the South": "no, because it is mild and well watered",
+   "the Northeast": "could be: the drought region",
+   "the North": "no, because it is the wet Amazon",
+   "the Central-West": "no, because it is savanna and people moved into it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
  }
 }

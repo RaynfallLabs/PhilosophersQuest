@@ -1,40 +1,4 @@
 {
- "e938efb0ab": {
-  "retell": "A great Southeast Asian city of canals, called City of Angels by its people, with the longest place name in the world. Which?",
-  "guessed": [],
-  "could_be": [
-   "Bangkok"
-  ],
-  "fits": {
-   "Rangoon": "no, not a city of canals with that name",
-   "Phnom Penh": "no, not a delta city of canals",
-   "Bangkok": "yes, Krung Thep, once the Venice of the East",
-   "Vientiane": "no, small and inland"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b02"
- },
- "8a51fe5046": {
-  "retell": "Tin miners from China landed where two muddy rivers meet, and the town that grew is now a city with the Petronas Towers. I am to name the city.",
-  "guessed": [
-   "Nothing"
-  ],
-  "could_be": [
-   "Kuala Lumpur"
-  ],
-  "fits": {
-   "Kuala Lumpur": "could be, and the Petronas Towers are there",
-   "Manila": "no, because it is in the Philippines",
-   "Singapore": "no, because the Petronas Towers are not there",
-   "Bandar Seri Begawan": "no, because it is in Brunei"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b04"
- },
  "cacc3f1b0e": {
   "retell": "Lay an Asian country of more than 17,000 islands over the 48 states at the same scale and it is wider than they are. Name the country.",
   "guessed": [],
@@ -69,23 +33,6 @@
   "needs": "",
   "batch": "s2_b12"
  },
- "6e805e44cb": {
-  "retell": "Hanoi lies in a northern delta of flooded rice fields where water puppets began; which river made the delta?",
-  "guessed": [],
-  "could_be": [
-   "the Red River"
-  ],
-  "fits": {
-   "the Chao Phraya": "no, because that is Bangkok's river",
-   "the Red River": "could be: the river of northern Vietnam",
-   "the Perfume River": "no, because that is Hue's small river",
-   "the Mekong": "no, because its delta is in the far south"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b13"
- },
  "0dcb1cd4c0": {
   "retell": "An island volcano between Java and Sumatra blew up in 1883 with a sound heard 4,800 km off, and a 'child' of it rose in 1927; name the volcano.",
   "guessed": [],
@@ -119,5 +66,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "6e805e44cb": {
+  "retell": "Hanoi lies in a northern delta of flooded rice fields where water puppets began; which river made the delta?",
+  "guessed": [],
+  "could_be": [
+   "the Red River"
+  ],
+  "fits": {
+   "the Chao Phraya": "no, because that is Bangkok's river",
+   "the Red River": "could be: the river of northern Vietnam",
+   "the Perfume River": "no, because that is Hue's small river",
+   "the Mekong": "no, because its delta is in the far south"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "7035345cc9": {
+  "retell": "Tin miners from China landed where two muddy rivers meet, and the town that grew is now a city with the Petronas Towers. I am to name the city.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Kuala Lumpur"
+  ],
+  "fits": {
+   "Kuala Lumpur": "could be, and the Petronas Towers are there",
+   "Manila": "no, because it is in the Philippines",
+   "Singapore": "no, because the Petronas Towers are not there",
+   "Bandar Seri Begawan": "no, because it is in Brunei"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "8aed651644": {
+  "retell": "A great Southeast Asian city of canals, called City of Angels by its people, with the longest place name in the world. Which?",
+  "guessed": [],
+  "could_be": [
+   "Bangkok"
+  ],
+  "fits": {
+   "Rangoon": "no, not a city of canals with that name",
+   "Phnom Penh": "no, not a delta city of canals",
+   "Bangkok": "yes, Krung Thep, once the Venice of the East",
+   "Vientiane": "no, small and inland"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

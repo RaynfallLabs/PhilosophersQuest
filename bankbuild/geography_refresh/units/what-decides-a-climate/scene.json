@@ -36,29 +36,6 @@
   "needs": "",
   "batch": "s2_b03"
  },
- "b68c8e565d": {
-  "retell": "A small Siberian town has both record Arctic heat and terrible winter cold. I am asked what makes the swing so wide.",
-  "guessed": [
-   "How far the town is from the sea; the stem gives only its distance from the Arctic Circle",
-   "Whether mountains hem it in"
-  ],
-  "could_be": [
-   "It lies far from any warm sea",
-   "The midnight sun in summer and the long dark in winter",
-   "It sits in a valley that traps the cold air",
-   "Changing winds"
-  ],
-  "fits": {
-   "It lies far inland": "could be, and land without the sea near it heats and cools fast",
-   "It stands very high up": "no, because a high place would not reach 38°C",
-   "Sea winds blow across it": "no, because the sea evens out the seasons",
-   "A cold current passes it": "no, because a current passes coasts and would keep summers cool"
-  },
-  "left_asking": "Why does being far from the sea do that? That is the idea the question tests.",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b04"
- },
  "49c1b11b6a": {
   "retell": "A Russian port as far south as Marseille has bitter winters and iced bays, and a record bridge to Russky Island opened in 2012. Name it.",
   "guessed": [
@@ -117,7 +94,7 @@
   "needs": "",
   "batch": "s2_b13"
  },
- "d5694a0079": {
+ "85563293bc": {
   "retell": "Brouwer went far south of the Cape, then ran east before strong, steady winds to reach Java much sooner; which winds?",
   "guessed": [],
   "could_be": [
@@ -133,5 +110,28 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "b68c8e565d": {
+  "retell": "A small Siberian town has both record Arctic heat and terrible winter cold. I am asked what makes the swing so wide.",
+  "guessed": [
+   "How far the town is from the sea; the stem gives only its distance from the Arctic Circle",
+   "Whether mountains hem it in"
+  ],
+  "could_be": [
+   "It lies far from any warm sea",
+   "The midnight sun in summer and the long dark in winter",
+   "It sits in a valley that traps the cold air",
+   "Changing winds"
+  ],
+  "fits": {
+   "It lies far inland": "could be, and land without the sea near it heats and cools fast",
+   "It stands very high up": "no, because a high place would not reach 38°C",
+   "Sea winds blow across it": "no, because the sea evens out the seasons",
+   "A cold current passes it": "no, because a current passes coasts and would keep summers cool"
+  },
+  "left_asking": "Why does being far from the sea do that? That is the idea the question tests.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
  }
 }

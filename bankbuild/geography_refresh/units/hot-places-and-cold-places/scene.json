@@ -38,24 +38,6 @@
   "needs": "",
   "batch": "s1_b01"
  },
- "14a6b18f47": {
-  "retell": "A snow-topped volcano on Hawaii's Big Island is the state's highest point, with a name that means white mountain. Which?",
-  "guessed": [],
-  "could_be": [
-   "Mauna Kea",
-   "Mauna Loa, which is nearly as high"
-  ],
-  "fits": {
-   "Mauna Kea": "yes, the highest point in Hawaii",
-   "Kilauea": "no, that is low and always erupting",
-   "Haleakala": "no, that is on Maui",
-   "Mauna Loa": "no, it is a little lower, and its name means long mountain"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b02"
- },
  "c0d200a8a6": {
   "retell": "Ships leave Ushuaia at the bottom of Argentina and sail south to the ice, crossing a famous line. Which?",
   "guessed": [
@@ -111,5 +93,23 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "67c1223c78": {
+  "retell": "A snow-topped volcano on Hawaii's Big Island is the state's highest point, with a name that means white mountain. Which?",
+  "guessed": [],
+  "could_be": [
+   "Mauna Kea",
+   "Mauna Loa, which is nearly as high"
+  ],
+  "fits": {
+   "Mauna Kea": "yes, the highest point in Hawaii",
+   "Kilauea": "no, that is low and always erupting",
+   "Haleakala": "no, that is on Maui",
+   "Mauna Loa": "no, it is a little lower, and its name means long mountain"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
  }
 }

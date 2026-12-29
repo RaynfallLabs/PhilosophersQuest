@@ -36,25 +36,6 @@
   "needs": "",
   "batch": "s2_b02"
  },
- "c5e558aa10": {
-  "retell": "Acadia National Park has granite mountains by the Atlantic, and the sun strikes its highest one first in the country for part of the year. I am asked which state.",
-  "guessed": [
-   "Nothing"
-  ],
-  "could_be": [
-   "Maine"
-  ],
-  "fits": {
-   "Maine": "could be, and it is the easternmost state",
-   "New Hampshire": "no, because it has only a scrap of coast",
-   "New York": "no, because it is farther south and west",
-   "Massachusetts": "no, because it is farther south and west"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b04"
- },
  "29737a2aec": {
   "retell": "The Liberty Bell is on show in a hall near Independence Hall. Which city?",
   "guessed": [
@@ -91,23 +72,6 @@
   "needs": "",
   "batch": "s2_b10"
  },
- "ea8e4854a6": {
-  "retell": "A sandy strip shaped like a bent arm sticks out from Massachusetts into the Atlantic. Name it.",
-  "guessed": [],
-  "could_be": [
-   "Cape Cod"
-  ],
-  "fits": {
-   "Cape Henlopen": "no, in Delaware",
-   "Cape Ann": "no, in Massachusetts but short and rocky",
-   "Cape Cod": "could be: the bent arm of Massachusetts",
-   "Cape May": "no, in New Jersey"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b10"
- },
  "2d590f61e2": {
   "retell": "The Statue of Liberty stands on an island in a great harbor where immigrants came; which city?",
   "guessed": [],
@@ -124,5 +88,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "c5e558aa10": {
+  "retell": "Acadia National Park has granite mountains by the Atlantic, and the sun strikes its highest one first in the country for part of the year. I am asked which state.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Maine"
+  ],
+  "fits": {
+   "Maine": "could be, and it is the easternmost state",
+   "New Hampshire": "no, because it has only a scrap of coast",
+   "New York": "no, because it is farther south and west",
+   "Massachusetts": "no, because it is farther south and west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "ea8e4854a6": {
+  "retell": "A sandy strip shaped like a bent arm sticks out from Massachusetts into the Atlantic. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Cape Cod"
+  ],
+  "fits": {
+   "Cape Henlopen": "no, in Delaware",
+   "Cape Ann": "no, in Massachusetts but short and rocky",
+   "Cape Cod": "could be: the bent arm of Massachusetts",
+   "Cape May": "no, in New Jersey"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
  }
 }

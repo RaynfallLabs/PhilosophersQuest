@@ -10,20 +10,24 @@
    "info": [],
    "flag": []
   },
-  "d311e4a20c": {
+  "b56c0f0936": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.29 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: long(68>55)"
+   ],
    "flag": []
   },
-  "aa8921ba63": {
+  "147d1954b8": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.20 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(81>70)"
+   ],
    "flag": []
   },
   "ddb2bad2c0": {

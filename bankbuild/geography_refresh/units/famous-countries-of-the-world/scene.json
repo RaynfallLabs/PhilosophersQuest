@@ -16,40 +16,6 @@
   "needs": "",
   "batch": "s2_b01"
  },
- "a52fe46b29": {
-  "retell": "Australia's planned capital, round a lake with a big flagpole. Name it.",
-  "guessed": [],
-  "could_be": [
-   "Canberra"
-  ],
-  "fits": {
-   "Brisbane": "no, not the capital",
-   "Canberra": "yes",
-   "Sydney": "no, the largest city, not the capital",
-   "Melbourne": "no, not the capital, and older"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b02"
- },
- "bddab10567": {
-  "retell": "People picnic under cherry blossoms in a country on Asia's Pacific side with the world's first bullet trains. Which?",
-  "guessed": [],
-  "could_be": [
-   "Japan"
-  ],
-  "fits": {
-   "the Philippines": "no, because it has no bullet trains",
-   "Japan": "could be: the first bullet trains, in 1964",
-   "South Korea": "no, because its fast trains came forty years later",
-   "China": "no, because its fast trains came forty years later"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b06"
- },
  "0c192239a2": {
   "retell": "A mountainous Mediterranean country with over a thousand islands has the Acropolis above its capital; which?",
   "guessed": [
@@ -85,23 +51,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b09"
- },
- "03b31538c6": {
-  "retell": "China's capital is on a northern plain below the mountains with the Great Wall. Name it.",
-  "guessed": [],
-  "could_be": [
-   "Beijing"
-  ],
-  "fits": {
-   "Xi'an": "no, an old capital inland",
-   "Hong Kong": "no, on the south coast",
-   "Beijing": "could be: the capital in the north by the Wall",
-   "Shanghai": "no, on the coast and not the capital"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b10"
  },
  "61c3190993": {
   "retell": "South America's largest country, with the Amazon and samba at Carnival; name it.",
@@ -153,5 +102,56 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "bddab10567": {
+  "retell": "People picnic under cherry blossoms in a country on Asia's Pacific side with the world's first bullet trains. Which?",
+  "guessed": [],
+  "could_be": [
+   "Japan"
+  ],
+  "fits": {
+   "the Philippines": "no, because it has no bullet trains",
+   "Japan": "could be: the first bullet trains, in 1964",
+   "South Korea": "no, because its fast trains came forty years later",
+   "China": "no, because its fast trains came forty years later"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b06"
+ },
+ "a52fe46b29": {
+  "retell": "Australia's planned capital, round a lake with a big flagpole. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Canberra"
+  ],
+  "fits": {
+   "Brisbane": "no, not the capital",
+   "Canberra": "yes",
+   "Sydney": "no, the largest city, not the capital",
+   "Melbourne": "no, not the capital, and older"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "03b31538c6": {
+  "retell": "China's capital is on a northern plain below the mountains with the Great Wall. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Beijing"
+  ],
+  "fits": {
+   "Xi'an": "no, an old capital inland",
+   "Hong Kong": "no, on the south coast",
+   "Beijing": "could be: the capital in the north by the Wall",
+   "Shanghai": "no, on the coast and not the capital"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
  }
 }
