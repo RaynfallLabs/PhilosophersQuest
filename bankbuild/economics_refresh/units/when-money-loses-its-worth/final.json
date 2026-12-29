@@ -27,15 +27,15 @@
    "tier": 3,
    "topic": "when-money-loses-its-worth",
    "strand": "money",
-   "question": "The Confederate government paid for most of its war against the Union with notes that it printed. By April 1864 food, cloth and other goods in the eastern South cost about 44 times what they had cost in early 1861. That spring a new law of its Congress took many notes out of use. Whoever had not handed in his old notes by April 1 for a bond, a promise to pay him later, got only two new dollars for three old ones. The government went on paying with new notes, but in October there were still about a third fewer notes in people's hands than before the law. All summer the Union armies pushed deeper into the South, and goods were as hard to get as ever. What did prices do from May to October?",
-   "answer": "They stopped climbing, as there was less money to spend",
+   "question": "The Confederate government paid for most of its war against the Union with notes that it printed. By April 1864 goods in the eastern South cost about 44 times what they had cost in early 1861. Then, from May to October, prices stopped climbing. All that summer the Union armies pushed deeper into the South, and food and cloth were as hard to get as ever. The government still paid its bills with notes. But that spring a new law had made people give up their old ones. Whoever handed them in by April 1 got a bond, a promise to pay him later. Whoever did not got only two new dollars for three old ones. Why did prices stop climbing?",
+   "answer": "The law had left people with fewer notes to spend",
    "choices": [
-    "They climbed faster, as the South was losing the war",
-    "They climbed as before, as goods were still so scarce",
-    "They stopped climbing, as there was less money to spend",
-    "They fell to the level of 1861, as the money was new"
+    "More goods were reaching the shops than before",
+    "The law had left people with fewer notes to spend",
+    "The government had stopped paying with notes",
+    "The war had begun to go better for the South"
    ],
-   "context": "Prices were a little lower in October than in May, though the war was going worse than ever. Scarce goods had made life hard all along, but it was the flood of notes that had pushed prices up month after month. The notes piled up again, and by April 1865 prices were more than twice what they had been in October.",
+   "context": "In October people held about a third fewer notes than they had before the law, and prices were a little lower than in May, though the war was going worse than ever. Scarce goods had made life hard all along, but it was the flood of notes that had pushed prices up month after month. The notes piled up again, and by April 1865 prices were more than twice what they had been in October.",
    "facts": [
     "F5",
     "F6",
@@ -214,10 +214,6 @@
    "old_hash": "d00be01529",
    "why": "Fact error (Azpilcueta wrote 'less money' in France, not 'much less gold and silver') and the last one standing (judge high): the stem contradicted all three wrong choices. His facts now stand in the stem, and the question asks what the silver does when it travels."
   },
-  "afc7743df4": {
-   "old_hash": "8fde76aea0",
-   "why": "Gap (scene, judge high): the stem let the reader think that the notes were as many as ever. It now gives the count of notes in October and asks about May to October, where the index bears the key out; the bond is explained. The government did go on printing that summer (its own Treasury report), so the stem says so."
-  },
   "b471fac15c": {
    "old_hash": "4fc95d0464",
    "why": "Fact-check uncertain: a law of June 1795 may have raised such payments, and large notes of 1790 were canceled in 1793. The payment moves to the spring of 1795, and Luc's notes are for 50 livres, which stayed good. Key and choices unchanged."
@@ -241,6 +237,10 @@
   "d1d68b608f": {
    "old_hash": "693ae83538",
    "why": "Another explanation fitted, and the stem ruled two choices out (judge medium twice): eggs were costly there because hens were few as well, and no page shows that they grew plentiful. The idea is kept (gold buys less where the flood is) with a case that does not hang on goods brought by sea: shirts sent to Hawaii and China to be washed. The egg moves to the context."
+  },
+  "33cf1ac441": {
+   "old_hash": "8fde76aea0",
+   "why": "Gap (scene, judge high): the stem let the reader think that the notes were as many as ever. It now gives the count of notes in October and asks about May to October, where the index bears the key out; the bond is explained. The government did go on printing that summer (its own Treasury report), so the stem says so. | repaired: The blind reader found that the stem set fewer notes against a losing war and never said which won. It now tells what prices did and asks why; each wrong choice is ruled out by the stem."
   }
  },
  "added": {},

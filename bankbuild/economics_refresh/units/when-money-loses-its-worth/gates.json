@@ -1,14 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "de8e820209: no scene reader has read this stem",
-  "afc7743df4: no scene reader has read this stem",
-  "b471fac15c: no scene reader has read this stem",
-  "51490d8fb5: no scene reader has read this stem",
-  "f427326531: no scene reader has read this stem",
-  "d093bfd430: no scene reader has read this stem",
-  "dba626ecc5: no scene reader has tried these choices: ['He had spent his bills on finer things']",
-  "d1d68b608f: no scene reader has read this stem"
+  "33cf1ac441: no scene reader has read this stem"
  ],
  "questions": {
   "de8e820209": {
@@ -19,13 +12,15 @@
    ],
    "flag": []
   },
-  "afc7743df4": {
+  "33cf1ac441": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(136>85)"
+    "voice: too_long(121>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): peopl"
+   ]
   },
   "b471fac15c": {
    "fail": [],
@@ -96,5 +91,5 @@
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 1
 }
