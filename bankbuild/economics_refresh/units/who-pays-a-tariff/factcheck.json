@@ -1,0 +1,446 @@
+{
+ "unit": "who-pays-a-tariff",
+ "questions": {
+  "6ef9077956": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the importer at home pays the tariff",
+     "result": "ok",
+     "source": "https://www.cbp.gov/trade/basic-import-export/internet-purchases",
+     "note": "'U.S. Customs and Border Protection holds the importer - YOU - liable for the payment of duty not the seller.'"
+    },
+    {
+     "claim": "The goods stay at the port until the tax is paid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Customs_duties_in_the_United_States",
+     "note": "'CBP then assesses duty, which must be paid by the importer of record before goods can be released.'"
+    },
+    {
+     "claim": "Wrong: the factory; the government of Taiwan; the makers at home",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/11/who-pays-the-tax-on-imports-from-china/",
+     "note": "The duty is 'paid by the immediate U.S. purchaser of the good'. The factory has been paid and is not the importer here."
+    },
+    {
+     "claim": "Context: importer defined; Nora charges more or keeps less",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tariff",
+     "note": "Nora is made up. Her order is already paid for, so the factory cannot share the cost of this one."
+    }
+   ]
+  },
+  "c471c15ad7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The purpose (forced handing over of technology), 25 percent, collection from July 2018",
+     "result": "ok",
+     "source": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/june/ustr-issues-tariffs-chinese-products",
+     "note": "'an additional duty of 25 percent'; collection began July 6, 2018; China's policies 'coerce American companies into transferring their technology'."
+    },
+    {
+     "claim": "Within a year 25 percent on a great many goods",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/11/who-pays-the-tax-on-imports-from-china/",
+     "note": "'By June 2019 ... some $250 billion in Chinese goods faced an additional tariff of 25 percent.'"
+    },
+    {
+     "claim": "New York Fed: prices from China down only about 2 percent in fifteen months",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/11/who-pays-the-tax-on-imports-from-china/",
+     "note": "June 2018 to September 2019, in dollars, without the tariff."
+    },
+    {
+     "claim": "Key: the American side bore nearly all of it",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w26396",
+     "note": "The New York Fed: 'U.S. wholesalers, retailers, manufacturers, and consumers are left paying the tax.' Cavallo, Gopinath, Neiman and Tang also find that the tariffs passed almost fully into the prices importers paid."
+    },
+    {
+     "claim": "Wrong: the Chinese side; half each; neither, as the goods stopped coming",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/11/who-pays-the-tax-on-imports-from-china/",
+     "note": "Imports of the taxed goods fell by a yearly $75 billion, so they fell but did not stop."
+    },
+    {
+     "claim": "Context: a cut of about 20 percent would have been needed; companies took part and passed on the rest",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2019/11/who-pays-the-tax-on-imports-from-china/",
+     "note": "1 - 1/1.25 = 0.20, worked out. The split between companies and families is said to be hard to measure, and the context gives no figure for it."
+    }
+   ]
+  },
+  "9cde52ee29": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Whirlpool asked for help against Samsung and another South Korean company (LG)",
+     "result": "ok",
+     "source": "https://whirlpool.mediaroom.com/2017-05-31-Whirlpool-Corporation-Filing-Safeguard-Petition-to-Stop-Samsung-LG-From-Repeatedly-Evading-U-S-Trade-Laws",
+     "note": "Petition of May 31, 2017. Seen through search, not opened."
+    },
+    {
+     "claim": "President Trump put the tariff on early in 2018",
+     "result": "ok",
+     "source": "https://www.koreatimes.co.kr/amp/business/tech-science/20180123/korea-to-take-us-safeguard-tariffs-to-wto",
+     "note": "Approved in January 2018, in force in February (seen through search). The White House page that the fact sheet cites for F5 is a later proclamation of January 23, 2020, not No. 9694. The fact is right; the link is the wrong page."
+    },
+    {
+     "claim": "The price of the foreign machines soon went up",
+     "result": "ok",
+     "source": "https://www.cnbc.com/2018/01/24/lg-just-told-retailers-its-raising-prices-on-washing-machines.html",
+     "note": "LG told shops of a rise within days. Washers rose about 12 percent. Seen through search."
+    },
+    {
+     "claim": "Key: Whirlpool raised its prices, since its rivals' machines cost more",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/research/washing-machines-2018-tariffs-effect",
+     "note": "'domestic companies like Whirlpool, Maytag, and GE also raised their prices'. Reason magazine on the same study: they did so 'largely because they could'."
+    },
+    {
+     "claim": "Wrong: left them alone; cut them; had to pay part of the tax",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/research/washing-machines-2018-tariffs-effect",
+     "note": "Whirlpool itself blamed higher costs (PBS), but the tax on washers from abroad was not one of them, so the third choice stays wrong."
+    },
+    {
+     "claim": "Context: dryers rose by about as much, with no tariff, being bought as a pair",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/research/washing-machines-2018-tariffs-effect",
+     "note": "Median washer up about $86, median dryer about $92."
+    },
+    {
+     "claim": "Context: about $82 million a year to the government, about $1.5 billion a year from buyers",
+     "result": "ok",
+     "source": "https://reason.com/2019/04/22/trumps-washing-machine-tariffs-cleaned-out-consumers/",
+     "note": "$82 million is given for 2018, the tariff's first year; $1.5 billion a year is the AEA page's figure (https://www.aeaweb.org/research/washing-machines-2018-tariffs-effect)."
+    }
+   ]
+  },
+  "9494b79763": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "President George W. Bush, March 2002, tariffs of up to 30 percent, many mills bankrupt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2002_United_States_steel_tariff",
+     "note": "8 to 30 percent, March 5, 2002; 'More than 30 steel makers had filed for bankruptcy in recent years'."
+    },
+    {
+     "claim": "The tariff was on steel, not on foreign springs or tools",
+     "result": "ok",
+     "source": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/03/20020305-7.html",
+     "note": "The list holds slabs, flat steel, bars, rod, wire, tin mill goods, welded tube, flanges, fittings and tool joints (pipe parts). No springs or tools."
+    },
+    {
+     "claim": "Factories paid about a third more within a year",
+     "result": "ok",
+     "source": "https://knowledge.wharton.upenn.edu/article/u-s-steel-users-claim-tariffs-protect-a-few-at-the-expense-of-the-majority/",
+     "note": "'U.S. steel users are paying about a third more for their raw material than they did a year ago' (February 2003)."
+    },
+    {
+     "claim": "Two economists: hardly any jobs gained at the mills, many lost where much steel is used",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/research/charts/labor-market-steel-tariffs",
+     "note": "Lake and Liu, 2025: no 'significant employment gains in steel production'; 'persistent negative employment effects in manufacturing industries that rely on steel as an input'."
+    },
+    {
+     "claim": "Key: rivals abroad could make the same goods with cheaper steel",
+     "result": "ok",
+     "source": "https://taxfoundation.org/blog/lessons-2002-bush-steel-tariffs/",
+     "note": "'This gave foreign producers of steel-containing products a cost advantage over US producers of steel-containing products.'"
+    },
+    {
+     "claim": "Wrong: only American mills by law; workers moved to the mills; a tariff on what they sold abroad",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2002_United_States_steel_tariff",
+     "note": "The measure was a tax, with several countries exempt; the mills gained hardly any jobs; Europe threatened tariffs in answer, and Bush ended his before any were laid."
+    },
+    {
+     "claim": "Context: a Michigan company that makes springs for cars; twelve customers, five left; 102 workers down to 85",
+     "result": "ok",
+     "source": "https://knowledge.wharton.upenn.edu/article/u-s-steel-users-claim-tariffs-protect-a-few-at-the-expense-of-the-majority/",
+     "note": "Spring Engineering of Canton, Michigan; its president's testimony of June 2003 names springs, stampings and small assemblies for cars (search only, citac.info)."
+    },
+    {
+     "claim": "Context: ended in December 2003, and the jobs did not come back for years",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/research/charts/labor-market-steel-tariffs",
+     "note": "The losses 'persist well beyond the protection period'. Ended December 4, 2003 (Wikipedia)."
+    }
+   ]
+  },
+  "ec413de02d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: the act 'raised the tax on thousands of kinds of goods from abroad'",
+     "result": "error",
+     "source": "https://millercenter.org/node/2453",
+     "note": "Too many. Hoover's own statement on the bill: 'out of the total of about 3,300, there were about 890 increased', 235 decreased and 2,170 untouched. TIME, June 1930, counts 887 raised of 3,300 (https://time.com/archive/6745162/the-tariff-passed-at-last). The 'over 20,000 goods' of Wikipedia and Grokipedia is not a count of rates raised. FIX: 'which raised the tax on hundreds of kinds of goods from abroad' (or 'on almost 900 kinds of goods'). Correct F13 in the fact sheet and the card as well."
+    },
+    {
+     "claim": "Hoover signed it in June 1930; Congress wanted to help farmers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Smoot%E2%80%93Hawley_Tariff_Act",
+     "note": "June 17, 1930; meant to 'help beleaguered farmers'."
+    },
+    {
+     "claim": "The American duty on eggs went from 8 cents a dozen to 10",
+     "result": "ok",
+     "source": "https://time.com/archive/6745162/the-tariff-passed-at-last",
+     "note": "The table of 1930: 'Eggs (doz.) 8¢ 10¢'."
+    },
+    {
+     "claim": "Canada's duty was 3 cents and went to 10",
+     "result": "ok",
+     "source": "https://cafehayek.com/2007/06/more_on_smootha.html",
+     "note": "Also in Cato's review of Irwin's book (search only). Canada's budget of May 1930 set its egg duty to match the American one, while the bill was in its last weeks, so 'answered' is fair."
+    },
+    {
+     "claim": "Key and figures: 13,000 dozen down to 8,000; 920,000 down to 14,000",
+     "result": "ok",
+     "source": "https://waysandmeans.house.gov/2010/06/18/how-protectionist-became-an-insult",
+     "note": "Irwin, who gives Canada's answer as the cause. Hull gives 919,543 dozen in 1929 and 13,662 in 1932. A CNN page gives 7,900 for 1932, which is the figure for imports, misplaced."
+    },
+    {
+     "claim": "Wrong: as many or more sold in Canada; as many sold in America",
+     "result": "ok",
+     "source": "https://waysandmeans.house.gov/2010/06/18/how-protectionist-became-an-insult",
+     "note": "Both trades fell."
+    },
+    {
+     "claim": "Context: about 5,000 dozen kept out, about 900,000 dozen of sales lost",
+     "result": "ok",
+     "source": "https://waysandmeans.house.gov/2010/06/18/how-protectionist-became-an-insult",
+     "note": "13,299 - 7,939 = 5,360 and 919,543 - 13,662 = 905,881, worked out."
+    }
+   ]
+  },
+  "f54cfcc9ef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Europe favored bananas from its members' old colonies and held back those of American companies in Latin America",
+     "result": "ok",
+     "source": "https://ustr.gov/archive/Document_Library/Press_Releases/2001/April/The_US-EU_Banana_Agreement.html",
+     "note": "Barriers to 'bananas exported from Latin America and marketed by U.S. companies'; 'preferences to banana imports from its former colonies' is in https://www.everycrsreport.com/reports/RS20715.html."
+    },
+    {
+     "claim": "1999, a tariff of 100 percent on a few things, foam bath and handbags among them",
+     "result": "ok",
+     "source": "https://archive.globalpolicy.org/socecon/bwi-wto/wto/2001/0702banana.htm",
+     "note": "The list as lifted in July 2001: 'bath preparations, handbags and wallets, felt paper and paperboard, paperboard boxes', lithographs, bed linens, batteries, coffee makers. In force from April 19, 1999 (CRS)."
+    },
+    {
+     "claim": "Rick Reinert, a small business in South Carolina, foam bath from Germany, asked and was told no",
+     "result": "ok",
+     "source": "https://time.com/archive/6740272/how-to-become-a-top-banana/",
+     "note": "Summerville, S.C., a wholesale business; he was told that 'it was legally impossible' to take his goods off the list."
+    },
+    {
+     "claim": "Key: to make sellers in Europe complain to their own leaders",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/reports/RS20715.html",
+     "note": "Such tariffs 'place pressure on foreign governments, through their domestic exporters'. The American negotiator: 'maximize the impact on Europeans' (TIME)."
+    },
+    {
+     "claim": "Wrong: help American makers; money for the banana companies; stop Europe selling so many goods",
+     "result": "ok",
+     "source": "https://time.com/archive/6740272/how-to-become-a-top-banana/",
+     "note": "One official did scold Reinert for not buying American, but the list was drawn to press Europe on bananas and was dropped when it gave way. The tax went to the Treasury. About $191 million of goods were taxed, a small part of the trade."
+    },
+    {
+     "claim": "Context: $1,851 to $37,783 for six months; the agreement of 2001; the tariffs dropped",
+     "result": "ok",
+     "source": "https://time.com/archive/6740272/how-to-become-a-top-banana/",
+     "note": "The last six months of 1999. Agreement April 11, 2001; tariffs lifted July 1, 2001 (globalpolicy.org, CRS)."
+    }
+   ]
+  },
+  "09300bcc35": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'a few dollars more from each driver who bought tires'",
+     "result": "error",
+     "source": "https://www.european-rubber-journal.com/article/2073108/study-pegs-tyre-tariff-impact-at-1-billion",
+     "note": "The few dollars are for each TIRE, not each driver. The study's $1.1 billion over 229.1 million replacement tires is 'about $4.80 per tyre sold', so a driver who bought a set of four paid about $19 more. FIX the key: 'It was a few dollars more on each tire that drivers bought'. The idea of the question stands. The context's 'less than four dollars for each person in the country' is right and may stay."
+    },
+    {
+     "claim": "President Obama's tariff on Chinese tires, September 2009, three years; plants had closed",
+     "result": "ok",
+     "source": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2009/september/kirk-white-house-fulfilling-trade-enforcement-pl",
+     "note": "35, 30 and 25 percent over three years; 'domestic tire plants closed'."
+    },
+    {
+     "claim": "Quotation, January 2012",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CDOC-112hdoc76/html/CDOC-112hdoc76.htm",
+     "note": "Word for word: 'Over a thousand Americans are working today because we stopped a surge in Chinese tires.'"
+    },
+    {
+     "claim": "Two economists: at least $900,000 in 2011 for each job saved",
+     "result": "ok",
+     "source": "https://www.piie.com/publications/policy-briefs/us-tire-tariffs-saving-few-jobs-high-cost",
+     "note": "Hufbauer and Lowry: at most 1,200 jobs, about $1.1 billion; 1.1 billion / 1,200 = $916,667, worked out."
+    },
+    {
+     "claim": "Wrong: sales lost by China's makers; tax money paid to the plants; a loss to the tire companies",
+     "result": "ok",
+     "source": "https://conversableeconomist.com/2012/05/01/tire-tariffs-saving-jobs-at-900000-apiece/",
+     "note": "The $900,000 is what American buyers paid; no money went from the Treasury to the plants, and American makers' prices rose."
+    },
+    {
+     "claim": "Context: $1.1 billion, less than four dollars a person; other tires went up too; China's answer on chicken, about $1 billion",
+     "result": "ok",
+     "source": "https://conversableeconomist.com/2012/05/01/tire-tariffs-saving-jobs-at-900000-apiece/",
+     "note": "1.1 billion / 311.6 million people = $3.53, worked out. Exports of chicken parts to China fell 90 percent, a loss of $1 billion."
+    }
+   ]
+  },
+  "f8cddcf84f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Europe taxed American chickens in the early 1960s; Johnson answered in December 1963 with 25 percent on small trucks",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/proclamation-3564-proclamation-increasing-rates-duty-specified-articles",
+     "note": "December 4, 1963: 'Automobile trucks valued at $1,000 or more', 25 percent, in force January 7, 1964, over 'unreasonable import restrictions upon imports of poultry'."
+    },
+    {
+     "claim": "Ford sold the van to Americans from 2009, made in Turkey; a car's rate was 2.5 percent",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ford_Transit_Connect",
+     "note": "'Since mid-2009'; built by Ford Otosan at Kocaeli."
+    },
+    {
+     "claim": "Shipped with back seats and rear windows; at Baltimore the seats came out and metal took the place of the windows",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicken_tax",
+     "note": "Also The Truth About Cars, 2013: 'window glass is replaced with sheet metal' at 'the Port of Baltimore'."
+    },
+    {
+     "claim": "The customs office let Ford do so until 2013, then ruled the van a truck; a higher court agreed",
+     "result": "ok",
+     "source": "https://www.thetruthaboutcars.com/2013/09/u-s-customs-calls-fords-importing-transit-connect-as-passenger-vehicle-manipulation-of-chicken-tax-tariff/",
+     "note": "Decision of January 30, 2013, after four years. The federal appeals court ruled for the government on June 7, 2019 (Wikipedia, Ford Transit Connect)."
+    },
+    {
+     "claim": "Key: with equal tariffs, shipped with no back seats",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicken_tax",
+     "note": "The seats were there for the lower rate alone; the van was sold for carrying goods."
+    },
+    {
+     "claim": "Wrong: seats left in; seats torn out; made in America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ford_Transit_Connect",
+     "note": "Ford did sell a wagon with seats, but the stem's van is the one for goods and tools. It was made in Turkey before it was sold here."
+    },
+    {
+     "claim": "Context: hundreds of dollars a van spent, thousands saved; still called the chicken tax",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Chicken_tax",
+     "note": "'hundreds of dollars per van', 'thousands in taxes'."
+    }
+   ]
+  },
+  "1209cb60af": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Figures made in China; dolls 12 percent, other toys about 7",
+     "result": "ok",
+     "source": "https://slate.com/business/2011/12/are-mutants-human.html",
+     "note": "12 percent and 6.8 percent. Imported from China: https://www.lexplug.com/casebrief/toy_biz_inc_v_united_states_68d542ea670ec029eab5119e"
+    },
+    {
+     "claim": "By the list a doll was a figure of a human being",
+     "result": "ok",
+     "source": "https://slate.com/business/2011/12/are-mutants-human.html",
+     "note": "'Dolls representing only human beings', against 'Toys representing animals or other non-human creatures'."
+    },
+    {
+     "claim": "Key: Toy Biz tried to prove that the X-Men were not human beings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Toy_Biz,_Inc._v._United_States",
+     "note": "It argued that the figures stood for 'nonhuman creatures'."
+    },
+    {
+     "claim": "Wrong: human beings; boys do not play with dolls; a doll is one kind of toy",
+     "result": "ok",
+     "source": "https://www.lexplug.com/casebrief/toy_biz_inc_v_united_states_68d542ea670ec029eab5119e",
+     "note": "None is an argument of the company in this case; the first was the government's side."
+    },
+    {
+     "claim": "Context: the judge, a woman, looked at Wolverine's claws and ruled in January 2003",
+     "result": "ok",
+     "source": "https://www.lexplug.com/casebrief/toy_biz_inc_v_united_states_68d542ea670ec029eab5119e",
+     "note": "Judge Judith Barzilay, January 3, 2003 (Wikipedia). The brief names 'Wolverine's claws' among the features weighed. The court's own PDF could not be read by the fetch tool."
+    },
+    {
+     "claim": "Quotation: 'living, breathing human beings'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Toy_Biz,_Inc._v._United_States",
+     "note": "Marvel: 'our heroes are living, breathing human beings – but humans who have extraordinary abilities'. The fans' anger was reported by the Wall Street Journal, January 20, 2003."
+    },
+    {
+     "claim": "The X-Men ask the world to treat them as human beings",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2016/Hammocktariffs.html",
+     "note": "'they just want to be seen and treated as humans'."
+    }
+   ]
+  },
+  "2264967fd9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "1981: Japanese cars selling fast, Detroit losing money, Reagan's officials got Japan to limit the number",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/japan/scohenwp.htm",
+     "note": "1.68 million cars from 1981. Reagan in 1980: slow the imports 'while our industry gets back on its feet'. Detroit lost $4 billion in 1980: https://www.city-journal.org/article/lessons-from-protectionism-past"
+    },
+    {
+     "claim": "'They did not put a tariff, or tax, on the cars from Japan'",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/japan/scohenwp.htm",
+     "note": "True of what they did in 1981. A small duty on all foreign cars already stood (question 8 gives 2.5 percent for 2009), so 'a new tariff' would be more exact. Optional."
+    },
+    {
+     "claim": "By one count each car cost about $2,000 more in 1984",
+     "result": "ok",
+     "source": "https://vtechworks.lib.vt.edu/handle/10919/45776",
+     "note": "'added $733 to the price of each Japanese automobile, but by 1984, it was adding about $2,000'. Other counts are lower (about $1,000 to $1,200), and the stem says 'by one count'."
+    },
+    {
+     "claim": "Detroit raised its prices as well",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/japan/scohenwp.htm",
+     "note": "'steadily raising prices on domestic models'."
+    },
+    {
+     "claim": "Key: with a tariff the extra money would have gone to the government",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Voluntary_export_restraint",
+     "note": "Berry and others, 1999: revenue passed up 'relative to a tariff amounted to $11.2 billion'. Cohen: tariffs 'would have increased U.S. government revenue'."
+    },
+    {
+     "claim": "Wrong: out of the Japanese makers' pockets; Detroit with no reason to raise; many more cars bought",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/japan/scohenwp.htm",
+     "note": "The stem fixes the same rise in price, so the buyer pays it, Detroit is sheltered as much, and no more cars are bought."
+    },
+    {
+     "claim": "Context: much of the extra money went to Japan's makers, as much as $3 billion in 1984",
+     "result": "ok",
+     "source": "https://nsarchive2.gwu.edu/japan/scohenwp.htm",
+     "note": "'The VERs added as much as $3 billion to the profits of Japanese automobile companies in 1984'. For the record: Berry and others put the net effect on Japanese earnings over the years near zero, since they sold fewer cars. The context speaks of the extra money on the cars sold and gives the $3 billion to one study, so it stands."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 2 errors. Both errors are a phrase each: 'thousands of kinds of goods' in the Smoot-Hawley stem (about 890 rates were raised) and 'from each driver' in the tire key (a few dollars a tire, about $19 for a set of four). Changing the Smoot-Hawley stem changes its hash. In facts.md, F13 needs the same correction, and the White House link of F5 opens the 2020 proclamation, not the one of 2018. Pages that refused the fetch tool or could not be read, so rest on other pages: the court's opinion in Toy Biz, the NBER paper on washing machines, NPR. Each story of a small firm (Reinert, Spring Engineering's twelve customers) rests on one page, TIME and Wharton."
+}
