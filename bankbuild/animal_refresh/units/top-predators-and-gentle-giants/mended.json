@@ -62,77 +62,6 @@
    ]
   }
  },
- "f5b9a13220": {
-  "first": {
-   "question": "A basking shark, the second-largest fish, cruises the seas off south-west England in early summer, its huge mouth gaping to strain plankton from the water. David Sims and Victoria Quayle followed feeding sharks from a boat and measured the plankton where they swam. What did a shark do when the plankton grew thin?",
-   "answer": "It stopped feeding and left on a fairly straight path",
-   "choices": [
-    "It stopped feeding and left on a fairly straight path",
-    "It kept its mouth open and fed on, more slowly",
-    "It swam in tight circles to search that spot",
-    "It sank to rest on the seabed till the plankton returned"
-   ],
-   "context": "A basking shark lingered and fed where the plankton was thick, spending about twice as long where it was about three times denser. Below a certain thickness it stopped feeding and moved off to find a richer patch, for filtering thin water would cost it more energy than it brought in. Before this work, basking sharks were thought to feed wherever they swam."
-  },
-  "first_hash": "a4695a515e",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a4695a515e",
-    "was": {
-     "question": "A basking shark, the second-largest fish, cruises the seas off south-west England in early summer, its huge mouth gaping to strain plankton from the water. David Sims and Victoria Quayle followed feeding sharks from a boat and measured the plankton where they swam. What did a shark do when the plankton grew thin?",
-     "answer": "It stopped feeding and left on a fairly straight path",
-     "choices": [
-      "It stopped feeding and left on a fairly straight path",
-      "It kept its mouth open and fed on, more slowly",
-      "It swam in tight circles to search that spot",
-      "It sank to rest on the seabed till the plankton returned"
-     ],
-     "context": "A basking shark lingered and fed where the plankton was thick, spending about twice as long where it was about three times denser. Below a certain thickness it stopped feeding and moved off to find a richer patch, for filtering thin water would cost it more energy than it brought in. Before this work, basking sharks were thought to feed wherever they swam."
-    },
-    "why": "All four choices could be true of a shark in thin food. Told what the shark did and that swimming with an open mouth is hard work, and asked why it left (key changed)."
-   },
-   {
-    "round": "p3",
-    "from": "085b554ce8",
-    "was": {
-     "question": "A basking shark is a huge fish that eats plankton, the tiny life that drifts in the sea. To feed, it swims along with its mouth wide open and strains the plankton out. The open mouth drags against the water, so this is harder work than plain swimming. David Sims and Victoria Quayle followed feeding sharks by boat off south-west England and measured the plankton around them. Whenever the plankton had thinned to about the same low level, a shark stopped feeding and swam away, though there was still some that it could have caught. Why did it not stay for the rest?",
-     "answer": "It would burn more energy than it gained",
-     "choices": [
-      "It would burn more energy than it gained",
-      "It had eaten as much as it could hold",
-      "It had been scared off by the boat",
-      "It could not strain out so little plankton"
-     ],
-     "context": "A basking shark lingered where the plankton was thick, spending about twice as long where it was about three times denser. Sims worked out how thin plankton could get before a shark would lose energy by feeding on it, and the sharks he watched stopped at about that point. Then they left on a fairly straight path for other waters. Before this work, basking sharks were thought to feed wherever they swam."
-    },
-    "why": "cause worked out, not seen"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "All four choices could be true of a shark in thin food. Say that pushing a wide-open mouth through the water is hard work, that thin plankton does not pay for it, and that in thick patches the sharks turned back and forth to stay in the food."
-  },
-  "check": {
-   "of": "4c2943176de9",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "note": "The correction is right, but the card still gives the worked-out cause as plain fact.",
-   "sources": [
-    "https://scilit.com/publications/9da6ceb3e0303838851d64352c93d08d",
-    "https://ideas.repec.org/a/nat/nature/v393y1998i6684d10.1038_30959.html",
-    "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2017.00239/full"
-   ],
-   "fix": [
-    [
-     "card: since filtering thin water costs more energy than it brings in.",
-     "most likely because filtering thin water costs more energy than it brings in.",
-     "cause worked out, not seen"
-    ]
-   ]
-  }
- },
  "ac5a8a3fb8": {
   "first": {
    "question": "Great white sharks gather at the Farallon Islands, off San Francisco, each autumn to hunt young elephant seals. Salvador Jorgensen's team tracked 165 of them with electronic tags. Four times, a pod of orcas passed by the islands. What did the tagged sharks do?",
@@ -326,6 +255,77 @@
     "https://2025.maralliance.org/wp-content/uploads/2022/06/pubs_research_2001_05_31.pdf",
     "https://int-res.com/abstracts/meps/v215/p275-282",
     "https://www.nwf.org/Magazines/National-Wildlife/2008/Rescuing-the-Reefs"
+   ]
+  }
+ },
+ "d749e39bc2": {
+  "first": {
+   "question": "A basking shark, the second-largest fish, cruises the seas off south-west England in early summer, its huge mouth gaping to strain plankton from the water. David Sims and Victoria Quayle followed feeding sharks from a boat and measured the plankton where they swam. What did a shark do when the plankton grew thin?",
+   "answer": "It stopped feeding and left on a fairly straight path",
+   "choices": [
+    "It stopped feeding and left on a fairly straight path",
+    "It kept its mouth open and fed on, more slowly",
+    "It swam in tight circles to search that spot",
+    "It sank to rest on the seabed till the plankton returned"
+   ],
+   "context": "A basking shark lingered and fed where the plankton was thick, spending about twice as long where it was about three times denser. Below a certain thickness it stopped feeding and moved off to find a richer patch, for filtering thin water would cost it more energy than it brought in. Before this work, basking sharks were thought to feed wherever they swam."
+  },
+  "first_hash": "a4695a515e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a4695a515e",
+    "was": {
+     "question": "A basking shark, the second-largest fish, cruises the seas off south-west England in early summer, its huge mouth gaping to strain plankton from the water. David Sims and Victoria Quayle followed feeding sharks from a boat and measured the plankton where they swam. What did a shark do when the plankton grew thin?",
+     "answer": "It stopped feeding and left on a fairly straight path",
+     "choices": [
+      "It stopped feeding and left on a fairly straight path",
+      "It kept its mouth open and fed on, more slowly",
+      "It swam in tight circles to search that spot",
+      "It sank to rest on the seabed till the plankton returned"
+     ],
+     "context": "A basking shark lingered and fed where the plankton was thick, spending about twice as long where it was about three times denser. Below a certain thickness it stopped feeding and moved off to find a richer patch, for filtering thin water would cost it more energy than it brought in. Before this work, basking sharks were thought to feed wherever they swam."
+    },
+    "why": "All four choices could be true of a shark in thin food. Told what the shark did and that swimming with an open mouth is hard work, and asked why it left (key changed)."
+   },
+   {
+    "round": "p3",
+    "from": "085b554ce8",
+    "was": {
+     "question": "A basking shark is a huge fish that eats plankton, the tiny life that drifts in the sea. To feed, it swims along with its mouth wide open and strains the plankton out. The open mouth drags against the water, so this is harder work than plain swimming. David Sims and Victoria Quayle followed feeding sharks by boat off south-west England and measured the plankton around them. Whenever the plankton had thinned to about the same low level, a shark stopped feeding and swam away, though there was still some that it could have caught. Why did it not stay for the rest?",
+     "answer": "It would burn more energy than it gained",
+     "choices": [
+      "It would burn more energy than it gained",
+      "It had eaten as much as it could hold",
+      "It had been scared off by the boat",
+      "It could not strain out so little plankton"
+     ],
+     "context": "A basking shark lingered where the plankton was thick, spending about twice as long where it was about three times denser. Sims worked out how thin plankton could get before a shark would lose energy by feeding on it, and the sharks he watched stopped at about that point. Then they left on a fairly straight path for other waters. Before this work, basking sharks were thought to feed wherever they swam."
+    },
+    "why": "cause worked out, not seen"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices could be true of a shark in thin food. Say that pushing a wide-open mouth through the water is hard work, that thin plankton does not pay for it, and that in thick patches the sharks turned back and forth to stay in the food."
+  },
+  "check": {
+   "of": "234695eb55d3",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The correction is right, but the card still gives the worked-out cause as plain fact.",
+   "sources": [
+    "https://scilit.com/publications/9da6ceb3e0303838851d64352c93d08d",
+    "https://ideas.repec.org/a/nat/nature/v393y1998i6684d10.1038_30959.html",
+    "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2017.00239/full"
+   ],
+   "fix": [
+    [
+     "card: since filtering thin water costs more energy than it brings in.",
+     "most likely because filtering thin water costs more energy than it brings in.",
+     "cause worked out, not seen"
+    ]
    ]
   }
  }

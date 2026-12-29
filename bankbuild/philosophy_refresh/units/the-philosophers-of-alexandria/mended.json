@@ -140,55 +140,6 @@
    ]
   }
  },
- "c0f17c10a6": {
-  "first": {
-   "question": "One philosopher of the Roman Empire urged people to work on their own souls as a sculptor works on a statue that is to be made beautiful: \"he cuts away here, he smoothes there.\" He told them to \"never cease chiselling your statue.\" Who was he?",
-   "answer": "Plotinus",
-   "choices": [
-    "Epictetus",
-    "Seneca",
-    "Marcus Aurelius",
-    "Plotinus"
-   ],
-   "context": "Plotinus wrote it in his essay on beauty (Enneads 1.6.9): a person should cut away what is excessive in his own soul and make it beautiful, as a sculptor works on a statue, for \"never can the soul have vision of the First Beauty unless itself be beautiful.\" Before he taught in Rome he had studied for eleven years in Alexandria under Ammonius Saccas, of whom he said after one lecture, \"This was the man I was looking for.\" Epictetus, Seneca and the emperor Marcus Aurelius were Stoics who also gave advice on how to live, but this line is not theirs."
-  },
-  "first_hash": "01e77fe908",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "01e77fe908",
-    "was": {
-     "question": "One philosopher of the Roman Empire urged people to work on their own souls as a sculptor works on a statue that is to be made beautiful: \"he cuts away here, he smoothes there.\" He told them to \"never cease chiselling your statue.\" Who was he?",
-     "answer": "Plotinus",
-     "choices": [
-      "Epictetus",
-      "Seneca",
-      "Marcus Aurelius",
-      "Plotinus"
-     ],
-     "context": "Plotinus wrote it in his essay on beauty (Enneads 1.6.9): a person should cut away what is excessive in his own soul and make it beautiful, as a sculptor works on a statue, for \"never can the soul have vision of the First Beauty unless itself be beautiful.\" Before he taught in Rome he had studied for eleven years in Alexandria under Ammonius Saccas, of whom he said after one lecture, \"This was the man I was looking for.\" Epictetus, Seneca and the emperor Marcus Aurelius were Stoics who also gave advice on how to live, but this line is not theirs."
-    },
-    "why": "The three Stoics of the same empire also told people to work on themselves: the stem now gives his century, his school and what the finished statue is for, and two other followers of Plato, of an earlier age, replace two of the Stoics."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The other three were Stoics of the same Empire who also told people to work on their souls. Say that this man lived in the 200s, followed Plato, and taught that the soul can climb by beauty to the One from which everything comes."
-  },
-  "check": {
-   "of": "fdc53b4a6041",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "note": "",
-   "sources": [
-    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=78",
-    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=79",
-    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=80",
-    "https://en.wikipedia.org/wiki/Plutarch"
-   ]
-  }
- },
  "03b6ce6576": {
   "first": {
    "question": "Philo grew up about 2,000 years ago in a rich Jewish family of Alexandria, the great Greek-speaking city of Egypt. He was raised on the books of Moses and schooled in Greek learning as well. What did that double schooling lead him to do with the stories of Moses?",
@@ -450,6 +401,55 @@
    "sources": [
     "bankbuild/philosophy_refresh/units/the-philosophers-of-alexandria/facts.md F29, F30, F51, F63",
     "https://grokipedia.com/page/Hypatia"
+   ]
+  }
+ },
+ "de2d078e24": {
+  "first": {
+   "question": "One philosopher of the Roman Empire urged people to work on their own souls as a sculptor works on a statue that is to be made beautiful: \"he cuts away here, he smoothes there.\" He told them to \"never cease chiselling your statue.\" Who was he?",
+   "answer": "Plotinus",
+   "choices": [
+    "Epictetus",
+    "Seneca",
+    "Marcus Aurelius",
+    "Plotinus"
+   ],
+   "context": "Plotinus wrote it in his essay on beauty (Enneads 1.6.9): a person should cut away what is excessive in his own soul and make it beautiful, as a sculptor works on a statue, for \"never can the soul have vision of the First Beauty unless itself be beautiful.\" Before he taught in Rome he had studied for eleven years in Alexandria under Ammonius Saccas, of whom he said after one lecture, \"This was the man I was looking for.\" Epictetus, Seneca and the emperor Marcus Aurelius were Stoics who also gave advice on how to live, but this line is not theirs."
+  },
+  "first_hash": "01e77fe908",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "01e77fe908",
+    "was": {
+     "question": "One philosopher of the Roman Empire urged people to work on their own souls as a sculptor works on a statue that is to be made beautiful: \"he cuts away here, he smoothes there.\" He told them to \"never cease chiselling your statue.\" Who was he?",
+     "answer": "Plotinus",
+     "choices": [
+      "Epictetus",
+      "Seneca",
+      "Marcus Aurelius",
+      "Plotinus"
+     ],
+     "context": "Plotinus wrote it in his essay on beauty (Enneads 1.6.9): a person should cut away what is excessive in his own soul and make it beautiful, as a sculptor works on a statue, for \"never can the soul have vision of the First Beauty unless itself be beautiful.\" Before he taught in Rome he had studied for eleven years in Alexandria under Ammonius Saccas, of whom he said after one lecture, \"This was the man I was looking for.\" Epictetus, Seneca and the emperor Marcus Aurelius were Stoics who also gave advice on how to live, but this line is not theirs."
+    },
+    "why": "The three Stoics of the same empire also told people to work on themselves: the stem now gives his century, his school and what the finished statue is for, and two other followers of Plato, of an earlier age, replace two of the Stoics."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The other three were Stoics of the same Empire who also told people to work on their souls. Say that this man lived in the 200s, followed Plato, and taught that the soul can climb by beauty to the One from which everything comes."
+  },
+  "check": {
+   "of": "718c45e57d37",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=78",
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=79",
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/plotinus/enneads-1.asp?pg=80",
+    "https://en.wikipedia.org/wiki/Plutarch"
    ]
   }
  }

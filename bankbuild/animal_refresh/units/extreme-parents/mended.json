@@ -45,52 +45,6 @@
    ]
   }
  },
- "cdd41bad7c": {
-  "first": {
-   "question": "A female pot-bellied seahorse slips her eggs into a pouch on her mate's belly, where he fertilises them. He carries them inside it for about a month, then gives birth to as many as a thousand young. Camilla Whittington's team in Sydney studied the pouch from mating to birth. What does the pouch do for the embryos?",
-   "answer": "Supplies oxygen and food from his own body",
-   "choices": [
-    "Supplies oxygen and food from his own body",
-    "Warms them with the heat of his own body",
-    "Shelters them, and gives them nothing else",
-    "Fills with air he gulps at the surface"
-   ],
-   "context": "As the pregnancy goes on, tiny blood vessels grow through the pouch's lining and draw closer to the embryos, bringing them oxygen and taking away carbon dioxide, and the father passes them energy-rich fats on top of their yolk, so the pouch is far more than a shelter. A seahorse is a fish, so its body gives no warmth."
-  },
-  "first_hash": "b4143ab28b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b4143ab28b",
-    "was": {
-     "question": "A female pot-bellied seahorse slips her eggs into a pouch on her mate's belly, where he fertilises them. He carries them inside it for about a month, then gives birth to as many as a thousand young. Camilla Whittington's team in Sydney studied the pouch from mating to birth. What does the pouch do for the embryos?",
-     "answer": "Supplies oxygen and food from his own body",
-     "choices": [
-      "Supplies oxygen and food from his own body",
-      "Warms them with the heat of his own body",
-      "Shelters them, and gives them nothing else",
-      "Fills with air he gulps at the surface"
-     ],
-     "context": "As the pregnancy goes on, tiny blood vessels grow through the pouch's lining and draw closer to the embryos, bringing them oxygen and taking away carbon dioxide, and the father passes them energy-rich fats on top of their yolk, so the pouch is far more than a shelter. A seahorse is a fish, so its body gives no warmth."
-    },
-    "why": "Nothing in the stem told a bag from a womb: it now tells what the team saw change in the lining, which rules out mere shelter, and the choice about gulped air, dead for a fish's embryos, is replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "'Shelters them, and gives them nothing else' could be true of any pouch, as each egg has its own yolk. Say what the team saw change: the pouch wall grows thin and fills with new blood vessels as the embryos grow."
-  },
-  "check": {
-   "of": "1cdb1e399c16",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.sydney.edu.au/news-opinion/news/2021/09/20/pregnant-male-seahorses-support-growing-babies-by-forming-placen.html",
-    "https://www.sydney.edu.au/news-opinion/news/2020/07/12/male-seahorses-transport-nutrients-to-embryos-research.html"
-   ]
-  }
- },
  "b429467e46": {
   "first": {
    "question": "A female Astatotilapia burtoni, a small cichlid fish of Lake Tanganyika, carries her eggs and then her young in her mouth for about two weeks. What does she eat in that time?",
@@ -474,6 +428,52 @@
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Abedus_herberti"
+   ]
+  }
+ },
+ "08feffed47": {
+  "first": {
+   "question": "A female pot-bellied seahorse slips her eggs into a pouch on her mate's belly, where he fertilises them. He carries them inside it for about a month, then gives birth to as many as a thousand young. Camilla Whittington's team in Sydney studied the pouch from mating to birth. What does the pouch do for the embryos?",
+   "answer": "Supplies oxygen and food from his own body",
+   "choices": [
+    "Supplies oxygen and food from his own body",
+    "Warms them with the heat of his own body",
+    "Shelters them, and gives them nothing else",
+    "Fills with air he gulps at the surface"
+   ],
+   "context": "As the pregnancy goes on, tiny blood vessels grow through the pouch's lining and draw closer to the embryos, bringing them oxygen and taking away carbon dioxide, and the father passes them energy-rich fats on top of their yolk, so the pouch is far more than a shelter. A seahorse is a fish, so its body gives no warmth."
+  },
+  "first_hash": "b4143ab28b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b4143ab28b",
+    "was": {
+     "question": "A female pot-bellied seahorse slips her eggs into a pouch on her mate's belly, where he fertilises them. He carries them inside it for about a month, then gives birth to as many as a thousand young. Camilla Whittington's team in Sydney studied the pouch from mating to birth. What does the pouch do for the embryos?",
+     "answer": "Supplies oxygen and food from his own body",
+     "choices": [
+      "Supplies oxygen and food from his own body",
+      "Warms them with the heat of his own body",
+      "Shelters them, and gives them nothing else",
+      "Fills with air he gulps at the surface"
+     ],
+     "context": "As the pregnancy goes on, tiny blood vessels grow through the pouch's lining and draw closer to the embryos, bringing them oxygen and taking away carbon dioxide, and the father passes them energy-rich fats on top of their yolk, so the pouch is far more than a shelter. A seahorse is a fish, so its body gives no warmth."
+    },
+    "why": "Nothing in the stem told a bag from a womb: it now tells what the team saw change in the lining, which rules out mere shelter, and the choice about gulped air, dead for a fish's embryos, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Shelters them, and gives them nothing else' could be true of any pouch, as each egg has its own yolk. Say what the team saw change: the pouch wall grows thin and fills with new blood vessels as the embryos grow."
+  },
+  "check": {
+   "of": "31de8dc0465d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sydney.edu.au/news-opinion/news/2021/09/20/pregnant-male-seahorses-support-growing-babies-by-forming-placen.html",
+    "https://www.sydney.edu.au/news-opinion/news/2020/07/12/male-seahorses-transport-nutrients-to-embryos-research.html"
    ]
   }
  }

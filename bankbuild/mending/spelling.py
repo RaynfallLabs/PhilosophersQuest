@@ -55,7 +55,9 @@ TWO = {'meter', 'story', 'program', 'tire', 'practice', 'practiced', 'practicing
 
 
 PHRASES = [(re.compile(r'\bper cent\b'), 'percent'),  # a tonne is a metric ton, but not in "a three-tonne plant-eater" or "by the tonne"
-           (re.compile(r'(?:(?<=\w-)|(?<=by the ))tonne(s?)\b'), r'ton\1')]
+           (re.compile(r'(?:(?<=\w-)|(?<=by the ))tonne(s?)\b'), r'ton\1'),
+           (re.compile(r'\b([Nn]orth|[Ss]outh)-(east|west)(?=(?:ern|erly|ward|wards)?\b)'), r'\1\2'),  # south-west is southwest
+           (re.compile(r'\b([Cc])o-(operat|ordinat)'), r'\1o\2'), (re.compile(r'\b([Rr])e-(us(?:e|es|ed|ing|able)\b)'), r'\1e\2')]
 
 
 def table(to: str) -> list[tuple[re.Pattern, str]]:

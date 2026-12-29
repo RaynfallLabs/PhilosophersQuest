@@ -262,84 +262,6 @@
    ]
   }
  },
- "76ba736eee": {
-  "first": {
-   "question": "A southern cassowary swallows the big fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia, and drops the seeds whole in its dung hours later. Bruce Webber and Ian Woodrow found that many of the tree's seeds lost the power to sprout, and that passing through the bird seemed to cut that loss. What did they find was spoiling the seeds?",
-   "answer": "Fruit-fly maggots eating them",
-   "choices": [
-    "Fruit-fly maggots eating them",
-    "Beetle grubs boring into them",
-    "Mould from the rotting fruit",
-    "Poison in the ripe fruit's flesh"
-   ],
-   "context": "High levels of fruit-fly maggots lowered how many seeds could sprout, and passing through a cassowary apparently cut that damage, while the flesh of the ripe fruit held almost no poison. Without the bird about 4 in 100 seeds sprouted and after it 92 in 100, a gain the researchers could not copy by treating seeds to imitate the gut. The cassowary is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
-  },
-  "first_hash": "d05c276da3",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "d05c276da3",
-    "was": {
-     "question": "A southern cassowary swallows the big fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia, and drops the seeds whole in its dung hours later. Bruce Webber and Ian Woodrow found that many of the tree's seeds lost the power to sprout, and that passing through the bird seemed to cut that loss. What did they find was spoiling the seeds?",
-     "answer": "Fruit-fly maggots eating them",
-     "choices": [
-      "Fruit-fly maggots eating them",
-      "Beetle grubs boring into them",
-      "Mould from the rotting fruit",
-      "Poison in the ripe fruit's flesh"
-     ],
-     "context": "High levels of fruit-fly maggots lowered how many seeds could sprout, and passing through a cassowary apparently cut that damage, while the flesh of the ripe fruit held almost no poison. Without the bird about 4 in 100 seeds sprouted and after it 92 in 100, a gain the researchers could not copy by treating seeds to imitate the gut. The cassowary is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
-    },
-    "why": "Maggots, beetle grubs, mould and poison all fitted. The stem now tells what spoiled the seeds and asks how the bird helped, so the beetle grubs and mould have gone."
-   },
-   {
-    "round": "p2",
-    "from": "894bafd80f",
-    "was": {
-     "question": "The southern cassowary, a flightless bird as tall as a man, swallows the big, fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia. Hours later it drops the seeds in its dung, still whole. Bruce Webber and Ian Woodrow found that only about 4 in 100 of the seeds sprouted if they had not been through a cassowary, and 92 in 100 if they had. They also found that fruit-fly maggots got into the fruits, and that where there were many maggots, few of the seeds could sprout. The flesh of the ripe fruit held almost no poison. How did the trip through the bird seem to help the seeds?",
-     "answer": "It saved them from the maggots",
-     "choices": [
-      "It saved them from the maggots",
-      "It washed off the poison in the flesh",
-      "It cracked them so that water got in",
-      "It warmed them until they sprouted"
-     ],
-     "context": "The maggots eat the seeds, and passing through the bird seemed to cut the damage. That may not be all. The two scientists treated other seeds to imitate the bird's gut, and could not get the same result. The cassowary matters to the tree in another way too. It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
-    },
-    "why": "hand-cleaned seeds sprouted 25-35; 55%; compared lot by lot; maggots were only part; gut may act on shell; the report's own figures"
-   },
-   {
-    "round": "p3",
-    "from": "6bd0f72060",
-    "was": {
-     "question": "The southern cassowary, a flightless bird as tall as a man, swallows the big, fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia. Hours later it drops the seeds in its dung, still whole. Bruce Webber and Ian Woodrow planted some of the seeds in trays of the same soil. Only about 4 in 100 sprouted if they were still inside the whole fruit, but 92 in 100 did if they had been picked out of a cassowary's dung. They also found that fruit-fly maggots had got into more than half of the fruits, and that the lots of seeds with the most maggot damage sprouted least. The flesh of the ripe fruit held almost no poison. What was one way in which the trip through the bird seemed to help the seeds?",
-     "answer": "It saved them from the maggots",
-     "choices": [
-      "It saved them from the maggots",
-      "It washed off the poison in the flesh",
-      "It carried them to richer soil",
-      "It warmed them until they sprouted"
-     ],
-     "context": "The maggots eat the seeds, and passing through the bird seemed to cut the damage. But the maggots could not explain the whole difference. When the two scientists cleaned the flesh off other seeds by hand, about 30 in 100 sprouted. So losing the flesh helped too, and something more in the bird's gut must have helped as well. The cassowary matters to the tree in another way too. It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
-    },
-    "why": "'lots of seeds' misreads; wild pigs carry seeds too"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Maggots, beetle grubs, mould and poison all fit, and no reader could choose. Say what was seen (small insects laying eggs in the ripe flesh, and the bird's gut stripping the flesh and all in it off the seed), then ask how the bird helps the tree, and drop the beetle grubs."
-  },
-  "check": {
-   "of": "22b5147af979",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://aff.org.au/wp-content/uploads/Webber_Ryparosa_final.pdf",
-    "https://aff.org.au/?p=1089"
-   ]
-  }
- },
  "c03f67b47f": {
   "first": {
    "question": "James Bateman, an orchid grower, sent Charles Darwin flowers of a star orchid from Madagascar. Each had a spur about 29 cm long, with nectar only in its bottom 4 cm. 'Good Heavens what insect can suck it,' Darwin wrote to a friend. In his 1862 book on orchids, what did he predict must live in Madagascar?",
@@ -464,6 +386,84 @@
    "sources": [
     "https://phys.org/news/2014-10-evolutionary-cul-de-sac.html",
     "https://en.wikipedia.org/wiki/Sword-billed_hummingbird"
+   ]
+  }
+ },
+ "3512455151": {
+  "first": {
+   "question": "A southern cassowary swallows the big fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia, and drops the seeds whole in its dung hours later. Bruce Webber and Ian Woodrow found that many of the tree's seeds lost the power to sprout, and that passing through the bird seemed to cut that loss. What did they find was spoiling the seeds?",
+   "answer": "Fruit-fly maggots eating them",
+   "choices": [
+    "Fruit-fly maggots eating them",
+    "Beetle grubs boring into them",
+    "Mould from the rotting fruit",
+    "Poison in the ripe fruit's flesh"
+   ],
+   "context": "High levels of fruit-fly maggots lowered how many seeds could sprout, and passing through a cassowary apparently cut that damage, while the flesh of the ripe fruit held almost no poison. Without the bird about 4 in 100 seeds sprouted and after it 92 in 100, a gain the researchers could not copy by treating seeds to imitate the gut. The cassowary is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
+  },
+  "first_hash": "d05c276da3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d05c276da3",
+    "was": {
+     "question": "A southern cassowary swallows the big fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia, and drops the seeds whole in its dung hours later. Bruce Webber and Ian Woodrow found that many of the tree's seeds lost the power to sprout, and that passing through the bird seemed to cut that loss. What did they find was spoiling the seeds?",
+     "answer": "Fruit-fly maggots eating them",
+     "choices": [
+      "Fruit-fly maggots eating them",
+      "Beetle grubs boring into them",
+      "Mould from the rotting fruit",
+      "Poison in the ripe fruit's flesh"
+     ],
+     "context": "High levels of fruit-fly maggots lowered how many seeds could sprout, and passing through a cassowary apparently cut that damage, while the flesh of the ripe fruit held almost no poison. Without the bird about 4 in 100 seeds sprouted and after it 92 in 100, a gain the researchers could not copy by treating seeds to imitate the gut. The cassowary is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
+    },
+    "why": "Maggots, beetle grubs, mould and poison all fitted. The stem now tells what spoiled the seeds and asks how the bird helped, so the beetle grubs and mould have gone."
+   },
+   {
+    "round": "p2",
+    "from": "894bafd80f",
+    "was": {
+     "question": "The southern cassowary, a flightless bird as tall as a man, swallows the big, fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia. Hours later it drops the seeds in its dung, still whole. Bruce Webber and Ian Woodrow found that only about 4 in 100 of the seeds sprouted if they had not been through a cassowary, and 92 in 100 if they had. They also found that fruit-fly maggots got into the fruits, and that where there were many maggots, few of the seeds could sprout. The flesh of the ripe fruit held almost no poison. How did the trip through the bird seem to help the seeds?",
+     "answer": "It saved them from the maggots",
+     "choices": [
+      "It saved them from the maggots",
+      "It washed off the poison in the flesh",
+      "It cracked them so that water got in",
+      "It warmed them until they sprouted"
+     ],
+     "context": "The maggots eat the seeds, and passing through the bird seemed to cut the damage. That may not be all. The two scientists treated other seeds to imitate the bird's gut, and could not get the same result. The cassowary matters to the tree in another way too. It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
+    },
+    "why": "hand-cleaned seeds sprouted 25-35; 55%; compared lot by lot; maggots were only part; gut may act on shell; the report's own figures"
+   },
+   {
+    "round": "p3",
+    "from": "6bd0f72060",
+    "was": {
+     "question": "The southern cassowary, a flightless bird as tall as a man, swallows the big, fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia. Hours later it drops the seeds in its dung, still whole. Bruce Webber and Ian Woodrow planted some of the seeds in trays of the same soil. Only about 4 in 100 sprouted if they were still inside the whole fruit, but 92 in 100 did if they had been picked out of a cassowary's dung. They also found that fruit-fly maggots had got into more than half of the fruits, and that the lots of seeds with the most maggot damage sprouted least. The flesh of the ripe fruit held almost no poison. What was one way in which the trip through the bird seemed to help the seeds?",
+     "answer": "It saved them from the maggots",
+     "choices": [
+      "It saved them from the maggots",
+      "It washed off the poison in the flesh",
+      "It carried them to richer soil",
+      "It warmed them until they sprouted"
+     ],
+     "context": "The maggots eat the seeds, and passing through the bird seemed to cut the damage. But the maggots could not explain the whole difference. When the two scientists cleaned the flesh off other seeds by hand, about 30 in 100 sprouted. So losing the flesh helped too, and something more in the bird's gut must have helped as well. The cassowary matters to the tree in another way too. It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
+    },
+    "why": "'lots of seeds' misreads; wild pigs carry seeds too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Maggots, beetle grubs, mould and poison all fit, and no reader could choose. Say what was seen (small insects laying eggs in the ripe flesh, and the bird's gut stripping the flesh and all in it off the seed), then ask how the bird helps the tree, and drop the beetle grubs."
+  },
+  "check": {
+   "of": "1b43bd24769f",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://aff.org.au/wp-content/uploads/Webber_Ryparosa_final.pdf",
+    "https://aff.org.au/?p=1089"
    ]
   }
  }

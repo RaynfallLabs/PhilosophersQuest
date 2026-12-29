@@ -397,51 +397,6 @@
    ]
   }
  },
- "a8854b52ea": {
-  "first": {
-   "question": "A gopher tortoise digs its burrow in a longleaf pine forest's sandy soil, on average about 4.6 metres long and 2 metres deep, and more than 350 other kinds of animal are known to use such burrows. Michelina Dziadzio and Lora Smith set motion-triggered cameras at burrows in Georgia one summer, some still lived in by a tortoise and some abandoned. How did other animals' visits to the two kinds compare?",
-   "answer": "Lived-in burrows drew more visits",
-   "choices": [
-    "Lived-in burrows drew more visits",
-    "Abandoned burrows drew more visits",
-    "Both kinds drew about the same visits",
-    "Lived-in burrows drew more mammals, fewer birds"
-   ],
-   "context": "Lived-in burrows drew more visits from every group of backboned animal, perhaps because a busy burrow offers more food, such as insects for the insect-eaters, though abandoned ones still sheltered some. More kinds of animal turned up on the fan of sand at the burrow's mouth than went down the tunnel; the commonest bird at the burrows was the Bachman's sparrow."
-  },
-  "first_hash": "10aa91d74a",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "10aa91d74a",
-    "was": {
-     "question": "A gopher tortoise digs its burrow in a longleaf pine forest's sandy soil, on average about 4.6 metres long and 2 metres deep, and more than 350 other kinds of animal are known to use such burrows. Michelina Dziadzio and Lora Smith set motion-triggered cameras at burrows in Georgia one summer, some still lived in by a tortoise and some abandoned. How did other animals' visits to the two kinds compare?",
-     "answer": "Lived-in burrows drew more visits",
-     "choices": [
-      "Lived-in burrows drew more visits",
-      "Abandoned burrows drew more visits",
-      "Both kinds drew about the same visits",
-      "Lived-in burrows drew more mammals, fewer birds"
-     ],
-     "context": "Lived-in burrows drew more visits from every group of backboned animal, perhaps because a busy burrow offers more food, such as insects for the insect-eaters, though abandoned ones still sheltered some. More kinds of animal turned up on the fan of sand at the burrow's mouth than went down the tunnel; the commonest bird at the burrows was the Bachman's sparrow."
-    },
-    "why": "More at the lived-in, more at the empty and the same at both all fitted. The stem now tells the result and where the visitors stayed, and asks what the tortoise had to offer (key changed)."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "More at the lived-in, more at the empty and the same at both all fit. Say what the tortoise does or what becomes of a burrow it has left (sand slides in, the mouth closes, no fresh dung for insects), or tell the result and ask the reason."
-  },
-  "check": {
-   "of": "8c08ffdfad5e",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://eaglehill.us/SENAonline/articles/SENA-15-4/11-Dziadzio.shtml"
-   ]
-  }
- },
  "715bc0b24b": {
   "first": {
    "question": "A pileated woodpecker pair chisels out a fresh nest hole every year in a dead or dying tree, with an entrance about 9 centimetres across. Richard Bonar inspected pileated woodpecker holes in the foothill forests of Alberta, in Canada, over five years. Who was using the holes?",
@@ -501,6 +456,51 @@
    "sources": [
     "https://friresearch.ca/data/null/PWP_2003_11_InfoSheet_PileatedWoodpeckerSecondaryCavityUsersNoVacancy.pdf",
     "https://www.nps.gov/articles/pileated-woodpecker.htm"
+   ]
+  }
+ },
+ "cf1b90e062": {
+  "first": {
+   "question": "A gopher tortoise digs its burrow in a longleaf pine forest's sandy soil, on average about 4.6 metres long and 2 metres deep, and more than 350 other kinds of animal are known to use such burrows. Michelina Dziadzio and Lora Smith set motion-triggered cameras at burrows in Georgia one summer, some still lived in by a tortoise and some abandoned. How did other animals' visits to the two kinds compare?",
+   "answer": "Lived-in burrows drew more visits",
+   "choices": [
+    "Lived-in burrows drew more visits",
+    "Abandoned burrows drew more visits",
+    "Both kinds drew about the same visits",
+    "Lived-in burrows drew more mammals, fewer birds"
+   ],
+   "context": "Lived-in burrows drew more visits from every group of backboned animal, perhaps because a busy burrow offers more food, such as insects for the insect-eaters, though abandoned ones still sheltered some. More kinds of animal turned up on the fan of sand at the burrow's mouth than went down the tunnel; the commonest bird at the burrows was the Bachman's sparrow."
+  },
+  "first_hash": "10aa91d74a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "10aa91d74a",
+    "was": {
+     "question": "A gopher tortoise digs its burrow in a longleaf pine forest's sandy soil, on average about 4.6 metres long and 2 metres deep, and more than 350 other kinds of animal are known to use such burrows. Michelina Dziadzio and Lora Smith set motion-triggered cameras at burrows in Georgia one summer, some still lived in by a tortoise and some abandoned. How did other animals' visits to the two kinds compare?",
+     "answer": "Lived-in burrows drew more visits",
+     "choices": [
+      "Lived-in burrows drew more visits",
+      "Abandoned burrows drew more visits",
+      "Both kinds drew about the same visits",
+      "Lived-in burrows drew more mammals, fewer birds"
+     ],
+     "context": "Lived-in burrows drew more visits from every group of backboned animal, perhaps because a busy burrow offers more food, such as insects for the insect-eaters, though abandoned ones still sheltered some. More kinds of animal turned up on the fan of sand at the burrow's mouth than went down the tunnel; the commonest bird at the burrows was the Bachman's sparrow."
+    },
+    "why": "More at the lived-in, more at the empty and the same at both all fitted. The stem now tells the result and where the visitors stayed, and asks what the tortoise had to offer (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "More at the lived-in, more at the empty and the same at both all fit. Say what the tortoise does or what becomes of a burrow it has left (sand slides in, the mouth closes, no fresh dung for insects), or tell the result and ask the reason."
+  },
+  "check": {
+   "of": "b66c84a302ec",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://eaglehill.us/SENAonline/articles/SENA-15-4/11-Dziadzio.shtml"
    ]
   }
  }

@@ -183,52 +183,6 @@
    ]
   }
  },
- "0f022b5c0e": {
-  "first": {
-   "question": "Karl Marx wrote in his Critique of the Gotha Programme (1875) that a higher phase of communist society could at last write on its banners: 'From each according to his ability, to each according to his needs!' What did he say had to be true before a communist society could take up that motto?",
-   "answer": "Work must become life's first want, and wealth must flow in plenty",
-   "choices": [
-    "The state must help the workers found co-operatives of their own",
-    "Families must be kept small, so their numbers do not outrun the food",
-    "Work must become life's first want, and wealth must flow in plenty",
-    "Children must be raised in surroundings that form a good character"
-   ],
-   "context": "Marx wrote that in its first phase a communist society would still pay each worker back what he gave in labour, after deductions; only 'after labor has become not only a means of life but life's prime want' and 'all the springs of co-operative wealth flow more abundantly' could it take up the motto, which was already common among socialists before him. Producers' co-operatives set up 'with state aid' were the Gotha Programme's own demand, which Marx attacked in the same text, since co-operatives mattered only as 'the independent creations of the workers'; numbers outrunning food was Thomas Malthus's warning (1798), and character formed by surroundings Robert Owen's teaching."
-  },
-  "first_hash": "4fec59d77f",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "4fec59d77f",
-    "was": {
-     "question": "Karl Marx wrote in his Critique of the Gotha Programme (1875) that a higher phase of communist society could at last write on its banners: 'From each according to his ability, to each according to his needs!' What did he say had to be true before a communist society could take up that motto?",
-     "answer": "Work must become life's first want, and wealth must flow in plenty",
-     "choices": [
-      "The state must help the workers found co-operatives of their own",
-      "Families must be kept small, so their numbers do not outrun the food",
-      "Work must become life's first want, and wealth must flow in plenty",
-      "Children must be raised in surroundings that form a good character"
-     ],
-     "context": "Marx wrote that in its first phase a communist society would still pay each worker back what he gave in labour, after deductions; only 'after labor has become not only a means of life but life's prime want' and 'all the springs of co-operative wealth flow more abundantly' could it take up the motto, which was already common among socialists before him. Producers' co-operatives set up 'with state aid' were the Gotha Programme's own demand, which Marx attacked in the same text, since co-operatives mattered only as 'the independent creations of the workers'; numbers outrunning food was Thomas Malthus's warning (1798), and character formed by surroundings Robert Owen's teaching."
-    },
-    "why": "It did not say what the Gotha program was or what the first phase was like, and the co-operatives sounded right: the stem now tells both, so the change that the motto needs can be reasoned; the key says \"life's first want\" in plain words, and two choices that nothing ruled out are replaced."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the Gotha Programme was (the plan of a new German workers' party, which asked for co-operatives with state help) and what the first phase was like (each is paid by the work he does). Then the co-operatives choice is out, because that is what he was attacking."
-  },
-  "check": {
-   "of": "7ee8b5581f82",
-   "round": "k11",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
-    "https://grokipedia.com/page/Fran%C3%A7ois-No%C3%ABl_Babeuf"
-   ]
-  }
- },
  "d2545c76fd": {
   "first": {
    "question": "Karl Marx and Friedrich Engels promised in The Communist Manifesto a society without classes, 'an association, in which the free development of each is the condition for the free development of all.' In the 1900s Lenin's and Stalin's Soviet Union, Mao's China, the Khmer Rouge in Cambodia, North Korea and other regimes ruled in Marx's name. Historians who have counted the people those regimes killed by execution, famine and labour camps reach about what total?",
@@ -505,6 +459,52 @@
    "sources": [
     "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm",
     "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm"
+   ]
+  }
+ },
+ "0f022b5c0e": {
+  "first": {
+   "question": "Karl Marx wrote in his Critique of the Gotha Programme (1875) that a higher phase of communist society could at last write on its banners: 'From each according to his ability, to each according to his needs!' What did he say had to be true before a communist society could take up that motto?",
+   "answer": "Work must become life's first want, and wealth must flow in plenty",
+   "choices": [
+    "The state must help the workers found co-operatives of their own",
+    "Families must be kept small, so their numbers do not outrun the food",
+    "Work must become life's first want, and wealth must flow in plenty",
+    "Children must be raised in surroundings that form a good character"
+   ],
+   "context": "Marx wrote that in its first phase a communist society would still pay each worker back what he gave in labour, after deductions; only 'after labor has become not only a means of life but life's prime want' and 'all the springs of co-operative wealth flow more abundantly' could it take up the motto, which was already common among socialists before him. Producers' co-operatives set up 'with state aid' were the Gotha Programme's own demand, which Marx attacked in the same text, since co-operatives mattered only as 'the independent creations of the workers'; numbers outrunning food was Thomas Malthus's warning (1798), and character formed by surroundings Robert Owen's teaching."
+  },
+  "first_hash": "4fec59d77f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4fec59d77f",
+    "was": {
+     "question": "Karl Marx wrote in his Critique of the Gotha Programme (1875) that a higher phase of communist society could at last write on its banners: 'From each according to his ability, to each according to his needs!' What did he say had to be true before a communist society could take up that motto?",
+     "answer": "Work must become life's first want, and wealth must flow in plenty",
+     "choices": [
+      "The state must help the workers found co-operatives of their own",
+      "Families must be kept small, so their numbers do not outrun the food",
+      "Work must become life's first want, and wealth must flow in plenty",
+      "Children must be raised in surroundings that form a good character"
+     ],
+     "context": "Marx wrote that in its first phase a communist society would still pay each worker back what he gave in labour, after deductions; only 'after labor has become not only a means of life but life's prime want' and 'all the springs of co-operative wealth flow more abundantly' could it take up the motto, which was already common among socialists before him. Producers' co-operatives set up 'with state aid' were the Gotha Programme's own demand, which Marx attacked in the same text, since co-operatives mattered only as 'the independent creations of the workers'; numbers outrunning food was Thomas Malthus's warning (1798), and character formed by surroundings Robert Owen's teaching."
+    },
+    "why": "It did not say what the Gotha program was or what the first phase was like, and the co-operatives sounded right: the stem now tells both, so the change that the motto needs can be reasoned; the key says \"life's first want\" in plain words, and two choices that nothing ruled out are replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the Gotha Programme was (the plan of a new German workers' party, which asked for co-operatives with state help) and what the first phase was like (each is paid by the work he does). Then the co-operatives choice is out, because that is what he was attacking."
+  },
+  "check": {
+   "of": "8f49c9b6d359",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
+    "https://grokipedia.com/page/Fran%C3%A7ois-No%C3%ABl_Babeuf"
    ]
   }
  }
