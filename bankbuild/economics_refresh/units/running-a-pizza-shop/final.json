@@ -165,7 +165,7 @@
    "tier": 3,
    "topic": "running-a-pizza-shop",
    "strand": "markets",
-   "question": "Tom Monaghan ran a small pizza shop near a college in Michigan in the early 1960s, and he was behind on his bills. He sold pizzas in five sizes. Whatever its size, each one had to be made, baked and delivered. Most people bought the smallest, six inches across, and it sold for the least. Sunday was his busiest night, and one Sunday he had only half of his help. So he sold no six-inch pizzas that night, just the bigger ones. The shop was never rushed, and yet it took in 50 percent more money than on any night before. The next night he dropped the nine-inch pizza too. How could he take in more without the pizza that most people bought?",
+   "question": "Tom Monaghan ran a small pizza shop near a college in Michigan in the early 1960s, and he was behind on his bills. He sold pizzas in five sizes. Whatever its size, each one had to be made, baked and delivered. Most people bought the smallest, six inches across, and it sold for the least. Sunday was his busiest night, and one Sunday he had only half of his help. So he sold no six-inch pizzas that night, just the bigger ones. He meant to stop answering the telephone if they fell behind. The shop was never rushed, and yet it took in 50 percent more money than on any night before. The next night he dropped the nine-inch pizza too. How could he take in more without the pizza that most people bought?",
    "answer": "Each pizza needed the same work and brought in more",
    "choices": [
     "He saved more on cheese than he lost in sales",
@@ -216,10 +216,6 @@
    "old_hash": "c7c871a627",
    "why": "Fact error, context only: American train crews get a little more for a longer train, so 'paid the same' was false. The question and its choices are unchanged. (The judge's new shoemaker, twice the hours and twice the shoes, was not taken: he would spread his rent over more shoes, which is an economy of scale.)"
   },
-  "8e1426da21": {
-   "old_hash": "aabc6c1ed1",
-   "why": "Judge medium: the key was the next step in a row that the stem began, and the surprise was told and not asked. The odd fact is now told and its cause is asked. The judge's 'more orders than they could fill' is against Monaghan's own words ('We never got busy'), so the stem says that the shop was never rushed. 'Took in' keeps savings on cheese and pay from being true answers."
-  },
   "b797b48f55": {
    "old_hash": "3ff0422da1",
    "why": "Judge low: 'Who does better in which year?' told the reader that the two years differ and so took away the two choices with 'in both'. The scene reader had to suppose that the two sell the same number, and the stem now says so. The choices are unchanged."
@@ -227,6 +223,10 @@
   "dd3a067362": {
    "old_hash": "6b56dde8a9",
    "why": "Judge low: in this unit the person who is quoted was always wrong (four questions), and a player can learn that. The brother is now right, against the first guess, and the four reasons are the same. | repaired: The blind reader found that the stem never said what makes a cost fixed, only that the rent was the same as in January. The meaning of both words is now given, so 'stays the same over the years' and 'it has gone up' are ruled out by the stem."
+  },
+  "a7f515e29e": {
+   "old_hash": "aabc6c1ed1",
+   "why": "Judge medium: the key was the next step in a row that the stem began, and the surprise was told and not asked. The odd fact is now told and its cause is asked. The judge's 'more orders than they could fill' is against Monaghan's own words ('We never got busy'), so the stem says that the shop was never rushed. 'Took in' keeps savings on cheese and pay from being true answers."
   }
  },
  "added": {},

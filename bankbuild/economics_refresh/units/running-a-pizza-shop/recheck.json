@@ -1,0 +1,64 @@
+{
+ "unit": "running-a-pizza-shop",
+ "questions": {
+  "afe0e8fcf7": {
+   "verdict": "pass",
+   "why": "The gas is on the sheet. Without the $100, Monday leaves $40 toward a rent that is owed either way; the other three each count a cost wrongly.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shutdown_(economics)"
+   ]
+  },
+  "7e3b856a8c": {
+   "verdict": "pass",
+   "why": "300 each against 400 needed; the key no longer says that the loss goes on for good. One answer fits.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Break-even_point"
+   ]
+  },
+  "c7c871a627": {
+   "verdict": "pass",
+   "why": "The false line on the crew's pay is gone; two people on a train of either length holds, and so does the rest of the context.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Economies_of_scale",
+    "https://www.aar.org/issue/crew-size"
+   ]
+  },
+  "b797b48f55": {
+   "verdict": "pass",
+   "why": "'Who does better?' no longer gives away that the years differ, and equal sales are told. Low fixed costs win the slow year and low variable costs the busy one.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Operating_leverage"
+   ]
+  },
+  "dd3a067362": {
+   "verdict": "pass",
+   "why": "Both words are now explained, the brother is right against the first guess, and only the key follows from the meaning given.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fixed_cost"
+   ]
+  },
+  "a7f515e29e": {
+   "verdict": "pass",
+   "why": "The odd fact is told and its cause asked; the story is in Monaghan's own words. The scene reader could not see why the work in each pizza mattered on a night that was never rushed. Monaghan's account has the reason: they were ready to pull the phones if they got behind. The mend says so.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "just the bigger ones.",
+     "new": "just the bigger ones. He meant to stop answering the telephone if they fell behind."
+    }
+   ],
+   "sources": [
+    "https://www.fiveforks.com/jeb/2005/06/tom_monaghan_fo/",
+    "https://www.mashed.com/1602900/first-dominos-experience-history/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "just the bigger ones.",
+     "new": "just the bigger ones. He meant to stop answering the telephone if they fell behind."
+    }
+   ],
+   "was": "8e1426da21"
+  }
+ }
+}
