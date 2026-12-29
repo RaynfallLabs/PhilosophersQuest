@@ -101,21 +101,12 @@
    "needs": "Nothing in the stem rules out the east bank behind the temples. Say that Thebes and its temples stood on the east bank and that the Egyptians linked the setting sun with death and buried their dead on the side where it went down."
   },
   "check": {
-   "of": "9e9ed1c0007e",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The new line 'its temples still stand on the east bank' is not true as written, and the new context contradicts it ('royal tombs and temples in the kings' memory' on the west bank). Thebes had temples on both banks: Karnak and Luxor on the east, the Ramesseum, Hatshepsut's and Medinet Habu on the west. 'Where the living had their homes' is too sweeping as well: the tomb workers' village, Deir el-Medina, and the palace of Malkata stood on the west bank. Put right by naming the two temples and saying 'most of its people'. The key and the wrong choices then hold.",
+   "of": "50c9e8abb6e6",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
-    "https://grokipedia.com/page/Valley_of_the_Kings",
     "https://en.wikipedia.org/wiki/Thebes,_Egypt"
-   ],
-   "fix": [
-    [
-     "and its temples still stand on the east bank of the Nile, where the living had their homes.",
-     "and its great temples of Karnak and Luxor still stand on the east bank of the Nile, where most of its people had their homes.",
-     "west bank had temples too"
-    ]
    ]
   }
  }

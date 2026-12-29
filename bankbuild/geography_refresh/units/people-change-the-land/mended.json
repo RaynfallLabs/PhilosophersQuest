@@ -98,22 +98,13 @@
    "needs": "A 'why there' question that says nothing of the land or the weather there, so a dry sky or desert dust fits as well as mountains. Say that the city fills the flat floor of an old lake bed about 2,240 m up, far from the sea, that heavy rains fall every summer, and that in winter the air often lies still for days."
   },
   "check": {
-   "of": "ebdd698eb722",
-   "round": "k1",
+   "of": "131fe40137e5",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Harvard says winter, but a climatology of 1990 to 2017 finds the lids of warm air strongest and most frequent in winter and spring, together with the dirtiest air, and the city's record smog reading came in March 1992 (AP).",
    "sources": [
-    "https://news.harvard.edu/gazette/story/2014/10/coming-up-for-air/",
     "https://geomet.uni-koeln.de/fileadmin/user_upload/Burgos-Cuevas2021_Article_ASeasonalClimatologyOfTheMexic.pdf",
     "https://www.cbsnews.com/news/after-worst-smog-in-11-years-mexico-city-braces-for-more"
-   ],
-   "fix": [
-    [
-     "The smog was often at its worst in winter, when",
-     "The smog was often at its worst in winter and early spring, when",
-     "the record came in March"
-    ]
    ]
   }
  },
@@ -169,27 +160,12 @@
    "needs": "Name the country and give a pointer to the name: 'in the Netherlands ... a village whose name means children's dike'. As it is, a sixth grader who has seen both windmill villages can only pick by knowing which lies near Rotterdam."
   },
   "check": {
-   "of": "4855bfc6b372",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'Nineteen windmills from around 1740' is not true of all nineteen: by Wikipedia's list of the mills eight date from 1738 and nine from 1740, but De Blokker is from 1630 (rebuilt after a fire in 1997) and the Kleine Molen from 1761; its article says 'most of the current mills'. Card and stem both say it of all. Put right by the two fixes; the tale, the hold on the name and the wrong choices are sound.",
-   "note": "The card fix changes the sentence that `teaches` quotes for this question (c4ca6f4cdd).",
+   "of": "70e6d7ef70c9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Kinderdijk_windmills",
-    "https://en.wikipedia.org/wiki/Kinderdijk",
-    "https://grokipedia.com/page/Kinderdijk"
-   ],
-   "fix": [
-    [
-     "Nineteen windmills from around 1740 stand in rows",
-     "Nineteen old windmills, most of them built around 1740, stand in rows",
-     "one is from 1630"
-    ],
-    [
-     "card: nineteen mills from around 1740 line the canals in long rows",
-     "nineteen mills, most from around 1740, line the canals in long rows",
-     "one is from 1630"
-    ]
+    "https://en.wikipedia.org/wiki/Kinderdijk_windmills"
    ]
   }
  },
@@ -245,27 +221,12 @@
    "needs": "The stem never says that a reactor blew up, nor which country this is, and the one name a 6th grader knows, Chernobyl, is among the choices. Say that the people left because a reactor at the plant had exploded, that the city is in Ukraine, and that the plant bore the name of another, older town."
   },
   "check": {
-   "of": "1147911041cf",
-   "round": "k1",
+   "of": "b5bb1bb9fcbe",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Several accounts say that the park was opened for a few hours on April 27, 1986; Wikipedia calls them 'largely unsubstantiated'. The new words are true either way. The card sentence is not one that `teaches` quotes.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Pripyat",
-    "https://grokipedia.com/page/Pripyat",
     "https://en.wikipedia.org/wiki/Pripyat_amusement_park"
-   ],
-   "fix": [
-    [
-     "A Ferris wheel that never carried the public rusts",
-     "A Ferris wheel that was never officially opened rusts",
-     "some report a brief opening"
-    ],
-    [
-     "card: past a Ferris wheel that never opened",
-     "past a Ferris wheel that never officially opened",
-     "some report a brief opening"
-    ]
    ]
   }
  }

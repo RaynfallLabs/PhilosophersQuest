@@ -144,22 +144,13 @@
    "needs": "The rock is not placed, and Bear Butte, also sacred to the Lakota, tempts a reader who has just read 'Bear Lodge'. Say that it stands in north-eastern Wyoming, a huge column with deep upright grooves down its sides."
   },
   "check": {
-   "of": "04a8308d6733",
-   "round": "k1",
+   "of": "0c863a86d84f",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The Park Service says that Dodge commanded the escort of an expedition into the Black Hills in 1875; no page read says that he himself came to the rock.",
    "sources": [
     "https://www.nps.gov/articles/devils-tower-name-genesis.htm",
-    "https://www.nps.gov/deto/learn/historyculture/early-exploration.htm",
-    "https://en.wikipedia.org/wiki/Devils_Tower"
-   ],
-   "fix": [
-    [
-     "Richard Dodge, an Army officer, came there in 1875.",
-     "Richard Dodge, an Army officer, led an expedition through the area in 1875.",
-     "no source puts him there"
-    ]
+    "https://www.nps.gov/deto/learn/historyculture/early-exploration.htm"
    ]
   }
  },
@@ -215,26 +206,13 @@
    "needs": "The dwellings are not placed in any state, and Canyon de Chelly's homes also stand in alcoves of canyon walls. Say 'in the south-west corner of Colorado', and ask 'Which national park keeps them?' rather than 'Where do the dwellings stand?', which the stem has answered already (in alcoves)."
   },
   "check": {
-   "of": "5a2c51ea3b23",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The new context says that Spanish explorers gave the name in 1776, and the stem has explorers name it. The park's own Nature Notes say that the person who named the plateau is unknown and that the name came at some time between 1776 and 1859; the Park Service history (read in a search extract) credits lost generations of Spaniards. Wikipedia and some travel pages tie the name to the Dominguez and Escalante party, but give no line of their journal for it. Put right by leaving the namer and the year open; the way to the key stays whole.",
+   "of": "a32036a10c86",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://npshistory.com/nature_notes/meve/vol6-1d.htm",
-    "https://www.nps.gov/parkhistory/online_books/smith/prologue.htm",
     "https://en.wikipedia.org/wiki/Mesa_Verde_National_Park"
-   ],
-   "fix": [
-    [
-     "and Spanish explorers named it for its shape and its color.",
-     "and long ago, Spaniards named it for its shape and its color.",
-     "which Spaniards is not known"
-    ],
-    [
-     ", the name that Spanish explorers gave the high, wooded land in 1776. It is a national park",
-     ". Nobody knows who first gave the high, wooded land that name, or when. Mesa Verde is now a national park",
-     "namer and year are unknown"
-    ]
    ]
   }
  }

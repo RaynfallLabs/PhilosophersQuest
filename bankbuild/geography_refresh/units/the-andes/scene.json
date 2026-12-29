@@ -90,5 +90,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "79099c55c0": {
+  "retell": "Chimborazo, near the equator, is lower than Everest above sea level but its top is farther from Earth's center. How can both be so?",
+  "guessed": [
+   "Nothing; the shape of Earth is what is asked"
+  ],
+  "could_be": [
+   "Earth bulges at the equator, so sea level there is farther from the center"
+  ],
+  "fits": {
+   "Everest has sunk since it was first measured": "no, because it is still the highest above sea level",
+   "Earth bulges outward at its two poles": "no, because then a mountain near the equator would be nearer the center",
+   "Chimborazo rises from the deep sea floor": "no, because it is in the Andes, and it would not change the distance",
+   "Earth bulges outward around its middle": "could be; Chimborazo is close to the equator and Everest is not"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "aeb1f90c46": {
+  "retell": "Aconcagua is the highest peak outside Asia; it stands 15 km east of the border in a country that reaches from the Andes to the Atlantic.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Argentina"
+  ],
+  "fits": {
+   "Peru": "no, because it does not reach the Atlantic",
+   "Argentina": "could be; from the Andes to the Atlantic",
+   "Chile": "no, because it lies on the Pacific side",
+   "Bolivia": "no, because it has no coast"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "80a8b17197": {
+  "retell": "Quito is almost on the equator yet mild by day and cool by night, while Ecuador's beaches as near the equator are hot. Why?",
+  "guessed": [
+   "That Quito stands high in the mountains; that is the thing asked"
+  ],
+  "could_be": [
+   "its height in the Andes"
+  ],
+  "fits": {
+   "Cool winds blow in off the Pacific": "no, because the coast itself is hot and Quito is inland",
+   "It sits high in the Andes": "could be; height makes air cool",
+   "Thick rainforest shades it": "no, because a capital city is not under trees and rainforest is hot",
+   "A cold sea current runs past it": "no, because it is inland"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

@@ -94,5 +94,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b06"
+ },
+ "3376c452f2": {
+  "retell": "The Mississippi drains from the Alleghenies to the Rockies, but a strip by the Great Lakes drains to the Atlantic. Rain on which city goes past New Orleans?",
+  "guessed": [
+   "Which cities are offered"
+  ],
+  "could_be": [
+   "any city in the basin, such as Pittsburgh, Denver, Minneapolis or Kansas City"
+  ],
+  "fits": {
+   "Philadelphia": "no, because it is east of the Alleghenies",
+   "Denver": "could be; just east of the crest of the Rockies",
+   "Cleveland": "no, because it is on Lake Erie, in the strip that drains to the St. Lawrence",
+   "Salt Lake City": "no, because it is west of the crest of the Rockies"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "56d9adaa17": {
+  "retell": "In 1869 a tunnel began to wash away St. Anthony Falls, and townsfolk ran to plug the hole; sawmills and flour mills lined the banks; boats mostly stopped at St. Paul. Why did the towns need the falls?",
+  "guessed": [
+   "Nothing; the mills ran on the falling water"
+  ],
+  "could_be": [
+   "the falling water turned the mills that the towns lived by"
+  ],
+  "fits": {
+   "The falls gave the mills clean water for washing": "no, because the river would still give water without falls",
+   "The falls held floods back from the mills": "no, because falls do not hold back a flood",
+   "The plunge of the water ran the mills' machines": "could be; mills lined the banks and rapids would not serve",
+   "The falls lifted boats up the river to the mills": "no, because falls stop boats and most went no farther than St. Paul"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "ae92b8e02d": {
+  "retell": "Steamboats from St. Louis ended at Fort Benton, though miners still had far to go; 40 miles on the river dropped 600 feet in ten miles. Why unload there?",
+  "guessed": [
+   "Nothing; the falls barred the way"
+  ],
+  "could_be": [
+   "the great falls ahead blocked the boats"
+  ],
+  "fits": {
+   "A railroad took over the freight there": "no, because none came until 1887",
+   "Waterfalls blocked the river ahead": "could be; 600 feet in ten miles",
+   "The gold camps lay right beside the town": "no, because there was a long way still to go",
+   "The river began at springs just above it": "no, because it came down from the mountains"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

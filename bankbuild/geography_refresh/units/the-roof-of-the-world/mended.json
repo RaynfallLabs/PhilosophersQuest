@@ -51,21 +51,12 @@
    "needs": "All four choices are high districts of Nepal and only the local name decides. Give a hook to it, such as the great icefall on Everest's usual climbing route that bears the region's name, or ask what the Sherpa homeland is known for and give Khumbu in the stem."
   },
   "check": {
-   "of": "a9c0d91c10dc",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'The Sherpa ... live in the Khumbu' tells one valley of the whole people. The Khumbu is their best-known homeland, but Nepal alone counts some 290,000 Sherpa, most of them in other districts (Solu, Taplejung, Dolakha, Kathmandu and more), and others live in India and Bhutan. The key, the journey from Tibet credited to their own old stories, and 'scholars give different dates' all hold.",
+   "of": "55409b7e2fdf",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Sherpa_people",
-    "https://en.wikipedia.org/wiki/Khumbu",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4633682"
-   ],
-   "fix": [
-    [
-     "Mount Everest, live in the Khumbu,",
-     "Mount Everest, have long lived in the Khumbu,",
-     "most live elsewhere today"
-    ]
+    "https://en.wikipedia.org/wiki/Sherpa_people"
    ]
   }
  }

@@ -88,5 +88,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "7f51407045": {
+  "retell": "The sea at Newport, Oregon, is colder in August than at Bar Harbor, Maine, partly because a cold current flows south down the coast from Canada to Mexico.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "the California Current"
+  ],
+  "fits": {
+   "the California Current": "could be; south along the Pacific coast of the United States",
+   "the Labrador Current": "no, because it is in the Atlantic",
+   "the Humboldt Current": "no, because it is off South America",
+   "the Alaska Current": "no, because it runs north"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "3552a59897": {
+  "retell": "Ships rounding Cape Horn meet the largest ocean current, which goes west to east all round the globe with no land in the way.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "the Antarctic Circumpolar Current"
+  ],
+  "fits": {
+   "the Humboldt Current": "no, because it runs north along South America",
+   "the Antarctic Circumpolar Current": "could be; it goes round the globe with no land in the way",
+   "the South Equatorial Current": "no, because it runs west near the equator",
+   "the Benguela Current": "no, because it runs north along Africa"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

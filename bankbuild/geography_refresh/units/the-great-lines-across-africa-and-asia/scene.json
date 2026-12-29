@@ -132,5 +132,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "a2a0529d22": {
+  "retell": "On the equator at Pontianak the noon sun leans north or south most of the year, but on a few days in March and September it is straight overhead and crowds watch the shadows.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "shrink to nothing at noon"
+  ],
+  "fits": {
+   "Point north": "no, because the sun is straight overhead",
+   "Double": "no, because an overhead sun makes shadows shortest",
+   "Vanish": "could be; the light comes straight down",
+   "Grow longer": "no, because an overhead sun makes shadows shortest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

@@ -73,5 +73,103 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "f08f28d2d7": {
+  "retell": "A shallow sea floor off the Malay Peninsula was a dry plain in the ice age; deep straits to the east stayed sea. Which islands were joined to Asia?",
+  "guessed": [
+   "Which islands stand on the shelf west of the straits; the map has to be known"
+  ],
+  "could_be": [
+   "Sumatra, Java and Borneo"
+  ],
+  "fits": {
+   "Sulawesi, Flores and Timor": "no, because they lie east of the deep straits",
+   "Sumbawa, Sumba and Ambon": "no, because they lie east of the deep straits",
+   "New Guinea, Seram and Buru": "no, because they lie far to the east, near Australia",
+   "Sumatra, Java and Borneo": "could be; they stand on the shallow sea next to the Malay Peninsula"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "345981f744": {
+  "retell": "In a narrow strait north of Jura in Scotland the tide races through, and near the far shore the water is thrown up and spins into a huge whirlpool; at slack tide it is quiet.",
+  "guessed": [
+   "That something stands on the sea floor there; 'thrown upward' at one spot points to it"
+  ],
+  "could_be": [
+   "a tall rock on the sea floor that the racing tide strikes",
+   "two currents meeting",
+   "a deep hole in the sea bed"
+  ],
+  "fits": {
+   "A cave below that swallows the sea water": "no, because the water is thrown upward",
+   "Hot gas leaking from an old volcano below": "no, because it stops when the tide slackens",
+   "A river pouring in from the hills of Jura": "no, because it is near the far shore and follows the tide",
+   "Steep rock standing up from the sea floor": "could be; racing water that strikes it would be thrown up and spun"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "364f528926": {
+  "retell": "At Nazaré in Portugal swells that would slow over a rising bottom speed up at a line instead, bend and gather on one beach, making giant waves.",
+  "guessed": [
+   "Nothing; slow where shallow means faster where deep"
+  ],
+  "could_be": [
+   "the edge of a deep undersea canyon"
+  ],
+  "fits": {
+   "A seamount rising close under the surface": "no, because a shallow bottom slows a swell",
+   "A lava reef running out from the shore": "no, because a shallow bottom slows a swell",
+   "A deep canyon cut into the sea floor": "could be; deep water lets the swell run faster",
+   "A sandbank lying far out from the beach": "no, because a shallow bottom slows a swell"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "7689d1ba99": {
+  "retell": "In a narrow channel in northern Norway huge amounts of seawater race inland for hours, stop, turn and race back out, every day; it is one of the strongest tidal currents.",
+  "guessed": [
+   "What lies at the inland end: a large fjord that must fill and empty through this gap; the stem says only 'inland'"
+  ],
+  "could_be": [
+   "the tide rises and falls outside and a fjord behind fills and empties through the narrow gap",
+   "the pull of the Moon"
+  ],
+  "fits": {
+   "It fills and empties a long fjord": "could be; a tidal current that runs in for hours and then out again must fill something inland",
+   "It faces the storm winds of the sea": "no, because it turns every six hours or so every day of the year",
+   "It drains the snow of the mountains": "no, because it is seawater and it runs both ways",
+   "It slopes steeply from end to end": "no, because then it would run only one way"
+  },
+  "left_asking": "none; the stem calls it a tidal current, so I know what drives it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "a584b238b1": {
+  "retell": "A spot in the South Pacific is the farthest of all from land; the space station's crew are sometimes the nearest people; old spacecraft are sunk there.",
+  "guessed": [
+   "Nothing; the name has to be known"
+  ],
+  "could_be": [
+   "Point Nemo"
+  ],
+  "fits": {
+   "Null Island": "no, because that is a made-up island off Africa",
+   "the Weddell Sea": "no, because it lies by Antarctica",
+   "the Sargasso Sea": "no, because it is in the Atlantic",
+   "Point Nemo": "could be; the spot farthest from land"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

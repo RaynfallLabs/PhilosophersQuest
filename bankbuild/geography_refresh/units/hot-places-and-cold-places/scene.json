@@ -111,5 +111,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "69455b77d2": {
+  "retell": "Singapore is close to the equator, hot in every month, with no winter; I am asked which climate belt it is in.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "the tropical zone (the tropics)"
+  ],
+  "fits": {
+   "the north temperate zone": "no, because it has a winter and lies far from the equator",
+   "the tropical zone": "could be; next to the equator and hot all year",
+   "the subtropical zone": "no, because it lies farther from the equator",
+   "the south temperate zone": "no, because Singapore is north of the equator and hot all year"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "1546f6355a": {
+  "retell": "An icefjord on Greenland's west coast lies so far north that the sun never sets in June and never rises in December. Which climate zone?",
+  "guessed": [
+   "Nothing; midnight sun means above the Arctic Circle"
+  ],
+  "could_be": [
+   "the polar (Arctic, north frigid) zone"
+  ],
+  "fits": {
+   "the south polar zone": "no, because Greenland is in the north",
+   "the north polar zone": "could be; no sunset in June and no sunrise in December",
+   "the north temperate zone": "no, because the sun rises and sets there every day",
+   "the south temperate zone": "no, because Greenland is in the north"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "ea62bf9c20": {
+  "retell": "Cape Town lies about as far south of the equator as Los Angeles is north; warm summers and mild winters. Which climate zone?",
+  "guessed": [
+   "Whether 'zone' means one of the three big belts or a kind such as Mediterranean"
+  ],
+  "could_be": [
+   "the south temperate zone",
+   "the subtropical zone",
+   "Mediterranean"
+  ],
+  "fits": {
+   "the tropical zone": "no, because winter is mild and cool and it is as far from the equator as Los Angeles",
+   "the south polar zone": "no, because winter afternoons are 64°F",
+   "the north temperate zone": "no, because it is on the other side of the equator",
+   "the south temperate zone": "could be; Los Angeles's belt on the southern side"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

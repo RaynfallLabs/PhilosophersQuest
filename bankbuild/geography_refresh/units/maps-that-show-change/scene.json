@@ -100,25 +100,61 @@
   "needs": "",
   "batch": "s3_b02"
  },
- "9e908e2ce4": {
-  "retell": "Saudi desert farms grew from almost none to thousands of round watered fields; the fresh water is pumped from deep wells and its level is dropping fast.",
+ "07815fc193": {
+  "retell": "Rennell drew mountains in West Africa on a map of 1798 to fit his idea; some 40 maps showed them for ninety years until Binger went and found flat savanna.",
   "guessed": [
-   "that the question wants to know how the water got into the ground, since the wells are already told"
+   "Nothing"
   ],
   "could_be": [
-   "rain that fell thousands of years ago, when the land was wetter",
-   "far-off mountains",
-   "the sea, made fresh"
+   "later mapmakers copied the map without anyone going to look"
   ],
   "fits": {
-   "Seawater that seeps in under the sand from the Red Sea": "no, because the water is fresh",
-   "Rain that soaks in afresh in the winter of each year": "no, because little rain falls and the water keeps dropping",
-   "River water that is piped in from the Euphrates": "no, because it is pumped up from wells",
-   "Rain that sank in long ago, when the land was wetter": "could be, it is not being filled again"
+   "Wind and rain later wore it all away": "no, because no such mountains had ever stood there",
+   "One mapmaker copied it from another": "could be; one made it up and forty showed it",
+   "Sailors had sketched it from the coast": "no, because it was inland and never there",
+   "Each mapmaker sent men to measure it": "no, because men on the spot would have found nothing"
   },
-  "left_asking": "none; the closing question could say 'how did that water get into the ground', since the wells are already told",
+  "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s3_b02"
+  "batch": "s3_b04"
+ },
+ "e257dccc94": {
+  "retell": "Dunes in northern China used to drift toward farms and villages; planters put in willow cuttings that need little rain, and the sand is now green.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "hold the sand in place and stop the dunes moving"
+  ],
+  "fits": {
+   "Draw up water for the farms": "no, because they were chosen since they need little water",
+   "Keep the solar panels cool": "no, because planting began long before the panels",
+   "Hold the sand in place": "could be; the dunes used to drift toward farms",
+   "Shade the crops from the sun": "no, because they stand on the dunes, not in fields"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "d9a7826bf3": {
+  "retell": "A port in south China that Portugal ruled until 1999 has a lone church front and has doubled its land by filling the sea.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Macau"
+  ],
+  "fits": {
+   "Xiamen": "no, because Portugal did not rule it until 1999",
+   "Hong Kong": "no, because Britain ruled it until 1997",
+   "Goa": "no, because it is in India",
+   "Macau": "could be; Portuguese until 1999"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

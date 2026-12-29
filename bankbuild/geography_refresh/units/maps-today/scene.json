@@ -71,5 +71,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "b9584816c9": {
+  "retell": "The balance point of the American population moved west from Maryland, was in Illinois in 1950, and by 1980 crossed the Mississippi into the next state; in 2020 it was in the Ozarks.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Missouri"
+  ],
+  "fits": {
+   "Arkansas": "no, because it does not lie across from Illinois",
+   "Kansas": "no, because it is not on the Mississippi",
+   "Missouri": "could be; across from Illinois, with the Ozarks",
+   "Iowa": "no, because it has no Ozark hills"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "b10556f460": {
+  "retell": "War fliers took overlapping pictures of the trenches from two spots; a mapmaker put two prints under a viewer so that each eye saw one. What did he see?",
+  "guessed": [
+   "Nothing; two eyes with two views give depth"
+  ],
+  "could_be": [
+   "the land standing up in relief, its heights and depths"
+  ],
+  "fits": {
+   "The ground in its own natural colors": "no, because the prints are gray",
+   "The ground as it had changed overnight": "no, because the pictures were moments apart",
+   "The ground in motion, like a short film": "no, because the two are seen at once, one to each eye",
+   "The ground in depth, in three dimensions": "could be; two eyes with two views see depth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

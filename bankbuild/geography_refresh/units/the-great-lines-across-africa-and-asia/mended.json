@@ -145,23 +145,12 @@
    "needs": "The one clue, skating on frozen lakes, points to Minneapolis, a city of frozen lakes. Say that icy winds from Siberia make Beijing's winters far colder than those of other places as far north, and that it lies about level with Madrid in Spain."
   },
   "check": {
-   "of": "27d474ca3e49",
-   "round": "k1",
+   "of": "7e0c956455a3",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Beijing's parallel runs about 11 km south of the Kansas-Nebraska line and 5.4 km south of Philadelphia's, measured from the coordinates: right. Minneapolis is about 385 km (240 miles) from the nearest point of Canada, so 'close to Canada' is too strong.",
    "sources": [
-    "https://en.wikipedia.org/wiki/40th_parallel_north",
-    "https://en.wikipedia.org/wiki/Beijing",
-    "https://en.wikipedia.org/wiki/Minneapolis",
-    "https://english.beijing.gov.cn/latest/news/202601/t20260118_4442342.html"
-   ],
-   "fix": [
-    [
-     "and Minneapolis, close to Canada, lies well to the north of it.",
-     "and Minneapolis, in a state that touches Canada, lies well to the north of it.",
-     "border is 240 miles off"
-    ]
+    "https://en.wikipedia.org/wiki/40th_parallel_north"
    ]
   }
  },
@@ -217,22 +206,12 @@
    "needs": "Place it and give one fact that a 7th grader has met: 'one of the largest islands on Earth, off the south-east coast of Africa, home of the lemurs'. As told, 'an island near Toliara' could be a speck off the coast, and only Toliara and the Vezo part it from Réunion and Mauritius."
   },
   "check": {
-   "of": "afbdbc7f4b1b",
-   "round": "k1",
+   "of": "2bc14451542d",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Mauritius is about 325 km north of the Tropic even at its southern tip, measured from the coordinates, so not 'a little north'.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Toliara",
-    "https://en.wikipedia.org/wiki/Vezo_people",
-    "https://en.wikipedia.org/wiki/Mauritius"
-   ],
-   "fix": [
-    [
-     "lies a little north of the line.",
-     "lies north of the line, inside the tropics.",
-     "over 300 km away"
-    ]
+    "https://en.wikipedia.org/wiki/Vezo_people"
    ]
   }
  }

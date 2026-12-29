@@ -190,38 +190,12 @@
    "needs": "A sixth grader has met neither the Madeira nor the Xingu nor the Tapajós, and nothing points to one of them. Say that its name is the Portuguese word for wood, for the tree trunks it carries down in flood, and that the other big southern tributaries run clear."
   },
   "check": {
-   "of": "8b8cc40e73b2",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'It gathers most of its water from rivers that start in Bolivia and Peru' is not shown. About 18,000 cubic meters a second pass where the Madeira forms and at Porto Velho, against 31,200 near its mouth, and that first figure already holds the Guapore, which drains the Brazilian highlands; so Bolivia and Peru give about half at best, and 40 percent of the basin is in Brazil. (The fact sheet's shares, 73 percent Bolivia and 16 Brazil, are those of the basin above Porto Velho only.) Those headwaters lie southwest of the river's mouth, not west. In the context, 'little loose soil left' is not what the source says: the old, worn, compacted ground gives little sediment to the rain. The question and the key are right.",
+   "of": "5df8f2af5f1e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Madeira_River",
-    "https://en.aguasamazonicas.org/basins/main-river-basins/madeira-basin",
-    "https://en.aguasamazonicas.org/waters/river-types/clearwater-rivers-amazon-waters",
-    "https://ri.conicet.gov.ar/bitstream/11336/123426/2/CONICET_Digital_Nro.8f2a39ea-dbaf-41cd-9d98-9b225fdd1796_A.pdf",
-    "https://en.wikipedia.org/wiki/Whitewater_river_(river_type)"
-   ],
-   "fix": [
-    [
-     "It gathers most of its water from rivers",
-     "Much of its water comes from rivers",
-     "about half, by the gauges"
-    ],
-    [
-     "far to the west, where rain",
-     "far to the southwest, where rain",
-     "direction from the river's mouth"
-    ],
-    [
-     "The highlands of Brazil are very old, hard rock with little loose soil left, so the rivers that start there run clearer.",
-     "The highlands of Brazil are very old, worn and hard, and rain washes little mud from them, so the rivers that start there run clearer.",
-     "source: compacted ground, little sediment"
-    ],
-    [
-     "card: gathers its water from rivers in Bolivia and Peru",
-     "gathers much of its water from rivers in Bolivia and Peru",
-     "40 percent of basin Brazilian"
-    ]
+    "https://en.wikipedia.org/wiki/Madeira_River"
    ]
   }
  },
@@ -277,28 +251,14 @@
    "needs": "The stem tells how much rain falls but nothing of what makes it, so any hour fits, and the 'why' matters more than the hour. Add: 'Most mornings there begin bright, and the sun heats the wet ground and the forest, sending warm, damp air upward', or ask why the rain comes in the afternoon."
   },
   "check": {
-   "of": "9c11015ca64f",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The key holds (2003 to 2015: 17 percent of the year's rain in the hour round 4 p.m., under 2 percent an hour from late evening to noon; a 2026 study of 2009 to 2025 agrees), but two lines go too far. 'In June and July much of it falls at night' is one weatherman's figure; the study the context has just named finds the night share of June to August only a little higher, and an older one puts those months' rain at 5 to 9 p.m. The card's 'as across the hot, wet Amazon near the equator' is wrong as a rule for all of it: rain gauges show rain mainly at night in the northern Amazon and late at night and early in the morning over parts of the east (de Angelis and others, 2004). That card sentence is the one `teaches` quotes.",
+   "of": "f6ed6197da81",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://ojs.ufgd.edu.br/rbclima/article/view/14078",
-    "https://www.mdpi.com/2624-795X/7/5/147",
-    "https://research.birmingham.ac.uk/en/publications/diurnal-cycle-of-rainfall-over-the-brazilian-amazon",
     "https://oliberal.com/belem/por-que-chove-tanto-em-belem-especialista-explica-esse-fenomeno-1.817528",
     "https://en.wikipedia.org/wiki/Belém"
-   ],
-   "fix": [
-    [
-     "in June and July much of it falls at night",
-     "from June to August it tends to come later, toward evening or at night",
-     "what all the sources share"
-    ],
-    [
-     "card: as across the hot, wet Amazon near the equator,",
-     "as in much of the hot, wet Amazon,",
-     "not all of it; in `teaches`"
-    ]
    ]
   }
  }

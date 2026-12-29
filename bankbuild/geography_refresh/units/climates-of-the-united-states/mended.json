@@ -51,27 +51,13 @@
    "needs": "The stem speaks only of warmth and never of water, so nothing leads to the rain. Add what a visitor would see: the grass on the coast's hills is brown by August and turns green again around the new year."
   },
   "check": {
-   "of": "3e06fa51dd42",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The context gives California's statewide share ('approximately 75 percent' in Grokipedia) as the coast's. On the coast the question asks about, the 1991-2020 normals for November to March come to 84 percent of the year's rain at San Francisco, 87 at Los Angeles and 83 at San Diego. The stem and the key are right. The card has the same number, inside the sentence that `teaches` quotes.",
+   "of": "18d1f2be31ad",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Template:San_Francisco_weatherbox",
-    "https://en.wikipedia.org/wiki/Climate_of_Los_Angeles",
-    "https://en.wikipedia.org/wiki/Template:San_Diego_weatherbox",
-    "https://grokipedia.com/page/Climate_of_California"
-   ],
-   "fix": [
-    [
-     "About three-quarters of the coast's rain",
-     "More than four-fifths of the coast's rain",
-     "state's share, not the coast's"
-    ],
-    [
-     "card: About three-quarters of it falls",
-     "More than four-fifths of it falls",
-     "state's share; in `teaches` too"
-    ]
+    "https://en.wikipedia.org/wiki/Template:San_Diego_weatherbox"
    ]
   }
  }

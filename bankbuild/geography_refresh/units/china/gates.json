@@ -1,6 +1,10 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE ca8c2f5077: no scene reader has read this stem",
+  "SCENE 9e0944b47d: no scene reader has read this stem",
+  "SCENE 9e0944b47d: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
   "ca8c2f5077": {
    "fail": [],
@@ -90,5 +94,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 3
 }

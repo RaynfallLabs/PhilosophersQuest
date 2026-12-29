@@ -80,5 +80,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "a4b3007671": {
+  "retell": "Ravenstein set census tables of where people were born beside where they lived, county by county, and found that most movers had not gone far. What in the tables showed it?",
+  "guessed": [
+   "That 'not far' would show as living in the county next to the birth county; I had to work it out"
+  ],
+  "could_be": [
+   "most who had left their birth county were living in a county next to it",
+   "big cities were filled mostly from nearby counties"
+  ],
+  "fits": {
+   "Few newcomers had been born in other lands": "no, because that says nothing of how far the movers within Britain went",
+   "London had newcomers from every county": "no, because that would show long moves",
+   "Most newcomers came from the county next door": "could be; a short move shows as a neighboring birthplace",
+   "Most people still lived where they were born": "no, because the law is about the people who did move"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "1ef93a392f": {
+  "retell": "Qatar, rich from oil and gas, has 244 men to 100 women; its population grew fourfold since 2000 while towers, a subway and stadiums were built.",
+  "guessed": [
+   "That the growth came from workers from abroad, mostly men; the building work points there"
+  ],
+  "could_be": [
+   "great numbers of men came from other countries to work, without families"
+  ],
+  "fits": {
+   "Foreign workers, most of them men": "could be; fast growth and great building works",
+   "Young women leaving to marry abroad": "no, because the number of people grew fourfold",
+   "Young men moving in from its countryside": "no, because moving inside the country does not change its count of men",
+   "Far more boys than girls born each year": "no, because births could not make so many so fast"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

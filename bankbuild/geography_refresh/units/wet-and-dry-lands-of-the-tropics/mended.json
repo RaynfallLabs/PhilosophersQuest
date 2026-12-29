@@ -97,22 +97,20 @@
    "needs": "The stem says nothing of rain, and its two facts, the equator and the sea, point to rainforest. Say how little rain falls and why (the season's winds blow along the coast or off dry land and bring little rain from the sea), or how the people live, moving camels and goats from well to well; better still, ask for the cause."
   },
   "check": {
-   "of": "3b7931c993c7",
-   "round": "k1",
+   "of": "293e075f928a",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The Jubba and the Shabelle are called the only rivers that flow all year, but the lower Shabelle runs dry in some years, as in 2016 and 2017.",
+   "note": "The new words are true: the FAO calls these the only two perennial rivers, yet the Shabelle dries up near its end in most years and goes quite dry in bad ones. But the card still says flatly that the two rivers 'flow all year'. The card's sentence is not one that `teaches` quotes.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Climate_of_Somalia",
-    "https://moewr.gov.so/wp-content/uploads/2024/02/P17499403c63df07e086e90eab1140bf66d-1.pdf",
     "https://en.wikipedia.org/wiki/Shebelle_River",
-    "https://en.wikipedia.org/wiki/Somali_Jet"
+    "https://openknowledge.fao.org/items/d3c0318b-7e20-44b3-aa38-96858d9aa796/full"
    ],
    "fix": [
     [
-     "and just two of the country's rivers flow all year.",
-     "and only two of the country's rivers keep flowing through the dry months of most years.",
-     "the Shabelle sometimes runs dry"
+     "card: and only two southern rivers, the Jubba and the Shabelle, flow all year.",
+     "and only two southern rivers, the Jubba and the Shabelle, hold water through most dry seasons.",
+     "stem and card disagreed"
     ]
    ]
   }

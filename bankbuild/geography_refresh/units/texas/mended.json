@@ -45,7 +45,7 @@
    ]
   }
  },
- "8cfc56e1a7": {
+ "f777bad88f": {
   "first": {
    "question": "Fort Worth calls itself the city 'where the West begins', and every day cowhands drive a herd of longhorn steers through its old Stockyards. On the map of four natural regions that Texas schools use, in which region does Fort Worth stand?",
    "answer": "the North Central Plains",
@@ -90,6 +90,22 @@
      "context": "The crews rested at Fort Worth and bought food and gear, for no other town of its size stood on the trail for more than 100 miles ahead. The railroad came in 1876, and the big stockyards and meatpackers followed. Fort Worth still calls itself the city \"where the West begins\", and every day cowhands still drive a herd of longhorns through its old Stockyards."
     },
     "why": "82 miles, measured to the crossing; 'still' stood twice"
+   },
+   {
+    "round": "p3",
+    "from": "8cfc56e1a7",
+    "was": {
+     "question": "After the Civil War, cowboys walked great herds of longhorn cattle from the ranches of South Texas to the railroads in Kansas. Their trail ran north through Fort Worth, a young settlement on the North Central Plains of Texas that no railroad had reached yet. More than 80 miles farther on, it crossed the Red River and went on through Indian Territory, the land set aside for Native nations. Crew after crew stopped at Fort Worth, so many that it was nicknamed \"Cowtown.\" Why did they stop there?",
+     "answer": "It was the last sizable town for a long way",
+     "choices": [
+      "It was the last sizable town for a long way",
+      "Trains there could take the cattle to market",
+      "The herds had to cross the Red River there",
+      "Meatpackers there bought most of the cattle"
+     ],
+     "context": "The crews rested at Fort Worth and bought food and gear, for no other town of its size stood on the trail for more than 100 miles ahead. The railroad came in 1876, and the big stockyards and meatpackers followed. Fort Worth calls itself the city \"where the West begins,\" and every day cowhands still drive a herd of longhorns through its old Stockyards."
+    },
+    "why": "key says 'sizable town'; the need was untold"
    }
   ],
   "first_reading": {
@@ -97,30 +113,13 @@
    "needs": "Only a Texas pupil has seen this map, and cowhands, longhorns and 'where the West begins' all point to the Great Plains instead. Say where the city lies, in the north of Texas just west of Dallas, and what marks each region off from the next; or ask something a pupil elsewhere can reason out."
   },
   "check": {
-   "of": "c6da3c09c85a",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The distance is wrong for this trail. The herds crossed the Red River at Red River Station (33.873 N, 97.809 W), which is 82 miles from Fort Worth in a straight line; a mapmaker's log of the trail gives 95 miles by the road. 'About 75 miles' is Grokipedia's figure for how far the city lies south of the river, not for the trail. The key stands: the City of Fort Worth's own study calls it the last community of significant size on the trail for over 100 miles.",
-   "note": "The state marker that calls Red River Station the last place to buy supplies does not touch the key, which speaks of the size of the town.",
+   "of": "df88ca36f398",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Red_River_Station,_Texas",
-    "https://en.wikipedia.org/wiki/Fort_Worth,_Texas",
-    "https://fortworthgazette.blogspot.com/2012/05",
-    "https://grokipedia.com/page/Fort_Worth,_Texas",
-    "https://www.fortworthtexas.gov/files/assets/public/development-services/documents/historic/resources/nineteenth-century-economic-and-commercial-development-1849-1899.pdf",
-    "https://atlas.thc.texas.gov/Details/5337004220"
-   ],
-   "fix": [
-    [
-     "About 75 miles farther on",
-     "More than 80 miles farther on",
-     "82 miles, measured to the crossing"
-    ],
-    [
-     "Fort Worth still calls itself the city",
-     "Fort Worth calls itself the city",
-     "'still' stood twice"
-    ]
+    "https://en.wikipedia.org/wiki/Fort_Worth,_Texas"
    ]
   }
  }

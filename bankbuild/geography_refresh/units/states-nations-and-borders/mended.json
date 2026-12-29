@@ -144,32 +144,12 @@
    "needs": "The stem tells of islands, lava and numbers, none of which bears on the answer, and nothing in it rules out a federal or a multinational state. Say what they share: 'In each, nearly all the people speak one language, share one past and think of themselves as one people.'"
   },
   "check": {
-   "of": "f3300c335eed",
-   "round": "k1",
+   "of": "1e1ff771ab40",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The stem shares ten words in a row with the card ('geographers keep two words apart. A state is a country'). The 97 is a count of citizens, not of ethnic Japanese (the Ainu and the Ryukyuans are in it), and it has moved: at the end of June 2026 foreign residents were 3.5 percent of the people of Japan. The card's sentence is not in `teaches`.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Nation_state",
-    "https://www.nippon.com/en/news/yjj2026101600225/foreign-residents-in-japan-hit-record-4-28-m.html",
-    "https://statice.is/publications/news-archive/inhabitants/population-by-origin/"
-   ],
-   "fix": [
-    [
-     "Political geographers keep two words apart.",
-     "Political geographers are careful with two words.",
-     "ten words from the card"
-    ],
-    [
-     "About 97 in every 100 people in Japan are ethnic Japanese.",
-     "More than 95 in every 100 people in Japan are Japanese citizens.",
-     "96.5 in 2026; counts citizens"
-    ],
-    [
-     "card: About 97 in every 100 people in Japan are ethnic Japanese, though the Ainu",
-     "More than 95 in every 100 people in Japan are Japanese citizens, though among them the Ainu",
-     "96.5 in 2026; counts citizens"
-    ]
+    "https://www.nippon.com/en/news/yjj2026101600225/foreign-residents-in-japan-hit-record-4-28-m.html"
    ]
   }
  },
@@ -225,32 +205,13 @@
    "needs": "The stem says neither where Abuja is nor what the leaders wanted, so the meeting of the rivers or the oil fits as well. Say that the Hausa live in the north, the Yoruba in the south-west round Lagos and the Igbo in the south-east, that the country had just come through a civil war, and that the leaders wanted a capital that none of them could call its own."
   },
   "check": {
-   "of": "5e0306183617",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The key, 'None of the three big peoples held it', is not true as written. A large part of the land taken in 1976 had belonged to the emirate of Abuja (now Suleja), which Hausa kings from Zazzau had founded and still ruled, over the Gbagyi, the Koro and others. What the sources say is that the land was home mostly to smaller peoples and was seen as neutral among the three. 'It was the homeland of none of the three' says that and no more. The stem's 'the homeland of the Yoruba' then has to change, so that the key does not repeat it, and the context's 'Abuja was neutral ground' becomes how the planners saw it. The card says 'seen as neutral' already and still teaches the key.",
+   "of": "5ccb38154a64",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Suleja_Emirate",
     "https://en.wikipedia.org/wiki/Abuja",
-    "https://grokipedia.com/page/Abuja",
-    "https://archivi.ng/the-archivist/stories/issue-5/nigeria-moved-capital-lagos-to-abuja"
-   ],
-   "fix": [
-    [
-     "None of the three big peoples held it",
-     "It was the homeland of none of the three",
-     "Hausa emirs ruled much of it"
-    ],
-    [
-     "is a crowded port in the southwest, the homeland of the Yoruba.",
-     "is a crowded port in the southwest, where the Yoruba live.",
-     "would echo the new key"
-    ],
-    [
-     "Abuja was neutral ground, and that mattered",
-     "The planners saw Abuja as neutral ground, and that mattered",
-     "neutral as they saw it"
-    ]
+    "https://en.wikipedia.org/wiki/Suleja_Emirate"
    ]
   }
  }

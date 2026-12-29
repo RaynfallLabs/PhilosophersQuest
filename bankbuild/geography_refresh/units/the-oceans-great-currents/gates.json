@@ -1,6 +1,11 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE ae279f2126: no scene reader has read this stem",
+  "SCENE ae279f2126: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 7f51407045: no scene reader has read this stem",
+  "SCENE 3552a59897: no scene reader has read this stem"
+ ],
  "questions": {
   "60d04bff02": {
    "fail": [],
@@ -85,5 +90,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 4
 }

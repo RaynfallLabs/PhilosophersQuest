@@ -145,93 +145,12 @@
    "needs": "Say that it is in the north of Ethiopia, near the Red Sea; as told, the reader must know where the Afar live to rule out Egypt's Qattara Depression."
   },
   "check": {
-   "of": "cf0f465c0e13",
-   "round": "k1",
+   "of": "dabc9829b0d5",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The lowland runs on into Eritrea, as the card says and as the old context said.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Danakil_Depression",
-    "https://eos.org/science-updates/reading-history-afar",
-    "https://meetingorganizer.copernicus.org/EGU21/EGU21-6135.html"
-   ],
-   "fix": [
-    [
-     "is a desert lowland in the north of Ethiopia, not far from the Red Sea.",
-     "is a desert lowland in the north of Ethiopia and in Eritrea, not far from the Red Sea.",
-     "it reaches into Eritrea"
-    ]
-   ]
-  }
- },
- "75a93d726b": {
-  "first": {
-   "question": "Geographers borrowed the local name of one stony limestone upland for every landscape of sinkholes, caves and rivers that vanish underground. On that upland a river sinks into one of the world's largest underground canyons and flows on unseen for 34 km, while a cold wind, the bora, sweeps the stony fields above. Which upland lent its name?",
-   "answer": "the Kras",
-   "choices": [
-    "the Kras",
-    "the Burren",
-    "the Causses",
-    "the Nullarbor"
-   ],
-   "context": "The Kras (Carso in Italian), a plateau on Slovenia's border with Italy above the Adriatic, gave German and then English the word karst, and at its Škocjan Caves the Reka River disappears underground. The Burren in Ireland, the Causses in France and the Nullarbor in Australia are limestone lands of the same kind."
-  },
-  "first_hash": "2ef625af3a",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2ef625af3a",
-    "was": {
-     "question": "Geographers borrowed the local name of one stony limestone upland for every landscape of sinkholes, caves and rivers that vanish underground. On that upland a river sinks into one of the world's largest underground canyons and flows on unseen for 34 km, while a cold wind, the bora, sweeps the stony fields above. Which upland lent its name?",
-     "answer": "the Kras",
-     "choices": [
-      "the Kras",
-      "the Burren",
-      "the Causses",
-      "the Nullarbor"
-     ],
-     "context": "The Kras (Carso in Italian), a plateau on Slovenia's border with Italy above the Adriatic, gave German and then English the word karst, and at its Škocjan Caves the Reka River disappears underground. The Burren in Ireland, the Causses in France and the Nullarbor in Australia are limestone lands of the same kind."
-    },
-    "why": "The upland was never placed and the word it lent was left out, so the Burren and the Causses fitted as well: the stem now gives both the border and the word. The Nullarbor, a flat plain in Australia, gave way to an upland of Slovenia."
-   },
-   {
-    "round": "p2",
-    "from": "75a93d726b",
-    "was": {
-     "question": "Geographers have one word, karst, for every landscape of sinkholes, caves and rivers that vanish underground. The word began as the name of a single place, a stony limestone upland on the border of Slovenia and Italy, above the Adriatic Sea. One river there sinks into a great cave and flows on unseen for 34 km. Germans wrote the name of the upland in their own way, and English took the word from them. What do the Slovenes call the upland?",
-     "answer": "the Kras",
-     "choices": [
-      "the Kras",
-      "the Burren",
-      "the Causses",
-      "the Pohorje"
-     ],
-     "context": "The Italians call it the Carso. The Slovene name Kras became Karst in German, and English borrowed that late in the 1800s. The river is the Reka, which goes underground at the Škocjan Caves, in one of the largest underground canyons known. The Pohorje is another upland of Slovenia, but it is not made of limestone. The Burren in Ireland and the Causses in France are limestone lands of the same kind as the Kras."
-    },
-    "why": "German form is not from Kras"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say where the upland is (on the border of Slovenia and Italy, above the Adriatic) or give the word it lent, karst; a reader who does not know where the bora blows cannot rule out the Causses or the Burren."
-  },
-  "check": {
-   "of": "460b9c60ee4c",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "The German form did not come from the Slovene one: by Wikipedia's account Karst and Carso keep an older form of the name, and Kras is the Slovene form of it.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Karst",
-    "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves",
-    "https://en.wikipedia.org/wiki/Pohorje"
-   ],
-   "fix": [
-    [
-     "The Slovene name Kras became Karst in German, and English borrowed that late in the 1800s.",
-     "The German form of the name is Karst, and English borrowed that late in the 1800s.",
-     "German form is not from Kras"
-    ]
+    "https://en.wikipedia.org/wiki/Danakil_Depression"
    ]
   }
  },
@@ -287,20 +206,101 @@
    "needs": "Place the river: in eastern China, where a wide bay south of Shanghai narrows like a funnel toward Hangzhou. The stem never names the country, and a student who guesses China from the dragon will say the Yangtze, since hardly anyone is taught the name Qiantang."
   },
   "check": {
-   "of": "d6aa125545e9",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'About 20 km wide at its inner end, where the river begins' is false: the river begins in the mountains far inland and ENDS at the bay. In a geography question a student would learn it the wrong way round. Everything else is right (the bay 100 km wide at its mouth and 18 km at Ganpu; the tide 3.2 m and about 6.0 m there), and so are the key and the wrong choices.",
+   "of": "5499198b239e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.782640/full",
     "https://en.wikipedia.org/wiki/Hangzhou_Bay",
-    "https://en.wikipedia.org/wiki/Qiantang_River"
+    "https://www.nationalgeographic.com/science/article/tidal-bores-qiantang-china-rivers-environment-spd",
+    "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.782640/full"
+   ]
+  }
+ },
+ "75a93d726b": {
+  "first": {
+   "question": "Geographers borrowed the local name of one stony limestone upland for every landscape of sinkholes, caves and rivers that vanish underground. On that upland a river sinks into one of the world's largest underground canyons and flows on unseen for 34 km, while a cold wind, the bora, sweeps the stony fields above. Which upland lent its name?",
+   "answer": "the Kras",
+   "choices": [
+    "the Kras",
+    "the Burren",
+    "the Causses",
+    "the Nullarbor"
    ],
+   "context": "The Kras (Carso in Italian), a plateau on Slovenia's border with Italy above the Adriatic, gave German and then English the word karst, and at its Škocjan Caves the Reka River disappears underground. The Burren in Ireland, the Causses in France and the Nullarbor in Australia are limestone lands of the same kind."
+  },
+  "first_hash": "2ef625af3a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2ef625af3a",
+    "was": {
+     "question": "Geographers borrowed the local name of one stony limestone upland for every landscape of sinkholes, caves and rivers that vanish underground. On that upland a river sinks into one of the world's largest underground canyons and flows on unseen for 34 km, while a cold wind, the bora, sweeps the stony fields above. Which upland lent its name?",
+     "answer": "the Kras",
+     "choices": [
+      "the Kras",
+      "the Burren",
+      "the Causses",
+      "the Nullarbor"
+     ],
+     "context": "The Kras (Carso in Italian), a plateau on Slovenia's border with Italy above the Adriatic, gave German and then English the word karst, and at its Škocjan Caves the Reka River disappears underground. The Burren in Ireland, the Causses in France and the Nullarbor in Australia are limestone lands of the same kind."
+    },
+    "why": "The upland was never placed and the word it lent was left out, so the Burren and the Causses fitted as well: the stem now gives both the border and the word. The Nullarbor, a flat plain in Australia, gave way to an upland of Slovenia."
+   },
+   {
+    "round": "p2",
+    "from": "75a93d726b",
+    "was": {
+     "question": "Geographers have one word, karst, for every landscape of sinkholes, caves and rivers that vanish underground. The word began as the name of a single place, a stony limestone upland on the border of Slovenia and Italy, above the Adriatic Sea. One river there sinks into a great cave and flows on unseen for 34 km. Germans wrote the name of the upland in their own way, and English took the word from them. What do the Slovenes call the upland?",
+     "answer": "the Kras",
+     "choices": [
+      "the Kras",
+      "the Burren",
+      "the Causses",
+      "the Pohorje"
+     ],
+     "context": "The Italians call it the Carso. The Slovene name Kras became Karst in German, and English borrowed that late in the 1800s. The river is the Reka, which goes underground at the Škocjan Caves, in one of the largest underground canyons known. The Pohorje is another upland of Slovenia, but it is not made of limestone. The Burren in Ireland and the Causses in France are limestone lands of the same kind as the Kras."
+    },
+    "why": "German form is not from Kras"
+   },
+   {
+    "round": "p3",
+    "from": "75a93d726b",
+    "was": {
+     "question": "Geographers have one word, karst, for every landscape of sinkholes, caves and rivers that vanish underground. The word began as the name of a single place, a stony limestone upland on the border of Slovenia and Italy, above the Adriatic Sea. One river there sinks into a great cave and flows on unseen for 34 km. Germans wrote the name of the upland in their own way, and English took the word from them. What do the Slovenes call the upland?",
+     "answer": "the Kras",
+     "choices": [
+      "the Kras",
+      "the Burren",
+      "the Causses",
+      "the Pohorje"
+     ],
+     "context": "The Italians call it the Carso. The German form of the name is Karst, and English borrowed that late in the 1800s. The river is the Reka, which goes underground at the Škocjan Caves, in one of the largest underground canyons known. The Pohorje is another upland of Slovenia, but it is not made of limestone. The Burren in Ireland and the Causses in France are limestone lands of the same kind as the Kras."
+    },
+    "why": "dictionaries give 1902 or 1900-05"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say where the upland is (on the border of Slovenia and Italy, above the Adriatic) or give the word it lent, karst; a reader who does not know where the bora blows cannot rule out the Causses or the Burren."
+  },
+  "check": {
+   "of": "662e724b4c91",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karst",
+    "https://www.merriam-webster.com/dictionary/karst",
+    "https://www.dictionary.com/browse/karsts",
+    "https://en.wikipedia.org/wiki/%C5%A0kocjan_Caves"
+   ],
+   "note": "The new wording on the German form is right. The dictionaries differ on when English took the word: Wikipedia says the late 1800s, Merriam-Webster 1902, Dictionary.com 1900 to 1905. 'Around 1900' holds for all of them. The card gives no date.",
    "fix": [
     [
-     "about 20 km wide at its inner end, where the river begins.",
-     "about 20 km wide at its inner end, where the river flows in.",
-     "a river ends there"
+     "and English borrowed that late in the 1800s.",
+     "and English borrowed that around 1900.",
+     "dictionaries give 1902 or 1900-05"
     ]
    ]
   }

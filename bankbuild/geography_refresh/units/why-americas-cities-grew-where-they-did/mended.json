@@ -91,54 +91,6 @@
    ]
   }
  },
- "0bd39e8185": {
-  "first": {
-   "question": "Las Vegas, known the world over for the casino hotels of the Las Vegas Strip, grew from a town that a railroad founded in 1905 in the Mojave Desert, as a stop to water and service its steam engines. Where did the railroad's water come from?",
-   "answer": "Springs rising in the valley",
-   "choices": [
-    "Springs rising in the valley",
-    "Water hauled in by tank car",
-    "A canal from the Colorado River",
-    "Water piped from Lake Mead"
-   ],
-   "context": "Springs rising in the valley fed the grassy meadows that gave Las Vegas its Spanish name, 'the meadows'; Native Americans drew water there at least 5,000 years before a Mexican scout reached the valley in 1829. From 1905 the springs watered the railroad and the new town, until pumping lowered the water and they stopped flowing in 1962. Lake Mead, on the Colorado, began to fill only in 1935, though today the valley takes most of its water from it."
-  },
-  "first_hash": "2fa8ab68bf",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "2fa8ab68bf",
-    "was": {
-     "question": "Las Vegas, known the world over for the casino hotels of the Las Vegas Strip, grew from a town that a railroad founded in 1905 in the Mojave Desert, as a stop to water and service its steam engines. Where did the railroad's water come from?",
-     "answer": "Springs rising in the valley",
-     "choices": [
-      "Springs rising in the valley",
-      "Water hauled in by tank car",
-      "A canal from the Colorado River",
-      "Water piped from Lake Mead"
-     ],
-     "context": "Springs rising in the valley fed the grassy meadows that gave Las Vegas its Spanish name, 'the meadows'; Native Americans drew water there at least 5,000 years before a Mexican scout reached the valley in 1829. From 1905 the springs watered the railroad and the new town, until pumping lowered the water and they stopped flowing in 1962. Lake Mead, on the Colorado, began to fill only in 1935, though today the valley takes most of its water from it."
-    },
-    "why": "Nothing in the stem hinted at water in the ground, and a canal from the Colorado fitted as well. The stem now gives the meadows and their name, the scant rain and the distance of the river, so that only springs are left; the dead canal and tank-car choices gave way to rain and floods."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing in the stem hints at water in the ground, and a canal from the Colorado fits as well. Add the clue: 'Spanish-speaking traders had named the spot Las Vegas, the meadows, for the green grass that grew there in the middle of the desert.'"
-  },
-  "check": {
-   "of": "24ffeef6a069",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "Measured in a straight line, the old river lay about 22 to 25 miles from the railroad town, so 'more than 20 miles' stands.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Las_Vegas_Springs",
-    "https://en.wikipedia.org/wiki/History_of_Las_Vegas",
-    "https://grokipedia.com/page/Las_Vegas"
-   ]
-  }
- },
  "4067b17702": {
   "first": {
    "question": "Atlanta, whose airport has long been one of the busiest in the world, began in the late 1830s round a spot in the Georgia Piedmont marked by a surveyor's stake. What did the stake mark?",
@@ -191,21 +143,13 @@
    "needs": "The stem never says what was being surveyed, so a courthouse or a gold camp fits as well, and the airport is no help. Say that no river big enough for boats runs there, that Georgia was then planning how to carry its cotton between the coast and the Tennessee River, and that the place was first called Terminus; or ask why a city grew at a spot with no river and no harbour."
   },
   "check": {
-   "of": "037e766a83e5",
-   "round": "k1",
+   "of": "3092ab376382",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The first houses (1839) were called Thrasherville; Terminus was the name of the settlement by 1842. The capital's move in 1868 is confirmed by both sources.",
    "sources": [
-    "https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/atlanta/",
-    "https://en.wikipedia.org/wiki/History_of_Atlanta"
-   ],
-   "fix": [
-    [
-     "and the first few houses were named Terminus,",
-     "and the settlement that grew up near it was named Terminus,",
-     "first houses were called Thrasherville"
-    ]
+    "https://en.wikipedia.org/wiki/History_of_Atlanta",
+    "https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/atlanta/"
    ]
   }
  },
@@ -261,28 +205,76 @@
    "needs": "Say that it was an American port on Puget Sound, the nearest big US harbor to Alaska, whose merchants advertised it across the country as the gateway to the gold; as told, the word Canada points to Vancouver and San Francisco fits too. Say also that the Klondike is in north-west Canada."
   },
   "check": {
-   "of": "869500b7697f",
+   "of": "121ce8338605",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://npshistory.com/publications/klse/hrs/chap2.htm"
+   ]
+  }
+ },
+ "0bd39e8185": {
+  "first": {
+   "question": "Las Vegas, known the world over for the casino hotels of the Las Vegas Strip, grew from a town that a railroad founded in 1905 in the Mojave Desert, as a stop to water and service its steam engines. Where did the railroad's water come from?",
+   "answer": "Springs rising in the valley",
+   "choices": [
+    "Springs rising in the valley",
+    "Water hauled in by tank car",
+    "A canal from the Colorado River",
+    "Water piped from Lake Mead"
+   ],
+   "context": "Springs rising in the valley fed the grassy meadows that gave Las Vegas its Spanish name, 'the meadows'; Native Americans drew water there at least 5,000 years before a Mexican scout reached the valley in 1829. From 1905 the springs watered the railroad and the new town, until pumping lowered the water and they stopped flowing in 1962. Lake Mead, on the Colorado, began to fill only in 1935, though today the valley takes most of its water from it."
+  },
+  "first_hash": "2fa8ab68bf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2fa8ab68bf",
+    "was": {
+     "question": "Las Vegas, known the world over for the casino hotels of the Las Vegas Strip, grew from a town that a railroad founded in 1905 in the Mojave Desert, as a stop to water and service its steam engines. Where did the railroad's water come from?",
+     "answer": "Springs rising in the valley",
+     "choices": [
+      "Springs rising in the valley",
+      "Water hauled in by tank car",
+      "A canal from the Colorado River",
+      "Water piped from Lake Mead"
+     ],
+     "context": "Springs rising in the valley fed the grassy meadows that gave Las Vegas its Spanish name, 'the meadows'; Native Americans drew water there at least 5,000 years before a Mexican scout reached the valley in 1829. From 1905 the springs watered the railroad and the new town, until pumping lowered the water and they stopped flowing in 1962. Lake Mead, on the Colorado, began to fill only in 1935, though today the valley takes most of its water from it."
+    },
+    "why": "Nothing in the stem hinted at water in the ground, and a canal from the Colorado fitted as well. The stem now gives the meadows and their name, the scant rain and the distance of the river, so that only springs are left; the dead canal and tank-car choices gave way to rain and floods."
+   },
+   {
+    "round": "p3",
+    "from": "0bd39e8185",
+    "was": {
+     "question": "Las Vegas lies in the Mojave Desert, where only about four inches of rain fall in a year. Yet traders from New Mexico who crossed the desert in 1829 found green grass growing in the valley there, and the place was named Las Vegas, Spanish for \"the meadows.\" In 1905 a railroad founded a town on the spot, because its steam engines had to stop for water and the valley had plenty. The Colorado River ran more than 20 miles away, and nobody had yet built a dam or a canal to bring its water in. Where did the valley's water come from?",
+     "answer": "Springs rising in the valley",
+     "choices": [
+      "Springs rising in the valley",
+      "Summer rain pooling in the valley",
+      "Lake Mead, behind Hoover Dam",
+      "Floods spilling from the Colorado"
+     ],
+     "context": "Water that had sunk into the ground rose again in the valley as springs, and it kept the meadows green in the middle of the desert. Native Americans were drawing water there at least 5,000 years ago. The springs supplied the railroad and the new town from 1905, until so much was pumped that they stopped flowing in 1962. Lake Mead began to fill only in 1935, though today the valley takes most of its water from it."
+    },
+    "why": "where the springs got their water"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem hints at water in the ground, and a canal from the Colorado fits as well. Add the clue: 'Spanish-speaking traders had named the spot Las Vegas, the meadows, for the green grass that grew there in the middle of the desert.'"
+  },
+  "check": {
+   "of": "24ffeef6a069",
    "round": "k1",
    "verdict": "pass",
    "why": "",
-   "note": "'Nearer than the other big American ports' holds against Tacoma as well: to Skagway in a straight line Seattle has about 970 miles, Tacoma 990, Portland 1,100, San Francisco 1,600. The rush did not begin at Seattle alone: the Excelsior had brought miners and gold to San Francisco on July 14 or 15, two or three days before the Portland. The card fix adds one word (749); its sentence is not one that `teaches` quotes.",
+   "note": "Measured in a straight line, the old river lay about 22 to 25 miles from the railroad town, so 'more than 20 miles' stands.",
    "sources": [
-    "https://npshistory.com/publications/klse/hrs/chap2.htm",
-    "https://en.wikipedia.org/wiki/Klondike_Gold_Rush",
-    "https://explorenorth.com/klondike/klondike_treasure_ships.html",
-    "https://historylink.org/file/687"
-   ],
-   "fix": [
-    [
-     "The rush began in July 1897, when the steamer Portland docked at Seattle with miners and their gold.",
-     "The rush began in July 1897, when two steamers brought miners home with their gold, one to San Francisco and, a few days later, the Portland to Seattle.",
-     "San Francisco's ship came first"
-    ],
-    [
-     "card: In July 1897 a steamer docked at Seattle with miners and gold",
-     "In July 1897 steamers reached San Francisco and Seattle with miners and gold",
-     "San Francisco's ship came first"
-    ]
+    "https://en.wikipedia.org/wiki/Las_Vegas_Springs",
+    "https://en.wikipedia.org/wiki/History_of_Las_Vegas",
+    "https://grokipedia.com/page/Las_Vegas"
    ]
   }
  }

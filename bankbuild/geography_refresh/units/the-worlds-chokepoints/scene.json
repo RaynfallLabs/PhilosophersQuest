@@ -41,27 +41,6 @@
   "needs": "",
   "batch": "s2_b05"
  },
- "e9a67ac6b9": {
-  "retell": "All Gulf oil leaves by one narrow strait; the Saudis, whose oil is by the Gulf, piped it right across the country to a Red Sea port.",
-  "guessed": [
-   "that the strait could be closed by a war or by Iran (not said, though 'only one way out' points to it)"
-  ],
-  "could_be": [
-   "to ship oil without passing Hormuz",
-   "to get oil nearer to Europe and Suez",
-   "to feed refineries in the west"
-  ],
-  "fits": {
-   "To bring the oil nearer to buyers in India": "no, because the Red Sea is farther from India than the Gulf is",
-   "To send oil out even if the strait were shut": "could be, the strait is the only other way out",
-   "To draw oil from new fields by the Red Sea": "no, because the fields are in the east and the pipe runs west to a port",
-   "To load tankers too big to pass the strait": "no, because the stem says the strait takes the largest tankers"
-  },
-  "left_asking": "Who might shut the strait? Iran stands on it in the stem, so it does not trouble me",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b01"
- },
  "0a7ac1a5f3": {
   "retell": "A 1936 treaty governs the Turkish straits by Istanbul, the only way by ship from the Mediterranean to another sea, and limits outsiders' warships in that sea.",
   "guessed": [
@@ -80,5 +59,66 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "ac3b61857f": {
+  "retell": "A sandbank off Kent beside a busy strait has wrecked over 2,000 ships; at low tide parts dry out enough for cricket; it has been on charts since 1583.",
+  "guessed": [
+   "What happens at high tide: that the sea covers it and it cannot be seen; the 'at low tide' points there"
+  ],
+  "could_be": [
+   "at high tide it lies hidden just under the water",
+   "the sands shift so the charts go out of date",
+   "strong currents and fog in the strait"
+  ],
+  "fits": {
+   "Few captains ever knew that it was there": "no, because it has been on charts since 1583",
+   "It blocks the whole width of the strait": "no, because it lies beside a busy strait that ships use",
+   "Its sharp rocks never show above the sea": "no, because it is a bank of sand and parts come out dry",
+   "The sea hides it for most of the time": "could be; it shows only at low tide"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "b14e3bf951": {
+  "retell": "The strait into the Red Sea has an Arabic name explained by shipwrecks or by an earthquake that drowned many; bab means gate. What does the whole name mean?",
+  "guessed": [
+   "Nothing; grief is common to both tales"
+  ],
+  "could_be": [
+   "the Gate of Tears",
+   "the Gate of Grief",
+   "the Gate of Death"
+  ],
+  "fits": {
+   "the Gate of Grief": "could be; wrecks and drownings both bring grief",
+   "the Gate of Winds": "no, because the earthquake tale would not explain it",
+   "the Gate of Pearls": "no, because neither tale speaks of pearls",
+   "the Gate of Earthquakes": "no, because the shipwreck tale would not explain it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "aa65ae52de": {
+  "retell": "Napoleon's engineers thought that the Red Sea was higher and that a canal would need locks; later survey found the seas level and the land is flat. How many locks has the Suez Canal?",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "none"
+  ],
+  "fits": {
+   "None": "could be; the seas are level and the land is flat",
+   "Four": "no, because locks are for a difference in level and there is none",
+   "Six": "no, because locks are for a difference in level and there is none",
+   "Two": "no, because locks are for a difference in level and there is none"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

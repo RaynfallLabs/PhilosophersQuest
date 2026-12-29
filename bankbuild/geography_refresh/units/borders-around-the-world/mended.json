@@ -1,51 +1,4 @@
 {
- "581d477f9d": {
-  "first": {
-   "question": "A bronze statue 7 m tall stands right on the border between Argentina and Chile, about 3,800 m up, at the top of the old road over the Andes between Mendoza and Santiago. It was unveiled in 1904 to celebrate a peaceful end to a long quarrel over where the border ran, and its plaque says these mountains will crumble to dust before the two peoples break that peace. Which monument is it?",
-   "answer": "the Christ of the Andes",
-   "choices": [
-    "the Christ of the Andes",
-    "the Cristo de la Concordia",
-    "the Virgin of San Cristóbal Hill",
-    "the Monument to the Army of the Andes"
-   ],
-   "context": "The Christ of the Andes marks a border that a treaty of 1881 set along the highest crests that divide the waters, so that rain falling on one side flows west and on the other east; where the peaks and the divide parted in Patagonia, Britain's king settled most of that line in 1902. The Monument to the Army of the Andes crowns a hill in Mendoza, the Virgin of San Cristóbal Hill looks over Santiago, and the Cristo de la Concordia over Cochabamba in Bolivia."
-  },
-  "first_hash": "9fd6ddb182",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "9fd6ddb182",
-    "was": {
-     "question": "A bronze statue 7 m tall stands right on the border between Argentina and Chile, about 3,800 m up, at the top of the old road over the Andes between Mendoza and Santiago. It was unveiled in 1904 to celebrate a peaceful end to a long quarrel over where the border ran, and its plaque says these mountains will crumble to dust before the two peoples break that peace. Which monument is it?",
-     "answer": "the Christ of the Andes",
-     "choices": [
-      "the Christ of the Andes",
-      "the Cristo de la Concordia",
-      "the Virgin of San Cristóbal Hill",
-      "the Monument to the Army of the Andes"
-     ],
-     "context": "The Christ of the Andes marks a border that a treaty of 1881 set along the highest crests that divide the waters, so that rain falling on one side flows west and on the other east; where the peaks and the divide parted in Patagonia, Britain's king settled most of that line in 1902. The Monument to the Army of the Andes crowns a hill in Mendoza, the Virgin of San Cristóbal Hill looks over Santiago, and the Cristo de la Concordia over Cochabamba in Bolivia."
-    },
-    "why": "The stem never said whom the statue shows, and Bolivia's Christ of Concord suited a peace just as well. The statue is now told, and the question asks what the quarrel was about on the ground: how the peaks and the parting of the waters could be two lines. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say whom the statue shows and that it was cast from old cannon, and take the Bolivian Cristo out of the choices; a statue put up for peace fits 'Christ of Concord' at least as well as 'Christ of the Andes'."
-  },
-  "check": {
-   "of": "c1c532d373ae",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes",
-    "https://en.wikipedia.org/wiki/1902_Arbitral_award_of_the_Andes_between_Argentina_and_Chile",
-    "https://en.wikipedia.org/wiki/Futaleuf%C3%BA_River"
-   ]
-  }
- },
  "d40727d780": {
   "first": {
    "question": "In the village of Baarle, 22 scraps of Belgium lie scattered inside the Netherlands, and some of them hold scraps of the Netherlands in turn. Marks on the pavement trace the border as it winds through streets, shops and even bedrooms, so two people can share a bed yet sleep in different countries. When the line cuts through a house, which country gives the house its address?",
@@ -135,6 +88,69 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Pheasant_Island",
     "https://www.euronews.com/2024/07/30/spanish-or-french-pheasant-island-is-about-to-swap-nationalities-again"
+   ]
+  }
+ },
+ "581d477f9d": {
+  "first": {
+   "question": "A bronze statue 7 m tall stands right on the border between Argentina and Chile, about 3,800 m up, at the top of the old road over the Andes between Mendoza and Santiago. It was unveiled in 1904 to celebrate a peaceful end to a long quarrel over where the border ran, and its plaque says these mountains will crumble to dust before the two peoples break that peace. Which monument is it?",
+   "answer": "the Christ of the Andes",
+   "choices": [
+    "the Christ of the Andes",
+    "the Cristo de la Concordia",
+    "the Virgin of San Cristóbal Hill",
+    "the Monument to the Army of the Andes"
+   ],
+   "context": "The Christ of the Andes marks a border that a treaty of 1881 set along the highest crests that divide the waters, so that rain falling on one side flows west and on the other east; where the peaks and the divide parted in Patagonia, Britain's king settled most of that line in 1902. The Monument to the Army of the Andes crowns a hill in Mendoza, the Virgin of San Cristóbal Hill looks over Santiago, and the Cristo de la Concordia over Cochabamba in Bolivia."
+  },
+  "first_hash": "9fd6ddb182",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9fd6ddb182",
+    "was": {
+     "question": "A bronze statue 7 m tall stands right on the border between Argentina and Chile, about 3,800 m up, at the top of the old road over the Andes between Mendoza and Santiago. It was unveiled in 1904 to celebrate a peaceful end to a long quarrel over where the border ran, and its plaque says these mountains will crumble to dust before the two peoples break that peace. Which monument is it?",
+     "answer": "the Christ of the Andes",
+     "choices": [
+      "the Christ of the Andes",
+      "the Cristo de la Concordia",
+      "the Virgin of San Cristóbal Hill",
+      "the Monument to the Army of the Andes"
+     ],
+     "context": "The Christ of the Andes marks a border that a treaty of 1881 set along the highest crests that divide the waters, so that rain falling on one side flows west and on the other east; where the peaks and the divide parted in Patagonia, Britain's king settled most of that line in 1902. The Monument to the Army of the Andes crowns a hill in Mendoza, the Virgin of San Cristóbal Hill looks over Santiago, and the Cristo de la Concordia over Cochabamba in Bolivia."
+    },
+    "why": "The stem never said whom the statue shows, and Bolivia's Christ of Concord suited a peace just as well. The statue is now told, and the question asks what the quarrel was about on the ground: how the peaks and the parting of the waters could be two lines. KEY CHANGED."
+   },
+   {
+    "round": "p3",
+    "from": "581d477f9d",
+    "was": {
+     "question": "A bronze statue of Christ with a cross stands high in the Andes, right on the border of Argentina and Chile. It was unveiled in 1904, after the two countries had settled a long quarrel over the border without a war. Their treaty of 1881 said that the border followed the highest peaks that divide the waters, where rain on one side runs to the Pacific and rain on the other to the Atlantic. In much of Patagonia, in the far south, that gave two lines and not one, for the waters divided well to the east of the highest peaks. Chile wanted the eastern line, and Argentina wanted the peaks. How could the waters divide so far from the highest peaks?",
+     "answer": "Some rivers began beyond the peaks and cut through them",
+     "choices": [
+      "Some rivers began beyond the peaks and cut through them",
+      "Some rivers froze in winter and ran again in the spring",
+      "Some peaks were volcanoes that had grown since the treaty",
+      "Some peaks had never been climbed or measured by anyone"
+     ],
+     "context": "In Patagonia several rivers, the Futaleufú and the Puelo among them, begin on the Argentine side and run west through gaps in the mountains to the Pacific. There the highest peaks do not divide the waters at all. In 1902 King Edward VII of Britain, acting as judge between the two countries, set a line that kept to neither claim. The statue, often called the Christ of the Andes, stands about 3,800 m up on the old road between Mendoza and Santiago. Words on it say that these mountains will crumble to dust before the two peoples break their peace."
+    },
+    "why": "'beyond' names no side"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say whom the statue shows and that it was cast from old cannon, and take the Bolivian Cristo out of the choices; a statue put up for peace fits 'Christ of Concord' at least as well as 'Christ of the Andes'."
+  },
+  "check": {
+   "of": "c1c532d373ae",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes",
+    "https://en.wikipedia.org/wiki/1902_Arbitral_award_of_the_Andes_between_Argentina_and_Chile",
+    "https://en.wikipedia.org/wiki/Futaleuf%C3%BA_River"
    ]
   }
  }

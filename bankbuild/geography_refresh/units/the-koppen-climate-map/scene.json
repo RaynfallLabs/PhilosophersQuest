@@ -97,5 +97,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "f9edba905a": {
+  "retell": "Köppen sorted climates into five groups; the taiga has long, very cold winters and short, mild summers in which tall trees grow. Which of the five?",
+  "guessed": [
+   "That the line between polar and continental is whether trees can grow; the stem hints at it with 'mild enough for tall trees'"
+  ],
+  "could_be": [
+   "continental"
+  ],
+  "fits": {
+   "the temperate group": "no, because its winters are mild and these are far below freezing",
+   "the dry group": "no, because a vast forest grows there",
+   "the continental group": "could be; hard winters and a summer warm enough for trees",
+   "the polar group": "no, because it is too cold there for tall trees"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "2d88f5f31c": {
+  "retell": "Köppen, first a botanist, wanted to map climates when there were few weather records; he used something on the land that shows the weather year after year.",
+  "guessed": [
+   "Nothing; botanist points to plants"
+  ],
+  "could_be": [
+   "the borders between kinds of plant life"
+  ],
+  "fits": {
+   "The paths of the prevailing winds": "no, because winds do not show on the land and he had few records",
+   "The lines of latitude on the globe": "no, because they are drawn, not a sign on the land",
+   "The rise of the land into mountains": "no, because height does not tell the rain and warmth year after year",
+   "The changes in natural plant cover": "could be; he was a botanist and plants show the weather"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "384b8500b6": {
+  "retell": "Mohe in China's far north gets very cold, dry air from Siberia in winter and damp air from the Pacific in the warm part of the year. How are its rain and snow spread?",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "most falls in summer, and winter is nearly dry"
+  ],
+  "fits": {
+   "Hardly at all, in any season of the year": "no, because damp air comes from the Pacific in the warm part and forests grow",
+   "Mostly in summer, with little in winter": "could be; damp wind when warm, dry air when cold",
+   "Mostly in winter, with little in summer": "no, because the winter air is too cold to hold moisture",
+   "Evenly, through every season of the year": "no, because the winds turn from dry to damp"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

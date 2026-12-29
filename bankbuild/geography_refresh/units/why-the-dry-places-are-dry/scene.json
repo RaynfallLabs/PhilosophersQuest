@@ -80,5 +80,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b11"
+ },
+ "331d8c9724": {
+  "retell": "A cold current brings fog to a very dry Atlantic coast of southern Africa with wrecks in the dunes; a less dry land of red sand lies inland. Which desert is on the coast?",
+  "guessed": [
+   "That the inland land is the Kalahari, the rival; it is described but not named"
+  ],
+  "could_be": [
+   "the Namib"
+  ],
+  "fits": {
+   "the Namib": "could be; the Atlantic coast desert of southern Africa",
+   "the Sahara": "no, because it is in northern Africa",
+   "the Atacama": "no, because it is in South America",
+   "the Kalahari": "no, because it is the inland, less dry land of red sand"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "6ebc60df84": {
+  "retell": "The Patagonian Desert has a wall of mountains on the west and the sea on the east; strong winds blow from the west, yet little rain falls. Why?",
+  "guessed": [
+   "That the winds drop their rain on the mountains; that is the idea tested"
+  ],
+  "could_be": [
+   "the Andes take the rain out of the west winds (a rain shadow)"
+  ],
+  "fits": {
+   "The Andes, which catch the Atlantic's rain first": "no, because the wind comes from the west",
+   "The cold Humboldt Current off the Pacific shore": "no, because it lies beyond the mountains and dries the coast on the other side",
+   "The dry belt that runs along the Tropic of Capricorn": "no, because this is near the southern end of the continent",
+   "The Andes, which catch the Pacific's rain first": "could be; west winds, wall of mountains, then desert"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "0b1d41fba3": {
+  "retell": "Air rises and rains at the equator, spreads away, and sinks dry and warm a quarter to a third of the way to the poles; Arabia has seas round it yet is desert. Why?",
+  "guessed": [
+   "That Arabia lies in that belt of sinking air; the stem never says how far north it is, but the talk leads there"
+  ],
+  "could_be": [
+   "the dry air comes down over it"
+  ],
+  "fits": {
+   "It lies beside the cold Benguela Current": "no, because that is off southwest Africa and the seas round Arabia are warm",
+   "It lies along the Tropic of Cancer": "could be; the Tropic is about a quarter of the way to the pole, where the dry air sinks",
+   "It lies right along the equator": "no, because rain is heavy at the equator",
+   "It lies in the rain shadow of the Himalaya": "no, because the Himalaya is far to the east"
+  },
+  "left_asking": "none; the Tropic is about a quarter of the way to the pole, which a student should know",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

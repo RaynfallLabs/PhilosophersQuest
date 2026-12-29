@@ -143,20 +143,12 @@
    "needs": "Place it: 'in the Andes of South America, the highest mountain of Ecuador'. As told, all four choices are snowy volcanoes close to the equator."
   },
   "check": {
-   "of": "b7438dbf355d",
-   "round": "k1",
+   "of": "b09ae04d6272",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "True as written. Everest stands half a world away in Asia, so 'far to the north' of Ecuador can mislead; what matters is its distance from the equator.",
    "sources": [
     "https://oceanservice.noaa.gov/facts/highestpoint.html"
-   ],
-   "fix": [
-    [
-     "far to the north in the Himalaya of Asia",
-     "in the Himalaya of Asia, far north of the equator",
-     "direction measured from the equator"
-    ]
    ]
   }
  },
@@ -212,21 +204,13 @@
    "needs": "Say that hardly any trees grow at that height but that tall, buoyant reeds crowd the lake's shallows, and that the Uros could move their homes away from enemies. Nothing in the stem now sets the answer apart from stilts or houseboats."
   },
   "check": {
-   "of": "46f0f9089d73",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The count in the context is old and does not add up. In October 2025 Peru's statistics institute (INEI) said that its census takers would visit more than 90 floating islands, and that by the last census more than 2,000 people live on them, against '1,200 on some 60' from 2011. No source gives a number for the Uros on land in Peru, so 'many more live on land' is not shown. The stem and the key are right.",
+   "of": "f7cc14e73137",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://andina.pe/agencia/noticia-censos-nacionales-2025-inei-inicia-jornada-las-islas-flotantes-los-uros-puno-1047523.aspx",
-    "https://www.gob.pe/en/institucion/inei/noticias/1260071-inei-inicia-los-censos-nacionales-2025-en-las-islas-flotantes-de-los-uros-en-puno",
-    "https://en.wikipedia.org/wiki/Uros"
-   ],
-   "fix": [
-    [
-     "By a count made in 2011 about 1,200 Uros lived on some 60 of these islands, near the port of Puno in Peru; many more live on land.",
-     "In 2025 Peru's census takers set out by boat to visit more than 90 of these islands, near the port of Puno. The census before that had found more than 2,000 people living there. Other Uros live on land.",
-     "2011 count is out of date"
-    ]
+    "https://www.gob.pe/en/institucion/inei/noticias/1260071-inei-inicia-los-censos-nacionales-2025-en-las-islas-flotantes-de-los-uros-en-puno"
    ]
   }
  }

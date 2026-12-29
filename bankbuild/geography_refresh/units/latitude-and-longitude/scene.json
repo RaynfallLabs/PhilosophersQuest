@@ -129,5 +129,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b15"
+ },
+ "990641a5e4": {
+  "retell": "Latitude goes from 0 at the equator to 90 at the poles; Quebec City is 5,200 km north of it and Ushuaia 6,100 km south. Which is higher, and why?",
+  "guessed": [
+   "That 'higher' means the bigger number, north or south; the stem's rule says so"
+  ],
+  "could_be": [
+   "Ushuaia, because it is farther from the equator"
+  ],
+  "fits": {
+   "Ushuaia's, as it lies south of the equator": "no, because the side does not matter, only how far",
+   "Quebec City's, as it lies north of the equator": "no, because the side does not matter, only how far",
+   "Ushuaia's, as it lies farther from the equator": "could be; 6,100 km against 5,200 km",
+   "Neither, as they lie on opposite sides of the equator": "no, because the count goes up toward each pole alike"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "d91697e6cf": {
+  "retell": "Iceland lies in the Atlantic beyond Scotland toward Greenland, just below the Arctic Circle; the prime meridian runs through London. Where is it by the great lines?",
+  "guessed": [
+   "Which lines are meant: the equator, the prime meridian and the Arctic Circle"
+  ],
+  "could_be": [
+   "in the Northern and Western Hemispheres",
+   "north of the equator and west of the prime meridian"
+  ],
+  "fits": {
+   "North of the Arctic Circle, east of the prime meridian": "no, because the mainland is just south of the circle and Iceland is west",
+   "North of the Arctic Circle, west of the prime meridian": "no, because the mainland is just south of the circle",
+   "North of the equator, west of the prime meridian": "could be; beyond Scotland toward Greenland",
+   "North of the equator, east of the prime meridian": "no, because it is west of London"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

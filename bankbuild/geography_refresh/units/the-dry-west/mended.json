@@ -51,28 +51,12 @@
    "needs": "Say that the Great Basin lies high, that its winters are long and cold, and that its storms blow in from the Pacific mostly in winter; as told, summer thunderstorms or winter rain fit a desert just as well."
   },
   "check": {
-   "of": "22b0d14d22fc",
-   "round": "k1",
+   "of": "a07d81ca793d",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The park's own page (older normals) has March wettest and June and July tied with January and September for driest. The 1991-2020 normals for the same station, as Wikipedia gives them, have April wettest, November driest, and June wetter than either November or December. What holds in every table is that June, July and August each bring less than April. The card has the same words, outside the sentence that `teaches` quotes.",
    "sources": [
-    "https://ebsco.com/research-starters/environmental-sciences/great-basin-desert",
-    "https://www.nps.gov/grba/planyourvisit/weather.htm",
-    "https://en.wikipedia.org/wiki/Great_Basin_National_Park",
-    "https://climate-charts.com/USA-Stations/NV/USC00263340.html"
-   ],
-   "fix": [
-    [
-     "June and July are among the driest months and March is the wettest.",
-     "no summer month brings as much rain and snow as April does.",
-     "newer normals moved the months"
-    ],
-    [
-     "card: June and July are among the driest months.",
-     "no summer month brings as much as April.",
-     "same; not in `teaches`"
-    ]
+    "https://en.wikipedia.org/wiki/Great_Basin_National_Park"
    ]
   }
  },
@@ -128,22 +112,12 @@
    "needs": "Say that dams and canals send its water to farms and to cities such as Los Angeles, Phoenix and Las Vegas along the way; the stem speaks only of a river that runs to its delta, and each of the four endings suits that."
   },
   "check": {
-   "of": "4ee067f45334",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The context says that canals lead the Colorado's water to Las Vegas. No canal does: the city draws it from Lake Mead through intakes under the lake, pumps and pipelines. (Los Angeles and Phoenix do get theirs by canal and aqueduct.) The stem, the choices and the key are right.",
+   "of": "e8cd6a700e88",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.snwa.com/where-southern-nevada-gets-its-water/our-regional-water-system/index.html",
-    "https://www.lvvwd.com/water-system/how-water-gets-to-you/index.html",
-    "https://grokipedia.com/page/Colorado_River",
-    "https://en.wikipedia.org/wiki/Colorado_River_Delta"
-   ],
-   "fix": [
-    [
-     "and canals lead its water to fields",
-     "and canals and pipes lead its water to fields",
-     "Las Vegas has no canal"
-    ]
+    "https://www.lvvwd.com/water-system/how-water-gets-to-you/index.html"
    ]
   }
  }

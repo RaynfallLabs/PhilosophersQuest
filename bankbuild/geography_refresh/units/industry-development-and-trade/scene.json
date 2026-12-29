@@ -37,24 +37,61 @@
   "needs": "",
   "batch": "s2_b07"
  },
- "b0c712f7a6": {
-  "retell": "Shanghai's river docks and shore are too shallow for the biggest ships, so it built a deep port reached by a 32.5 km road bridge; the question is where that port stands.",
+ "a064743333": {
+  "retell": "South Korea makes chips, cars and ships, but few farm and only a quarter work in factories and building because robots do much; where do the rest work?",
   "guessed": [
-   "that the long bridge runs out over the sea and not along or across a bay"
+   "Nothing"
   ],
   "could_be": [
-   "on islands out at sea",
-   "on the far shore of a bay"
+   "in services: shops, offices, schools, hospitals, restaurants"
   ],
   "fits": {
-   "On a cluster of small islands at sea": "could be, deep water away from the mud and a very long bridge",
-   "On the north shore of the Yangtze's mouth": "no, because the river's mud fills the channels there",
-   "On a large island in the Yangtze's mouth": "no, because of the same mud, and the water is not deep there",
-   "On new land along the city's own shore": "no, because the sea near that shore is shallow and no 32.5 km bridge would be needed"
+   "In building new roads and apartment towers": "no, because building sites are counted in the one in four",
+   "In forests, on fishing boats and in rice fields": "no, because only one in twenty farms or fishes",
+   "In small workshops that make car parts": "no, because workshops are counted in the one in four",
+   "In shops, schools, hospitals and offices": "could be; it is what is left"
   },
-  "left_asking": "none; the depth, the mud and the long bridge all agree",
+  "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s3_b01"
+  "batch": "s3_b03"
+ },
+ "0b5c2068f5": {
+  "retell": "China's Belt and Road plan has an overland 'belt' and a 'road' that was announced in a coast city and touches Colombo, Mombasa and Athens.",
+  "guessed": [
+   "That those cities are ports; Colombo and Mombasa I would know from a map"
+  ],
+  "could_be": [
+   "by sea, from China through the Indian Ocean and the Red Sea to the Mediterranean"
+  ],
+  "fits": {
+   "By sea from China's coast to Mexico and Peru": "no, because Colombo, Mombasa and Athens are the other way",
+   "By rail from China to the cities of Europe": "no, because the belt is the overland half",
+   "By sea from China's coast to Africa and Europe": "could be; it touches Sri Lanka, Kenya and Greece by the coast",
+   "By highway across the steppes of Central Asia": "no, because the belt is the overland half"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "7c54a99377": {
+  "retell": "Europe's largest seaport, near the mouth of the Rhine on the North Sea, built new land out to sea called Maasvlakte 2.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Rotterdam"
+  ],
+  "fits": {
+   "Amsterdam": "no, because it is not at the Rhine's mouth and not the largest",
+   "Hamburg": "no, because it is on the Elbe",
+   "Rotterdam": "could be; Europe's largest port at the Rhine's mouth",
+   "Antwerp": "no, because it is on the Scheldt and second in size"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

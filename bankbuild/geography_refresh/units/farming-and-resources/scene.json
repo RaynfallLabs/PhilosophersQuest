@@ -112,25 +112,6 @@
   "needs": "",
   "batch": "s3_b01"
  },
- "178f46b729": {
-  "retell": "The biggest known store of rare-earth metals lies in herders' grassland by the Gobi northwest of Beijing, at a place with a name in the herders' language.",
-  "guessed": [
-   "that the herders are Mongols"
-  ],
-  "could_be": [
-   "Inner Mongolia"
-  ],
-  "fits": {
-   "Eastern Xinjiang": "no, because that is much farther west than 580 km from Beijing",
-   "Inner Mongolia": "could be, grassland by the Gobi with herders who are Mongols",
-   "Western Sichuan": "no, because it is far to the southwest",
-   "Northern Tibet": "no, because it is far to the southwest and very high"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b02"
- },
  "5c9933e330": {
   "retell": "Farmers clear and burn rainforest, get good harvests from the ash on poor soil, and move on after a few years of heavy rain and shrinking harvests.",
   "guessed": [
@@ -150,5 +131,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "9b92df49cb": {
+  "retell": "Wodaabe herders spend the dry season in the south by wells and rivers; in the rains the south has crops and tsetse flies, and the Sahara proper stays dry, so they must go somewhere between.",
+  "guessed": [
+   "That the rains bring grass and pools to the northern Sahel; the stem calls it a belt of dry grassland and says the summer is rainy"
+  ],
+  "could_be": [
+   "north, to the northern Sahel at the edge of the Sahara, where the rain has brought up grass"
+  ],
+  "fits": {
+   "North, to new grass near the desert's edge": "could be; crops and flies are south, and the summer rain wets the dry grassland",
+   "Deep into the Sahara, to its oases": "no, because the Sahara gets hardly any rain",
+   "South, to the wetter grass of the savanna": "no, because crops and tsetse flies are there in the rains",
+   "To the floodplains along the Niger River": "no, because the river valleys are full of crops then"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

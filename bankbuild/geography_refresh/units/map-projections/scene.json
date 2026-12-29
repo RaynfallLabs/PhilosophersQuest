@@ -105,21 +105,43 @@
   "needs": "",
   "batch": "s2_b14"
  },
- "c39567e77f": {
-  "retell": "On Mercator's map the meridians never meet, so lands are stretched more and more toward the pole, without limit; where would the pole itself be.",
-  "guessed": [],
+ "79a9815017": {
+  "retell": "Fuller drew the globe on twenty triangles and opened it flat; that needs slits that leave gaps, yet no continent is broken.",
+  "guessed": [
+   "Nothing"
+  ],
   "could_be": [
-   "nowhere: it would be endlessly far up, so it cannot be shown"
+   "he turned the globe so that the slits all fell in the oceans",
+   "he cut some of the triangles into smaller pieces"
   ],
   "fits": {
-   "As a small circle near the top edge": "no, because the lines never meet and the stretching has no limit",
-   "Nowhere: it is infinitely far up": "could be, the stretching grows without limit",
-   "At one point in the middle of the top": "no, because the lines never come together",
-   "As a line along the whole top edge": "no, because the map would have to end somewhere, and the stretching never does"
+   "He gave each continent its own triangle": "no, because Asia and Africa are each too big for one",
+   "He ran his cuts through the oceans": "could be; the gaps then break no land",
+   "He swelled the lands to fill the gaps": "no, because the sizes are close to true",
+   "He left out the lands that did not fit": "no, because all are there"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s3_b02"
+  "batch": "s3_b03"
+ },
+ "efb3c4ea27": {
+  "retell": "No flat map keeps both size and shape; some keep one, some the other; National Geographic took neither kind but chose Robinson's and then the Winkel tripel. What do these do?",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "bend both sizes and shapes a little so that neither is far wrong"
+  ],
+  "fits": {
+   "Keep sizes and shapes both true, with gaps": "no, because no flat map can, however cut",
+   "Keep the sizes true and let the shapes bend": "no, because they took neither kind",
+   "Keep the shapes true and let the sizes bend": "no, because they took neither kind",
+   "Bend sizes and shapes both, but neither badly": "could be; neither kind, and right as a whole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

@@ -51,21 +51,12 @@
    "needs": "The stem never says that the Yangtze is in China: 'A great dam across the Yangtze, China's longest river' is enough."
   },
   "check": {
-   "of": "93751d6ce0c2",
-   "round": "k1",
+   "of": "37b16a08d0ab",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "True. The context answers Wuhan and Nanjing but says nothing of Chengdu, the third wrong choice.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Liziba_station",
-    "https://en.wikipedia.org/wiki/Yangtze"
-   ],
-   "fix": [
-    [
-     "so the lake does not reach them.",
-     "so the lake does not reach them. Chengdu lies on a broad plain, well away from the Yangtze.",
-     "Chengdu was left unanswered"
-    ]
+    "https://en.wikipedia.org/wiki/Chengdu"
    ]
   }
  },
@@ -121,22 +112,13 @@
    "needs": "Say that wind-blown desert grains are too smooth and fine to pack firm in water, or that ships worked offshore day and night, spraying the island into place; without either, sand trucked from the desert is the likelier guess."
   },
   "check": {
-   "of": "c3c6c8813344",
-   "round": "k1",
+   "of": "b4a52ee1914f",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The key holds: a 2014 United Nations (UNEP) report says that most desert sand cannot be used for making new land, for the wind forms round grains that do not bind well, and a director of the works said that desert sand turns liquid in water. But the line about binding is the report's, not the engineers'. Other accounts add that desert sand is too fine, which no wrong choice says.",
    "sources": [
     "https://coastalcare.org/?p=16376",
-    "https://www.iflscience.com/the-palm-jumeirah-is-the-worlds-largest-archipelago-of-artificial-islands-72992",
-    "https://grokipedia.com/page/Palm_Jumeirah"
-   ],
-   "fix": [
-    [
-     "and engineers say that they do not bind well.",
-     "and a United Nations report says that they do not bind well.",
-     "the report said it, not engineers"
-    ]
+    "https://www.iflscience.com/the-palm-jumeirah-is-the-worlds-largest-archipelago-of-artificial-islands-72992"
    ]
   }
  }

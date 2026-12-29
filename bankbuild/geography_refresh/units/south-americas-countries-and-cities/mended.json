@@ -51,21 +51,12 @@
    "needs": "Say that a European country ruled it until 1975, with a lead to which: 'In 1667 its new rulers got it from the English in a trade that left New York in English hands.' As told, nothing points to any of the four, and the answer raises the real question."
   },
   "check": {
-   "of": "fcf4bb532707",
-   "round": "k1",
+   "of": "d37069fcfd82",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "True as written, but the third sentence is a heap of clauses in which 'it', 'which' and 'they' change sides, hard for a sixth grader. The same facts in three short sentences are offered (the English took New Netherland in September 1664, the Dutch took Suriname in February 1667, the peace came that July).",
    "sources": [
-    "https://grokipedia.com/page/Treaty_of_Breda_(1667)",
-    "https://en.wikipedia.org/wiki/Suriname"
-   ],
-   "fix": [
-    [
-     "When that country made peace with England in 1667, it kept Suriname, which it had just taken from the English, and the English kept the colony that became New York, which they had taken from it.",
-     "That country took Suriname from the English in 1667. Three years earlier the English had taken its colony in North America, the one that became New York. Then the two made peace, and each side kept what it had won.",
-     "one clear thing per sentence"
-    ]
+    "https://en.wikipedia.org/wiki/Treaty_of_Breda_(1667)"
    ]
   }
  }

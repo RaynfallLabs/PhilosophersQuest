@@ -96,21 +96,12 @@
    "needs": "All four are hills in Kansas and nothing points to the name, while the reason they were never plowed is left out. The one fact mends both: 'The thin soil is full of hard, sharp stone that broke the settlers' plows, so they left it to the cattle.'"
   },
   "check": {
-   "of": "43a8983ed91b",
-   "round": "k1",
+   "of": "46e4a83f8c06",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The Smoky Hills are three belts of three rocks: sandstone in the east, limestone in the middle, chalk in the west. 'A land of chalk' (kept from the old context) tells the western belt of the whole.",
    "sources": [
-    "https://www.nps.gov/articles/000/flint-hills-geology.htm",
     "https://en.wikipedia.org/wiki/Smoky_Hills"
-   ],
-   "fix": [
-    [
-     "The Smoky Hills are a land of chalk,",
-     "The Smoky Hills have sandstone, limestone and chalk,",
-     "chalk is one belt only"
-    ]
    ]
   }
  },
@@ -166,22 +157,12 @@
    "needs": "The buttes and acres do not bear on the question, while the fact that decides it is missing, so mixed-grass fits too. Say that the Rockies keep off the rain, so that this edge is the driest of the plains and its grass hardly reaches the ankle."
   },
   "check": {
-   "of": "7e0da81a6a29",
-   "round": "k1",
+   "of": "227597276427",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "12 to 15 inches is the average of the place (13 to 13.6 at the research station on its western edge; Wikipedia's 15 to 20 is too high for it), but single years there run from 4 inches to 23, so not 'in most years'.",
    "sources": [
-    "https://www.neonscience.org/field-sites/CPER",
-    "https://ltar.ars.usda.gov/wp-content/uploads/2021/08/CPER_Climate_Final_Edits_v3.pdf",
-    "https://en.wikipedia.org/wiki/Shortgrass_prairie"
-   ],
-   "fix": [
-    [
-     "rain and snow in most years.",
-     "rain and snow in an average year.",
-     "single years swing widely"
-    ]
+    "https://www.neonscience.org/field-sites/CPER"
    ]
   }
  }

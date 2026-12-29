@@ -98,21 +98,13 @@
    "needs": "'Which pattern did he find?' could ask for anything, and the stem gives no hint of what the counts showed; that most headed for London fits just as well. Say that in county after county most of the newcomers had been born in the county next door, and few at the far end of the country, and ask how far most migrants went."
   },
   "check": {
-   "of": "b04652be2a88",
-   "round": "k1",
+   "of": "f77f5c6d23f7",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The source (Corbett, 2003) says that most people born in other counties 'had generally come from bordering counties'. 'In county after county' says more than that: London, which drew people from every part of the land, was likely an exception. Ravenstein's own tables could not be read, so no share is given.",
    "sources": [
     "https://escholarship.org/content/qt3018p230/qt3018p230.pdf",
     "https://comparativepopulationstudies.de/index.php/CPoS/article/download/369/310"
-   ],
-   "fix": [
-    [
-     "In county after county, most of the people who had been born elsewhere had come from one of the counties on its borders.",
-     "As a rule, most of the people in a county who had been born elsewhere had come from one of the counties on its borders.",
-     "source says only 'generally'"
-    ]
    ]
   }
  },
@@ -168,21 +160,12 @@
    "needs": "The stem gives the count and nothing of how people live there, so women leaving to marry cannot be ruled out. Say that gas and oil made Qatar rich within a lifetime, and that it has raised towers, roads and stadiums while its own citizens number only a few hundred thousand."
   },
   "check": {
-   "of": "da0ba8077466",
-   "round": "k1",
+   "of": "44c85e3201bb",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "As the sentence now stands, 'who' makes the men from India, Bangladesh and Nepal hold the 95 in 100 jobs. It is the foreigners of every land together who hold them.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Demographics_of_Qatar",
-    "https://www.qna.org.qa/en/newsbulletins/2023-12/03/0044-MoI-Announces-Revised-Regulations-for-Family-Visit%2C-Residence-Visas"
-   ],
-   "fix": [
-    [
-     "Nepal and other lands, who hold nearly 95 in every 100 jobs.",
-     "Nepal and other lands. Foreigners hold nearly 95 in every 100 jobs.",
-     "'who' pointed at the wrong group"
-    ]
+    "https://m.statisticstimes.com/demographics/countries-by-sex-ratio.php"
    ]
   }
  }

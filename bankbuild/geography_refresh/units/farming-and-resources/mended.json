@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that in a rainforest most of the nutrients are held in the trees and not in the thin soil, and that the ash of the burned trees feeds the first crops. Without that a reader can believe that the ash is the poison."
+  },
+  "check": {
+   "of": "ef06e1998b07",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Shifting_cultivation",
+    "https://en.wikipedia.org/wiki/Leaching_(agriculture)"
+   ]
   }
  },
  "9b92df49cb": {
@@ -69,6 +79,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Place the Sahel and say what the rains do: 'the dry belt between the Sahara and the wetter savanna; its northern edge is bare for most of the year and turns green only in the summer rains, while the south then fills with planted fields and biting flies.' As told, 'South, to the wetter grass' is the sensible guess."
+  },
+  "check": {
+   "of": "6db06cfb68e4",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Wodaabe",
+    "https://en.wikipedia.org/wiki/Wodaabe",
+    "https://www.dandc.eu/en/article/conflicts-between-crop-farmers-and-migratory-herders-contribute-destabilisation-sahel"
+   ]
   }
  },
  "4fc5e0de57": {
@@ -105,9 +126,21 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Lake Maracaibo and the sea floor both fit the stem. Say that the old fields in the north-west, pumped for a century, hold mostly lighter oil, and that the thick oil lies in another part of the country."
+  },
+  "check": {
+   "of": "14131ec832ac",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.osti.gov/biblio/5939155",
+    "https://www.searchanddiscovery.com/documents/2006/06088houston_abs/abstracts/castellanos02.htm",
+    "https://en.wikipedia.org/wiki/Carabobo_Field",
+    "https://statranker.org/economy/resources-mining/oil-reserves-by-country-2026-proven-crude-oil-reserves-at-end-2025/"
+   ]
   }
  },
- "178f46b729": {
+ "cb809f1fa1": {
   "first": {
    "question": "Iron ore was found in 1927 more than 120 km north of the steel city of Baotou, at a deposit that proved to be the largest known store of rare-earth metals on Earth. These metals go into the strong magnets of wind turbines and electric cars. In which part of China does the deposit lie?",
    "answer": "Inner Mongolia",
@@ -136,11 +169,47 @@
      "context": "The deposit is Bayan Obo, 'rich ovoo', named for the stone cairns that serve as shrines in Mongolian folk religion; it holds more than 80 percent of China's rare-earth reserves, and its ore is processed in Baotou. China mined about 69 percent of the world's rare earths in 2025; Mountain Pass, in California, gave about 70 percent of the world's supply until the early 1980s and led the world's output into the late 1980s."
     },
     "why": "Baotou was not placed and nothing else pointed to any part of China. The stem now gives the grassland, the Gobi, the distance from Beijing and the herders' shrines; the wrong choices are now other herding lands, all far from Beijing, in place of Heilongjiang, which few students can place."
+   },
+   {
+    "round": "p3",
+    "from": "178f46b729",
+    "was": {
+     "question": "The largest known store of rare-earth metals on Earth lies under dry grassland not far from the Gobi Desert, about 580 km to the west and north of Beijing, China's capital. These metals go into the strong magnets of wind turbines and electric cars. The place is called Bayan Obo, a name in the language of the grassland's herders, who heap up stones into shrines that they call obo. Iron ore was found there in 1927, and the ore still goes south to the steel city of Baotou. Which part of China is it in?",
+     "answer": "Inner Mongolia",
+     "choices": [
+      "Inner Mongolia",
+      "Eastern Xinjiang",
+      "Northern Tibet",
+      "Western Sichuan"
+     ],
+     "context": "Bayan Obo means \"rich ovoo\" in the Mongolian language; ovoo is another spelling of the word for the stone cairns that serve as shrines in Mongolian folk religion. The country of Mongolia lies a little way to the north. Bayan Obo holds more than 80 percent of China's rare-earth reserves, and since 1957 the metals have been drawn from what is left when the ore is worked for iron. China mined about 69 percent of the world's rare earths in 2025. Herders graze their animals on the grasslands of Tibet and western Sichuan too, but Xinjiang and Tibet lie in the far west and Sichuan in the southwest, all of them more than twice as far from Beijing."
+    },
+    "why": "2026 Sichuan find may lower share; awkward"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Baotou is not placed and nothing else points to any part of China: no border, river, landscape or people. Say that the deposit lies on dry grassland not far from the border with the country of Mongolia, or that Baotou stands on the great northern bend of the Yellow River."
+  },
+  "check": {
+   "of": "07405224ccd7",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Bayan Obo is still the largest known deposit, and it lies 578 km from Beijing, west-northwest. In March 2026 China announced 9.67 million tons more of rare-earth oxides at Maoniuping, in western Sichuan, now called the second largest light rare-earth deposit in the world. The same reports still give Bayan Obo 83.7 percent of China's reserves, but do not say whether the new find is counted, so the share needs a hedge. The card's sentence, which `teaches` quotes, says 'over 80 percent' flat; it may stand on those reports.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bayan_Obo_Mining_District",
+    "https://grokipedia.com/page/Bayan_Obo_Mining_District",
+    "https://en.people.cn/n3/2026/0324/c90000-20439545.html",
+    "https://www.globaltimes.cn/page/202603/1357440.shtml"
+   ],
+   "fix": [
+    [
+     "Bayan Obo holds more than 80 percent of China's rare-earth reserves, and since 1957",
+     "By the count usually given, Bayan Obo holds more than 80 percent of China's rare-earth reserves, and since 1957",
+     "2026 Sichuan find may lower share"
+    ]
+   ]
   }
  }
 }

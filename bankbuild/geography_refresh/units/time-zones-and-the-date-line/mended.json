@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The one fact that decides is missing: in the 1990s Kiribati moved the International Date Line to run east of all its islands, so that the whole country keeps one day, while Hawaii stayed on the other side. Without it, an island due south of Honolulu shares its clock and its day, and 'Noon on Tuesday' is the sensible answer."
+  },
+  "check": {
+   "of": "6cdb5dce7bf5",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/International_Date_Line",
+    "https://en.wikipedia.org/wiki/Time_in_Kiribati"
+   ]
   }
  },
  "eaaba7f890": {
@@ -69,6 +79,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that India's clocks follow a line a little less than 4 degrees of longitude to the west of Nepal's, and that the Earth turns one degree in four minutes; then a 9th grader can work the quarter hour out. As told, a quarter and a half hour are both guesses."
+  },
+  "check": {
+   "of": "dc3894169a23",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+    "https://timeanddate.com/time/zone/nepal",
+    "https://en.wikipedia.org/wiki/UTC%2B05:45"
+   ]
   }
  },
  "13bc45d130": {
@@ -105,6 +126,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the distance that settles the number: 'Its capital, Urumqi, lies nearly 30 degrees of longitude west of Beijing, and the Earth turns 15 degrees an hour.' 'Far later' fits two, three or four hours."
+  },
+  "check": {
+   "of": "961c32c14796",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xinjiang_Time",
+    "https://en.wikipedia.org/wiki/Time_in_China"
+   ]
   }
  },
  "33018c4959": {
@@ -136,11 +167,46 @@
      "context": "The station keeps New Zealand time, summer daylight saving included, because its people and supplies fly in through McMurdo Station from Christchurch, on New Zealand's South Island: its clocks follow the planes, not any line of longitude."
     },
     "why": "KEY CHANGED. That the station is American pointed to US Eastern time, and nothing pointed to New Zealand: the odd fact is now told, and the question asks for its reason, with each wrong reason ruled out."
+   },
+   {
+    "round": "p3",
+    "from": "33018c4959",
+    "was": {
+     "question": "The Amundsen-Scott South Pole Station stands on stilts that can be jacked up as the snow piles higher around them. The United States built the first station at the pole in 1956 and has kept one there ever since. The sun rises and sets only once a year there, and every line of longitude meets at the pole, so neither the sun nor the map tells the crew what hour to keep. The station's clocks are set to New Zealand time, although the tip of South America reaches much nearer to the pole than New Zealand does. Some vegetables are grown indoors, but the rest of the food, the fuel and the crew themselves all have to be brought in. Why does the station keep New Zealand time?",
+     "answer": "People and goods reach it by way of New Zealand",
+     "choices": [
+      "People and goods reach it by way of New Zealand",
+      "New Zealand is the nearest country to the pole",
+      "Builders from New Zealand set up the first station",
+      "The sun rises there when it does in New Zealand"
+     ],
+     "context": "Planes on skis fly to the pole from McMurdo Station, the big American base on the coast of Antarctica, and McMurdo is supplied from Christchurch, on New Zealand's South Island. With one clock for all three places, nobody has to work out what hour it is at the other end of a flight. The pole even moves its clocks forward for New Zealand's summer. Regular flights stop in the dark months of winter, when about 40 to 50 people stay on alone."
+    },
+    "why": "heavy cargo comes by ship"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how people and food get there: every flight comes by way of McMurdo Station on the coast, which is itself supplied from the city of Christchurch. The stem says only that the United States runs the place, which points to US Eastern time, and the answer leaves the reader asking why."
+  },
+  "check": {
+   "of": "5288ed89b91f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "'McMurdo is supplied from Christchurch' is too sweeping: its heavy cargo comes each summer by ship from Port Hueneme, California (in some years by way of a New Zealand port), and its fuel by tanker. It is the planes that come from Christchurch. The key stands. The card says 'fly in', which is right.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+    "https://www.msc.usff.navy.mil/Press-Room/News-Stories/Article/4155190/msc-chartered-ship-mv-ocean-giant-arrives-in-port-hueneme-for-operation-deep-fr/",
+    "https://www.dvidshub.net/news/printable/555866"
+   ],
+   "fix": [
+    [
+     "and McMurdo is supplied from Christchurch, on New Zealand's South Island.",
+     "and the planes that serve McMurdo come from Christchurch, on New Zealand's South Island.",
+     "heavy cargo comes by ship"
+    ]
+   ]
   }
  }
 }

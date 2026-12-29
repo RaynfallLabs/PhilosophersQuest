@@ -112,5 +112,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "8bf8ad884d": {
+  "retell": "Rain falls in Angola from November to April; the Okavango carries it over 1,000 km to a nearly flat delta in dry Botswana, where the flood peaks June to August.",
+  "guessed": [
+   "Nothing; distance and flat land are given"
+  ],
+  "could_be": [
+   "the water takes months to travel down and spread across the flat delta"
+  ],
+  "fits": {
+   "The winter storms bring rain to the delta itself": "no, because winter is dry there",
+   "The water takes months to creep down from Angola": "could be; over 1,000 km and almost level land",
+   "The water rises from under the Kalahari's sands": "no, because nearly all of it comes from Angola",
+   "The snow on Angola's highlands melts in June": "no, because the highlands get rain, and June is winter there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "f95c8eea21": {
+  "retell": "In Wyoming the Divide splits into two branches that ring a low basin of sand dunes and meet again. Where does rain that falls inside go?",
+  "guessed": [
+   "That no stream gets out over the ring; the picture of a ring of high ground gives it"
+  ],
+  "could_be": [
+   "neither ocean: it stays there, and dries up or sinks into the ground"
+  ],
+  "fits": {
+   "In neither ocean: it dries up or soaks in": "could be; the Divide rings the basin and it is a desert",
+   "In the Atlantic, by way of the North Platte": "no, because the eastern branch stands in the way",
+   "In both oceans: it splits at the Divide": "no, because the basin is lower than the ring round it",
+   "In the Pacific, by way of the Green River": "no, because the western branch stands in the way"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

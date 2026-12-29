@@ -89,5 +89,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "91a58cf4a5": {
+  "retell": "Ranchers in eastern Kansas burn the pastures of stony hills that hold the last great tallgrass prairie; the hills are named for the hard stone that makes arrowheads and sparks.",
+  "guessed": [
+   "Nothing; the stone is flint"
+  ],
+  "could_be": [
+   "the Flint Hills"
+  ],
+  "fits": {
+   "the Flint Hills": "could be; flint makes arrowheads and sparks",
+   "the Red Hills": "no, because the name is not a stone",
+   "the Smoky Hills": "no, because the name comes from the stone, though the burning tempts",
+   "the Chautauqua Hills": "no, because the name is not a stone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "cf6711a20e": {
+  "retell": "The largest dune field in the United States covers a quarter of Nebraska, but grass holds the dunes and cattle graze them.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "the Sandhills"
+  ],
+  "fits": {
+   "the White Sands": "no, because it is in New Mexico",
+   "the Great Sand Dunes": "no, because it is in Colorado and bare",
+   "the Sand Hills": "could be; Nebraska's grassy dunes",
+   "the Indiana Dunes": "no, because it is in Indiana"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

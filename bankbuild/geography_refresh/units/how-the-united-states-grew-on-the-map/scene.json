@@ -133,5 +133,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "6cf32949f1": {
+  "retell": "The Republic of Texas claimed land up the Rio Grande to its source in Colorado, and then a strip due north through the rest of Colorado into the next state.",
+  "guessed": [
+   "Nothing; north of Colorado is Wyoming"
+  ],
+  "could_be": [
+   "Wyoming"
+  ],
+  "fits": {
+   "Nebraska": "no, because it lies northeast of Colorado's mountains, not due north of the source",
+   "Wyoming": "could be; due north of the Colorado mountains",
+   "Montana": "no, because it is beyond the next state",
+   "Utah": "no, because it is west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

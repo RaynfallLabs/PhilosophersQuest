@@ -51,22 +51,12 @@
    "needs": "The four choices are all cities of one country that the stem never names, and the stem says nothing of the city. Name the country (Burma, also called Myanmar) and give one fact about the city: its largest, a port near the sea in the south, and the capital until 2006."
   },
   "check": {
-   "of": "408b4f1e3517",
-   "round": "k1",
+   "of": "5963fd35471f",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "True. Mandalay was the capital until the British took it in November 1885, so 'until' says it better than 'before'.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Yangon",
-    "https://skuld.com/contentassets/693722e23ba94ade90aba171827850f5/ports-of-yangon.pdf",
     "https://en.wikipedia.org/wiki/Mandalay"
-   ],
-   "fix": [
-    [
-     "was the capital of its last kings, before 1885.",
-     "was the capital of its last kings, until 1885.",
-     "fell in November 1885"
-    ]
    ]
   }
  },

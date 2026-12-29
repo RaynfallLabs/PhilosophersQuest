@@ -79,26 +79,6 @@
   "needs": "",
   "batch": "s2_b09"
  },
- "16ee8ca869": {
-  "retell": "El Nino years bring heavy rain to the dry coast of far northwest Peru; in 1997-98 it made a huge lake in a very dry desert that begins just south of Paita.",
-  "guessed": [
-   "the name of a desert in northwest Peru, which I may never have been taught"
-  ],
-  "could_be": [
-   "the Sechura Desert",
-   "the Atacama, if I do not know that it begins far to the south"
-  ],
-  "fits": {
-   "the Sonoran Desert": "no, because it is in Mexico and the United States",
-   "the Patagonian Desert": "no, because it is in Argentina",
-   "the Sechura Desert": "could be, though the name is new to me",
-   "the Atacama Desert": "could be, unless I know that it lies far to the south, mostly in Chile; 'one of the driest deserts on Earth' is just what I was taught of it, and the stem never says the desert is wholly in Peru"
-  },
-  "left_asking": "Is that not the Atacama, the desert I was taught is one of the driest on Earth and runs up into Peru?",
-  "verdict": "thin",
-  "needs": "Say what shuts out the Atacama, for few students know the name Sechura: 'It lies wholly in Peru, more than a thousand kilometers north of the better-known desert on the coast of Chile.'",
-  "batch": "s3_b01"
- },
  "5942dc974f": {
   "retell": "The Ice Age land between Siberia and Alaska was colder than now yet stayed free of the great ice that buried Canada, and grass and big animals lived there.",
   "guessed": [
@@ -136,5 +116,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "4ebfbc249e": {
+  "retell": "In El Niño years the winds weaken, and warm water, cloud and rain move east toward Peru, away from Indonesia and eastern Australia. What do those lands get?",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "drought, with fires in the forests and peat"
+  ],
+  "fits": {
+   "More tropical cyclones": "no, because the warm water and the clouds have moved away",
+   "Drought and wildfires": "could be; the rain has moved east",
+   "Floods and landslides": "no, because that is for the east, where the rain went",
+   "An early, heavy monsoon": "no, because the rain has gone away from there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "4644009bc0": {
+  "retell": "Norse colonists had two settlements in Greenland; the larger, the Eastern, was searched for on the east coast but its ruins were on the west side near the southern tip, while the smaller was 500 km farther along the coast to the northwest.",
+  "guessed": [
+   "Nothing; the coast slants northwest, so the larger lay to the east of the smaller"
+  ],
+  "could_be": [
+   "because it lay east of the smaller colony"
+  ],
+  "fits": {
+   "It lay to the east of the other one": "could be; the smaller colony was farther along a coast that slants northwest",
+   "Its people came from the east of Iceland": "no, because they sailed from the west of Iceland",
+   "A mapmaker drew it on the wrong coast": "no, because the Norse named it themselves long before",
+   "It looked east over the sea to Iceland": "no, because it was on the west side"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

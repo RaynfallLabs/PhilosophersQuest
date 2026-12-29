@@ -1,50 +1,4 @@
 {
- "16ee8ca869": {
-  "first": {
-   "question": "Sailors of Paita, on Peru's north coast, named a warm current that came around Christmas El Niño, for the Christ Child. In the strong El Niño of 1997-98, heavy rain fell on one of the driest deserts on Earth, flooded rivers spread across it, and a lake filled a hollow in its sand that was for a time the second-largest lake in its country. Which desert was it?",
-   "answer": "the Sechura Desert",
-   "choices": [
-    "the Atacama Desert",
-    "the Sechura Desert",
-    "the Sonoran Desert",
-    "the Patagonian Desert"
-   ],
-   "context": "The Sechura Desert lines the coast of north-western Peru, where El Niño brings heavy rain to a land that is usually dry, and in 1997-98 its temporary lake was for a while the second-largest lake in Peru. The Atacama lies farther south, mostly in northern Chile, the Sonoran in Mexico and the United States, and the Patagonian Desert in Argentina."
-  },
-  "first_hash": "c1890c7923",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "c1890c7923",
-    "was": {
-     "question": "Sailors of Paita, on Peru's north coast, named a warm current that came around Christmas El Niño, for the Christ Child. In the strong El Niño of 1997-98, heavy rain fell on one of the driest deserts on Earth, flooded rivers spread across it, and a lake filled a hollow in its sand that was for a time the second-largest lake in its country. Which desert was it?",
-     "answer": "the Sechura Desert",
-     "choices": [
-      "the Atacama Desert",
-      "the Sechura Desert",
-      "the Sonoran Desert",
-      "the Patagonian Desert"
-     ],
-     "context": "The Sechura Desert lines the coast of north-western Peru, where El Niño brings heavy rain to a land that is usually dry, and in 1997-98 its temporary lake was for a while the second-largest lake in Peru. The Atacama lies farther south, mostly in northern Chile, the Sonoran in Mexico and the United States, and the Patagonian Desert in Argentina."
-    },
-    "why": "'Its country' was never named, so the Atacama, the driest desert that students are taught, was the best guess. The stem now says that this desert is in Peru, not far south of Paita."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "'Its country' is never named, so a reader takes the Atacama, the driest desert he has been taught and on the same coast. Say that this desert lies in the north of Peru, just behind Paita, and that the lake was for a time the second largest in Peru."
-  },
-  "check": {
-   "of": "93fab9c6f3b3",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Sechura_Desert",
-    "https://en.wikipedia.org/wiki/Paita"
-   ]
-  }
- },
  "4ebfbc249e": {
   "first": {
    "question": "Strong El Niño years, such as 1982-83, 1997-98 and 2015-16, are felt far across the Pacific from Peru, in the rain forests and peat swamps of Indonesia and on the farms of eastern Australia. What do such years usually bring to those lands?",
@@ -236,23 +190,76 @@
    "needs": "Say that little snow fell there, so that no ice sheet grew, and that mammoths, horses and bison grazed there; the stem now speaks of an ice age and of water locked up in ice, which points a careful reader to the ice sheet."
   },
   "check": {
-   "of": "d033ddf41bea",
+   "of": "f0320f4c34f6",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://lamont.columbia.edu/news/dredging-new-york-citys-glacial-memory",
+    "https://www.nps.gov/articles/aps-v12-i2-c8.htm",
+    "https://www.gi.alaska.edu/alaska-science-forum/why-was-interior-alaska-green-during-last-ice-age"
+   ]
+  }
+ },
+ "01bbb8a17f": {
+  "first": {
+   "question": "Sailors of Paita, on Peru's north coast, named a warm current that came around Christmas El Niño, for the Christ Child. In the strong El Niño of 1997-98, heavy rain fell on one of the driest deserts on Earth, flooded rivers spread across it, and a lake filled a hollow in its sand that was for a time the second-largest lake in its country. Which desert was it?",
+   "answer": "the Sechura Desert",
+   "choices": [
+    "the Atacama Desert",
+    "the Sechura Desert",
+    "the Sonoran Desert",
+    "the Patagonian Desert"
+   ],
+   "context": "The Sechura Desert lines the coast of north-western Peru, where El Niño brings heavy rain to a land that is usually dry, and in 1997-98 its temporary lake was for a while the second-largest lake in Peru. The Atacama lies farther south, mostly in northern Chile, the Sonoran in Mexico and the United States, and the Patagonian Desert in Argentina."
+  },
+  "first_hash": "c1890c7923",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c1890c7923",
+    "was": {
+     "question": "Sailors of Paita, on Peru's north coast, named a warm current that came around Christmas El Niño, for the Christ Child. In the strong El Niño of 1997-98, heavy rain fell on one of the driest deserts on Earth, flooded rivers spread across it, and a lake filled a hollow in its sand that was for a time the second-largest lake in its country. Which desert was it?",
+     "answer": "the Sechura Desert",
+     "choices": [
+      "the Atacama Desert",
+      "the Sechura Desert",
+      "the Sonoran Desert",
+      "the Patagonian Desert"
+     ],
+     "context": "The Sechura Desert lines the coast of north-western Peru, where El Niño brings heavy rain to a land that is usually dry, and in 1997-98 its temporary lake was for a while the second-largest lake in Peru. The Atacama lies farther south, mostly in northern Chile, the Sonoran in Mexico and the United States, and the Patagonian Desert in Argentina."
+    },
+    "why": "'Its country' was never named, so the Atacama, the driest desert that students are taught, was the best guess. The stem now says that this desert is in Peru, not far south of Paita."
+   },
+   {
+    "round": "p3",
+    "from": "16ee8ca869",
+    "was": {
+     "question": "Sailors of Paita, a port in the far northwest of Peru, gave the name El Niño, for the Christ Child, to a warm current that came around Christmas. In some years the sea off that coast grows much warmer than usual, and heavy rain falls on land that is nearly always dry. In 1997 and 1998 it fell on one of the driest deserts on Earth, which begins not far south of Paita. Rivers flooded and ran together in a hollow in the sand, and the lake that they made was briefly the second largest in Peru. Which desert was it?",
+     "answer": "the Sechura Desert",
+     "choices": [
+      "the Atacama Desert",
+      "the Sechura Desert",
+      "the Sonoran Desert",
+      "the Patagonian Desert"
+     ],
+     "context": "The Sechura Desert lines the coast of northwestern Peru. A cold sea keeps it dry in most years, and El Niño, when that sea turns warm, brings it floods. The Atacama, which is even better known for its dryness, lies far to the south, mostly in northern Chile. The Sonoran Desert is in Mexico and the United States, and the Patagonian Desert is in Argentina."
+    },
+    "why": "the old words fit the Atacama"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Its country' is never named, so a reader takes the Atacama, the driest desert he has been taught and on the same coast. Say that this desert lies in the north of Peru, just behind Paita, and that the lake was for a time the second largest in Peru."
+  },
+  "check": {
+   "of": "93fab9c6f3b3",
    "round": "k1",
    "verdict": "pass",
    "why": "",
-   "note": "The ice reached New York, but inland it went farther south still (about 38 degrees), so 'as far south as' can be read as the limit.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Beringia",
-    "https://www.nps.gov/articles/aps-v12-i2-c8.htm",
-    "https://www.gi.alaska.edu/alaska-science-forum/why-was-interior-alaska-green-during-last-ice-age",
-    "https://en.wikipedia.org/wiki/Laurentide_Ice_Sheet"
-   ],
-   "fix": [
-    [
-     "and reached as far south as New York City.",
-     "and reached down over the place where New York City now stands.",
-     "it went farther south inland"
-    ]
+    "https://en.wikipedia.org/wiki/Sechura_Desert",
+    "https://en.wikipedia.org/wiki/Paita"
    ]
   }
  }

@@ -96,21 +96,13 @@
    "needs": "'Runs north into Canada' fits the Beaufort Sea as well. Say what the water does next: 'runs north into Canada, then turns east across the prairies by the Saskatchewan and Nelson rivers.'"
   },
   "check": {
-   "of": "368df7268e5a",
-   "round": "k1",
+   "of": "849a5744dc43",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "In Manitoba the Saskatchewan River runs through marshes, small lakes and a delta, not prairie.",
    "sources": [
     "https://en.wikipedia.org/wiki/Triple_Divide_Peak_(Montana)",
     "https://en.wikipedia.org/wiki/Saskatchewan_River"
-   ],
-   "fix": [
-    [
-     "across the prairies of Alberta, Saskatchewan and Manitoba to Lake Winnipeg",
-     "across Alberta, Saskatchewan and Manitoba to Lake Winnipeg",
-     "Manitoba's stretch is marsh"
-    ]
    ]
   }
  }

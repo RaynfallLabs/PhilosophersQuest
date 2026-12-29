@@ -1,40 +1,4 @@
 {
- "7a437c749d": {
-  "first": {
-   "question": "A green laser first shone north across the London night sky in 1999 from the Royal Observatory at Greenwich, along the line that a steel strip marks across the courtyard. Visitors standing on the strip find that a phone using the Global Positioning System (GPS) does not read zero longitude there. Where does GPS put its line of zero longitude?",
-   "answer": "About 100 meters east of the strip",
-   "choices": [
-    "About 100 meters east of the strip",
-    "About 100 meters west of the strip",
-    "About 1 kilometer east of the strip",
-    "About 1 kilometer west of the strip"
-   ],
-   "context": "GPS counts longitude from a line about 102 m east of the strip. The strip follows the telescope George Airy installed in 1850, lined up by the pull of gravity at that spot; satellites reckon from a model of the whole Earth, and gravity at Greenwich pulls very slightly askew of it, enough to move the zero line that far."
-  },
-  "first_hash": "460270a2e6",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "460270a2e6",
-    "was": {
-     "question": "A green laser first shone north across the London night sky in 1999 from the Royal Observatory at Greenwich, along the line that a steel strip marks across the courtyard. Visitors standing on the strip find that a phone using the Global Positioning System (GPS) does not read zero longitude there. Where does GPS put its line of zero longitude?",
-     "answer": "About 100 meters east of the strip",
-     "choices": [
-      "About 100 meters east of the strip",
-      "About 100 meters west of the strip",
-      "About 1 kilometer east of the strip",
-      "About 1 kilometer west of the strip"
-     ],
-     "context": "GPS counts longitude from a line about 102 m east of the strip. The strip follows the telescope George Airy installed in 1850, lined up by the pull of gravity at that spot; satellites reckon from a model of the whole Earth, and gravity at Greenwich pulls very slightly askew of it, enough to move the zero line that far."
-    },
-    "why": "KEY CHANGED. Side and distance could only be guessed: the stem now tells both, with how each line was found, and asks what set them apart; slipping ground, careless work and a poor phone are each ruled out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Side and distance can only be guessed. Ask the why instead, and give its ground: the old line was set by a telescope leveled by local gravity, which hills and rock pull slightly aside, while GPS measures from the center of the whole Earth, so its zero falls about 100 meters to the east."
-  }
- },
  "45eabdf3e3": {
   "first": {
    "question": "Small bronze medallions, each 12 cm across and stamped with the name Arago, are set into the ground in a long line right across Paris, one of them near the glass pyramid of the Louvre. The Dutch artist Jan Dibbets placed them in 1994 as a memorial to François Arago. What line do they trace?",
@@ -69,9 +33,19 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says who Arago was, so a buried river, a Roman road or the Métro fit as well. Say that he was an astronomer of the Paris Observatory who as a young man helped to measure this line, and that it runs dead straight from north to south."
+  },
+  "check": {
+   "of": "599dc0fda77a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Arago",
+    "https://en.wikipedia.org/wiki/Paris_meridian"
+   ]
   }
  },
- "acec43c9e6": {
+ "126e181789": {
   "first": {
    "question": "One dark, rainy night in October 1707, a British fleet under Admiral Sir Cloudesley Shovell, homeward bound from Gibraltar, ran onto rocks after its navigators misjudged where they were. Four warships sank, and estimates of the men lost run from 1,400 to over 2,000. The islands there are known today for a subtropical garden and for farms that pick scented narcissi from late autumn. Where did the ships go down?",
    "answer": "Off the Isles of Scilly",
@@ -100,11 +74,108 @@
      "context": "The Isles of Scilly, some 200 low granite islands and rocks, lie about 45 km south-west of Land's End in Cornwall, and their reefs and fogs have wrecked many ships; their mild climate lets Tresco Abbey Garden grow subtropical plants. The fleet was bound for Portsmouth, near the Isle of Wight, and the Channel Islands lie off the coast of Normandy. The disaster added to the worry about finding a ship's place at sea that led to the Longitude Act of 1714."
     },
     "why": "KEY CHANGED. The islands were placed nowhere, and only a name that no class teaches decided: the stem now names and places the Isles of Scilly, tells what the navigators had to go by, and asks how they reckoned where they were."
+   },
+   {
+    "round": "p3",
+    "from": "acec43c9e6",
+    "was": {
+     "question": "Admiral Sir Cloudesley Shovell was bringing a British fleet home from Gibraltar to Portsmouth, on England's south coast, in October 1707. Gales and clouds hid the sun and the stars for most of the way. One noon the sky cleared, and the height of the sun told the navigators how far north they were. They were still out of sight of any land, and the clouds soon closed in again. No clock of that day could keep true time on a rolling ship. By the next evening the navigators seem to have believed that the mouth of the English Channel lay open ahead. That night the ships ran onto the rocks of the Isles of Scilly, off England's southwest tip, and more than a thousand men drowned. After that one clear noon, how had the navigators worked out where they were?",
+     "answer": "From their speed, heading and hours sailed",
+     "choices": [
+      "From their speed, heading and hours sailed",
+      "From the height of the sun, read every hour",
+      "From a clock that kept the time in London",
+      "From lighthouses that they passed at night"
+     ],
+     "context": "Sailors call this dead reckoning. It adds one guess to another, and wind and currents can push a ship aside without anyone aboard noticing, so the error can grow with every hour. The fleet was farther north than its navigators thought, and pilot books of the time set the islands several miles out of place. The navigators also let down weighted lines to find how deep the sea was, but that was not enough to show them their place. Historians still argue over which mistake mattered most. The disaster added to the worry that led to the Longitude Act of 1714, which offered a great reward for a good way to find a ship's longitude."
+    },
+    "why": "four of 21 ships sank"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The islands are placed nowhere, and the Channel Islands too are mild, grow flowers for sale and lie near the way home. Add: 'they thought themselves safely in the mouth of the English Channel, but were too far north and west, among islands about 45 km off the tip of Cornwall.'"
+  },
+  "check": {
+   "of": "faa65cf8be31",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "'The ships ran onto the rocks' sounds like the whole fleet. It had 21 ships; several struck and four sank.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scilly_naval_disaster_of_1707",
+    "https://grokipedia.com/page/Scilly_naval_disaster_of_1707"
+   ],
+   "fix": [
+    [
+     "That night the ships ran onto the rocks of the Isles of Scilly, off England's southwest tip, and more than a thousand men drowned.",
+     "That night several ships ran onto the rocks of the Isles of Scilly, off England's southwest tip. Four sank, and more than a thousand men drowned.",
+     "four of 21 ships sank"
+    ]
+   ]
+  }
+ },
+ "5eb4c59c80": {
+  "first": {
+   "question": "A green laser first shone north across the London night sky in 1999 from the Royal Observatory at Greenwich, along the line that a steel strip marks across the courtyard. Visitors standing on the strip find that a phone using the Global Positioning System (GPS) does not read zero longitude there. Where does GPS put its line of zero longitude?",
+   "answer": "About 100 meters east of the strip",
+   "choices": [
+    "About 100 meters east of the strip",
+    "About 100 meters west of the strip",
+    "About 1 kilometer east of the strip",
+    "About 1 kilometer west of the strip"
+   ],
+   "context": "GPS counts longitude from a line about 102 m east of the strip. The strip follows the telescope George Airy installed in 1850, lined up by the pull of gravity at that spot; satellites reckon from a model of the whole Earth, and gravity at Greenwich pulls very slightly askew of it, enough to move the zero line that far."
+  },
+  "first_hash": "460270a2e6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "460270a2e6",
+    "was": {
+     "question": "A green laser first shone north across the London night sky in 1999 from the Royal Observatory at Greenwich, along the line that a steel strip marks across the courtyard. Visitors standing on the strip find that a phone using the Global Positioning System (GPS) does not read zero longitude there. Where does GPS put its line of zero longitude?",
+     "answer": "About 100 meters east of the strip",
+     "choices": [
+      "About 100 meters east of the strip",
+      "About 100 meters west of the strip",
+      "About 1 kilometer east of the strip",
+      "About 1 kilometer west of the strip"
+     ],
+     "context": "GPS counts longitude from a line about 102 m east of the strip. The strip follows the telescope George Airy installed in 1850, lined up by the pull of gravity at that spot; satellites reckon from a model of the whole Earth, and gravity at Greenwich pulls very slightly askew of it, enough to move the zero line that far."
+    },
+    "why": "KEY CHANGED. Side and distance could only be guessed: the stem now tells both, with how each line was found, and asks what set them apart; slipping ground, careless work and a poor phone are each ruled out."
+   },
+   {
+    "round": "p3",
+    "from": "7a437c749d",
+    "was": {
+     "question": "A steel strip in the courtyard of the Royal Observatory at Greenwich, in London, marks the old zero line of longitude. It follows a telescope that the astronomer George Airy set up there in 1850. To find which way was straight up, astronomers there used a basin of mercury, a liquid metal, for its surface comes to rest perfectly level. The satellites of the Global Positioning System (GPS) go by the center of the whole Earth instead. A phone that uses them can usually find its place to within a few meters. Yet on the strip a phone does not read zero. Its zero line lies about 100 meters to the east. Airy's line was drawn with great care, and the land there has drifted only a few meters since his day. What had set the old line apart from the new one?",
+     "answer": "Gravity there pulls slightly to one side",
+     "choices": [
+      "Gravity there pulls slightly to one side",
+      "The ground there has slid far to the west",
+      "The telescope there was aimed carelessly",
+      "The phones there are wrong by 100 meters"
+     ],
+     "context": "A liquid settles level to the pull of gravity, and at Greenwich that pull does not point quite at the center of the Earth. Hills and other features of the land can turn it a little aside. So the telescope's \"straight up\" leaned by an amount far too small to see, and that was enough to set its line 102 meters from the one that the satellites use. Neither line is a mistake. They are two ways of saying which way is up."
+    },
+    "why": "could mean 'what made it special'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Side and distance can only be guessed. Ask the why instead, and give its ground: the old line was set by a telescope leveled by local gravity, which hills and rock pull slightly aside, while GPS measures from the center of the whole Earth, so its zero falls about 100 meters to the east."
+  },
+  "check": {
+   "of": "5bfee2534134",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://sciencedaily.com/releases/2015/08/150811091754.htm",
+    "https://link.springer.com/article/10.1007/s00190-015-0844-y",
+    "https://en.wikipedia.org/wiki/IERS_Reference_Meridian"
+   ]
   }
  }
 }

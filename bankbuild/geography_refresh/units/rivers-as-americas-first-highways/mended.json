@@ -96,20 +96,13 @@
    "needs": "Fort Peck, also on the Missouri in Montana, fits all that an 8th grader can check, and only the local name decides. Give the name a hook (the town is named for Thomas Hart Benton, the senator from Missouri who pressed for settling the West), or ask instead what stopped the boats there."
   },
   "check": {
-   "of": "48eeaa8c8972",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The last sentence can be read two ways. 'Why did the boats stop at Fort Benton?' also asks why they stopped coming, and then the wrong choice 'A railroad took over the freight there' is true: the context itself says that the railroads of the 1880s took the freight and ended the boats' trade. Ask where the trip ended and only the waterfalls answer. The facts are right (five falls, 612 feet in about 10 miles, about 40 miles above the town; first steamboats in 1860; railroad in September 1887).",
+   "of": "b9fe822d766b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://grokipedia.com/page/Fort_Benton,_Montana",
-    "https://en.wikipedia.org/wiki/Great_Falls_(Missouri_River)"
-   ],
-   "fix": [
-    [
-     "Why did the boats stop at Fort Benton?",
-     "Why did the boats unload at Fort Benton and not farther up the river?",
-     "'stop' also means 'cease'"
-    ]
+    "https://en.wikipedia.org/wiki/Great_Falls_(Missouri_River)",
+    "https://www.umt.edu/this-is-montana/columns/stories/mgw-missouri-4of5.php"
    ]
   }
  },
@@ -165,23 +158,13 @@
    "needs": "All four are falls in Minnesota whose names no class outside the state teaches, and the one better-known name, Minnehaha, is the wrong one, so the reader can only guess. Name St. Anthony Falls in the stem and ask why the flour mills gathered in Minneapolis, or what drove their machines."
   },
   "check": {
-   "of": "b004c03d42cd",
-   "round": "k1",
+   "of": "5d78043c0009",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "St. Paul was the usual end of the trip, not the only one: a memorial of the Minnesota legislature of February 1858 says that 52 steamboats landed at St. Anthony and Minneapolis in the season before, just below the falls.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Saint_Anthony_Falls",
-    "https://en.wikipedia.org/wiki/Eastman_tunnel",
-    "https://www.revisor.mn.gov/laws/1858/0/General+Laws/Memorial/21/",
-    "https://mnopedia.org/event/st-anthony-falls-tunnel-collapse-october-5-1869"
-   ],
-   "fix": [
-    [
-     "Boats from downriver came only as far as St. Paul, below the falls.",
-     "Most boats from downriver went no farther than St. Paul, below the falls.",
-     "some reached Minneapolis's own landing"
-    ]
+    "https://www.nps.gov/miss/learn/historyculture/river-of-history-chapter-4.htm",
+    "https://www.revisor.mn.gov/laws/1858/0/General+Laws/Memorial/21/"
    ]
   }
  }

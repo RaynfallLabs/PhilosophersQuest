@@ -33,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says that the picture was turned before it was printed, so the answer is a guess. Say that there is no up or down in space, that the crew's camera happened to be held the other way up from our maps, and that the picture was turned round for printing."
+  },
+  "check": {
+   "of": "f3d36e128386",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Blue_Marble",
+    "https://fstoppers.com/astrophotography/how-blue-marble-became-one-most-reproduced-photographs-history-904380"
+   ]
   }
  },
  "a81e39338d": {
@@ -69,6 +79,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem never says what 'false colour' means, so mud, towns or water fit the ribbon and the fan as well as fields do. Say that the satellite also records infrared light, which our eyes cannot see and which living leaves throw back strongly, and that the picture shows that light as red."
+  },
+  "check": {
+   "of": "75cdd4572bdc",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/"
+   ]
   }
  },
  "a32754a5fa": {
@@ -105,6 +124,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The path is the whole reason and it is left out. Say: 'Its path slanted across the equator and never carried it farther north than about southern Alaska, or as far south as Antarctica.' And say that radar sees through cloud and darkness."
+  },
+  "check": {
+   "of": "e95df0ab5d9a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission",
+    "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-srtm-mission-summary"
+   ]
   }
  },
  "e804acf145": {
@@ -141,42 +170,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how the pulses work: 'A few of the many pulses slip through gaps between the leaves and bounce back, and the time each takes tells how far it went.' Then the shape of the ground follows, and heat and color fall away."
-  }
- },
- "8bd1723ed6": {
-  "first": {
-   "question": "Brazil's National Institute for Space Research (INPE) has measured every year since 1988 how much of the Amazon forest in Brazil was newly cleared, by mapping each clearing on satellite pictures. On its maps the clearing is heaviest in one long belt, called the arc of deforestation. Where does the arc lie?",
-   "answer": "Along the forest's southern and eastern edges",
-   "choices": [
-    "Along the forest's southern and eastern edges",
-    "Along the forest's northern edge, by Venezuela",
-    "Along the Amazon River, through the forest's middle",
-    "Deep in the forest's heart, along its smaller rivers"
-   ],
-   "context": "The arc runs round the forest's southern and eastern edges, through states such as Mato Grosso and Pará and along the highways from Belém to Brasília and from Cuiabá to Porto Velho, where cattle ranches and soy fields have spread in from the farmland beyond. Nearly all the clearing lies within a few kilometers of a road. INPE's yearly count, called PRODES, maps every clearing of more than about six hectares."
   },
-  "first_hash": "99e6048033",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "99e6048033",
-    "was": {
-     "question": "Brazil's National Institute for Space Research (INPE) has measured every year since 1988 how much of the Amazon forest in Brazil was newly cleared, by mapping each clearing on satellite pictures. On its maps the clearing is heaviest in one long belt, called the arc of deforestation. Where does the arc lie?",
-     "answer": "Along the forest's southern and eastern edges",
-     "choices": [
-      "Along the forest's southern and eastern edges",
-      "Along the forest's northern edge, by Venezuela",
-      "Along the Amazon River, through the forest's middle",
-      "Deep in the forest's heart, along its smaller rivers"
-     ],
-     "context": "The arc runs round the forest's southern and eastern edges, through states such as Mato Grosso and Pará and along the highways from Belém to Brasília and from Cuiabá to Porto Velho, where cattle ranches and soy fields have spread in from the farmland beyond. Nearly all the clearing lies within a few kilometers of a road. INPE's yearly count, called PRODES, maps every clearing of more than about six hectares."
-    },
-    "why": "The stem did not say who clears the forest or from which side they come, so the river or the northern edge was a fair guess: it now tells of the settled lands, the highways and the ranchers who followed them."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "The stem tells how the clearing is measured but not who clears or whence they come, so the river or the northern edge is a fair guess. Say that cattle ranchers and soybean farmers push in along new roads from the parts of Brazil already settled."
+  "check": {
+   "of": "e4fb18a3fae1",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/culture/article/lasers-reveal-maya-war-ruins",
+    "https://www.nationalgeographic.com/history/article/maya-laser-lidar-guatemala-pacunam"
+   ]
   }
  },
  "a8cb1ec46c": {
@@ -208,11 +211,130 @@
      "context": "Black's print, 'Boston, as the Eagle and the Wild Goose See It', looks down on the streets round Milk Street and the wharves of Boston's waterfront. Nadar had photographed Paris from a balloon two years before, but none of his pictures survive, so Boston's is the oldest aerial photograph left."
     },
     "why": "KEY CHANGED. Streets, roofs and wharves fit any port, and only the photograph's own name decided: the stem now names Boston, sets its winding streets beside Philadelphia's straight ones, and asks what made the difference."
+   },
+   {
+    "round": "p3",
+    "from": "a8cb1ec46c",
+    "was": {
+     "question": "James Wallace Black, a photographer, went up over Boston in a balloon in October 1860 and aimed his camera down at the roofs, the streets and the wharves. No older photograph from the sky is known to survive. The town below him had begun in 1630 on a hilly neck of land edged with salt marsh, and it had grown there little by little ever since. Oliver Wendell Holmes, a writer who lived in Boston, said that Milk Street winds across the picture as if its builders had followed an old cow path. A balloon over the old part of Philadelphia would have shown straight streets that cross at right angles, just as they had when that city was new. What did Philadelphia have that old Boston did not?",
+     "answer": "A plan of its streets, drawn at the start",
+     "choices": [
+      "A plan of its streets, drawn at the start",
+      "A law that kept cows out of its streets",
+      "A fire that cleared away its old streets",
+      "A port where large ships could tie up"
+     ],
+     "context": "William Penn founded Philadelphia in 1682, and his surveyor, Thomas Holme, laid it out as a grid between two rivers. Nobody had drawn an overall plan for Boston, so its lanes bent round hills, marshes and springs as people built. The cow path is an old joke, and the cows of Boston mostly grazed on the Common. Holmes also gave the photograph its title, \"Boston, as the Eagle and the Wild Goose See It.\" Nadar had photographed Paris from a balloon two years before Black, but none of those pictures survive."
+    },
+    "why": "he photographed a village nearby"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Give one fact that marks the city, such as the harbor where the Sons of Liberty threw the tea overboard, or the Old South Meeting House seen in the photograph; and say that it is in the United States."
+  },
+  "check": {
+   "of": "c6c155e0faee",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The stem, the choices and the key are right. In the context (as in the old one) Nadar photographs 'Paris': his picture of 1858 was taken over Petit-Bicetre, a village outside the city. The T4 unit maps-today already says 'near Paris'.",
+   "sources": [
+    "https://www.gutenberg.org/files/15016/15016.txt",
+    "https://bostonography.com/?p=128",
+    "https://www.boston.com/community/wickedpedia/2024/12/10/wickedpedia-were-boston-streets-really-designed-by-cows/",
+    "https://fstoppers.com/aerial/first-aerial-photograph-was-taken-balloon-1858-903762",
+    "https://grokipedia.com/page/Aerial_photography"
+   ],
+   "fix": [
+    [
+     "Nadar had photographed Paris from a balloon two years before Black, but none of those pictures survive.",
+     "Nadar, a Frenchman, had taken photographs from a balloon near Paris two years before Black, but none of those pictures survive.",
+     "he photographed a village nearby"
+    ]
+   ]
+  }
+ },
+ "a48f26c06a": {
+  "first": {
+   "question": "Brazil's National Institute for Space Research (INPE) has measured every year since 1988 how much of the Amazon forest in Brazil was newly cleared, by mapping each clearing on satellite pictures. On its maps the clearing is heaviest in one long belt, called the arc of deforestation. Where does the arc lie?",
+   "answer": "Along the forest's southern and eastern edges",
+   "choices": [
+    "Along the forest's southern and eastern edges",
+    "Along the forest's northern edge, by Venezuela",
+    "Along the Amazon River, through the forest's middle",
+    "Deep in the forest's heart, along its smaller rivers"
+   ],
+   "context": "The arc runs round the forest's southern and eastern edges, through states such as Mato Grosso and Pará and along the highways from Belém to Brasília and from Cuiabá to Porto Velho, where cattle ranches and soy fields have spread in from the farmland beyond. Nearly all the clearing lies within a few kilometers of a road. INPE's yearly count, called PRODES, maps every clearing of more than about six hectares."
+  },
+  "first_hash": "99e6048033",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "99e6048033",
+    "was": {
+     "question": "Brazil's National Institute for Space Research (INPE) has measured every year since 1988 how much of the Amazon forest in Brazil was newly cleared, by mapping each clearing on satellite pictures. On its maps the clearing is heaviest in one long belt, called the arc of deforestation. Where does the arc lie?",
+     "answer": "Along the forest's southern and eastern edges",
+     "choices": [
+      "Along the forest's southern and eastern edges",
+      "Along the forest's northern edge, by Venezuela",
+      "Along the Amazon River, through the forest's middle",
+      "Deep in the forest's heart, along its smaller rivers"
+     ],
+     "context": "The arc runs round the forest's southern and eastern edges, through states such as Mato Grosso and Pará and along the highways from Belém to Brasília and from Cuiabá to Porto Velho, where cattle ranches and soy fields have spread in from the farmland beyond. Nearly all the clearing lies within a few kilometers of a road. INPE's yearly count, called PRODES, maps every clearing of more than about six hectares."
+    },
+    "why": "The stem did not say who clears the forest or from which side they come, so the river or the northern edge was a fair guess: it now tells of the settled lands, the highways and the ranchers who followed them."
+   },
+   {
+    "round": "p3",
+    "from": "8bd1723ed6",
+    "was": {
+     "question": "Brazil's National Institute for Space Research has used satellite pictures since 1988 to map how much of the country's Amazon forest is cleared each year. Most of Brazil's people live far from the forest, in the lands around cities such as São Paulo, Rio de Janeiro and the capital, Brasília. From the late 1950s on, the government built long highways out of those settled lands and into the forest. Cattle ranchers and later soybean farmers followed the roads, and nearly all the clearing lies within a few kilometers of one. On the maps the clearing is heaviest in one long, curving belt, called the arc of deforestation. Where does the arc lie?",
+     "answer": "Along the forest's southern and eastern edges",
+     "choices": [
+      "Along the forest's southern and eastern edges",
+      "Along the forest's northern edge, by Venezuela",
+      "Along the Amazon River, through the forest's middle",
+      "Deep in the forest's heart, along its smaller rivers"
+     ],
+     "context": "São Paulo, Rio de Janeiro and Brasília all lie to the southeast of the forest, so the roads and the newcomers came in from that side. The arc runs through states such as Mato Grosso and Pará, along highways from Brasília to Belém and from Cuiabá to Porto Velho. Most of the cleared land is now cattle pasture. The institute's yearly count, called PRODES, maps every clearing of more than about six hectares, which is roughly nine soccer fields."
+    },
+    "why": "about half, not most; 95 percent counts every road"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem tells how the clearing is measured but not who clears or whence they come, so the river or the northern edge is a fair guess. Say that cattle ranchers and soybean farmers push in along new roads from the parts of Brazil already settled."
+  },
+  "check": {
+   "of": "e1a12015eebc",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "Two new sentences of the stem say more than the sources. (1) 'Nearly all the clearing lies within a few kilometers of one' points back to the government's long highways. The study behind it (Barber and others, 2014) found nearly 95 percent of the clearing within 5.5 km of a road of ANY kind, more than 190,000 km of unofficial side roads among them, or within 1 km of a navigable river. Of the highways alone it is not true. (2) 'Most of Brazil's people live far from the forest' is right (about 13 percent live in the Legal Amazon), but not that most live 'in the lands around cities such as' Sao Paulo, Rio de Janeiro and Brasilia: the Southeast and the Center-West together hold about half of Brazil's people, and more than a quarter live in the Northeast. The key, the choices, the arc and the rest of the context are right. The new words keep off 'within a few kilometers of a road', which the card has.",
+   "sources": [
+    "https://ui.adsabs.harvard.edu/abs/2014BCons.177..203B",
+    "https://news.mongabay.com/2014/08/95-of-amazon-deforestation-happens-near-roads-or-major-rivers/",
+    "https://en.wikipedia.org/wiki/2022_Brazilian_census",
+    "https://agenciadenoticias.ibge.gov.br/en/agencia-news/2184-news-agency/news/37245-between-2010-and-2022-brazilian-population-grows-6-5-reaches-203-1-million"
+   ],
+   "note": "The card's sentence on the roads is not one that `teaches` quotes.",
+   "fix": [
+    [
+     "Most of Brazil's people live far from the forest, in the lands around cities",
+     "Most of Brazil's people live far from the forest, many of them in the lands around cities",
+     "about half, not most"
+    ],
+    [
+     "Cattle ranchers and later soybean farmers followed the roads, and nearly all the clearing lies within a few kilometers of one.",
+     "Cattle ranchers and later soybean farmers followed the highways, smaller roads branched off into the trees, and most of the clearing lies close to a road.",
+     "95 percent counts every road"
+    ],
+    [
+     "card: nearly always within a few kilometers of a road",
+     "mostly within a few kilometers of a road",
+     "some clearing follows rivers"
+    ]
+   ]
   }
  }
 }

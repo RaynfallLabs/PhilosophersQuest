@@ -143,27 +143,13 @@
    "needs": "Say that it took millions of cubic yards, and that dredging ships came in by a canal dug through the town and poured a wet slurry under the houses; as told, mainland soil and barged gravel are as likely as harbor sand."
   },
   "check": {
-   "of": "41cf561d1fde",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The stem has the city build the seawall. Galveston County built it: the county sold the bonds and hired J.M. O'Rourke and Company (1902-1904); the city's work was the raising of the ground (1903-1911). The question, the choices and the key are right. The card makes the same slip, just before the sentence that `teaches` quotes; in the new words the 'it' of that sentence still means the city, and the card stays at 750 words.",
+   "of": "bb91c7e39a08",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/galveston-seawall-and-grade-raising",
-    "https://grokipedia.com/page/Galveston_Seawall",
-    "https://icce-ojs-tamu.tdl.org/icce/article/download/1495/776/6432",
     "https://en.wikipedia.org/wiki/1915_Galveston_hurricane"
-   ],
-   "fix": [
-    [
-     "so the city built a seawall 17 feet high along the Gulf shore. Then, from 1903 to 1911, it raised the town behind the wall.",
-     "so the county built a seawall 17 feet high along the Gulf shore. Then, from 1903 to 1911, the city raised the town behind the wall.",
-     "the county built the wall"
-    ],
-    [
-     "card: Rather than leave, the city built a concrete seawall about 17 feet tall, then, from 1903 to 1911, raised some 2,000 buildings on screw jacks.",
-     "The county built a concrete seawall about 17 feet tall, and the city, from 1903 to 1911, raised some 2,000 buildings on screw jacks.",
-     "county built it; not in `teaches`"
-    ]
    ]
   }
  },
@@ -219,21 +205,12 @@
    "needs": "Say that maps had called this land too dry to farm and that the good years were unusually wet ones. The stem never says what was wrong with the plains, so gentler winds or fewer grasshoppers would also be a change 'for good'."
   },
   "check": {
-   "of": "3aee6ba6e22d",
-   "round": "k1",
+   "of": "27989ea3a11b",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "'Scientists ... alike believed it' reads as all of them; Wikipedia says 'some scientists', and the old context said 'many'.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Rain_follows_the_plow",
-    "https://grokipedia.com/page/Rain_follows_the_plow"
-   ],
-   "fix": [
-    [
-     "for scientists, land sellers and settlers alike believed it.",
-     "for many scientists, land sellers and settlers believed it.",
-     "many of them, not all"
-    ]
+    "https://en.wikipedia.org/wiki/Rain_follows_the_plow"
    ]
   }
  },
@@ -289,22 +266,12 @@
    "needs": "Say which way they went: due west, to the new farm state north of the Ohio River that had joined the Union in 1803, or some such pointer. 'New land beyond the Appalachian Mountains' in 1817 fits Alabama as well, and a frozen farmer might want the warmer one."
   },
   "check": {
-   "of": "eccdff99620b",
-   "round": "k1",
+   "of": "be4d4e4282e9",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The loss in Vermont is one historian's estimate (L. D. Stillwell), not a count.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
-    "https://en.wikipedia.org/wiki/History_of_Maine",
-    "https://www.sunjournal.com/?p=10065486"
-   ],
-   "fix": [
-    [
-     "Vermont's population fell by between 10,000 and 15,000 in those two years.",
-     "by one historian's estimate, Vermont's population fell by 10,000 to 15,000 in those two years.",
-     "an estimate told as count"
-    ]
+    "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
    ]
   }
  }

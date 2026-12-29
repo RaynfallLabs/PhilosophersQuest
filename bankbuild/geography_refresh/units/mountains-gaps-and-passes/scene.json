@@ -128,5 +128,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b11"
+ },
+ "9c4fbda3fe": {
+  "retell": "Water from Triple Divide Peak runs three ways; the third goes through Canada to Lake Winnipeg, and one last river takes it northeast to the sea.",
+  "guessed": [
+   "Nothing; the map gives Hudson Bay"
+  ],
+  "could_be": [
+   "Hudson Bay"
+  ],
+  "fits": {
+   "the Gulf of St. Lawrence": "no, because it is east and not northeast of Lake Winnipeg and drains the Great Lakes",
+   "Baffin Bay": "no, because it is far beyond in the Arctic",
+   "Hudson Bay": "could be; northeast of Lake Winnipeg",
+   "the Beaufort Sea": "no, because it is far to the northwest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "0eb4426918": {
+  "retell": "The Appalachian Trail runs from Georgia to the top of Maine's highest mountain, whose Penobscot name means Great Mountain.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Mount Katahdin"
+  ],
+  "fits": {
+   "Mount Washington": "no, because it is in New Hampshire",
+   "Mount Mansfield": "no, because it is in Vermont",
+   "Mount Katahdin": "could be; Maine's highest and a Penobscot name",
+   "Mount Marcy": "no, because it is in New York"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

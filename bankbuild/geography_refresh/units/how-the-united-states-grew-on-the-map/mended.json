@@ -146,21 +146,12 @@
    "needs": "'The war that Mexico lost' has no enemy and no date. Say 'After the United States beat Mexico in the war of 1846 to 1848', and that about five years later the United States bought the land south of the river too."
   },
   "check": {
-   "of": "f46add4eed66",
-   "round": "k1",
+   "of": "10e9c1f94c97",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "All true. The fix only breaks a run of six words that stem and card share across a full stop ('the Colorado at Yuma. The land').",
    "sources": [
-    "https://en.wikipedia.org/wiki/Gila_River",
-    "https://en.wikipedia.org/wiki/Gadsden_Purchase"
-   ],
-   "fix": [
-    [
-     "The land north of the river, where Phoenix now stands,",
-     "Land north of the river, where Phoenix now stands,",
-     "six words shared with card"
-    ]
+    "https://en.wikipedia.org/wiki/Gila_River"
    ]
   }
  }

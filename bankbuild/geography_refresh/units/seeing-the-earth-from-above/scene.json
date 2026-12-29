@@ -35,21 +35,80 @@
   "needs": "",
   "batch": "s2_b09"
  },
- "a8cb1ec46c": {
-  "retell": "The oldest surviving air photograph shows Boston's crooked streets, grown little by little since 1630; Philadelphia's streets were straight and square from the start.",
-  "guessed": [],
+ "a32754a5fa": {
+  "retell": "The shuttle mapped land heights by radar in 2000; its path went no farther north than southern Alaska and no farther south than just below South America, covering four-fifths of the land.",
+  "guessed": [
+   "Nothing"
+  ],
   "could_be": [
-   "a plan drawn up before it was built, with the streets in a grid"
+   "the lands nearest the poles: the far north and Antarctica"
   ],
   "fits": {
-   "A fire that cleared away its old streets": "no, because its streets were straight when the city was new",
-   "A plan of its streets, drawn at the start": "could be, straight streets at right angles from the first",
-   "A law that kept cows out of its streets": "no, because the cow path is a joke about how streets began",
-   "A port where large ships could tie up": "no, because Boston had wharves too and it would not shape the streets"
+   "The land of countries that forbade it": "no, because a craft in orbit needs no leave",
+   "The land nearest the two poles": "could be; the path stopped short of both",
+   "The rainforests under thick cloud": "no, because radar goes through cloud",
+   "The land it crossed by night": "no, because radar does not need daylight"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s3_b02"
+  "batch": "s3_b04"
+ },
+ "a81e39338d": {
+  "retell": "In a false-color satellite picture, things that throw back mostly near-infrared look red; living leaves do so. In Egypt a red ribbon winds north through desert to a fan by the Mediterranean.",
+  "guessed": [
+   "Nothing; the Nile valley and delta with their crops"
+  ],
+  "could_be": [
+   "the green fields and plants along the Nile and in its delta"
+  ],
+  "fits": {
+   "The towns along the Nile": "no, because buildings throw back as much of one light as the other",
+   "The wet mud along the Nile": "no, because bare ground and water do not show red",
+   "The farms the Nile waters": "could be; living leaves show red",
+   "The water of the Nile itself": "no, because water throws back hardly any near-infrared"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "e804acf145": {
+  "retell": "Laser pulses fired from aircraft over thick Guatemalan rainforest slipped through the leaves and bounced back; timing gave distance; the survey found 60,000 Maya buildings.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "the shape of the ground beneath the trees"
+  ],
+  "fits": {
+   "The shape of the ground beneath the trees": "could be; timing gives distance, and distances give shape",
+   "The heat of stone walls beneath the trees": "no, because the instruments timed distance",
+   "The color of the soil beneath the trees": "no, because the instruments timed distance",
+   "The metal in old ruins beneath the trees": "no, because the instruments timed distance"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "a49b48b019": {
+  "retell": "Apollo 17's crew photographed the whole Earth, with Africa, Arabia and Antarctica; from where they were it was the other way up from a map, and copies were turned round. What was at the top?",
+  "guessed": [
+   "Nothing; upside down puts the south on top"
+  ],
+  "could_be": [
+   "Antarctica, the south"
+  ],
+  "fits": {
+   "Madagascar": "no, because it is not at the edge of the globe",
+   "Arabia": "no, because it would be near the bottom when turned",
+   "The Mediterranean Sea": "no, because it is at the top only on the turned copies",
+   "Antarctica": "could be; the bottom of a classroom map is on top"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

@@ -46,52 +46,6 @@
    ]
   }
  },
- "bca5e144e7": {
-  "first": {
-   "question": "At the Wagah border, on the old Grand Trunk Road between Lahore and Amritsar, Pakistani and Indian guards lower their flags at sunset in a show of stamping boots and high kicks while crowds cheer on both sides. What must a traveler do to his watch when he crosses there from Pakistan into India?",
-   "answer": "Set it ahead half an hour",
-   "choices": [
-    "Set it ahead half an hour",
-    "Set it ahead a full hour",
-    "Set it back half an hour",
-    "Leave it just as it is"
-   ],
-   "context": "India keeps one zone for the whole country, five and a half hours ahead of Greenwich time, so its clocks run half an hour ahead of Pakistan's and half an hour behind Bangladesh's. Its time is reckoned from a line near Mirzapur, in the middle of a land nearly 3,000 km wide."
-  },
-  "first_hash": "b85e03e7f1",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "b85e03e7f1",
-    "was": {
-     "question": "At the Wagah border, on the old Grand Trunk Road between Lahore and Amritsar, Pakistani and Indian guards lower their flags at sunset in a show of stamping boots and high kicks while crowds cheer on both sides. What must a traveler do to his watch when he crosses there from Pakistan into India?",
-     "answer": "Set it ahead half an hour",
-     "choices": [
-      "Set it ahead half an hour",
-      "Set it ahead a full hour",
-      "Set it back half an hour",
-      "Leave it just as it is"
-     ],
-     "context": "India keeps one zone for the whole country, five and a half hours ahead of Greenwich time, so its clocks run half an hour ahead of Pakistan's and half an hour behind Bangladesh's. Its time is reckoned from a line near Mirzapur, in the middle of a land nearly 3,000 km wide."
-    },
-    "why": "KEY CHANGED. Without either country's clock the half hour was a guess, and the reader asked why half an hour: the stem now tells the half hour and asks what makes it one."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Give the clocks: Pakistan sets its time five hours ahead of Greenwich and India sets one time for the whole country at five and a half. Without the two figures the reader can only guess between no change, half an hour and an hour."
-  },
-  "check": {
-   "of": "f9e449afec37",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Indian_Standard_Time",
-    "https://grokipedia.com/page/Indian_Standard_Time"
-   ]
-  }
- },
  "0ddff441a1": {
   "first": {
    "question": "Pensacola, in the far north-west of Florida, is famous for its sugar-white beaches and as the home base of the Navy's Blue Angels flying team. Tallahassee, the state capital, lies about 200 miles to its east. When the clocks in Tallahassee show noon, what time do the clocks in Pensacola show?",
@@ -144,20 +98,12 @@
    "needs": "Say that the line between the Eastern and the Central time zones crosses Florida between the two cities. A reader who is told only that both are in one state, 200 miles apart, can fairly say noon; which way to turn the clock would still be the test."
   },
   "check": {
-   "of": "8a4015a108c6",
-   "round": "k1",
+   "of": "cbbc869cc6ca",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Measured from the coordinates, Tallahassee is 175 miles from Pensacola in a straight line; 200 is the way by road.",
    "sources": [
     "https://en.wikipedia.org/wiki/Time_in_Florida"
-   ],
-   "fix": [
-    [
-     "lies about 200 miles to its east.",
-     "lies about 200 miles to its east by road.",
-     "175 in a straight line"
-    ]
    ]
   }
  },
@@ -251,6 +197,68 @@
     "https://en.wikipedia.org/wiki/International_Meridian_Conference",
     "https://en.wikipedia.org/wiki/Paris_Observatory",
     "https://www.gutenberg.org/files/17759/17759-h/17759-h.htm"
+   ]
+  }
+ },
+ "64470289a3": {
+  "first": {
+   "question": "At the Wagah border, on the old Grand Trunk Road between Lahore and Amritsar, Pakistani and Indian guards lower their flags at sunset in a show of stamping boots and high kicks while crowds cheer on both sides. What must a traveler do to his watch when he crosses there from Pakistan into India?",
+   "answer": "Set it ahead half an hour",
+   "choices": [
+    "Set it ahead half an hour",
+    "Set it ahead a full hour",
+    "Set it back half an hour",
+    "Leave it just as it is"
+   ],
+   "context": "India keeps one zone for the whole country, five and a half hours ahead of Greenwich time, so its clocks run half an hour ahead of Pakistan's and half an hour behind Bangladesh's. Its time is reckoned from a line near Mirzapur, in the middle of a land nearly 3,000 km wide."
+  },
+  "first_hash": "b85e03e7f1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b85e03e7f1",
+    "was": {
+     "question": "At the Wagah border, on the old Grand Trunk Road between Lahore and Amritsar, Pakistani and Indian guards lower their flags at sunset in a show of stamping boots and high kicks while crowds cheer on both sides. What must a traveler do to his watch when he crosses there from Pakistan into India?",
+     "answer": "Set it ahead half an hour",
+     "choices": [
+      "Set it ahead half an hour",
+      "Set it ahead a full hour",
+      "Set it back half an hour",
+      "Leave it just as it is"
+     ],
+     "context": "India keeps one zone for the whole country, five and a half hours ahead of Greenwich time, so its clocks run half an hour ahead of Pakistan's and half an hour behind Bangladesh's. Its time is reckoned from a line near Mirzapur, in the middle of a land nearly 3,000 km wide."
+    },
+    "why": "KEY CHANGED. Without either country's clock the half hour was a guess, and the reader asked why half an hour: the stem now tells the half hour and asks what makes it one."
+   },
+   {
+    "round": "p3",
+    "from": "bca5e144e7",
+    "was": {
+     "question": "At the Wagah border, guards of Pakistan on one side and of India on the other lower their flags at sunset with stamping boots and high kicks. The clocks on the Indian side run ahead of those on the Pakistani side, but by only half an hour. India keeps one time for the whole country, and winter and summer it is ahead of Greenwich, in London, by five and a half hours. Yet day breaks almost two hours sooner in its far east than in its far west. India's time was set in 1906, when Britain ruled there, long before Pakistan became a country in 1947. Why does it fall on a half hour?",
+     "answer": "It goes by the Sun over the middle of India",
+     "choices": [
+      "It goes by the Sun over the middle of India",
+      "It was made to match the clocks of London",
+      "It was chosen to differ from Pakistan's time",
+      "It is moved ahead half an hour for summer"
+     ],
+     "context": "India's clocks follow the Sun over a line near Mirzapur, about midway between the country's two ends. Noon by the Sun comes there five and a half hours before it comes to Greenwich. A whole hour would have suited one end of the country better and the other end worse. Pakistan's clocks are five hours ahead of Greenwich, and Bangladesh's are six."
+    },
+    "why": "nothing tied the hour to the Sun's travel"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the clocks: Pakistan sets its time five hours ahead of Greenwich and India sets one time for the whole country at five and a half. Without the two figures the reader can only guess between no change, half an hour and an hour."
+  },
+  "check": {
+   "of": "f9e449afec37",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+    "https://grokipedia.com/page/Indian_Standard_Time"
    ]
   }
  }

@@ -51,21 +51,12 @@
    "needs": "Neither China nor the Yangtze is named; Chongqing and Hubei do not tell a grade 7 reader where he is. Say 'in central China, the Yangtze squeezes between cliffs', and that Li Bai was a poet of the 700s."
   },
   "check": {
-   "of": "3522d1dfae15",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The context calls the Golden Sand River 'a name for the whole upper Yangtze'. It is not: the Jinsha ends at Yibin in Sichuan, while the upper Yangtze runs on past Yibin, through the Three Gorges themselves, to Yichang. As written, the line makes a wrong choice a name that covers the gorges too. The stem and the key are right.",
+   "of": "bbaf3d5fb44f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Jinsha_River",
-    "https://grokipedia.com/page/Jinsha_River",
-    "https://grokipedia.com/page/Three_Gorges"
-   ],
-   "fix": [
-    [
-     "is a name for the whole upper Yangtze.",
-     "is the Yangtze's name far upstream, above the city of Yibin.",
-     "Jinsha ends at Yibin"
-    ]
+    "https://en.wikipedia.org/wiki/Jinsha_River"
    ]
   }
  },

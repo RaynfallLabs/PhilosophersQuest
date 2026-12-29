@@ -97,23 +97,12 @@
    "needs": "Ask for the cause, not the place: air that rose and rained itself out over the equator comes down again over this belt, dry and warming, so clouds seldom form. 'It is dry because it lies in the dry belt' only sends the question round again."
   },
   "check": {
-   "of": "24ec505a2ec4",
-   "round": "k1",
+   "of": "18af2225bdc4",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The Tropic is about a quarter of the way to the pole, but the air comes down over a belt centered near a third of the way (30 of the 90 degrees). National Geographic puts these deserts between 15 and 30. The context's 'about a quarter' is of the Tropic itself and is right.",
    "sources": [
-    "https://education.nationalgeographic.org/resource/desert/",
-    "https://en.wikipedia.org/wiki/Hadley_cell",
-    "https://www.noaa.gov/jetstream/global-circulations",
-    "https://grokipedia.com/page/Arabian_Desert"
-   ],
-   "fix": [
-    [
-     "About a quarter of the way to each pole it comes down again",
-     "About a quarter to a third of the way to each pole it comes down again",
-     "air sinks near 30 degrees"
-    ]
+    "https://en.wikipedia.org/wiki/Hadley_cell"
    ]
   }
  },
@@ -169,28 +158,12 @@
    "needs": "The stem names no continent or ocean, and a cold current with fog and almost no rain is just as true of the Atacama. Say that the Benguela Current runs north up the Atlantic side of southern Africa."
   },
   "check": {
-   "of": "094c6217319f",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "'More than 180 days a year' of fog is the high end and is not borne out by the country's own atlas: the Atlas of Namibia gives the foggiest part of the coast 'a third of the days in each year' (about 120), and the fog researchers (Seely and Henschel 1998, cited in a 2026 study) say more than 100. Wikipedia says only that the coast 'can' have more than 180; Grokipedia states it flat. 'More than 100' is true by all of them. The number is old, not the mender's; it stands in stem and card. Put right by the two fixes; the rest is true.",
-   "note": "The card fix changes the sentence that `teaches` quotes for this question (4017a865ca).",
+   "of": "c5d96a965aff",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://atlasofnamibia.online/node/43",
-    "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6210/egusphere-2026-6210.pdf",
-    "https://en.wikipedia.org/wiki/Namib",
-    "https://grokipedia.com/page/Namib"
-   ],
-   "fix": [
-    [
-     "on more than 180 days a year",
-     "on more than 100 days a year",
-     "the atlas gives a third"
-    ],
-    [
-     "card: foggy on over 180 days each year yet nearly rainless",
-     "foggy on over 100 days each year yet nearly rainless",
-     "the atlas gives a third"
-    ]
+    "https://atlasofnamibia.online/node/43"
    ]
   }
  }

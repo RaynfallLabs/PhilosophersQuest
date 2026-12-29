@@ -95,5 +95,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b14"
+ },
+ "8d7bda78b2": {
+  "retell": "Egypt's kings were buried in a valley near Thebes; the temples stand on the east bank; the dead went the way of the setting sun. Where is the valley from the temples?",
+  "guessed": [
+   "Nothing; west, over the river"
+  ],
+  "could_be": [
+   "to the west, across the Nile"
+  ],
+  "fits": {
+   "Behind the city, in the hills to the east": "no, because the sun sets in the west",
+   "Up the river, in the desert to the south": "no, because the sun sets in the west",
+   "Across the river, in the hills to the west": "could be; the temples are on the east bank and the sun sets west",
+   "Down the river, in the desert to the north": "no, because the sun sets in the west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "d659aa6813": {
+  "retell": "An officer in the 1890s in southern Tunisia found a deep straight-sided pit with a camel, a hearth, barley and hens on its floor; women and children ran into openings in its walls.",
+  "guessed": [
+   "Nothing; people live there"
+  ],
+  "could_be": [
+   "a home dug underground"
+  ],
+  "fits": {
+   "A family home, with its rooms dug into the sides": "could be; hearth, hens, barley, women and children",
+   "A deep well, with steps cut down to the water": "no, because there was a hearth and no water",
+   "A stock pen, with stalls for the camels of a caravan": "no, because there was a cooking hearth and a family",
+   "A salt mine, with its tunnels dug under the hill": "no, because there were hens, barley and children"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

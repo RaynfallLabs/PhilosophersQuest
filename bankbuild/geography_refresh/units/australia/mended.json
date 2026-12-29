@@ -100,28 +100,13 @@
    "needs": "The stem describes the lake and the flagpole but gives nothing that bears on why. Say that when Australia's colonies joined as one country in 1901, Sydney and Melbourne were its largest cities, and that Canberra was built on sheep land between them."
   },
   "check": {
-   "of": "c3a2507a18a9",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The distance is wrong as written. From the middle of Canberra the nearest open coast (Durras and Batemans Bay) is about 113 km away, measured from the coordinates; a distance table gives 105.8 km to the town of Batemans Bay in a straight line. The 150 km that the articles repeat is the length of the road (151 km by the Kings Highway). Put right by the two fixes; all the rest is true, and the key is the only right answer.",
-   "note": "The card's sentence is not one that `teaches` quotes. The same 150 km stands in the context of a question in unit wonders-people-built ('Canberra, Australia's capital, lies about 150 km inland from the coast').",
+   "of": "bcba4cbadc28",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Canberra",
-    "https://en.wikipedia.org/wiki/History_of_Canberra",
-    "https://distancefrom.co/distance/batemans-bay-to-canberra/",
-    "https://en.wikipedia.org/wiki/Batemans_Bay"
-   ],
-   "fix": [
-    [
-     "about 150 km from the coast",
-     "more than 100 km from the coast",
-     "150 km is by road"
-    ],
-    [
-     "card: The city lies some 150 km inland",
-     "The city lies more than 100 km inland",
-     "150 km is by road"
-    ]
+    "https://en.wikipedia.org/wiki/History_of_Canberra"
    ]
   }
  }

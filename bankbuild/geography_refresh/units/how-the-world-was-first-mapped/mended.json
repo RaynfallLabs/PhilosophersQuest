@@ -1,150 +1,4 @@
 {
- "1cb41a776e": {
-  "first": {
-   "question": "Sailors of Genoa, Venice and Majorca carried portolan charts, drawn in ink on vellum, that traced the coasts of the Mediterranean and the Black Sea in close detail, with the names of harbors written in along the shore. Webs of straight lines fan out from wind roses painted across the open sea. What were those lines for?",
-   "answer": "finding the heading to sail between ports",
-   "choices": [
-    "finding the heading to sail between ports",
-    "marking the lines of latitude and longitude",
-    "showing the currents that carry ships along",
-    "showing the depth of the water near the shore"
-   ],
-   "context": "Each line from a wind rose is a rhumb line, one steady compass bearing: a pilot found the line running from his harbor toward the next and steered that heading. These medieval charts carry no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude; the oldest that survives, the Carta Pisana, was drawn about 1280."
-  },
-  "first_hash": "0c4f787d4b",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "0c4f787d4b",
-    "was": {
-     "question": "Sailors of Genoa, Venice and Majorca carried portolan charts, drawn in ink on vellum, that traced the coasts of the Mediterranean and the Black Sea in close detail, with the names of harbors written in along the shore. Webs of straight lines fan out from wind roses painted across the open sea. What were those lines for?",
-     "answer": "finding the heading to sail between ports",
-     "choices": [
-      "finding the heading to sail between ports",
-      "marking the lines of latitude and longitude",
-      "showing the currents that carry ships along",
-      "showing the depth of the water near the shore"
-     ],
-     "context": "Each line from a wind rose is a rhumb line, one steady compass bearing: a pilot found the line running from his harbor toward the next and steered that heading. These medieval charts carry no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude; the oldest that survives, the Carta Pisana, was drawn about 1280."
-    },
-    "why": "A wind rose was never explained and no compass was named, so winds or currents fitted. The stem now says what the star's points stand for and that the sailors had the compass; the wrong choices name three other things a pilot wants to know."
-   },
-   {
-    "round": "p2",
-    "from": "a7eb9f7728",
-    "was": {
-     "question": "Sailors of Genoa, Venice and Majorca in the 1300s carried portolan charts, drawn in ink on calfskin. The charts showed the coasts of the Mediterranean and the Black Sea in close detail, with harbor names written in along the shore. Wind roses were drawn out on the open sea. A wind rose is a star whose points stand for north, south, east, west and the directions between them, and from every point a straight line ran on across the chart. By then these sailors also had the magnetic compass. What would a pilot use those lines for?",
-     "answer": "finding the heading to sail between ports",
-     "choices": [
-      "finding the heading to sail between ports",
-      "finding the ship's latitude and longitude",
-      "finding where the currents ran strongest",
-      "finding how deep the water was near shore"
-     ],
-     "context": "Each line from a wind rose keeps one steady compass direction. A pilot looked for a line that ran from his harbor toward the next one, or close beside that course, and then held his ship to that direction by the compass. Scholars still argue over details of how the charts were made and used. The charts had no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude. The oldest that survives, the Carta Pisana, was drawn about 1280."
-    },
-    "why": "star roses came later; not every chart had them"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what a wind rose is (a star whose points show north, south and the directions between) and that these sailors had begun to steer by the magnetic compass. Without that the lines from 'wind roses' could be taken for winds or currents."
-  },
-  "check": {
-   "of": "cec227f5a492",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The new date does not fit the star. By Tony Campbell's survey the first compass rose on a chart is of 1330, and that one and the Catalan Atlas's (about 1375) stood apart from the web of lines; roses at the points where the lines meet come in with the last years of the 1300s and the 1400s, and not on every chart (one of 1424 has none, those of 1466 and 1489 have). So 'in the 1300s' with lines running on from every point of the star is wrong. Put right by the 1400s and 'many charts'.",
-   "sources": [
-    "https://www.maphistory.info/PortolanChartInnovations.html",
-    "https://apps.lib.umn.edu/bell/map/PORTO/CHAR/direc.html",
-    "https://en.wikipedia.org/wiki/Portolan_chart"
-   ],
-   "fix": [
-    [
-     "in the 1300s carried portolan charts",
-     "in the 1400s carried portolan charts",
-     "star roses came later"
-    ],
-    [
-     "Wind roses were drawn out on the open sea.",
-     "On many charts, wind roses were drawn out on the open sea.",
-     "not every chart had them"
-    ]
-   ]
-  }
- },
- "a58cdf2394": {
-  "first": {
-   "question": "Portuguese navigators named one headland the Cape of Needles: by one account their compass needles there pointed true north, by another its coast bristles with needle-like rocks and reefs. Scores of ships have been wrecked off it. It is the southernmost point of its continent, and the line between two oceans is drawn from it. Which cape is it?",
-   "answer": "Cape Agulhas",
-   "choices": [
-    "Cape Agulhas",
-    "the Cape of Good Hope",
-    "Cape Point",
-    "Cape Horn"
-   ],
-   "context": "Cape Agulhas, Cabo das Agulhas in Portuguese, is Africa's true southern tip, about 55 km farther south than the more famous Cape of Good Hope and Cape Point beside it, and the boundary between the Atlantic and Indian oceans is traditionally drawn south from it. Its lighthouse has warned ships since 1849."
-  },
-  "first_hash": "1e3923ced9",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "1e3923ced9",
-    "was": {
-     "question": "Portuguese navigators named one headland the Cape of Needles: by one account their compass needles there pointed true north, by another its coast bristles with needle-like rocks and reefs. Scores of ships have been wrecked off it. It is the southernmost point of its continent, and the line between two oceans is drawn from it. Which cape is it?",
-     "answer": "Cape Agulhas",
-     "choices": [
-      "Cape Agulhas",
-      "the Cape of Good Hope",
-      "Cape Point",
-      "Cape Horn"
-     ],
-     "context": "Cape Agulhas, Cabo das Agulhas in Portuguese, is Africa's true southern tip, about 55 km farther south than the more famous Cape of Good Hope and Cape Point beside it, and the boundary between the Atlantic and Indian oceans is traditionally drawn south from it. Its lighthouse has warned ships since 1849."
-    },
-    "why": "The stem hid the continent, so Cape Horn fitted, and the key was a name with nothing to catch hold of. Cape Agulhas is now told, with the story of its name, and the question asks for the famous cape that people take for the tip. KEY CHANGED."
-   },
-   {
-    "round": "p2",
-    "from": "530d97a9c9",
-    "was": {
-     "question": "Portuguese sailors worked their way down the coast of Africa in the 1400s, looking for a sea road to India. They named the southernmost point of Africa the Cape of Needles, known today as Cape Agulhas. By one account they saw their compasses point to true north there, and by another the name came from sharp rocks along the shore. Mapmakers end the Atlantic Ocean at this cape and begin the Indian Ocean. Yet many people wrongly take another, more famous cape for the southern tip of Africa. That one lies about 90 miles farther west and a little north, not far from Cape Town. Which cape is it?",
-     "answer": "the Cape of Good Hope",
-     "choices": [
-      "the Cape of Good Hope",
-      "the Horn of Africa",
-      "Cape Horn",
-      "Cape Bojador"
-     ],
-     "context": "A ship going south past the Cape of Good Hope still has about 55 km farther south to go before it is level with Cape Agulhas. The story goes that Bartolomeu Dias called the famous cape the Cape of Storms, and that King John II of Portugal gave it a happier name, for it promised a way to India. The Horn of Africa juts out at the continent's eastern end, and Cape Bojador is on the coast of Western Sahara, in the northwest. Cape Horn is not in Africa at all, but at the southern end of South America."
-    },
-    "why": "gold was the first aim"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Name the continent: 'the southernmost point of Africa'. Cape Horn too is a ship-wrecking southern tip where two oceans are parted, and only 'Portuguese' speaks against it."
-  },
-  "check": {
-   "of": "f064331504a4",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "Measured: the Cape of Good Hope lies 93 miles west-northwest of Cape Agulhas, right. The voyages of the early and middle 1400s were after gold above all; the sea road to India became the goal later.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Cape_of_Good_Hope",
-    "https://en.wikipedia.org/wiki/Cape_Agulhas",
-    "https://en.wikipedia.org/wiki/Portuguese_maritime_exploration"
-   ],
-   "fix": [
-    [
-     "looking for a sea road to India.",
-     "looking for gold and, in time, for a sea road to India.",
-     "gold was the first aim"
-    ]
-   ]
-  }
- },
  "a5b046a2df": {
   "first": {
    "question": "Roaring rapids on the St. Lawrence River beside the island of Montreal stopped Jacques Cartier's journey upstream in 1535. More than a century later, the story goes, when La Salle, who owned the land above the rapids, set off to find a way west to Asia, people mocked his dream with a French name for the place, and the rapids still carry it. Which land does the name mean?",
@@ -243,20 +97,177 @@
    "needs": "All four are Washington cities with native names, and the stem gives neither the sound of the mountain's name nor the city's place. Add the old spelling or the place: 'one of them, written Tahoma by some, ... a port city on Puget Sound in full view of the mountain', and note that Seattle bears a chief's name."
   },
   "check": {
-   "of": "7d0dd2dac9b3",
-   "round": "k1",
+   "of": "0c07944c98ce",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Measured from the coordinates, Tacoma is 25 miles from Seattle in a straight line; 30 is the way by road.",
    "sources": [
     "https://en.wikipedia.org/wiki/Tacoma,_Washington"
+   ]
+  }
+ },
+ "cfb40bed56": {
+  "first": {
+   "question": "Sailors of Genoa, Venice and Majorca carried portolan charts, drawn in ink on vellum, that traced the coasts of the Mediterranean and the Black Sea in close detail, with the names of harbors written in along the shore. Webs of straight lines fan out from wind roses painted across the open sea. What were those lines for?",
+   "answer": "finding the heading to sail between ports",
+   "choices": [
+    "finding the heading to sail between ports",
+    "marking the lines of latitude and longitude",
+    "showing the currents that carry ships along",
+    "showing the depth of the water near the shore"
+   ],
+   "context": "Each line from a wind rose is a rhumb line, one steady compass bearing: a pilot found the line running from his harbor toward the next and steered that heading. These medieval charts carry no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude; the oldest that survives, the Carta Pisana, was drawn about 1280."
+  },
+  "first_hash": "0c4f787d4b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0c4f787d4b",
+    "was": {
+     "question": "Sailors of Genoa, Venice and Majorca carried portolan charts, drawn in ink on vellum, that traced the coasts of the Mediterranean and the Black Sea in close detail, with the names of harbors written in along the shore. Webs of straight lines fan out from wind roses painted across the open sea. What were those lines for?",
+     "answer": "finding the heading to sail between ports",
+     "choices": [
+      "finding the heading to sail between ports",
+      "marking the lines of latitude and longitude",
+      "showing the currents that carry ships along",
+      "showing the depth of the water near the shore"
+     ],
+     "context": "Each line from a wind rose is a rhumb line, one steady compass bearing: a pilot found the line running from his harbor toward the next and steered that heading. These medieval charts carry no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude; the oldest that survives, the Carta Pisana, was drawn about 1280."
+    },
+    "why": "A wind rose was never explained and no compass was named, so winds or currents fitted. The stem now says what the star's points stand for and that the sailors had the compass; the wrong choices name three other things a pilot wants to know."
+   },
+   {
+    "round": "p2",
+    "from": "a7eb9f7728",
+    "was": {
+     "question": "Sailors of Genoa, Venice and Majorca in the 1300s carried portolan charts, drawn in ink on calfskin. The charts showed the coasts of the Mediterranean and the Black Sea in close detail, with harbor names written in along the shore. Wind roses were drawn out on the open sea. A wind rose is a star whose points stand for north, south, east, west and the directions between them, and from every point a straight line ran on across the chart. By then these sailors also had the magnetic compass. What would a pilot use those lines for?",
+     "answer": "finding the heading to sail between ports",
+     "choices": [
+      "finding the heading to sail between ports",
+      "finding the ship's latitude and longitude",
+      "finding where the currents ran strongest",
+      "finding how deep the water was near shore"
+     ],
+     "context": "Each line from a wind rose keeps one steady compass direction. A pilot looked for a line that ran from his harbor toward the next one, or close beside that course, and then held his ship to that direction by the compass. Scholars still argue over details of how the charts were made and used. The charts had no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude. The oldest that survives, the Carta Pisana, was drawn about 1280."
+    },
+    "why": "star roses came later; not every chart had them"
+   },
+   {
+    "round": "p3",
+    "from": "1cb41a776e",
+    "was": {
+     "question": "Sailors of Genoa, Venice and Majorca in the 1400s carried portolan charts, drawn in ink on calfskin. The charts showed the coasts of the Mediterranean and the Black Sea in close detail, with harbor names written in along the shore. On many charts, wind roses were drawn out on the open sea. A wind rose is a star whose points stand for north, south, east, west and the directions between them, and from every point a straight line ran on across the chart. By then these sailors also had the magnetic compass. What would a pilot use those lines for?",
+     "answer": "finding the heading to sail between ports",
+     "choices": [
+      "finding the heading to sail between ports",
+      "finding the ship's latitude and longitude",
+      "finding where the currents ran strongest",
+      "finding how deep the water was near shore"
+     ],
+     "context": "Each line from a wind rose keeps one steady compass direction. A pilot looked for a line that ran from his harbor toward the next one, or close beside that course, and then held his ship to that direction by the compass. Scholars still argue over details of how the charts were made and used. The charts had no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude. The oldest that survives, the Carta Pisana, was drawn about 1280."
+    },
+    "why": "no source shows 'many'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a wind rose is (a star whose points show north, south and the directions between) and that these sailors had begun to steer by the magnetic compass. Without that the lines from 'wind roses' could be taken for winds or currents."
+  },
+  "check": {
+   "of": "987b37ff5d10",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The 1400s are right: roses first join the web of lines about the end of the 1300s (a Cresques workshop chart, or one of 1404). But no source counts the charts that had them. The Minnesota library sets three of the century side by side, two with a rose and one without, and Campbell says that roses grew more numerous only from the 1500s. 'Some' is safe, 'many' is not shown.",
+   "sources": [
+    "https://www.maphistory.info/PortolanChartInnovations.html",
+    "https://apps.lib.umn.edu/bell/map/PORTO/CHAR/direc.html",
+    "https://en.wikipedia.org/wiki/Portolan_chart"
    ],
    "fix": [
     [
-     "about 30 miles south of Seattle,",
-     "about 30 miles south of Seattle by road,",
-     "25 in a straight line"
+     "On many charts, wind roses were drawn out on the open sea.",
+     "On some charts, wind roses were drawn out on the open sea.",
+     "no source shows 'many'"
     ]
+   ]
+  }
+ },
+ "f1d0b4a0ec": {
+  "first": {
+   "question": "Portuguese navigators named one headland the Cape of Needles: by one account their compass needles there pointed true north, by another its coast bristles with needle-like rocks and reefs. Scores of ships have been wrecked off it. It is the southernmost point of its continent, and the line between two oceans is drawn from it. Which cape is it?",
+   "answer": "Cape Agulhas",
+   "choices": [
+    "Cape Agulhas",
+    "the Cape of Good Hope",
+    "Cape Point",
+    "Cape Horn"
+   ],
+   "context": "Cape Agulhas, Cabo das Agulhas in Portuguese, is Africa's true southern tip, about 55 km farther south than the more famous Cape of Good Hope and Cape Point beside it, and the boundary between the Atlantic and Indian oceans is traditionally drawn south from it. Its lighthouse has warned ships since 1849."
+  },
+  "first_hash": "1e3923ced9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1e3923ced9",
+    "was": {
+     "question": "Portuguese navigators named one headland the Cape of Needles: by one account their compass needles there pointed true north, by another its coast bristles with needle-like rocks and reefs. Scores of ships have been wrecked off it. It is the southernmost point of its continent, and the line between two oceans is drawn from it. Which cape is it?",
+     "answer": "Cape Agulhas",
+     "choices": [
+      "Cape Agulhas",
+      "the Cape of Good Hope",
+      "Cape Point",
+      "Cape Horn"
+     ],
+     "context": "Cape Agulhas, Cabo das Agulhas in Portuguese, is Africa's true southern tip, about 55 km farther south than the more famous Cape of Good Hope and Cape Point beside it, and the boundary between the Atlantic and Indian oceans is traditionally drawn south from it. Its lighthouse has warned ships since 1849."
+    },
+    "why": "The stem hid the continent, so Cape Horn fitted, and the key was a name with nothing to catch hold of. Cape Agulhas is now told, with the story of its name, and the question asks for the famous cape that people take for the tip. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "530d97a9c9",
+    "was": {
+     "question": "Portuguese sailors worked their way down the coast of Africa in the 1400s, looking for a sea road to India. They named the southernmost point of Africa the Cape of Needles, known today as Cape Agulhas. By one account they saw their compasses point to true north there, and by another the name came from sharp rocks along the shore. Mapmakers end the Atlantic Ocean at this cape and begin the Indian Ocean. Yet many people wrongly take another, more famous cape for the southern tip of Africa. That one lies about 90 miles farther west and a little north, not far from Cape Town. Which cape is it?",
+     "answer": "the Cape of Good Hope",
+     "choices": [
+      "the Cape of Good Hope",
+      "the Horn of Africa",
+      "Cape Horn",
+      "Cape Bojador"
+     ],
+     "context": "A ship going south past the Cape of Good Hope still has about 55 km farther south to go before it is level with Cape Agulhas. The story goes that Bartolomeu Dias called the famous cape the Cape of Storms, and that King John II of Portugal gave it a happier name, for it promised a way to India. The Horn of Africa juts out at the continent's eastern end, and Cape Bojador is on the coast of Western Sahara, in the northwest. Cape Horn is not in Africa at all, but at the southern end of South America."
+    },
+    "why": "gold was the first aim"
+   },
+   {
+    "round": "p3",
+    "from": "a58cdf2394",
+    "was": {
+     "question": "Portuguese sailors worked their way down the coast of Africa in the 1400s, looking for gold and, in time, for a sea road to India. They named the southernmost point of Africa the Cape of Needles, known today as Cape Agulhas. By one account they saw their compasses point to true north there, and by another the name came from sharp rocks along the shore. Mapmakers end the Atlantic Ocean at this cape and begin the Indian Ocean. Yet many people wrongly take another, more famous cape for the southern tip of Africa. That one lies about 90 miles farther west and a little north, not far from Cape Town. Which cape is it?",
+     "answer": "the Cape of Good Hope",
+     "choices": [
+      "the Cape of Good Hope",
+      "the Horn of Africa",
+      "Cape Horn",
+      "Cape Bojador"
+     ],
+     "context": "A ship going south past the Cape of Good Hope still has about 55 km farther south to go before it is level with Cape Agulhas. The story goes that Bartolomeu Dias called the famous cape the Cape of Storms, and that King John II of Portugal gave it a happier name, for it promised a way to India. The Horn of Africa juts out at the continent's eastern end, and Cape Bojador is on the coast of Western Sahara, in the northwest. Cape Horn is not in Africa at all, but at the southern end of South America."
+    },
+    "why": "why that gave the name"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Name the continent: 'the southernmost point of Africa'. Cape Horn too is a ship-wrecking southern tip where two oceans are parted, and only 'Portuguese' speaks against it."
+  },
+  "check": {
+   "of": "6c6a33ca838b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Agulhas",
+    "https://en.wikipedia.org/wiki/Portuguese_maritime_exploration"
    ]
   }
  }

@@ -130,5 +130,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "8f403ddeb2": {
+  "retell": "A country of thousands of islands in Southeast Asia, mostly Muslim, has a huge mosque called Independence facing a cathedral in its largest city.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Indonesia"
+  ],
+  "fits": {
+   "Thailand": "no, because it is mostly Buddhist and on the mainland",
+   "Indonesia": "could be; thousands of islands and nearly all Muslim",
+   "the Philippines": "no, because it is mostly Catholic",
+   "Malaysia": "no, because it is not thousands of islands with nine in ten Muslims"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "b68ab6d3f9": {
+  "retell": "A golden pagoda stands in Burma's largest city, in the south near the sea, the capital until about 2006.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Yangon (Rangoon)"
+  ],
+  "fits": {
+   "Rangoon (Yangon)": "could be; the largest city and the old capital",
+   "Mawlamyine (Moulmein)": "no, because it is not the largest and was not the capital until 2006",
+   "Mandalay": "no, because it is far inland",
+   "Bago (Pegu)": "no, because it is not the largest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

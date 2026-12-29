@@ -33,6 +33,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the name a hook ('it bears the name that the Romans gave the old lake there, Flevo') or say that it is the newest of the twelve provinces, made centuries after the others. As told, Zeeland, 'sea land', sounds just right. Say in a word what a polder is."
+  },
+  "check": {
+   "of": "642ee687ee58",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ukrant.nl/magazine/rescuing-wrecked-shipwrecks/?lang=en",
+    "https://www.rug.nl/about-ug/latest-news/news/archief2018/nieuwsberichten/opgraving-vroeg-18e-eeuws-koopvaardijschip-in-de-noordoostpolder-begonnen?lang=en",
+    "https://www.visitflevoland.nl/en/locaties/974838362/shipwreck-of-the-queen-anne",
+    "https://nos.nl/l/2366226"
+   ]
   }
  },
  "9fa5ce5556": {
@@ -69,6 +81,18 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All four choices are Dutch inlets that no class teaches, and nothing in the stem tells them apart. Say what became of the neighbours (two were shut off behind solid dams, one was left wide open for the ships of Antwerp) and where this one lies in the southwest of the Netherlands; or ask instead what a solid dam would have done to the water behind it."
+  },
+  "check": {
+   "of": "029229aaa781",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/eastern-scheldt-storm-surge-barrier",
+    "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/eastern-scheldt-barrier",
+    "https://en.wikipedia.org/wiki/Oosterscheldekering",
+    "https://en.wikipedia.org/wiki/Haringvlietdam"
+   ]
   }
  },
  "6df009f894": {
@@ -105,6 +129,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Guaíra and Moconá are both names that no class teaches, and nothing in the stem tells them apart. Tell the name in the stem and ask what became of the falls when the lake filled, or what the two countries gave up for the power; or give a clue in the name (Brazilians called them Sete Quedas, the Seven Falls, after their seven groups)."
+  },
+  "check": {
+   "of": "a95b03051638",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://strathprints.strath.ac.uk/61767/1/Niland_EH_2017_Death_by_water_the_rise_and_fall_of_Los_Saltos.pdf",
+    "https://en.wikipedia.org/wiki/Gua%C3%ADra_Falls",
+    "https://en.wikipedia.org/wiki/Itaipu_Dam"
+   ]
   }
  },
  "77bc35f36c": {
@@ -141,42 +176,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the link that settles it: 'on the longest branch of the Yangtze, a river that shares its name with China's largest people and a famous dynasty'. As told, the Huai and the Pearl, southern rivers too, fit as well."
-  }
- },
- "d76bbc19bd": {
-  "first": {
-   "question": "Singapore has been building land out into the sea since the 1960s: Changi Airport, the towers around Marina Bay and Jurong Island, merged from seven islets for oil and chemical works, all stand on that new land. The country bought so much sand that several countries of the region banned sand exports to it. By about how much has its land area grown since the 1960s?",
-   "answer": "About a quarter",
-   "choices": [
-    "About a quarter",
-    "About a tenth",
-    "About a half",
-    "About two-thirds"
-   ],
-   "context": "Singapore had 581.5 square km of land in 1960 and 745.1 by the middle of 2026, about 28 percent more, a little over a quarter. The building buried coral reefs and mangroves, and from 2016 to 2024 Singapore also built a polder, about 800 hectares of dry land behind a dike, at the north-western tip of Pulau Tekong, an island off its north-east coast."
   },
-  "first_hash": "12c9b3d1f3",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "12c9b3d1f3",
-    "was": {
-     "question": "Singapore has been building land out into the sea since the 1960s: Changi Airport, the towers around Marina Bay and Jurong Island, merged from seven islets for oil and chemical works, all stand on that new land. The country bought so much sand that several countries of the region banned sand exports to it. By about how much has its land area grown since the 1960s?",
-     "answer": "About a quarter",
-     "choices": [
-      "About a quarter",
-      "About a tenth",
-      "About a half",
-      "About two-thirds"
-     ],
-     "context": "Singapore had 581.5 square km of land in 1960 and 745.1 by the middle of 2026, about 28 percent more, a little over a quarter. The building buried coral reefs and mangroves, and from 2016 to 2024 Singapore also built a polder, about 800 hectares of dry land behind a dike, at the north-western tip of Pulau Tekong, an island off its north-east coast."
-    },
-    "why": "The key was a bare share with nothing to reckon it from. The areas and the share are now told, and the question asks what the sand cost the neighbor that sold it. KEY CHANGED."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The key is a bare figure that no class teaches, and the stem gives nothing to reckon it from. Give the land area at the start and today and let the reader work out the share, or ask why the neighbors stopped selling sand."
+  "check": {
+   "of": "ceaf7fcb74df",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Han_River_(Hubei)",
+    "https://en.wikipedia.org/wiki/Hanzhong",
+    "https://english.henan.gov.cn/2026/08-09/3395101.html"
+   ]
   }
  },
  "1f9adea179": {
@@ -213,6 +223,90 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say how the locks work and what rules the others out: water moves in and out by its own weight with no pumps, and the lake must stay fresh because cities drink from it. Then only side basins fit; now pumps, wells and sea water all answer 'how do they save water?'"
+  },
+  "check": {
+   "of": "8e527fdfdb07",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Panama_Canal_expansion_project",
+    "https://pancanal.com/en/panama-canal-celebrates-world-water-day/",
+    "https://www.enr.com/articles/58313-panama-canal-proposes-new-reservoir-to-secure-water-supply",
+    "https://www.enr.com/articles/29718-panama-canal-construction-shapes-the-future-for-shipping"
+   ]
+  }
+ },
+ "0d5f8395f1": {
+  "first": {
+   "question": "Singapore has been building land out into the sea since the 1960s: Changi Airport, the towers around Marina Bay and Jurong Island, merged from seven islets for oil and chemical works, all stand on that new land. The country bought so much sand that several countries of the region banned sand exports to it. By about how much has its land area grown since the 1960s?",
+   "answer": "About a quarter",
+   "choices": [
+    "About a quarter",
+    "About a tenth",
+    "About a half",
+    "About two-thirds"
+   ],
+   "context": "Singapore had 581.5 square km of land in 1960 and 745.1 by the middle of 2026, about 28 percent more, a little over a quarter. The building buried coral reefs and mangroves, and from 2016 to 2024 Singapore also built a polder, about 800 hectares of dry land behind a dike, at the north-western tip of Pulau Tekong, an island off its north-east coast."
+  },
+  "first_hash": "12c9b3d1f3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "12c9b3d1f3",
+    "was": {
+     "question": "Singapore has been building land out into the sea since the 1960s: Changi Airport, the towers around Marina Bay and Jurong Island, merged from seven islets for oil and chemical works, all stand on that new land. The country bought so much sand that several countries of the region banned sand exports to it. By about how much has its land area grown since the 1960s?",
+     "answer": "About a quarter",
+     "choices": [
+      "About a quarter",
+      "About a tenth",
+      "About a half",
+      "About two-thirds"
+     ],
+     "context": "Singapore had 581.5 square km of land in 1960 and 745.1 by the middle of 2026, about 28 percent more, a little over a quarter. The building buried coral reefs and mangroves, and from 2016 to 2024 Singapore also built a polder, about 800 hectares of dry land behind a dike, at the north-western tip of Pulau Tekong, an island off its north-east coast."
+    },
+    "why": "The key was a bare share with nothing to reckon it from. The areas and the share are now told, and the question asks what the sand cost the neighbor that sold it. KEY CHANGED."
+   },
+   {
+    "round": "p3",
+    "from": "d76bbc19bd",
+    "was": {
+     "question": "Singapore, a small island country at the tip of the Malay Peninsula, had 581.5 square km of land in 1960 and has about 745 now, over a quarter more. It built the rest out into the sea, and its airport and the towers around Marina Bay stand on such new ground. For years much of the sand for it was dug from the sea floor around the islands of Indonesia, the big country just to the south, which sold it by the tens of millions of tons. In 2003 Indonesia forbade the sale of sea sand abroad, though it might still be dug for builders at home. What had all the digging begun to do?",
+     "answer": "Wear away some of Indonesia's own small islands",
+     "choices": [
+      "Wear away some of Indonesia's own small islands",
+      "Use up the sand that Indonesia's cities needed",
+      "Drain the rivers that watered Indonesia's rice",
+      "Set off earthquakes under Indonesia's islands"
+     ],
+     "context": "Nipah, a small Indonesian island near Singapore, was left with less than one hectare above the water at high tide. The sea border between the two countries is measured partly from it, so Indonesia built it up again. Malaysia, Vietnam and Cambodia have banned sales of sand too. Singapore's building also buried coral reefs and mangroves of its own, and at Pulau Tekong, an island off its northeast coast, it has since won about 800 hectares with a dike and drained the ground behind it, a way that needs less sand."
+    },
+    "why": "ban was lifted, then restored; the old clause pointed at a wrong choice"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The key is a bare figure that no class teaches, and the stem gives nothing to reckon it from. Give the land area at the start and today and let the reader work out the share, or ask why the neighbors stopped selling sand."
+  },
+  "check": {
+   "of": "218b5596becf",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The writer's doubt is well founded: the reader is left thinking that the ban of 2003 has simply stood. A rule of May 2023 let the sand be sold abroad again, and in June 2025 Indonesia's Supreme Court annulled the three articles that did so. The government said that it would revise them; no newer rule was found. One sentence in the context tells it.",
+   "sources": [
+    "https://www.eco-business.com/news/indonesias-risky-gamble-with-sea-sand-exports/",
+    "https://www.greenpeace.org/southeastasia/wp-json/wp/v2/posts/58968",
+    "https://news.mongabay.com/2025/07/indonesia-sea-sand-dredging-exports-marine-fisheries/",
+    "https://www.thejakartapost.com/business/2024/09/11/indonesia-to-reopen-sea-sand-exports-in-october.html"
+   ],
+   "fix": [
+    [
+     "Malaysia, Vietnam and Cambodia have banned sales of sand too.",
+     "Malaysia, Vietnam and Cambodia have banned sales of sand too. In 2023 a new rule let Indonesia's sea sand be sold abroad again, but the country's Supreme Court struck that part of it down in 2025.",
+     "ban was lifted, then restored"
+    ]
+   ]
   }
  }
 }

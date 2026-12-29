@@ -192,33 +192,14 @@
    "needs": "The stem never places İzmit or the fault in any country, and the East Anatolian Fault fits it as well. Say that the fault runs across the north of Turkey, not far from the Black Sea, and that İzmit is an industrial city close to Istanbul."
   },
   "check": {
-   "of": "6ff7aeb53787",
-   "round": "k1",
+   "of": "5cd9799b7ac4",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Context polish only. The study found that 9 of 10 breaks were brought closer by the shocks before them, not that each shock loaded the next stretch.",
    "sources": [
     "https://en.wikipedia.org/wiki/North_Anatolian_Fault",
-    "https://en.wikipedia.org/wiki/Dead_Sea_Transform",
-    "https://avesis.metu.edu.tr/yayin/577ad2ab-ef23-48b0-9db1-cfa1c407759a/a-new-intracontinental-transcurrent-structure-the-central-anatolian-fault-zone-turkey",
-    "https://www.usgs.gov/publications/role-stress-triggering-earthquake-migration-north-anatolian-fault"
-   ],
-   "fix": [
-    [
-     "from the east of the country to the Sea of Marmara.",
-     "from the east of the country to the Sea of Marmara and beyond.",
-     "it goes on to the Aegean"
-    ],
-    [
-     "for each shock loaded strain onto the next stretch.",
-     "for a shock can load strain onto the next stretch.",
-     "'each' is more than studied"
-    ],
-    [
-     "and ends in the far south of Türkiye.",
-     "and ends in the south of Türkiye.",
-     "ends inland, at the Maraş junction"
-    ]
+    "https://en.wikipedia.org/wiki/Marash_triple_junction",
+    "https://www.usgs.gov/publications/progressive-failure-north-anatolian-fault-1939-earthquake-stress-triggering"
    ]
   }
  },
@@ -274,22 +255,14 @@
    "needs": "Goma's country is never named, and Karisimbi stands in the same chain. Say that Goma is in the east of the Democratic Republic of the Congo, and that a lake of glowing lava often fills this volcano's crater, about 12 miles north of the city."
   },
   "check": {
-   "of": "b9088cab8294",
-   "round": "k1",
+   "of": "9b9f381eb025",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "'Since then a lake has formed' leaves out newer news: the lake that came back in November 2002 ran out again through cracks in the eruption of May 2021.",
    "sources": [
     "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
     "https://www.pbs.org/wgbh/nova/volcanocity/anat-04.html",
     "https://link.springer.com/10.1038/s41586-022-05047-8"
-   ],
-   "fix": [
-    [
-     "Since then a lake of lava has formed in the crater again.",
-     "Later that year a new lake of lava formed in the crater, and it too drained away, in May 2021.",
-     "it emptied again in May 2021"
-    ]
    ]
   }
  },
@@ -345,26 +318,17 @@
    "needs": "'A narrow fjord on Alaska's coast' has already said where, and only a local name is left to know, with nothing to lead to it. Ask why it ran so high (the rock fell straight into a narrow, closed arm of the sea), or give the name a hook."
   },
   "check": {
-   "of": "e649de1a7286",
-   "round": "k1",
+   "of": "fd27c55daa05",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The bay is 3.2 km wide at its widest point, so 'at most 3 km' is a little short.",
    "sources": [
     "https://en.wikipedia.org/wiki/Lituya_Bay",
-    "https://science.nasa.gov/earth/earth-observatory/lituya-bays-apocalyptic-wave-147557/",
-    "https://www.livescience.com/tallest-wave-recorded-on-earth"
-   ],
-   "fix": [
-    [
-     "is about 14 km long and at most 3 km wide.",
-     "is about 14 km long and about 3 km across at its widest.",
-     "3.2 km at its widest"
-    ]
+    "https://www.usgs.gov/publications/a-481-m-high-landslide-tsunami-a-cruise-ship-frequented-alaska-fjord"
    ]
   }
  },
- "938fbfd2f1": {
+ "e93461d925": {
   "first": {
    "question": "Iceland's chieftains gathered each year, from about 930, in a rift valley where the long gorge of Almannagjá marks the edge of the North American plate. There the lawspeaker recited the laws aloud from the Law Rock, and Iceland's assembly met in the valley for more than eight centuries. Where did it meet?",
    "answer": "Thingvellir",
@@ -393,6 +357,22 @@
      "context": "Thingvellir (Þingvellir) lies on the crest of the Mid-Atlantic Ridge in south-western Iceland, and the Althing met there from 930 until 1798; the Republic of Iceland was established at a session held there on 17 June 1944. The Althing has met in Reykjavík since 1845, Haukadalur is the valley of the geyser Geysir, and Akureyri is the chief town of the north."
     },
     "why": "The stem had already said where they met, and only a local name was left to guess. It now tells Thingvellir and the Althing and asks why that valley was chosen; no towns, no king and an inland valley rule out the other three. KEY CHANGED."
+   },
+   {
+    "round": "p3",
+    "from": "938fbfd2f1",
+    "was": {
+     "question": "Iceland's chieftains and many of its free men came together every year, from about 930 on, for a great assembly called the Althing. The country had no king and no towns then, and its farms were scattered round the edges of the island. Laws were spoken aloud and quarrels were settled in the open air, and everyone camped until it was over. Travelers from the far east of Iceland could be 17 days on the way. One man is said to have gone all over the island to find the right place to meet. The choice fell on Thingvellir, an inland valley in the southwest with grass and water. What else made it a good place for the Althing?",
+     "answer": "It was easy to reach from where most people lived",
+     "choices": [
+      "It was easy to reach from where most people lived",
+      "It was close to a harbor for the chieftains' ships",
+      "It was close to a town with a bed for everyone",
+      "It was close to the hall of the island's king"
+     ],
+     "context": "Most of the settlers lived in the south, the west and the north of Iceland, and Thingvellir could be reached from all three; only the people of the far east had a very long road. The land was also free to use, for its owner is said to have been found guilty of murder and to have lost it. The valley's name (Þingvellir in Icelandic) means \"assembly fields.\" It is a rift valley, and the long gorge of Almannagjá on its side marks the edge of the North American plate. The Althing met there until 1798, and since 1845 it has met in Reykjavík, about 40 km away."
+    },
+    "why": "nothing said where most people were; as above"
    }
   ],
   "first_reading": {

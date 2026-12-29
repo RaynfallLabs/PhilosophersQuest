@@ -136,5 +136,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "4e6d5a9302": {
+  "retell": "Bohol, with its Chocolate Hills, is one of about 7,600 islands of a Catholic country that Spain ruled for 300 years, between the South China Sea and the Pacific.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "the Philippines"
+  ],
+  "fits": {
+   "Indonesia": "no, because it is mostly Muslim and was Dutch",
+   "the Philippines": "could be; Spanish rule and mostly Catholic",
+   "Malaysia": "no, because it is mostly Muslim and was British",
+   "the Solomon Islands": "no, because Spain did not rule there for 300 years"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "6a24debd69": {
+  "retell": "The most active volcano of the Philippines, on southeastern Luzon, is known for its perfect cone and buried Cagsawa in 1814.",
+  "guessed": [
+   "Nothing; the name has to be known"
+  ],
+  "could_be": [
+   "Mayon"
+  ],
+  "fits": {
+   "Taal Volcano": "no, because it is low and in a lake",
+   "Mount Apo": "no, because it is on Mindanao",
+   "Mount Pinatubo": "no, because it is in western Luzon and slept until 1991",
+   "Mayon Volcano": "could be; the perfect cone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

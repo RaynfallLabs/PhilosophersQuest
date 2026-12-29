@@ -51,20 +51,13 @@
    "needs": "A river, a king, a city and a people all fit, and nothing in the stem points to any of them. Say that more than a hundred peoples live there and that one of them, the Bamar, makes up about two in three, or say that the many smaller peoples have complained that the name leaves them out."
   },
   "check": {
-   "of": "21189c252eaf",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "No source has the smaller peoples answer that Myanmar leaves them out 'just as Burma did'. Both encyclopedias say the opposite of the second half: many minorities had long used 'Burma' and did not mind it (Grokipedia: they see it as 'neutral to ethnic hierarchies'), and object to 'Myanmar' as a purely Burman name. That the two names share a root is the record's fact, not their argument. Put right by giving them only the objection to the new name and telling the one root in the narrator's voice; the reasoning to the key stays whole.",
+   "of": "1c5ff4980928",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Names_of_Myanmar",
     "https://grokipedia.com/page/Names_of_Myanmar"
-   ],
-   "fix": [
-    [
-     "and many of the smaller ones answered that Myanmar leaves them out just as Burma did, for both names grow from one root.",
-     "and many people in the smaller ones answered that Myanmar does not take them in at all. Both names, in fact, grow from one root.",
-     "they objected to Myanmar only"
-    ]
    ]
   }
  },

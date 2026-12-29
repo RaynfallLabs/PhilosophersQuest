@@ -131,5 +131,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "4f4682d3a9": {
+  "retell": "A library and opera house sits across the border of Quebec and an American village; the village's state is between Lake Champlain and the Connecticut River and is the one New England state without a coast.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Vermont"
+  ],
+  "fits": {
+   "Maine": "no, because it has a seacoast",
+   "New York": "no, because it is not in New England",
+   "New Hampshire": "no, because it has a short seacoast and lies east of the Connecticut River",
+   "Vermont": "could be; between the lake and the river with no coast"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

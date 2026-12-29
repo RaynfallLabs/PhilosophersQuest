@@ -74,24 +74,42 @@
   "needs": "",
   "batch": "s3_b01"
  },
- "75a93d726b": {
-  "retell": "The word karst comes, through German, from the name of a limestone upland on the Slovenia-Italy border; what is the Slovene name.",
+ "6ed5bd2767": {
+  "retell": "A desert basin below sea level near the Red Sea, cut off by higher ground, holds a very thick bed of salt, and dead coral reefs stand dry around its edge.",
   "guessed": [
-   "how a Slovene word would look before Germans changed it"
+   "That corals live only in the sea; that is ordinary schooling"
   ],
   "could_be": [
-   "Kras",
-   "some other word that looks like karst"
+   "the sea once filled the basin, was cut off, and dried up and left its salt"
   ],
   "fits": {
-   "the Pohorje": "no, because it could not turn into karst",
-   "the Kras": "could be, it is nearly the word karst",
-   "the Burren": "no, because it is in Ireland and is not like the word",
-   "the Causses": "no, because it is French"
+   "The sea flooded in, then dried away": "could be; coral reefs round the rim need sea water",
+   "Rivers washed it down from the highlands": "no, because rivers would leave no coral reefs",
+   "Winds blew it in as spray from the coast": "no, because spray would build neither 500 m of salt nor reefs",
+   "Volcanoes threw it up from deep below": "no, because the reefs say sea, not volcano"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "batch": "s3_b02"
+  "batch": "s3_b03"
+ },
+ "357f119f74": {
+  "retell": "The Yarlung Tsangpo gorge is counted 6,009 m deep, yet its river runs at least 1,500 m above the sea and the plateau is only 4,500 m high, so the count cannot start at the plateau. It bends round the end of the Himalayas.",
+  "guessed": [
+   "Nothing; adding up gives over 7,500 m, so it starts at mountain tops"
+  ],
+  "could_be": [
+   "from the high peaks on either side"
+  ],
+  "fits": {
+   "From the tops of the peaks beside it": "could be; 6,009 and 1,500 make more than 7,500 m, which only Himalayan peaks reach",
+   "From the level of the sea": "no, because the river is above the sea",
+   "From the forests halfway up its walls": "no, because the sum is far higher than halfway",
+   "From the flat edge of the plateau": "no, because the plateau is only 4,500 m high"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

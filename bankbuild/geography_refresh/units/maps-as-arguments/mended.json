@@ -1,40 +1,4 @@
 {
- "fee656dc7b": {
-  "first": {
-   "question": "Fred Rose's 'Serio-Comic War Map for the Year 1877' was the rage of London's print shops as war broke out between Russia and the Ottoman Empire. It draws each land of Europe as a figure: Italy is a girl on skates, and Spain a young king lying at his ease. What does Rose make of Russia?",
-   "answer": "A giant octopus",
-   "choices": [
-    "A giant octopus",
-    "A great brown bear",
-    "A two-headed eagle",
-    "A huge black spider"
-   ],
-   "context": "Rose drew Russia as an octopus with arms reaching in every direction, one gripping the Ottoman figure's foot in Europe and another its head in Asia, while Greece is a crab clinging to the Ottoman's skirts: a warning against Russia's advance from a man who wanted Britain to stand by the Ottoman Empire. Copies spread across Europe and as far as Persia, and later war maps handed the octopus to other sides: a French map of 1917 made Prussia the octopus, and a Vichy French poster of 1942 gave it Winston Churchill's face."
-  },
-  "first_hash": "12350da7b8",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "12350da7b8",
-    "was": {
-     "question": "Fred Rose's 'Serio-Comic War Map for the Year 1877' was the rage of London's print shops as war broke out between Russia and the Ottoman Empire. It draws each land of Europe as a figure: Italy is a girl on skates, and Spain a young king lying at his ease. What does Rose make of Russia?",
-     "answer": "A giant octopus",
-     "choices": [
-      "A giant octopus",
-      "A great brown bear",
-      "A two-headed eagle",
-      "A huge black spider"
-     ],
-     "context": "Rose drew Russia as an octopus with arms reaching in every direction, one gripping the Ottoman figure's foot in Europe and another its head in Asia, while Greece is a crab clinging to the Ottoman's skirts: a warning against Russia's advance from a man who wanted Britain to stand by the Ottoman Empire. Copies spread across Europe and as far as Persia, and later war maps handed the octopus to other sides: a French map of 1917 made Prussia the octopus, and a Vichy French poster of 1942 gave it Winston Churchill's face."
-    },
-    "why": "KEY CHANGED. A bear or the czar's eagle fitted better than the octopus, which nothing pointed to: the octopus is now told, with whose side Rose took and who used it later, and the question asks why it served them all."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A bear or the czar's eagle fits better than the key as the stem is told. Say that Rose shows Russia reaching out in every direction at once to seize its neighbors, one of them by the foot and another by the arm."
-  }
- },
  "f6bc237f43": {
   "first": {
    "question": "Montana, called Big Sky Country for its wide views, spreads from the northern Rocky Mountains out across the plains, with about 140 times as much land as Rhode Island, and on an election map colored state by state it fills far more of the page. A cartogram swells or shrinks each state to fit its number of people. On a cartogram, how does Montana compare with Rhode Island?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the fact that decides it: each state has a little over a million people (or each sends two members to the House of Representatives). Otherwise 'three times as big' and 'the same size' are both guesses."
+  },
+  "check": {
+   "of": "8aa0047e9f8b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.census.gov/data/tables/time-series/dec/apportionment-data-text.html",
+    "https://planning.ri.gov/documents/census/2021/apportionment-2020-table01.pdf"
+   ]
   }
  },
  "5fd4ba866c": {
@@ -105,6 +79,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that no village had ever stood or been planned there, and that map companies of the day often copied one another. 'No village stood there' leaves an abandoned village and a planned one both open."
+  },
+  "check": {
+   "of": "18eb718730fe",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agloe,_New_York",
+    "https://www.openculture.com/2026/07/why-mapmakers-put-fake-towns-on-their-maps-in-the-1920s-and-the-one-that-became-real.html"
+   ]
   }
  },
  "9c4dd6c5a7": {
@@ -141,6 +125,88 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Give what the ship measured, such as that its instruments never showed less than 1,300 m of water where the map had land. A reef under the waves of the Coral Sea, or a sandbank at a Sandy Island, fits everything the stem says now."
+  },
+  "check": {
+   "of": "327fb99d72f4",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia",
+    "https://www.arabnews.com/node/448260",
+    "https://research.monash.edu/en/publications/obituary-sandy-island-18762012/"
+   ]
+  }
+ },
+ "e9ed1c9c71": {
+  "first": {
+   "question": "Fred Rose's 'Serio-Comic War Map for the Year 1877' was the rage of London's print shops as war broke out between Russia and the Ottoman Empire. It draws each land of Europe as a figure: Italy is a girl on skates, and Spain a young king lying at his ease. What does Rose make of Russia?",
+   "answer": "A giant octopus",
+   "choices": [
+    "A giant octopus",
+    "A great brown bear",
+    "A two-headed eagle",
+    "A huge black spider"
+   ],
+   "context": "Rose drew Russia as an octopus with arms reaching in every direction, one gripping the Ottoman figure's foot in Europe and another its head in Asia, while Greece is a crab clinging to the Ottoman's skirts: a warning against Russia's advance from a man who wanted Britain to stand by the Ottoman Empire. Copies spread across Europe and as far as Persia, and later war maps handed the octopus to other sides: a French map of 1917 made Prussia the octopus, and a Vichy French poster of 1942 gave it Winston Churchill's face."
+  },
+  "first_hash": "12350da7b8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "12350da7b8",
+    "was": {
+     "question": "Fred Rose's 'Serio-Comic War Map for the Year 1877' was the rage of London's print shops as war broke out between Russia and the Ottoman Empire. It draws each land of Europe as a figure: Italy is a girl on skates, and Spain a young king lying at his ease. What does Rose make of Russia?",
+     "answer": "A giant octopus",
+     "choices": [
+      "A giant octopus",
+      "A great brown bear",
+      "A two-headed eagle",
+      "A huge black spider"
+     ],
+     "context": "Rose drew Russia as an octopus with arms reaching in every direction, one gripping the Ottoman figure's foot in Europe and another its head in Asia, while Greece is a crab clinging to the Ottoman's skirts: a warning against Russia's advance from a man who wanted Britain to stand by the Ottoman Empire. Copies spread across Europe and as far as Persia, and later war maps handed the octopus to other sides: a French map of 1917 made Prussia the octopus, and a Vichy French poster of 1942 gave it Winston Churchill's face."
+    },
+    "why": "KEY CHANGED. A bear or the czar's eagle fitted better than the octopus, which nothing pointed to: the octopus is now told, with whose side Rose took and who used it later, and the question asks why it served them all."
+   },
+   {
+    "round": "p3",
+    "from": "fee656dc7b",
+    "was": {
+     "question": "Fred Rose, a British artist, drew a comic map of Europe in 1877, soon after Russia went to war with the Ottoman Empire. He was on the Ottomans' side, and he hoped that Britain would be too. Most of the countries on his map are people, but Russia, whose own badge was an eagle, is a giant octopus. One of its arms has the Ottoman figure by the foot in Europe, another has a second Ottoman figure by the head in Asia, and others twine around peoples whom Russia already ruled. Other artists later borrowed the idea for enemies of their own. A French map of 1917, during the First World War, made Prussia, the leading state of Germany, the octopus. A French poster of about 1942, from the side that worked with Nazi Germany, gave the octopus the face of Winston Churchill, Britain's leader. In all three, the arms stretch out over the map. Why did an octopus suit all of these maps so well?",
+     "answer": "It can seize many lands at the same time",
+     "choices": [
+      "It can seize many lands at the same time",
+      "It can hide itself in a cloud of black ink",
+      "It was the old badge of each of those countries",
+      "It can change its color to fool a hunter"
+     ],
+     "context": "The body sits in one place while the arms reach everywhere, so one glance says that a country is greedy and that its neighbors are in danger. That is an argument and not a fact, for each artist chose the country that he wanted his readers to fear. Rose's map was all the rage in London, and it was copied in many languages, Persian among them. On the French poster Churchill, with a cigar in his mouth, reaches for Africa and the Middle East."
+    },
+    "why": "sources differ on the month; hard to follow"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bear or the czar's eagle fits better than the key as the stem is told. Say that Rose shows Russia reaching out in every direction at once to seize its neighbors, one of them by the foot and another by the arm."
+  },
+  "check": {
+   "of": "43d1f216af31",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The month is in dispute: Barron has the map first published in June 1877, soon after the war broke out in April, while Cornell's library and dealers say March 1877, before it. The year is safe.",
+   "sources": [
+    "https://barronmaps.blog/politics-personified-fred-w-rose-and-serio-comic-maps-1877-1880-part-1/",
+    "https://digital.library.cornell.edu/catalog/ss:3293778",
+    "https://en.wikipedia.org/wiki/Cartographic_propaganda"
+   ],
+   "fix": [
+    [
+     "drew a comic map of Europe in 1877, soon after Russia went to war with the Ottoman Empire.",
+     "drew a comic map of Europe in 1877, the year when Russia went to war with the Ottoman Empire.",
+     "sources differ on the month"
+    ]
+   ]
   }
  }
 }

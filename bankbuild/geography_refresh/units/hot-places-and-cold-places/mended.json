@@ -141,21 +141,12 @@
    "needs": "Say how far north it lies, such as about 250 km north of the Arctic Circle, or that the sun never sets there in midsummer. The south of that same coast is in the temperate zone, so 'the west coast of Greenland' does not settle it."
   },
   "check": {
-   "of": "a3fee29478a3",
-   "round": "k1",
+   "of": "282f192d5473",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "True as written. In the context 'the northern one' stands for the north polar zone and then, two sentences later, for the north temperate zone.",
    "sources": [
-    "https://www.timeanddate.com/sun/greenland/ilulissat?month=12&year=2026",
-    "https://www.timeanddate.com/sun/greenland/ilulissat?month=6&year=2026"
-   ],
-   "fix": [
-    [
-     "falls in the northern one.",
-     "lies in the north temperate zone.",
-     "'northern one' meant two zones"
-    ]
+    "https://www.timeanddate.com/sun/greenland/ilulissat?month=12&year=2026"
    ]
   }
  }

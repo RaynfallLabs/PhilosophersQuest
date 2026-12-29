@@ -45,7 +45,52 @@
    ]
   }
  },
- "ae279f2126": {
+ "3552a59897": {
+  "first": {
+   "question": "Ships rounding Cape Horn, through the Drake Passage, sail through the largest current in any ocean, which carries more than 100 times as much water as all the world's rivers together. It flows from west to east. Which current is it?",
+   "answer": "the Antarctic Circumpolar Current",
+   "choices": [
+    "the Antarctic Circumpolar Current",
+    "the Humboldt Current",
+    "the Agulhas Return Current",
+    "the Benguela Current"
+   ],
+   "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current."
+  },
+  "first_hash": "6ab53ebf33",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6ab53ebf33",
+    "was": {
+     "question": "Ships rounding Cape Horn, through the Drake Passage, sail through the largest current in any ocean, which carries more than 100 times as much water as all the world's rivers together. It flows from west to east. Which current is it?",
+     "answer": "the Antarctic Circumpolar Current",
+     "choices": [
+      "the Antarctic Circumpolar Current",
+      "the Humboldt Current",
+      "the Agulhas Return Current",
+      "the Benguela Current"
+     ],
+     "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current."
+    },
+    "why": "Neither Cape Horn nor the Drake Passage was placed, and the size of the current was left unexplained. The stem now places both and says that no land stands in its way; the Agulhas Return Current, a name nobody is taught, gives way to the South Equatorial, the honest wrong idea that the biggest current runs along the equator."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Neither Cape Horn nor the Drake Passage is placed, and the answer hangs on where they are. Say 'Cape Horn, the southern tip of South America', and that no land stands in the current's way anywhere round the globe."
+  },
+  "check": {
+   "of": "1e818f91decf",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antarctic_Circumpolar_Current"
+   ]
+  }
+ },
+ "1c2eab56a1": {
   "first": {
    "question": "Each spring and early summer, icebergs broken from the glaciers of Greenland drift south through the stretch of sea called Iceberg Alley. The town of Twillingate, which calls itself the Iceberg Capital of the World, sees them float past most often in late May and early June. Which current carries the icebergs south past the town?",
    "answer": "the Labrador Current",
@@ -90,6 +135,22 @@
      "context": "Labrador is the stretch of Canada's mainland coast just north of Newfoundland, and the Labrador Current runs down past it from Arctic waters. An iceberg from western Greenland often drifts north first, on the West Greenland Current, before it crosses to the Canadian side and turns south. The East Greenland Current runs down Greenland's other coast, not Canada's, and the North Atlantic Current is a warm one that heads off toward Europe."
     },
     "why": "it is on its own island"
+   },
+   {
+    "round": "p3",
+    "from": "ae279f2126",
+    "was": {
+     "question": "Each spring and early summer, people in Twillingate, a fishing town on a small island off the northeast coast of Newfoundland, in Canada, watch icebergs float past. The ice broke off the glaciers of Greenland, most of it on Greenland's western side, and it has been adrift for a year or more. On the last long stretch of the trip, a cold current carries it south along Canada's Atlantic coast, down a lane of sea called Iceberg Alley. Which current is it?",
+     "answer": "the Labrador Current",
+     "choices": [
+      "the Labrador Current",
+      "the East Greenland Current",
+      "the West Greenland Current",
+      "the North Atlantic Current"
+     ],
+     "context": "Labrador is the stretch of Canada's mainland coast just north of Newfoundland, and the Labrador Current runs down past it from Arctic waters. An iceberg from western Greenland often drifts north first, on the West Greenland Current, before it crosses to the Canadian side and turns south. The East Greenland Current runs down Greenland's other coast, not Canada's, and the North Atlantic Current is a warm one that heads off toward Europe."
+    },
+    "why": "the town spans both islands"
    }
   ],
   "first_reading": {
@@ -97,71 +158,20 @@
    "needs": "The town is never placed, so a reader may put it in Greenland, where the East Greenland Current also carries ice south. Say that Twillingate is on the north coast of the island of Newfoundland, in Canada, and that the ice comes to it down the Canadian side of the sea."
   },
   "check": {
-   "of": "cacfa6685a0e",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "note": "The town stands on the Twillingate Islands, off the northeast shore of Newfoundland and joined to it by a causeway, not on the coast itself. The card says the same and is not quoted in `teaches` at that place.",
+   "of": "414b0b446b81",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "The new words put the town on one island. It stands on two, North and South Twillingate Island, joined by a bridge on the main street: 'The actual town of Twillingate is located on both islands' (Wikipedia), 'a community made up of two islands joined by a bridge' (Memorial University). The question, the key and the choices are right, and the card ('off Newfoundland's northeast coast') is right as it stands.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Twillingate",
-    "https://www.canada.ca/en/environment-climate-change/services/ice-forecasts-observations/latest-conditions/educational-resources/icebergs/migration.html"
+    "https://en.wikipedia.org/wiki/Twillingate_Islands",
+    "https://mun.ca/medicine/administrative-departments/distributed-medical-education/our-communities/central/twillingate/"
    ],
    "fix": [
     [
-     "on the northeast coast of the island of Newfoundland in Canada,",
-     "on a small island off the northeast coast of Newfoundland, in Canada,",
-     "it is on its own island"
-    ],
-    [
-     "card: Twillingate, a fishing town on Newfoundland's north-east coast,",
-     "Twillingate, a fishing town off Newfoundland's northeast coast,",
-     "it is on its own island"
+     "a fishing town on a small island off the northeast coast",
+     "a fishing town on two small islands off the northeast coast",
+     "the town spans both islands"
     ]
-   ]
-  }
- },
- "3552a59897": {
-  "first": {
-   "question": "Ships rounding Cape Horn, through the Drake Passage, sail through the largest current in any ocean, which carries more than 100 times as much water as all the world's rivers together. It flows from west to east. Which current is it?",
-   "answer": "the Antarctic Circumpolar Current",
-   "choices": [
-    "the Antarctic Circumpolar Current",
-    "the Humboldt Current",
-    "the Agulhas Return Current",
-    "the Benguela Current"
-   ],
-   "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current."
-  },
-  "first_hash": "6ab53ebf33",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "6ab53ebf33",
-    "was": {
-     "question": "Ships rounding Cape Horn, through the Drake Passage, sail through the largest current in any ocean, which carries more than 100 times as much water as all the world's rivers together. It flows from west to east. Which current is it?",
-     "answer": "the Antarctic Circumpolar Current",
-     "choices": [
-      "the Antarctic Circumpolar Current",
-      "the Humboldt Current",
-      "the Agulhas Return Current",
-      "the Benguela Current"
-     ],
-     "context": "The Antarctic Circumpolar Current flows from west to east all the way round Antarctica, the only current to circle a whole continent and the only one that links the Atlantic, Pacific and Indian oceans, and it is squeezed narrowest in the Drake Passage between South America and the Antarctic Peninsula. The Agulhas Return Current flows east from south of Africa into the Indian Ocean, north of the circumpolar current."
-    },
-    "why": "Neither Cape Horn nor the Drake Passage was placed, and the size of the current was left unexplained. The stem now places both and says that no land stands in its way; the Agulhas Return Current, a name nobody is taught, gives way to the South Equatorial, the honest wrong idea that the biggest current runs along the equator."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Neither Cape Horn nor the Drake Passage is placed, and the answer hangs on where they are. Say 'Cape Horn, the southern tip of South America', and that no land stands in the current's way anywhere round the globe."
-  },
-  "check": {
-   "of": "1e818f91decf",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Antarctic_Circumpolar_Current"
    ]
   }
  }

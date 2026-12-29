@@ -98,23 +98,12 @@
    "needs": "Rule out the other famous whaling port: say that by the mid-1800s this mainland port had passed the island of Nantucket, whose harbor was blocked by a sandbar. As told, only a fleet count of 329 ships and a slogan part the two."
   },
   "check": {
-   "of": "d69d53e6607c",
-   "round": "k1",
+   "of": "e52b5a8c1793",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The man who passes through New Bedford is Ishmael, who tells the story; many readers call Ahab the hero.",
    "sources": [
-    "https://history.house.gov/Records-and-Research/Listing/pm_010/",
-    "https://www.nps.gov/nebe/learn/historyculture/whalingheritage.htm",
-    "https://en.wikipedia.org/wiki/New_Bedford,_Massachusetts",
-    "https://www.nps.gov/nebe/index.htm"
-   ],
-   "fix": [
-    [
-     "and the hero of Herman Melville",
-     "and the narrator of Herman Melville",
-     "Ishmael tells it; Ahab leads"
-    ]
+    "https://en.wikipedia.org/wiki/New_Bedford,_Massachusetts"
    ]
   }
  },
@@ -170,21 +159,13 @@
    "needs": "St. Louis and Louisville were river cities in hog country too, and the two hooks are kept back. Say that the city stands on the north bank of the Ohio River, facing Kentucky, and name the two men, William Procter and James Gamble."
   },
   "check": {
-   "of": "4b2618e9fd29",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The context has Chicago open its stockyards in 1865 and then overtake Cincinnati. It is the other way round: Chicago won the pork packers' title during the Civil War (its packers passed Cincinnati by about 40,000 hogs in 1862), and the Union Stock Yard opened only on Christmas Day 1865. The old text had the same slip. Stem, key and choices are right.",
+   "of": "013cfb406558",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://encyclopedia.chicagohistory.org/pages/804.html",
-    "https://core.ac.uk/download/232767097.pdf",
     "https://en.wikipedia.org/wiki/Union_Stock_Yards"
-   ],
-   "fix": [
-    [
-     "Chicago, on Lake Michigan, opened its great stockyards in 1865, overtook Cincinnati, and had taken the nickname by 1875.",
-     "Chicago, on Lake Michigan, overtook Cincinnati during the Civil War, opened its great stockyards in 1865, and had taken the nickname by 1875.",
-     "it passed Cincinnati before 1865"
-    ]
    ]
   }
  },

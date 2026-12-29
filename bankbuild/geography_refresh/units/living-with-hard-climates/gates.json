@@ -1,6 +1,12 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE eee87daca8: no scene reader has read this stem",
+  "SCENE 0b4ba77ebc: no scene reader has read this stem",
+  "SCENE 0b4ba77ebc: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE ddc262fef2: no scene reader has read this stem",
+  "SCENE 383f4fdfa6: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
   "eee87daca8": {
    "fail": [],
@@ -76,5 +82,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 5
 }

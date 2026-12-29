@@ -45,94 +45,6 @@
    ]
   }
  },
- "e9a67ac6b9": {
-  "first": {
-   "question": "Tankers loading at oil ports along the Persian Gulf (Arabian Gulf), from Kuwait to Qatar and beyond, can reach the open ocean only through the Strait of Hormuz, between Iran and Oman's Musandam Peninsula. The US Energy Information Administration worked out how much oil flowed through the strait in 2024. That flow equaled about what share of all the oil used in the world?",
-   "answer": "About one-fifth",
-   "choices": [
-    "About one-tenth",
-    "About one-fifth",
-    "About one-half",
-    "About two-thirds"
-   ],
-   "context": "About 20 million barrels of oil a day passed through the strait in 2024, the equal of about a fifth of all the oil the world used, and about a fifth of the world's trade in liquefied natural gas, mostly from Qatar, passed it too. So any stop to traffic there is felt round the world, and pipelines across Saudi Arabia and the United Arab Emirates can carry only part of that oil round it."
-  },
-  "first_hash": "a14a48ff34",
-  "steps": [
-   {
-    "round": "p1",
-    "from": "a14a48ff34",
-    "was": {
-     "question": "Tankers loading at oil ports along the Persian Gulf (Arabian Gulf), from Kuwait to Qatar and beyond, can reach the open ocean only through the Strait of Hormuz, between Iran and Oman's Musandam Peninsula. The US Energy Information Administration worked out how much oil flowed through the strait in 2024. That flow equaled about what share of all the oil used in the world?",
-     "answer": "About one-fifth",
-     "choices": [
-      "About one-tenth",
-      "About one-fifth",
-      "About one-half",
-      "About two-thirds"
-     ],
-     "context": "About 20 million barrels of oil a day passed through the strait in 2024, the equal of about a fifth of all the oil the world used, and about a fifth of the world's trade in liquefied natural gas, mostly from Qatar, passed it too. So any stop to traffic there is felt round the world, and pipelines across Saudi Arabia and the United Arab Emirates can carry only part of that oil round it."
-    },
-    "why": "KEY CHANGED. The share was a bare number with nothing to work it out from: the stem now tells it, and asks why the Saudis laid a pipeline the other way."
-   },
-   {
-    "round": "p2",
-    "from": "38df410eab",
-    "was": {
-     "question": "The Persian Gulf (Arabian Gulf) is ringed by lands rich in oil, and ships have only one way out of it to the ocean. That is the Strait of Hormuz, between Iran and Oman. It is deep enough for the largest tankers in the world, and in 2024 the oil that passed through it equaled about a fifth of what the whole world used. Saudi Arabia's great oil fields lie in the east of the country, near the Gulf. Yet in the early 1980s, while Iran and Iraq were at war, the Saudis laid a pipeline about 1,200 km west across the desert to Yanbu, a port on the Red Sea. What was it for?",
-     "answer": "To send oil out even if the strait were shut",
-     "choices": [
-      "To send oil out even if the strait were shut",
-      "To load tankers too big to pass the strait",
-      "To bring the oil nearer to buyers in India",
-      "To draw oil from new fields by the Red Sea"
-     ],
-     "context": "The Saudis feared that the war would cut off the ships in the strait. Oil pumped west through the pipe is loaded on the Red Sea and never passes Hormuz at all. The US Energy Information Administration reckoned that about 20 million barrels a day went through the strait in 2024, and the pipelines that go around it can carry only part of that. So any stop to traffic there is felt around the world. India lies nearer to the Gulf than to Yanbu."
-    },
-    "why": "begun before the war; a real second purpose"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "No amount is given for the strait or for the world, so a reader who has not heard the figure can only guess between a tenth, a fifth and a half. Give one end of the sum: about 20 million barrels a day passed through, or the world used about 100 million barrels a day."
-  },
-  "check": {
-   "of": "6742a596129b",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The war was not the cause of the pipeline. Wikipedia says that it was built amid fears that the Iran-Iraq War would close the strait, but the record of the time overturns it: the contract was given in 1978 (Baker Institute), a trade paper of May 1979 has the line 12 to 15 percent complete (OSTI 5704198), another of October 1979 has it 'inching across Saudi Arabia', and the first tanker was loaded at Yanbu on July 1, 1981. Iran and Iraq went to war only in September 1980. So 'in the early 1980s, while Iran and Iraq were at war, the Saudis laid a pipeline' and 'The Saudis feared that the war would cut off the ships' are both wrong, and so is the card's 'When war between Iran and Iraq threatened the strait in the 1980s'. The key stands without the war: the Baker Institute paper says that the Saudi government saw its single export route through Hormuz as a danger and wanted a second one (and to supply refineries on the Red Sea). A shorter way to Europe was a purpose as well, but no choice offers it. The card's sentence is quoted in `teaches`, so that line changes with it.",
-   "sources": [
-    "https://www.osti.gov/biblio/5704198",
-    "https://www.osti.gov/biblio/5329796",
-    "https://archive.aramcoworld.com/issue/198206/foundations-the.underpinning.htm",
-    "https://www.bakerinstitute.org/sites/default/files/2026-04/20260410-Collins-Wars%20and%20Pipelines-Working%20Paper.pdf",
-    "https://cyrusashayeri.substack.com/p/the-myth-of-strategic-redundancy",
-    "https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline"
-   ],
-   "fix": [
-    [
-     "Yet in the early 1980s, while Iran and Iraq were at war, the Saudis laid a pipeline about 1,200 km west across the desert to Yanbu, a port on the Red Sea.",
-     "Yet by 1981 the Saudis had laid a pipeline about 1,200 km west across the desert to Yanbu, a port on the Red Sea.",
-     "begun before the war"
-    ],
-    [
-     "The Saudis feared that the war would cut off the ships in the strait.",
-     "Nearly all the oil that the Saudis sold abroad had to pass the strait, and they saw a danger in having no other way out. The pipe was already being laid when Iran and Iraq, on the shores of the Gulf, went to war in 1980.",
-     "begun before the war"
-    ],
-    [
-     "India lies nearer to the Gulf than to Yanbu.",
-     "The pipe brought the oil nearer to Europe too, but India lies nearer to the Gulf than to Yanbu.",
-     "a real second purpose"
-    ],
-    [
-     "card: When war between Iran and Iraq threatened the strait in the 1980s, Saudi Arabia laid a pipeline from its eastern oil fields to the Red Sea,",
-     "By 1981 Saudi Arabia had laid a pipeline from its eastern oil fields to the Red Sea,",
-     "begun before the war; `teaches` line"
-    ]
-   ]
-  }
- },
  "aa65ae52de": {
   "first": {
    "question": "Napoleon's engineers, surveying the isthmus of Suez in Egypt, reckoned that the Red Sea stood several meters higher than the Mediterranean, so any canal joining the two would need locks to lift and lower ships. The Suez Canal was later dug across the isthmus, about 193 km from sea to sea. How many locks does it have?",
@@ -185,28 +97,14 @@
    "needs": "The stem says that a canal would need locks and only hints, by 'reckoned', that this was a mistake, so a reader who trusts it picks a number. Say that surveyors in the 1840s measured again and found the two seas at almost the same level."
   },
   "check": {
-   "of": "01e43d45df7c",
-   "round": "k1",
+   "of": "2d5838f8419d",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "The sources differ on the engineers' figure: 8.5 m (Wikipedia on the canal), about 9 m, and nearly 10 m (Mediterranee). 'More than 8 m' holds for all of them. The isthmus did have a ridge, El Guisr, some 15 to 18 m above the sea, which the diggers cut through, so 'no high ground to climb' is a little too flat.",
    "sources": [
     "https://en.wikipedia.org/wiki/Suez_Canal",
-    "https://journals.openedition.org/mediterranee/162",
-    "https://en.wikipedia.org/wiki/Jacques-Marie_Le_P%C3%A8re",
+    "https://grokipedia.com/page/Suez_Canal",
     "https://www.witpress.com/Secure/elibrary/papers/MH03/MH03011FU.pdf"
-   ],
-   "fix": [
-    [
-     "the Red Sea stood about 8.5 m higher than the Mediterranean.",
-     "the Red Sea stood more than 8 m higher than the Mediterranean.",
-     "sources give 8.5 to 10"
-    ],
-    [
-     "With the two seas level and no high ground to climb,",
-     "With the two seas level and only low ridges in the way,",
-     "El Guisr ridge, 15-18 m"
-    ]
    ]
   }
  },
@@ -262,22 +160,12 @@
    "needs": "The stem places the Swiss town but not the straits, and narrow straits lead into the Baltic and the Red Sea too. Say that the straits run through Turkey, past Istanbul."
   },
   "check": {
-   "of": "2f669b4681f5",
-   "round": "k1",
+   "of": "967b555e070e",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "Smaller ships can also reach the Black Sea by river and canal (the Rhine and the Danube, the Volga and the Don), so 'the only way for ships' is too sweeping. The card and the old context say 'only sea road', which is right.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
-    "https://en.wikipedia.org/wiki/Bosporus",
-    "https://jamestown.org/program/moscow-promoting-canal-system-linking-turkey-and-central-asia-via-russian-territory/"
-   ],
-   "fix": [
-    [
-     "they are the only way for ships between the Mediterranean and another sea.",
-     "they are the only sea road between the Mediterranean and another sea.",
-     "canals and rivers reach it"
-    ]
+    "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits"
    ]
   }
  },
@@ -333,21 +221,99 @@
    "needs": "The answer is a local name that no 9th grader is taught, and the Varne Bank lies in the same strait off the same county. Ask something that can be reasoned out: why sailors could not see the bank for much of each day, or what lets a team play cricket there for an hour and no longer (the tide)."
   },
   "check": {
-   "of": "1cda9c1f02c7",
-   "round": "k1",
+   "of": "8bfb0f2e0037",
+   "round": "k2",
    "verdict": "pass",
    "why": "",
-   "note": "1583 is the first chart known to show the sands, not a sure first (Grokipedia speaks of medieval charts).",
    "sources": [
     "https://en.wikipedia.org/wiki/Goodwin_Sands",
-    "https://grokipedia.com/page/Goodwin_Sands",
     "https://www.nationaltrust.org.uk/visit/kent/south-foreland-lighthouse/history-of-south-foreland-lighthouse"
+   ]
+  }
+ },
+ "e9a67ac6b9": {
+  "first": {
+   "question": "Tankers loading at oil ports along the Persian Gulf (Arabian Gulf), from Kuwait to Qatar and beyond, can reach the open ocean only through the Strait of Hormuz, between Iran and Oman's Musandam Peninsula. The US Energy Information Administration worked out how much oil flowed through the strait in 2024. That flow equaled about what share of all the oil used in the world?",
+   "answer": "About one-fifth",
+   "choices": [
+    "About one-tenth",
+    "About one-fifth",
+    "About one-half",
+    "About two-thirds"
    ],
+   "context": "About 20 million barrels of oil a day passed through the strait in 2024, the equal of about a fifth of all the oil the world used, and about a fifth of the world's trade in liquefied natural gas, mostly from Qatar, passed it too. So any stop to traffic there is felt round the world, and pipelines across Saudi Arabia and the United Arab Emirates can carry only part of that oil round it."
+  },
+  "first_hash": "a14a48ff34",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a14a48ff34",
+    "was": {
+     "question": "Tankers loading at oil ports along the Persian Gulf (Arabian Gulf), from Kuwait to Qatar and beyond, can reach the open ocean only through the Strait of Hormuz, between Iran and Oman's Musandam Peninsula. The US Energy Information Administration worked out how much oil flowed through the strait in 2024. That flow equaled about what share of all the oil used in the world?",
+     "answer": "About one-fifth",
+     "choices": [
+      "About one-tenth",
+      "About one-fifth",
+      "About one-half",
+      "About two-thirds"
+     ],
+     "context": "About 20 million barrels of oil a day passed through the strait in 2024, the equal of about a fifth of all the oil the world used, and about a fifth of the world's trade in liquefied natural gas, mostly from Qatar, passed it too. So any stop to traffic there is felt round the world, and pipelines across Saudi Arabia and the United Arab Emirates can carry only part of that oil round it."
+    },
+    "why": "KEY CHANGED. The share was a bare number with nothing to work it out from: the stem now tells it, and asks why the Saudis laid a pipeline the other way."
+   },
+   {
+    "round": "p2",
+    "from": "38df410eab",
+    "was": {
+     "question": "The Persian Gulf (Arabian Gulf) is ringed by lands rich in oil, and ships have only one way out of it to the ocean. That is the Strait of Hormuz, between Iran and Oman. It is deep enough for the largest tankers in the world, and in 2024 the oil that passed through it equaled about a fifth of what the whole world used. Saudi Arabia's great oil fields lie in the east of the country, near the Gulf. Yet in the early 1980s, while Iran and Iraq were at war, the Saudis laid a pipeline about 1,200 km west across the desert to Yanbu, a port on the Red Sea. What was it for?",
+     "answer": "To send oil out even if the strait were shut",
+     "choices": [
+      "To send oil out even if the strait were shut",
+      "To load tankers too big to pass the strait",
+      "To bring the oil nearer to buyers in India",
+      "To draw oil from new fields by the Red Sea"
+     ],
+     "context": "The Saudis feared that the war would cut off the ships in the strait. Oil pumped west through the pipe is loaded on the Red Sea and never passes Hormuz at all. The US Energy Information Administration reckoned that about 20 million barrels a day went through the strait in 2024, and the pipelines that go around it can carry only part of that. So any stop to traffic there is felt around the world. India lies nearer to the Gulf than to Yanbu."
+    },
+    "why": "begun before the war; a real second purpose"
+   },
+   {
+    "round": "p3",
+    "from": "e9a67ac6b9",
+    "was": {
+     "question": "The Persian Gulf (Arabian Gulf) is ringed by lands rich in oil, and ships have only one way out of it to the ocean. That is the Strait of Hormuz, between Iran and Oman. It is deep enough for the largest tankers in the world, and in 2024 the oil that passed through it equaled about a fifth of what the whole world used. Saudi Arabia's great oil fields lie in the east of the country, near the Gulf. Yet by 1981 the Saudis had laid a pipeline about 1,200 km west across the desert to Yanbu, a port on the Red Sea. What was it for?",
+     "answer": "To send oil out even if the strait were shut",
+     "choices": [
+      "To send oil out even if the strait were shut",
+      "To load tankers too big to pass the strait",
+      "To bring the oil nearer to buyers in India",
+      "To draw oil from new fields by the Red Sea"
+     ],
+     "context": "Nearly all the oil that the Saudis sold abroad had to pass the strait, and they saw a danger in having no other way out. The pipe was already being laid when Iran and Iraq, on the shores of the Gulf, went to war in 1980. Oil pumped west through the pipe is loaded on the Red Sea and never passes Hormuz at all. The US Energy Information Administration reckoned that about 20 million barrels a day went through the strait in 2024, and the pipelines that go around it can carry only part of that. So any stop to traffic there is felt around the world. The pipe brought the oil nearer to Europe too, but India lies nearer to the Gulf than to Yanbu."
+    },
+    "why": "'nearly all' against 'no other'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "No amount is given for the strait or for the world, so a reader who has not heard the figure can only guess between a tenth, a fifth and a half. Give one end of the sum: about 20 million barrels a day passed through, or the world used about 100 million barrels a day."
+  },
+  "check": {
+   "of": "04e241ff30dd",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.bakerinstitute.org/sites/default/files/2026-04/20260410-Collins-Wars%20and%20Pipelines-Working%20Paper.pdf",
+    "https://archive.aramcoworld.com/issue/198206/foundations-the.underpinning.htm",
+    "https://en.wikipedia.org/wiki/Trans-Arabian_Pipeline"
+   ],
+   "note": "The new account is borne out: contract in 1978, first tanker at Yanbu on July 1, 1981, and since the mid-1970s, when the old line to the Mediterranean fell out of use, nearly all Saudi exports left through the Gulf. Only the wording wobbles: 'nearly all' and then 'no other way out'. The paper says 'its single oil export route'.",
    "fix": [
     [
-     "The bank has stood on sailors' charts since 1583,",
-     "The bank has stood on sailors' charts since at least 1583,",
-     "first known chart only"
+     "and they saw a danger in having no other way out.",
+     "and they saw a danger in leaning on a single way out.",
+     "'nearly all' against 'no other'"
     ]
    ]
   }
