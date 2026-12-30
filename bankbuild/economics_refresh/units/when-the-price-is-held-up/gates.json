@@ -1,6 +1,14 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "e94597ffb2: no scene reader has read this stem",
+  "0c662fbc22: no scene reader has read this stem",
+  "b80d4bc648: no scene reader has tried these choices: ['Sell it to the government as rice from Thailand', 'Sell it to the government as rice from Cambodia', 'Sell it to buyers abroad as rice from Thailand', 'Sell it to shops that had run short of rice']",
+  "b04994dca5: no scene reader has read this stem",
+  "ebf5dd8288: no scene reader has read this stem",
+  "8fb29198ce: no scene reader has read this stem",
+  "6e8038e69f: no scene reader has read this stem"
+ ],
  "questions": {
   "14710dec2e": {
    "fail": [],
@@ -18,19 +26,19 @@
    ],
    "flag": []
   },
-  "36d2fef838": {
+  "e94597ffb2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(108>85)"
+    "voice: too_long(116>85)"
    ],
    "flag": []
   },
-  "a1f201d398": {
+  "0c662fbc22": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(114>85)"
+    "voice: too_long(112>85)"
    ],
    "flag": []
   },
@@ -42,27 +50,27 @@
    ],
    "flag": []
   },
-  "3a22c60f89": {
+  "b04994dca5": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>85)"
+    "voice: too_long(133>85)"
    ],
    "flag": []
   },
-  "1f5a5e1f68": {
+  "ebf5dd8288": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(105>85)"
+    "voice: too_long(137>85)"
    ],
    "flag": []
   },
-  "203f4d60d6": {
+  "8fb29198ce": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(130>85)"
    ],
    "flag": []
   },
@@ -74,14 +82,14 @@
    ],
    "flag": []
   },
-  "d28dfa64fa": {
+  "6e8038e69f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)"
+    "voice: too_long(118>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }
