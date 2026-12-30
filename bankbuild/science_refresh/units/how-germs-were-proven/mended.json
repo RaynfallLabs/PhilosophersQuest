@@ -119,7 +119,7 @@
    "sources": []
   }
  },
- "c5a68dfb7e": {
+ "faf0b517b8": {
   "first": {
    "question": "John Snow persuaded the parish to take the handle off the Broad Street pump on 8 September 1854, and the outbreak soon died away. Many retellings end the story there, with the handle as the proof. Snow himself wrote that the removal could not settle whether the well still held the poison by then. Why not?",
    "answer": "Deaths had already been falling for days before it",
@@ -164,6 +164,22 @@
      "context": "Fatal attacks had dropped from 143 on September 1 to 12 on the day the handle came off, partly because so many people had fled. When deaths are already falling, a step taken at that moment cannot show that it was the step that stopped them. Snow's real evidence was the pattern of who drank the water and who fell ill."
     },
     "why": "dates the start; 'it' was unclear; closer to Snow's words"
+   },
+   {
+    "round": "m1",
+    "from": "c5a68dfb7e",
+    "was": {
+     "question": "John Snow, a London doctor, held that cholera is swallowed in tainted water. When it broke out in the streets of Soho at the end of August 1854, he looked into 83 deaths of the first few days. Nearly all of those people had lived close to the Broad Street pump, and most of them had drunk from it. Within a week three quarters of the people of the area had fled. Snow persuaded the parish to take the handle off the pump on September 8, and the outbreak soon died away. Many retellings end the story there, with the handle as the proof. Snow himself wrote that it was impossible to decide whether the well still held the cholera poison by that day or had already come free of it. Why could he not tell?",
+     "answer": "Deaths had already been falling for days before it",
+     "choices": [
+      "Deaths had already been falling for days before it",
+      "Deaths went on at the same rate for weeks after it",
+      "Most of the dead had never once drunk from that pump",
+      "The pump had given no water since the outbreak began"
+     ],
+     "context": "Fatal attacks had dropped from 143 on September 1 to 12 on the day the handle came off, partly because so many people had fled. When deaths are already falling, a step taken at that moment cannot show that it was the step that stopped them. Snow's real evidence was the pattern of who drank the water and who fell ill."
+    },
+    "why": "gives the choices' \"it\" its meaning"
    }
   ],
   "first_reading": {
@@ -171,20 +187,21 @@
    "needs": "Say that it was cholera in the Soho streets of London, that Snow believed the pump's water carried it, and that most of the families nearby had fled by then. 'The outbreak', 'the handle as the proof' and 'the poison' are all used as if I knew the story."
   },
   "check": {
-   "of": "229aa019b6c7",
-   "round": "k1",
+   "of": "5e0baf499bd5",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
-   "note": "The stem has 'September 8' and the card '8 September'.",
    "sources": [
+    "https://gutenberg.org/cache/epub/72894/pg72894.txt",
     "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
     "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_e.html"
    ],
+   "note": "The new last sentence ends on \"it\" for the poison, so the \"before it\" and \"after it\" of the choices no longer point at the taking off of the handle.",
    "fix": [
     [
-     "card: off on 8 September;",
-     "off on September 8;",
-     "American date, as in stem"
+     "Why could he not tell?",
+     "Why could he not tell what taking the handle off had done?",
+     "gives the choices' \"it\" its meaning"
     ]
    ]
   }

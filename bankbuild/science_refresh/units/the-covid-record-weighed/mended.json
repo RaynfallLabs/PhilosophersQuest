@@ -418,7 +418,7 @@
    ]
   }
  },
- "2ba155a6c9": {
+ "764087c125": {
   "first": {
    "question": "Anna Eva Hallin and her colleagues compared the reading tests of 97,073 Swedish pupils in grades 1 to 3, from before and during the pandemic, while Sweden's primary schools stayed open. In the Netherlands, where schools shut for eight weeks in 2020, Per Engzell's team had measured a loss of about a fifth of a school year. What did the Swedish team find?",
    "answer": "Reading was no worse during the pandemic than before",
@@ -463,6 +463,22 @@
      "context": "The virus reached both countries, but the loss showed where the schools had shut, and each team measured pupils against earlier pupils of the same country. Hallin's team concluded that open schools had served Sweden's young pupils well, those from poorer homes included; the Dutch loss had been up to 60 percent larger among pupils from less-educated homes. Two studies with different tests can suggest a cause but not prove it. Open doors did not mean no disruption, either: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall that Sweden's schools agency blamed partly on sickness and short closings, which had upset teaching for two months or more in about one school in three."
     },
     "why": "says what was tested"
+   },
+   {
+    "round": "m1",
+    "from": "2ba155a6c9",
+    "was": {
+     "question": "Sweden kept its primary schools open when the COVID-19 pandemic came in 2020. Anna Eva Hallin and her colleagues compared the reading tests of 97,073 pupils there, in grades 1 to 3, from before and during the pandemic, and found that reading was no worse than before. In the Netherlands schools shut for eight weeks that spring. Per Engzell's team compared the progress of primary pupils there in math, spelling and reading with that of pupils in the three years before, and found them behind by about a fifth of a school year. What do the two studies suggest when they are set side by side?",
+     "answer": "Closed schools, not the pandemic alone, set pupils back",
+     "choices": [
+      "Closed schools, not the pandemic alone, set pupils back",
+      "Pupils fell behind whether their schools closed or not",
+      "Pupils learned as much at home as they did at school",
+      "Swedish schools taught reading better than Dutch ones"
+     ],
+     "context": "The virus reached both countries, but the loss showed where the schools had shut, and each team measured pupils against earlier pupils of the same country. Hallin's team concluded that open schools had served Sweden's young pupils well, those from poorer homes included; the Dutch loss had been up to 60 percent larger among pupils from less-educated homes. Two studies with different tests can suggest a cause but not prove it. Open doors did not mean no disruption, either: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall that Sweden's schools agency blamed partly on sickness and short closings, which had upset teaching for two months or more in about one school in three."
+    },
+    "why": "\"Per\" reads as \"according to\""
    }
   ],
   "first_reading": {
@@ -470,16 +486,22 @@
    "needs": "Say that the team also looked at each grade and at pupils whose parents had little schooling, and found them all alike; or ask what the two studies side by side suggest about closing schools. As told, 'except among pupils from poorer homes' and 'only in grade 1' fit the stem, and only the paper itself could rule them out."
   },
   "check": {
-   "of": "a3c4d241ca48",
-   "round": "k2",
+   "of": "c595ec1fce3c",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://researchportal.scu.edu.au/esploro/outputs/journalArticle/No-learning-loss-in-Sweden-during/991013296947802368",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8092566/",
-    "https://www.thelocal.se/20230516/swedish-reading-skills-fell-in-2021-despite-decision-to-keep-schools-open"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8092566",
+    "https://ideas.repec.org/a/nas/journl/v118y2021pe2022376118.html"
    ],
-   "note": "The cause is drawn from two studies, but both teams drew it for their own country, and \"suggest\" in the stem and \"not prove it\" in the context keep the hedge."
+   "note": "\"Per Engzell's team compared\" opens a sentence, and a student may read \"Per\" as \"according to\" and lose the subject.",
+   "fix": [
+    [
+     "Per Engzell's team compared",
+     "A team led by Per Engzell compared",
+     "\"Per\" reads as \"according to\""
+    ]
+   ]
   }
  }
 }
