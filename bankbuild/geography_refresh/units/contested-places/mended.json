@@ -130,18 +130,10 @@
    "needs": "Only the third country is in doubt, and Norway and Australia are claimants too. Give a fact about each claim's root, such as that two of the three are the nearest countries across the water and the third rules the Falkland Islands; and say that a treaty has set all the claims aside since 1961."
   },
   "check": {
-   "of": "00af90664d3f",
-   "round": "k5",
+   "of": "aaa1d6674623",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
-   "note": "True: the Drake Passage, from Cape Horn to the South Shetland Islands, is the shortest crossing from Antarctica to any other land. But 'it' now stands right after 'South America', which is the nearest noun, and the peninsula is a sentence back.",
-   "fix": [
-    [
-     "which lie nearest to it across the water",
-     "which lie nearest to the peninsula across the water",
-     "'it' could mean South America"
-    ]
-   ],
    "sources": [
     "https://grokipedia.com/page/Drake_Passage",
     "https://en.wikipedia.org/wiki/Drake_Passage",

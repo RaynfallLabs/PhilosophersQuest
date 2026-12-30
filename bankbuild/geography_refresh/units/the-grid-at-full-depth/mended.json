@@ -107,7 +107,7 @@
    ]
   }
  },
- "203419351d": {
+ "53cba5300e": {
   "first": {
    "question": "A green laser first shone north across the London night sky in 1999 from the Royal Observatory at Greenwich, along the line that a steel strip marks across the courtyard. Visitors standing on the strip find that a phone using the Global Positioning System (GPS) does not read zero longitude there. Where does GPS put its line of zero longitude?",
    "answer": "About 100 meters east of the strip",
@@ -184,6 +184,22 @@
      "context": "A liquid settles level to the pull of gravity, and at Greenwich that pull does not point quite at the center of the Earth. Hills and other features of the land can turn it a little aside. So the telescope's \"straight up\" leaned by an amount far too small to see, and that was enough to set its line 102 meters from the one that the satellites use. Neither line is a mistake. They are two ways of saying which way is up."
     },
     "why": "'pulls' echoes the key; 'side' echoes the key"
+   },
+   {
+    "round": "p7",
+    "from": "203419351d",
+    "was": {
+     "question": "A steel strip in the courtyard of the Royal Observatory at Greenwich, in London, marks the old zero line of longitude. It follows a telescope that the astronomer George Airy set up there in 1850. To find which way was straight up, astronomers there used a basin of mercury, a liquid metal, whose surface settles level to whatever tugs on it. The satellites of the Global Positioning System (GPS) go by the center of the whole Earth instead. A phone that uses them can usually find its place to within a few meters. Yet on the strip a phone does not read zero. Its zero line lies about 100 meters to the east. Airy's line was drawn with great care, and the land there has drifted only a few meters since his day. But hardly any place on Earth has the same weight of hills and rock all around it. What had put the old line about 100 meters from the new one?",
+     "answer": "Gravity there pulls slightly to one side",
+     "choices": [
+      "Gravity there pulls slightly to one side",
+      "The ground there has slid far to the west",
+      "The telescope there was aimed carelessly",
+      "The phones there are wrong by 100 meters"
+     ],
+     "context": "A liquid settles level to the pull of gravity, and at Greenwich that pull does not point quite at the center of the Earth. Hills and other features of the land can turn it a little aside. So the telescope's \"straight up\" leaned by an amount far too small to see, and that was enough to set its line 102 meters from the one that the satellites use. Neither line is a mistake. They are two ways of saying which way is up."
+    },
+    "why": "'same' as what is unclear"
    }
   ],
   "first_reading": {
@@ -191,29 +207,24 @@
    "needs": "Side and distance can only be guessed. Ask the why instead, and give its ground: the old line was set by a telescope leveled by local gravity, which hills and rock pull slightly aside, while GPS measures from the center of the whole Earth, so its zero falls about 100 meters to the east."
   },
   "check": {
-   "of": "3a7693320a71",
-   "round": "k5",
+   "of": "861a4a01b87e",
+   "round": "k6",
    "verdict": "pass",
    "why": "",
-   "note": "Both new claims are true. But 'pulls on it' and 'on every side' now carry two of the key's own words ('pulls slightly to one side'), and this bank's notes say that the stem may not echo the answer.",
-   "fix": [
-    [
-     "whose surface settles level to whatever pulls on it",
-     "whose surface settles level to whatever tugs on it",
-     "'pulls' echoes the key"
-    ],
-    [
-     "the same weight of hills and rock on every side of it",
-     "the same weight of hills and rock all around it",
-     "'side' echoes the key"
-    ]
-   ],
    "sources": [
     "https://as.virginia.edu/node/1155",
     "https://link.springer.com/article/10.1007/s00190-015-0844-y",
     "https://en.wikipedia.org/wiki/Vertical_deflection",
     "https://geodesy.noaa.gov/GEOID/GSVS/deflection-vertical.shtml",
     "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich)"
+   ],
+   "note": "True. But without 'on every side', 'the same weight ... all around it' can be read as the same weight as some other place has, and this is the sentence that settles the question. The slip came in with this checker's own last fix.",
+   "fix": [
+    [
+     "has the same weight of hills and rock all around it",
+     "has the weight of hills and rock spread evenly all around it",
+     "'same' as what is unclear"
+    ]
    ]
   }
  }
