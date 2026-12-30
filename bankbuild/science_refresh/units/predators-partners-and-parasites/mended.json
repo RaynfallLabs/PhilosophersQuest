@@ -28,11 +28,46 @@
      "context": "Lynx live mostly on snowshoe hares, so their numbers can climb only once the hares have grown plentiful. The predator's peaks trail the prey's by one to two years, across a cycle of about ten years."
     },
     "why": "The stem never said that lynx live on hares, nor what the peak was measured against: it now says both, and one litter a year tells why the lynx cannot peak at once."
+   },
+   {
+    "round": "m1",
+    "from": "293b0bc129",
+    "was": {
+     "question": "The Canada lynx is a wild cat that lives mostly on snowshoe hares, and a mother lynx has one litter of kittens a year. The Hudson's Bay Company, a fur-trading company, counted the lynx furs that trappers sold it for close to a century, and other records follow the hares through the same years. Both numbers rose and fell about every ten years. When did the lynx numbers usually peak, compared with the hares?",
+     "answer": "A year or two after the hares peaked",
+     "choices": [
+      "A year or two after the hares peaked",
+      "A year or two before the hares peaked",
+      "In the same year as the hares peaked",
+      "When the hares were at their fewest"
+     ],
+     "context": "Lynx numbers can climb only once the hares have grown plentiful, because well-fed mothers raise more kittens, and that takes a year or two. So the predator's peaks trail the prey's by one to two years, across a cycle of about ten years. When the hares are at their fewest, many lynx starve. Counts of tracks in the snow of the Yukon still show the same lag."
+    },
+    "why": "two sites, not all Yukon"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem never says that lynx live on snowshoe hares. Say so, and ask when the lynx numbers peaked compared with the hares'."
+  },
+  "check": {
+   "of": "5f4bf5c34f00",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Yukon counts come from two sites (Kluane and Mayo), so say so.",
+   "sources": [
+    "https://www.frontiersin.org/articles/10.3389/fevo.2023.1187222/full",
+    "https://grokipedia.com/page/Canada_lynx",
+    "https://openstax.org/books/biology-2e/pages/45-6-community-ecology"
+   ],
+   "fix": [
+    [
+     "Counts of tracks in the snow of the Yukon still show the same lag.",
+     "Counts of tracks in the snow at two places in the Yukon still show the same lag.",
+     "two sites, not all Yukon"
+    ]
+   ]
   }
  }
 }

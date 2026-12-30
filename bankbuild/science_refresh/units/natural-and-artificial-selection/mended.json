@@ -33,6 +33,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "All that the stem tells (breeds as different as wild species) points to several wild species. Say that every breed mates freely with every other and has fertile young, and that crosses of odd breeds often hatch slate-blue birds with two black wing bars, just like the wild rock dove."
+  },
+  "check": {
+   "of": "6b57d9f758fe",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://talkorigins.org/faqs/origin/chapter1.html"
+   ]
   }
  },
  "76d3f99332": {
@@ -69,42 +78,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The result of the second wood is never told, so 'Dark moths are hardier than pale ones in any wood' and 'Dark moths stay near home' still stand. Say that in the clean wood more of the pale ones came back, and that birds were seen picking the moths that they could see off the bark."
-  }
- },
- "1f7e741c60": {
-  "first": {
-   "question": "Critics said Bernard Kettlewell had set his peppered moths on bare tree trunks, far more crowded than in the wild. Michael Majerus tested it again for six years in his garden near Cambridge, where the air had long been clean. Each night he let a dozen moths settle on branches, as wild ones mostly do, and at dawn he watched for birds. What did his results mean for Kettlewell's main finding?",
-   "answer": "It held up on the moths' natural resting sites",
-   "choices": [
-    "It held up on the moths' natural resting sites",
-    "It held only for moths crowded on bare trunks",
-    "It held only in woods blackened by soot",
-    "It was wrong, for birds took more pale moths"
-   ],
-   "context": "Nine kinds of bird, robins and blue tits among them, took the dark moths more often than the pale, and over those years the dark form near Cambridge fell from about 12 moths in 100 to 1. Majerus died in 2009, and four colleagues published his results in 2012 as the most direct evidence yet that camouflage and bird predation drive the change. A 2002 book's charge that Kettlewell had cheated was examined by scientists and found to be without merit."
   },
-  "first_hash": "a6bc268145",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "a6bc268145",
-    "was": {
-     "question": "Critics said Bernard Kettlewell had set his peppered moths on bare tree trunks, far more crowded than in the wild. Michael Majerus tested it again for six years in his garden near Cambridge, where the air had long been clean. Each night he let a dozen moths settle on branches, as wild ones mostly do, and at dawn he watched for birds. What did his results mean for Kettlewell's main finding?",
-     "answer": "It held up on the moths' natural resting sites",
-     "choices": [
-      "It held up on the moths' natural resting sites",
-      "It held only for moths crowded on bare trunks",
-      "It held only in woods blackened by soot",
-      "It was wrong, for birds took more pale moths"
-     ],
-     "context": "Nine kinds of bird, robins and blue tits among them, took the dark moths more often than the pale, and over those years the dark form near Cambridge fell from about 12 moths in 100 to 1. Majerus died in 2009, and four colleagues published his results in 2012 as the most direct evidence yet that camouflage and bird predation drive the change. A 2002 book's charge that Kettlewell had cheated was examined by scientists and found to be without merit."
-    },
-    "why": "The stem gave neither Kettlewell's finding nor Majerus's result, so all four choices fitted. Both are told, and the question asks what the one means for the other."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "State Kettlewell's finding (birds take more of the moths whose color shows up against the bark, the dark ones in clean woods) and Majerus's result (birds took more of the dark moths than of the pale). With no result in the stem all four choices fit."
+  "check": {
+   "of": "c9f7dcb98cd1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://faculty.wallin.wwu.edu/envr325/kettlewell_1955.pdf",
+    "https://en.wikipedia.org/wiki/Kettlewell%27s_experiment",
+    "https://en.wikipedia.org/wiki/Peppered_moth_evolution"
+   ]
   }
  },
  "d0f62729d2": {
@@ -141,6 +125,92 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The clue that the gene was not there: 'The first roses with true blue color in their petals came only when scientists put in a gene from a pansy.' As told, 'not enough generations' and 'the gene stayed hidden' fit, and no class teaches which genes a rose has."
+  },
+  "check": {
+   "of": "88cfa589da05",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blue_rose",
+    "https://typeset.io/pdf/engineering-of-the-rose-flavonoid-biosynthetic-pathway-8c2ispj3d3.pdf",
+    "https://www.jstage.jst.go.jp/article/jsbbs/68/1/68_17132/_html/-char/en"
+   ]
+  }
+ },
+ "7c1299855d": {
+  "first": {
+   "question": "Critics said Bernard Kettlewell had set his peppered moths on bare tree trunks, far more crowded than in the wild. Michael Majerus tested it again for six years in his garden near Cambridge, where the air had long been clean. Each night he let a dozen moths settle on branches, as wild ones mostly do, and at dawn he watched for birds. What did his results mean for Kettlewell's main finding?",
+   "answer": "It held up on the moths' natural resting sites",
+   "choices": [
+    "It held up on the moths' natural resting sites",
+    "It held only for moths crowded on bare trunks",
+    "It held only in woods blackened by soot",
+    "It was wrong, for birds took more pale moths"
+   ],
+   "context": "Nine kinds of bird, robins and blue tits among them, took the dark moths more often than the pale, and over those years the dark form near Cambridge fell from about 12 moths in 100 to 1. Majerus died in 2009, and four colleagues published his results in 2012 as the most direct evidence yet that camouflage and bird predation drive the change. A 2002 book's charge that Kettlewell had cheated was examined by scientists and found to be without merit."
+  },
+  "first_hash": "a6bc268145",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "a6bc268145",
+    "was": {
+     "question": "Critics said Bernard Kettlewell had set his peppered moths on bare tree trunks, far more crowded than in the wild. Michael Majerus tested it again for six years in his garden near Cambridge, where the air had long been clean. Each night he let a dozen moths settle on branches, as wild ones mostly do, and at dawn he watched for birds. What did his results mean for Kettlewell's main finding?",
+     "answer": "It held up on the moths' natural resting sites",
+     "choices": [
+      "It held up on the moths' natural resting sites",
+      "It held only for moths crowded on bare trunks",
+      "It held only in woods blackened by soot",
+      "It was wrong, for birds took more pale moths"
+     ],
+     "context": "Nine kinds of bird, robins and blue tits among them, took the dark moths more often than the pale, and over those years the dark form near Cambridge fell from about 12 moths in 100 to 1. Majerus died in 2009, and four colleagues published his results in 2012 as the most direct evidence yet that camouflage and bird predation drive the change. A 2002 book's charge that Kettlewell had cheated was examined by scientists and found to be without merit."
+    },
+    "why": "The stem gave neither Kettlewell's finding nor Majerus's result, so all four choices fitted. Both are told, and the question asks what the one means for the other."
+   },
+   {
+    "round": "m1",
+    "from": "1f7e741c60",
+    "was": {
+     "question": "Bernard Kettlewell reported in the 1950s that birds eat more of the peppered moths that stand out on the bark: pale ones in woods black with soot, dark ones in clean woods. Critics said that he had crowded his moths and set them on bare trunks, where wild ones seldom rest. Michael Majerus tested it again for six years in his garden near Cambridge, England, where the air was clean. Each night he settled a dozen on branches, as most wild ones do, and at dawn he watched. Birds took a larger share of the dark moths than of the pale. What did that show about Kettlewell's finding?",
+     "answer": "It held even for moths spread out on branches",
+     "choices": [
+      "It held even for moths spread out on branches",
+      "It held only for moths crowded on bare trunks",
+      "It held only in woods blackened by soot",
+      "It was backward, as pale moths should be taken there"
+     ],
+     "context": "In clean air a dark moth stands out, so Kettlewell's finding says that birds should take more of the dark ones, and they did. Majerus saw nine kinds of bird at it, robins and blue tits among them, and over those years the dark form near Cambridge fell from about 12 moths in 100 to 1. He died in 2009, and four colleagues published his results in 2012 as the most direct evidence yet that camouflage and hunting birds drive the change. A 2002 book had hinted that Kettlewell cheated; scientists who examined the charge found it to be without merit."
+    },
+    "why": "Majerus found 35% on trunks; now said a sentence earlier"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "State Kettlewell's finding (birds take more of the moths whose color shows up against the bark, the dark ones in clean woods) and Majerus's result (birds took more of the dark moths than of the pale). With no result in the stem all four choices fit."
+  },
+  "check": {
+   "of": "519ed16bf205",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The 2012 paper was read in full: twelve moths a night in sleeves round branches, six years, nine kinds of bird, 0.12 to 0.01, \"unpolluted site\" all stand. But Majerus himself found 35 percent of wild moths on trunks (and 52 percent on branches), so \"seldom\" is too strong even as a charge; \"most rest on branches\" is true and does the same work.",
+   "sources": [
+    "https://www.bennington.edu/sites/default/files/sources/docs/Sherman_Selective%20bird%20predation%20on%20the%20peppered%20moth_%20the%20last%20experiment%20of%20Michael%20Majerus.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3391436/"
+   ],
+   "fix": [
+    [
+     "set them on bare trunks, where wild ones seldom rest.",
+     "set them on bare trunks, when most wild ones rest on branches.",
+     "Majerus found 35% on trunks"
+    ],
+    [
+     "Each night he settled a dozen on branches, as most wild ones do, and at dawn he watched.",
+     "Each night he let a dozen settle on branches, and at dawn he watched.",
+     "now said a sentence earlier"
+    ]
+   ]
   }
  }
 }

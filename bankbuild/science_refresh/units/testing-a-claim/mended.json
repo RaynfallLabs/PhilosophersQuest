@@ -1,40 +1,4 @@
 {
- "a8b1143d1b": {
-  "first": {
-   "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
-   "answer": "Only the one who believed it",
-   "choices": [
-    "Only the one who believed it",
-    "Only the one truly treated",
-    "Both of them, about equally",
-    "Neither of them at all"
-   ],
-   "context": "The blindfolded woman fell into a fit within about three minutes though nothing at all was done to her, while the woman behind the screen showed nothing in half an hour of real magnetizing. Belief alone brought on a real fit. An effect like this, caused by expecting a treatment rather than by the treatment itself, is now called a placebo effect."
-  },
-  "first_hash": "7f1678cd91",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "7f1678cd91",
-    "was": {
-     "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
-     "answer": "Only the one who believed it",
-     "choices": [
-      "Only the one who believed it",
-      "Only the one truly treated",
-      "Both of them, about equally",
-      "Neither of them at all"
-     ],
-     "context": "The blindfolded woman fell into a fit within about three minutes though nothing at all was done to her, while the woman behind the screen showed nothing in half an hour of real magnetizing. Belief alone brought on a real fit. An effect like this, caused by expecting a treatment rather than by the treatment itself, is now called a placebo effect."
-    },
-    "why": "Mesmer, his claim and what a fit meant to him were missing, and nothing said which way the trials came out. The stem now tells both trials whole and asks what they show together; each wrong choice explains only one of the two. New key, same fact."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what Mesmer claimed: that he could steer an invisible force, 'animal magnetism', through sick people to cure them, and that his patients often fell into fits, which he took as the sign that the force was at work."
-  }
- },
  "5371b865ae": {
   "first": {
    "question": "Wilhelm von Osten, a retired mathematics teacher in Berlin, believed that his horse, Clever Hans, could do sums, spell and tell the time, answering by tapping a hoof. Oskar Pfungst set out to learn how Hans did it, and he changed the tests one way after another to see which change made the horse fail. Which change was it?",
@@ -69,42 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that Hans had already answered rightly for strangers and with von Osten out of the room, so a trick by the owner was ruled out, and that written questions did not stop him. Then only the asker's own knowledge is left."
-  }
- },
- "cdc0cd5537": {
-  "first": {
-   "question": "Oskar Pfungst watched Clever Hans's questioners closely as the horse tapped out answers with a hoof. Each questioner waited, tense, as the taps went on. Pfungst found that something the questioner did at the right count told Hans to stop. What was it?",
-   "answer": "A tiny upward jerk of the head",
-   "choices": [
-    "A tiny upward jerk of the head",
-    "A small step back from the horse",
-    "A quick glance away toward the crowd",
-    "A slight lift of one hand"
-   ],
-   "context": "When the count reached the right number, the questioner's tension eased and his head rose a very little, about a millimeter by one account, and Hans stopped on that movement. Pfungst traced the signal to that small rise of the head, which the 1904 panel, looking for tricks, never noticed."
   },
-  "first_hash": "9160822e13",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "9160822e13",
-    "was": {
-     "question": "Oskar Pfungst watched Clever Hans's questioners closely as the horse tapped out answers with a hoof. Each questioner waited, tense, as the taps went on. Pfungst found that something the questioner did at the right count told Hans to stop. What was it?",
-     "answer": "A tiny upward jerk of the head",
-     "choices": [
-      "A tiny upward jerk of the head",
-      "A small step back from the horse",
-      "A quick glance away toward the crowd",
-      "A slight lift of one hand"
-     ],
-     "context": "When the count reached the right number, the questioner's tension eased and his head rose a very little, about a millimeter by one account, and Hans stopped on that movement. Pfungst traced the signal to that small rise of the head, which the 1904 panel, looking for tricks, never noticed."
-    },
-    "why": "A step, a glance or a hand would have served a horse as well as a nod, so the old answer could only be guessed. The stem now gives the movements and asks what happened when Pfungst made them with no question. New key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "A horse could see a glance, a hand or a step as well as a nod; nothing in the stem points to the head. Say that Hans was a horse believed to do sums, give the tiny jerk of the head as what Pfungst saw, and ask what matters: that the questioners made it without knowing, or how he could prove that Hans was reading them."
+  "check": {
+   "of": "95e155436763",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://gutenberg.org/files/33936/33936-h/33936-h.htm",
+    "https://en.wikipedia.org/wiki/Clever_Hans"
+   ]
   }
  },
  "c81e0c5dd5": {
@@ -141,6 +79,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say who Hans was (a Berlin horse who seemed to do sums by tapping a hoof, and who really watched for the asker to move his head) and what Pfungst set out to do: ask the questions while trying to keep his head still. As told I do not know if he held still, moved on purpose or just asked, so 'he held still, so Hans could not answer' fits as well."
+  },
+  "check": {
+   "of": "9b204d3004d2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://gutenberg.org/files/33936/33936-h/33936-h.htm"
+   ]
   }
  },
  "a1a1fc6663": {
@@ -177,6 +124,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell the scene: Emily Rosa, a schoolgirl, tested healers who said that they could feel a person's 'energy field' without touching. Each put both hands through a screen, she held her own hand over one of them, and the healer had to say which. Without that, 'a real sense should be right about 8 times in 10' may well be the true reason; say that the healers claimed to feel it every time."
+  },
+  "check": {
+   "of": "fd36131e54e5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://jamanetwork.com/journals/jama/fullarticle/187390"
+   ]
   }
  },
  "1f3e6196ae": {
@@ -213,6 +169,155 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem says only that Pfungst 'went on testing', not what he did or saw, so cheating by the owner, honest counting and the key all fit. Say that Hans answered sums, that he failed when the asker did not know the answer or stood out of sight, and that askers relaxed at the right tap without knowing it."
+  }
+ },
+ "849b209fe7": {
+  "first": {
+   "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
+   "answer": "Only the one who believed it",
+   "choices": [
+    "Only the one who believed it",
+    "Only the one truly treated",
+    "Both of them, about equally",
+    "Neither of them at all"
+   ],
+   "context": "The blindfolded woman fell into a fit within about three minutes though nothing at all was done to her, while the woman behind the screen showed nothing in half an hour of real magnetizing. Belief alone brought on a real fit. An effect like this, caused by expecting a treatment rather than by the treatment itself, is now called a placebo effect."
+  },
+  "first_hash": "7f1678cd91",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7f1678cd91",
+    "was": {
+     "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
+     "answer": "Only the one who believed it",
+     "choices": [
+      "Only the one who believed it",
+      "Only the one truly treated",
+      "Both of them, about equally",
+      "Neither of them at all"
+     ],
+     "context": "The blindfolded woman fell into a fit within about three minutes though nothing at all was done to her, while the woman behind the screen showed nothing in half an hour of real magnetizing. Belief alone brought on a real fit. An effect like this, caused by expecting a treatment rather than by the treatment itself, is now called a placebo effect."
+    },
+    "why": "Mesmer, his claim and what a fit meant to him were missing, and nothing said which way the trials came out. The stem now tells both trials whole and asks what they show together; each wrong choice explains only one of the two. New key, same fact."
+   },
+   {
+    "round": "m1",
+    "from": "a8b1143d1b",
+    "was": {
+     "question": "Franz Mesmer, a German doctor in Paris, taught that a healer could send an unseen fluid through sick people and cure them. Many of his patients fell into fits, which he took as a sign that the cure was at work. In 1784 a royal commission led by Benjamin Franklin tested two patients of Charles d'Eslon, a follower of Mesmer. One woman was blindfolded and told that d'Eslon was treating her. He was nowhere near, and no one was treating her, yet in three minutes or so she was in a fit. The other was treated for half an hour through a paper screen. No one told her so, and nothing happened to her. What do the two trials together show?",
+     "answer": "The treatment did nothing; expecting it caused the fit",
+     "choices": [
+      "The treatment did nothing; expecting it caused the fit",
+      "The treatment worked only on people who knew of it",
+      "The treatment could not pass through a paper screen",
+      "The treatment could reach a patient from far away"
+     ],
+     "context": "The first woman had a fit with no treatment at all, and the second had the treatment and no fit, so it was not the treatment that brought the fits on. On another try, when the second woman was told that d'Eslon stood behind a door, she too fell into a fit within minutes. The commissioners concluded that imagination alone could do all that Mesmer's followers claimed for the fluid. The fits were real, but they came from what the women expected, and an effect of that kind is now called a placebo effect."
+    },
+    "why": "he was in another room; closer to the report"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what Mesmer claimed: that he could steer an invisible force, 'animal magnetism', through sick people to cure them, and that his patients often fell into fits, which he took as the sign that the force was at work."
+  },
+  "check": {
+   "of": "ed8ef221a4fe",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "\"He was nowhere near\" is false. By the commissioners' report (English edition of 1785), d'Eslon was at that very time in the same house, Franklin's at Passy, \"employed in performing the operation upon Dr. Franklin and several persons in another apartment\". He was only not in the room, as the old stem said. The card has the same words. Also, the report says that imagination alone \"produces all the effects attributed to the magnetism\"; \"all that Mesmer's followers claimed\" would take in the cures. No `teaches` sentence is touched.",
+   "sources": [
+    "https://gutenberg.org/files/78413/78413-h/78413-h.htm",
+    "https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial"
+   ],
+   "fix": [
+    [
+     "He was nowhere near, and no one was treating her,",
+     "He was not in the room, and no one was treating her,",
+     "he was in another room"
+    ],
+    [
+     "The commissioners concluded that imagination alone could do all that Mesmer's followers claimed for the fluid.",
+     "The commissioners concluded that imagination alone brought on all the effects that were put down to the fluid.",
+     "closer to the report"
+    ],
+    [
+     "card: though he was nowhere near, and fell into a fit",
+     "though he was in another room, and fell into a fit",
+     "same error in the card"
+    ]
+   ]
+  }
+ },
+ "cdc0cd5537": {
+  "first": {
+   "question": "Oskar Pfungst watched Clever Hans's questioners closely as the horse tapped out answers with a hoof. Each questioner waited, tense, as the taps went on. Pfungst found that something the questioner did at the right count told Hans to stop. What was it?",
+   "answer": "A tiny upward jerk of the head",
+   "choices": [
+    "A tiny upward jerk of the head",
+    "A small step back from the horse",
+    "A quick glance away toward the crowd",
+    "A slight lift of one hand"
+   ],
+   "context": "When the count reached the right number, the questioner's tension eased and his head rose a very little, about a millimeter by one account, and Hans stopped on that movement. Pfungst traced the signal to that small rise of the head, which the 1904 panel, looking for tricks, never noticed."
+  },
+  "first_hash": "9160822e13",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "9160822e13",
+    "was": {
+     "question": "Oskar Pfungst watched Clever Hans's questioners closely as the horse tapped out answers with a hoof. Each questioner waited, tense, as the taps went on. Pfungst found that something the questioner did at the right count told Hans to stop. What was it?",
+     "answer": "A tiny upward jerk of the head",
+     "choices": [
+      "A tiny upward jerk of the head",
+      "A small step back from the horse",
+      "A quick glance away toward the crowd",
+      "A slight lift of one hand"
+     ],
+     "context": "When the count reached the right number, the questioner's tension eased and his head rose a very little, about a millimeter by one account, and Hans stopped on that movement. Pfungst traced the signal to that small rise of the head, which the 1904 panel, looking for tricks, never noticed."
+    },
+    "why": "A step, a glance or a hand would have served a horse as well as a nod, so the old answer could only be guessed. The stem now gives the movements and asks what happened when Pfungst made them with no question. New key."
+   },
+   {
+    "round": "m1",
+    "from": "cdc0cd5537",
+    "was": {
+     "question": "Clever Hans, a horse in Berlin, seemed to do sums by tapping a hoof. In 1904 Oskar Pfungst watched the people who put the sums to him. As a rule they leaned forward a little to watch the hoof, and Hans began to tap. When the taps reached the right number, their heads jerked up a tiny bit, and Hans stopped. Pfungst came to think that the horse was going by these two movements and not by the question at all. So he stood before Hans, asked him nothing, and made the two movements on purpose. The test bore his idea out. What did Hans do?",
+     "answer": "He tapped and stopped, as if he had been asked a sum",
+     "choices": [
+      "He tapped and stopped, as if he had been asked a sum",
+      "He stood still, since there was no sum to work out",
+      "He tapped on and on, with no number to stop at",
+      "He turned away and would not tap for him at all"
+     ],
+     "context": "A lean forward set the hoof tapping and a small lift of the head stopped it, question or no question. Pfungst found that he could call up any of the horse's answers in this way. The lift of the head was slight, about a millimeter by one account, and the panel that had looked for tricks earlier in 1904 never noticed it."
+    },
+    "why": "other answers needed other movements"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A horse could see a glance, a hand or a step as well as a nod; nothing in the stem points to the head. Say that Hans was a horse believed to do sums, give the tiny jerk of the head as what Pfungst saw, and ask what matters: that the questioners made it without knowing, or how he could prove that Hans was reading them."
+  },
+  "check": {
+   "of": "e8b755ed622b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The lean and the lift gave the tapped answers; other answers (a shake of the head, a color fetched) needed other movements, so \"in this way\" is a little loose.",
+   "sources": [
+    "https://gutenberg.org/files/33936/33936-h/33936-h.htm",
+    "https://en.wikipedia.org/wiki/Clever_Hans"
+   ],
+   "fix": [
+    [
+     "Pfungst found that he could call up any of the horse's answers in this way.",
+     "Pfungst found that he could call up any of the horse's answers by making the right movements.",
+     "other answers needed other movements"
+    ]
+   ]
   }
  }
 }

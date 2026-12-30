@@ -1,5 +1,5 @@
 {
- "ad362b5207": {
+ "2e34d46b6c": {
   "first": {
    "question": "Scientists at the National Ignition Facility in California aimed 192 lasers at a tiny frozen pellet of deuterium and tritium, two heavy kinds of hydrogen, on 5 December 2022. The pellet's nuclei fused, and the team announced that for the first time a shot had reached ignition, a goal fusion scientists had chased for decades. What did ignition mean?",
    "answer": "The pellet gave out more energy than the lasers put in",
@@ -28,11 +28,46 @@
      "context": "The fusion gave out 3.15 megajoules against the 2.05 megajoules of laser light fired into the tiny gold can that held the pellet, the first time any fusion experiment had got more energy out of its fuel than its lasers put in. But the lasers drew about 300 megajoules from the grid for that split-second shot, and no fusion machine yet makes more electricity than it uses, so whether fusion can power cities is still an open question. Later shots there have given out more than 8 megajoules."
     },
     "why": "Without the numbers, the laboratory making more than it drew from the grid fitted as well. The stem now gives what came from the grid, what the lasers put in and what came out, and says that a shot lasts a split second. Key unchanged."
+   },
+   {
+    "round": "m1",
+    "from": "ad362b5207",
+    "was": {
+     "question": "Scientists at the National Ignition Facility, a laboratory in California, had been chasing a goal that they called ignition. They fire 192 lasers at a target holding a tiny frozen pellet of deuterium and tritium, two heavy kinds of hydrogen, and each shot is over in a split second. For one shot the machine draws about 300 megajoules of electricity from the grid, and it turns that into about 2 megajoules of laser light. On December 5, 2022, the nuclei in the pellet fused and released about 3 megajoules, more than in any shot before. The team announced that it had reached ignition at last. What did ignition mean?",
+     "answer": "The pellet gave out more energy than the lasers put in",
+     "choices": [
+      "The pellet gave out more energy than the lasers put in",
+      "The laboratory made more energy than it drew from the grid",
+      "The fusion energy was sent out as electricity to homes",
+      "The pellet went on fusing by itself for hours afterwards"
+     ],
+     "context": "The fusion gave out 3.15 megajoules against 2.05 megajoules of laser light, the first time any fusion experiment had got more energy out of its fuel than its lasers put in. That was still only about a hundredth of what the machine had drawn from the grid. No fusion machine yet makes more electricity than it uses, so whether fusion can power cities is still an open question. Later shots there have given out more than 8 megajoules."
+    },
+    "why": "one laser system, 192 beams"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the lasers drew far more electricity from the grid (some 300 megajoules) than the 2 megajoules of light which they put on the target, and that the aim had long been to get back more than reached the pellet. As it stands the grid choice fits as well."
+  },
+  "check": {
+   "of": "b71343c8b8e1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The record is still 8.6 megajoules (April 7, 2025), as far as the laboratory's pages of 2026 show, so \"more than 8\" stands.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+    "https://annual.llnl.gov/sites/annual/files/2026-02/llnlannual25-3-national-ignition-facility.pdf",
+    "https://lasers.llnl.gov/news/nif-jlf-user-groups-celebrate-milestones-new-capabilities"
+   ],
+   "fix": [
+    [
+     "They fire 192 lasers at a target",
+     "They fire 192 laser beams at a target",
+     "one laser system, 192 beams"
+    ]
+   ]
   }
  }
 }

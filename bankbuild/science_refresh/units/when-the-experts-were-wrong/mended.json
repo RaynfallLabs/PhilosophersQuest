@@ -1,40 +1,4 @@
 {
- "8899075db3": {
-  "first": {
-   "question": "Barry Marshall, Robin Warren and their colleagues followed 100 patients with duodenal ulcers, sores in the first part of the small intestine just past the stomach, who all carried the curved stomach bacteria. Treatment cleared the bacteria from some patients but not from others, and the team watched for a year to see whose ulcers came back. What did they report in 1988?",
-   "answer": "Far fewer came back where the bacteria were cleared",
-   "choices": [
-    "Far fewer came back where the bacteria were cleared",
-    "Slightly fewer came back where the bacteria were cleared",
-    "About as many came back whether cleared or not",
-    "Fewer came back at first, then as many by the year's end"
-   ],
-   "context": "Over the year, 21 of every 100 ulcers came back where the bacteria were gone, against 84 of every 100 where they stayed. A US National Institutes of Health conference advised antibiotics for such patients in 1994, and Marshall and Warren shared the Nobel Prize in Physiology or Medicine in 2005. Marshall later said that everyone had been against him; others have argued that his doubters showed proper skepticism until evidence like this arrived."
-  },
-  "first_hash": "018d630861",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "018d630861",
-    "was": {
-     "question": "Barry Marshall, Robin Warren and their colleagues followed 100 patients with duodenal ulcers, sores in the first part of the small intestine just past the stomach, who all carried the curved stomach bacteria. Treatment cleared the bacteria from some patients but not from others, and the team watched for a year to see whose ulcers came back. What did they report in 1988?",
-     "answer": "Far fewer came back where the bacteria were cleared",
-     "choices": [
-      "Far fewer came back where the bacteria were cleared",
-      "Slightly fewer came back where the bacteria were cleared",
-      "About as many came back whether cleared or not",
-      "Fewer came back at first, then as many by the year's end"
-     ],
-     "context": "Over the year, 21 of every 100 ulcers came back where the bacteria were gone, against 84 of every 100 where they stayed. A US National Institutes of Health conference advised antibiotics for such patients in 1994, and Marshall and Warren shared the Nobel Prize in Physiology or Medicine in 2005. Marshall later said that everyone had been against him; others have argued that his doubters showed proper skepticism until evidence like this arrived."
-    },
-    "why": "What was in dispute was missing, and \"far fewer\" against \"slightly fewer\" was a guess at a degree. The stem now tells the old view and the numbers, and asks what they show about the bacteria. New key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "What was in dispute: 'Most doctors blamed stress and stomach acid, and ulcers healed with acid drugs nearly always came back. Marshall and Warren suspected the bacteria.' And choices that differ in kind: 'far fewer' against 'slightly fewer' is a guess at a degree."
-  }
- },
  "18b76eac47": {
   "first": {
    "question": "Lynn Margulis's paper of 1967 made a third claim beside those about mitochondria and chloroplasts: the whip-like tails called flagella, which sperm and other complex cells swim with, came from captured spiral-shaped bacteria. A captured bacterium leaves a trail, since mitochondria and chloroplasts still carry DNA of their own. What did biologists find when they searched flagella for such a trail?",
@@ -69,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how the third claim fared, for the stem leads me to expect a trail like the others: 'Her first two claims are now in every biology book. The third is not.' Then ask what biologists found when they looked for DNA in flagella."
+  },
+  "check": {
+   "of": "0aebe653f415",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://embryo.asu.edu/pages/origin-mitosing-cells-1967-lynn-sagan",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5638015",
+    "https://rupress.org/jcb/article/194/2/165/36436/Tracing-the-origins-of-centrioles-cilia-and"
+   ]
   }
  },
  "47c96bc509": {
@@ -105,6 +80,87 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Ask the question that the answer raises: say that geologists wanted to know where so much water could have come from, and that Joseph Pardee found giant ripple marks and old shorelines in the valleys of western Montana, then ask what had let the flood loose (an Ice Age lake whose dam of ice gave way). As told, the answer is only another question, and the missing mud fits the bare rock too."
+  },
+  "check": {
+   "of": "eaf6b3a78c14",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://people.wou.edu/~taylors/g322/Baker2008SpokaneFloodDebates.pdf",
+    "https://en.wikipedia.org/wiki/J_Harlen_Bretz",
+    "https://en.wikipedia.org/wiki/Flood_geology"
+   ]
+  }
+ },
+ "afe1a6a351": {
+  "first": {
+   "question": "Barry Marshall, Robin Warren and their colleagues followed 100 patients with duodenal ulcers, sores in the first part of the small intestine just past the stomach, who all carried the curved stomach bacteria. Treatment cleared the bacteria from some patients but not from others, and the team watched for a year to see whose ulcers came back. What did they report in 1988?",
+   "answer": "Far fewer came back where the bacteria were cleared",
+   "choices": [
+    "Far fewer came back where the bacteria were cleared",
+    "Slightly fewer came back where the bacteria were cleared",
+    "About as many came back whether cleared or not",
+    "Fewer came back at first, then as many by the year's end"
+   ],
+   "context": "Over the year, 21 of every 100 ulcers came back where the bacteria were gone, against 84 of every 100 where they stayed. A US National Institutes of Health conference advised antibiotics for such patients in 1994, and Marshall and Warren shared the Nobel Prize in Physiology or Medicine in 2005. Marshall later said that everyone had been against him; others have argued that his doubters showed proper skepticism until evidence like this arrived."
+  },
+  "first_hash": "018d630861",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "018d630861",
+    "was": {
+     "question": "Barry Marshall, Robin Warren and their colleagues followed 100 patients with duodenal ulcers, sores in the first part of the small intestine just past the stomach, who all carried the curved stomach bacteria. Treatment cleared the bacteria from some patients but not from others, and the team watched for a year to see whose ulcers came back. What did they report in 1988?",
+     "answer": "Far fewer came back where the bacteria were cleared",
+     "choices": [
+      "Far fewer came back where the bacteria were cleared",
+      "Slightly fewer came back where the bacteria were cleared",
+      "About as many came back whether cleared or not",
+      "Fewer came back at first, then as many by the year's end"
+     ],
+     "context": "Over the year, 21 of every 100 ulcers came back where the bacteria were gone, against 84 of every 100 where they stayed. A US National Institutes of Health conference advised antibiotics for such patients in 1994, and Marshall and Warren shared the Nobel Prize in Physiology or Medicine in 2005. Marshall later said that everyone had been against him; others have argued that his doubters showed proper skepticism until evidence like this arrived."
+    },
+    "why": "What was in dispute was missing, and \"far fewer\" against \"slightly fewer\" was a guess at a degree. The stem now tells the old view and the numbers, and asks what they show about the bacteria. New key."
+   },
+   {
+    "round": "m1",
+    "from": "8899075db3",
+    "was": {
+     "question": "Doctors in the early 1980s mostly blamed ulcers, open sores in the stomach or just past it, on worry and stomach acid. Barry Marshall and Robin Warren suspected a curved bacterium that they had found living in the stomach. With colleagues they treated 100 patients who had both the bacterium and an ulcer just past the stomach. Then they stopped all treatment and watched for a year. Where the bacteria were gone, healed ulcers came back in 21 patients of every 100. Where the bacteria had stayed, they came back in 84 of every 100. What did this show about the bacteria?",
+     "answer": "They were helping to cause the ulcers",
+     "choices": [
+      "They were helping to cause the ulcers",
+      "They were harmless guests in the stomach",
+      "They were helping the sores to heal",
+      "They could not live long in stomach acid"
+     ],
+     "context": "The team reported this in 1988. Had the bacteria been harmless, it would have made no difference whether they were there, and had they helped, ulcers would have come back less where they stayed. A US National Institutes of Health conference advised antibiotics for such patients in 1994, and Marshall and Warren shared the Nobel Prize in Physiology or Medicine in 2005. Marshall later said that everyone had been against him; others have argued that his doubters showed proper skepticism until evidence like this arrived."
+    },
+    "why": "breaks the shared six words"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "What was in dispute: 'Most doctors blamed stress and stomach acid, and ulcers healed with acid drugs nearly always came back. Marshall and Warren suspected the bacteria.' And choices that differ in kind: 'far fewer' against 'slightly fewer' is a guess at a degree."
+  },
+  "check": {
+   "of": "d3a56eea91a6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Stem and card share six words in a row (\"a year. Where the bacteria were\").",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:2904568&resultType=core&format=json",
+    "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_78579206"
+   ],
+   "fix": [
+    [
+     "Then they stopped all treatment and watched for a year.",
+     "Then they stopped all treatment and watched for twelve months.",
+     "breaks the shared six words"
+    ]
+   ]
   }
  },
  "6681288316": {
@@ -136,11 +192,46 @@
      "context": "The ridges are giant current ripples, shaped like those a stream leaves on its bed but far larger, not the moraines a glacier shoves up, and only a deep, fast torrent could build ripples so large: the ice dam had failed and the lake had poured out. Geologists now count 40 or more such floods between 15,000 and 13,000 years ago, so Bretz was right about the kind of event but not about its number."
     },
     "why": "Waves make ripples too, and glacier ice stood close by. The stem now says that running water leaves ripples of this form, how much bigger these are, and that they lie below gaps the lake had covered, which shuts out waves, ice and a wandering river. Key unchanged."
+   },
+   {
+    "round": "m1",
+    "from": "6681288316",
+    "was": {
+     "question": "A stream leaves small ripples, a few centimeters high, in the sand of its bed. In 1940 Joseph Pardee of the US Geological Survey described ridges of much the same form in western Montana, but these were made of coarse gravel and stood up to 15 meters high. They lay in rows on the floor of a vast lake of the Ice Age, long since gone, which a dam of glacier ice had once held in. They lay just below gaps in a line of hills that the lake had covered. What did Pardee say the ridges showed?",
+     "answer": "The lake had emptied in a fast, deep rush",
+     "choices": [
+      "The lake had emptied in a fast, deep rush",
+      "Waves had heaped the gravel as the lake shrank",
+      "A river had wandered over the lake bed for ages",
+      "Glacier ice had shoved the gravel into ridges"
+     ],
+     "context": "The ridges are giant current ripples. Running water makes ripples, and only a current both deep and very fast could build them so large out of gravel, just where a draining lake would have poured through the gaps. The ice dam had failed, and the water raced on across eastern Washington, where J Harlen Bretz had argued since 1923 for a giant flood. Geologists now count 40 or more such floods between 15,000 and 13,000 years ago, so Bretz was right about the kind of event but not about its number."
+    },
+    "why": "newer dating moved the years"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what tells current ripples from the rest: a stream leaves small ripples in its sand, each steeper on the downstream side, and Pardee's were of the same shape but hundreds of times bigger, far beyond what waves or a river could heave up. As told, waves on a shrinking lake make ripples too, and glacier ice stood close by."
+  },
+  "check": {
+   "of": "9c0ea9c9696b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The dates in the context are the older ones. Rock dating published by a USGS and university team in 2017 puts the Missoula floods from about 18,200 to about 14,700 years ago.",
+   "sources": [
+    "https://people.wou.edu/~taylors/g322/Baker2008SpokaneFloodDebates.pdf",
+    "https://pubs.usgs.gov/publication/70194547",
+    "https://iafi.org/beryllium-10-dating-of-late-pleistocene-megafloods-and-cordilleran-ice-sheet-retreat/"
+   ],
+   "fix": [
+    [
+     "Geologists now count 40 or more such floods between 15,000 and 13,000 years ago, so Bretz",
+     "Geologists now count 40 or more such floods late in the last Ice Age, so Bretz",
+     "newer dating moved the years"
+    ]
+   ]
   }
  }
 }

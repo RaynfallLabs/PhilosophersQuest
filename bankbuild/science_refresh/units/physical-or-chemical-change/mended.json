@@ -28,11 +28,45 @@
      "context": "Traces of sulfur gases in the air, such as hydrogen sulfide given off by wool and rubber, react with the silver and make black silver sulfide, a new substance, so tarnishing is a chemical change. The tarnish on silver holds no oxygen at all. Each polishing rubs away a little of the silver along with the film, since the film is partly made of it."
     },
     "why": "Nothing favored sulfur over oxygen, which rusts iron: clean air and the egg now settle it, silver found in the film rules out one that only lies on top, and that choice takes the place of dust."
+   },
+   {
+    "round": "m1",
+    "from": "071a8c5b2b",
+    "was": {
+     "question": "A silver cup stands for years in a museum case, and slowly a thin black film of tarnish grows over it. Tests show that such a film is made partly of silver. Clean air, which is about one-fifth oxygen, leaves silver bright. But silver set beside a freshly boiled egg, which gives off a gas that contains sulfur, tarnishes within minutes. What is the black film on the cup?",
+     "answer": "Silver joined with sulfur from the air",
+     "choices": [
+      "Silver joined with sulfur from the air",
+      "Silver joined with oxygen from the air",
+      "Sulfur from the air, lying on top of the silver",
+      "Silver darkened by age, still pure silver"
+     ],
+     "context": "The film is silver sulfide, a new substance, so tarnishing is a chemical change. Traces of sulfur gases in the air, such as hydrogen sulfide given off by wool and rubber, react with the silver, as the gas from the egg does much faster. The film holds no oxygen. It is partly made of silver, which is why each polishing wears a little of the cup away."
+    },
+    "why": "true of the compound itself"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Give the clue that picks sulfur over oxygen, for iron rusts by joining oxygen and nothing here says that silver is different. For example: 'Silver spoons used for eggs, which are rich in sulfur, turn black within hours, while silver kept in pure oxygen stays bright.' Then ask what the film on the cup is."
+  },
+  "check": {
+   "of": "4ead82b639b2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "A real film may hold traces of other things; it is silver sulfide that has no oxygen in it.",
+   "sources": [
+    "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html",
+    "https://en.wikipedia.org/wiki/Silver"
+   ],
+   "fix": [
+    [
+     "The film holds no oxygen. It is partly made of silver, which is why",
+     "There is no oxygen in silver sulfide. The film is partly made of silver, which is why",
+     "true of the compound itself"
+    ]
+   ]
   }
  }
 }

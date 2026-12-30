@@ -33,42 +33,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what was in question: most people then held that rotting meat bred maggots by itself, and Redi suspected that they came from flies, which could reach only the open flasks. As told, 'What did he find?' could be asking about smell, mold or rot until the choices bring in maggots."
-  }
- },
- "0ec7ea12fd": {
-  "first": {
-   "question": "Francesco Redi sealed meat and fish in flasks with paper and string, and not one maggot appeared in them, while the same meats in open flasks swarmed with maggots. He expected an objection to the sealed flasks, and he planned his next experiment to answer it. What was the objection?",
-   "answer": "The seals had kept fresh air from the meat",
-   "choices": [
-    "The seals had kept fresh air from the meat",
-    "The seals had kept the meat from rotting",
-    "The seals had trapped too much heat inside",
-    "The seals had kept the sunlight off the meat"
-   ],
-   "context": "Paper and string shut out the air as well as the flies, so a critic could say that meat needs fresh air to breed maggots, and Redi's next test let air in but kept the flies out. The sealed meat did not simply stay fresh either: the fish broke down into a cloudy liquid and the veal slowly dried hard, yet no maggot appeared."
   },
-  "first_hash": "61e3234197",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "61e3234197",
-    "was": {
-     "question": "Francesco Redi sealed meat and fish in flasks with paper and string, and not one maggot appeared in them, while the same meats in open flasks swarmed with maggots. He expected an objection to the sealed flasks, and he planned his next experiment to answer it. What was the objection?",
-     "answer": "The seals had kept fresh air from the meat",
-     "choices": [
-      "The seals had kept fresh air from the meat",
-      "The seals had kept the meat from rotting",
-      "The seals had trapped too much heat inside",
-      "The seals had kept the sunlight off the meat"
-     ],
-     "context": "Paper and string shut out the air as well as the flies, so a critic could say that meat needs fresh air to breed maggots, and Redi's next test let air in but kept the flies out. The sealed meat did not simply stay fresh either: the fish broke down into a cloudy liquid and the veal slowly dried hard, yet no maggot appeared."
-    },
-    "why": "The stem never said what Redi was testing or that the sealed fish rotted, so 'kept the meat from rotting' was as good an objection. Both are told now, and the change from paper to gauze points to what the paper had shut out besides flies."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never says what Redi was testing. Say that in 1668 most people believed that maggots arose by themselves out of rotting meat, that Redi thought they came from flies, and that the sealed meat had rotted just as the open meat had; without that, 'kept the meat from rotting' is as good an objection."
+  "check": {
+   "of": "07c7455b5742",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/experimentsongen00redi/experimentsongen00redi_djvu.txt"
+   ]
   }
  },
  "ecb5ea3852": {
@@ -105,6 +78,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell the experiment from the start: 'In the 1660s most people believed that rotting meat turns into maggots by itself. The Italian doctor Francesco Redi had left meat in open flasks, which filled with maggots, and in sealed ones, which did not; but critics could say that the sealed meat lacked air. So he covered a vessel with fine gauze, which lets air in and keeps flies off, and flies settled on the cloth.' As told, 'next' and 'the open flasks' point at things never mentioned."
+  },
+  "check": {
+   "of": "3ced8b5359f8",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/experimentsongen00redi/experimentsongen00redi_djvu.txt"
+   ]
   }
  },
  "138c45b2c4": {
@@ -141,6 +123,15 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Tell the test: people believed that rotting meat turned into maggots by itself, and Redi thought that the maggots came from eggs laid by flies. Say that maggots swarmed in the open flasks and none came in the sealed ones. The key should not say that 'the meat could breed maggots', which is the very belief he was against; 'proof that maggots do come when flies can reach the meat' would be true."
+  },
+  "check": {
+   "of": "3d23a48e25af",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/experimentsongen00redi/experimentsongen00redi_djvu.txt"
+   ]
   }
  },
  "5c95a21c4e": {
@@ -177,6 +168,15 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Who Redi was and what he held, and that the dead flies lay in the open: 'Francesco Redi, an Italian doctor of the same years, had shown that worms come only from eggs that living flies lay. He wrote that the honey water, left standing in the open, did only one thing.' Without it 'fed tiny worms hidden in the dead flies' stands."
+  },
+  "check": {
+   "of": "cc4c64d6f872",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/experimentsongen00redi/experimentsongen00redi_djvu.txt"
+   ]
   }
  },
  "69fe916e0b": {
@@ -213,6 +213,85 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The question rests on an experiment that it never tells. Say it: Redi put meat in open flasks and in covered ones, and maggots came only where flies could reach the meat, so many agreed that maggots do not arise from meat by themselves. As it stands, 'He had kept his flasks for only a few days' also fits."
+  },
+  "check": {
+   "of": "9a062d8c83dd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/experimentsongen00redi/experimentsongen00redi_djvu.txt",
+    "https://grokipedia.com/page/Spontaneous_generation"
+   ]
+  }
+ },
+ "a4c48cfb48": {
+  "first": {
+   "question": "Francesco Redi sealed meat and fish in flasks with paper and string, and not one maggot appeared in them, while the same meats in open flasks swarmed with maggots. He expected an objection to the sealed flasks, and he planned his next experiment to answer it. What was the objection?",
+   "answer": "The seals had kept fresh air from the meat",
+   "choices": [
+    "The seals had kept fresh air from the meat",
+    "The seals had kept the meat from rotting",
+    "The seals had trapped too much heat inside",
+    "The seals had kept the sunlight off the meat"
+   ],
+   "context": "Paper and string shut out the air as well as the flies, so a critic could say that meat needs fresh air to breed maggots, and Redi's next test let air in but kept the flies out. The sealed meat did not simply stay fresh either: the fish broke down into a cloudy liquid and the veal slowly dried hard, yet no maggot appeared."
+  },
+  "first_hash": "61e3234197",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "61e3234197",
+    "was": {
+     "question": "Francesco Redi sealed meat and fish in flasks with paper and string, and not one maggot appeared in them, while the same meats in open flasks swarmed with maggots. He expected an objection to the sealed flasks, and he planned his next experiment to answer it. What was the objection?",
+     "answer": "The seals had kept fresh air from the meat",
+     "choices": [
+      "The seals had kept fresh air from the meat",
+      "The seals had kept the meat from rotting",
+      "The seals had trapped too much heat inside",
+      "The seals had kept the sunlight off the meat"
+     ],
+     "context": "Paper and string shut out the air as well as the flies, so a critic could say that meat needs fresh air to breed maggots, and Redi's next test let air in but kept the flies out. The sealed meat did not simply stay fresh either: the fish broke down into a cloudy liquid and the veal slowly dried hard, yet no maggot appeared."
+    },
+    "why": "The stem never said what Redi was testing or that the sealed fish rotted, so 'kept the meat from rotting' was as good an objection. Both are told now, and the change from paper to gauze points to what the paper had shut out besides flies."
+   },
+   {
+    "round": "m1",
+    "from": "0ec7ea12fd",
+    "was": {
+     "question": "Most people in the 1600s thought that rotting meat bred maggots by itself. Francesco Redi, an Italian doctor, thought that they came from flies. He sealed meat and fish in flasks with paper and string. The fish rotted to a cloudy liquid, yet not one maggot appeared, while open flasks filled the same way swarmed with them. Redi saw that believers in the old idea could still object to his seals. So he tried again with a cover of very fine gauze, which kept out flies just as the paper had. What was the objection?",
+     "answer": "The paper had kept fresh air from the meat",
+     "choices": [
+      "The paper had kept fresh air from the meat",
+      "The paper had kept the meat from rotting",
+      "The paper had let some flies reach the meat",
+      "The paper had covered less meat than the open flasks held"
+     ],
+     "context": "Paper shuts out the air as well as the flies, so a believer in the old idea could say that meat needs fresh air to breed maggots. Gauze lets air through and still stops a fly, so it could answer that objection. It could not have been that the sealed meat stayed fresh, for the fish broke down into liquid; nor had flies got in, for then there would have been maggots."
+    },
+    "why": "shows how gauze differs from paper"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what Redi was testing. Say that in 1668 most people believed that maggots arose by themselves out of rotting meat, that Redi thought they came from flies, and that the sealed meat had rotted just as the open meat had; without that, 'kept the meat from rotting' is as good an objection."
+  },
+  "check": {
+   "of": "00b54d025b53",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The writer's doubt is fair: a child who takes gauze for a kind of paper cannot see what changed. Saying that it is a cloth of tiny holes lets him or her work out that air came through, without saying so. Redi's own words are that the veil \"allowed the air to enter\".",
+   "sources": [
+    "https://archive.org/stream/experimentsongen00redi/experimentsongen00redi_djvu.txt"
+   ],
+   "fix": [
+    [
+     "which kept out flies just as the paper had.",
+     "a cloth full of tiny holes, which kept out flies just as the paper had.",
+     "shows how gauze differs from paper"
+    ]
+   ]
   }
  }
 }

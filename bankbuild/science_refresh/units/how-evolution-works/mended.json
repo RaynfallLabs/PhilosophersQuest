@@ -28,11 +28,45 @@
      "context": "Weismann argued that heredity runs through the germ plasm of egg and sperm, kept apart from the body, so a wound to the body never reaches it; the result counted against Lamarck's inheritance of acquired traits and Darwin's own gemmules, and said nothing either way about blending. Lamarck's idea was a respectable rival, held in part even by Darwin, and critics fairly noted that a cut tail is an injury, not a change built by use. What retired it was genetics, which found traits passed in genes through egg and sperm; a few chemical marks on DNA can pass on for a generation or two, but they do not revive Lamarck's theory."
     },
     "why": "'A tailless cat' could have been born so. The stem now gives the belief first and says that the cat had lost its tail before its kittens came, so what the mice were testing is plain."
+   },
+   {
+    "round": "m1",
+    "from": "974695793f",
+    "was": {
+     "question": "Many people in the 1800s believed that what happens to a parent's body in its lifetime can be handed on to its young. They told of a cat that had lost its tail and afterward had kittens with no tails. August Weismann, a German biologist, put the belief to the test in the late 1880s. He cut the tails off white mice and bred them, then cut the tails off their young in turn, for five generations. All 901 of the young mice were born with tails of full length. Which idea of heredity did his result support?",
+     "answer": "Egg and sperm carry traits, set apart from the body",
+     "choices": [
+      "Egg and sperm carry traits, set apart from the body",
+      "Every part of the body sends particles to egg and sperm",
+      "A parent's body hands on the changes it goes through",
+      "A child's traits are an even blend of its parents'"
+     ],
+     "context": "Weismann argued that heredity runs through the germ plasm of egg and sperm, kept apart from the body, so a wound to the body never reaches it. The result counted against Lamarck's inheritance of acquired traits and against Darwin's idea of particles sent out by every part of the body, and it said nothing either way about blending. As for the cat, Weismann found no sound evidence that the parents in such stories had been injured at all. Critics fairly noted that a cut tail is an injury, not a change built by use, which is what Lamarck had meant. What retired Lamarck's idea was genetics, which found traits passed in genes through egg and sperm; a few chemical marks on DNA can pass on for a generation or two, but they do not revive his theory."
+    },
+    "why": "Weismann's own words, the lecture"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what was believed and that the cat fitted it: many people held that an injury could be handed on, and told of a cat that had lost her tail in an accident and then bore kittens without tails. A cat born tailless would prove nothing, and the stem does not say which she was."
+  },
+  "check": {
+   "of": "41c6d156480e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Read in Weismann's own lecture: the mother cat \"was said\" to have lost her tail under a cart, \"there is no trustworthy record as to how the mother cat became tailless\", and cats born without tails were already known. \"They told of\" keeps it a tale. The context can say this of the cat itself, which is surer than what it says of \"the parents in such stories\".",
+   "sources": [
+    "https://www.gutenberg.org/files/48132/48132-0.txt",
+    "https://en.wikipedia.org/wiki/August_Weismann"
+   ],
+   "fix": [
+    [
+     "As for the cat, Weismann found no sound evidence that the parents in such stories had been injured at all.",
+     "As for the cat, Weismann wrote that there was no trustworthy record of how it came to have no tail, and cats born without tails were already known.",
+     "Weismann's own words, the lecture"
+    ]
+   ]
   }
  }
 }

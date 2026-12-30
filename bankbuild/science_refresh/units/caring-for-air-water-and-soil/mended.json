@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the gases thin out in the open air on the way to the town, for carbon monoxide is known to be a deadly poison and fits as well. The better question gives the finest specks as the threat and asks why they do more harm than the big flakes (they get past the nose and go deep into the lungs)."
+  },
+  "check": {
+   "of": "cb503451090b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.epa.gov/wildfires/wildfire-smoke-and-health",
+    "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10855577/"
+   ]
   }
  },
  "f6508cbcdc": {
@@ -69,6 +80,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A clue that settles it: all four choices are real sources that come 'a little at a time'. Say that the oil starts out on land, dripped by millions of cars and trucks, and ask how it reaches the sea; or say that it came from people and not from the seabed, and from the land and not from rigs or ships."
+  },
+  "check": {
+   "of": "bcccbd16f269",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalacademies.org/news/2022/09/land-based-runoff-remains-top-source-of-oil-in-the-ocean-says-new-report",
+    "https://www.nationalacademies.org/read/26410/chapter/15"
+   ]
   }
  },
  "972a26e9c4": {
@@ -100,11 +121,45 @@
      "context": "Bacteria in the tanks feed on the waste and break it down, and like people they need oxygen to do it, so the plant keeps them alive and even sends some back into the tanks to keep their numbers up. The heavy solids were already left to sink in tanks of still water. Untreated sewage spreads diseases such as cholera and typhoid, and its rotting uses up the oxygen in rivers."
     },
     "why": "The stem never said how the water gets clean, so a kid who knows bacteria only as germs took the air for a way to kill them: it now says that tiny living things do the work and that the solids have already sunk."
+   },
+   {
+    "round": "m1",
+    "from": "972a26e9c4",
+    "was": {
+     "question": "At a sewage treatment plant, dirty water from a town's drains first stands in still tanks, where the heavy solids sink. What is left flows on into long, deep tanks. There, microbes, living things that only a microscope can show, clean the water by using the waste as food, while pumps bubble air through the water for hours. What is the air for?",
+     "answer": "It brings oxygen to bacteria that eat the waste",
+     "choices": [
+      "It brings oxygen to bacteria that eat the waste",
+      "It kills off the bacteria that live in the waste",
+      "It cools the water before it flows to a river",
+      "It helps the heavy solid waste sink to the bottom"
+     ],
+     "context": "The living things that clean the water are bacteria, and like people they need oxygen. As they break the waste down they use the oxygen up, so the pumps must keep bringing more. The plant wants these bacteria alive, and it even sends some back into the tanks to keep their numbers up. Untreated sewage spreads diseases such as cholera and typhoid, and its rotting uses up the oxygen in rivers."
+    },
+    "why": "other microbes help too"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that living things too small to see do the cleaning in these tanks. The stem never says how the water gets clean, so a reader who thinks of bacteria only as germs will take the air as a way to kill them."
+  },
+  "check": {
+   "of": "6a5de6b9f4ab",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Bacteria do most of the work, but other microbes share in it.",
+   "sources": [
+    "https://www.usgs.gov/water-science-school/science/a-visit-a-wastewater-treatment-plant",
+    "https://grokipedia.com/page/Sewage_treatment"
+   ],
+   "fix": [
+    [
+     "The living things that clean the water are bacteria, and like people they need oxygen.",
+     "The living things that clean the water are mostly bacteria, and like people they need oxygen.",
+     "other microbes help too"
+    ]
+   ]
   }
  }
 }

@@ -28,11 +28,50 @@
      "context": "Blubber is the thick fat of sea mammals such as seals and walruses, and it is thickest in those of icy polar seas, where it holds body heat in against the freezing water. Animals of snowy mountains, such as mountain goats, keep warm mainly with thick, woolly coats that trap air; blubber belongs to animals of the sea."
     },
     "why": "Fat and fur suit a snowy peak too, and nothing ruled it out: the flippers now do, and the rainforest gives way to warm seas, which the fat and fur rule out."
+   },
+   {
+    "round": "m1",
+    "from": "9fb21f154b",
+    "was": {
+     "question": "An animal has a thick layer of fat, called blubber, under its skin and a coat of dense fur on top. In place of legs it has flippers, made for swimming. Where would a body like this suit it best?",
+     "answer": "Icy polar seas",
+     "choices": [
+      "Icy polar seas",
+      "Warm tropical seas",
+      "Snowy mountain peaks",
+      "Hot sandy deserts"
+     ],
+     "context": "The flippers show a swimmer, so the mountain and the desert are out, and thick fat under dense fur is a covering for the cold. Blubber is thickest in the seals and walruses of icy polar seas, where it holds body heat in against the freezing water. The ringed seal of the Arctic has all three: blubber, dense fur and flippers. Animals of snowy mountains, such as mountain goats, keep warm mainly with thick, woolly coats that trap air."
+    },
+    "why": "bowhead whales have the thickest"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Thick fat and dense fur would suit a snowy peak too; nothing in the stem rules it out. Say that the animal spends its days swimming and hunting in the water and resting on the ice, or change that choice to a place that is not cold."
+  },
+  "check": {
+   "of": "3986c888c21c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The thickest blubber of all is a whale's (the bowhead's, over 50 cm), so \"thickest in the seals and walruses\" leaves out the record holder. The card says the same in the sentence that its `teaches` list quotes, so that quote must change with it.",
+   "sources": [
+    "https://grokipedia.com/page/Blubber",
+    "https://grokipedia.com/page/Ringed_seal"
+   ],
+   "fix": [
+    [
+     "Blubber is thickest in the seals and walruses of icy polar seas",
+     "Blubber is thickest in the whales, seals and walruses of icy polar seas",
+     "bowhead whales have the thickest"
+    ],
+    [
+     "card: Blubber is thickest in the seals and walruses of icy polar seas",
+     "Blubber is thickest in the whales, seals and walruses of icy polar seas",
+     "same; `teaches` quotes this sentence"
+    ]
+   ]
   }
  }
 }

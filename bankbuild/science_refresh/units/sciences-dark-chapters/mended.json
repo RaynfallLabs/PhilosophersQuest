@@ -1,76 +1,4 @@
 {
- "d45c273bb0": {
-  "first": {
-   "question": "Arthur Roeder, president of the United States Radium Corporation, asked Cecil Drinker of the Harvard School of Public Health to study the company's dial-painting plant in New Jersey. Drinker found the plant saturated with radium dust, and his report judged that radium was making the women who painted the dials ill. Roeder insisted that an infection caught outside the factory was to blame. What did the company send New Jersey's Department of Labor?",
-   "answer": "Drinker's report, changed to say all were well",
-   "choices": [
-    "Drinker's report, changed to say all were well",
-    "Drinker's report, just as he had written it",
-    "Drinker's report, changed to blame an infection",
-    "Nothing, for Roeder kept the report back"
-   ],
-   "context": "Alice Hamilton, a Harvard expert on poisons at work, learned that the state's copy said 'every girl is in perfect condition', and in 1925 she asked Katherine Drinker whether Roeder could have issued 'a forged report in your name'. The Drinkers then published their real findings, though Roeder had threatened to sue and had never shown them the company report he said refuted them."
-  },
-  "first_hash": "ea6f835067",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "ea6f835067",
-    "was": {
-     "question": "Arthur Roeder, president of the United States Radium Corporation, asked Cecil Drinker of the Harvard School of Public Health to study the company's dial-painting plant in New Jersey. Drinker found the plant saturated with radium dust, and his report judged that radium was making the women who painted the dials ill. Roeder insisted that an infection caught outside the factory was to blame. What did the company send New Jersey's Department of Labor?",
-     "answer": "Drinker's report, changed to say all were well",
-     "choices": [
-      "Drinker's report, changed to say all were well",
-      "Drinker's report, just as he had written it",
-      "Drinker's report, changed to blame an infection",
-      "Nothing, for Roeder kept the report back"
-     ],
-     "context": "Alice Hamilton, a Harvard expert on poisons at work, learned that the state's copy said 'every girl is in perfect condition', and in 1925 she asked Katherine Drinker whether Roeder could have issued 'a forged report in your name'. The Drinkers then published their real findings, though Roeder had threatened to sue and had never shown them the company report he said refuted them."
-    },
-    "why": "Nothing ruled out the true report, silence or a report that blamed an infection. The stem now gives what the state's copy said and what Drinker had really found, and asks how the two came to differ. Key reworded, same fact."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem leads to 'changed to blame an infection', for that is what Roeder insisted on, and nothing rules out 'nothing' or the true report. Tell what the state then believed: 'The department wrote back pleased that every girl was said to be in perfect condition. When Drinker heard of it he was furious.' Then ask what the company had sent."
-  }
- },
- "f311126870": {
-  "first": {
-   "question": "Chemie Grünenthal began selling thalidomide as a sleeping pill in West Germany in 1957, at first with no prescription needed, and its advertising called the drug non-toxic. On what evidence did the company rest that claim?",
-   "answer": "Rats and mice had survived huge doses",
-   "choices": [
-    "Rats and mice had survived huge doses",
-    "Monkeys given it for months stayed well",
-    "Pregnant animals given it had healthy young",
-    "Many pregnant women had taken it safely"
-   ],
-   "context": "Grünenthal's rodent tests found no dose that would kill, and tests on rodents alone were usual at the time. No pregnant animals were tested and the drug was never tried in pregnant women, though doctors gave it for morning sickness, and rats and mice later proved far less sensitive than rabbits and some monkeys to its harm to unborn young. Late in 1961 Widukind Lenz and William McBride linked it to babies born with shortened or missing limbs, and Grünenthal withdrew it."
-  },
-  "first_hash": "2eda5c3829",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "2eda5c3829",
-    "was": {
-     "question": "Chemie Grünenthal began selling thalidomide as a sleeping pill in West Germany in 1957, at first with no prescription needed, and its advertising called the drug non-toxic. On what evidence did the company rest that claim?",
-     "answer": "Rats and mice had survived huge doses",
-     "choices": [
-      "Rats and mice had survived huge doses",
-      "Monkeys given it for months stayed well",
-      "Pregnant animals given it had healthy young",
-      "Many pregnant women had taken it safely"
-     ],
-     "context": "Grünenthal's rodent tests found no dose that would kill, and tests on rodents alone were usual at the time. No pregnant animals were tested and the drug was never tried in pregnant women, though doctors gave it for morning sickness, and rats and mice later proved far less sensitive than rabbits and some monkeys to its harm to unborn young. Late in 1961 Widukind Lenz and William McBride linked it to babies born with shortened or missing limbs, and Grünenthal withdrew it."
-    },
-    "why": "Any of the four could have been the evidence. The stem now tells the evidence and who was given the pill, and asks what had not been tested; each wrong choice is a test the stem says was made. New key, from the old context."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Any of the four could have been the evidence. Say that thalidomide was later found to have crippled thousands of babies whose mothers had taken it, and that the company had not tested it on pregnant animals; or ask what the rat and mouse tests could not show."
-  }
- },
  "4527ffc01d": {
   "first": {
    "question": "Frances Kelsey joined the US Food and Drug Administration (FDA) in August 1960, and one of her first files was Richardson-Merrell's application to sell thalidomide in America. She refused to approve it, month after month, while the company pressed her. What was her objection when she first sent it back, in November 1960?",
@@ -105,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say what thalidomide was (a sleeping pill already sold in Europe and given to women with morning sickness) and that in November 1960 no one had yet linked it to any harm to babies; otherwise 'It had already harmed babies in Europe' fits what the stem says, and a reader who knows the story will choose it."
+  },
+  "check": {
+   "of": "40bf6cf5676d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frances_Oldham_Kelsey",
+    "https://grokipedia.com/page/Frances_Oldham_Kelsey",
+    "https://www.uchicagomedicine.org/forefront/biological-sciences-articles/2020/march/courageous-physician-scientist-saved-the-us-from-a-birth-defects-catastrophe"
+   ]
   }
  },
  "9c5f442a95": {
@@ -141,6 +80,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Her own past and what was known then: 'As a young scientist in the 1940s Kelsey had tested drugs on pregnant rabbits. No one had yet tied thalidomide to birth defects, and the maker had not said whether it reached the unborn.' Then ask how the two joined in her mind. As told, a warning from Europe or a word from the maker fits as well."
+  },
+  "check": {
+   "of": "243fd59f1c6f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frances_Oldham_Kelsey",
+    "https://grokipedia.com/page/Frances_Oldham_Kelsey",
+    "https://www.uchicagomedicine.org/forefront/biological-sciences-articles/2020/march/courageous-physician-scientist-saved-the-us-from-a-birth-defects-catastrophe"
+   ]
   }
  },
  "3819988811": {
@@ -177,78 +127,17 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "A trial of a new drug given in secret fits the stem too. Say that the men with syphilis were never told that they had it, and that what they were handed as medicine was not a treatment for it."
-  }
- },
- "5f960bda07": {
-  "first": {
-   "question": "Penicillin had become the standard cure for syphilis by the late 1940s. The US Public Health Service study in Macon County, Alabama, still followed hundreds of men who had the disease. What did the study's doctors do about the new cure?",
-   "answer": "They did not offer it to the men",
-   "choices": [
-    "They did not offer it to the men",
-    "They gave it to every man who had syphilis",
-    "They gave it to half the sick men, to compare",
-    "They offered it, but most of the men refused"
-   ],
-   "context": "The men were not offered penicillin, and the Public Health Service had already worked to keep them from treatment elsewhere, giving local doctors lists of the men in 1934 and keeping them from treatment when they were drafted in the Second World War. The study was no secret: its doctors published reports on the men in medical journals for decades. Some of the men's wives caught the disease, and some of their children were born with it."
   },
-  "first_hash": "7d2b959afb",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "7d2b959afb",
-    "was": {
-     "question": "Penicillin had become the standard cure for syphilis by the late 1940s. The US Public Health Service study in Macon County, Alabama, still followed hundreds of men who had the disease. What did the study's doctors do about the new cure?",
-     "answer": "They did not offer it to the men",
-     "choices": [
-      "They did not offer it to the men",
-      "They gave it to every man who had syphilis",
-      "They gave it to half the sick men, to compare",
-      "They offered it, but most of the men refused"
-     ],
-     "context": "The men were not offered penicillin, and the Public Health Service had already worked to keep them from treatment elsewhere, giving local doctors lists of the men in 1934 and keeping them from treatment when they were drafted in the Second World War. The study was no secret: its doctors published reports on the men in medical journals for decades. Some of the men's wives caught the disease, and some of their children were born with it."
-    },
-    "why": "The stem never said what the study was for, so a trial of the drug on half the men fitted as well. It now gives the aim and what the doctors did, and asks why. New key; what the doctors did stands in the stem."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem never says what the study was for, so 'gave it to half, to compare' fits. Say that the study had begun in 1932 to watch what syphilis does when nobody treats it, and that the men had never been told so."
-  }
- },
- "bff213befa": {
-  "first": {
-   "question": "Congress passed the National Research Act in answer to the US Public Health Service's study of syphilis in Alabama. Under the federal rules that grew from it, most research on people that the US government pays for needs approval before it begins. What must approve it?",
-   "answer": "A review board that includes a non-scientist",
-   "choices": [
-    "A review board that includes a non-scientist",
-    "A review board made up only of senior scientists",
-    "A review board inside the Surgeon General's office",
-    "A review board of judges from the federal courts"
-   ],
-   "context": "Such a board, an institutional review board (IRB), must have at least one member whose concerns lie outside science and one from outside the institution; it weighs the risks to the people in a study and checks that each gives informed consent: told the truth, understanding it, and free to say no. The commission the act set up wrote the Belmont Report, finished in 1978 and published in 1979, whose principles are respect for persons, beneficence and justice."
-  },
-  "first_hash": "a275e0d12a",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "a275e0d12a",
-    "was": {
-     "question": "Congress passed the National Research Act in answer to the US Public Health Service's study of syphilis in Alabama. Under the federal rules that grew from it, most research on people that the US government pays for needs approval before it begins. What must approve it?",
-     "answer": "A review board that includes a non-scientist",
-     "choices": [
-      "A review board that includes a non-scientist",
-      "A review board made up only of senior scientists",
-      "A review board inside the Surgeon General's office",
-      "A review board of judges from the federal courts"
-     ],
-     "context": "Such a board, an institutional review board (IRB), must have at least one member whose concerns lie outside science and one from outside the institution; it weighs the risks to the people in a study and checks that each gives informed consent: told the truth, understanding it, and free to say no. The commission the act set up wrote the Belmont Report, finished in 1978 and published in 1979, whose principles are respect for persons, beneficence and justice."
-    },
-    "why": "Nothing in the stem pointed to who sits on the board. It now tells what a committee of doctors had done, gives the rule, and asks the reason for it. New key; the old one stands in the stem."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Nothing in the stem points to who sits on the board. Say what had gone wrong (the doctors had left sick men untreated for forty years, and other doctors had looked at the study and let it go on), then ask why the rule says that at least one member of the board must not be a scientist."
+  "check": {
+   "of": "4bf626dc0fba",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.cdc.gov/tuskegee/about/timeline.html",
+    "https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study",
+    "https://biotech.law.lsu.edu/cphl/history/reports/tuskegee/complete%20report.pdf"
+   ]
   }
  },
  "45209ff7de": {
@@ -285,6 +174,308 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Kelsey and thalidomide are named as if I knew them. Say that she judged new drugs for the US Food and Drug Administration, and that thalidomide was a sleeping pill that left thousands of babies in Europe born with damaged limbs."
+  }
+ },
+ "f06735f8f8": {
+  "first": {
+   "question": "Arthur Roeder, president of the United States Radium Corporation, asked Cecil Drinker of the Harvard School of Public Health to study the company's dial-painting plant in New Jersey. Drinker found the plant saturated with radium dust, and his report judged that radium was making the women who painted the dials ill. Roeder insisted that an infection caught outside the factory was to blame. What did the company send New Jersey's Department of Labor?",
+   "answer": "Drinker's report, changed to say all were well",
+   "choices": [
+    "Drinker's report, changed to say all were well",
+    "Drinker's report, just as he had written it",
+    "Drinker's report, changed to blame an infection",
+    "Nothing, for Roeder kept the report back"
+   ],
+   "context": "Alice Hamilton, a Harvard expert on poisons at work, learned that the state's copy said 'every girl is in perfect condition', and in 1925 she asked Katherine Drinker whether Roeder could have issued 'a forged report in your name'. The Drinkers then published their real findings, though Roeder had threatened to sue and had never shown them the company report he said refuted them."
+  },
+  "first_hash": "ea6f835067",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ea6f835067",
+    "was": {
+     "question": "Arthur Roeder, president of the United States Radium Corporation, asked Cecil Drinker of the Harvard School of Public Health to study the company's dial-painting plant in New Jersey. Drinker found the plant saturated with radium dust, and his report judged that radium was making the women who painted the dials ill. Roeder insisted that an infection caught outside the factory was to blame. What did the company send New Jersey's Department of Labor?",
+     "answer": "Drinker's report, changed to say all were well",
+     "choices": [
+      "Drinker's report, changed to say all were well",
+      "Drinker's report, just as he had written it",
+      "Drinker's report, changed to blame an infection",
+      "Nothing, for Roeder kept the report back"
+     ],
+     "context": "Alice Hamilton, a Harvard expert on poisons at work, learned that the state's copy said 'every girl is in perfect condition', and in 1925 she asked Katherine Drinker whether Roeder could have issued 'a forged report in your name'. The Drinkers then published their real findings, though Roeder had threatened to sue and had never shown them the company report he said refuted them."
+    },
+    "why": "Nothing ruled out the true report, silence or a report that blamed an infection. The stem now gives what the state's copy said and what Drinker had really found, and asks how the two came to differ. Key reworded, same fact."
+   },
+   {
+    "round": "m1",
+    "from": "d45c273bb0",
+    "was": {
+     "question": "Arthur Roeder ran the United States Radium Corporation in New Jersey, where young women painted watch dials with glowing radium paint. Many of them fell ill, and he asked Cecil Drinker of Harvard to study the plant. Drinker found radium dust everywhere and concluded that radium was making the women ill. He stood by his report, and Roeder threatened to sue him if he published it. Then Alice Hamilton, another Harvard expert, learned that the company had given the state a paper that it called Drinker's report. That copy said that \"every girl is in perfect condition.\" How had it come to say so?",
+     "answer": "The company had changed what Drinker wrote",
+     "choices": [
+      "The company had changed what Drinker wrote",
+      "Drinker had taken back what he first wrote",
+      "The state had misread what Drinker wrote",
+      "A second expert had found the women well"
+     ],
+     "context": "In 1925 Hamilton wrote to Katherine Drinker, who had worked on the study with her husband, and asked whether Roeder could have issued \"a forged report in your name.\" The Drinkers then published their real findings in spite of the threat. Roeder still held that an infection caught outside the plant was to blame, but the women had been swallowing radium with every lick of the brush."
+    },
+    "why": "he gave way on publishing; Harvard: he had agreed not to; \"still\" has no source"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem leads to 'changed to blame an infection', for that is what Roeder insisted on, and nothing rules out 'nothing' or the true report. Tell what the state then believed: 'The department wrote back pleased that every girl was said to be in perfect condition. When Drinker heard of it he was furious.' Then ask what the company had sent."
+  },
+  "check": {
+   "of": "7c7b752b50f5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Harvard's own account says that Drinker, under the threat, \"reluctantly agreed not to publish the report\", so \"stood by his report\" is a little too strong: he stood by the finding and gave way on printing it. No source says that Roeder was still blaming an infection after the report came out.",
+   "sources": [
+    "https://hsph.harvard.edu/news/centennial-radium-forged-report/",
+    "https://en.wikipedia.org/wiki/Radium_Girls",
+    "https://environmentalhistory.org/?p=308"
+   ],
+   "fix": [
+    [
+     "He stood by his report, and Roeder threatened to sue him if he published it.",
+     "He stood by what he had found, but Roeder threatened to sue him if he published it.",
+     "he gave way on publishing"
+    ],
+    [
+     "The Drinkers then published their real findings in spite of the threat.",
+     "The Drinkers had held their report back because of the threat, but now they published what they had really found.",
+     "Harvard: he had agreed not to"
+    ],
+    [
+     "Roeder still held that an infection",
+     "Roeder had held that an infection",
+     "\"still\" has no source"
+    ]
+   ]
+  }
+ },
+ "d468a02f9a": {
+  "first": {
+   "question": "Chemie Grünenthal began selling thalidomide as a sleeping pill in West Germany in 1957, at first with no prescription needed, and its advertising called the drug non-toxic. On what evidence did the company rest that claim?",
+   "answer": "Rats and mice had survived huge doses",
+   "choices": [
+    "Rats and mice had survived huge doses",
+    "Monkeys given it for months stayed well",
+    "Pregnant animals given it had healthy young",
+    "Many pregnant women had taken it safely"
+   ],
+   "context": "Grünenthal's rodent tests found no dose that would kill, and tests on rodents alone were usual at the time. No pregnant animals were tested and the drug was never tried in pregnant women, though doctors gave it for morning sickness, and rats and mice later proved far less sensitive than rabbits and some monkeys to its harm to unborn young. Late in 1961 Widukind Lenz and William McBride linked it to babies born with shortened or missing limbs, and Grünenthal withdrew it."
+  },
+  "first_hash": "2eda5c3829",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "2eda5c3829",
+    "was": {
+     "question": "Chemie Grünenthal began selling thalidomide as a sleeping pill in West Germany in 1957, at first with no prescription needed, and its advertising called the drug non-toxic. On what evidence did the company rest that claim?",
+     "answer": "Rats and mice had survived huge doses",
+     "choices": [
+      "Rats and mice had survived huge doses",
+      "Monkeys given it for months stayed well",
+      "Pregnant animals given it had healthy young",
+      "Many pregnant women had taken it safely"
+     ],
+     "context": "Grünenthal's rodent tests found no dose that would kill, and tests on rodents alone were usual at the time. No pregnant animals were tested and the drug was never tried in pregnant women, though doctors gave it for morning sickness, and rats and mice later proved far less sensitive than rabbits and some monkeys to its harm to unborn young. Late in 1961 Widukind Lenz and William McBride linked it to babies born with shortened or missing limbs, and Grünenthal withdrew it."
+    },
+    "why": "Any of the four could have been the evidence. The stem now tells the evidence and who was given the pill, and asks what had not been tested; each wrong choice is a test the stem says was made. New key, from the old context."
+   },
+   {
+    "round": "m1",
+    "from": "f311126870",
+    "was": {
+     "question": "Chemie Grünenthal, a West German company, began selling the sleeping pill thalidomide in 1957. Its advertisements called the drug non-toxic, which means not poisonous. The company had given huge doses to mice, rats and some other animals, and they had lived. In people the pill did bring sleep. Soon doctors were also giving it to women in early pregnancy, to calm morning sickness. The company had left out a test that mattered greatly to those women. Which one?",
+     "answer": "A test on pregnant animals",
+     "choices": [
+      "A test on pregnant animals",
+      "A test with very large doses",
+      "A test on several kinds of animals",
+      "A test of whether it brings sleep"
+     ],
+     "context": "By most accounts no pregnant animal was given the drug before it went on sale, and what is safe for a grown body may still harm one that is only forming. Late in 1961 Widukind Lenz in Germany and William McBride in Australia tied thalidomide to babies born with shortened or missing limbs, and Grünenthal withdrew it. Even a test on pregnant rats or mice might have missed the danger, for they later proved far less sensitive to it than rabbits."
+    },
+    "why": "accounts differ; card hedges too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any of the four could have been the evidence. Say that thalidomide was later found to have crippled thousands of babies whose mothers had taken it, and that the company had not tested it on pregnant animals; or ask what the rat and mouse tests could not show."
+  },
+  "check": {
+   "of": "37ba7dff00ad",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The writer's doubt is met by a hedge. A review of the published papers (Open Book chapter, and its twin on PubMed) says there is \"no doubt\" that no pregnant animal was given the drug first; Grokipedia says \"reportedly\", and the Embryo Project calls the testing unclear. The context and the card already say \"by most accounts\", so the stem should too. That mice, rats, guinea pigs and rabbits had it in huge doses and lived is in the 1956 paper.",
+   "sources": [
+    "https://books.openedition.org/obp/1991",
+    "https://pubmed.ncbi.nlm.nih.gov/12677202/",
+    "https://grokipedia.com/page/Thalidomide_scandal",
+    "https://drze.de/en/research-publications/in-focus/animal-experiments-in-research/modules/contergan"
+   ],
+   "fix": [
+    [
+     "The company had left out a test that mattered greatly to those women.",
+     "By most accounts the company had left out one test that mattered greatly to those women.",
+     "accounts differ; card hedges too"
+    ]
+   ]
+  }
+ },
+ "5f960bda07": {
+  "first": {
+   "question": "Penicillin had become the standard cure for syphilis by the late 1940s. The US Public Health Service study in Macon County, Alabama, still followed hundreds of men who had the disease. What did the study's doctors do about the new cure?",
+   "answer": "They did not offer it to the men",
+   "choices": [
+    "They did not offer it to the men",
+    "They gave it to every man who had syphilis",
+    "They gave it to half the sick men, to compare",
+    "They offered it, but most of the men refused"
+   ],
+   "context": "The men were not offered penicillin, and the Public Health Service had already worked to keep them from treatment elsewhere, giving local doctors lists of the men in 1934 and keeping them from treatment when they were drafted in the Second World War. The study was no secret: its doctors published reports on the men in medical journals for decades. Some of the men's wives caught the disease, and some of their children were born with it."
+  },
+  "first_hash": "7d2b959afb",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7d2b959afb",
+    "was": {
+     "question": "Penicillin had become the standard cure for syphilis by the late 1940s. The US Public Health Service study in Macon County, Alabama, still followed hundreds of men who had the disease. What did the study's doctors do about the new cure?",
+     "answer": "They did not offer it to the men",
+     "choices": [
+      "They did not offer it to the men",
+      "They gave it to every man who had syphilis",
+      "They gave it to half the sick men, to compare",
+      "They offered it, but most of the men refused"
+     ],
+     "context": "The men were not offered penicillin, and the Public Health Service had already worked to keep them from treatment elsewhere, giving local doctors lists of the men in 1934 and keeping them from treatment when they were drafted in the Second World War. The study was no secret: its doctors published reports on the men in medical journals for decades. Some of the men's wives caught the disease, and some of their children were born with it."
+    },
+    "why": "The stem never said what the study was for, so a trial of the drug on half the men fitted as well. It now gives the aim and what the doctors did, and asks why. New key; what the doctors did stands in the stem."
+   },
+   {
+    "round": "m1",
+    "from": "5f960bda07",
+    "was": {
+     "question": "For years doctors of the US Public Health Service followed about 400 Black men in Alabama who had syphilis, a slow and serious disease. They wished to record what it does to a man whom no one treats. In 1942 a draft board found the disease in some of the men and ordered treatment for them, and Raymond Vonderlehr of the Service had them excused from it. By the late 1940s penicillin was the standard cure and was widely used. The study's doctors neither offered it to the men nor told them of it, and the study went on until 1972. Why did they keep the men from being treated?",
+     "answer": "A cure would have ended what they were watching",
+     "choices": [
+      "A cure would have ended what they were watching",
+      "Penicillin was still too scarce to be given out",
+      "The men had said no when it was offered to them",
+      "Penicillin had not yet been shown to work"
+     ],
+     "context": "A man who is cured no longer shows what the disease does. When the draft board called for treatment in 1942, the local health officer asked that the men be left out \"in order to make it possible to continue this study on an effective basis.\" Some of the men got penicillin from other doctors, but not from the study. Meanwhile some of their wives caught the disease, and some of their children were born with it. In 1973 a government panel judged that the men should have been offered penicillin."
+    },
+    "why": "the words are the panel's; one panel, named just above"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what the study was for, so 'gave it to half, to compare' fits. Say that the study had begun in 1932 to watch what syphilis does when nobody treats it, and that the men had never been told so."
+  },
+  "check": {
+   "of": "4cd4da415578",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The question and its key are sound, but the context puts a quotation in the wrong mouth. \"In order to make it possible to continue this study on an effective basis\" is not known to be the local health officer's: in the report of the 1973 advisory panel (page 10, read in full) it is the panel's own sentence, telling from the letters why the draft BOARD agreed to leave the men out. Wikipedia prints the words with no clear speaker. Give them to the panel, and say that the board agreed.",
+   "note": "Checked and right: the board's notices \"to begin their antisyphilitic treatment immediately\"; the list of 256 names; that the men were not told of penicillin (Grokipedia, Wikipedia); that some got it from doctors outside the study; and the panel's judgment that they should have had it, by 1953 at the latest.",
+   "sources": [
+    "https://biotech.law.lsu.edu/cphl/history/reports/tuskegee/complete%20report.pdf",
+    "https://theconversation.com/what-newly-digitised-records-reveal-about-the-tuskegee-syphilis-study-217216",
+    "https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study",
+    "https://grokipedia.com/page/Tuskegee_Syphilis_Study"
+   ],
+   "fix": [
+    [
+     "When the draft board called for treatment in 1942, the local health officer asked that the men be left out \"in order to make it possible to continue this study on an effective basis.\"",
+     "In 1942 the draft board was given a list of the men's names and asked to leave them out. It agreed, a government panel later wrote, \"in order to make it possible to continue this study on an effective basis.\"",
+     "the words are the panel's"
+    ],
+    [
+     "In 1973 a government panel judged that the men should have been offered penicillin.",
+     "In 1973 the same panel judged that the men should have been offered penicillin.",
+     "one panel, named just above"
+    ]
+   ]
+  }
+ },
+ "bff213befa": {
+  "first": {
+   "question": "Congress passed the National Research Act in answer to the US Public Health Service's study of syphilis in Alabama. Under the federal rules that grew from it, most research on people that the US government pays for needs approval before it begins. What must approve it?",
+   "answer": "A review board that includes a non-scientist",
+   "choices": [
+    "A review board that includes a non-scientist",
+    "A review board made up only of senior scientists",
+    "A review board inside the Surgeon General's office",
+    "A review board of judges from the federal courts"
+   ],
+   "context": "Such a board, an institutional review board (IRB), must have at least one member whose concerns lie outside science and one from outside the institution; it weighs the risks to the people in a study and checks that each gives informed consent: told the truth, understanding it, and free to say no. The commission the act set up wrote the Belmont Report, finished in 1978 and published in 1979, whose principles are respect for persons, beneficence and justice."
+  },
+  "first_hash": "a275e0d12a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "a275e0d12a",
+    "was": {
+     "question": "Congress passed the National Research Act in answer to the US Public Health Service's study of syphilis in Alabama. Under the federal rules that grew from it, most research on people that the US government pays for needs approval before it begins. What must approve it?",
+     "answer": "A review board that includes a non-scientist",
+     "choices": [
+      "A review board that includes a non-scientist",
+      "A review board made up only of senior scientists",
+      "A review board inside the Surgeon General's office",
+      "A review board of judges from the federal courts"
+     ],
+     "context": "Such a board, an institutional review board (IRB), must have at least one member whose concerns lie outside science and one from outside the institution; it weighs the risks to the people in a study and checks that each gives informed consent: told the truth, understanding it, and free to say no. The commission the act set up wrote the Belmont Report, finished in 1978 and published in 1979, whose principles are respect for persons, beneficence and justice."
+    },
+    "why": "Nothing in the stem pointed to who sits on the board. It now tells what a committee of doctors had done, gives the rule, and asks the reason for it. New key; the old one stands in the stem."
+   },
+   {
+    "round": "m1",
+    "from": "bff213befa",
+    "was": {
+     "question": "For forty years doctors of the US Public Health Service watched what syphilis did to about 400 Black men in Alabama, and left the disease untreated. In 1969 a committee of five, nearly all of them doctors, looked the study over. They judged that medicine still had something to learn from it, and let it go on. After it ended, Congress in 1974 passed the National Research Act. Under the rules that grew from it, a review board must first approve most research on people that the government pays for. At least one of its members must be someone whose main work is not in science. Why must there be such a member?",
+     "answer": "To look past the science to the people studied",
+     "choices": [
+      "To look past the science to the people studied",
+      "To check the scientists' figures for mistakes",
+      "To find ways to make the study cost less",
+      "To explain the results to the public later on"
+     ],
+     "context": "A panel that looked back in 1973 found that the committee of 1969 had plenty of medical men but too few people from outside medicine for so grave a matter. A review board must also have a member from outside the institution that does the research. The board weighs the risks to the people in a study, and checks that each gives informed consent: told the truth, understanding it, and free to say no."
+    },
+    "why": "gives the key its source"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem points to who sits on the board. Say what had gone wrong (the doctors had left sick men untreated for forty years, and other doctors had looked at the study and let it go on), then ask why the rule says that at least one member of the board must not be a scientist."
+  },
+  "check": {
+   "of": "ab87bc6b6667",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The writer's doubt is settled by a better source than the advisory page (which refused me too). The rule gives no reason, but the 1973 panel does, in its own report: \"decision-making in the human experimentation process cannot be left solely to professionals, but requires the participation of informed and concerned non-scientists\", since researchers \"have been trained to pursue other goals\". The same report names the five men of 1969 (four physicians and Clyde Kiser of the Milbank fund), says that \"certain medical facts\" were still to be learned, and that people from outside medicine \"were not adequately represented for so sensitive a study\". Its words belong in the context, as the ground of the key.",
+   "sources": [
+    "https://biotech.law.lsu.edu/cphl/history/reports/tuskegee/complete%20report.pdf",
+    "https://www.law.cornell.edu/cfr/text/45/46.107",
+    "https://hhs.gov/ohrp/sachrp-committee/recommendations/2011-january-24-letter-attachment-b/index.html",
+    "https://en.wikipedia.org/wiki/Institutional_review_board"
+   ],
+   "fix": [
+    [
+     "too few people from outside medicine for so grave a matter.",
+     "too few people from outside medicine for so grave a matter. Decisions about experiments on people, it wrote, \"cannot be left solely to professionals.\"",
+     "gives the key its source"
+    ]
+   ]
   }
  }
 }

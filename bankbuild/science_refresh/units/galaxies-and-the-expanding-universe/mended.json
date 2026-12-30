@@ -33,6 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that astronomers then put the Sun near the middle of the galaxy, and that Shapley took the clusters to be spread evenly about the galaxy's own center; without that, 'the clusters lie off to one side of the galaxy' fits just as well."
+  },
+  "check": {
+   "of": "cbed4aee6f41",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Globular_cluster",
+    "https://grokipedia.com/page/Harlow_Shapley",
+    "https://grokipedia.com/page/Jacobus_Kapteyn"
+   ]
   }
  },
  "3c8d7ef0ae": {
@@ -69,78 +80,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what she set side by side: 'she compared the length of each star's cycle with how bright it looked. What did she find?' As it stands 'What did she find?' could be asking for anything, and nothing in the stem leans toward longer rather than shorter; a hint such as 'a bigger star takes longer to swell and shrink' would let me reason it out."
-  }
- },
- "f1a89baa7a": {
-  "first": {
-   "question": "Two Cepheids in different parts of the sky each brighten and dim once every ten days. One of them looks a hundred times fainter than the other. What does that tell an astronomer?",
-   "answer": "The fainter one lies much farther away",
-   "choices": [
-    "The fainter one lies much farther away",
-    "The fainter one gives off much less light",
-    "The two lie the same distance away",
-    "The fainter one is an older, fading star"
-   ],
-   "context": "By Leavitt's law, Cepheids with the same cycle give off about the same amount of light, so a difference in how bright they look comes from distance: the farther away a light is, the fainter it looks. This is how a Cepheid serves as a 'standard candle' for measuring the distances of star clusters and galaxies."
   },
-  "first_hash": "5a99546b97",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "5a99546b97",
-    "was": {
-     "question": "Two Cepheids in different parts of the sky each brighten and dim once every ten days. One of them looks a hundred times fainter than the other. What does that tell an astronomer?",
-     "answer": "The fainter one lies much farther away",
-     "choices": [
-      "The fainter one lies much farther away",
-      "The fainter one gives off much less light",
-      "The two lie the same distance away",
-      "The fainter one is an older, fading star"
-     ],
-     "context": "By Leavitt's law, Cepheids with the same cycle give off about the same amount of light, so a difference in how bright they look comes from distance: the farther away a light is, the fainter it looks. This is how a Cepheid serves as a 'standard candle' for measuring the distances of star clusters and galaxies."
-    },
-    "why": "The stem never said what a Cepheid is or that equal cycles mean equal true brightness, so 'gives off much less light' fitted. Both are now told in plain words."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that a Cepheid is a star whose light swells and fades, and that Henrietta Leavitt had found that Cepheids with the same period truly give off the same light. Without that, 'The fainter one gives off much less light' fits the stem."
-  }
- },
- "1452dfbed4": {
-  "first": {
-   "question": "Harlow Shapley and Heber Curtis argued in Washington in 1920 over the spiral nebulae, such as the faint smudge in Andromeda. Edwin Hubble photographed Andromeda with the 100-inch telescope on Mount Wilson in October 1923. One speck he had marked N, for a new star, he later relabeled as a variable star: it was a Cepheid, and its pulse put it about 900,000 light-years away. What did that show?",
-   "answer": "Andromeda is a separate galaxy beyond the Milky Way",
-   "choices": [
-    "Andromeda is a separate galaxy beyond the Milky Way",
-    "Andromeda is a cloud of gas inside the Milky Way",
-    "Andromeda is a star system forming inside the Milky Way",
-    "Andromeda is a cluster of stars at the Milky Way's edge"
-   ],
-   "context": "The plate still shows his N crossed out and \"VAR!\" written beside it. Even Shapley's giant Milky Way, about 300,000 light-years across by his reckoning, could not hold something 900,000 light-years away, so Curtis had been right in their Great Debate: Andromeda is a galaxy of its own, now measured at about 2.5 million light-years, while the Milky Way is about 100,000 across. Before then, astronomers such as Isaac Roberts had taken the spirals for star systems still forming."
-  },
-  "first_hash": "e381781740",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "e381781740",
-    "was": {
-     "question": "Harlow Shapley and Heber Curtis argued in Washington in 1920 over the spiral nebulae, such as the faint smudge in Andromeda. Edwin Hubble photographed Andromeda with the 100-inch telescope on Mount Wilson in October 1923. One speck he had marked N, for a new star, he later relabeled as a variable star: it was a Cepheid, and its pulse put it about 900,000 light-years away. What did that show?",
-     "answer": "Andromeda is a separate galaxy beyond the Milky Way",
-     "choices": [
-      "Andromeda is a separate galaxy beyond the Milky Way",
-      "Andromeda is a cloud of gas inside the Milky Way",
-      "Andromeda is a star system forming inside the Milky Way",
-      "Andromeda is a cluster of stars at the Milky Way's edge"
-     ],
-     "context": "The plate still shows his N crossed out and \"VAR!\" written beside it. Even Shapley's giant Milky Way, about 300,000 light-years across by his reckoning, could not hold something 900,000 light-years away, so Curtis had been right in their Great Debate: Andromeda is a galaxy of its own, now measured at about 2.5 million light-years, while the Milky Way is about 100,000 across. Before then, astronomers such as Isaac Roberts had taken the spirals for star systems still forming."
-    },
-    "why": "The stem never said what the two men were arguing or how wide the Milky Way was thought to be. Both are now told, with how a Cepheid gives a distance; the N and VAR! went to the context."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the argument was: whether the spirals are clouds inside the Milky Way or star systems of their own outside it, and that even the largest guess made the Milky Way about 300,000 light-years across."
+  "check": {
+   "of": "bb9cbf15d9f6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cepheid_variable",
+    "https://www.astronomy.com/?p=44250"
+   ]
   }
  },
  "1cfbf77cbc": {
@@ -177,6 +126,151 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "A hiss that is the same wherever the horn points, at every hour and season, is just what the antenna's own electronics would make, and the pigeons are brought in and left hanging. Say that they checked every part of the electronics, drove out the pigeons and scrubbed out the horn, and that the hiss stayed."
+  }
+ },
+ "f70f461534": {
+  "first": {
+   "question": "Two Cepheids in different parts of the sky each brighten and dim once every ten days. One of them looks a hundred times fainter than the other. What does that tell an astronomer?",
+   "answer": "The fainter one lies much farther away",
+   "choices": [
+    "The fainter one lies much farther away",
+    "The fainter one gives off much less light",
+    "The two lie the same distance away",
+    "The fainter one is an older, fading star"
+   ],
+   "context": "By Leavitt's law, Cepheids with the same cycle give off about the same amount of light, so a difference in how bright they look comes from distance: the farther away a light is, the fainter it looks. This is how a Cepheid serves as a 'standard candle' for measuring the distances of star clusters and galaxies."
+  },
+  "first_hash": "5a99546b97",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "5a99546b97",
+    "was": {
+     "question": "Two Cepheids in different parts of the sky each brighten and dim once every ten days. One of them looks a hundred times fainter than the other. What does that tell an astronomer?",
+     "answer": "The fainter one lies much farther away",
+     "choices": [
+      "The fainter one lies much farther away",
+      "The fainter one gives off much less light",
+      "The two lie the same distance away",
+      "The fainter one is an older, fading star"
+     ],
+     "context": "By Leavitt's law, Cepheids with the same cycle give off about the same amount of light, so a difference in how bright they look comes from distance: the farther away a light is, the fainter it looks. This is how a Cepheid serves as a 'standard candle' for measuring the distances of star clusters and galaxies."
+    },
+    "why": "The stem never said what a Cepheid is or that equal cycles mean equal true brightness, so 'gives off much less light' fitted. Both are now told in plain words."
+   },
+   {
+    "round": "m1",
+    "from": "f1a89baa7a",
+    "was": {
+     "question": "A Cepheid is a star that brightens and dims on a steady cycle. Henrietta Leavitt found that the cycle tells how much light a Cepheid truly gives off, so any two whose cycles match shine with about equal strength. An astronomer watches two Cepheids in different parts of the sky. Each brightens and dims once every ten days, yet one of them looks a hundred times fainter than the other. What does that tell the astronomer?",
+     "answer": "The fainter one lies much farther away",
+     "choices": [
+      "The fainter one lies much farther away",
+      "The fainter one gives off much less light",
+      "The two lie the same distance away",
+      "The fainter one is an older, fading star"
+     ],
+     "context": "Of two lamps of equal strength, the one that looks far fainter is farther off, and so it is with two Cepheids whose cycles match. (Dust between the stars can dim a light too, and astronomers have to allow for it.) This is how a Cepheid serves as a \"standard candle,\" a light of known strength, for measuring how far away star clusters and galaxies lie."
+    },
+    "why": "a fainter second family exists"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that a Cepheid is a star whose light swells and fades, and that Henrietta Leavitt had found that Cepheids with the same period truly give off the same light. Without that, 'The fainter one gives off much less light' fits the stem."
+  },
+  "check": {
+   "of": "222809236f67",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Any two\" is too sweeping: there is a second, rarer family (Type II Cepheids) that is about four times fainter at the same cycle. The key stands, for four times is far from a hundred.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cepheid_variable",
+    "https://arxiv.org/pdf/0811.3636"
+   ],
+   "fix": [
+    [
+     "so any two whose cycles match shine with about equal strength.",
+     "so two whose cycles match shine with about equal strength.",
+     "a fainter second family exists"
+    ]
+   ]
+  }
+ },
+ "31faf590e5": {
+  "first": {
+   "question": "Harlow Shapley and Heber Curtis argued in Washington in 1920 over the spiral nebulae, such as the faint smudge in Andromeda. Edwin Hubble photographed Andromeda with the 100-inch telescope on Mount Wilson in October 1923. One speck he had marked N, for a new star, he later relabeled as a variable star: it was a Cepheid, and its pulse put it about 900,000 light-years away. What did that show?",
+   "answer": "Andromeda is a separate galaxy beyond the Milky Way",
+   "choices": [
+    "Andromeda is a separate galaxy beyond the Milky Way",
+    "Andromeda is a cloud of gas inside the Milky Way",
+    "Andromeda is a star system forming inside the Milky Way",
+    "Andromeda is a cluster of stars at the Milky Way's edge"
+   ],
+   "context": "The plate still shows his N crossed out and \"VAR!\" written beside it. Even Shapley's giant Milky Way, about 300,000 light-years across by his reckoning, could not hold something 900,000 light-years away, so Curtis had been right in their Great Debate: Andromeda is a galaxy of its own, now measured at about 2.5 million light-years, while the Milky Way is about 100,000 across. Before then, astronomers such as Isaac Roberts had taken the spirals for star systems still forming."
+  },
+  "first_hash": "e381781740",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e381781740",
+    "was": {
+     "question": "Harlow Shapley and Heber Curtis argued in Washington in 1920 over the spiral nebulae, such as the faint smudge in Andromeda. Edwin Hubble photographed Andromeda with the 100-inch telescope on Mount Wilson in October 1923. One speck he had marked N, for a new star, he later relabeled as a variable star: it was a Cepheid, and its pulse put it about 900,000 light-years away. What did that show?",
+     "answer": "Andromeda is a separate galaxy beyond the Milky Way",
+     "choices": [
+      "Andromeda is a separate galaxy beyond the Milky Way",
+      "Andromeda is a cloud of gas inside the Milky Way",
+      "Andromeda is a star system forming inside the Milky Way",
+      "Andromeda is a cluster of stars at the Milky Way's edge"
+     ],
+     "context": "The plate still shows his N crossed out and \"VAR!\" written beside it. Even Shapley's giant Milky Way, about 300,000 light-years across by his reckoning, could not hold something 900,000 light-years away, so Curtis had been right in their Great Debate: Andromeda is a galaxy of its own, now measured at about 2.5 million light-years, while the Milky Way is about 100,000 across. Before then, astronomers such as Isaac Roberts had taken the spirals for star systems still forming."
+    },
+    "why": "The stem never said what the two men were arguing or how wide the Milky Way was thought to be. Both are now told, with how a Cepheid gives a distance; the N and VAR! went to the context."
+   },
+   {
+    "round": "m1",
+    "from": "1452dfbed4",
+    "was": {
+     "question": "Through a telescope, spiral nebulae were faint, swirling smudges among the stars, and nobody was sure how far away they lay. Harlow Shapley argued in Washington in 1920 that they were inside the Milky Way, which he took to be about 300,000 light-years across. Heber Curtis argued that they were \"island universes,\" whole systems of stars far outside it. Then, in October 1923, Edwin Hubble found a Cepheid in the spiral in Andromeda, with the 100-inch telescope on Mount Wilson. A Cepheid's cycle, set beside how faint it looks, gives its distance, and this one lay about 900,000 light-years away. What did that show?",
+     "answer": "Andromeda is a separate galaxy beyond the Milky Way",
+     "choices": [
+      "Andromeda is a separate galaxy beyond the Milky Way",
+      "Andromeda is a cloud of gas inside the Milky Way",
+      "Andromeda is a star system forming inside the Milky Way",
+      "Andromeda is a cluster of stars at the Milky Way's edge"
+     ],
+     "context": "Even Shapley's giant Milky Way could not hold something 900,000 light-years away, so Curtis had been right about the spirals: Andromeda is a galaxy of its own. Hubble had first marked the speck on his photograph N, for a new star; the plate still shows the N crossed out and \"VAR!\", for variable star, written beside it. Andromeda is now measured at about 2.5 million light-years, and the Milky Way at about 100,000 across. Before then, astronomers such as Isaac Roberts had taken the spirals for star systems still forming."
+    },
+    "why": "his own words deny \"inside\""
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the argument was: whether the spirals are clouds inside the Milky Way or star systems of their own outside it, and that even the largest guess made the Milky Way about 300,000 light-years across."
+  },
+  "check": {
+   "of": "97fee5416743",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "Shapley did not argue in Washington that the spirals were inside the Milky Way. The words of his talk, printed by the historian of the debate on NASA's site, are \"distant objects, not members of our galactic system\", and \"I prefer to believe that they are not composed of stars at all, but are truly nebulous objects.\" Wikipedia and Grokipedia tell the popular version. What he denied was that they were star systems to match ours. The key and the wrong choices stand, since 900,000 light-years is still far outside his 300,000. The card tells the same error; no `teaches` sentence is touched.",
+   "sources": [
+    "https://science.nasa.gov/apod/the-great-debate-what-really-happened",
+    "https://skyatnightmagazine.com/space-science/great-debate-1920-curtis-shapley-astronomy",
+    "https://en.wikipedia.org/wiki/Great_Debate_(astronomy)"
+   ],
+   "fix": [
+    [
+     "Harlow Shapley argued in Washington in 1920 that they were inside the Milky Way, which he took to be about 300,000 light-years across.",
+     "Harlow Shapley argued in Washington in 1920 that they were glowing clouds and no match for the Milky Way, which he took to be about 300,000 light-years across.",
+     "his own words deny \"inside\""
+    ],
+    [
+     "card: In 1920 Shapley argued that spirals such as Andromeda lay inside the Milky Way, and Heber Curtis",
+     "In 1920 Shapley argued that spirals such as Andromeda were mere clouds of gas, and Heber Curtis",
+     "same error in the card"
+    ]
+   ]
   }
  }
 }

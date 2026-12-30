@@ -1,40 +1,4 @@
 {
- "a214cef795": {
-  "first": {
-   "question": "Arthur DeVries went to Antarctica in 1961 as a graduate student to study fish that live in seawater about 1.9 degrees Celsius below zero, cold enough to freeze most fishes' blood. With Donald Wohlschlag he found that the salts and other small substances in the Antarctic fishes' blood could account for only about half of its protection against freezing. Much of the rest came from a protein built with sugars. How does such a protein keep the blood from freezing?",
-   "answer": "It binds to tiny ice crystals and stops them growing",
-   "choices": [
-    "It binds to tiny ice crystals and stops them growing",
-    "It makes heat that keeps the blood above freezing",
-    "It melts tiny ice crystals as soon as they form",
-    "It stops cold seawater from soaking into the body"
-   ],
-   "context": "Tiny ice crystals get into the fish with its food and through its gills, and the antifreeze protein sticks to them so they cannot grow, keeping the blood liquid below its usual freezing point. It does not melt them: the crystals stay small inside the fish, and the protein even keeps them from melting when the sea warms a little in summer. It is a physiological adaptation, worked by the body's own chemistry, and the protein makes no heat."
-  },
-  "first_hash": "3bec34166d",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "3bec34166d",
-    "was": {
-     "question": "Arthur DeVries went to Antarctica in 1961 as a graduate student to study fish that live in seawater about 1.9 degrees Celsius below zero, cold enough to freeze most fishes' blood. With Donald Wohlschlag he found that the salts and other small substances in the Antarctic fishes' blood could account for only about half of its protection against freezing. Much of the rest came from a protein built with sugars. How does such a protein keep the blood from freezing?",
-     "answer": "It binds to tiny ice crystals and stops them growing",
-     "choices": [
-      "It binds to tiny ice crystals and stops them growing",
-      "It makes heat that keeps the blood above freezing",
-      "It melts tiny ice crystals as soon as they form",
-      "It stops cold seawater from soaking into the body"
-     ],
-     "context": "Tiny ice crystals get into the fish with its food and through its gills, and the antifreeze protein sticks to them so they cannot grow, keeping the blood liquid below its usual freezing point. It does not melt them: the crystals stay small inside the fish, and the protein even keeps them from melting when the sea warms a little in summer. It is a physiological adaptation, worked by the body's own chemistry, and the protein makes no heat."
-    },
-    "why": "The stem now says that ice gets in and stays there unmelted while the blood stays liquid, which closes heat, salt and keeping ice out; two choices were replaced so that each is live and all four speak of ice."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say something that shuts out melting, such as that tiny ice crystals get into these fish and stay there unmelted, yet never grow big enough to do harm. How this protein works is not taught in class, and as told it might as well melt the crystals, as salt melts ice on a road."
-  }
- },
  "1d994af241": {
   "first": {
    "question": "Raymond Cowles and Charles Bogert spent four years taking the body temperatures of lizards and snakes in a scorching California desert, and reported in 1944. Lizards were thought of as cold-blooded, simply as warm or as cool as their surroundings, but the two men found that an active lizard keeps its body near a warmth that suits it. A mouse of the same weight keeps itself warm too, yet it must eat many times as much food. Why does the lizard need so little?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say how the lizard keeps its warmth, which is what the two men found: 'It does so by moving between hot sun and shade.' Or let the answer say it: 'It takes its warmth from the sun and not from its food.' As told, the answer stops one step short."
+  },
+  "check": {
+   "of": "591abdbb6685",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Ectotherm",
+    "https://doi.org/10.1007/BF00691047"
+   ]
   }
  },
  "f7352590b0": {
@@ -105,6 +79,76 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "The stem says only that birds 'leave alone' the foul kind, so a bird that never forgets, or one born wary, would go on shunning the pattern. Say that each young bird has to learn it by tasting a few."
+  }
+ },
+ "c3936808dd": {
+  "first": {
+   "question": "Arthur DeVries went to Antarctica in 1961 as a graduate student to study fish that live in seawater about 1.9 degrees Celsius below zero, cold enough to freeze most fishes' blood. With Donald Wohlschlag he found that the salts and other small substances in the Antarctic fishes' blood could account for only about half of its protection against freezing. Much of the rest came from a protein built with sugars. How does such a protein keep the blood from freezing?",
+   "answer": "It binds to tiny ice crystals and stops them growing",
+   "choices": [
+    "It binds to tiny ice crystals and stops them growing",
+    "It makes heat that keeps the blood above freezing",
+    "It melts tiny ice crystals as soon as they form",
+    "It stops cold seawater from soaking into the body"
+   ],
+   "context": "Tiny ice crystals get into the fish with its food and through its gills, and the antifreeze protein sticks to them so they cannot grow, keeping the blood liquid below its usual freezing point. It does not melt them: the crystals stay small inside the fish, and the protein even keeps them from melting when the sea warms a little in summer. It is a physiological adaptation, worked by the body's own chemistry, and the protein makes no heat."
+  },
+  "first_hash": "3bec34166d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3bec34166d",
+    "was": {
+     "question": "Arthur DeVries went to Antarctica in 1961 as a graduate student to study fish that live in seawater about 1.9 degrees Celsius below zero, cold enough to freeze most fishes' blood. With Donald Wohlschlag he found that the salts and other small substances in the Antarctic fishes' blood could account for only about half of its protection against freezing. Much of the rest came from a protein built with sugars. How does such a protein keep the blood from freezing?",
+     "answer": "It binds to tiny ice crystals and stops them growing",
+     "choices": [
+      "It binds to tiny ice crystals and stops them growing",
+      "It makes heat that keeps the blood above freezing",
+      "It melts tiny ice crystals as soon as they form",
+      "It stops cold seawater from soaking into the body"
+     ],
+     "context": "Tiny ice crystals get into the fish with its food and through its gills, and the antifreeze protein sticks to them so they cannot grow, keeping the blood liquid below its usual freezing point. It does not melt them: the crystals stay small inside the fish, and the protein even keeps them from melting when the sea warms a little in summer. It is a physiological adaptation, worked by the body's own chemistry, and the protein makes no heat."
+    },
+    "why": "The stem now says that ice gets in and stays there unmelted while the blood stays liquid, which closes heat, salt and keeping ice out; two choices were replaced so that each is live and all four speak of ice."
+   },
+   {
+    "round": "m1",
+    "from": "a214cef795",
+    "was": {
+     "question": "Arthur DeVries went to Antarctica in 1961 as a graduate student to study fish whose home water, about 1.9 degrees Celsius below zero, would freeze most fishes' blood. With Donald Wohlschlag he found that salts and other small substances gave these fishes' blood only about half of its protection against freezing. Much of the rest came from a protein built with sugars. Little specks of ice get into the fish with their food and through their gills. Some have been found there still unmelted in summer, while the blood around them stayed liquid. How does such a protein keep the blood from freezing?",
+     "answer": "It binds to tiny ice crystals and stops them growing",
+     "choices": [
+      "It binds to tiny ice crystals and stops them growing",
+      "It makes heat that melts any ice inside the body",
+      "It makes the blood too salty for ice to last",
+      "It keeps every bit of ice out of the body"
+     ],
+     "context": "The protein sticks to the surface of each speck of ice, so more water cannot freeze onto it. The specks stay tiny, and the blood stays liquid below its usual freezing point. Heat or extra salt would melt the ice, but this protein does nearly the opposite: it even holds the ice back from melting when the sea warms a little in summer. It is a physiological adaptation, worked by the body's own chemistry."
+    },
+    "why": "says where, and why summer matters"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say something that shuts out melting, such as that tiny ice crystals get into these fish and stay there unmelted, yet never grow big enough to do harm. How this protein works is not taught in class, and as told it might as well melt the crystals, as salt melts ice on a road."
+  },
+  "check": {
+   "of": "c0af0ca7c056",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Found there\" leaves it open where: in the fish, or in the gills and the food. And a kid has no way to know why summer matters until he or she hears that the water is a little warmer then.",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/5764871/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4209995"
+   ],
+   "fix": [
+    [
+     "Some have been found there still unmelted in summer, while the blood around them stayed liquid.",
+     "Some have been found inside the fish still unmelted in the slightly warmer water of summer, while the blood around them stayed liquid.",
+     "says where, and why summer matters"
+    ]
+   ]
   }
  }
 }

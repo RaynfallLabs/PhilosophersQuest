@@ -1,5 +1,5 @@
 {
- "2b3d847c1e": {
+ "502f451337": {
   "first": {
    "question": "Euglena is a single cell that swims through ponds with a whip-like tail, and it has a red eyespot. When a jar of pond water is set beside a bright window, the Euglena soon crowd to the side nearest the glass. What does this behavior suggest about Euglena?",
    "answer": "It makes its own food from light",
@@ -28,11 +28,53 @@
      "context": "Euglena has green chloroplasts and makes its own food from light, so it swims to where the light is best; that makes it an autotroph, like a plant. Its eyespot only tells it which way the light lies and cannot see prey, and each cell steers toward the light by itself. In the dark, Euglena can take in food from the water instead."
     },
     "why": "Warmth and hunting by eye both fit, and swimming to light did not show food-making: the stem now gives the chloroplasts, what the eyespot can do and that the water is the same all through, and asks what the bright side is good for."
+   },
+   {
+    "round": "m1",
+    "from": "2b3d847c1e",
+    "was": {
+     "question": "Euglena is a single cell that swims through ponds with a whip-like tail, and it holds green chloroplasts like those in a leaf. Its red eyespot cannot see shapes; it only tells the cell where the light is coming from. When a jar of pond water stands near a window, the Euglena soon crowd to the side by the glass, though the water there is no warmer or cleaner than in the rest of the jar. What does a Euglena gain on that side of the jar?",
+     "answer": "It can make more food for itself there",
+     "choices": [
+      "It can make more food for itself there",
+      "It can see its prey more clearly there",
+      "It can warm itself against the glass there",
+      "It can swim in cleaner water there"
+     ],
+     "context": "Chloroplasts make food from light, so a Euglena can make the most where the light is good. A living thing that makes its own food is called an autotroph, and a green plant is one too. Each cell steers toward the light by itself, and where the light is too strong it swims the other way. In the dark, Euglena can take in food from the water instead."
+    },
+    "why": "a sourced control replaces an invented one; says what the control showed"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "The facts that shut out warmth and hunting: 'Its eyespot can only tell light from dark, the water is as warm on one side of the jar as on the other, and the cell is packed with green chloroplasts.'"
+  },
+  "check": {
+   "of": "21d00e8b4729",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "\"The water there is no warmer or cleaner than in the rest of the jar\" has no source, and beside a bright window the near side may well be warmer. The usual school test gives a true control: a jar wrapped in dark paper with an opening, lit from outside, where the Euglena gather at the opening within minutes, and a jar wrapped all round, where they stay spread out (an American teaching sheet on the NIDA site, read in search extracts; the Swedish national biology center's sheet, read in full, has the paper, the slit and the small lamp). Then only light sets the hole apart, and warmth and clean water fall.",
+   "note": "The card (a jar by a sunny window) may stay as it is. The lamp must be weak: a bright phone light drives them away, says the Swedish sheet; hence \"small, cool lamp\".",
+   "sources": [
+    "https://www.uu.se/download/18.42826cc519c2c6268ac16c8f/1770730777576/Euglena%20simmar%20mot%20ljus_elevinstruktion.pdf",
+    "https://archives.nida.nih.gov/sites/default/files/espeyeuglena.pdf",
+    "https://www.carolina.com/teacher-resources/Interactive/demonstrating-algal-phototaxis/tr10704.tr",
+    "https://grokipedia.com/page/Euglena",
+    "https://en.wikipedia.org/wiki/Euglena"
+   ],
+   "fix": [
+    [
+     "When a jar of pond water stands near a window, the Euglena soon crowd to the side by the glass, though the water there is no warmer or cleaner than in the rest of the jar. What does a Euglena gain on that side of the jar?",
+     "A student wraps a glass jar of Euglena in black paper with one small hole in the paper, and sets a small, cool lamp in front of the hole. Soon the Euglena crowd against the glass there. In a second jar, wrapped in paper with no hole, they stay spread all through the water. What does a Euglena gain by swimming to the hole?",
+     "a sourced control replaces an invented one"
+    ],
+    [
+     "Each cell steers toward the light by itself, and where the light is too strong it swims the other way.",
+     "Nothing but light sets the hole apart, and each cell steers toward the light by itself; in the jar with no hole there was nothing to steer by. Where the light is too strong, the cells swim the other way.",
+     "says what the control showed"
+    ]
+   ]
   }
  }
 }

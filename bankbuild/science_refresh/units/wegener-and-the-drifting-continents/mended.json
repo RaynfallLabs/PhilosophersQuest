@@ -1,40 +1,4 @@
 {
- "88e5a43343": {
-  "first": {
-   "question": "Alfred Wegener noticed something at the end of 1910 and wrote about it to the woman he would later marry. A year later he wrote to her father that his whole idea of moving continents had grown from it. What had he noticed?",
-   "answer": "The way two coasts across an ocean fit together",
-   "choices": [
-    "The way two coasts across an ocean fit together",
-    "The same fossil reptile on two continents far apart",
-    "The same kind of rock in mountains across an ocean",
-    "Seams of coal in a land now buried under ice"
-   ],
-   "context": "He asked whether the east coast of South America did not fit exactly against the west coast of Africa, as if the two had once been joined. Others had seen the fit before him, and Wegener learned of the matching fossils only in the autumn of 1911; then he hunted for more proof in rocks and fossils. He later called the lost supercontinent Pangaea, from Greek words meaning 'all the land'."
-  },
-  "first_hash": "b89c654cb5",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "b89c654cb5",
-    "was": {
-     "question": "Alfred Wegener noticed something at the end of 1910 and wrote about it to the woman he would later marry. A year later he wrote to her father that his whole idea of moving continents had grown from it. What had he noticed?",
-     "answer": "The way two coasts across an ocean fit together",
-     "choices": [
-      "The way two coasts across an ocean fit together",
-      "The same fossil reptile on two continents far apart",
-      "The same kind of rock in mountains across an ocean",
-      "Seams of coal in a land now buried under ice"
-     ],
-     "context": "He asked whether the east coast of South America did not fit exactly against the west coast of Africa, as if the two had once been joined. Others had seen the fit before him, and Wegener learned of the matching fossils only in the autumn of 1911; then he hunted for more proof in rocks and fossils. He later called the lost supercontinent Pangaea, from Greek words meaning 'all the land'."
-    },
-    "why": "The other three choices are true proofs of his, and nothing said that he was looking at a map. The stem now tells of the Christmas atlas and the world map."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "That he was looking at a map: 'At the end of 1910 Alfred Wegener was turning the pages of a friend's new world atlas when something caught his eye.' The same rocks, the same fossil reptile and coal under the ice are all true proofs of his, and nothing in the stem shuts them out."
-  }
- },
  "10006afac6": {
   "first": {
    "question": "Wegener's critics agreed that fossils of Mesosaurus, a small swimming reptile, lie in rocks of the same age in southern Africa and in South America, with an ocean between them. Most of them explained the find without moving any continents at all. How did they explain it?",
@@ -69,6 +33,16 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem calls it a swimming reptile, so 'swam across the ocean' fits best. Say that it was built for shallow lakes and lagoons and could not have crossed an ocean, and that the critics needed a way for it to walk or paddle from one land to the other."
+  },
+  "check": {
+   "of": "b85829a13670",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/alfred-wegener",
+    "https://grokipedia.com/page/Mesosaurus"
+   ]
   }
  },
  "4017dc046b": {
@@ -105,6 +79,87 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem gives neither a date nor a pointer, so a dive to look at the valley fits just as well. Say that within about a year, long before anyone could go down to look, another man in the same laboratory was plotting a different set of records on a map of the same scale; or give the earthquakes and ask why their lining up with the valley mattered."
+  },
+  "check": {
+   "of": "7210f9677fdf",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://marietharp.ldeo.columbia.edu/sites/default/files/content/Tharp_Mappers%20of%20the%20Deep_MidAtlantic%20ridge%20discovery.pdf",
+    "https://en.wikipedia.org/wiki/Marie_Tharp"
+   ]
+  }
+ },
+ "7680432602": {
+  "first": {
+   "question": "Alfred Wegener noticed something at the end of 1910 and wrote about it to the woman he would later marry. A year later he wrote to her father that his whole idea of moving continents had grown from it. What had he noticed?",
+   "answer": "The way two coasts across an ocean fit together",
+   "choices": [
+    "The way two coasts across an ocean fit together",
+    "The same fossil reptile on two continents far apart",
+    "The same kind of rock in mountains across an ocean",
+    "Seams of coal in a land now buried under ice"
+   ],
+   "context": "He asked whether the east coast of South America did not fit exactly against the west coast of Africa, as if the two had once been joined. Others had seen the fit before him, and Wegener learned of the matching fossils only in the autumn of 1911; then he hunted for more proof in rocks and fossils. He later called the lost supercontinent Pangaea, from Greek words meaning 'all the land'."
+  },
+  "first_hash": "b89c654cb5",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b89c654cb5",
+    "was": {
+     "question": "Alfred Wegener noticed something at the end of 1910 and wrote about it to the woman he would later marry. A year later he wrote to her father that his whole idea of moving continents had grown from it. What had he noticed?",
+     "answer": "The way two coasts across an ocean fit together",
+     "choices": [
+      "The way two coasts across an ocean fit together",
+      "The same fossil reptile on two continents far apart",
+      "The same kind of rock in mountains across an ocean",
+      "Seams of coal in a land now buried under ice"
+     ],
+     "context": "He asked whether the east coast of South America did not fit exactly against the west coast of Africa, as if the two had once been joined. Others had seen the fit before him, and Wegener learned of the matching fossils only in the autumn of 1911; then he hunted for more proof in rocks and fossils. He later called the lost supercontinent Pangaea, from Greek words meaning 'all the land'."
+    },
+    "why": "The other three choices are true proofs of his, and nothing said that he was looking at a map. The stem now tells of the Christmas atlas and the world map."
+   },
+   {
+    "round": "m1",
+    "from": "88e5a43343",
+    "was": {
+     "question": "Alfred Wegener was a young German scientist who studied the weather. His roommate was given a big new atlas for Christmas in 1910, and the two of them admired its maps for hours. Something on the map of the world caught Wegener's eye, and he soon wrote about it to the woman he would later marry. A year later he told her father that his whole idea of moving continents had grown from it. What had he noticed?",
+     "answer": "The way two coasts across an ocean fit together",
+     "choices": [
+      "The way two coasts across an ocean fit together",
+      "The same fossil reptile on two continents far apart",
+      "The same kind of rock in mountains across an ocean",
+      "Seams of coal in a land now buried under ice"
+     ],
+     "context": "He asked her whether the east coast of South America did not fit exactly against the west coast of Africa, as if the two had once been joined. Others had seen the fit before him. A world map shows coasts, not fossils, rocks, or coal: those he learned of later, when he hunted for more proof, and he came upon the matching fossils only in the autumn of 1911. He later called the lost supercontinent Pangaea, from Greek words meaning \"all the land.\""
+    },
+    "why": "letter says next-room neighbor, not roommate"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "That he was looking at a map: 'At the end of 1910 Alfred Wegener was turning the pages of a friend's new world atlas when something caught his eye.' The same rocks, the same fossil reptile and coal under the ice are all true proofs of his, and nothing in the stem shuts them out."
+  },
+  "check": {
+   "of": "e612ee2010c9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The letter itself says \"Mein Zimmernachbar Dr. Take\", his neighbor in the next room; English accounts turn this into a roommate, an officemate or a colleague. \"A colleague\" is true by all of them. The German line was read in a search extract, not on its page.",
+   "sources": [
+    "https://www.geolsoc.org.uk/Geoscientist/Archive/October-2012/100-years-of-mobilism",
+    "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/alfred-lothar-wegener",
+    "https://science.nasa.gov/earth/earth-observatory/alfred-wegener"
+   ],
+   "fix": [
+    [
+     "His roommate was given a big new atlas",
+     "A colleague of his was given a big new atlas",
+     "letter says next-room neighbor, not roommate"
+    ]
+   ]
   }
  }
 }

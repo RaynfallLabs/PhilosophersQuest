@@ -33,9 +33,20 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Rule out the bubbles, since tap water full of fine air bubbles looks milky too: 'left to stand, the milkiness sinks to the bottom as a white powder'. The better question is what in her breath turns limewater milky (carbon dioxide), or an answer that names the solid: grains of chalk made as carbon dioxide joins with the lime."
+  },
+  "check": {
+   "of": "327cd4b42030",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://serc.carleton.edu/eslabs/corals/3a.html",
+    "https://chicagoacs.org/articles/38",
+    "https://grokipedia.com/page/Calcium_hydroxide"
+   ]
   }
  },
- "f62488872c": {
+ "37ba904cc9": {
   "first": {
    "question": "A burning log and a lit match both give off heat. In a lab, a teacher stirs two white powders together in a flask, and it turns so cold that the wet wooden block it stands on freezes fast to the glass. Can a change that turns cold on its own be a chemical change?",
    "answer": "Yes, some reactions take in heat",
@@ -64,11 +75,50 @@
      "context": "The two powders, barium hydroxide and ammonium chloride, react and make ammonia gas, water and a new solid, and the reaction draws in heat from everything around it, so the flask drops to about 20 degrees Celsius below zero. Cold is not a thing that flows out of the powders; the flask feels cold because heat leaves whatever touches it. A change in temperature either way can be a clue to a chemical change."
     },
     "why": "Nothing showed that the change in the flask was chemical, on which yes or no turned: the new gas now shows it, and it rules out mere melting."
+   },
+   {
+    "round": "m1",
+    "from": "f62488872c",
+    "was": {
+     "question": "A chemical change makes a new substance, and many such changes, like the burning of a log or a match, give off heat. In a lab, a teacher stirs two dry white powders together in a flask. The mixture turns to wet slush, and a sharp-smelling gas, ammonia, rises from it, though neither powder held any. The flask grows so cold that it freezes fast to the wet wooden block it stands on. Can a change that turns this cold be a chemical change?",
+     "answer": "Yes, some reactions take in heat",
+     "choices": [
+      "Yes, some reactions take in heat",
+      "Yes, some reactions give off cold",
+      "No, reactions only ever give off heat",
+      "No, the powders must only have melted"
+     ],
+     "context": "The two powders, barium hydroxide and ammonium chloride, react and make ammonia gas, water and a new solid, so this is a chemical change. The reaction draws in heat from everything around it, and the flask drops to about 20 degrees Celsius below zero. Cold is not a thing that flows out of the powders; the flask feels cold because heat leaves whatever touches it. A change in temperature either way can be a clue to a chemical change."
+    },
+    "why": "ammonium chloride is ammonia's salt; shuts out \"give off cold\""
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the sign that something new was made: 'The powders turn to a wet slush, and a sharp smell of ammonia rises that neither powder had.' As told, the stem never shows that the change was chemical, and that is the very thing on which yes or no turns."
+  },
+  "check": {
+   "of": "45083a7782c5",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "\"Yes, some reactions give off cold\" still fits all that the stem tells: the flask turned cold and a new gas came off. Nothing says that cold is no stuff of its own, and the writer had the same doubt. One line on what turning cold means shuts it out. Also, \"neither powder held any\" ammonia is loose, since ammonium chloride is made from ammonia; what is true is that no ammonia gas was there before.",
+   "sources": [
+    "https://edu.rsc.org/experiments/endothermic-solid-solid-reactions/739.article",
+    "https://edu.rsc.org/exhibition-chemistry/chilling-effects/2000044.article",
+    "https://en.wikipedia.org/wiki/Ammonium_chloride"
+   ],
+   "fix": [
+    [
+     "a sharp-smelling gas, ammonia, rises from it, though neither powder held any.",
+     "a sharp-smelling gas, ammonia, rises from it, though there was none in the flask before.",
+     "ammonium chloride is ammonia's salt"
+    ],
+    [
+     "Can a change that turns this cold be a chemical change?",
+     "There is no such stuff as cold: a thing turns cold when it loses heat. Can a change that turns this cold be a chemical change?",
+     "shuts out \"give off cold\""
+    ]
+   ]
   }
  }
 }

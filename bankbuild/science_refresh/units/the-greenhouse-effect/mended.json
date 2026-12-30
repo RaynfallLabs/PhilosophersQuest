@@ -28,11 +28,51 @@
      "context": "Tambora threw about 60 million metric tons of sulfur dioxide into the stratosphere, where it became a haze of tiny sulfuric acid droplets that reflected sunlight back into space for a year or more, and 1816 became the year without a summer. Ash falls out of the sky within days to weeks, and steam and carbon dioxide are greenhouse gases, which warm rather than cool."
     },
     "why": "Fine ash fitted the story as well. The stem now says that most ash falls within weeks and that the cold came a year later, by a loss of sunlight, which also shuts out the two greenhouse gases."
+   },
+   {
+    "round": "m1",
+    "from": "aca4e80185",
+    "was": {
+     "question": "Mount Tambora, a volcano on the island of Sumbawa in Indonesia, exploded in April 1815, the largest eruption in recorded history. Its cloud rose more than 40 kilometers, high into the stratosphere. Most of a volcano's ash comes back down within a few weeks. Yet the cold came the next year: in 1816 snow fell in New England in June, and crops failed in much of Europe. Something from the cloud was still up there, keeping part of the Sun's warmth from the ground. What was it?",
+     "answer": "Tiny droplets formed from its sulfur gas",
+     "choices": [
+      "Tiny droplets formed from its sulfur gas",
+      "Fine ash formed from its shattered rock",
+      "Steam formed from the water in its magma",
+      "Carbon dioxide given off by its magma"
+     ],
+     "context": "Tambora threw about 60 million metric tons of sulfur dioxide into the stratosphere. There it became a haze of tiny droplets of sulfuric acid, which stayed aloft for a year or more and reflected sunlight back into space. Many people blame the ash, but it fell too soon to chill the next summer. Steam and carbon dioxide are greenhouse gases: they let sunlight through and hold in the ground's heat, so they warm rather than cool. The year 1816 became known as the year without a summer."
+    },
+    "why": "the finest ash lingered"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that nearly all of the ash had fallen out of the sky within weeks or months, long before the cold summer of the next year. As it stands fine ash high in the stratosphere fits the story just as well, and most of us were told that volcano ash blocks the Sun."
+  },
+  "check": {
+   "of": "e3e35df35a94",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The stem rightly says \"most of\" the ash; the context and the card say that it all fell in weeks, while the finest of it hung on for months (Wikipedia). No `teaches` sentence is touched.",
+   "sources": [
+    "https://www.usgs.gov/programs/VHP/volcanoes-can-affect-climate",
+    "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+    "https://www.nationalgeographic.com/science/article/160408-tambora-eruption-volcano-anniversary-indonesia-science"
+   ],
+   "fix": [
+    [
+     "Many people blame the ash, but it fell too soon to chill the next summer.",
+     "Many people blame the ash, but nearly all of it fell too soon to chill the next summer.",
+     "the finest ash lingered"
+    ],
+    [
+     "card: Ash cannot do that, since it falls out of the sky within days or weeks.",
+     "Ash cannot do that, since most of it falls out of the sky within days or weeks.",
+     "same in the card"
+    ]
+   ]
   }
  }
 }

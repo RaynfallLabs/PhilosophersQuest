@@ -1,40 +1,4 @@
 {
- "f2ebe91b10": {
-  "first": {
-   "question": "James Joule, a brewer in Salford, let weights fall to turn a paddle wheel in a can of water, and read the water's slight warming on a fine thermometer. He tried mercury too, and an iron wheel grinding on iron. Every way, close to 772 pounds falling one foot made enough heat to warm a pound of water by one degree Fahrenheit. What did that steady rate show?",
-   "answer": "That work and heat are two forms of one thing",
-   "choices": [
-    "That work and heat are two forms of one thing",
-    "That rubbing squeezes out heat stored in matter",
-    "That friction destroys a share of the work done",
-    "That falling weights make new energy as they fall"
-   ],
-   "context": "One exchange rate in water, in mercury and in rubbing iron meant the heat was not wrung from a store inside the matter but made from the work itself, with none of the work lost: energy changes form but is never made or destroyed, the first law of thermodynamics. Julius Robert Mayer, a German doctor who had sailed as a ship's doctor, had argued in 1842 that heat and work are one indestructible force, but it was Joule's measurements, set out in full in 1850, that persuaded physicists."
-  },
-  "first_hash": "d93dd0b468",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "d93dd0b468",
-    "was": {
-     "question": "James Joule, a brewer in Salford, let weights fall to turn a paddle wheel in a can of water, and read the water's slight warming on a fine thermometer. He tried mercury too, and an iron wheel grinding on iron. Every way, close to 772 pounds falling one foot made enough heat to warm a pound of water by one degree Fahrenheit. What did that steady rate show?",
-     "answer": "That work and heat are two forms of one thing",
-     "choices": [
-      "That work and heat are two forms of one thing",
-      "That rubbing squeezes out heat stored in matter",
-      "That friction destroys a share of the work done",
-      "That falling weights make new energy as they fall"
-     ],
-     "context": "One exchange rate in water, in mercury and in rubbing iron meant the heat was not wrung from a store inside the matter but made from the work itself, with none of the work lost: energy changes form but is never made or destroyed, the first law of thermodynamics. Julius Robert Mayer, a German doctor who had sailed as a ship's doctor, had argued in 1842 that heat and work are one indestructible force, but it was Joule's measurements, set out in full in 1850, that persuaded physicists."
-    },
-    "why": "The stem never said what heat was then thought to be. It now gives caloric first, and what caloric would lead one to expect, so the steady rate rules it out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "One wrong choice is the older view, and the stem never says so. Say that many held heat to be a fluid hidden inside matter, squeezed out by rubbing, and that Joule wanted to test this."
-  }
- },
  "922cab06fe": {
   "first": {
    "question": "A film shows an egg rolling off a table and smashing on the floor. Run backwards, the film shows shell, yolk and white leaping up off the floor and closing into a whole egg on the table, something no one has ever seen happen. What keeps a broken egg from putting itself back together?",
@@ -69,6 +33,89 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "'It would take more energy than it has' stands. Say that the energy of the fall is all still there, as warmth in the floor and the broken pieces, and that the laws of motion would allow the film to run backwards."
+  },
+  "check": {
+   "of": "c8bb27558fd0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://briankoberlein.com/blog/quantum-egg/",
+    "https://en.wikipedia.org/wiki/Arrow_of_time",
+    "https://www.pbs.org/video/the-arrow-of-time-and-how-to-reverse-it-mnqgfq"
+   ]
+  }
+ },
+ "621769a3dc": {
+  "first": {
+   "question": "James Joule, a brewer in Salford, let weights fall to turn a paddle wheel in a can of water, and read the water's slight warming on a fine thermometer. He tried mercury too, and an iron wheel grinding on iron. Every way, close to 772 pounds falling one foot made enough heat to warm a pound of water by one degree Fahrenheit. What did that steady rate show?",
+   "answer": "That work and heat are two forms of one thing",
+   "choices": [
+    "That work and heat are two forms of one thing",
+    "That rubbing squeezes out heat stored in matter",
+    "That friction destroys a share of the work done",
+    "That falling weights make new energy as they fall"
+   ],
+   "context": "One exchange rate in water, in mercury and in rubbing iron meant the heat was not wrung from a store inside the matter but made from the work itself, with none of the work lost: energy changes form but is never made or destroyed, the first law of thermodynamics. Julius Robert Mayer, a German doctor who had sailed as a ship's doctor, had argued in 1842 that heat and work are one indestructible force, but it was Joule's measurements, set out in full in 1850, that persuaded physicists."
+  },
+  "first_hash": "d93dd0b468",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d93dd0b468",
+    "was": {
+     "question": "James Joule, a brewer in Salford, let weights fall to turn a paddle wheel in a can of water, and read the water's slight warming on a fine thermometer. He tried mercury too, and an iron wheel grinding on iron. Every way, close to 772 pounds falling one foot made enough heat to warm a pound of water by one degree Fahrenheit. What did that steady rate show?",
+     "answer": "That work and heat are two forms of one thing",
+     "choices": [
+      "That work and heat are two forms of one thing",
+      "That rubbing squeezes out heat stored in matter",
+      "That friction destroys a share of the work done",
+      "That falling weights make new energy as they fall"
+     ],
+     "context": "One exchange rate in water, in mercury and in rubbing iron meant the heat was not wrung from a store inside the matter but made from the work itself, with none of the work lost: energy changes form but is never made or destroyed, the first law of thermodynamics. Julius Robert Mayer, a German doctor who had sailed as a ship's doctor, had argued in 1842 that heat and work are one indestructible force, but it was Joule's measurements, set out in full in 1850, that persuaded physicists."
+    },
+    "why": "The stem never said what heat was then thought to be. It now gives caloric first, and what caloric would lead one to expect, so the steady rate rules it out."
+   },
+   {
+    "round": "m1",
+    "from": "f2ebe91b10",
+    "was": {
+     "question": "Many scientists of the early 1800s took heat for a fluid, called caloric, that lay stored in matter until rubbing squeezed it out. If so, unlike stuffs might be expected to give up unlike amounts. James Joule, who ran a brewery in Salford, England, thought otherwise, and in the 1840s he put it to the test. He let weights fall to turn a paddle wheel in a can of water, and read the slight warming on a fine thermometer. He did it again with mercury, a liquid metal, and again with one iron wheel grinding on another. Each time the same work, close to that of 772 pounds falling one foot, made enough heat to warm a pound of water by one degree Fahrenheit. What did that steady rate show?",
+     "answer": "That work and heat are two forms of one thing",
+     "choices": [
+      "That work and heat are two forms of one thing",
+      "That rubbing squeezes out heat stored in matter",
+      "That friction destroys a share of the work done",
+      "That falling weights make new energy as they fall"
+     ],
+     "context": "One rate in water, in mercury and in rubbing iron meant that the heat did not come out of a store inside the matter. It was made from the work itself, with none of the work lost: energy changes form but is never made or destroyed, the first law of thermodynamics. Julius Robert Mayer, a German doctor who had sailed as a ship's doctor, had argued in 1842 that heat and work are one indestructible force, but it was Joule's measurements, set out in full in 1850, that persuaded physicists."
+    },
+    "why": "a sourced belief replaces a guess"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One wrong choice is the older view, and the stem never says so. Say that many held heat to be a fluid hidden inside matter, squeezed out by rubbing, and that Joule wanted to test this."
+  },
+  "check": {
+   "of": "7f132fe3cd97",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "\"If so, unlike stuffs might be expected to give up unlike amounts\" is the writer's own reasoning, as the writer says; I found no one of the time or since who drew it. The condition can rest on a sourced fact: those who believed in caloric held that each stuff had its own \"capacity\" for it, \"the total quantity of it which it might hold\" (Popular Science Monthly, 1877, a history of the theory), known from its specific heat, which differs from water to mercury to iron. Say that, and the reader draws the conclusion: a store that differs from stuff to stuff cannot give one steady rate.",
+   "note": "The five series of 1850 run from 772.7 to 776.0 foot-pounds, so \"close to\" is right. The card says nothing of the expectation and needs no change.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/December_1877/History_of_the_Dynamical_Theory_of_Heat_I",
+    "https://zenodo.org/record/2254280/files/article.pdf",
+    "https://grokipedia.com/page/James_Prescott_Joule",
+    "https://grokipedia.com/page/Caloric_theory"
+   ],
+   "fix": [
+    [
+     "called caloric, that lay stored in matter until rubbing squeezed it out. If so, unlike stuffs might be expected to give up unlike amounts.",
+     "called caloric, that lay stored in matter, more of it in one stuff than in another, until rubbing squeezed it out.",
+     "a sourced belief replaces a guess"
+    ]
+   ]
   }
  }
 }

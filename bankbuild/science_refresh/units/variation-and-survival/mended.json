@@ -1,40 +1,4 @@
 {
- "50a116862a": {
-  "first": {
-   "question": "A science class tests a chemical called phenylthiocarbamide (PTC). Each student rests a paper strip soaked in it on the tongue. About three students in four taste something bitter, while the rest taste nothing at all. What causes the difference between them?",
-   "answer": "The genes each student inherited",
-   "choices": [
-    "The genes each student inherited",
-    "The part of the tongue the strip touched",
-    "How long each student held the strip",
-    "What each student ate for breakfast"
-   ],
-   "context": "Whether a person tastes PTC depends on a gene called TAS2R38, passed down from parents, and about one person in four tastes no bitterness at all. Taste buds all over the tongue can sense bitterness; the old map of separate taste zones is a myth."
-  },
-  "first_hash": "d5370b4b79",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "d5370b4b79",
-    "was": {
-     "question": "A science class tests a chemical called phenylthiocarbamide (PTC). Each student rests a paper strip soaked in it on the tongue. About three students in four taste something bitter, while the rest taste nothing at all. What causes the difference between them?",
-     "answer": "The genes each student inherited",
-     "choices": [
-      "The genes each student inherited",
-      "The part of the tongue the strip touched",
-      "How long each student held the strip",
-      "What each student ate for breakfast"
-     ],
-     "context": "Whether a person tastes PTC depends on a gene called TAS2R38, passed down from parents, and about one person in four tastes no bitterness at all. Taste buds all over the tongue can sense bitterness; the old map of separate taste zones is a myth."
-    },
-    "why": "The spot, the time and the food could each have been the cause: the stem now keeps all three the same, and a choice about practice is ruled out by a chemical that no one had met before."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say what was kept the same: every student lays an identical strip on the same part of the tongue for the same time, and a second try on another day gives each one the same result. As told, the time and the spot could be the cause."
-  }
- },
  "116e9a511a": {
   "first": {
    "question": "Biologists had just finished measuring the small lizards on two islands when two hurricanes struck in 2017. Returning weeks later, they found that the lizards still alive had bigger toe pads, on average, than the lizards there before the storms. What best explains the difference?",
@@ -69,42 +33,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that the pads were bigger for the lizards' size, or that the survivors were no larger in body than the lizards before; otherwise 'The biggest, strongest lizards were the ones that lived' explains bigger pads just as well."
-  }
- },
- "089f3d8f1a": {
-  "first": {
-   "question": "The Gros Michel was once the main banana shipped to Europe and North America. In the 1950s Panama disease, caused by a fungus, swept through its plantations in Central America and wiped out huge stretches of them. Why could one disease destroy so many?",
-   "answer": "Every plant was a copy of the same plant",
-   "choices": [
-    "Every plant was a copy of the same plant",
-    "Insects spread the fungus from flower to flower",
-    "The fungus killed each plant in a few days",
-    "The disease was new and never seen before"
-   ],
-   "context": "Bananas are grown from shoots of older plants, not from seeds, so every Gros Michel was a copy with the same genes and the same weakness. The disease was not new, and it works slowly: the fungus lives in the soil, creeps in through the roots and takes months to kill a plant. Growers switched to the Cavendish, which resisted that fungus, but every Cavendish is a copy too, and a new strain of the fungus now threatens it."
   },
-  "first_hash": "374bbe2a26",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "374bbe2a26",
-    "was": {
-     "question": "The Gros Michel was once the main banana shipped to Europe and North America. In the 1950s Panama disease, caused by a fungus, swept through its plantations in Central America and wiped out huge stretches of them. Why could one disease destroy so many?",
-     "answer": "Every plant was a copy of the same plant",
-     "choices": [
-      "Every plant was a copy of the same plant",
-      "Insects spread the fungus from flower to flower",
-      "The fungus killed each plant in a few days",
-      "The disease was new and never seen before"
-     ],
-     "context": "Bananas are grown from shoots of older plants, not from seeds, so every Gros Michel was a copy with the same genes and the same weakness. The disease was not new, and it works slowly: the fungus lives in the soil, creeps in through the roots and takes months to kill a plant. Growers switched to the Cavendish, which resisted that fungus, but every Cavendish is a copy too, and a new strain of the fungus now threatens it."
-    },
-    "why": "A new, a fast or a flying disease would each have explained the ruin: the stem now says how the plants were started, that the disease was old and slow, and that it came through the soil; wind takes the place of insects, and the key names the shared weakness."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that growers start each new banana plant from a piece of an old one, never from seed, and that the disease had been known for some sixty years and spread slowly through the soil. As told, a new disease, a fast one or one carried by insects would each explain the ruin as well."
+  "check": {
+   "of": "03b207f12f96",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://source.washu.edu/2018/07/leggy-lizards-dont-survive-the-storm/",
+    "https://ui.adsabs.harvard.edu/abs/2020PNAS..11710429D",
+    "https://www.psu.edu/news/research/story/hurricanes-twist-evolution-island-lizards"
+   ]
   }
  },
  "837468fd14": {
@@ -141,6 +80,158 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Nothing says that a thick beak is worse with small seeds, so 'thick- and thin-beaked birds alike' is good sense: any beak can manage a soft seed. Say that a thick beak is slow and clumsy at picking up small seeds."
+  }
+ },
+ "9453694199": {
+  "first": {
+   "question": "A science class tests a chemical called phenylthiocarbamide (PTC). Each student rests a paper strip soaked in it on the tongue. About three students in four taste something bitter, while the rest taste nothing at all. What causes the difference between them?",
+   "answer": "The genes each student inherited",
+   "choices": [
+    "The genes each student inherited",
+    "The part of the tongue the strip touched",
+    "How long each student held the strip",
+    "What each student ate for breakfast"
+   ],
+   "context": "Whether a person tastes PTC depends on a gene called TAS2R38, passed down from parents, and about one person in four tastes no bitterness at all. Taste buds all over the tongue can sense bitterness; the old map of separate taste zones is a myth."
+  },
+  "first_hash": "d5370b4b79",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d5370b4b79",
+    "was": {
+     "question": "A science class tests a chemical called phenylthiocarbamide (PTC). Each student rests a paper strip soaked in it on the tongue. About three students in four taste something bitter, while the rest taste nothing at all. What causes the difference between them?",
+     "answer": "The genes each student inherited",
+     "choices": [
+      "The genes each student inherited",
+      "The part of the tongue the strip touched",
+      "How long each student held the strip",
+      "What each student ate for breakfast"
+     ],
+     "context": "Whether a person tastes PTC depends on a gene called TAS2R38, passed down from parents, and about one person in four tastes no bitterness at all. Taste buds all over the tongue can sense bitterness; the old map of separate taste zones is a myth."
+    },
+    "why": "The spot, the time and the food could each have been the cause: the stem now keeps all three the same, and a choice about practice is ruled out by a chemical that no one had met before."
+   },
+   {
+    "round": "m1",
+    "from": "50a116862a",
+    "was": {
+     "question": "Phenylthiocarbamide (PTC) is a chemical made in laboratories and not found in nature, so no one in a science class has tasted it before. The students all eat the same lunch. Then each one rests the same kind of paper strip, soaked in PTC, on the tip of the tongue for ten seconds. About three students in four taste something bitter, while the rest taste nothing at all. What causes the difference between them?",
+     "answer": "The genes each student inherited",
+     "choices": [
+      "The genes each student inherited",
+      "The part of the tongue each student used",
+      "The meal each student had just eaten",
+      "How often each student had tasted PTC"
+     ],
+     "context": "The test was the same for everyone, so the difference lay in the students themselves. Whether a person tastes PTC depends mostly on a gene called TAS2R38, passed down from parents: in a 1932 study of 103 families, when neither parent could taste it, none of their children could. Taste buds all over the tongue can sense bitterness; the old map of separate taste zones is a myth."
+    },
+    "why": "later studies found exceptions; true of this class, not all; \"students\" now stands just before"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what was kept the same: every student lays an identical strip on the same part of the tongue for the same time, and a second try on another day gives each one the same result. As told, the time and the spot could be the cause."
+  },
+  "check": {
+   "of": "a7940ba424a1",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The context gives Blakeslee's result of 1932 (no taster among the 22 children of two nontasters) as if it settled the matter. Later family studies found such children: Merton 1958, 5 of 35; Das 1958, 4 of 41; Olson and others 1989, 18 of 44. So \"most\", not \"none\". The key stands: the gene accounts for most of the difference.",
+   "note": "The stem's \"so no one ... has tasted it before\" draws a rule about every class from the chemical's being man-made; say it of this class.",
+   "sources": [
+    "https://geneticmyths.com/mythptc.html",
+    "https://learn.genetics.utah.edu/content/basics/ptc/",
+    "https://grokipedia.com/page/Phenylthiocarbamide"
+   ],
+   "fix": [
+    [
+     "passed down from parents: in a 1932 study of 103 families, when neither parent could taste it, none of their children could.",
+     "passed down from parents. When neither parent can taste it, most of their children cannot either.",
+     "later studies found exceptions"
+    ],
+    [
+     "is a chemical made in laboratories and not found in nature, so no one in a science class has tasted it before.",
+     "is a chemical made in laboratories and not found in nature, and the students in one science class have never tasted it.",
+     "true of this class, not all"
+    ],
+    [
+     "The students all eat the same lunch.",
+     "They all eat the same lunch.",
+     "\"students\" now stands just before"
+    ]
+   ]
+  }
+ },
+ "3ad5a7a78a": {
+  "first": {
+   "question": "The Gros Michel was once the main banana shipped to Europe and North America. In the 1950s Panama disease, caused by a fungus, swept through its plantations in Central America and wiped out huge stretches of them. Why could one disease destroy so many?",
+   "answer": "Every plant was a copy of the same plant",
+   "choices": [
+    "Every plant was a copy of the same plant",
+    "Insects spread the fungus from flower to flower",
+    "The fungus killed each plant in a few days",
+    "The disease was new and never seen before"
+   ],
+   "context": "Bananas are grown from shoots of older plants, not from seeds, so every Gros Michel was a copy with the same genes and the same weakness. The disease was not new, and it works slowly: the fungus lives in the soil, creeps in through the roots and takes months to kill a plant. Growers switched to the Cavendish, which resisted that fungus, but every Cavendish is a copy too, and a new strain of the fungus now threatens it."
+  },
+  "first_hash": "374bbe2a26",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "374bbe2a26",
+    "was": {
+     "question": "The Gros Michel was once the main banana shipped to Europe and North America. In the 1950s Panama disease, caused by a fungus, swept through its plantations in Central America and wiped out huge stretches of them. Why could one disease destroy so many?",
+     "answer": "Every plant was a copy of the same plant",
+     "choices": [
+      "Every plant was a copy of the same plant",
+      "Insects spread the fungus from flower to flower",
+      "The fungus killed each plant in a few days",
+      "The disease was new and never seen before"
+     ],
+     "context": "Bananas are grown from shoots of older plants, not from seeds, so every Gros Michel was a copy with the same genes and the same weakness. The disease was not new, and it works slowly: the fungus lives in the soil, creeps in through the roots and takes months to kill a plant. Growers switched to the Cavendish, which resisted that fungus, but every Cavendish is a copy too, and a new strain of the fungus now threatens it."
+    },
+    "why": "A new, a fast or a flying disease would each have explained the ruin: the stem now says how the plants were started, that the disease was old and slow, and that it came through the soil; wind takes the place of insects, and the key names the shared weakness."
+   },
+   {
+    "round": "m1",
+    "from": "089f3d8f1a",
+    "was": {
+     "question": "The Gros Michel was once the main banana shipped to Europe and North America. Growers started each new plant from a shoot cut away from an older one. Panama disease, caused by a fungus in the soil, gets in through a banana's roots and needs half a year or more to kill the plant. Growers in Central America had fought the disease for decades, yet in the 1950s it was still wiping out huge stretches of their plantations. Why could one disease destroy so many?",
+     "answer": "Every plant was a copy with the same weakness",
+     "choices": [
+      "Every plant was a copy with the same weakness",
+      "The disease was new, and no one knew of it",
+      "The wind blew the fungus from leaf to leaf",
+      "The fungus killed each plant within a few days"
+     ],
+     "context": "A banana grown from a shoot has the same genes as the older plant, so every Gros Michel was a copy, and what could kill one could kill them all. The disease was not new: it had reached Panama by about 1890. Growers switched to the Cavendish, which resisted that fungus, but every Cavendish is a copy too, and a new strain of the fungus now threatens it."
+    },
+    "why": "sources differ on how long"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that growers start each new banana plant from a piece of an old one, never from seed, and that the disease had been known for some sixty years and spread slowly through the soil. As told, a new disease, a fast one or one carried by insects would each explain the ruin as well."
+  },
+  "check": {
+   "of": "4273790a9867",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Half a year or more\" rests on one page (six to twelve months after the first signs); a review of the disease in Australia quotes an old warning that a plantation can be lost \"in a few months\". \"Months\" is safe and still shuts out \"a few days\".",
+   "sources": [
+    "https://grokipedia.com/page/Panama_disease",
+    "https://en.wikipedia.org/wiki/Panama_disease",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6933004"
+   ],
+   "fix": [
+    [
+     "needs half a year or more to kill the plant.",
+     "needs months to kill the plant.",
+     "sources differ on how long"
+    ]
+   ]
   }
  }
 }

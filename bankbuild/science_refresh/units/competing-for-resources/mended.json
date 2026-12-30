@@ -1,40 +1,4 @@
 {
- "200fd26abc": {
-  "first": {
-   "question": "The United States Coast Guard released 29 reindeer on St. Matthew Island in 1944. With no predators there, the herd grew to about 6,000 by 1963, and through each winter it fed on the island's lichen, eating much of it away. What happened to the herd next?",
-   "answer": "It crashed as nearly all of them starved",
-   "choices": [
-    "It crashed as nearly all of them starved",
-    "It leveled off at about 6,000",
-    "It shrank slowly to a steady size",
-    "It kept growing as the lichen grew back"
-   ],
-   "context": "David Klein, the biologist who counted the herd, judged that it had grown past what the island's lichen could feed, so that when deep snow buried what was left in the hard winter of 1963 to 1964, the reindeer starved. By 1966 only 42 were left. Frank Miller and two colleagues, looking at the records again in 2005, argued that the herd was still growing fast and breeding well, and blamed that savage winter most of all."
-  },
-  "first_hash": "3f423b4a77",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "3f423b4a77",
-    "was": {
-     "question": "The United States Coast Guard released 29 reindeer on St. Matthew Island in 1944. With no predators there, the herd grew to about 6,000 by 1963, and through each winter it fed on the island's lichen, eating much of it away. What happened to the herd next?",
-     "answer": "It crashed as nearly all of them starved",
-     "choices": [
-      "It crashed as nearly all of them starved",
-      "It leveled off at about 6,000",
-      "It shrank slowly to a steady size",
-      "It kept growing as the lichen grew back"
-     ],
-     "context": "David Klein, the biologist who counted the herd, judged that it had grown past what the island's lichen could feed, so that when deep snow buried what was left in the hard winter of 1963 to 1964, the reindeer starved. By 1966 only 42 were left. Frank Miller and two colleagues, looking at the records again in 2005, argued that the herd was still growing fast and breeding well, and blamed that savage winter most of all."
-    },
-    "why": "A slow shrinking to a steady size fitted as well: the stem now says how long lichen takes to come back and that a very hard winter followed."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that lichen eaten away takes many years to grow back and that there was little else to eat in winter; without it, a slow shrinking to a steady size, which class teaches of herds and their limits, fits as well."
-  }
- },
  "ab09de97c8": {
   "first": {
    "question": "Two kinds of paramecium, tiny one-celled living things, eat the same bacteria. In a lab, each kind does well in a tube of its own. When both kinds share one tube with a limited supply of food, what happens?",
@@ -69,6 +33,87 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The edge that one kind has: 'One kind gathers the bacteria a little faster than the other and grows on less food.' With no such line the two are told as equals, and living on side by side, each in smaller numbers, fits the stem as well."
+  },
+  "check": {
+   "of": "60eaff048871",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/struggleforexist00gauz/struggleforexist00gauz_djvu.txt",
+    "https://www.nies.go.jp/chiiki1/protoz/refere/id1999/1000.htm"
+   ]
+  }
+ },
+ "200fd26abc": {
+  "first": {
+   "question": "The United States Coast Guard released 29 reindeer on St. Matthew Island in 1944. With no predators there, the herd grew to about 6,000 by 1963, and through each winter it fed on the island's lichen, eating much of it away. What happened to the herd next?",
+   "answer": "It crashed as nearly all of them starved",
+   "choices": [
+    "It crashed as nearly all of them starved",
+    "It leveled off at about 6,000",
+    "It shrank slowly to a steady size",
+    "It kept growing as the lichen grew back"
+   ],
+   "context": "David Klein, the biologist who counted the herd, judged that it had grown past what the island's lichen could feed, so that when deep snow buried what was left in the hard winter of 1963 to 1964, the reindeer starved. By 1966 only 42 were left. Frank Miller and two colleagues, looking at the records again in 2005, argued that the herd was still growing fast and breeding well, and blamed that savage winter most of all."
+  },
+  "first_hash": "3f423b4a77",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3f423b4a77",
+    "was": {
+     "question": "The United States Coast Guard released 29 reindeer on St. Matthew Island in 1944. With no predators there, the herd grew to about 6,000 by 1963, and through each winter it fed on the island's lichen, eating much of it away. What happened to the herd next?",
+     "answer": "It crashed as nearly all of them starved",
+     "choices": [
+      "It crashed as nearly all of them starved",
+      "It leveled off at about 6,000",
+      "It shrank slowly to a steady size",
+      "It kept growing as the lichen grew back"
+     ],
+     "context": "David Klein, the biologist who counted the herd, judged that it had grown past what the island's lichen could feed, so that when deep snow buried what was left in the hard winter of 1963 to 1964, the reindeer starved. By 1966 only 42 were left. Frank Miller and two colleagues, looking at the records again in 2005, argued that the herd was still growing fast and breeding well, and blamed that savage winter most of all."
+    },
+    "why": "A slow shrinking to a steady size fitted as well: the stem now says how long lichen takes to come back and that a very hard winter followed."
+   },
+   {
+    "round": "m1",
+    "from": "200fd26abc",
+    "was": {
+     "question": "The United States Coast Guard released 29 reindeer on St. Matthew Island, far out in the Bering Sea, in 1944. With no predators there, the herd grew to about 6,000 by 1963. In winter it fed on lichen, a low growth that takes decades to come back once it is eaten, and much of the island's lichen was gone. Then came an unusually hard winter, with deep snow. What happened to the herd?",
+     "answer": "It crashed as nearly all of them starved",
+     "choices": [
+      "It crashed as nearly all of them starved",
+      "It leveled off at about 6,000",
+      "It shrank slowly to a steady size",
+      "It kept growing as the lichen grew back"
+     ],
+     "context": "By 1966 only 42 were left. David Klein, the biologist who counted the herd, judged that it had grown past what the island's lichen could feed, so that when deep snow buried what was left, the reindeer starved. Frank Miller and two colleagues, looking at the records again in 2005, argued that the herd was still growing fast and breeding well, and blamed that savage winter most of all. About twenty years after the crash, the lichen had come back to only a tenth of what grew on a neighboring island that had no reindeer."
+    },
+    "why": "figures of the 2009 paper"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that lichen eaten away takes many years to grow back and that there was little else to eat in winter; without it, a slow shrinking to a steady size, which class teaches of herds and their limits, fits as well."
+  },
+  "check": {
+   "of": "86b0fa161da1",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The new line on the lichen (\"about twenty years after the crash ... a tenth\") comes from David Klein's paper of 1987. In 2009 he and M. Shulski put it at 6 percent for 1985, and at 12 percent for 2005, 41 years after the crash. The later figure is firm and makes the point better. The stem is sound: both the eaten lichen and the hard winter are told, and that the reindeer starved is Klein's finding from the bones; the quarrel is over what brought it on, as the context says.",
+   "sources": [
+    "https://digitalcommons.unl.edu/natrespapers/586",
+    "https://journals.uair.arizona.edu/index.php/jrm/article/viewFile/8144/7756",
+    "https://www.gi.alaska.edu/alaska-science-forum/when-reindeer-paradise-turned-purgatory-0",
+    "https://en.wikipedia.org/wiki/St._Matthew_Island"
+   ],
+   "fix": [
+    [
+     "About twenty years after the crash, the lichen had come back to only a tenth of what grew on a neighboring island that had no reindeer.",
+     "About forty years after the crash, the lichen had come back to only about an eighth of what grew on a neighboring island that had no reindeer.",
+     "figures of the 2009 paper"
+    ]
+   ]
   }
  }
 }

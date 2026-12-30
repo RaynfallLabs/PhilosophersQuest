@@ -33,9 +33,19 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say what Kirchhoff expected (that the flame's bright yellow would fill in the dark lines), and ask what the darkening told him about the Sun: that sodium vapor lies round it. As it stands the reader must make that step alone."
+  },
+  "check": {
+   "of": "487dc18da2ba",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/gustav-robert-kirchhoff",
+    "https://en.wikipedia.org/wiki/Fraunhofer_lines"
+   ]
   }
  },
- "dc9d0e4039": {
+ "e6391c326f": {
   "first": {
    "question": "Pierre Janssen in India in August 1868, and Norman Lockyer in England that October, saw a bright yellow line in the light from the Sun's edge. It lay close to sodium's two yellow lines but on neither, and Lockyer named the element he believed made it helium, after the Greek word for the Sun. The idea met doubt, and even mockery, for 27 years. What finally settled the question?",
    "answer": "A gas from a uranium mineral glowed with that line",
@@ -64,11 +74,48 @@
      "context": "William Ramsay treated cleveite, a uranium mineral, with acid in March 1895 and collected a gas whose glow showed the Sun's yellow line, and Lockyer and William Crookes confirmed it as helium; helium was found in natural gas, its main source today, only in 1905, in wells drilled in Kansas. A line seen again at eclipses or in other stars showed only that the line was real, not what made it. The doubters had reason to wait: a green line in the Sun's corona was blamed on a new element, coronium, until it turned out in the 1930s to be iron stripped of 13 electrons by the corona's heat."
     },
     "why": "Which source on Earth gave the gas was an odd detail that no one could reason to. The stem now tells it, and tells what the doubt was, and asks what the gas showed that settled it. New key."
+   },
+   {
+    "round": "m1",
+    "from": "dc9d0e4039",
+    "was": {
+     "question": "Pierre Janssen in India in August 1868, and Norman Lockyer in England that October, saw a bright yellow line in the light from the Sun's edge. It lay close to sodium's two yellow lines but on neither, and nothing in the laboratory would give it. Lockyer took it for the mark of an unknown element, which came to be called helium, after the Greek word for the Sun. The chemist Edward Frankland, who worked with him, thought that hydrogen would prove to be making it, under heat and pressure that no laboratory had reached. Doubt lasted until 1895. That year William Ramsay treated a uranium mineral with acid, collected a gas new to chemists, made it glow, and saw the same yellow line. What did his gas show that settled the question?",
+     "answer": "That a gas other than hydrogen makes the line",
+     "choices": [
+      "That a gas other than hydrogen makes the line",
+      "That hydrogen makes the line in great heat",
+      "That the line in sunlight was no mistake",
+      "That the Sun is rich in the uranium mineral"
+     ],
+     "context": "The Sun's light could show that the line was there, but not what made it. Ramsay had its maker in a glass tube, and it was a new gas, so there was no need to suppose hydrogen in some strange state. Lockyer and William Crookes confirmed it as helium, which was found in natural gas, its main source today, only in 1905, in wells drilled in Kansas. The doubters had reason to wait: a green line in the Sun's corona was blamed on a new element, coronium, until it turned out in the 1930s to be iron stripped of 13 electrons by the corona's heat."
+    },
+    "why": "six words shared with card; Janssen's own paper does not mention the yellow line"
    }
   ],
   "first_reading": {
    "verdict": "gap",
    "needs": "Say that William Ramsay in 1895 boiled a gas out of a mineral and looked at its light, and ask what he saw or why that settled it. Which source on Earth gave the gas is an odd detail that nothing in the stem points to, and a gas well fits as well, since that is where helium comes from today."
+  },
+  "check": {
+   "of": "94c37d109535",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new part is right (Frankland's letter of 1872, the line that no laboratory could make, Ramsay's new gas). The old opening gives Janssen the yellow line at the eclipse, as Wikipedia, Grokipedia and Physics Today do; the Linda Hall Library's historian says that Janssen's own paper never mentioned it. It may stand, but it is the least sure fact here. One small change stops stem and card sharing more than six words in a row (\"for the Sun. The chemist Edward Frankland\").",
+   "sources": [
+    "https://homepages.uc.edu/~jensenwb/reprints/115.%20Helium.pdf",
+    "https://en.wikipedia.org/wiki/Helium",
+    "https://grokipedia.com/page/Helium",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/jules-janssen",
+    "https://physicstoday.aip.org/news/first-observation-of-helium-in-the-suns-spectrum"
+   ],
+   "fix": [
+    [
+     "The chemist Edward Frankland, who worked with him, thought",
+     "Edward Frankland, a chemist who worked with him, thought",
+     "six words shared with card"
+    ]
+   ]
   }
  }
 }
