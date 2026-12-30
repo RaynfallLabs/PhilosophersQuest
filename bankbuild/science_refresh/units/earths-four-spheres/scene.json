@@ -51,5 +51,84 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "9763d9373a": {
+  "retell": "Earth's spheres affect one another; I am to pick an event where the water acts on the air.",
+  "guessed": [
+   "which event, since the list comes with the choices"
+  ],
+  "could_be": [
+   "seawater evaporating and making the air damp",
+   "a warm current heating the wind"
+  ],
+  "fits": {
+   "Rain slowly wearing a rocky hill down": "no, because that is water acting on rock",
+   "A forest's leaves giving oxygen to the air": "no, because that is living things acting on air",
+   "Warm sea water heating the air above it": "could be: water acting on air",
+   "A volcano blowing ash high into the sky": "no, because that is rock acting on air"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "a255e49d38": {
+  "retell": "Waves keep rolling onto a beach; what makes most of them?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the wind"
+  ],
+  "fits": {
+   "Wind blowing across the water": "could be: wind drags the surface along",
+   "Earthquakes under the sea floor": "no, because those make rare tsunamis",
+   "Earth spinning on its axis": "no, because the spin does not make waves one after another",
+   "The pull of the Moon's gravity": "no, because that makes the tides, twice a day"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "571bf9c940": {
+  "retell": "A volcano sends up ash and gas. I am asked which gas it gives off most.",
+  "guessed": [
+   "The fact itself, which has to be known"
+  ],
+  "could_be": [
+   "Water vapor",
+   "Carbon dioxide",
+   "Sulfur dioxide"
+  ],
+  "fits": {
+   "Nitrogen": "no, because that is the main gas of air, not of volcanoes",
+   "Sulfur dioxide": "no, because it is given off, but less; taught",
+   "Water vapor": "could be, and fits, a fact to know",
+   "Carbon dioxide": "no, because it comes second; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "98587b4962": {
+  "retell": "A jar holds ordinary air. I am asked which gas makes up most of it.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Nitrogen"
+  ],
+  "fits": {
+   "Carbon dioxide": "no, because it is a trace",
+   "Oxygen": "no, because it is about a fifth",
+   "Nitrogen": "could be, and fits",
+   "Water vapor": "no, because it is a small, changing part"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

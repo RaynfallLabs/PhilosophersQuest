@@ -80,5 +80,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "d68365ad52": {
+  "retell": "Headphones play a drone upside down so crests meet troughs; if the circuit's wave came half a wave late, what would be heard?",
+  "guessed": [
+   "nothing; half a wave late puts crest on crest"
+  ],
+  "could_be": [
+   "the drone about twice as strong"
+  ],
+  "fits": {
+   "The drone, cut to half its usual loudness": "no, because crest on crest adds up",
+   "The drone, louder than with the speaker off": "could be: two drones in step",
+   "The drone, shifted up to a higher pitch": "no, because adding waves does not change the pitch",
+   "The drone, canceled just as well as before": "no, because it is only canceled when crest meets trough"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "c1ec6b28da": {
+  "retell": "Repeaters on a long cable strengthen a fading call. Analog sends a smooth wave, digital sends on-and-off pulses. I am asked why the digital call is clearer after many repeaters.",
+  "guessed": [
+   "That noise creeps into the signal on the way, which the stem does not say",
+   "That a digital repeater makes the pulse fresh, while an analog one makes the noise louder too"
+  ],
+  "could_be": [
+   "Each repeater can send clean new pulses and leave the noise behind",
+   "Digital pulses do not fade",
+   "Digital pulses travel faster"
+  ],
+  "fits": {
+   "Each repeater sends out fresh pulses, dropping the noise": "could be, and fits, though noise is not spoken of in the stem",
+   "Each repeater boosts the pulses more than the noise": "could be, unless the stem says how a digital repeater treats what it receives",
+   "The pulses travel faster than the smooth wave does": "no, because faster would not be clearer",
+   "The pulses pick up no noise at all along the cable": "could be, unless the stem says that both kinds pick up noise on the way"
+  },
+  "left_asking": "What noise, and where did it come from?",
+  "verdict": "thin",
+  "needs": "The noise itself: 'On the way both kinds of signal pick up noise, stray electrical hiss that blurs their shape.' Noise first turns up in the choices, and without that line 'the pulses pick up no noise at all' stands.",
+  "batch": "s3_b11"
  }
 }

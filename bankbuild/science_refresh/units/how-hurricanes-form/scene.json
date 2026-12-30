@@ -34,5 +34,49 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "5a52a8a4e8": {
+  "retell": "Buoys show that the sea's surface cools about 4 degrees under a slow hurricane within a day; I must say what cooled it.",
+  "guessed": [
+   "that the deeper water is colder",
+   "how big each cooling effect is, since a storm also takes heat by evaporation, shades the sea and rains on it"
+  ],
+  "could_be": [
+   "the winds stir up cold water from below",
+   "evaporation carried off heat to feed the storm",
+   "cold rain fell on it",
+   "the clouds blocked the sunlight"
+  ],
+  "fits": {
+   "Colder water churned up from below by its winds": "could be: deep water is colder and a slow storm keeps stirring one place",
+   "Cold air swept in from the poles by its winds": "no, because hurricanes form in the tropics, far from polar air",
+   "The low air pressure at the center of the storm": "no, because low pressure does not chill water",
+   "Ice falling into the sea from its frozen cloud tops": "no, because ice melts high up in warm air and could not chill so much sea"
+  },
+  "left_asking": "how much evaporation helps, but that is a small matter",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "0d9861f5f8": {
+  "retell": "The hurricane scale sorts storms into five categories; since 2010 it leaves out the danger that is often the deadliest. I am asked which.",
+  "guessed": [
+   "That the scale now goes by wind alone, which the stem does not say"
+  ],
+  "could_be": [
+   "Storm surge",
+   "Flooding from heavy rain",
+   "Tornadoes"
+  ],
+  "fits": {
+   "Its flying debris": "no, because that comes of the wind, which the scale counts",
+   "Its strongest winds": "no, because the scale is built on wind; taught",
+   "Its storm surge": "could be, and fits: the sea driven ashore kills the most",
+   "Its tornadoes": "no, because they kill few beside the water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

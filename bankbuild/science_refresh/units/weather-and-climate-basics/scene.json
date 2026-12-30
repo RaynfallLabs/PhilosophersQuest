@@ -121,5 +121,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "6d271e2ba7": {
+  "retell": "Puffy flat-bottomed white clouds on a sunny day; which kind?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "cumulus"
+  ],
+  "fits": {
+   "Stratus": "no, because stratus is a flat gray sheet",
+   "Cumulonimbus": "no, because that is a tall storm cloud",
+   "Cumulus": "could be: puffy heaps",
+   "Cirrus": "no, because cirrus is thin and wispy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "f62f365e71": {
+  "retell": "A wind blows from sea to land on a hot sunny afternoon; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the land heats faster than the sea, its air rises, and cooler sea air moves in"
+  ],
+  "fits": {
+   "The Sun warms the sea faster than the land": "no, because water warms slowly",
+   "The waves push the air toward the shore": "no, because waves are made by wind and not the other way",
+   "The Sun warms the land faster than the sea": "could be: warm air rises over land and sea air flows in",
+   "Water evaporating from the sea pushes air ashore": "no, because the wind comes from the difference in warmth"
+  },
+  "left_asking": "how warm land makes a wind, but warm air rising is taught by now",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
  }
 }

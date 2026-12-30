@@ -52,5 +52,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "7baee6ced0": {
+  "retell": "The deep ocean floor's solid rock is mostly one kind; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "basalt"
+  ],
+  "fits": {
+   "Granite": "no, because granite makes the continents",
+   "Obsidian": "no, because obsidian is a rare glass",
+   "Limestone": "no, because limestone lies on top and dissolves in the deep",
+   "Basalt": "could be: ocean crust is basalt"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "79f973f128": {
+  "retell": "Rock changed by heat and pressure now melts, rises and hardens into granite; which rock-cycle change is that?",
+  "guessed": [
+   "nothing; I must know the two words"
+  ],
+  "could_be": [
+   "metamorphic rock into igneous rock"
+  ],
+  "fits": {
+   "Metamorphic rock becoming sedimentary rock": "no, because melting and hardening do not make sediment",
+   "Metamorphic rock becoming igneous rock": "could be: heat-and-pressure rock melts and hardens",
+   "Sedimentary rock becoming igneous rock": "no, because the starting rock was already changed by heat and pressure",
+   "Sedimentary rock becoming metamorphic rock": "no, because granite comes from melt"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "32e63c2fe8": {
+  "retell": "Slate splits into sheets and was made by heat and pressure from an older rock; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "shale"
+  ],
+  "fits": {
+   "Basalt": "no, because basalt does not split so",
+   "Sandstone": "no, because that turns to quartzite",
+   "Shale": "could be: clay layers make sheets",
+   "Limestone": "no, because that turns to marble"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

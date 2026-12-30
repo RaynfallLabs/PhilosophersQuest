@@ -68,5 +68,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "81cf31d9e0": {
+  "retell": "The Moon goes from crescent to full and back in four weeks. I am asked what makes its shape seem to change.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "As it goes round Earth we see more or less of its sunlit half"
+  ],
+  "fits": {
+   "The Sun lights a bigger or smaller part of it": "no, because the Sun always lights half",
+   "A bigger or smaller part of its sunlit half faces Earth": "could be, and fits",
+   "Earth's shadow covers a bigger or smaller part of it": "no, because that is an eclipse; the common mistake, fair to test",
+   "Other planets' shadows cover a bigger or smaller part of it": "no, because their shadows do not reach it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "268dd14f60": {
+  "retell": "In a lunar eclipse Earth's shadow falls on the Moon. I am asked at which phase it can happen.",
+  "guessed": [
+   "Nothing; Earth must be between the Sun and the Moon"
+  ],
+  "could_be": [
+   "Full moon"
+  ],
+  "fits": {
+   "Only at full moon": "could be, and fits: Earth stands between the Sun and the Moon",
+   "Only at new moon": "no, because then the Moon is between, which is a solar eclipse",
+   "At any phase of the month": "no, because the three must stand in a line",
+   "Only at first quarter": "no, because the Moon is then off to the side"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

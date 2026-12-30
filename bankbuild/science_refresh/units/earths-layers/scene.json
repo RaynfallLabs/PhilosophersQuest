@@ -1,0 +1,100 @@
+{
+ "1ae4acfe23": {
+  "retell": "One of Earth's four layers is 84 percent of its volume; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the mantle"
+  ],
+  "fits": {
+   "The mantle": "could be: the thick layer between crust and core",
+   "The outer core": "no, because it lies deep and is smaller across",
+   "The inner core": "no, because it is the ball in the middle and small",
+   "The crust": "no, because it is a thin skin"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "8f271a9d91": {
+  "retell": "The outer core is a thick layer under the mantle; what is it made of?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "liquid iron and nickel"
+  ],
+  "fits": {
+   "Hot solid rock": "no, because that is the mantle",
+   "Liquid melted rock": "no, because the core is metal and not rock",
+   "Liquid iron and nickel": "could be: S-waves stop there and it is metal",
+   "Solid iron and nickel": "no, because that is the inner core"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "a8e48f017b": {
+  "retell": "The rock in the deepest mine is about 60 degrees; why so hot?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Earth's inside is hot and the heat comes outward",
+   "the weight of rock above",
+   "the machines"
+  ],
+  "fits": {
+   "Melted rock flows just beneath the mine": "no, because melted rock is far deeper in most places",
+   "Hot water seeps down from the surface": "no, because surface water is cooler",
+   "The Sun's heat soaks down through the ground": "no, because the Sun warms only the top few meters",
+   "Heat flows up from deep inside Earth": "could be: it gets hotter the deeper you go"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "7bc338846f": {
+  "retell": "The deepest hole, in Russia, reached a little over 12 kilometers after 20 years. I am asked how far into Earth's layers it got.",
+  "guessed": [
+   "That a continent's crust is about 35 kilometers thick or more"
+  ],
+  "could_be": [
+   "Only part of the way through the crust",
+   "Into the upper mantle"
+  ],
+  "fits": {
+   "To the top of the outer core": "no, because that is thousands of kilometers down",
+   "Partway through the crust": "could be, and fits: a continent's crust is some tens of kilometers thick",
+   "Into the top of the mantle": "no, because the crust under a continent is thicker than 12 kilometers; taught",
+   "Halfway through the mantle": "no, because that is far deeper"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "980b5db065": {
+  "retell": "The crust is thicker in some places than others. I am asked where it is usually thinnest.",
+  "guessed": [
+   "Nothing that is not taught"
+  ],
+  "could_be": [
+   "Under the oceans"
+  ],
+  "fits": {
+   "Under the middle of a continent": "no, because continents have thick crust",
+   "Under the floor of the open ocean": "could be, and fits",
+   "Under a shallow sea near a coast": "no, because that is the continent's edge",
+   "Under a range of high mountains": "no, because it is thickest there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ }
+}

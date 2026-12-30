@@ -34,5 +34,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "67c98e9246": {
+  "retell": "Bare ground left by a glacier goes from moss to shrubs to forest in two centuries, and far more kinds of insects and birds live in the forest. I am asked why.",
+  "guessed": [
+   "That a forest offers more kinds of food and more places to live"
+  ],
+  "could_be": [
+   "The forest has more kinds of plants, food and places to nest",
+   "The weather has grown warmer since the glacier",
+   "There has been more time for animals to arrive"
+  ],
+  "fits": {
+   "Its layers of plants give more kinds of food and shelter": "could be, and fits",
+   "Its animals have had time to evolve into new kinds": "no, because two centuries is far too short",
+   "Its trees make food from sunlight, which mosses cannot": "no, because mosses do so too",
+   "Its trees give off the oxygen that the animals need": "no, because the air has oxygen everywhere"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "ea12b80195": {
+  "retell": "A new volcanic island stayed nearly bare for 20 years; then gulls nested and plants grew thick and new kinds took root inside the colony but not outside. I am asked what the gulls gave the plants.",
+  "guessed": [
+   "That bare lava is short of nutrients such as nitrogen",
+   "That droppings feed plants"
+  ],
+  "could_be": [
+   "Droppings that fed the soil",
+   "Seeds carried in on their feet or in their guts",
+   "Both of these"
+  ],
+  "fits": {
+   "Protection from the insects they hunt": "no, because gulls hardly hunt plant-eating insects, and bare lava has few",
+   "Warmth from their bodies as they nest": "no, because a bird warms its eggs, not a field",
+   "Nutrients from the sea, in their droppings": "could be, and fits: bare lava has little to feed a plant, and gulls eat fish",
+   "Shelter from the wind, among their nests": "no, because gull nests are low scrapes, though a stubborn reader may waver"
+  },
+  "left_asking": "none; bare lava and sea birds make the droppings follow",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

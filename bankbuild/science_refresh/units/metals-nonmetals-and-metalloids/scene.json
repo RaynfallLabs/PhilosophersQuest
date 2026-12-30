@@ -35,5 +35,83 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "ab2d63ea68": {
+  "retell": "Fe, Au, Ag and Pb do not match the English names; where are the letters from?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the metals' Latin names"
+  ],
+  "fits": {
+   "The elements' names in Greek": "no, because class says ferrum and aurum are Latin",
+   "The elements' names in Latin": "could be: ferrum, aurum, argentum, plumbum",
+   "The names of the places they were found": "no, because the metals were known before anyone recorded a place",
+   "The names of the people who found them": "no, because no one knows who found them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "cb5af24cff": {
+  "retell": "A goldbeater pounds gold into see-through leaf; which property of metals allows it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "malleability"
+  ],
+  "fits": {
+   "Ductility": "no, because that is drawing into wire",
+   "Malleability": "could be: hammered into sheets",
+   "Luster": "no, because that is shine",
+   "Conductivity": "no, because that is carrying heat or current"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "e0dc450516": {
+  "retell": "Some nonmetals are solid, bromine is liquid, oxygen and neon are gases; what are all seventeen like at room temperature?",
+  "guessed": [
+   "that it asks for the count in each state, and which state has the most"
+  ],
+  "could_be": [
+   "most are gases, a few solids and one liquid",
+   "dull and brittle",
+   "a mix of all three states"
+  ],
+  "fits": {
+   "Most of them are brittle solids": "no, because only a few are solid",
+   "Most of them are liquids": "no, because bromine is said to be the one liquid",
+   "Most of them are shiny, bendable solids": "no, because that is metals",
+   "Most of them are gases": "could be: hydrogen, nitrogen, oxygen, fluorine, chlorine and the noble gases make most of them"
+  },
+  "left_asking": "none; the examples show that the question is about solid, liquid or gas",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "7bf1249d8b": {
+  "retell": "A shiny metalloid lump is struck hard with a hammer; what happens?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it shatters"
+  ],
+  "fits": {
+   "It dents but holds together": "no, because metalloids are brittle",
+   "It bends but does not break": "no, because it does not bend like a metal",
+   "It shatters into small pieces": "could be: brittle things shatter",
+   "It flattens into a thin sheet": "no, because that is what a metal does"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

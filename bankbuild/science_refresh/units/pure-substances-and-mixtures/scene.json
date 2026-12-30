@@ -78,5 +78,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b04"
+ },
+ "37741c20a7": {
+  "retell": "A prospector swirls gravel in a pan; sand washes out and tiny gold flakes stay; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "gold is far denser than sand and gravel"
+  ],
+  "fits": {
+   "Each gold flake is heavier than a pebble of gravel": "no, because a tiny flake weighs less than a pebble",
+   "Gold is many times denser than sand": "could be: for its size gold is much heavier",
+   "Gold is magnetic and clings to the steel pan": "no, because gold is not magnetic",
+   "Gold is harder, so water cannot move it": "no, because hardness does not hold a thing down"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "5f78c5f33d": {
+  "retell": "Greeks counted water as an element and chemists do not. I am asked which observation shows it is not.",
+  "guessed": [
+   "That an element cannot be broken down into other substances"
+  ],
+  "could_be": [
+   "Electric current splits water into hydrogen and oxygen",
+   "Burning hydrogen makes water"
+  ],
+  "fits": {
+   "Boiling sends bubbles of gas up through it": "no, because the bubbles are still water",
+   "Electricity splits it into two gases": "could be, and fits: an element cannot be split into other substances",
+   "Its drops can be split into ever smaller drops": "no, because smaller drops are still water",
+   "Salt and many minerals dissolve in it": "no, because dissolving does not show what water is made of"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

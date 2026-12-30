@@ -81,5 +81,66 @@
   "verdict": "thin",
   "needs": "Unsettled is not said to be a book, and nothing tells me whether he denies the warming. Say 'published a book, Unsettled', and that he accepts that the world has warmed and that people have had a part in it.",
   "batch": "s3_b05"
+ },
+ "342487825b": {
+  "retell": "Satellites show Earth absorbs more energy than it sends out and the gap doubled from 2005 to 2019; where did most of the extra go?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "into the ocean",
+   "into the air",
+   "into melting ice"
+  ],
+  "fits": {
+   "Into melting ice": "no, because melting takes only a small share",
+   "Into the air": "no, because air holds little heat",
+   "Into the land": "no, because land warms only near the top",
+   "Into the oceans": "could be: water holds the most heat and covers most of Earth"
+  },
+  "left_asking": "none; water holds a great deal of heat",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "0fa5a98700": {
+  "retell": "Pinatubo's haze spread in 1991; Hansen's team forecast half a degree of cooling for a year or two and then warming; what did thermometers show?",
+  "guessed": [
+   "whether the forecast came true"
+  ],
+  "could_be": [
+   "cooling of about half a degree and then warming, as forecast",
+   "less cooling",
+   "no cooling at all"
+  ],
+  "fits": {
+   "A cooling of about the size the model forecast": "could be: the forecast was good",
+   "A cooling about twice the size the model forecast": "no, unless the haze was thicker than the model had it; I have to know what happened",
+   "No cooling at all, though the model forecast one": "no, because so much haze must block some sunlight",
+   "A cooling that lasted decades, far past the forecast": "no, because the haze falls out in a few years"
+  },
+  "left_asking": "none; the forecast is spelled out, and whether it came true is the fact to know",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "45eccd7a02": {
+  "retell": "In a warm summer Arctic ice shrinks further, leaves open sea, and the loss speeds itself up; what makes it do so?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "dark water soaks up sunlight that ice would have thrown back, and so warms and melts more"
+  ],
+  "fits": {
+   "The sea water needs less heat than ice to warm up": "no, because water takes more heat than ice to warm",
+   "The meltwater leaves the sea saltier, so it freezes less easily": "no, because meltwater is fresh and makes the sea less salty",
+   "The melting ice gives off heat that warms the sea around it": "no, because melting takes in heat",
+   "The dark water absorbs sunlight the ice would reflect": "could be: dark sea soaks up more sun"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

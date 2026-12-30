@@ -62,5 +62,48 @@
   "verdict": "gap",
   "needs": "Any of the four results fits and nothing points to the one. Tell the result (a visit by a wild insect raised fruit set twice as much, even where honeybees were many) and ask what it means for a farmer who brings in hives, or say how the two kinds of insect work a flower.",
   "batch": "s3_b06"
+ },
+ "6ea183bec5": {
+  "retell": "Two meadows have the same 20 species and the same numbers of plants. One grew from seed of many wild parents, the other from cuttings of one parent for each species. I am asked which has more biodiversity.",
+  "guessed": [
+   "That cuttings are copies of the parent",
+   "That biodiversity counts differences within a species too"
+  ],
+  "could_be": [
+   "The first, because its plants differ in their genes",
+   "Neither, if biodiversity counted species alone"
+  ],
+  "fits": {
+   "The second, for cuttings keep each species unchanged": "no, because sameness is not diversity",
+   "Neither, for both hold the same number of plants": "no, because number is not variety",
+   "The first, for the variety in its genes": "could be, and fits: seed from many parents differs, cuttings are copies",
+   "Neither, for both hold the same 20 species": "no, because biodiversity counts variety within a species too, the idea tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "09dc14116d": {
+  "retell": "Short grassland experiments found that past six or eight species more gave no further benefit. A team followed plots with 1 to 16 species for over ten years. I am asked what they found.",
+  "guessed": [
+   "What the benefit is: more plant growth, healthier soil or something else",
+   "That the finding goes against the short experiments"
+  ],
+  "could_be": [
+   "With time the plots with the most species kept doing better, with no leveling off at eight",
+   "The same as the short studies",
+   "The plots all ended alike"
+  ],
+  "fits": {
+   "The extra species helped only in years of drought": "could be, unless the stem gives the reason that time matters",
+   "The richest plots grew less as their plants crowded in": "could be, unless the stem gives the reason that time matters",
+   "Species beyond the first eight still added nothing": "could be, for the stem never says that the longer study went the other way",
+   "Each added species raised soil fertility and plant growth": "could be, and I guess it only because the stem sets 'short' against 'more than a decade'"
+  },
+  "left_asking": "Why did it take ten years for the extra species to matter, and what 'benefit' was being measured?",
+  "verdict": "gap",
+  "needs": "What the benefit was and why time counts: 'The benefit they measured was how much the plants of a plot grew. Some prairie plants add nitrogen to the soil, a little more each year.' Then ask what the longer study found that the short ones had missed; as told, 'only in drought' and 'still added nothing' fit too.",
+  "batch": "s3_b10"
  }
 }

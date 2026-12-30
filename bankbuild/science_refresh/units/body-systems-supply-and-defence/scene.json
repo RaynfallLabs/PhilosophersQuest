@@ -15,5 +15,147 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "7c1df58cf6": {
+  "retell": "Harvey bound an arm so that the veins swelled and pushed the blood both ways along a vein; which way would it go?",
+  "guessed": [
+   "nothing; I know veins lead to the heart"
+  ],
+  "could_be": [
+   "only toward the heart, up the arm"
+  ],
+  "fits": {
+   "Both ways, as easily one as the other": "no, because valves are there to stop one direction",
+   "Only up the arm, toward the heart": "could be: veins carry blood back to the heart",
+   "Neither way, for the valves held it fast": "no, because the blood must get home somehow",
+   "Only down the arm, toward the hand": "no, because that is away from the heart"
+  },
+  "left_asking": "none; the valves explain it",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "932af91502": {
+  "retell": "The left ventricle's wall is three times as thick as the right's; why does it need more muscle?",
+  "guessed": [
+   "nothing; where each side pumps is taught"
+  ],
+  "could_be": [
+   "it pumps blood round the whole body and the right only to the lungs"
+  ],
+  "fits": {
+   "It pumps blood out to the lungs": "no, because the right one does that and it is a short trip",
+   "It beats faster than the right one": "no, because both beat together",
+   "It pumps blood out to the whole body": "could be: a long trip needs a hard push",
+   "It takes in blood from the whole body": "no, because taking in blood does not need thick muscle"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "b8fa54f79f": {
+  "retell": "A big vessel carries blood from the heart to the lungs, and I am asked what that blood is like.",
+  "guessed": [
+   "What 'like' is asking for: its color, its gases, its speed or its pressure",
+   "That blood goes to the lungs to pick up oxygen, so it must be short of it"
+  ],
+  "could_be": [
+   "Low in oxygen and high in carbon dioxide",
+   "Dark red",
+   "Pumped hard, in spurts"
+  ],
+  "fits": {
+   "Oxygen-poor, as it has just come from the body": "could be, and fits: blood goes to the lungs to fetch oxygen",
+   "Oxygen-rich, as the blood in all arteries is": "no, because this artery goes to the lungs, where blood gets its oxygen; that is the idea tested",
+   "Oxygen-rich, as it has just come from the lungs": "no, because the stem says it leads to the lungs",
+   "Half and half, as the heart mixes it together": "no, because the heart keeps the two streams apart, which grade 7 teaches"
+  },
+  "left_asking": "none; 'what is it like' is loose, but the choices make plain that it is about oxygen",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "0d97a768be": {
+  "retell": "Leftovers of meals pass through the large intestine and leave. A bug makes a boy's rush through. I am asked how his waste changes.",
+  "guessed": [
+   "That the large intestine's job is to take water back"
+  ],
+  "could_be": [
+   "Loose and watery, because less water was taken back",
+   "More undigested food in it"
+  ],
+  "fits": {
+   "It will be hard and dry, with less water left in it": "no, because rushing leaves less time to take water out",
+   "It will be runny, with more water left in it": "could be, and fits",
+   "It will not change, for the gut's work is already done": "no, because the large intestine still takes back water",
+   "It will be full of food that was never digested": "no, because digestion was done before, in the small intestine"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "1d00b74dea": {
+  "retell": "Malpighi saw capillaries, tiny vessels between arteries and veins. Oxygen leaves the blood there and nowhere else. I am asked what lets it do so.",
+  "guessed": [
+   "That thin walls let oxygen pass"
+  ],
+  "could_be": [
+   "Walls only one cell thick",
+   "The slow flow of the blood there",
+   "Tiny holes"
+  ],
+  "fits": {
+   "Their walls hold valves that let gases out": "no, because valves are in veins and only steer the blood",
+   "Their walls are only one cell thick": "could be, and fits",
+   "Their blood holds more oxygen than anywhere else": "no, because the arteries bring the same blood",
+   "Their blood flows faster than anywhere else": "no, because it flows slowest there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "03754967fc": {
+  "retell": "In emphysema the walls between tiny air sacs break and many small sacs become fewer big ones. I am asked why the person runs short of breath.",
+  "guessed": [
+   "That gases pass through the walls of the sacs, so less wall means less oxygen"
+  ],
+  "could_be": [
+   "Less surface for oxygen to pass into the blood",
+   "The lungs hold less air",
+   "The airways are blocked"
+  ],
+  "fits": {
+   "Less surface is left for oxygen to pass into the blood": "could be, and fits: fewer walls, less surface",
+   "Fewer red blood cells are left to carry the oxygen": "no, because the stem speaks of sacs, not blood",
+   "The air breathed in now holds less oxygen than before": "no, because the air is the same",
+   "The air sacs have filled up with mucus and fluid": "no, because the stem says that the walls break down and the sacs merge"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "2d736ef41d": {
+  "retell": "Kidneys filter a fifth of the blood the heart pumps. When both fail something builds up in the blood. I am asked what.",
+  "guessed": [
+   "Nothing that is not taught"
+  ],
+  "could_be": [
+   "Wastes such as urea",
+   "Extra water and salt"
+  ],
+  "fits": {
+   "Carbon dioxide from his cells": "no, because the lungs clear that",
+   "Wastes such as urea": "could be, and fits",
+   "Worn-out red blood cells": "no, because the spleen and liver clear those",
+   "Bile from his liver": "no, because bile goes to the gut"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

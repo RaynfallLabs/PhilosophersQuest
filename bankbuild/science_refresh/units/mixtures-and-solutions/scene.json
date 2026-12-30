@@ -69,5 +69,66 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "978626fe65": {
+  "retell": "Blue crystals are stirred into water until they vanish, the flask is sealed for a month, and a drop from the top is set beside one from the bottom.",
+  "guessed": [
+   "that 'compare' means how much copper sulfate each drop holds"
+  ],
+  "could_be": [
+   "they are the same, just as blue",
+   "the bottom one is stronger, if I think it settles"
+  ],
+  "fits": {
+   "The bottom drop is a darker blue": "no, because dissolved stuff does not sink out of a solution",
+   "The top drop is a darker blue": "no, because nothing lifts it to the top",
+   "Both are the same shade of blue": "could be: it is spread evenly and stays so",
+   "Both are clear, with the blue gone": "no, because dissolving does not take the color away"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "46ae317031": {
+  "retell": "Salt and water are weighed together, the salt is stirred in until it cannot be seen and the empty dish is put back; what does the balance show?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the same as before"
+  ],
+  "fits": {
+   "A little more mass than before": "no, because nothing was added",
+   "The same mass as before": "could be: the salt is still there",
+   "Only the mass of the water and dish": "no, because the salt still has its mass in the water",
+   "A little less mass than before": "no, because nothing got out"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "942ba4b650": {
+  "retell": "Salt is spread on an icy road at -5 C and in an hour the ice is slush. I am asked why it melts.",
+  "guessed": [
+   "That salt makes water freeze at a lower temperature",
+   "That -5 C is still warm enough for salty ice to melt"
+  ],
+  "could_be": [
+   "Salt lowers the freezing point below -5 C",
+   "Salt gives off heat",
+   "Cars or sunshine warm the ice"
+  ],
+  "fits": {
+   "Salt soaks the cold out of the ice": "no, because cold is not a stuff that can be soaked up",
+   "Salt gives off heat as it dissolves": "no, because road salt does not warm the ice; a common wrong idea, fair to test",
+   "Salt lowers the temperature water freezes at": "could be, and fits",
+   "Salt reacts with ice to make a new substance": "no, because salt only dissolves; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

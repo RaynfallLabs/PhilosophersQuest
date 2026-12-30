@@ -92,5 +92,43 @@
   "verdict": "thin",
   "needs": "Say what an alpha particle is (a small, fast, heavy, charged bit thrown out by radium), that nearly all of them went straight through the foil, and that people then pictured the atom as charge spread out like a pudding, which could not have turned one back.",
   "batch": "s3_b06"
+ },
+ "382ff58113": {
+  "retell": "Lead is number 82 and gold 79; what change would turn a lead atom into gold?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "taking three protons from its nucleus"
+  ],
+  "fits": {
+   "Losing three electrons and three neutrons": "no, because electrons and neutrons do not set the element",
+   "Losing three neutrons from its nucleus": "no, because that makes another isotope of lead",
+   "Losing three of its electrons": "no, because that makes an ion of lead",
+   "Losing three protons from its nucleus": "could be: 82 less 3 is 79"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "51ba9cdbe7": {
+  "retell": "A gold atom's nucleus is a tiny speck in the center. I am asked which particles it is made of.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Protons and neutrons"
+  ],
+  "fits": {
+   "Protons and electrons": "no, because electrons are outside the nucleus",
+   "Protons, neutrons and electrons": "no, because electrons are outside the nucleus",
+   "Protons and neutrons": "could be, and fits",
+   "Neutrons and electrons": "no, because electrons are outside the nucleus"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

@@ -36,5 +36,105 @@
   "verdict": "thin",
   "needs": "What he saw fits one factor to each chromosome just as well. Say that the grasshopper has only a couple of dozen chromosomes but far more traits than that; then 'many on each' follows.",
   "batch": "s3_b05"
+ },
+ "4a33612afe": {
+  "retell": "Stevens tied a mealworm's sex to a pair of chromosomes; in humans one sex is XX and the other XY; whose chromosome decides the child's sex?",
+  "guessed": [
+   "that males are XY, which the stem leaves me to know"
+  ],
+  "could_be": [
+   "the father's, in the sperm"
+  ],
+  "fits": {
+   "The mother's, for she carries two X chromosomes": "no, because she can only ever give an X",
+   "The father's, for he carries two X chromosomes": "no, because two X chromosomes make a female",
+   "The father's, for he carries an X and a Y": "could be: he gives either an X or a Y",
+   "The mother's, for she carries an X and a Y": "no, because the mother has two X chromosomes"
+  },
+  "left_asking": "none; the reason comes with the answer",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "7f27570cc4": {
+  "retell": "Eye-color genes work in a girl's irises; do cells from her cheek carry them too?",
+  "guessed": [
+   "that the cheek cells have a nucleus with a full set of genes"
+  ],
+  "could_be": [
+   "yes, every cell with a nucleus carries all her genes, though they are not used there"
+  ],
+  "fits": {
+   "No, for each cell holds only the genes it uses": "no, because every cell gets the full set",
+   "Yes, for each nucleus holds all of her genes": "could be: every nucleus has the whole set",
+   "No, for those genes are kept only in her eyes": "no, because all her cells come from one egg",
+   "Yes, for her blood carries them in from her eyes": "no, because genes do not travel in the blood"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "d6b5c6e4e0": {
+  "retell": "A nectarine is like a fuzzless peach on a peach-like tree, and the smooth skin is inherited; where did the nectarine come from?",
+  "guessed": [
+   "whether 'where' means a country or an ancestor"
+  ],
+  "could_be": [
+   "a peach whose gene for fuzz changed",
+   "a cross of a peach and a plum",
+   "China"
+  ],
+  "fits": {
+   "Peaches, through a change in one gene": "could be: a changed gene would drop the fuzz and be inherited",
+   "Peaches, crossed long ago with apricots": "could be, unless I am told that a nectarine has nothing in it but peach",
+   "Peaches, crossed long ago with plums": "could be, unless I am told that a nectarine has nothing in it but peach; a plum is smooth, so this fits best of all",
+   "Peaches, through a doubling of their chromosomes": "could be, unless I am told that its chromosomes are as many as a peach's"
+  },
+  "left_asking": "How does anyone know that it was not a peach crossed with a smooth-skinned plum?",
+  "verdict": "gap",
+  "needs": "Give the fact that rules out a cross: for example, that a peach tree standing alone has now and then grown a branch bearing nectarines, or that a nectarine holds nothing but peach genes. And ask 'How did the first nectarine come about?', since 'Where did it come from?' could be asking for a country.",
+  "batch": "s3_b07"
+ },
+ "dbdb780159": {
+  "retell": "Muller X-rayed some fruit flies, bred them beside flies not X-rayed and looked for new inherited changes; how did the young compare?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the X-rayed flies' young had far more new changes"
+  ],
+  "fits": {
+   "Far more of them showed new inherited changes": "could be: X-rays alter the genes that are passed on",
+   "About as many showed new inherited changes": "no, because then he would have learned nothing",
+   "None showed them, since X-rays harm only the fly struck": "no, because the rays reach the sex cells as well",
+   "Fewer showed them, since the X-rays killed the weakest": "no, because killing some does not remove new changes in the rest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "f7f7c7f3ac": {
+  "retell": "A student from Grenada had sickle-shaped red cells that jam in small vessels and hurt. The disease was found to be inherited. I am asked what causes it.",
+  "guessed": [
+   "That inherited means a changed gene",
+   "Which protein the gene is for"
+  ],
+  "could_be": [
+   "A change in the gene for hemoglobin",
+   "Too little iron",
+   "A germ"
+  ],
+  "fits": {
+   "A change in a single gene": "could be, and fits; the classroom example",
+   "An extra copy of one chromosome": "no, because that is Down syndrome; taught",
+   "Changes in many genes at once": "no, because sickle-cell passes on as a single trait; taught",
+   "A chromosome missing from each cell": "no, because that is another kind of disorder; taught"
+  },
+  "left_asking": "how one gene can bend a cell, a next question",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

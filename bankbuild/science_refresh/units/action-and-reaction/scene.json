@@ -71,5 +71,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "c448817c14": {
+  "retell": "Bat pushes ball, ball pushes bat; I must say why the two forces do not cancel.",
+  "guessed": [
+   "that the forces are equal and opposite"
+  ],
+  "could_be": [
+   "they act on two different things"
+  ],
+  "fits": {
+   "Each one acts on a different object": "could be: one force is on the ball and the other on the bat",
+   "Forces pointing opposite ways never cancel": "no, because opposite forces on one thing do cancel",
+   "The bat pushes harder than the ball does": "no, because the two are equal",
+   "The ball pushes back a moment later": "no, because the two happen together"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "a18dd6a55c": {
+  "retell": "Forces come in pairs; a hammer pushes on a nail; what is the partner force?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the nail's push back on the hammer"
+  ],
+  "fits": {
+   "The nail's push up on the hammer": "could be: the same two things the other way round",
+   "Earth's pull down on the nail": "no, because Earth is a third thing",
+   "The board's push up on the nail": "no, because the board is a third thing",
+   "The hand's push down on the hammer": "no, because the hand is a third thing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "4e135f42ed": {
+  "retell": "Two skaters stand still on smooth ice holding a rope; the girl pulls and the boy just holds. I am asked what happens to both.",
+  "guessed": [
+   "That the rope pulls her as hard as it pulls him",
+   "That ice hardly holds them back"
+  ],
+  "could_be": [
+   "Both slide toward each other",
+   "Only the boy slides toward the girl"
+  ],
+  "fits": {
+   "Both of them slide toward each other": "could be, and fits: the pull acts on both",
+   "Only she slides, pulling herself to him": "no, because the rope pulls him too",
+   "Only he slides, since he is not pulling": "no, because the rope pulls back on her",
+   "Neither slides, since the two pulls balance": "no, because each pull acts on a different person"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

@@ -37,5 +37,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "b7c6056330": {
+  "retell": "Two sisters run at steady speeds, the younger starting 10 meters ahead; their lines on a distance-time graph cross; I must say what the crossing means.",
+  "guessed": [
+   "that both start at the same moment"
+  ],
+  "could_be": [
+   "they are at the same place at the same moment: the older one catches the younger"
+  ],
+  "fits": {
+   "They are running at the same speed": "no, because equal speeds would give lines that never meet",
+   "They are side by side on the track": "could be: same distance at the same time",
+   "The younger sister is pulling ahead": "no, because the younger is being caught",
+   "They are swapping lanes on the track": "no, because the graph shows distance and not lanes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "72c13ce4d3": {
+  "retell": "A girl rides at 20 km/h whenever she moves but rests half an hour halfway; how does her average for the whole trip compare with 20?",
+  "guessed": [
+   "nothing; the whole trip includes the rest"
+  ],
+  "could_be": [
+   "lower than 20"
+  ],
+  "fits": {
+   "Lower, since the rest shortens the distance ridden": "no, because the road to her grandmother's is as long as ever",
+   "The same, since stops are left out of an average": "no, because the whole trip was asked for",
+   "The same, since she always rides at that speed": "no, because she does not ride through the rest",
+   "Lower, since the rest adds time but no distance": "could be: more time for the same distance"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "34941d91a0": {
+  "retell": "A tram's distance-time line starts steep and keeps rising less and less steeply; what is the tram doing?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "slowing down while still moving on"
+  ],
+  "fits": {
+   "It is speeding up": "no, because then the line would get steeper",
+   "It is slowing down": "could be: a flatter line is a slower tram",
+   "It holds one steady speed": "no, because then the line would be straight",
+   "It is coming over a hill": "no, because the graph is of distance and not of height"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
  }
 }

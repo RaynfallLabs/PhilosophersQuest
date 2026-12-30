@@ -102,5 +102,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "67c2c8d37f": {
+  "retell": "Hertz made sparks, a loop across the room sparked too, and he bounced the waves off zinc, measured their length and worked out their speed; what did he find?",
+  "guessed": [
+   "that the question is about the speed, the last thing named"
+  ],
+  "could_be": [
+   "the waves go at the speed of light",
+   "the waves are a kind of light with a longer wavelength",
+   "the waves pass through walls"
+  ],
+  "fits": {
+   "They travel slower than light, faster than sound": "no, because radio waves are a kind of light",
+   "They travel as fast as light": "could be: radio waves and light are one family",
+   "They travel as fast as sound": "no, because they are not sound",
+   "They travel faster than light": "no, because nothing goes faster than light"
+  },
+  "left_asking": "none; 'how fast they travel' tells me what was found",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "7ecb29c583": {
+  "retell": "A full beaker of water and an empty one are run in a microwave oven for a minute; the water gets hot and the glass does not. I am asked what the microwaves do to the water.",
+  "guessed": [
+   "How a wave can heat a molecule"
+  ],
+  "could_be": [
+   "They make its molecules turn back and forth, and that motion is heat",
+   "They break the molecules apart",
+   "They pass heat in from the outside"
+  ],
+  "fits": {
+   "They fill it with electric charge": "no, because the water is not left charged",
+   "They break its molecules apart": "no, because the water is still water, only hot",
+   "They twist its molecules to and fro": "could be, and fits: moving molecules are heat",
+   "They make its atoms radioactive": "no, because microwaves cannot do that; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

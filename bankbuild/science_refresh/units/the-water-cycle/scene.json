@@ -32,5 +32,66 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "0235a0d2ac": {
+  "retell": "One storm rains on four places side by side; where does the most rain run off?",
+  "guessed": [
+   "the four places, which come with the choices"
+  ],
+  "could_be": [
+   "a paved parking lot",
+   "bare hard clay"
+  ],
+  "fits": {
+   "A plowed field": "no, because loose soil soaks it up",
+   "A pine forest": "no, because litter and roots soak it up",
+   "A paved parking lot": "could be: water cannot get through paving",
+   "A grassy meadow": "no, because grass slows it and lets it in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "389fff75bd": {
+  "retell": "Rain, snow, sleet and hail all fall from clouds. I am asked what makes rain start to fall.",
+  "guessed": [
+   "That a cloud is made of tiny droplets that join together"
+  ],
+  "could_be": [
+   "The droplets join until they are too heavy to stay up",
+   "The cloud cools",
+   "The cloud gets full",
+   "Clouds bump into each other"
+  ],
+  "fits": {
+   "Two clouds bump into each other": "no, because that is a folk tale; taught",
+   "Thunder shakes its drops loose": "no, because most rain falls without thunder",
+   "The wind blows its drops out": "no, because rain falls on still days",
+   "Its tiny drops join into heavy drops": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "aa3fb41e94": {
+  "retell": "Rain has fallen since before the dinosaurs. I am asked how much water Earth has today compared with then.",
+  "guessed": [
+   "That the water goes round and is not used up"
+  ],
+  "could_be": [
+   "About the same amount"
+  ],
+  "fits": {
+   "Less, since the ground soaks it up": "no, because groundwater comes back",
+   "Less, since the Sun dries it up": "no, because vapor falls again as rain",
+   "About the same, used over and over": "could be, and fits",
+   "More, since clouds make new water": "no, because clouds are made of water that rose"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

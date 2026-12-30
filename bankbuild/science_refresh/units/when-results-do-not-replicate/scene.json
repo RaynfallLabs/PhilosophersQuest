@@ -39,5 +39,68 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "7345ad28b6": {
+  "retell": "A lab tests 100 ideas with 1 true one; the test passes the true one and 1 in 20 false ones; what share of the passes are false?",
+  "guessed": [
+   "nothing: 99 false ones give about 5 passes, beside 1 true"
+  ],
+  "could_be": [
+   "about five in six"
+  ],
+  "fits": {
+   "About one in every six": "no, because that is the share that is true",
+   "About one in every twenty": "no, because that is the share of false ideas that pass",
+   "About five in every six": "could be: about five false beside one true",
+   "About ninety-nine in every hundred": "no, because that is the share before the test"
+  },
+  "left_asking": "none; I can do the sum",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "c37744e042": {
+  "retell": "Three researchers played 20 students a Beatles song or another tune and reported that the song's listeners were by birth date a year and a half younger, a significant result. I am asked what they set out to show.",
+  "guessed": [
+   "That a song cannot change your age, so the result is absurd on purpose",
+   "How they got such a result: by trying many measures and telling only what worked, which the stem does not say"
+  ],
+  "could_be": [
+   "That loose methods can make a false result look significant",
+   "That music makes people feel younger",
+   "That 20 students are too few"
+  ],
+  "fits": {
+   "That no single study, however careful, can be trusted on its own": "could be, unless the stem says how they got the result",
+   "That many results in their field had been made up by their own authors": "could be, unless the stem says that their own data were real",
+   "That common ways of handling data can make a false result look real": "could be, and fits, though the stem names no way of handling data",
+   "That a song can make its listeners feel younger than they are": "no, because they went by birth dates and not by feeling"
+  },
+  "left_asking": "How did they get so silly a result out of real data?",
+  "verdict": "gap",
+  "needs": "How the trick was done: 'A song cannot change a birth date, and they knew it. Every number was real, but they had measured many other things, tried many ways of comparing them, and written up only the one that worked.' As told, 'no single study can be trusted' and 'authors made results up' fit too.",
+  "batch": "s3_b11"
+ },
+ "f9c9643588": {
+  "retell": "Nosek's team repeated 100 psychology studies; 97 had been significant. I am asked how many of the 97 were so again.",
+  "guessed": [
+   "The number, which must be known or guessed"
+  ],
+  "could_be": [
+   "About a third",
+   "About half",
+   "Nearly all",
+   "Almost none"
+  ],
+  "fits": {
+   "Nearly all of them": "could be, for the authors had been consulted and the results had been published",
+   "About one in ten of them": "could be, unless the stem gives a sign of the size",
+   "About a third of them": "could be, and is right only if I know the number",
+   "About two thirds of them": "could be, unless the stem gives a sign of the size"
+  },
+  "left_asking": "Why did so many fail to come out again?",
+  "verdict": "gap",
+  "needs": "The key is a number that no class teaches, and nothing in the stem points to a third over two thirds or a tenth. Give the number in the stem ('only 35 of the 97 came out significant again') and ask what it warns a reader of, or what may have made so many first results look better than they were.",
+  "batch": "s3_b11"
  }
 }

@@ -74,5 +74,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b04"
+ },
+ "7c0d76525a": {
+  "retell": "Fraunhofer split the light of the Moon, planets and bright stars; the Moon and planets show the Sun's lines, the stars show others; I must say where the stars' lines arose.",
+  "guessed": [
+   "the Moon and planets only reflect sunlight, so everything they share cannot come from our air or the glass"
+  ],
+  "could_be": [
+   "in the stars themselves, in their outer gases",
+   "in gas in space between the star and us"
+  ],
+  "fits": {
+   "In the prism, as their light passed through": "no, because the prism gave the Moon and planets the Sun's lines",
+   "In the lens, as their light was gathered": "no, because the same lens showed the planets with the Sun's lines",
+   "In Earth's air, as their light came down": "no, because the planets' light came through the same air",
+   "In the stars, before their light set out": "could be: only the source of the light is different"
+  },
+  "left_asking": "none; the planets in the same air and glass rule out the rest",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "a7bcb80c7d": {
+  "retell": "An electron falls from level three to one in one jump or in two; how do the two photons' energies together compare with the one?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "they add up to exactly the same"
+  ],
+  "fits": {
+   "Less, as a red photon carries less energy than ultraviolet": "no, because there is a second photon to add to the red",
+   "More, as two drops give off more energy than one": "no, because energy cannot come from nowhere",
+   "The same, as both ways start and end at the same levels": "could be: the total drop is the same",
+   "Less, as some energy is lost in the stop between drops": "no, because nothing in the atom takes the energy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
  }
 }

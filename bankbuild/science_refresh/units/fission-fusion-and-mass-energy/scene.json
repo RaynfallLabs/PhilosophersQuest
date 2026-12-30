@@ -98,5 +98,67 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "928d5d3fa3": {
+  "retell": "Nuclear plants give steady, low-carbon power but leave used fuel every year or two; I must say what makes the used fuel hard to store.",
+  "guessed": [
+   "that it stays dangerous for a very long time"
+  ],
+  "could_be": [
+   "it stays strongly radioactive for many thousands of years",
+   "it is hot",
+   "there is a great deal of it",
+   "it could explode or be stolen for bombs"
+  ],
+  "fits": {
+   "It escapes from its casks whenever it is moved by road or rail": "no, because a cask that always leaked would not be used",
+   "It stays dangerously radioactive for thousands of years": "could be: danger that lasts so long outlives any building",
+   "It piles up by the millions of metric tons every year": "no, because a plant changes only part of its fuel every year or two",
+   "It is a liquid that can easily leak out of its tanks": "no, because reactor fuel is solid rods"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "716758d5ea": {
+  "retell": "Fusion joins heavy hydrogen nuclei and needs 100 million degrees; why so hot?",
+  "guessed": [
+   "nothing; both nuclei are positive"
+  ],
+  "could_be": [
+   "the nuclei push each other away and must hit very fast to get close enough"
+  ],
+  "fits": {
+   "Only fast nuclei get close despite pushing each other away": "could be: like charges push apart",
+   "Only very hot nuclei melt enough to flow into one another": "no, because nuclei do not melt",
+   "Only great heat can break the nuclei into loose protons first": "no, because fusion joins and does not break them up",
+   "Only very hot fuel can burn with oxygen into helium": "no, because fusion is not burning"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "cbe156dffb": {
+  "retell": "Protons push each other away, but the strong force holds the nucleus together. I am asked how far its pull reaches from each particle.",
+  "guessed": [
+   "The fact itself, which is taught in grade 9"
+  ],
+  "could_be": [
+   "Only as far as its nearest neighbors",
+   "Across the whole nucleus",
+   "Without limit, growing weaker"
+  ],
+  "fits": {
+   "To the nuclei of the atoms around it": "no, because then nuclei would pull together",
+   "To every particle in the atom, electrons too": "no, because electrons do not feel it; taught",
+   "To the particles right next to it": "could be, and fits",
+   "Across space, as far as gravity reaches": "no, because it is the short-range force; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

@@ -54,5 +54,65 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "3e995cb9ac": {
+  "retell": "Breath blown through limewater turns it milky; what makes it milky?",
+  "guessed": [
+   "whether the answer is the gas or the white solid it makes"
+  ],
+  "could_be": [
+   "carbon dioxide from the breath",
+   "a white solid, calcium carbonate, that the gas forms"
+  ],
+  "fits": {
+   "Tiny bubbles of her breath caught in it": "could be, unless I am told that the milk stays or settles; tap water full of fine bubbles looks milky too",
+   "Tiny grains of a solid formed in it": "could be: the gas makes a chalky solid",
+   "Tiny drops of mist from her warm breath": "no, because a drop of water in water does not show",
+   "Tiny specks of dust she blew into it": "no, because breath is not so dusty"
+  },
+  "left_asking": "What solid is it, and what in her breath made it?",
+  "verdict": "thin",
+  "needs": "Rule out the bubbles, since tap water full of fine air bubbles looks milky too: 'left to stand, the milkiness sinks to the bottom as a white powder'. The better question is what in her breath turns limewater milky (carbon dioxide), or an answer that names the solid: grains of chalk made as carbon dioxide joins with the lime.",
+  "batch": "s3_b08"
+ },
+ "28e07aed6a": {
+  "retell": "An antacid tablet fizzes in cool water, and water boils in a second beaker. I am asked which bubbles are a new substance.",
+  "guessed": [
+   "That the fizz is a gas made by a reaction",
+   "That boiling bubbles are water as a gas"
+  ],
+  "could_be": [
+   "The bubbles from the tablet"
+  ],
+  "fits": {
+   "The bubbles in both of the beakers": "no, because boiling only turns water to vapor",
+   "The bubbles in neither of the beakers": "no, because the tablet reacts and makes a gas",
+   "Only the bubbles in the boiling water": "no, because those are still water",
+   "Only the bubbles from the tablet": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "57fcbc6f60": {
+  "retell": "A copper roof turns from reddish to blue-green in the weather. I am asked what turns it green.",
+  "guessed": [
+   "That the change is chemical"
+  ],
+  "could_be": [
+   "The copper reacts with air and water and forms a new green coating",
+   "Moss or algae growing on it"
+  ],
+  "fits": {
+   "The copper reacting with air and rain": "could be, and fits",
+   "Rain washing the shine off the copper": "no, because that would not make a new color",
+   "Sunlight fading the copper's color": "no, because metal does not fade",
+   "Moss and algae growing over the copper": "no, because the color is a coat of changed copper; taught with the Statue of Liberty"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

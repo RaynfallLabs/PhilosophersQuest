@@ -118,5 +118,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "f706443891": {
+  "retell": "Some cells have a nucleus and bacteria do not, yet a bacterium carries genetic instructions. I am asked where it keeps them.",
+  "guessed": [
+   "Nothing that is not taught"
+  ],
+  "could_be": [
+   "In a loop of DNA loose in the cell's fluid",
+   "In its cell wall"
+  ],
+  "fits": {
+   "In its chloroplasts": "no, because bacteria have none; taught",
+   "In its cell wall": "no, because the wall only holds the cell in",
+   "In its cytoplasm": "could be, and fits: with no nucleus the DNA lies loose in the cell",
+   "In its mitochondria": "no, because bacteria have none; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

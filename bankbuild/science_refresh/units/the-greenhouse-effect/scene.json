@@ -97,5 +97,66 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b04"
+ },
+ "03dd3c91fb": {
+  "retell": "Sunlight warms the ground, the ground sends out infrared, and some gases in the air keep it warmer; I must say how they do it.",
+  "guessed": [
+   "nothing much"
+  ],
+  "could_be": [
+   "they absorb the infrared and send part of it back down"
+  ],
+  "fits": {
+   "They reflect the rays back down, as a mirror does": "no, because gases do not act as mirrors; I know they absorb",
+   "They absorb the rays and send part of them back down": "could be: they soak up the rays and give some back",
+   "They stop warm air rising, as a glass roof does": "no, because that is how a glasshouse works and not a gas",
+   "They trap all the rays, so none escape into space": "no, because some must escape or the ground would heat for ever"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "8e509b1fb7": {
+  "retell": "Arrhenius worked out by hand in 1896 how the temperature of each band of latitude would change with less or more carbon dioxide; I must say what question started him.",
+  "guessed": [
+   "whether he cared about the cold side (ice ages) or the warm side (coal smoke)"
+  ],
+  "could_be": [
+   "what caused the ice ages",
+   "whether burning coal would warm the Earth",
+   "why the poles are colder than the equator",
+   "how hot the Moon is"
+  ],
+  "fits": {
+   "Why Venus is far hotter than Earth": "no, because his sums were about Earth's own latitudes",
+   "Why some years are warmer than others": "no, unless carbon dioxide swings from year to year, which nothing says",
+   "Why the poles are colder than the tropics": "no, because sunlight's slant explains that already, though the bands of latitude tempt me",
+   "What had brought on the ice ages": "could be: less carbon dioxide makes a colder world"
+  },
+  "left_asking": "whether he solved it, but that is the next question and not this one",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "b3f1dc9e85": {
+  "retell": "Tambora blew up in 1815, its cloud reached the stratosphere and the next year was cold; what in the cloud did the cooling?",
+  "guessed": [
+   "that the ash falls out too soon to matter a year on"
+  ],
+  "could_be": [
+   "sulfur gas that made a haze of droplets and turned back sunlight",
+   "ash and dust that blocked the Sun"
+  ],
+  "fits": {
+   "Steam formed from the water in its magma": "no, because steam rains out and warms",
+   "Tiny droplets formed from its sulfur gas": "could be: droplets stay up and turn sunlight back",
+   "Fine ash formed from its shattered rock": "could be, unless I am told that ash falls out within weeks",
+   "Carbon dioxide given off by its magma": "no, because carbon dioxide warms"
+  },
+  "left_asking": "Why was it not the ash, when there was so much of it?",
+  "verdict": "thin",
+  "needs": "Say that nearly all of the ash had fallen out of the sky within weeks or months, long before the cold summer of the next year. As it stands fine ash high in the stratosphere fits the story just as well, and most of us were told that volcano ash blocks the Sun.",
+  "batch": "s3_b08"
  }
 }

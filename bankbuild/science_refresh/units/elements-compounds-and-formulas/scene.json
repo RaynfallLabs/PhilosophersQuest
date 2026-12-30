@@ -57,5 +57,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "e649084bcc": {
+  "retell": "Glucose is the blood's sugar and its formula is C6H12O6; I am to count the kinds of element in it.",
+  "guessed": [
+   "nothing; I read the letters C, H and O"
+  ],
+  "could_be": [
+   "three (carbon, hydrogen, oxygen)"
+  ],
+  "fits": {
+   "Twelve elements": "no, because twelve counts only the carbon or hydrogen atoms",
+   "Twenty-four elements": "no, because twenty-four counts all the atoms",
+   "Six elements": "no, because six is a number of atoms of carbon or oxygen",
+   "Three elements": "could be: C, H and O are three letters"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "d1db74c21c": {
+  "retell": "Water can be split only so far before a bit stops being water. I am asked the name of the smallest bit that still is.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "A water molecule"
+  ],
+  "fits": {
+   "A single droplet, too small to see": "no, because a droplet can still be split",
+   "A single atom of water": "no, because water has no atom of its own",
+   "A single molecule of water": "could be, and fits",
+   "A single atom of oxygen": "no, because that is not water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "6c1611518a": {
+  "retell": "Proust made copper carbonate and compared how much of each element it held with the natural mineral. I am asked what his measurements showed about a compound.",
+  "guessed": [
+   "That the two samples came out the same, which the stem does not say"
+  ],
+  "could_be": [
+   "A compound always has the same elements in the same proportions by mass",
+   "A made compound is the same as a natural one",
+   "The proportions vary from sample to sample"
+  ],
+  "fits": {
+   "Its proportions slowly drift as the years pass": "no, because an old mineral and a fresh sample are compared, but the stem does not say that they matched",
+   "Its proportions depend on how and where it formed": "could be, unless the stem says that the two samples matched",
+   "It holds its elements in fixed proportions": "could be, and fits if I know Proust's law",
+   "It holds an equal mass of each element": "no, because elements in a compound rarely weigh the same; taught"
+  },
+  "left_asking": "Did the two samples match, and did anyone think they would not?",
+  "verdict": "thin",
+  "needs": "Why he compared them and what came out: 'Some chemists held that a compound's makeup changes with the way it is formed. Proust measured the share of copper, carbon and oxygen in each sample, and the shares came out the same.' As told, 'depends on how and where it formed' is not ruled out.",
+  "batch": "s3_b10"
  }
 }

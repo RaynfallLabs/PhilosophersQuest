@@ -70,5 +70,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "ce79a03b29": {
+  "retell": "A bean seed sprouts in a jar; which part comes out first?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the root"
+  ],
+  "fits": {
+   "The leaves": "no, because leaves open later",
+   "The stem": "no, because the stem follows the root",
+   "The root": "could be: the root goes first for water",
+   "The seed leaves": "no, because the seed leaves come up after"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "ef1c504638": {
+  "retell": "Stomata are pores under a leaf opened and closed by two cells; what goes in and out?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "gases: carbon dioxide in, oxygen and water vapor out"
+  ],
+  "fits": {
+   "Sunlight": "no, because light goes through the skin",
+   "Sugar": "no, because sugar goes by the veins",
+   "Gases": "could be: carbon dioxide and oxygen",
+   "Minerals": "no, because minerals come up from the roots"
+  },
+  "left_asking": "which gases, but that is a small matter",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "cab6e29c07": {
+  "retell": "Seeds travel by wind, animals or water. I am asked which one drifts over the sea.",
+  "guessed": [
+   "That 'which one' means which kind of seed"
+  ],
+  "could_be": [
+   "The coconut",
+   "A mangrove seed",
+   "A sea bean"
+  ],
+  "fits": {
+   "A coconut": "could be, and fits: it floats",
+   "A prickly burr": "no, because it clings to animals",
+   "A dandelion seed": "no, because it rides the wind",
+   "A maple helicopter": "no, because it spins on the wind"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

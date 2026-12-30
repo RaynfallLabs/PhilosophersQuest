@@ -89,5 +89,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b04"
+ },
+ "f411ec033f": {
+  "retell": "A tree grows in a crack in a boulder; what will its roots do to the rock over years?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "widen the crack and split the boulder"
+  ],
+  "fits": {
+   "Push the crack wider until the rock splits": "could be: growing roots wedge it open",
+   "Hold the two sides of the crack together": "no, because growing roots push outward",
+   "Do nothing, since rock is too hard for roots": "no, because roots do break rock",
+   "Fill the crack so no water can freeze in it": "no, because roots do not seal it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "7eca4685bf": {
+  "retell": "A deep steep canyon crosses a high plateau; what made it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a river cutting down over a very long time"
+  ],
+  "fits": {
+   "A river slowly cutting down through the rock": "could be: water and time",
+   "A glacier slowly scraping the rock away": "no, because a glacier leaves a wide U",
+   "An earthquake suddenly splitting the ground open": "no, because a crack does not wind on for many kilometers so deep",
+   "The wind slowly blowing the rock away": "no, because wind wears rock but does not cut so deep and narrow"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "6c586b4511": {
+  "retell": "A mountain valley is U-shaped with a wide floor; what carved it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a glacier"
+  ],
+  "fits": {
+   "A river": "no, because a river cuts a V",
+   "The wind": "no, because wind does not carve such a valley",
+   "A glacier": "could be: ice scrapes the floor wide",
+   "An earthquake": "no, because an earthquake does not carve"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

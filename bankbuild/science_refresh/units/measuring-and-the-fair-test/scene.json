@@ -50,5 +50,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "29d455b478": {
+  "retell": "A student writes four measurements of a pumpkin; which is the mass?",
+  "guessed": [
+   "the four measurements, which come with the choices"
+  ],
+  "could_be": [
+   "the one in kilograms or grams"
+  ],
+  "fits": {
+   "8 liters": "no, because liters measure space",
+   "6 kilograms": "could be: kilograms measure mass",
+   "15 degrees Celsius": "no, because degrees measure heat",
+   "80 centimeters": "no, because centimeters measure length"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "4553d528ff": {
+  "retell": "A girl drags a brick over the floor by a spring scale. I am asked what the scale measures.",
+  "guessed": [
+   "That a spring scale shows how hard it is pulled"
+  ],
+  "could_be": [
+   "The force of her pull",
+   "The friction on the brick",
+   "The brick's weight"
+  ],
+  "fits": {
+   "How hard the brick is pulled": "could be, and fits",
+   "How much matter is in the brick": "no, because that is mass, read on a balance",
+   "How far the brick slides along": "no, because that is read on a ruler",
+   "How fast the brick slides along": "no, because that needs a clock and a ruler"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

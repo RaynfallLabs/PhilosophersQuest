@@ -69,5 +69,49 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "3ce51737b3": {
+  "retell": "An astronaut pours water on warm-enough Martian ground on a summer afternoon; why does the puddle vanish?",
+  "guessed": [
+   "that the air of Mars is very thin, which the stem does not say",
+   "that the water does not merely soak into the soil"
+  ],
+  "could_be": [
+   "the air pressure is so low that it boils or evaporates away",
+   "it soaks into the dry ground",
+   "it freezes"
+  ],
+  "fits": {
+   "Mars's air is so thin that the water boils away": "could be: thin air lets water boil at a low heat",
+   "Mars's gravity is so weak that the water floats off": "no, because Mars still has enough gravity to hold water down",
+   "Mars's days are so long that the Sun dries it up": "no, because a day there is about as long as ours",
+   "Mars's winds are so strong that they blow it away": "no, because wind so thin could not lift a puddle"
+  },
+  "left_asking": "none; I know that Mars has thin air",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "66f542351b": {
+  "retell": "Earth's core makes a magnetic field reaching into space. If it vanished, something would hit the top of the air far more. I am asked what.",
+  "guessed": [
+   "That the field turns aside charged particles from the Sun"
+  ],
+  "could_be": [
+   "The solar wind, charged particles from the Sun",
+   "Cosmic rays",
+   "Ultraviolet light",
+   "Meteoroids"
+  ],
+  "fits": {
+   "Ultraviolet light": "no, because light has no charge and a magnetic field does not turn it aside",
+   "Bits of rock from space": "no, because the field does not stop rocks",
+   "Infrared light": "no, because light is not turned aside",
+   "The solar wind": "could be, and fits: charged particles are turned aside by the field"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

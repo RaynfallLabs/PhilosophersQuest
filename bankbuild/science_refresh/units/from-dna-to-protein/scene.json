@@ -75,5 +75,63 @@
   "verdict": "thin",
   "needs": "Say how things stood at King's: Franklin and Wilkins worked apart and hardly spoke, she was about to leave, and her student had passed the print to Wilkins. As told, Wilkins is a bare aside, and her showing it, Gosling's showing it or Watson's helping himself fit the stem as well; I had to know the story.",
   "batch": "s3_b02"
+ },
+ "8088882083": {
+  "retell": "Bacteria with heavy DNA copy it once using light nitrogen, and the DNA is sorted by density; I must say what would be seen if the old helix stayed whole and the copy was all new.",
+  "guessed": [
+   "that a denser DNA settles lower and makes its own band"
+  ],
+  "could_be": [
+   "two separate bands, one heavy and one light, with nothing between"
+  ],
+  "fits": {
+   "Two bands, heavy and light, in equal amounts": "could be: an old heavy helix and one new light one for each",
+   "Two bands, halfway and light, in equal amounts": "no, because halfway needs one old strand and one new",
+   "One band, halfway between heavy and light": "no, because that is what mixed helices would give",
+   "Two bands, heavy and light, with far more light": "no, because one round makes as much new as old"
+  },
+  "left_asking": "none; the setup lets me work it out",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "80ae5479a5": {
+  "retell": "Chargaff's figures show A close to T and G close to C in man and in a bacterium; which pairing explains that?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "A with T and G with C"
+  ],
+  "fits": {
+   "A with A, and G with G": "no, because then nothing would make A and T come out alike",
+   "A with T, and G with C": "could be: A matches T and G matches C in both",
+   "A with G, and T with C": "no, because A and G differ in man",
+   "A with C, and G with T": "no, because A and C differ in man"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "87d9da3a5f": {
+  "retell": "To learn whether DNA or protein carries the trait, Hershey and Chase tagged virus DNA with phosphorus and virus coats with sulfur, let them infect bacteria and shook off the coats; what result would have favored protein?",
+  "guessed": [
+   "that whatever gets inside the bacteria is what gives the orders"
+  ],
+  "could_be": [
+   "the sulfur turning up inside the bacteria and the phosphorus left outside",
+   "sulfur in the new viruses"
+  ],
+  "fits": {
+   "Sulfur inside the bacteria, and phosphorus outside": "could be: only the protein went in, so protein would carry the orders",
+   "Both tags inside the bacteria, in equal shares": "no, because that would not choose between the two",
+   "Phosphorus inside the bacteria, and sulfur outside": "no, because that points to DNA",
+   "Both tags outside, along with all the empty coats": "no, because then neither would have done it"
+  },
+  "left_asking": "none; the setup lets me reason out the result that did not come",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

@@ -67,5 +67,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "4acb975991": {
+  "retell": "Ohm said a wire's current depends on the voltage and its resistance; a reviewer mocked it and Fechner tested it; which result would have gone against Ohm?",
+  "guessed": [
+   "the rule itself, that current rises in step with the voltage and falls in step with the resistance; the stem says only that he 'tied' them"
+  ],
+  "could_be": [
+   "doubling the voltage without doubling the current, in the same wire",
+   "a longer wire carrying more current"
+  ],
+  "fits": {
+   "The same push, and more current, in a thicker wire": "no, because a thick wire has less resistance and Ohm would expect it",
+   "The same push, and more current, in a shorter wire": "no, because a short wire has less resistance and Ohm would expect it",
+   "Twice the push, and twice the current, in one wire": "no, because that is just what the rule says",
+   "The same push, and more current, in a longer wire": "could be: a longer wire resists more and ought to carry less"
+  },
+  "left_asking": "none; a longer wire resists more",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "85687baade": {
+  "retell": "A 60-watt and a 25-watt filament bulb are plugged in at the same house. More current flows in the brighter one. I am asked what that shows about its filament.",
+  "guessed": [
+   "That sockets in one house give the same voltage"
+  ],
+  "could_be": [
+   "Its filament has less resistance",
+   "Its filament is thicker"
+  ],
+  "fits": {
+   "It holds more charge than the dim bulb's": "no, because current is charge flowing, not held",
+   "It has more resistance than the dim bulb's": "no, because more resistance would let less current through",
+   "It gets more voltage than the dim bulb's": "no if I know that all the sockets of a house give the same voltage; the stem only hints it",
+   "It has less resistance than the dim bulb's": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "That the push is the same for both: 'Every socket in the house gives the same voltage.' The stem only hints at it with 'in the same house', and 'it gets more voltage' stands for a reader who misses the hint.",
+  "batch": "s3_b10"
  }
 }

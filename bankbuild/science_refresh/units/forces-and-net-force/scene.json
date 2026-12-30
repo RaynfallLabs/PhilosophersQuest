@@ -51,5 +51,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "75459419da": {
+  "retell": "A car holds one speed on a straight flat road; how does the forward force compare with the ones pushing back?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "equal"
+  ],
+  "fits": {
+   "Bigger, since the car is moving forward": "no, because moving does not need a net force",
+   "Bigger, since its engine keeps running": "no, because a running engine only makes up for drag",
+   "Equal, since its speed is not changing": "could be: steady speed means balance",
+   "Smaller, since the car is not speeding up": "no, because then it would slow down"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "68d424ea73": {
+  "retell": "In a force diagram each arrow starts at the object and points where the force acts. I am asked what its length shows.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "How strong the force is"
+  ],
+  "fits": {
+   "How fast the object moves": "no, because the arrow stands for a force",
+   "How far the object will go": "no, because the arrow stands for a force",
+   "How strong the force is": "could be, and fits",
+   "How long the force lasts": "no, because the diagram shows one moment"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

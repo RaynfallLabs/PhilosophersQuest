@@ -74,5 +74,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "fbec84865b": {
+  "retell": "A family mends a tap, showers instead of bathing and sweeps instead of hosing; what are they doing with water?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "saving it (conserving)"
+  ],
+  "fits": {
+   "Conserving it": "could be: using less",
+   "Reusing it": "no, because none of it is used twice",
+   "Recycling it": "no, because none of it is cleaned to use again",
+   "Storing it": "no, because none of it is put by"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "362da9b63a": {
+  "retell": "Topsoil builds slowly from crumbled rock and rotted life; how long for one inch?",
+  "guessed": [
+   "the size of the number; the stem says nothing of how slow it is"
+  ],
+  "could_be": [
+   "hundreds of years",
+   "thousands of years",
+   "a few decades"
+  ],
+  "fits": {
+   "About twenty years": "no, because then worn-out soil would mend in a lifetime",
+   "A few months": "no, because rock does not crumble in months",
+   "Hundreds of years": "could be: slow, but plants and weather keep at it",
+   "Millions of years": "no, because then almost none would be left after farming"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "756e072278": {
+  "retell": "Old copper pipes can be made into new ones, but copper is called nonrenewable. I am asked why.",
+  "guessed": [
+   "What nonrenewable means: not made again in a human lifetime"
+  ],
+  "could_be": [
+   "Earth does not make new copper ore fast enough to replace what we dig"
+  ],
+  "fits": {
+   "Copper wears out after being recycled a few times": "no, because a metal can be melted again and again",
+   "Nature makes copper ore far too slowly": "could be, and fits",
+   "Copper rusts away soon after it is mined": "no, because the pipes are old and still there",
+   "Copper is made in factories, not by nature": "no, because it is dug from the ground"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

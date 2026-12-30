@@ -58,5 +58,63 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "a6bd002c5c": {
+  "retell": "Lysenko's crowded clusters of acorns all died in the Urals by 1951; I must choose the comparison that would show whether crowding killed them.",
+  "guessed": [
+   "that a fair test changes only the spacing"
+  ],
+  "could_be": [
+   "the same acorns, same soil, same years, sown spaced apart"
+  ],
+  "fits": {
+   "Oaks sown singly on the same ground in the same years": "could be: only the crowding is different",
+   "Oaks sown in nests on the same ground a year later": "no, because the crowding is the same and the year is changed",
+   "Pines sown in nests on the same ground in the same years": "no, because the crowding is the same and the tree is changed",
+   "Oaks sown singly in a wetter land far away": "no, because the land is changed as well as the crowding"
+  },
+  "left_asking": "none; only the crowding is changed",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "2053351af4": {
+  "retell": "Lysenko chilled soaked winter wheat seed so that it could be spring-sown, and claimed the change was inherited; which result would support him?",
+  "guessed": [
+   "that winter wheat sown in spring without the cold bears no grain that summer"
+  ],
+  "could_be": [
+   "seed from the treated plants, sown in spring with no chilling, bears grain that summer"
+  ],
+  "fits": {
+   "Chilled seed, sown in spring, bearing grain the same summer": "no, because that shows the chilling works and not that it is inherited",
+   "Seed of chilled plants, chilled again, sown in spring, bearing grain": "no, because the second chilling could have done it",
+   "Unchilled winter wheat, sown in spring, bearing no grain that summer": "no, because that shows only what untreated wheat does",
+   "Seed of chilled plants, sown unchilled in spring, bearing grain": "could be: the young never had the treatment"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "03fd123e17": {
+  "retell": "Davenport's office charted families and called 'feeblemindedness' and poverty inherited when they ran from parents to children. I am asked what such a tree could never sort out.",
+  "guessed": [
+   "That families share homes and hardship as well as genes"
+  ],
+  "could_be": [
+   "Whether a trait came from genes or from the way the family lived",
+   "Which parent it came from"
+  ],
+  "fits": {
+   "Whether genes or a shared home and upbringing caused it": "could be, and fits",
+   "Whether the trait passed through the mother or the father": "no, because a family tree shows that",
+   "Whether the trait skipped a generation and came back": "no, because a family tree shows that",
+   "Whether more sons than daughters showed the trait": "no, because a family tree shows that"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

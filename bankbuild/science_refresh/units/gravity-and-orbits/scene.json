@@ -67,5 +67,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "55b679a601": {
+  "retell": "Two bowling balls sit near each other on a rack; does gravity pull them toward each other?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "yes, but far too weakly to move them"
+  ],
+  "fits": {
+   "Yes, but only the heavy ball pulls the light one": "no, because both pull each other",
+   "No, Earth's pull blocks out their pull": "no, because one pull does not block another",
+   "No, only planets and stars have gravity": "no, because all things with mass have gravity",
+   "Yes, but far too weakly to notice": "could be: tiny masses give a tiny pull"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
  }
 }

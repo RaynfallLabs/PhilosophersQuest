@@ -51,5 +51,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "c8a4aea049": {
+  "retell": "Solar panels run a school's lamps on sunny days; I name the energy change in the panels.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "light energy into electrical energy"
+  ],
+  "fits": {
+   "Heat into electrical energy": "no, because the panels run on light and not on warmth",
+   "Light into electrical energy": "could be: light in, electricity out",
+   "Electrical energy into light": "no, because that is what the lamps do",
+   "Chemical energy into electrical energy": "no, because there is no battery or fuel in the panel"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
  }
 }

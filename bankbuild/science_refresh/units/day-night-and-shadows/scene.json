@@ -70,5 +70,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "5385df1a84": {
+  "retell": "The Sun seems to cross the sky each day; which way?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "from east to west"
+  ],
+  "fits": {
+   "From south to north": "no, because the Sun rises in the east",
+   "From north to south": "no, because the Sun rises in the east",
+   "From east to west": "could be: up in the east and down in the west",
+   "From west to east": "no, because that is backward"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "8b1fd9e1a2": {
+  "retell": "It is noon for a girl. I am asked the time for a boy on the opposite side of Earth.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Midnight"
+  ],
+  "fits": {
+   "Around noon": "no, because the Sun shines on the other side",
+   "Around sunrise": "no, because that is a quarter turn away",
+   "Around sunset": "no, because that is a quarter turn away",
+   "Around midnight": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

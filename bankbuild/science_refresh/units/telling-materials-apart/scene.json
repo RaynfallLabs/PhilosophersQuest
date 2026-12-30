@@ -68,5 +68,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "d245a0db27": {
+  "retell": "A girl puts on a wool hat on a cool evening and her head feels warm; how does the hat do it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it slows the heat of her own head from getting away by trapping air"
+  ],
+  "fits": {
+   "It soaks up warmth from the air": "no, because the evening air is colder than her head",
+   "It slows the heat leaving her head": "could be: wool is a poor conductor",
+   "It keeps making heat, like a heater": "no, because a hat makes no heat",
+   "It gives off heat stored in its wool": "no, because the wool was as cool as the room"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "3a4dd43fc4": {
+  "retell": "A geologist weighs her rocks in grams on a balance; what does the mass tell?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "how much matter is in it"
+  ],
+  "fits": {
+   "The amount of matter in it": "could be: mass is how much matter",
+   "What kind of rock it is": "no, because different rocks can have the same mass",
+   "The amount of space it fills": "no, because that is volume",
+   "How tightly packed its matter is": "no, because that is density"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "7546383462": {
+  "retell": "A mineral is not marked by a fingernail but is scratched by a steel knife; how hard is it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "harder than a fingernail and softer than steel"
+  ],
+  "fits": {
+   "Harder than a fingernail, harder than steel": "no, because steel scratched it",
+   "Harder than a fingernail, softer than steel": "could be: one fails and the other marks it",
+   "Softer than a fingernail, softer than steel": "no, because the fingernail left no mark",
+   "Softer than a fingernail, harder than steel": "no, because that cannot be with both tests"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

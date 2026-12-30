@@ -95,5 +95,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "859fdf0969": {
+  "retell": "Fever of 39 may help a man, but a body at 42 is in danger of brain damage; I must say what goes wrong in the cells.",
+  "guessed": [
+   "that proteins lose their shape at such a heat"
+  ],
+  "could_be": [
+   "proteins and enzymes unfold and stop working",
+   "the cells lose their water",
+   "the membranes leak"
+  ],
+  "fits": {
+   "Their DNA splits apart into its two strands": "no, unless 42 degrees is enough to part the strands, and I think it takes far more",
+   "Their outer membranes stiffen and let nothing pass": "no, because heat loosens a membrane and does not stiffen it",
+   "Their enzymes are used up faster than new ones are made": "no, because heat harms the enzymes and does not use them up",
+   "Their enzymes lose the shape their work depends on": "could be: too much heat spoils an enzyme's shape"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "fc4f050be5": {
+  "retell": "In respiration glucose and oxygen become carbon dioxide and water. I am asked where the atoms of breathed-in oxygen end up.",
+  "guessed": [
+   "That the oxygen takes up hydrogen at the last step"
+  ],
+  "could_be": [
+   "In the water",
+   "In the carbon dioxide (the common guess)",
+   "In the ATP"
+  ],
+  "fits": {
+   "In the carbon dioxide she breathes out": "no, because that oxygen comes from the glucose and water; the common mistake, fair to test",
+   "In the water made in the mitochondria": "could be, and fits: oxygen takes up hydrogen at the end",
+   "In the ATP made in the mitochondria": "no, because oxygen is not built into ATP that way; taught",
+   "In the glucose stored in her cells": "no, because glucose is used up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

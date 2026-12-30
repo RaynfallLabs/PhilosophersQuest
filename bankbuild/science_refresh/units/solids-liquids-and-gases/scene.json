@@ -108,5 +108,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "b77d61d8f3": {
+  "retell": "A solid crystal is dropped in a big jar; what does every solid have, whatever holds it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "its own fixed shape and volume",
+   "mass"
+  ],
+  "fits": {
+   "Its own shape and its own volume": "could be: a solid keeps both",
+   "Neither its own shape nor its own volume": "no, because that is a gas",
+   "Its own shape, but not its own volume": "no, because a solid does not swell to fill the jar",
+   "Its own volume, but not its own shape": "no, because that is a liquid"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "c3aa9a8736": {
+  "retell": "Pure water is boiled at sea level; what does the thermometer read?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "100 degrees Celsius"
+  ],
+  "fits": {
+   "100 degrees Celsius": "could be: sea level and pure water",
+   "80 degrees Celsius": "no, because it takes a high mountain to boil so low",
+   "212 degrees Celsius": "no, because that is the figure in Fahrenheit",
+   "150 degrees Celsius": "no, because water at sea level cannot get so hot in an open beaker"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

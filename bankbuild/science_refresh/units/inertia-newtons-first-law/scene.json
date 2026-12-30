@@ -34,5 +34,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "6658bb3958": {
+  "retell": "A ball whirled in a flat circle flies off when its string snaps; I say what path it takes seen from above.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a straight line in the direction it was moving at that instant"
+  ],
+  "fits": {
+   "A straight line, the way it was heading": "could be: nothing pulls it aside once the string is gone",
+   "A spiral that slowly widens out from her": "no, because with no pull it cannot keep turning",
+   "A straight line directly out away from her": "no, because it was moving sideways and not outward",
+   "A curve that keeps bending round and round": "no, because the string was what bent its path"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "ab3b648adb": {
+  "retell": "A car turns left at a steady speed and a box on the back seat slides to the right. I am asked why.",
+  "guessed": [
+   "That the seat is too smooth to hold the box"
+  ],
+  "could_be": [
+   "The box keeps going straight while the car turns under it",
+   "A force throws it outward (the common mistake)"
+  ],
+  "fits": {
+   "The turning car pushes it toward the door": "no, because the car's push would be to the left",
+   "It goes on straight while the car turns": "could be, and fits",
+   "Its weight pulls it to the outside of the bend": "no, because weight pulls down",
+   "An outward force flings it away from the bend": "no, because no such force acts; the common mistake, fair to test"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "0abef0952d": {
+  "retell": "A magician yanks a smooth cloth from under dishes and they stay on the table. I am asked why the sharp yank leaves them there.",
+  "guessed": [
+   "That things at rest stay at rest unless a force acts long enough"
+  ],
+  "could_be": [
+   "Inertia: the rub of the cloth acts for too short a time to move them",
+   "The dishes are heavy"
+  ],
+  "fits": {
+   "The yank flicks the dishes up off the cloth": "no, because he pulls sideways and they are left standing",
+   "Friction has too little time to move them": "could be, and fits",
+   "A fast-moving cloth has no friction at all": "no, because friction is still there",
+   "Inertia grips the dishes down onto the table": "no, because inertia is not a grip"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

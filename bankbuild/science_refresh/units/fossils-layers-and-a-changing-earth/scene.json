@@ -69,5 +69,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "a51b4b684c": {
+  "retell": "A geologist wants to use the rule 'bottom layer is oldest' on a cliff and must check something about the cliff first.",
+  "guessed": [
+   "that the rule fails when layers have been tipped over or pushed about"
+  ],
+  "could_be": [
+   "the layers have not been turned over",
+   "no fault has shoved old rock over young",
+   "the rock is sedimentary and was laid down flat",
+   "no magma squeezed in later"
+  ],
+  "fits": {
+   "That no layer has been worn away by erosion": "no, because worn-away layers do not change the order of those left",
+   "That each layer took the same time to form": "no, because the order does not depend on how long each took",
+   "That every layer formed under the sea": "no, because layers on land stack up in the same way",
+   "That the layers have not been flipped over": "could be: flipped layers put the oldest on top"
+  },
+  "left_asking": "none; I can picture folded layers lying upside down",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "5d9485919c": {
+  "retell": "Layers that settled out of water stand nearly upright in a cliff; how did that happen?",
+  "guessed": [
+   "nothing; settled mud lies flat"
+  ],
+  "could_be": [
+   "they were laid flat and later squeezed and tilted by moving plates"
+  ],
+  "fits": {
+   "They settled flat and were tilted later": "could be: mud settles flat and the plates then tilt it",
+   "Ice in their cracks pushed them upright": "no, because ice cracks rock and does not turn a whole cliff",
+   "Waves wore the flat layers into a slant": "no, because wearing away changes the surface and not the layers inside",
+   "They settled on a steep slope and hardened": "no, because mud slides off a slope as steep as a wall"
+  },
+  "left_asking": "what tilted them, but moving plates are taught",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
  }
 }

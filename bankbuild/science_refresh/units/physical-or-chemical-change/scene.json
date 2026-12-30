@@ -74,5 +74,83 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "ce0cbbea7b": {
+  "retell": "A tungsten wire glows white-hot in a bulb; is that a chemical change?",
+  "guessed": [
+   "that there is no oxygen in the bulb to burn it"
+  ],
+  "could_be": [
+   "no, it is still tungsten, only hot"
+  ],
+  "fits": {
+   "No, electricity cannot cause a chemical change": "no, because a battery or plating shows that it can",
+   "Yes, it gives off light and heat": "no, because glowing hot is not proof of a new substance",
+   "No, the wire stays tungsten all along": "could be: no new substance is made",
+   "Yes, the tungsten burns in the air inside the bulb": "no, because the bulb has no air in it and the wire would burn away"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "b385992335": {
+  "retell": "A silver cup in a case slowly gets a black film; what is the film?",
+  "guessed": [
+   "that the silver joins with sulfur gases in the air"
+  ],
+  "could_be": [
+   "a new substance, silver sulfide",
+   "dirt or dust",
+   "silver oxide"
+  ],
+  "fits": {
+   "Fine dust from the air, settled on the silver": "no, because tarnish does not wipe off like dust; the stem says film, not powder",
+   "Silver joined with oxygen from the air": "could be, unless I happen to know that it is sulfur; rust is oxygen, so this is what I would pick",
+   "Silver darkened by age, still pure silver": "no, because a metal does not turn black merely by age",
+   "Silver joined with sulfur from the air": "could be: but nothing in the stem hints at sulfur in the air"
+  },
+  "left_asking": "Where does sulfur in the air of a museum come from, and why is it sulfur and not oxygen?",
+  "verdict": "gap",
+  "needs": "Give the clue that picks sulfur over oxygen, for iron rusts by joining oxygen and nothing here says that silver is different. For example: 'Silver spoons used for eggs, which are rich in sulfur, turn black within hours, while silver kept in pure oxygen stays bright.' Then ask what the film on the cup is.",
+  "batch": "s3_b08"
+ },
+ "91a62700c4": {
+  "retell": "Faraday blew out a candle, held a flame in the vapor from the wick, and fire ran down and relit it; what was the vapor?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "wax turned to gas"
+  ],
+  "fits": {
+   "Wax turned into a gas": "could be: wax vapor burns",
+   "Steam made by the burning wax": "no, because steam does not burn",
+   "Air heated by the flame": "no, because air alone would not carry a flame down",
+   "Carbon dioxide from the flame": "no, because carbon dioxide puts fire out"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "4fca8a7860": {
+  "retell": "A match burns to a black stick and cannot be made wood again; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "burning turned the wood into new substances"
+  ],
+  "fits": {
+   "The wood's shape has changed too far to undo": "no, because a change of shape alone could be mended",
+   "The wood has become new substances": "could be: burning is a chemical change",
+   "The wood's particles have shrunk in the heat": "no, because heat does not shrink particles",
+   "The wood is coated in soot that will not wash off": "no, because the black goes all the way through"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

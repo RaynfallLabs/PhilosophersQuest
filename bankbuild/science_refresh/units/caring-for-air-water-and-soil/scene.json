@@ -41,5 +41,87 @@
   "verdict": "thin",
   "needs": "Say that living things too small to see do the cleaning in these tanks. The stem never says how the water gets clean, so a reader who thinks of bacteria only as germs will take the air as a way to kill them.",
   "batch": "s3_b02"
+ },
+ "830ebfbee4": {
+  "retell": "A farmer leaves straw on her field and loses less soil in a storm than the bare field next door; what does the straw do?",
+  "guessed": [
+   "that the two fields are otherwise alike"
+  ],
+  "could_be": [
+   "it shields the soil from the drops and slows the running water"
+  ],
+  "fits": {
+   "It pins the soil down under its weight": "no, because straw weighs very little",
+   "It packs the soil into a hard crust": "no, because a crust would make the water run off faster",
+   "It keeps the rain from soaking into the soil": "no, because it lets more rain soak in",
+   "It takes the blow of the falling raindrops": "could be: the drops hit straw and not soil"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "bc4ca1fe25": {
+  "retell": "Forest-fire smoke drifts over a town; which part of it is the biggest threat to health?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the finest soot bits, that go deep into the lungs",
+   "carbon monoxide"
+  ],
+  "fits": {
+   "The largest flakes of soot and ash": "no, because big flakes catch in the nose or fall",
+   "The finest specks of soot and ash": "could be: the finest go deep in the lungs",
+   "The carbon dioxide gas": "no, because we breathe that out ourselves",
+   "The carbon monoxide gas": "could be, unless I am told that it has thinned out by the time it reaches the town; I know it as a deadly poison"
+  },
+  "left_asking": "Why the finest specks, and not the carbon monoxide that kills people in closed rooms?",
+  "verdict": "thin",
+  "needs": "Say that the gases thin out in the open air on the way to the town, for carbon monoxide is known to be a deadly poison and fits as well. The better question gives the finest specks as the threat and asks why they do more harm than the big flakes (they get past the nose and go deep into the lungs).",
+  "batch": "s3_b09"
+ },
+ "dcf1cf2a3e": {
+  "retell": "Farmers plant rows of trees at the edges of flat fields, and in dry years those fields keep their soil while open ones lose it. I am asked what the trees do.",
+  "guessed": [
+   "That it is wind that takes dry soil on flat land"
+  ],
+  "could_be": [
+   "Slow the wind across the field",
+   "Hold the soil with their roots"
+  ],
+  "fits": {
+   "They slow the wind across the fields": "could be, and fits: flat, open, dry land loses soil to wind",
+   "Their fallen leaves cover the bare soil": "no, because the trees stand only along the edges",
+   "They draw more rain to the dry fields": "no, because a row of trees does not bring rain",
+   "Their roots hold the soil across the fields": "no, because their roots do not reach across a field"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "9bd03be603": {
+  "retell": "Tanker wrecks spill much oil at once, but a 2022 study of the seas around North America found more comes in another way, bit by bit. I am asked for the biggest source.",
+  "guessed": [
+   "Whether natural leaks from the seabed count as a source",
+   "That the oil is dripped by cars and washed off streets"
+  ],
+  "could_be": [
+   "Oil washed off roads and cities by rain and rivers",
+   "Natural seeps in the seabed",
+   "Leaks from drilling rigs and pipelines",
+   "Ships washing out their tanks"
+  ],
+  "fits": {
+   "Oil seeping up through cracks in the seabed": "could be, unless the stem gives a clue that the oil starts on land or comes from people",
+   "Rain washing oil off roads and parking lots": "could be, a little at a time, like the rest",
+   "Small, steady leaks from offshore oil rigs": "could be, unless the stem says that the oil starts on land",
+   "Ships pumping oily waste water overboard": "could be, unless the stem says that the oil starts on land"
+  },
+  "left_asking": "How can cars far from the sea put more oil in it than a wreck?",
+  "verdict": "gap",
+  "needs": "A clue that settles it: all four choices are real sources that come 'a little at a time'. Say that the oil starts out on land, dripped by millions of cars and trucks, and ask how it reaches the sea; or say that it came from people and not from the seabed, and from the land and not from rigs or ships.",
+  "batch": "s3_b10"
  }
 }

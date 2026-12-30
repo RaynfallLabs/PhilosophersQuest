@@ -53,5 +53,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "c6efd9acb5": {
+  "retell": "Three reports name cats by common and Latin names; which two are the same species?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the Chile one and the Florida one"
+  ],
+  "fits": {
+   "All three of the reports": "no, because one has another Latin name",
+   "The Chile and Florida reports": "could be: both are Puma concolor",
+   "The South America and Florida reports": "no, because they share only the word panther",
+   "The Chile and South America reports": "no, because Puma concolor and Panthera onca differ"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "4641c08f0e": {
+  "retell": "Linnaeus put people in one order with apes and monkeys in 1758; on what did he base it?",
+  "guessed": [
+   "nothing; it was a century before Darwin"
+  ],
+  "could_be": [
+   "likeness of their bodies",
+   "shared descent, if I forget the date"
+  ],
+  "fits": {
+   "Descent from a shared ancestor": "no, because that idea came a century later",
+   "Features their bodies share": "could be: he sorted by likeness",
+   "The sounds and calls they make": "no, because people talk and apes do not",
+   "Habits and diets they share": "no, because people and monkeys live differently"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "b1ea9d5ec2": {
+  "retell": "Methane-making microbes look like bacteria. Woese and Fox compared their ribosomal RNA with that of other living things. I am asked what it showed in 1977.",
+  "guessed": [
+   "That everyone had taken them for bacteria, which the stem only hints with 'rods and balls'"
+  ],
+  "could_be": [
+   "They are not bacteria but a third great group, the archaea",
+   "They are the oldest bacteria"
+  ],
+  "fits": {
+   "They are an unusual kind of bacteria": "could be, unless the stem says how far apart the two kinds of RNA were",
+   "They are the ancestors of all bacteria": "could be, unless the stem says how far apart the two kinds of RNA were",
+   "They are a separate branch of life": "could be, and fits if I know the archaea, which the stem does not name",
+   "They are a kind of one-celled fungus": "no, because fungi have a nucleus and are far bigger"
+  },
+  "left_asking": "How different were they?",
+  "verdict": "thin",
+  "needs": "What people had thought and what the numbers said: 'Biologists had always filed them with the bacteria. Their RNA turned out as unlike that of bacteria as that of bacteria is unlike ours.' Without it 'an unusual kind of bacteria' is not ruled out.",
+  "batch": "s3_b11"
  }
 }

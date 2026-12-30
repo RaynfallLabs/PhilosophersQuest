@@ -111,5 +111,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "39d98c79c1": {
+  "retell": "Gilbert carried a tilting needle over a ball-shaped magnet from its middle to its pole; how did it lie along the way?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "flat at the middle, tilting more and more, upright at the pole"
+  ],
+  "fits": {
+   "Pointing straight down into the ball all the way along": "no, because at the middle both poles pull alike",
+   "Level at the middle, dipping more steeply near the pole": "could be: like a dip needle from equator to pole",
+   "Dipping steeply at the middle, lying level at the pole": "no, because that is backward",
+   "Lying level all the way, pointing along the surface": "no, because over a pole it is drawn straight in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "76305809c8": {
+  "retell": "Oersted held a wire over a compass needle; when current flowed the needle swung. I am asked what it showed.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "An electric current makes a magnetic field around it"
+  ],
+  "fits": {
+   "The battery's metal plates were magnets themselves": "no, because the needle moved only when current flowed",
+   "The current in the wire made a magnetic field": "could be, and fits",
+   "Some current leaked from the wire into the needle": "no, because the wire did not touch the needle",
+   "The needle's own field made a current in the wire": "no, because the battery made the current"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

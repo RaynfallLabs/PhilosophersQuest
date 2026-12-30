@@ -70,5 +70,67 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "2db2770168": {
+  "retell": "A student shakes a rope just as far but twice as often, and the waves go at the same speed; what happens to the crests?",
+  "guessed": [
+   "that the question is about their spacing and not their height"
+  ],
+  "could_be": [
+   "they come half as far apart",
+   "they stay just as high"
+  ],
+  "fits": {
+   "They lie a quarter as far apart": "no, because twice as often is a half and not a quarter",
+   "They lie just as far apart": "no, because same speed and more waves must crowd them",
+   "They lie half as far apart": "could be: speed is frequency times wavelength",
+   "They lie twice as far apart": "no, because that would need half as often"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "6b506a1276": {
+  "retell": "A girl hears a tap first through a steel railing and then through the air; why is sound so fast in steel?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "steel is stiff: its atoms are tightly bound and spring back at once",
+   "its particles are packed closely",
+   "steel is dense, a common mistake"
+  ],
+  "fits": {
+   "Its particles dart about faster than air's": "no, because the particles of a solid only shake in place",
+   "Its particles are tightly bound to one another": "could be: tight bonds hand the push on quickly",
+   "Its particles travel along with the sound": "no, because particles stay put as sound passes",
+   "Its particles hold squeezed air that carries the sound": "no, because solid steel holds no air"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "6915595fb5": {
+  "retell": "Gassendi timed cannon to see whether high sounds outrun low ones, and the Paris Academy looked at loud and faint bangs; what did both find?",
+  "guessed": [
+   "that Gassendi used guns of different pitch",
+   "that the Academy asked whether loud bangs go faster"
+  ],
+  "could_be": [
+   "all sounds travel at the same speed, high or low, loud or faint",
+   "loud ones are faster"
+  ],
+  "fits": {
+   "Pitch changes the speed, but loudness does not": "no, because music from afar keeps in time",
+   "Loudness changes the speed, but pitch does not": "could be, unless I know that faint sounds keep pace; the stem hints at nothing",
+   "Neither pitch nor loudness changes the speed": "could be: speed depends on the air",
+   "Higher and louder sounds both travel faster": "no, because a band would sound jumbled from far off"
+  },
+  "left_asking": "How did Gassendi get a high sound and a low one out of guns?",
+  "verdict": "thin",
+  "needs": "Say what was set side by side: Gassendi timed the sharp crack of a small gun and the deep boom of a big one over the same distance. And say what the Academy asked, whether a loud bang outruns a faint one, and not only that it 'reported on' them.",
+  "batch": "s3_b08"
  }
 }

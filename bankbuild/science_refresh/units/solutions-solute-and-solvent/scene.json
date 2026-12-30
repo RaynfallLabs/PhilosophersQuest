@@ -108,5 +108,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "adef2d55ac": {
+  "retell": "A cut-off rock pool of seawater loses much of its water by evaporation; what happens to the salt's concentration?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it rises, for the salt stays behind"
+  ],
+  "fits": {
+   "It rises, as the same salt is in less water": "could be: the salt stays and the water goes",
+   "It stays the same, as no salt has been added": "no, because the water has changed",
+   "It falls, as less salt water is left in the pool": "no, because only water leaves",
+   "It falls, as the salt goes off with the water": "no, because salt does not evaporate"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

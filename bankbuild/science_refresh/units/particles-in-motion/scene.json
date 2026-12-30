@@ -85,5 +85,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "4be9de5483": {
+  "retell": "Warm damp air meets a cool mirror and leaves drops; what happened to the water particles at the glass?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "they lost energy, slowed and drew close together"
+  ],
+  "fits": {
+   "They slowed down and came close together": "could be: cooling takes their energy",
+   "They sped up and spread farther apart": "no, because that is evaporating",
+   "They shrank smaller and packed into drops": "no, because particles do not change size",
+   "They stopped moving and stuck to the glass": "no, because particles in a liquid still move"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "58fa26f8b9": {
+  "retell": "Water is heated until it boils away. I am asked how its particles are able to leave the liquid.",
+  "guessed": [
+   "That heat makes particles move faster and break free of their neighbors"
+  ],
+  "could_be": [
+   "They move fast enough to break away from one another",
+   "They get lighter"
+  ],
+  "fits": {
+   "They slow down and drift apart into the air": "no, because heating speeds them up",
+   "They split apart into hydrogen and oxygen": "no, because boiling leaves them water",
+   "They swell up until they burst out of the water": "no, because particles do not swell",
+   "They gain enough energy to pull away from one another": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

@@ -37,5 +37,64 @@
   "verdict": "gap",
   "needs": "Say something that shuts out melting, such as that tiny ice crystals get into these fish and stay there unmelted, yet never grow big enough to do harm. How this protein works is not taught in class, and as told it might as well melt the crystals, as salt melts ice on a road.",
   "batch": "s3_b03"
+ },
+ "2c516efaf4": {
+  "retell": "Black mice live on dark lava. On one flow the black comes from changes in one gene; on another far away that gene is unchanged. I am asked what this shows.",
+  "guessed": [
+   "That the second group's black must come from another gene"
+  ],
+  "could_be": [
+   "Black coats arose separately, by different genes",
+   "The black mice did not all come from one black ancestor"
+  ],
+  "fits": {
+   "Black coats on the second flow are not inherited": "no, because fur color is inherited, and another gene may be at work; a stubborn reader may pause here",
+   "Black coats come from the dark rock, not from genes": "no, because the first flow's mice have a gene change",
+   "Black coats arose separately on the two flows": "could be, and fits: different genes, different beginnings",
+   "Black coats spread from one flow to the other": "no, because then both would share the gene change"
+  },
+  "left_asking": "none; fur color is known to be inherited, so another gene must be at work",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "488005692e": {
+  "retell": "A rattlesnake has blotchy scales, venom and a habit of lying in ambush. I am asked to sort the three as structural, behavioral or physiological, in order.",
+  "guessed": [
+   "That venom counts as physiological because the body makes it and it works on the prey's body"
+  ],
+  "could_be": [
+   "Structural, physiological, behavioral"
+  ],
+  "fits": {
+   "Structural, behavioral, behavioral": "no, because venom is not a thing the snake does",
+   "Structural, structural, behavioral": "no, because venom works by its chemistry; the taught example of a physiological one",
+   "Structural, physiological, behavioral": "could be, and fits",
+   "Physiological, structural, behavioral": "no, because scale colors are part of the build"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "ea5d57ac1c": {
+  "retell": "Desert rodents lose little water because their kidneys make strong urine. I am asked which of three kinds of adaptation this is and why.",
+  "guessed": [
+   "That physiological means a process inside the body"
+  ],
+  "could_be": [
+   "Physiological, because it is a way the body works",
+   "Structural, if it is the kidney's build that is meant"
+  ],
+  "fits": {
+   "Structural, since the animal is born with it": "no, because being inborn does not make it structural",
+   "Physiological, since it is the way an organ works": "could be, and fits",
+   "Structural, since the kidneys are parts of the body": "no, because the stem tells what the kidneys do, not their shape",
+   "Behavioral, since it lets the animal drink less": "no, because making urine is not a thing the animal chooses to do"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

@@ -49,5 +49,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "10290108b6": {
+  "retell": "A woman's thyroid makes far too much hormone; which sign should the doctor see?",
+  "guessed": [
+   "what the thyroid's hormone does: it sets how fast the body uses energy, which the stem does not say"
+  ],
+  "could_be": [
+   "losing weight, a racing heart, feeling hot",
+   "a swollen neck",
+   "weight gain and tiredness, if I have it backward"
+  ],
+  "fits": {
+   "She feels cold even in a warm room": "no, because that is the sign of too little hormone",
+   "She loses weight though she eats more": "could be: too much hormone burns the food fast",
+   "Her heart beats more slowly than before": "no, because too much hormone speeds the heart",
+   "She gains weight though she eats less": "no, because that is the sign of too little hormone"
+  },
+  "left_asking": "what the hormone does, though that is the very thing the question tests",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "c6e581dd07": {
+  "retell": "Light enters by the pupil, and the optic nerve carries signals to the brain. I am asked where in the eye the light becomes signals.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "The retina"
+  ],
+  "fits": {
+   "The lens, just behind the pupil": "no, because it bends light",
+   "The retina, at the back of the eye": "could be, and fits",
+   "The iris, around the pupil": "no, because it opens and shuts the pupil",
+   "The cornea, at the very front of the eye": "no, because it lets light in and bends it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "652941649e": {
+  "retell": "A boy steps on a shell and his foot jerks up, a reflex. I am asked where the signal turns back as an order.",
+  "guessed": [
+   "Nothing that is not taught"
+  ],
+  "could_be": [
+   "The spinal cord"
+  ],
+  "fits": {
+   "In his spinal cord": "could be, and fits",
+   "In his leg muscles": "no, because muscles only obey",
+   "In his brain": "no, because a reflex does not wait for the brain; the idea tested",
+   "In the nerve down his leg": "no, because the nerve only carries"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

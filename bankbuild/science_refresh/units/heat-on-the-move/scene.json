@@ -69,5 +69,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "3899153636": {
+  "retell": "An ankle rests on top of an ice pack; does heat flow down into the pack?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "yes, heat goes from warm to cold in any direction"
+  ],
+  "fits": {
+   "No, the pack's cold sinks away from the ankle": "no, because cold is not a thing that sinks",
+   "Only a little, as heat flows mostly upward": "no, because conduction does not mind up or down",
+   "No, heat only rises, so it cannot flow down": "no, because it is hot air that rises and not heat",
+   "Yes, heat flows into the cold pack below it": "could be: hot to cold in any direction"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "d75b6339f8": {
+  "retell": "A mat of loose glass threads slows heat much better than a solid slab of glass as thick; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the tangle holds still air in small pockets, and air conducts poorly"
+  ],
+  "fits": {
+   "They trap air in pockets too small for it to flow": "could be: still air is a poor conductor",
+   "Glass spun into thin threads cannot carry heat": "no, because glass conducts whatever its shape",
+   "Their glass threads soak up heat and store it": "no, because storing heat would not keep it in the house",
+   "Their glass threads are hollow, with a vacuum inside": "no, because nothing says so and thin threads are solid"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "cb1e636227": {
+  "retell": "A hot brass weight goes into cool water, whose temperature climbs and then stops; what is true when it stops?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the brass and the water are at the same temperature"
+  ],
+  "fits": {
+   "The weight has no heat left in it at all": "no, because it is still warm",
+   "The weight and the water share one temperature": "could be: heat stops flowing when both are the same",
+   "The water is as hot as the boiling water was": "no, because the cup is mostly cool water",
+   "The weight is as cool as the water was at first": "no, because the water has warmed since"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
  }
 }

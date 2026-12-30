@@ -74,5 +74,82 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "e3282ae6b9": {
+  "retell": "The same acid rain falls on a lake in limestone and one in granite; which stays nearer neutral?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the limestone lake, since the carbonate uses up the acid"
+  ],
+  "fits": {
+   "The granite lake, whose hard rock resists acid": "no, because resisting acid does not use it up",
+   "The granite lake, whose rock neutralizes acid": "no, because quartz and feldspar hardly react",
+   "The limestone lake, whose rock neutralizes acid": "could be: carbonate reacts with acid",
+   "Both alike, since the very same rain falls on each": "no, because the rock under each differs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "c82ab10fa0": {
+  "retell": "One bottle holds strong acid and the other strong base; which can burn skin?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "both"
+  ],
+  "fits": {
+   "Only the battery acid, as only acids burn": "no, because lye burns too",
+   "Only the lye, as bases are the stronger kind": "no, because acid burns too",
+   "Neither, as only a hot liquid can burn": "no, because this kind of burn is chemical",
+   "Both, as strong bases burn as acids do": "could be: both ends of the pH scale eat skin"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "16c997f415": {
+  "retell": "Red litmus paper turns blue in soapy water and in ammonia. I am asked what that shows.",
+  "guessed": [
+   "That blue litmus means a base, which is taught"
+  ],
+  "could_be": [
+   "Both liquids are bases",
+   "The two are the same substance"
+  ],
+  "fits": {
+   "Both are bases, and of equal strength": "no, because litmus shows only which side, not how strong",
+   "Both are bases, but not which is stronger": "could be, and fits",
+   "Both are acids, but not which is stronger": "no, because acids leave red litmus red",
+   "Both are neutral, neither acid nor base": "no, because neutral liquids leave it red"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "96775885b6": {
+  "retell": "Acid rain takes a lake from pH 7 to pH 5. I am asked how much more acidic it is.",
+  "guessed": [
+   "That each step of pH is ten times"
+  ],
+  "could_be": [
+   "100 times"
+  ],
+  "fits": {
+   "10 times as acidic": "no, because that is one step of pH",
+   "100 times as acidic": "could be, and fits: two steps of ten",
+   "Twice as acidic": "no, because pH does not go by ones",
+   "1,000 times as acidic": "no, because that is three steps"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

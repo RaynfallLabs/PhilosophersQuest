@@ -34,5 +34,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "741c299d30": {
+  "retell": "The same girl floats in fresh water and then in the sea; where is she higher, and why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "in the sea, for salt water is denser"
+  ],
+  "fits": {
+   "In the sea, as its waves lift her up": "no, because waves lift and drop her and do not float her higher",
+   "In the lake, as fresh water is denser": "no, because fresh water is less dense",
+   "In the sea, as salt water is denser": "could be: denser water holds up more for less sunk",
+   "In the lake, as its water is calmer": "no, because calm does not change how high she floats"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "97075ffcb8": {
+  "retell": "A chip is broken off a quartz crystal and its density measured. I am asked how it compares with the whole crystal's.",
+  "guessed": [
+   "That the crystal is the same stuff all through"
+  ],
+  "could_be": [
+   "The same"
+  ],
+  "fits": {
+   "Less, since a big crystal is packed tighter": "no, because it is the same crystal through and through",
+   "More, since it takes up far less space": "no, because its mass is less as well",
+   "The same, since it is the same quartz": "could be, and fits",
+   "Less, since it has far less mass": "no, because its volume is less as well"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

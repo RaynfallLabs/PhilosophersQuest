@@ -89,5 +89,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "33f4792a12": {
+  "retell": "Hot water on a stuck metal lid loosens it; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the metal swells more than the glass when warmed"
+  ],
+  "fits": {
+   "The metal lid expands more than the glass": "could be: metal swells more",
+   "The hot water makes the metal lid softer": "no, because hot tap water does not soften metal",
+   "The glass expands more than the metal lid": "no, because then the lid would grip tighter",
+   "The heat makes the jar's glass rim shrink": "no, because heat does not shrink glass"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "9e55d7d51a": {
+  "retell": "Ice is heated and stirred and the thermometer stays at 0 until all has melted. I am asked where the flame's energy goes meanwhile.",
+  "guessed": [
+   "Nothing that the grade does not teach"
+  ],
+  "could_be": [
+   "Into loosening the water molecules from the ice, that is, into melting it",
+   "Out into the room"
+  ],
+  "fits": {
+   "Into speeding particles up, not freeing them": "no, because then the thermometer would climb",
+   "Into the beaker's glass, not into the ice": "no, because the ice is melting, so energy reaches it",
+   "Into swelling the particles, not moving them": "no, because particles do not swell; taught",
+   "Into freeing particles, not speeding them up": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "b9a3d0f4f8": {
+  "retell": "Galileo's glass bulb stood upside down with its neck in water and air trapped above. The room grew warmer. I am asked what the water in the neck did.",
+  "guessed": [
+   "That warm air swells and pushes the water down"
+  ],
+  "could_be": [
+   "It went down",
+   "It rose, as in a modern thermometer (the common mistake)"
+  ],
+  "fits": {
+   "It rose higher, drawn up by the warming air": "no, because warm air swells and pushes",
+   "It stayed put, as the glass kept the heat out": "no, because thin glass lets heat through",
+   "It sank lower, pushed down by the expanding air": "could be, and fits",
+   "It rose higher, as the warmed water expanded": "no, because air swells far more than water; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

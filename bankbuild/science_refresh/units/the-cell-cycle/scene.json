@@ -72,5 +72,44 @@
   "verdict": "thin",
   "needs": "The stem never says how the drugs work, so 'their cells take in the most blood' and 'soak up the drug' stand too. Say that such drugs kill a cell by wrecking its DNA or the threads that pull its chromosomes apart as it copies itself.",
   "batch": "s3_b05"
+ },
+ "f190e8318c": {
+  "retell": "Animal cells pinch in two; a plant cell has a stiff wall round it; how does an onion root cell split?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it builds a new wall across its middle"
+  ],
+  "fits": {
+   "It pinches in, drawing its wall in with it": "no, because a stiff wall cannot be drawn in",
+   "It grows a new wall inward from its old one": "no, unless the wall grows from its edges; I have to know that a plate forms in the middle",
+   "It builds a new wall from the center outward": "could be: the cell plate starts at the center",
+   "It buds off a small new cell through its wall": "no, because that is how yeast does it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "2bffc9b2ad": {
+  "retell": "In mitosis the doubled chromosomes line up and the cell waits until each is held from both ends before it goes on. I am asked what the wait guards against.",
+  "guessed": [
+   "That the halves are pulled apart next, one to each new cell"
+  ],
+  "could_be": [
+   "New cells with too many or too few chromosomes",
+   "A broken chromosome"
+  ],
+  "fits": {
+   "A new cell getting both copies of a chromosome": "could be, and fits: a half held from one end only would go the wrong way",
+   "A break in the DNA being passed on": "no, because the wait is about being held, not about broken DNA",
+   "Two chromosomes trading pieces of their DNA": "no, because that belongs to meiosis; taught",
+   "A new cell being too small when it splits off": "no, because the wait has nothing to do with size"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

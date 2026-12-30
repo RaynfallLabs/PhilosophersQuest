@@ -53,5 +53,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "acff340d51": {
+  "retell": "Chemists compare what goes in and what comes out of any reaction. I am asked which thing is always the same before and after.",
+  "guessed": [
+   "Nothing; the choices will name the things"
+  ],
+  "could_be": [
+   "The total mass",
+   "The number of atoms of each kind"
+  ],
+  "fits": {
+   "The number of atoms of each element": "could be, and fits",
+   "The number of molecules": "no, because molecules may join or split",
+   "The way the atoms are joined together": "no, because that is just what changes",
+   "The space the substances take up": "no, because a firework makes much gas"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "ca7d8177c4": {
+  "retell": "Marble chips fizz in acid in an open flask on a balance, and the reading falls while they fizz. I am asked why.",
+  "guessed": [
+   "Nothing; the open flask and the fizz tell it"
+  ],
+  "could_be": [
+   "Carbon dioxide gas leaves the flask"
+  ],
+  "fits": {
+   "Some of the mass is turned into energy": "no, because that does not happen in a reaction of this kind",
+   "The gas from the fizzing has no weight at all": "no, because a gas has mass",
+   "Some of the marble's atoms are used up": "no, because atoms are never used up",
+   "A gas from the fizzing escapes into the air": "could be, and fits: the flask is open"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

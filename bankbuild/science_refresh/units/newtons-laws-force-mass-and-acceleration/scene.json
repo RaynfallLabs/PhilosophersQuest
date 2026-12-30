@@ -68,5 +68,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "7fcc917549": {
+  "retell": "A cart of fixed mass is pulled at 1, 2, 3 and 4 newtons with almost no friction; the graph of acceleration against pull has what shape?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a straight line rising from zero"
+  ],
+  "fits": {
+   "A line that rises, then levels off": "no, because nothing holds it back at a larger pull",
+   "A straight line rising from zero": "could be: twice the pull gives twice the acceleration",
+   "A curve that grows ever steeper": "no, because equal steps of force give equal steps of acceleration",
+   "A flat line lying along zero": "no, because a pulled cart does accelerate"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
  }
 }

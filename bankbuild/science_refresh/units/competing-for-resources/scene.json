@@ -32,5 +32,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b04"
+ },
+ "ddd0d033b9": {
+  "retell": "Living things need resources; when do two of them compete for one?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "when both need the same one and there is not enough for both"
+  ],
+  "fits": {
+   "Whenever they live side by side in one place": "no, because neighbors may need different things",
+   "Whenever they both need the same one": "no, because there may be plenty for both",
+   "Only when they are of the same kind": "no, because a hyena and a lion compete too",
+   "When there is not enough of it for both": "could be: short supply makes the contest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "9426544daf": {
+  "retell": "Carrot seedlings are left crowded. I am asked what most will be like at harvest beside well spaced ones.",
+  "guessed": [
+   "That they compete for water, light, room and food in the soil"
+  ],
+  "could_be": [
+   "Smaller and thinner",
+   "Twisted together"
+  ],
+  "fits": {
+   "Larger, from sheltering one another from the wind": "no, because crowding costs far more than shelter gains",
+   "Larger, from crowded roots loosening the soil": "no, because crowded roots take from one another",
+   "Smaller, from sharing light, water and nutrients": "could be, and fits",
+   "The same, since each makes its own food": "no, because making food needs light and water, which they share"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "0ed417e97f": {
+  "retell": "Two kinds of paramecium eat the same bacteria, do well apart, and are put in one tube with limited food. I am asked what happens.",
+  "guessed": [
+   "The classroom example of competition"
+  ],
+  "could_be": [
+   "One kind crowds out the other, which dies off",
+   "Both live on in smaller numbers"
+  ],
+  "fits": {
+   "One kind dies out, and the other thrives": "could be, and fits if I know the experiment; the stem gives no reason that one should win",
+   "Both kinds die out, as neither gets enough": "could be to a stubborn reader, for the food is limited",
+   "Both kinds live on, sharing the food evenly": "could be, unless the stem says that one kind gets the food faster",
+   "Both kinds do well, just as they did alone": "no, because the food is limited"
+  },
+  "left_asking": "Why should one kind die out, when the two could share?",
+  "verdict": "gap",
+  "needs": "The edge that one kind has: 'One kind gathers the bacteria a little faster than the other and grows on less food.' With no such line the two are told as equals, and living on side by side, each in smaller numbers, fits the stem as well.",
+  "batch": "s3_b11"
  }
 }

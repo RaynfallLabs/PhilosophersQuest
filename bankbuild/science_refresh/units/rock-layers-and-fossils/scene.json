@@ -67,5 +67,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "593e91cb41": {
+  "retell": "A slab of shale holds only the print of a leaf; is the print a fossil?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "yes, a trace or mark of past life counts"
+  ],
+  "fits": {
+   "No, because a fossil must be a bone, a tooth or a shell": "no, because footprints count too",
+   "No, because a fossil must be a piece of the living thing": "no, because prints and molds count",
+   "Yes, because any shape found inside a rock is a fossil": "no, because a crystal's shape in a rock is no fossil",
+   "Yes, because it is a print left by a living thing": "could be: a mark left by life"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "ae9b7b04e3": {
+  "retell": "An insect is sealed in amber millions of years old; what was the amber when it was caught?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "sticky resin from a tree"
+  ],
+  "fits": {
+   "Thick tar seeping from the ground": "no, because tar is black and does not make amber",
+   "Soft mud at the edge of a pond": "no, because mud makes shale",
+   "Sticky honey dripping from a hive": "no, because honey does not turn to stone",
+   "Sticky resin oozing from a tree": "could be: amber is old tree resin"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "ebdd549f23": {
+  "retell": "Oil formed over millions of years from buried ancient life. I am asked from what most of it formed.",
+  "guessed": [
+   "The fact itself, which is taught"
+  ],
+  "could_be": [
+   "Tiny sea creatures and algae",
+   "Dinosaurs",
+   "Swamp plants"
+  ],
+  "fits": {
+   "Whales that swam in the open ocean": "no, because there were too few, and too late",
+   "Dinosaurs that roamed across the land": "no, because that is a common mistake; taught",
+   "Trees that grew in swampy forests": "no, because that is coal; taught",
+   "Tiny living things adrift in the sea": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

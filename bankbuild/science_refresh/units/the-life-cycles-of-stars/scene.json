@@ -78,5 +78,64 @@
   "verdict": "gap",
   "needs": "Say what the limit is: a white dwarf, a burned-out star about the size of Earth, can hold itself up only if it weighs less than about 1.4 Suns. White dwarfs were already known, so say that too, or 'as small as Earth but as heavy as the Sun' fits as the absurd thing.",
   "batch": "s3_b06"
+ },
+ "e07eb03036": {
+  "retell": "Sirius B is hotter than the Sun yet gives under a tenth of the light; why so dim?",
+  "guessed": [
+   "that the light given off is its true output and not how it looks from here"
+  ],
+  "could_be": [
+   "it is very small, about as big as Earth, so has little surface to shine from"
+  ],
+  "fits": {
+   "It is a newborn star, not yet fully alight": "no, because a star so hot is well alight",
+   "Only small patches of its surface are hot": "no, because its surface as a whole is said to be hot",
+   "It is tiny, about the size of Earth": "could be: a small surface gives little light in all",
+   "Its strong gravity traps most of its light": "no, because only a black hole does that"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "bb3e032a2e": {
+  "retell": "Bell found radio pulses from one spot in the sky every 1.337 seconds and the team joked about little green men; what was sending them?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a spinning neutron star, a pulsar"
+  ],
+  "fits": {
+   "A young star flaring as it forms": "no, because a flare is not regular",
+   "Two stars circling close round each other": "no, because two ordinary stars could not circle in a second",
+   "A neutron star spinning very fast": "could be: a small spinning star sweeps a beam",
+   "A white dwarf swelling and shrinking": "no, unless a white dwarf can throb so fast; I know the name pulsar goes with neutron stars"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "9d4071711c": {
+  "retell": "A star of 16 Suns has far more fuel but lasts ten million years against the Sun's ten billion. I am asked why it burns out sooner.",
+  "guessed": [
+   "That a heavier star is hotter and denser at its center, so it burns faster"
+  ],
+  "could_be": [
+   "It uses up its fuel far faster",
+   "It loses its fuel into space",
+   "It can only use a small part of its fuel"
+  ],
+  "fits": {
+   "Its bigger surface burns its fuel far faster": "no, because stars burn fuel in the core, not at the surface",
+   "Its fuel is a kind that burns away faster": "no, because both burn hydrogen",
+   "Its hotter core burns its fuel far faster": "could be, and fits",
+   "Its gravity crushes it before its fuel runs out": "no, because the crush comes after the fuel is gone; taught"
+  },
+  "left_asking": "why its core is hotter, which its great mass answers",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

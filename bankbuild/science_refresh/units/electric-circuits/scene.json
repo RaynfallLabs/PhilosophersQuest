@@ -15,5 +15,83 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "c0b4bf0354": {
+  "retell": "Tap water has a little mineral dissolved in it; what does it do with electricity?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it conducts it"
+  ],
+  "fits": {
+   "It lets electricity pass through it": "could be: the dissolved minerals carry it",
+   "It blocks electricity, as rubber does": "no, because tap water is why we keep plugs away from the bath",
+   "It soaks up electricity and holds it": "no, because water does not store charge",
+   "It makes electricity of its own": "no, because water is not a battery"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "94f9c51f92": {
+  "retell": "Current runs on an unbroken path from the battery through the bulb and back; what is the path called?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a circuit"
+  ],
+  "fits": {
+   "A current": "no, because that is what flows along it",
+   "A conductor": "no, because that is what the wire is",
+   "A cable": "no, because that is only a wire",
+   "A circuit": "could be: an unbroken loop"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "a4f9975f20": {
+  "retell": "House wires have a core of one metal that conducts very well and bends easily; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "copper",
+   "aluminum"
+  ],
+  "fits": {
+   "Silver": "no, because silver costs far too much for house wires",
+   "Gold": "no, because gold costs far too much for house wires",
+   "Copper": "could be: copper is in every cord",
+   "Iron": "no, because iron conducts worse and is stiff"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "9fc5d31154": {
+  "retell": "A crow is safe on one wire, but a big bird touching two at once can be killed. I am asked why two are so dangerous.",
+  "guessed": [
+   "That the two lines differ in voltage, so current flows between them"
+  ],
+  "could_be": [
+   "Current can flow from one line through the bird to the other",
+   "Two lines carry twice the electricity"
+  ],
+  "fits": {
+   "Its body completes a loop between them": "could be, and fits",
+   "Its wings carry electricity, but its feet do not": "no, because feet carry it as well",
+   "Two lines hold twice as much electricity": "no, because one line would be deadly already if amount were the matter",
+   "Its body stores up electricity from both lines": "no, because a body does not store it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

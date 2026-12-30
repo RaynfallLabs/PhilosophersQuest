@@ -71,5 +71,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "71cb543305": {
+  "retell": "Earthquakes and volcanoes on a world map crowd into narrow belts; what do the belts trace?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the edges of Earth's plates"
+  ],
+  "fits": {
+   "The edges of the continents": "no, because many belts run down the middle of the sea",
+   "Rivers of magma under the crust": "no, because magma does not run in rivers under the crust",
+   "Wrinkles where a cooling Earth shrinks": "no, because that is an old idea now given up",
+   "The edges of Earth's plates": "could be: plates meet there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "cd094d8157": {
+  "retell": "GPS receivers on two plates show them moving apart. I am asked how far a typical plate moves in a year.",
+  "guessed": [
+   "The number, which is taught"
+  ],
+  "could_be": [
+   "A few centimeters"
+  ],
+  "fits": {
+   "Less than a millimeter": "no, because plates move faster than that; taught",
+   "A few centimeters": "could be, and fits; taught",
+   "A few meters": "no, because that is far too fast; taught",
+   "A few hundred meters": "no, because that is far too fast; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "7b5be09c4e": {
+  "retell": "New sea floor keeps forming at ridges where plates part. I am asked how Earth makes room for it.",
+  "guessed": [
+   "That Earth does not grow"
+  ],
+  "could_be": [
+   "Old sea floor sinks back into the mantle at trenches",
+   "Earth is swelling",
+   "Plates crumple into mountains"
+  ],
+  "fits": {
+   "Waves grind the old sea floor into sand": "no, because waves do not reach the deep sea floor",
+   "Earth slowly swells larger to make room": "no, because Earth keeps its size; taught",
+   "Old sea floor sinks back into the mantle": "could be, and fits",
+   "The crust everywhere is stretched thinner": "no, because plates move whole; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
  }
 }

@@ -34,5 +34,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "72abaf6135": {
+  "retell": "In the 1954 trial 57 per 100,000 dummy children and 16 per 100,000 vaccinated ones got paralytic polio; a school of 1,000 runs the test alone and sees no polio in either half; what does that show?",
+  "guessed": [
+   "nothing; I can work out that under one case was to be expected"
+  ],
+  "could_be": [
+   "nothing either way, for the school is too small",
+   "that the vaccine makes no difference, if I am careless"
+  ],
+  "fits": {
+   "Nothing either way, as so few cases were to be expected": "could be: 57 in 100,000 comes to less than one child in 500",
+   "That polio had not reached the school that season": "no, because no cases in so few children happens by luck anyway",
+   "That the vaccine failed, since the dummy half did as well": "no, because the dummy half would have had none or one in any case",
+   "That the school's children were already immune to polio": "no, because nothing tells us that they were immune"
+  },
+  "left_asking": "none; the rates in the stem let me count the cases to expect",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
  }
 }

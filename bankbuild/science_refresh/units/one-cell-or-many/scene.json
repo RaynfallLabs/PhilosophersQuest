@@ -91,5 +91,66 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b04"
+ },
+ "139fa0873d": {
+  "retell": "Yeast is a living single cell found in soil and on fruit; what sort of living thing is it?",
+  "guessed": [
+   "that 'what is it?' asks for the group"
+  ],
+  "could_be": [
+   "a fungus",
+   "a bacterium",
+   "a tiny plant"
+  ],
+  "fits": {
+   "A one-celled animal": "no, because it does not eat or move as an animal does",
+   "A one-celled bacterium": "no, because it is bigger and has a nucleus",
+   "A one-celled alga": "no, because it does not make its own food",
+   "A one-celled fungus": "could be: yeast is kin to molds and mushrooms"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "e2816e8d3c": {
+  "retell": "Mold grows threads into bread; how does it feed?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it lets out juices that break the bread down and soaks up the food"
+  ],
+  "fits": {
+   "It feeds on water it draws from the damp air": "no, because water alone is not food",
+   "It lives on food stored in the spore it grew from": "no, because a spore's store would not last",
+   "It makes its own food from light, like a plant": "no, because mold is not green",
+   "It digests the bread outside itself, then absorbs it": "could be: fungi feed so"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "2411bc22cc": {
+  "retell": "Euglena, a one-celled swimmer with a red eyespot, crowds to the bright side of a jar by a window. I am asked what this suggests.",
+  "guessed": [
+   "That the light and not warmth draws them, helped by the eyespot"
+  ],
+  "could_be": [
+   "It senses light and swims toward it",
+   "It uses light to make food",
+   "It likes warmth"
+  ],
+  "fits": {
+   "It makes its own food from light": "could be, and fits if I know that it has chloroplasts, which the stem does not say",
+   "It hunts prey that it can see": "could be to a reader who takes the eyespot for an eye, unless the stem says it only tells light from dark",
+   "It stays close to the others for safety": "no, because that would not choose the bright side",
+   "It seeks the warmth of the glass": "could be, unless the stem says that the glass is no warmer than the water"
+  },
+  "left_asking": "How would swimming to the light show that it makes food?",
+  "verdict": "gap",
+  "needs": "The facts that shut out warmth and hunting: 'Its eyespot can only tell light from dark, the water is as warm on one side of the jar as on the other, and the cell is packed with green chloroplasts.'",
+  "batch": "s3_b10"
  }
 }

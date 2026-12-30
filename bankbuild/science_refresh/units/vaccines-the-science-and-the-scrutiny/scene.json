@@ -97,5 +97,72 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "4bb196e209": {
+  "retell": "A federally paid Harvard project built a system to find possible vaccine side effects in clinic records and report them to VAERS; its 2010 report gave the reason; what share did it say was being reported?",
+  "guessed": [
+   "that the share was small, since the work was needed"
+  ],
+  "could_be": [
+   "fewer than one in a hundred",
+   "about a tenth",
+   "about half"
+  ],
+  "fits": {
+   "About 1 in 10 side effects": "could be, unless I am told how small the share was; one in ten is few enough to need the work",
+   "Fewer than 1 in 100 side effects": "could be: a small share is why the work was needed",
+   "Nearly all side effects, but late": "no, because then the work would hardly be needed",
+   "About half of all side effects": "could be, though half missing is less of a reason"
+  },
+  "left_asking": "How did they work out so small a share, and why do so few get reported?",
+  "verdict": "gap",
+  "needs": "The stem tells me only that the share was small enough to need the work, and one in ten does that as well as one in a hundred, so I can only guess the number. Give the share in the stem and ask what explains it (VAERS mostly waits for a doctor or a patient to send in a report, and few take the trouble or see the link), or give the figures from which it can be worked out.",
+  "batch": "s3_b09"
+ },
+ "6af818d6b0": {
+  "retell": "In 1955 Cutter was licensed to make Salk's polio vaccine; some lots held live virus and hurt children though they passed safety tests. A hearing in June looked for the cause. I am asked where it laid most of the blame.",
+  "guessed": [
+   "Who wrote the safety tests and who checked them",
+   "What the hearing heard"
+  ],
+  "could_be": [
+   "On the government office that licensed and checked the vaccine",
+   "On Cutter's careless work",
+   "On Salk's method of killing the virus",
+   "On the safety tests, which were too weak"
+  ],
+  "fits": {
+   "On Cutter's workers, for faking their tests": "could be, unless the stem says that Cutter had followed the rules it was given",
+   "On too little checking by the federal laboratory": "could be, and is right only if I know what the hearing said; the stem never names such a laboratory",
+   "On Jonas Salk, for a method that could never work": "could be to a stubborn reader, unless the stem says that other makers' vaccine was safe",
+   "On the clinics, for storing the vaccine badly": "no, because the lots themselves held live virus"
+  },
+  "left_asking": "What was the federal laboratory meant to check, and what had it missed?",
+  "verdict": "gap",
+  "needs": "Who was to check what: 'A federal laboratory had licensed the vaccine after reading the makers' papers. Cutter had followed the rules it was given, those rules did not make it report the lots that failed, and other makers' vaccine by the same method was safe.' As told, faked tests or a bad method fit as well, and the laboratory first appears in the choices.",
+  "batch": "s3_b11"
+ },
+ "ed4d9cfadd": {
+  "retell": "Kennedy's department said in 2025 that new vaccines would be tested against a dummy shot. A man who ran the 1990s trial of Prevnar said its control babies got none because of an ethical concern. I am asked what they got instead.",
+  "guessed": [
+   "What the ethical concern was",
+   "Whether the control babies got any shot at all"
+  ],
+  "could_be": [
+   "A different vaccine",
+   "Nothing",
+   "The vaccine itself, later",
+   "An older vaccine for the same germ"
+  ],
+  "fits": {
+   "The new vaccine, a year later": "could be, unless the stem says what the ethical concern was",
+   "Only their usual baby shots, nothing extra": "could be, for the stem says only that they got no dummy shot",
+   "A vaccine against a different disease": "could be, unless the stem leaves the others standing, as it does",
+   "An older vaccine against the same germ": "could be, unless the stem says that none existed for babies"
+  },
+  "left_asking": "What was the ethical concern, and why would another vaccine meet it?",
+  "verdict": "gap",
+  "needs": "The concern and what was open to them: 'No vaccine against this germ yet worked in babies, and Black's team thought it wrong to give babies needle after needle that could do them no good.' Then the reader can work out the answer; as told, the usual shots, an older vaccine or the new one later all fit.",
+  "batch": "s3_b11"
  }
 }

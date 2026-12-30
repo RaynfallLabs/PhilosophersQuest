@@ -126,5 +126,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b06"
+ },
+ "8920938e47": {
+  "retell": "A backpack is carried up two floors; how does its gravitational potential energy compare with before?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it is greater"
+  ],
+  "fits": {
+   "It is less, because she spent energy lifting it": "no, because her energy went into the pack",
+   "It is the same, because its mass has not changed": "no, because height counts as well as mass",
+   "It is greater, because the pack is higher up": "could be: higher means more",
+   "It is zero, because the pack is sitting still": "no, because sitting still only means no kinetic energy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
  }
 }
