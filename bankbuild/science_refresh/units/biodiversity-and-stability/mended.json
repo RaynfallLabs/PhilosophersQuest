@@ -263,7 +263,7 @@
    ]
   }
  },
- "9bac9accf2": {
+ "c9fd4e2e35": {
   "first": {
    "question": "American farmers in 1970 planted many named hybrids of corn. That summer a race of a fungus, race T, spread through the Corn Belt and cut the country's corn harvest by about 15 percent. Why could one race of fungus harm so many of the hybrids?",
    "answer": "Most shared one inherited trait that race T attacked",
@@ -324,6 +324,22 @@
      "context": "The seed companies had put it there. To make hybrid seed without pulling off the tassels by hand, they had bred a trait called Texas male-sterile cytoplasm into about 85 to 90 percent of American hybrids. Race T's poison struck corn with that trait in particular, and corn without it held up. Hybrids that differ in many genes, and in name, can still share one weakness. The danger passed by 1972 as seed companies went back to corn without the trait."
     },
     "why": "reader: what was the way around?"
+   },
+   {
+    "round": "m1",
+    "from": "9bac9accf2",
+    "was": {
+     "question": "American farmers in 1970 were growing many named hybrids of corn, bred from many different parent plants. Making hybrid seed had once meant pulling the tassels, which shed the pollen, off row after row of corn by hand. By 1970 breeders had found a way around that work: for most hybrids they used a mother plant that shed no pollen. That summer race T, a new form of a fungus, spread through the Corn Belt. It had been seen in the country for only a year or two, yet it cut the nation's corn harvest by about 15 percent. Hybrid after hybrid sickened badly, while a few other kinds of corn came through the same summer with little harm. Why could one race of fungus harm so many of the hybrids?",
+     "answer": "Most shared one inherited trait that race T attacked",
+     "choices": [
+      "Most shared one inherited trait that race T attacked",
+      "Every hybrid had been grown from copies of one plant",
+      "Race T could attack every kind of corn equally well",
+      "Race T had been building up in the fields for decades"
+     ],
+     "context": "The seed companies had put it there. To make hybrid seed without pulling off the tassels by hand, they had bred a trait called Texas male-sterile cytoplasm into about 85 to 90 percent of American hybrids. Race T's poison struck corn with that trait in particular, and corn without it held up. Hybrids that differ in many genes, and in name, can still share one weakness. The danger passed by 1972 as seed companies went back to corn without the trait."
+    },
+    "why": "not one plant for all"
    }
   ],
   "first_reading": {
@@ -331,14 +347,22 @@
    "needs": "'Race T could attack every kind of corn equally well' also fits. Say that corn bred in another way stood nearly unharmed in the same summer, and that seed companies had bred most of the hybrids by way of the same line of plants; then the shared weakness is the only cause left."
   },
   "check": {
-   "of": "ffb9b28d7c24",
-   "round": "k6",
+   "of": "b9487b527aca",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://grokipedia.com/page/Southern_corn_leaf_blight",
     "https://en.wikipedia.org/wiki/Southern_corn_leaf_blight",
-    "https://en.wikipedia.org/wiki/Detasseling"
+    "https://grokipedia.com/page/Southern_corn_leaf_blight",
+    "https://plantpath.wisc.edu/wp-content/uploads/sites/320/2025/10/History-No.-2-Yellow-Leaf-Blight-of-Corn_csm-T-Text.txt"
+   ],
+   "note": "True: the seed (female) parent carried the Texas trait in 80 to 90 percent of hybrids. But \"a mother plant\" can be read as one plant for them all, which leans to the choice of copies of one plant, and the stem and choices come to 901 characters against the 900 of T4. The fix cures both.",
+   "fix": [
+    [
+     "for most hybrids they used a mother plant that shed no pollen",
+     "most hybrids had mother plants that shed no pollen",
+     "not one plant for all"
+    ]
    ]
   }
  }

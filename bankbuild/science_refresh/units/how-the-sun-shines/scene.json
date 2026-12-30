@@ -126,5 +126,29 @@
   "verdict": "clear",
   "needs": "none",
   "batch": "s6_b01"
+ },
+ "9a2569f429": {
+  "retell": "In 1859 Carrington saw a white flare among sunspots, and 17 hours later auroras were seen as far south as Cuba. The Sun's particles stop high in the air. But compass needles in London swung so far that the recording ran off the paper, telegraph wires sparked, and on one line men took off the batteries and still sent messages. I am asked what pushed the current through the wires.",
+  "guessed": [
+   "That a changing magnetic field makes a current in a wire (taught by grade 9)",
+   "That compass needles swinging means that Earth's magnetic field itself was shaking",
+   "That the storm from the Sun caused both; the stem sets them side by side and does not say so in words"
+  ],
+  "could_be": [
+   "Earth's magnetic field swinging back and forth and driving a current in the long wires",
+   "Particles from the Sun running into the wires (ruled out: they stop fifty miles up)",
+   "Electricity from the aurora coming down like lightning",
+   "Charge left in the line from the batteries (but two hours is too long)"
+  ],
+  "fits": {
+   "Lightning from thunderclouds along the line struck the wires": "no, because lightning is over in a flash and is local; it would not feed a line for two hours or spark wires on two continents, and no storm is named",
+   "Charged particles from the Sun fell straight onto the wires": "no, because the stem says they are stopped fifty miles up or more",
+   "Charge left by the batteries still filled the long wires": "no, because it would not last for two hours, nor make the lines throw sparks",
+   "Earth's changing magnetic field drove it along the wires": "could be: the compass needles swung off the paper, so the field was changing, and a changing field drives a current in a wire"
+  },
+  "left_asking": "What set Earth's field swinging? The outburst on the Sun 17 hours before, as the stem lets me see, so it does not trouble me",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s7_b01"
  }
 }

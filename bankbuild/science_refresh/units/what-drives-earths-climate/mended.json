@@ -233,7 +233,7 @@
    ]
   }
  },
- "25661f488a": {
+ "6341db241a": {
   "first": {
    "question": "The Intergovernmental Panel on Climate Change (IPCC) drew on more than 14,000 studies for its long 2021 report, which opens with a short Summary for Policymakers. It found the world about 1.1 degrees Celsius warmer than in the late 1800s, called it unequivocal that people had warmed it, and judged that doubling the air's carbon dioxide would likely warm it 2.5 to 4 degrees. Steven Koonin, a physicist and a former Under Secretary for Science at the US Energy Department, published Unsettled that year. What did he argue?",
    "answer": "That the summary and the press overstate the certainty",
@@ -326,6 +326,22 @@
      "context": "Koonin has called the human push \"physically small in relation to the climate system as a whole,\" and he had written in 2014 that an official reading only the summary \"would gain little sense\" of the shortcomings of the models. Critics such as the economist Gary Yohe, writing in Scientific American, and the climate scientist Benjamin Santer answered that scientists discuss these uncertainties openly, and others said that the book leaned on the panel's full reports of 2013 and 2014, the latest there were, and that newer studies had overtaken them. The report of 2021 judged that doubling the air's carbon dioxide would likely warm the world by 2.5 to 4 degrees, and climate scientists name clouds as the main reason the range is still so wide. Koonin took up that report in an updated edition in 2024."
     },
     "why": "loose question"
+   },
+   {
+    "round": "m1",
+    "from": "25661f488a",
+    "was": {
+     "question": "The Intergovernmental Panel on Climate Change (IPCC), a body of the United Nations, sums up what scientists know of the climate in long reports, and each opens with a short Summary for Policymakers. Its report of August 2021 drew on more than 14,000 studies. It found the world about 1.1 degrees Celsius warmer than in the late 1800s and called it unequivocal, beyond doubt, that people had warmed it. Three months earlier Steven Koonin, a physicist who had been an Under Secretary at the US Energy Department, had published a book, Unsettled, about the reports that came before. He accepts that the world has warmed and that people have had a part in it. But the reports' own technical chapters, he held, leave far more in doubt than most people have been led to believe, and most people hear of them only through the summaries and the news. What was his complaint?",
+     "answer": "That the summaries and the press overstate the certainty",
+     "choices": [
+      "That the summaries and the press overstate the certainty",
+      "That the full reports hide the doubts their summaries admit",
+      "That scientists had kept their doubts out of the reports",
+      "That the summaries and the press play the warming down"
+     ],
+     "context": "Koonin has called the human push \"physically small in relation to the climate system as a whole,\" and he had written in 2014 that an official reading only the summary \"would gain little sense\" of the shortcomings of the models. Critics such as the economist Gary Yohe, writing in Scientific American, and the climate scientist Benjamin Santer answered that scientists discuss these uncertainties openly, and others said that the book leaned on the panel's full reports of 2013 and 2014, the latest there were, and that newer studies had overtaken them. The report of 2021 judged that doubling the air's carbon dioxide would likely warm the world by 2.5 to 4 degrees, and climate scientists name clouds as the main reason the range is still so wide. Koonin took up that report in an updated edition in 2024."
+    },
+    "why": "fairer word, same length"
    }
   ],
   "first_reading": {
@@ -333,13 +349,20 @@
    "needs": "Unsettled is not said to be a book, and nothing tells me whether he denies the warming. Say 'published a book, Unsettled', and that he accepts that the world has warmed and that people have had a part in it."
   },
   "check": {
-   "of": "0507c951c7aa",
-   "round": "k7",
+   "of": "c53825baaba0",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://paultaylor.substack.com/p/uncertain-climate-predictions-and-cfe",
     "https://www.hoover.org/research/unsettled-what-climate-science-tells-us-what-it-doesnt-and-why-it-matters"
+   ],
+   "note": "\"Complaint\" can sound like grumbling, and the unit is to give his view as a mature scientific one. \"Criticism\" is as long and fairer.",
+   "fix": [
+    [
+     "What was his complaint?",
+     "What was his criticism?",
+     "fairer word, same length"
+    ]
    ]
   }
  }

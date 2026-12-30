@@ -132,5 +132,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "285d6bcd30": {
+  "retell": "Ian Donald, a doctor for childbirth in Glasgow, wanted to know if sound echoes could tell a solid lump from a bag of fluid. In 1955 he took removed tumors and a cyst to a boiler factory whose machine found cracks in steel with sound pulses. A pulse sends back an echo each time it passes from one material to another. The cyst was a thin bag of nothing but fluid. I am asked what echoes came from it.",
+  "guessed": [
+   "That the pulse went in on one side and through to the other",
+   "That fluid is the same all through, so nothing inside sends an echo; the stem says 'nothing but fluid'"
+  ],
+  "could_be": [
+   "An echo from the near wall and one from the far wall, with nothing between",
+   "Only one echo, from the near wall",
+   "Hardly any echo at all"
+  ],
+  "fits": {
+   "One strong echo from its near wall only": "no, because the rest of the pulse goes on, and it meets a new material again at the far wall",
+   "Echoes from its near and far walls only": "could be: only at the walls does the pulse pass from one material into another",
+   "Echoes packed thickly from wall to wall": "no, because there is nothing but fluid between the walls to send an echo; that would be a solid lump",
+   "Echoes that faded steadily with depth": "no, because the fluid is one material all through, so no echo comes from inside it at any depth"
+  },
+  "left_asking": "none; the rule about echoes is given, and the fluid has nothing inside to send one back",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s7_b01"
  }
 }

@@ -197,7 +197,7 @@
    ]
   }
  },
- "789cc51e75": {
+ "bc58930d32": {
   "first": {
    "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
    "answer": "Only the one who believed it",
@@ -274,6 +274,22 @@
      "context": "The first woman had a fit with no treatment at all, and the second had the treatment and no fit, so it was not the treatment that brought the fits on. On another try, when the second woman was told that d'Eslon stood behind a door, she too fell into a fit within minutes. The commissioners concluded that imagination alone brought on all the effects that were credited to the fluid. The fits were real, but they came from what the women expected, and an effect of that kind is now called a placebo effect."
     },
     "why": "room; reader: the paper might have blocked it, or she might never have fits; the door is now in the stem"
+   },
+   {
+    "round": "m1",
+    "from": "789cc51e75",
+    "was": {
+     "question": "Franz Mesmer, a doctor in Paris, taught that a healer could send an unseen fluid through sick people and cure them. Many of his patients fell into fits, which he took as a sign that the cure was at work. In 1784 a royal commission led by Benjamin Franklin tested two patients of Charles d'Eslon, a follower of Mesmer. One woman, blindfolded, was told that d'Eslon was treating her. No one was, yet in three minutes or so she was in a fit. The other was treated for half an hour through a paper screen without being told, and nothing happened to her. But when she was told, another time, that he was at work behind a door, she too had a fit. What do the trials together show?",
+     "answer": "The treatment did nothing; expecting it caused the fit",
+     "choices": [
+      "The treatment did nothing; expecting it caused the fit",
+      "The treatment worked only on people who knew of it",
+      "The treatment could not pass through a paper screen",
+      "The treatment could reach a patient from far away"
+     ],
+     "context": "The first woman had a fit with no treatment at all, and the second had the treatment and no fit, so it was not the treatment that brought the fits on. Nor had the paper stopped the fluid, for a door would stop anything that paper stops. The commissioners concluded that imagination alone brought on all the effects that were credited to the fluid. The fits were real, but they came from what the women expected, and an effect of that kind is now called a placebo effect."
+    },
+    "why": "makes room; no change in sense; shuts out the paper, as recorded; he was not there; the commissioners' own reason"
    }
   ],
   "first_reading": {
@@ -281,16 +297,45 @@
    "needs": "Say what Mesmer claimed: that he could steer an invisible force, 'animal magnetism', through sick people to cure them, and that his patients often fell into fits, which he took as the sign that the force was at work."
   },
   "check": {
-   "of": "d6500f814c38",
-   "round": "k4",
-   "verdict": "pass",
-   "why": "",
+   "of": "e01dfe5d0f9a",
+   "round": "k8",
+   "verdict": "fail",
+   "why": "(1) The stem does not say that no one was at work behind the door. The report says that d'Eslon was in another apartment. Untold, a reader may take it that he was there, and then the door trial speaks for a real treatment that works on those who know of it. (2) The new line of the context, \"a door would stop anything that paper stops\", is in no source and proves nothing, since no fluid was being sent through the door. The commissioners shut out the paper in another way: the theory held that the fluid \"passes through doors, walls, &c.\", and d'Eslon had declared that it passes through paper. The fix tells that in the stem and in the context.",
    "sources": [
-    "https://www.gutenberg.org/ebooks/78413"
+    "https://gutenberg.org/files/78413/78413-h/78413-h.htm",
+    "https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial"
+   ],
+   "note": "Order, by the report: the door trial came first, in the same session as the first woman's, and the paper screen later, so \"another time\" is right and says no more than is known. Both women were in a fit by the third minute; in the stem the three minutes still belong to the first. A commissioner who was a physician did the treating through the paper, not d'Eslon, and the stem does not say otherwise. With the fixes the stem and choices come to 891 characters. The card sentence that is replaced is not quoted in `teaches`; the card then has 750 words.",
+   "fix": [
+    [
+     "which he took as a sign that the cure was at work.",
+     "which he took as a sign of healing.",
+     "makes room; no change in sense"
+    ],
+    [
+     "through a paper screen without being told, and nothing happened to her.",
+     "through a paper screen, which d'Eslon said the fluid could pass. She was not told, and nothing happened.",
+     "shuts out the paper, as recorded"
+    ],
+    [
+     "But when she was told, another time, that he was at work behind a door, she too had a fit.",
+     "But told falsely, another time, that he was at work behind a door, she too had a fit.",
+     "he was not there"
+    ],
+    [
+     "Nor had the paper stopped the fluid, for a door would stop anything that paper stops.",
+     "Nor was the paper to blame, for the healers taught that the fluid passed through doors and walls as well.",
+     "the commissioners' own reason"
+    ],
+    [
+     "card: Only the woman who believed she was being treated had a fit.",
+     "Yet told, falsely, that d'Eslon was behind a door, she had a fit too.",
+     "agrees with the stem now"
+    ]
    ]
   }
  },
- "691b380028": {
+ "8fee314234": {
   "first": {
    "question": "Thirteen judges, among them a vet, a circus manager, a cavalry officer, several schoolteachers and the director of the Berlin zoo, watched Wilhelm von Osten's horse, Clever Hans, answer questions by tapping a hoof. In September 1904 they reported that no tricks were involved. Oskar Pfungst, an assistant to the panel's leader, Carl Stumpf, went on testing the horse. What did his tests show about the judges' report?",
    "answer": "No one cheated, yet Hans was not counting",
@@ -351,6 +396,22 @@
      "context": "The judges were right that no one was cheating. But a horse that could reckon would not have needed to see who was asking, and Hans did: with the same blinders on and the asker in sight, he was right about nine times in ten. He was taking his answers from the people in front of him. About forty people got some answers from him, Pfungst wrote, but at first he was dependable only with von Osten and one other man, until Pfungst made friends with him. Finding no tricks had left the real question open."
     },
     "why": "room; reader: how did he know when to stop?"
+   },
+   {
+    "round": "m1",
+    "from": "691b380028",
+    "was": {
+     "question": "Clever Hans, a horse in Berlin, answered sums and other questions by tapping a hoof, and many people suspected a trick. Thirteen judges, among them a circus manager and a vet, watched him with his owner, Wilhelm von Osten. In September 1904 they reported that no tricks were involved. They did not say whether the horse could reckon. Oskar Pfungst, an assistant to the panel's leader, went on testing Hans in a tent, away from the crowd. With von Osten and the groom gone, Hans soon answered Pfungst just as readily. But when large blinders kept the horse from seeing who was asking, though not from hearing, he got nearly every answer wrong. How the horse came by his answers was still to be found. What had been shown so far?",
+     "answer": "No one cheated, yet Hans was not counting",
+     "choices": [
+      "No one cheated, yet Hans was not counting",
+      "No one cheated, and Hans really was counting",
+      "Von Osten cheated, giving Hans secret signs",
+      "A helper cheated, signaling from the crowd"
+     ],
+     "context": "The judges were right that no one was cheating. But a horse that could reckon would not have needed to see who was asking, and Hans did: with the same blinders on and the asker in sight, he was right about nine times in ten. He was taking his answers from the people in front of him. About forty people got some answers from him, Pfungst wrote, but at first he was dependable only with von Osten and one other man, until Pfungst made friends with him. Finding no tricks had left the real question open."
+    },
+    "why": "old line strikes three choices; old word"
    }
   ],
   "first_reading": {
@@ -358,13 +419,21 @@
    "needs": "The stem says only that Pfungst 'went on testing', not what he did or saw, so cheating by the owner, honest counting and the key all fit. Say that Hans answered sums, that he failed when the asker did not know the answer or stood out of sight, and that askers relaxed at the right tap without knowing it."
   },
   "check": {
-   "of": "aaf39a4b17e4",
-   "round": "k6",
+   "of": "afb66ef7fbc0",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://www.gutenberg.org/cache/epub/33936/pg33936-images.html",
     "https://en.wikipedia.org/wiki/Clever_Hans"
+   ],
+   "note": "The new line is true, but each of the three wrong choices says how the horse came by his answers, so \"was still to be found\" strikes out all three at once and leaves the key with no need of the tests. The fix says the same thing without that.",
+   "fix": [
+    [
+     "How the horse came by his answers was still to be found.",
+     "Pfungst had more tests to come.",
+     "old line strikes three choices"
+    ]
    ]
   }
  }

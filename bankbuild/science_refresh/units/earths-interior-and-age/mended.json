@@ -1,5 +1,5 @@
 {
- "09f6328637": {
+ "ebe2563fd9": {
   "first": {
    "question": "Clair Patterson plotted the lead in five meteorites, three stony and two of iron, on a graph of one kind of lead against another. The five lay along one straight line, and its slope gave their age: about 4.55 billion years, he reported in 1956. He also measured the lead in mud from the deep-sea floor, and it fell on the very same line. What did that show?",
    "answer": "Earth formed at the same time as the meteorites",
@@ -76,6 +76,22 @@
      "context": "Lying on the meteorites' line meant that Earth's lead, taken as a whole, had been building up from the same start for the same length of time. Patterson thought one sample of ocean mud a better stand-in for Earth than a dozen lumps of ore, because it draws on so much more rock. The line sets one kind of lead against another, not how much lead each sample holds, and it dates none of Earth's rocks: the oldest found are only about 4 billion years old. Later work has moved his figure little. Earth's age is now given as 4.54 billion years, give or take 50 million."
     },
     "why": "broke off"
+   },
+   {
+    "round": "m1",
+    "from": "09f6328637",
+    "was": {
+     "question": "Earth's first rocks have long since been melted or worn away and made over, so none of them can tell its age. Clair Patterson dated meteorites instead, the rocks and lumps of iron that fall from space. Lead builds up in a body as its uranium decays, and the mix of the different kinds of lead tells how long that has gone on. When he plotted one kind of lead against another on a graph, five meteorites lay along one straight line, and the steepness of that line gave their age: about 4.55 billion years, he reported in 1956. He also measured the lead in mud from the deep-sea floor. Such mud is young, but it is a mixture of fine bits washed and blown from many lands, so he let its lead stand for all of Earth's. It fell on the very same line. What did that show?",
+     "answer": "Earth formed at the same time as the meteorites",
+     "choices": [
+      "Earth formed at the same time as the meteorites",
+      "The mud had been brought to Earth by meteorites",
+      "Earth's oldest rocks are the same age as the meteorites",
+      "Earth and the meteorites hold the same amount of lead"
+     ],
+     "context": "Lying on the meteorites' line meant that Earth's lead, taken as a whole, had been building up from the same start for the same length of time. Patterson thought one sample of ocean mud a better stand-in for Earth than a dozen lumps of ore, because it draws on so much more rock. The line sets one kind of lead against another, not how much lead each sample holds, and it dates none of Earth's rocks: the oldest found are only about 4 billion years old. Later work has moved his figure little. Earth's age is now given as 4.54 billion years, give or take 50 million."
+    },
+    "why": "'body' can be read as a human body"
    }
   ],
   "first_reading": {
@@ -83,8 +99,8 @@
    "needs": "Say what the mud was for: 'Earth's oldest rocks have long since been melted and remade, so he needed a sample of the whole Earth's lead. Rivers wash bits of every continent into the sea, and the young mud on the deep-sea floor mixes them all.' As it stands, 'the mud is as old as the meteorites' follows from the stem just as well."
   },
   "check": {
-   "of": "17cc8505bc8c",
-   "round": "k6",
+   "of": "8af06ec27638",
+   "round": "k8",
    "verdict": "pass",
    "why": "",
    "sources": [
@@ -92,7 +108,7 @@
    ]
   }
  },
- "8d9b74fab9": {
+ "d04fd7f617": {
   "first": {
    "question": "Lead from the air and dust of his laboratory kept spoiling Clair Patterson's lead measurements until he built a clean room to keep it out. Robert Kehoe, chief medical adviser of the company that made the lead additive for petrol, held that lead in the human body is normal and that low levels do no harm. Patterson came to think that most of the lead in the air, and in people, was not natural at all. Which of his findings counted most against Kehoe?",
    "answer": "Recent snow in Greenland held far more lead than ancient snow",
@@ -137,6 +153,22 @@
      "context": "Snow piles up in yearly layers, so Greenland's ice keeps a dated record of the lead in the air, and the recent snow held some 200 times as much lead as snow that fell in ancient times. Lead in fresh snow, in hair or in old rocks shows only that lead is there, not when it came, so none of those finds could tell lead that had always been there from lead added since."
     },
     "why": "'normal' could mean usual nowadays"
+   },
+   {
+    "round": "m1",
+    "from": "8d9b74fab9",
+    "was": {
+     "question": "Lead from the air and dust of his laboratory kept spoiling Clair Patterson's lead measurements until he built a clean room to keep it out. Robert Kehoe, chief medical adviser of the company that made the lead additive for gasoline, held that some lead in the human body is natural and that low levels do no harm. Patterson came to think that most of the lead in the air, and in people, was not natural at all. Which of his findings counted most against Kehoe?",
+     "answer": "Recent snow in Greenland held far more lead than ancient snow",
+     "choices": [
+      "Recent snow in Greenland held far more lead than ancient snow",
+      "Fresh snow in Greenland held lead that had fallen out of the air",
+      "Lead turned up even in the hair growing on his own head",
+      "Meteorites and the most ancient rocks held lead of their own"
+     ],
+     "context": "Snow piles up in yearly layers, so Greenland's ice keeps a dated record of the lead in the air, and the recent snow held some 200 times as much lead as snow that fell in ancient times. Lead in fresh snow, in hair or in old rocks shows only that lead is there, not when it came, so none of those finds could tell lead that had always been there from lead added since."
+    },
+    "why": "with \"some\" the two agree"
    }
   ],
   "first_reading": {
@@ -144,11 +176,22 @@
    "needs": ""
   },
   "check": {
-   "of": "550d67c97de8",
-   "round": "k7",
-   "verdict": "pass",
-   "why": "",
-   "sources": []
+   "of": "0a2e94f484bc",
+   "round": "k8",
+   "verdict": "fail",
+   "why": "\"Natural\" is true to Kehoe: Needleman (1998) says that he made lead a \"natural\" component of human biochemistry, and Nriagu (1998) that he held lead to be a natural constituent of the environment and a certain level of absorption normal. But \"some\" undoes the quarrel. That SOME lead in the body is natural is what Patterson held too (most was not), and more lead in recent snow than in ancient snow does not count against it. Take \"some\" out.",
+   "sources": [
+    "https://eclass.uniwa.gr/modules/document/file.php/EEE195/2023-2024/4aithylo-Lead/Clair%20Patterson%20and%20Robert%20Kehoe%E2%80%99s%20Paradigm%20of%20%E2%80%98%E2%80%98Show%20Me%20the%20Data.pdf",
+    "https://eclass.uniwa.gr/modules/document/file.php/EEE195/2023-2024/4aithylo-Lead/Clair%20Patterson%20and%20Robert%20Kehoe%20Two%20Views%20of%20Lead%20Toxicity.pdf",
+    "https://en.wikipedia.org/wiki/Robert_A._Kehoe"
+   ],
+   "fix": [
+    [
+     "some lead in the human body is natural",
+     "lead in the human body is natural",
+     "with \"some\" the two agree"
+    ]
+   ]
   }
  }
 }
