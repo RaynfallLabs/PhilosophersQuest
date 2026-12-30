@@ -19,5 +19,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "21c410c1d7": {
+  "retell": "Eyepiece 10x, objective 40x. How does she get the total magnification?",
+  "guessed": [],
+  "could_be": [
+   "multiply 10 by 40 to get 400"
+  ],
+  "fits": {
+   "Take the objective's number, 40, alone": "no, because both lenses enlarge",
+   "Add the two numbers, 10 and 40": "no, because the second lens enlarges what the first has enlarged",
+   "Take the eyepiece's number, 10, alone": "no, because both lenses enlarge",
+   "Multiply the two numbers, 10 and 40": "could be: 400 times"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "23760b9fa2": {
+  "retell": "A boy moves from low power to high power on his microscope. Why should he only use the fine knob?",
+  "guessed": [
+   "that the high-power lens sits very near the slide"
+  ],
+  "could_be": [
+   "the coarse knob could drive the lens into the slide and break it",
+   "the coarse knob would lose the focus"
+  ],
+  "fits": {
+   "The coarse knob moves the slide only from side to side": "no, because the coarse knob moves the stage or lens up and down",
+   "The coarse knob would change the lens's power again": "no, because power is set by the lens",
+   "The coarse knob could crash the lens into the slide": "could be: the long lens is close to the slide",
+   "The coarse knob dims the light too much to see by": "no, because the light is a different part"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

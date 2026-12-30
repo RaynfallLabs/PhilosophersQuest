@@ -15,5 +15,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "6bb36c25da": {
+  "retell": "A dad pulls one girl on a light sled on smooth ice, then the same girl and two friends of the same mass. How much harder must he pull for the same acceleration?",
+  "guessed": [
+   "that the sled's mass and the friction are small enough to ignore: 'light' and 'smooth ice' say so"
+  ],
+  "could_be": [
+   "three times as hard"
+  ],
+  "fits": {
+   "Just as hard as before": "no, because more mass needs more force for the same acceleration",
+   "Three times as hard": "could be: three girls, three times the mass on a light sled",
+   "Twice as hard": "no, because two climb on, making three girls, not two",
+   "A little harder, for the extra friction": "no, because it is the mass that counts and the ice is smooth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "46adde2b1d": {
+  "retell": "A rocket in deep space burns with steady thrust while it loses most of its mass as fuel. How does its acceleration change?",
+  "guessed": [],
+  "could_be": [
+   "it grows as the mass falls"
+  ],
+  "fits": {
+   "It drops to zero once the craft is fast": "no, because the push goes on",
+   "It grows as the craft gets lighter": "could be: same force, less mass",
+   "It stays the same, as the push does": "no, because the mass falls",
+   "It shrinks as the fuel runs low": "no, because less mass means more, not less"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "93ce58ca98": {
+  "retell": "A ball is kicked along flat grass and rolls away; the boot touches it for a split second. When is it fastest?",
+  "guessed": [],
+  "could_be": [
+   "just as it leaves the boot"
+  ],
+  "fits": {
+   "The instant it leaves his boot": "could be: the push has ended and nothing has yet slowed it",
+   "Just as his boot first strikes it": "no, because it has barely started",
+   "A moment after it leaves his boot": "no, because after the boot there is only friction",
+   "Midway through the boot's push on it": "no, because the boot is still pushing it faster"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

@@ -60,5 +60,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "d24ac80d4f": {
+  "retell": "The body stores a bit of energy as glycogen and far more as fat. Why mostly fat?",
+  "guessed": [
+   "that the reason is about energy per gram"
+  ],
+  "could_be": [
+   "fat holds over twice the energy per gram and is stored without water, so it is light for its energy",
+   "glycogen stores are limited in size"
+  ],
+  "fits": {
+   "Gram for gram, it holds more water for the cells": "no, because fat holds little water",
+   "Gram for gram, it turns into glucose more easily": "no, because fat turns to glucose poorly; glycogen does it easily",
+   "Gram for gram, it packs in far more energy": "could be: over twice the energy per gram",
+   "Gram for gram, it gives up its energy faster": "no, because glycogen is the quick one"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "0354ff9f7a": {
+  "retell": "Two men dissolved the fat from red blood cells, spread it one molecule thick, and it covered twice the cells' surface. What did they conclude?",
+  "guessed": [],
+  "could_be": [
+   "the membrane is two layers of fat molecules thick"
+  ],
+  "fits": {
+   "It is a double layer of fat molecules": "could be: twice the area, two layers",
+   "It is fat on one face and protein on the other": "no, because no protein is spoken of",
+   "It holds only half the cell's fat, the rest lying inside": "no, because the cells had no inner membranes to hold it",
+   "It is a single layer of fat molecules": "no, because one layer would cover the area once"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

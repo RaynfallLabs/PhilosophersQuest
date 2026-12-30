@@ -1,0 +1,39 @@
+{
+ "2755f26b12": {
+  "retell": "Computer chips are made on silicon, a metalloid. Why is silicon right for them?",
+  "guessed": [
+   "that chips need something that can carry or stop current"
+  ],
+  "could_be": [
+   "it is a semiconductor: it conducts partly and can be controlled",
+   "it is cheap and common"
+  ],
+  "fits": {
+   "It lets electricity through more easily than copper": "no, because copper is far better",
+   "It is magnetic, the way iron and steel are": "no, because silicon is not magnetic",
+   "It blocks all electricity, just the way glass does": "no, because then no current could run in a chip",
+   "It can be made to carry electricity or block it": "could be: a semiconductor"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "83a2e7610d": {
+  "retell": "A student shades the metals on the periodic table. Which part is shaded?",
+  "guessed": [],
+  "could_be": [
+   "the left and middle, most of the table"
+  ],
+  "fits": {
+   "About a third of it, across the middle": "no, because metals are about three quarters",
+   "Most of it, from the left across the middle": "could be: most of it, left and middle",
+   "About half of it, all down the left side": "no, because it goes past half and across the middle",
+   "A small part of it, in the top right corner": "no, because those are nonmetals"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ }
+}

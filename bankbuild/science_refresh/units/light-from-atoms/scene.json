@@ -55,5 +55,24 @@
   "verdict": "thin",
   "needs": "Say what Kirchhoff expected (that the flame's bright yellow would fill in the dark lines), and ask what the darkening told him about the Sun: that sodium vapor lies round it. As it stands the reader must make that step alone.",
   "batch": "s3_b03"
+ },
+ "3019b4e3f0": {
+  "retell": "Students burn metal salts on wires; each metal gives its own color, and a prism splits each into its own lines. Why does each element have its own colors?",
+  "guessed": [
+   "nothing; the electron idea is what is tested"
+  ],
+  "could_be": [
+   "electrons in each element's atoms have their own energy levels and give off light of set energies when they drop"
+  ],
+  "fits": {
+   "Its atoms' weight sets the colors that they give off": "no, because weight does not set the lines",
+   "It burns in the flame at a temperature of its own": "no, because all are in the same flame, and lines are not a burning temperature",
+   "Its electrons' energy levels are spaced in its own way": "could be: energy levels set the colors",
+   "It strains its own colors out of the flame's light": "no, because the flame gives almost no light to strain, and the salts color it themselves"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

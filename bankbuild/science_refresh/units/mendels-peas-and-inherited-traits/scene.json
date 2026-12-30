@@ -68,5 +68,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "e5ba5b3b06": {
+  "retell": "A pea plant has a tall and a short allele. What does each pollen grain carry?",
+  "guessed": [],
+  "could_be": [
+   "one of the two, either tall or short"
+  ],
+  "fits": {
+   "One allele, always the dominant one": "no, because the short one is passed on just as often",
+   "A new allele, blended from the two": "no, because alleles do not blend",
+   "One allele, tall or short by chance": "could be: one of the two by chance",
+   "Both alleles, the tall and the short": "no, because sex cells carry one of each pair"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

@@ -71,5 +71,56 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "a0f65667ec": {
+  "retell": "Winter begins in the north in late December. What begins in the south?",
+  "guessed": [],
+  "could_be": [
+   "summer"
+  ],
+  "fits": {
+   "Spring": "no, because spring began in September there",
+   "Winter": "no, because seasons are opposite",
+   "Autumn": "no, because autumn starts in March there",
+   "Summer": "could be: opposite of winter"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "15039e5821": {
+  "retell": "Seasons follow in order each year. What causes them?",
+  "guessed": [],
+  "could_be": [
+   "Earth's tilted axis as it goes round the Sun"
+  ],
+  "fits": {
+   "Earth's distance from the Sun": "no, because both hemispheres would then have the same season",
+   "The tilt of Earth's axis": "could be: the tilt",
+   "The Sun burning hotter, then cooler": "no, because the Sun does not do that yearly",
+   "The Moon's pull on Earth": "no, because that makes tides"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "b9696464d8": {
+  "retell": "Earth spins and goes round the Sun in a year. What of the direction of its axis?",
+  "guessed": [],
+  "could_be": [
+   "it keeps pointing the same way (toward the North Star)"
+  ],
+  "fits": {
+   "It keeps pointing the same way all year": "could be: fixed direction",
+   "It rocks back and forth through the year": "no, because it does not rock in a year",
+   "It stands straight up in spring and autumn": "no, because the tilt never goes away",
+   "It turns to keep leaning toward the Sun": "no, because then there would be no seasons"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

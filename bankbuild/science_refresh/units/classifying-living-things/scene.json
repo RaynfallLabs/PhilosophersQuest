@@ -15,5 +15,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "2b49aa3747": {
+  "retell": "Ranks shared: rose with Christmas rose = class, with moss = kingdom, with apple = family, with nettle = order. Which is closest kin to the rose?",
+  "guessed": [
+   "that the order of ranks is known from class: kingdom, phylum, class, order, family"
+  ],
+  "could_be": [
+   "the apple"
+  ],
+  "fits": {
+   "The apple tree": "could be: family is the smallest shared rank of the four",
+   "The stinging nettle": "no, because order is wider than family",
+   "The moss": "no, because kingdom is the widest",
+   "The Christmas rose": "no, because class is wider than order"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "5b25e4bc84": {
+  "retell": "Three bee names: Apis mellifera, Apis cerana, Bombus terrestris. What do the names show?",
+  "guessed": [
+   "that the first word is the genus"
+  ],
+  "could_be": [
+   "the two honey bees are in one genus, and the bumblebee in another"
+  ],
+  "fits": {
+   "All three bees share a genus": "no, because Bombus is a different first name",
+   "The two honey bees share a genus": "could be: both are Apis",
+   "The two honey bees are one species": "no, because their second names differ",
+   "Each bee is in a genus of its own": "no, because two share Apis"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

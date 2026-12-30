@@ -38,5 +38,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "7d3ffac908": {
+  "retell": "A plastic bag lies in a field for years. What happens to it?",
+  "guessed": [],
+  "could_be": [
+   "it breaks into smaller and smaller bits but does not rot away"
+  ],
+  "fits": {
+   "It stays whole, just as it was": "no, because sun makes plastic brittle over years",
+   "It slowly dissolves away in the rain": "no, because plastic does not dissolve in rain",
+   "It rots away like a fallen leaf": "no, because plastic does not rot",
+   "It breaks into tiny bits of plastic": "could be: microplastics"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "fda47cb5d6": {
+  "retell": "Renewable is what nature replaces in a lifetime. Which energy resource is nonrenewable?",
+  "guessed": [
+   "the choices give the list"
+  ],
+  "could_be": [
+   "coal, oil, natural gas, uranium"
+  ],
+  "fits": {
+   "Wood": "no, because trees grow back",
+   "Coal": "could be: coal takes millions of years",
+   "Fuel from corn": "no, because corn grows yearly",
+   "Flowing water": "no, because rain brings it back"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

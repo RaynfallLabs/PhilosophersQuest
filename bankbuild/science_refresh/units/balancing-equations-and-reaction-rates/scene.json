@@ -36,5 +36,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "6999d96d3f": {
+  "retell": "Hydrogen peroxide fizzes fast when black powder is put in. Catalyst or reactant? What result would show reactant?",
+  "guessed": [
+   "that a catalyst is not used up"
+  ],
+  "could_be": [
+   "less powder is left at the end than was put in"
+  ],
+  "fits": {
+   "The flask grows warm while the peroxide froths": "no, because that says nothing of the powder",
+   "Less powder is left once the frothing stops": "could be: a reactant is used up",
+   "The frothing stops once the peroxide runs out": "no, because that happens either way",
+   "More powder makes the peroxide froth faster": "no, because a catalyst does that too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

@@ -15,5 +15,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b01"
+ },
+ "5d426142f9": {
+  "retell": "A girl pedals flat out on a level road; she speeds up, then stops gaining. What holds her back?",
+  "guessed": [],
+  "could_be": [
+   "air resistance and friction have grown to match her push"
+  ],
+  "fits": {
+   "Her bike can store only so much force": "no, because a bike does not store force",
+   "The air pushes back harder as she speeds up": "could be: drag grows with speed until it matches her push",
+   "A steady push can give only a steady speed": "no, because a steady push with no drag would keep speeding her; a trap the grade tests",
+   "Gravity pulls back harder as she speeds up": "no, because the road is flat and gravity does not grow"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "81596105e3": {
+  "retell": "A brick on a mattress and the same brick on stone. How do the pushes up compare?",
+  "guessed": [
+   "that the brick is at rest both times; said"
+  ],
+  "could_be": [
+   "they are equal, each the brick's weight"
+  ],
+  "fits": {
+   "It is stronger, since stone is harder": "no, because hardness does not set it",
+   "It is equal, matching gravity's pull": "could be: the brick is at rest, so push equals weight",
+   "It is weaker, since stone does not sink": "no, because it need not be seen to sink",
+   "It is zero, since stone cannot push": "no, because the brick would fall"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

@@ -16,5 +16,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "e381781740": {
+  "retell": "In 1920 two astronomers argued over the spiral nebulae. In 1923 Hubble found a Cepheid in Andromeda that put it 900,000 light-years off. What did that settle?",
+  "guessed": [
+   "what the two men were arguing: whether the spirals lie in the Milky Way or are galaxies outside it; the stem never says",
+   "how big the Milky Way was thought to be"
+  ],
+  "could_be": [
+   "Andromeda is a separate galaxy far outside the Milky Way",
+   "the universe is larger than thought",
+   "Andromeda is part of our own very big galaxy, unless the size is given"
+  ],
+  "fits": {
+   "Andromeda is a star system forming inside the Milky Way": "could be, unless the size of the Milky Way is told: some then thought it 300,000 light-years wide",
+   "Andromeda is a cloud of gas inside the Milky Way": "could be, unless told 900,000 light-years is far beyond the Milky Way; ordinary schooling says 100,000 wide",
+   "Andromeda is a separate galaxy beyond the Milky Way": "could be: schooling says Andromeda is a galaxy",
+   "Andromeda is a cluster of stars at the Milky Way's edge": "could be, unless the width is told"
+  },
+  "left_asking": "What had the two men been arguing about?",
+  "verdict": "thin",
+  "needs": "Say what the argument was: whether the spirals are clouds inside the Milky Way or star systems of their own outside it, and that even the largest guess made the Milky Way about 300,000 light-years across.",
+  "batch": "s3_b04"
+ },
+ "1fd84daefc": {
+  "retell": "Shapley mapped 69 star clusters and found them crowded toward Sagittarius instead of all round the Sun. What did he conclude?",
+  "guessed": [
+   "that people thought the Sun was near the middle of the galaxy; not said",
+   "that the clusters should be centered on the galaxy's middle"
+  ],
+  "could_be": [
+   "the Sun is far from the center of the Milky Way, which lies toward Sagittarius",
+   "clusters are drawn by something heavy in Sagittarius"
+  ],
+  "fits": {
+   "The Sun lies far from the galaxy's center": "could be: clusters ring the center, so the center is far off toward Sagittarius",
+   "The clusters form a galaxy of their own": "could be, unless told that the clusters were known to belong to our galaxy",
+   "The clusters lie off to one side of the galaxy": "could be, unless told that the clusters are taken to surround the galaxy's center",
+   "The Sun lies outside the galaxy's disk": "could be, unless told; but clusters off to one side say nothing of the disk"
+  },
+  "left_asking": "Why should the middle of the clusters be the middle of the galaxy, and not just a crowd off to one side?",
+  "verdict": "gap",
+  "needs": "Say that astronomers then put the Sun near the middle of the galaxy, and that Shapley took the clusters to be spread evenly about the galaxy's own center; without that, 'the clusters lie off to one side of the galaxy' fits just as well.",
+  "batch": "s3_b04"
  }
 }

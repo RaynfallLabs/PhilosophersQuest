@@ -66,5 +66,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "96060defa5": {
+  "retell": "A boy drops a rock from a tall ladder and gravity pulls all the way. What of its speed?",
+  "guessed": [],
+  "could_be": [
+   "it gets faster and faster"
+  ],
+  "fits": {
+   "It speeds up all the way down": "could be: gravity keeps adding speed",
+   "It starts fast, then slows down": "no, because it starts from rest",
+   "It falls at one steady speed": "no, because gravity keeps pulling",
+   "It speeds up, then holds steady": "no, because that needs a long fall through air; a ladder is too short"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

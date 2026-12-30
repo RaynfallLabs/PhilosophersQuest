@@ -91,5 +91,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "867ec165db": {
+  "retell": "A pond with dissolved oxygen warms by ten degrees. How does the amount it can hold change?",
+  "guessed": [],
+  "could_be": [
+   "it falls, since warm water holds less gas"
+  ],
+  "fits": {
+   "It rises, as warm water dissolves more": "no, because that is so of sugar, not gas",
+   "It falls, as warm water holds less gas": "could be: warm water holds less gas",
+   "It stays the same, as the air above it has not changed": "no, because the heat of the water matters too",
+   "It stays the same, as only solids change": "no, because gases dissolve too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

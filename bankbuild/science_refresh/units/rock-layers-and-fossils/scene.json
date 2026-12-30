@@ -33,5 +33,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "31c8e94325": {
+  "retell": "Shells, skeletons and coral bits pile on a warm shallow sea floor and turn to rock. Which rock?",
+  "guessed": [],
+  "could_be": [
+   "limestone"
+  ],
+  "fits": {
+   "Limestone": "could be: shells and coral make limestone",
+   "Granite": "no, because granite is cooled magma",
+   "Shale": "no, because shale is mud",
+   "Coal": "no, because coal is plants"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "51ee2d2282": {
+  "retell": "Someone looks for fossil shells and leaves in a hillside. Which rock is best?",
+  "guessed": [],
+  "could_be": [
+   "sedimentary rock"
+  ],
+  "fits": {
+   "Rock built from layers of sand and mud": "could be: sedimentary",
+   "Rock that cooled from red-hot lava": "no, because lava burns up remains",
+   "Rock made of big, glittering crystals": "no, because such rock cooled from magma",
+   "Rock squeezed and heated deep underground": "no, because heat and squeezing spoil fossils"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

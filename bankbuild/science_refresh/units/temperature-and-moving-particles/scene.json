@@ -53,5 +53,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "e80ef5c847": {
+  "retell": "A mug of boiling water and a bathtub of warm water. Which has more thermal energy?",
+  "guessed": [
+   "that thermal energy is the total for all the particles"
+  ],
+  "could_be": [
+   "the bathtub, with far more water"
+  ],
+  "fits": {
+   "The mug, since its water is much hotter": "no, because hotter is not the same as more energy in all",
+   "Both the same, since both are plain water": "no, because the amount and heat differ",
+   "The bathtub, since it holds far more water": "could be: far more water",
+   "The bathtub, since its particles move faster": "no, because cooler water has slower particles"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "c08bde277d": {
+  "retell": "Two thermometers in moving air; one with a wet cloth reads lower. Why?",
+  "guessed": [],
+  "could_be": [
+   "evaporating water takes heat from the bulb"
+  ],
+  "fits": {
+   "The slowest water particles escape, leaving the fast ones": "no, because it is turned round",
+   "The fastest water particles escape, carrying energy off": "could be: evaporation takes the fast ones",
+   "The water particles shield the bulb from the heat": "no, because it is colder than the air, not just kept from heat",
+   "The water particles give off cold into the bulb": "no, because cold is not a thing given off"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

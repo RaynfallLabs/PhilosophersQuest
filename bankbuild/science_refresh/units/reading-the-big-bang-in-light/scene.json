@@ -60,5 +60,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "0cd2884a3a": {
+  "retell": "Zwicky found that the galaxies of the Coma Cluster move too fast for the gravity of its visible stars to hold them. What did he conclude?",
+  "guessed": [
+   "that the cluster does hold together and is not flying apart; the stem doesn't say so"
+  ],
+  "could_be": [
+   "there is much unseen mass, dark matter",
+   "the cluster is flying apart",
+   "the law of gravity fails at that scale"
+  ],
+  "fits": {
+   "Gravity pulls harder over such vast distances": "could be, unless told; but class says gravity weakens with distance",
+   "Far more matter is there than can be seen": "could be: dark matter",
+   "The cluster is flying apart and will scatter": "could be, unless told that the cluster is old and holds together: the stem itself says the stars cannot hold it",
+   "The measured speeds must be far too high": "could be, unless told that the measures were checked"
+  },
+  "left_asking": "How did he know that the cluster was not simply flying apart?",
+  "verdict": "gap",
+  "needs": "The stem says that the stars cannot hold the galaxies, so 'the cluster is flying apart' fits it best. Say that the cluster is round and crowded and has plainly held together for ages.",
+  "batch": "s3_b05"
  }
 }

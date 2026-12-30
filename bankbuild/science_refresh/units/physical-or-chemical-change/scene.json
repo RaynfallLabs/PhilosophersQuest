@@ -36,5 +36,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "2cac37eadf": {
+  "retell": "A boulder's feldspar slowly turns to soft white clay in the weather. What is the clay?",
+  "guessed": [
+   "whether they want the mineral's name (kaolinite) or 'a new mineral made by chemical weathering'"
+  ],
+  "could_be": [
+   "a new mineral formed by chemical weathering",
+   "kaolinite",
+   "ground-up feldspar"
+  ],
+  "fits": {
+   "Feldspar crumbled by daily heating and cooling": "no, because crumbled feldspar is still hard feldspar, not a clay",
+   "Feldspar split fine by ice in its cracks": "no, because split feldspar is still feldspar",
+   "Feldspar worn to dust by wind-blown sand": "no, because dust of feldspar is still feldspar",
+   "Feldspar made into a new mineral by rain": "could be: a chemical change into a soft new mineral"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "98079f69ef": {
+  "retell": "A nail is stroked with a magnet and becomes a magnet. Is it a chemical change?",
+  "guessed": [],
+  "could_be": [
+   "no, it is still iron; no new substance"
+  ],
+  "fits": {
+   "Yes, its iron has joined with the magnet's": "no, because nothing passes from the magnet",
+   "No, the nail is still the same iron": "could be: same iron, lined up",
+   "No, a chemical change needs heat or a flame": "no, because some chemical changes need no heat",
+   "Yes, it has gained a property it lacked": "no, because a new property without a new substance is not chemical"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

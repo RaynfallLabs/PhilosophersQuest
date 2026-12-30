@@ -56,5 +56,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "f38427c9b7": {
+  "retell": "In 1897 Buchner crushed yeast and pressed out juice; the juice alone turned cane sugar into carbon dioxide. He says a dissolved substance does it; Pasteur's followers say living cells are needed. Which finding would hurt Buchner most?",
+  "guessed": [
+   "that the worry is that whole living cells slipped through into the juice",
+   "that crushing kills the cells"
+  ],
+  "could_be": [
+   "juice filtered free of every cell stops fermenting",
+   "living yeast cells found in the juice and the fermenting only where they are",
+   "poison that kills cells stops the juice"
+  ],
+  "fits": {
+   "Kept on ice for two weeks, the juice still fermented well": "no, because that helps Buchner: living cells would not last or are not needed",
+   "Filtered of all its yeast cells, the juice did not ferment": "could be: if the cells are what matters, taking them out stops it",
+   "Given milk sugar in place of cane sugar, the juice did not ferment": "no, because that is only about which sugar it can use",
+   "Boiled for a few minutes first, the juice did not ferment": "no, because boiling would spoil a dissolved substance as well as cells, so it settles nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "78bb305103": {
+  "retell": "Two forms of a glucose compound with the same atoms differently arranged; each of two enzymes splits only one. Why, by Fischer?",
+  "guessed": [],
+  "could_be": [
+   "the enzyme and its target must fit like lock and key"
+  ],
+  "fits": {
+   "Only that form gave out energy as it was split": "no, because the energy given out would not differ so by enzyme",
+   "Only that form dissolved readily enough in water": "no, because each was split by one of the enzymes in the same water",
+   "Only that form held its atoms loosely enough": "no, because the other enzyme could split the other form",
+   "Only that form fitted the enzyme's own shape": "could be: lock and key"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

@@ -32,5 +32,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "997bfc6563": {
+  "retell": "Romer timed Io's eclipses; they ran late as Earth drew away from Jupiter and early as it came nearer. What did he conclude?",
+  "guessed": [
+   "that people had thought light might be instant; not said"
+  ],
+  "could_be": [
+   "light takes time to travel; it has a finite speed"
+  ],
+  "fits": {
+   "Light takes time to cross the space to Earth": "could be: farther away means later news",
+   "Jupiter's shadow stretches while Earth moves away": "no, because then why would it follow Earth's moves",
+   "Io slows down while Earth moves away": "no, because Io cannot know about Earth",
+   "Light slows down as it travels farther out": "no, because the delay is explained by distance alone; slowing would be a needless extra"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "54e9f40d4e": {
+  "retell": "Lightning flashes; thunder comes nine seconds later. How far?",
+  "guessed": [
+   "the speed of sound, about 340 m a second; taught"
+  ],
+  "could_be": [
+   "about 3 kilometers"
+  ],
+  "fits": {
+   "About 27 kilometers": "no, because sound goes a third of a kilometer a second, not three",
+   "About 3 kilometers": "could be: nine times 340 meters",
+   "About 9 kilometers": "no, because sound does not go a kilometer a second",
+   "About 300 meters": "no, because that is less than one second's travel"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

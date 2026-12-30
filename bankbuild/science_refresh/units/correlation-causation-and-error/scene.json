@@ -50,5 +50,64 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "ac7aa72bce": {
+  "retell": "Hubble's mirror was made extremely smooth, but the pictures from orbit in 1990 were blurred. What was the fault?",
+  "guessed": [
+   "that the fault lay in the mirror; 'yet' points there"
+  ],
+  "could_be": [
+   "the mirror was smooth but ground to slightly the wrong shape",
+   "the mirror was warped in launch",
+   "it was out of focus",
+   "dirt on the mirror"
+  ],
+  "fits": {
+   "The tool that tested its shape had been built wrong": "could be: a mirror ground very smooth to a wrong shape because the tester was wrong",
+   "The mirror had sagged under its own weight in tests": "could be, unless the stem says how the mirror was held or tested; nothing rules it out",
+   "The mirror had bent in the shaking of the launch": "could be, unless the stem says the mirror was found to be ground to the wrong shape before launch",
+   "The small second mirror had been set out of line": "could be, unless the stem says the fault was in the main mirror itself"
+  },
+  "left_asking": "How could a mirror so smooth be the wrong shape, and why did nobody catch it before launch?",
+  "verdict": "gap",
+  "needs": "The stem lets the mirror bend at launch, sag on the ground, or the second mirror sit crooked. Say that the blur was traced to the main mirror, ground beautifully smooth but slightly too flat at its edge, and that every check at the factory had passed it; then ask what had misled the makers.",
+  "batch": "s3_b04"
+ },
+ "e123c46d69": {
+  "retell": "Vigen's website shows odd matches between unrelated yearly numbers, such as pool drownings and Cage films 1999-2009. What best explains the match?",
+  "guessed": [
+   "that he searched through thousands of sets to find them; not told"
+  ],
+  "could_be": [
+   "chance: with enough sets of figures some will match",
+   "a third thing such as population or summer"
+  ],
+  "fits": {
+   "Both rose and fell with booms and slumps in jobs": "no, because jobs have no clear tie to Cage films",
+   "Both rose and fell with hot and cool summers": "no, because summers do not make Cage films",
+   "Out of thousands of pairs, a few match by chance": "could be: many pairs searched, a few will match",
+   "The drownings were counted wrongly in those years": "no, because records are public counts and nothing hints at error"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "0393275cce": {
+  "retell": "Fisher said that lung cancer starts with a hidden stage that makes people want a soothing cigarette. What kind of explanation of the link is that?",
+  "guessed": [],
+  "could_be": [
+   "reverse causation: the cancer leads to smoking"
+  ],
+  "fits": {
+   "Reverse causation": "could be: the cancer comes first and leads to the smoking",
+   "Survivorship bias": "no, because nothing is said of who is missing from the count",
+   "A hidden third factor": "no, because the hidden thing is the cancer itself, not a third thing; tests the difference",
+   "A dose-response link": "no, because no doses are named"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

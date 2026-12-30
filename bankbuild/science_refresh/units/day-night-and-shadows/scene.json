@@ -32,5 +32,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "497fce2fad": {
+  "retell": "Earth spins without stopping; how long is one turn?",
+  "guessed": [],
+  "could_be": [
+   "about 24 hours, one day"
+  ],
+  "fits": {
+   "About 365 days": "no, because that is the trip around the Sun",
+   "About 30 days": "no, because that is about the Moon's month",
+   "About 24 hours": "could be: a day",
+   "About 12 hours": "no, because that is half a turn"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "29d8a6ab78": {
+  "retell": "A girl's shadow lies in front of her on a sunny day. Which way is she facing?",
+  "guessed": [
+   "that the answer is 'away from the Sun' and not a compass direction"
+  ],
+  "could_be": [
+   "away from the Sun",
+   "north, at noon",
+   "west, in the morning"
+  ],
+  "fits": {
+   "Toward the Sun": "no, because then the shadow is behind her",
+   "Away from the Sun": "could be: shadow falls away from the Sun",
+   "With the Sun on her right": "no, because then the shadow is to her left",
+   "With the Sun on her left": "no, because then the shadow is to her right"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

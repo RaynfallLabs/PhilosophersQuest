@@ -1,0 +1,75 @@
+{
+ "43801836f9": {
+  "retell": "A swimmer pushes water back with her arms and glides forward. What gives the forward push?",
+  "guessed": [
+   "that the question wants the outside force, not 'her arms'"
+  ],
+  "could_be": [
+   "the water pushing forward on her",
+   "her arms or muscles"
+  ],
+  "fits": {
+   "The water, closing in behind her body": "no, because water closing in behind does not drive her",
+   "The force she stores up with each stroke": "no, because force is not stored up",
+   "The water, pushing on her hands": "could be: she pushes water back and it pushes her forward",
+   "Her arms, pulling on the rest of her body": "no, because a push from inside the body cannot move the whole body by itself"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "6c052ec1b2": {
+  "retell": "A girl pushes a door, and it pushes back. When does the door's push start?",
+  "guessed": [],
+  "could_be": [
+   "at the same moment as her push"
+  ],
+  "fits": {
+   "Just after her push, in answer to it": "no, because the pair comes together; the trap being tested",
+   "Once the door starts to swing open": "no, because the push back does not wait on motion",
+   "Once she pushes as hard as she can": "no, because any push has its partner",
+   "The moment she starts to push on it": "could be: both at once"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "ba9070b24f": {
+  "retell": "An apple falls, and it also pulls on Earth. Why is Earth not seen to move?",
+  "guessed": [],
+  "could_be": [
+   "Earth's mass is so great that the same pull hardly moves it"
+  ],
+  "fits": {
+   "Earth's spin holds it firmly in place": "no, because spinning does not hold a thing in place",
+   "Earth is so massive it barely moves": "could be: great mass, tiny movement",
+   "The two pulls cancel each other out": "no, because the pulls act on two different things",
+   "The apple's pull on Earth is far weaker": "no, because the two pulls are equal; tests the third law"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "d1a5b7cb10": {
+  "retell": "A bug hits a truck's windshield. How hard does the bug push on the truck?",
+  "guessed": [
+   "compared with the truck's push on it: not said"
+  ],
+  "could_be": [
+   "exactly as hard as the truck pushes on the bug"
+  ],
+  "fits": {
+   "Just as hard as the truck pushes on it": "could be: equal and opposite",
+   "A bit more weakly than the truck pushes on it": "no, because the pair is always equal",
+   "Far more weakly than the truck pushes on it": "no, because the pair is always equal; the trap being tested",
+   "Not at all, since the bug is far too light": "no, because a push always has its partner"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ }
+}

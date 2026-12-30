@@ -54,5 +54,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "c3dc98eb0b": {
+  "retell": "A flat ball is weighed, pumped up and weighed again. What does the scale show?",
+  "guessed": [],
+  "could_be": [
+   "slightly more, since air has weight"
+  ],
+  "fits": {
+   "The same, because air has no weight": "no, because air is matter",
+   "A little less, because air makes things lighter": "no, because air adds, it does not lift",
+   "A little more, because air has weight": "could be: air has weight",
+   "A little more, because its skin is stretched tight": "no, because stretching adds no matter"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

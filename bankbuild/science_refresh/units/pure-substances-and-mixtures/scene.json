@@ -20,5 +20,63 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "ac6b625728": {
+  "retell": "Two flasks, pure water and seawater, are heated together at sea level. Pure water boils at 100 C; what about the salty one?",
+  "guessed": [
+   "that 'do' means at what temperature it boils"
+  ],
+  "could_be": [
+   "boils at a slightly higher temperature than 100 C"
+  ],
+  "fits": {
+   "It boils a little below 100, as salt is dissolved in it": "no, because salt raises the boiling point",
+   "It boils at 100 too, as only its water boils away": "no, because the dissolved salt matters to the water",
+   "It boils far above 100, as its salt must boil too": "no, because salt does not boil away",
+   "It boils a little above 100, as salt is dissolved in it": "could be: salt raises it a little"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "647ea3ca66": {
+  "retell": "Carbon in burning charcoal joins with oxygen to make carbon dioxide. What class of substance is it?",
+  "guessed": [
+   "that 'kind of substance' means element, compound or mixture"
+  ],
+  "could_be": [
+   "a compound",
+   "a gas",
+   "a pure substance",
+   "an oxide"
+  ],
+  "fits": {
+   "A new element made of the two": "no, because joining two elements never makes an element",
+   "A solution of carbon in oxygen": "no, because it is chemically joined, not dissolved",
+   "A mixture of carbon and oxygen": "no, because 'joins with' says a chemical change",
+   "A compound of carbon and oxygen": "could be: two elements joined"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "0b5eb1c262": {
+  "retell": "Garden soil is shaken with water and left for three days. What does the jar look like?",
+  "guessed": [],
+  "could_be": [
+   "layers: sand at the bottom, silt, then clay, with clearer water on top"
+  ],
+  "fits": {
+   "Layers, with sand at the bottom and clay on top": "could be: big heavy grains fall first",
+   "Brown, muddy water, still the same all through": "no, because three days is long enough for most to settle",
+   "One even layer of mixed grains, under clear water": "no, because grains of different sizes fall at different speeds",
+   "Layers, with clay at the bottom and sand on top": "no, because clay is finest and falls last"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
  }
 }

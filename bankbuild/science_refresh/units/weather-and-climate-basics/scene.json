@@ -33,5 +33,93 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "f36a4738e8": {
+  "retell": "Little cups on arms on top of a pole at a weather station. What is measured?",
+  "guessed": [
+   "that the cups spin; the stem says only that they sit there"
+  ],
+  "could_be": [
+   "wind speed",
+   "rainfall caught in the cups"
+  ],
+  "fits": {
+   "Which way the wind blows": "no, because that is a vane",
+   "How fast the wind blows": "could be: cups catch the wind and spin",
+   "How much rain falls": "no, because a rain gauge is one tube, though the stem never says the cups spin",
+   "How damp the air is": "no, because that is a hygrometer"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "Cups sitting on a pole sound like cups for catching rain. Say that the cups lie on their sides and that the whole top whirls round when the air moves, or simply that the cups spin round the pole.",
+  "batch": "s3_b04"
+ },
+ "f7c30a0e25": {
+  "retell": "Cirrus clouds are forecast. What will they look like?",
+  "guessed": [],
+  "could_be": [
+   "thin, wispy, white and high"
+  ],
+  "fits": {
+   "Dark towers that flash with lightning": "no, because that is cumulonimbus",
+   "Puffy white heaps with flat bottoms": "no, because that is cumulus",
+   "Thin white wisps high in the sky": "could be: cirrus",
+   "A flat gray sheet low over the land": "no, because that is stratus"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "4b296fbfb4": {
+  "retell": "Ana visits a desert town on a day of heavy rain though the guide calls the climate dry. What does that day show?",
+  "guessed": [],
+  "could_be": [
+   "the day's weather, which does not change the climate"
+  ],
+  "fits": {
+   "Weather and climate are the same thing": "no, because they are not the same",
+   "The town's climate has turned from dry to wet": "no, because one day does not change a climate",
+   "The guide was wrong to call the climate dry": "no, because one day proves nothing",
+   "One day's weather can differ from the climate": "could be: a day is weather, climate is the long run"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "fe091a9a50": {
+  "retell": "A wind vane steadies in a breeze. What does its arrow point at?",
+  "guessed": [],
+  "could_be": [
+   "where the wind is coming from"
+  ],
+  "fits": {
+   "Where the wind is coming from": "could be: it points into the wind",
+   "Which way is north": "no, because that is a compass",
+   "Where the wind is going to": "no, because the tail is pushed downwind",
+   "How strong the wind is": "no, because it shows no strength"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "49171f2d3d": {
+  "retell": "The air presses on the ground. Which tool measures the pressure?",
+  "guessed": [],
+  "could_be": [
+   "a barometer"
+  ],
+  "fits": {
+   "Thermometer": "no, because that is for heat",
+   "Hygrometer": "no, because that is for dampness",
+   "Barometer": "could be: barometer",
+   "Anemometer": "no, because that is for wind speed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

@@ -73,5 +73,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "58ba9a881a": {
+  "retell": "Two balls of like size at the same speed: hollow holed plastic, and a tennis ball. Which has more kinetic energy?",
+  "guessed": [
+   "that the tennis ball is heavier; common knowledge"
+  ],
+  "could_be": [
+   "the tennis ball, because it has more mass"
+  ],
+  "fits": {
+   "The tennis ball, because it has more mass": "could be: heavier at the same speed",
+   "Both the same, because their speeds are equal": "no, because mass counts too",
+   "The tennis ball, because it is bouncier": "no, because bounce is not energy of motion",
+   "Both the same, because their sizes are equal": "no, because size is not mass"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "0afbbc3694": {
+  "retell": "An archer holds a drawn bow. Where is the energy for the arrow now?",
+  "guessed": [],
+  "could_be": [
+   "stored in the bent bow as elastic energy"
+  ],
+  "fits": {
+   "In the arrow's height above the ground": "no, because he shoots straight and height is not the source",
+   "In the arrow, waiting to be shot": "no, because the arrow is not bent or moving",
+   "In the muscles of her drawing arm": "no, because once the bow is bent, the arm only holds",
+   "In the bow itself, bent out of shape": "could be: elastic energy in the bow"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "f77fe8e920": {
+  "retell": "A coaster is hauled up and runs down faster and faster. What energy change is it?",
+  "guessed": [],
+  "could_be": [
+   "gravitational potential energy into kinetic energy"
+  ],
+  "fits": {
+   "Gravity makes brand new kinetic energy as it falls": "no, because energy is not made",
+   "Electrical energy from the motor changes into kinetic energy": "no, because the motor only lifted it",
+   "Kinetic energy changes into gravitational potential energy": "no, because that is going up",
+   "Gravitational potential energy changes into kinetic energy": "could be: height into motion"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

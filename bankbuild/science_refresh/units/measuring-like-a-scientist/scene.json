@@ -38,5 +38,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "2deca18b50": {
+  "retell": "Four matching dishes measure evaporation in a week; one leaks. What will the leaky one's result seem to show?",
+  "guessed": [],
+  "could_be": [
+   "more evaporation than really took place"
+  ],
+  "fits": {
+   "Less evaporation than really happened": "no, because the leak lowers the water, so it looks as if more went",
+   "The true evaporation, as the crack is too small to count": "no, because it seeps for a week",
+   "More evaporation than really happened": "could be: water lost by the leak is counted as evaporated",
+   "The true evaporation, as seeping is a kind of evaporating": "no, because seeping is still liquid"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "ea07707af3": {
+  "retell": "A Mars orbiter came in too low and was lost; the builders had sent the navigators thruster figures. What was wrong with them?",
+  "guessed": [],
+  "could_be": [
+   "they were in English units (pound-seconds) where metric was expected"
+  ],
+  "fits": {
+   "They came from a faulty thruster sensor": "could be, unless the stem says the thrusters and sensors had worked",
+   "They were in English units, not metric": "could be: the story is famous, but the stem gives no sign of it",
+   "They had two digits swapped by mistake": "could be, unless told that the figures were off by the same amount each time",
+   "They were rounded off far too roughly": "could be, unless told how far off the figures were"
+  },
+  "left_asking": "How could nobody have noticed?",
+  "verdict": "gap",
+  "needs": "A bad sensor, swapped digits and rough rounding all fit the stem. Say that the thrusters and sensors had worked and the arithmetic was right, yet the navigators' program read every push as about four and a half times weaker than it was; then ask what was wrong with the figures.",
+  "batch": "s3_b05"
  }
 }

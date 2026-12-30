@@ -35,5 +35,81 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "77cd0e6e93": {
+  "retell": "A shop's back door is held shut by an electromagnet in the frame pulling on a steel plate. The power goes off; what becomes of the pull?",
+  "guessed": [
+   "that there is no backup battery",
+   "that the lock has no spring bolt: the stem says no moving parts"
+  ],
+  "could_be": [
+   "the grip vanishes and the door can be pushed open",
+   "a faint leftover magnetism (tiny)"
+  ],
+  "fits": {
+   "It vanishes at once, so the door comes free": "could be: an electromagnet is a magnet only while current flows",
+   "It lasts about a minute, as the coil runs down": "no, because a coil stores almost nothing",
+   "It holds on, so the door stays locked": "no, because without current there is no magnet, and no moving bolt to stay shut",
+   "It fades slowly, so the door comes free in hours": "no, because the magnetism does not linger for hours"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "cecfa85c4d": {
+  "retell": "A balloon rubbed on hair sticks to a wall that has no overall charge. What holds it?",
+  "guessed": [],
+  "could_be": [
+   "the balloon's charge pushes like charges in the wall's surface away and draws opposite ones nearer, so the wall pulls it",
+   "static electricity"
+  ],
+  "fits": {
+   "The rubbing has turned it into a weak magnet": "no, because rubbing does not make magnets",
+   "Its charge flows into the wall and holds it there": "no, because if charge flowed off the pull would end",
+   "Air pressure pins it flat against the wall": "no, because the pull began with rubbing",
+   "Its charge draws the wall's opposite charges nearer": "could be: induced charge in the wall"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "4d2e8efc0b": {
+  "retell": "A student's electromagnet, 20 turns, lifts six clips; she changes one thing at a time. Which change makes it stronger?",
+  "guessed": [
+   "the changes are in the choices"
+  ],
+  "could_be": [
+   "more turns",
+   "more current from another battery"
+  ],
+  "fits": {
+   "Swapping the iron nail for a copper nail": "no, because copper is not magnetic",
+   "Pulling the nail out, leaving the coil alone": "no, because the iron strengthens it",
+   "Turning the battery round to reverse the current": "no, because reversing only swaps the poles",
+   "Winding more turns of the same wire on the nail": "could be: more turns"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "61c7777626": {
+  "retell": "A small bar magnet a few centimeters away swings a compass away from north. Why does it beat Earth?",
+  "guessed": [],
+  "could_be": [
+   "a magnet's field is strong close up; Earth's field at the surface is weak"
+  ],
+  "fits": {
+   "Its magnetism is a different kind from Earth's": "no, because magnetism is all one kind",
+   "It is close, and magnetism fades with distance": "could be: nearness",
+   "It is a stronger magnet than the whole of Earth": "no, because Earth is by far the greater magnet in all",
+   "It shields the needle from Earth's magnetism": "no, because the magnet adds its pull and shields nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

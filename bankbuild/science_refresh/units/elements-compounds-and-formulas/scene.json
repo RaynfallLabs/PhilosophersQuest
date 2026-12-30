@@ -19,5 +19,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "e5f0fa058e": {
+  "retell": "Ammonia gas, NH3. What atoms are in one molecule?",
+  "guessed": [
+   "that 'hold' means which atoms"
+  ],
+  "could_be": [
+   "one nitrogen atom and three hydrogen atoms"
+  ],
+  "fits": {
+   "Three nitrogen atoms and three hydrogen atoms": "no, because the 3 belongs to H only",
+   "One nitrogen atom and one hydrogen atom": "no, because the 3 is ignored",
+   "One nitrogen atom and three hydrogen atoms": "could be: reads the formula rightly",
+   "Three nitrogen atoms and one hydrogen atom": "no, because the 3 is put on the wrong atom"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "b22f25fdb7": {
+  "retell": "Quartz is SiO2, a crystal of bonded silicon and oxygen. What does the formula say about a grain?",
+  "guessed": [
+   "that a crystal has no separate molecules, so the formula is a ratio"
+  ],
+  "could_be": [
+   "it has two oxygen atoms for every silicon atom"
+  ],
+  "fits": {
+   "It has two silicon atoms for every oxygen atom": "no, because the 2 belongs to oxygen",
+   "It has two oxygen atoms for every silicon atom": "could be: a ratio through the whole crystal",
+   "It has one silicon atom and two oxygen atoms in all": "no, because a grain holds a vast number of atoms",
+   "It has as many silicon atoms as oxygen atoms": "no, because there is a 2"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

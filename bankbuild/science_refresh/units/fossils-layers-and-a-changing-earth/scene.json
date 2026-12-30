@@ -52,5 +52,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "ca81b9eed8": {
+  "retell": "Six rock layers; a fault cuts and shifts the lowest four, the top two lie unbroken over it. When did the fault form?",
+  "guessed": [],
+  "could_be": [
+   "after the fourth layer was laid and before the fifth"
+  ],
+  "fits": {
+   "After all six layers had formed": "no, because the top two are not cut",
+   "After the top two, before the bottom four": "no, because the top layers are laid last",
+   "After the bottom four, before the top two": "could be: cuts four, not two",
+   "While the bottom four were forming": "no, because all four slipped the same meter"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

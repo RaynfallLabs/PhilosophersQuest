@@ -15,5 +15,92 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s2_b02"
+ },
+ "026cc989e2": {
+  "retell": "In 1932 US doctors began studying 600 Black men in Alabama, 400 with syphilis, 200 without, telling them they were being treated. What was the study's aim?",
+  "guessed": [
+   "that the men were not in fact treated; 'were told' hints at a lie but does not say it"
+  ],
+  "could_be": [
+   "how untreated syphilis runs its course over a lifetime in Black men",
+   "whether a new treatment works",
+   "how the disease spreads"
+  ],
+  "fits": {
+   "Whether healthy men given syphilis would fall ill": "no, because the 400 already had it, and nobody is said to be given it",
+   "What a new drug could do against syphilis": "could be, unless the stem says that the men got no treatment for it",
+   "What syphilis does when left untreated": "could be: the 'were told' hints that they were not treated",
+   "Whether a vaccine could prevent syphilis": "no, because 400 were already ill"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "A trial of a new drug given in secret fits the stem too. Say that the men with syphilis were never told that they had it, and that what they were handed as medicine was not a treatment for it.",
+  "batch": "s3_b04"
+ },
+ "a275e0d12a": {
+  "retell": "After the syphilis study Congress passed a law; government-paid research on people must be approved first. By whom?",
+  "guessed": [
+   "what was wrong with the syphilis study: not said here",
+   "when"
+  ],
+  "could_be": [
+   "an institutional review board, a committee that checks that people are protected",
+   "the FDA",
+   "a judge",
+   "the Surgeon General"
+  ],
+  "fits": {
+   "A review board that includes a non-scientist": "could be: a board that is not all scientists",
+   "A review board of judges from the federal courts": "could be, unless told that each place sets up its own board of mixed people",
+   "A review board made up only of senior scientists": "could be, unless told; nothing in the stem says the board needs an outsider",
+   "A review board inside the Surgeon General's office": "could be, unless told; though the Surgeon General's own service did the study"
+  },
+  "left_asking": "Why must there be a non-scientist on it?",
+  "verdict": "gap",
+  "needs": "Nothing in the stem points to who sits on the board. Say what had gone wrong (the doctors had left sick men untreated for forty years, and other doctors had looked at the study and let it go on), then ask why the rule says that at least one member of the board must not be a scientist.",
+  "batch": "s3_b04"
+ },
+ "7d2b959afb": {
+  "retell": "Penicillin was the standard cure by the late 1940s, while the Macon County study still followed men with syphilis. What did the study's doctors do about it?",
+  "guessed": [
+   "that the study was of untreated syphilis: not said, only that they followed men who had it"
+  ],
+  "could_be": [
+   "they kept it from the men",
+   "they gave it to them",
+   "they gave it to half as a test"
+  ],
+  "fits": {
+   "They offered it, but most of the men refused": "could be, unless told that the men were never asked",
+   "They gave it to half the sick men, to compare": "could be, unless told that the study was meant to watch the disease untreated",
+   "They gave it to every man who had syphilis": "could be, unless told; though then the men would no longer have it",
+   "They did not offer it to the men": "could be: for a reader who has heard of the study; the stem does not say what it was for"
+  },
+  "left_asking": "Why would doctors keep a cure from sick men?",
+  "verdict": "gap",
+  "needs": "The stem never says what the study was for, so 'gave it to half, to compare' fits. Say that the study had begun in 1932 to watch what syphilis does when nobody treats it, and that the men had never been told so.",
+  "batch": "s3_b05"
+ },
+ "2eda5c3829": {
+  "retell": "The German maker sold thalidomide from 1957 without prescription and called it non-toxic. What evidence did it have?",
+  "guessed": [
+   "what thalidomide later did (harmed babies in the womb): not said",
+   "what sort of testing was usual then"
+  ],
+  "could_be": [
+   "tests in which huge doses did not kill mice or rats",
+   "a few doctors' reports",
+   "none at all"
+  ],
+  "fits": {
+   "Monkeys given it for months stayed well": "could be, unless told that no monkeys were tested",
+   "Rats and mice had survived huge doses": "could be: rats and mice are the usual start, but nothing in the stem says it",
+   "Many pregnant women had taken it safely": "could be, unless told that nobody had looked at pregnancy",
+   "Pregnant animals given it had healthy young": "could be, unless told that nobody had looked at pregnancy"
+  },
+  "left_asking": "What had they not tested, and what came of it?",
+  "verdict": "gap",
+  "needs": "Any of the four could have been the evidence. Say that thalidomide was later found to have crippled thousands of babies whose mothers had taken it, and that the company had not tested it on pregnant animals; or ask what the rat and mouse tests could not show.",
+  "batch": "s3_b05"
  }
 }

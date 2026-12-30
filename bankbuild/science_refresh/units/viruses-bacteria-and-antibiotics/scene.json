@@ -95,5 +95,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "e94c2cdda1": {
+  "retell": "A boy has a cold; his mother asks for an antibiotic. Penicillin works by wrecking bacteria's walls. Why can no antibiotic cure a cold?",
+  "guessed": [
+   "that a cold is caused by a virus: the thing tested"
+  ],
+  "could_be": [
+   "colds come from viruses, which have no wall or machinery for antibiotics to attack"
+  ],
+  "fits": {
+   "A virus has none of the parts such drugs attack": "could be: a virus has no wall to wreck",
+   "A virus is too small for such drugs to hit": "no, because size is not why a drug fails",
+   "A virus multiplies too fast for such drugs": "no, because speed is not why",
+   "A virus has grown resistant to all such drugs": "no, because resistance is a thing of bacteria that were once open to the drug"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

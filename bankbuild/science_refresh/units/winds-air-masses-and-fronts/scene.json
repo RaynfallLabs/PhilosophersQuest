@@ -57,5 +57,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "fe1637f24b": {
+  "retell": "Hadley explained why trade winds blow from the northeast and not due north as they run toward the equator. What turns them?",
+  "guessed": [
+   "that Hadley's own explanation is asked, which was the Earth's surface moving faster eastward near the equator"
+  ],
+  "could_be": [
+   "Earth's turning under them, faster at the equator than farther north",
+   "the heat of the Sun moving west"
+  ],
+  "fits": {
+   "The air following the Sun's heat each day": "no, because heat moving west would not give a steady turn, though a reader has only class to say so",
+   "Ocean currents dragging the air along": "no, because the winds drive the currents",
+   "Earth spinning beneath the moving air": "could be: a turning Earth slides under the moving air",
+   "The Moon's pull dragging the air along": "no, because the Moon does not steer winds"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "e0fa6283d8": {
+  "retell": "Clouds thicken over a day and a half, steady rain falls for hours, then it is warmer: a warm front. Why is the rain steady and long?",
+  "guessed": [],
+  "could_be": [
+   "warm air slides slowly up a long gentle slope over cool air, making wide clouds"
+  ],
+  "fits": {
+   "Warm air rides slowly up a gentle slope of cold air": "could be: a gentle slope makes wide, slow rain",
+   "Warm air rises straight up from the sun-warmed ground": "no, because that gives short showers",
+   "Cold air shoves under warm air and lifts it steeply": "no, because that is a cold front",
+   "Cold air slides slowly up over a layer of warm air": "no, because cold air is denser and stays below"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

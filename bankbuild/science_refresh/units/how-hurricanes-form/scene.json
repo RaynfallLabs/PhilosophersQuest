@@ -15,5 +15,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "cae85350ef": {
+  "retell": "A hurricane comes straight over an island: a northeast roar for hours, then sudden calm and blue sky. What next?",
+  "guessed": [
+   "that this is the eye"
+  ],
+  "could_be": [
+   "the roaring wind again, from the opposite side, the southwest"
+  ],
+  "fits": {
+   "Light winds, as the storm has blown out": "no, because blue sky inside the storm is the eye",
+   "Fierce winds again, from the same way": "no, because the other side of the whirl blows the other way",
+   "Fierce winds again, from the opposite way": "could be: the far side of the eye wall",
+   "Light rain, as the outer rain bands pass": "no, because the wall comes before the outer bands"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

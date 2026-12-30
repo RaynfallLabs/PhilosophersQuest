@@ -52,5 +52,61 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "058c105c12": {
+  "retell": "Water at a full boil; big bubbles rise and burst. What are they filled with?",
+  "guessed": [],
+  "could_be": [
+   "water vapor (steam)"
+  ],
+  "fits": {
+   "Heat from the burner's flame": "no, because heat is not a stuff that fills bubbles",
+   "Air that was mixed in the water": "no, because dissolved air comes out in small bubbles early on, not in a hard boil",
+   "Oxygen and hydrogen split from water": "no, because boiling does not split water",
+   "Water in the form of a gas": "could be: water vapor"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "d9c399335b": {
+  "retell": "A diver in the sea with tank air. Name a difference between a liquid and a gas.",
+  "guessed": [
+   "the choices will tell which difference"
+  ],
+  "could_be": [
+   "a gas can be squeezed into a tank; a liquid cannot",
+   "a gas fills its container; a liquid keeps its volume"
+  ],
+  "fits": {
+   "Only the seawater keeps its own volume": "could be: a liquid has a set volume, a gas fills the tank",
+   "Only the seawater keeps its own shape": "no, because water takes the shape of its holder",
+   "Only the air keeps its own shape": "no, because air has no shape of its own",
+   "Only the air keeps its own volume": "no, because air can be squeezed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "be8600b1fe": {
+  "retell": "A lump of gallium melts in a scientist's hand. What makes it melt?",
+  "guessed": [
+   "that gallium melts below body warmth"
+  ],
+  "could_be": [
+   "the heat of her hand"
+  ],
+  "fits": {
+   "Heat flowing into it from her hand": "could be: body warmth melts it",
+   "Air around it reacting with it": "no, because it stays the same metal",
+   "Cold flowing out of it into her hand": "no, because cold does not flow",
+   "Sweat from her hand dissolving it": "no, because melting is not dissolving"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

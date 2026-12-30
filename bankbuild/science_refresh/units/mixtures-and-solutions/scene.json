@@ -35,5 +35,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "65125b6d44": {
+  "retell": "Iron filings are mixed in sand and a magnet is swept over. What happens?",
+  "guessed": [],
+  "could_be": [
+   "the filings jump to the magnet and the sand stays"
+  ],
+  "fits": {
+   "Nothing clings, since mixing changed the iron": "no, because mixing does not change iron",
+   "The iron clings to it, and the sand stays put": "could be: a mixture parted by magnetism",
+   "The iron and the sand both cling to it": "no, because sand is not magnetic",
+   "Nothing clings, since the sand blocks the pull": "no, because sand does not block magnetism"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "25d4d665cc": {
+  "retell": "A student seals water in a bottle, marks the level, weighs it and freezes it. What has changed about the water?",
+  "guessed": [],
+  "could_be": [
+   "its volume (and state), not its mass"
+  ],
+  "fits": {
+   "Its mass, but not its volume": "no, because the cap was tight",
+   "Its volume, but not its mass": "could be: ice takes more room, no water got out",
+   "Both its mass and its volume": "no, because the mass is the same",
+   "Neither its mass nor its volume": "no, because water swells as it freezes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

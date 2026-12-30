@@ -33,5 +33,61 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "9d76c4eba8": {
+  "retell": "Water grows 9 percent as it freezes, so ice floats. What do the molecules do to take up more room?",
+  "guessed": [],
+  "could_be": [
+   "they lock into an open, six-sided pattern with gaps"
+  ],
+  "fits": {
+   "They lock into an open pattern, held farther apart": "could be: open pattern",
+   "They move faster, so they push one another farther apart": "no, because they slow down in freezing",
+   "They each swell, so every molecule takes up more room": "no, because molecules do not swell",
+   "They let air fill the spaces between them": "no, because the gaps are empty, not air"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "0d8b6dc1fb": {
+  "retell": "In a water molecule the oxygen hogs the electrons it shares with two hydrogens. What does that leave on the molecule?",
+  "guessed": [
+   "that electrons are negative; schooling"
+  ],
+  "could_be": [
+   "a slightly negative end at the oxygen and slightly positive ends at the hydrogens"
+  ],
+  "fits": {
+   "A negative charge on the whole molecule, from its electrons": "no, because sharing unevenly adds no electrons to the whole",
+   "A slightly negative oxygen end and slightly positive hydrogen ends": "could be: electrons are negative and sit nearer the oxygen",
+   "No charge at either end, since the molecule is neutral": "no, because neutral as a whole can still be uneven; the trap being tested",
+   "A slightly positive oxygen end and slightly negative hydrogen ends": "no, because electrons are negative, so it is the other way round"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "f48fd48205": {
+  "retell": "Water climbs in a thin glass tube; mercury in the same tube sinks below the level outside. Why the difference?",
+  "guessed": [
+   "that liquids cling to glass or to themselves"
+  ],
+  "could_be": [
+   "water clings to glass more than to itself; mercury clings to itself more than to glass",
+   "mercury is far heavier"
+  ],
+  "fits": {
+   "Air presses hard on the dense mercury; it presses lightly on water": "no, because the same air presses on both dishes",
+   "Mercury clings to glass more than to itself; water clings to itself more": "no, because it is turned round",
+   "Water is light enough for the glass to lift; mercury is too heavy": "no, because weight alone would leave the levels even, not pushed below",
+   "Water clings to glass more than to itself; mercury clings to itself more": "could be: clinging to glass against clinging to itself"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

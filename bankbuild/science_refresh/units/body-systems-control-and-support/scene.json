@@ -15,5 +15,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "d94aa18043": {
+  "retell": "Babies have about 300 bones, adults 206. What becomes of the extra?",
+  "guessed": [],
+  "could_be": [
+   "they fuse together into fewer, larger bones"
+  ],
+  "fits": {
+   "They join others to form single bones": "could be: skull plates and others fuse",
+   "They soften back into cartilage": "no, because the change runs the other way, cartilage to bone",
+   "They shrink until they are too small to count": "no, because bones grow",
+   "They dissolve, and the body reuses their calcium": "no, because no bones are dissolved whole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "9e74649f96": {
+  "retell": "Cutting hair and nails does not hurt, pulling out a hair does. What are the cut hair and nails made of?",
+  "guessed": [],
+  "could_be": [
+   "dead cells packed with keratin"
+  ],
+  "fits": {
+   "Living cells that have no nerves": "no, because a hair or nail end is not living",
+   "Dead cells packed with a tough protein": "could be: dead cells and keratin",
+   "Bendy cartilage, like the tip of the nose": "no, because hair is not cartilage",
+   "Hard minerals like those in bone": "no, because nails are not mineral"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

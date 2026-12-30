@@ -33,5 +33,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "eb83b5928c": {
+  "retell": "An astronaut on the station lets go of a pen, and it hangs beside her. Why?",
+  "guessed": [],
+  "could_be": [
+   "pen, astronaut and station are all falling around Earth together"
+  ],
+  "fits": {
+   "She, the pen and the station all fall together": "could be: free fall together",
+   "Earth's pull is far too weak that high up": "no, because at 400 km gravity is nearly as strong",
+   "There is no gravity at all out in space": "no, because gravity holds the station in orbit",
+   "The station's walls shut out Earth's pull": "no, because gravity cannot be shut out"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "5006395924": {
+  "retell": "Empty Skylab was slowed a bit on each lap by thin air. What would happen to it in time?",
+  "guessed": [],
+  "could_be": [
+   "it would sink lower and lower and fall back to Earth"
+  ],
+  "fits": {
+   "It would slow to a stop and hang in place": "no, because it cannot hang still in orbit",
+   "It would drift away into deep space": "no, because losing speed does not carry it off",
+   "It would climb slowly to a higher orbit": "no, because losing energy lowers it",
+   "It would sink lower and fall back to Earth": "could be: sinks and falls"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

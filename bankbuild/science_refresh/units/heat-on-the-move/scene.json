@@ -35,5 +35,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "00f82ef5ab": {
+  "retell": "Runners are wrapped in plastic sheets with aluminum at the finish. How does the metal keep heat in?",
+  "guessed": [],
+  "could_be": [
+   "it reflects his body's infrared heat back to him"
+  ],
+  "fits": {
+   "Its metal is a poor conductor that holds heat in": "no, because metal is a good conductor",
+   "Its metal soaks up his heat rays and holds them": "no, because soaking up would carry the heat away",
+   "Its metal spreads his heat evenly over his body": "no, because spreading does not keep it",
+   "Its metal reflects his heat rays back to him": "could be: shiny metal reflects infrared"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "3ad32fe1b3": {
+  "retell": "Campers sit back from a fire, and their faces warm. How does the heat get there?",
+  "guessed": [],
+  "could_be": [
+   "by radiation"
+  ],
+  "fits": {
+   "Through the air, passed on from particle to particle": "no, because air is a poor conductor",
+   "As heat that rises, then spreads down onto them": "no, because hot air rises away from them",
+   "In warm air that flows straight out from the flames": "no, because the warm air goes up, not out",
+   "As rays that spread straight out from the flames": "could be: radiation"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

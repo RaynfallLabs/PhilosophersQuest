@@ -16,5 +16,23 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "ca6813493b": {
+  "retell": "In a trial for MS some patients had real plasma exchange and some a fake; two doctors examined each, one who knew and one who did not. Only those who knew saw a benefit. What does it show?",
+  "guessed": [],
+  "could_be": [
+   "knowing the treatment biased the doctors' scores",
+   "the treatment probably did not work"
+  ],
+  "fits": {
+   "Knowing the treatment had tilted the doctors' scores": "could be: same patients, same day, only the knowledge differed",
+   "The sham treatment had made its patients worse": "no, because both doctors would have seen that",
+   "The patients' belief in the treatment had made them better": "no, because both doctors would have seen that",
+   "The blinded doctors had missed a benefit the others saw": "no, because an unblinded doctor is the one with cause to see what he hopes for; tests blinding"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

@@ -1,0 +1,81 @@
+{
+ "fe2c65f8b2": {
+  "retell": "A fridge runs with the door open in a sealed, insulated room. Is the room warmer or cooler after hours?",
+  "guessed": [
+   "that the coils that give off heat are in the room; the fridge stands in it"
+  ],
+  "could_be": [
+   "warmer, by the heat from the motor's electricity"
+  ],
+  "fits": {
+   "Lower, since the open fridge keeps sending its cold into the room": "no, because the heat is put out again at the back",
+   "Higher, since the work of pumping the heat ends up as heat too": "could be: the motor's electricity ends as heat in the room",
+   "The same, since the fridge only moves heat and adds none": "no, because the motor adds heat",
+   "Lower, since the fridge destroys the heat it takes in": "no, because heat cannot be destroyed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "d93dd0b468": {
+  "retell": "Joule let falling weights stir water, mercury and grind iron; each time the same work gave the same heat. What did it show?",
+  "guessed": [
+   "what people had thought heat was: a fluid called caloric; not said"
+  ],
+  "could_be": [
+   "heat is a form of energy, and work turns into it at a fixed rate"
+  ],
+  "fits": {
+   "That friction destroys a share of the work done": "no, because the rate shows nothing is lost",
+   "That falling weights make new energy as they fall": "no, because energy is not made",
+   "That work and heat are two forms of one thing": "could be: a fixed exchange rate between work and heat",
+   "That rubbing squeezes out heat stored in matter": "could be, unless told that people held heat to be a stuff inside matter, and that water, mercury and iron would then give different amounts"
+  },
+  "left_asking": "What had people thought that heat was?",
+  "verdict": "thin",
+  "needs": "One wrong choice is the older view, and the stem never says so. Say that many held heat to be a fluid hidden inside matter, squeezed out by rubbing, and that Joule wanted to test this.",
+  "batch": "s3_b05"
+ },
+ "83f7acd7e3": {
+  "retell": "Carnot worked out the most work a perfect engine can get from heat. Two perfect engines take the same heat; one between 540 C steam and a river, the other between sea layers 20 degrees apart. Which does more work?",
+  "guessed": [
+   "what 'between' means: takes heat in from the hot side and gives the rest to the cold"
+  ],
+  "could_be": [
+   "the steam engine, since the gap in temperature is larger"
+  ],
+  "fits": {
+   "The steam engine, since its two sides differ more in temperature": "could be: a larger gap in temperature, a larger share turned to work",
+   "The sea engine, since its heat is spread through far more water": "no, because the amount of water does not set the share",
+   "Both the same, since both take in the same amount of heat": "no, because the share that becomes work differs",
+   "Both the same, since neither loses any work to friction": "no, because friction is out for both, but the gap in temperature is not the same"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "35ab157fb3": {
+  "retell": "A film of an egg smashing, run backwards, shows it mending itself, which never happens. What stops it in the real world?",
+  "guessed": [
+   "that energy is not the bar: the floor and air have the energy; the stem does not say",
+   "that a law of disorder is wanted"
+  ],
+  "could_be": [
+   "the ways to be scattered vastly outnumber the ways to be whole (entropy)",
+   "it has not the energy to leap up",
+   "the shell's bonds are broken"
+  ],
+  "fits": {
+   "Its pieces have far more ways to lie scattered than joined": "could be: disorder has far more ways, if one has met entropy",
+   "Gravity holds the pieces down and keeps them from rising": "no, because gravity does not keep an egg from joining on the floor, though it does keep it down there",
+   "Putting it back together would take more energy than it has": "could be, unless told that the energy of the fall is all still there, as warmth in the floor and the pieces",
+   "The laws of motion work only forward, never in reverse": "no, because the laws of motion run either way; a grade 9 reader may well not know that"
+  },
+  "left_asking": "Is the energy to mend it not still there?",
+  "verdict": "gap",
+  "needs": "'It would take more energy than it has' stands. Say that the energy of the fall is all still there, as warmth in the floor and the broken pieces, and that the laws of motion would allow the film to run backwards.",
+  "batch": "s3_b06"
+ }
+}

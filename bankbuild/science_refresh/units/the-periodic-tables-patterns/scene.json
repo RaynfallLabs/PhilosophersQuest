@@ -74,5 +74,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b02"
+ },
+ "c7f1580498": {
+  "retell": "Moseley's X-rays rose one step per element; cobalt is heavier than nickel but its X-rays come one step before. What did that show about cobalt?",
+  "guessed": [
+   "that elements had been put in order by weight and what the step counts (nuclear charge)"
+  ],
+  "could_be": [
+   "it has one less proton (atomic number 27) than nickel, so it belongs before it"
+  ],
+  "fits": {
+   "It has one neutron fewer than nickel": "no, because neutrons do not set an element's place",
+   "It has one electron shell fewer than nickel": "no, because the two are in the same row",
+   "It has one outer electron more than nickel": "no, because outer electrons do not set the step",
+   "It has one proton fewer than nickel": "could be: a step is one proton"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "a730083169": {
+  "retell": "Air's nitrogen is heavier than nitrogen from chemicals. Ramsay took out all the nitrogen and had a gas left that would not react, named argon. What did argon turn out to be?",
+  "guessed": [
+   "whether they want 'a new element' or 'a noble gas' or 'a gas making 1% of the air'"
+  ],
+  "could_be": [
+   "a new element, the first known of a family of gases that hardly react",
+   "a heavy form of nitrogen (N3), as some thought"
+  ],
+  "fits": {
+   "A heavier form of nitrogen, not a new element": "no, because nitrogen would have joined with the magnesium",
+   "A new element in nitrogen's column of the table": "no, because nitrogen's column joins readily with others",
+   "The first of a family that the table lacked": "could be: the noble gases",
+   "The element Mendeleev had left a gap for": "no, because the table had no column for such gases; class tells of the noble gases being added"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }

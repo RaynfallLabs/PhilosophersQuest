@@ -34,5 +34,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
+ },
+ "b3705ebe8c": {
+  "retell": "Experts say to scrub hands with soap for 20 seconds. How does soap help?",
+  "guessed": [
+   "help do what: get rid of germs, presumably"
+  ],
+  "could_be": [
+   "it loosens grease and germs so that water can rinse them off",
+   "it kills germs"
+  ],
+  "fits": {
+   "It closes the skin's pores to keep germs out": "no, because soap does not shut pores",
+   "It draws out germs hiding deep in the skin": "no, because it works on the surface",
+   "It leaves a coating that germs cannot stick to": "no, because soap is rinsed off",
+   "It lifts germs off for water to rinse away": "could be: loosens grease and germs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
  }
 }
