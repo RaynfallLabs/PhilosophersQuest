@@ -138,5 +138,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s6_b01"
+ },
+ "53cba5300e": {
+  "retell": "At Greenwich in London the old zero line, set by Airy's telescope in 1850, was laid out by taking 'straight up' from a level pool of mercury. GPS measures from the center of the whole Earth, and its zero line falls about 100 meters east. The line was drawn carefully and the land has hardly moved, so something else shifted it.",
+  "guessed": [
+   "That gravity is what tugs on the mercury, and that uneven hills and rock pull it slightly sideways",
+   "That a small tilt in 'straight up' at the telescope makes a shift of 100 meters on the ground"
+  ],
+  "could_be": [
+   "The uneven pull of gravity near Greenwich tilted the mercury, so Airy's 'straight up' did not point away from the Earth's center"
+  ],
+  "fits": {
+   "The ground there has slid far to the west": "no, because the stem says the land has drifted only a few meters",
+   "Gravity there pulls slightly to one side": "could be, and fits: the mercury settles to whatever tugs on it and the weight of rock around is uneven",
+   "The telescope there was aimed carelessly": "no, because the stem says the line was drawn with great care",
+   "The phones there are wrong by 100 meters": "no, because the stem says a phone finds its place to within a few meters"
+  },
+  "left_asking": "how a small sideways pull comes to 100 meters on the ground, but that is a smaller question than the one asked, and the mercury and the uneven rock already tell how it works",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s10_b01"
  }
 }

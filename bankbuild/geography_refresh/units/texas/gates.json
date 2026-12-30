@@ -1,9 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "SCENE f777bad88f: no scene reader has read this stem",
-  "SCENE f777bad88f: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
- ],
+ "unit": [],
  "questions": {
   "23a4a33b40": {
    "fail": [],
@@ -29,11 +26,11 @@
    "info": [],
    "flag": []
   },
-  "f777bad88f": {
+  "d22ae478fa": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(107>85)"
+    "voice: too_long(108>85)"
    ],
    "flag": []
   },
@@ -74,5 +71,5 @@
    "flag": []
   }
  },
- "n_fail": 2
+ "n_fail": 0
 }

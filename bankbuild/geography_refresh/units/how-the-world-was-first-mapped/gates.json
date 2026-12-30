@@ -1,11 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "SCENE cfb40bed56: no scene reader has read this stem",
-  "SCENE cfb40bed56: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE f1d0b4a0ec: no scene reader has read this stem",
-  "SCENE f1d0b4a0ec: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
- ],
+ "unit": [],
  "questions": {
   "8dfb1b18c5": {
    "fail": [],
@@ -37,13 +32,13 @@
    ],
    "flag": []
   },
-  "f1d0b4a0ec": {
+  "7b3f1914cb": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.33 > 1.30"
    ],
    "info": [
-    "voice: too_long(120>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   },
@@ -99,5 +94,5 @@
    "flag": []
   }
  },
- "n_fail": 4
+ "n_fail": 0
 }

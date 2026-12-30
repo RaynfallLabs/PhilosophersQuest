@@ -152,5 +152,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b04"
+ },
+ "ee9310f73a": {
+  "retell": "Las Vegas is in a desert with four inches of rain a year, yet its valley had green meadows in 1829 and enough water for a railroad's steam engines in 1905. The river was over 20 miles off with no canal or dam. High mountains to the west get much more rain and snow, and some sinks deep into the ground. I am asked where the valley's water came from.",
+  "guessed": [
+   "That the water that sinks in the mountains travels underground to the valley and comes up there by itself",
+   "That the railroad town used the same water that fed the meadows"
+  ],
+  "could_be": [
+   "Springs fed by groundwater that began as rain and snow on the mountains to the west",
+   "A stream running down off the mountains, though the stem says the water sinks into the ground"
+  ],
+  "fits": {
+   "Floods spilling from the Colorado": "no, because the river ran more than 20 miles away and nothing brought its water in",
+   "Lake Mead, behind Hoover Dam": "no, because nobody had yet built a dam",
+   "Summer rain pooling in the valley": "no, because only four inches of rain fall there in a year, too little for a green meadow and thirsty engines",
+   "Springs rising in the valley": "could be, and fits: water that sinks deep under the wetter mountains comes up in the valley"
+  },
+  "left_asking": "none; the snow and rain that sink under the mountains tell where the springs are fed from",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s10_b01"
  }
 }
