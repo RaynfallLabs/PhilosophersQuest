@@ -1,0 +1,38 @@
+{
+ "d8756acb5e": {
+  "first": {
+   "question": "Ray Davis caught neutrinos, tiny particles that stream out of the Sun's core, in a tank of chlorine-rich fluid deep in a gold mine. He counted only a third as many as models of the Sun predicted. Neutrinos come in three kinds, and chlorine catches only one. Canada's Sudbury Neutrino Observatory found in 2001 and 2002 that all three kinds together match the models' total, though only a third are of Davis's kind. Which explanation of his shortfall did that leave standing?",
+   "answer": "They change kind on their way from the core",
+   "choices": [
+    "They change kind on their way from the core",
+    "The Sun's core makes fewer than the models said",
+    "Most of them decay away on their way to Earth",
+    "Davis's tank had miscounted the one kind it caught"
+   ],
+   "context": "The Sudbury Neutrino Observatory, 2,100 meters down a nickel mine in Ontario, watched 1,000 metric tons of heavy water. Its first results in 2001, set beside the count of the Super-Kamiokande detector in Japan, and its own count of all three kinds in 2002 showed the models' full number arriving, but only about a third as electron neutrinos, the one kind chlorine catches: the rest had changed kind on the way, which means neutrinos have mass. Most physicists had suspected Davis's count or the models of the core, and both were cleared; Davis won a share of the 2002 Nobel Prize in Physics, and SNO's Arthur McDonald a share of the 2015 prize."
+  },
+  "first_hash": "e96d12ad1d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e96d12ad1d",
+    "was": {
+     "question": "Ray Davis caught neutrinos, tiny particles that stream out of the Sun's core, in a tank of chlorine-rich fluid deep in a gold mine. He counted only a third as many as models of the Sun predicted. Neutrinos come in three kinds, and chlorine catches only one. Canada's Sudbury Neutrino Observatory found in 2001 and 2002 that all three kinds together match the models' total, though only a third are of Davis's kind. Which explanation of his shortfall did that leave standing?",
+     "answer": "They change kind on their way from the core",
+     "choices": [
+      "They change kind on their way from the core",
+      "The Sun's core makes fewer than the models said",
+      "Most of them decay away on their way to Earth",
+      "Davis's tank had miscounted the one kind it caught"
+     ],
+     "context": "The Sudbury Neutrino Observatory, 2,100 meters down a nickel mine in Ontario, watched 1,000 metric tons of heavy water. Its first results in 2001, set beside the count of the Super-Kamiokande detector in Japan, and its own count of all three kinds in 2002 showed the models' full number arriving, but only about a third as electron neutrinos, the one kind chlorine catches: the rest had changed kind on the way, which means neutrinos have mass. Most physicists had suspected Davis's count or the models of the core, and both were cleared; Davis won a share of the 2002 Nobel Prize in Physics, and SNO's Arthur McDonald a share of the 2015 prize."
+    },
+    "why": "The stem never said that the core makes only the kind that chlorine catches, so the answer came only by striking out the rest. It now does."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the Sun's core makes only the kind that Davis's chlorine could catch. Without it I reach the answer only by striking out the other three choices, and it does not follow from what I was told."
+  }
+ }
+}

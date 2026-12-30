@@ -145,3 +145,17 @@ F31. Interference moves light's energy; it does not destroy it or turn it to hea
 
 F32. Langevin's dates, checked again: quartz receivers by February 1917 and a quartz transmitter in April 1917 (Grokipedia); first underwater echoes in November 1917, when the set "still employed a mica transducer to generate the ultrasound beam" (Physics Today); in official demonstrations in mid-1918 it detected submarines "up to 1300 meters" (Grokipedia), so "more than a kilometre" is safe. Physics Today: "The war ended before either navy could detect enemy submarines ultrasonically", so 1918 is a year of trials, not of hunting enemy boats.
     https://grokipedia.com/page/Paul_Langevin ; https://physicstoday.aip.org/features/paul-langevin-u-boats-and-ultrasonics
+
+## Added in mending, round m1 (sources read 2026-12-30)
+
+F33. What Donald wanted to find out: his "purpose in making the visit to Renfrew on 21 July 1955 was to determine if the industrial detecting equipment could be used to differentiate types of tissue", "whether these various masses differed in their ultrasonic echo characteristics" (Wikipedia). The industrial set was "used to check for crack and flaws in welds". For a cyst, "there would be a clear gap in the image until the ultrasound reached the other side of the cyst".
+    https://en.wikipedia.org/wiki/Ian_Donald
+
+F34. How an echo comes about: "Reflection occurs at interfaces between tissues of differing acoustic impedance", where "a portion of the wave bounces back toward the transducer", and "transmission allows the remainder to propagate forward"; simple cysts are "typically anechoic with well-defined walls" (Grokipedia, Medical ultrasound).
+    https://grokipedia.com/page/Medical_ultrasound
+
+F35. Kao and Hockham's fiber was clad glass: their work was on "the application of cladded glass fibre as a transmission medium" (Wikipedia, George Hockham); "The refractive index of the core needs to be about 1% higher than that of the cladding" (Kao and Hockham, as quoted by Nature Photonics 2016), so light goes a little faster in the outer glass. "For some types of fiber, the cladding is made of glass and is drawn along with the core" (Wikipedia, Optical fiber), so nothing lies between them; "Light is kept in the core by the phenomenon of total internal reflection." (Other fibers are clad in plastic, and all are given an outer coat to protect them: the stem speaks only of the core and the glass round it.)
+    https://en.wikipedia.org/wiki/George_Hockham ; https://www.nature.com/articles/nphoton.2016.135 (search excerpt) ; https://en.wikipedia.org/wiki/Optical_fiber
+
+F36. A digital code holds no more of a sound than the wave it was made from: the wave "is sampled at uniform intervals", and "each sample is quantized to the nearest value within a range of digital steps", "near but not exactly at the analog signal level" (Wikipedia, Pulse-code modulation). So a digital call is clearer at the far end because of what the repeaters do, not because it starts with more of the voice.
+    https://en.wikipedia.org/wiki/Pulse-code_modulation

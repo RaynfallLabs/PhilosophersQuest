@@ -1,0 +1,38 @@
+{
+ "aae5943e6b": {
+  "first": {
+   "question": "A plant turns much of the glucose its leaves make into starch, long chains of glucose packed into grains, and stores it in its roots, seeds and tubers. Why does the plant keep its store as starch rather than as the glucose itself?",
+   "answer": "Packed in grains, it draws no extra water into the cells",
+   "choices": [
+    "Packed in grains, it draws no extra water into the cells",
+    "Packed in grains, it also builds the walls of the cells",
+    "Packed in grains, it gives energy without being broken down",
+    "Packed in grains, it travels easily to the rest of the plant"
+   ],
+   "context": "Glucose dissolved in a cell's water would add to what is dissolved inside, and water would flow in by osmosis until the cell swelled; starch does not dissolve, so a plant can pack a great deal of it away without upsetting its water balance. The plant breaks starch back into glucose when it needs the energy, and its sugar travels as sucrose, not starch. Its cell walls are cellulose, another chain of glucose, whose links let the chains lie straight and bind into strong fibers."
+  },
+  "first_hash": "c51ca205d5",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c51ca205d5",
+    "was": {
+     "question": "A plant turns much of the glucose its leaves make into starch, long chains of glucose packed into grains, and stores it in its roots, seeds and tubers. Why does the plant keep its store as starch rather than as the glucose itself?",
+     "answer": "Packed in grains, it draws no extra water into the cells",
+     "choices": [
+      "Packed in grains, it draws no extra water into the cells",
+      "Packed in grains, it also builds the walls of the cells",
+      "Packed in grains, it gives energy without being broken down",
+      "Packed in grains, it travels easily to the rest of the plant"
+     ],
+     "context": "Glucose dissolved in a cell's water would add to what is dissolved inside, and water would flow in by osmosis until the cell swelled; starch does not dissolve, so a plant can pack a great deal of it away without upsetting its water balance. The plant breaks starch back into glucose when it needs the energy, and its sugar travels as sucrose, not starch. Its cell walls are cellulose, another chain of glucose, whose links let the chains lie straight and bind into strong fibers."
+    },
+    "why": "The fact the reason rests on was missing: glucose dissolves inside a cell and starch grains do not. A kid who knows osmosis can now work it out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The fact that the reason rests on: 'Glucose dissolves in the water of a cell; starch grains do not.' Then the reader can work out what a cell crammed with dissolved sugar would do."
+  }
+ }
+}

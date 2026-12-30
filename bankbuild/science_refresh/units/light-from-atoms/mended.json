@@ -1,0 +1,74 @@
+{
+ "c1ca456102": {
+  "first": {
+   "question": "Auguste Comte wrote in 1835 that the chemical make-up of the stars could never be studied by any means. A flame colored with sodium shows two bright yellow lines in exactly the place of the two dark D lines in sunlight. Gustav Kirchhoff sent bright sunlight through such a flame into his spectroscope in 1859, and the dark D lines grew darker. What did that show?",
+   "answer": "Sodium gas soaks up the very colors it gives off",
+   "choices": [
+    "Sodium gas soaks up the very colors it gives off",
+    "The flame's glare makes the lines look darker by contrast",
+    "The flame's heat bends the yellow sunlight off its path",
+    "Sunlight's yellow waves cancel out the flame's yellow"
+   ],
+   "context": "A gas takes up light of exactly the energies its electrons can jump by, the same energies it gives off when they drop back, so a sodium flame with brighter light behind it cuts dark lines where its bright ones would be. The Sun's glowing surface shines out through cooler gas above it, and Kirchhoff concluded that sodium is in the Sun's atmosphere. Comte had died in 1857, two years before the Sun's chemistry was first read from its light."
+  },
+  "first_hash": "d1926820a3",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d1926820a3",
+    "was": {
+     "question": "Auguste Comte wrote in 1835 that the chemical make-up of the stars could never be studied by any means. A flame colored with sodium shows two bright yellow lines in exactly the place of the two dark D lines in sunlight. Gustav Kirchhoff sent bright sunlight through such a flame into his spectroscope in 1859, and the dark D lines grew darker. What did that show?",
+     "answer": "Sodium gas soaks up the very colors it gives off",
+     "choices": [
+      "Sodium gas soaks up the very colors it gives off",
+      "The flame's glare makes the lines look darker by contrast",
+      "The flame's heat bends the yellow sunlight off its path",
+      "Sunlight's yellow waves cancel out the flame's yellow"
+     ],
+     "context": "A gas takes up light of exactly the energies its electrons can jump by, the same energies it gives off when they drop back, so a sodium flame with brighter light behind it cuts dark lines where its bright ones would be. The Sun's glowing surface shines out through cooler gas above it, and Kirchhoff concluded that sodium is in the Sun's atmosphere. Comte had died in 1857, two years before the Sun's chemistry was first read from its light."
+    },
+    "why": "The story led up to what the Sun is made of and never asked it. The stem now tells both halves of the test and what the flame's sodium did, and asks what it told Kirchhoff about the Sun. New key."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what Kirchhoff expected (that the flame's bright yellow would fill in the dark lines), and ask what the darkening told him about the Sun: that sodium vapor lies round it. As it stands the reader must make that step alone."
+  }
+ },
+ "dc9d0e4039": {
+  "first": {
+   "question": "Pierre Janssen in India in August 1868, and Norman Lockyer in England that October, saw a bright yellow line in the light from the Sun's edge. It lay close to sodium's two yellow lines but on neither, and Lockyer named the element he believed made it helium, after the Greek word for the Sun. The idea met doubt, and even mockery, for 27 years. What finally settled the question?",
+   "answer": "A gas from a uranium mineral glowed with that line",
+   "choices": [
+    "A gas from a uranium mineral glowed with that line",
+    "The line turned up in the light of other stars too",
+    "The line was seen again at every eclipse that followed",
+    "A gas from a natural gas well glowed with that line"
+   ],
+   "context": "William Ramsay treated cleveite, a uranium mineral, with acid in March 1895 and collected a gas whose glow showed the Sun's yellow line, and Lockyer and William Crookes confirmed it as helium; helium was found in natural gas, its main source today, only in 1905, in wells drilled in Kansas. A line seen again at eclipses or in other stars showed only that the line was real, not what made it. The doubters had reason to wait: a green line in the Sun's corona was blamed on a new element, coronium, until it turned out in the 1930s to be iron stripped of 13 electrons by the corona's heat."
+  },
+  "first_hash": "39cfaf2510",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "39cfaf2510",
+    "was": {
+     "question": "Pierre Janssen in India in August 1868, and Norman Lockyer in England that October, saw a bright yellow line in the light from the Sun's edge. It lay close to sodium's two yellow lines but on neither, and Lockyer named the element he believed made it helium, after the Greek word for the Sun. The idea met doubt, and even mockery, for 27 years. What finally settled the question?",
+     "answer": "A gas from a uranium mineral glowed with that line",
+     "choices": [
+      "A gas from a uranium mineral glowed with that line",
+      "The line turned up in the light of other stars too",
+      "The line was seen again at every eclipse that followed",
+      "A gas from a natural gas well glowed with that line"
+     ],
+     "context": "William Ramsay treated cleveite, a uranium mineral, with acid in March 1895 and collected a gas whose glow showed the Sun's yellow line, and Lockyer and William Crookes confirmed it as helium; helium was found in natural gas, its main source today, only in 1905, in wells drilled in Kansas. A line seen again at eclipses or in other stars showed only that the line was real, not what made it. The doubters had reason to wait: a green line in the Sun's corona was blamed on a new element, coronium, until it turned out in the 1930s to be iron stripped of 13 electrons by the corona's heat."
+    },
+    "why": "Which source on Earth gave the gas was an odd detail that no one could reason to. The stem now tells it, and tells what the doubt was, and asks what the gas showed that settled it. New key."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that William Ramsay in 1895 boiled a gas out of a mineral and looked at its light, and ask what he saw or why that settled it. Which source on Earth gave the gas is an odd detail that nothing in the stem points to, and a gas well fits as well, since that is where helium comes from today."
+  }
+ }
+}

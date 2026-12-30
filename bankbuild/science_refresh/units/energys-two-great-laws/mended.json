@@ -1,0 +1,74 @@
+{
+ "f2ebe91b10": {
+  "first": {
+   "question": "James Joule, a brewer in Salford, let weights fall to turn a paddle wheel in a can of water, and read the water's slight warming on a fine thermometer. He tried mercury too, and an iron wheel grinding on iron. Every way, close to 772 pounds falling one foot made enough heat to warm a pound of water by one degree Fahrenheit. What did that steady rate show?",
+   "answer": "That work and heat are two forms of one thing",
+   "choices": [
+    "That work and heat are two forms of one thing",
+    "That rubbing squeezes out heat stored in matter",
+    "That friction destroys a share of the work done",
+    "That falling weights make new energy as they fall"
+   ],
+   "context": "One exchange rate in water, in mercury and in rubbing iron meant the heat was not wrung from a store inside the matter but made from the work itself, with none of the work lost: energy changes form but is never made or destroyed, the first law of thermodynamics. Julius Robert Mayer, a German doctor who had sailed as a ship's doctor, had argued in 1842 that heat and work are one indestructible force, but it was Joule's measurements, set out in full in 1850, that persuaded physicists."
+  },
+  "first_hash": "d93dd0b468",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d93dd0b468",
+    "was": {
+     "question": "James Joule, a brewer in Salford, let weights fall to turn a paddle wheel in a can of water, and read the water's slight warming on a fine thermometer. He tried mercury too, and an iron wheel grinding on iron. Every way, close to 772 pounds falling one foot made enough heat to warm a pound of water by one degree Fahrenheit. What did that steady rate show?",
+     "answer": "That work and heat are two forms of one thing",
+     "choices": [
+      "That work and heat are two forms of one thing",
+      "That rubbing squeezes out heat stored in matter",
+      "That friction destroys a share of the work done",
+      "That falling weights make new energy as they fall"
+     ],
+     "context": "One exchange rate in water, in mercury and in rubbing iron meant the heat was not wrung from a store inside the matter but made from the work itself, with none of the work lost: energy changes form but is never made or destroyed, the first law of thermodynamics. Julius Robert Mayer, a German doctor who had sailed as a ship's doctor, had argued in 1842 that heat and work are one indestructible force, but it was Joule's measurements, set out in full in 1850, that persuaded physicists."
+    },
+    "why": "The stem never said what heat was then thought to be. It now gives caloric first, and what caloric would lead one to expect, so the steady rate rules it out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One wrong choice is the older view, and the stem never says so. Say that many held heat to be a fluid hidden inside matter, squeezed out by rubbing, and that Joule wanted to test this."
+  }
+ },
+ "922cab06fe": {
+  "first": {
+   "question": "A film shows an egg rolling off a table and smashing on the floor. Run backwards, the film shows shell, yolk and white leaping up off the floor and closing into a whole egg on the table, something no one has ever seen happen. What keeps a broken egg from putting itself back together?",
+   "answer": "Its pieces have far more ways to lie scattered than joined",
+   "choices": [
+    "Its pieces have far more ways to lie scattered than joined",
+    "Putting it back together would take more energy than it has",
+    "The laws of motion work only forward, never in reverse",
+    "Gravity holds the pieces down and keeps them from rising"
+   ],
+   "context": "Each bump between two molecules obeys the laws of motion just as well run backwards, and the reversed film breaks no law of energy; what the egg obeys is the odds, since its pieces and the floor's warmth have vastly more ways to lie scattered than to come together, so entropy rises and the reverse is overwhelmingly unlikely rather than forbidden. Arthur Eddington called this one-way direction time's arrow in 1927, and why the universe began with entropy low enough for the arrow to start is still an open question."
+  },
+  "first_hash": "35ab157fb3",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "35ab157fb3",
+    "was": {
+     "question": "A film shows an egg rolling off a table and smashing on the floor. Run backwards, the film shows shell, yolk and white leaping up off the floor and closing into a whole egg on the table, something no one has ever seen happen. What keeps a broken egg from putting itself back together?",
+     "answer": "Its pieces have far more ways to lie scattered than joined",
+     "choices": [
+      "Its pieces have far more ways to lie scattered than joined",
+      "Putting it back together would take more energy than it has",
+      "The laws of motion work only forward, never in reverse",
+      "Gravity holds the pieces down and keeps them from rising"
+     ],
+     "context": "Each bump between two molecules obeys the laws of motion just as well run backwards, and the reversed film breaks no law of energy; what the egg obeys is the odds, since its pieces and the floor's warmth have vastly more ways to lie scattered than to come together, so entropy rises and the reverse is overwhelmingly unlikely rather than forbidden. Arthur Eddington called this one-way direction time's arrow in 1927, and why the universe began with entropy low enough for the arrow to start is still an open question."
+    },
+    "why": "'It would take more energy' stood, and so did one-way laws of motion. The stem now says that the matter and the energy are all still there, and shows by billiard balls that a single bump runs either way."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'It would take more energy than it has' stands. Say that the energy of the fall is all still there, as warmth in the floor and the broken pieces, and that the laws of motion would allow the film to run backwards."
+  }
+ }
+}

@@ -107,29 +107,32 @@
   {
    "tier": 5,
    "topic": "viruses-bacteria-and-antibiotics",
-   "question": "Alexander Fleming named his mold's bacteria-killing substance penicillin in a paper of 1929. Yet for about ten years after that, almost no one used it to treat a sick person. What held it back?",
+   "question": "Alexander Fleming, a doctor in London, told in a paper of 1929 how a mold gave off a substance that killed dangerous bacteria in glass dishes. He named it penicillin. He had injected it into a rabbit and a mouse, and it did them no harm. He took out no patent, and he sent samples of the mold to other researchers. Two assistants of his went to work on the substance, and in 1932 so did a team of chemists, and both gave up. For about ten years almost no one used penicillin to treat a sick person. What held it back?",
    "answer": "No one could purify it before it broke down",
    "choices": [
     "No one could purify it before it broke down",
-    "It harmed white blood cells as well as germs",
+    "Most doctors doubted that germs cause disease",
     "A patent kept other laboratories from making it",
     "It sickened the animals it was injected into"
    ],
-   "context": "Penicillin falls apart quickly, and neither Fleming's assistants nor Harold Raistrick's team in 1932 could get it out of the mold broth pure. It did not harm white blood cells, nor the mice and rabbits Fleming injected, and no patent stood in the way: Fleming sent samples of his mold to other researchers, and patents on ways of making penicillin came only in the 1940s, in the United States. From 1939 Ernst Chain, Howard Florey and Norman Heatley at Oxford found how to extract and keep it, the work that the press long credited to Fleming alone.",
+   "context": "Penicillin falls apart quickly, and neither Fleming's assistants nor Harold Raistrick's team in 1932 could get it out of the mold broth pure. Doctors had accepted decades before that germs cause disease, and patents on ways of making penicillin came only in the 1940s, in the United States. From 1939 Ernst Chain, Howard Florey and Norman Heatley at Oxford found how to extract and keep it, the work that the press long credited to Fleming alone.",
    "facts": [
     "F19",
     "F20",
     "F21",
     "F22",
     "F25",
-    "F32"
+    "F32",
+    "F35",
+    "F36",
+    "F37"
    ],
    "grade_note": "Ninth graders learn that a discovery and a working medicine are different achievements, and penicillin's lost decade is the standard example."
   },
   {
    "tier": 5,
    "topic": "viruses-bacteria-and-antibiotics",
-   "question": "Howard Florey's team at Oxford, among them Ernst Chain and Norman Heatley, gave eight mice a deadly dose of streptococcus bacteria on 25 May 1940, then gave four of them penicillin. By the early hours of the next morning, all four untreated mice were dead and the four treated ones were alive. What did this show that Alexander Fleming's own tests had not?",
+   "question": "Alexander Fleming had found that penicillin, a substance from a mold, killed streptococci and some other bacteria in glass dishes. He had also injected it into a healthy rabbit and a healthy mouse, and it did them no harm. Howard Florey's team at Oxford, among them Ernst Chain and Norman Heatley, took the work up. On May 25, 1940, they gave eight mice a deadly dose of streptococci, then gave four of them penicillin. By the early hours of the next morning, all four untreated mice were dead and the four treated ones were alive. What did this show that Fleming's own tests had not?",
    "answer": "That it could save an animal from an infection",
    "choices": [
     "That it could save an animal from an infection",
@@ -137,14 +140,15 @@
     "That it worked against streptococci, not only staphylococci",
     "That it would cure sick people as it cured mice"
    ],
-   "context": "Fleming had shown that penicillin worked against streptococci as well as staphylococci in a dish and did injected mice and rabbits no harm, but he never treated an infected animal, the crucial step; the four untreated mice proved the dose of bacteria was deadly. Whether it would cure people too had still to be tried, and the first patients were treated early in 1941. The 1945 Nobel Prize went to Fleming, Florey and Chain, and the rule of three winners at most left Heatley out.",
+   "context": "Fleming never gave penicillin to an animal that he had infected, and that was the crucial step. The four untreated mice proved that the dose of bacteria was deadly, so it was the penicillin that kept the other four alive. Whether it would cure people too had still to be tried, and the Oxford team's first patients were treated early in 1941. The 1945 Nobel Prize went to Fleming, Florey and Chain, and the rule of three winners at most left Heatley out.",
    "facts": [
     "F19",
     "F20",
     "F22",
     "F23",
     "F24",
-    "F25"
+    "F25",
+    "F35"
    ],
    "grade_note": "Ninth-grade science asks what a new experiment shows beyond earlier ones, and the Oxford mouse test is the step from a dish to a cure."
   },

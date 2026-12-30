@@ -166,3 +166,8 @@ F37. F1 and F3 re-checked for the replacement question: "At the center of the Su
 
 F38. Eddington's 1920 Cardiff address (transcription): helium built from hydrogen is his proposal; he says "Now mass cannot be annihilated", and he does not propose radioactivity or the splitting of heavy atoms (the synthesis of radioactive elements "is endothermic"). Heavy atoms such as uranium and radium are only a trace in a Sun about 74 percent hydrogen and 24 percent helium (F4). Not used as a wrong choice: the annihilation of matter, which Eddington himself raised in 1917 and leaned toward later in the 1920s (Kragh), so it could be defended as his idea.
     https://jila.colorado.edu/~ajsh/courses/astr1120_03/text/eddington.html ; https://arxiv.org/pdf/2111.02096
+
+## Added in mending, round m1 (sources read 2026-12-30)
+
+F39. What the core makes: "the Sun produces only electron neutrinos", and they are the kind that the chlorine detector at the Homestake mine could catch (Wikipedia, Solar neutrino problem). So the models' whole number leaves the core as the one kind, and a full count made up of all three kinds can only mean that some changed on the way.
+    https://en.wikipedia.org/wiki/Solar_neutrino_problem

@@ -141,3 +141,14 @@ F30. Burning a hydrocarbon fuel such as gasoline does not destroy its matter: "I
 
 F31. The overbalanced wheel: "moving weights are attached to a wheel in such a way that they fall to a position further from the wheel's center for one half of the wheel's rotation" and closer for the other half; "the side with weights further from the center has fewer weights than the other side", so "the torque is balanced"; Wikipedia's figure is captioned as showing "that the torques on both sides even out on average." (Not at every angle: the wheel settles where they balance, per the fact-check.)
     https://en.wikipedia.org/wiki/Perpetual_motion
+
+## Added in mending, round m1 (sources read 2026-12-30)
+
+F32. What most people of science took heat for in Joule's day: "Caloric theory had dominated thinking in the science of heat since introduced by Antoine Lavoisier in 1783" (Wikipedia, Joule); most natural philosophers held heat to be a "subtle fluid called caloric which could be stored in bodies and transferred from one to the other", through the first half of the 1800s (Royal Society commentary on Joule 1850). Joule was convinced that the caloric theory was wrong; "wherever mechanical force is expended, an exact equivalent of heat is always obtained". He was never employed in science: his family owned and ran a brewery, and as a grown man he ran it. That a stored fluid might be expected to yield differently from unlike stuffs is reasoning, not a quotation, and is told in the stem as an "if".
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC4360093/ ; https://en.wikipedia.org/wiki/James_Prescott_Joule
+
+F33. The reversed film and the first law: "the first law allows the process of a cup falling off a table and breaking on the floor, as well as allowing the reverse process of the cup fragments coming back together and 'jumping' back onto the table, while the second law allows the former and denies the latter" (Wikipedia, Second law of thermodynamics). So by conservation (F1) the energy of the fall is all still there, mostly as warmth, and equals what the reverse would need.
+    https://en.wikipedia.org/wiki/Second_law_of_thermodynamics
+
+F34. The reversed film and the laws of motion: under time reversal "If you played the movie backwards you couldn't tell the difference" in the sense that the bodies would still obey Newton's laws; "Billiard ball collisions are the same" (University of Illinois physics Q&A, which adds that only the weak interaction shows a tiny asymmetry). Wikipedia: watching a single smoke particle buffeted by air, "it would not be clear if a video was playing forwards or in reverse".
+    https://van.physics.illinois.edu/ask/listing/26950 ; https://en.wikipedia.org/wiki/Entropy_as_an_arrow_of_time

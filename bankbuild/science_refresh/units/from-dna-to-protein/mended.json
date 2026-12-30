@@ -1,0 +1,74 @@
+{
+ "c31cf7d573": {
+  "first": {
+   "question": "Rosalind Franklin and her student Raymond Gosling made an X-ray photograph of DNA at King's College London in May 1952, later known as Photo 51. Its cross of dark spots marked a helix. Maurice Wilkins also worked on DNA at King's. James Watson, who was working out DNA's structure with Francis Crick at Cambridge, saw the photograph on a visit to King's in January 1953. How did he come to see it?",
+   "answer": "Wilkins showed it to him without telling her",
+   "choices": [
+    "Wilkins showed it to him without telling her",
+    "Gosling showed it to him, with her leave",
+    "Franklin showed it to him and explained it",
+    "He took a print from her desk while she was away"
+   ],
+   "context": "As Franklin prepared to leave King's, Gosling passed the photograph to Wilkins, who showed it to Watson without telling her: nothing was taken from her desk, but she was not asked, and Crick also saw her measurements in a report that Max Perutz passed him. Watson and Crick's paper thanked Wilkins, Franklin and their co-workers only for a knowledge of 'the general nature' of their unpublished results, while Franklin and Gosling's own paper ran in the same issue. Franklin died in 1958, aged 37, four years before Watson, Crick and Wilkins shared a Nobel Prize."
+  },
+  "first_hash": "4b08e617f5",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4b08e617f5",
+    "was": {
+     "question": "Rosalind Franklin and her student Raymond Gosling made an X-ray photograph of DNA at King's College London in May 1952, later known as Photo 51. Its cross of dark spots marked a helix. Maurice Wilkins also worked on DNA at King's. James Watson, who was working out DNA's structure with Francis Crick at Cambridge, saw the photograph on a visit to King's in January 1953. How did he come to see it?",
+     "answer": "Wilkins showed it to him without telling her",
+     "choices": [
+      "Wilkins showed it to him without telling her",
+      "Gosling showed it to him, with her leave",
+      "Franklin showed it to him and explained it",
+      "He took a print from her desk while she was away"
+     ],
+     "context": "As Franklin prepared to leave King's, Gosling passed the photograph to Wilkins, who showed it to Watson without telling her: nothing was taken from her desk, but she was not asked, and Crick also saw her measurements in a report that Max Perutz passed him. Watson and Crick's paper thanked Wilkins, Franklin and their co-workers only for a knowledge of 'the general nature' of their unpublished results, while Franklin and Gosling's own paper ran in the same issue. Franklin died in 1958, aged 37, four years before Watson, Crick and Wilkins shared a Nobel Prize."
+    },
+    "why": "The answer had to be known: nothing in the stem set Wilkins above the others. It now tells how things stood at King's, how the print came to Wilkins, and how Watson's call on Franklin went."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how things stood at King's: Franklin and Wilkins worked apart and hardly spoke, she was about to leave, and her student had passed the print to Wilkins. As told, Wilkins is a bare aside, and her showing it, Gosling's showing it or Watson's helping himself fit the stem as well; I had to know the story."
+  }
+ },
+ "7efa5c0301": {
+  "first": {
+   "question": "Alec Jeffreys, at the University of Leicester, saw on an X-ray film in September 1984 that DNA could be sorted into a pattern that differs from person to person, a DNA fingerprint. To make one, DNA is cut into pieces and set in a slab of gel, and an electric current pulls the pieces through it toward the positive end, since DNA carries a negative charge. A long piece carries more charge than a short one, yet the short pieces travel farthest. Why?",
+   "answer": "The gel's mesh holds long pieces back more",
+   "choices": [
+    "The gel's mesh holds long pieces back more",
+    "Short pieces carry more charge for their length",
+    "Short pieces weigh less, so the pull moves them faster",
+    "The gel's own charge holds long pieces back more"
+   ],
+   "context": "Charge and size grow together, so in plain liquid long and short pieces of DNA move at about the same speed; the gel, a tangle of fibers that works like a sieve, slows the long pieces more by its mesh, not by any charge of its own, and the pieces spread out by size. Jeffreys's pieces came from repeated stretches of DNA whose lengths differ from person to person, so the bands fall in a different pattern for each person. In 1985 such a pattern showed that a boy whose family came from Ghana was closely related to his family in Britain."
+  },
+  "first_hash": "f0333edb0c",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "f0333edb0c",
+    "was": {
+     "question": "Alec Jeffreys, at the University of Leicester, saw on an X-ray film in September 1984 that DNA could be sorted into a pattern that differs from person to person, a DNA fingerprint. To make one, DNA is cut into pieces and set in a slab of gel, and an electric current pulls the pieces through it toward the positive end, since DNA carries a negative charge. A long piece carries more charge than a short one, yet the short pieces travel farthest. Why?",
+     "answer": "The gel's mesh holds long pieces back more",
+     "choices": [
+      "The gel's mesh holds long pieces back more",
+      "Short pieces carry more charge for their length",
+      "Short pieces weigh less, so the pull moves them faster",
+      "The gel's own charge holds long pieces back more"
+     ],
+     "context": "Charge and size grow together, so in plain liquid long and short pieces of DNA move at about the same speed; the gel, a tangle of fibers that works like a sieve, slows the long pieces more by its mesh, not by any charge of its own, and the pieces spread out by size. Jeffreys's pieces came from repeated stretches of DNA whose lengths differ from person to person, so the bands fall in a different pattern for each person. In 1985 such a pattern showed that a boy whose family came from Ghana was closely related to his family in Britain."
+    },
+    "why": "Two wrong choices stood. The stem now says that weight and charge grow in step with length, so that all sizes move alike in plain water, and that the gel is a tangle of fibers with hardly any charge."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem leaves 'Short pieces weigh less' and 'Short pieces carry more charge for their length' standing. Say that charge grows in step with length and weight, so that in plain water long and short pieces would travel at the same speed; then only the gel can part them."
+  }
+ }
+}

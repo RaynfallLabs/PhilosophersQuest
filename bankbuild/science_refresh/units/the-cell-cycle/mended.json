@@ -1,0 +1,74 @@
+{
+ "e6f90117fc": {
+  "first": {
+   "question": "Many chemotherapy drugs, given to fight cancer, also harm healthy parts of the body. Patients often lose their hair while taking them, and their bone marrow makes fewer new blood cells. Why are the hair roots and the marrow hit?",
+   "answer": "Their cells divide again and again",
+   "choices": [
+    "Their cells divide again and again",
+    "Their cells soak up and store the drug",
+    "Their cells take in the most blood",
+    "Their cells no longer obey signals to stop"
+   ],
+   "context": "Such drugs work by stopping cells from dividing, so they strike the healthy tissues that make new cells all the time as well as the cancer: the hair roots, the lining of the gut, renewed every few days, and the marrow, which must replace red blood cells that last only about four months. Mitosis gives the body the cells it needs to grow, mend wounds and replace worn ones, though most nerve cells and heart muscle cells never divide again once they mature. Ignoring the signals to stop is the mark of cancer cells, not of healthy marrow."
+  },
+  "first_hash": "08eda1d8e4",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "08eda1d8e4",
+    "was": {
+     "question": "Many chemotherapy drugs, given to fight cancer, also harm healthy parts of the body. Patients often lose their hair while taking them, and their bone marrow makes fewer new blood cells. Why are the hair roots and the marrow hit?",
+     "answer": "Their cells divide again and again",
+     "choices": [
+      "Their cells divide again and again",
+      "Their cells soak up and store the drug",
+      "Their cells take in the most blood",
+      "Their cells no longer obey signals to stop"
+     ],
+     "context": "Such drugs work by stopping cells from dividing, so they strike the healthy tissues that make new cells all the time as well as the cancer: the hair roots, the lining of the gut, renewed every few days, and the marrow, which must replace red blood cells that last only about four months. Mitosis gives the body the cells it needs to grow, mend wounds and replace worn ones, though most nerve cells and heart muscle cells never divide again once they mature. Ignoring the signals to stop is the mark of cancer cells, not of healthy marrow."
+    },
+    "why": "The stem never said how the drugs kill, so any reason would do. It now does, and says that they reach the whole body. 'Take in the most blood' was partly true and is gone; 'soak up the drug' could not be ruled out and is gone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says how the drugs work, so 'their cells take in the most blood' and 'soak up the drug' stand too. Say that such drugs kill a cell by wrecking its DNA or the threads that pull its chromosomes apart as it copies itself."
+  }
+ },
+ "21bd1636e4": {
+  "first": {
+   "question": "John Gurdon aimed ultraviolet light at a frog's egg to destroy its nucleus, then put in its place the nucleus of a gut cell from a feeding tadpole; a few such eggs grew into swimming tadpoles. The gut cells came from tadpoles with a mutation that leaves one nucleolus in each nucleus, where normal frogs have two; the eggs came from normal frogs. The new tadpoles' cells had one. Critics doubted his 1962 result. Which doubt did the single nucleolus settle?",
+   "answer": "That the egg's own nucleus had built the tadpole",
+   "choices": [
+    "That the egg's own nucleus had built the tadpole",
+    "That a stray unspecialized cell gave the nucleus",
+    "That only a rare few gut nuclei could do it",
+    "That the light had harmed the rest of the egg"
+   ],
+   "context": "Tadpoles carrying the donor's mark had been built by the gut cell's nucleus, not by any part of the egg's own that had lived through the light. The mark could not show that the gut cell had been fully specialized, for a stray unspecialized cell from the same tadpole would carry it too, so a team in Basel later did the experiment with the nucleus of a white blood cell making antibodies, and again got tadpoles. Gurdon shared the 2012 Nobel Prize with Shinya Yamanaka for showing that mature cells can be reprogrammed."
+  },
+  "first_hash": "3856a0a97e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3856a0a97e",
+    "was": {
+     "question": "John Gurdon aimed ultraviolet light at a frog's egg to destroy its nucleus, then put in its place the nucleus of a gut cell from a feeding tadpole; a few such eggs grew into swimming tadpoles. The gut cells came from tadpoles with a mutation that leaves one nucleolus in each nucleus, where normal frogs have two; the eggs came from normal frogs. The new tadpoles' cells had one. Critics doubted his 1962 result. Which doubt did the single nucleolus settle?",
+     "answer": "That the egg's own nucleus had built the tadpole",
+     "choices": [
+      "That the egg's own nucleus had built the tadpole",
+      "That a stray unspecialized cell gave the nucleus",
+      "That only a rare few gut nuclei could do it",
+      "That the light had harmed the rest of the egg"
+     ],
+     "context": "Tadpoles carrying the donor's mark had been built by the gut cell's nucleus, not by any part of the egg's own that had lived through the light. The mark could not show that the gut cell had been fully specialized, for a stray unspecialized cell from the same tadpole would carry it too, so a team in Basel later did the experiment with the nucleus of a white blood cell making antibodies, and again got tadpoles. Gurdon shared the 2012 Nobel Prize with Shinya Yamanaka for showing that mature cells can be reprogrammed."
+    },
+    "why": "The stem never said what the experiment was for, or what a nucleolus is. It now gives Gurdon's question, what many biologists thought, and the nucleolus as a spot that can be counted."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what he was asking: 'He wanted to know whether a cell that has already become gut still holds all the instructions for a whole animal, and many biologists thought that it did not.' A few words should also place the nucleolus as a dark spot in the nucleus that can be counted under a microscope."
+  }
+ }
+}

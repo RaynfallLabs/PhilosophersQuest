@@ -1,0 +1,38 @@
+{
+ "eeb40b4f6a": {
+  "first": {
+   "question": "Karl Landsteiner, working in Vienna, mixed the serum, the liquid part of the blood, of himself and his colleagues with one another's red cells in 1900 and 1901. Some mixes clumped, and he sorted people into groups A, B and C, later renamed O. His students Alfred von Decastello and Adriano Sturli then tested 155 people and found four whose red cells were clumped by group A serum and by group B serum alike. What did those red cells carry?",
+   "answer": "Both the A marker and the B marker",
+   "choices": [
+    "Both the A marker and the B marker",
+    "Neither the A marker nor the B marker",
+    "One marker halfway between A and B",
+    "A third marker, unlike both A and B"
+   ],
+   "context": "Group A serum attacks the B marker and group B serum attacks the A marker, so cells clumped by both carry both, and the group was named AB; it is group O cells that carry neither and are clumped by neither serum. An AB person carries an A allele and a B allele, and each makes its own marker in full, a pattern called codominance, unlike the pink snapdragon's in-between color. By showing which donors suit which patients, Landsteiner ended the lottery of transfusion, and he won the Nobel Prize in 1930."
+  },
+  "first_hash": "c9c57e8a7e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c9c57e8a7e",
+    "was": {
+     "question": "Karl Landsteiner, working in Vienna, mixed the serum, the liquid part of the blood, of himself and his colleagues with one another's red cells in 1900 and 1901. Some mixes clumped, and he sorted people into groups A, B and C, later renamed O. His students Alfred von Decastello and Adriano Sturli then tested 155 people and found four whose red cells were clumped by group A serum and by group B serum alike. What did those red cells carry?",
+     "answer": "Both the A marker and the B marker",
+     "choices": [
+      "Both the A marker and the B marker",
+      "Neither the A marker nor the B marker",
+      "One marker halfway between A and B",
+      "A third marker, unlike both A and B"
+     ],
+     "context": "Group A serum attacks the B marker and group B serum attacks the A marker, so cells clumped by both carry both, and the group was named AB; it is group O cells that carry neither and are clumped by neither serum. An AB person carries an A allele and a B allele, and each makes its own marker in full, a pattern called codominance, unlike the pink snapdragon's in-between color. By showing which donors suit which patients, Landsteiner ended the lottery of transfusion, and he won the Nobel Prize in 1930."
+    },
+    "why": "The stem never said how clumping works, so a third marker fitted as well. It now says that red cells carry markers and which marker each serum attacks."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "How the clumping works: 'Red cells can carry a marker, A or B, and serum clumps only cells with a marker that its own blood lacks; group O cells, which carry neither, were clumped by no one's serum.' Without it, cells clumped by both sera look like cells foreign to both, and 'a third marker' fits as well."
+  }
+ }
+}

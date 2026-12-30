@@ -137,3 +137,23 @@ F30. Chance arithmetic (worked here, not quoted): ten guesses at a two-way choic
 
 F31. d'Eslon's answer to the report, where sources disagree: the Public Domain Review says he "seems to have acknowledged the power of the commissioners' approach and accepted the main findings" while he "insisted on its clinical utility", and died two years later, "apparently during a magnetic seance"; Wikipedia (Royal Commission on Animal Magnetism) says "D'Eslon immediately published an attack on the commission's reports", faulting them for ignoring longer-term effects and his cures; Grokipedia says he critiqued the experiments as insufficiently rigorous. Mesmer argued that, as he took no part, the conclusions "had nothing whatsoever to do with" his animal magnetism (Wikipedia), and "disavowed d'Eslon's variant" (Grokipedia). No question keys d'Eslon's answer.
     https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial ; https://en.wikipedia.org/wiki/Royal_Commission_on_Animal_Magnetism ; https://grokipedia.com/page/Royal_Commission_on_Animal_Magnetism
+
+## Added in the scene mending (2026-12-30, m1_g05)
+
+F32. How Pfungst tested whether Hans needed an asker who knew (his own book, 1907, English 1911, chapter II). Addition: von Osten whispered one number in the horse's ear, Pfungst whispered another, and Hans was to add them, so that neither man knew the sum: 3 of 31 right ("In 31 tests in which the method was procedure without knowledge, 3 of the horse's answers were correct"), against 29 of 31 when the sum was known. Number cards were held up "in such a way that none of those present was able to see them": 8 percent right of 49, against 98 percent of 42 when they were known. Written and spelled words went the same way.
+    https://gutenberg.org/files/33936/33936-h/33936-h.htm (read 2026-12-30)
+
+F33. Strangers, and von Osten away: "in the absence of Mr. von Osten the horse gave correct replies to a large number of persons" (Stumpf's report of 9 December 1904, Supplement IV of the same book). But the book also says that of some forty people Hans was reliable only with von Osten and Schillings, so "as well for strangers as for his owner" says too much; the unit now says only that he gave strangers right answers with his owner away.
+    https://gutenberg.org/files/33936/33936-h/33936-h.htm
+
+F34. The movements, and the test of them (chapter II and Supplement IV): the asker "bent his head and trunk slightly forward" to watch the hoof, and "the horse would then put the right foot forward and begin to tap"; at the right number "the questioner would make a slight upward jerk of the head", and the horse stopped. "By voluntarily giving the necessary signs the horse might be made to respond at pleasure"; "putting the question in any form whatever was wholly unnecessary"; Pfungst "can now call forth at will all the various reactions of the horse by making the proper kind of voluntary movements", without asking the question.
+    https://gutenberg.org/files/33936/33936-h/33936-h.htm
+
+F35. Pfungst as asker (chapter III): he worked with the horse "quite successfully, while I was still in the dark as to my own behavior", and noticed only later that "I, too, performed a slight erection of the head"; even once he knew the movements, "I still succeeded in giving the signs in the earlier naive involuntary manner", with his mind fixed on the number. He did learn in the end to hold quite still, and then the horse did not respond ("all my crying was in vain"). So "no one can help giving the cue" says too much (it was in the card, and is taken out): an honest asker can give it and not know.
+    https://gutenberg.org/files/33936/33936-h/33936-h.htm
+
+F36. The pass mark in the authors' own words: "We decided in advance that an individual would 'pass' by making 8 or more correct selections", since 8 of 10 by chance has a probability of about 4 percent; the practitioners "should have been able to locate the investigator's hand 100% of the time"; "Each subject underwent a set of 10 trials" (some took part in two sets); a tall opaque screen with cutouts at its base, and a towel over the arms, kept Emily's hand out of sight.
+    https://jamanetwork.com/journals/jama/fullarticle/187390
+
+F37. The second woman of 1784 (mademoiselle B-) did fall into a crisis within minutes when she was told, on another trial, that d'Eslon was behind a door; magnetized for half an hour through the paper partition without being told, she did not. "The commissioners concluded that imagination alone could produce the same striking effects as mesmerism."
+    https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial

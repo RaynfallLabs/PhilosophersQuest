@@ -143,3 +143,8 @@ F28. When the northern elephant seals were protected: Wikipedia, a remnant "was 
 
 F29. Lenski's broth holds only a little sugar: DM25 is "Davis minimal medium supplemented with 25 μg/ml glucose as the sole carbon source", which "ensures glucose limitation drives competition"; "cells undergo exponential growth until glucose depletion", which constrains "final cell densities to approximately 5 × 10^7 cells/mL upon glucose exhaustion" (Grokipedia). So a culture grown alone stops when its sugar is gone, and its end count shows the sugar's limit, not how fast it multiplied; only a contest in one flask measures relative fitness (F19).
     https://grokipedia.com/page/E._coli_long-term_evolution_experiment ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5607360
+
+## Added in mending, round m1 (sources read 2026-12-30)
+
+F30. The stories that Weismann answered: he "was responding to claims that mutilations were inherited", one of them "a claim regarding a cat that had lost its tail having numerous tail-less offspring"; he pointed out that none of these claims "were backed up by reliable evidence that the parent had in fact been mutilated", so a change in the parent's own heredity was the likelier explanation (Wikipedia, August Weismann). How the cat was said to have lost its tail was not found, so the stem does not say.
+    https://en.wikipedia.org/wiki/August_Weismann
