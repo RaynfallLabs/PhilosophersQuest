@@ -1,0 +1,74 @@
+{
+ "e4b70a18c3": {
+  "first": {
+   "question": "John Medley Wood, a botanist, found a single cycad, a cone-bearing plant, at the edge of a South African forest in 1895, and no other wild plant of its kind has ever been found. Gardeners have since raised hundreds of plants from shoots that sprouted at its base. Why has none of them ever made a seed?",
+   "answer": "All are males, cloned from one male plant",
+   "choices": [
+    "All are males, cloned from one male plant",
+    "Plants grown from shoots never make seeds",
+    "Its seeds can form only in its home forest",
+    "The plants are still too young to seed"
+   ],
+   "context": "Cycads grow as separate male and female plants, and a seed forms only when pollen from a male's cones reaches an ovule on a female's cones. Wood's plant was a male, and shoots from its base are clones, so every one of the hundreds of plants raised from it is a male with the very same genes; the one at Kew Gardens, grown from a shoot sent in 1899, bore its first male cone in 2004. Drones searched the forest in 2022 and 2024, and no female has turned up."
+  },
+  "first_hash": "306d61442c",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "306d61442c",
+    "was": {
+     "question": "John Medley Wood, a botanist, found a single cycad, a cone-bearing plant, at the edge of a South African forest in 1895, and no other wild plant of its kind has ever been found. Gardeners have since raised hundreds of plants from shoots that sprouted at its base. Why has none of them ever made a seed?",
+     "answer": "All are males, cloned from one male plant",
+     "choices": [
+      "All are males, cloned from one male plant",
+      "Plants grown from shoots never make seeds",
+      "Its seeds can form only in its home forest",
+      "The plants are still too young to seed"
+     ],
+     "context": "Cycads grow as separate male and female plants, and a seed forms only when pollen from a male's cones reaches an ovule on a female's cones. Wood's plant was a male, and shoots from its base are clones, so every one of the hundreds of plants raised from it is a male with the very same genes; the one at Kew Gardens, grown from a shoot sent in 1899, bore its first male cone in 2004. Drones searched the forest in 2022 and 2024, and no female has turned up."
+    },
+    "why": "The stem never said that a cycad is male or female, or that Wood's was a male. Both are told now, and the question rests on the unit's own idea, that plants from shoots are clones; the choices that no fact shut out (home forest, too young, shoots never seed) are replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the rule that the answer hangs on: 'A cycad plant is either male or female, and only a female, dusted with a male's pollen, makes seeds. Cycads of other kinds have been raised from shoots and seed well.' As told, a seed that needs its home forest fits the stem just as well."
+  }
+ },
+ "cc14b9a0e0": {
+  "first": {
+   "question": "The tassel at the top of a corn stalk sheds clouds of pollen. Each strand of silk on a young ear below is part of one tiny flower's pistil and leads down to one kernel-to-be. A gardener grows corn in a single long row, and many ears come out with gaps where no kernels formed. What most likely went wrong?",
+   "answer": "Too little pollen reached those silks",
+   "choices": [
+    "Too little pollen reached those silks",
+    "Those silks needed insects to bring pollen",
+    "Wind blew the pollen back off those silks",
+    "Those silks got pollen from their own stalk"
+   ],
+   "context": "Corn is pollinated by the wind, and a kernel grows only where a pollen grain lands on its silk and sends a tube down to the ovule. In a single row much of the pollen blows away from the ears, so many silks catch none, and garden guides advise a block of at least three or four short rows. Corn needs no insects, a stalk's own pollen can make kernels too, and a grain that lands on a silk is held fast by its sticky surface, not blown off again."
+  },
+  "first_hash": "376227fac3",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "376227fac3",
+    "was": {
+     "question": "The tassel at the top of a corn stalk sheds clouds of pollen. Each strand of silk on a young ear below is part of one tiny flower's pistil and leads down to one kernel-to-be. A gardener grows corn in a single long row, and many ears come out with gaps where no kernels formed. What most likely went wrong?",
+     "answer": "Too little pollen reached those silks",
+     "choices": [
+      "Too little pollen reached those silks",
+      "Those silks needed insects to bring pollen",
+      "Wind blew the pollen back off those silks",
+      "Those silks got pollen from their own stalk"
+     ],
+     "context": "Corn is pollinated by the wind, and a kernel grows only where a pollen grain lands on its silk and sends a tube down to the ovule. In a single row much of the pollen blows away from the ears, so many silks catch none, and garden guides advise a block of at least three or four short rows. Corn needs no insects, a stalk's own pollen can make kernels too, and a grain that lands on a silk is held fast by its sticky surface, not blown off again."
+    },
+    "why": "The stem never said that wind carries the pollen or that a stalk's own pollen works, so two wrong choices stood. Both are told, a square of the same forty stalks is set against the row, and the question asks why the row did worse."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that corn's pollen rides on the wind and that pollen from any corn stalk, its own or a neighbor's, will do; without that, 'needed insects' and 'pollen from their own stalk' both fit. Better still, ask why the single long row left the ears gappy: the wind carries most of the pollen off to the side, past the only row there is."
+  }
+ }
+}

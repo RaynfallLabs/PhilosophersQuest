@@ -135,3 +135,8 @@ F29. The Sun has brightened only slowly: it gave out about 70-75% of its present
     https://grokipedia.com/page/Faint_young_Sun_paradox
 
 M8. Lures added in the revision: a tooth that fell into a crack in solid rock (a naive account; F25's print and sediment reasoning answers it), and Earth about 5 million years old (the millions-for-billions mix-up of M7).
+
+## Added in the mending (2026-12-30)
+
+F30. Checked for the question on Earth's age: Hutton (1726-1797) was a Scottish geologist, and "no vestige of a beginning, no prospect of an end" closes his Theory of the Earth of 1788 (F14). "Vestige" means a trace. The accepted age was read again on 2026-12-30 and stands: 4.54 plus or minus 0.05 billion years, given to students as about 4.6 billion (F20). It was measured mostly on meteorites, which formed when Earth did (Clair Patterson, 1956), and not on Earth's own rocks, the oldest of which are younger, so the question does not say "from the rocks".
+    https://grokipedia.com/page/James_Hutton ; https://grokipedia.com/page/Age_of_Earth

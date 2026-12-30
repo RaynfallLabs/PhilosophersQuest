@@ -43,110 +43,116 @@
   {
    "tier": 3,
    "topic": "redis-jars-and-life-from-life",
-   "question": "Francesco Redi, an Italian doctor, put a snake, some river fish, small eels from the Arno and a slice of veal into four wide-mouthed flasks one July, and tied paper tightly over their mouths. He filled four more flasks the same way and left them open. He watched all eight for months. What did he find?",
-   "answer": "Maggots in the open flasks, none in the sealed ones",
+   "question": "Rotting meat, by the common belief of the 1600s, bred maggots all by itself. Francesco Redi, a doctor in Italy, suspected that maggots came from flies instead. One July he put a snake, some fish, some eels, and a slice of veal into four flasks and tied paper tightly over their mouths, so that no fly could get in. He filled four more flasks the same way and left them open. If the common belief was right, what should he have seen?",
+   "answer": "Maggots in the sealed flasks and the open ones alike",
    "choices": [
-    "Maggots in the open flasks, none in the sealed ones",
-    "Maggots in the open flasks, a few in the sealed ones",
-    "Maggots in all eight flasks, open and sealed alike",
-    "Maggots in none of the flasks, open or sealed"
+    "Maggots in the sealed flasks and the open ones alike",
+    "Maggots in the open flasks and none in the sealed ones",
+    "Maggots in the sealed flasks and none in the open ones",
+    "Maggots in none of the flasks, whether sealed or open"
    ],
-   "context": "Before long the open flasks swarmed with maggots, and flies came and went in them at will. In the sealed flasks Redi never saw a maggot, though many months passed; now and then one turned up outside, at the lip of a neck, as if trying to get in. He published the work in 1668 in his book Experiments on the Generation of Insects.",
+   "context": "If meat makes maggots by itself, a paper cover should make no difference. That is not what Redi saw. The open flasks soon swarmed with maggots, and flies came and went in them at will. In the sealed flasks he never saw one, though many months passed; now and then a maggot turned up outside, at the lip of a neck, as if trying to get in. He published the work in 1668 in his book Experiments on the Generation of Insects.",
    "facts": [
     "F5",
     "F8",
-    "F9"
+    "F9",
+    "F25"
    ],
    "grade_note": "The open and sealed flasks are the core result of Redi's experiment as seventh-grade science teaches it."
   },
   {
    "tier": 3,
    "topic": "redis-jars-and-life-from-life",
-   "question": "Francesco Redi sealed meat and fish in flasks with paper and string, and not one maggot appeared in them, while the same meats in open flasks swarmed with maggots. He expected an objection to the sealed flasks, and he planned his next experiment to answer it. What was the objection?",
-   "answer": "The seals had kept fresh air from the meat",
+   "question": "Most people in the 1600s thought that rotting meat bred maggots by itself. Francesco Redi, an Italian doctor, thought that they came from flies. He sealed meat and fish in flasks with paper and string. The fish rotted to a cloudy liquid, yet not one maggot appeared, while open flasks filled the same way swarmed with them. Redi saw that believers in the old idea could still object to his seals. So he tried again with a cover of very fine gauze, which kept out flies just as the paper had. What was the objection?",
+   "answer": "The paper had kept fresh air from the meat",
    "choices": [
-    "The seals had kept fresh air from the meat",
-    "The seals had kept the meat from rotting",
-    "The seals had trapped too much heat inside",
-    "The seals had kept the sunlight off the meat"
+    "The paper had kept fresh air from the meat",
+    "The paper had kept the meat from rotting",
+    "The paper had let some flies reach the meat",
+    "The paper had covered less meat than the open flasks held"
    ],
-   "context": "Paper and string shut out the air as well as the flies, so a critic could say that meat needs fresh air to breed maggots, and Redi's next test let air in but kept the flies out. The sealed meat did not simply stay fresh either: the fish broke down into a cloudy liquid and the veal slowly dried hard, yet no maggot appeared.",
+   "context": "Paper shuts out the air as well as the flies, so a believer in the old idea could say that meat needs fresh air to breed maggots. Gauze lets air through and still stops a fly, so it could answer that objection. It could not have been that the sealed meat stayed fresh, for the fish broke down into liquid; nor had flies got in, for then there would have been maggots.",
    "facts": [
     "F9",
     "F10",
     "F12",
-    "F23"
+    "F23",
+    "F25",
+    "F26"
    ],
    "grade_note": "Seventh graders learn why Redi added a gauze-covered jar: the sealed jar shut out air as well as flies, an objection a good test must answer."
   },
   {
    "tier": 3,
    "topic": "redis-jars-and-life-from-life",
-   "question": "Francesco Redi next set meat and fish in a large vessel and covered its mouth with very fine gauze. Flies soon buzzed all around it. Where did maggots appear?",
+   "question": "People in the 1600s commonly believed that rotting meat bred maggots all by itself. Francesco Redi, a doctor in Italy, thought instead that flies left the maggots there when they landed on the meat. To test it, he put meat and fish in a large vessel and covered its mouth with very fine gauze. The smell of the meat came through, but no fly could. Flies buzzed around the vessel and landed on the gauze. Where did maggots appear?",
    "answer": "On the gauze, but never on the meat",
    "choices": [
     "On the gauze, but never on the meat",
-    "On the meat, as in the open flasks",
-    "On neither the gauze nor the meat",
-    "On the meat, but only after many weeks"
+    "On the meat, but never on the gauze",
+    "On the gauze and on the meat as well",
+    "On neither the gauze nor the meat"
    ],
-   "context": "Flies landed on the gauze and left maggots there, and a few wriggled into its tiny holes before Redi picked them off, but no maggot ever appeared on the meat or fish. Air reached the meat and flies did not, so the maggots came from the flies, not from the meat or the air.",
+   "context": "Some of the flies left maggots where they had landed, on the gauze, six or seven at a time. A few wriggled into its tiny holes before Redi picked them off, but no maggot ever appeared on the meat or the fish. The maggots had come from the flies, then, and not from the meat.",
    "facts": [
     "F12",
     "F13",
-    "F16"
+    "F16",
+    "F26"
    ],
    "grade_note": "The gauze jar's result, maggots on the gauze but none on the meat, is the part of Redi's experiment seventh grade asks students to explain."
   },
   {
    "tier": 3,
    "topic": "redis-jars-and-life-from-life",
-   "question": "Francesco Redi sealed a snake, fish, eels and veal in four flasks. At the same time he put the same meats into four more flasks and left those open, so that the only difference was the covering. What did the open flasks add to his test?",
-   "answer": "A check that the meat could breed maggots",
+   "question": "Francesco Redi, a doctor in Italy in the 1600s, doubted the common belief that rotting meat bred maggots by itself. He thought that they came from flies. He sealed a snake, fish, eels, and veal in four flasks, watched for months, and never saw a maggot in them. At the same time he had filled four more flasks the same way and left them open, and those soon swarmed with maggots. Suppose he had set up only the four sealed flasks. What could a doubter have said?",
+   "answer": "That this meat would have had no maggots anyway",
    "choices": [
-    "A check that the meat could breed maggots",
-    "A spare set in case a sealed flask broke",
-    "A way to draw the flies away from the sealed flasks",
-    "A group in which nothing at all would happen"
+    "That this meat would have had no maggots anyway",
+    "That flies had slipped in and left the maggots there",
+    "That this meat had made the maggots by itself",
+    "That the maggots had been in the meat from the start"
    ],
-   "context": "The open flasks bred maggots in the same weeks, with the same meats, so the empty sealed flasks meant something. Without them a critic could say that this meat, or that summer, would have bred no maggots anyway. Many textbooks call a comparison group like Redi's open flasks the control.",
+   "context": "With no maggots to be seen, a doubter could say that this meat, or that summer, would never have bred any. The open flasks answered him: the same meats, in the same weeks, were soon full of them, so it was the covering that made the difference. Many textbooks call a comparison group like Redi's open flasks the control. Nobody had to explain how maggots got into the sealed flasks, for there were none.",
    "facts": [
     "F8",
     "F9",
-    "F11"
+    "F11",
+    "F25"
    ],
    "grade_note": "Seventh-grade experiment design (G7.M1) teaches the comparison group, and Redi's open flasks are the classic example."
   },
   {
    "tier": 3,
    "topic": "redis-jars-and-life-from-life",
-   "question": "Athanasius Kircher, a German priest and scholar, wrote that dead flies soaked in honey water and warmed over ashes give rise to tiny worms that grow wings and become new flies. Francesco Redi wrote that the honey water did only one thing. What was it?",
+   "question": "Athanasius Kircher, a German priest and scholar of the 1600s, gave a recipe for breeding flies. Soak dead flies in honey water, he wrote, and lay them on a copper plate over warm ashes; tiny worms will appear on them and grow into new flies. Francesco Redi, an Italian doctor of the same years, held that worms like these never arise by themselves, but always have parents that left them there. The honey water, Redi wrote, did only one thing. What was it?",
    "answer": "It drew living flies to the dead ones",
    "choices": [
     "It drew living flies to the dead ones",
     "It made the dead flies rot faster",
-    "It turned the dead flies into tiny worms",
-    "It fed tiny worms hidden in the dead flies"
+    "It turned the dead flies into worms",
+    "It kept the dead flies soft and moist"
    ],
-   "context": "Redi thought the sweet water only invited living flies, which left their young on the dead bodies; from those came maggots, and from the maggots flies. In his own test, dead flies shut in a sealed vessel bred nothing, while maggots appeared among dead flies in an open one.",
+   "context": "Redi thought that the sweet water only invited living flies, which left their young on the dead bodies; from those came maggots, and from the maggots flies. In his own test, dead flies shut in a sealed vessel bred nothing, while maggots appeared among dead flies in an open one.",
    "facts": [
     "F3",
-    "F14"
+    "F14",
+    "F27"
    ],
    "grade_note": "Seventh grade asks why the old spontaneous-generation recipes seemed to work; Kircher's dead flies are Redi's own example from his book."
   },
   {
    "tier": 3,
    "topic": "redis-jars-and-life-from-life",
-   "question": "Many naturalists of Francesco Redi's day accepted what his flasks showed. Then microscopes revealed tiny living things swarming in drops of water and broth, and some naturalists held that these arose by themselves. Why did Redi's flasks not settle the matter for them?",
-   "answer": "He had watched only for maggots and flies",
+   "question": "Francesco Redi, an Italian doctor of the 1600s, kept meat for months in open flasks and in sealed ones. Maggots came only where flies could reach the meat, and many naturalists agreed with him that meat does not breed maggots by itself. Then microscopes showed living things far too small for the eye, swarming in drops of water and broth. Some naturalists held that these, at least, did arise by themselves. Why could Redi's flasks not settle the matter?",
+   "answer": "He had tested only for creatures that anyone can see",
    "choices": [
-    "He had watched only for maggots and flies",
-    "He had kept his flasks for only a few days",
-    "He had been shown wrong by later naturalists",
-    "He had used meat, which tiny life cannot feed on"
+    "He had tested only for creatures that anyone can see",
+    "He had kept his flasks for no more than a few days",
+    "He had been shown to be wrong about the maggots",
+    "He had used no open flasks to compare with the sealed ones"
    ],
-   "context": "Redi watched for maggots and flies, which anyone can see, so his flasks said nothing about living things only a microscope shows. His results stood, and he had kept his sealed flasks for months. The question of tiny life stayed open for nearly two hundred years, until Louis Pasteur's flasks in the 1860s.",
+   "context": "Redi watched for maggots and flies, which need no microscope, so his flasks said nothing about living things that only a microscope shows. His results stood; they simply answered a different question. The matter of tiny life stayed open for nearly two hundred years, until Louis Pasteur's flasks in the 1860s.",
    "facts": [
     "F9",
     "F10",

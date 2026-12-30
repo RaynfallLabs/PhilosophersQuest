@@ -101,40 +101,39 @@
   {
    "tier": 3,
    "topic": "two-ways-to-make-offspring",
-   "question": "John Medley Wood, a botanist, found a single cycad, a cone-bearing plant, at the edge of a South African forest in 1895, and no other wild plant of its kind has ever been found. Gardeners have since raised hundreds of plants from shoots that sprouted at its base. Why has none of them ever made a seed?",
-   "answer": "All are males, cloned from one male plant",
+   "question": "A cycad, a kind of cone-bearing plant, is either male or female, and seeds form only where a male's pollen reaches the cones of a female. John Medley Wood, a botanist, found a single male cycad at the edge of a South African forest in 1895, and no other wild plant of its kind has ever turned up. Gardeners have since raised hundreds of plants from shoots that sprouted at its base. Why has no seed ever formed among all those plants?",
+   "answer": "Each is a clone of the first plant, so all are males",
    "choices": [
-    "All are males, cloned from one male plant",
-    "Plants grown from shoots never make seeds",
-    "Its seeds can form only in its home forest",
-    "The plants are still too young to seed"
+    "Each is a clone of the first plant, so all are males",
+    "The females among them grow too far from the males",
+    "The females among them bear their cones too late in the year",
+    "Plants raised from shoots are neither male nor female"
    ],
-   "context": "Cycads grow as separate male and female plants, and a seed forms only when pollen from a male's cones reaches an ovule on a female's cones. Wood's plant was a male, and shoots from its base are clones, so every one of the hundreds of plants raised from it is a male with the very same genes; the one at Kew Gardens, grown from a shoot sent in 1899, bore its first male cone in 2004. Drones searched the forest in 2022 and 2024, and no female has turned up.",
+   "context": "A shoot from a plant's base carries that plant's own genes, so each of the hundreds is a copy of Wood's male, and there is no female to receive their pollen. The one at Kew Gardens in London, grown from a shoot sent in 1899, bore its first male cone in 2004. Drones searched the forest in 2022 and 2024, and no female turned up. Growers can put its pollen on a female of a closely related kind, but the seeds that form are a cross between the two.",
    "facts": [
     "F13",
     "F14",
-    "F3"
+    "F3",
+    "F30"
    ],
    "grade_note": "The grade teaches that sexual reproduction joins cells from two parents (in cycads a male and a female plant, with cones) and that asexual offspring are copies; Wood's cycad shows both at once."
   },
   {
    "tier": 3,
    "topic": "two-ways-to-make-offspring",
-   "question": "The tassel at the top of a corn stalk sheds clouds of pollen. Each strand of silk on a young ear below is part of one tiny flower's pistil and leads down to one kernel-to-be. A gardener grows corn in a single long row, and many ears come out with gaps where no kernels formed. What most likely went wrong?",
-   "answer": "Too little pollen reached those silks",
+   "question": "Corn is pollinated by the wind. Pollen blows from the tassel at the top of a stalk to the silks, the long threads on each young ear, and a kernel grows only where a grain of pollen lands on its own thread. Pollen from any corn stalk will do, the plant's own or a neighbor's. A gardener plants forty stalks in one long row, and many ears come out with gaps. The next year, with the same soil and water, she plants forty in a square of short rows, and the ears fill out. Why did the long row do worse?",
+   "answer": "Much of its pollen drifted off and missed the silks",
    "choices": [
-    "Too little pollen reached those silks",
-    "Those silks needed insects to bring pollen",
-    "Wind blew the pollen back off those silks",
-    "Those silks got pollen from their own stalk"
+    "Much of its pollen drifted off and missed the silks",
+    "Too few bees came to carry pollen to its silks",
+    "Its silks caught pollen from their own stalks",
+    "Its stalks shaded one another from the sun"
    ],
-   "context": "Corn is pollinated by the wind, and a kernel grows only where a pollen grain lands on its silk and sends a tube down to the ovule. In a single row much of the pollen blows away from the ears, so many silks catch none, and garden guides advise a block of at least three or four short rows. Corn needs no insects, a stalk's own pollen can make kernels too, and a grain that lands on a silk is held fast by its sticky surface, not blown off again.",
+   "context": "From a single row, the wind carries much of the pollen off to the side, where no other corn is waiting for it. In a square, pollen that misses one row can land on the next, so garden guides advise at least three or four short rows. Corn needs no insects, and a stalk's own pollen makes kernels too. A lone row stands open to the sun on both sides, so its stalks shade each other less than stalks in a square do.",
    "facts": [
     "F19",
     "F18",
-    "F16",
-    "F15",
-    "F27"
+    "F31"
    ],
    "grade_note": "The grade's line teaches the pistil and pollination by wind, and NGSS MS-LS1-4 asks how plant structures affect the odds of reproducing; corn's tassels and silks are the standard wind-pollinated case."
   },

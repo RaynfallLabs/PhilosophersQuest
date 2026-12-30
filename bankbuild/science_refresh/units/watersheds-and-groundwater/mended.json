@@ -1,0 +1,38 @@
+{
+ "42f62e4bf4": {
+  "first": {
+   "question": "A family's shallow well has given good water for years. Then a bottling company drills a big well into the same ground a short walk away and pumps it day and night. Within weeks the family's well runs dry, though rain has fallen as usual. What has happened?",
+   "answer": "The company's pumping lowered the water table",
+   "choices": [
+    "The company's pumping lowered the water table",
+    "The company's drilling cut off an underground stream",
+    "The company's pumping emptied the whole aquifer",
+    "The company's drilling shook loose mud into the well"
+   ],
+   "context": "Pumping lowers the water table around a well in a dip shaped like a funnel, called a cone of depression, deepest at the pump. When the cone reaches a shallow well nearby, the water table there sinks below the well's bottom and the well goes dry, though the ground deeper down is still soaked. Groundwater fills the spaces in soil and rock rather than flowing in underground streams, and the usual fix is to drill the shallow well deeper."
+  },
+  "first_hash": "bd94dfe982",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "bd94dfe982",
+    "was": {
+     "question": "A family's shallow well has given good water for years. Then a bottling company drills a big well into the same ground a short walk away and pumps it day and night. Within weeks the family's well runs dry, though rain has fallen as usual. What has happened?",
+     "answer": "The company's pumping lowered the water table",
+     "choices": [
+      "The company's pumping lowered the water table",
+      "The company's drilling cut off an underground stream",
+      "The company's pumping emptied the whole aquifer",
+      "The company's drilling shook loose mud into the well"
+     ],
+     "context": "Pumping lowers the water table around a well in a dip shaped like a funnel, called a cone of depression, deepest at the pump. When the cone reaches a shallow well nearby, the water table there sinks below the well's bottom and the well goes dry, though the ground deeper down is still soaked. Groundwater fills the spaces in soil and rock rather than flowing in underground streams, and the usual fix is to drill the shallow well deeper."
+    },
+    "why": "An emptied aquifer explained the dry well just as well. The stem now says that the company's well goes far deeper and still runs, and that the family's worked as usual at first, which also shuts out harm done by the drilling."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the company's well goes deeper and still gives plenty: 'The company's well, which goes far deeper, still runs full.' Without it, an aquifer pumped empty explains the dry well just as well."
+  }
+ }
+}
