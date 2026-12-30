@@ -1,0 +1,102 @@
+{
+ "unit": "i-pencil",
+ "questions": {
+  "5581f5a2f4": {
+   "verdict": "pass",
+   "why": "Fixed: the first sentence now gives Read's lesson as he did (no one in charge, no one who knows it all), and each wrong choice is a step that a reader might take from 'it looks simple'. The quotation is exact.",
+   "sources": [
+    "https://en.wikisource.org/wiki/I,_Pencil",
+    "https://fee.org/resources/i-pencil/"
+   ]
+  },
+  "97e6381cd2": {
+   "verdict": "pass",
+   "why": "Fixed: that the machines had to come first is told, and the question asks what the savers gave up. 'A hope of more later' is a live first guess and false. The $4,000,000 and the 'thrifty and saving parents' are Read's.",
+   "sources": [
+    "https://fee.org/resources/i-pencil/",
+    "https://en.wikisource.org/wiki/I,_Pencil"
+   ]
+  },
+  "12ff4c259e": {
+   "verdict": "pass",
+   "why": "Fixed: it asks how the pencil answers, and no longer puts the reply in Read's mouth. The law on letters and what it was for are told fairly.",
+   "sources": [
+    "https://en.wikisource.org/wiki/I,_Pencil",
+    "https://about.usps.com/who/profile/history/universal-service-postal-monopoly-history.htm"
+   ]
+  },
+  "dbc95b131b": {
+   "verdict": "pass",
+   "why": "Fixed: two laws let and two make somebody free, so the reader must ask of each whom it stops. The context gives Smith only his two words. Quotations exact.",
+   "sources": [
+    "https://fee.org/resources/i-pencil/",
+    "https://en.wikisource.org/wiki/I,_Pencil"
+   ]
+  },
+  "0bcadda685": {
+   "verdict": "pass",
+   "why": "Fixed: pencils by the million are in the stem, so an hour's work spread over many of them explains the small price, and the shop's unsourced gain is gone. Friedman's words are exact.",
+   "sources": [
+    "https://thenewinquiry.com/milton-friedmans-pencil/"
+   ]
+  },
+  "aabebd6f8f": {
+   "verdict": "pass",
+   "why": "The key now says what each maker works for. Still thin, as the scene reader found: every worker has a boss, so 'the company would order the work to go on' sounds true. Read's own words close it ('the absence of a master mind, of anyone dictating or forcibly directing these countless actions'), and the choice should name the company that is meant.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "They worked for many different companies, in several countries.",
+     "new": "They worked for many different companies, in several countries, and no one person was over them all."
+    },
+    {
+     "where": "choices",
+     "old": "since the company would order the work to go on",
+     "new": "since the pencil company would tell them all to go on"
+    }
+   ],
+   "sources": [
+    "https://fee.org/resources/i-pencil/",
+    "https://en.wikisource.org/wiki/I,_Pencil",
+    "https://musgravepencil.com/pages/history-musgrave-custom-pencils"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "They worked for many different companies, in several countries.",
+     "new": "They worked for many different companies, in several countries, and no one person was over them all."
+    },
+    {
+     "where": "choices",
+     "old": "since the company would order the work to go on",
+     "new": "since the pencil company would tell them all to go on"
+    }
+   ],
+   "was": "c490c5f4aa"
+  },
+  "233718cccf": {
+   "verdict": "pass",
+   "why": "His own reason (no smelting plant) is now told, and the key follows from it. Still thin: a small furnace fits 'every family made its own iron' as well as the key, and only a reader who knows the history can rule it out. The mended choice is a likelier first guess (college books are too hard) and falls to the stem, since what he lacked was the plant and not the words.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "when every family made its own iron",
+     "new": "when books used plainer words"
+    }
+   ],
+   "sources": [
+    "https://www.lingq.com/en/learn-english-online/courses/58847/thomas-thwaites-how-i-built-a-toaster-132476/",
+    "https://gizmodo.com/5794368/why-its-harder-than-you-think-to-make-a-simple-toaster",
+    "https://en.wikipedia.org/wiki/De_re_metallica"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "when every family made its own iron",
+     "new": "when books used plainer words"
+    }
+   ],
+   "was": "233718cccf"
+  }
+ }
+}

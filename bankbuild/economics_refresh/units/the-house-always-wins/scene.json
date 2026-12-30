@@ -58,7 +58,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "97d07252e9": {
   "retell": "Philadelphia needs cannon in 1747 and the lawmakers will not pay. Franklin sells 10,000 tickets at 2 pounds, which is 20,000 pounds, and gives back 17,000 in prizes. The 3,000 left over buys the cannon. So the ticket buyers paid for them, taken together.",
@@ -194,5 +195,26 @@
   "left_asking": "How much would she most likely go home with, then? A smaller question; the answer holds without it.",
   "verdict": "clear",
   "needs": ""
+ },
+ "8eb022dc99": {
+  "retell": "A slot machine's computer decides first that you lost, then picks which losing picture you see. It often picks one that looks like you almost won the big prize. Nevada's officials ruled this wrong and the company had to change its machines. I am asked what the choice of pictures had changed.",
+  "guessed": [
+   "That the picture does not alter whether he wins (the stem does say this is settled first).",
+   "That a near win makes a player want to go on. The question 'what had it changed' does not say changed for whom."
+  ],
+  "could_be": [
+   "how long players kept playing, and so how much they put in",
+   "how close to winning the player believed he was"
+  ],
+  "fits": {
+   "How long people played, but not how often they won": "yes, this fits: the win was settled before the picture was chosen, so only the playing could change",
+   "How often people won, but not how long they played": "no, because the computer settled the win first",
+   "Neither one, since the computer had already settled each game": "no, because the picture could still work on the player's mind, and the officials would hardly have minded otherwise",
+   "Both how long people played and how often they won": "no, because the computer settled the win first"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

@@ -1,0 +1,110 @@
+{
+ "unit": "the-house-always-wins",
+ "questions": {
+  "aabd45baa1": {
+   "verdict": "pass",
+   "why": "Fixed: 'Nearly every game' is right, since a few video poker machines return a little over 100 percent to perfect play. Stem, key and choices are as they were and hold.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Video_poker",
+    "https://grokipedia.com/page/Roulette"
+   ]
+  },
+  "9014e3e41b": {
+   "verdict": "pass",
+   "why": "Fixed: 'the next spin after 20 blacks in a row' can mean only one spin. The evening, the 26 blacks and the millions of francs are as the sources tell them, and 'if the wheel was a fair one' keeps the key true.",
+   "sources": [
+    "https://grokipedia.com/page/Gambler's_fallacy"
+   ]
+  },
+  "9a96c763d9": {
+   "verdict": "pass",
+   "why": "Fixed: the $2 ticket now belongs to October 2015 (it had been $2 since 2012). The chance went from 1 in 175 million to 1 in 292 million, by more white balls, so as to make bigger prizes by more drawings without a winner. Sales had been down across the country.",
+   "sources": [
+    "https://grokipedia.com/page/Powerball",
+    "https://cdcgaming.com/changes-coming-for-powerball-after-slumping-sales/"
+   ]
+  },
+  "8c87f0a24e": {
+   "verdict": "pass",
+   "why": "Fixed: 'the plan had used up all its luck' is only the mistake about luck and cannot be read as 'a bad run had to come some day'. Casanova's own words bear out the wins of the carnival, the later loss and the diamonds.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/2959/pg2959-images.html"
+   ]
+  },
+  "16529809ec": {
+   "verdict": "pass",
+   "why": "Fixed: no choice can now be read as 'likely to lose', and all four give a reason to fear one man more than the other. The bet, the $50,000 and the $3.63 are in the source; limits are lowered for steady winners and raised for steady losers by the Massachusetts finding; the law lets a company set them.",
+   "sources": [
+    "https://defector.com/the-government-is-letting-sports-books-screw-you",
+    "https://www.cbsnews.com/news/online-betting-apps-losers-perks-limiting-winners/",
+    "https://www.covers.com/industry/massachusetts-limiting-sports-betting-prediction-markets-exchanges-sharps-box-september-2025"
+   ]
+  },
+  "602c9c3014": {
+   "verdict": "pass",
+   "why": "A sound new question. The payback is a share of all the money put in, so prizes played again are cut again. Worked in Python on two made-up machines that pay back 90 percent: $60 played once leaves about $54 on average, and after 600 plays or more over seven players in ten have lost it all, so 'most players' holds for a whole evening. No other unit or bank asks it.",
+   "sources": [
+    "https://www.dummies.com/article/academics-the-arts/math/statistics/using-probability-when-hitting-the-slot-machines-198857",
+    "https://grokipedia.com/page/Slot_machine",
+    "https://www.lasvegasadvisor.com/question/ratio-slots-video-poker/"
+   ]
+  },
+  "9bbab6f64d": {
+   "verdict": "pass",
+   "why": "Fixed: tagged 'is', and the context says what the bond is good for. A small mend: 'can lose no more than that interest' is too flat in a bank that teaches inflation, since a pound kept for years buys less; what is at stake in each drawing is only the interest.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "So an owner can lose no more than that interest,",
+     "new": "So in each drawing an owner stakes no more than that interest,"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Premium_Bonds"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "So an owner can lose no more than that interest,",
+     "new": "So in each drawing an owner stakes no more than that interest,"
+    }
+   ],
+   "was": "9bbab6f64d"
+  },
+  "8eb022dc99": {
+   "verdict": "pass",
+   "why": "The old looseness ('for the casinos') is gone, but 'most likely changed' states as probable what the newer work does not bear out: a review and three experiments of 2019 found no longer play after near misses, a count from a real casino (2012) found none, and a review of 2017 found no steady effect on betting; studies of 2024 found more wish to go on. Asked as what the pictures COULD change, the key is sure and the three others are still false. The context should tell the split evenly.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What had the choice of pictures most likely changed?",
+     "new": "What could the choice of pictures have changed?"
+    },
+    {
+     "where": "context",
+     "old": "In several tests, players who were shown such near misses kept at it longer, though not every test has found it.",
+     "new": "In some tests, players who were shown such near misses kept at it longer, and in others, some of them newer, they did not."
+    }
+   ],
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7214505/",
+    "https://eprints.bournemouth.ac.uk/35502/1/Barton%20et%20al.%202017.pdf",
+    "https://psycnet.apa.org/fulltext/2024-81139-001.pdf",
+    "https://www.gamblingandthelaw.com/column/regulating-players/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What had the choice of pictures most likely changed?",
+     "new": "What could the choice of pictures have changed?"
+    },
+    {
+     "where": "context",
+     "old": "In several tests, players who were shown such near misses kept at it longer, though not every test has found it.",
+     "new": "In some tests, players who were shown such near misses kept at it longer, and in others, some of them newer, they did not."
+    }
+   ],
+   "was": "e652653f08"
+  }
+ }
+}

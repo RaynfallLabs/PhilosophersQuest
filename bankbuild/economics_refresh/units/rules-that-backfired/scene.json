@@ -48,14 +48,15 @@
    "so that it would breed more rats, with more tails to sell"
   ],
   "fits": {
-   "It would grow a new tail, and he could sell that one too": "could be, unless the stem says that a rat's tail does not grow back: some animals do grow new tails, and the stem does not rule it out",
+   "It would grow bigger, and then he could sell it for more": "could be, unless the stem says that a rat's tail does not grow back: some animals do grow new tails, and the stem does not rule it out",
    "It would have young, and each of them would have a tail to sell": "yes, this fits: more rats, more tails",
    "It would give him the plague if he killed it with his hands": "no, because he had already held it in his hands and cut it",
    "It would run home, and he could follow it to the other rats": "no, because he could do that with any rat, tail or no tail; it does not explain why he let it live"
   },
   "left_asking": "none",
   "verdict": "thin",
-  "needs": "Some animals grow new tails, and the stem does not say that a rat cannot, so 'It would grow a new tail, and he could sell that one too' is a fair guess. Add: 'A rat that loses its tail does not grow another.'"
+  "needs": "Some animals grow new tails, and the stem does not say that a rat cannot, so 'It would grow a new tail, and he could sell that one too' is a fair guess. Add: 'A rat that loses its tail does not grow another.'",
+  "mended": "read before a small mend by the re-checker"
  },
  "5aad243ec0": {
   "retell": "A bone hunter wants all the pieces of an old skull. He pays villagers ten cents a piece, any size. They break big pieces into small ones to get paid more. I am asked how he could have promised to pay so that breaking gained nothing.",
@@ -127,13 +128,14 @@
   ],
   "fits": {
    "Set the same targets for every school, so that no one is asked for more": "no, because there would still be targets to reach",
-   "Pay the teachers the bonus, but never punish them": "could be, if it means that the bonus is paid whatever the scores are: then there is no reason left to cheat. It is wrong only if the bonus still hangs on the targets, and the choice does not say",
-   "Rate the teachers by something other than the scores": "yes, this fits",
+   "Keep the bonus for reaching a target, but never punish anyone": "could be, if it means that the bonus is paid whatever the scores are: then there is no reason left to cheat. It is wrong only if the bonus still hangs on the targets, and the choice does not say",
+   "Rate and reward the teachers by something other than the scores": "yes, this fits",
    "Give the test twice a year, and count the better score": "no, because the scores would still judge them"
   },
   "left_asking": "none",
   "verdict": "thin",
-  "needs": "The trouble is in a choice. 'Pay the teachers the bonus, but never punish them' can mean that the bonus is paid whatever the scores are, and then nobody has a reason to cheat, so it fits too. Make it say that the bonus still hangs on the scores: 'Keep the bonus for reaching the target, but never punish anyone.'"
+  "needs": "The trouble is in a choice. 'Pay the teachers the bonus, but never punish them' can mean that the bonus is paid whatever the scores are, and then nobody has a reason to cheat, so it fits too. Make it say that the bonus still hangs on the scores: 'Keep the bonus for reaching the target, but never punish anyone.'",
+  "mended": "read before a small mend by the re-checker"
  },
  "e00967e3aa": {
   "retell": "Britain pays clinics extra if a patient can be seen within 48 hours of calling. A mother needs a visit in a week, and the clinic will not book it: call again when it is under 48 hours off. I am asked why a clinic would turn away a visit a week off.",
@@ -190,5 +192,24 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "b9a33385aa": {
+  "retell": "A 1975 law sets the average mileage for all of a company's cars and all its trucks, not for any one. Trucks needed 20.7. Chrysler's little car with a flat floor counts as a truck and does better than 20.7; its big SUVs do about 15. I am asked what that did for Chrysler.",
+  "guessed": [
+   "Nothing important."
+  ],
+  "could_be": [
+   "it pulled up the truck average, so Chrysler could go on selling big SUVs without a fine"
+  ],
+  "fits": {
+   "It raised the average of its trucks, and left room for more big ones": "yes, this fits: 20.7 is an average, and the little car is above it",
+   "It made the company build its big trucks lighter, to burn less": "no, because nothing forced the big ones to change once the average was mended",
+   "It turned buyers away from its big trucks, and toward the little one": "no, because nothing is said of what the buyers did",
+   "It lowered the average that the law asked its trucks to reach": "no, because the law's number stayed at 20.7"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

@@ -1,16 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "5ba41ca51f: no scene reader has read this stem",
-  "5aad243ec0: no scene reader has read this stem",
-  "d2633d384c: no scene reader has tried these choices: ['The bank kept hiring people who were dishonest', 'The new clerks had not been told that it was against the rules', 'Whoever took over the job still had a number to reach', 'Losing the job was too small a penalty to frighten anyone']",
-  "547c46b3a4: no scene reader has read this stem",
-  "24322ab0c3: no scene reader has read this stem",
-  "fcc0c09211: no scene reader has read this stem",
-  "e00967e3aa: no scene reader has read this stem",
-  "a28a5d1208: no scene reader has read this stem",
-  "8c1ed7f9c4: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
   "5ba41ca51f": {
    "fail": [],
@@ -18,7 +8,9 @@
    "info": [
     "voice: too_long(110>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): tail"
+   ]
   },
   "5aad243ec0": {
    "fail": [],
@@ -52,11 +44,11 @@
    ],
    "flag": []
   },
-  "24322ab0c3": {
+  "b9a33385aa": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(143>85)"
+    "voice: too_long(147>85)"
    ],
    "flag": []
   },
@@ -67,7 +59,9 @@
     "voice: too_long(134>85)",
     "voice: closer_long(22)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): teach"
+   ]
   },
   "e00967e3aa": {
    "fail": [],
@@ -94,5 +88,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 0
 }

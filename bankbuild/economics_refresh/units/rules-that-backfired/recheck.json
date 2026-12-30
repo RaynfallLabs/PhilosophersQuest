@@ -1,0 +1,138 @@
+{
+ "unit": "rules-that-backfired",
+ "questions": {
+  "5aad243ec0": {
+   "verdict": "pass",
+   "why": "Fixed: the teeth are now the old teeth that the villagers had found for him. Pay by the piece did lead finders to break the bones, and the skull was put together from 40 pieces. Only pay by weight leaves no gain in breaking.",
+   "sources": [
+    "https://archive.org/stream/in.gov.ignca.5447/5447_djvu.txt",
+    "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/von-koenigswald-gustav-heinrich-ralph",
+    "https://humanorigins.si.edu/evidence/human-fossils/fossils/sangiran-2"
+   ]
+  },
+  "d2633d384c": {
+   "verdict": "pass",
+   "why": "Fixed: 'still had a number to reach' is true, and the context tells that the goals were lowered and were still too high ('still set at an unachievable level'). The new wrong choices are common beliefs, and the stem or the report answers each.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/72971/000119312517118654/d375947ddefa14a.htm"
+   ]
+  },
+  "547c46b3a4": {
+   "verdict": "pass",
+   "why": "Fixed: the owners who cut early (1984 to 1990) now come before 1991. The 1,580 acres, the cutting elsewhere, the promise of no new limits and the rise of a quarter are in the sources.",
+   "sources": [
+    "https://northcarolinahistory.org/encyclopedia/ben-cone-jr-and-the-endangered-species-act/",
+    "https://econpapers.repec.org/RePEc:ucp:jlawec:y:2003:v:46:i:1:p:27-60",
+    "https://www.ncwildlife.gov/wildlife-habitat/private-lands-management/red-cockaded-woodpecker-rcw-safe-harbor-program",
+    "https://www.fws.gov/press-release/2015-06/fish-and-wildlife-service-and-partners-celebrate-20th-anniversary-first-safe"
+   ]
+  },
+  "e00967e3aa": {
+   "verdict": "pass",
+   "why": "Fixed: a day has only so many places, and the key is the reason that the head of the local health trust gave (clinics had to 'hold back' places). The government measured whether a visit could be offered in time, as the stem says. The survey's three in ten is right.",
+   "sources": [
+    "https://www.irishtimes.com/news/blair-admits-nhs-targets-have-been-too-crude-1.436523",
+    "https://www.4ni.co.uk/uk-national-news/43989/report-criticises-gp-advance-appointments",
+    "https://api.parliament.uk/historic-hansard/written-answers/2004/sep/07/gp-access-target"
+   ]
+  },
+  "a28a5d1208": {
+   "verdict": "pass",
+   "why": "Fixed: the deed is told and its reason asked. That this bakery made bread with sesame and bread without, which the fact sheet had only inferred, holds: its Village Hearth brand sells sesame buns, and its letter of 2022 says that it would add a trace of sesame to all its breads.",
+   "sources": [
+    "https://www.cbsnews.com/news/sesame-label-law-food-producers-adding-sesame-to-products",
+    "https://snacksafely.com/2022/04/company-will-add-trace-amount-of-allergen-to-all-products-to-skirt-safety-regulation/",
+    "https://www.lundsandbyerlys.com/sm/pickup/rsid/15014/product/village-hearth-gourmet-sesame-hamburger-buns-id-00076057003516"
+   ]
+  },
+  "8c1ed7f9c4": {
+   "verdict": "pass",
+   "why": "Fixed: it asks what the mayor would expect Mr. Ortiz to do, and the new choice takes the town's gain for his. Plainly made up; the sum ($90 for ten dogs is $900) holds.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Perverse_incentive"
+   ]
+  },
+  "5ba41ca51f": {
+   "verdict": "pass",
+   "why": "The unsourced 'no trouble' is gone and the new line is true by the scene itself. Still thin: nothing in the stem says that a rat's tail does not grow again, and some animals' tails do. To say it outright would only kill the choice. The mended choice is what a fisherman thinks who throws a small fish back, and the stem answers it: a cent for each rat, and its tail is sold.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "It would grow a new tail, and he could sell that one too",
+     "new": "It would grow bigger, and then he could sell it for more"
+    }
+   ],
+   "sources": [
+    "https://saigoneer.com/hanoi-heritage/23265-author-michael-vann-on-hanoi-s-infamous-colonial-rat-hunt",
+    "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "It would grow a new tail, and he could sell that one too",
+     "new": "It would grow bigger, and then he could sell it for more"
+    }
+   ],
+   "was": "5ba41ca51f"
+  },
+  "b9a33385aa": {
+   "verdict": "pass",
+   "why": "A sound new question: the averages of 27.5 and 20.7, the flat floor and the seats, the big SUVs at about 15 and the new rules of 2006 are all sourced. One clause to make exact: later government figures put the car at 19 or 20 miles a gallon in all, while the tests that counted then put it well above 20.7 (about 27; 21 to 26 on the window).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "It went farther than 20.7 miles on a gallon,",
+     "new": "In the government's tests it went farther than 20.7 miles on a gallon,"
+    }
+   ],
+   "sources": [
+    "https://www.cbsnews.com/news/cars-trucks-and-cheating/",
+    "https://en.wikipedia.org/wiki/Corporate_average_fuel_economy",
+    "https://wardsauto.com/regulatory/cafe-changes-stir-debate",
+    "https://www.worktruckonline.com/10670/chrysler-to-build-pt-cruiser-convertible-in-2004",
+    "https://mpgbuddy.com/cars/chrysler/pt-cruiser/2001"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "It went farther than 20.7 miles on a gallon,",
+     "new": "In the government's tests it went farther than 20.7 miles on a gallon,"
+    }
+   ],
+   "was": "24322ab0c3"
+  },
+  "fcc0c09211": {
+   "verdict": "pass",
+   "why": "The harm is told and the better rule is asked, as the judge wished, and the bonus is sourced. Still thin: 'Pay the teachers the bonus' can mean whatever the scores are, and then nobody has a reason to cheat, so it is right too. The mend hangs the bonus on the target. The key should cover the bonus as well as the rating, or a gain from the scores is left.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Pay the teachers the bonus, but never punish them",
+     "new": "Keep the bonus for reaching a target, but never punish anyone"
+    },
+    {
+     "where": "choices",
+     "old": "Rate the teachers by something other than the scores",
+     "new": "Rate and reward the teachers by something other than the scores"
+    }
+   ],
+   "sources": [
+    "https://ajc.com/news/local/atlanta-teacher-bonus-payments-revealed/iFKsav7KNFVf1cDYnpYALI",
+    "https://nathandeal.georgia.gov/press-releases/2011-07-05/deal-releases-findings-atlanta-school-probe"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Pay the teachers the bonus, but never punish them",
+     "new": "Keep the bonus for reaching a target, but never punish anyone"
+    },
+    {
+     "where": "choices",
+     "old": "Rate the teachers by something other than the scores",
+     "new": "Rate and reward the teachers by something other than the scores"
+    }
+   ],
+   "was": "fcc0c09211"
+  }
+ }
+}
