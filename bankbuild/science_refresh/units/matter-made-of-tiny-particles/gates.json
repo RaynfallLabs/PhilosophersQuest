@@ -1,6 +1,9 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 89338a1ed7: no scene reader has read this stem",
+  "SCENE 89338a1ed7: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
   "6d24f35e86": {
    "fail": [],
@@ -48,11 +51,11 @@
    ],
    "flag": []
   },
-  "19e2ab5a75": {
+  "89338a1ed7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(22<25)"
+    "length_budget: Total record cost 325 chars > tier 1 hard cap 294 (target 280 + 5%)"
    ],
    "flag": []
   },
@@ -65,5 +68,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 2
 }

@@ -20,10 +20,12 @@
    "info": [],
    "flag": []
   },
-  "08eda1d8e4": {
+  "e6f90117fc": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: long(78>70)"
+   ],
    "flag": []
   },
   "b5bfda8682": {
@@ -32,11 +34,11 @@
    "info": [],
    "flag": []
   },
-  "3856a0a97e": {
+  "21bd1636e4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(81>70)"
+    "voice: too_long(137>85)"
    ],
    "flag": []
   },

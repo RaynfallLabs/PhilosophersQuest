@@ -1,6 +1,9 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 225eec7fb8: no scene reader has read this stem",
+  "SCENE 225eec7fb8: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
   "89e4258aeb": {
    "fail": [],
@@ -50,10 +53,12 @@
    ],
    "flag": []
   },
-  "09ef5130b7": {
+  "225eec7fb8": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(146>85)"
+   ],
    "flag": []
   },
   "975f753f0c": {
@@ -65,5 +70,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 2
 }

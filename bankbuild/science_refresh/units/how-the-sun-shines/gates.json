@@ -1,11 +1,18 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 5b1c6e18c1: no scene reader has read this stem",
+  "SCENE 5b1c6e18c1: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE 8a77814a4a: no scene reader has read this stem",
+  "SCENE 8a77814a4a: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
-  "20c57196fc": {
+  "100cbea4f5": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(98>85)"
+   ],
    "flag": []
   },
   "b88999288a": {
@@ -14,11 +21,11 @@
    "info": [],
    "flag": []
   },
-  "e96d12ad1d": {
+  "5b1c6e18c1": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(82>70)"
+    "voice: too_long(121>85)"
    ],
    "flag": []
   },
@@ -48,10 +55,12 @@
    "info": [],
    "flag": []
   },
-  "2001d9f6c6": {
+  "8a77814a4a": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(116>85)"
+   ],
    "flag": []
   },
   "818d5aace5": {
@@ -67,5 +76,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 4
 }

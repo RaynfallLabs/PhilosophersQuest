@@ -14,11 +14,12 @@
    "info": [],
    "flag": []
   },
-  "3e995cb9ac": {
+  "f86a0fe8ec": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(29<30)"
+    "length_budget: Total record cost 597 chars > tier 2 hard cap 504 (target 480 + 5%)",
+    "voice: too_long(76>70)"
    ],
    "flag": []
   },
@@ -48,10 +49,13 @@
    "info": [],
    "flag": []
   },
-  "5aacc75716": {
+  "37ba904cc9": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: Total record cost 659 chars > tier 2 hard cap 504 (target 480 + 5%)",
+    "voice: too_long(102>70)"
+   ],
    "flag": []
   }
  },

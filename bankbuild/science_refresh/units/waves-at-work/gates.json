@@ -1,6 +1,9 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 9c670d17a3: no scene reader has read this stem",
+  "SCENE 9c670d17a3: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
   "cfa5eef6a8": {
    "fail": [],
@@ -32,10 +35,12 @@
    ],
    "flag": []
   },
-  "7ab326d439": {
+  "9c670d17a3": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(101>85)"
+   ],
    "flag": []
   },
   "888453a2e9": {
@@ -46,10 +51,12 @@
    ],
    "flag": []
   },
-  "b57a8b4b95": {
+  "3be330aa93": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(88>85)"
+   ],
    "flag": []
   },
   "5ecc4d40af": {
@@ -60,12 +67,14 @@
    ],
    "flag": []
   },
-  "c1ec6b28da": {
+  "1b2c1cc4a6": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(105>85)"
+   ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 2
 }

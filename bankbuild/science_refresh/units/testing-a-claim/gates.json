@@ -1,6 +1,10 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 849b209fe7: no scene reader has read this stem",
+  "SCENE 0430c914aa: no scene reader has read this stem",
+  "SCENE 0430c914aa: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
   "6afd0e8154": {
    "fail": [],
@@ -8,35 +12,43 @@
    "info": [],
    "flag": []
   },
-  "7f1678cd91": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "6c70b60409": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "510ff53991": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "9160822e13": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "a5e0250f63": {
+  "849b209fe7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(36<40)"
+    "voice: too_long(123>85)"
+   ],
+   "flag": []
+  },
+  "0430c914aa": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(124>85)"
+   ],
+   "flag": []
+  },
+  "5371b865ae": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(103>85)"
+   ],
+   "flag": []
+  },
+  "cdc0cd5537": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>85)"
+   ],
+   "flag": []
+  },
+  "c81e0c5dd5": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(92>85)"
    ],
    "flag": []
   },
@@ -48,10 +60,12 @@
    ],
    "flag": []
   },
-  "42ea05a9a3": {
+  "a1a1fc6663": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(118>85)"
+   ],
    "flag": []
   },
   "fe331b916b": {
@@ -61,5 +75,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 3
 }

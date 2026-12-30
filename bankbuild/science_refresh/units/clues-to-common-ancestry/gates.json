@@ -8,11 +8,11 @@
    "info": [],
    "flag": []
   },
-  "9470f91931": {
+  "06f73ec51f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(33<40)"
+    "voice: too_long(105>85)"
    ],
    "flag": []
   },
@@ -24,10 +24,12 @@
    ],
    "flag": []
   },
-  "584e75c52d": {
+  "7d4704fe5e": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(92>85)"
+   ],
    "flag": []
   },
   "3d446e1dac": {
@@ -48,10 +50,12 @@
    "info": [],
    "flag": []
   },
-  "ecc16cc25f": {
+  "3392305d23": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(103>85)"
+   ],
    "flag": []
   },
   "2d10202d44": {
