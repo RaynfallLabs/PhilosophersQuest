@@ -36,27 +36,6 @@
   "needs": "",
   "batch": "s3_b03"
  },
- "62b196bebe": {
-  "retell": "Herschel called round glowing clouds planetary nebulae after their looks. A small hot white star sits in the middle of the Ring. What is the ring made of or from?",
-  "guessed": [
-   "that it is what the star gave off; the star at the center hints"
-  ],
-  "could_be": [
-   "the outer gas layers that a dying star shed",
-   "gas and dust left from a star's birth",
-   "remains of a supernova"
-  ],
-  "fits": {
-   "Gas and dust where new planets are forming": "no, because the name is explained as a mere look, which warns me off",
-   "Gas cast off by a dying Sun-like star": "could be: a hot white core at the center is a white dwarf, as grade 8 teaches",
-   "Gas blasted out when a massive star exploded": "could be, unless told that such a star is what a Sun-like star leaves; an exploded star leaves a neutron star",
-   "Gas and dust where new stars are being born": "no, because one tiny white-hot old star is at its center, not many young ones"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b04"
- },
  "e07eb03036": {
   "retell": "Sirius B is hotter than the Sun yet gives under a tenth of the light; why so dim?",
   "guessed": [
@@ -75,25 +54,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b08"
- },
- "bb3e032a2e": {
-  "retell": "Bell found radio pulses from one spot in the sky every 1.337 seconds and the team joked about little green men; what was sending them?",
-  "guessed": [
-   "nothing"
-  ],
-  "could_be": [
-   "a spinning neutron star, a pulsar"
-  ],
-  "fits": {
-   "A young star flaring as it forms": "no, because a flare is not regular",
-   "Two stars circling close round each other": "no, because two ordinary stars could not circle in a second",
-   "A neutron star spinning very fast": "could be: a small spinning star sweeps a beam",
-   "A white dwarf swelling and shrinking": "no, unless a white dwarf can throb so fast; I know the name pulsar goes with neutron stars"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b09"
  },
  "9d4071711c": {
   "retell": "A star of 16 Suns has far more fuel but lasts ten million years against the Sun's ten billion. I am asked why it burns out sooner.",
@@ -115,24 +75,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
- },
- "96061d4e59": {
-  "retell": "In 1054 Chinese astronomers saw a new star, bright by day for 23 days, gone in two years; a spreading gas cloud lies there now. What was it?",
-  "guessed": [],
-  "could_be": [
-   "A supernova, a star blowing up",
-   "A comet (does not leave such a cloud)"
-  ],
-  "fits": {
-   "A massive star exploding as a supernova": "yes: very bright, soon gone, and a spreading cloud left behind",
-   "A new star lighting up inside a nebula": "no, because a new star does not fade away in two years",
-   "A comet passing close to the Sun": "no, because a comet moves and leaves no spreading cloud there",
-   "A Sun-like star throwing off its outer layers": "no, because that is slow and would not shine by day"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b14"
  },
  "f5b7955e9c": {
   "retell": "Two astronomers plotted stars' brightness against temperature and most fell in one band. The Sun will swell and leave the band. How will it differ from now, besides size?",
@@ -170,5 +112,63 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s4_b01"
+ },
+ "d883984b45": {
+  "retell": "Herschel called round glowing clouds planetary nebulae after their looks. A small hot white star sits in the middle of the Ring. What is the ring made of or from?",
+  "guessed": [
+   "that it is what the star gave off; the star at the center hints"
+  ],
+  "could_be": [
+   "the outer gas layers that a dying star shed",
+   "gas and dust left from a star's birth",
+   "remains of a supernova"
+  ],
+  "fits": {
+   "Gas and dust where new planets are forming": "no, because the name is explained as a mere look, which warns me off",
+   "Gas cast off by a dying Sun-like star": "could be: a hot white core at the center is a white dwarf, as grade 8 teaches",
+   "Gas blasted out when a massive star exploded": "could be, unless told that such a star is what a Sun-like star leaves; an exploded star leaves a neutron star",
+   "Gas and dust where new stars are being born": "no, because one tiny white-hot old star is at its center, not many young ones"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "44f8ca37de": {
+  "retell": "In 1054 Chinese astronomers saw a new star, bright by day for 23 days, gone in two years; a spreading gas cloud lies there now. What was it?",
+  "guessed": [],
+  "could_be": [
+   "A supernova, a star blowing up",
+   "A comet (does not leave such a cloud)"
+  ],
+  "fits": {
+   "A massive star exploding as a supernova": "yes: very bright, soon gone, and a spreading cloud left behind",
+   "A new star lighting up inside a nebula": "no, because a new star does not fade away in two years",
+   "A comet passing close to the Sun": "no, because a comet moves and leaves no spreading cloud there",
+   "A Sun-like star throwing off its outer layers": "no, because that is slow and would not shine by day"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "5be85e3c94": {
+  "retell": "Bell found radio pulses from one spot in the sky every 1.337 seconds and the team joked about little green men; what was sending them?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a spinning neutron star, a pulsar"
+  ],
+  "fits": {
+   "A young star flaring as it forms": "no, because a flare is not regular",
+   "Two stars circling close round each other": "no, because two ordinary stars could not circle in a second",
+   "A neutron star spinning very fast": "could be: a small spinning star sweeps a beam",
+   "A white dwarf swelling and shrinking": "no, unless a white dwarf can throb so fast; I know the name pulsar goes with neutron stars"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

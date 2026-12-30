@@ -54,23 +54,6 @@
   "needs": "",
   "batch": "s3_b04"
  },
- "0393275cce": {
-  "retell": "Fisher said that lung cancer starts with a hidden stage that makes people want a soothing cigarette. What kind of explanation of the link is that?",
-  "guessed": [],
-  "could_be": [
-   "reverse causation: the cancer leads to smoking"
-  ],
-  "fits": {
-   "Reverse causation": "could be: the cancer comes first and leads to the smoking",
-   "Survivorship bias": "no, because nothing is said of who is missing from the count",
-   "A hidden third factor": "no, because the hidden thing is the cancer itself, not a third thing; tests the difference",
-   "A dose-response link": "no, because no doses are named"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b05"
- },
  "c5db45f5b0": {
   "retell": "Returning bombers had holes in wings and bodies but few in engines; Wald said to armor engines. Why?",
   "guessed": [
@@ -161,5 +144,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "a6091cfda2": {
+  "retell": "Fisher said that lung cancer starts with a hidden stage that makes people want a soothing cigarette. What kind of explanation of the link is that?",
+  "guessed": [],
+  "could_be": [
+   "reverse causation: the cancer leads to smoking"
+  ],
+  "fits": {
+   "Reverse causation": "could be: the cancer comes first and leads to the smoking",
+   "Survivorship bias": "no, because nothing is said of who is missing from the count",
+   "A hidden third factor": "no, because the hidden thing is the cancer itself, not a third thing; tests the difference",
+   "A dose-response link": "no, because no doses are named"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

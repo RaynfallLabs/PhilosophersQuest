@@ -1,22 +1,4 @@
 {
- "c6e1066c93": {
-  "retell": "If living things descend from one another, no kind should lie in rock older than its ancestors; I am asked which find would break that order.",
-  "guessed": [],
-  "could_be": [
-   "a mammal fossil in rock from before there were any animals with backbones",
-   "a flowering plant in the oldest rocks"
-  ],
-  "fits": {
-   "A mammal in rock older than the first rabbits": "no, because rabbits come from earlier mammals, so it is expected",
-   "A microbe in rock younger than the first rabbits": "no, because microbes still live now",
-   "A fish in rock younger than the first rabbits": "no, because fish still live now",
-   "A rabbit in rock older than the first fish": "could be, a descendant before its own ancestors"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s2_b01"
- },
  "2d10202d44": {
   "retell": "Whales come from four-legged land mammals but show no hind legs; I am asked what is found inside.",
   "guessed": [],
@@ -92,25 +74,6 @@
   "needs": "",
   "batch": "s3_b09"
  },
- "3d446e1dac": {
-  "retell": "Four animals' front limbs do different jobs but have the same bones; what best explains it?",
-  "guessed": [
-   "nothing"
-  ],
-  "could_be": [
-   "they inherited it from one ancestor"
-  ],
-  "fits": {
-   "All four use the only way bones can form a limb": "no, because an insect's leg or a fish's fin is made otherwise",
-   "All four were inherited from one shared ancestor": "could be: a common ancestor had those bones",
-   "All four follow one ideal plan for every limb": "no, because science looks for a cause and not an ideal",
-   "All four evolved that same build separately": "no, because four chance matches bone for bone are unlikely"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b09"
- },
  "7d4704fe5e": {
   "retell": "Pakicetus was a wolf-sized walking mammal of 50 million years ago with a dog-like nose. One part of its skull is built as in every living whale and no other mammal. Which part?",
   "guessed": [
@@ -169,5 +132,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "c6e1066c93": {
+  "retell": "If living things descend from one another, no kind should lie in rock older than its ancestors; I am asked which find would break that order.",
+  "guessed": [],
+  "could_be": [
+   "a mammal fossil in rock from before there were any animals with backbones",
+   "a flowering plant in the oldest rocks"
+  ],
+  "fits": {
+   "A mammal in rock older than the first rabbits": "no, because rabbits come from earlier mammals, so it is expected",
+   "A microbe in rock younger than the first rabbits": "no, because microbes still live now",
+   "A fish in rock younger than the first rabbits": "no, because fish still live now",
+   "A rabbit in rock older than the first fish": "could be, a descendant before its own ancestors"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "3d446e1dac": {
+  "retell": "Four animals' front limbs do different jobs but have the same bones; what best explains it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "they inherited it from one ancestor"
+  ],
+  "fits": {
+   "All four use the only way bones can form a limb": "no, because an insect's leg or a fish's fin is made otherwise",
+   "All four were inherited from one shared ancestor": "could be: a common ancestor had those bones",
+   "All four follow one ideal plan for every limb": "no, because science looks for a cause and not an ideal",
+   "All four evolved that same build separately": "no, because four chance matches bone for bone are unlikely"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
  }
 }

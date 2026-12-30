@@ -19,23 +19,6 @@
   "needs": "",
   "batch": "s3_b04"
  },
- "6c052ec1b2": {
-  "retell": "A girl pushes a door, and it pushes back. When does the door's push start?",
-  "guessed": [],
-  "could_be": [
-   "at the same moment as her push"
-  ],
-  "fits": {
-   "Just after her push, in answer to it": "no, because the pair comes together; the trap being tested",
-   "Once the door starts to swing open": "no, because the push back does not wait on motion",
-   "Once she pushes as hard as she can": "no, because any push has its partner",
-   "The moment she starts to push on it": "could be: both at once"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b05"
- },
  "ba9070b24f": {
   "retell": "An apple falls, and it also pulls on Earth. Why is Earth not seen to move?",
   "guessed": [],
@@ -149,5 +132,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "6c052ec1b2": {
+  "retell": "A girl pushes a door, and it pushes back. When does the door's push start?",
+  "guessed": [],
+  "could_be": [
+   "at the same moment as her push"
+  ],
+  "fits": {
+   "Just after her push, in answer to it": "no, because the pair comes together; the trap being tested",
+   "Once the door starts to swing open": "no, because the push back does not wait on motion",
+   "Once she pushes as hard as she can": "no, because any push has its partner",
+   "The moment she starts to push on it": "could be: both at once"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

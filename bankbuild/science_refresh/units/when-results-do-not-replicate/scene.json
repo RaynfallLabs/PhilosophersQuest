@@ -19,25 +19,6 @@
   "needs": "",
   "batch": "s3_b06"
  },
- "7345ad28b6": {
-  "retell": "A lab tests 100 ideas with 1 true one; the test passes the true one and 1 in 20 false ones; what share of the passes are false?",
-  "guessed": [
-   "nothing: 99 false ones give about 5 passes, beside 1 true"
-  ],
-  "could_be": [
-   "about five in six"
-  ],
-  "fits": {
-   "About one in every six": "no, because that is the share that is true",
-   "About one in every twenty": "no, because that is the share of false ideas that pass",
-   "About five in every six": "could be: about five false beside one true",
-   "About ninety-nine in every hundred": "no, because that is the share before the test"
-  },
-  "left_asking": "none; I can do the sum",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b07"
- },
  "199196b084": {
   "retell": "A star physicist published far too fast; a colleague saw that two of his graphs, from different experiments at different temperatures, had exactly the same random jitter. That cannot happen by chance.",
   "guessed": [],
@@ -112,5 +93,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "7345ad28b6": {
+  "retell": "A lab tests 100 ideas with 1 true one; the test passes the true one and 1 in 20 false ones; what share of the passes are false?",
+  "guessed": [
+   "nothing: 99 false ones give about 5 passes, beside 1 true"
+  ],
+  "could_be": [
+   "about five in six"
+  ],
+  "fits": {
+   "About one in every six": "no, because that is the share that is true",
+   "About one in every twenty": "no, because that is the share of false ideas that pass",
+   "About five in every six": "could be: about five false beside one true",
+   "About ninety-nine in every hundred": "no, because that is the share before the test"
+  },
+  "left_asking": "none; I can do the sum",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
  }
 }

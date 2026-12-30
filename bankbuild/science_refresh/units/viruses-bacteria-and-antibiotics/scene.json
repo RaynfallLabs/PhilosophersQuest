@@ -20,24 +20,6 @@
   "needs": "",
   "batch": "s2_b01"
  },
- "af7637e870": {
-  "retell": "Fleming saw bacteria destroyed round a mold, and could not tell if the living mold itself was needed. Which test would answer?",
-  "guessed": [],
-  "could_be": [
-   "put the liquid the mold has grown in, with all the mold strained out, on bacteria",
-   "use dead mold"
-  ],
-  "fits": {
-   "Test the broth it grew in, with the mold filtered out": "could be",
-   "Repeat the same dish many times, each with fresh mold": "no, because the living mold is still there",
-   "Grow the mold and the bacteria together for longer": "no, because the living mold is still there",
-   "Set the mold on a dish of a different kind of bacteria": "no, because the living mold is still there"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b03"
- },
  "82390bb87b": {
   "retell": "Two unrelated bacteria in a hospital carry the same resistance gene, letter for letter, and it spread in a few years. How did it get into both?",
   "guessed": [],
@@ -149,5 +131,23 @@
   "verdict": "clear",
   "needs": "Optional: say what the two teams were trying to do ('tried to get it pure' in place of 'went to work on the substance') if that does not give the answer away.",
   "batch": "s4_b02"
+ },
+ "af7637e870": {
+  "retell": "Fleming saw bacteria destroyed round a mold, and could not tell if the living mold itself was needed. Which test would answer?",
+  "guessed": [],
+  "could_be": [
+   "put the liquid the mold has grown in, with all the mold strained out, on bacteria",
+   "use dead mold"
+  ],
+  "fits": {
+   "Test the broth it grew in, with the mold filtered out": "could be",
+   "Repeat the same dish many times, each with fresh mold": "no, because the living mold is still there",
+   "Grow the mold and the bacteria together for longer": "no, because the living mold is still there",
+   "Set the mold on a dish of a different kind of bacteria": "no, because the living mold is still there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
  }
 }

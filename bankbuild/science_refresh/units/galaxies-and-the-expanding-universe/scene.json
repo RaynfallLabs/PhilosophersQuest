@@ -75,24 +75,6 @@
   "needs": "",
   "batch": "s3_b14"
  },
- "26989df08d": {
-  "retell": "Hubble found how far off galaxies are, put that beside their speeds, and in 1929 reported what he found.",
-  "guessed": [],
-  "could_be": [
-   "The farther a galaxy is, the faster it is moving away",
-   "All galaxies move away at one speed"
-  ],
-  "fits": {
-   "Every galaxy moves away at the same speed": "no, because he set speed beside distance and found that they go together",
-   "The farther the galaxy, the faster it moves toward Earth": "no, because galaxies are moving away",
-   "The nearer the galaxy, the faster it moves away": "no, because it is the other way round",
-   "The farther the galaxy, the faster it moves away": "yes: the first sign that the universe is expanding"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b15"
- },
  "3c8d7ef0ae": {
   "retell": "Leavitt timed 25 pulsing stars (Cepheids) in one small galaxy, all about equally far away, and compared each star's cycle time with how bright it looks. Bigger ones pulse more slowly.",
   "guessed": [
@@ -184,5 +166,23 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "26989df08d": {
+  "retell": "Hubble found how far off galaxies are, put that beside their speeds, and in 1929 reported what he found.",
+  "guessed": [],
+  "could_be": [
+   "The farther a galaxy is, the faster it is moving away",
+   "All galaxies move away at one speed"
+  ],
+  "fits": {
+   "Every galaxy moves away at the same speed": "no, because he set speed beside distance and found that they go together",
+   "The farther the galaxy, the faster it moves toward Earth": "no, because galaxies are moving away",
+   "The nearer the galaxy, the faster it moves away": "no, because it is the other way round",
+   "The farther the galaxy, the faster it moves away": "yes: the first sign that the universe is expanding"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

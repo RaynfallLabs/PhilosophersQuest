@@ -56,27 +56,6 @@
   "needs": "",
   "batch": "s3_b04"
  },
- "2a0956d385": {
-  "retell": "Kepler's best Mars model missed a few of Tycho's sightings by eight arcminutes, and he threw it out; why was that gap too big?",
-  "guessed": [
-   "how exact Tycho's sightings were, which the stem does not give"
-  ],
-  "could_be": [
-   "he trusted Tycho's sightings to be far more exact than that",
-   "he thought planets must move in perfect paths",
-   "he already had a better model"
-  ],
-  "fits": {
-   "Tycho's own errors were far smaller than the gap": "could be: so exact an observer could not be that far wrong",
-   "Ptolemy's old circles had missed by less than that": "no, because the old circles were known to be off, and he says this model was the best",
-   "Galileo's telescope had shown the same gap": "no, because the telescope came later and has nothing to do with this gap",
-   "Tycho had checked every sighting through a telescope": "no, because Tycho worked before the telescope"
-  },
-  "left_asking": "how small Tycho's errors were, but the answer gives enough",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b07"
- },
  "93b947050a": {
   "retell": "Uranus ran ahead of and then behind its predicted path. Le Verrier worked out the cause, and Galle pointed a telescope where he said and proved him right. I am asked what he had worked out.",
   "guessed": [
@@ -133,5 +112,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s4_b01"
+ },
+ "2a0956d385": {
+  "retell": "Kepler's best Mars model missed a few of Tycho's sightings by eight arcminutes, and he threw it out; why was that gap too big?",
+  "guessed": [
+   "how exact Tycho's sightings were, which the stem does not give"
+  ],
+  "could_be": [
+   "he trusted Tycho's sightings to be far more exact than that",
+   "he thought planets must move in perfect paths",
+   "he already had a better model"
+  ],
+  "fits": {
+   "Tycho's own errors were far smaller than the gap": "could be: so exact an observer could not be that far wrong",
+   "Ptolemy's old circles had missed by less than that": "no, because the old circles were known to be off, and he says this model was the best",
+   "Galileo's telescope had shown the same gap": "no, because the telescope came later and has nothing to do with this gap",
+   "Tycho had checked every sighting through a telescope": "no, because Tycho worked before the telescope"
+  },
+  "left_asking": "how small Tycho's errors were, but the answer gives enough",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
  }
 }

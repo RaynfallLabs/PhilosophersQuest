@@ -93,25 +93,6 @@
   "needs": "",
   "batch": "s3_b09"
  },
- "689b1bd5ff": {
-  "retell": "A sign shows four animals named something-fish; only one is truly a fish. Which?",
-  "guessed": [
-   "The four names are to come with the choices"
-  ],
-  "could_be": [
-   "Whichever has a backbone, gills and fins, against starfish, jellyfish, crayfish, cuttlefish"
-  ],
-  "fits": {
-   "The lungfish": "yes: it has a backbone, fins and gills as well as a lung",
-   "The jellyfish": "no, because it has no backbone",
-   "The cuttlefish": "no, because it is kin to the squid",
-   "The starfish": "no, because it is kin to the sea urchin"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b15"
- },
  "bc78819b1d": {
   "retell": "Methane-making microbes look like bacteria and were counted as such. Woese and Fox find that their RNA is as unlike bacteria's as it is unlike a plant's or a mouse's. I am asked what they concluded.",
   "guessed": [
@@ -130,5 +111,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "a1239e0065": {
+  "retell": "A sign shows four animals named something-fish; only one is truly a fish. Which?",
+  "guessed": [
+   "The four names are to come with the choices"
+  ],
+  "could_be": [
+   "Whichever has a backbone, gills and fins, against starfish, jellyfish, crayfish, cuttlefish"
+  ],
+  "fits": {
+   "The lungfish": "yes: it has a backbone, fins and gills as well as a lung",
+   "The jellyfish": "no, because it has no backbone",
+   "The cuttlefish": "no, because it is kin to the squid",
+   "The starfish": "no, because it is kin to the sea urchin"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

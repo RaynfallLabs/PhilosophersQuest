@@ -1,22 +1,4 @@
 {
- "7b8d8ee26a": {
-  "retell": "A low, flat gray sheet of cloud covers the sky all day and drizzles. Name it.",
-  "guessed": [],
-  "could_be": [
-   "stratus",
-   "nimbostratus"
-  ],
-  "fits": {
-   "Cumulonimbus": "no, because that is a tall storm cloud",
-   "Cumulus": "no, because that is puffy",
-   "Cirrus": "no, because that is high and wispy",
-   "Stratus": "could be; a low flat sheet"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b01"
- },
  "c357038555": {
   "retell": "Muggy air is full of invisible water vapor. What is the amount of vapor called?",
   "guessed": [],
@@ -33,23 +15,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b03"
- },
- "f7c30a0e25": {
-  "retell": "Cirrus clouds are forecast. What will they look like?",
-  "guessed": [],
-  "could_be": [
-   "thin, wispy, white and high"
-  ],
-  "fits": {
-   "Dark towers that flash with lightning": "no, because that is cumulonimbus",
-   "Puffy white heaps with flat bottoms": "no, because that is cumulus",
-   "Thin white wisps high in the sky": "could be: cirrus",
-   "A flat gray sheet low over the land": "no, because that is stratus"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b05"
  },
  "4b296fbfb4": {
   "retell": "Ana visits a desert town on a day of heavy rain though the guide calls the climate dry. What does that day show?",
@@ -102,25 +67,6 @@
   "needs": "",
   "batch": "s3_b06"
  },
- "6d271e2ba7": {
-  "retell": "Puffy flat-bottomed white clouds on a sunny day; which kind?",
-  "guessed": [
-   "nothing"
-  ],
-  "could_be": [
-   "cumulus"
-  ],
-  "fits": {
-   "Stratus": "no, because stratus is a flat gray sheet",
-   "Cumulonimbus": "no, because that is a tall storm cloud",
-   "Cumulus": "could be: puffy heaps",
-   "Cirrus": "no, because cirrus is thin and wispy"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b07"
- },
  "f62f365e71": {
   "retell": "A wind blows from sea to land on a hot sunny afternoon; why?",
   "guessed": [
@@ -158,5 +104,59 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "6d271e2ba7": {
+  "retell": "Puffy flat-bottomed white clouds on a sunny day; which kind?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "cumulus"
+  ],
+  "fits": {
+   "Stratus": "no, because stratus is a flat gray sheet",
+   "Cumulonimbus": "no, because that is a tall storm cloud",
+   "Cumulus": "could be: puffy heaps",
+   "Cirrus": "no, because cirrus is thin and wispy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "7b8d8ee26a": {
+  "retell": "A low, flat gray sheet of cloud covers the sky all day and drizzles. Name it.",
+  "guessed": [],
+  "could_be": [
+   "stratus",
+   "nimbostratus"
+  ],
+  "fits": {
+   "Cumulonimbus": "no, because that is a tall storm cloud",
+   "Cumulus": "no, because that is puffy",
+   "Cirrus": "no, because that is high and wispy",
+   "Stratus": "could be; a low flat sheet"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "f7c30a0e25": {
+  "retell": "Cirrus clouds are forecast. What will they look like?",
+  "guessed": [],
+  "could_be": [
+   "thin, wispy, white and high"
+  ],
+  "fits": {
+   "Dark towers that flash with lightning": "no, because that is cumulonimbus",
+   "Puffy white heaps with flat bottoms": "no, because that is cumulus",
+   "Thin white wisps high in the sky": "could be: cirrus",
+   "A flat gray sheet low over the land": "no, because that is stratus"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
  }
 }

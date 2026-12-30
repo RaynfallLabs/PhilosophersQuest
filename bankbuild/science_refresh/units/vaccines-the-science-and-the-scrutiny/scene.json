@@ -55,28 +55,6 @@
   "needs": "",
   "batch": "s3_b06"
  },
- "050fd30fdc": {
-  "retell": "The number of vaccines for US children rose; in 2013 a committee looked at the whole schedule, found no significant evidence that it is unsafe, and also said that some research was missing. What was missing?",
-  "guessed": [
-   "Whether the gap concerned the schedule as a whole, the long term, or unvaccinated children"
-  ],
-  "could_be": [
-   "No study had compared children on the whole schedule with children on none or on another one",
-   "Long-term effects had not been followed",
-   "Single vaccines had not been tested enough",
-   "No test of how many doses at once are too many"
-  ],
-  "fits": {
-   "The schedule as a whole had not been systematically studied": "yes: the committee was looking at the schedule, and one can find no evidence of harm where few have looked at the whole",
-   "Its vaccines had not been checked for safety after licensing": "no, because I have heard of side effects being watched for after licensing",
-   "Its vaccines had not been tested in children before licensing": "no, because vaccines for children are tried on children first",
-   "The schedule had not been shown to make its diseases rarer": "no, because these diseases have plainly become rarer"
-  },
-  "left_asking": "none: it also tells me how to take 'no significant evidence'",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b15"
- },
  "17694d9574": {
   "retell": "Folk belief: cowpox guards against smallpox. Jesty scratched cowpox into his wife and sons in 1774; Jenner did the same to a boy in 1796 and only a few more by 1798. A historian says that giving the cowpox was not what was unique. What did Jenner do that Jesty did not?",
   "guessed": [
@@ -152,5 +130,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s4_b02"
+ },
+ "050fd30fdc": {
+  "retell": "The number of vaccines for US children rose; in 2013 a committee looked at the whole schedule, found no significant evidence that it is unsafe, and also said that some research was missing. What was missing?",
+  "guessed": [
+   "Whether the gap concerned the schedule as a whole, the long term, or unvaccinated children"
+  ],
+  "could_be": [
+   "No study had compared children on the whole schedule with children on none or on another one",
+   "Long-term effects had not been followed",
+   "Single vaccines had not been tested enough",
+   "No test of how many doses at once are too many"
+  ],
+  "fits": {
+   "The schedule as a whole had not been systematically studied": "yes: the committee was looking at the schedule, and one can find no evidence of harm where few have looked at the whole",
+   "Its vaccines had not been checked for safety after licensing": "no, because I have heard of side effects being watched for after licensing",
+   "Its vaccines had not been tested in children before licensing": "no, because vaccines for children are tried on children first",
+   "The schedule had not been shown to make its diseases rarer": "no, because these diseases have plainly become rarer"
+  },
+  "left_asking": "none: it also tells me how to take 'no significant evidence'",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

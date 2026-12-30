@@ -56,25 +56,6 @@
   "needs": "",
   "batch": "s3_b02"
  },
- "8088882083": {
-  "retell": "Bacteria with heavy DNA copy it once using light nitrogen, and the DNA is sorted by density; I must say what would be seen if the old helix stayed whole and the copy was all new.",
-  "guessed": [
-   "that a denser DNA settles lower and makes its own band"
-  ],
-  "could_be": [
-   "two separate bands, one heavy and one light, with nothing between"
-  ],
-  "fits": {
-   "Two bands, heavy and light, in equal amounts": "could be: an old heavy helix and one new light one for each",
-   "Two bands, halfway and light, in equal amounts": "no, because halfway needs one old strand and one new",
-   "One band, halfway between heavy and light": "no, because that is what mixed helices would give",
-   "Two bands, heavy and light, with far more light": "no, because one round makes as much new as old"
-  },
-  "left_asking": "none; the setup lets me work it out",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b07"
- },
  "80ae5479a5": {
   "retell": "Chargaff's figures show A close to T and G close to C in man and in a bacterium; which pairing explains that?",
   "guessed": [
@@ -149,5 +130,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "6cfc228971": {
+  "retell": "Bacteria with heavy DNA copy it once using light nitrogen, and the DNA is sorted by density; I must say what would be seen if the old helix stayed whole and the copy was all new.",
+  "guessed": [
+   "that a denser DNA settles lower and makes its own band"
+  ],
+  "could_be": [
+   "two separate bands, one heavy and one light, with nothing between"
+  ],
+  "fits": {
+   "Two bands, heavy and light, in equal amounts": "could be: an old heavy helix and one new light one for each",
+   "Two bands, halfway and light, in equal amounts": "no, because halfway needs one old strand and one new",
+   "One band, halfway between heavy and light": "no, because that is what mixed helices would give",
+   "Two bands, heavy and light, with far more light": "no, because one round makes as much new as old"
+  },
+  "left_asking": "none; the setup lets me work it out",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
  }
 }

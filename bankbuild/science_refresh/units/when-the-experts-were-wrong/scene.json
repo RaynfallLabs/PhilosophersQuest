@@ -18,26 +18,6 @@
   "needs": "",
   "batch": "s3_b09"
  },
- "42198955a7": {
-  "retell": "Shechtman saw a tenfold ring of spots that no ordinary crystal can make. Pauling said it was several ordinary crystals grown together. Shechtman had shone his beam inside one tiny grain. I am asked what the grain showed.",
-  "guessed": [
-   "That a single grain means a single crystal, with no neighbors to add spots"
-  ],
-  "could_be": [
-   "The same tenfold pattern from the one grain alone",
-   "Several smaller crystals inside the grain"
-  ],
-  "fits": {
-   "An ordinary fourfold pattern instead": "no, because then Pauling would have been right",
-   "Only part of the tenfold pattern": "no, because that is what Pauling's grown-together crystals would give",
-   "An ordinary sixfold pattern instead": "no, because then Pauling would have been right",
-   "The whole tenfold pattern": "could be, and fits: one grain alone makes it"
-  },
-  "left_asking": "none; one grain has no neighbors to add their spots",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b10"
- },
  "5c64214887": {
   "retell": "Two chemists claimed fusion heat at room temperature in 1989; labs everywhere tried it. What did most get?",
   "guessed": [
@@ -54,26 +34,6 @@
    "Extra heat and clear signs of fusion": "no, because then we would have fusion power from a jar"
   },
   "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b12"
- },
- "e48759f65f": {
-  "retell": "Marshall thought a stomach bacterium causes ulcers, doctors disagreed, piglets would not catch it; how did he test it on a healthy stomach?",
-  "guessed": [
-   "nothing"
-  ],
-  "could_be": [
-   "he drank the bacteria himself",
-   "he gave them to volunteers"
-  ],
-  "fits": {
-   "He drank a broth of the bacteria himself": "could be; the famous story, and he was a healthy man at hand",
-   "He fed a broth of the bacteria to lab mice": "could be, unless I know the story",
-   "He gave a broth of the bacteria to volunteers": "could be, unless I know the story; giving people a germ is hardly allowed",
-   "He fed a broth of the bacteria to a monkey": "could be, unless I know the story"
-  },
-  "left_asking": "Did he fall ill? A natural next question, but it does not outweigh this one",
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
@@ -172,5 +132,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "e48759f65f": {
+  "retell": "Marshall thought a stomach bacterium causes ulcers, doctors disagreed, piglets would not catch it; how did he test it on a healthy stomach?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "he drank the bacteria himself",
+   "he gave them to volunteers"
+  ],
+  "fits": {
+   "He drank a broth of the bacteria himself": "could be; the famous story, and he was a healthy man at hand",
+   "He fed a broth of the bacteria to lab mice": "could be, unless I know the story",
+   "He gave a broth of the bacteria to volunteers": "could be, unless I know the story; giving people a germ is hardly allowed",
+   "He fed a broth of the bacteria to a monkey": "could be, unless I know the story"
+  },
+  "left_asking": "Did he fall ill? A natural next question, but it does not outweigh this one",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "42198955a7": {
+  "retell": "Shechtman saw a tenfold ring of spots that no ordinary crystal can make. Pauling said it was several ordinary crystals grown together. Shechtman had shone his beam inside one tiny grain. I am asked what the grain showed.",
+  "guessed": [
+   "That a single grain means a single crystal, with no neighbors to add spots"
+  ],
+  "could_be": [
+   "The same tenfold pattern from the one grain alone",
+   "Several smaller crystals inside the grain"
+  ],
+  "fits": {
+   "An ordinary fourfold pattern instead": "no, because then Pauling would have been right",
+   "Only part of the tenfold pattern": "no, because that is what Pauling's grown-together crystals would give",
+   "An ordinary sixfold pattern instead": "no, because then Pauling would have been right",
+   "The whole tenfold pattern": "could be, and fits: one grain alone makes it"
+  },
+  "left_asking": "none; one grain has no neighbors to add their spots",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
  }
 }

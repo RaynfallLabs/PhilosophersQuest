@@ -72,7 +72,27 @@
   "needs": "",
   "batch": "s3_b08"
  },
- "7d9a044f3c": {
+ "43bf4eeed6": {
+  "retell": "A ball struck head-on rolls off over the cloth and slows to rest; now nothing moves. A student may think the momentum vanished, against the law.",
+  "guessed": [
+   "That the slowing is by the cloth's friction, which I know from class"
+  ],
+  "could_be": [
+   "No: the cloth's friction passed the momentum to the table and the Earth",
+   "No: the law holds only when no outside force acts, and friction is one"
+  ],
+  "fits": {
+   "No, since momentum is kept only in collisions that bounce": "no, because momentum is kept in every collision when no outside force acts",
+   "No, since an outside force has acted on the balls": "yes: the cloth rubs on the ball from outside the pair, so their momentum need not stay",
+   "No, since the momentum has all turned into heat": "no, because momentum is not energy and cannot turn into heat",
+   "Yes, since total momentum can never change at all": "no, because the momentum of a pair can change when something outside pushes"
+  },
+  "left_asking": "Which outside force? The cloth's rubbing, which the stem lets me see",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "e20837b395": {
   "retell": "Descartes said size times speed, added up, never changes. Two equal clay lumps hit head on, stick and stop, so by his sum the motion is gone. Huygens had a sum that stays the same even here, and I am asked what it took in.",
   "guessed": [
    "That giving opposite motions opposite signs makes the sum zero before and after",
@@ -93,25 +113,5 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
- },
- "43bf4eeed6": {
-  "retell": "A ball struck head-on rolls off over the cloth and slows to rest; now nothing moves. A student may think the momentum vanished, against the law.",
-  "guessed": [
-   "That the slowing is by the cloth's friction, which I know from class"
-  ],
-  "could_be": [
-   "No: the cloth's friction passed the momentum to the table and the Earth",
-   "No: the law holds only when no outside force acts, and friction is one"
-  ],
-  "fits": {
-   "No, since momentum is kept only in collisions that bounce": "no, because momentum is kept in every collision when no outside force acts",
-   "No, since an outside force has acted on the balls": "yes: the cloth rubs on the ball from outside the pair, so their momentum need not stay",
-   "No, since the momentum has all turned into heat": "no, because momentum is not energy and cannot turn into heat",
-   "Yes, since total momentum can never change at all": "no, because the momentum of a pair can change when something outside pushes"
-  },
-  "left_asking": "Which outside force? The cloth's rubbing, which the stem lets me see",
-  "verdict": "clear",
-  "needs": "",
-  "batch": "s3_b14"
  }
 }
