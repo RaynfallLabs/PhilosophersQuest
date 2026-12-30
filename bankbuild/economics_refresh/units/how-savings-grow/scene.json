@@ -17,60 +17,23 @@
   "verdict": "clear",
   "needs": ""
  },
- "5b8fd51fd0": {
-  "retell": "A water lily doubles every day and will cover the pond in thirty days. The man means to cut it when half the pond is covered. How long will he have then?",
-  "guessed": [
-   "Nothing."
-  ],
-  "could_be": [
-   "one day"
-  ],
-  "fits": {
-   "One day, since the last day adds as much as all the rest": "could be; it doubles in one day",
-   "About fifteen days, since half of it is still to be covered": "no, because it does not grow by the same amount each day",
-   "A few hours, since it grows faster and faster as it spreads": "no, because it doubles once a day",
-   "About a week, since it slows down as the pond fills up": "no, because the stem says it goes on doubling"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "d889d4cd7f": {
-  "retell": "Mr. Shah's bank pays more on a certificate because he promises to leave the money for two years, and loses some interest if he does not. A new law lets everyone break the promise for free. What would the bank pay on a new certificate then?",
+  "retell": "A bank has a savings account that you can empty any day and a certificate where you promise two years and lose some interest if you break the promise. It pays more on the certificate. Suppose a law lets anybody break the promise for free. I am asked what the bank would then pay on a new certificate.",
   "guessed": [
-   "That the promise is the reason the bank pays more; the stem does not say so outright, but it says that everything else is alike."
+   "Why the bank pays more: because it can count on having the money for two years and lend it for longer. The stem only says that it lends the money from both.",
+   "That with no penalty the promise is worth nothing to the bank."
   ],
   "could_be": [
-   "about what it pays on a savings account",
-   "less than it pays now"
+   "About the same as on a savings account.",
+   "Less than before."
   ],
   "fits": {
-   "Less than on a savings account, since it could charge nobody for leaving": "no, because it would be no worse for the bank than a savings account",
-   "As much as it does now, since it could lend the money out as before": "no, because the bank could no longer count on having it for two years; the stem leaves me to see that this is why it paid more",
-   "More than it does now, since it would have to coax savers to stay": "no, because it would be getting less from the saver, not more",
-   "As much as on a savings account, since it could not count on the money": "could be; the two accounts would then be the same thing"
+   "Less than it does now, since fewer savers would want one": "no, because a certificate that costs nothing to break is a better thing for a saver, so more would want one",
+   "As much as it does now, since it could lend the money out as before": "no, because the promise is the only difference between the two accounts, and the bank pays less where there is none",
+   "More than it does now, since it would have to coax savers to stay": "could be at first glance, but the savings account rules it out: savers may leave that on any day and the bank pays them less",
+   "Less than it does now, since it could not count on the money": "could be, and it is the best fit: without the promise the certificate is only a savings account"
   },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "73ea84753c": {
-  "retell": "A poster says that Einstein called compound interest the eighth wonder of the world. Rita finds that he most likely never said it, and that the oldest copy is an ad for a savings company. I am asked what that tells her about how well compound interest works.",
-  "guessed": [
-   "That the question wants 'nothing'; an ad could also make me think that it was puffed up.",
-   "What compound interest is: the stem never says."
-  ],
-  "could_be": [
-   "nothing, for who said a thing does not make it true or false; she must do the sums",
-   "that the claim was a salesman's boast, so it may work less well than the poster says"
-  ],
-  "fits": {
-   "That the interest does less for savers than the poster says": "no, because a wrong name on a line does not change the sums",
-   "Nothing, since the interest adds up the same whoever said it": "could be",
-   "Nothing yet, since she must first find out who wrote the ad": "no, because the name of the writer would not matter either",
-   "That it does more for the company than for its savers": "no, because nothing in the stem says so"
-  },
-  "left_asking": "none",
+  "left_asking": "none; the answer also tells me why the certificate paid more",
   "verdict": "clear",
   "needs": ""
  },
@@ -95,48 +58,6 @@
   "left_asking": "She waits at the start, so why is it the last ten years that she loses? It can be worked out: forty years from thirty go like the first forty from twenty.",
   "verdict": "clear",
   "needs": ""
- },
- "34859f7759": {
-  "retell": "Franklin left Boston a thousand pounds to be lent at five percent, with the interest lent out again. After a hundred years it would be 131,000. They spend 100,000 and keep 31,000 going for another hundred, and it would be over four million. Why so much more the second time?",
-  "guessed": [
-   "That a pound is money, and that the tradesmen all pay."
-  ],
-  "could_be": [
-   "the second hundred years begin with 31,000 pounds and not with 1,000"
-  ],
-  "fits": {
-   "They would begin with 31,000 pounds, and the first with far less": "could be",
-   "They would not have to pay 100,000 pounds for bridges, as the first had": "no, because the first hundred years made only 131,000 even before the bridges",
-   "They would bring many more tradesmen who wished to borrow": "no, because nothing in the stem says so, and more borrowers do not make more money to lend",
-   "They would bring interest on the interest, and not just on the gift": "no, because the first hundred years had interest on interest too"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "655b2066f0": {
-  "retell": "Franklin's gift to Philadelphia was to be lent, paid back and lent again. Many borrowers did not pay, and nobody pressed them. If they all paid what they owed, there would be $23,600, but there should have been $39,800. Why would it still be so far behind?",
-  "guessed": [
-   "What 'all that he owed' takes in: do the late men owe interest for all the late years, and is there interest on the interest? The stem does not say.",
-   "Whether any of the money sat unlent in a chest, or was spent or stolen.",
-   "What compound interest is, in this story: that each payment was to be lent out again."
-  ],
-  "could_be": [
-   "money that was not paid back on time could not be lent again, so the interest on it never earned any interest",
-   "the managers left some of the money lying unlent",
-   "the managers spent or lost some",
-   "some men had died or gone away and their debts were struck off",
-   "too few young tradesmen wanted to borrow"
-  ],
-  "fits": {
-   "Prices had gone up over the years, and each dollar bought less": "no, because both sums are counted in dollars",
-   "Each man had borrowed too little for his interest to come to much": "no, because the size of each loan does not change the five percent",
-   "The city had lent out the gift itself, and not only the interest on it": "no, because lending the gift was the plan",
-   "The years when the unpaid money should have been earning were gone": "could be, though the stem does not say whether a late man owed interest for his late years; if he did, his money was earning all along, and I can't see why the years were gone"
-  },
-  "left_asking": "If a man paid all that he owed, did that not include interest for the late years? Then why were those years lost?",
-  "verdict": "gap",
-  "needs": "Say what a late man owed. If the record bears it out: 'A man who paid late owed five percent a year on what he had borrowed, and nothing extra on the interest that he was late with.' Then the loss is plain: money that did not come back could not be lent again, so its interest never earned interest. The answer should say that ('Interest that was not paid could not be lent out to earn more') and not only that the years were gone."
  },
  "6044d9ab05": {
   "retell": "Victor owes $10,000 and pays $50 a month, as he was allowed to. Each month the lender counts interest on all that he owes. After five years he owes more, not less. How?",
@@ -188,6 +109,82 @@
    "Nothing until the two years are over, since she gave her promise": "no, because the paper lets her take it out and pay",
    "Just $1,000, since she can lose no more than the interest": "no, because the paper sets no such limit",
    "A little more than $1,000, since two months have been paid for": "no, because the charge is bigger than what she has earned"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "001ee0db76": {
+  "retell": "A lily doubles each day and will cover the pond in thirty days and choke everything. The owner waits until half is covered before cutting it. I am asked how long he will have then.",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "One day."
+  ],
+  "fits": {
+   "About fifteen days, since half of it is still to be covered": "no, because the lily doubles each day, and half doubled is the whole",
+   "About a week, since it slows down as the pond fills up": "no, because the stem says that it will go on doubling",
+   "One day, since the last day adds as much as all the rest": "could be, and it is the only one that fits doubling",
+   "A few hours, since it grows faster and faster as it spreads": "no, because it doubles once in a day, not in a few hours"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "c4ff39c9e4": {
+  "retell": "Rita sees a poster with a line about compound interest pinned on Einstein. He probably never said it; it came from an Ohio savings ad of 1925. She wants to test the claim itself. She starts with $100 at 5 percent a year and the interest stays in. I am asked how to work out what each new year adds.",
+  "guessed": [
+   "Nothing that matters."
+  ],
+  "could_be": [
+   "Take five percent of all that is in the account by then, interest and all, not of the first $100."
+  ],
+  "fits": {
+   "Take five percent of the $100, the same each year": "no, because the interest stays in and earns too",
+   "Take five percent of what the last year added": "no, because the first $100 goes on earning as well",
+   "Take five percent of all that is there by then": "could be, and it is the only one that fits the rule in the stem",
+   "Take twice as much as the last year added": "no, because five percent does not double what the last year added"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "f5bd2679b4": {
+  "retell": "Franklin left 1,000 pounds to be lent at 5 percent for 200 years. After 100 years it should be 131,000; 100,000 gets spent and 31,000 goes on for another hundred, to over 4 million. Now suppose he left 10,000 pounds for just 100 years. I am asked how that end compares with 4 million.",
+  "guessed": [
+   "That ten times the start gives ten times the end: 1,310,000. The stem gives me the 131,000 to do it with.",
+   "That nothing is spent in the new case."
+  ],
+  "could_be": [
+   "Much less: 1,310,000, about a third of four million."
+  ],
+  "fits": {
+   "Less, since a hundred more years do more than ten times the sum": "could be, and the sum in the stem shows it: ten times 131,000 is 1,310,000",
+   "More, since ten times the sum does more than a hundred more years": "no, because 1,310,000 is less than four million",
+   "More, since nothing would have been taken out for bridges": "no, because even with nothing taken out it comes to 1,310,000",
+   "About the same, since ten times the sum makes up for half the time": "no, because 1,310,000 is about a third of four million"
+  },
+  "left_asking": "none; ten times 131,000 is 1,310,000, and I can see it",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "6c21c3b174": {
+  "retell": "Franklin's fund was to be lent out at interest over and over, so that no part of the money would 'be dead'. By the 1830s hardly anybody borrowed, because a borrower had to find friends to answer for the loan. The managers put the rest into a company that paid interest. I am asked what would have made some of the money dead in Franklin's sense.",
+  "guessed": [
+   "That to 'answer for' a loan means to pay it back if the borrower does not.",
+   "That 'dead' means lying unused and earning nothing."
+  ],
+  "could_be": [
+   "Letting it lie idle, lent to nobody and earning nothing.",
+   "Being lost because a borrower never paid it back (a borrower's default also kills the money; the quote alone does not rule it out).",
+   "Being spent."
+  ],
+  "fits": {
+   "Being put into a company, and not lent to a tradesman": "could be at first glance, since Franklin meant the money for tradesmen, but it was earning over five percent there; and if being kept from a tradesman made money dead, the safe would do it as well",
+   "Being spent by a tradesman on tools and a shop": "no, because that is what a loan was for, and it came back with interest",
+   "Lying in a safe until a tradesman asked for it": "could be, and it is the best fit: it earns nothing and does nothing there",
+   "Being paid back sooner than a tradesman had promised": "no, because it could then be lent out again sooner"
   },
   "left_asking": "none",
   "verdict": "clear",
