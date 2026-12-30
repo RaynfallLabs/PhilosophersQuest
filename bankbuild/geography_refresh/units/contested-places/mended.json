@@ -46,7 +46,7 @@
    ]
   }
  },
- "9c62ec25fe": {
+ "72c828e7db": {
   "first": {
    "question": "Seven countries claim slices of Antarctica, and on a map of their claims most of the slices are wedges that narrow to a point at the South Pole. Over the Antarctic Peninsula, the long arm of the continent reaching toward South America, three of the wedges lie one on top of another, so three countries claim the same ice. Which three?",
    "answer": "Argentina, Chile and Britain",
@@ -107,6 +107,22 @@
      "context": "Britain claimed its slice in 1908, Chile in 1940 and Argentina in the 1940s, and all three take in the peninsula. Under the Antarctic Treaty nobody has to give up a claim and nobody may make a new one, while the continent is kept for peace and science. France, Norway and Australia are among the seven too, but their slices lie elsewhere on the continent."
     },
     "why": "clipped"
+   },
+   {
+    "round": "p6",
+    "from": "9c62ec25fe",
+    "was": {
+     "question": "Seven countries claim slices of Antarctica, and on a map most of the slices are wedges that narrow to a point at the South Pole. A treaty has set the claims aside since 1961, but none has been given up. Over the Antarctic Peninsula, the long arm that reaches toward South America, three of the wedges lie one on top of another. Two of them belong to the countries at the southern end of South America, which lie nearest to it across the water. The third belongs to a country on the far side of the world. That country governs the Falkland Islands (Islas Malvinas), which one of the other two claims as well, and for years it ran its slice of the ice from those islands. Which three countries are they?",
+     "answer": "Argentina, Chile and Britain",
+     "choices": [
+      "Argentina, Chile and Britain",
+      "Argentina, Chile and France",
+      "Argentina, Chile and Norway",
+      "Argentina, Chile and Australia"
+     ],
+     "context": "Britain claimed its slice in 1908, Chile in 1940 and Argentina in the 1940s, and all three take in the peninsula. Under the Antarctic Treaty nobody has to give up a claim and nobody may make a new one, while the continent is kept for peace and science. France, Norway and Australia are among the seven too, but their slices lie elsewhere on the continent."
+    },
+    "why": "'it' could mean South America"
    }
   ],
   "first_reading": {
@@ -114,13 +130,22 @@
    "needs": "Only the third country is in doubt, and Norway and Australia are claimants too. Give a fact about each claim's root, such as that two of the three are the nearest countries across the water and the third rules the Falkland Islands; and say that a treaty has set all the claims aside since 1961."
   },
   "check": {
-   "of": "e5667f789bad",
-   "round": "k3",
+   "of": "00af90664d3f",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
+   "note": "True: the Drake Passage, from Cape Horn to the South Shetland Islands, is the shortest crossing from Antarctica to any other land. But 'it' now stands right after 'South America', which is the nearest noun, and the peninsula is a sentence back.",
+   "fix": [
+    [
+     "which lie nearest to it across the water",
+     "which lie nearest to the peninsula across the water",
+     "'it' could mean South America"
+    ]
+   ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Territorial_claims_in_Antarctica",
-    "https://en.wikipedia.org/wiki/Falkland_Islands_Dependencies"
+    "https://grokipedia.com/page/Drake_Passage",
+    "https://en.wikipedia.org/wiki/Drake_Passage",
+    "https://grokipedia.com/page/Territorial_claims_in_Antarctica"
    ]
   }
  }

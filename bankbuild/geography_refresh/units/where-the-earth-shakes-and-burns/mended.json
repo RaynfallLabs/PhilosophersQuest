@@ -405,6 +405,22 @@
      "context": "Most of the settlers lived in the south, the west and the north of Iceland, and Thingvellir could be reached from all three; the people of the far east had the longest road. The land was also free to use, for its owner is said to have been found guilty of murder and to have lost it. The valley's name (Þingvellir in Icelandic) means \"assembly fields.\" It is a rift valley, and the long gorge of Almannagjá on its side marks the edge of the North American plate. The Althing met there until 1798, and since 1845 it has met in Reykjavík, about 40 km away."
     },
     "why": "could be read as the Far East"
+   },
+   {
+    "round": "p6",
+    "from": "e529dc96b6",
+    "was": {
+     "question": "Iceland's chieftains and many of its free men came together every year, from about 930 on, for a great assembly called the Althing. The country had no king and no towns then, and most of its farms lay in the south, the west and the north of the island. Laws were spoken aloud and quarrels were settled in the open air, and everyone camped until it was over. The longest ride was from the far eastern side of the island, where fewer people farmed, and it could take 17 days. One man is said to have gone all over the island to find the right place to meet. The choice fell on Thingvellir, an inland valley in the southwest with grass and water. What else made it a good place for the Althing?",
+     "answer": "It was easy to reach from where most people lived",
+     "choices": [
+      "It was easy to reach from where most people lived",
+      "It was close to a harbor for the chieftains' ships",
+      "It was close to a town with a bed for everyone",
+      "It was close to the hall of the island's king"
+     ],
+     "context": "Most of the settlers lived in the south, the west and the north of Iceland, and Thingvellir could be reached from all three; the people of the far east had the longest road. The land was also free to use, for its owner is said to have been found guilty of murder and to have lost it. The valley's name (Þingvellir in Icelandic) means \"assembly fields.\" It is a rift valley, and the long gorge of Almannagjá on its side marks the edge of the North American plate. The Althing met there until 1798, and since 1845 it has met in Reykjavík, about 40 km away."
+    },
+    "why": "same misreading as in stem"
    }
   ],
   "first_reading": {
@@ -412,13 +428,22 @@
    "needs": "The stem has already said where they met, so the question wants only a local name, and Haukadalur is a valley too. Name the assembly (the Althing), say that the valley lies about 45 km east of Reykjavík, and that its name comes from the old word for an assembly."
   },
   "check": {
-   "of": "848deefde4cc",
-   "round": "k4",
+   "of": "38571ebf146b",
+   "round": "k5",
    "verdict": "pass",
    "why": "",
+   "note": "True: when Bishop Gizurr had the assembly's fee-paying householders counted, about 1100, the Eastern Quarter had the fewest of the four (840, against 1,080 to 1,440). The context still says 'the far east', the words that were mended in the stem.",
+   "fix": [
+    [
+     "the people of the far east had the longest road",
+     "the people of the far eastern side had the longest road",
+     "same misreading as in stem"
+    ]
+   ],
    "sources": [
     "https://en.wikipedia.org/wiki/%C3%9Eingvellir",
-    "https://thingvellir.is/en/education/history/centre-of-social-life"
+    "https://grokipedia.com/page/Þingvellir",
+    "https://wevikings.com/library/islendingabok-eng/"
    ]
   }
  }
