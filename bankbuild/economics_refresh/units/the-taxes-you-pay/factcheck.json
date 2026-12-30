@@ -1,0 +1,394 @@
+{
+ "unit": "the-taxes-you-pay",
+ "questions": {
+  "bc5768ff14": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "276 cars, one to each person in the studio audience, September 13, 2004; Pontiac supplied them and paid the state sales tax",
+     "result": "ok",
+     "source": "https://www.history.com/this-day-in-history/september-13/oprah-gives-away-nearly-300-new-cars"
+    },
+    {
+     "claim": "For most winners the tax came to about $6,000 (federal and state income tax together)",
+     "result": "ok",
+     "source": "https://www.history.com/this-day-in-history/september-13/oprah-gives-away-nearly-300-new-cars"
+    },
+    {
+     "claim": "Key: the prize counts as income (what she earned that year); the amount owed varied with the winner's own bracket",
+     "result": "ok",
+     "source": "https://www.taxgirl.com/2016/09/13/a-look-back-at-oprahs-ultimate-car-giveaway/"
+    },
+    {
+     "claim": "The IRS counts the market value of prizes such as cars as income",
+     "result": "ok",
+     "source": "https://www.irs.gov/taxtopics/tc419"
+    },
+    {
+     "claim": "Wrong choice 'bought': the sales tax was already paid by the carmaker, about $1,800 a car",
+     "result": "ok",
+     "source": "https://www.taxgirl.com/2016/09/13/a-look-back-at-oprahs-ultimate-car-giveaway/"
+    },
+    {
+     "claim": "Wrong choice 'gift': the cars were not gifts for tax purposes",
+     "result": "ok",
+     "source": "https://www.taxgirl.com/2016/09/13/a-look-back-at-oprahs-ultimate-car-giveaway/"
+    },
+    {
+     "claim": "Wrong choice 'owned from then on': the tax owed was on income, not on having the car",
+     "result": "ok",
+     "source": "https://www.taxgirl.com/2016/09/13/a-look-back-at-oprahs-ultimate-car-giveaway/"
+    },
+    {
+     "claim": "Context: a winner could keep the car and pay, sell it and pay, or turn it down",
+     "result": "ok",
+     "source": "https://www.taxgirl.com/2016/09/13/a-look-back-at-oprahs-ultimate-car-giveaway/"
+    },
+    {
+     "claim": "Context: 'A tax on buying or owning a car would have been the same for every winner, since the cars were alike'",
+     "result": "uncertain",
+     "source": "https://www.taxgirl.com/2016/09/13/a-look-back-at-oprahs-ultimate-car-giveaway/",
+     "note": "Not sourced, and true only if every winner lived under the same state's rules: sales tax and yearly car taxes differ from state to state, and no page opened says where the winners lived. What is true, and all that the reason needs, is that such a tax does not look at pay. Fix: 'A tax on buying or owning a car would not have asked what a winner's job paid.'"
+    }
+   ]
+  },
+  "4ee6a39f7d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "2023 brackets, single person: 10% to $11,000, 12% to $44,725, 22% to $95,375; standard deduction $13,850, so not all pay is taxed",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2023",
+     "note": "The IRS figures are for single filers. An unmarried man who supports a child at home may file as head of household, with other lines. Optional polish: 'For a single person in 2023'."
+    },
+    {
+     "claim": "Key: a higher rate falls only on the dollars above the line, so he keeps more",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tax_bracket"
+    },
+    {
+     "claim": "Sum (Python): tax goes from $5,147 to $5,587, so $440 on the raise and $1,560 kept, counting the federal income tax alone",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2023"
+    },
+    {
+     "claim": "Wrong choices: all at 22 cents (the misconception), all of the raise taken (only 22 cents on the dollar), raise at 12 cents (it lies wholly above $44,725)",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2023"
+    },
+    {
+     "claim": "Context: survey of 2021 (Credello, 1,000 people), 51% chose 'your marginal tax rate on all of your income'",
+     "result": "ok",
+     "source": "https://www.aei.org/economics/survey-confirms-that-many-americans-misunderstand-income-tax-brackets/"
+    }
+   ]
+  },
+  "0ba35eebec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with no income tax to lose and all pay spent, her tax goes up when the sales tax rises. Sum (Python): about 4.8% of her pay before (5/105), 6.5% after (7/107)",
+     "result": "ok",
+     "source": "https://www.cnbc.com/amp/2022/10/28/more-than-40percent-of-us-households-will-owe-no-federal-income-tax-for-2022.html"
+    },
+    {
+     "claim": "Wrong choices: she had no income tax to cut; the state's total is not her share; she still pays sales tax",
+     "result": "ok",
+     "source": "https://www.cnbc.com/amp/2022/10/28/more-than-40percent-of-us-households-will-owe-no-federal-income-tax-for-2022.html"
+    },
+    {
+     "claim": "Context: about 40% of households (72.5 million) owe no federal income tax for 2022, Tax Policy Center",
+     "result": "ok",
+     "source": "https://www.cnbc.com/amp/2022/10/28/more-than-40percent-of-us-households-will-owe-no-federal-income-tax-for-2022.html"
+    },
+    {
+     "claim": "Context: 'most of them because they had little income' (Gleckman: 'For the most part, people don't pay income tax because they have little income')",
+     "result": "ok",
+     "source": "https://www.cnbc.com/amp/2022/10/28/more-than-40percent-of-us-households-will-owe-no-federal-income-tax-for-2022.html"
+    },
+    {
+     "claim": "Context: nearly all pay other taxes (sales, excise, state, property)",
+     "result": "ok",
+     "source": "https://www.cnbc.com/amp/2022/10/28/more-than-40percent-of-us-households-will-owe-no-federal-income-tax-for-2022.html"
+    }
+   ]
+  },
+  "93be3797d4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Refunds for 2023 went to 'more than 310,000 households that rented their homes'",
+     "result": "error",
+     "source": "https://www.house.mn.gov/hrd/pubs/ss/ssrptrp.pdf",
+     "note": "The source counts renters, not households: '311,607 renters received an average refund of $855'. The two are not the same, since the state has the landlord give each unmarried roommate his own rent certificate (https://www.revenue.state.mn.us:443/sites/default/files/2023-12/crp-23.pdf, seen through search). Fix: 'For the year 2023 it sent refunds of this kind to more than 310,000 people who rented their homes.'"
+    },
+    {
+     "claim": "The state called it a property tax refund (Renter's Property Tax Refund); since 2024 it is the Renter's Credit on the income tax",
+     "result": "ok",
+     "source": "https://www.revenue.state.mn.us/renters-property-tax-refund"
+    },
+    {
+     "claim": "It was worked out from the rent paid (and the renter's income)",
+     "result": "ok",
+     "source": "https://www.house.mn.gov/hrd/pubs/ss/ssrptrp.pdf"
+    },
+    {
+     "claim": "Key: part of the rent goes to the property tax ('rent constituting property taxes')",
+     "result": "ok",
+     "source": "https://www.house.mn.gov/hrd/pubs/ss/ssrptrp.pdf"
+    },
+    {
+     "claim": "Owner's tax is passed on to the renter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Property_tax_in_the_United_States"
+    },
+    {
+     "claim": "Context: 17 percent of rent",
+     "result": "ok",
+     "source": "https://www.house.mn.gov/hrd/pubs/ss/ssrptrp.pdf"
+    },
+    {
+     "claim": "Wrong choice 'furniture': Minnesota exempts personal property, household goods not being among the listed exceptions",
+     "result": "ok",
+     "source": "https://www.revisor.mn.gov/statutes/cite/272.02"
+    },
+    {
+     "claim": "Wrong choices 'schools and roads' and 'rent counts as owning': neither is the ground the state gives",
+     "result": "ok",
+     "source": "https://www.house.mn.gov/hrd/pubs/ss/ssrptrp.pdf"
+    }
+   ]
+  },
+  "742aada43f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Maryland's tax was 36.1 cents a gallon; stopped for 30 days, March 18 to April 16, 2022",
+     "result": "ok",
+     "source": "https://content.govdelivery.com/accounts/MDCOMP/bulletins/30f29e6"
+    },
+    {
+     "claim": "'On the first morning the stations still had gasoline in the tanks'",
+     "result": "error",
+     "source": "https://kutv.com/news/nation-world/maryland-gov-larry-hogan-signs-bill-suspend-gas-tax-ukarine-russia-prices",
+     "note": "There was no first morning: Governor Hogan signed the law at 2 p.m. on Friday, March 18, 2022, and the tax stopped at once. The stations measured what they held when the tax-free period began. Fix: 'When the thirty days began, the stations still had gasoline in the tanks under the ground, waiting to be sold.'"
+    },
+    {
+     "claim": "Stations could measure the fuel on hand at the start and claim back the tax (Form 779-R)",
+     "result": "ok",
+     "source": "https://content.govdelivery.com/accounts/MDCOMP/bulletins/30f29e6"
+    },
+    {
+     "claim": "The law did not make stations lower their prices",
+     "result": "ok",
+     "source": "https://content.govdelivery.com/accounts/MDCOMP/bulletins/30f29e6"
+    },
+    {
+     "claim": "Key: the refund was for tax-paid fuel, tax the station had paid before the holiday",
+     "result": "ok",
+     "source": "https://content.govdelivery.com/accounts/MDCOMP/bulletins/30f29e6"
+    },
+    {
+     "claim": "Wrong choices: the fuel was unsold, so no driver had paid; the state did not pay the tax for drivers; the refund went by gallons in the tanks, not by lost trade",
+     "result": "ok",
+     "source": "https://content.govdelivery.com/accounts/MDCOMP/bulletins/30f29e6"
+    },
+    {
+     "claim": "Context: tax taken at the terminal or the distributor and passed on in the price",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fuel_taxes_in_the_United_States"
+    },
+    {
+     "claim": "Context: federal tax 18.4 cents a gallon, unchanged since October 1, 1993",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fuel_taxes_in_the_United_States"
+    }
+   ]
+  },
+  "5bcdc8cf95": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "2010: tuition and fees deduction up to $4,000; lifetime learning credit 20% of the first $10,000, so $800 on $4,000",
+     "result": "ok",
+     "source": "https://www.gao.gov/assets/600/591661.txt"
+    },
+    {
+     "claim": "Both could not be taken for the same student in one year",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/five-ways-to-offset-education-costs"
+    },
+    {
+     "claim": "10% bracket in 2010: to $8,375 single, $16,750 for a couple",
+     "result": "ok",
+     "source": "https://bradfordtaxinstitute.com/Free_Resources/2010-Federal-Income-Tax-Brackets.aspx"
+    },
+    {
+     "claim": "Key and wrong choices, sum (Python): $4,000 x 0.10 = $400, which is less than $800",
+     "result": "ok",
+     "source": "https://www.gao.gov/assets/600/591661.txt"
+    },
+    {
+     "claim": "Context: about 588,000 filers took the deduction for 2009; about 237,000 (40%) would have had a larger federal benefit from the credit",
+     "result": "ok",
+     "source": "https://www.gao.gov/assets/600/591661.txt"
+    }
+   ]
+  },
+  "c56bd81432": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Each German town sets its own rate (multiplier) for the trade tax, which falls on business profits",
+     "result": "ok",
+     "source": "https://www.gtai.de/en/invest/investment-guide/trade-tax-561468"
+    },
+    {
+     "claim": "Three economists (Fuest, Peichl, Siegloch); 20-year panel; 3,522 towns, 6,802 tax changes",
+     "result": "ok",
+     "source": "https://blogs.lse.ac.uk/businessreview/?p=19404"
+    },
+    {
+     "claim": "Pay fell in the towns that raised the tax; workers bear about one-half of the burden (51 percent)",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/articles?id=10.1257/aer.20130570"
+    },
+    {
+     "claim": "Key: the rest falls on people such as owners and customers",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/CorporateTaxation.html",
+     "note": "The German study measured only the workers' half and gives no split of the rest; the key rests on Econlib ('ultimately, only people can pay taxes': owners, workers, consumers). The key's 'such as' is right and should stay."
+    },
+    {
+     "claim": "Wrong choices: a firm bears nothing apart from its people; the towns did collect the tax; no source shows firms made it up by selling more",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/CorporateTaxation.html"
+    },
+    {
+     "claim": "Context: the young and the low-skilled bear a larger share (women too)",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/articles?id=10.1257/aer.20130570"
+    }
+   ]
+  },
+  "edad0378ca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Internal Revenue Code of 1954 left employer-paid health insurance out of the worker's income (after a narrower ruling of 1943)",
+     "result": "ok",
+     "source": "https://insurancenewsnet.com/oarticle/senate-homeland-security-and-governmental-affairs-committee-hearing"
+    },
+    {
+     "claim": "Key: the rule pushed pay toward insurance; coverage and group insurance grew",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/nbr/nberwo/7543.html"
+    },
+    {
+     "claim": "Wrong choice 'added on top': 'workers whose employers pay for their health insurance receive lower wages'",
+     "result": "ok",
+     "source": "https://insurancenewsnet.com/oarticle/senate-homeland-security-and-governmental-affairs-committee-hearing"
+    },
+    {
+     "claim": "Wrong choices 'more as wages' and 'no change': coverage grew after 1954",
+     "result": "ok",
+     "source": "https://insurancenewsnet.com/oarticle/senate-homeland-security-and-governmental-affairs-committee-hearing"
+    },
+    {
+     "claim": "Context: more than half insured through a job in 2022 (54.5 percent, Census Bureau)",
+     "result": "ok",
+     "source": "https://census.gov/library/publications/2023/demo/p60-281.html"
+    }
+   ]
+  },
+  "44e0da9aa3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A property tax is market value times a rate, often given in dollars per thousand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Property_tax_in_the_United_States"
+    },
+    {
+     "claim": "Key: at an unchanged rate a doubled bill means a doubled sale price, which less demand for homes there would have held down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Property_tax_in_the_United_States"
+    },
+    {
+     "claim": "Wrong choices: income, spending and a loan have no place in the rule for the bill that the stem gives",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Property_tax_in_the_United_States"
+    },
+    {
+     "claim": "Context: rising values press on owners with fixed incomes; many places give older owners relief",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Property_tax_in_the_United_States"
+    },
+    {
+     "claim": "Context: 'the house brings in no money unless she sells it'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Property_tax_in_the_United_States",
+     "note": "Loose, since she could rent out a room. Optional polish: 'but a house that she only lives in brings in no money'."
+    }
+   ]
+  },
+  "39742e0386": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Washington: the buyer owes the sales tax, the seller must collect it and send it in",
+     "result": "ok",
+     "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=82.08.050"
+    },
+    {
+     "claim": "The law lets a seller advertise that it is paying the tax",
+     "result": "ok",
+     "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=82.08.050"
+    },
+    {
+     "claim": "The sign: 'NO SALES TAX-We Pay It For You', Sparks Home Furnishings, downtown Vancouver; the store absorbed the tax to compete with Oregon",
+     "result": "ok",
+     "source": "https://stateline.org/2012/04/18/how-two-state-tax-systems-have-and-havent-shaped-metro-portland/",
+     "note": "The page refuses automatic readers (403); the wording was seen in the search tool's report of it, not on the opened page."
+    },
+    {
+     "claim": "'In 2012 a furniture store in Vancouver put up a sign'",
+     "result": "uncertain",
+     "source": "https://stateline.org/2012/04/18/how-two-state-tax-systems-have-and-havent-shaped-metro-portland/",
+     "note": "The article of April 18, 2012 describes a sign already in the window; nothing found says when it was put up. Fix: 'In 2012 a furniture store in Vancouver had a sign in its window:'"
+    },
+    {
+     "claim": "The rate in Vancouver was 8.4 percent from April 1, 2012 (8.2 before)",
+     "result": "ok",
+     "source": "https://columbian.com/news/2012/apr/10/sales-tax-shift-is-surprise-to-some-sellers"
+    },
+    {
+     "claim": "Oregon has no sales tax and many people from Vancouver shop there",
+     "result": "ok",
+     "source": "https://cityobservatory.org/congestion_tax_evasion/"
+    },
+    {
+     "claim": "Key: with no untaxed store nearby the buyers would most likely bear it; the side that can least get away bears more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tax_incidence"
+    },
+    {
+     "claim": "Wrong choices: a store may pay the tax (RCW 82.08.050(9)); sending it in is not bearing it; two equal taxes do not cancel out",
+     "result": "ok",
+     "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=82.08.050"
+    },
+    {
+     "claim": "Context: use tax is at the same rate",
+     "result": "ok",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax/marketplace-fairness-leveling-playing-field/consumers-buying-out-state-sellers"
+    },
+    {
+     "claim": "Context: the state relies on the honor system for it",
+     "result": "ok",
+     "source": "https://atg.wa.gov/all-consuming-blog/when-buying-cars-or-goods-other-states-remember-washington-s-use-tax"
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key and no wrong choice is at fault; each error or uncertain item is one phrase in a stem or context, and a fix is given. The sums were worked again in Python. Darnell, Rosa, Mr. Lopez and Mrs. Alvarez are made up. Not opened, seen only through the search tool's report: the Stateline article (Vancouver sign), the Census report of 2022, and Minnesota's rent certificate form."
+}
