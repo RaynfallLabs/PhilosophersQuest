@@ -1701,3 +1701,125 @@ stays the place. T4 stays about 72% US ("keep it").
   now only warns on length, never fails; HOUSE_VOICE §4 says so; the
   ratchet baseline drops philosophy 23 -> 0 and science 1 -> 0 (all theirs
   were length). The Outer Banks stem stays at 58 words (no fact was lost).
+
+
+## Mending the whole bank so that every stem gives the whole scene (2026-12-28 to 30)
+- WHY: the blind scene check of the shipped banks. Brandon: "I need you to do all the banks, all tiers, and merge as you complete each bank."
+- FIRST BLIND READING of all 1,000: 716 clear, 283 not, 1 unread (clear by tier: 191, 160, 145, 123, 97). All 283 were mended by hand in
+  17 groups, and two that had read clear were touched up on the way (285 in all; by tier 10, 40, 55, 77, 103).
+- THE COMMON FAULTS here: a name asked for that nothing in the stem leads to (which plateau? which wind?), and "why here?" with no facts that
+  shut out the wrong reasons. The common mend tells the odd fact with its place and asks for its cause.
+- LAST BLIND READING: 1,000 clear, no thin one, no gap (rounds s1 to s10).
+- FACT CHECKS (k1 to k7): every mended question has a passing check of its present text. 418 verdicts, 29 fails, all put right. The
+  commonest: a road distance given as a straight line; a sweeping "all", "only" or "wholly"; one count told of a whole country; a record or a
+  population that newer sources have changed. The right answer was wrong in none; Abuja's was reworded.
+- CARDS: 99 cards read by a reader who knew only the card (batches 950 to 953): 784 of 784 questions answered.
+- LENGTH: the mean stem of a mended question went from 55 words to 93. Armour is not timed.
+- SPELLING AND QUOTATION MARKS: American (compass words too: southwest, northeastern), double outside.
+- LEFT OUT ON PURPOSE: the standing of the Indus treaty since April 2025 (facts.md F17 of great-river-basins-and-shared-water). The stem tells
+  only what the treaty of 1960 divided. A court at The Hague ruled on August 31, 2026 that it is still in force, and India rejected that.
+- MAY CHANGE: the Hurricane Center may give its cone a new shape in 2027 (the context of maps-today tells of circles and two-thirds); Bayan
+  Obo's share of China's rare earths after the Sichuan find of March 2026; whether lava stands in Nyiragongo's crater.
+
+- GATE GAP FOUND: after the quotation marks were changed, one card (Haleakalā) copied its stem, and only the shipping step saw it. Run
+  `mend B ship` before the full tests, not after.
+- STEM AND CARD differ a little, both right: Dixie Alley's western end, the Casiquiare's heading, Libya and Mauritania in the Maghreb.
+
+### Every changed answer (old -> new). This table is newer than the key lists above
+- T2 australia: Arnhem Land -> It is private land, and its owners must agree
+- T2 australia: To settle a rivalry between two great cities -> Neither big city would give way to the other
+- T2 climates-of-latin-america: the garúa -> Mist that settles drop by drop
+- T2 great-cities-and-built-wonders: its builders leveled it -> workers leveled it
+- T2 people-change-the-land: Mountains ring its valley and hold the air in -> Mountains ring the city and hold the air in
+- T2 people-change-the-land: Rondônia -> Side roads, with farms cleared along them
+- T2 the-amazon: the Madeira -> the mountainsides of the Andes
+- T2 the-andes: Chimborazo -> Earth bulges outward around its middle
+- T2 where-a-place-is: Southeast -> Panama bends there, and the canal slants southeast
+- T3 changing-the-land-in-africa-and-asia: Sand dredged from the sea floor -> Its smooth, round grains would not hold together in water
+- T3 climate-regions-of-the-world: Yellowknife -> subarctic
+- T3 maps-that-show-change: Lake Urmia -> Swarms of tiny algae and bacteria
+- T3 maps-that-show-change: groundwater stored in rainier times long ago -> Rain that sank in long ago, when the land was wetter
+- T3 maps-that-show-change: open savanna, with no mountain range at all -> One mapmaker copied it from another
+- T3 maps-that-show-change: the Kubqi Desert (Kubuqi) -> Hold the sand in place
+- T3 maps-that-show-change: the Toshka Lakes -> Rains far to the south had swelled the Nile
+- T3 names-on-the-map-change: The name of its largest people -> The name of the largest people there
+- T3 texas: the North Central Plains -> It was the last sizable town for a long way
+- T3 the-great-lines-across-africa-and-asia: Pontianak -> Vanish
+- T3 the-roof-of-the-world: Khumbu -> Tibet
+- T3 the-silk-road-lands: the Khunjerab Pass -> China
+- T3 the-silk-road-lands: the Zeravshan (Zarafshan) -> Fields upstream were taking more and more of it
+- T3 why-the-dry-places-are-dry: It lies in the dry belt along the Tropic of Cancer -> It lies along the Tropic of Cancer
+- T3 wonders-and-ancient-cities-of-africa-and-asia: Matmata -> A family home, with its rooms dug into the sides
+- T3 wonders-and-ancient-cities-of-africa-and-asia: Opposite Luxor, on the Nile's west bank -> Across the river, in the hills to the west
+- T4 alaska-and-hawaii: Hubbard Glacier -> It filled up and became a lake
+- T4 alaska-and-hawaii: Waimea -> Red soil washed down from the canyon
+- T4 borders-around-the-world: The country its front door is in -> The door and a window traded places
+- T4 borders-around-the-world: the Christ of the Andes -> Some rivers began east of the peaks and cut west through them
+- T4 climates-of-the-united-states-explained: the Tug Hill Plateau -> The wind reaches it after crossing the open lake
+- T4 how-the-world-was-first-mapped: Cape Agulhas -> the Cape of Good Hope
+- T4 how-the-world-was-first-mapped: China -> He had hoped to reach China by going west
+- T4 lines-on-the-land: Longitude lines draw together northward -> Both were headed to one point, the pole
+- T4 lines-on-the-land: Where Robbins set his mark -> All sides had accepted it as the border
+- T4 making-a-living-from-americas-land: Malakoff Diggins -> It had filled the rivers, which flooded and buried them
+- T4 maps-today: At least four -> Setting the receiver's own clock right
+- T4 rivers-as-americas-first-highways: Fort Benton -> Waterfalls blocked the river ahead
+- T4 rivers-as-americas-first-highways: St. Anthony Falls -> The plunge of the water ran the mills' machines
+- T4 surveying-and-height-on-a-map: Working out other distances from angles -> A mistake in it would spread to the later distances
+- T4 the-dry-west: It is used up before it reaches the sea -> Canals carry it off to farms and cities
+- T4 the-lands-of-americas-first-nations: Taos Pueblo -> To keep attackers out of the rooms
+- T4 the-thirteen-colonies-on-the-land: About three months longer -> A much longer season without frost
+- T4 the-thirteen-colonies-on-the-land: New Castle -> It had to stay equally far from one spot
+- T4 the-thirteen-colonies-on-the-land: Ships could reach each planter's own wharf -> Ships could load at each planter's own wharf
+- T4 time-zones: Most sea charts already counted from it -> Most of the world's ships already used it
+- T4 time-zones: Set it ahead half an hour -> It goes by the Sun over the middle of India
+- T4 weather-that-shaped-settlement: De Smet -> Trees were scarce for miles around
+- T4 weather-that-shaped-settlement: More rain -> A run of wet years that did not last
+- T4 weather-that-shaped-settlement: Sand pumped in from the harbor -> So that the water would drain off into the bay
+- T4 why-americas-cities-grew-where-they-did: The end of a railroad line -> Tracks from other cities came to meet there
+- T5 cities-and-how-they-grow: Dharavi -> It began at the edge, and Mumbai grew past it
+- T5 cities-and-how-they-grow: In the first ring outside the Loop -> Rent was low, and jobs were close by
+- T5 cities-and-how-they-grow: Tysons -> Big highways that met there
+- T5 contested-places: the Halaib Triangle -> It would lose its case for the Halaib Triangle
+- T5 countries-shapes-and-sizes: To keep the Russian and British empires apart -> To keep their empires from touching
+- T5 countries-shapes-and-sizes: Uzbekistan -> They have become borders between countries
+- T5 faiths-across-the-world: Africa -> Its people multiplied, and many took up the faith
+- T5 great-landforms-and-their-records: About three times the depth -> From the tops of the peaks beside it
+- T5 great-landforms-and-their-records: the Danakil Depression -> The sea flooded in, then dried away
+- T5 great-landforms-and-their-records: the Qiantang River -> It crowds the water into less and less room
+- T5 great-river-basins-and-shared-water: Rain that fell on Angola's highlands -> The water takes months to creep down from Angola
+- T5 great-river-basins-and-shared-water: Ten countries -> A port that ships could reach from the sea
+- T5 great-river-basins-and-shared-water: Three of the six rivers to each country, whole -> So that each country could control its own rivers
+- T5 great-river-basins-and-shared-water: the Casiquiare -> The Orinoco and the Amazon
+- T5 how-climates-vary: Cold, dry grassland of grasses and herbs -> Too little snow fell on it
+- T5 how-climates-vary: Near the southern tip, on the west side -> It lay to the east of the other one
+- T5 how-climates-vary: Swimming with bent limbs -> The land had not always been a desert
+- T5 industry-development-and-trade: About seven in ten in services, a quarter in industry -> In shops, schools, hospitals and offices
+- T5 living-with-hard-climates: Cloth woven of goat hair -> Its threads swell and close the holes
+- T5 living-with-hard-climates: Ice frozen on winter nights -> Ice for cooling food and drinks
+- T5 living-with-hard-climates: Rafts of water hyacinth -> They plant on rafts heaped up from the weed
+- T5 living-with-hard-climates: Towed on their own skis -> Skis, so that tractors could tow it
+- T5 map-projections: Almost as one island in one ocean -> He ran his cuts through the oceans
+- T5 map-projections: Sizes bent, shapes bent -> Bend sizes and shapes both, but neither badly
+- T5 maps-as-arguments: A giant octopus -> It can seize many lands at the same time
+- T5 maps-as-arguments: Deep open sea, with no land at all -> A floating raft of pumice
+- T5 remaking-land-and-water: About a quarter -> Wear away some of Indonesia's own small islands
+- T5 remaking-land-and-water: Flevoland -> They sank at sea, and later the sea floor was drained
+- T5 remaking-land-and-water: Guaíra Falls -> The river would rise and cover them
+- T5 remaking-land-and-water: the Oosterschelde -> To let the salt tide reach the shellfish beds
+- T5 seeing-the-earth-from-above: Boston -> A plan of its streets, drawn at the start
+- T5 states-nations-and-borders: A nation-state -> In each, one people fills most of the country
+- T5 states-nations-and-borders: Near the middle, neutral ground among its largest peoples -> It was the homeland of none of the three
+- T5 the-grid-at-full-depth: About 100 meters east of the strip -> Gravity there pulls slightly to one side
+- T5 the-grid-at-full-depth: Off the Isles of Scilly -> From their speed, heading and hours sailed
+- T5 the-ocean-floor-and-the-law-of-the-sea: the Gulf of Corryvreckan -> Steep rock standing up from the sea floor
+- T5 the-ocean-floor-and-the-law-of-the-sea: the Saltstraumen -> It fills and empties a long fjord
+- T5 the-worlds-chokepoints: About one-fifth -> To send oil out even if the strait were shut
+- T5 the-worlds-chokepoints: the Goodwin Sands -> The sea hides it for most of the time
+- T5 time-zones-and-the-date-line: A quarter hour ahead -> Its line lies a little way east of India's
+- T5 time-zones-and-the-date-line: New Zealand time -> People and goods reach it by way of New Zealand
+- T5 time-zones-and-the-date-line: Noon on Wednesday -> The same date on all its islands
+- T5 where-the-earth-shakes-and-burns: Campi Flegrei -> A wide volcano that lies right beneath it
+- T5 where-the-earth-shakes-and-burns: Lituya Bay -> It had no room to spread out, so it went up
+- T5 where-the-earth-shakes-and-burns: Mount Nyiragongo -> Cracks had opened in the mountain's sides
+- T5 where-the-earth-shakes-and-burns: Thingvellir -> It was easy to reach from where most people lived
+- T5 why-people-move: Most moved only a short way from home -> Most newcomers came from the county next door
