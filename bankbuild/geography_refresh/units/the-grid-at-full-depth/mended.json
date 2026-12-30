@@ -207,8 +207,8 @@
    "needs": "Side and distance can only be guessed. Ask the why instead, and give its ground: the old line was set by a telescope leveled by local gravity, which hills and rock pull slightly aside, while GPS measures from the center of the whole Earth, so its zero falls about 100 meters to the east."
   },
   "check": {
-   "of": "861a4a01b87e",
-   "round": "k6",
+   "of": "9bdb2e27f8d6",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
    "sources": [
@@ -217,14 +217,6 @@
     "https://en.wikipedia.org/wiki/Vertical_deflection",
     "https://geodesy.noaa.gov/GEOID/GSVS/deflection-vertical.shtml",
     "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich)"
-   ],
-   "note": "True. But without 'on every side', 'the same weight ... all around it' can be read as the same weight as some other place has, and this is the sentence that settles the question. The slip came in with this checker's own last fix.",
-   "fix": [
-    [
-     "has the same weight of hills and rock all around it",
-     "has the weight of hills and rock spread evenly all around it",
-     "'same' as what is unclear"
-    ]
    ]
   }
  }
