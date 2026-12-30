@@ -83,7 +83,7 @@
   {
    "tier": 4,
    "topic": "inside-the-atom",
-   "question": "J. J. Thomson sent a beam of cathode rays down a glass tube holding only a trace of gas, at Cambridge in 1897. Charged metal plates bent the beam as it passed between them, and a magnet bent it too. What did Thomson conclude the rays were?",
+   "question": "Cathode rays stream from the negative plate inside a glass tube that has been pumped almost empty. Some physicists took the rays for waves, and others took them for charged atoms. At Cambridge in 1897 J. J. Thomson passed the rays between two charged plates, and they bent toward the positive one. A magnet bent them too. From the two bends he worked out that, for the charge they carried, the particles in the rays had only about a thousandth of the mass of hydrogen, the lightest atom of all. Changing the gas or the metal of the plate made no difference. What did Thomson conclude the rays were?",
    "answer": "Negatively charged pieces of atoms",
    "choices": [
     "Negatively charged pieces of atoms",
@@ -91,11 +91,12 @@
     "Negatively charged atoms of the gas",
     "Positively charged atoms of the gas"
    ],
-   "context": "The beam bent toward the positive plate, so its particles were negative, and Thomson's two bends gave their mass for each unit of charge: about a thousandth of a hydrogen ion's, the same whatever gas filled the tube and whatever metal the cathode was made of. That pointed to pieces found in every atom and far lighter than any atom, which his measurement of their charge in 1899 bore out (about 1,800 times lighter than a hydrogen atom, by today's measure). He called them corpuscles; they are now called electrons.",
+   "context": "Opposite charges attract, so rays that bend toward a positive plate must be negative. Particles so much lighter than any atom looked like parts of atoms, and since every gas and metal he tried gave the same ones, Thomson concluded that all atoms hold them. A very large charge could also have explained his figure, but in 1899 he measured the charge and found it about the same as hydrogen's, so the particles really were light. He called them corpuscles. They are now called electrons, and each is about 1,800 times lighter than a hydrogen atom.",
    "facts": [
     "F13",
     "F14",
-    "F29"
+    "F29",
+    "F32"
    ],
    "grade_note": "8th-grade lessons on atomic models begin with Thomson's cathode-ray tube, the experiment that found the electron and showed that atoms have smaller parts."
   },
@@ -120,7 +121,7 @@
   {
    "tier": 4,
    "topic": "inside-the-atom",
-   "question": "Hans Geiger and his undergraduate student Ernest Marsden fired alpha particles at a thin gold foil in Ernest Rutherford's laboratory at Manchester in 1909. In a darkened room they counted the faint flash each particle made when it struck a screen. A very few bounced back off the foil toward their source. What did Rutherford work out, in 1911, that these bounces showed?",
+   "question": "An alpha particle is a fast, charged bit of matter thrown off by radium, thousands of times heavier than an electron. J. J. Thomson had pictured the atom as a ball of positive charge, spread thin, with light electrons set in it. An atom like that could only nudge an alpha particle a little to one side. Hans Geiger and his student Ernest Marsden fired alpha particles at thin gold foil in Ernest Rutherford's laboratory at Manchester in 1909. Most went straight through or nearly so, but a very few bounced back toward their source. What did Rutherford work out, in 1911, that these bounces showed?",
    "answer": "Each atom has a tiny, heavy center",
    "choices": [
     "Each atom has a tiny, heavy center",
@@ -128,14 +129,18 @@
     "Each atom's charge is spread out evenly",
     "Each atom is packed solid all through"
    ],
-   "context": "Only something very heavy and strongly charged, packed into a tiny space, could throw an alpha particle straight back, so Rutherford concluded that nearly all of an atom's mass sits in a tiny center, now called the nucleus. Electrons are far too light to do it, and atoms packed solid would have turned back far more than a few. Rutherford later said it was as if a 15-inch shell fired at tissue paper had come back and hit him.",
+   "context": "Electrons are too light to turn an alpha particle back, and charge spread through the whole atom is too weak at any one spot. An atom solid all through would have turned back far more than a few. Rutherford showed that a strong charge could do it if it sat, with nearly all of the atom's mass, in one very small spot in the middle, now called the nucleus. Rutherford later said it was as if a 15-inch shell fired at tissue paper had come back and hit him.",
    "facts": [
+    "F10",
+    "F15",
+    "F16",
     "F17",
     "F18",
     "F19",
     "F20",
     "F21",
-    "F22"
+    "F22",
+    "F33"
    ],
    "grade_note": "The gold-foil experiment and the nucleus it revealed are the centre of 8th-grade lessons on atomic models (curriculum line G8.P10; the plan's own T4 example)."
   },

@@ -1,0 +1,74 @@
+{
+ "a214cef795": {
+  "first": {
+   "question": "Arthur DeVries went to Antarctica in 1961 as a graduate student to study fish that live in seawater about 1.9 degrees Celsius below zero, cold enough to freeze most fishes' blood. With Donald Wohlschlag he found that the salts and other small substances in the Antarctic fishes' blood could account for only about half of its protection against freezing. Much of the rest came from a protein built with sugars. How does such a protein keep the blood from freezing?",
+   "answer": "It binds to tiny ice crystals and stops them growing",
+   "choices": [
+    "It binds to tiny ice crystals and stops them growing",
+    "It makes heat that keeps the blood above freezing",
+    "It melts tiny ice crystals as soon as they form",
+    "It stops cold seawater from soaking into the body"
+   ],
+   "context": "Tiny ice crystals get into the fish with its food and through its gills, and the antifreeze protein sticks to them so they cannot grow, keeping the blood liquid below its usual freezing point. It does not melt them: the crystals stay small inside the fish, and the protein even keeps them from melting when the sea warms a little in summer. It is a physiological adaptation, worked by the body's own chemistry, and the protein makes no heat."
+  },
+  "first_hash": "3bec34166d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3bec34166d",
+    "was": {
+     "question": "Arthur DeVries went to Antarctica in 1961 as a graduate student to study fish that live in seawater about 1.9 degrees Celsius below zero, cold enough to freeze most fishes' blood. With Donald Wohlschlag he found that the salts and other small substances in the Antarctic fishes' blood could account for only about half of its protection against freezing. Much of the rest came from a protein built with sugars. How does such a protein keep the blood from freezing?",
+     "answer": "It binds to tiny ice crystals and stops them growing",
+     "choices": [
+      "It binds to tiny ice crystals and stops them growing",
+      "It makes heat that keeps the blood above freezing",
+      "It melts tiny ice crystals as soon as they form",
+      "It stops cold seawater from soaking into the body"
+     ],
+     "context": "Tiny ice crystals get into the fish with its food and through its gills, and the antifreeze protein sticks to them so they cannot grow, keeping the blood liquid below its usual freezing point. It does not melt them: the crystals stay small inside the fish, and the protein even keeps them from melting when the sea warms a little in summer. It is a physiological adaptation, worked by the body's own chemistry, and the protein makes no heat."
+    },
+    "why": "The stem now says that ice gets in and stays there unmelted while the blood stays liquid, which closes heat, salt and keeping ice out; two choices were replaced so that each is live and all four speak of ice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say something that shuts out melting, such as that tiny ice crystals get into these fish and stay there unmelted, yet never grow big enough to do harm. How this protein works is not taught in class, and as told it might as well melt the crystals, as salt melts ice on a road."
+  }
+ },
+ "1d994af241": {
+  "first": {
+   "question": "Raymond Cowles and Charles Bogert spent four years taking the body temperatures of lizards and snakes in a scorching California desert, and reported in 1944. Lizards were thought of as cold-blooded, simply as warm or as cool as their surroundings, but the two men found that an active lizard keeps its body near a warmth that suits it. A mouse of the same weight keeps itself warm too, yet it must eat many times as much food. Why does the lizard need so little?",
+   "answer": "It burns little food to keep its body warm",
+   "choices": [
+    "It burns little food to keep its body warm",
+    "It digests its food more fully than a mouse does",
+    "Its scales hold in the heat its body makes",
+    "Its body runs on sunlight in place of food"
+   ],
+   "context": "A lizard takes its warmth from the Sun, basking when cool and slipping into shade or a burrow when too hot: control of body temperature by behavior. A mouse makes its warmth inside, a physiological way, burning food day and night, so a lizard can live on 10 to 20 times less food than a mammal of its size. Sunlight only warms a lizard, and all the energy it lives on still comes from its food; nor does a lizard digest its food any more fully than a mammal does."
+  },
+  "first_hash": "ff795b5446",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ff795b5446",
+    "was": {
+     "question": "Raymond Cowles and Charles Bogert spent four years taking the body temperatures of lizards and snakes in a scorching California desert, and reported in 1944. Lizards were thought of as cold-blooded, simply as warm or as cool as their surroundings, but the two men found that an active lizard keeps its body near a warmth that suits it. A mouse of the same weight keeps itself warm too, yet it must eat many times as much food. Why does the lizard need so little?",
+     "answer": "It burns little food to keep its body warm",
+     "choices": [
+      "It burns little food to keep its body warm",
+      "It digests its food more fully than a mouse does",
+      "Its scales hold in the heat its body makes",
+      "Its body runs on sunlight in place of food"
+     ],
+     "context": "A lizard takes its warmth from the Sun, basking when cool and slipping into shade or a burrow when too hot: control of body temperature by behavior. A mouse makes its warmth inside, a physiological way, burning food day and night, so a lizard can live on 10 to 20 times less food than a mammal of its size. Sunlight only warms a lizard, and all the energy it lives on still comes from its food; nor does a lizard digest its food any more fully than a mammal does."
+    },
+    "why": "The stem now says how the lizard keeps its warmth, that it still must eat and that the mouse weighs the same, so the reason follows; the digestion choice, which nothing in the stem closed, was replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how the lizard keeps its warmth, which is what the two men found: 'It does so by moving between hot sun and shade.' Or let the answer say it: 'It takes its warmth from the sun and not from its food.' As told, the answer stops one step short."
+  }
+ }
+}

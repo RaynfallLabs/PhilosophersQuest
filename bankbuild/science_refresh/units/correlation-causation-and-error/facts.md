@@ -123,3 +123,11 @@ F24. Grokipedia, Bacterial growth: the stationary phase comes where "net growth 
     https://grokipedia.com/page/Bacterial_growth ; https://grokipedia.com/page/Exponential_growth
 
 Revision notes: Vigen's site draws on thousands of sets of figures (F13: 25,237 variables now), so the key's "thousands of pairs" holds; Grokipedia calls the Cage match "purely coincidental, as no causal mechanism links film releases to drownings" (F13), which makes both hidden-factor lures (summers; jobs) wrong. Doll and Hill: under-reporting by heavy smokers would move them into lighter groups and blur the steps (reasoning from F9's design, not a quoted source).
+
+## Added at the mending (2026-12-30)
+
+F25. The night-light studies checked again. NEI: Gwiazda and Zadnik, working separately, "noted that myopic parents were more likely to use night lighting in their children's rooms" and suggested that leaving this out may have affected the first study's result; so the parents' eyes "could explain" the first link. (A French study of 2021 calls the later research on night lights mixed, as read through a search; no study read overturns Zadnik's. The stem and context therefore keep to what her team found, and the 1999 link is one that the parents could explain, not one proved false for good.)
+    https://www.nei.nih.gov/about/news-and-events/news/myopia-development-and-nighttime-light-exposure-infancy ; https://news.osu.edu/night-lights-dont-lead-to-nearsightedness-study-suggests/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8079679
+
+F26. The Hubble mirror was built to the wrong shape although the right one had been called for: its "conic constant" as built was -1.01390, "instead of the intended -1.00230" (Wikipedia). The reflective null corrector, the tester used for the final shaping, "was considered more accurate" than the two older testers whose readings showed the flaw and were dismissed; NASA was faulted for "relying totally on test results from a single instrument". So the stem says "the test they trusted most", not that every test had passed the mirror.
+    https://en.wikipedia.org/wiki/Hubble_Space_Telescope ; https://ntrs.nasa.gov/citations/19910003124

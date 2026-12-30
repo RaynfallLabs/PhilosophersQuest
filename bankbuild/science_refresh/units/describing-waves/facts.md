@@ -139,3 +139,14 @@ F30. Air does not carry sound inside steel, though many think so: in a study of 
 
 F31. The rope (F4): at one wave speed, twice the frequency gives half the wavelength, so crests a quarter as far apart would take four times the frequency (reasoned from F4's inverse rule).
     https://grokipedia.com/page/Wavelength
+
+## Added at the mend (2026-12-30)
+
+F32. How Gassendi compared the sounds: popular accounts say that he set the sharp crack of a musket against the boom of a cannon and found that both took the same time, against Aristotle; fr.wikipedia says that he does not give his method, so the stem says "by some accounts". William Whewell (History of the Inductive Sciences, vol. II) says that Gassendi "was one of the first who did this. He employed fire-arms", got 1,473 Paris feet a second (about 478 m/s), and "had been surprised to find that the velocity with which sounds travel, is the same whether they are loud or gentle".
+    https://hearinghealthmatters.org/waynesworld/2014/sound-quantification ; https://proaudioencyclopedia.com/the-history-of-audio-and-sound-measurement/ ; https://geology.19thcenturyscience.org/books/1858-Whewell-HistSci/Vol-II/PDFpages/1858-Whewell-HistSci-II-0033.pdf (all read)
+
+F33. A marching band shows it: its music stays in step however far away the listener is, though low and high instruments play together; if high sounds went faster, the sound of the low instruments would lag behind (OpenStax, College Physics 2e, 17.2). The 1738 cannon were fired at half-hour intervals, turn about at Montmartre and Montlhéry. Later work (Regnault's) found that very loud sounds, near their source, run slightly faster, so the equal speeds hold for ordinary sounds (Encyclopaedia Britannica, 1911, "Sound").
+    https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength ; https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sound (both read)
+
+F34. Colladon's own account, translated by Wirgin: the boats lay off Rolle and Thonon, 13,487 meters apart; the hammer that struck the bell lit the gunpowder at the same instant; on a stopwatch the gap between flash and sound came out between 9 and 9.5 seconds, and he took 9.4; 13,487 / 9.4 = 1,435 meters a second in water at 8.1 C. Through air at 343 m/s (F8) the same distance takes 13,487 / 343 = 39.3 seconds, so sound in the lake was 4.2 times as fast (our sum).
+    https://ar5iv.arxiv.org/html/1710.03777 (read)

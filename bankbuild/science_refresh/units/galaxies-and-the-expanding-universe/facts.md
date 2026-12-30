@@ -169,3 +169,14 @@ F37. Hoyle never accepted the Big Bang: he held its finite beginning "philosophi
 
 F38. Ellipticals range widely in mass: giants exceed 10^12 solar masses (up to about 10^13), while dwarf ellipticals hold about 10^7 to 10^9 solar masses of stars (Grokipedia). So the context gives enormous gravity to big ellipticals only.
     https://grokipedia.com/page/Elliptical_galaxy
+
+## Added at the mending (2026-12-30)
+
+F39. What Shapley assumed and what he overturned (Wikipedia, Globular cluster): he took "a roughly spherical distribution of globular clusters around the galaxy's center" and read the Sun's place from their "strongly asymmetrical distribution"; before him the Sun was thought to lie near the center, because ordinary stars looked evenly spread around it, and his result showed the Sun "relatively far from the center of the galaxy". (Dust in the disk hides the far stars, so star counts misled; the clusters lie mostly outside the disk and can be seen farther off.)
+    https://en.wikipedia.org/wiki/Globular_cluster
+
+F40. Why a slower Cepheid is a brighter one: "the natural period of oscillation is largely controlled by the average density", bigger Cepheids are thinner and so take longer to swell and shrink, and "Larger radii translate into larger surface areas, which for a fixed surface brightness means higher luminosity" (Astronomy magazine). Leavitt found the link in 1912 from the measurements alone; the reason came later. Astronomy Notes: the smaller RR Lyrae stars "have shorter periods and lower luminosities".
+    https://www.astronomy.com/?p=44250 ; https://www.astronomynotes.com/ismnotes/s5.htm
+
+F41. The two sides of 1920 again (Wikipedia, Great Debate): Shapley held that "the Milky Way is the entirety of the Universe", with spirals such as Andromeda "simply objects on the edge of the Milky Way itself", and put its width at about 300,000 light-years; Curtis held that the spirals were "in fact independent galaxies" and made the Milky Way about 30,000 light-years wide, a tenth of Shapley's figure. So 900,000 light-years lay far outside either man's Milky Way.
+    https://en.wikipedia.org/wiki/Great_Debate_(astronomy)
