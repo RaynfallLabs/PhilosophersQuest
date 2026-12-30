@@ -1,13 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "e94597ffb2: no scene reader has read this stem",
-  "0c662fbc22: no scene reader has read this stem",
-  "b80d4bc648: no scene reader has tried these choices: ['Sell it to the government as rice from Thailand', 'Sell it to the government as rice from Cambodia', 'Sell it to buyers abroad as rice from Thailand', 'Sell it to shops that had run short of rice']",
-  "b04994dca5: no scene reader has read this stem",
-  "ebf5dd8288: no scene reader has read this stem",
-  "8fb29198ce: no scene reader has read this stem",
-  "6e8038e69f: no scene reader has read this stem"
+  "69d58eb293: no scene reader has read this stem"
  ],
  "questions": {
   "14710dec2e": {
@@ -82,14 +76,18 @@
    ],
    "flag": []
   },
-  "6e8038e69f": {
-   "fail": [],
+  "69d58eb293": {
+   "fail": [
+    "the stem leaks the answer: ('hours', 'work')"
+   ],
    "warn": [],
    "info": [
-    "voice: too_long(118>85)"
+    "voice: too_long(142>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): hour, work"
+   ]
   }
  },
- "n_fail": 7
+ "n_fail": 2
 }

@@ -75,28 +75,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "afc7743df4": {
-  "retell": "The Confederacy printed notes to pay for the war and prices rose 44 times over. In spring 1864 a law took many notes out of use: you swapped them for a bond by April 1 or lost a third. The government kept paying with new notes, but in October there were still a third fewer than before the law. The war was going badly and goods stayed scarce. What did prices do from May to October?",
-  "guessed": [
-   "When the notes went out: it sounds like most of the drop came around April 1, BEFORE May, so from May to October the number of notes may have been going UP again as the government paid with new ones.",
-   "Whether people lost faith in the new notes as the Union armies came on."
-  ],
-  "could_be": [
-   "They fell, because there were fewer notes about",
-   "They fell at first in April and then crept up again as new notes were paid out",
-   "They kept climbing, because the South was losing and nobody would trust its notes",
-   "They stayed about level"
-  ],
-  "fits": {
-   "They climbed faster, as the South was losing the war": "could be, unless the stem says that people went on taking the new notes as before. If the side that prints the notes is losing, people may rush to get rid of them, and then prices climb faster than the number of notes",
-   "They stopped climbing, as there was less money to spend": "could be: a third fewer notes for the same scarce goods. But the stem sets this against the losing war and does not tell me which one won",
-   "They climbed as before, as goods were still so scarce": "no, because goods were only as scarce as before, not scarcer, and there were fewer notes",
-   "They fell to the level of 1861, as the money was new": "no, because a third fewer notes cannot undo a rise of 44 times"
-  },
-  "left_asking": "The side that printed the notes was losing and goods were still scarce, so why did fewer notes win out over that? And if most of the old notes went in April, what was happening to the number of notes from May to October, while the government kept paying with new ones?",
-  "verdict": "gap",
-  "needs": "The stem sets two forces against each other (fewer notes, a losing war) and asks me to guess which one won. Someone who thinks that people will not trust the notes of a losing side can fairly say that prices climbed faster. Better: tell what happened and ask why. 'From May to October prices stopped climbing, though the Union armies pushed deeper into the South all summer and goods were as hard to get as ever. Why?' Answer: there was less money to spend. If the question stays, say that people took the new notes as readily as the old, and that most of the drop in notes had come by May and they grew little after it (if the record bears that out)."
- },
  "b471fac15c": {
   "retell": "Four children each get something worth 1,000 livres in 1791: Luc paper notes in a box, Marie a promise of 1,000 livres in 1795, Jean a field, Anne silver cups. The government prints until everything costs many times more. Marie is paid all 1,000 in notes. Which two lost most?",
   "guessed": [
@@ -196,5 +174,28 @@
   "left_asking": "Why did gold buy so little in San Francisco? The answer mostly says again what the stem told me, that washing was dearer there.",
   "verdict": "thin",
   "needs": "Ask for the reason, or put it in the answer: 'It buys less in a place where there is a great deal of it.' And rule out the plain rival, too few washers because everyone was off digging: say that food, rooms and nearly everything else cost far more gold there too."
+ },
+ "33cf1ac441": {
+  "retell": "In the American Civil War the South paid for the war by printing paper money, and by April 1864 things cost about 44 times what they had cost three years before. Then for about half a year prices stood still, though the war was going badly and food and cloth were still scarce. That spring a law had called in the old paper money: hand it in by April 1 and you got a bond (a promise to be paid later), or come late and get two new dollars for three old ones. I am asked why prices stopped going up.",
+  "guessed": [
+   "That printing the notes is what had made prices climb; the stem puts the two side by side but does not say so.",
+   "That the notes handed in were not simply paid out again. The stem says the government still paid its bills with notes, so I had to suppose that fewer came out than went in.",
+   "That the law did not also order prices to be held."
+  ],
+  "could_be": [
+   "There were fewer notes about to buy things with, because the law took many of them in.",
+   "People trusted the new notes more than the old ones.",
+   "People had their money tied up in bonds and so could not spend it.",
+   "The government ordered prices to stay put (not mentioned, but not ruled out)."
+  ],
+  "fits": {
+   "The law had left people with fewer notes to spend": "could be, and it is the only one left: old notes went in for a promise to pay later, or came back as two for three, so there were fewer to spend",
+   "The war had begun to go better for the South": "no, because the Union armies pushed deeper into the South all that summer",
+   "More goods were reaching the shops than before": "no, because food and cloth were as hard to get as ever",
+   "The government had stopped paying with notes": "no, because the stem says it still paid its bills with notes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
  }
 }
