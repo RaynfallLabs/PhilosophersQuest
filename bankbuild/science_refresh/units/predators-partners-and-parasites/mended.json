@@ -1,0 +1,38 @@
+{
+ "293b0bc129": {
+  "first": {
+   "question": "The Hudson's Bay Company counted the lynx furs that trappers sold it, year after year, for close to a century, and records of snowshoe hares cover the same years. Both numbers rose and fell about every ten years. When did the lynx numbers usually peak?",
+   "answer": "A year or two after the hares peaked",
+   "choices": [
+    "A year or two after the hares peaked",
+    "A year or two before the hares peaked",
+    "In the same year as the hares peaked",
+    "When the hares were at their fewest"
+   ],
+   "context": "Lynx live mostly on snowshoe hares, so their numbers can climb only once the hares have grown plentiful. The predator's peaks trail the prey's by one to two years, across a cycle of about ten years."
+  },
+  "first_hash": "cf9da7e256",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "cf9da7e256",
+    "was": {
+     "question": "The Hudson's Bay Company counted the lynx furs that trappers sold it, year after year, for close to a century, and records of snowshoe hares cover the same years. Both numbers rose and fell about every ten years. When did the lynx numbers usually peak?",
+     "answer": "A year or two after the hares peaked",
+     "choices": [
+      "A year or two after the hares peaked",
+      "A year or two before the hares peaked",
+      "In the same year as the hares peaked",
+      "When the hares were at their fewest"
+     ],
+     "context": "Lynx live mostly on snowshoe hares, so their numbers can climb only once the hares have grown plentiful. The predator's peaks trail the prey's by one to two years, across a cycle of about ten years."
+    },
+    "why": "The stem never said that lynx live on hares, nor what the peak was measured against: it now says both, and one litter a year tells why the lynx cannot peak at once."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says that lynx live on snowshoe hares. Say so, and ask when the lynx numbers peaked compared with the hares'."
+  }
+ }
+}

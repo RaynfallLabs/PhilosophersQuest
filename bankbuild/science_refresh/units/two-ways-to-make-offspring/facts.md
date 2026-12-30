@@ -103,3 +103,11 @@ F28. Hawk moths pollinate moth flowers: "white or pale coloration", "strong swee
 
 F29. Besides the main circular chromosome, many bacteria carry plasmids: "small", "extrachromosomal, usually circular, double-stranded DNA" molecules that "exist independently of the bacterial chromosome". So a bacterium keeps nearly all, not all, of its genes on its one main loop.
     https://grokipedia.com/page/Plasmid
+
+## Added in the mending (2026-12-30)
+
+F30. Seeds from Wood's cycad: every plant is a male, so the kind sets no seed of its own, but it "is known to form fertile hybrids with E. natalensis", a near relative (Wikipedia); Kew is crossing the two. No female had been found in the drone surveys of 2022 and 2024, and a search on 2026-12-30 turned up no later report of one. (Sex reversal is on record in other cycads, 33 cases in 17 species since 1932, but no report of it in this one was found.)
+    https://en.wikipedia.org/wiki/Encephalartos_woodii ; https://huntington.org/news/saving-worlds-loneliest-plant
+
+F31. Why a single row of corn fills badly: "Corn planted in a single row will have much of its pollen blown out of the row," and will "probably produce ears that have blank areas where kernels did not form" (Ask Extension). Illinois Extension: corn "should be planted in a block formation rather than a single, long row", so that the plants stand closer together for adequate pollination. Virginia Tech: block plantings of at least three or four short rows pollinate more successfully than one or two rows. Caveat: a single row can still be pollinated (UNH), so "many ears" and not "every ear" come out gappy.
+    https://ask.extension.org/kb/faq.php?id=869844 ; https://extension.illinois.edu/blogs/good-growing/2020-05-15-how-grow-sweet-corn ; https://www.pubs.ext.vt.edu/426/426-405/426-405.html ; https://extension.unh.edu/resource/growing-sweet-corn-fact-sheet

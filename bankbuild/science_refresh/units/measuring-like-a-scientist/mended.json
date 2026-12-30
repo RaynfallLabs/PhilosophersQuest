@@ -1,0 +1,38 @@
+{
+ "c773c8e1d7": {
+  "first": {
+   "question": "The Mars Climate Orbiter, an American spacecraft, reached Mars in September 1999, flew far too low into the planet's air and was lost. Engineers at the company that built it had sent the mission's navigators figures for every small thruster firing. What did the review board find wrong with those figures?",
+   "answer": "They were in English units, not metric",
+   "choices": [
+    "They were in English units, not metric",
+    "They were rounded off far too roughly",
+    "They had two digits swapped by mistake",
+    "They came from a faulty thruster sensor"
+   ],
+   "context": "The builders' software gave each thruster's push in pound-force seconds, an English unit, while the navigators' software expected newton-seconds, the metric unit, so the craft's path was worked out wrong and it passed only about 57 kilometers above Mars. Mix-ups like this are why scientists everywhere share one system of units, the International System (SI), the modern metric system."
+  },
+  "first_hash": "ea07707af3",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ea07707af3",
+    "was": {
+     "question": "The Mars Climate Orbiter, an American spacecraft, reached Mars in September 1999, flew far too low into the planet's air and was lost. Engineers at the company that built it had sent the mission's navigators figures for every small thruster firing. What did the review board find wrong with those figures?",
+     "answer": "They were in English units, not metric",
+     "choices": [
+      "They were in English units, not metric",
+      "They were rounded off far too roughly",
+      "They had two digits swapped by mistake",
+      "They came from a faulty thruster sensor"
+     ],
+     "context": "The builders' software gave each thruster's push in pound-force seconds, an English unit, while the navigators' software expected newton-seconds, the metric unit, so the craft's path was worked out wrong and it passed only about 57 kilometers above Mars. Mix-ups like this are why scientists everywhere share one system of units, the International System (SI), the modern metric system."
+    },
+    "why": "A bad sensor, swapped digits and rough rounding all fitted: the stem now says that nothing aboard had failed and that every push came out weaker by the same factor."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bad sensor, swapped digits and rough rounding all fit the stem. Say that the thrusters and sensors had worked and the arithmetic was right, yet the navigators' program read every push as about four and a half times weaker than it was; then ask what was wrong with the figures."
+  }
+ }
+}

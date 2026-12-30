@@ -99,7 +99,7 @@
   {
    "tier": 2,
    "topic": "competing-for-resources",
-   "question": "The United States Coast Guard released 29 reindeer on St. Matthew Island in 1944. With no predators there, the herd grew to about 6,000 by 1963, and through each winter it fed on the island's lichen, eating much of it away. What happened to the herd next?",
+   "question": "The United States Coast Guard released 29 reindeer on St. Matthew Island, far out in the Bering Sea, in 1944. With no predators there, the herd grew to about 6,000 by 1963. In winter it fed on lichen, a low growth that takes decades to come back once it is eaten, and much of the island's lichen was gone. Then came an unusually hard winter, with deep snow. What happened to the herd?",
    "answer": "It crashed as nearly all of them starved",
    "choices": [
     "It crashed as nearly all of them starved",
@@ -107,11 +107,12 @@
     "It shrank slowly to a steady size",
     "It kept growing as the lichen grew back"
    ],
-   "context": "David Klein, the biologist who counted the herd, judged that it had grown past what the island's lichen could feed, so that when deep snow buried what was left in the hard winter of 1963 to 1964, the reindeer starved. By 1966 only 42 were left. Frank Miller and two colleagues, looking at the records again in 2005, argued that the herd was still growing fast and breeding well, and blamed that savage winter most of all.",
+   "context": "By 1966 only 42 were left. David Klein, the biologist who counted the herd, judged that it had grown past what the island's lichen could feed, so that when deep snow buried what was left, the reindeer starved. Frank Miller and two colleagues, looking at the records again in 2005, argued that the herd was still growing fast and breeding well, and blamed that savage winter most of all. About twenty years after the crash, the lichen had come back to only a tenth of what grew on a neighboring island that had no reindeer.",
    "facts": [
     "F14",
     "F15",
-    "F22"
+    "F22",
+    "F23"
    ],
    "grade_note": "6th graders learn what happens when a population grows past what its environment can support; St. Matthew Island is a standard documented case."
   },
@@ -138,17 +139,18 @@
   {
    "tier": 2,
    "topic": "competing-for-resources",
-   "question": "Two kinds of paramecium, tiny one-celled living things, eat the same bacteria. In a lab, each kind does well in a tube of its own. When both kinds share one tube with a limited supply of food, what happens?",
-   "answer": "One kind dies out, and the other thrives",
+   "question": "Two kinds of paramecium, tiny one-celled living things, eat the same bacteria, and each kind does well in a tube of its own. Georgy Gause, a Russian biologist, put equal numbers of both kinds together in one tube in the early 1930s. He gave them the same small helping of bacteria every day, and in that tube one kind multiplied faster than the other. What happened in the end?",
+   "answer": "One kind died out, and the other thrived",
    "choices": [
-    "One kind dies out, and the other thrives",
-    "Both kinds live on, sharing the food evenly",
-    "Both kinds die out, as neither gets enough",
-    "Both kinds do well, just as they did alone"
+    "One kind died out, and the other thrived",
+    "Both kinds lived on, sharing the food evenly",
+    "Both kinds died out, as neither got enough",
+    "Both kinds did well, just as they had alone"
    ],
-   "context": "Georgy Gause ran this test in 1934: together, one kind kept growing while the other dwindled and died out. Two kinds that need exactly the same scarce resource cannot share it for long, and kinds that live side by side in nature often use different foods or places.",
+   "context": "The faster kind gained on the slower one day after day and left it less and less to eat, until none of the slower kind remained. Two kinds that need exactly the same scarce resource cannot share it for long. Which kind wins can depend on the conditions: Gause found that where wastes built up in the water, the kind that stood them better had the advantage. Kinds that live side by side in nature often use different foods or places.",
    "facts": [
-    "F20"
+    "F20",
+    "F24"
    ],
    "grade_note": "Middle-school texts (CK-12 Life Science) teach that when two kinds compete for the same limited resource, the less suited one may move away or die out."
   }

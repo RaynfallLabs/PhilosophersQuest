@@ -4,7 +4,7 @@
   {
    "tier": 2,
    "topic": "measuring-like-a-scientist",
-   "question": "The Mars Climate Orbiter, an American spacecraft, reached Mars in September 1999, flew far too low into the planet's air and was lost. Engineers at the company that built it had sent the mission's navigators figures for every small thruster firing. What did the review board find wrong with those figures?",
+   "question": "The Mars Climate Orbiter, an American spacecraft, flew far too low into the air of Mars in September 1999 and was lost. The engineers who built it had been sending the mission's navigators figures for the push of its small thruster firings. Nothing aboard had failed. Yet for every firing, the navigators' computers took the push to be about four and a half times weaker than it was. What was wrong with the figures?",
    "answer": "They were in English units, not metric",
    "choices": [
     "They were in English units, not metric",
@@ -12,12 +12,13 @@
     "They had two digits swapped by mistake",
     "They came from a faulty thruster sensor"
    ],
-   "context": "The builders' software gave each thruster's push in pound-force seconds, an English unit, while the navigators' software expected newton-seconds, the metric unit, so the craft's path was worked out wrong and it passed only about 57 kilometers above Mars. Mix-ups like this are why scientists everywhere share one system of units, the International System (SI), the modern metric system.",
+   "context": "The builders' software gave each push in pound-force seconds, an English unit, while the navigators' software expected newton-seconds, the metric unit, and one pound of force is about 4.45 newtons. So the craft's path was worked out wrong, and it passed only about 57 kilometers above Mars. The navigators had noticed in April that the figures looked odd, but the mix-up was found only after the craft was lost. Scientists everywhere share one system of units, the International System (SI), the modern metric system, to prevent mix-ups like this.",
    "facts": [
+    "F1",
+    "F5",
     "F6",
     "F7",
-    "F1",
-    "F5"
+    "F32"
    ],
    "grade_note": "TEKS 6.1E has 6th graders collect quantitative data in SI units, and the lost Mars orbiter is the well-known case of why everyone must share one system."
   },

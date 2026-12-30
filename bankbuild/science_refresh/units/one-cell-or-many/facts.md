@@ -102,3 +102,8 @@ F22. Each Venus flytrap trap is ONE leaf with two halves: "The traps of Dionaea 
 
 F23. Every fungus is a heterotroph: "fungi lack chlorophyll and cannot perform photosynthesis; instead, they are heterotrophs". Some live by "saprotrophy, where they decompose dead organic matter"; others are parasites that feed on living plant or animal hosts ("Parasitic fungi adopt a nutrient-acquiring strategy involving host penetration and absorption"). So "feeds only on dead remains" is false of fungi, and the word heterotroph does not mean it. Heterotrophs include many bacteria (F9), which are single cells (F1), so "built of many kinds of cells" is not what the word means either.
     https://grokipedia.com/page/Fungus ; https://grokipedia.com/page/Heterotroph
+
+## Added at the mending (2026-12-30)
+
+F24. What the eyespot does, and why the bright side pays. Wikipedia: most species of Euglena have "photosynthesizing chloroplasts within the body of the cell", with chlorophyll a and b, so that they "feed by autotrophy, like plants"; the red eyespot, "an organelle composed of carotenoid pigment granules", shades a light-sensing swelling at the base of the flagellum, "permitting the Euglena to find the light and move toward it". So it tells the cell where the light is and forms no picture of prey. Grokipedia: phototaxis "optimizes positioning for photosynthesis"; it runs toward gentle light and, at high intensities, "shifts to negative phototaxis", away from the light. It is light that the cells follow, not warmth: no source read has them gather for heat.
+    https://en.wikipedia.org/wiki/Euglena ; https://grokipedia.com/page/Euglena

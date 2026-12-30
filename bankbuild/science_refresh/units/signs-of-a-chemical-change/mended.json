@@ -1,0 +1,74 @@
+{
+ "f86a0fe8ec": {
+  "first": {
+   "question": "A student blows gently through a straw into a test tube of clear limewater. Within a minute the liquid has turned cloudy and milky white. What makes it milky?",
+   "answer": "Tiny grains of a solid formed in it",
+   "choices": [
+    "Tiny grains of a solid formed in it",
+    "Tiny bubbles of her breath caught in it",
+    "Tiny drops of mist from her warm breath",
+    "Tiny specks of dust she blew into it"
+   ],
+   "context": "Carbon dioxide in her breath reacts with the lime dissolved in the water and makes calcium carbonate, the stuff of chalk and limestone, which does not dissolve. Its tiny white grains hang in the liquid: a solid that appears in a liquid this way is called a precipitate, and it is a clue to a new substance. Bubbles of breath rise and burst, leaving the water clear."
+  },
+  "first_hash": "3e995cb9ac",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3e995cb9ac",
+    "was": {
+     "question": "A student blows gently through a straw into a test tube of clear limewater. Within a minute the liquid has turned cloudy and milky white. What makes it milky?",
+     "answer": "Tiny grains of a solid formed in it",
+     "choices": [
+      "Tiny grains of a solid formed in it",
+      "Tiny bubbles of her breath caught in it",
+      "Tiny drops of mist from her warm breath",
+      "Tiny specks of dust she blew into it"
+     ],
+     "context": "Carbon dioxide in her breath reacts with the lime dissolved in the water and makes calcium carbonate, the stuff of chalk and limestone, which does not dissolve. Its tiny white grains hang in the liquid: a solid that appears in a liquid this way is called a precipitate, and it is a clue to a new substance. Bubbles of breath rise and burst, leaving the water clear."
+    },
+    "why": "Fine bubbles look milky too, and the answer named no solid: a tube of plain water as the control and the powder at the bottom rule out bubbles, mist and dust, and the key says what the solid was made from."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Rule out the bubbles, since tap water full of fine air bubbles looks milky too: 'left to stand, the milkiness sinks to the bottom as a white powder'. The better question is what in her breath turns limewater milky (carbon dioxide), or an answer that names the solid: grains of chalk made as carbon dioxide joins with the lime."
+  }
+ },
+ "f62488872c": {
+  "first": {
+   "question": "A burning log and a lit match both give off heat. In a lab, a teacher stirs two white powders together in a flask, and it turns so cold that the wet wooden block it stands on freezes fast to the glass. Can a change that turns cold on its own be a chemical change?",
+   "answer": "Yes, some reactions take in heat",
+   "choices": [
+    "Yes, some reactions take in heat",
+    "Yes, some reactions give off cold",
+    "No, reactions only ever give off heat",
+    "No, only melting can make things colder"
+   ],
+   "context": "The two powders, barium hydroxide and ammonium chloride, react and make ammonia gas, water and a new solid, and the reaction draws in heat from everything around it, so the flask drops to about 20 degrees Celsius below zero. Cold is not a thing that flows out of the powders; the flask feels cold because heat leaves whatever touches it. A change in temperature either way can be a clue to a chemical change."
+  },
+  "first_hash": "5aacc75716",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "5aacc75716",
+    "was": {
+     "question": "A burning log and a lit match both give off heat. In a lab, a teacher stirs two white powders together in a flask, and it turns so cold that the wet wooden block it stands on freezes fast to the glass. Can a change that turns cold on its own be a chemical change?",
+     "answer": "Yes, some reactions take in heat",
+     "choices": [
+      "Yes, some reactions take in heat",
+      "Yes, some reactions give off cold",
+      "No, reactions only ever give off heat",
+      "No, only melting can make things colder"
+     ],
+     "context": "The two powders, barium hydroxide and ammonium chloride, react and make ammonia gas, water and a new solid, and the reaction draws in heat from everything around it, so the flask drops to about 20 degrees Celsius below zero. Cold is not a thing that flows out of the powders; the flask feels cold because heat leaves whatever touches it. A change in temperature either way can be a clue to a chemical change."
+    },
+    "why": "Nothing showed that the change in the flask was chemical, on which yes or no turned: the new gas now shows it, and it rules out mere melting."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the sign that something new was made: 'The powders turn to a wet slush, and a sharp smell of ammonia rises that neither powder had.' As told, the stem never shows that the change was chemical, and that is the very thing on which yes or no turns."
+  }
+ }
+}

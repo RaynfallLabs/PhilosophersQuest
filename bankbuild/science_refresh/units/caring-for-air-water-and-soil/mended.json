@@ -1,0 +1,110 @@
+{
+ "be81307d45": {
+  "first": {
+   "question": "Smoke from a great forest fire drifts over a town and turns the sky hazy. The smoke is a mixture of gases, among them carbon dioxide and carbon monoxide, and bits of soot and ash of every size. Health agencies warn that one part of it is the biggest threat to health. Which part?",
+   "answer": "The finest specks of soot and ash",
+   "choices": [
+    "The finest specks of soot and ash",
+    "The largest flakes of soot and ash",
+    "The carbon monoxide gas",
+    "The carbon dioxide gas"
+   ],
+   "context": "The finest specks, under 2.5 thousandths of a millimeter across and about 30 times thinner than a hair, slip past the nose and throat deep into the lungs, and some pass into the blood. Larger flakes usually never reach the lungs, though they sting the eyes and throat. Carbon monoxide is a danger close to the flames but is found only in very low amounts a short way from them, and carbon dioxide is not among the pollutants the World Health Organization names as the most worrying."
+  },
+  "first_hash": "bc4ca1fe25",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "bc4ca1fe25",
+    "was": {
+     "question": "Smoke from a great forest fire drifts over a town and turns the sky hazy. The smoke is a mixture of gases, among them carbon dioxide and carbon monoxide, and bits of soot and ash of every size. Health agencies warn that one part of it is the biggest threat to health. Which part?",
+     "answer": "The finest specks of soot and ash",
+     "choices": [
+      "The finest specks of soot and ash",
+      "The largest flakes of soot and ash",
+      "The carbon monoxide gas",
+      "The carbon dioxide gas"
+     ],
+     "context": "The finest specks, under 2.5 thousandths of a millimeter across and about 30 times thinner than a hair, slip past the nose and throat deep into the lungs, and some pass into the blood. Larger flakes usually never reach the lungs, though they sting the eyes and throat. Carbon monoxide is a danger close to the flames but is found only in very low amounts a short way from them, and carbon dioxide is not among the pollutants the World Health Organization names as the most worrying."
+    },
+    "why": "Carbon monoxide is known as a deadly poison and fitted as well: the stem now says that it has thinned out by the time the smoke reaches the town."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the gases thin out in the open air on the way to the town, for carbon monoxide is known to be a deadly poison and fits as well. The better question gives the finest specks as the threat and asks why they do more harm than the big flakes (they get past the nose and go deep into the lungs)."
+  }
+ },
+ "f6508cbcdc": {
+  "first": {
+   "question": "A tanker wreck can spill thousands of metric tons of oil into the sea at once. Yet a 2022 study of the seas around North America found that more oil reaches them in another way, a little at a time. What was the biggest source?",
+   "answer": "Rain washing oil off roads and parking lots",
+   "choices": [
+    "Rain washing oil off roads and parking lots",
+    "Oil seeping up through cracks in the seabed",
+    "Ships pumping oily waste water overboard",
+    "Small, steady leaks from offshore oil rigs"
+   ],
+   "context": "Rain and melting snow wash oil from leaking cars, roads and parking lots into drains and rivers, and the rivers carry it to the sea; a National Academies report in 2022 ranked this runoff from the land first. Natural seeps from the seabed came second and spills third, and the oily discharges of ships are small."
+  },
+  "first_hash": "9bd03be603",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "9bd03be603",
+    "was": {
+     "question": "A tanker wreck can spill thousands of metric tons of oil into the sea at once. Yet a 2022 study of the seas around North America found that more oil reaches them in another way, a little at a time. What was the biggest source?",
+     "answer": "Rain washing oil off roads and parking lots",
+     "choices": [
+      "Rain washing oil off roads and parking lots",
+      "Oil seeping up through cracks in the seabed",
+      "Ships pumping oily waste water overboard",
+      "Small, steady leaks from offshore oil rigs"
+     ],
+     "context": "Rain and melting snow wash oil from leaking cars, roads and parking lots into drains and rivers, and the rivers carry it to the sea; a National Academies report in 2022 ranked this runoff from the land first. Natural seeps from the seabed came second and spills third, and the oily discharges of ships are small."
+    },
+    "why": "All four choices were real sources that come a little at a time: the stem now tells the finding (oil dripped by cars on land) and asks how it reaches the sea."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A clue that settles it: all four choices are real sources that come 'a little at a time'. Say that the oil starts out on land, dripped by millions of cars and trucks, and ask how it reaches the sea; or say that it came from people and not from the seabed, and from the land and not from rigs or ships."
+  }
+ },
+ "972a26e9c4": {
+  "first": {
+   "question": "At a sewage treatment plant, dirty water from a town's drains flows into long, deep tanks, and pumps bubble air through it for hours. What is the air for?",
+   "answer": "It brings oxygen to bacteria that eat the waste",
+   "choices": [
+    "It brings oxygen to bacteria that eat the waste",
+    "It kills off the bacteria that live in the waste",
+    "It cools the water before it flows to a river",
+    "It helps the heavy solid waste sink to the bottom"
+   ],
+   "context": "Bacteria in the tanks feed on the waste and break it down, and like people they need oxygen to do it, so the plant keeps them alive and even sends some back into the tanks to keep their numbers up. The heavy solids were already left to sink in tanks of still water. Untreated sewage spreads diseases such as cholera and typhoid, and its rotting uses up the oxygen in rivers."
+  },
+  "first_hash": "0dd40430a7",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0dd40430a7",
+    "was": {
+     "question": "At a sewage treatment plant, dirty water from a town's drains flows into long, deep tanks, and pumps bubble air through it for hours. What is the air for?",
+     "answer": "It brings oxygen to bacteria that eat the waste",
+     "choices": [
+      "It brings oxygen to bacteria that eat the waste",
+      "It kills off the bacteria that live in the waste",
+      "It cools the water before it flows to a river",
+      "It helps the heavy solid waste sink to the bottom"
+     ],
+     "context": "Bacteria in the tanks feed on the waste and break it down, and like people they need oxygen to do it, so the plant keeps them alive and even sends some back into the tanks to keep their numbers up. The heavy solids were already left to sink in tanks of still water. Untreated sewage spreads diseases such as cholera and typhoid, and its rotting uses up the oxygen in rivers."
+    },
+    "why": "The stem never said how the water gets clean, so a kid who knows bacteria only as germs took the air for a way to kill them: it now says that tiny living things do the work and that the solids have already sunk."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that living things too small to see do the cleaning in these tanks. The stem never says how the water gets clean, so a reader who thinks of bacteria only as germs will take the air as a way to kill them."
+  }
+ }
+}

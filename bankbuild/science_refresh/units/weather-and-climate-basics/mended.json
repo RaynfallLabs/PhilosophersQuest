@@ -1,0 +1,38 @@
+{
+ "e1d63e6f2e": {
+  "first": {
+   "question": "At the top of a pole at a weather station, three or four small cups sit on the ends of short arms joined at the middle. What does this instrument measure?",
+   "answer": "How fast the wind blows",
+   "choices": [
+    "How fast the wind blows",
+    "Which way the wind blows",
+    "How much rain falls",
+    "How damp the air is"
+   ],
+   "context": "It is an anemometer. The wind catches the cups and spins them, and the stronger the wind, the faster they turn, so their turning gives the wind's speed. The cups hold no water: a rain gauge collects rain, and a wind vane shows the wind's direction."
+  },
+  "first_hash": "f36a4738e8",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "f36a4738e8",
+    "was": {
+     "question": "At the top of a pole at a weather station, three or four small cups sit on the ends of short arms joined at the middle. What does this instrument measure?",
+     "answer": "How fast the wind blows",
+     "choices": [
+      "How fast the wind blows",
+      "Which way the wind blows",
+      "How much rain falls",
+      "How damp the air is"
+     ],
+     "context": "It is an anemometer. The wind catches the cups and spins them, and the stronger the wind, the faster they turn, so their turning gives the wind's speed. The cups hold no water: a rain gauge collects rain, and a wind vane shows the wind's direction."
+    },
+    "why": "The stem never said that the cups spin, so they sounded like cups for catching rain: they now lie on their sides and whirl without pointing."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Cups sitting on a pole sound like cups for catching rain. Say that the cups lie on their sides and that the whole top whirls round when the air moves, or simply that the cups spin round the pole."
+  }
+ }
+}

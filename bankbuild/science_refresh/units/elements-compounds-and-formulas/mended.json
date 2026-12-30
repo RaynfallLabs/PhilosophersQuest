@@ -1,0 +1,38 @@
+{
+ "5805cdbb78": {
+  "first": {
+   "question": "Joseph Proust, a French chemist, made copper carbonate in his laboratory and compared it with copper carbonate found in nature as a mineral. He measured how much of each element the two samples held. What did his measurements show about a compound?",
+   "answer": "It holds its elements in fixed proportions",
+   "choices": [
+    "It holds its elements in fixed proportions",
+    "It holds an equal mass of each element",
+    "Its proportions depend on how and where it formed",
+    "Its proportions slowly drift as the years pass"
+   ],
+   "context": "Proust found the same proportions by mass in both samples, about five parts copper to one of carbon and four of oxygen, however the copper carbonate had formed, and the same held for the other compounds he tested: a compound holds its elements in fixed proportions, though not equal ones. Claude Berthollet, another French chemist, argued that the proportions depend on how a compound forms, and the debate lasted years before the evidence settled it for Proust in the 1810s. A few crystals do vary slightly, and chemists call them berthollides after Berthollet."
+  },
+  "first_hash": "6c1611518a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6c1611518a",
+    "was": {
+     "question": "Joseph Proust, a French chemist, made copper carbonate in his laboratory and compared it with copper carbonate found in nature as a mineral. He measured how much of each element the two samples held. What did his measurements show about a compound?",
+     "answer": "It holds its elements in fixed proportions",
+     "choices": [
+      "It holds its elements in fixed proportions",
+      "It holds an equal mass of each element",
+      "Its proportions depend on how and where it formed",
+      "Its proportions slowly drift as the years pass"
+     ],
+     "context": "Proust found the same proportions by mass in both samples, about five parts copper to one of carbon and four of oxygen, however the copper carbonate had formed, and the same held for the other compounds he tested: a compound holds its elements in fixed proportions, though not equal ones. Claude Berthollet, another French chemist, argued that the proportions depend on how a compound forms, and the debate lasted years before the evidence settled it for Proust in the 1810s. A few crystals do vary slightly, and chemists call them berthollides after Berthollet."
+    },
+    "why": "The stem never said whether the samples matched, so the rival view was not ruled out: it now gives the argument, where each sample came from and what he found. The context and card lose a ratio (5:1:4) that was not Proust's."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Why he compared them and what came out: 'Some chemists held that a compound's makeup changes with the way it is formed. Proust measured the share of copper, carbon and oxygen in each sample, and the shares came out the same.' As told, 'depends on how and where it formed' is not ruled out."
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "200fd26abc": {
+  "first": {
+   "question": "The United States Coast Guard released 29 reindeer on St. Matthew Island in 1944. With no predators there, the herd grew to about 6,000 by 1963, and through each winter it fed on the island's lichen, eating much of it away. What happened to the herd next?",
+   "answer": "It crashed as nearly all of them starved",
+   "choices": [
+    "It crashed as nearly all of them starved",
+    "It leveled off at about 6,000",
+    "It shrank slowly to a steady size",
+    "It kept growing as the lichen grew back"
+   ],
+   "context": "David Klein, the biologist who counted the herd, judged that it had grown past what the island's lichen could feed, so that when deep snow buried what was left in the hard winter of 1963 to 1964, the reindeer starved. By 1966 only 42 were left. Frank Miller and two colleagues, looking at the records again in 2005, argued that the herd was still growing fast and breeding well, and blamed that savage winter most of all."
+  },
+  "first_hash": "3f423b4a77",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3f423b4a77",
+    "was": {
+     "question": "The United States Coast Guard released 29 reindeer on St. Matthew Island in 1944. With no predators there, the herd grew to about 6,000 by 1963, and through each winter it fed on the island's lichen, eating much of it away. What happened to the herd next?",
+     "answer": "It crashed as nearly all of them starved",
+     "choices": [
+      "It crashed as nearly all of them starved",
+      "It leveled off at about 6,000",
+      "It shrank slowly to a steady size",
+      "It kept growing as the lichen grew back"
+     ],
+     "context": "David Klein, the biologist who counted the herd, judged that it had grown past what the island's lichen could feed, so that when deep snow buried what was left in the hard winter of 1963 to 1964, the reindeer starved. By 1966 only 42 were left. Frank Miller and two colleagues, looking at the records again in 2005, argued that the herd was still growing fast and breeding well, and blamed that savage winter most of all."
+    },
+    "why": "A slow shrinking to a steady size fitted as well: the stem now says how long lichen takes to come back and that a very hard winter followed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that lichen eaten away takes many years to grow back and that there was little else to eat in winter; without it, a slow shrinking to a steady size, which class teaches of herds and their limits, fits as well."
+  }
+ },
+ "ab09de97c8": {
+  "first": {
+   "question": "Two kinds of paramecium, tiny one-celled living things, eat the same bacteria. In a lab, each kind does well in a tube of its own. When both kinds share one tube with a limited supply of food, what happens?",
+   "answer": "One kind dies out, and the other thrives",
+   "choices": [
+    "One kind dies out, and the other thrives",
+    "Both kinds live on, sharing the food evenly",
+    "Both kinds die out, as neither gets enough",
+    "Both kinds do well, just as they did alone"
+   ],
+   "context": "Georgy Gause ran this test in 1934: together, one kind kept growing while the other dwindled and died out. Two kinds that need exactly the same scarce resource cannot share it for long, and kinds that live side by side in nature often use different foods or places."
+  },
+  "first_hash": "0ed417e97f",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0ed417e97f",
+    "was": {
+     "question": "Two kinds of paramecium, tiny one-celled living things, eat the same bacteria. In a lab, each kind does well in a tube of its own. When both kinds share one tube with a limited supply of food, what happens?",
+     "answer": "One kind dies out, and the other thrives",
+     "choices": [
+      "One kind dies out, and the other thrives",
+      "Both kinds live on, sharing the food evenly",
+      "Both kinds die out, as neither gets enough",
+      "Both kinds do well, just as they did alone"
+     ],
+     "context": "Georgy Gause ran this test in 1934: together, one kind kept growing while the other dwindled and died out. Two kinds that need exactly the same scarce resource cannot share it for long, and kinds that live side by side in nature often use different foods or places."
+    },
+    "why": "The two kinds were told as equals, so living on together fitted as well: the stem now gives the edge that one kind had in Gause's tube, and the fixed helping of food."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The edge that one kind has: 'One kind gathers the bacteria a little faster than the other and grows on less food.' With no such line the two are told as equals, and living on side by side, each in smaller numbers, fits the stem as well."
+  }
+ }
+}
