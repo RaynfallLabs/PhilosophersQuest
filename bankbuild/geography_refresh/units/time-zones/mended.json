@@ -268,22 +268,17 @@
    "needs": "Give the clocks: Pakistan sets its time five hours ahead of Greenwich and India sets one time for the whole country at five and a half. Without the two figures the reader can only guess between no change, half an hour and an hour."
   },
   "check": {
-   "of": "65a4d4c89ce7",
-   "round": "k3",
+   "of": "08e3998b4d9a",
+   "round": "k4",
    "verdict": "pass",
    "why": "",
-   "note": "The strips are right: India runs from about 68 to 97 degrees east, and the strips for five and six hours together run from 67.5 to 97.5. One old slip: London puts its clocks ahead in summer, so in summer India is only four and a half hours ahead of the clocks at Greenwich. It is ahead of Greenwich Mean Time by five and a half hours all year.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Indian_Standard_Time",
     "https://grokipedia.com/page/Indian_Standard_Time",
-    "https://en.wikipedia.org/wiki/Time_zone"
-   ],
-   "fix": [
-    [
-     "winter and summer it is ahead of Greenwich, in London, by five and a half hours.",
-     "winter and summer it runs ahead of Greenwich Mean Time, the standard time of London's old observatory, by five and a half hours.",
-     "London's own clocks change in summer"
-    ]
+    "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+    "https://en.wikipedia.org/wiki/Time_in_India",
+    "https://en.wikipedia.org/wiki/Greenwich_Mean_Time",
+    "https://en.wikipedia.org/wiki/Nautical_time",
+    "https://en.wikipedia.org/wiki/Attari%E2%80%93Wagah_border_ceremony"
    ]
   }
  }

@@ -140,5 +140,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b01"
+ },
+ "cfb40bed56": {
+  "retell": "Italian and Majorcan sailors of the 1400s have charts of the Mediterranean with stars of directions on the sea, whose lines run out over the chart. They also have the compass. I am asked what a pilot does with the lines.",
+  "guessed": [
+   "that the pilot finds the line that runs the same way as the trip from one harbor to the next, then steers that way by compass"
+  ],
+  "could_be": [
+   "to find which direction to steer from one port to another by the compass",
+   "to measure how far it was",
+   "to see which winds blew where, from the name wind rose"
+  ],
+  "fits": {
+   "finding the ship's latitude and longitude": "no, because the lines run out from a star of directions and are not a grid of north-south and east-west lines with numbers",
+   "finding how deep the water was near shore": "no, because the lines give directions, and depth has nothing to do with them",
+   "finding where the currents ran strongest": "no, because the lines are straight and come from the points of the compass",
+   "finding the heading to sail between ports": "could be; lines of direction, harbors with names and a compass fit together"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s6_b01"
  }
 }

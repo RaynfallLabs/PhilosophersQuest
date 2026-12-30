@@ -110,5 +110,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "a8cb1ec46c": {
+  "retell": "A photographer takes a picture of Boston from a balloon in 1860. The streets wind because the town grew bit by bit from 1630 on a hilly neck of land. Philadelphia's old streets are straight and cross squarely, and did so from the start. I am asked what Philadelphia had that Boston did not.",
+  "guessed": [
+   "that Philadelphia was laid out before people built, which 'just as they had when that city was new' hints at",
+   "whether the ground under Philadelphia was flat; the stem says Boston's was hilly and says nothing of Philadelphia's"
+  ],
+  "could_be": [
+   "a street plan drawn up before the houses were built",
+   "flat, open ground with room to lay out a square grid",
+   "a founder or a government that made rules for the streets"
+  ],
+  "fits": {
+   "A fire that cleared away its old streets": "no, because the streets were straight when the city was new, so there were no crooked ones to clear",
+   "A plan of its streets, drawn at the start": "could be; it is the opposite of growing little by little, and it explains straight streets from the first day",
+   "A law that kept cows out of its streets": "no, because the cow path is Holmes's joke, and keeping cows out would not make corners square",
+   "A port where large ships could tie up": "no, because Boston had wharves too, and a port does not straighten streets"
+  },
+  "left_asking": "none; 'little by little' against 'when that city was new' makes the plan follow",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s6_b01"
+ },
+ "a48f26c06a": {
+  "retell": "Satellites map how much of Brazil's Amazon forest is cleared. Roads were built from the settled lands round São Paulo, Rio and Brasília into the forest, ranchers and farmers followed, and the clearing hugs the roads. It is heaviest in a long curving belt. I am asked where the belt lies.",
+  "guessed": [
+   "that those cities lie south and east of the forest, which I must know from the map of Brazil"
+  ],
+  "could_be": [
+   "along the southern and eastern edge of the forest",
+   "along the Amazon River itself, if I forget the roads"
+  ],
+  "fits": {
+   "Along the forest's northern edge, by Venezuela": "no, because the roads came from the settled lands, which are on the other side",
+   "Along the forest's southern and eastern edges": "could be; the cities lie to the south and east, and the roads enter the forest from there",
+   "Along the Amazon River, through the forest's middle": "no, because the clearing lies close to the roads and not to the river",
+   "Deep in the forest's heart, along its smaller rivers": "no, because the ranchers and farmers came in from the edge by road"
+  },
+  "left_asking": "none; I need to know where the big cities lie in Brazil, and that is the knowledge being asked for",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s6_b01"
  }
 }

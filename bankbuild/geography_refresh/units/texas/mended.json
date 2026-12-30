@@ -129,27 +129,18 @@
    "needs": "Only a Texas pupil has seen this map, and cowhands, longhorns and 'where the West begins' all point to the Great Plains instead. Say where the city lies, in the north of Texas just west of Dallas, and what marks each region off from the next; or ask something a pupil elsewhere can reason out."
   },
   "check": {
-   "of": "a57ac73fd5e6",
-   "round": "k3",
-   "verdict": "fail",
-   "why": "The new sentence was put in the middle, so \"More than 80 miles farther on, it crossed the Red River\" now says that the walk crossed the river. And no source gives \"two months or more\" for the walk: the Kansas Historical Society says \"about two months\", Wikipedia \"up to two months\".",
+   "of": "4a77edd6fdd1",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"About two months\" stands on the Kansas Historical Society and Grokipedia; Wikipedia says up to two. The National Park Service and Legends of America say \"two to three months\", so the older wording was not without a source either. The key does not hang on it.",
    "sources": [
     "https://www.kansashistory.gov/kansapedia/chisholm-trail/17155",
+    "https://grokipedia.com/page/Chisholm_Trail",
     "https://en.wikipedia.org/wiki/Chisholm_Trail",
     "https://en.wikipedia.org/wiki/Cattle_drives_in_the_United_States",
-    "https://grokipedia.com/page/Fort_Worth,_Texas"
-   ],
-   "fix": [
-    [
-     "The walk took two months or more, and the crews",
-     "The walk took about two months, and the crews",
-     "sources: about two months"
-    ],
-    [
-     "More than 80 miles farther on, it crossed the Red River",
-     "More than 80 miles beyond the town, the trail crossed the Red River",
-     "\"it\" pointed at the walk"
-    ]
+    "https://www.nps.gov/grko/learn/historyculture/traildrives.htm",
+    "https://www.legendsofamerica.com/we-chisholmtrail/"
    ]
   }
  }

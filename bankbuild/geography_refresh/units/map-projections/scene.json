@@ -143,5 +143,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b05"
+ },
+ "0879a37a1c": {
+  "retell": "Boston's schools put up a second world map in 2017 that shows every land at its true size. Its north-south lines are evenly spaced, which makes them too close together at the equator, so land there is squeezed from side to side and must be drawn out from top to bottom. I am asked how Africa looks on it compared with a globe.",
+  "guessed": [
+   "that 'the other way' means north to south, which follows from the sentence before",
+   "nothing else; the rule is given and I apply it to Africa at the equator"
+  ],
+  "could_be": [
+   "too long from north to south and too narrow from east to west"
+  ],
+  "fits": {
+   "Shrunk, but true in shape": "no, because the map keeps size true and changes shape",
+   "Stretched tall and narrow": "could be; at the equator the lines are too close together, so the land is squeezed sideways and drawn out up and down",
+   "Squashed short and wide": "no, because that would need lines too far apart, which happens near the poles",
+   "Just as it is on a globe": "no, because the spacing is right only about halfway to the poles, not at the equator"
+  },
+  "left_asking": "none; the stem gives the rule and the answer is the rule applied at the equator",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s6_b01"
+ },
+ "c39567e77f": {
+  "retell": "Mercator's map keeps the north-south lines apart, so it stretches the lands more and more toward the pole, both ways, and the stretch grows without limit. I am asked where on the map the pole itself comes.",
+  "guessed": [
+   "that stretching without limit means that the distance up the sheet also runs on without end, which is the step I am being asked to take"
+  ],
+  "could_be": [
+   "nowhere: it would be endlessly far up, so no sheet can show it",
+   "spread out as a line along the whole top edge, if I forget the up-and-down stretch"
+  ],
+  "fits": {
+   "As a small circle near the top edge": "no, because the north-south lines never bend in to make a circle",
+   "Nowhere: it is infinitely far up": "could be; the stretch from south to north grows without limit, so the top is never reached",
+   "At one point in the middle of the top": "no, because the north-south lines never meet",
+   "As a line along the whole top edge": "no, because that would leave out the up-and-down stretch, which has no end; this is the trap that the stem gives me the means to avoid"
+  },
+  "left_asking": "none; growing without limit both ways leads straight to it, and the line along the top edge is a fair trap",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s6_b01"
  }
 }

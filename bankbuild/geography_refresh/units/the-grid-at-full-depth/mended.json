@@ -107,7 +107,7 @@
    ]
   }
  },
- "5eb4c59c80": {
+ "60e1fb6bc0": {
   "first": {
    "question": "A green laser first shone north across the London night sky in 1999 from the Royal Observatory at Greenwich, along the line that a steel strip marks across the courtyard. Visitors standing on the strip find that a phone using the Global Positioning System (GPS) does not read zero longitude there. Where does GPS put its line of zero longitude?",
    "answer": "About 100 meters east of the strip",
@@ -152,6 +152,22 @@
      "context": "A liquid settles level to the pull of gravity, and at Greenwich that pull does not point quite at the center of the Earth. Hills and other features of the land can turn it a little aside. So the telescope's \"straight up\" leaned by an amount far too small to see, and that was enough to set its line 102 meters from the one that the satellites use. Neither line is a mistake. They are two ways of saying which way is up."
     },
     "why": "could mean 'what made it special'"
+   },
+   {
+    "round": "p5",
+    "from": "5eb4c59c80",
+    "was": {
+     "question": "A steel strip in the courtyard of the Royal Observatory at Greenwich, in London, marks the old zero line of longitude. It follows a telescope that the astronomer George Airy set up there in 1850. To find which way was straight up, astronomers there used a basin of mercury, a liquid metal, for its surface comes to rest perfectly level. The satellites of the Global Positioning System (GPS) go by the center of the whole Earth instead. A phone that uses them can usually find its place to within a few meters. Yet on the strip a phone does not read zero. Its zero line lies about 100 meters to the east. Airy's line was drawn with great care, and the land there has drifted only a few meters since his day. What had put the old line about 100 meters from the new one?",
+     "answer": "Gravity there pulls slightly to one side",
+     "choices": [
+      "Gravity there pulls slightly to one side",
+      "The ground there has slid far to the west",
+      "The telescope there was aimed carelessly",
+      "The phones there are wrong by 100 meters"
+     ],
+     "context": "A liquid settles level to the pull of gravity, and at Greenwich that pull does not point quite at the center of the Earth. Hills and other features of the land can turn it a little aside. So the telescope's \"straight up\" leaned by an amount far too small to see, and that was enough to set its line 102 meters from the one that the satellites use. Neither line is a mistake. They are two ways of saying which way is up."
+    },
+    "why": "'perfectly level' sounded like no error; nothing told why gravity could pull aside"
    }
   ],
   "first_reading": {
