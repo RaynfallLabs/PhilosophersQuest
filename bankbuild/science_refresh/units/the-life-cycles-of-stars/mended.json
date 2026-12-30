@@ -1,0 +1,38 @@
+{
+ "ea78f07c79": {
+  "first": {
+   "question": "Subrahmanyan Chandrasekhar presented his limit for white dwarfs to the Royal Astronomical Society in London in January 1935. Arthur Eddington, Britain's leading astrophysicist, spoke straight after him and attacked it: there should be a law of Nature, he said, to prevent a star from behaving in so absurd a way. What did Eddington find absurd?",
+   "answer": "A dead star collapsing with nothing to halt it",
+   "choices": [
+    "A dead star collapsing with nothing to halt it",
+    "A dead star as small as Earth but as heavy as the Sun",
+    "A dead star blowing itself apart in a blast",
+    "A dead star swelling back up into a giant"
+   ],
+   "context": "Chandrasekhar's sums left nothing to halt the collapse of a dead star above his limit, and Eddington, who had found how a star's brightness follows from its mass and written The Internal Constitution of the Stars (1926), called that absurd, though he accepted white dwarfs themselves. Niels Bohr and Wolfgang Pauli agreed with Chandrasekhar but kept out of the quarrel in public, and Eddington never took his words back. The evidence sided with the younger man: weighed white dwarfs fall below his limit, neutron stars and black holes were found, and he shared the 1983 Nobel Prize in Physics."
+  },
+  "first_hash": "69874dc35d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "69874dc35d",
+    "was": {
+     "question": "Subrahmanyan Chandrasekhar presented his limit for white dwarfs to the Royal Astronomical Society in London in January 1935. Arthur Eddington, Britain's leading astrophysicist, spoke straight after him and attacked it: there should be a law of Nature, he said, to prevent a star from behaving in so absurd a way. What did Eddington find absurd?",
+     "answer": "A dead star collapsing with nothing to halt it",
+     "choices": [
+      "A dead star collapsing with nothing to halt it",
+      "A dead star as small as Earth but as heavy as the Sun",
+      "A dead star blowing itself apart in a blast",
+      "A dead star swelling back up into a giant"
+     ],
+     "context": "Chandrasekhar's sums left nothing to halt the collapse of a dead star above his limit, and Eddington, who had found how a star's brightness follows from its mass and written The Internal Constitution of the Stars (1926), called that absurd, though he accepted white dwarfs themselves. Niels Bohr and Wolfgang Pauli agreed with Chandrasekhar but kept out of the quarrel in public, and Eddington never took his words back. The evidence sided with the younger man: weighed white dwarfs fall below his limit, neutron stars and black holes were found, and he shared the 1983 Nobel Prize in Physics."
+    },
+    "why": "The stem never said what a white dwarf is, what the limit was, or what a star above it would do. It now tells all three and says that Eddington already accepted white dwarfs, which shuts out the small, heavy star."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the limit is: a white dwarf, a burned-out star about the size of Earth, can hold itself up only if it weighs less than about 1.4 Suns. White dwarfs were already known, so say that too, or 'as small as Earth but as heavy as the Sun' fits as the absurd thing."
+  }
+ }
+}

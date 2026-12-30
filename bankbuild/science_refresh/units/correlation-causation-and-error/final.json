@@ -24,19 +24,20 @@
   {
    "tier": 4,
    "topic": "correlation-causation-and-error",
-   "question": "Richard Stone and Graham Quinn, eye researchers in Philadelphia, reported in 1999 that children who had slept with a light on before the age of two were more often nearsighted later. Karla Zadnik's team at Ohio State University checked the claim in 2000 with more than 1,200 children. What did her team find?",
+   "question": "Richard Stone and Graham Quinn, eye researchers in Philadelphia, reported in 1999 that children who had slept with a light on before the age of two were more often nearsighted later. It looked as if the light had harmed their eyes. But nearsightedness runs in families, and the two had not checked the parents' eyes. Karla Zadnik's team at Ohio State University did, when it studied more than 1,200 children, and it found that those who had slept in the dark were nearsighted about as often as the rest. What did her team learn about the parents that could explain the link in the first study?",
    "answer": "Nearsighted parents more often used night lights",
    "choices": [
     "Nearsighted parents more often used night lights",
-    "Night lights harmed young eyes, as first reported",
-    "Room lights harmed eyes, but night lights did not",
-    "Parents had misremembered which rooms were lit"
+    "Nearsighted parents more often kept bedrooms dark",
+    "Nearsighted parents more often had large families",
+    "Both kinds of parents used night lights equally often"
    ],
-   "context": "Zadnik's team found nearsightedness about as common among children who had slept in the dark (20 percent) as among those with a night light (17 percent) or a full room light (22 percent). Nearsightedness runs strongly in families, and nearsighted parents more often used night lights, so the parents' own eyes tied the lights to the children's eyes: a hidden third factor the first study had not checked. A team led by Jane Gwiazda found the same.",
+   "context": "Nearsighted parents tend to have nearsighted children, and in Zadnik's study, published in 2000, they also used night lights more often, perhaps because they saw poorly in the dark themselves. So lit bedrooms and nearsighted children would turn up together even if the light did no harm. The parents' eyes were a hidden third factor behind both, which scientists call a confounder. A team led by Jane Gwiazda, working separately, found the same. In Zadnik's count 20 percent of the children who had slept in the dark were nearsighted, against 17 percent with a night light and 22 percent with a full room light.",
    "facts": [
     "F3",
     "F5",
-    "F6"
+    "F6",
+    "F25"
    ],
    "grade_note": "8th grade (NGSS middle-school practice: distinguish causal from correlational relationships in data; curriculum line G8.M1) teaches that a hidden third factor can make a link look like a cause."
   },
@@ -120,18 +121,19 @@
   {
    "tier": 4,
    "topic": "correlation-causation-and-error",
-   "question": "The main mirror of the Hubble Space Telescope, 2.4 meters across, was polished smooth to within about a hundred-thousandth of a millimeter. Yet once Hubble was at work in space in 1990, its pictures came back blurred. What had gone wrong?",
-   "answer": "The tool that tested its shape had been built wrong",
+   "question": "The main mirror of the Hubble Space Telescope was polished smooth to within about a hundred-thousandth of a millimeter. Yet once Hubble was at work in space in 1990, its pictures came back blurred. The blur was traced to that mirror: near its outer edge it had been ground very slightly too flat, before it ever left the factory. The plans had been right, and the test that the makers trusted most had passed the mirror as perfect. What had gone wrong?",
+   "answer": "The tool that checked its shape had been built wrong",
    "choices": [
-    "The tool that tested its shape had been built wrong",
+    "The tool that checked its shape had been built wrong",
     "The mirror had bent in the shaking of the launch",
     "The small second mirror had been set out of line",
-    "The mirror had sagged under its own weight in tests"
+    "The polishers had been given the wrong drawings"
    ],
-   "context": "One lens in the testing tool sat 1.3 millimeters out of place, so the polishers ground the mirror with great care into the wrong shape: its outer edge came out about 2 thousandths of a millimeter too flat. Every reading from the faulty tool was wrong in the same way, two older testers that had shown the flaw were brushed aside, and the review board faulted NASA for trusting a single instrument. Checks in orbit cleared the second mirror, and astronauts fitted correcting optics in 1993.",
+   "context": "One lens in the testing tool sat 1.3 millimeters out of place, so the polishers, trusting it, ground the mirror with great care into the wrong shape. Its outer edge came out about 2 thousandths of a millimeter too flat. Every reading from the faulty tool was wrong in the same way, so taking more of them could not help. Two older testers had shown the flaw, but their readings were brushed aside, and the review board faulted NASA for trusting a single instrument. Astronauts fitted correcting optics in 1993.",
    "facts": [
     "F15",
-    "F16"
+    "F16",
+    "F26"
    ],
    "grade_note": "8th grade (NGSS middle-school practice: consider the limits of data, such as measurement error; curriculum line G8.M1) teaches that a faulty instrument gives the same error every time, which repeating cannot reveal."
   },
@@ -174,7 +176,7 @@
   {
    "tier": 4,
    "topic": "correlation-causation-and-error",
-   "question": "A biologist counts the bacteria in a flask of broth every 20 minutes. She plots her counts on a graph with evenly spaced times along the bottom and evenly spaced numbers up the side, and the points make a line that curves upward ever more steeply. What does that shape tell her about the bacteria?",
+   "question": "A biologist grows bacteria in a flask of broth and counts them every 20 minutes. Her counts run 100, 200, 400, 800. She plots them on a graph with evenly spaced times along the bottom and evenly spaced numbers up the side, and the points make a line that curves upward, steeper and steeper. What does that shape tell her about the bacteria?",
    "answer": "The more there are, the more each step adds",
    "choices": [
     "The more there are, the more each step adds",
@@ -182,7 +184,7 @@
     "Each one splits sooner than its parent did",
     "New bacteria keep drifting in from the air"
    ],
-   "context": "Each bacterium splits in two about every 20 minutes, so the count doubles, say from 100 to 200 to 400, and the more bacteria there are, the more new ones each step adds; growing additions bend the line ever more steeply upward, the shape of exponential growth, while equal additions would make a straight line. Each bacterium goes on splitting at the same pace, and the new ones come from splitting, not from the air. When food runs low and wastes build up, the growth slows and the curve levels off.",
+   "context": "Each bacterium splits in two about every 20 minutes, so every count is double the one before. The first step adds 100, the next 200 and the next 400: the more bacteria there are, the more new ones they make, and the line bends ever more steeply upward. That is exponential growth. Equal additions would make a straight line, and if each one split sooner than its parent, the count would more than double at each step. When food runs low and wastes build up, the growth slows and the curve levels off.",
    "facts": [
     "F20",
     "F21",

@@ -1,0 +1,38 @@
+{
+ "aca4e80185": {
+  "first": {
+   "question": "Mount Tambora, a volcano on the island of Sumbawa in Indonesia, exploded in April 1815, the largest eruption in recorded history. Its cloud rose more than 40 kilometers, high into the stratosphere. The next year snow fell in New England in June, and crops failed across Europe. What in the cloud cooled the world?",
+   "answer": "Tiny droplets formed from its sulfur gas",
+   "choices": [
+    "Tiny droplets formed from its sulfur gas",
+    "Fine ash formed from its shattered rock",
+    "Steam formed from the water in its magma",
+    "Carbon dioxide given off by its magma"
+   ],
+   "context": "Tambora threw about 60 million metric tons of sulfur dioxide into the stratosphere, where it became a haze of tiny sulfuric acid droplets that reflected sunlight back into space for a year or more, and 1816 became the year without a summer. Ash falls out of the sky within days to weeks, and steam and carbon dioxide are greenhouse gases, which warm rather than cool."
+  },
+  "first_hash": "b3f1dc9e85",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b3f1dc9e85",
+    "was": {
+     "question": "Mount Tambora, a volcano on the island of Sumbawa in Indonesia, exploded in April 1815, the largest eruption in recorded history. Its cloud rose more than 40 kilometers, high into the stratosphere. The next year snow fell in New England in June, and crops failed across Europe. What in the cloud cooled the world?",
+     "answer": "Tiny droplets formed from its sulfur gas",
+     "choices": [
+      "Tiny droplets formed from its sulfur gas",
+      "Fine ash formed from its shattered rock",
+      "Steam formed from the water in its magma",
+      "Carbon dioxide given off by its magma"
+     ],
+     "context": "Tambora threw about 60 million metric tons of sulfur dioxide into the stratosphere, where it became a haze of tiny sulfuric acid droplets that reflected sunlight back into space for a year or more, and 1816 became the year without a summer. Ash falls out of the sky within days to weeks, and steam and carbon dioxide are greenhouse gases, which warm rather than cool."
+    },
+    "why": "Fine ash fitted the story as well. The stem now says that most ash falls within weeks and that the cold came a year later, by a loss of sunlight, which also shuts out the two greenhouse gases."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that nearly all of the ash had fallen out of the sky within weeks or months, long before the cold summer of the next year. As it stands fine ash high in the stratosphere fits the story just as well, and most of us were told that volcano ash blocks the Sun."
+  }
+ }
+}

@@ -21,48 +21,6 @@
   "needs": "",
   "batch": "s3_b01"
  },
- "6d91ab7055": {
-  "retell": "Blight rotted Ireland's potatoes, mostly one variety with the same genes and weakness; later breeders found genes for resistance somewhere.",
-  "guessed": [
-   "That the Irish got potatoes from the Americas, so that wild relatives grow there; taught."
-  ],
-  "could_be": [
-   "in wild potato relatives in Mexico or the Andes",
-   "in potatoes that survived in Ireland",
-   "in other crops"
-  ],
-  "fits": {
-   "In wild relatives of the potato": "could be; wild plants hold more kinds of genes",
-   "In seedlings raised from the Lumper's seeds": "no, because the genes would come from the Lumper alone",
-   "In old potato varieties grown in Ireland": "could be, unless the stem says that the other varieties there fell to the blight too; it says only that much of the crop was Lumpers",
-   "In potatoes sprayed for years against it": "no, because spraying does not give a plant new genes"
-  },
-  "left_asking": "Did none of the other potatoes in Ireland stand up to it?",
-  "verdict": "thin",
-  "needs": "Say that the other varieties grown in Europe fell to the blight too, all of them coming from the few potatoes first brought from South America. The stem says only that much of the crop was Lumpers, so old Irish varieties stay open.",
-  "batch": "s3_b01"
- },
- "88f024cb05": {
-  "retell": "Researchers watched crop flowers on 41 crop systems, counting visits by wild insects and by honeybees and the fruit set. How did they compare?",
-  "guessed": [
-   "that insect visits carry pollen and make fruit"
-  ],
-  "could_be": [
-   "wild insects raised fruit set more than honeybees did",
-   "honeybees did better",
-   "they were equal"
-  ],
-  "fits": {
-   "Wild insect visits raised fruit set about twice as much": "could be, but nothing in the stem points to it",
-   "Both kinds of visit raised fruit set about equally": "could be, unless told the result",
-   "Wild insects mattered only where honeybees were few": "could be, unless told the result",
-   "Honeybee visits raised fruit set about twice as much": "could be, unless told the result; it is what most people would guess"
-  },
-  "left_asking": "Why should wild insects do better than honeybees?",
-  "verdict": "gap",
-  "needs": "Any of the four results fits and nothing points to the one. Tell the result (a visit by a wild insect raised fruit set twice as much, even where honeybees were many) and ask what it means for a farmer who brings in hives, or say how the two kinds of insect work a flower.",
-  "batch": "s3_b06"
- },
  "6ea183bec5": {
   "retell": "Two meadows have the same 20 species and the same numbers of plants. One grew from seed of many wild parents, the other from cuttings of one parent for each species. I am asked which has more biodiversity.",
   "guessed": [
@@ -83,71 +41,6 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
- },
- "09dc14116d": {
-  "retell": "Short grassland experiments found that past six or eight species more gave no further benefit. A team followed plots with 1 to 16 species for over ten years. I am asked what they found.",
-  "guessed": [
-   "What the benefit is: more plant growth, healthier soil or something else",
-   "That the finding goes against the short experiments"
-  ],
-  "could_be": [
-   "With time the plots with the most species kept doing better, with no leveling off at eight",
-   "The same as the short studies",
-   "The plots all ended alike"
-  ],
-  "fits": {
-   "The extra species helped only in years of drought": "could be, unless the stem gives the reason that time matters",
-   "The richest plots grew less as their plants crowded in": "could be, unless the stem gives the reason that time matters",
-   "Species beyond the first eight still added nothing": "could be, for the stem never says that the longer study went the other way",
-   "Each added species raised soil fertility and plant growth": "could be, and I guess it only because the stem sets 'short' against 'more than a decade'"
-  },
-  "left_asking": "Why did it take ten years for the extra species to matter, and what 'benefit' was being measured?",
-  "verdict": "gap",
-  "needs": "What the benefit was and why time counts: 'The benefit they measured was how much the plants of a plot grew. Some prairie plants add nitrogen to the soil, a little more each year.' Then ask what the longer study found that the short ones had missed; as told, 'only in drought' and 'still added nothing' fit too.",
-  "batch": "s3_b10"
- },
- "4721b8b5f3": {
-  "retell": "Tilman watched 207 plots for 11 years; rich plots' total mass was steadier than poor plots'. Then I am asked about single species in the rich plots.",
-  "guessed": [
-   "what they are compared WITH: the whole plot's total, or the same species in poor plots",
-   "that the thing compared is still the swing from year to year"
-  ],
-  "could_be": [
-   "each swung more from year to year than in poor plots",
-   "each was steadier too",
-   "each had less mass, being crowded",
-   "each swung more than the plot's total"
-  ],
-  "fits": {
-   "They swung more than in plots with few species": "could be, unless told otherwise; if one rises as another falls the total can still be steady",
-   "They swung less than in plots with few species": "could be, unless the stem gives the finding; steadier species would also make a steadier total",
-   "They swung about as much as in plots with few species": "could be, unless the stem gives the finding; adding up many separate swings steadies a total even if each swings the same",
-   "They swung up and down in step with one another": "no, because then the total would swing hard as well"
-  },
-  "left_asking": "If each species swung more, how could the whole plot be steadier?",
-  "verdict": "gap",
-  "needs": "The stem never says what the single species are compared with, and swinging less, or just as much, would also give a steady total. Give the finding and ask for the reason: 'Yet each single species in the rich plots swung MORE from year to year than the species in poor plots did. How could the whole plot stay steadier?' (when one did badly, another grew in its place).",
-  "batch": "s3_b12"
- },
- "b4eaa9de8a": {
-  "retell": "Many named corn hybrids were planted in 1970 and one fungus race hurt a great many of them; why?",
-  "guessed": [
-   "that the hybrids were alike under their names"
-  ],
-  "could_be": [
-   "they shared the same inherited weakness from a common parent line",
-   "the weather favored the fungus"
-  ],
-  "fits": {
-   "Race T had been building up in the fields for decades": "could be, unless told otherwise; it might have grown strong by then",
-   "Race T could attack every kind of corn equally well": "could be, unless the stem says that other corn stood unharmed; 'so many' fits this too",
-   "Most shared one inherited trait that race T attacked": "could be; one weakness under many names",
-   "Every hybrid had been grown from copies of one plant": "no, because hybrids with many names do not come from one plant, though the stem does not say"
-  },
-  "left_asking": "How had so many different hybrids come to share that one trait?",
-  "verdict": "gap",
-  "needs": "'Race T could attack every kind of corn equally well' also fits. Say that corn bred in another way stood nearly unharmed in the same summer, and that seed companies had bred most of the hybrids by way of the same line of plants; then the shared weakness is the only cause left.",
-  "batch": "s3_b12"
  },
  "11d036fe0d": {
   "retell": "A fungus kills a prized sticky rice; farmers over whole townships planted single rows of it between groups of hybrid rice, and the disease on it fell by 94 percent. Why did the mixing help?",

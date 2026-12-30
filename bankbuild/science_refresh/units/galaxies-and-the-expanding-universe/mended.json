@@ -1,0 +1,146 @@
+{
+ "fe1c4420d5": {
+  "first": {
+   "question": "Harlow Shapley worked out how far away 69 globular clusters lie, starting from the pulsing stars he timed in a few of them. Each cluster is a tight ball of many thousands of stars. Mapped in space, the clusters were not spread evenly around the Sun but crowded toward one part of the sky, in Sagittarius. What did Shapley conclude in 1918?",
+   "answer": "The Sun lies far from the galaxy's center",
+   "choices": [
+    "The Sun lies far from the galaxy's center",
+    "The clusters lie off to one side of the galaxy",
+    "The Sun lies outside the galaxy's disk",
+    "The clusters form a galaxy of their own"
+   ],
+   "context": "Shapley reasoned that the clusters swarm around the galaxy's center, so their crowding toward Sagittarius put that center far off in that direction, not near the Sun, where counts of the stars around us seemed to put it (Jacobus Kapteyn's model of 1920 still did). Today the Sun is placed in the Orion Arm, a minor spiral arm, about 26,000 light-years from the center, roughly halfway out in a disk about 100,000 light-years across. Shapley was right about the Sun's place, though he made the galaxy far too big."
+  },
+  "first_hash": "1fd84daefc",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1fd84daefc",
+    "was": {
+     "question": "Harlow Shapley worked out how far away 69 globular clusters lie, starting from the pulsing stars he timed in a few of them. Each cluster is a tight ball of many thousands of stars. Mapped in space, the clusters were not spread evenly around the Sun but crowded toward one part of the sky, in Sagittarius. What did Shapley conclude in 1918?",
+     "answer": "The Sun lies far from the galaxy's center",
+     "choices": [
+      "The Sun lies far from the galaxy's center",
+      "The clusters lie off to one side of the galaxy",
+      "The Sun lies outside the galaxy's disk",
+      "The clusters form a galaxy of their own"
+     ],
+     "context": "Shapley reasoned that the clusters swarm around the galaxy's center, so their crowding toward Sagittarius put that center far off in that direction, not near the Sun, where counts of the stars around us seemed to put it (Jacobus Kapteyn's model of 1920 still did). Today the Sun is placed in the Orion Arm, a minor spiral arm, about 26,000 light-years from the center, roughly halfway out in a disk about 100,000 light-years across. Shapley was right about the Sun's place, though he made the galaxy far too big."
+    },
+    "why": "The stem gave neither the old belief nor Shapley's assumption, so clusters off to one side fitted as well. Both are now told; 'outside the galaxy's disk', which nothing ruled out, is replaced by the old belief."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that astronomers then put the Sun near the middle of the galaxy, and that Shapley took the clusters to be spread evenly about the galaxy's own center; without that, 'the clusters lie off to one side of the galaxy' fits just as well."
+  }
+ },
+ "3c8d7ef0ae": {
+  "first": {
+   "question": "Henrietta Leavitt was one of the women Edward Pickering hired as 'computers' at the Harvard College Observatory, measuring stars on glass photographs of the sky. In the Small Magellanic Cloud, whose stars all lie at about the same distance from Earth, she timed 25 Cepheids, stars that brighten and dim on a steady cycle. What did she find in 1912?",
+   "answer": "The longer its cycle, the brighter the star",
+   "choices": [
+    "The longer its cycle, the brighter the star",
+    "The shorter its cycle, the brighter the star",
+    "Every star kept the same length of cycle",
+    "A star's cycle had no link to its brightness"
+   ],
+   "context": "This is Leavitt's law, the period-luminosity relation: a Cepheid's cycle gives away its true brightness. Because the cloud's stars all lie about equally far away, the ones that looked brighter really were brighter, and the longer-cycle stars were the brighter ones. A year later Ejnar Hertzsprung found the distances of a few Cepheids in the Milky Way and gave her law its scale, making it a ruler for the universe."
+  },
+  "first_hash": "e4ffaa2d7e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e4ffaa2d7e",
+    "was": {
+     "question": "Henrietta Leavitt was one of the women Edward Pickering hired as 'computers' at the Harvard College Observatory, measuring stars on glass photographs of the sky. In the Small Magellanic Cloud, whose stars all lie at about the same distance from Earth, she timed 25 Cepheids, stars that brighten and dim on a steady cycle. What did she find in 1912?",
+     "answer": "The longer its cycle, the brighter the star",
+     "choices": [
+      "The longer its cycle, the brighter the star",
+      "The shorter its cycle, the brighter the star",
+      "Every star kept the same length of cycle",
+      "A star's cycle had no link to its brightness"
+     ],
+     "context": "This is Leavitt's law, the period-luminosity relation: a Cepheid's cycle gives away its true brightness. Because the cloud's stars all lie about equally far away, the ones that looked brighter really were brighter, and the longer-cycle stars were the brighter ones. A year later Ejnar Hertzsprung found the distances of a few Cepheids in the Milky Way and gave her law its scale, making it a ruler for the universe."
+    },
+    "why": "The stem never said what she set side by side, and nothing leaned toward longer over shorter. It now says both, and gives the one fact (bigger stars are slower) from which a kid can reason the answer."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what she set side by side: 'she compared the length of each star's cycle with how bright it looked. What did she find?' As it stands 'What did she find?' could be asking for anything, and nothing in the stem leans toward longer rather than shorter; a hint such as 'a bigger star takes longer to swell and shrink' would let me reason it out."
+  }
+ },
+ "f1a89baa7a": {
+  "first": {
+   "question": "Two Cepheids in different parts of the sky each brighten and dim once every ten days. One of them looks a hundred times fainter than the other. What does that tell an astronomer?",
+   "answer": "The fainter one lies much farther away",
+   "choices": [
+    "The fainter one lies much farther away",
+    "The fainter one gives off much less light",
+    "The two lie the same distance away",
+    "The fainter one is an older, fading star"
+   ],
+   "context": "By Leavitt's law, Cepheids with the same cycle give off about the same amount of light, so a difference in how bright they look comes from distance: the farther away a light is, the fainter it looks. This is how a Cepheid serves as a 'standard candle' for measuring the distances of star clusters and galaxies."
+  },
+  "first_hash": "5a99546b97",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "5a99546b97",
+    "was": {
+     "question": "Two Cepheids in different parts of the sky each brighten and dim once every ten days. One of them looks a hundred times fainter than the other. What does that tell an astronomer?",
+     "answer": "The fainter one lies much farther away",
+     "choices": [
+      "The fainter one lies much farther away",
+      "The fainter one gives off much less light",
+      "The two lie the same distance away",
+      "The fainter one is an older, fading star"
+     ],
+     "context": "By Leavitt's law, Cepheids with the same cycle give off about the same amount of light, so a difference in how bright they look comes from distance: the farther away a light is, the fainter it looks. This is how a Cepheid serves as a 'standard candle' for measuring the distances of star clusters and galaxies."
+    },
+    "why": "The stem never said what a Cepheid is or that equal cycles mean equal true brightness, so 'gives off much less light' fitted. Both are now told in plain words."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that a Cepheid is a star whose light swells and fades, and that Henrietta Leavitt had found that Cepheids with the same period truly give off the same light. Without that, 'The fainter one gives off much less light' fits the stem."
+  }
+ },
+ "1452dfbed4": {
+  "first": {
+   "question": "Harlow Shapley and Heber Curtis argued in Washington in 1920 over the spiral nebulae, such as the faint smudge in Andromeda. Edwin Hubble photographed Andromeda with the 100-inch telescope on Mount Wilson in October 1923. One speck he had marked N, for a new star, he later relabeled as a variable star: it was a Cepheid, and its pulse put it about 900,000 light-years away. What did that show?",
+   "answer": "Andromeda is a separate galaxy beyond the Milky Way",
+   "choices": [
+    "Andromeda is a separate galaxy beyond the Milky Way",
+    "Andromeda is a cloud of gas inside the Milky Way",
+    "Andromeda is a star system forming inside the Milky Way",
+    "Andromeda is a cluster of stars at the Milky Way's edge"
+   ],
+   "context": "The plate still shows his N crossed out and \"VAR!\" written beside it. Even Shapley's giant Milky Way, about 300,000 light-years across by his reckoning, could not hold something 900,000 light-years away, so Curtis had been right in their Great Debate: Andromeda is a galaxy of its own, now measured at about 2.5 million light-years, while the Milky Way is about 100,000 across. Before then, astronomers such as Isaac Roberts had taken the spirals for star systems still forming."
+  },
+  "first_hash": "e381781740",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e381781740",
+    "was": {
+     "question": "Harlow Shapley and Heber Curtis argued in Washington in 1920 over the spiral nebulae, such as the faint smudge in Andromeda. Edwin Hubble photographed Andromeda with the 100-inch telescope on Mount Wilson in October 1923. One speck he had marked N, for a new star, he later relabeled as a variable star: it was a Cepheid, and its pulse put it about 900,000 light-years away. What did that show?",
+     "answer": "Andromeda is a separate galaxy beyond the Milky Way",
+     "choices": [
+      "Andromeda is a separate galaxy beyond the Milky Way",
+      "Andromeda is a cloud of gas inside the Milky Way",
+      "Andromeda is a star system forming inside the Milky Way",
+      "Andromeda is a cluster of stars at the Milky Way's edge"
+     ],
+     "context": "The plate still shows his N crossed out and \"VAR!\" written beside it. Even Shapley's giant Milky Way, about 300,000 light-years across by his reckoning, could not hold something 900,000 light-years away, so Curtis had been right in their Great Debate: Andromeda is a galaxy of its own, now measured at about 2.5 million light-years, while the Milky Way is about 100,000 across. Before then, astronomers such as Isaac Roberts had taken the spirals for star systems still forming."
+    },
+    "why": "The stem never said what the two men were arguing or how wide the Milky Way was thought to be. Both are now told, with how a Cepheid gives a distance; the N and VAR! went to the context."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the argument was: whether the spirals are clouds inside the Milky Way or star systems of their own outside it, and that even the largest guess made the Milky Way about 300,000 light-years across."
+  }
+ }
+}
