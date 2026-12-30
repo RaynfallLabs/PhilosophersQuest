@@ -178,5 +178,41 @@
    "verdict": "gap",
    "needs": "Tell the scene: Emily Rosa, a schoolgirl, tested healers who said that they could feel a person's 'energy field' without touching. Each put both hands through a screen, she held her own hand over one of them, and the healer had to say which. Without that, 'a real sense should be right about 8 times in 10' may well be the true reason; say that the healers claimed to feel it every time."
   }
+ },
+ "1f3e6196ae": {
+  "first": {
+   "question": "Thirteen judges, among them a vet, a circus manager, a cavalry officer, several schoolteachers and the director of the Berlin zoo, watched Wilhelm von Osten's horse, Clever Hans, answer questions by tapping a hoof. In September 1904 they reported that no tricks were involved. Oskar Pfungst, an assistant to the panel's leader, Carl Stumpf, went on testing the horse. What did his tests show about the judges' report?",
+   "answer": "No one cheated, yet Hans was not counting",
+   "choices": [
+    "No one cheated, yet Hans was not counting",
+    "No one cheated, and Hans really was counting",
+    "Von Osten cheated, giving Hans secret signs",
+    "A helper cheated, signaling from the crowd"
+   ],
+   "context": "The judges were right that no one was cheating: von Osten believed in his horse and charged nothing to watch him, and Hans did as well for strangers as for his owner. But ruling out tricks did not show that Hans could count, and Pfungst found that the answers came from the questioners, not from the horse. Finding no tricks had left the real question open."
+  },
+  "first_hash": "6c70b60409",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "6c70b60409",
+    "was": {
+     "question": "Thirteen judges, among them a vet, a circus manager, a cavalry officer, several schoolteachers and the director of the Berlin zoo, watched Wilhelm von Osten's horse, Clever Hans, answer questions by tapping a hoof. In September 1904 they reported that no tricks were involved. Oskar Pfungst, an assistant to the panel's leader, Carl Stumpf, went on testing the horse. What did his tests show about the judges' report?",
+     "answer": "No one cheated, yet Hans was not counting",
+     "choices": [
+      "No one cheated, yet Hans was not counting",
+      "No one cheated, and Hans really was counting",
+      "Von Osten cheated, giving Hans secret signs",
+      "A helper cheated, signaling from the crowd"
+     ],
+     "context": "The judges were right that no one was cheating: von Osten believed in his horse and charged nothing to watch him, and Hans did as well for strangers as for his owner. But ruling out tricks did not show that Hans could count, and Pfungst found that the answers came from the questioners, not from the horse. Finding no tricks had left the real question open."
+    },
+    "why": "The stem said only that Pfungst went on testing. It now gives two findings that settle it: Hans answered him with the owner, the groom and the crowd away, so nobody was cheating, and failed when he could not see the asker, so he was not counting. Neither gives away a sibling's key. The context no longer says that Hans did as well for strangers as for his owner, which Pfungst's book denies."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says only that Pfungst 'went on testing', not what he did or saw, so cheating by the owner, honest counting and the key all fit. Say that Hans answered sums, that he failed when the asker did not know the answer or stood out of sight, and that askers relaxed at the right tap without knowing it."
+  }
  }
 }

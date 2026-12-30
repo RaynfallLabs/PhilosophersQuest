@@ -171,3 +171,11 @@ F38. Eddington's 1920 Cardiff address (transcription): helium built from hydroge
 
 F39. What the core makes: "the Sun produces only electron neutrinos", and they are the kind that the chlorine detector at the Homestake mine could catch (Wikipedia, Solar neutrino problem). So the models' whole number leaves the core as the one kind, and a full count made up of all three kinds can only mean that some changed on the way.
     https://en.wikipedia.org/wiki/Solar_neutrino_problem
+
+## Added in mending, round m2 (sources read 2026-12-30)
+
+F40. Kelvin's own words of 1862, read in full: "The chemical theory is quite insufficient, because the most energetic chemical action we know, taking place between substances amounting to the whole sun's mass, would only generate about 3,000 years' heat." He set the heat against the Sun's yearly output as measured by Herschel and Pouillet. "Substances amounting to the whole sun's mass" takes in everything that the reaction needs, so want of oxygen (which the paper never mentions) was not his reason.
+    https://zapatopi.net/kelvin/papers/on_the_age_of_the_suns_heat.html ; https://arxiv.org/html/astro-ph/0009259v3
+
+F41. The compass needles of September 2, 1859. The observatories at Greenwich and Kew, in London, recorded the field with "free-swinging magnetized needles" that threw a spot of light on photographic paper; one of them followed the declination, "the deviation of the compass needle away from true North". The storm's main phase came in the early morning of September 2, about 17 hours after the flare, and "the traces go off page" around 5 a.m.; the field changed by about 500 nanotesla a minute or more (Beggan and others, Space Weather 22, 2024, read). The aurora "typically forms 80 to 500 km above Earth's surface", where the particles collide with the air (NOAA), so those particles do not reach a telegraph wire. The operators at Boston and Portland: "Mine is disconnected, and we are working with the auroral current" (Wikipedia).
+    https://nora.nerc.ac.uk/id/eprint/537008/ ; https://www.spaceweather.gov/phenomena/aurora ; https://en.wikipedia.org/wiki/Carrington_Event

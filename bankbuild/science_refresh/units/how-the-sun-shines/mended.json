@@ -34,5 +34,77 @@
    "verdict": "thin",
    "needs": "Say that the Sun's core makes only the kind that Davis's chlorine could catch. Without it I reach the answer only by striking out the other three choices, and it does not follow from what I was told."
   }
+ },
+ "100cbea4f5": {
+  "first": {
+   "question": "A coal fire gives off its heat as its fuel joins with oxygen from the air. Lord Kelvin, one of the leading physicists of the 1800s, showed in 1862 that the Sun cannot be shining by any burning of that kind. What was his reason?",
+   "answer": "It would have burned out in a few thousand years",
+   "choices": [
+    "It would have burned out in a few thousand years",
+    "It holds none of the oxygen that any burning needs",
+    "No fire could stay lit in the cold of empty space",
+    "Its ash would long since have smothered its fire"
+   ],
+   "context": "Kelvin worked out that even the most powerful chemical burning would give only about 3,000 years of the Sun's heat, far too short for Earth's long history. The Sun does hold oxygen, the third most common element in it after hydrogen and helium, and a fire with oxygen of its own burns in empty space, as a rocket engine's does. Kelvin turned instead to the Sun's slow shrinking, which still gave it only some tens of millions of years."
+  },
+  "first_hash": "20c57196fc",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "20c57196fc",
+    "was": {
+     "question": "A coal fire gives off its heat as its fuel joins with oxygen from the air. Lord Kelvin, one of the leading physicists of the 1800s, showed in 1862 that the Sun cannot be shining by any burning of that kind. What was his reason?",
+     "answer": "It would have burned out in a few thousand years",
+     "choices": [
+      "It would have burned out in a few thousand years",
+      "It holds none of the oxygen that any burning needs",
+      "No fire could stay lit in the cold of empty space",
+      "Its ash would long since have smothered its fire"
+     ],
+     "context": "Kelvin worked out that even the most powerful chemical burning would give only about 3,000 years of the Sun's heat, far too short for Earth's long history. The Sun does hold oxygen, the third most common element in it after hydrogen and helium, and a fire with oxygen of its own burns in empty space, as a rocket engine's does. Kelvin turned instead to the Sun's slow shrinking, which still gave it only some tens of millions of years."
+    },
+    "why": "The old stem said that burning needs oxygen from the air, which pointed straight at a wrong choice. The new one gives the Sun everything the fuel needs, as Kelvin's own sum did, and tells how he set the fuel's whole heat beside the heat spent each year."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says that burning needs oxygen from the air, which points straight at 'it holds none of the oxygen', and nothing rules that out. Say that Kelvin gave the Sun all the oxygen it could need, then set the heat that it pours out each year against the heat in a lump of coal as big as the Sun."
+  }
+ },
+ "793d982635": {
+  "first": {
+   "question": "Richard Carrington was drawing sunspots in England just before noon on 1 September 1859 when two patches of brilliant white light flared up among them, then faded within five minutes. About 17 hours later auroras glowed as far south as Cuba, and telegraph lines across Europe and North America threw sparks. On one line operators unhooked their batteries and still sent messages for two hours. What drove the current?",
+   "answer": "Earth's changing magnetic field drove it along the wires",
+   "choices": [
+    "Earth's changing magnetic field drove it along the wires",
+    "Charged particles from the Sun fell straight onto the wires",
+    "Charge left by the batteries still filled the long wires",
+    "Lightning from thunderclouds along the line struck the wires"
+   ],
+   "context": "A cloud of magnetized gas thrown out by the Sun struck Earth and set its magnetic field swinging, and a changing magnetic field drives currents along long wires, enough to shock operators and set paper alight. Carrington suspected that the flare had caused the storm but would not claim it from one case, writing that 'one swallow does not make a summer'. Flares are now known to be sudden releases of magnetic energy stored around sunspots, and a storm in March 1989 blacked out the power grid of Quebec for up to nine hours."
+  },
+  "first_hash": "2001d9f6c6",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "2001d9f6c6",
+    "was": {
+     "question": "Richard Carrington was drawing sunspots in England just before noon on 1 September 1859 when two patches of brilliant white light flared up among them, then faded within five minutes. About 17 hours later auroras glowed as far south as Cuba, and telegraph lines across Europe and North America threw sparks. On one line operators unhooked their batteries and still sent messages for two hours. What drove the current?",
+     "answer": "Earth's changing magnetic field drove it along the wires",
+     "choices": [
+      "Earth's changing magnetic field drove it along the wires",
+      "Charged particles from the Sun fell straight onto the wires",
+      "Charge left by the batteries still filled the long wires",
+      "Lightning from thunderclouds along the line struck the wires"
+     ],
+     "context": "A cloud of magnetized gas thrown out by the Sun struck Earth and set its magnetic field swinging, and a changing magnetic field drives currents along long wires, enough to shock operators and set paper alight. Carrington suspected that the flare had caused the storm but would not claim it from one case, writing that 'one swallow does not make a summer'. Flares are now known to be sudden releases of magnetic energy stored around sunspots, and a storm in March 1989 blacked out the power grid of Quebec for up to nine hours."
+    },
+    "why": "Nothing in the stem spoke of magnetism, so particles falling on the wires was as natural a guess. The stem now tells how the compass needles swung in those hours and that the particles stop high in the air."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Nothing in the stem speaks of magnetism, so particles from the Sun falling on the wires is just as natural a guess. Say that compass needles swung wildly in those same hours, or that the Sun's particles stop high in the air, where the auroras glow."
+  }
  }
 }

@@ -164,3 +164,8 @@ F38. Ice stays inside the fish: ice crystals get in "through processes such as f
 
 F39. Karasov and colleagues' abstract, now read itself (F35): the two lizards "had slightly lower apparent digestive efficiencies than the mammals", and at least for chuckwallas "this difference from mammals was not due to differences in body temperature regime". The choice about digesting food more fully has given way to one about a smaller body, which the stem's "of the same weight" closes.
     https://doi.org/10.1007/BF00691047 (abstract, through Europe PMC)
+
+## Added in mending, round m2 (sources read 2026-12-30)
+
+F40. How birds come to leave a foul butterfly alone: predators, "after trying a model insect, learn to associate its color-pattern with its noxious quality and so come to refuse it on sight" (Brower, Brower and Collins, 1963, on Heliconius mimicry, through search); warning patterns shared by two kinds cut the deaths caused by "inexperienced predators learning to avoid the signal" (through search). A blue jay that ate a monarch and was sick afterward let monarchs and look-alikes alone (Memorial University). CAUTION: some birds are wary of bright patterns from the start (young starlings and chicks, Wikipedia, Aposematism), so nothing here says that every bird has to learn. Batesian mimicry "is most effective when the ratio of mimic to model is low" (same page); if mimics outnumber models, predators "may learn to target the imposters" (Grokipedia).
+    https://en.wikipedia.org/wiki/Aposematism ; https://grokipedia.com/page/Batesian_mimicry ; https://mun.ca/biology/scarr/Jay_vomiting.html ; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5026159/ (search extract)

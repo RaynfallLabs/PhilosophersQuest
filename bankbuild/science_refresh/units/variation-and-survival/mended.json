@@ -106,5 +106,41 @@
    "verdict": "gap",
    "needs": "Say that growers start each new banana plant from a piece of an old one, never from seed, and that the disease had been known for some sixty years and spread slowly through the soil. As told, a new disease, a fast one or one carried by insects would each explain the ruin as well."
   }
+ },
+ "837468fd14": {
+  "first": {
+   "question": "Seed-eating birds of one species on a small island have beaks that range from thin to thick. A long drought leaves only big, hard seeds, and the thick-beaked birds do best. Then years of heavy rain cover the island in plants with small, soft seeds. Which birds now raise the most young?",
+   "answer": "The thin-beaked birds",
+   "choices": [
+    "The thin-beaked birds",
+    "The thick-beaked birds",
+    "The medium-beaked birds",
+    "Thick- and thin-beaked birds alike"
+   ],
+   "context": "A thick beak cracks big, hard seeds, but a thinner beak eats small seeds more efficiently, so after the rains the thin-beaked birds grew faster and had more young. Biologists saw this among finches on a Galápagos island: a drought in 1977 favored big beaks, and after heavy rains in 1982 and 1983 brought a flush of small seeds, the average beak shrank again within a few years. A variation that helps in one setting can hurt in another."
+  },
+  "first_hash": "ee011a045a",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "ee011a045a",
+    "was": {
+     "question": "Seed-eating birds of one species on a small island have beaks that range from thin to thick. A long drought leaves only big, hard seeds, and the thick-beaked birds do best. Then years of heavy rain cover the island in plants with small, soft seeds. Which birds now raise the most young?",
+     "answer": "The thin-beaked birds",
+     "choices": [
+      "The thin-beaked birds",
+      "The thick-beaked birds",
+      "The medium-beaked birds",
+      "Thick- and thin-beaked birds alike"
+     ],
+     "context": "A thick beak cracks big, hard seeds, but a thinner beak eats small seeds more efficiently, so after the rains the thin-beaked birds grew faster and had more young. Biologists saw this among finches on a Galápagos island: a drought in 1977 favored big beaks, and after heavy rains in 1982 and 1983 brought a flush of small seeds, the average beak shrank again within a few years. A variation that helps in one setting can hurt in another."
+    },
+    "why": "Nothing said that a thick beak is worse with small seeds, so \"alike\" was good sense. The stem now gives the trade-off along the whole range of beaks and says that few big seeds are left."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Nothing says that a thick beak is worse with small seeds, so 'thick- and thin-beaked birds alike' is good sense: any beak can manage a soft seed. Say that a thick beak is slow and clumsy at picking up small seeds."
+  }
  }
 }

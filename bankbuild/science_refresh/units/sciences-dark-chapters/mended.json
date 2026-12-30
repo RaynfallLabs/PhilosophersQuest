@@ -250,5 +250,41 @@
    "verdict": "gap",
    "needs": "Nothing in the stem points to who sits on the board. Say what had gone wrong (the doctors had left sick men untreated for forty years, and other doctors had looked at the study and let it go on), then ask why the rule says that at least one member of the board must not be a scientist."
   }
+ },
+ "45209ff7de": {
+  "first": {
+   "question": "Frances Kelsey had worked under a law of 1938 that asked a drug company to show only that a new drug was safe. Once thalidomide's harm in Europe came to light, Congress passed the Kefauver-Harris Amendments in October 1962, which added a second thing a company must show before it sells a new drug. What was it?",
+   "answer": "Controlled studies showing it works as claimed",
+   "choices": [
+    "Controlled studies showing it works as claimed",
+    "Controlled studies showing it beats older drugs",
+    "Controlled studies showing it cures the illness",
+    "Controlled studies showing it works in every patient"
+   ],
+   "context": "The law asks for 'substantial evidence' of the effect a drug claims, drawn from 'adequate and well-controlled investigations'; it does not ask that a drug cure, beat older drugs or work in every patient, since not everyone responds to a medicine the same way. It also required that patients in drug trials give informed consent and that makers report side effects. The economist Sam Peltzman argued in 1973 that the new rules also sharply cut the number of new drugs reaching patients each year, a cost the law's defenders weigh against the harms it prevents."
+  },
+  "first_hash": "25ebd2a5ce",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "25ebd2a5ce",
+    "was": {
+     "question": "Frances Kelsey had worked under a law of 1938 that asked a drug company to show only that a new drug was safe. Once thalidomide's harm in Europe came to light, Congress passed the Kefauver-Harris Amendments in October 1962, which added a second thing a company must show before it sells a new drug. What was it?",
+     "answer": "Controlled studies showing it works as claimed",
+     "choices": [
+      "Controlled studies showing it works as claimed",
+      "Controlled studies showing it beats older drugs",
+      "Controlled studies showing it cures the illness",
+      "Controlled studies showing it works in every patient"
+     ],
+     "context": "The law asks for 'substantial evidence' of the effect a drug claims, drawn from 'adequate and well-controlled investigations'; it does not ask that a drug cure, beat older drugs or work in every patient, since not everyone responds to a medicine the same way. It also required that patients in drug trials give informed consent and that makers report side effects. The economist Sam Peltzman argued in 1973 that the new rules also sharply cut the number of new drugs reaching patients each year, a cost the law's defenders weigh against the harms it prevents."
+    },
+    "why": "Kelsey and thalidomide were named as if known, and by the stem alone the law might have asked for a cure or for a better drug. The stem now says who she was, what the pill did and what gap the old law left, and that Kefauver did not get more than that. \"Cures the illness\" gives way to a live choice about pregnancy, which \"besides safety\" rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Kelsey and thalidomide are named as if I knew them. Say that she judged new drugs for the US Food and Drug Administration, and that thalidomide was a sleeping pill that left thousands of babies in Europe born with damaged limbs."
+  }
  }
 }

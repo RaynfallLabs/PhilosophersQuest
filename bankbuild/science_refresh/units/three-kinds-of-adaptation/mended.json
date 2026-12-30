@@ -70,5 +70,41 @@
    "verdict": "thin",
    "needs": "Say how the lizard keeps its warmth, which is what the two men found: 'It does so by moving between hot sun and shade.' Or let the answer say it: 'It takes its warmth from the sun and not from its food.' As told, the answer stops one step short."
   }
+ },
+ "f7352590b0": {
+  "first": {
+   "question": "Henry Walter Bates spent nearly eleven years collecting insects in the Amazon rainforest. Birds there leave alone the boldly patterned butterflies of one group, which taste foul, and Bates found a few butterflies of a quite different family, safe for birds to eat, that looked almost exactly like them. The look-alikes were far scarcer than the foul kind. Suppose the look-alikes came to outnumber the foul kind many times over. What would most likely happen?",
+   "answer": "Birds would learn the pattern often means a meal",
+   "choices": [
+    "Birds would learn the pattern often means a meal",
+    "Birds would shun the pattern more, seeing it so often",
+    "Birds would go on shunning it, never forgetting a foul taste",
+    "The look-alikes would turn foul-tasting to keep birds off"
+   ],
+   "context": "A bird learns to shun the pattern by tasting foul butterflies that wear it, so the look-alikes are spared only while most of the patterned butterflies a bird tries are foul. If look-alikes far outnumbered the foul kind, birds would mostly find a meal behind the pattern and learn to hunt it, so mimicry of this kind works only while the mimics stay rare. A butterfly's taste is inherited, and it does not change because a change would help."
+  },
+  "first_hash": "bb56614454",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "bb56614454",
+    "was": {
+     "question": "Henry Walter Bates spent nearly eleven years collecting insects in the Amazon rainforest. Birds there leave alone the boldly patterned butterflies of one group, which taste foul, and Bates found a few butterflies of a quite different family, safe for birds to eat, that looked almost exactly like them. The look-alikes were far scarcer than the foul kind. Suppose the look-alikes came to outnumber the foul kind many times over. What would most likely happen?",
+     "answer": "Birds would learn the pattern often means a meal",
+     "choices": [
+      "Birds would learn the pattern often means a meal",
+      "Birds would shun the pattern more, seeing it so often",
+      "Birds would go on shunning it, never forgetting a foul taste",
+      "The look-alikes would turn foul-tasting to keep birds off"
+     ],
+     "context": "A bird learns to shun the pattern by tasting foul butterflies that wear it, so the look-alikes are spared only while most of the patterned butterflies a bird tries are foul. If look-alikes far outnumbered the foul kind, birds would mostly find a meal behind the pattern and learn to hunt it, so mimicry of this kind works only while the mimics stay rare. A butterfly's taste is inherited, and it does not change because a change would help."
+    },
+    "why": "The stem only said that birds leave the foul kind alone, so a bird that never forgets, or was born wary, fitted. It now says that a bird finds the taste out by trying, and that each year brings young birds that have not tried."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem says only that birds 'leave alone' the foul kind, so a bird that never forgets, or one born wary, would go on shunning the pattern. Say that each young bird has to learn it by tasting a few."
+  }
  }
 }

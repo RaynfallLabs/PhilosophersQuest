@@ -142,5 +142,41 @@
    "verdict": "thin",
    "needs": "Say what the argument was: whether the spirals are clouds inside the Milky Way or star systems of their own outside it, and that even the largest guess made the Milky Way about 300,000 light-years across."
   }
+ },
+ "1cfbf77cbc": {
+  "first": {
+   "question": "Arno Penzias and Robert Wilson tested a huge horn-shaped antenna at Bell Labs in New Jersey in 1964 and picked up a faint, steady microwave hiss. It came from wherever they aimed the horn, by day and by night, in every season, and a pair of pigeons had made a nest inside it. What was the hiss?",
+   "answer": "The glow left over from the Big Bang",
+   "choices": [
+    "The glow left over from the Big Bang",
+    "Warmth from the pigeons' droppings in the horn",
+    "Static made by the antenna's own electronics",
+    "Radio waves given off by the Milky Way"
+   ],
+   "context": "They moved the pigeons out and scrubbed out the droppings, but the hiss stayed. Physicists at Princeton recognized it as the glow left over from the hot, young universe, stretched by the expansion into microwaves and cooled to about 2.7 degrees above absolute zero: the cosmic microwave background. It won Penzias and Wilson the 1978 Nobel Prize in Physics."
+  },
+  "first_hash": "8d784a0f1f",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "8d784a0f1f",
+    "was": {
+     "question": "Arno Penzias and Robert Wilson tested a huge horn-shaped antenna at Bell Labs in New Jersey in 1964 and picked up a faint, steady microwave hiss. It came from wherever they aimed the horn, by day and by night, in every season, and a pair of pigeons had made a nest inside it. What was the hiss?",
+     "answer": "The glow left over from the Big Bang",
+     "choices": [
+      "The glow left over from the Big Bang",
+      "Warmth from the pigeons' droppings in the horn",
+      "Static made by the antenna's own electronics",
+      "Radio waves given off by the Milky Way"
+     ],
+     "context": "They moved the pigeons out and scrubbed out the droppings, but the hiss stayed. Physicists at Princeton recognized it as the glow left over from the hot, young universe, stretched by the expansion into microwaves and cooled to about 2.7 degrees above absolute zero: the cosmic microwave background. It won Penzias and Wilson the 1978 Nobel Prize in Physics."
+    },
+    "why": "A hiss the same everywhere is just what the horn's own electronics would make, and the pigeons were left hanging. The stem now tells how the electronics and the pigeons were ruled out, and those two choices give way to the Sun and the city, which the evenness of the hiss by night, by season and across the sky rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A hiss that is the same wherever the horn points, at every hour and season, is just what the antenna's own electronics would make, and the pigeons are brought in and left hanging. Say that they checked every part of the electronics, drove out the pigeons and scrubbed out the horn, and that the hiss stayed."
+  }
  }
 }

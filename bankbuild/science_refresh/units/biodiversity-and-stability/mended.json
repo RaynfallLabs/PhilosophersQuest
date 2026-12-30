@@ -178,5 +178,41 @@
    "verdict": "gap",
    "needs": "What the benefit was and why time counts: 'The benefit they measured was how much the plants of a plot grew. Some prairie plants add nitrogen to the soil, a little more each year.' Then ask what the longer study found that the short ones had missed; as told, 'only in drought' and 'still added nothing' fit too."
   }
+ },
+ "96dfed3c35": {
+  "first": {
+   "question": "Blast, a disease caused by a fungus, ravages a prized sticky rice grown in Yunnan, China. Zhu Youyong's team had farmers across whole townships plant single rows of the sticky rice between groups of four or six rows of a hybrid rice, in 1998 and 1999. Blast on the sticky rice fell by 94 percent. What helped cut it so sharply?",
+   "answer": "Most spores now met plants the fungus could not infect",
+   "choices": [
+    "Most spores now met plants the fungus could not infect",
+    "The farmers sprayed the mixed fields with more fungicide",
+    "The sticky rice caught resistance from the hybrid rice",
+    "The hybrid's roots gave off a poison that kills the fungus"
+   ],
+   "context": "The hybrid rice resists blast, so most spores from a sick sticky-rice plant now landed on rice they could not infect, and few reached another sticky-rice plant; ecologists call this the dilution effect. The sticky rice, standing 35 to 40 centimeters above the hybrid, also dried faster after the morning dew, and the fungus needs wet leaves; by the end of the two years the farmers no longer needed to spray fungicide at all. A plant's resistance genes come from its parents, and they never pass to a plant growing beside it."
+  },
+  "first_hash": "11d036fe0d",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "11d036fe0d",
+    "was": {
+     "question": "Blast, a disease caused by a fungus, ravages a prized sticky rice grown in Yunnan, China. Zhu Youyong's team had farmers across whole townships plant single rows of the sticky rice between groups of four or six rows of a hybrid rice, in 1998 and 1999. Blast on the sticky rice fell by 94 percent. What helped cut it so sharply?",
+     "answer": "Most spores now met plants the fungus could not infect",
+     "choices": [
+      "Most spores now met plants the fungus could not infect",
+      "The farmers sprayed the mixed fields with more fungicide",
+      "The sticky rice caught resistance from the hybrid rice",
+      "The hybrid's roots gave off a poison that kills the fungus"
+     ],
+     "context": "The hybrid rice resists blast, so most spores from a sick sticky-rice plant now landed on rice they could not infect, and few reached another sticky-rice plant; ecologists call this the dilution effect. The sticky rice, standing 35 to 40 centimeters above the hybrid, also dried faster after the morning dew, and the fungus needs wet leaves; by the end of the two years the farmers no longer needed to spray fungicide at all. A plant's resistance genes come from its parents, and they never pass to a plant growing beside it."
+    },
+    "why": "The stem never said what the hybrid is to the fungus, how blast travels, whether the farmers sprayed more, or what the 94 percent was set against. It now says all four. Two wrong choices (more fungicide, a root poison) are changed for ones that the stem rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Poison from the hybrid's roots and more spraying both fit, since the stem says neither what the hybrid is to the fungus nor what was kept the same, nor what the 94 percent is set against. Say that the blast which strikes the sticky rice hardly touches the hybrid, that it spreads by spores on the wind, that the farmers sprayed no more than before, and that the fall is against sticky rice planted alone."
+  }
  }
 }

@@ -154,7 +154,7 @@
   {
    "tier": 5,
    "topic": "the-covid-record-weighed",
-   "question": "Jonas Herby, Lars Jonung and Steve Hanke, three economists, pooled the studies that measured COVID-19 deaths under the lockdowns of spring 2020 in Europe and the United States. Their working paper of January 2022 put the cut in deaths at 0.2 percent; their revised version, which became a book in 2023, put it at 3.2 percent. What did those percentages compare?",
+   "question": "Jonas Herby, Lars Jonung and Steve Hanke, three economists, pooled studies of the lockdowns of spring 2020 in Europe and the United States, to see how far they had cut deaths from COVID-19. The three left out every study that set the deaths beside a computer model's forecast. They could hardly measure against countries that had ordered nothing, for \"virtually all countries,\" they wrote, had put some kind of lockdown in place. Their working paper of January 2022 put the cut in deaths at 0.2 percent. A revised version, which became a book in 2023, put it at 3.2 percent. What did those percentages compare?",
    "answer": "Deaths under strict rules with deaths under lighter ones",
    "choices": [
     "Deaths under strict rules with deaths under lighter ones",
@@ -162,35 +162,36 @@
     "Deaths counted in 2020 with deaths that models had forecast",
     "Deaths from COVID-19 with deaths caused by the rules"
    ],
-   "context": "The figures set stricter, legally required rules against lighter, more voluntary ones such as Sweden's, not against doing nothing, and the authors gave people's own voluntary caution 'a significant role' in the fall in deaths. Critics such as Seth Flaxman of Oxford objected that the review left out every study built on the science of how disease spreads, and Samir Bhatt of Imperial College that it counted even a single compulsory rule as a lockdown. The economist David Paton answered that leaving out modeling studies was 'not controversial'.",
+   "context": "The figures set the average lockdown against the lightest, which the authors defined as a policy that rested on recommendations alone, much as Sweden's did. They stressed that the result \"does not imply that lockdowns do not work,\" only that the lightest had done nearly as well as the stricter ones, and they gave people's own voluntary caution \"a significant role\" in the fall in deaths. Critics such as Seth Flaxman of Oxford objected that the review left out every study built on the science of how disease spreads, and Samir Bhatt of Imperial College that it counted even a single compulsory rule as a lockdown. The economist David Paton answered that leaving out modeling studies was \"not controversial.\"",
    "facts": [
     "F23",
     "F24",
     "F25",
-    "F26"
+    "F26",
+    "F51"
    ],
    "grade_note": "Ninth-grade science asks what a comparison group is, and a percentage cut means little until its baseline is known."
   },
   {
    "tier": 5,
    "topic": "the-covid-record-weighed",
-   "question": "The FBI judged a laboratory accident the likelier origin of COVID-19, with moderate confidence, as its director said in February 2023; the US Department of Energy, in a view reported that month, agreed with low confidence. Four other US intelligence agencies and the National Intelligence Council leaned toward a jump from animals, also with low confidence, and the question is still open. What did the Central Intelligence Agency (CIA) conclude in January 2025?",
-   "answer": "A lab accident was likelier, held with low confidence",
+   "question": "Nobody has yet settled where COVID-19 came from. The disease may have jumped to people from animals, or it may have come from an accident in a laboratory, and the intelligence agencies of the United States have leaned different ways. The Central Intelligence Agency (CIA) had taken neither side. In January 2025 it judged that an origin tied to research, such as a laboratory accident, was more likely than a natural one. It had no new reports to go on; it had looked again at those it already held. It added that both origins \"remain plausible,\" and it said, \"We have low confidence in this judgment.\" What do the words \"low confidence\" tell a reader?",
+   "answer": "That the evidence behind it was thin or unclear",
    "choices": [
-    "A lab accident was likelier, held with low confidence",
-    "A jump from animals was likelier, held with low confidence",
-    "A lab accident was likelier, held with moderate confidence",
-    "A jump from animals was likelier, held with moderate confidence"
+    "That the evidence behind it was thin or unclear",
+    "That an accident in a laboratory was possible but unlikely",
+    "That the CIA doubted what the other agencies had found",
+    "That new evidence had come in and was not yet checked"
    ],
-   "context": "The CIA judged a research-related origin more likely but said, 'We have low confidence in this judgment', and that both a laboratory and a natural origin 'remain plausible'; it had looked again at existing intelligence, not new evidence, and had been unable to choose between the two in 2021 and in 2023. Twenty-seven public-health scientists had condemned 'conspiracy theories suggesting that COVID-19 does not have a natural origin' in The Lancet in February 2020, when about three in four new human diseases were known to come from animals. In a 2024 survey of 168 experts, the average estimate was 77 percent for a natural origin.",
+   "context": "An intelligence agency says two things in a finding like this: which answer it holds more likely, and how far the evidence can be trusted to bear it. \"Low confidence\" generally means that the reports are too few, too broken up or too doubtful for a firm conclusion. On the same question the FBI had judged a laboratory accident the likelier origin with moderate confidence and the US Department of Energy with low confidence, while four other agencies and the National Intelligence Council had leaned toward a jump from animals, also with low confidence. In a 2024 survey of 168 experts, the average estimate was 77 percent for a natural origin.",
    "facts": [
-    "F27",
-    "F28",
     "F29",
     "F30",
     "F31",
     "F32",
-    "F37"
+    "F37",
+    "F52",
+    "F53"
    ],
    "grade_note": "Ninth graders learn to separate a conclusion from the confidence it is held with, and to call an open question open."
   },

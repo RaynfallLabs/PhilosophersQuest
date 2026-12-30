@@ -34,5 +34,41 @@
    "verdict": "thin",
    "needs": "What people had thought and what the numbers said: 'Biologists had always filed them with the bacteria. Their RNA turned out as unlike that of bacteria as that of bacteria is unlike ours.' Without it 'an unusual kind of bacteria' is not ruled out."
   }
+ },
+ "890e9844bb": {
+  "first": {
+   "question": "Carl Linnaeus placed the tomato in the genus Solanum, beside the potato, in 1753. Philip Miller, chief gardener of the Chelsea Physic Garden in London, soon moved it into the genus Lycopersicon, and for about two centuries botanists kept the tomatoes there, apart from the potato. Then botanists compared the DNA of the tomato and its relatives in the nightshade family, among them the potato, chili peppers and tobacco. What did the DNA show about the tomato?",
+   "answer": "It belongs in the potato's genus",
+   "choices": [
+    "It belongs in the potato's genus",
+    "It belongs in a genus of its own",
+    "It belongs in the tobacco plant's genus",
+    "It belongs in the chili pepper's genus"
+   ],
+   "context": "The DNA showed the tomato and the potato to be very close relatives within Solanum, so Linnaeus had placed it rightly, and the tomato is Solanum lycopersicum again; chili peppers and tobacco belong to other genera of the same family. Groupings once made by comparing features by eye are now tested against DNA, which can confirm them or overturn them."
+  },
+  "first_hash": "d125f1f3d2",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "d125f1f3d2",
+    "was": {
+     "question": "Carl Linnaeus placed the tomato in the genus Solanum, beside the potato, in 1753. Philip Miller, chief gardener of the Chelsea Physic Garden in London, soon moved it into the genus Lycopersicon, and for about two centuries botanists kept the tomatoes there, apart from the potato. Then botanists compared the DNA of the tomato and its relatives in the nightshade family, among them the potato, chili peppers and tobacco. What did the DNA show about the tomato?",
+     "answer": "It belongs in the potato's genus",
+     "choices": [
+      "It belongs in the potato's genus",
+      "It belongs in a genus of its own",
+      "It belongs in the tobacco plant's genus",
+      "It belongs in the chili pepper's genus"
+     ],
+     "context": "The DNA showed the tomato and the potato to be very close relatives within Solanum, so Linnaeus had placed it rightly, and the tomato is Solanum lycopersicum again; chili peppers and tobacco belong to other genera of the same family. Groupings once made by comparing features by eye are now tested against DNA, which can confirm them or overturn them."
+    },
+    "why": "The stem set out two views and gave no evidence for either. It now says what a genus is and tells the DNA finding: the tomato is nearer to the potato than another Solanum, the eggplant, is. From that a student can reason to the genus."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem tells of two views, one genus with the potato or a genus of its own, and gives no evidence for either; only the turn of the story hints that the later one fell. Say what was found: the tomato's DNA is closer to the potato's than the potato's is to that of many other members of Solanum. Then ask where the tomato belongs."
+  }
  }
 }
