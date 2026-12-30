@@ -1,0 +1,38 @@
+{
+ "3787cb270c": {
+  "first": {
+   "question": "Clair Patterson plotted the lead in five meteorites, three stony and two of iron, on a graph of one kind of lead against another. The five lay along one straight line, and its slope gave their age: about 4.55 billion years, he reported in 1956. He also measured the lead in mud from the deep-sea floor, and it fell on the very same line. What did that show?",
+   "answer": "Earth formed at the same time as the meteorites",
+   "choices": [
+    "Earth formed at the same time as the meteorites",
+    "The mud is as old as the meteorites are",
+    "Earth's own rocks are as old as the meteorites",
+    "Earth and the meteorites hold the same amount of lead"
+   ],
+   "context": "Deep-sea mud was taken to stand for the lead of Earth as a whole, and lying on the meteorites' line meant that Earth's lead had been building up from the same start for the same length of time. The line sets one kind of lead against another, not how much lead each sample holds, and it dates none of Earth's rocks: the mud itself is young, and Earth's oldest rocks, remade over the ages by moving plates and weathering, are only about 4 billion years old. Later work has moved Patterson's figure little: Earth's age is now given as 4.54 billion years, give or take 50 million."
+  },
+  "first_hash": "09ef5130b7",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "09ef5130b7",
+    "was": {
+     "question": "Clair Patterson plotted the lead in five meteorites, three stony and two of iron, on a graph of one kind of lead against another. The five lay along one straight line, and its slope gave their age: about 4.55 billion years, he reported in 1956. He also measured the lead in mud from the deep-sea floor, and it fell on the very same line. What did that show?",
+     "answer": "Earth formed at the same time as the meteorites",
+     "choices": [
+      "Earth formed at the same time as the meteorites",
+      "The mud is as old as the meteorites are",
+      "Earth's own rocks are as old as the meteorites",
+      "Earth and the meteorites hold the same amount of lead"
+     ],
+     "context": "Deep-sea mud was taken to stand for the lead of Earth as a whole, and lying on the meteorites' line meant that Earth's lead had been building up from the same start for the same length of time. The line sets one kind of lead against another, not how much lead each sample holds, and it dates none of Earth's rocks: the mud itself is young, and Earth's oldest rocks, remade over the ages by moving plates and weathering, are only about 4 billion years old. Later work has moved Patterson's figure little: Earth's age is now given as 4.54 billion years, give or take 50 million."
+    },
+    "why": "The stem never said what the mud was for or that it is young, so 'the mud is as old as the meteorites' followed from it just as well. Both are told from Patterson's own paper, with why he needed them; that dead choice is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the mud was for: 'Earth's oldest rocks have long since been melted and remade, so he needed a sample of the whole Earth's lead. Rivers wash bits of every continent into the sea, and the young mud on the deep-sea floor mixes them all.' As it stands, 'the mud is as old as the meteorites' follows from the stem just as well."
+  }
+ }
+}

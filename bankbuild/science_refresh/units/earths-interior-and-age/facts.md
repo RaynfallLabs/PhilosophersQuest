@@ -136,3 +136,11 @@ F30. Patterson's conclusion about lead in people: "the average resident of the U
 
 F31. The Greenland rise in lead is measured against snow of ancient times: the oldest sample of Murozumi, Chow and Patterson (1969) dates to about 800 BC, and later papers summarise the result as a rise of "about 200-fold since ancient times" (Nature 362, 1993, abstract via search) and "over 200 since pre-industrial times" (Wikipedia, Ice core). No question gives the rise's timing.
     https://muroran-it.repo.nii.ac.jp/record/7626/files/r6-3_733.pdf (search excerpt) ; https://www.nature.com/articles/362333a0 (search excerpt) ; https://en.wikipedia.org/wiki/Ice_core
+
+## Added in mending, round m1 (sources read 2026-12-30)
+
+F32. Why ocean mud, in Patterson's own words (1956, read in full): "the problem of choosing such a sample is complex because the ratio of uranium to lead varies widely in different rocks and minerals whose ages are short compared to the age of the earth"; "recent oceanic sediments ... may be used as a measure of earth lead"; "the sample which may represent the system of largest mass is probably the more reliable. One sample of oceanic sediment lead probably represents more material than a dozen galenas"; measurements in rocks "indicate rather good mixing". Abstract: "earth lead meets the requirements of this definition. It is therefore believed that the age for the earth is the same as for meteorites." He judged it more probable that meteorites and Earth "were formed at the same time" than that Earth was gathered up later without its lead changing.
+    https://meteorites.asu.edu/wp-content/uploads/Patterson1956.pdf
+
+F33. What the mud is made of: about 90 percent of the rock-born sediment in the oceans is thought to come from rivers, the bits are made "on land through the process of weathering", wind carries fine dust thousands of kilometers, and most deep-sea clay is from the land (Wikipedia, Marine sediment). Some of the lead in every rock was made by the decay of uranium, which turns into two of the kinds of lead, lead-206 and lead-207 (F12, F29).
+    https://en.wikipedia.org/wiki/Marine_sediment ; https://en.wikipedia.org/wiki/Lead%E2%80%93lead_dating

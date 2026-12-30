@@ -1,0 +1,146 @@
+{
+ "e6b88286c3": {
+  "first": {
+   "question": "Brian Nosek, a psychologist at the University of Virginia, led about 270 researchers in repeating 100 studies printed in 2008 in three leading psychology journals, consulting the original authors as they went. Ninety-seven of the originals had reported a significant result, one unlikely to arise by chance alone. When the team reported in 2015, how many of those 97 had come out significant again?",
+   "answer": "About a third of them",
+   "choices": [
+    "About a third of them",
+    "About two thirds of them",
+    "Nearly all of them",
+    "About one in ten of them"
+   ],
+   "context": "Thirty-five of the 97 did, about 36 percent, and the effects the repeats found were on average about half the size first reported. Nosek's team wrote that it could not say whether each failure meant the original effect was false, or whether the repeat had missed a real effect or differed from the original in some unnoticed way."
+  },
+  "first_hash": "f9c9643588",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "f9c9643588",
+    "was": {
+     "question": "Brian Nosek, a psychologist at the University of Virginia, led about 270 researchers in repeating 100 studies printed in 2008 in three leading psychology journals, consulting the original authors as they went. Ninety-seven of the originals had reported a significant result, one unlikely to arise by chance alone. When the team reported in 2015, how many of those 97 had come out significant again?",
+     "answer": "About a third of them",
+     "choices": [
+      "About a third of them",
+      "About two thirds of them",
+      "Nearly all of them",
+      "About one in ten of them"
+     ],
+     "context": "Thirty-five of the 97 did, about 36 percent, and the effects the repeats found were on average about half the size first reported. Nosek's team wrote that it could not say whether each failure meant the original effect was false, or whether the repeat had missed a real effect or differed from the original in some unnoticed way."
+    },
+    "why": "The key was a bare number that nothing pointed to. The number is now told, with how the repeats were done and why a repeat can fail, and the question asks what it shows: KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The key is a number that no class teaches, and nothing in the stem points to a third over two thirds or a tenth. Give the number in the stem ('only 35 of the 97 came out significant again') and ask what it warns a reader of, or what may have made so many first results look better than they were."
+  }
+ },
+ "b3224491bf": {
+  "first": {
+   "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn played 20 students either the Beatles song 'When I'm Sixty-Four' or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: going by their birth dates, the Beatles listeners were nearly a year and a half younger. What did the three set out to show?",
+   "answer": "That common ways of handling data can make a false result look real",
+   "choices": [
+    "That common ways of handling data can make a false result look real",
+    "That many results in their field had been made up by their own authors",
+    "That no single study, however careful, can be trusted on its own",
+    "That a song can make its listeners feel younger than they are"
+   ],
+   "context": "The data were real, but the three handled them in ways common in their field: they added students until the result crossed the line, chose afterwards which measure to adjust for, and left out one of the groups they had tested. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking, and the three answered it with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data."
+  },
+  "first_hash": "c37744e042",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c37744e042",
+    "was": {
+     "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn played 20 students either the Beatles song 'When I'm Sixty-Four' or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: going by their birth dates, the Beatles listeners were nearly a year and a half younger. What did the three set out to show?",
+     "answer": "That common ways of handling data can make a false result look real",
+     "choices": [
+      "That common ways of handling data can make a false result look real",
+      "That many results in their field had been made up by their own authors",
+      "That no single study, however careful, can be trusted on its own",
+      "That a song can make its listeners feel younger than they are"
+     ],
+     "context": "The data were real, but the three handled them in ways common in their field: they added students until the result crossed the line, chose afterwards which measure to adjust for, and left out one of the groups they had tested. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking, and the three answered it with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data."
+    },
+    "why": "The stem never said how so silly a result came out of true numbers, so 'made up' and 'no study can be trusted' fitted too. The three tricks, and that nothing was made up, are now told, and the choice about single studies is made plainer."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "How the trick was done: 'A song cannot change a birth date, and they knew it. Every number was real, but they had measured many other things, tried many ways of comparing them, and written up only the one that worked.' As told, 'no single study can be trusted' and 'authors made results up' fit too."
+  }
+ },
+ "49019b1d01": {
+  "first": {
+   "question": "Robert Rosenthal, a psychologist, named the 'file drawer problem' in 1979: studies that find nothing go unpublished, so the journals lean toward success. Annie Franco, Neil Malhotra and Gabor Simonovits followed 221 experiments run through one funded program from 2002 to 2012, to see what became of those that found nothing. Most of those were never published. What, mostly, kept them out of print?",
+   "answer": "Their own authors, who never wrote them up",
+   "choices": [
+    "Their own authors, who never wrote them up",
+    "Journal editors, who turned them down",
+    "Peer reviewers, who judged their methods poor",
+    "The program's funders, who held them back"
+   ],
+   "context": "Nearly two thirds of the studies that found nothing were never even written up: some authors expected journals to reject them, and others simply lost interest. Strong results were about 40 percentage points more likely to be published than null ones, so a reader of the journals alone sees far more of the ideas that worked than of those that failed. The three called for studies to be registered before they are run."
+  },
+  "first_hash": "5b05dedc9a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "5b05dedc9a",
+    "was": {
+     "question": "Robert Rosenthal, a psychologist, named the 'file drawer problem' in 1979: studies that find nothing go unpublished, so the journals lean toward success. Annie Franco, Neil Malhotra and Gabor Simonovits followed 221 experiments run through one funded program from 2002 to 2012, to see what became of those that found nothing. Most of those were never published. What, mostly, kept them out of print?",
+     "answer": "Their own authors, who never wrote them up",
+     "choices": [
+      "Their own authors, who never wrote them up",
+      "Journal editors, who turned them down",
+      "Peer reviewers, who judged their methods poor",
+      "The program's funders, who held them back"
+     ],
+     "context": "Nearly two thirds of the studies that found nothing were never even written up: some authors expected journals to reject them, and others simply lost interest. Strong results were about 40 percentage points more likely to be published than null ones, so a reader of the journals alone sees far more of the ideas that worked than of those that failed. The three called for studies to be registered before they are run."
+    },
+    "why": "'Journals lean toward success' pointed at the editors, and only the finding itself ruled them out. The finding (never written up, never sent) is now told and the question asks the authors' reason, from the paper itself: KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says that the journals lean toward success, which points to the editors, and only the study's own finding rules them out. Say that very few of the null results were ever sent to a journal at all, and ask why (their authors took it for granted that no journal would want them)."
+  }
+ },
+ "fcd8338a03": {
+  "first": {
+   "question": "Peer reviewers, experts who read a paper before a journal prints it, passed dozens of Diederik Stapel's papers in leading journals. Stapel, a Dutch social psychologist, had made up their data, which he said came from contacts at schools. Who first reported him, in 2011?",
+   "answer": "Young researchers he was supervising",
+   "choices": [
+    "Young researchers he was supervising",
+    "Statisticians at another university who checked his numbers",
+    "A lab that tried and failed to repeat his work",
+    "A journal editor who checked up on his schools"
+   ],
+   "context": "In late August 2011 three young researchers he supervised took their doubts to the head of the department, Marcel Zeelenberg; asked to name his schools, Stapel said they did not exist. Reviewers see the write-up, not the raw data, and the investigators found that his data had a telltale look: large effects, few missing or odd scores, and hypotheses that were rarely wrong. Pim Levelt, who led one of the inquiries, said that 'the scientific checks and balances process has failed at several levels'; the final report of 2012 counted 55 fraudulent publications."
+  },
+  "first_hash": "437dd15ea7",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "437dd15ea7",
+    "was": {
+     "question": "Peer reviewers, experts who read a paper before a journal prints it, passed dozens of Diederik Stapel's papers in leading journals. Stapel, a Dutch social psychologist, had made up their data, which he said came from contacts at schools. Who first reported him, in 2011?",
+     "answer": "Young researchers he was supervising",
+     "choices": [
+      "Young researchers he was supervising",
+      "Statisticians at another university who checked his numbers",
+      "A lab that tried and failed to repeat his work",
+      "A journal editor who checked up on his schools"
+     ],
+     "context": "In late August 2011 three young researchers he supervised took their doubts to the head of the department, Marcel Zeelenberg; asked to name his schools, Stapel said they did not exist. Reviewers see the write-up, not the raw data, and the investigators found that his data had a telltale look: large effects, few missing or odd scores, and hypotheses that were rarely wrong. Pim Levelt, who led one of the inquiries, said that 'the scientific checks and balances process has failed at several levels'; the final report of 2012 counted 55 fraudulent publications."
+    },
+    "why": "Nothing pointed to who it was, and the mention of schools pointed at the wrong choice. The stem now tells how Stapel kept the data to himself, what the three saw in his files and what they stood to lose, so that only those who worked under him fit."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing points to who it was, and the mention of schools points at the wrong choice. Give the clue: the people who reported him worked beside him, were never allowed to see how the data were gathered, and noticed numbers too neat to be true; then ask who they were, or ask what they had seen that the reviewers could not."
+  }
+ }
+}

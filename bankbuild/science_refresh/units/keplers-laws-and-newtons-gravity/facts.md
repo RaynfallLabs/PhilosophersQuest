@@ -147,3 +147,8 @@ F33. The Schiehallion experiment, led by Nevil Maskelyne, was conducted in 1774;
 
 F34. Cavendish's method (Wikipedia): "the gravitational force of the Earth on the small ball could be measured directly by weighing it"; with the force between the balls found from the rod's twist, "the ratio of the two forces allowed the relative density of the Earth to be calculated", using Newton's law and Earth's known radius; "the gravitational constant does not appear explicitly in Cavendish's work." Newton's law makes the pull depend on the masses only (F13), and gravity gives "identical accelerations regardless of body composition" (Grokipedia, Equivalence principle), so what a body is made of does not change its pull.
     https://en.wikipedia.org/wiki/Cavendish_experiment ; https://grokipedia.com/page/Equivalence_principle
+
+## Added in mending, round m1 (sources read 2026-12-30)
+
+F35. The distances in Cavendish's experiment: the center of each small ball lay about 8.85 inches (225 mm) from the center of the big ball beside it, and the pull between them was about 1/50,000,000 of the small ball's weight (Wikipedia). "Because Earth's pull on the small ball could be measured by weighing it, the ratio of the two forces gave the Earth's density", with Newton's law and Earth's known radius taking care of the distances (Wikipedia; F34).
+    https://en.wikipedia.org/wiki/Cavendish_experiment
