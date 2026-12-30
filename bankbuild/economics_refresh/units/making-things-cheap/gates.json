@@ -1,6 +1,15 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "0971c644bb: no scene reader has tried these choices: ['They helped to pay for each barrel, so less had to come from the kerosene']",
+  "e23aa7a51f: no scene reader has read this stem",
+  "10efd5111b: no scene reader has read this stem",
+  "1153ab6840: no scene reader has tried these choices: ['Nothing, since he must buy coal for his fires in any case']",
+  "839bba529d: no scene reader has read this stem",
+  "0c3842978e: no scene reader has read this stem",
+  "9ea6cf8204: no scene reader has read this stem",
+  "4234b2e742: no scene reader has read this stem"
+ ],
  "questions": {
   "0971c644bb": {
    "fail": [],
@@ -10,21 +19,19 @@
    ],
    "flag": []
   },
-  "b930473455": {
+  "e23aa7a51f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(117>85)"
+    "voice: too_long(135>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): spend"
-   ]
+   "flag": []
   },
-  "9a0ace1b95": {
+  "10efd5111b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(122>85)"
+    "voice: too_long(119>85)"
    ],
    "flag": []
   },
@@ -44,19 +51,15 @@
    "info": [
     "voice: too_long(99>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): coal"
-   ]
+   "flag": []
   },
-  "6d7a4b0c85": {
+  "839bba529d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(127>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): can"
-   ]
+   "flag": []
   },
   "daa8f6069f": {
    "fail": [],
@@ -66,30 +69,32 @@
    ],
    "flag": []
   },
-  "8308a77ba8": {
+  "0c3842978e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(123>85)"
+    "voice: too_long(141>85)"
    ],
    "flag": []
   },
-  "b51cd3b4f8": {
+  "9ea6cf8204": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(121>85)"
+    "voice: too_long(139>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): steel"
+   ]
   },
-  "1ca7066640": {
+  "4234b2e742": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(92>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }

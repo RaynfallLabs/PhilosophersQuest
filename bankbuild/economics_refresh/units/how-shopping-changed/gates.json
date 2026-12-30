@@ -1,6 +1,13 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "e78c0bb862: no scene reader has read this stem",
+  "33412c427d: no scene reader has read this stem",
+  "c47801ebe9: no scene reader has read this stem",
+  "d8a789cfc7: no scene reader has read this stem",
+  "506b587156: no scene reader has read this stem",
+  "1707e6434a: no scene reader has read this stem"
+ ],
  "questions": {
   "6c26f8afa6": {
    "fail": [],
@@ -12,11 +19,11 @@
     "root_echo: only the key shares with the stem the word root(s): buy, les"
    ]
   },
-  "693dbdcbae": {
+  "e78c0bb862": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
@@ -28,13 +35,15 @@
    ],
    "flag": []
   },
-  "e9bdfef112": {
+  "33412c427d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(121>85)"
+    "voice: too_long(151>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): les"
+   ]
   },
   "9775432c01": {
    "fail": [],
@@ -44,11 +53,11 @@
    ],
    "flag": []
   },
-  "b8134d3898": {
+  "c47801ebe9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(136>85)"
+    "voice: too_long(130>85)"
    ],
    "flag": []
   },
@@ -60,30 +69,32 @@
    ],
    "flag": []
   },
-  "67e2863f36": {
+  "d8a789cfc7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(114>85)"
    ],
    "flag": []
   },
-  "4be02e04f2": {
+  "506b587156": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(122>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   },
-  "22fde31e27": {
+  "1707e6434a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(134>85)"
+    "voice: too_long(139>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): paid"
+   ]
   }
  },
- "n_fail": 0
+ "n_fail": 6
 }
