@@ -1,0 +1,470 @@
+{
+ "unit": "rules-that-backfired",
+ "questions": {
+  "97ffbbdf11": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Hanoi, 1902, French rule; rats bred in the new sewers; rats and plague",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre",
+     "note": "Over 19 km of sewers by March 1902; campaign from April 1902; 110 dead of plague by 1903"
+    },
+    {
+     "claim": "One cent for each rat; only the tail handed in, so as not to have heaps of dead rats",
+     "result": "ok",
+     "source": "https://saigoneer.com/hanoi-heritage/23265-author-michael-vann-on-hanoi-s-infamous-colonial-rat-hunt",
+     "note": "'the rat-bounty of 1 cent to anyone in the city who brought a rat-tail to authorities'; 'civil servants deemed dealing with thousands of corpses undesirable'. Grokipedia gives other sums and disagrees with itself; Wikipedia has 1 cent, later 4"
+    },
+    {
+     "claim": "Thousands of tails came in, and the officials were pleased",
+     "result": "ok",
+     "source": "https://freakonomics.com/podcast/the-cobra-effect-2/",
+     "note": "Vann: 'Thousands of rat tails are being delivered to the city hall'; 'The French think they're really making a dent into the rat population'"
+    },
+    {
+     "claim": "Live rats were seen with no tails",
+     "result": "ok",
+     "source": "https://saigoneer.com/hanoi-heritage/23265-author-michael-vann-on-hanoi-s-infamous-colonial-rat-hunt",
+     "note": "'tail-less rats were spotted hobbling around the city'; Wikipedia has the same"
+    },
+    {
+     "claim": "Stem: 'Killing it would have been no trouble'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre",
+     "note": "No source says so; it was put in to shut out an answer. Fix, true by the scene itself: 'He could have killed it there and then, and the pay would have been the same cent.'"
+    },
+    {
+     "claim": "Key: let go to breed more rats with tails",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre",
+     "note": "Catchers cut off the tails and released the rats so that they could breed more"
+    },
+    {
+     "claim": "Wrong choices: a new tail; follow it home; plague from killing it by hand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre",
+     "note": "Rats do not grow new tails. No account gives the other two, and a man who holds the rat to cut it is as near to its fleas as one who kills it"
+    },
+    {
+     "claim": "Context: an official found a rat farm outside the city; the French ended the payments",
+     "result": "ok",
+     "source": "https://freakonomics.com/podcast/the-cobra-effect-2/",
+     "note": "Vann: a health official found a farm at the city's edge. The end of the payments: Wikipedia page"
+    }
+   ]
+  },
+  "e2866391cc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Von Koenigswald, Java, 1937; a helper sent one piece of a skull",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.gov.ignca.5447/5447_djvu.txt",
+     "note": "His own book, Meeting Prehistoric Man. The year is also on https://en.wikipedia.org/wiki/Gustav_Heinrich_Ralph_von_Koenigswald"
+    },
+    {
+     "claim": "Ten cents for each new piece; a lot, since most teeth brought a cent or less",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.gov.ignca.5447/5447_djvu.txt",
+     "note": "'promised 10 cents for every additional piece belonging to the skull. That was a lot of money, for an ordinary tooth brought in only 1/2 cent or 1 cent' (the scan garbles the figures; the half is my reading). 'Large or small' is the writer's gloss on 'every' and is fair"
+    },
+    {
+     "claim": "Many villagers searched the hillside; forty pieces",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.gov.ignca.5447/5447_djvu.txt",
+     "note": "'We mobilized the maximum number of collectors'; 'through the hill-side foot by foot'; 'found in all forty fragments'. A search extract says that his report of December 1937 showed thirty; the stem follows his book"
+    },
+    {
+     "claim": "Too late, he found finders breaking big pieces behind his back",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.gov.ignca.5447/5447_djvu.txt",
+     "note": "'too late I realized that my opportunist brown friends were breaking up the larger pieces behind my back'"
+    },
+    {
+     "claim": "Key: pay by the weight of all that a man brought in",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.gov.ignca.5447/5447_djvu.txt",
+     "note": "By reasoning: weight is the same broken or whole. The question asks only how breaking could be made to gain nothing, so a man who brings in plain stones is no objection"
+    },
+    {
+     "claim": "Wrong choices: by the day; twenty cents a piece; nothing for the smallest",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.gov.ignca.5447/5447_djvu.txt",
+     "note": "By reasoning, each leaves a gain in breaking"
+    },
+    {
+     "claim": "Context: the skull was put together all the same",
+     "result": "ok",
+     "source": "https://archive.org/stream/in.gov.ignca.5447/5447_djvu.txt",
+     "note": "'The skull was carefully reconstituted at Bandung'"
+    }
+   ]
+  },
+  "d2633d384c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'Whoever took over the job had the same number to reach'",
+     "result": "error",
+     "source": "https://www.sec.gov/Archives/edgar/data/72971/000119312517118654/d375947ddefa14a.htm",
+     "note": "The report that the context quotes says otherwise. 'Goals for 2014 were reduced, as they had been in 2013, though they were still set at an unachievable level', and in 2015 new workers were given 'a separate and substantially lower set of sales goals' for their first three to six months. The idea is right (the goals stayed, and stayed too high); 'the same number' is not. Fix: 'Whoever took over the job still had a number to reach'"
+    },
+    {
+     "claim": "Context: 'The bank changed the clerks and kept the numbers'",
+     "result": "error",
+     "source": "https://www.sec.gov/Archives/edgar/data/72971/000119312517118654/d375947ddefa14a.htm",
+     "note": "Same trouble: it cut the goals in 2013 and 2014, though not to where they could be met. Fix: 'The bank changed the clerks and kept its sales goals. It lowered them a little, but the report found that they were still too high to reach.'"
+    },
+    {
+     "claim": "Wrong choice: 'The new clerks had learned the trick from those who were fired'",
+     "result": "uncertain",
+     "source": "https://www.sec.gov/Archives/edgar/data/72971/000119312517118654/d375947ddefa14a.htm",
+     "note": "Partly true in the report: 'Within branches, employees learned to manipulate customer information from former or fellow managers', and bad coaching spread as workers moved between branches. Safer to replace it. One that the stem rules out: 'The bank had never told the clerks that it was wrong'"
+    },
+    {
+     "claim": "Daily numbers of accounts and cards; a clerk who fell short could lose his job",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Wells_Fargo_cross-selling_scandal",
+     "note": "'daily sales quotas for opening new accounts'. The report: workers were 'at times transferred to different roles or terminated for failing to meet sales goals'"
+    },
+    {
+     "claim": "About 2 million accounts and cards that customers may never have asked for, by the bank's count; fees on some",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/",
+     "note": "'may not have been authorized by consumers'; about 1.5 million accounts and 565,000 card applications. A count in 2017 gave 3.5 million over a longer time"
+    },
+    {
+     "claim": "Against the bank's rules; at classes it told clerks not to do it",
+     "result": "ok",
+     "source": "https://ethicsunwrapped.utexas.edu/video/wells-fargo-fraud",
+     "note": "An ethics workshop in San Diego in mid-2014 warned workers against it; the New York Times account was read in search extracts"
+    },
+    {
+     "claim": "About 5,300 fired from 2011 to 2016, and others hired",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wells_Fargo_cross-selling_scandal",
+     "note": "'approximately 5300 employees between 2011 and 2016'. The report: yearly turnover of at least 30 percent"
+    },
+    {
+     "claim": "Wrong choices: bad luck in hiring; customers did not mind",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/72971/000119312517118654/d375947ddefa14a.htm",
+     "note": "The report blames the goals and says of the talk of bad workers that 'Effect was confused with cause'. Fees were charged"
+    },
+    {
+     "claim": "Context: leaders blamed the people without asking what drove them; sales numbers ended in the fall of 2016",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/72971/000119312517118654/d375947ddefa14a.htm",
+     "note": "'without analyzing what caused or motivated them to do so'. The end was announced September 13, 2016"
+    }
+   ]
+  },
+  "ab15ca1a7d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "From November 1989 each car stayed off the streets one weekday, by the last number on its plate, for cleaner air",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hoy_No_Circula",
+     "note": "'started in late 1989', about a fifth of cars each weekday, by last digit"
+    },
+    {
+     "claim": "Many families bought a second car, often an old one",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/wbk/wbrwps/1554.html",
+     "note": "'Many households bought an additional car to get additional driving permits'; 'Greater use of old cars'"
+    },
+    {
+     "claim": "Two economists found that people drove more than before",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:oup:wbecrv:v:11:y:1997:i:3:p:383-408",
+     "note": "Eskeland and Feyzioglu, 1997: 'found to have increased total driving in Mexico City'"
+    },
+    {
+     "claim": "Key: the second cars were out on the days when the first cars were allowed out too",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:oup:wbecrv:v:11:y:1997:i:3:p:383-408",
+     "note": "Their account: some households bought an extra car and drove more as a result"
+    },
+    {
+     "claim": "Wrong choices: made up for the missed trips; more gasoline for each mile; free of the rule",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:oup:wbecrv:v:11:y:1997:i:3:p:383-408",
+     "note": "The first can only bring driving back to where it was; the second is true of old cars but is not more driving; the third is false, since the rule then covered every car. More weekend driving is a real second cause, and no choice names it"
+    },
+    {
+     "claim": "Context: cleaner air did not come of it",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:ucp:jpolec:v:116:y:2008:i:1:p:38-81",
+     "note": "Davis, 2008: 'no evidence that the restrictions have improved air quality' (read in a search extract)"
+    }
+   ]
+  },
+  "080d65dfc4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The bird makes its home in old pines",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Red-cockaded_woodpecker",
+     "note": "Living pines, most of 80 years or more. People also cut nest holes for it in younger pines, a small exception to 'only'"
+    },
+    {
+     "claim": "The law bars cutting around the nest and pays the owner nothing",
+     "result": "ok",
+     "source": "https://northcarolinahistory.org/encyclopedia/ben-cone-jr-and-the-endangered-species-act/",
+     "note": "Endangered Species Act, 1973; the page says that regulation alone did not require payment"
+    },
+    {
+     "claim": "Ben Cone: wildlife, 1991, about 1,580 acres closed; then he cut old pines elsewhere",
+     "result": "ok",
+     "source": "https://northcarolinahistory.org/encyclopedia/ben-cone-jr-and-the-endangered-species-act/",
+     "note": "A half-mile ring round each of 12 colonies. The Nature Conservancy's account: he cleared 600 acres so that the birds could not 'expand on my land' (https://blog.nature.org/2018/04/03/recovery-saving-a-woodpecker-through-research-ingenuity/)"
+    },
+    {
+     "claim": "Other owners cut their pines young",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:ucp:jlawec:y:2003:v:46:i:1:p:27-60",
+     "note": "Lueck and Michael, 2003, over 1,000 plots in North Carolina, 1984 to 1990 (read in a search extract)"
+    },
+    {
+     "claim": "New rule in 1995; hundreds of owners; the birds rose",
+     "result": "ok",
+     "source": "https://www.fws.gov/press-release/2015-06/fish-and-wildlife-service-and-partners-celebrate-20th-anniversary-first-safe",
+     "note": "First Safe Harbor agreement 1995; over 160 owners in South Carolina alone; 459 in all by Grokipedia"
+    },
+    {
+     "claim": "Key: if more woodpeckers come, he will face no new limits",
+     "result": "ok",
+     "source": "https://www.ncwildlife.gov/wildlife-habitat/private-lands-management/red-cockaded-woodpecker-rcw-safe-harbor-program",
+     "note": "'no additional land use restrictions will be imposed'"
+    },
+    {
+     "claim": "Wrong choices: a larger fine; no inspection; shown which pines to leave",
+     "result": "ok",
+     "source": "https://www.ncwildlife.gov/wildlife-habitat/private-lands-management/red-cockaded-woodpecker-rcw-safe-harbor-program",
+     "note": "No account of the rule has any of them. For birds that come later he need not leave the pines at all; he gives notice so that the birds can be moved"
+    },
+    {
+     "claim": "Context: a quarter more woodpecker families by 2015 than in 1995",
+     "result": "ok",
+     "source": "https://www.fws.gov/press-release/2015-06/fish-and-wildlife-service-and-partners-celebrate-20th-anniversary-first-safe",
+     "note": "'a 25 percent increase' in family groups. The Service credits 'these and related efforts' (nest boxes, fire), and the context does not lay it all to the rule"
+    }
+   ]
+  },
+  "11de7677a5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key, asked as a known cause: 'What had the program done to bring that about?' 'It had fed all the pigs that the hunters did not shoot'",
+     "result": "uncertain",
+     "source": "https://ui.adsabs.harvard.edu/abs/2017WSBu...41..548D",
+     "note": "The scientists offer this as what they think, not as what they showed. As search extracts give the paper, they 'hypothesized' that baiting raised food and births, and also that hunters went for the big 'trophy' pigs. The count was made in two areas, and bait was allowed in only one of them (not in the north one), yet the pigs rose by 23 to 130 percent. I could not open the paper itself to see which area rose more. The writer's other source adds a drought that had just ended. Fix, last line of the stem: 'What did the scientists think that the program had done to help bring that about?' And add to the context: 'A drought had ended too, which left more to eat in the woods.'"
+    },
+    {
+     "claim": "Fort Benning, from June 2007, $40 a tail",
+     "result": "ok",
+     "source": "https://freakonomics.com/podcast/the-cobra-effect-2/",
+     "note": "'Pig Eradication Program', summer 2007, $40 per tail; June 2007 is in the paper; $40 also at https://www.nbcnews.com/news/amp/wbna23416106"
+    },
+    {
+     "claim": "Leftover food from the dining halls, laid in long lines; a few shot at each",
+     "result": "ok",
+     "source": "https://freakonomics.com/podcast/the-cobra-effect-2/",
+     "note": "'Fort Benning started giving out free bait'; 'They could back up to any cafeteria'; 'kill 3 or 4 from the road. And meanwhile the other 15 are fat and happy'"
+    },
+    {
+     "claim": "1,138 pigs in about nine months; more pigs than at the start; about three times the young for each sow",
+     "result": "ok",
+     "source": "https://ui.adsabs.harvard.edu/abs/2017WSBu...41..548D",
+     "note": "June 2007 to February 2008; density up 23 to 130 percent; young for each grown female up 191 to 219 percent, which is 2.9 to 3.2 times (search extracts of the abstract)"
+    },
+    {
+     "claim": "Wrong choice: 'It had left more wild food for each pig, since so many were shot'",
+     "result": "ok",
+     "source": "https://ui.adsabs.harvard.edu/abs/2017WSBu...41..548D",
+     "note": "False as worded, since there were more pigs and not fewer. If the drought is added to the context, keep it as rain and not as the program's doing"
+    },
+    {
+     "claim": "Wrong choices: weak pigs killed; pigs shy and harder to count",
+     "result": "ok",
+     "source": "https://ui.adsabs.harvard.edu/abs/2017WSBu...41..548D",
+     "note": "Hunters went for the big ones, and shy pigs would lower a count"
+    },
+    {
+     "claim": "Context: butter, steaks and dinner rolls; more than $57,000 in those months",
+     "result": "ok",
+     "source": "https://ui.adsabs.harvard.edu/abs/2017WSBu...41..548D",
+     "note": "Holtfreter on Freakonomics; $57,296 in bounties and running costs"
+    }
+   ]
+  },
+  "f69a227929": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A state test each spring showed who needed extra lessons",
+     "result": "ok",
+     "source": "https://nathandeal.georgia.gov/press-releases/2011-07-05/deal-releases-findings-atlanta-school-probe",
+     "note": "The CRCT; children were harmed by being denied 'remedial education because of their inflated CRCT scores', as the writer quotes the page"
+    },
+    {
+     "claim": "Targets for each school; teachers warned of punishment",
+     "result": "ok",
+     "source": "https://www.edweek.org/teaching-learning/report-details-culture-of-cheating-in-atlanta-schools/2011/07",
+     "note": "Teachers said that they were warned that missing the targets would bring penalties"
+    },
+    {
+     "claim": "2009: cheating at 44 schools; wrong answers erased and changed after the test",
+     "result": "ok",
+     "source": "https://nathandeal.georgia.gov/press-releases/2011-07-05/deal-releases-findings-atlanta-school-probe",
+     "note": "44 of 56 schools examined. EdWeek: educators 'methodically altered answer sheets'"
+    },
+    {
+     "claim": "Key: thousands of children left out of extra lessons that they needed",
+     "result": "ok",
+     "source": "https://nathandeal.georgia.gov/press-releases/2011-07-05/deal-releases-findings-atlanta-school-probe",
+     "note": "'Thousands of children were harmed by the 2009 CRCT cheating'; EdWeek: pupils who needed help 'missed getting the help they needed'"
+    },
+    {
+     "claim": "Wrong choices: needless lessons; blamed; made to take the test over in 2011",
+     "result": "ok",
+     "source": "https://nathandeal.georgia.gov/press-releases/2011-07-05/deal-releases-findings-atlanta-school-probe",
+     "note": "None is in the findings; the scores went up, so the first runs the wrong way"
+    },
+    {
+     "claim": "Context: 178 teachers and principals; the pressure to reach targets the main cause",
+     "result": "ok",
+     "source": "https://nathandeal.georgia.gov/press-releases/2011-07-05/deal-releases-findings-atlanta-school-probe",
+     "note": "178, of whom 82 confessed; the main driver was pressure to meet targets"
+    }
+   ]
+  },
+  "fd0ccd37de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "From April 2004 any patient to be seen within 48 hours; extra money for clinics that met it",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1570467",
+     "note": "Read in search extracts: in effect April 1, 2004, and 'linked to an enhanced service payment if achieved'"
+    },
+    {
+     "claim": "Diana Church told Tony Blair on live television the next year; a visit wanted in a week; told to call within 48 hours of the day",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/news/blair-admits-nhs-targets-have-been-too-crude-1.436523",
+     "note": "April 30, 2005, on a broadcast just before; BBC Question Time"
+    },
+    {
+     "claim": "Blair said that he was astonished",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/news/blair-admits-nhs-targets-have-been-too-crude-1.436523",
+     "note": "'astonished'"
+    },
+    {
+     "claim": "Many other clinics had the same rule",
+     "result": "ok",
+     "source": "https://www.4ni.co.uk/uk-national-news/43989/report-criticises-gp-advance-appointments",
+     "note": "In the 2005 survey 30 percent of 117,000 patients could not book ahead. The Labour Party's own figure that week was 2 percent of clinics, which is still well over a hundred"
+    },
+    {
+     "claim": "Key: keeping the day open for patients who would call just before it",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/news/blair-admits-nhs-targets-have-been-too-crude-1.436523",
+     "note": "The head of the Epping Forest health trust: practices had to 'hold back' some places to meet the target"
+    },
+    {
+     "claim": "Wrong choices: paid for each call; told by the government to stop booking ahead; paid more for new patients",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/written-answers/2004/may/25/general-practitioners",
+     "note": "The minister, May 2004: 'patients should be able to pre-book appointments further ahead if this suits them'. No source has a payment by the call or for new patients"
+    },
+    {
+     "claim": "Context: three patients in ten could not book ahead",
+     "result": "ok",
+     "source": "https://www.4ni.co.uk/uk-national-news/43989/report-criticises-gp-advance-appointments",
+     "note": "30 percent, Healthcare Commission, September 2005, patients in England"
+    }
+   ]
+  },
+  "1579533b52": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 1.6 million Americans; some reactions very bad",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/sesame-label-law-food-producers-adding-sesame-to-products",
+     "note": "'more than 1.6 million'; some need epinephrine. A boy went to the emergency room after a sesame breadstick (KPBS)"
+    },
+    {
+     "claim": "Law passed in 2021, in force January 2023; label, keep clear, 'may contain' not enough",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/sesame-label-law-food-producers-adding-sesame-to-products",
+     "note": "FASTER Act; January 1, 2023; such notes do not excuse a maker from preventing stray sesame"
+    },
+    {
+     "claim": "Pan-O-Gold supplies Midwest schools and stores; not set up for that cleaning",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/sesame-label-law-food-producers-adding-sesame-to-products",
+     "note": "Letter from its food safety manager"
+    },
+    {
+     "claim": "It baked some breads with sesame and some without",
+     "result": "ok",
+     "source": "https://www.change.org/p/sesame-flour-in-pan-o-gold-products",
+     "note": "A petition, read in a search extract: it chose to add sesame to all 'rather than eliminating sesame from the few products that contain them'. This fills the gap that the writer marked"
+    },
+    {
+     "claim": "Key: it began to put sesame in them on purpose",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/sesame-label-law-food-producers-adding-sesame-to-products",
+     "note": "It 'was forced to add sesame to the product and the label'"
+    },
+    {
+     "claim": "Wrong choices: a separate building; gave up the plain breads; gave up sesame",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/sesame-label-law-food-producers-adding-sesame-to-products",
+     "note": "None is what the bakery did"
+    },
+    {
+     "claim": "Context: cheaper than keeping it out; other bakers and restaurant chains; fewer safe breads; the agency 'does not support' it",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/sesame-label-law-food-producers-adding-sesame-to-products",
+     "note": "'simpler and less expensive'; Olive Garden, Chick-fil-A, Wendy's; a mother on fewer safe foods in KPBS: https://www.kpbs.org/news/health/2023/08/30/a-sesame-allergy-law-has-made-it-harder-to-avoid-the-seed-heres-why"
+    }
+   ]
+  },
+  "a99b400614": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Made-up case; ten dogs at $90 is $900",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perverse_incentive",
+     "note": "10 x 90 = 900, the wage he has now"
+    },
+    {
+     "claim": "Key: he would drop his mornings with the owners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perverse_incentive",
+     "note": "Follows from the terms: the pay is for dogs brought in, and a mended gate brings in none. The stem shuts out cheating and a cut in pay"
+    },
+    {
+     "claim": "Wrong choices: just as before; fewer dogs; more mornings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perverse_incentive",
+     "note": "Honesty does not pay for unpaid mornings; each dog now pays, so he has more reason to catch; mornings with owners catch no dogs"
+    },
+    {
+     "claim": "Context: each mended gate would cost him money; more loose dogs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Perverse_incentive",
+     "note": "A dog that stays home is $90 not earned"
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error: Wells Fargo's key and context say that the sales numbers stayed the same, and the bank's own report says that they were lowered in 2013 and 2014 and were lower for new workers in 2015 (still out of reach). Look next at the pigs: the scientists offered the food as their best explanation, and bait was barred in one of the two areas they counted. That paper would not open as text, so what is said of it comes from search extracts of the abstract and the study areas; someone who can open it should check which area rose more. Also read only in search extracts: Lueck and Michael, Davis, the 2004 payment to clinics, the New York Times on the bank's workshop, and the petition on Pan-O-Gold."
+}
