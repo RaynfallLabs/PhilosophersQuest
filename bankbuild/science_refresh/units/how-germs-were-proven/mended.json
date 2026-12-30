@@ -1,40 +1,4 @@
 {
- "7c187f47b7": {
-  "first": {
-   "question": "Ignaz Semmelweis believed that matter from the corpses dissected at his Vienna hospital, carried to the mothers on the hands of doctors and students, caused childbed fever. He made them wash in chlorinated lime from May 1847, and deaths in his clinic fell from 18.3 percent in April to 1.2 percent in July. Johann Klein, the head of the clinic, never accepted the idea, and critics raised an objection that was hard to answer. What could Semmelweis not show them?",
-   "answer": "What the matter was, and how it did harm",
-   "choices": [
-    "What the matter was, and how it did harm",
-    "That the low death rate held through 1848",
-    "How his clinic's deaths ran in the years before",
-    "That the lime took the corpse smell off the hands"
-   ],
-   "context": "Semmelweis had chosen the lime because it took off the corpse smell that soap left, and he had years of counts, the midwives' clinic to compare with and a low rate through 1848, but no mechanism: no one could yet see or name what was being carried, and Klein wanted more than statistics. The washing worked all the same, and germ theory explained it after his death. Shunned by much of his profession, he died in an asylum in Vienna in 1865, aged 47, of an infected wound on his hand."
-  },
-  "first_hash": "4a90ee9557",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "4a90ee9557",
-    "was": {
-     "question": "Ignaz Semmelweis believed that matter from the corpses dissected at his Vienna hospital, carried to the mothers on the hands of doctors and students, caused childbed fever. He made them wash in chlorinated lime from May 1847, and deaths in his clinic fell from 18.3 percent in April to 1.2 percent in July. Johann Klein, the head of the clinic, never accepted the idea, and critics raised an objection that was hard to answer. What could Semmelweis not show them?",
-     "answer": "What the matter was, and how it did harm",
-     "choices": [
-      "What the matter was, and how it did harm",
-      "That the low death rate held through 1848",
-      "How his clinic's deaths ran in the years before",
-      "That the lime took the corpse smell off the hands"
-     ],
-     "context": "Semmelweis had chosen the lime because it took off the corpse smell that soap left, and he had years of counts, the midwives' clinic to compare with and a low rate through 1848, but no mechanism: no one could yet see or name what was being carried, and Klein wanted more than statistics. The washing worked all the same, and germ theory explained it after his death. Shunned by much of his profession, he died in an asylum in Vienna in 1865, aged 47, of an infected wound on his hand."
-    },
-    "why": "The figures stopped in July 1847, so 'that the low death rate held' fitted, and nothing said what sort of objection it was. The stem now says that deaths stayed low through 1848 and that Klein wanted more than counts; each wrong choice is a thing that his counts, or a nose, could show."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that the deaths stayed low all through 1848 as well. The figures stop at July 1847, so 'that the low death rate held' fits a stubborn critic just as well as the key; and 'raised an objection that was hard to answer' never hints what sort of objection it was."
-  }
- },
  "838c0c6c76": {
   "first": {
    "question": "John Snow persuaded the parish to take the handle off the Broad Street pump on 8 September 1854, and the outbreak soon died away. Many retellings end the story there, with the handle as the proof. Snow himself wrote that the removal could not settle whether the well still held the poison by then. Why not?",
@@ -69,6 +33,94 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that it was cholera in the Soho streets of London, that Snow believed the pump's water carried it, and that most of the families nearby had fled by then. 'The outbreak', 'the handle as the proof' and 'the poison' are all used as if I knew the story."
+  },
+  "check": {
+   "of": "229aa019b6c7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The stem has 'September 8' and the card '8 September'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+    "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_e.html"
+   ],
+   "fix": [
+    [
+     "card: off on 8 September;",
+     "off on September 8;",
+     "American date, as in stem"
+    ]
+   ]
+  }
+ },
+ "7c187f47b7": {
+  "first": {
+   "question": "Ignaz Semmelweis believed that matter from the corpses dissected at his Vienna hospital, carried to the mothers on the hands of doctors and students, caused childbed fever. He made them wash in chlorinated lime from May 1847, and deaths in his clinic fell from 18.3 percent in April to 1.2 percent in July. Johann Klein, the head of the clinic, never accepted the idea, and critics raised an objection that was hard to answer. What could Semmelweis not show them?",
+   "answer": "What the matter was, and how it did harm",
+   "choices": [
+    "What the matter was, and how it did harm",
+    "That the low death rate held through 1848",
+    "How his clinic's deaths ran in the years before",
+    "That the lime took the corpse smell off the hands"
+   ],
+   "context": "Semmelweis had chosen the lime because it took off the corpse smell that soap left, and he had years of counts, the midwives' clinic to compare with and a low rate through 1848, but no mechanism: no one could yet see or name what was being carried, and Klein wanted more than statistics. The washing worked all the same, and germ theory explained it after his death. Shunned by much of his profession, he died in an asylum in Vienna in 1865, aged 47, of an infected wound on his hand."
+  },
+  "first_hash": "4a90ee9557",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4a90ee9557",
+    "was": {
+     "question": "Ignaz Semmelweis believed that matter from the corpses dissected at his Vienna hospital, carried to the mothers on the hands of doctors and students, caused childbed fever. He made them wash in chlorinated lime from May 1847, and deaths in his clinic fell from 18.3 percent in April to 1.2 percent in July. Johann Klein, the head of the clinic, never accepted the idea, and critics raised an objection that was hard to answer. What could Semmelweis not show them?",
+     "answer": "What the matter was, and how it did harm",
+     "choices": [
+      "What the matter was, and how it did harm",
+      "That the low death rate held through 1848",
+      "How his clinic's deaths ran in the years before",
+      "That the lime took the corpse smell off the hands"
+     ],
+     "context": "Semmelweis had chosen the lime because it took off the corpse smell that soap left, and he had years of counts, the midwives' clinic to compare with and a low rate through 1848, but no mechanism: no one could yet see or name what was being carried, and Klein wanted more than statistics. The washing worked all the same, and germ theory explained it after his death. Shunned by much of his profession, he died in an asylum in Vienna in 1865, aged 47, of an infected wound on his hand."
+    },
+    "why": "The figures stopped in July 1847, so 'that the low death rate held' fitted, and nothing said what sort of objection it was. The stem now says that deaths stayed low through 1848 and that Klein wanted more than counts; each wrong choice is a thing that his counts, or a nose, could show."
+   },
+   {
+    "round": "m1",
+    "from": "7c187f47b7",
+    "was": {
+     "question": "Doctors and students at Vienna's General Hospital went straight from cutting up corpses to delivering babies. Ignaz Semmelweis, an assistant there, believed that some matter from the corpses, carried on their hands, gave the mothers childbed fever. Soap left the smell of corpses on their hands, but chlorinated lime took it off, so from May 1847 he made them wash in that. Deaths in their clinic fell from 18.3 percent in April to 1.2 percent in July, and they stayed low all through 1848. He also had years of counts from this clinic and from the one beside it, where midwives worked. But Johann Klein, the head of the clinic, never accepted the idea, and he wanted more than counts. What could Semmelweis not show him?",
+     "answer": "What the matter was, and how it did harm",
+     "choices": [
+      "What the matter was, and how it did harm",
+      "That fewer mothers died where midwives worked",
+      "That some matter clung to hands washed with soap",
+      "How his clinic's deaths ran in the years before"
+     ],
+     "context": "Counts could show that the washing worked, but not why. No one could yet see or name what was being carried, and even Semmelweis, who spoke of particles from the corpses, knew nothing of bacteria. Germ theory explained his washing only after his death. Shunned by much of his profession, he died in an asylum in Vienna in 1865, aged 47, of an infected wound on his hand."
+    },
+    "why": "more exact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the deaths stayed low all through 1848 as well. The figures stop at July 1847, so 'that the low death rate held' fits a stubborn critic just as well as the key; and 'raised an objection that was hard to answer' never hints what sort of objection it was."
+  },
+  "check": {
+   "of": "7bb3aaeb5252",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Bacteria had been seen and named long before 1847. What Semmelweis did not know is that living things in the matter did the harm: he took it for decaying matter from the dead.",
+   "sources": [
+    "https://grokipedia.com/page/Ignaz_Semmelweis",
+    "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   ],
+   "fix": [
+    [
+     "knew nothing of bacteria",
+     "took them for dead, rotting matter, not for living germs",
+     "more exact"
+    ]
+   ]
   }
  },
  "0939ed1ee7": {
@@ -100,11 +152,44 @@
      "context": "Air moved freely in and out of the open neck, so the oxygen Pouchet said life needs reached the broth, yet the broth stayed clear, because dust and the microbes on it settled on the moist glass of the bend. Theodor Schwann had earlier fed boiled broth heated air, which left critics room to say the heat had changed it; Pasteur's air was untouched. The bend never kept the air out, nor dried or cooled it: the life in spoiled broth comes from specks carried in the air, not from the air itself or a life force in it."
     },
     "why": "The stem never said what clear broth was being compared with or what dust carries. It now gives the broken-neck flask that clouded and Pasteur's idea about dust; two weak choices (dried, cooled) give way to the common mistake that the bend shut out the air, and to one that shares the key's words."
+   },
+   {
+    "round": "m1",
+    "from": "0939ed1ee7",
+    "was": {
+     "question": "Félix Pouchet, Louis Pasteur's rival, held that life can arise by itself from lifeless matter, so long as it has the oxygen in air. Broth that was boiled and sealed up could stay clear, with nothing growing in it, but that proved nothing to him, for no fresh air could get in. Pasteur thought that the life in spoiled broth comes from microbes that ride in on dust. In 1861 he told of broth he had boiled in a flask whose neck was drawn out into a long S-shaped bend, open at the tip. It stayed clear for months. When he snapped the neck off such a flask, the broth quickly turned cloudy with microbes. Why did the bent neck answer Pouchet?",
+     "answer": "Air could reach the broth, but dust stuck in the bend",
+     "choices": [
+      "Air could reach the broth, but dust stuck in the bend",
+      "No air could reach the broth, and so no dust could",
+      "Air and dust could reach the broth, but only slowly",
+      "Air could reach the broth, but its life force stuck in the bend"
+     ],
+     "context": "Air moved freely in and out of the open neck, so the oxygen Pouchet asked for reached the broth, yet nothing grew, because dust and the microbes on it settled on the moist glass of the bend. The broken neck let the dust fall straight in, and it showed too that boiling had not spoiled the broth as food for microbes. Theodor Schwann had earlier fed boiled broth heated air, which left critics room to say that the heat had changed it; Pasteur's air was untouched. Pasteur concluded that specks carried in the air, not the air itself or a life force in it, bring the life into spoiled broth."
+    },
+    "why": "gives a sibling's answer away"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Give the comparison and what dust carries: 'The same boiled broth in a plain open flask swarmed with microbes within days. Pasteur held that they ride in on dust.' The stem never says what the clear broth is being set against."
+  },
+  "check": {
+   "of": "ebca10e64d69",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new half sentence on boiling gives away the answer of the unit's question on the broken neck ('The boil had not ruined the broth as food for microbes').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Swan_neck_flask"
+   ],
+   "fix": [
+    [
+     "The broken neck let the dust fall straight in, and it showed too that boiling had not spoiled the broth as food for microbes.",
+     "The broken neck let the dust fall straight in.",
+     "gives a sibling's answer away"
+    ]
+   ]
   }
  }
 }

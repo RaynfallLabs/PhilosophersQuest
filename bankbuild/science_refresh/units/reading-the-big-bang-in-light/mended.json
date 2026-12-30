@@ -1,40 +1,4 @@
 {
- "601479203b": {
-  "first": {
-   "question": "Fred Hoyle and his allies, who never accepted the Big Bang, held that the background glow was starlight soaked up and given off again by specks of dust in space. John Mather's team on the Cosmic Background Explorer (COBE) satellite, launched in 1989, measured the glow's brightness at each wavelength. It fitted almost perfectly the curve of a blackbody, the smooth glow that a perfect absorber of light gives off by its heat alone. Why did that fit count against the dust?",
-   "answer": "Dust at many temperatures would blend many curves",
-   "choices": [
-    "Dust at many temperatures would blend many curves",
-    "Dust gives off no light at the glow's wavelengths",
-    "Dust would glow in bright lines, not a smooth curve",
-    "Starlight passes through dust without warming it"
-   ],
-   "context": "A blackbody's curve is set by its temperature alone, whatever it is made of, and the glow matched one curve at 2.725 degrees above absolute zero to within 50 parts in a million; specks of dust scattered near and far, some warmer and some cooler, would add up to a blend that no single curve fits. Dust does soak up starlight, warming to between 10 and 100 degrees above absolute zero, and gives off a smooth glow at these wavelengths, so it fails for none of the other reasons. The Big Bang explains the pure curve as light that was once in balance with the hot, dense gas of the young universe."
-  },
-  "first_hash": "4aa4ec1179",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "4aa4ec1179",
-    "was": {
-     "question": "Fred Hoyle and his allies, who never accepted the Big Bang, held that the background glow was starlight soaked up and given off again by specks of dust in space. John Mather's team on the Cosmic Background Explorer (COBE) satellite, launched in 1989, measured the glow's brightness at each wavelength. It fitted almost perfectly the curve of a blackbody, the smooth glow that a perfect absorber of light gives off by its heat alone. Why did that fit count against the dust?",
-     "answer": "Dust at many temperatures would blend many curves",
-     "choices": [
-      "Dust at many temperatures would blend many curves",
-      "Dust gives off no light at the glow's wavelengths",
-      "Dust would glow in bright lines, not a smooth curve",
-      "Starlight passes through dust without warming it"
-     ],
-     "context": "A blackbody's curve is set by its temperature alone, whatever it is made of, and the glow matched one curve at 2.725 degrees above absolute zero to within 50 parts in a million; specks of dust scattered near and far, some warmer and some cooler, would add up to a blend that no single curve fits. Dust does soak up starlight, warming to between 10 and 100 degrees above absolute zero, and gives off a smooth glow at these wavelengths, so it fails for none of the other reasons. The Big Bang explains the pure curve as light that was once in balance with the hot, dense gas of the young universe."
-    },
-    "why": "The stem never said that each temperature has a curve of its own or that dust lies both near and far from stars, and the key rests on both. Both are told; two wrong choices are reworded so that the stem rules them out and 'temperature' is not the key's alone."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say that each temperature gives a blackbody curve of its own, and that dust near a star is warmer than dust far from one. The stem says neither, and the answer rests on both."
-  }
- },
  "895d6e1290": {
   "first": {
    "question": "Calculations of the universe's first few minutes predict that its ordinary matter came out about three-quarters hydrogen and one-quarter helium by mass. Astronomers test the prediction in glowing clouds of gas in small galaxies that hold very few elements heavier than helium. Why do they choose such clouds?",
@@ -69,42 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that the elements heavier than helium were made later, inside stars. Without it, heavy elements hiding the helium's light is a second cause that I cannot rule out."
-  }
- },
- "a7686ace67": {
-  "first": {
-   "question": "Every star, planet and cloud of gas that astronomers have ever seen is made of ordinary matter, the stuff of atoms. The Wilkinson Microwave Anisotropy Probe (WMAP), launched in 2001, and the European Planck satellite after it mapped the ripples in the background glow far more finely than before. How strong the ripples are at each size depends on what the universe is made of. How much of it does ordinary matter make up?",
-   "answer": "About a twentieth",
-   "choices": [
-    "About a twentieth",
-    "About a quarter",
-    "About half",
-    "Nearly all of it"
-   ],
-   "context": "Planck's map of 2013 put ordinary matter, the atoms, at about 4.9 percent, dark matter at about 26.8 percent and dark energy at about 68.3 percent, and the universe's age at 13.8 billion years; WMAP had found much the same. Dark matter's pull and dark energy's push show in what they do, but neither has been identified, so about 95 percent of the universe is stuff whose nature no one yet knows. The data hold an honest puzzle too: the expansion rate worked out from the glow disagrees with the rate measured from nearby galaxies."
   },
-  "first_hash": "6394b4ec9e",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "6394b4ec9e",
-    "was": {
-     "question": "Every star, planet and cloud of gas that astronomers have ever seen is made of ordinary matter, the stuff of atoms. The Wilkinson Microwave Anisotropy Probe (WMAP), launched in 2001, and the European Planck satellite after it mapped the ripples in the background glow far more finely than before. How strong the ripples are at each size depends on what the universe is made of. How much of it does ordinary matter make up?",
-     "answer": "About a twentieth",
-     "choices": [
-      "About a twentieth",
-      "About a quarter",
-      "About half",
-      "Nearly all of it"
-     ],
-     "context": "Planck's map of 2013 put ordinary matter, the atoms, at about 4.9 percent, dark matter at about 26.8 percent and dark energy at about 68.3 percent, and the universe's age at 13.8 billion years; WMAP had found much the same. Dark matter's pull and dark energy's push show in what they do, but neither has been identified, so about 95 percent of the universe is stuff whose nature no one yet knows. The data hold an honest puzzle too: the expansion rate worked out from the glow disagrees with the rate measured from nearby galaxies."
-    },
-    "why": "The key was a bare number that no class teaches, and neither the glow nor the other ingredients were explained. The number is now told, the glow and its ripples are explained, and the question asks what the rest is, which keeps the framing note's open mystery."
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what the 'background glow' is (the oldest light there is, left over from the Big Bang and still coming from all over the sky), and say that the ripples showed two other things besides ordinary matter, dark matter and dark energy, so that I know what the share is being taken from."
+  "check": {
+   "of": "558562f65e4b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://openstax.org/books/astronomy-2e/pages/29-3-the-beginning-of-the-universe",
+    "https://en.wikipedia.org/wiki/H_II_region"
+   ]
   }
  },
  "01ae072e58": {
@@ -141,9 +79,172 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem says that the stars cannot hold the galaxies, so 'the cluster is flying apart' fits it best. Say that the cluster is round and crowded and has plainly held together for ages."
+  },
+  "check": {
+   "of": "a2087d531474",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ned.ipac.caltech.edu/level5/March17/Zwicky/Zwicky5.html",
+    "https://arxiv.org/html/1605.04909v2",
+    "https://grokipedia.com/page/Coma_Cluster"
+   ]
   }
  },
- "9771bc2fc4": {
+ "57a293a4b9": {
+  "first": {
+   "question": "Fred Hoyle and his allies, who never accepted the Big Bang, held that the background glow was starlight soaked up and given off again by specks of dust in space. John Mather's team on the Cosmic Background Explorer (COBE) satellite, launched in 1989, measured the glow's brightness at each wavelength. It fitted almost perfectly the curve of a blackbody, the smooth glow that a perfect absorber of light gives off by its heat alone. Why did that fit count against the dust?",
+   "answer": "Dust at many temperatures would blend many curves",
+   "choices": [
+    "Dust at many temperatures would blend many curves",
+    "Dust gives off no light at the glow's wavelengths",
+    "Dust would glow in bright lines, not a smooth curve",
+    "Starlight passes through dust without warming it"
+   ],
+   "context": "A blackbody's curve is set by its temperature alone, whatever it is made of, and the glow matched one curve at 2.725 degrees above absolute zero to within 50 parts in a million; specks of dust scattered near and far, some warmer and some cooler, would add up to a blend that no single curve fits. Dust does soak up starlight, warming to between 10 and 100 degrees above absolute zero, and gives off a smooth glow at these wavelengths, so it fails for none of the other reasons. The Big Bang explains the pure curve as light that was once in balance with the hot, dense gas of the young universe."
+  },
+  "first_hash": "4aa4ec1179",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4aa4ec1179",
+    "was": {
+     "question": "Fred Hoyle and his allies, who never accepted the Big Bang, held that the background glow was starlight soaked up and given off again by specks of dust in space. John Mather's team on the Cosmic Background Explorer (COBE) satellite, launched in 1989, measured the glow's brightness at each wavelength. It fitted almost perfectly the curve of a blackbody, the smooth glow that a perfect absorber of light gives off by its heat alone. Why did that fit count against the dust?",
+     "answer": "Dust at many temperatures would blend many curves",
+     "choices": [
+      "Dust at many temperatures would blend many curves",
+      "Dust gives off no light at the glow's wavelengths",
+      "Dust would glow in bright lines, not a smooth curve",
+      "Starlight passes through dust without warming it"
+     ],
+     "context": "A blackbody's curve is set by its temperature alone, whatever it is made of, and the glow matched one curve at 2.725 degrees above absolute zero to within 50 parts in a million; specks of dust scattered near and far, some warmer and some cooler, would add up to a blend that no single curve fits. Dust does soak up starlight, warming to between 10 and 100 degrees above absolute zero, and gives off a smooth glow at these wavelengths, so it fails for none of the other reasons. The Big Bang explains the pure curve as light that was once in balance with the hot, dense gas of the young universe."
+    },
+    "why": "The stem never said that each temperature has a curve of its own or that dust lies both near and far from stars, and the key rests on both. Both are told; two wrong choices are reworded so that the stem rules them out and 'temperature' is not the key's alone."
+   },
+   {
+    "round": "m1",
+    "from": "601479203b",
+    "was": {
+     "question": "The sky glows faintly with microwaves from every direction. Most astronomers took this glow for heat left over from the Big Bang. Fred Hoyle, who never accepted the Big Bang, held that it was starlight, soaked up by specks of dust in space and given off again. Dust does warm in starlight, and it lies all through space, close to stars and far from them. Anything solid, however cold, gives off a glow that makes a smooth curve on a graph, strongest at one wavelength, and each temperature has a curve of its own. John Mather's team measured the sky's glow with the Cosmic Background Explorer (COBE) satellite, launched in 1989. It fitted the curve of one single temperature almost perfectly. Why did that fit count against the dust?",
+     "answer": "Dust at many temperatures would blend many curves",
+     "choices": [
+      "Dust at many temperatures would blend many curves",
+      "Dust at so low a temperature gives off no glow",
+      "Dust would glow in bright lines, not a smooth curve",
+      "Dust soaks up starlight without growing any warmer"
+     ],
+     "context": "Dust near a star is warmer than dust far from one, so its glow would be a mixture of many curves, and no single curve fits such a mixture. The glow of the sky matched one curve, at 2.725 degrees above absolute zero, to within 50 parts in a million. Hoyle and his allies later proposed tiny whiskers of iron in place of ordinary dust, but such schemes did not match the curve either. The Big Bang explains it as light that was once in balance with the hot, dense gas of the young universe."
+    },
+    "why": "old claim false, order wrong; 'it' would point at whiskers; dust lies mostly in galaxies"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that each temperature gives a blackbody curve of its own, and that dust near a star is warmer than dust far from one. The stem says neither, and the answer rests on both."
+  },
+  "check": {
+   "of": "6179ee0f8797",
+   "round": "k1",
+   "verdict": "fail",
+   "why": "The context tells two things about the iron whiskers that the record contradicts. They were not proposed 'later' (Hoyle, Narlikar and Wickramasinghe put forward such grains from the mid-1970s, before COBE flew), and it is not true that such schemes 'did not match the curve either': the historian Helge Kragh writes that the spectrum they give 'has almost exactly the form of a blackbody', and even their critic Ned Wright works out how thick such a haze would have to be to pass COBE's test (his case against it rests on other faults). Grokipedia does say that such attempts failed to match, so the matter is disputed and cannot be told flatly. What counts against them is that there is no direct astronomical evidence of such whiskers. The question, the key and the wrong choices are sound.",
+   "note": "Dust lies in the galaxies, not 'all through space'; the stem needs only that some is near stars and some far.",
+   "sources": [
+    "https://arxiv.org/pdf/1201.3449",
+    "https://arxiv.org/pdf/astro-ph/9410070",
+    "https://grokipedia.com/page/Steady-state_model",
+    "https://en.wikipedia.org/wiki/Steady-state_model"
+   ],
+   "fix": [
+    [
+     "Hoyle and his allies later proposed tiny whiskers of iron in place of ordinary dust, but such schemes did not match the curve either.",
+     "Hoyle and his allies turned to tiny whiskers of iron, which could blend the light far more evenly than ordinary dust, but there is no direct evidence that space holds a haze of them.",
+     "old claim false, order wrong"
+    ],
+    [
+     "The Big Bang explains it as light",
+     "The Big Bang explains the glow as light",
+     "'it' would point at whiskers"
+    ],
+    [
+     "and it lies all through space, close to stars and far from them",
+     "and it lies both close to stars and far from them",
+     "dust lies mostly in galaxies"
+    ]
+   ]
+  }
+ },
+ "a7686ace67": {
+  "first": {
+   "question": "Every star, planet and cloud of gas that astronomers have ever seen is made of ordinary matter, the stuff of atoms. The Wilkinson Microwave Anisotropy Probe (WMAP), launched in 2001, and the European Planck satellite after it mapped the ripples in the background glow far more finely than before. How strong the ripples are at each size depends on what the universe is made of. How much of it does ordinary matter make up?",
+   "answer": "About a twentieth",
+   "choices": [
+    "About a twentieth",
+    "About a quarter",
+    "About half",
+    "Nearly all of it"
+   ],
+   "context": "Planck's map of 2013 put ordinary matter, the atoms, at about 4.9 percent, dark matter at about 26.8 percent and dark energy at about 68.3 percent, and the universe's age at 13.8 billion years; WMAP had found much the same. Dark matter's pull and dark energy's push show in what they do, but neither has been identified, so about 95 percent of the universe is stuff whose nature no one yet knows. The data hold an honest puzzle too: the expansion rate worked out from the glow disagrees with the rate measured from nearby galaxies."
+  },
+  "first_hash": "6394b4ec9e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6394b4ec9e",
+    "was": {
+     "question": "Every star, planet and cloud of gas that astronomers have ever seen is made of ordinary matter, the stuff of atoms. The Wilkinson Microwave Anisotropy Probe (WMAP), launched in 2001, and the European Planck satellite after it mapped the ripples in the background glow far more finely than before. How strong the ripples are at each size depends on what the universe is made of. How much of it does ordinary matter make up?",
+     "answer": "About a twentieth",
+     "choices": [
+      "About a twentieth",
+      "About a quarter",
+      "About half",
+      "Nearly all of it"
+     ],
+     "context": "Planck's map of 2013 put ordinary matter, the atoms, at about 4.9 percent, dark matter at about 26.8 percent and dark energy at about 68.3 percent, and the universe's age at 13.8 billion years; WMAP had found much the same. Dark matter's pull and dark energy's push show in what they do, but neither has been identified, so about 95 percent of the universe is stuff whose nature no one yet knows. The data hold an honest puzzle too: the expansion rate worked out from the glow disagrees with the rate measured from nearby galaxies."
+    },
+    "why": "The key was a bare number that no class teaches, and neither the glow nor the other ingredients were explained. The number is now told, the glow and its ripples are explained, and the question asks what the rest is, which keeps the framing note's open mystery."
+   },
+   {
+    "round": "m1",
+    "from": "a7686ace67",
+    "was": {
+     "question": "The oldest light that reaches Earth is a faint glow of microwaves, left over from the young universe, that comes from every part of the sky. It has ripples in it, patches a tiny bit warmer or cooler than the rest, and how strong they are at each size depends on what the universe is made of. NASA's Wilkinson Microwave Anisotropy Probe (WMAP), launched in 2001, and the European satellite Planck after it mapped the ripples finely. Both found that ordinary matter, everything made of atoms, whether it shines or not, comes to just one twentieth or so of all the matter and energy in the universe. What is all the rest?",
+     "answer": "It is something that no one has yet identified",
+     "choices": [
+      "It is something that no one has yet identified",
+      "It is gas too thin and cold to give off any light",
+      "It is dead stars too dark for telescopes to see",
+      "It is single atoms spread all through empty space"
+     ],
+     "context": "Thin gas, dead stars and stray atoms are all ordinary matter, so they are counted in the twentieth already. Planck's map of 2013 put ordinary matter at about 4.9 percent, dark matter at about 26.8 percent and dark energy at about 68.3 percent. Astronomers know those two by what they do, dark matter by its pull and dark energy by the speeding up of the universe's expansion, but what either one is, no one yet knows. The data hold another open puzzle: the expansion rate worked out from the glow disagrees with the rate measured from nearby galaxies."
+    },
+    "why": "not all teams find it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the 'background glow' is (the oldest light there is, left over from the Big Bang and still coming from all over the sky), and say that the ripples showed two other things besides ordinary matter, dark matter and dark energy, so that I know what the share is being taken from."
+  },
+  "check": {
+   "of": "687221eb59c2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "By 2026 one leading group (Wendy Freedman's) finds a nearby rate that agrees with the glow's, so 'the rate measured from nearby galaxies' is not one agreed figure.",
+   "sources": [
+    "https://physicsworld.com/a/cosmic-conflict-continues-new-data-fuel-the-hubble-tension-debate/",
+    "https://arxiv.org/abs/2408.06153v3"
+   ],
+   "fix": [
+    [
+     "disagrees with the rate measured from nearby galaxies",
+     "disagrees with the rate that most teams measure from nearby galaxies",
+     "not all teams find it"
+    ]
+   ]
+  }
+ },
+ "adc74a9727": {
   "first": {
    "question": "A Type Ia supernova, the blast of one kind of exploding star, peaks at nearly the same brightness every time, so how bright one looks shows how far away it is. Saul Perlmutter's team, and a rival team with Brian Schmidt and Adam Riess, measured distant ones, expecting gravity to be slowing the universe's expansion. In 1998 both teams found the distant supernovae fainter than expected. What did they conclude?",
    "answer": "The expansion has been speeding up",
@@ -172,11 +273,53 @@
      "context": "Fainter meant farther: at the same red shift, the light had been traveling longer than a slowing expansion allows, so the universe grew more slowly long ago than it does now, and the expansion has been speeding up for the last 5 or 6 billion years. Astronomers correct for dust by the way it reddens light as it dims it, later studies found no strong sign that such stars were dimmer long ago, and maps of galaxies and of the background glow have since given the same answer. Perlmutter, Schmidt and Riess shared the 2011 Nobel Prize in Physics, and the cause was named dark energy, but what it is, no one yet knows."
     },
     "why": "Nothing in the stem ruled out dust, and a 2025 study has made 'such stars exploded more dimly long ago' a live claim. The stem now tells how the teams set dust aside and that the blasts were fainter than even a steady expansion allows; the two choices are replaced."
+   },
+   {
+    "round": "m1",
+    "from": "9771bc2fc4",
+    "was": {
+     "question": "A Type Ia supernova is one kind of exploding star. Each peaks at nearly the same brightness, so how faint one looks shows how far away it is. Saul Perlmutter's team, and a rival team led by Brian Schmidt with Adam Riess in it, used distant ones to trace how the universe has grown. Astronomers knew that space is expanding, and they expected gravity to be slowing it down. In 1998 both teams reported a surprise. The supernovae were fainter even than a steady expansion, with no slowing at all, would make them. Dust would have reddened their light, and the teams saw too little reddening to blame it. What did they conclude?",
+     "answer": "The expansion has been speeding up",
+     "choices": [
+      "The expansion has been speeding up",
+      "The expansion has been slowing even faster",
+      "The expansion has kept to one steady pace",
+      "The expansion has come to a complete stop"
+     ],
+     "context": "Fainter meant farther. The light had been traveling longer than even a steady expansion allows, so the universe must have grown more slowly long ago than it has since. The teams also compared the light of near and distant blasts and found them alike. The cause was named dark energy, though what it is, no one yet knows, and Perlmutter, Schmidt and Riess shared the 2011 Nobel Prize in Physics. In 2025 a team in South Korea argued that such blasts were dimmer long ago and that the expansion is now slowing; an international team, Riess and Schmidt among them, answered in 2026 that the speeding up holds."
+    },
+    "why": "gray dust would not redden; Korean team has replied"
    }
   ],
   "first_reading": {
    "verdict": "thin",
    "needs": "Rule out the dust, which the teams themselves had to do: 'Dust would have reddened the light, and they found far too little reddening to explain it.' Then fainter can only mean farther. As told, a reader who thinks of dust has nothing against it but having heard the ending."
+  },
+  "check": {
+   "of": "9ab10ee9b8cc",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The dispute of 2025-26 is told fairly and the claim hangs on the two teams of 1998; Riess and Schmidt are both authors of the answer (Wiseman and others). The Korean team has replied (May 2026, 'Still non-accelerating'), so the context should not end as if the matter were closed. The reddening test holds for ordinary dust only: 'gray' dust, which hardly reddens, was ruled out later by still more distant blasts.",
+   "sources": [
+    "https://arxiv.org/abs/2601.13785",
+    "https://ras.ac.uk/news-and-press/research-highlights/crisis-averted-experts-confirm-universes-expansion-accelerating",
+    "https://ras.ac.uk/news-and-press/research-highlights/universes-expansion-now-slowing-not-speeding",
+    "https://arxiv.org/pdf/2605.21586",
+    "https://physicstoday.aip.org/features/supernovae-dark-energy-and-the-accelerating-universe"
+   ],
+   "fix": [
+    [
+     "Dust would have reddened their light",
+     "Ordinary dust would have reddened their light",
+     "gray dust would not redden"
+    ],
+    [
+     "answered in 2026 that the speeding up holds.",
+     "answered in 2026 that the speeding up holds, and the argument goes on.",
+     "Korean team has replied"
+    ]
+   ]
   }
  }
 }
