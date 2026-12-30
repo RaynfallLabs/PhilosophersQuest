@@ -1,0 +1,116 @@
+{
+ "unit": "how-savings-grow",
+ "questions": {
+  "50caa4f4ec": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: June's other $1,800 is interest on interest. Simple interest is paid on the principal only, compound interest on principal plus accrued interest", "result": "ok", "source": "https://www.stlouisfed.org/publications/page-one-economics/2026/nov/compound-interest-how-time-helps-money-grow", "note": "Same contrast at https://grokipedia.com/page/Compound_interest"},
+    {"claim": "Figures: $1,000 at 5 percent for 30 years is about $4,300; Ida has $2,500; the gap is about $1,800; $2.50 of interest on interest in year 2", "result": "ok", "source": "worked in Python", "note": "1,000 x 1.05^30 = 4,321.94; gap 1,821.94; year 2: 2.50"},
+    {"claim": "Wrong: interest on her first $1,000 for thirty years", "result": "ok", "source": "worked in Python", "note": "Wrong as it should be: that is $1,500, and Ida earned it too"},
+    {"claim": "Wrong: a reward for leaving money alone; rising prices made the dollars grow", "result": "ok", "source": "https://www.stlouisfed.org/publications/page-one-economics/2026/nov/compound-interest-how-time-helps-money-grow", "note": "Both wrong: the stem says the bank pays 'nothing more', and prices add no dollars to an account"},
+    {"claim": "Context: 'by emptying hers each January Ida had made it work that way'", "result": "error", "source": "the stem itself", "note": "Small, context only. Ida did not empty her account: she took out only the $50 and left the $1,000 in. Fix: 'and by taking hers out each January Ida had made it work that way.'"},
+    {"claim": "Context: 'by the thirtieth it was about three quarters of all that her account earned'", "result": "ok", "source": "worked in Python", "note": "True of the thirtieth year alone (155.81 of 205.81, 76 percent). Over all thirty years it is 55 percent (1,822 of 3,322), so 'earned that year' would be safer"}
+   ]
+  },
+  "5b8fd51fd0": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "The riddle: a French riddle for children; the lily doubles each day, would cover the pond in 30 days and choke the other life; the owner waits until half is covered", "result": "ok", "source": "https://herinst.org/envcontext/limits/simulations/growth.html", "note": "From The Limits to Growth (1972), p. 29"},
+    {"claim": "Key: one day, since the last day adds as much as all the rest", "result": "ok", "source": "https://herinst.org/envcontext/limits/simulations/growth.html", "note": "'You have one day to save your pond.' Half the pond is added on the last day, and half was there before"},
+    {"claim": "Wrong: about fifteen days; a few hours; about a week since it slows down", "result": "ok", "source": "https://herinst.org/envcontext/limits/simulations/growth.html", "note": "All wrong: each doubling takes one day to the end"},
+    {"claim": "Context: half on the twenty-ninth day; about a thousandth after twenty days", "result": "ok", "source": "worked in Python", "note": "1/2^10 = 1/1,024"},
+    {"claim": "Context: at five percent a year savings double about every fourteen years", "result": "ok", "source": "worked in Python", "note": "ln 2 / ln 1.05 = 14.2 years"},
+    {"claim": "Context: 'the last fourteen bring in as much as all the years before them'", "result": "error", "source": "worked in Python", "note": "Context only. In a doubling time the account gains as much as EVERYTHING in it, the first sum included, not as much as the earlier years brought in. $1,000 for 28 years: the last 14 bring $2,000, all the years before brought $1,000. For 42 years: $4,000 against $3,000. Fix: 'and the last fourteen add as much as all that was there before them.'"}
+   ]
+  },
+  "d889d4cd7f": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "A certificate of deposit: the saver agrees to leave the money for a set time and pays a penalty for taking it early", "result": "ok", "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-certificate-of-deposit-cd-en-917/", "note": ""},
+    {"claim": "The government insures savings accounts and certificates alike", "result": "ok", "source": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance", "note": "The FDIC is an independent agency of the government; both are covered up to at least $250,000 for each depositor"},
+    {"claim": "Certificates generally pay more than savings accounts", "result": "ok", "source": "https://grokipedia.com/page/Certificate_of_deposit", "note": ""},
+    {"claim": "Key: with no penalty the bank would pay as much as on a savings account", "result": "uncertain", "source": "https://www.experian.com/blogs/ask-experian/savings-account-vs-no-penalty-cd/", "note": "The reasoning is sound and no wrong choice is right, but the nearest real case does not fall all the way. Experian: 'Most no-penalty CDs have higher interest rates than standard savings accounts', and about the same as high-yield ones. Bankrate says the same (https://www.bankrate.com/banking/cds/no-penalty-cd/). Fix: key 'About as much as on a savings account, since it could not count on the money'"},
+    {"claim": "Wrong: more than now; as much as now; less than on a savings account", "result": "ok", "source": "https://www.bankrate.com/banking/cds/no-penalty-cd/", "note": "All wrong: no-penalty certificates tend to pay less than regular ones, and not less than savings accounts"},
+    {"claim": "Context: no-penalty certificates exist and often pay a little less than the rest", "result": "ok", "source": "https://www.bankrate.com/banking/cds/no-penalty-cd/", "note": "'No-penalty CD rates tend to be lower than traditional CDs with similar term lengths.' Grokipedia agrees"},
+    {"claim": "Context: 'A certificate that anyone may leave on any day is a savings account under another name'", "result": "uncertain", "source": "https://www.experian.com/blogs/ask-experian/savings-account-vs-no-penalty-cd/", "note": "Overstated: its rate is still fixed for the term, while a savings account's rate can change any day. Fix: 'is very nearly a savings account'"}
+   ]
+  },
+  "73ea84753c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Nobody has found the line in anything Einstein wrote", "result": "ok", "source": "https://quoteinvestigator.com/2019/09/09/interest/", "note": "No substantive evidence found; The Ultimate Quotable Einstein lists it under 'Probably Not By Einstein'"},
+    {"claim": "The oldest copy with his name that a researcher could find is from 1988", "result": "ok", "source": "https://quoteinvestigator.com/2019/09/09/interest/", "note": "Courier-Post, Camden, New Jersey, November 26, 1988. Barry Popik's list has nothing older with his name (1989): https://barrypopik.com/blog/eighth_wonder_of_the_world_compound_interest . The 1983 citation is for another line, 'greatest invention'"},
+    {"claim": "Einstein died in 1955", "result": "ok", "source": "https://grokipedia.com/page/Albert_Einstein", "note": "April 18, 1955"},
+    {"claim": "The oldest copy of any kind is an ad of 1925, with no name, for a company in Ohio that wanted people's savings", "result": "ok", "source": "https://quoteinvestigator.com/2019/09/09/interest/?amp=1", "note": "Equity Savings & Loan, Cleveland Plain Dealer, April 27, 1925: 'Deposit five dollars a week for twenty years, say'"},
+    {"claim": "Key: nothing, since the interest adds up the same whoever said it; the three wrong choices", "result": "ok", "source": "https://quoteinvestigator.com/2019/09/09/interest/", "note": "Nothing found bears on how interest works, so the other three do not follow"},
+    {"claim": "Context: an ad writer most likely thought of it; later given to a Baron Rothschild, to Rockefeller, at last to Einstein", "result": "ok", "source": "https://quoteinvestigator.com/2019/09/09/interest/", "note": "Rothschild 1965, Rockefeller 1981, Einstein 1988, among the copies found"}
+   ]
+  },
+  "daa6fe7579": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: by waiting ten years she misses what the last ten would have brought, the most of all", "result": "ok", "source": "worked in Python", "note": "50 years: 11,467; 40 years: 7,040; difference 4,427, which is the growth of years 41 to 50. No other ten years bring more"},
+    {"claim": "Wrong: the first ten years' growth; a fifth; none", "result": "ok", "source": "worked in Python", "note": "First ten years: 629. A fifth of the whole growth: 2,093. All wrong"},
+    {"claim": "Context: about $7,000 and not about $11,500; first ten about $630, last ten about $4,400", "result": "ok", "source": "worked in Python", "note": "7,040; 11,467; 628.89; 4,427.41"},
+    {"claim": "Context: even a small sum does well when it starts early", "result": "ok", "source": "https://www.stlouisfed.org/publications/page-one-economics/2026/nov/compound-interest-how-time-helps-money-grow", "note": "Its example: $50,000 put in from 25 ends above $150,000 put in from 35, at 8 percent"}
+   ]
+  },
+  "34859f7759": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Franklin died in 1790", "result": "ok", "source": "https://grokipedia.com/page/Benjamin_Franklin", "note": "April 17, 1790"},
+    {"claim": "He left a thousand pounds 'to the city of Boston'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Boston", "note": "Loose rather than false: Boston was a town until 1822, and the codicil says 'to the inhabitants of the town of Boston' (https://ushistory.org/Franklin/biography/app09.htm). Fix if the stem is touched: 'to the town of Boston'. 'The city was to spend' is fine for a hundred years later"},
+    {"claim": "Lent to young tradesmen at five percent; what was paid back lent out again", "result": "ok", "source": "https://ushistory.org/Franklin/biography/app09.htm", "note": "'five per cent per annum'; repaid sums 'shall be again let out to fresh borrowers'"},
+    {"claim": "131,000 pounds after a hundred years; 100,000 for public works such as bridges; 31,000 lent on for a hundred years; over four million at the end", "result": "ok", "source": "https://ushistory.org/Franklin/biography/app09.htm", "note": "'four millions and sixty-one thousand pounds sterling'. Worked: 1,000 x 1.05^100 = 131,501; 31,000 x 131 = 4,061,000"},
+    {"claim": "Key: the second hundred begins with 31,000 pounds and the first with far less", "result": "ok", "source": "worked in Python", "note": "Same rate, same years, 31 times the starting sum"},
+    {"claim": "Wrong: no bridges to pay for; interest on interest only in the second hundred; more tradesmen", "result": "ok", "source": "https://ushistory.org/Franklin/biography/app09.htm", "note": "All wrong: the 131,000 is counted before the spending, interest was lent out again from the start, and the whole sum was to be at work in both"},
+    {"claim": "Context: each hundred years multiplies the money about 131 times; it went less well than on paper", "result": "ok", "source": "https://www.historynet.com/ben-franklins-gift-keeps-giving.htm", "note": "Boston had $431,756 around 1890, far below 131,000 pounds"},
+    {"claim": "Context: in 1990 Boston's fund held nearly $5 million", "result": "ok", "source": "https://en.wikipedia.org/wiki/Benjamin_Franklin", "note": "'nearly $5,000,000'; also https://cs.appstate.edu/sjg/class/1010/wc/finance/benfphile.html . HistoryNet and others say $4.5 million"}
+   ]
+  },
+  "655b2066f0": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "About $4,400 left to Philadelphia, lent to young tradesmen at five percent and lent out again", "result": "ok", "source": "https://cs.appstate.edu/sjg/class/1010/wc/finance/benfnote.html", "note": "1,000 pounds, counted in the report as $4,444.44"},
+    {"claim": "In 1837 the city council had the fund looked into; many had not paid as promised; some had paid nothing in thirty-four years", "result": "ok", "source": "https://cs.appstate.edu/sjg/class/1010/wc/finance/benfnote.html", "note": "Report to the Common Council, April 27, 1837. Of 112 borrowers, 19 had paid neither principal nor interest, some for as long as 34 years; 90 more still owed"},
+    {"claim": "The managers had not pressed them", "result": "ok", "source": "https://cs.appstate.edu/sjg/class/1010/wc/finance/benfnote.html", "note": "'a remarkable want of fidelity': 58 bonds perhaps lapsed, sureties not pursued in time"},
+    {"claim": "About $23,600 if every debt were paid; about $39,800 at compound interest", "result": "ok", "source": "https://cs.appstate.edu/sjg/class/1010/wc/finance/benfnote.html", "note": "$23,627.09 and $39,833.29 (45 years). Worked: 4,444.44 x 1.05^45 = 39,933"},
+    {"claim": "Key: the years when the unpaid money should have been earning were gone", "result": "ok", "source": "https://cs.appstate.edu/sjg/class/1010/wc/finance/benfnote.html", "note": "The report says careful lending could have come near the compound figure, since the money could have been lent again as it came in"},
+    {"claim": "Wrong: loans too small; prices had gone up; the gift itself was lent", "result": "ok", "source": "https://ushistory.org/Franklin/biography/app09.htm", "note": "All wrong: both figures are counts of dollars, and lending the gift was the plan"},
+    {"claim": "Context: Boston's managers in time put the spare money where it drew interest", "result": "ok", "source": "https://cs.appstate.edu/sjg/class/1010/wc/finance/benfnote.html", "note": "The Massachusetts Hospital Life Insurance Company, about 5 1/3 percent a year (Minot, 1836)"},
+    {"claim": "Context: in 1990 Boston nearly $5 million, Philadelphia about $2 million", "result": "ok", "source": "https://cs.appstate.edu/sjg/class/1010/wc/finance/benfphile.html", "note": "'almost $5 million' and 'just $2 million'"}
+   ]
+  },
+  "6044d9ab05": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: payments below the interest, the rest is added to the debt", "result": "ok", "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-negative-amortization-en-103/", "note": "'even when you pay, the amount you owe will still go up'; also interest on the interest"},
+    {"claim": "Figures: about $11,900 after five years; first month's interest $75, $25 added", "result": "ok", "source": "worked in Python", "note": "9 percent a year counted monthly, $50 paid: 10,313; 10,655; 11,029; 11,438; 11,886"},
+    {"claim": "Wrong: payments just covered the interest; prices raised the debt; all the interest added on the first day", "result": "ok", "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-negative-amortization-en-103/", "note": "All wrong: the first would leave the debt flat, the last would leave one that falls, and a debt is a fixed number of dollars"},
+    {"claim": "Context: about 4,400 years ago a ruler in Sumer had it written in clay that a barley loan had grown to many times what it was", "result": "ok", "source": "https://cdli.earth/cdli-tablet/651", "note": "Enmetena of Lagash, about 2403 to 2375 BC: 1 guru lent, 8,640,000 guru accrued. Muroi reads a far smaller sum, still many times the loan: https://arxiv.org/abs/1510.00330"},
+    {"claim": "Context: the loan was 'never paid back'", "result": "uncertain", "source": "https://cdli.earth/cdli-tablet/651", "note": "Context only. The inscription says the borrower could not repay it, but also that a later ruler of the same city, Il, repaid a part (3,600 guru in this translation; 10 gur in Muroi's reading, seen in search results only). Fix: 'that a loan of barley, which the borrower could not pay back, had grown to many times what it was'"}
+   ]
+  },
+  "d806ea27ee": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Prices hardly moved in 1955 and rose more than 12 percent in 1980", "result": "ok", "source": "https://www.usinflationcalculator.com/inflation/historical-inflation-rates/", "note": "December to December: 0.4 and 12.5 percent (annual averages -0.4 and 13.5)"},
+    {"claim": "Food, gas, clothes and most other things went up in 1980", "result": "ok", "source": "https://www.in2013dollars.com/Apparel/price-inflation/1979-to-1981", "note": "BLS annual averages, 1979 to 1980: clothes 7.1 percent, food 8.6, gasoline 39.0 (same site, Food and Gasoline pages)"},
+    {"claim": "5.25 percent was the most a federal rule let a bank pay on a savings account in 1980", "result": "ok", "source": "https://www.federalreservehistory.org/essays/monetary-control-act-of-1980", "note": "'the rate on savings accounts at banks was set at 5.25 percent' when the 1980 act was signed (Regulation Q). Thrifts could pay a quarter point more; the stem says 'her bank', so it holds"},
+    {"claim": "Two percent was allowed in 1955", "result": "ok", "source": "https://www.federalreservehistory.org/essays/regulation-q", "note": "The ceiling was 2 1/2 percent"},
+    {"claim": "Key: she could buy more only in the year when the bank paid her less; the three wrong choices", "result": "ok", "source": "worked in Python", "note": "1955: 102 / 1.004 = 101.6, a gain. 1980: 105.25 / 1.125 = 93.6, a loss. So 'more', 'both' and 'neither' are all wrong"},
+    {"claim": "Context: $105.25; what cost $100 now cost about $112", "result": "ok", "source": "https://www.usinflationcalculator.com/inflation/historical-inflation-rates/", "note": "$112.50 to the cent"}
+   ]
+  },
+  "a368d2cd4c": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: a little less than $1,000, since she owes more than she has earned", "result": "ok", "source": "worked in Python", "note": "Six months' interest 20.00, two months' 6.67, so she gets 986.67"},
+    {"claim": "A penalty of several months' interest is usual, and it may exceed what was earned", "result": "ok", "source": "https://grokipedia.com/page/Certificate_of_deposit", "note": "Penalties 'have no federal maximum and may exceed accrued interest'"},
+    {"claim": "Wrong: just $1,000; a little more; nothing until the two years are over", "result": "ok", "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-certificate-of-deposit-cd-en-917/", "note": "All wrong under the paper she signed: money may be taken early, for a penalty"},
+    {"claim": "Context: American law sets no upper limit on the penalty", "result": "ok", "source": "https://helpwithmybank.gov/help-topics/bank-accounts/certificates-of-deposit/cd-penalties.html", "note": "The Comptroller of the Currency: a minimum (seven days' interest in the first six days), no maximum"}
+   ]
+  }
+ },
+ "unit_notes": "No key is false and no wrong choice is right. Both errors are single sentences in contexts (June and Ida; the pond). The three uncertain ones are wording: Mr. Shah's key ('About as much'), 'the city of Boston' in 1790, and 'never paid back' in Victor's context. facts.md F4 carries the pond error in a right form ('what is added equals all that was there before'), so only the context needs the change. Not opened, only seen in search results: Muroi's paper beyond its abstract."
+}
