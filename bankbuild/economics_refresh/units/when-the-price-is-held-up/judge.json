@@ -1,0 +1,143 @@
+{
+ "unit": "when-the-price-is-held-up",
+ "questions": {
+  "14710dec2e": {
+   "verdict": "ok",
+   "blind_pick": "The same, and just as busy (right). Twenty is already above twelve, so the law touches nobody. The idea is needed: 'costs more, and some sit idle' is what a student says who has learned what a floor does and does not look where this one stands.",
+   "issues": []
+  },
+  "41099fda38": {
+   "verdict": "ok",
+   "blind_pick": "More made, less bought (right), from a high sure price for the farmer and the same high price for the family. A fair two-by-two, and the mirror of the bread question on a price held down.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'What happened to butter' is loose: the scene reader wondered whether its price, its amount or its quality was meant.",
+     "fix": "'What happened to the making and the buying of butter over the next fifteen years?'"
+    }
+   ]
+  },
+  "36d2fef838": {
+   "verdict": "revise",
+   "blind_pick": "The Army's old cheese would go unsold (right). Two facts must be put together, that the Army already bought cheese and that the government must buy what is left. The best puzzle in the unit.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The CONTEXT says that poor families were given about 300 million pounds 'in all'. The fact-check (GAO/RCED-84-58) and the corrected F9 give 510 million by September 1983 alone, and the giving went on for years.",
+     "fix": "'By that fall poor families had been given about 510 million pounds of it, and people still remember it as government cheese.'"
+    },
+    {
+     "axis": "two_right",
+     "severity": "low",
+     "what": "'The poor families would get that much less from the heap' would also explain why the heap did not shrink. Only the plain sense that a billion pounds is enough for both shuts it out.",
+     "fix": "Let the stem shut it: 'It was giving cheese to poor families, and still the heap grew faster than it could be given away' (F7), and take that line out of the context."
+    }
+   ]
+  },
+  "a1f201d398": {
+   "verdict": "revise",
+   "blind_pick": "Growers would get less for each pound (right), but from the stem's first clause: the board was there so that growers would earn a living, and this is the only choice about what growers earn. I did not need to know what more raisins do to a price.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'Stores would run out of raisins in a bad year' is partly true. By the government's own brief in the case (see factcheck.json) the reserve was also there to be let out in short years and to keep the supply even for buyers. The stem tells only of raisins sold abroad or given away.",
+     "fix": "Change the choice to 'Growers would sell fewer pounds of raisins at home', the mistake that a full market means that each man sells less. It is false: each would sell his whole crop there, and not half of it."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Wanted raisin growers to earn a steady living' points at the one choice about growers' money.",
+     "fix": "The same new choice mends this: two choices are then about what growers earn, one on the price and one on the amount, and the student must know which of them a flood of raisins brings down."
+    }
+   ]
+  },
+  "b80d4bc648": {
+   "verdict": "revise",
+   "blind_pick": "Sell it dear as Thai rice (right). A smuggler wants the best price, and only one choice has a high price in it.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Two mistakes in the CONTEXT, both found by the fact-check and mended in facts.md, still stand in the draft. The man who said that nobody could tell the two rices apart was a Thai rice trader, not 'an official'. The 18 million tons is a figure of July 2013, not of 2012.",
+     "fix": "'A Thai rice trader said that nobody could tell Cambodian rice from Thai ... In 2012 Thailand lost its place as the world's biggest seller of rice, and by July 2013 almost 18 million tons lay in its storehouses.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "No smuggler breaks the law to sell cheaply to the poor, shops 'that had none' cannot be in a land where rice 'piled up', and rice for other countries need not pass through Thailand. The key is also vague on the one thing that matters, who pays the high price (the scene reader had to supply it).",
+     "fix": "Choices: 'Sell it to the government as rice from Thailand' (key) / 'Sell it to the government as rice from Cambodia' / 'Sell it to buyers abroad as rice from Thailand' / 'Sell it to shops that had run short of rice'. Each wrong one is then a slip about the scheme: forgetting that the offer was for Thai farmers alone, or thinking that the high price was the world's."
+    }
+   ]
+  },
+  "3a22c60f89": {
+   "verdict": "revise",
+   "blind_pick": "The limit was on sugar and not on candy (right), by reading the first sentence again: 'it limits how much sugar may come in'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "RESTATEMENT. The stem says that the limit is on 'how much sugar may come in', and the key says it back. The other three each contradict that sentence, or the fact that Kraft moved at all, so nothing about a held-up price has to be known. What the story is worth telling for (the price that was to help growers drove off the people who used their sugar) is left for the context.",
+     "fix": "Stem: 'The United States government wants American sugar growers to earn more, so it limits how much sugar may come in from other countries, where it is cheaper. The limit does not touch candy. In 2002 a candy maker in the United States paid about 27 cents a pound for sugar, and one in Canada about 16. The Kraft company made Life Savers, a hard candy that is mostly sugar, in Holland, Michigan. That year it said that it would close the plant and make the candy in Canada, and the cheaper sugar was one of its reasons. It meant to go on selling Life Savers to Americans. What did the move do to the American growers whom the limit was to help?' Choices: 'They lost a buyer, as the candy was now made with other sugar' (key) / 'They were no worse off, as foreign sugar was still kept out' / 'They were no worse off, as Americans ate as much candy as before' / 'They gained, as less sugar now had to come in from abroad'. (879 characters; the limit is 930.) The foreign sugar came in after all, inside the candy. This needs a source (the Commerce Department study of F17, or the USDA, on candy from abroad cutting what makers here buy from American growers). If there is none, keep the question and find wrong choices that a reader of the first sentence could still believe."
+    }
+   ]
+  },
+  "1f5a5e1f68": {
+   "verdict": "revise",
+   "blind_pick": "Each family that buys milk (right). The state gives nothing and a fine is one man's, so it lay between the family and the grocer, and the stem did not settle that.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's thin spot is open. The stem never says that milk had been selling for less than nine cents. If it had not, the rule cost families nothing (this unit's own barbers show it), and the farmers' share could come only out of the grocer's, which is a choice. How free bread broke a rule about milk is left to be guessed as well.",
+     "fix": "Stem: 'New York's dairy farmers were getting less for their milk in 1933 than it cost them to produce. Stores had been cutting the price of milk to win customers, and the farmers were paid less each time. The state set up a board to help them. The board gave the farmers no money. It ruled that no store might sell a quart of milk for less than nine cents, so that more could be paid to the farm. Leo Nebbia, a grocer in Rochester, sold a customer two quarts of milk and a five-cent loaf of bread, all for eighteen cents. The free bread made the milk cheaper than the rule allowed, and a court fined him for it. Who was to pay for the help that the farmers got?' Choices: 'Each family that bought milk, a little at a time' (key) / 'Each grocer who sold milk, out of his share of the price' / 'Each taxpayer in the state, through a small new tax' / 'Each company that bottled milk, out of its own profit'. (862 characters; the limit is 930.) The second sentence needs its source in the Court's opinion (F18): what milk had sold for in stores before the order, or that stores had been cutting the price. If milk already sold for nine cents or more, the key itself is in doubt."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Nobody believes that fines keep the farms of a whole state, so that choice is spent.",
+     "fix": "Use the company that bottled the milk, as in the rewrite above."
+    }
+   ]
+  },
+  "203f4d60d6": {
+   "verdict": "revise",
+   "blind_pick": "Frank, since the whole job costs less (right), by working it out: twice twelve against eighteen. 'An hour of her work still costs less' is a strong rival, and the case shows better than any story why the beginner is the one left out.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "THE CORE says 'the minimum wage is a price floor on work', and the words 'minimum wage' appear nowhere that a player can see, in this unit's stems, choices or contexts. They say 'a lowest wage' each time. A kid could finish the unit and not know that this is the minimum wage he hears about.",
+     "fix": "'Then the state sets a minimum wage, the lowest that an employer may pay for an hour of work. It is twelve dollars, and it is meant to help people with low pay.' In the context: 'A minimum wage is a price floor on work.' Use the term in the pecan and Seattle stems too."
+    }
+   ]
+  },
+  "fa5e767a7b": {
+   "verdict": "ok",
+   "blind_pick": "Most lost the work, and the few left earned more (right), since hands had been used only because they were cheap. Both halves have to be reasoned, and the gain to those who stayed is told as plainly as the loss.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says that the union asked to 'leave pecans out of the law'. The fact-check found that the last request was for lower pay for a time.",
+     "fix": "'... it joined the largest company in asking the government to let shellers be paid less for a time.'"
+    }
+   ]
+  },
+  "d28dfa64fa": {
+   "verdict": "revise",
+   "blind_pick": "The experienced half gained and the newer half did not (right), but only because I know what such laws do. From the stem alone I would have said that both gained and the newer half gained the most.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's GAP is open. The stem says that an employer 'chose how many hours to give', and never that he cut any. 'Both halves took home more, and the newer half gained the most' fits every word of it: the newest had the lowest pay to lift, and they kept their jobs. The fact that explains it all stands only in the context.",
+     "fix": "Stem: 'The city council of Seattle wanted to help people with low pay. In 2014 it voted to raise the city's lowest wage by steps, and by 2016 it had gone from about nine and a half dollars an hour to as much as thirteen. An employer had to pay at least that for each hour, to a beginner as to anyone else, but he still chose how many hours to give each worker. Economists at the University of Washington followed the city's low-paid workers. They were as likely as before to keep their jobs, but employers gave out fewer hours in all. The economists split them into a half with more experience and a half that was newer to work. How had a week's pay changed?' Choices: 'The experienced half took home more, and the newer half about the same' (key) / 'Both halves took home more, and the newer half gained the most' / 'Both halves took home about the same as before the law' / 'The newer half took home more, and the experienced half about the same'. (907 characters; the limit is 930.) Now the cut in hours is told, and the student has to say whose hours an employer cuts when a beginner's hour may not cost less: that is the idea of the unit. If a scene reader still finds a gap, tell whose hours were cut as well, and ask why theirs."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three of ten stand. All ten were picked right blind, three of them (raisins, rice, Life Savers) from the stem's own words or from common sense, and Seattle only from outside knowledge. THE CORE is asked, except that the term 'minimum wage' is never shown (see Willa and Frank). Less training is left out, and that is no loss. Three contexts or choices carry mistakes that factcheck.json had already found: the cheese, the rice and the raisins' bad year. The spread is good: a floor that does nothing, six on goods, three on work. Polish: the butter, cheese and raisin stems each say that somebody 'wanted' farmers 'to earn a steady living', in nearly the same words, so vary two of them. 'Surplus' stands only in a context here, but the unit on where buyers and sellers meet teaches it in a stem. No president or party is judged, and no purpose is hidden or mocked."
+}

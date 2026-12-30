@@ -1,0 +1,374 @@
+{
+ "unit": "a-budget",
+ "questions": {
+  "e29d665940": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a budget is a plan, so the line says what he meant to spend",
+     "result": "ok",
+     "source": "https://consumer.gov/your-money/making-budget",
+     "note": "'A budget is a plan you write down to decide how you'll spend your money each month', made 'at the beginning of the month'; the same page has a separate paper for what was spent each day."
+    },
+    {
+     "claim": "Wrong: spent no more than $60; meant to save $60; spent about $60 a month",
+     "result": "ok",
+     "source": "https://consumer.gov/your-money/making-budget",
+     "note": "The page checks the plan against real spending at the month's end, so a plan says nothing of what was spent. Each line is a sum to spend, not to save."
+    },
+    {
+     "claim": "Context: a British study, people went over their budgets and still spent less",
+     "result": "ok",
+     "source": "https://research-portal.st-andrews.ac.uk/en/publications/the-influence-of-budgets-on-consumer-spending/",
+     "note": "Lukas and Howard, Journal of Consumer Research, 2023: spending stays below the old level six months later 'even though spending remains over-budget'; data from Money Dashboard, a UK app. Read through search: the university's news page timed out twice."
+    }
+   ]
+  },
+  "5775c9a4b6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: one decision on a fixed cost lasts; daily cuts must be made again and again",
+     "result": "ok",
+     "source": "https://www.moneycrashers.com/budget-cuts/",
+     "note": "Seen through search only (the site refuses the fetch tool): cuts to small purchases hold only 'as long as you keep saying no, one purchase at a time'. A second page in the same search (Motley Fool) says a big cost is cut by one decision made one time. Both are advice pages, not studies; the case is made up and shows the key by itself."
+    },
+    {
+     "claim": "Rent is a fixed cost that a family cannot change at once; snacks and movies are flexible",
+     "result": "ok",
+     "source": "https://extension.psu.edu/building-a-budget",
+     "note": "'Regular expenses your family can't change now' include housing; food and entertainment are flexible."
+    },
+    {
+     "claim": "Wrong: fixed means it can never go up",
+     "result": "ok",
+     "source": "https://www.becomingminimalist.com/budgeting-tips/",
+     "note": "A household 'can always make changes' to its fixed costs; rent may be set anew when the agreement ends."
+    },
+    {
+     "claim": "Wrong: it saves more; a home is a need",
+     "result": "ok",
+     "source": "https://extension.psu.edu/building-a-budget",
+     "note": "Both cuts are $80 in the stem. That a home is a need does not explain why a cut to it lasts."
+    }
+   ]
+  },
+  "f3c9bb874b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Net worth is what he owns, at what it would sell for, less what he owes; pay to come is not counted",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Net_worth",
+     "note": "Assets 'at their fair market value' less debts; future earnings are left out."
+    },
+    {
+     "claim": "About $300 million earned in the ring by 2003",
+     "result": "ok",
+     "source": "https://www.espn.com/boxing/news/2003/0805/1590981.html",
+     "note": "'grossing an estimated $300 million in the ring'; ESPN of August 2 has 'nearly $300 million in ring earnings'. The $400 million on other pages is for the whole career, with endorsements."
+    },
+    {
+     "claim": "Asked the court for protection in August 2003",
+     "result": "ok",
+     "source": "https://www.espn.com/boxing/news/2003/0802/1589180.html",
+     "note": "Chapter 11, Friday, August 1, 2003 (weekday worked out)."
+    },
+    {
+     "claim": "Quotation: 'discovered that his debts far exceeded his assets', his lawyer",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/tyson-files-for-bankruptcy",
+     "note": "Debra Grassgreen, word for word; also in ESPN of August 2, 2003."
+    },
+    {
+     "claim": "Among his assets were houses and cars; he could still earn by fighting",
+     "result": "ok",
+     "source": "https://www.foxnews.com/story/tysons-wallet-goes-down-for-the-final-count",
+     "note": "The filing: 'two former residences in Las Vegas, cars and other property'; 'I have not boxed since, but intend to do so.' (The Arab News page cited in facts.md F10 does not list them; this one does.)"
+    },
+    {
+     "claim": "Key: $500,000 of a $1 million purse kept in the bank raises net worth",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Net_worth",
+     "note": "Assets rise by $500,000 and debts do not."
+    },
+    {
+     "claim": "Wrong: selling a house to pay a debt; a purse all spent on travel; a loan to pay a debt",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Net_worth",
+     "note": "Each leaves net worth where it was, with the house counted at its selling price, as the stem says."
+    },
+    {
+     "claim": "Context: about $38 earned in one month of 2004, living costs over $407,000",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/id/wbna5500306",
+     "note": "'Tyson earned $38.38 during January.' 'His living expenses during that month were more than $407,000.'"
+    }
+   ]
+  },
+  "6c564b6d71": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hackman's story: both young actors, the loan, labeled jars with money, none for food",
+     "result": "ok",
+     "source": "https://www.mymoneyblog.com/gene-hackman-dustin-hoffman-mental-accounting.html",
+     "note": "'There's no money in the food jar. I can't touch the other money.' Hidden Brain has Thaler tell it the same way."
+    },
+    {
+     "claim": "'A row of jars' in the kitchen",
+     "result": "ok",
+     "source": "https://pages.ucsd.edu/~mboyle/COGS2/readings/Thalers-contributions-to-Behavioral-Economics.pdf",
+     "note": "Seen through search: Thaler and Sunstein (Nudge) have the jars 'lined up on the counter'. Another telling puts them on a window ledge. In Nudge Hackman agrees to the loan, so F13's 'neither says whether Hackman lent it' needs a word; the stem and context do not touch on it."
+    },
+    {
+     "claim": "Key: money moved from another jar shows what must be given up",
+     "result": "ok",
+     "source": "https://credit.org/blog/what-is-the-envelope-budgeting-method/",
+     "note": "To spend from an empty envelope one 'must decide what other category will lose money as a result'."
+    },
+    {
+     "claim": "Wrong: how much is left in all; spending more than he earned; how long it would last",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Envelope_system",
+     "note": "A heap shows the total as well or better. Neither jars nor heap show pay or the speed of spending."
+    },
+    {
+     "claim": "Context: many families have used envelopes in the same way",
+     "result": "ok",
+     "source": "https://hiddenbrain.org/podcast/misbehaving-with-richard-thaler/",
+     "note": "Thaler: 'in my grandparents' generation, that's literally how people did it.' The envelope system is described at Wikipedia."
+    }
+   ]
+  },
+  "190124cf28": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "American factory, 1998, workers saving little for old age",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/save-more-tomorrow",
+     "note": "A midsized manufacturing company with 'low saving rates'; its managers feared that workers were not saving enough to retire on."
+    },
+    {
+     "claim": "Adviser met them one by one; about one in four took his figure",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/save-more-tomorrow",
+     "note": "286 of 315 met him; 79 accepted (28 percent)."
+    },
+    {
+     "claim": "Second plan: nothing now, part of each raise saved; about three in four said yes",
+     "result": "ok",
+     "source": "https://www.professionalpensions.com/analysis/2472941/-save-tomorrow-programmes",
+     "note": "Three points of pay a year from the next raise; 162 of the other 207 joined (78 percent). The raises were 'barely more' than three points (Booth), so 'a part' was nearly all of each raise: still true, and pay carried home did not fall."
+    },
+    {
+     "claim": "After four raises, nearly four times as large a share",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/ucp/jpolec/v112y2004is1ps164-s187.html",
+     "note": "3.5 to 13.6 percent over 40 months: 3.89 times (worked out)."
+    },
+    {
+     "claim": "A worker could leave either plan whenever he liked",
+     "result": "ok",
+     "source": "https://www.shrm.org/topics-tools/news/benefits-compensation/employees-can-and-cant-change-benefit-plan-contributions",
+     "note": "Booth: a member of the second plan 'can opt out of the plan at any time'. For the first, 401(k) savings may be changed 'at any time for any reason', though some employers allow it once a month. No page says it of this factory's first plan by name."
+    },
+    {
+     "claim": "Key: the pay they took home would not go down",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/save-more-tomorrow",
+     "note": "'participants will never see their paycheck go down'; Professional Pensions says the same."
+    },
+    {
+     "claim": "Wrong: later money grows faster; the company's own money; they could leave",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/save-more-tomorrow",
+     "note": "The savings were the worker's own raise. The right to leave is a feature of the second plan too, but the stem gives it to both, so it cannot explain the difference."
+    },
+    {
+     "claim": "Context: Thaler and Benartzi, Save More Tomorrow",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/ucp/jpolec/v112y2004is1ps164-s187.html",
+     "note": "Journal of Political Economy, 2004."
+    }
+   ]
+  },
+  "327690b0e7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "An emergency fund is for costs one could not expect",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+     "note": "'specifically set aside for unplanned expenses or financial emergencies'."
+    },
+    {
+     "claim": "A twelfth each month for costs that come once or twice a year",
+     "result": "ok",
+     "source": "https://extension.psu.edu/building-a-budget",
+     "note": "'Divide Total Periodic Expenses by 12 months', with insurance among the examples."
+    },
+    {
+     "claim": "Key: the glasses he sat on",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/sinking-fund-vs-emergency-fund/",
+     "note": "Planned costs go to the first kind of fund, unexpected ones to the emergency fund."
+    },
+    {
+     "claim": "Wrong: insurance; worn tires foretold last fall; a yearly band fee",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/sinking-fund-vs-emergency-fund/",
+     "note": "An insurance premium is Experian's own example of a planned cost. Some pages put car repairs under emergencies, but these tires were foretold."
+    },
+    {
+     "claim": "She may not drive without insurance",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vehicle_insurance_in_the_United_States",
+     "note": "True in every state but New Hampshire; a few allow a bond in its place."
+    }
+   ]
+  },
+  "56b8b2a83a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Pumped gas in Brattleboro, later swept floors at a store there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ronald_Read_(philanthropist)",
+     "note": "About 25 years at Haviland's service station, then 17 as a part-time janitor at J. C. Penney. He and his brother also owned the station for a time, which the stem leaves out; no page says that it made him rich."
+    },
+    {
+     "claim": "Coat held shut with a safety pin; a used car",
+     "result": "ok",
+     "source": "https://www.today.com/today/amp/tdna1201",
+     "note": "'winter coats with safety pins keeping them closed'; 'second-hand Toyota Yaris'. Every source has pins, not one pin: 'with safety pins' is closer."
+    },
+    {
+     "claim": "'Another customer once paid for his breakfast, thinking that he could not afford it'",
+     "result": "uncertain",
+     "source": "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396",
+     "note": "'he once tried to pay his bill only to find that someone had already covered it under the assumption he did not have the means.' No page says that it was another customer; TODAY has 'someone once offered to pay'. Fix: 'and someone once paid for his breakfast, thinking that he could not afford it'."
+    },
+    {
+     "claim": "Died in 2014, left almost $8 million, nobody had guessed",
+     "result": "ok",
+     "source": "https://www.cnbc.com/amp/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+     "note": "June 2, 2014. 'I don't think anybody had an idea that he was a multimillionaire' (his stepson). He had told his lawyer, who did not believe it at first (TODAY)."
+    },
+    {
+     "claim": "Built up over many years by buying shares with money from his pay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ronald_Read_(philanthropist)",
+     "note": "Shares bought from at least 1959 and held for decades, dividends put back in; Grokipedia: 'through frugality and stock market investments'."
+    },
+    {
+     "claim": "Key: his spending set against his earnings",
+     "result": "ok",
+     "source": "https://www.cnbc.com/amp/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+     "note": "The friend's guess of $40 invested out of $50 is that very comparison."
+    },
+    {
+     "claim": "Wrong: spending against others' spending; earning against others' earning; debts against earnings",
+     "result": "ok",
+     "source": "https://www.today.com/today/amp/tdna1201",
+     "note": "His looks misled even his lawyer; his jobs paid little; a man without debts may have saved nothing."
+    },
+    {
+     "claim": "Context: the $50 and $40 guess; most of it to the hospital and library",
+     "result": "ok",
+     "source": "https://www.cnbc.com/amp/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html",
+     "note": "Mark Richards, friend and neighbor. $4.8 million and $1.2 million, $6 million of almost $8 million."
+    }
+   ]
+  },
+  "67ef2b5af3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: some unusual cost comes almost every month",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/681430",
+     "note": "People 'fail to recognize just how many items fall into this exceptional category'. In the stem one came in each of four months."
+    },
+    {
+     "claim": "Wrong: all could wait; the same four next year; a careful man would have had none",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/681430",
+     "note": "The study's point is that such costs differ each time and still add up. A tooth, a wedding date and a sick cat do not wait, and care does not prevent them."
+    },
+    {
+     "claim": "Context: study of 2012, ordinary spending guessed well, unusual spending almost twice the guess",
+     "result": "ok",
+     "source": "http://www.stern.nyu.edu/experience-stern/faculty-research/adam-alter-exceptional-expense",
+     "note": "'able to forecast their ordinary expenses quite accurately'; 'spent almost double as much as they expected to on exceptional expenses'. Sussman and Alter, Journal of Consumer Research, December 2012."
+    },
+    {
+     "claim": "Context: because they took each one for the only one",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/681430",
+     "note": "They 'treat each exceptional purchase as though it exists in isolation'."
+    }
+   ]
+  },
+  "9b33f422d9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: concerts and dinners can be stopped at once; a signed lease and a car loan cannot",
+     "result": "ok",
+     "source": "https://extension.psu.edu/building-a-budget",
+     "note": "Housing is among the costs a family 'can't change now'; entertainment is flexible."
+    },
+    {
+     "claim": "Wrong: short by as much; by more; concerts cost less",
+     "result": "ok",
+     "source": "https://extension.psu.edu/building-a-budget",
+     "note": "The stem sets both at $300 a month: $150 and $150 go on by contract, the concerts do not. Having something to sell does not pay a bill that is not there."
+    },
+    {
+     "claim": "Context: spending rises with pay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lifestyle_creep",
+     "note": "'former luxuries become perceived necessities'; hard to undo."
+    }
+   ]
+  },
+  "9b11b62da3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "A limit is the most that may be owed at one time, not a monthly sum",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Credit_limit",
+     "note": "'the maximum amount of credit' extended; at the limit the card is of no use until some of the debt is paid."
+    },
+    {
+     "claim": "The bill that falls in April asks for a small part of the $600 'and interest too'",
+     "result": "uncertain",
+     "source": "https://www.consumerfinance.gov/askcfpb/47",
+     "note": "'Most credit cards provide a grace period on purchases', though they 'are not required to'. On such a card the FIRST bill for March's purchases carries no interest; it starts to show on the next one if the bill is not paid in full. So in April Ray would most likely pay only the small part. Fix, with April, the key and the choices kept: say that Ray's card charges interest from the day of each purchase, as some cards do."
+    },
+    {
+     "claim": "Key: less than $2,400",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/askcfpb/47",
+     "note": "True on the stem's own terms. Worked in Python: with $18 paid back and $10 interest, $2,372, or $2,390 if he borrows the $18 again."
+    },
+    {
+     "claim": "Wrong: $3,000; a little over $2,400; $2,400",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Credit_limit",
+     "note": "All false on the stem's terms. On a usual card with no interest on the first bill, borrowing again what he paid back would give him exactly $2,400 in April, so 'interest too' is what keeps $2,400 wrong: see the fix above."
+    },
+    {
+     "claim": "Context: he does not get back the interest, so he has less than his pay either way",
+     "result": "uncertain",
+     "source": "https://www.consumerfinance.gov/askcfpb/47",
+     "note": "True of every later month in which he still owes the money; in April only if the first bill carries interest. The same fix in the stem mends it."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No false key and no false wrong choice. Two questions are 'uncertain', each mended by a few words in the stem (which changes its hash): 56b8b2a83a ('another customer' is not in any source; 'someone' is) and 9b11b62da3 (a usual card's first bill has no interest). Optional: 'safety pins' for 'a safety pin'. For facts.md: F10, the houses and cars are in the Fox News page, not in the Arab News one; F13, in Nudge Hackman agrees to the loan; F24, neither the CNBC nor the NBC page of 2015 mentions the coat (TODAY and CNBC 2016 do). Not opened, seen through search only: Money Crashers (refuses the tool), the St Andrews pages, the text of Nudge. The 2004 paper itself could not be opened; its figures rest on the abstract, Chicago Booth Review and Professional Pensions."
+}

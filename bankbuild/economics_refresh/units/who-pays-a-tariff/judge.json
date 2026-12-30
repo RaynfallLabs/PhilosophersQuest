@@ -1,0 +1,143 @@
+{
+ "unit": "who-pays-a-tariff",
+ "questions": {
+  "6ef9077956": {
+   "verdict": "ok",
+   "blind_pick": "Nora (right). They are her bicycles, the factory has had its money, and the officer will not let them go. The first guess of most people, the factory or Taiwan, is there twice. The gate's flag ('Nora', 'shop') clears: she is the one person in the scene and has to be named.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Her last order' can mean an order before this one.",
+     "fix": "'She paid the factory for them before the ship sailed.'"
+    }
+   ]
+  },
+  "c471c15ad7": {
+   "verdict": "ok",
+   "blind_pick": "The American side, nearly all (right), from 2 percent set against 25. How a Chinese maker could have taken on the tax is told, and the student has to see that he did not. The flag ('American') clears: the choices name the two sides evenly.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'By only about 2 percent' leans on the answer.",
+     "fix": "Drop 'only'."
+    }
+   ]
+  },
+  "9cde52ee29": {
+   "verdict": "revise",
+   "blind_pick": "It raised them, since its rivals now cost more (right), from knowing the case. From the stem alone I would have said that it cut its prices or left them alone, to win back the buyers it had lost.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's GAP is open. Whirlpool has asked for help against rivals who are taking its buyers, so holding its price, or cutting it, to win them back fits every word of the stem. Nothing says that it wanted more for each machine and not more buyers.",
+     "fix": "Stem: 'Samsung and another big company from South Korea were selling a great many washing machines in America. Whirlpool, an American company, asked the government for help. President Donald Trump put a tariff, a tax on goods from another country, on washing machines from abroad early in 2018. The price of the foreign machines soon went up in the stores. The machines that Whirlpool made in America bore no tax, but it raised its prices as well. Why had it not asked so much before the tariff?' Choices: 'Too many buyers would have gone to its rivals' (key) / 'The law had not let it ask so much' / 'It had not cared to earn more on each machine' / 'It had been paying a tax of its own until then'. (658 characters; the limit is 930.) The rise is now told, and the student must see what had held the price down. Do not offer a choice about what the machines cost to make: Whirlpool itself blamed its costs."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Since it had to pay part of the tax' is contradicted by 'bore no tax', the sentence just before the question.",
+     "fix": "The rewrite above leaves only one choice that falls to that sentence."
+    }
+   ]
+  },
+  "9494b79763": {
+   "verdict": "revise",
+   "blind_pick": "Rivals abroad with cheaper steel (right), from 'not on foreign springs or tools made of steel'. It is also the only choice that takes up what steel cost.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'They had to pay a tariff on the goods that they sold abroad' is wrong only by a fact that the reader cannot know. The stem defines this tariff and says nothing of an answer from other countries, and the eggs, the foam bath and the tires in this same unit teach that other countries do answer. A student who has learned the unit has good reason to pick it.",
+     "fix": "Add to the stem: 'No other country had yet answered with a tariff of its own.' (The fact-check has it: Europe threatened to, and Bush ended his tariff before any was laid.) It fits: the question stands at 830 of 930 characters."
+    }
+   ]
+  },
+  "ec413de02d": {
+   "verdict": "revise",
+   "blind_pick": "America sold far fewer (right), from knowing the story. By the stem, Canada's tax is 3 cents and nobody has touched it, so 'as many' was just as good.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The STEM says that the act raised the tax on 'thousands' of kinds of goods. Hoover's own statement counts about 890 raised out of 3,300 (factcheck.json, and the corrected F13).",
+     "fix": "'Hundreds of kinds of goods'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's GAP is open. Canada's answer, the one fact that explains the fall, stands only in the context. The player is asked to guess it, and the key then makes him ask why.",
+     "fix": "Stem: 'American farmers were getting poor prices, and Congress wanted to help them. In June 1930 President Herbert Hoover signed the Smoot-Hawley Tariff Act, which raised the tax on hundreds of kinds of goods from abroad. The tax on a dozen eggs from Canada went from 8 cents to 10. Canada answered, and raised its own tax on American eggs from 3 cents to 10. Before this, Canadians had been selling about 13,000 dozen eggs a year in America, and American farmers about 920,000 dozen a year in Canada. Whose egg farmers lost more sales by the two new taxes?' Choices: 'America's, since they had been selling far more across the border' (key) / 'Canada's, since the tax on their eggs had been the higher one' / 'Neither, since the two taxes were now the same' / 'Neither, since each could now sell more eggs at home'. (774 characters; the limit is 930.) 'The two taxes were now the same' is what most people would say. The context keeps the figures for 1932."
+    }
+   ]
+  },
+  "f54cfcc9ef": {
+   "verdict": "ok",
+   "blind_pick": "To make sellers in Europe complain (right), from 'wanted that rule changed': of the four, only this could change a rule. 'Help American makers' is what a tariff is usually for, and it pulls hard. A purpose that most readers have never thought of.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "In 'neither he nor its maker', 'its' has to reach back a whole clause for the foam bath.",
+     "fix": "'Neither he nor the maker of the foam bath had anything to do with bananas.'"
+    }
+   ]
+  },
+  "09300bcc35": {
+   "verdict": "revise",
+   "blind_pick": "A few dollars more for each buyer (right), but mostly by striking out: the tariff 'had cost Americans', so not China; it was laid to help the tire plants, so not them; and it is a tax, so not a payment.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The KEY is wrong as it stands. By the study the few dollars (about $4.80) were on each TIRE. A driver who bought a set of four paid about $19 more (factcheck.json).",
+     "fix": "Key: 'It was a few dollars more on each tire that drivers bought'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "THE LAST ONE STANDING: each of the three wrong choices falls to a clause of the stem or to the meaning of the word tariff. No reader who took in 'had cost Americans' is left with a rival, and this is the heart of the unit, the cost that nobody sees.",
+     "fix": "Choices: 'It was a few dollars more on each tire that drivers bought' (key) / 'It stood in the government's accounts, where few people look' / 'It was lost by the stores, which did not say so to anyone' / 'It would come later, when the tariff had been taken away'.  They come from real beliefs: that the state pays for the jobs it saves, that the seller bears a tax, and that the bill comes in the end."
+    }
+   ]
+  },
+  "f8cddcf84f": {
+   "verdict": "ok",
+   "blind_pick": "Shipped with no back seats (right), by asking what each odd step was for. 'Left them in' and 'made in America' both follow from real slips. The best told of the ten.",
+   "issues": []
+  },
+  "1209cb60af": {
+   "verdict": "ok",
+   "blind_pick": "That they were not human (right). The list's own line on dolls and the two rates lead there in two steps. The heroes' own wish pulls the other way, and that is why it will be retold.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Close reading finds the key with no idea about tariffs, as the writer says too. But the line on what a doll is cannot be cut, and the wrong choices are real slips, so it may stand as the light one of the unit.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "2264967fd9": {
+   "verdict": "revise",
+   "blind_pick": "To the government in Washington (right), from 'a tariff, or tax': a tax goes to the government. I needed nothing from the story of the cars.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's thin spot is open. It asks what 'would have been different' and never says who had the money under the limit. 'Americans would have bought many more' is wrong only if a tariff with the same price lets in just as few cars, a step from a college course; a 7th grader will say that with no limit more would come.",
+     "fix": "Stem: 'Small Japanese cars were selling fast in America in 1981, and the carmakers of Detroit were losing money. President Ronald Reagan and his officials wanted to give Detroit time to recover. They did not put a new tariff, a tax on goods from abroad, on the cars from Japan. They got Japan to limit the number that it sent instead. A limit on the number is called a quota. More Americans wanted a Japanese car than could now have one, and by one count each cost about $2,000 more in 1984 than it would have without the limit. Where did much of that extra money go?' Choices: 'To the companies in Japan that made the cars' (key) / 'To the government in Washington, as a tax' / 'To the carmakers of Detroit, to help them recover' / 'To the government of Japan, which set the limit'. (741 characters; the limit is 930.) Source: F31. Say 'much of', since dealers in America kept some. The context then tells what a tariff would have changed: the money would have gone to Washington."
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The memorable thing, that the limit made money for the very companies it was to hold back, is told in the context, and the stem asks where a tax goes.",
+     "fix": "The rewrite above asks for it. The first guesses are then Washington and Detroit."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Five of ten stand. All ten were picked right blind, but Whirlpool and the eggs only from knowing the cases, and the tires and Japan's cars by striking out or by the meaning of 'tax'. Every item of THE CORE is asked. The two gaps have one cause: the fact that explains the answer (what Whirlpool was after, Canada's answer) was kept out of the stem. The fact-check's two errors, 'thousands of kinds' and 'each driver', still stand in the draft. Ford's vans and the X-Men are both about moving a thing to another line of the list. The scope names both and the deeds differ, so both may stay, but no third. Seven presidents are named, each for what he did and with his purpose told fairly; Trump is named twice and nobody is judged. If Japan's cars are rewritten as proposed, the unit still says who gets a tariff's money, in contexts."
+}

@@ -1,0 +1,118 @@
+{
+ "unit": "a-budget",
+ "questions": {
+  "e29d665940": {
+   "verdict": "ok",
+   "blind_pick": "That he meant to spend $60 (right), since a budget is made for a month to come. 'No more than $60' is what many people think a budget says, and it pulls. The gate's flag ('spend') clears: two wrong choices have 'spent'.",
+   "issues": []
+  },
+  "5775c9a4b6": {
+   "verdict": "ok",
+   "blind_pick": "He had to choose only once (right), from 'crept back, one at a time'. 'A home is a need' is the sensible-sounding rival. A good surprise: the cost that cannot be cut this week is the one that stays cut.",
+   "issues": [
+    {
+     "axis": "tool",
+     "severity": "low",
+     "what": "The key is about how to make a cut last, and that is using a budget well. The side 'is' fits the words fixed and changing, which the stem tells.",
+     "fix": "Tag it 'used' only if another 'is' question comes in, since three are asked for; or leave it."
+    }
+   ]
+  },
+  "f3c9bb874b": {
+   "verdict": "ok",
+   "blind_pick": "The $1 million fight (right), by asking of each what he would own and owe afterward. 'Selling a house, and using the money to pay a debt' is the careful-sounding choice, and it catches a student who has not got the idea. The hidden working part is keyed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice in which anything is kept, so a thrifty guess finds it.",
+     "fix": "'A fight that paid $1 million, half of it used to pay a debt'. Then three choices pay a debt, and the student must see which of them pays it with new money."
+    }
+   ]
+  },
+  "6c564b6d71": {
+   "verdict": "ok",
+   "blind_pick": "What he must now do without (right): the jar has a name on it, and the heap has none. 'How much he had left in all' is the natural guess. The idea is said through a scene that anyone would retell.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The scope's name for this, the envelope method, is met only in the context, and not by name.",
+     "fix": "Context: 'Many families have used envelopes in the same way, and it is called the envelope method.'"
+    }
+   ]
+  },
+  "190124cf28": {
+   "verdict": "revise",
+   "blind_pick": "Take-home pay would not go down (right), after striking out: 'either plan' ends the choice about leaving, and 'a part of the raise' ends the choice about the company's money.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "THE LAST ONE STANDING. The stem says that a worker 'could leave either plan whenever he liked', and then 'They could change their minds and leave the plan' is offered: a closed explanation used again. The company's money falls to 'a part of the raise', and nobody thinks that money saved later grows faster. The likely first guess, that the second plan asked for less, is missing.",
+     "fix": "Change the first to 'It asked them to save less in all than the first plan did', and end the story so that it surprises: '... after four raises they were saving a larger share of their pay than the first plan had asked for.' (Source it in Thaler and Benartzi's paper, which follows both groups. If it cannot be sourced, keep 'nearly four times' and find another first guess.)"
+    }
+   ]
+  },
+  "327690b0e7": {
+   "verdict": "ok",
+   "blind_pick": "The glasses (right), since nobody plans to sit on them. The other three are more pressing, and pressing is what most people take an emergency to be. A fair sorting.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Each wrong choice carries its own mark ('ends on Friday', 'yearly', 'told her last fall'), and the key is the only accident, so it is one of the easier ones. The marks are needed.",
+     "fix": "Optional: shorten the tires' mark to 'since the garage says that hers are worn smooth'. Worn tires are foreseen by plain sense."
+    }
+   ]
+  },
+  "56b8b2a83a": {
+   "verdict": "ok",
+   "blind_pick": "His spending against his pay (right): 'money from his pay' built it, so it is what he did not spend. Setting him beside the others in town is what the coat and the car invite, and that is what had fooled them.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Another customer once paid for his breakfast' is more exact than F24, which says that someone had paid.",
+     "fix": "'Someone once paid for his breakfast', unless the page says who."
+    }
+   ]
+  },
+  "67ef2b5af3": {
+   "verdict": "revise",
+   "blind_pick": "Some such cost comes nearly every month (right). The stem counts them off: March, April, May, June.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem lists one such cost in each of four months, and the key says that they come almost every month. 'The same four costs' falls to 'the same thing has not come twice', and nobody puts off a sick cat or blames a man for a wedding. What is worth knowing, that a cost which cannot be named can still have a line of its own, is in the context.",
+     "fix": "Stem: 'Omar makes a budget every month, with a line each for rent, food, the bus, his phone and fun. Together the lines come to just what he is paid, and he keeps to every one of them. Yet each month he runs short. In March he had to buy a wedding gift. In April a tooth had to be filled. In May he needed a new lock for the door, and in June the cat was sick. The same thing has not come twice, and he cannot tell what July will bring. He is willing to spend less on fun. What does his budget for July need that the others did not have?' Choices: 'A line for some cost that he cannot name yet' (key) / 'A line each for gifts, teeth, locks and the cat' / 'A few dollars more on each line that he has' / 'Nothing new, since nobody can plan for bad luck'. (711 characters; the limit is 930.) The pattern is told, and the surprise, that he can plan for a thing he cannot name, is asked. The wrong ones plan for the last trouble, forget that the lines already use up his pay, or say what Omar says."
+    }
+   ]
+  },
+  "9b33f422d9": {
+   "verdict": "ok",
+   "blind_pick": "No, she could have stopped going (right), against the first guess that fun is the waste and a home and a car are the safe choice. 'Yes, by just as much' is a strong rival, and 'by even more' is harsher than the key. The best question in the unit.",
+   "issues": []
+  },
+  "9b11b62da3": {
+   "verdict": "revise",
+   "blind_pick": "Less than $2,400 (right), by taking away: he 'must pay back a small part', and I am asked what is left 'when he has paid'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last sentence tells him to take the payment from the pay, so the key follows with no idea about limits. '$2,400' falls to the same words and '$3,000' to 'at one time'.",
+     "fix": "Stem: 'Ray brings home $2,400 every month. A bank gives him his first credit card, with a limit of $600, which is the most that he may owe on it at one time. For March he makes a budget of $3,000, his pay and the $600 together, and he spends it all just as he planned. From April on he buys nothing more with the card. Each month he pays the bank back a small part of the $600, and also interest, the price of a loan, until he owes nothing. His pay has stayed the same. Count March and all of those months together. How much has he had to spend, compared with a man who has the same pay and no card?' Choices: 'Less, by the interest that he paid' (key) / 'Less, by the $600 that he had to pay back' / 'As much, since he only spent some of it sooner' / 'More, by the $600 that the bank let him spend'. (758 characters; the limit is 930.) No sum is asked. Each wrong one is a real slip: the $600 counted going out and not coming in, the interest forgotten, the limit taken for income. The key is no longer the harshest."
+    },
+    {
+     "axis": "tool",
+     "severity": "medium",
+     "what": "The key is the harshest of the four, which the craft rules warn of in an 'abused' question: a player learns to take the worst.",
+     "fix": "The rewrite above has a harsher wrong choice, 'by the $600 that he had to pay back'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The strongest of the three: seven of ten stand, and there are no gaps. All ten were picked right blind, three of them (the raises, Omar, Ray) from the stem's own words. The sides are three 'is', four 'used' and three 'abused', and the tags fit. A kid who read the unit would know what a budget is, how to keep one, and how one fails. THE CORE is covered. The twelfth put by each month is told in Mrs. Cole's stem and used there, not asked for by name. The plan too strict to keep is rightly left out, since the writer found no source for it. No poor family is blamed, nothing is recommended, and no sum is needed once Ray is rewritten. NOT YET DONE: there is no factcheck.json for this unit, so Tyson, the jars, the factory plan and Ronald Read have not been checked by a second reader. The saying that a cut in fixed costs lasts (F5) rests on one page that was never opened."
+}
