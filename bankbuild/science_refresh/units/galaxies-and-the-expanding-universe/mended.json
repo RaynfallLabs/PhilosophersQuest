@@ -190,21 +190,12 @@
    "needs": "Say that a Cepheid is a star whose light swells and fades, and that Henrietta Leavitt had found that Cepheids with the same period truly give off the same light. Without that, 'The fainter one gives off much less light' fits the stem."
   },
   "check": {
-   "of": "222809236f67",
-   "round": "k1",
+   "of": "23a7096d2516",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "\"Any two\" is too sweeping: there is a second, rarer family (Type II Cepheids) that is about four times fainter at the same cycle. The key stands, for four times is far from a hundred.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Cepheid_variable",
-    "https://arxiv.org/pdf/0811.3636"
-   ],
-   "fix": [
-    [
-     "so any two whose cycles match shine with about equal strength.",
-     "so two whose cycles match shine with about equal strength.",
-     "a fainter second family exists"
-    ]
+    "https://history.aip.org/exhibits/cosmology/ideas/hubble-distance-double.htm"
    ]
   }
  },
@@ -260,26 +251,13 @@
    "needs": "Say what the argument was: whether the spirals are clouds inside the Milky Way or star systems of their own outside it, and that even the largest guess made the Milky Way about 300,000 light-years across."
   },
   "check": {
-   "of": "97fee5416743",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "Shapley did not argue in Washington that the spirals were inside the Milky Way. The words of his talk, printed by the historian of the debate on NASA's site, are \"distant objects, not members of our galactic system\", and \"I prefer to believe that they are not composed of stars at all, but are truly nebulous objects.\" Wikipedia and Grokipedia tell the popular version. What he denied was that they were star systems to match ours. The key and the wrong choices stand, since 900,000 light-years is still far outside his 300,000. The card tells the same error; no `teaches` sentence is touched.",
+   "of": "1f6694c2d6eb",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://science.nasa.gov/apod/the-great-debate-what-really-happened",
-    "https://skyatnightmagazine.com/space-science/great-debate-1920-curtis-shapley-astronomy",
     "https://en.wikipedia.org/wiki/Great_Debate_(astronomy)"
-   ],
-   "fix": [
-    [
-     "Harlow Shapley argued in Washington in 1920 that they were inside the Milky Way, which he took to be about 300,000 light-years across.",
-     "Harlow Shapley argued in Washington in 1920 that they were glowing clouds and no match for the Milky Way, which he took to be about 300,000 light-years across.",
-     "his own words deny \"inside\""
-    ],
-    [
-     "card: In 1920 Shapley argued that spirals such as Andromeda lay inside the Milky Way, and Heber Curtis",
-     "In 1920 Shapley argued that spirals such as Andromeda were mere clouds of gas, and Heber Curtis",
-     "same error in the card"
-    ]
    ]
   }
  }

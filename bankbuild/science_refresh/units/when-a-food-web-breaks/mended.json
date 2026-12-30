@@ -143,31 +143,13 @@
    "needs": "Say that room to hold on is scarce on the rock, that mussels grow in thick beds over whatever is there, and that the stretch left alone kept its fifteen species; then either 'fell to 8' can be told from the other."
   },
   "check": {
-   "of": "44dc559a07ce",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "Paine's 1966 paper, now read, does not say \"within a year\". The clearing began in June 1963; by the next June the mussels were only starting to crowd out the barnacles; the fall \"from a 15 to an eight-species system\" is told as things stood when he wrote, with some of the seaweeds still \"in the process of disappearing\". Of the untouched stretch he says that its appearance \"has not altered\", and gives no count for it. \"Within a year\" comes from later retellings (Scitable).",
-   "note": "The card's sentence is the one its `teaches` list quotes for this question, so that quote must change with it. The key and the wrong choices stand by the paper, and Lafferty and Suchanek (2016) bear out that he counted the species that hold to the rock itself.",
+   "of": "2c422a0a0e2c",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://userpages.umbc.edu/~rostamia/math481/1966-diversity-paine.pdf",
+    "https://faculty.fiu.edu/~trexlerj/Advanced_Ecology/Paine_1966.pdf",
     "https://polydora.github.io/General-ecology/Literature/Paine-1966-Revisit.pdf"
-   ],
-   "fix": [
-    [
-     "Within a year only eight of the species were left: the limpets had gone, and so had most of the seaweeds.",
-     "By the time he reported on it in 1966, only eight of the species were left: the limpets had gone, and most of the seaweeds had gone or were going.",
-     "paper gives no one-year count"
-    ],
-    [
-     "A stretch beside it, where he left the sea stars alone, kept its fifteen.",
-     "A stretch beside it, where he left the sea stars alone, did not change.",
-     "the paper's own claim"
-    ],
-    [
-     "card: its fifteen species fell to eight within a year.",
-     "its fifteen species were down to eight by 1966.",
-     "same; `teaches` quotes this"
-    ]
    ]
   }
  },
@@ -223,21 +205,12 @@
    "needs": "The toads could as well have eaten the finches' insects. Say that the finches live on grass seed, and that big monitor lizards in the valley eat toads when they meet them and also eggs and chicks from nests; then ask what became of the finches."
   },
   "check": {
-   "of": "7102d4563b0a",
-   "round": "k1",
+   "of": "fb30c36db700",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "At first reading the finches seem to live on grass seed \"for eggs and chicks\"; the order of the words can be mended.",
    "sources": [
-    "https://pure.lib.usf.edu/en/publications/invasive-toads-shift-predator-prey-densities-in-animal-communitie-2/",
     "https://phys.org/news/2015-11-cane-toad-advance-aids-kimberley.html"
-   ],
-   "fix": [
-    [
-     "those lizards also raid the nests of crimson finches, small birds that live mostly on grass seed, for eggs and chicks.",
-     "those lizards also raid nests for the eggs and chicks of crimson finches, small birds that live mostly on grass seed.",
-     "clearer order of words"
-    ]
    ]
   }
  },
@@ -293,43 +266,14 @@
    "needs": "Say that he worked out how thick each shell was, and that shells from about 1850 to 1946 were all much alike while those laid from 1947 on were about a fifth thinner; then ask what had changed (the farm insecticide DDT had come into use). As it stands a slow thinning fits just as well as a sudden one."
   },
   "check": {
-   "of": "82e716fc1e48",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "Two dates in the context and the stem do not hold. The paper by Peakall, Reynolds and French (Bird Study, 1976) says that DDE was in peregrine eggs as early as 1947, when the thinning was first seen, and a 2019 review by Shore and Taggart says \"from 1947 onwards\"; \"eggs of 1946\" is Wikipedia's slip. And \"over 125 years\" rests on one blog alone: it would need dated eggs from before 1822, while a Patuxent (US government) note that redraws Ratcliffe's own graph starts it at 1900 (read in a search extract).",
-   "note": "The card's sentence on shell thickness is the one its `teaches` list quotes for this question, so that quote must change with it. The timing still closes the three wrong choices, each of them older than the change.",
+   "of": "65d225818e5f",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://api.openalex.org/works/doi:10.1080/00063657609476499",
-    "https://nora.nerc.ac.uk/id/eprint/524981/1/N524981PP.pdf",
-    "https://www.birdsoutsidemywindow.org/2017/01/10/how-museums-saved-the-peregrine-falcon/",
-    "https://en.wikipedia.org/wiki/David_Peakall"
-   ],
-   "fix": [
-    [
-     "For over 125 years the thickness had held steady.",
-     "For decade after decade the thickness had held steady.",
-     "125 years rests on one blog"
-    ],
-    [
-     "After a steady century, only something new",
-     "After so long a steady run, only something new",
-     "no source gives a century"
-    ],
-    [
-     "David Peakall later found enough DDE in British eggs of 1946 to thin them.",
-     "David Peakall and two colleagues later found DDE in British peregrine eggs of 1947, the very year when the thinning was first seen.",
-     "paper's abstract says 1947"
-    ],
-    [
-     "card: Shell thickness had held steady for over 125 years, then dropped suddenly,",
-     "Shell thickness had held steady for decades, then dropped suddenly,",
-     "same; `teaches` quotes this"
-    ],
-    [
-     "card: David Peakall later found enough DDE, a breakdown product of DDT, in British eggs of 1946 to thin them.",
-     "David Peakall later found DDE, a breakdown product of DDT, in British eggs of 1947, the first year of thinning.",
-     "same date, on the card"
-    ]
+    "https://scilit.com/publications/544727c9ed52a5dc1ccb6913add71819",
+    "https://nora.nerc.ac.uk/id/eprint/6025/1/N006025CP.pdf",
+    "https://daily.jstor.org/the-case-of-the-thinning-eggshells"
    ]
   }
  }

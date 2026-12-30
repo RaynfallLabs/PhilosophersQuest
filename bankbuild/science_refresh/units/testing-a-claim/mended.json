@@ -181,85 +181,6 @@
    ]
   }
  },
- "849b209fe7": {
-  "first": {
-   "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
-   "answer": "Only the one who believed it",
-   "choices": [
-    "Only the one who believed it",
-    "Only the one truly treated",
-    "Both of them, about equally",
-    "Neither of them at all"
-   ],
-   "context": "The blindfolded woman fell into a fit within about three minutes though nothing at all was done to her, while the woman behind the screen showed nothing in half an hour of real magnetizing. Belief alone brought on a real fit. An effect like this, caused by expecting a treatment rather than by the treatment itself, is now called a placebo effect."
-  },
-  "first_hash": "7f1678cd91",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "7f1678cd91",
-    "was": {
-     "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
-     "answer": "Only the one who believed it",
-     "choices": [
-      "Only the one who believed it",
-      "Only the one truly treated",
-      "Both of them, about equally",
-      "Neither of them at all"
-     ],
-     "context": "The blindfolded woman fell into a fit within about three minutes though nothing at all was done to her, while the woman behind the screen showed nothing in half an hour of real magnetizing. Belief alone brought on a real fit. An effect like this, caused by expecting a treatment rather than by the treatment itself, is now called a placebo effect."
-    },
-    "why": "Mesmer, his claim and what a fit meant to him were missing, and nothing said which way the trials came out. The stem now tells both trials whole and asks what they show together; each wrong choice explains only one of the two. New key, same fact."
-   },
-   {
-    "round": "m1",
-    "from": "a8b1143d1b",
-    "was": {
-     "question": "Franz Mesmer, a German doctor in Paris, taught that a healer could send an unseen fluid through sick people and cure them. Many of his patients fell into fits, which he took as a sign that the cure was at work. In 1784 a royal commission led by Benjamin Franklin tested two patients of Charles d'Eslon, a follower of Mesmer. One woman was blindfolded and told that d'Eslon was treating her. He was nowhere near, and no one was treating her, yet in three minutes or so she was in a fit. The other was treated for half an hour through a paper screen. No one told her so, and nothing happened to her. What do the two trials together show?",
-     "answer": "The treatment did nothing; expecting it caused the fit",
-     "choices": [
-      "The treatment did nothing; expecting it caused the fit",
-      "The treatment worked only on people who knew of it",
-      "The treatment could not pass through a paper screen",
-      "The treatment could reach a patient from far away"
-     ],
-     "context": "The first woman had a fit with no treatment at all, and the second had the treatment and no fit, so it was not the treatment that brought the fits on. On another try, when the second woman was told that d'Eslon stood behind a door, she too fell into a fit within minutes. The commissioners concluded that imagination alone could do all that Mesmer's followers claimed for the fluid. The fits were real, but they came from what the women expected, and an effect of that kind is now called a placebo effect."
-    },
-    "why": "he was in another room; closer to the report"
-   }
-  ],
-  "first_reading": {
-   "verdict": "thin",
-   "needs": "Say what Mesmer claimed: that he could steer an invisible force, 'animal magnetism', through sick people to cure them, and that his patients often fell into fits, which he took as the sign that the force was at work."
-  },
-  "check": {
-   "of": "ed8ef221a4fe",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "\"He was nowhere near\" is false. By the commissioners' report (English edition of 1785), d'Eslon was at that very time in the same house, Franklin's at Passy, \"employed in performing the operation upon Dr. Franklin and several persons in another apartment\". He was only not in the room, as the old stem said. The card has the same words. Also, the report says that imagination alone \"produces all the effects attributed to the magnetism\"; \"all that Mesmer's followers claimed\" would take in the cures. No `teaches` sentence is touched.",
-   "sources": [
-    "https://gutenberg.org/files/78413/78413-h/78413-h.htm",
-    "https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial"
-   ],
-   "fix": [
-    [
-     "He was nowhere near, and no one was treating her,",
-     "He was not in the room, and no one was treating her,",
-     "he was in another room"
-    ],
-    [
-     "The commissioners concluded that imagination alone could do all that Mesmer's followers claimed for the fluid.",
-     "The commissioners concluded that imagination alone brought on all the effects that were put down to the fluid.",
-     "closer to the report"
-    ],
-    [
-     "card: though he was nowhere near, and fell into a fit",
-     "though he was in another room, and fell into a fit",
-     "same error in the card"
-    ]
-   ]
-  }
- },
  "cdc0cd5537": {
   "first": {
    "question": "Oskar Pfungst watched Clever Hans's questioners closely as the horse tapped out answers with a hoof. Each questioner waited, tense, as the taps went on. Pfungst found that something the questioner did at the right count told Hans to stop. What was it?",
@@ -312,20 +233,98 @@
    "needs": "A horse could see a glance, a hand or a step as well as a nod; nothing in the stem points to the head. Say that Hans was a horse believed to do sums, give the tiny jerk of the head as what Pfungst saw, and ask what matters: that the questioners made it without knowing, or how he could prove that Hans was reading them."
   },
   "check": {
-   "of": "e8b755ed622b",
-   "round": "k1",
+   "of": "153a06dc7034",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The lean and the lift gave the tapped answers; other answers (a shake of the head, a color fetched) needed other movements, so \"in this way\" is a little loose.",
    "sources": [
-    "https://gutenberg.org/files/33936/33936-h/33936-h.htm",
-    "https://en.wikipedia.org/wiki/Clever_Hans"
+    "https://en.wikipedia.org/wiki/Clever_Hans",
+    "https://en.wikipedia.org/wiki/Oskar_Pfungst"
+   ]
+  }
+ },
+ "849b209fe7": {
+  "first": {
+   "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
+   "answer": "Only the one who believed it",
+   "choices": [
+    "Only the one who believed it",
+    "Only the one truly treated",
+    "Both of them, about equally",
+    "Neither of them at all"
+   ],
+   "context": "The blindfolded woman fell into a fit within about three minutes though nothing at all was done to her, while the woman behind the screen showed nothing in half an hour of real magnetizing. Belief alone brought on a real fit. An effect like this, caused by expecting a treatment rather than by the treatment itself, is now called a placebo effect."
+  },
+  "first_hash": "7f1678cd91",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7f1678cd91",
+    "was": {
+     "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
+     "answer": "Only the one who believed it",
+     "choices": [
+      "Only the one who believed it",
+      "Only the one truly treated",
+      "Both of them, about equally",
+      "Neither of them at all"
+     ],
+     "context": "The blindfolded woman fell into a fit within about three minutes though nothing at all was done to her, while the woman behind the screen showed nothing in half an hour of real magnetizing. Belief alone brought on a real fit. An effect like this, caused by expecting a treatment rather than by the treatment itself, is now called a placebo effect."
+    },
+    "why": "Mesmer, his claim and what a fit meant to him were missing, and nothing said which way the trials came out. The stem now tells both trials whole and asks what they show together; each wrong choice explains only one of the two. New key, same fact."
+   },
+   {
+    "round": "m1",
+    "from": "a8b1143d1b",
+    "was": {
+     "question": "Franz Mesmer, a German doctor in Paris, taught that a healer could send an unseen fluid through sick people and cure them. Many of his patients fell into fits, which he took as a sign that the cure was at work. In 1784 a royal commission led by Benjamin Franklin tested two patients of Charles d'Eslon, a follower of Mesmer. One woman was blindfolded and told that d'Eslon was treating her. He was nowhere near, and no one was treating her, yet in three minutes or so she was in a fit. The other was treated for half an hour through a paper screen. No one told her so, and nothing happened to her. What do the two trials together show?",
+     "answer": "The treatment did nothing; expecting it caused the fit",
+     "choices": [
+      "The treatment did nothing; expecting it caused the fit",
+      "The treatment worked only on people who knew of it",
+      "The treatment could not pass through a paper screen",
+      "The treatment could reach a patient from far away"
+     ],
+     "context": "The first woman had a fit with no treatment at all, and the second had the treatment and no fit, so it was not the treatment that brought the fits on. On another try, when the second woman was told that d'Eslon stood behind a door, she too fell into a fit within minutes. The commissioners concluded that imagination alone could do all that Mesmer's followers claimed for the fluid. The fits were real, but they came from what the women expected, and an effect of that kind is now called a placebo effect."
+    },
+    "why": "he was in another room; closer to the report"
+   },
+   {
+    "round": "m1",
+    "from": "849b209fe7",
+    "was": {
+     "question": "Franz Mesmer, a German doctor in Paris, taught that a healer could send an unseen fluid through sick people and cure them. Many of his patients fell into fits, which he took as a sign that the cure was at work. In 1784 a royal commission led by Benjamin Franklin tested two patients of Charles d'Eslon, a follower of Mesmer. One woman was blindfolded and told that d'Eslon was treating her. He was not in the room, and no one was treating her, yet in three minutes or so she was in a fit. The other was treated for half an hour through a paper screen. No one told her so, and nothing happened to her. What do the two trials together show?",
+     "answer": "The treatment did nothing; expecting it caused the fit",
+     "choices": [
+      "The treatment did nothing; expecting it caused the fit",
+      "The treatment worked only on people who knew of it",
+      "The treatment could not pass through a paper screen",
+      "The treatment could reach a patient from far away"
+     ],
+     "context": "The first woman had a fit with no treatment at all, and the second had the treatment and no fit, so it was not the treatment that brought the fits on. On another try, when the second woman was told that d'Eslon stood behind a door, she too fell into a fit within minutes. The commissioners concluded that imagination alone brought on all the effects that were put down to the fluid. The fits were real, but they came from what the women expected, and an effect of that kind is now called a placebo effect."
+    },
+    "why": "British idiom, hard to follow"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what Mesmer claimed: that he could steer an invisible force, 'animal magnetism', through sick people to cure them, and that his patients often fell into fits, which he took as the sign that the force was at work."
+  },
+  "check": {
+   "of": "b23c52c7d838",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "True by the commissioners' report: d'Eslon was in another room, and the shuddering began at the end of three minutes. One idiom in the context is British and can trip a young reader.",
+   "sources": [
+    "https://gutenberg.org/ebooks/78413",
+    "https://en.wikipedia.org/wiki/Royal_Commission_on_Animal_Magnetism"
    ],
    "fix": [
     [
-     "Pfungst found that he could call up any of the horse's answers in this way.",
-     "Pfungst found that he could call up any of the horse's answers by making the right movements.",
-     "other answers needed other movements"
+     "all the effects that were put down to the fluid.",
+     "all the effects that were credited to the fluid.",
+     "British idiom, hard to follow"
     ]
    ]
   }

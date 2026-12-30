@@ -51,20 +51,12 @@
    "needs": "A bad sensor, swapped digits and rough rounding all fit the stem. Say that the thrusters and sensors had worked and the arithmetic was right, yet the navigators' program read every push as about four and a half times weaker than it was; then ask what was wrong with the figures."
   },
   "check": {
-   "of": "7883bea24bbe",
-   "round": "k1",
+   "of": "251d8018d70c",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "Read in the report itself (pages 13 to 18): the factor of 4.45, the nominal systems, April and September 29, 57 km all stand. \"Every\" is a shade too much: for the first four months the files could not be read, and the navigators worked out the pushes on their own.",
    "sources": [
     "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
-   ],
-   "fix": [
-    [
-     "Yet for every firing, the navigators' computers took the push",
-     "Yet, firing after firing, the navigators' computers took the push",
-     "files unused for four months"
-    ]
    ]
   }
  }

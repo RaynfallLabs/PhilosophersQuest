@@ -51,20 +51,12 @@
    "needs": "Cups sitting on a pole sound like cups for catching rain. Say that the cups lie on their sides and that the whole top whirls round when the air moves, or simply that the cups spin round the pole."
   },
   "check": {
-   "of": "d32de2fcaf9d",
-   "round": "k1",
+   "of": "a27aea8fe0e3",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The wind meets the back of one cup as it meets the hollow of another; it is the harder push on the hollow that turns them.",
    "sources": [
     "https://en.wikipedia.org/wiki/Anemometer"
-   ],
-   "fix": [
-    [
-     "The wind pushes on the hollow side of each cup, and the stronger the wind,",
-     "The wind pushes harder on the hollow side of a cup than on its round back, and that spins the top. The stronger the wind,",
-     "the difference makes it turn"
-    ]
    ]
   }
  }

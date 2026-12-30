@@ -239,20 +239,12 @@
    "needs": "Any of the four results fits and nothing points to the one. Tell the result (a visit by a wild insect raised fruit set twice as much, even where honeybees were many) and ask what it means for a farmer who brings in hives, or say how the two kinds of insect work a flower."
   },
   "check": {
-   "of": "7f6b4806ad5f",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "\"With enough hives he would lose no fruit at all\" can be argued from the stem's own numbers: honeybees give half the gain, so twice the hives would make it up. What shuts it out in the paper is that wild insects raised fruit set \"even where honey bees visited frequently (i.e., no statistical interaction)\", from which the team says that hives \"supplement\" wild insects \"but cannot replace\" them. The stem needs that finding.",
+   "of": "602850aed7c2",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "http://www.uvm.edu/giee/pubpdfs/Garibaldi_2013_Science.pdf",
     "https://pubmed.ncbi.nlm.nih.gov/23449997/"
-   ],
-   "fix": [
-    [
-     "Neither kind spoiled the other's work.",
-     "Neither kind spoiled the other's work, and wild insects added as much fruit where honeybees were many as where they were few.",
-     "shuts out \"with enough hives\""
-    ]
    ]
   }
  },
@@ -308,28 +300,13 @@
    "needs": "What the benefit was and why time counts: 'The benefit they measured was how much the plants of a plot grew. Some prairie plants add nitrogen to the soil, a little more each year.' Then ask what the longer study found that the short ones had missed; as told, 'only in drought' and 'still added nothing' fit too."
   },
   "check": {
-   "of": "0c55be1f1db1",
-   "round": "k1",
+   "of": "8f74263c060d",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The plots with eight and with sixteen species belong to the experiment planted at Cedar Creek in 1994, which is David Tilman's (Wikipedia gives it under his name); Reich led the 2012 study of it, with Tilman among the authors. So both men are named for the sowing.",
    "sources": [
-    "https://www.scientificamerican.com/article/how-biodiversity-keeps-earth-alive/",
     "https://www.sciencedaily.com/releases/2012/05/120503142638.htm",
-    "https://www.science.org/doi/10.1126/science.1217909",
-    "https://en.wikipedia.org/wiki/G._David_Tilman"
-   ],
-   "fix": [
-    [
-     "Peter Reich's team sowed small plots",
-     "Peter Reich, David Tilman and their team sowed small plots",
-     "Tilman began these plots"
-    ],
-    [
-     "as Reich's own plots showed",
-     "as the team's own plots showed",
-     "follows the stem's change"
-    ]
+    "https://www.researchgate.net/profile/Sarah_Hobbie/publication/224897521_Impacts_of_Biodiversity_Loss_Escalate_Through_Time_as_Redundancy_Fades/links/09e4150c1dfaeda94e000000.pdf"
    ]
   }
  }

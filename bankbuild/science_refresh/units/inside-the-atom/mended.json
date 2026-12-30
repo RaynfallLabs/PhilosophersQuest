@@ -96,20 +96,12 @@
    "needs": "Say what an alpha particle is (a small, fast, heavy, charged bit thrown out by radium), that nearly all of them went straight through the foil, and that people then pictured the atom as charge spread out like a pudding, which could not have turned one back."
   },
   "check": {
-   "of": "2bc83c698e5d",
-   "round": "k1",
+   "of": "0cdf92ea2d82",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "True, but the stem hands over the answer of its sister question, \"Where did his model put that positive charge?\" (Spread evenly all through the atom), by naming Thomson's ball of thin-spread charge. The physics can close the same wrong choices without his name or his model.",
    "sources": [
     "https://en.wikipedia.org/wiki/Rutherford_scattering_experiments"
-   ],
-   "fix": [
-    [
-     "J. J. Thomson had pictured the atom as a ball of positive charge, spread thin, with light electrons set in it. An atom like that could only nudge an alpha particle a little to one side.",
-     "Nothing then known in an atom could throw one back: electrons are too light, and charge spread thin through the whole atom could only nudge it a little to one side.",
-     "keeps the sister question's answer back"
-    ]
    ]
   }
  }

@@ -51,22 +51,12 @@
    "needs": "Say that the lasers drew far more electricity from the grid (some 300 megajoules) than the 2 megajoules of light which they put on the target, and that the aim had long been to get back more than reached the pellet. As it stands the grid choice fits as well."
   },
   "check": {
-   "of": "b71343c8b8e1",
-   "round": "k1",
+   "of": "6821b26cdd43",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The record is still 8.6 megajoules (April 7, 2025), as far as the laboratory's pages of 2026 show, so \"more than 8\" stands.",
    "sources": [
-    "https://en.wikipedia.org/wiki/National_Ignition_Facility",
-    "https://annual.llnl.gov/sites/annual/files/2026-02/llnlannual25-3-national-ignition-facility.pdf",
-    "https://lasers.llnl.gov/news/nif-jlf-user-groups-celebrate-milestones-new-capabilities"
-   ],
-   "fix": [
-    [
-     "They fire 192 lasers at a target",
-     "They fire 192 laser beams at a target",
-     "one laser system, 192 beams"
-    ]
+    "https://en.wikipedia.org/wiki/National_Ignition_Facility"
    ]
   }
  }

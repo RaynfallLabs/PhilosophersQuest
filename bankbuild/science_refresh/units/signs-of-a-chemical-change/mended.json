@@ -98,26 +98,12 @@
    "needs": "Give the sign that something new was made: 'The powders turn to a wet slush, and a sharp smell of ammonia rises that neither powder had.' As told, the stem never shows that the change was chemical, and that is the very thing on which yes or no turns."
   },
   "check": {
-   "of": "45083a7782c5",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "\"Yes, some reactions give off cold\" still fits all that the stem tells: the flask turned cold and a new gas came off. Nothing says that cold is no stuff of its own, and the writer had the same doubt. One line on what turning cold means shuts it out. Also, \"neither powder held any\" ammonia is loose, since ammonium chloride is made from ammonia; what is true is that no ammonia gas was there before.",
+   "of": "52e2b9fef1c6",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://edu.rsc.org/experiments/endothermic-solid-solid-reactions/739.article",
-    "https://edu.rsc.org/exhibition-chemistry/chilling-effects/2000044.article",
-    "https://en.wikipedia.org/wiki/Ammonium_chloride"
-   ],
-   "fix": [
-    [
-     "a sharp-smelling gas, ammonia, rises from it, though neither powder held any.",
-     "a sharp-smelling gas, ammonia, rises from it, though there was none in the flask before.",
-     "ammonium chloride is ammonia's salt"
-    ],
-    [
-     "Can a change that turns this cold be a chemical change?",
-     "There is no such stuff as cold: a thing turns cold when it loses heat. Can a change that turns this cold be a chemical change?",
-     "shuts out \"give off cold\""
-    ]
+    "https://biochemistry.ucsd.edu/undergraduate/teaching-labs/demos/demo45.html"
    ]
   }
  }

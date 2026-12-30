@@ -105,21 +105,12 @@
    "needs": "Say that the deaths stayed low all through 1848 as well. The figures stop at July 1847, so 'that the low death rate held' fits a stubborn critic just as well as the key; and 'raised an objection that was hard to answer' never hints what sort of objection it was."
   },
   "check": {
-   "of": "7bb3aaeb5252",
-   "round": "k1",
+   "of": "c87e592ffa1c",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "Bacteria had been seen and named long before 1847. What Semmelweis did not know is that living things in the matter did the harm: he took it for decaying matter from the dead.",
    "sources": [
-    "https://grokipedia.com/page/Ignaz_Semmelweis",
-    "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
-   ],
-   "fix": [
-    [
-     "knew nothing of bacteria",
-     "took them for dead, rotting matter, not for living germs",
-     "more exact"
-    ]
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9203449"
    ]
   }
  },
@@ -175,21 +166,11 @@
    "needs": "Give the comparison and what dust carries: 'The same boiled broth in a plain open flask swarmed with microbes within days. Pasteur held that they ride in on dust.' The stem never says what the clear broth is being set against."
   },
   "check": {
-   "of": "ebca10e64d69",
-   "round": "k1",
+   "of": "52b4b46588f8",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The new half sentence on boiling gives away the answer of the unit's question on the broken neck ('The boil had not ruined the broth as food for microbes').",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Swan_neck_flask"
-   ],
-   "fix": [
-    [
-     "The broken neck let the dust fall straight in, and it showed too that boiling had not spoiled the broth as food for microbes.",
-     "The broken neck let the dust fall straight in.",
-     "gives a sibling's answer away"
-    ]
-   ]
+   "sources": []
   }
  }
 }

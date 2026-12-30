@@ -98,23 +98,14 @@
    "needs": "One wrong choice is the older view, and the stem never says so. Say that many held heat to be a fluid hidden inside matter, squeezed out by rubbing, and that Joule wanted to test this."
   },
   "check": {
-   "of": "7f132fe3cd97",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "\"If so, unlike stuffs might be expected to give up unlike amounts\" is the writer's own reasoning, as the writer says; I found no one of the time or since who drew it. The condition can rest on a sourced fact: those who believed in caloric held that each stuff had its own \"capacity\" for it, \"the total quantity of it which it might hold\" (Popular Science Monthly, 1877, a history of the theory), known from its specific heat, which differs from water to mercury to iron. Say that, and the reader draws the conclusion: a store that differs from stuff to stuff cannot give one steady rate.",
-   "note": "The five series of 1850 run from 772.7 to 776.0 foot-pounds, so \"close to\" is right. The card says nothing of the expectation and needs no change.",
+   "of": "ab65a3db3d68",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/December_1877/History_of_the_Dynamical_Theory_of_Heat_I",
     "https://zenodo.org/record/2254280/files/article.pdf",
-    "https://grokipedia.com/page/James_Prescott_Joule",
-    "https://grokipedia.com/page/Caloric_theory"
-   ],
-   "fix": [
-    [
-     "called caloric, that lay stored in matter until rubbing squeezed it out. If so, unlike stuffs might be expected to give up unlike amounts.",
-     "called caloric, that lay stored in matter, more of it in one stuff than in another, until rubbing squeezed it out.",
-     "a sourced belief replaces a guess"
-    ]
+    "https://galileoandeinstein.phys.virginia.edu/more_stuff/TeachingHeat.htm",
+    "https://www2.lawrence.edu/fast/STONEKIM/COURSES/Joule_1850.pdf"
    ]
   }
  }

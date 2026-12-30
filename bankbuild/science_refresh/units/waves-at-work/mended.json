@@ -97,26 +97,13 @@
    "needs": "Say what Donald wanted to find out (whether echoes could tell a solid tumor from a sac of fluid inside a patient) and how the machine works (a pulse echoes wherever it passes from one material into another, and the rest of it goes on)."
   },
   "check": {
-   "of": "a7515e8124f1",
-   "round": "k1",
+   "of": "f354af4ef821",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "Donald took several fibroids but one large ovarian cyst (Wikipedia; his own essay), so \"some of each\" is loose.",
    "sources": [
     "https://en.wikipedia.org/wiki/Ian_Donald",
-    "https://www.ob-ultrasound.net/Donald_apologia.pdf"
-   ],
-   "fix": [
-    [
-     "In 1955 he took some of each, removed from patients, to a boilermaker's works at Renfrew,",
-     "In 1955 he took solid tumors and one large cyst, all removed from patients, to a boilermaker's works at Renfrew,",
-     "there was one cyst"
-    ],
-    [
-     "Among the things he tried was a large cyst, a thin-walled sac with nothing but fluid inside.",
-     "The cyst was a thin-walled sac with nothing but fluid inside.",
-     "follows from the change above"
-    ]
+    "https://embryo.asu.edu/pages/ian-donald-1910-1987"
    ]
   }
  },
@@ -172,22 +159,11 @@
    "needs": "Say what is round the core: 'The core is wrapped in a second clear glass that light travels through a little faster, and there is no mirror anywhere in the fiber.' As told, a mirror coating is a fact about the fiber that the reader has no way to rule out."
   },
   "check": {
-   "of": "e881f805fb7c",
-   "round": "k1",
+   "of": "0985ca0dc5db",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "No source compares how clear the two glasses are; that both are clear is all the stem needs.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Charles_K._Kao",
-    "https://en.wikipedia.org/wiki/Total_internal_reflection"
-   ],
-   "fix": [
-    [
-     "The fiber's core is wrapped in a second glass, just as clear, that lets light go a little faster.",
-     "The fiber's core is wrapped in a second clear glass that lets light go a little faster.",
-     "\"just as clear\" is unsourced"
-    ]
-   ]
+   "sources": []
   }
  }
 }

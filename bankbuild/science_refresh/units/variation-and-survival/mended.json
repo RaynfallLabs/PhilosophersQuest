@@ -145,32 +145,13 @@
    "needs": "Say what was kept the same: every student lays an identical strip on the same part of the tongue for the same time, and a second try on another day gives each one the same result. As told, the time and the spot could be the cause."
   },
   "check": {
-   "of": "a7940ba424a1",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The context gives Blakeslee's result of 1932 (no taster among the 22 children of two nontasters) as if it settled the matter. Later family studies found such children: Merton 1958, 5 of 35; Das 1958, 4 of 41; Olson and others 1989, 18 of 44. So \"most\", not \"none\". The key stands: the gene accounts for most of the difference.",
-   "note": "The stem's \"so no one ... has tasted it before\" draws a rule about every class from the chemical's being man-made; say it of this class.",
+   "of": "7cae97bbb88e",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://geneticmyths.com/mythptc.html",
-    "https://learn.genetics.utah.edu/content/basics/ptc/",
-    "https://grokipedia.com/page/Phenylthiocarbamide"
-   ],
-   "fix": [
-    [
-     "passed down from parents: in a 1932 study of 103 families, when neither parent could taste it, none of their children could.",
-     "passed down from parents. When neither parent can taste it, most of their children cannot either.",
-     "later studies found exceptions"
-    ],
-    [
-     "is a chemical made in laboratories and not found in nature, so no one in a science class has tasted it before.",
-     "is a chemical made in laboratories and not found in nature, and the students in one science class have never tasted it.",
-     "true of this class, not all"
-    ],
-    [
-     "The students all eat the same lunch.",
-     "They all eat the same lunch.",
-     "\"students\" now stands just before"
-    ]
+    "https://en.wikipedia.org/wiki/Phenylthiocarbamide",
+    "https://geneticmyths.com/mythptc.html"
    ]
   }
  },
@@ -226,22 +207,13 @@
    "needs": "Say that growers start each new banana plant from a piece of an old one, never from seed, and that the disease had been known for some sixty years and spread slowly through the soil. As told, a new disease, a fast one or one carried by insects would each explain the ruin as well."
   },
   "check": {
-   "of": "4273790a9867",
-   "round": "k1",
+   "of": "346c227c2f36",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "\"Half a year or more\" rests on one page (six to twelve months after the first signs); a review of the disease in Australia quotes an old warning that a plantation can be lost \"in a few months\". \"Months\" is safe and still shuts out \"a few days\".",
    "sources": [
-    "https://grokipedia.com/page/Panama_disease",
-    "https://en.wikipedia.org/wiki/Panama_disease",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6933004"
-   ],
-   "fix": [
-    [
-     "needs half a year or more to kill the plant.",
-     "needs months to kill the plant.",
-     "sources differ on how long"
-    ]
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6933004",
+    "https://en.wikipedia.org/wiki/Panama_disease"
    ]
   }
  }

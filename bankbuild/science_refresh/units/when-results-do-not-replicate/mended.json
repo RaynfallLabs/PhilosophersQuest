@@ -143,25 +143,13 @@
    "needs": "How the trick was done: 'A song cannot change a birth date, and they knew it. Every number was real, but they had measured many other things, tried many ways of comparing them, and written up only the one that worked.' As told, 'no single study can be trusted' and 'authors made results up' fit too."
   },
   "check": {
-   "of": "152fdc2cff93",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "The stem says that the three 'left a third group of listeners out of the paper'. That is false: the third group (who heard 'Hot Potato') was left out of the short report of the result, and the same paper then printed the full account, with that group, the stopping and the father's age all told (the Association for Psychological Science prints both versions). That is how anyone knows of it. The rest is right.",
+   "of": "563a64826ef2",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://www.psychologicalscience.org/news/were-only-human/scientific-freedom-and-the-fountain-of-youth.html",
-    "https://pubmed.ncbi.nlm.nih.gov/22006061/"
-   ],
-   "fix": [
-    [
-     "They had also left a third group of listeners out of the paper.",
-     "They had also left a third group of listeners out of their report of the result.",
-     "the paper itself tells it"
-    ],
-    [
-     "Each choice looked harmless, but each was one more chance for luck to cross the line.",
-     "Later in the same paper the three laid all of this bare. Each choice looked harmless, but each was one more chance for luck to cross the line.",
-     "they told it themselves"
-    ]
+    "https://journals.sagepub.com/doi/abs/10.1177/0956797611417632",
+    "https://www.psychologicalscience.org/news/were-only-human/scientific-freedom-and-the-fountain-of-youth.html"
    ]
   }
  },
@@ -217,22 +205,13 @@
    "needs": "Nothing points to who it was, and the mention of schools points at the wrong choice. Give the clue: the people who reported him worked beside him, were never allowed to see how the data were gathered, and noticed numbers too neat to be true; then ask who they were, or ask what they had seen that the reviewers could not."
   },
   "check": {
-   "of": "87aadb7f2618",
-   "round": "k1",
+   "of": "b50b075eac99",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The two rows of scores rest on one magazine story, read only at second hand, which gives the find to one student and speaks of two who told, not three. The committees' report says that after months of observation the three had gathered enough details to show that something was wrong. That is safer, and it still points to people close to him.",
    "sources": [
     "https://gwern.net/doc/statistics/bias/2012-levelt.pdf",
-    "https://www.scientificamerican.com/article/massive-fraud-uncovered-in-work/",
-    "https://www.scientificamerican.com/blog/doing-good-science/reluctance-to-act-on-suspicions-about-fellow-scientists-inside-the-frauds-of-diederik-stapel-part-4/"
-   ],
-   "fix": [
-    [
-     "The three who did it had watched his files for months, and oddities had turned up in them, such as two rows of scores that were nearly the same.",
-     "The three who did it had kept watch for months, until they had gathered enough oddities in his numbers to show that something was wrong.",
-     "the committees' own account"
-    ]
+    "https://www.nature.com/articles/479015a"
    ]
   }
  }

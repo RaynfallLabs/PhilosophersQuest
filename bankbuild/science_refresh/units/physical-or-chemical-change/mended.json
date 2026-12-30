@@ -51,21 +51,12 @@
    "needs": "Give the clue that picks sulfur over oxygen, for iron rusts by joining oxygen and nothing here says that silver is different. For example: 'Silver spoons used for eggs, which are rich in sulfur, turn black within hours, while silver kept in pure oxygen stays bright.' Then ask what the film on the cup is."
   },
   "check": {
-   "of": "4ead82b639b2",
-   "round": "k1",
+   "of": "2a97be2c418e",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "A real film may hold traces of other things; it is silver sulfide that has no oxygen in it.",
    "sources": [
-    "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html",
-    "https://en.wikipedia.org/wiki/Silver"
-   ],
-   "fix": [
-    [
-     "The film holds no oxygen. It is partly made of silver, which is why",
-     "There is no oxygen in silver sulfide. The film is partly made of silver, which is why",
-     "true of the compound itself"
-    ]
+    "https://en.wikipedia.org/wiki/Silver_sulfide"
    ]
   }
  }

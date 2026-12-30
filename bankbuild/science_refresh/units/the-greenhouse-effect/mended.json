@@ -51,27 +51,12 @@
    "needs": "Say that nearly all of the ash had fallen out of the sky within weeks or months, long before the cold summer of the next year. As it stands fine ash high in the stratosphere fits the story just as well, and most of us were told that volcano ash blocks the Sun."
   },
   "check": {
-   "of": "e3e35df35a94",
-   "round": "k1",
+   "of": "8e715bc72e49",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The stem rightly says \"most of\" the ash; the context and the card say that it all fell in weeks, while the finest of it hung on for months (Wikipedia). No `teaches` sentence is touched.",
    "sources": [
-    "https://www.usgs.gov/programs/VHP/volcanoes-can-affect-climate",
-    "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
-    "https://www.nationalgeographic.com/science/article/160408-tambora-eruption-volcano-anniversary-indonesia-science"
-   ],
-   "fix": [
-    [
-     "Many people blame the ash, but it fell too soon to chill the next summer.",
-     "Many people blame the ash, but nearly all of it fell too soon to chill the next summer.",
-     "the finest ash lingered"
-    ],
-    [
-     "card: Ash cannot do that, since it falls out of the sky within days or weeks.",
-     "Ash cannot do that, since most of it falls out of the sky within days or weeks.",
-     "same in the card"
-    ]
+    "https://www.usgs.gov/programs/VHP/volcanoes-can-affect-climate"
    ]
   }
  }

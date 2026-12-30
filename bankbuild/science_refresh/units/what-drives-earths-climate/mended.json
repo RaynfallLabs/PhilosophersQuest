@@ -144,23 +144,14 @@
    "needs": "Say that the island was already there: 'The island lay about as far north then as it does now, with months of winter dark.' Then a drift from the equator and an upright axis are both ruled out. The better question tells the reader that the whole Earth was warm and asks why, with far more carbon dioxide in the air as the answer."
   },
   "check": {
-   "of": "5575d0343a3a",
-   "round": "k1",
+   "of": "0821d0f11263",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "'Estimates ... run from about 700 to 1,600' is not the true span: the 2016 paper itself says that estimates for the Eocene ranged from 500 to 3,000. The two recent studies agree far better, about 1,400 (Anagnostou, 2016) and about 1,600 (the CenCO2PIP group, 2023).",
    "sources": [
-    "https://www.nature.com/articles/nature17423",
-    "https://eprints.soton.ac.uk/393509",
-    "https://research-portal.st-andrews.ac.uk/en/publications/toward-a-cenozoic-history-of-atmospheric-cosub2sub/",
-    "https://en.wikipedia.org/wiki/Eocene"
-   ],
-   "fix": [
-    [
-     "Estimates for the warmest part of the Eocene run from about 700 to 1,600 parts per million",
-     "Recent estimates for the warmest part of the Eocene come to about 1,400 to 1,600 parts per million",
-     "true span is far wider"
-    ]
+    "https://eprints.soton.ac.uk/486245",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7477227",
+    "https://www.nature.com/articles/nature17423"
    ]
   }
  },
@@ -216,29 +207,13 @@
    "needs": "Unsettled is not said to be a book, and nothing tells me whether he denies the warming. Say 'published a book, Unsettled', and that he accepts that the world has warmed and that people have had a part in it."
   },
   "check": {
-   "of": "c1cafb67e47f",
-   "round": "k1",
+   "of": "50cc927d0c39",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The claim itself is sound and in his own words: the book blames 'the long game of telephone that starts with the research literature and runs through the assessment reports to the summaries of the assessment reports and on to the media coverage'. But the sentence with 'he wrote' is a paraphrase of the publisher's text, so 'he held' is safer. The critics' charge needs its other half to be fair: in May 2021 the reports of 2013 and 2014 were the panel's latest full ones.",
    "sources": [
-    "https://www.stern.nyu.edu/experience-stern/faculty-research/unsettled-steven-koonin-may-4",
-    "https://www.yahoo.com/news/questioning-climate-change-narrative-103032320.html",
     "https://insideclimatenews.org/news/04052021/a-new-book-feeds-climate-doubters-but-scientists-say-the-conclusions-are-misleading-and-out-of-date/",
-    "https://www.scientificamerican.com/article/a-new-book-manages-to-get-climate-science-badly-wrong/",
-    "https://www.journalofscientificexploration.org/index.php/jse/article/view/3675/2257"
-   ],
-   "fix": [
-    [
-     "But the reports' own technical chapters, he wrote, leave",
-     "But the reports' own technical chapters, he held, leave",
-     "a paraphrase, not his words"
-    ],
-    [
-     "others said that the book leaned on reports from 2013 and 2014 that were already out of date.",
-     "others said that the book leaned on the panel's full reports of 2013 and 2014, the latest there were, and that newer studies had overtaken them.",
-     "critics' charge, told fairly"
-    ]
+    "https://www.scientificamerican.com/article/a-new-book-manages-to-get-climate-science-badly-wrong/"
    ]
   }
  },
@@ -294,22 +269,12 @@
    "needs": "Say why the first team's cause will not do: 'Carbon dioxide spreads to every country alike, so it could not explain why two of them gained so much more, and the team looked at what the people there had done with their land.' The stem as told leaves carbon dioxide and better rains both standing."
   },
   "check": {
-   "of": "36282dbc129a",
-   "round": "k1",
+   "of": "3f2718ee5191",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "NASA says that the area used to grow crops 'has not changed much', which is not only 'not much more'. Said so, it also shuts out the choice about abandoned farms.",
    "sources": [
-    "https://science.nasa.gov/earth/earth-observatory/china-and-india-lead-the-way-in-greening-144540/",
-    "https://ui.adsabs.harvard.edu/abs/2019NatSu...2..122C",
-    "https://eprints.iisc.ac.in/77748"
-   ],
-   "fix": [
-    [
-     "Yet neither country had much more cropland than before.",
-     "Yet the amount of cropland in both countries had hardly changed.",
-     "NASA's words; shuts out farms"
-    ]
+    "https://nasa.gov/feature/ames/human-activity-in-china-and-india-dominates-the-greening-of-earth-nasa-study-shows"
    ]
   }
  }

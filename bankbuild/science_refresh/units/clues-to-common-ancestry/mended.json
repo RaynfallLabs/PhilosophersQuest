@@ -98,22 +98,13 @@
    "needs": "Say what they sought and what they found: 'Older rock held only fish, and rock some 10 million years younger already held four-legged animals. Shubin wanted a creature in between, and Tiktaalik, a fish with a neck and wrist bones in its fins, was one.' As told, the name means nothing to a reader who has not met it, and the hunt could have been for anything."
   },
   "check": {
-   "of": "48c7606eabe3",
-   "round": "k1",
+   "of": "00a9d438eda6",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "What made the Polish footprints is disputed (Lucas 2015 takes them for fish nests or feeding marks; a 2018 paper defends them), and they are not the only reason that Tiktaalik is called a cousin.",
    "sources": [
-    "https://nautil.us/its-a-fishapod-235800",
-    "https://en.wikipedia.org/wiki/Hynerpeton",
-    "https://en.wikipedia.org/wiki/Zachelmie_trackways"
-   ],
-   "fix": [
-    [
-     "hint that some animals walked even earlier, so biologists take Tiktaalik for a late cousin of the first walkers, not their ancestor.",
-     "hint that some animals walked even earlier, though scientists still argue over what made them. Biologists take Tiktaalik for a late cousin of the first walkers, not their ancestor.",
-     "the footprints are disputed"
-    ]
+    "https://en.wikipedia.org/wiki/Zachelmie_trackways",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5773519"
    ]
   }
  },
@@ -169,28 +160,13 @@
    "needs": "Say why the drawings mattered and why they were checked: 'Haeckel offered them as proof that all these animals share an ancestor, and textbooks reprinted them for a century, though other scientists had accused him from the start of touching them up.' As told, the reader does not know what Haeckel was about or why anyone would look again."
   },
   "check": {
-   "of": "4b9048bede1e",
-   "round": "k1",
+   "of": "95668260f1f4",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "Haeckel's plate of 1874 shows eight animals (fish, salamander, turtle, chick, pig, cow, rabbit, human), not five. The stem lists five as if they were all, and the card says \"five embryos\", which is wrong. No `teaches` sentence is touched.",
    "sources": [
-    "https://publicdomainreview.org/essay/copying-pictures-evidencing-evolution",
-    "https://www.hps.cam.ac.uk/files/hopwood-pictures-evolution.pdf",
     "https://en.wikipedia.org/wiki/Embryo_drawing",
-    "https://carta.anthropogeny.org/node/308676"
-   ],
-   "fix": [
-    [
-     "of the early embryos of a fish, a salamander, a chicken, a rabbit and a human, all looking nearly the same.",
-     "of the early embryos of eight kinds of animal, among them a fish, a salamander, a chicken, a rabbit and a human, all looking nearly the same.",
-     "the plate shows eight"
-    ],
-    [
-     "card: Ernst Haeckel's drawings of 1874 showed five embryos, from a fish to a human, almost alike.",
-     "Ernst Haeckel's drawings of 1874 showed eight embryos, from a fish to a human, almost alike.",
-     "eight, not five"
-    ]
+    "https://ncse.ngo/node/6300"
    ]
   }
  }

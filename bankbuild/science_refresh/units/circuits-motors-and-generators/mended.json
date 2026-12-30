@@ -51,22 +51,11 @@
    "needs": "That the push is the same for both: 'Every socket in the house gives the same voltage.' The stem only hints at it with 'in the same house', and 'it gets more voltage' stands for a reader who misses the hint."
   },
   "check": {
-   "of": "63954375c853",
-   "round": "k1",
+   "of": "556d01ff151b",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "An American house has 240-volt sockets for a dryer or a stove beside the 120-volt ones, so \"every socket in the house gives the same voltage\" is not true; that these two bulbs get the same voltage is.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Split-phase_electric_power",
-    "https://grokipedia.com/page/Incandescent_light_bulb"
-   ],
-   "fix": [
-    [
-     "Every socket in the house gives the same voltage, the push that drives the current.",
-     "Both bulbs get the same voltage, the push that drives the current.",
-     "dryer sockets give 240 volts"
-    ]
-   ]
+   "sources": []
   }
  }
 }

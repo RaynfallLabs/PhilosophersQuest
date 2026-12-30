@@ -51,22 +51,12 @@
    "needs": "Say what was set side by side: Gassendi timed the sharp crack of a small gun and the deep boom of a big one over the same distance. And say what the Academy asked, whether a loud bang outruns a faint one, and not only that it 'reported on' them."
   },
   "check": {
-   "of": "a99ec22c7c09",
-   "round": "k1",
+   "of": "0bff001b1286",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "\"By some accounts\" is the right hedge for the musket and the cannon, which stand only in popular accounts. The band needs a small change: its high sounds are the soft ones and its low sounds the loud ones, so if both pitch and loudness gave speed, the two could cancel and the band would still keep step. Set high against low, and loud against soft.",
    "sources": [
-    "https://hearinghealthmatters.org/waynesworld/2014/sound-quantification",
-    "https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength",
-    "https://geology.19thcenturyscience.org/books/1858-Whewell-HistSci/Vol-II/PDFpages/1858-Whewell-HistSci-II-0033.pdf"
-   ],
-   "fix": [
-    [
-     "its high, soft flutes together with its deep, loud drums.",
-     "its high flutes together with its deep tubas, and its loud drums together with its soft clarinets.",
-     "pitch and loudness could cancel"
-    ]
+    "https://author.ioa.org.uk/conference-proceeding/internoise-proceedings-v3/131-couluvrat"
    ]
   }
  },
@@ -122,31 +112,13 @@
    "needs": "The stem tells how they timed the gap but not what they got, so four times and forty times can be told apart only by knowing the number. Give it: the bell's sound took about nine seconds to cover some 13 kilometers, and in air sound takes about three seconds for each kilometer."
   },
   "check": {
-   "of": "8decce18b83c",
-   "round": "k1",
-   "verdict": "fail",
-   "why": "Charles Sturm hung no bell in the lake. The two men's own memoir says that Sturm \"was unable to accompany me to Geneva to help me in these experiments\", so that Colladon tells this part in his sole name. Colladon listened from the second boat, and helpers struck the bell. Sturm shared the wider work and the publication.",
-   "note": "The card's sentence is the one its `teaches` list quotes for this question, so that quote must change with it. The numbers are right: 13,487 meters, 9.4 seconds, 1,435 meters a second.",
+   "of": "231cde5da2a8",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://ar5iv.arxiv.org/html/1710.03777",
-    "https://dosits.org/people-and-sound/history-of-underwater-acoustics/the-first-studies-of-underwater-acoustics-the-1800s"
-   ],
-   "fix": [
-    [
-     "Jean-Daniel Colladon and Charles Sturm hung a bell in the water of Lake Geneva below a boat in the 1820s.",
-     "Jean-Daniel Colladon, a Swiss physicist, had a bell hung in the water of Lake Geneva below a boat in the 1820s.",
-     "Sturm was not there"
-    ],
-    [
-     "Colladon and Sturm worked out 1,435 meters a second for the lake's cold, fresh water, against about 343 for sound in air, and their figure is within a few meters a second of today's.",
-     "Colladon worked out 1,435 meters a second for the lake's cold, fresh water, against about 343 for sound in air, and his figure is within a few meters a second of today's. He published it together with his friend Charles Sturm, a mathematician.",
-     "Sturm shared the paper only"
-    ],
-    [
-     "card: On Lake Geneva in the 1820s, Charles Sturm and Jean-Daniel Colladon rang an underwater bell as gunpowder flashed above it, and timed the sound from a boat over ten kilometers off:",
-     "On Lake Geneva in the 1820s, Jean-Daniel Colladon had an underwater bell rung as gunpowder flashed above it, and timed the sound from a boat over ten kilometers off:",
-     "Sturm absent; `teaches` quotes this"
-    ]
+    "https://arxiv.org/pdf/1710.03777",
+    "https://institutions.ville-geneve.ch/fileadmin/user_upload/mhn/images/votre_visite/site_mhs/8_Colladon_2024.pdf"
    ]
   }
  }
