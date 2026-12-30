@@ -187,22 +187,14 @@
    "needs": "Say that it was cholera in the Soho streets of London, that Snow believed the pump's water carried it, and that most of the families nearby had fled by then. 'The outbreak', 'the handle as the proof' and 'the poison' are all used as if I knew the story."
   },
   "check": {
-   "of": "5e0baf499bd5",
-   "round": "k6",
+   "of": "882e28de3df5",
+   "round": "k7",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://gutenberg.org/cache/epub/72894/pg72894.txt",
     "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
     "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_e.html"
-   ],
-   "note": "The new last sentence ends on \"it\" for the poison, so the \"before it\" and \"after it\" of the choices no longer point at the taking off of the handle.",
-   "fix": [
-    [
-     "Why could he not tell?",
-     "Why could he not tell what taking the handle off had done?",
-     "gives the choices' \"it\" its meaning"
-    ]
    ]
   }
  }

@@ -135,5 +135,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s5_b01"
+ },
+ "57a293a4b9": {
+  "retell": "The sky has a faint microwave glow. Hoyle says it is starlight soaked up and given out by dust. Dust near stars and far from them would be at various temperatures; the satellite found the curve of one temperature only.",
+  "guessed": [
+   "that dust near stars is warmer than dust far off (easy step)"
+  ],
+  "could_be": [
+   "dust at many temperatures would give many curves mixed together, not one clean curve"
+  ],
+  "fits": {
+   "Dust would glow in bright lines, not a smooth curve": "no, because anything solid gives a smooth curve",
+   "Dust at so low a temperature gives off no glow": "no, because anything solid, however cold, glows",
+   "Dust soaks up starlight without growing any warmer": "no, because the stem says that dust does warm in starlight",
+   "Dust at many temperatures would blend many curves": "could be, and is the one: it lies both near to stars and far from them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "batch": "s6_b01"
  }
 }

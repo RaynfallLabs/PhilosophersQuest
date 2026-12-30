@@ -189,7 +189,7 @@
    "note": "The report itself was read: the quotations are exact. VAERS needs watching. In March 2026 the FDA announced a new system that CIDRAP said would replace it; the CDC's page of April 2026 and the health department in October 2026 still speak of VAERS as running (and of paying doctors for the time that a report takes), so the present tense holds for now."
   }
  },
- "52f35360ce": {
+ "f7db269ce8": {
   "first": {
    "question": "Cutter Laboratories of Berkeley, California, was licensed in 1955 to make Jonas Salk's new polio vaccine, which was meant to hold only killed virus. Some of Cutter's lots held live poliovirus, and in Paul Offit's 2005 account about 200 children were left with some paralysis and 10 died, though the lots had passed their safety tests. A congressional hearing looked into the cause in June 1955. Where did it lay most of the blame?",
    "answer": "On too little checking by the federal laboratory",
@@ -250,6 +250,22 @@
      "context": "By the historian Edward Shorter's account, the hearing found that the trouble lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health. The tests that it required could not pick up a small amount of surviving virus, and the institutes' director had set aside Bernice Eddy's 1954 report of paralyzed test monkeys. Offit's book also faults Cutter itself: the firm lacked experience and skill, and the inspectors missed it. The government's count hinted at a few cases after the vaccine of another maker, Wyeth, too, but the evidence was not conclusive. Later in 1955 the laboratory was raised to a division of its own, the Division of Biologics Standards, with more staff and a plan to send scientists into the plants while vaccine was being made. The killed-virus vaccine is the only polio vaccine that the United States has used since 2000."
     },
     "why": "the link was hinted, not the cases; the finding is known only through Edward Shorter's book"
+   },
+   {
+    "round": "m1",
+    "from": "52f35360ce",
+    "was": {
+     "question": "Cutter Laboratories of Berkeley, California, was one of six companies licensed in April 1955 to make Jonas Salk's polio vaccine, which was meant to hold only killed virus. Some lots left Cutter's plant with live virus in them. In Paul Offit's 2005 account, about 200 children were left with some paralysis and 10 died. The bad lots had passed their safety tests, and inspectors sent by the Surgeon General reported nothing wrong with the way Cutter worked. Three other companies used Salk's method, and the government counted no more polio among children given their vaccine than chance would explain. The government had a laboratory of its own to judge each lot before it was sold, and it had passed most lots by reading the makers' own records. A hearing in Congress that June looked into the cause. By one historian's account, where did it lay most of the blame?",
+     "answer": "On too little checking by the federal laboratory",
+     "choices": [
+      "On too little checking by the federal laboratory",
+      "On Cutter's workers, for faking their tests",
+      "On Jonas Salk, for a method that could never work",
+      "On the clinics, for storing the vaccine badly"
+     ],
+     "context": "By the historian Edward Shorter's account, the hearing found that the trouble lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health. The tests that it required could not pick up a small amount of surviving virus, and the institutes' director had set aside Bernice Eddy's 1954 report of paralyzed test monkeys. Offit's book also faults Cutter itself: the firm lacked experience and skill, and the inspectors missed it. In the government's count, a few cases also pointed to one lot from another maker, Wyeth, but they were too few to settle it. Later in 1955 the laboratory was raised to a division of its own, the Division of Biologics Standards, with more staff and a plan to send scientists into the plants while vaccine was being made. The killed-virus vaccine is the only polio vaccine that the United States has used since 2000."
+    },
+    "why": "whose tests"
    }
   ],
   "first_reading": {

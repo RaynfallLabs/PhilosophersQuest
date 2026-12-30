@@ -1,8 +1,11 @@
 {
  "kind": "final",
- "unit": [],
+ "unit": [
+  "SCENE 20b3ce66d7: no scene reader has read this stem",
+  "SCENE 20b3ce66d7: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+ ],
  "questions": {
-  "b42a0d5908": {
+  "20b3ce66d7": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -26,7 +29,7 @@
    "info": [],
    "flag": []
   },
-  "7d9a044f3c": {
+  "e20837b395": {
    "fail": [],
    "warn": [],
    "info": [
@@ -59,5 +62,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 2
 }

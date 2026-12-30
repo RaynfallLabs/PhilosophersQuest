@@ -113,5 +113,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "20b3ce66d7": {
+  "retell": "A slow truck with 20 times the mass and a cyclist with 20 times the speed are braked by the same force. Which stops later?",
+  "guessed": [
+   "nothing; the masses and speeds are given"
+  ],
+  "could_be": [
+   "neither; they have the same momentum, so the same force stops them in the same time"
+  ],
+  "fits": {
+   "The truck, since its mass is far greater": "no, because its speed is as many times less",
+   "Neither, since the two carry equal momentum": "could be, and is the one: 20 times the mass at a twentieth of the speed, and the same force",
+   "The cyclist, since his speed is far greater": "no, because his mass is as many times less",
+   "The cyclist, since his energy is far greater": "no, because energy settles how far he goes before he stops, not how long he takes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "batch": "s6_b01"
  }
 }
