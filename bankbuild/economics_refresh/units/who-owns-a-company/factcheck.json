@@ -1,0 +1,458 @@
+{
+ "unit": "who-owns-a-company",
+ "questions": {
+  "d2aea13808": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the supplier may be paid from 'all of his savings'",
+     "result": "error",
+     "source": "https://ag.ny.gov/resources/individuals/credit-debt-lending/funds-protected-debt-collection",
+     "note": "The idea is right (his savings answer for the shop's debt), but the flat word 'all' has a real exception. Some states keep a set sum in a person's own bank account out of a creditor's reach: New York protects $3,840 or $4,080 in each account in 2026, so there only about $11,000 of his $15,000 could be taken, less than the $12,000 he owes. The National Consumer Law Center counts 13 states with such an automatic shield (https://www.nclc.org/debt-collectors-are-emptying-families-bank-accounts/). Fix: key 'The goods in the shop, and his savings as well', and change the first wrong choice only if the lengths need it. The context may add: 'some states also keep a small sum in his own bank account out of reach.'"
+    },
+    {
+     "claim": "A sole proprietor's business is not a separate entity; he owes its debts himself and its profit goes on his own tax return",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/wex/sole_proprietorship",
+     "note": ""
+    },
+    {
+     "claim": "He may register a trade name and still be a sole proprietor",
+     "result": "ok",
+     "source": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'none of his savings' (twice) is false, since business and personal assets are not separate",
+     "result": "ok",
+     "source": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'any savings that came from its profits' is false: where the money came from makes no difference",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/wex/sole_proprietorship",
+     "note": ""
+    },
+    {
+     "claim": "Context: most states shield at least part of a home's value",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/wex/homestead_exemption",
+     "note": ""
+    }
+   ]
+  },
+  "712c133a28": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "C. N. Stroud and Earl Freeman, equal rights in a North Carolina grocery partnership; nothing in the agreed facts limited Freeman's power to buy",
+     "result": "ok",
+     "source": "https://static.case.law/nc/249/cases/0467-01.json",
+     "note": ""
+    },
+    {
+     "claim": "Stroud warned the company's agent; Freeman ordered bread February 6 to 25, 1956; $171.04; the partnership ended February 25",
+     "result": "ok",
+     "source": "https://static.case.law/nc/249/cases/0467-01.json",
+     "note": ""
+    },
+    {
+     "claim": "'Nobody paid the bill': true. Stroud had offered half of the $171.04 and the company had not taken it",
+     "result": "ok",
+     "source": "https://static.case.law/nc/249/cases/0467-01.json",
+     "note": ""
+    },
+    {
+     "claim": "Key: judgment for the whole $171.04 against Stroud, affirmed 1959: Freeman's purchases 'bound the partnership and his co-partner Stroud'",
+     "result": "ok",
+     "source": "https://static.case.law/nc/249/cases/0467-01.json",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: none (warning), none (partner ordered), half: all rejected by the judgment",
+     "result": "ok",
+     "source": "https://static.case.law/nc/249/cases/0467-01.json",
+     "note": ""
+    },
+    {
+     "claim": "Context: one of two partners is not a majority; Stroud had taken on the firm's debts without asking Freeman to contribute",
+     "result": "ok",
+     "source": "https://static.case.law/nc/249/cases/0467-01.json",
+     "note": ""
+    }
+   ]
+  },
+  "5189ba064b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Partners on April 1, 1976; Wayne 10 percent, the others 45 percent each; ages 41, 21 and 25; twelve days; $800",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ronald_Wayne",
+     "note": ""
+    },
+    {
+     "claim": "$15,000 of debt for the first order; the shop, 'as I heard', had 'a terrible reputation for not paying their bills'",
+     "result": "ok",
+     "source": "https://nextshark.com/ronald-wayne-interview",
+     "note": ""
+    },
+    {
+     "claim": "Quotes: 'didn't have two nickels to rub together' and 'I was reachable'; a house, a car, a checking account",
+     "result": "ok",
+     "source": "https://nextshark.com/ronald-wayne-interview",
+     "note": ""
+    },
+    {
+     "claim": "Key: each partner answers for the whole debt, and Wayne was the one with assets that creditors could take",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ronald_Wayne",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: partners cannot vote a debt onto one man, and no rule makes the oldest pay first",
+     "result": "ok",
+     "source": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the smallest owner is not ranked last among partners, and it is no reason to fear a debt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ronald_Wayne",
+     "note": ""
+    },
+    {
+     "claim": "Context: Apple a corporation in January 1977; Wayne: 'Do I regret selling my share of Apple? No'",
+     "result": "ok",
+     "source": "https://www.vice.com/en/article/apple-third-founder-ronald-wayne-interview",
+     "note": ""
+    }
+   ]
+  },
+  "a1c41fa223": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Macaura of the Killymoon estate, County Tyrone, sold its timber to a sawmill company for 42,000 shares, which with his nominees made him the whole owner",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Macaura_v_Northern_Assurance_Co_Ltd",
+     "note": ""
+    },
+    {
+     "claim": "He insured it in his own name; two weeks later it burned; the insurers refused; House of Lords, April 3, 1925",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Macaura_v_Northern_Assurance_Co_Ltd",
+     "note": ""
+    },
+    {
+     "claim": "Key: none of it was his. Lord Sumner: 'It was not his. It belonged to the Irish Canadian Sawmills Ltd'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Macaura_v_Northern_Assurance_Co_Ltd",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: owning all the shares or the land gives no property in the timber. Lord Wrenbury: 'the corporator even if he holds all the shares is not the corporation'",
+     "result": "ok",
+     "source": "https://www.lawteacher.net/cases/macaura-v-northern-assurance.php",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: half of it, shared with the company: no such holding",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Macaura_v_Northern_Assurance_Co_Ltd",
+     "note": ""
+    },
+    {
+     "claim": "Context: a corporation is a legal entity separate from its owners",
+     "result": "ok",
+     "source": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+     "note": ""
+    }
+   ]
+  },
+  "0e095fb5a3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "When a partner dies, his estate is to be paid the value of his interest, whether the firm ends (older act) or goes on (newer act)",
+     "result": "ok",
+     "source": "https://saylordotorg.github.io/text_foundations-of-business-law-and-the-legal-environment/s22-03-dissolution-and-winding-up.html",
+     "note": ""
+    },
+    {
+     "claim": "The purchase is owed in money by law",
+     "result": "ok",
+     "source": "https://www.revisor.mn.gov/statutes/cite/323A.0701",
+     "note": ""
+    },
+    {
+     "claim": "Key: a corporation has 'a completely independent life separate from its shareholders'; the shares pass, the ovens stay",
+     "result": "ok",
+     "source": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a shareholder has no property in the company's things, so the son owns no ovens",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Macaura_v_Northern_Assurance_Co_Ltd",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a corporation need not buy a dead owner's shares unless an agreement says so, and it does not end with him",
+     "result": "ok",
+     "source": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+     "note": ""
+    },
+    {
+     "claim": "Context: some partners settle it beforehand by agreement or life insurance",
+     "result": "ok",
+     "source": "https://law.justia.com/cases/utah/supreme-court/2002/parduhn.html",
+     "note": ""
+    }
+   ]
+  },
+  "f5e68495cd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Failed October 1878; £5,190,983 to be made good by the shareholders after the capital was gone",
+     "result": "ok",
+     "source": "https://electricscotland.com/hiStory/banking/chapter25.htm",
+     "note": ""
+    },
+    {
+     "claim": "More than 1,200 owners (1,200 and 1,819 are both printed); their power was mainly a vote for directors; asked for 27.5 times the face value (£2,750 per £100); 254 stayed solvent",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/8A3C53E4533F78C759932C21A7B438C9/core-reader",
+     "note": ""
+    },
+    {
+     "claim": "Seven men convicted over false balance sheets; depositors repaid in full",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/8A3C53E4533F78C759932C21A7B438C9/core-reader",
+     "note": ""
+    },
+    {
+     "claim": "Most of what it owed was deposits: about £8.1 million of £12.4 million, 65 percent (worked out)",
+     "result": "ok",
+     "source": "https://paperspast.natlib.govt.nz/newspapers/IT18781028.2.7",
+     "note": ""
+    },
+    {
+     "claim": "Stem: people had left the money there 'for safekeeping'",
+     "result": "uncertain",
+     "source": "https://electricscotland.com/History/banking/handbook5.htm",
+     "note": "No source gives safekeeping as the reason. Scottish banks paid interest on deposits, so these savers were lending to the bank and earning on it. Fix: 'Most of what the bank owed was savings that people had put into it, and they got all of it back.' The key does not change."
+    },
+    {
+     "claim": "Key: with limited liability the loss falls on those whom the firm owes, here mostly the depositors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Limited_liability",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the seven men could not have covered £5 million; the owners' loss would have stopped at their shares; the debt does not vanish",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Limited_liability",
+     "note": ""
+    },
+    {
+     "claim": "Other Scottish banks became limited within a few years",
+     "result": "ok",
+     "source": "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/cityofglasgowbank",
+     "note": ""
+    },
+    {
+     "claim": "Context: owners of small companies are often asked for personal guarantees",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Limited_liability",
+     "note": ""
+    }
+   ]
+  },
+  "823a138ad5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The company purified and stored liquids; 1,502 of 2,700 votes for the sale (55.6 percent; 'about 55' is how it is usually told)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Automatic_Self-Cleansing_Filter_Syndicate_Co_Ltd_v_Cuninghame",
+     "note": ""
+    },
+    {
+     "claim": "The directors refused in good faith, thinking the sale bad for the company",
+     "result": "ok",
+     "source": "https://www.pastpaperhero.com/resources/automatic-self-cleansing-filter-syndicate-co-ltd-v-cuninghame-1906-2-ch-34-ca",
+     "note": ""
+    },
+    {
+     "claim": "Key: Court of Appeal, 1906: the articles gave the management to the directors, and a simple majority could not override them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Automatic_Self-Cleansing_Filter_Syndicate_Co_Ltd_v_Cuninghame",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: ownership or a bare majority did not bind the directors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Automatic_Self-Cleansing_Filter_Syndicate_Co_Ltd_v_Cuninghame",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: no rule asked for every owner's yes; three quarters could change the articles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Automatic_Self-Cleansing_Filter_Syndicate_Co_Ltd_v_Cuninghame",
+     "note": ""
+    },
+    {
+     "claim": "Context: Lord Collins: 'by the consensus of all the individuals in the company that these directors become agents'; three quarters to remove a director",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Automatic_Self-Cleansing_Filter_Syndicate_Co_Ltd_v_Cuninghame",
+     "note": ""
+    },
+    {
+     "claim": "Context: an American corporation is managed by or under its board, and owners elect it",
+     "result": "ok",
+     "source": "https://delcode.delaware.gov/title8/c001/sc04/index.html",
+     "note": ""
+    }
+   ]
+  },
+  "cc6baf6851": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: profit is taxed to the corporation when earned and to the shareholder when paid as dividends: 'This creates a double tax'",
+     "result": "ok",
+     "source": "https://www.irs.gov/businesses/small-businesses-self-employed/forming-a-corporation",
+     "note": ""
+    },
+    {
+     "claim": "The dividend is her own taxable income",
+     "result": "ok",
+     "source": "https://www.irs.gov/taxtopics/tc404",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'None' (twice) and 'a small tax, if her own rate is above the corporation's': no such rule; the dividend is taxed by itself",
+     "result": "ok",
+     "source": "https://www.irs.gov/taxtopics/tc404",
+     "note": ""
+    },
+    {
+     "claim": "Context: more records and reports; an S corporation avoids the double tax",
+     "result": "ok",
+     "source": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+     "note": ""
+    }
+   ]
+  },
+  "4459c2b04c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Average royalty in the United States 3.9 percent of gross sales as of June 30, 2009 (3.9 cents on $1)",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001352801/000095012309038762/g20346e10vk.htm",
+     "note": ""
+    },
+    {
+     "claim": "$1 double cheeseburger from mid-October 2009; the owners' two votes both went down to defeat; cost put at $1.10 to $1.15",
+     "result": "ok",
+     "source": "https://www.nrn.com/restaurant-franchising/bk-franchisees-10-lost-on-each-1-double-cheeseburger",
+     "note": ""
+    },
+    {
+     "claim": "At least $1.10 each by the owners' count, rent, royalties and wages included",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/amp/wbna33893367",
+     "note": ""
+    },
+    {
+     "claim": "A federal court found that the franchise agreement let the company set maximum prices; suit dismissed November 19, 2010",
+     "result": "ok",
+     "source": "https://www.lathropgpm.com/insights/florida-federal-court-grants-burger-kings-motion-to-dismiss-franchisee-class-action-suit",
+     "note": ""
+    },
+    {
+     "claim": "Key: about 4 cents, since the royalty is on sales",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001352801/000095012309038762/g20346e10vk.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: nothing, a loss of 10 cents, a loss of less than a cent: the royalty takes no account of profit or loss",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001352801/000095012309038762/g20346e10vk.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: settled April 2011",
+     "result": "ok",
+     "source": "https://www.nbcmiami.com/news/local/franchises-and-corporate-settle-over/1894324/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the FTC guide: royalties are owed 'even if you are losing money'",
+     "result": "ok",
+     "source": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise",
+     "note": ""
+    }
+   ]
+  },
+  "d8be7299d3": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "538,967 stockholders, no dividend; sales of stock in 1923 and later years",
+     "result": "ok",
+     "source": "https://www.packers.com/community/shareholders",
+     "note": ""
+    },
+    {
+     "claim": "Smallest city in American professional sports",
+     "result": "ok",
+     "source": "https://global.espn.com/nfl/story/_/id/40525171/how-538967-owners-one-president-run-packers",
+     "note": ""
+    },
+    {
+     "claim": "Resale only back to the team, for a small fraction of the price",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Green_Bay_Packers,_Inc.",
+     "note": ""
+    },
+    {
+     "claim": "1923 articles: money from a sale of the team to the Sullivan-Wallen Legion post for 'a proper soldier's memorial'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Green_Bay_Packers,_Inc.",
+     "note": ""
+    },
+    {
+     "claim": "Since 1997 it would go to the Packers' own charity",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Green_Bay_Packers_Foundation",
+     "note": ""
+    },
+    {
+     "claim": "Key: the rule 'removed any financial incentive for the team to be sold by the shareholders'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Green_Bay_Packers,_Inc.",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: every owner's yes, a higher price, winning over soldiers and charity: the rule says only where the money goes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Green_Bay_Packers,_Inc.",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'the leaders of the board choose the team's president'",
+     "result": "error",
+     "source": "https://www.packers.com/news/ed-policy-named-next-green-bay-packers-chairman-president-and-ceo",
+     "note": "The whole board elects him. The Packers' own announcement of June 24, 2024, says that the Board of Directors elected Ed Policy by a unanimous vote, on the advice of a search committee. Fix: 'What the fans do get is a vote for the board of directors, and the board chooses the team's president.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Not used, but true: (2) Stroud had offered to pay half of the bill, so the wrong choice 'Half of it' was his own offer; the context could say so. (4) Lord Sumner said that Macaura owned 'almost all' the shares; the rest were held for him by nominees, so 'all the shares' stands. The full law report was not open to read, so nothing was checked on whether anyone was accused of setting the fire. (8) The second tax is not the price of limited liability in every form of business: a limited liability company (LLC) is usually taxed once. The context already names the small corporation's way out, so this is not counted as an error. (9) The restaurants also paid about 4 percent of sales into the advertising fund that the company ran, and some paid it rent; 'about 4 cents' is the royalty alone. Calling it a royalty in the stem would close this. (6) The share of deposits in the bank's debts was read in search extracts of 1878 and 1881 newspapers, because the pages themselves came back empty. (5) Life insurance among partners was read in a search extract of Parduhn v. Buchi (Utah, 2002)."
+}
