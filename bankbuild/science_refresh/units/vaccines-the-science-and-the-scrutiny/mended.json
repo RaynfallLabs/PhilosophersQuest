@@ -189,7 +189,7 @@
    "note": "The report itself was read: the quotations are exact. VAERS needs watching. In March 2026 the FDA announced a new system that CIDRAP said would replace it; the CDC's page of April 2026 and the health department in October 2026 still speak of VAERS as running (and of paying doctors for the time that a report takes), so the present tense holds for now."
   }
  },
- "0ba28444af": {
+ "52f35360ce": {
   "first": {
    "question": "Cutter Laboratories of Berkeley, California, was licensed in 1955 to make Jonas Salk's new polio vaccine, which was meant to hold only killed virus. Some of Cutter's lots held live poliovirus, and in Paul Offit's 2005 account about 200 children were left with some paralysis and 10 died, though the lots had passed their safety tests. A congressional hearing looked into the cause in June 1955. Where did it lay most of the blame?",
    "answer": "On too little checking by the federal laboratory",
@@ -234,6 +234,22 @@
      "context": "The hearing found that the trouble lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health. The tests that it required could not pick up a small amount of surviving virus, and the institutes' director had set aside Bernice Eddy's 1954 report of paralyzed test monkeys. Later in 1955 the laboratory was raised to a division of its own, the Division of Biologics Standards, with more staff and a plan to send scientists into the plants while vaccine was being made. The killed-virus vaccine is the only polio vaccine that the United States has used since 2000."
     },
     "why": "their report, not a fact; the claim hangs on Shorter; Offit's and Wyeth's part told"
+   },
+   {
+    "round": "m1",
+    "from": "0ba28444af",
+    "was": {
+     "question": "Cutter Laboratories of Berkeley, California, was one of six companies licensed in April 1955 to make Jonas Salk's polio vaccine, which was meant to hold only killed virus. Some lots left Cutter's plant with live virus in them. In Paul Offit's 2005 account, about 200 children were left with some paralysis and 10 died. The bad lots had passed their safety tests, and inspectors sent by the Surgeon General reported nothing wrong with the way Cutter worked. Three other companies used Salk's method, and the government counted no more polio among children given their vaccine than chance would explain. The government had a laboratory of its own to judge each lot before it was sold, and it had passed most lots by reading the makers' own records. A hearing in Congress that June looked into the cause. Where did it lay most of the blame?",
+     "answer": "On too little checking by the federal laboratory",
+     "choices": [
+      "On too little checking by the federal laboratory",
+      "On Cutter's workers, for faking their tests",
+      "On Jonas Salk, for a method that could never work",
+      "On the clinics, for storing the vaccine badly"
+     ],
+     "context": "By the historian Edward Shorter's account, the hearing found that the trouble lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health. The tests that it required could not pick up a small amount of surviving virus, and the institutes' director had set aside Bernice Eddy's 1954 report of paralyzed test monkeys. Offit's book also faults Cutter itself: the firm lacked experience and skill, and the inspectors missed it. The government's count hinted at a few cases after the vaccine of another maker, Wyeth, too, but the evidence was not conclusive. Later in 1955 the laboratory was raised to a division of its own, the Division of Biologics Standards, with more staff and a plan to send scientists into the plants while vaccine was being made. The killed-virus vaccine is the only polio vaccine that the United States has used since 2000."
+    },
+    "why": "the link was hinted, not the cases; the finding is known only through Edward Shorter's book"
    }
   ],
   "first_reading": {
@@ -241,32 +257,21 @@
    "needs": "Who was to check what: 'A federal laboratory had licensed the vaccine after reading the makers' papers. Cutter had followed the rules it was given, those rules did not make it report the lots that failed, and other makers' vaccine by the same method was safe.' As told, faked tests or a bad method fit as well, and the laboratory first appears in the choices."
   },
   "check": {
-   "of": "397080f90b2b",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "Framing and fairness, not the key. The stem clears Cutter by the inspectors' word (\"found nothing wrong with the way Cutter worked\") and takes its figures from Paul Offit's book, but nowhere says that the same book lays the disaster on Cutter itself: \"The lack of experience and expertise at Cutter Laboratories, undetected by the inspectors, caused the disaster\" (Fitzpatrick's review of Offit, JRSM 2006). A student would leave believing that the firm worked without fault. The mend moved the inspectors into the stem, so the balance is now needed. The hearing's finding also hangs on nobody: Wikipedia takes it from the historian Edward Shorter (The Health Century, 1987, pages 68 to 70), and the framing note wants the record attributed. And \"three other companies\" leaves out what the government's own report says of a fourth, Wyeth: evidence \"not conclusive\" but suggesting a few cases. The fixes put it right; the key and the choices can stand, and no wrong choice is made true (none says that Cutter was careless). No `teaches` sentence of the card is touched.",
-   "note": "I could not open Shorter's book or the hearing's record (House Committee on Interstate and Foreign Commerce, June 22-23, 1955). The key rests on Wikipedia's citation of Shorter and on one newspaper column that says the same.",
+   "of": "79f80ae6a7ec",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Wyeth cases were counted, 11 where 2 were expected; what was only hinted was their link to the vaccine. The Public Health Service report of June 1955 says that 'a few cases' suggested, 'but were too few to be conclusive,' an association with one lot from Wyeth. The present sentence says that the count hinted at the cases themselves.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Cutter_Laboratories",
-    "https://brewminate.com/the-cutter-incident-how-our-first-polio-vaccine-led-to-a-growing-vaccine-crisis/",
     "https://stacks.cdc.gov/view/cdc/72406/cdc_72406_DS1.pdf",
-    "https://archives.boulderweekly.com/opinion/the-cutter-incident-a-cautionary-tale-for-operation-warp-speed/"
+    "https://en.wikipedia.org/wiki/Cutter_Laboratories",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1383764"
    ],
    "fix": [
     [
-     "inspectors sent by the Surgeon General found nothing wrong with the way Cutter worked",
-     "inspectors sent by the Surgeon General reported nothing wrong with the way Cutter worked",
-     "their report, not a fact"
-    ],
-    [
-     "The hearing found that the trouble lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health.",
-     "By the historian Edward Shorter's account, the hearing found that the trouble lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health.",
-     "the claim hangs on Shorter"
-    ],
-    [
-     "1954 report of paralyzed test monkeys.",
-     "1954 report of paralyzed test monkeys. Offit's book also faults Cutter itself: the firm lacked experience and skill, and the inspectors missed it. The government's count hinted at a few cases after the vaccine of another maker, Wyeth, too, but the evidence was not conclusive.",
-     "Offit's and Wyeth's part told"
+     "The government's count hinted at a few cases after the vaccine of another maker, Wyeth, too, but the evidence was not conclusive.",
+     "In the government's count, a few cases also pointed to one lot from another maker, Wyeth, but they were too few to settle it.",
+     "the link was hinted, not the cases"
     ]
    ]
   }

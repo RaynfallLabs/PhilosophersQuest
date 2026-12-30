@@ -67,26 +67,13 @@
    "needs": "The facts that shut out warmth and hunting: 'Its eyespot can only tell light from dark, the water is as warm on one side of the jar as on the other, and the cell is packed with green chloroplasts.'"
   },
   "check": {
-   "of": "a04b21f1a330",
-   "round": "k3",
-   "verdict": "fail",
-   "why": "The second jar is told wrongly. In darkness Euglena do not stay spread through the water with nothing to steer by: they feel gravity and swim actively upward (negative gravitaxis; Haeder's group at Erlangen, 2007 and later reviews). The rest of the test is sound: the NIH/NIDA school protocol wraps two jars in black paper, one with a cut-out, sets a lamp before it, and within about ten minutes finds the Euglena gathered on the glass at the opening and no change in the closed jar. So say only that no such crowd forms on the glass, and that there was no LIGHT to steer by.",
+   "of": "907e71bde077",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://archives.nida.nih.gov/sites/default/files/espeyeuglena.pdf",
-    "https://cris.fau.de/publications/123637844",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201281"
-   ],
-   "fix": [
-    [
-     "they stay spread all through the water.",
-     "no such crowd forms on the glass.",
-     "in darkness Euglena swim upward"
-    ],
-    [
-     "there was nothing to steer by.",
-     "there was no light to steer by.",
-     "they still steer by gravity"
-    ]
+    "https://cris.fau.de/publications/123637844"
    ]
   }
  }

@@ -285,22 +285,13 @@
    "needs": "Nothing in the stem tells me what the trials did. Say that Cochrane is a group that sums up medical trials, that in most of these trials one group was asked or given masks to wear and the other was not, and that many who were asked did not keep them on."
   },
   "check": {
-   "of": "9f03a0d34767",
-   "round": "k2",
+   "of": "0e5aa7c192dd",
+   "round": "k4",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.cochrane.org/about-us/news/statement-physical-interventions-interrupt-or-reduce-spread-respiratory-viruses-review",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9885521/",
-    "https://www.factcheck.org/2023/03/scicheck-what-the-cochrane-review-says-about-masks-for-covid-19-and-what-it-doesnt"
-   ],
-   "note": "The stem and the key are exact. In the context the authors' line is cut short: they gave three reasons, \"The high risk of bias in the trials, variation in outcome measurement, and relatively low adherence with the interventions\", not the low use of masks alone. Cochrane's own page adds that in June 2024 it stopped seeking changes to the summary, which is owed to the review's authors.",
-   "fix": [
-    [
-     "The review's authors wrote that the low use of masks in the trials \"hampers drawing firm conclusions,\" and that large, well-designed trials were still needed.",
-     "The review's authors wrote that the \"high risk of bias in the trials\" and the low use of masks, among other things, made it hard to draw \"firm conclusions,\" and that large, well-designed trials were still needed. Cochrane had sought changes to the review's summary, and in June 2024 it stopped seeking them.",
-     "authors gave three reasons; 2024"
-    ]
+    "https://www.cochrane.org/news/statement-physical-interventions-interrupt-or-reduce-spread-respiratory-viruses-review",
+    "https://pubmed.ncbi.nlm.nih.gov/36715243/"
    ]
   }
  },
@@ -356,22 +347,13 @@
    "needs": "The stem never says what the cut was measured against, and 'the cut in deaths under the lockdowns' reads most simply as against no rules at all. Say that nearly every one of these places had at least some advice or rules, so that there was hardly a place with none to measure by."
   },
   "check": {
-   "of": "fed592569f0c",
-   "round": "k2",
+   "of": "5c444910ce11",
+   "round": "k4",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://mpra.ub.uni-muenchen.de/113732/1/MPRA_paper_113732.pdf",
-    "https://iea.org.uk/?p=41107",
-    "https://www.sciencemediacentre.org/expert-reaction-to-a-preprint-looking-at-the-impact-of-lockdowns-as-posted-on-the-john-hopkins-krieger-school-of-arts-and-sciences-website/"
-   ],
-   "note": "The paper itself was searched: its quotations and the definition are exact. One word is changed only because stem and card share \"0.2 percent; a revised version\", six words in a row if 0.2 is counted as two.",
-   "fix": [
-    [
-     "A revised version, which became a book in 2023, put it at 3.2 percent.",
-     "A later version, which became a book in 2023, put it at 3.2 percent.",
-     "same words as the card"
-    ]
+    "https://iea.org.uk/wp-content/uploads/2023/06/Perspectives-_1_Did-lockdowns-work__June_web.pdf"
    ]
   }
  },
@@ -427,23 +409,12 @@
    "needs": "All four choices fit the stem, and low or moderate is a detail of one month's news that no class teaches and nothing here points to. Give the CIA's finding and its low confidence in the stem and ask what 'low confidence' tells a reader, or let the choices differ only in kind (lab, animals, undecided) with a clue such as that it moved from having taken no side."
   },
   "check": {
-   "of": "a2bfe0e1f6e1",
-   "round": "k2",
+   "of": "18a0e0385ea1",
+   "round": "k4",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.cbsnews.com/news/cia-covid-likely-originated-lab-low-confidence-assessment",
-    "https://en.wikipedia.org/wiki/Analytic_confidence",
-    "https://en.wikipedia.org/wiki/COVID-19_lab_leak_theory",
-    "https://www.odni.gov/index.php/newsroom/reports-publications/reports-publications-2026/4165-fauci-funded-wuhan-lab-research-that-sparked-covid"
-   ],
-   "note": "The CIA's words, its earlier stand and the meaning of low confidence are right, and no later CIA finding was found up to December 30, 2026. The mend dropped the dates of the other agencies' views, and the framing note asks for them. For the lead to decide: on June 18, 2026 Tulsi Gabbard, then director of national intelligence, released papers headed \"Fauci Funded Wuhan Lab Research That Sparked COVID\". Her page carries no new joint assessment, so \"Nobody has yet settled\" stands, but the context could say: 'In June 2026 Tulsi Gabbard, then director of national intelligence, released papers that she said tied the start of the pandemic to laboratory research in Wuhan.' It is left out of `fix` because the politics are the history bank's.",
-   "fix": [
-    [
-     "On the same question the FBI had judged a laboratory accident",
-     "On the same question, by early 2023, the FBI had judged a laboratory accident",
-     "the date, as framing asks"
-    ]
+    "https://www.gpb.org/news/2023/02/28/wray-publicly-comments-on-the-fbis-position-on-covids-origins-adding-political-fire"
    ]
   }
  },
