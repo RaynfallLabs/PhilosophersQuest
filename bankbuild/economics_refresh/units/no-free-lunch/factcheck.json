@@ -1,0 +1,127 @@
+{
+ "unit": "no-free-lunch",
+ "questions": {
+  "d6275ba7b9": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "About fifty saloons in New Orleans gave a free lunch in 1875; any drink 15 cents; Lacoume's saloon; the menu", "result": "ok", "source": "https://64parishes.org/no-such-thing-as-a-free-lunch-anymore ; https://en.wikipedia.org/wiki/Free_lunch", "note": ""},
+    {"claim": "At least a dozen old men came daily, took one 15-cent drink, ate a dinner worth $1 in a restaurant, and complained that the beef was tough", "result": "ok", "source": "https://en.wikipedia.org/wiki/Free_lunch", "note": "Quoted there from the New York Times of February 1875."},
+    {"claim": "STEM: 'The profit that saloons made on drinks was large enough to pay for all of the food.'", "result": "error", "source": "https://restaurant-ingthroughhistory.com/2011/09/06/lunch-and-a-beer/ ; https://64parishes.org/?p=57701", "note": "No source says this of New Orleans. The fact sheet's source (F3) is a remark on a saloon in Sioux City, Iowa, in 1872 ('could be more than enough'). For New Orleans the source says the opposite: the city's own keepers met in 1867 over 'the free lunch problem' and complained that it 'figuratively and literally eats up the profits', and the article adds that 'it was the hosts who found themselves on the hook'. The sentence was put in to shut out the wrong choice about the owner's savings. FIX: replace it with what is documented: 'Saloon owners counted on most men to buy more than one drink' (Wikipedia, Free lunch), and replace the wrong choice (next check)."},
+    {"claim": "WRONG CHOICE: 'From the owner's savings, which the lunches ate up'", "result": "error", "source": "https://64parishes.org/?p=57701", "note": "Too near the truth for this city: owners there did say that the lunches ate up their profits, and nothing sourced rules it out. FIX: use a choice that is plainly false, such as 'From the city, which paid saloons to feed the poor'. No source shows any such payment."},
+    {"claim": "KEY: most of the money came from men at the bar who drank more and ate less", "result": "ok", "source": "https://en.wikipedia.org/wiki/Free_lunch", "note": "Owners 'relied on the expectation that most customers would buy more than one drink'. That others ate less is an inference, and a fair one. The key needs the sentence proposed above in the stem."},
+    {"claim": "WRONG CHOICES: the price of the old men's one drink; the restaurants", "result": "ok", "source": "https://en.wikipedia.org/wiki/Free_lunch", "note": "Both false: 15 cents against a $1 dinner; a restaurant pays nothing to a saloon. The $1 is the restaurant's price and not what the food cost Lacoume, so the context would be safer as 'One 15-cent drink could not pay for a dinner like that'."},
+    {"claim": "CONTEXT: food often well salted", "result": "ok", "source": "https://en.wikipedia.org/wiki/Free_lunch", "note": ""},
+    {"claim": "CONTEXT: a Washington newspaper in 1909: 'There is no such thing as free lunch. Somebody has to pay for it.'", "result": "ok", "source": "https://quoteinvestigator.com/2016/08/27/free-lunch/", "note": "Washington Herald, November 2, 1909, p. 6. Grokipedia gives July 18, 1909; the year agrees."}
+   ]
+  },
+  "1f7e1becf5": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Ketchikan's airport is on the next island (Gravina); a ferry runs between them", "result": "ok", "source": "https://www.cbsnews.com/news/plans-for-bridge-to-nowhere-killed", "note": ""},
+    {"claim": "In 2005 Congress gave $223 million toward the bridge, tied to it", "result": "ok", "source": "https://www.propublica.org/article/bridge-to-nowhere-timeline ; https://politifact.com/?p=265089", "note": "Passed July 29, 2005; the law had 'language specifically directing the money to the bridge'."},
+    {"claim": "In November 2005 Congress untied the money and left the sum as it was", "result": "ok", "source": "https://en.wikipedia.org/wiki/Gravina_Island_Bridge ; https://politifact.com/?p=265089", "note": "November 16, 2005."},
+    {"claim": "The state put much of it into other projects", "result": "ok", "source": "https://www.propublica.org/article/palin-administration-still-pursuing-nowhere-project-913 ; https://www.nbcnews.com/id/wbna20908207", "note": "$48 million (Murkowski) and $36 million (Palin); 'about half' spent on 18 projects by September 2008."},
+    {"claim": "WRONG CHOICE: 'The ferry was too slow for people who had a plane to catch'", "result": "error", "source": "https://dot.alaska.gov/sereg/projects/gravina_access/background.shtml", "note": "TRUE AS WELL. The question asks why the state had planned the bridge, and the state's own statement of need says: to improve 'the convenience and reliability of access to Ketchikan International Airport for passengers', beside opening land on Gravina. Better airport access than the ferry WAS a stated reason. 'The ferry ran as before' does not make it false. FIX: ask about the rule and not the state's reason, e.g. 'What was it about the first rule that made a bridge worth taking, even for a state that wanted other projects more?', and replace this choice with one that is false of the rule, such as 'It made the state pay a fine if it sent the money back' (nothing found shows a fine)."},
+    {"claim": "THE CASE: once the rule changed, the state gave up the bridge (what the stem lets the reader infer, and the context: 'Once the same dollars could build other things, the bridge had a price that Alaskans could feel')", "result": "error", "source": "https://legaudit.akleg.gov/wp-content/docs/audits/special/dot/30050rpt-2010.pdf (search extract; the page refused to open) ; https://grokipedia.com/page/Gravina_Island_Bridge ; https://www.nbcnews.com/id/wbna20908207", "note": "The record does not show this. After the change Alaska went on planning the bridge for almost two years: in January 2006 Governor Murkowski's administration told the transportation department to keep part of the money for it, and his next budget had $91 million for it. Governor Palin dropped it in September 2007 because it was '$329 million short of full funding' and Congress had 'little interest in spending any more'. FIX: say in the stem or the context that the state still planned the bridge for a time, and that Palin gave its cost as her reason; let the question rest on the rule alone (see the fix above)."},
+    {"claim": "KEY: saying no would not have brought Alaska the other projects", "result": "ok", "source": "https://politifact.com/?p=265089", "note": "Follows from money tied to one project."},
+    {"claim": "'The state was free to refuse it'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Gravina_Island_Bridge", "note": "No source found that says so in words. The nearest: state officials said that money for the Gravina road not spent there 'would otherwise have had to be returned'. FIX: 'If the state did not build the bridge, it could not keep the money' says the same with less risk."},
+    {"claim": "WRONG CHOICES: the bridge would have cost less; it would have been built at no cost to anyone", "result": "ok", "source": "https://www.nbcnews.com/id/wbna20908207", "note": "Both false: $398 million, far over the grant; taxpayers paid."},
+    {"claim": "CONTEXT: $398 million in all by 2007; Governor Sarah Palin gave it up for a better ferry", "result": "ok", "source": "https://www.propublica.org/article/bridge-to-nowhere-timeline ; https://www.cbsnews.com/news/plans-for-bridge-to-nowhere-killed", "note": "September 21, 2007."}
+   ]
+  },
+  "320b619234": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Carlos Fabra led the province and opened the airport in March 2011 with no airline signed up", "result": "ok", "source": "https://en.wikipedia.org/wiki/Castell%C3%B3n%E2%80%93Costa_Azahar_Airport ; https://www.publico.es/espana/fabra-inaugura-castellon-aeropuerto-aviones.html", "note": "March 25, 2011."},
+    {"claim": "He invited people to come and walk on the runway", "result": "ok", "source": "https://theworld.org/stories/2013/08/14/spains-phantom-airports ; https://www.publico.es/espana/fabra-inaugura-castellon-aeropuerto-aviones.html", "note": "'any citizen who so wishes can visit the terminal or go for a walk on the runway'."},
+    {"claim": "STEM: 'The first airline flight did not land until September 2015'", "result": "error", "source": "https://es.wikipedia.org/wiki/Aeropuerto_de_Castell%C3%B3n-Costa_Azahar ; https://villarrealcf.es/en/four-years-flying-together/", "note": "An airline had used the airport eight months before: on January 14, 2015, Air Nostrum flew the Villarreal football team from Castellon to San Sebastian on a charter, which the club and Spanish Wikipedia call the first commercial flight. (English Wikipedia and the fact sheet date it January 2014; the cup match at Real Sociedad was in January 2015.) Ryanair's landing on September 15, 2015, began REGULAR flights. FIX: 'No regular airline flights came until September 2015', and later 'Even before those flights began'."},
+    {"claim": "It cost more than 150 million euros of public money", "result": "ok", "source": "https://www.thelocal.es/20150915/welcome-to-castelln-first-passengers-touch-down-at-spains-ghost-airport ; https://alicanteplaza.es/alicanteplaza/AeropuertodeCastellnreducealamitadelvalordesusactivosyabsorbe160millonesdeprdidas ; https://noticiaslogisticaytransporte.com/transporte/28/02/2014/aerocas-paga-la-deuda-por-el-aeropuerto-de-castellon/13687.html", "note": "161.9 million on the public company's books. A private firm built it under a contract of 2003 and was to earn its cost back; the deal broke down, and the public company was made to pay for the works (66 million of it in February 2014). So the bill was public by September 2015, the time the stem speaks of. Do not write that the public had paid it all when it opened in 2011."},
+    {"claim": "It was meant to bring visitors to that coast", "result": "ok", "source": "https://www.euronews.com/2015/03/12/spain-s-150m-ghost-airport-set-for-first-flights---four-years-after-it-opened-", "note": ""},
+    {"claim": "KEY: tailors and bakers whose customers were paying for it", "result": "ok", "source": "https://fee.org/resources/economics-in-one-lesson/", "note": "Hazlitt's argument on public works, given as the bank's key (not disputed here)."},
+    {"claim": "WRONG CHOICES: builders afterward; pilots and clerks; workers at older airports", "result": "ok", "source": "https://es.wikipedia.org/wiki/Aeropuerto_de_Castell%C3%B3n-Costa_Azahar", "note": "All false as asked. With the fix above, 'before those flights began' still shuts out the older airports (one football charter had moved)."}
+   ]
+  },
+  "3086231c41": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Bennett and partners owned the SuperSonics; in 2008 they wanted to move to Oklahoma City; Seattle sued to hold the team to a lease that ran to 2010", "result": "ok", "source": "https://en.wikipedia.org/wiki/Seattle_SuperSonics_relocation_to_Oklahoma_City", "note": ""},
+    {"claim": "Bennett estimated $171 million a year for Oklahoma City", "result": "ok", "source": "https://www.heraldnet.com/?p=273811", "note": "Associated Press, June 2008, from his deposition: 'Sonics-related economic activity in Oklahoma City would be $171 million annually'. No source found says how the figure was made; the question asks what it leaves out 'by the lawyers' argument', which is safe."},
+    {"claim": "QUOTATION: 'Seattleites will not reduce their entertainment budget simply because the Sonics leave.'", "result": "ok", "source": "https://reason.com/2008/05/01/so-long-seattle/ ; https://www.johnlocke.org/?p=88457", "note": "From the owners' lawyers' brief, January 2008, with 'there will be no net economic loss if the Sonics leave Seattle'."},
+    {"claim": "KEY: what people would stop spending on other fun in town", "result": "ok", "source": "https://thesportseconomist.com/?p=1649 ; https://www.johnlocke.org/?p=88457", "note": "The same argument turned round; the owners' economist, Brad Humphreys, said it at the trial too."},
+    {"claim": "WRONG CHOICES: moving costs; the team's losses in Seattle; television", "result": "ok", "source": "https://www.heraldnet.com/?p=273811", "note": "The losses were real ($32 million in 2007-08), but none of the three is part of the lawyers' argument on what fans spend."},
+    {"claim": "CONTEXT: settled in July 2008; the team is the Oklahoma City Thunder", "result": "ok", "source": "https://en.wikipedia.org/wiki/Seattle_SuperSonics_relocation_to_Oklahoma_City", "note": "July 2, 2008."}
+   ]
+  },
+  "b6d244fce5": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "St. Louis had no football team when city, county and state borrowed to build the dome", "result": "ok", "source": "https://www.politifact.com/factchecks/2019/apr/16/denny-hoskins/how-much-debt-does-missouri-still-owe-formerly-nam ; https://en.wikipedia.org/wiki/The_Dome_at_America%27s_Center", "note": "The Cardinals left in 1988; bonds sold in 1991 through a public authority, repaid by the three."},
+    {"claim": "The Rams moved in in 1995 on a lease that ran to 2025", "result": "ok", "source": "https://www.stlpr.org/post/arbitrators-pick-rams-plan-edward-jones-dome-revamp ; https://en.wikipedia.org/wiki/The_Dome_at_America%27s_Center", "note": ""},
+    {"claim": "The three governments paid $4 million a year for upkeep", "result": "ok", "source": "https://www.politifact.com/factchecks/2019/apr/16/denny-hoskins/how-much-debt-does-missouri-still-owe-formerly-nam", "note": "State $2 million, city $1 million, county $1 million."},
+    {"claim": "The promise: among the best quarter of NFL stadiums in 2005 and again in 2015, or the team may leave; made by the public board that ran the dome", "result": "ok", "source": "https://www.stlpr.org/post/arbitrators-pick-rams-plan-edward-jones-dome-revamp ; https://en.wikipedia.org/wiki/The_Dome_at_America%27s_Center", "note": "The Convention and Visitors Commission. The lease applied the test to the whole and to each part of the building."},
+    {"claim": "KEY: how fine the stadiums were that other cities built", "result": "ok", "source": "https://www.stlpr.org/post/rams-free-leave-st-louis-after-2014-season", "note": "The arbitrators asked what would put it 'among the top eight in the league'."},
+    {"claim": "WRONG CHOICES: wear; attendance; rents paid elsewhere", "result": "ok", "source": "https://www.stlpr.org/post/arbitrators-pick-rams-plan-edward-jones-dome-revamp", "note": "None is in the test. Wear was met by the $4 million a year."},
+    {"claim": "CONTEXT: nineteen new stadiums opened in other cities from 1996 to 2014", "result": "ok", "source": "https://en.wikipedia.org/wiki/List_of_current_NFL_stadiums", "note": "Counted again from the table: 19."},
+    {"claim": "CONTEXT: 'Judges chosen to settle the matter'", "result": "uncertain", "source": "https://www.stlpr.org/post/arbitrators-pick-rams-plan-edward-jones-dome-revamp", "note": "Three arbitrators: two retired judges and a labor lawyer from Chicago. It was not a court. FIX: 'A panel of three, chosen to settle the matter, picked a plan ...'."},
+    {"claim": "CONTEXT: about $700 million, more than twice the price of the dome; the board refused; the Rams left in 2016; the public went on paying", "result": "ok", "source": "https://www.stlpr.org/post/rams-free-leave-st-louis-after-2014-season ; https://en.wikipedia.org/wiki/The_Dome_at_America%27s_Center", "note": "700 / 280 = 2.5. Debt retired in 2021 or 2022."}
+   ]
+  },
+  "7f078b9d91": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "The tale of the king of Siam, and that historians doubt it", "result": "ok", "source": "https://www.mentalfloss.com/holidays/christmas/white-elephant-party-origins ; https://www.wordorigins.org/big-list-entries/white-elephant", "note": "'was never an actual practice'."},
+    {"claim": "In the tale the animal was holy and could not be worked, sold or given away", "result": "ok", "source": "https://en.wikipedia.org/wiki/White_elephant", "note": "Not worked and not given away are stated; 'cannot dispose of' covers selling."},
+    {"claim": "KEY: no team of its own since 2004, and must be kept up", "result": "ok", "source": "https://en.wikipedia.org/wiki/Olympic_Stadium_(Montreal)", "note": "'has not had a main tenant since the Expos left in 2004'. CF Montreal plays some matches there but has its own ground."},
+    {"claim": "Choice: many times as much to build as planned", "result": "ok", "source": "https://en.wikipedia.org/wiki/Olympic_Stadium_(Montreal)", "note": "True, as the stem says: C$134 million expected in 1970, C$1.1 billion at the opening. It is not like the elephant, which cost the nobleman nothing."},
+    {"claim": "Choice: not finished on the day the Games began", "result": "ok", "source": "https://grokipedia.com/page/Olympic_Stadium_(Montreal)", "note": "True: July 17, 1976."},
+    {"claim": "Choice: paid for in large part by a tax on people who smoked", "result": "ok", "source": "https://www.cbc.ca/news/canada/montreal/quebec-s-big-owe-stadium-debt-is-over-1.602530 (search extract)", "note": "'Much of the debt was serviced through a special tax on tobacco.'"},
+    {"claim": "It has often been called a white elephant", "result": "ok", "source": "https://en.wikipedia.org/wiki/Olympic_Stadium_(Montreal)", "note": ""},
+    {"claim": "CONTEXT: more than 7,000 tears mended in the ten years up to 2017", "result": "ok", "source": "https://www.cbc.ca/1.4397761 (search extract)", "note": "7,453."}
+   ]
+  },
+  "520a4fcbb8": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "The story of Friedman, an Asian country, the 1960s, men with shovels, a jobs program", "result": "ok", "source": "https://quoteinvestigator.com/2011/10/10/spoons-shovels/", "note": "Stephen Moore, Wall Street Journal, 2009. Told as a story, which is right: tellers differ on the country."},
+    {"claim": "STEM: 'there was not one digging machine in sight'", "result": "error", "source": "https://quoteinvestigator.com/2011/10/10/spoons-shovels/ ; https://www.lesswrong.com/lw/602/rationality_quotes_june_2011/4aig", "note": "Not in the source. Moore's words: 'He asked why there were so few machines.' FIX: '... dug by men with shovels, and he saw very few machines. When he asked why ...'."},
+    {"claim": "QUOTATION: 'If it's jobs you want, then you should give these workers spoons, not shovels.'", "result": "ok", "source": "https://quoteinvestigator.com/2011/10/10/spoons-shovels/", "note": "Word for word as Moore gives it."},
+    {"claim": "He said that he had thought they were building a canal", "result": "ok", "source": "https://quoteinvestigator.com/2011/10/10/spoons-shovels/", "note": "'Oh, I thought you were trying to build a canal.'"},
+    {"claim": "KEY and WRONG CHOICES", "result": "ok", "source": "https://cafehayek.com/2018/07/quotation-of-the-day-2510.html", "note": "The key is the point of the joke. The official says nothing of cost, of a canal nobody asked for, or of lasting work."},
+    {"claim": "CONTEXT: a Chicago newspaper printed the joke in 1901, with teaspoons", "result": "ok", "source": "https://quoteinvestigator.com/2011/10/10/spoons-shovels/", "note": "Chicago Daily Tribune, from a Philadelphia paper. Wording only: 'boats and water can use it' reads oddly; 'boats or farms can use it' is better."}
+   ]
+  },
+  "e2f8916f3a": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "KEY: the town would be no poorer without the digging, and the men would have the summer", "result": "ok", "source": "https://fee.org/resources/economics-in-one-lesson/", "note": "A made-up case; worked through: tax, pay and spending are the same either way, the holes leave nothing, only the men's time differs. Fits Hazlitt, chapter 10."},
+    {"claim": "WRONG CHOICES", "result": "ok", "source": "https://fee.org/resources/economics-in-one-lesson/", "note": "All false: the work left nothing; a given dollar buys what an earned one does; the men keep the money, so no tax comes back."},
+    {"claim": "CONTEXT", "result": "ok", "source": "https://fee.org/resources/economics-in-one-lesson/", "note": ""}
+   ]
+  },
+  "ddf341bb7b": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Factories made more in 1943 than ever before", "result": "ok", "source": "https://fraser.stlouisfed.org/files/docs/publications/SCB/1940-41/SCB_101943.pdf (search extract) ; https://search.library.wisc.edu/digital/AF7YXHQZFJLTFV8P/text/ATSWXBGCESR7VR8D (search extract)", "note": "Federal Reserve index: average 239 for 1943, peak 247 in October and November."},
+    {"claim": "Almost everyone who wanted a job had one", "result": "ok", "source": "https://en.wikipedia.org/wiki/United_States_home_front_during_World_War_II", "note": "1.9 percent out of work in 1943."},
+    {"claim": "Pay had gone up faster than prices", "result": "ok", "source": "https://fraser.stlouisfed.org/title/spendable-earnings-factory-workers-1941-43-4250/fulltext", "note": "Factory pay up 68.4 percent and prices 23.4 percent, January 1941 to October 1943. Higgs holds that the official index missed part of the rise in prices, but the gap is too wide for that to turn it round."},
+    {"claim": "By the government's order, no factory made cars for families since early 1942; the plants made tanks, planes and shells", "result": "ok", "source": "https://teachinghistory.org/history-content/ask-a-historian/the-auto-industry-goes-to-war/", "note": "Ended February 22, 1942. An industry count of 139 cars built in 1943 is not shown to be for families, so 'for families' should stay in the sentence."},
+    {"claim": "KEY and CONTEXT: Higgs found that what the average American could buy fell by more than 6 percent, 1941 to 1943", "result": "ok", "source": "https://www.independent.org/article/1992/03/01/wartime-prosperity-a-reassessment-of-the-u-s-economy-in-the-1940s/ ; https://fee.org/articles/the-myth-of-us-prosperity-during-world-war-ii/", "note": "His table: 108.7 in 1941, 101.9 in 1943. (108.7 - 101.9) / 108.7 = 6.3 percent. His reason fits the key: the growth in output was war goods."},
+    {"claim": "WRONG CHOICE: it had fallen since prices had outrun pay", "result": "ok", "source": "https://fraser.stlouisfed.org/title/spendable-earnings-factory-workers-1941-43-4250/fulltext", "note": "False. The context must not say that Higgs reached his figure by correcting prices upward, for that would make this choice look half right."},
+    {"claim": "CONTEXT: refrigerators, washing machines and most new houses had to wait", "result": "ok", "source": "https://en.wikipedia.org/wiki/United_States_home_front_during_World_War_II", "note": ""}
+   ]
+  },
+  "d90153300e": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Up to $4,500 in the summer of 2009 for trading in an old running car for one that burned less; signed by President Obama", "result": "ok", "source": "https://grokipedia.com/page/Car_Allowance_Rebate_System ; https://en.wikipedia.org/wiki/Car_Allowance_Rebate_System", "note": "$3,500 or $4,500; signed June 24, 2009 (more money added August 7)."},
+    {"claim": "The dealer had to ruin the engine; about 677,000 wrecked", "result": "ok", "source": "https://en.wikipedia.org/wiki/Car_Allowance_Rebate_System", "note": "677,081 (Grokipedia 677,842; 690,114 is applications)."},
+    {"claim": "Purpose: help carmakers sell cars and save gasoline", "result": "ok", "source": "https://en.wikipedia.org/wiki/Car_Allowance_Rebate_System", "note": ""},
+    {"claim": "KEY: the wrecking left fewer working cars", "result": "ok", "source": "https://en.wikipedia.org/wiki/Car_Allowance_Rebate_System", "note": "Follows from the stem: the sale did not need the wrecking."},
+    {"claim": "WRONG CHOICES: as many; more; too few built in time", "result": "ok", "source": "https://en.wikipedia.org/wiki/Car_Allowance_Rebate_System", "note": "All false for the wrecking by itself."},
+    {"claim": "CONTEXT: two economists found that most of the extra sales were made early; cities with the most old cars bought fewer over the next ten months", "result": "ok", "source": "https://ideas.repec.org/a/oup/qjecon/v127y2012i3p1107-1142.html ; https://www.nber.org/index%2Ephp/digest/feb11/cash-clunkers-had-modest-and-short-lived-effects", "note": "Mian and Sufi, 2012. Hoekstra, Puller and West (2017) also find a full reversal; Hicks and Thaiprasert (2012) do not. Given as two economists' finding, so it stands."},
+    {"claim": "Nothing says that used-car prices rose", "result": "ok", "source": "https://ceepr.mit.edu/workingpaper/did-cash-for-clunkers-deliver-the-effects-of-the-car-allowance-rebate-system/", "note": "Right to leave it out: the main study found no rise."}
+   ]
+  }
+ },
+ "unit_notes": "Five questions ok, four with an error, one uncertain. The Alaska question (1f7e1becf5) needs the most work: a wrong choice is a reason the state itself gave, and the case does not show what the context says it shows. The other errors are single sentences. Pages that would not open and were read only in search extracts are marked; the Alaska legislative audit is one, so the January 2006 order to keep money for the bridge rests on an extract. F10 in facts.md dates the football charter from Castellon to January 2014; the club's own page says January 14, 2015."
+}
