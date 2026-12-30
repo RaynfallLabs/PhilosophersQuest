@@ -1,0 +1,470 @@
+{
+ "unit": "ford-and-the-five-dollar-day",
+ "questions": {
+  "637d00e130": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: washing machines gain most from halving the price; most homes were still without one",
+     "result": "ok",
+     "source": "https://history-hub.libapps.uncw.edu/exhibits/show/out-of-the-box/put-the-washboard-down-and-plu",
+     "note": "38 percent of homes had one even in 1929 (read in a search extract)."
+    },
+    {
+     "claim": "Salt, coffins and private railroad cars would gain less, each maker being the only one",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "Plain sense; Ford's own case is that a lower price brings in those who could not pay before."
+    },
+    {
+     "claim": "In 1910 fewer than one car for every 200 people",
+     "result": "ok",
+     "source": "https://www.fhwa.dot.gov/ohim/Summary95/mv200.pdf",
+     "note": "Just true: 458,377 passenger cars (search extract) and a census count of 92,228,496 make 201 people a car. With trucks counted in (468,500) it is 197, so the word must stay 'car'."
+    },
+    {
+     "claim": "The salesmen were against the price cut of 1910, sure that a lower price would hurt sales",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "Ford puts this in 1909, when he announced that he would build only one low-priced model ('there was a very decided opinion that lowering the sales price would hurt sales'). He then RAISED the price for 1909-10 and cut it for 1910-11. No source found says that they fought the 1910 cut itself. Fix: 'In 1909 Henry Ford told his company that he would build one car, at a low price, for everybody. His own salesmen were against it, for they were sure that a lower price would hurt sales. From 1910 he cut it every year all the same, from $950 to $550 by 1914 ...', and keep the count of cars with its year: 'In 1910 there was fewer than one car in America for every 200 people.'"
+    },
+    {
+     "claim": "The price was cut every year from $950 to $550 by 1914",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "Touring car: $950, $780, $690, $600, $550."
+    },
+    {
+     "claim": "The car was no worse for it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "By Ford's own account: 'reduce the price, extend the operations, and improve the article'; 'without reducing the quality'."
+    },
+    {
+     "claim": "About 19,000 cars, then about 248,000; half as much profit on each; yearly profit almost seven times as large",
+     "result": "ok",
+     "source": "https://static.case.law/mich/204/cases/0459-01.json",
+     "note": "18,664 cars and $4,521,509 (1910); 248,307 cars and $30,338,454 (1914). Worked: $242 and $122 a car; 6.7 times."
+    },
+    {
+     "claim": "Context: in 1916 Ford figured that $360 in place of $440 would bring about 300,000 more buyers",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "500,000 at $440 and 'possibly 800,000' at $360. The book gives no year; the court record dates that cut to August 1, 1916."
+    }
+   ]
+  },
+  "931aceef06": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the low price was to make everybody in the works find cheaper ways",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "'The low price makes everybody dig for profits.'"
+    },
+    {
+     "claim": "The usual way was to count the cost first; Ford named the price first",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "'The more usual way is to take the costs and then determine the price.'"
+    },
+    {
+     "claim": "Quotation: 'The new price forces the costs down' (1922)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'The low price makes everybody dig for profits'; no one knows what a cost ought to be",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": ""
+    },
+    {
+     "claim": "He did not mean to get there by cutting pay (wrong choice: men would take less)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "'Cutting wages is the easiest and most slovenly way to handle the situation.'"
+    },
+    {
+     "claim": "Wrong choices: a small loss on each; rivals giving up",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "Neither is in his account of the price."
+    }
+   ]
+  },
+  "6f0048c8a8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the $5 was needed most for the men he already had",
+     "result": "ok",
+     "source": "https://delanceyplace.com/view-archives.php?p=2991",
+     "note": "Turnover 370 percent in 1913, 54 in 1914, 16 in 1915; six months' service needed for the share."
+    },
+    {
+     "claim": "January 5, 1914; $5 a day against $2.34",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/history/ford-announces-five-dollar-eight-hour-workday",
+     "note": ""
+    },
+    {
+     "claim": "About 10,000 men at the gate the next morning, in the cold",
+     "result": "ok",
+     "source": "https://www.kellogg.northwestern.edu/faculty/research/detail/2023/henry-fords-five-dollar-day/",
+     "note": "The cold: https://www.americanheritage.com/1914-seventy-five-years-ago"
+    },
+    {
+     "claim": "About 53,000 hired to keep about 14,000",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "Ford's count. Others give 50,448 and 52,000."
+    },
+    {
+     "claim": "Most tasks could be learned in a week or less",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "43 percent in a day or less and 36 percent in a day to a week."
+    },
+    {
+     "claim": "Wrong choices: skilled men; men from other cities; men with other carmakers",
+     "result": "ok",
+     "source": "https://www.mail-archive.com/futurework@lists.uwaterloo.ca/msg00593.html",
+     "note": "All wrong. But the stem leaves out that the company said the same day that it would take on about 4,000 more men (up to 5,000 by American Heritage) for a third shift, which is why the crowd came. The key holds: at the old pay it had hired about 4,400 a month. A sentence in the context would be honest: 'The company did want about 4,000 more men that month, but it had hired as many in a month at the old pay.'"
+    },
+    {
+     "claim": "Context: six months' service at first; about 6,500 hired in 1915; almost four hired for each place",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "6,508; 53,000 / 14,000 = 3.8."
+    }
+   ]
+  },
+  "ad026e33fb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the wages in one Ford were lower, since each man made far more cars",
+     "result": "ok",
+     "source": "http://www.wiley.com/legacy/products/subject/business/forbes/ford.html",
+     "note": "Worked at 300 days: about $75 a Ford at $5 a day; about $174 at $2.50 a day elsewhere, and $125 even at $1.80."
+    },
+    {
+     "claim": "Ford 13,000 workers and about 260,000 cars; the others about 66,000 and 287,000 (1914)",
+     "result": "ok",
+     "source": "http://www.wiley.com/legacy/products/subject/business/forbes/ford.html",
+     "note": "260,720; 66,350 and 286,770. Also https://commoncog.com/case/ford-a-car-for-everyone/"
+    },
+    {
+     "claim": "Nine hours to eight; $5 about twice what others paid",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/history/ford-announces-five-dollar-eight-hour-workday",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: higher; the same; lower because of the shorter day",
+     "result": "ok",
+     "source": "http://www.wiley.com/legacy/products/subject/business/forbes/ford.html",
+     "note": "Twice the pay against 4.6 times the cars. The $5 was for the day, so a shorter day lowers no wage in a car."
+    },
+    {
+     "claim": "Context: about 20 cars a man and about four",
+     "result": "ok",
+     "source": "http://www.wiley.com/legacy/products/subject/business/forbes/ford.html",
+     "note": "20.05 and 4.3."
+    },
+    {
+     "claim": "Quotation: 'one of the finest cost-cutting moves we ever made'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": ""
+    }
+   ]
+  },
+  "41c56c9d8e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with $5 everywhere, men would have gone on leaving",
+     "result": "ok",
+     "source": "https://muse.jhu.edu/books/9781469601571/9781469601571-8.pdf",
+     "note": "The case bears it out: by 1918 prices had eaten away the $5 and turnover at Ford's rose again (read in a search extract). Other makers had raised pay too: https://www.thehenryford.org/explore/blog/fords-five-dollar-day/"
+    },
+    {
+     "claim": "Ford paid little more than other shops before 1914",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "About 15 percent above the usual wage."
+    },
+    {
+     "claim": "Other shops lost fewer men",
+     "result": "ok",
+     "source": "https://resolve.cambridge.org/core/journals/journal-of-economic-history/article/wage-determination-theory-and-the-fivedollar-day-at-ford/AD9AA33BC6E2D148BC6A7B1DEB20C3C4",
+     "note": "Ford's turnover was half again to twice the common figure in Detroit (search extract)."
+    },
+    {
+     "claim": "No other carmaker in the city paid so much",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/history/ford-announces-five-dollar-eight-hour-workday",
+     "note": "'Other automobile companies did not follow Ford's lead for many years.' The Henry Ford says that they soon raised pay, not that they matched the $5."
+    },
+    {
+     "claim": "53,000 hired for 14,000 places in 1913; about 6,500 in 1915",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: twice what they were used to; nobody pays more; no need to work",
+     "result": "ok",
+     "source": "https://delanceyplace.com/view-archives.php?p=2991",
+     "note": "In 1913 the pay was nearly alike and they left; with the $5 they stayed."
+    },
+    {
+     "claim": "Context: men missing fell from about one in ten to a small part of that",
+     "result": "ok",
+     "source": "https://delanceyplace.com/view-archives.php?p=2991",
+     "note": "10.5 percent in 1913 and 0.4 in 1914; another count says 2.5."
+    }
+   ]
+  },
+  "188665a085": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: poorer by what the men's cars cost to build",
+     "result": "ok",
+     "source": "https://cafehayek.com/2013/11/ford-had-a-better-idea.html",
+     "note": "The raise goes out and comes back, the cars go out: minus the cost of the cars. Boudreaux and Worstall argue the same."
+    },
+    {
+     "claim": "The tale is still told",
+     "result": "ok",
+     "source": "https://cafehayek.com/2013/11/ford-had-a-better-idea.html",
+     "note": "Ford himself wrote that 'our own sales depend in a measure upon the wages we pay' (MLW), so the context is right not to say that he never thought it."
+    },
+    {
+     "claim": "Wrong choices: just as well off; richer by the profit; poorer by all the raises",
+     "result": "ok",
+     "source": "https://static.case.law/mich/204/cases/0459-01.json",
+     "note": "Each fails the same sum."
+    },
+    {
+     "claim": "Context: about 14,000 men; about 248,000 cars that year",
+     "result": "ok",
+     "source": "https://static.case.law/mich/204/cases/0459-01.json",
+     "note": "248,307 in the year to September 30, 1914."
+    }
+   ]
+  },
+  "5d1f5faa94": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the cost is what the lodgers paid less what was spent on them",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": "Plain sum; Stefan is made up."
+    },
+    {
+     "claim": "Inspectors came to the home, often without warning",
+     "result": "ok",
+     "source": "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-sociological-department",
+     "note": ""
+    },
+    {
+     "claim": "They asked about drink and savings, and wanted no lodgers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_Ford",
+     "note": "Also EBSCO: men who took in strangers as boarders were denied the extra pay."
+    },
+    {
+     "claim": "A man who did not live by the rules went back to the old pay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_Ford",
+     "note": "The bonus was lost and the base pay stayed; The Henry Ford's page on the $5 day agrees."
+    },
+    {
+     "claim": "The raise is far more than the lodgers ever paid",
+     "result": "ok",
+     "source": "https://archive.org/stream/homesteadhouseho00byinuoft/homesteadhouseho00byinuoft_djvu.txt",
+     "note": "Safer without 'far'. The raise was about $16 a week. Four lodgers at the $11 a month each of Byington's Homestead come to about $10 a week, but the fact sheet's own example (four at $4 a week) comes to $16, the same as the raise. 'More than the lodgers ever paid' is enough for the question."
+    },
+    {
+     "claim": "Wrong choices: nothing; all that they paid; the raise less the rent",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": ""
+    },
+    {
+     "claim": "Context: about fifty inspectors; lodgers spoiled a home; prying out of date by 1922",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+     "note": ""
+    }
+   ]
+  },
+  "fefaad1cc2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Henry Ford got the most, with the largest share",
+     "result": "ok",
+     "source": "https://static.case.law/mich/204/cases/0459-01.json",
+     "note": "58 percent of $19,275,385.96 is about $11.2 million."
+    },
+    {
+     "claim": "The Dodges a tenth, Ford 58 percent, a few others the rest",
+     "result": "ok",
+     "source": "https://static.case.law/mich/204/cases/0459-01.json",
+     "note": "The others in 1919 were the Gray estate, Couzens and his sister, Rackham and Anderson: https://askus.thehenryford.org/researchguides/faq/414680"
+    },
+    {
+     "claim": "More than $50 million in cash by 1916",
+     "result": "ok",
+     "source": "https://static.case.law/mich/204/cases/0459-01.json",
+     "note": "$52,550,771.92 on July 31, 1916."
+    },
+    {
+     "claim": "Ford meant to build new works and to lower the price; the Dodges wanted a large part paid out",
+     "result": "ok",
+     "source": "https://static.case.law/mich/204/cases/0459-01.json",
+     "note": "They asked for at least half of the cash surplus, later 75 percent."
+    },
+    {
+     "claim": "They won in 1919 and about $19 million was paid to the owners",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Dodge_v._Ford_Motor_Co.",
+     "note": "February 7, 1919. The order to pay stood; the ban on the new works did not, as the context says."
+    },
+    {
+     "claim": "Wrong choices: the Dodges; the few others; the same to each",
+     "result": "ok",
+     "source": "https://static.case.law/mich/204/cases/0459-01.json",
+     "note": "About $1.9 million to the Dodges and about $6.1 million to all the others together."
+    },
+    {
+     "claim": "Context: a company is run mainly for the profit of its owners; judges left the works and price to him",
+     "result": "ok",
+     "source": "https://static.case.law/mich/204/cases/0459-01.json",
+     "note": ""
+    },
+    {
+     "claim": "Context: he bought out the others for about $105 million, and only his family was left",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/enron-henry-ford",
+     "note": "$105,820,894 by another source, in 1919; then Henry, Edsel and Clara Ford held it all."
+    }
+   ]
+  },
+  "28a284c181": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no, since they were paying extra so as not to wait",
+     "result": "ok",
+     "source": "https://erenow.org/modern/the-democratic-experience/47.php",
+     "note": "Boorstin names the wait as the flaw. The Henry Ford adds that a man could open his own savings account."
+    },
+    {
+     "claim": "General Motors' plan: part down, the rest by the month with interest",
+     "result": "ok",
+     "source": "https://www.library.hbs.edu/hc/credit/credit4d.html",
+     "note": ""
+    },
+    {
+     "claim": "Ford thought it wrong to buy on debt; his plan of 1923; at least $5 a week in a bank, with interest; the car only at the full price",
+     "result": "ok",
+     "source": "https://erenow.org/modern/the-democratic-experience/47.php",
+     "note": "Also https://www.thehenryford.org/collections/explore/artifact/355541"
+    },
+    {
+     "claim": "About 400,000 signed up in the first year and a half; about 131,000 got a car",
+     "result": "ok",
+     "source": "https://erenow.org/modern/the-democratic-experience/47.php",
+     "note": "One source (Boorstin). A Ford advertisement of 1924 claims 'more than 165,000' families."
+    },
+    {
+     "claim": "Twice the interest is a few dollars more",
+     "result": "ok",
+     "source": "https://erenow.org/modern/the-democratic-experience/47.php",
+     "note": "Worked: $5 a week to $290 takes about 57 weeks and earns about $6 at 4 percent, $12 at 8."
+    },
+    {
+     "claim": "Wrong choices: cheapest way; people save more; could not spare $5",
+     "result": "ok",
+     "source": "https://erenow.org/modern/the-democratic-experience/47.php",
+     "note": "It was the cheapest already; and a buyer who paid a part down and the rest by the month, with interest, was not the poorer one (by reasoning; the terms were not looked up)."
+    },
+    {
+     "claim": "Context: by 1925 about three in four new cars were bought on credit",
+     "result": "ok",
+     "source": "https://www.history.com/articles/automobiles",
+     "note": "Counts differ: 75 percent for 1924 (Time), nearly 80 for 1923 (Boorstin), about 65 for 1925 (Sloan). 'Most new cars' would be safe by every count."
+    },
+    {
+     "claim": "Context: in 1928 Ford set up a company to lend to buyers",
+     "result": "ok",
+     "source": "https://erenow.org/modern/the-democratic-experience/47.php",
+     "note": "Universal Credit Corporation."
+    }
+   ]
+  },
+  "79ab26e198": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Until 1926 the Model T came only in black",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Ford_Model_T",
+     "note": "False as written. From 1908 to 1913 it came in gray, green, blue and red, and not in black. Black alone was the rule from 1914 to 1925 (Grokipedia, Ford Model T, and The Henry Ford agree). Fix: 'From 1914 to 1925 his Model T came only in black, and it changed little from year to year'."
+    },
+    {
+     "claim": "Key: the new models lowered Ford's sales to such families, since a finer used car could be had for the money",
+     "result": "ok",
+     "source": "https://oregonnews.uoregon.edu/lccn/2003260227/1925-11-18/ed-1/seq-5/ocr/",
+     "note": "A Chevrolet dealer in Oregon, November 18, 1925: used Chevrolets at $175 (1922) and $325 (1924), a 1921 Dodge at $295. Sloan says the same of the whole market."
+    },
+    {
+     "claim": "General Motors had new models every year in the middle of the 1920s",
+     "result": "ok",
+     "source": "https://erenow.org/biographies/my-years-with-general-motors/10.php",
+     "note": "'every year after 1923', though not yet a declared policy."
+    },
+    {
+     "claim": "Dealers took the old car as part of the price and sold it",
+     "result": "ok",
+     "source": "https://erenow.org/biographies/my-years-with-general-motors/10.php",
+     "note": ""
+    },
+    {
+     "claim": "1925: a five-seat Ford $290, a five-seat Chevrolet $525",
+     "result": "ok",
+     "source": "https://vintageadsandmags.com/?p=1476",
+     "note": "A Chevrolet advertisement of June 1925 gives $525 (search extract). Sloan gives $510 for the same year."
+    },
+    {
+     "claim": "Wrong choices: nothing; raised; new Chevrolets as cheap",
+     "result": "ok",
+     "source": "https://erenow.org/biographies/my-years-with-general-motors/10.php",
+     "note": "Ford fell from about 2,000,000 to about 1,550,000 from 1925 to 1926, and the new Chevrolet still cost far more."
+    },
+    {
+     "claim": "Context: Sloan on used cars and plain transportation",
+     "result": "ok",
+     "source": "https://erenow.org/biographies/my-years-with-general-motors/10.php",
+     "note": "'the used cars at much lower prices dropped down to fill the demand at various levels for basic transportation'. He names credit, the closed body and the yearly model as well, so 'What beat a cheap new car was, above all, other people's old ones' would be fairer."
+    },
+    {
+     "claim": "Context: Chevrolet up and Ford down from 1925 to 1926; the plant shut in May 1927",
+     "result": "ok",
+     "source": "https://erenow.org/biographies/my-years-with-general-motors/10.php",
+     "note": "481,000 to 692,000; 2,000,000 to 1,550,000. Model T production ended on May 26, 1927."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three small repairs that no verdict forces: drop 'far' in the lodgers question; name the 4,000 extra men in the context of the crowd question; 'most new cars' in the credit question. Not opened: the QJAE article by Smith (its PDF would not read) and Raff and Summers at the NBER (refused); their figures were checked in other sources. Where a note says 'search extract', the page itself was not opened."
+}
