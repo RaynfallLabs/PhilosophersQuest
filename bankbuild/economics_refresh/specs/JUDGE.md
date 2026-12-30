@@ -21,7 +21,9 @@ its end) and `gates.json` (the mechanical gates; FLAG lines are possible tells f
 you to confirm or clear). The unit's entry in
 `bankbuild/economics_refresh/units.json` gives its grade, shape and scope.
 
-**Do this first, before you open `draft.json`, `facts.md` or `gates.json`:** your brief
+**Do this first, before you open `draft.json`, `facts.md`, `gates.json` or
+`bankbuild/economics_refresh/lead_notes.md` (it tells which story belongs to which unit, and
+gives some keys away; whatever your brief says of the order, read it AFTER your picks):** your brief
 names a BLIND SHEET with each stem and its choices in a mixed order and no keys. Answer
 each question as a bright 12-year-old who has never been taught economics, from the stem
 and choices alone, and write down your pick and the words that led you to it. You do

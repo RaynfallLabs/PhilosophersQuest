@@ -1,0 +1,112 @@
+{
+ "unit": "ford-and-the-five-dollar-day",
+ "questions": {
+  "637d00e130": {
+   "verdict": "ok",
+   "blind_pick": "Washing machines. Right. Reason: a cut brings in many only where many want the thing and lack it. Salt and coffins pull the other way.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The fact-checker doubts that the salesmen fought the 1910 cut itself.",
+     "fix": "Use his wording: they spoke in 1909, and the cuts ran from 1910."
+    }
+   ]
+  },
+  "931aceef06": {
+   "verdict": "revise",
+   "blind_pick": "Everybody would have to find cheaper ways. Right, from the quotation: 'The new price forces the costs down' says it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem quotes the answer. 'The new price forces the costs down' and 'Everybody in the works would have to find cheaper ways to build it' are one thought in two sets of words, and the clause on pay removes a rival. The scene reader gave the quotation as his whole reason.",
+     "fix": "Tell it and ask why he took that order. 'Ford's company counted its costs with care. But he named a low price first, before anyone knew how to make the car for so little. Then everybody in the works had to hunt for cheaper ways, and they found them, with no cut in pay. Say that another maker, Mr. Harris, hears of it. \"He should have found the cheaper ways first,\" he says, \"and lowered the price afterward.\" What does Harris overlook?' Key: 'People seldom find such ways until they have to'. Wrong: 'A low price makes the steel and the rubber cheaper too'; 'The first count of the costs must have been wrong'; 'Buyers want to see a low price before a good car'. Facts F8 and F9 carry it."
+    }
+   ]
+  },
+  "6f0048c8a8": {
+   "verdict": "revise",
+   "blind_pick": "Men who already had a job with him. Right. Reason: 53,000 hired to keep 14,000, which I read as men leaving. The stem does not say so.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The stem never says why he needed 53,000 men for 14,000 places. If Ford had been sending slow men away, the $5 would be for better men from other carmakers, which is one of the choices.",
+     "fix": "After 'just to keep about 14,000 at work', add: 'Most of the others had soon walked out again.' The crowd at the gate still pulls the first guess the wrong way."
+    }
+   ]
+  },
+  "ad026e33fb": {
+   "verdict": "ok",
+   "blind_pick": "Lower, since each man turned out far more cars. Right. Reason: twice the pay against more than four times the cars. Needs the idea, and only a rough comparison.",
+   "issues": []
+  },
+  "41c56c9d8e": {
+   "verdict": "ok",
+   "blind_pick": "They would have gone on leaving for work they liked better. Right. Reason: pay holds a man by the gap to the next job. The two 'stayed' choices are strong.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'since a man with that much money has no need to work' is a little silly at $5 a day.",
+     "fix": "'since a man who earns more can afford to work fewer days'"
+    }
+   ]
+  },
+  "188665a085": {
+   "verdict": "ok",
+   "blind_pick": "Poorer by the cost of the cars. Right. Reason: the money went out and came back, and the cars were gone. The best question of the unit.",
+   "issues": []
+  },
+  "5d1f5faa94": {
+   "verdict": "revise",
+   "blind_pick": "What the lodgers paid, less what was spent on them. Right. Reason: net against gross, a bookkeeper's point.",
+   "issues": [
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The story is about inspectors who walk into a man's home, and the answer is a subtraction. The core item (the strings tied to the pay) is only scenery; what a man gave up for the $5, his privacy, is not asked.",
+     "fix": "Ask what the strings were worth. Leave out the lodgers. 'Say that Stefan drinks little and saves well, so he would pass every rule. Suppose that a shop across the road pays $4 a day for work of the same kind and sends nobody to a man's home, and that Stefan takes the job there. What does his choice show?' Key: 'Being left alone at home was worth more to him than a dollar a day'. Wrong: 'He had reckoned wrongly, since $5 is more than $4'; 'The work across the road must have been easier'; 'He did not believe that Ford would go on paying $5'."
+    }
+   ]
+  },
+  "fefaad1cc2": {
+   "verdict": "ok",
+   "blind_pick": "Henry Ford. Right. Reason: profits are paid by the share, and he had 58 percent. 'They had won the case' is a fine trap.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem leaves the reader to suppose that the money is shared by how much each man owns, and 'Nobody, since each owner got the same amount' is wrong only by that.",
+     "fix": "Leave the stem alone, since the added clause would give the answer. Change the choice to 'Nobody, since the money stayed in the company', which 'made the company pay' shuts out."
+    }
+   ]
+  },
+  "28a284c181": {
+   "verdict": "revise",
+   "blind_pick": "No, they were paying extra so as not to wait. Right. Reason: interest buys time. But 'could not have spared $5 a week' fitted too.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. 'No, since they could not have spared $5 a week' is not shut out: about 270,000 of the 400,000 savers never got a car, the stem does not say why, and lack of money is the first reason that comes to mind. Nor does it say how long a saver waited, which is what the key rests on.",
+     "fix": "Give the wait: 'At $5 a week that took more than a year' (facts F40, 57 weeks to $290). Change the choice to 'No, since they would have had to pay the extra interest themselves', which mixes up interest earned with interest owed and is shut out by 'which paid him interest'."
+    }
+   ]
+  },
+  "79ab26e198": {
+   "verdict": "revise",
+   "blind_pick": "Lowered, since a finer used car could be had for the money. Right, but I had to suppose what a used one cost.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The dealer 'sold it for what it would bring' names no price. If a used Chevrolet cost $400, 'Nothing, since such families could not pay for a new Chevrolet' is right.",
+     "fix": "Say what the head of General Motors himself wrote (facts F46): 'and sold it for much less than a new one cost, often for no more than the price of a new Ford'. Source the last clause or give one real used price of the time. The fact-checker's 'From 1914 to 1925' for the black paint is needed as well."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Four high. Three of them (the crowd at the gate, the doubled interest, the used cars) are holes that the scene reader found and that nobody has closed: the stems are the ones he read. The fourth is a quotation that states the key. THE CORE is all asked; that the men came sober and on time is told only in a context. Two questions share the 53,000 and the 14,000 (6f0048c8a8 and 41c56c9d8e): the second stem says outright that men kept walking out, which answers the first. They key different ideas, so both may stay. Five of the ten sets of choices run 'X, since Y'; vary one or two in the rewrite. (The lead's notes, which the brief says to read, name some of this unit's keys, so the blind picks were not fully blind; the reasons are what count.)"
+}

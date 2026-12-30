@@ -1,0 +1,131 @@
+{
+ "unit": "making-things-cheap",
+ "questions": {
+  "0971c644bb": {
+   "verdict": "ok",
+   "blind_pick": "They helped to pay for each barrel. Right. Reason: one barrel is bought, two things are sold out of it, so each has to earn less. That is the idea.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'so the kerosene had less to pay for' makes the kerosene do the paying, and is a stumble when read aloud.",
+     "fix": "'They helped to pay for each barrel, so less of its cost had to come from the kerosene'"
+    }
+   ]
+  },
+  "b930473455": {
+   "verdict": "revise",
+   "blind_pick": "He was spending less on a gallon. Right, but mostly by striking out: the stem says that the price was 'about the same', that the profit was made 'in that same bad year', and that it was 'a large profit'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. 'He was getting more for a gallon' falls to 'brought about the same price as another's'; 'living on what he had earned in better years' falls to 'in that same bad year'; 'losing on each gallon' falls to 'making a large profit'. All three wrong choices are contradicted by a clause, where the author's spec allows one. The core item (why rivals could not match him, and so feared him) is left to the context.",
+     "fix": "Tell the low cost and ask what it meant for Payne. End the stem: 'They showed that he could make a gallon for less than the others could, and that he was earning a good profit at the very price that was ruining them. Payne was thunderstruck, and he sold. What did the books tell him about waiting for better times?' Key: 'Rockefeller could live on this price for years, and he could not'. Wrong: 'Better times had begun, since a refiner could earn a profit again'; 'Rockefeller would have to raise his price before long, since it was so low'; 'His own profit would come, once he sold as many gallons at that price'."
+    }
+   ]
+  },
+  "9a0ace1b95": {
+   "verdict": "revise",
+   "blind_pick": "The families. Right. Reason: about 15 cents a gallon saved against one cent earned, on the same gallons. It runs against the first guess, and all four choices are live.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Two prices for one year inside the unit. This stem says that kerosene was about 23 cents in the stores in 1870; question 0971c644bb says about 26 cents in 1870. One is a store price and the other a wholesale price (facts F3, F14), and the store price is the LOWER one, which cannot be right for the same oil. A player who meets both will notice.",
+     "fix": "Use one series in both questions: 'kerosene went on falling, from about 26 cents a gallon in 1870 to about 8 in 1885', drop 'In the stores', and mend the '15 cents' in the context to match. It also puts the price and the one-cent profit in the same year, 1885."
+    }
+   ]
+  },
+  "cc46a2ff6a": {
+   "verdict": "ok",
+   "blind_pick": "He had to take less for his wheat. Right. Reason: more wheat is for sale in the same market. The idea is needed, and 'no change' is a real first guess.",
+   "issues": []
+  },
+  "1153ab6840": {
+   "verdict": "revise",
+   "blind_pick": "The coal money. Right, but from the stem's own words: Rockefeller burned his gasoline as fuel, Amos buys coal by the wagonload, and one choice names coal.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only the key names coal, which the stem has just set beside gasoline burned as fuel. 'The money that drivers will pay for it when there are cars' is dead on arrival ('Before there were cars'), so three choices are live, and the pairing in the stem picks one of them.",
+     "fix": "Keep the stem whole. Replace the drivers with a second choice that has coal in it: 'Nothing, since he would have had to buy the coal in any case'. That is a real mistake (he takes the coal bill as fixed), and it gives two that say nothing and two that name a cost."
+    }
+   ]
+  },
+  "6d7a4b0c85": {
+   "verdict": "revise",
+   "blind_pick": "The oil lost from a few cans. Right by plain sense: the stem says that the cans leaked, and one choice speaks of lost oil.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem says that with 38 drops some cans leaked, and asks why 38 was worse. Anyone answers 'the leaks', and only the key mentions them. The writer's own self-check gives 'The leaks' as the first guess of an untaught child.",
+     "fix": "Put the answer in the stem and ask the student to use it. After '39 became the rule': 'A drop of solder was worth a tiny part of a cent, and the oil lost from the few cans came to more than the second drop saved on all of them. Suppose that solder had cost a hundred times as much, and oil no more than before. Which number might then have been the best one?' Key: '38, since a drop saved on every can could be worth more than the oil from a few'. Wrong: '39, since a can that leaks is always a loss'; '39, since the same share of the cans would have leaked'; '40, since the company could then have asked more for each can'."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'The second drop saved was worth less to the company than the first one' is true once the leaks are counted: the first drop cost nothing and the second cost oil. A student who has had the T3 unit on one more slice will pick it. The scene reader noticed it too.",
+     "fix": "It goes with the rewrite above. If the question stays, change it to 'The second drop was a smaller one, so it saved less metal than the first'."
+    }
+   ]
+  },
+  "daa8f6069f": {
+   "verdict": "ok",
+   "blind_pick": "The daily cost of running the old machines. Right. Reason: a paid-for machine still costs money to use. 'What he paid' pulls hard.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The money that he paid for the old machines when they were new' cannot be what he LEFT OUT, since he says 'I paid for them long ago'.",
+     "fix": "'The money that he could get by selling the old machines for scrap' is no better, since it is also true. Leave it, or use 'The money that he had saved up to buy machines when those wore out'."
+    }
+   ]
+  },
+  "8308a77ba8": {
+   "verdict": "revise",
+   "blind_pick": "They could grow with no fear of being undersold. Right. Reason: half the idea, half the words 'steady price', which nearly mean the same as 'would not undersell'.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open, for the stem has not changed since he read it. If everybody sold at $28, why did buyers go over to the smaller companies? The key says that they were safe, not how they went from a third of the steel to half, so the answer only raises the real question. 'No court ever broke the giant up' also points to a case that the stem never tells of.",
+     "fix": "Tell what they did with the safety, and name the case. After the $28 and $21: 'The smaller companies put their profits into new mills, and so they could fill orders that had once gone to the giant.' And: 'The government sued to break the giant up, but the courts left it whole.' Then ask: 'How had Gary's steady price helped them to build?' Source the new mills before use. The fact-checker's repair of whose books gave the $21 is needed as well."
+    }
+   ]
+  },
+  "b51cd3b4f8": {
+   "verdict": "revise",
+   "blind_pick": "It brought the new way into its other mills. Right. Reason: the clue about spending a fortune to save a quarter, not any idea about costs.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The stem never says whether the letter was true, so two scenes fit: an honest warning (then 'It dropped the new way' is the natural answer) or a trick to scare off buyers. That is the real question, and only the context answers it ('the company's own officials had not believed the warning').",
+     "fix": "Tell the whole deed and ask who paid for it. After the letter: 'His own officials did not believe it.' After the sale: 'and his company then brought the one heating into its other mills. Say that a railroad had believed the letter in 1889, and had bought its rails from Carnegie's mills. What had the letter done to it?' Key: 'It had paid more for its rails than it needed to'. Wrong: 'It had lost nothing, since it got good rails for its money'; 'It had been saved from rails that would have cracked'; 'It had paid less, since fewer mills were left to bid for its order'."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'It shut the new mill, so that nobody could make rails for less' is half true: by the writer's own fact F44, the rail machinery at Duquesne was soon turned to other work, so the mill did stop making rails.",
+     "fix": "It goes with the rewrite above. Otherwise change the choice to 'It tore the new mill down'."
+    }
+   ]
+  },
+  "1ca7066640": {
+   "verdict": "revise",
+   "blind_pick": "More loads to haul. Right. Reason: a railroad is paid for what it carries, and 'Nothing' is a fair trap.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The fact-checker finds 'he had been given none there' false, so the wrong choice about his land becomes partly true and must go. His proposed new clause, 'Hill's railroad lived mostly by what it hauled', would print the key ('More loads to haul').",
+     "fix": "Drop the sentence about land and do not put the hauling clause in the stem; it belongs in the context. New wrong choice in place of the land: 'More money for bulls, since the farmers would come back to buy others', which is shut out by the farmers' having calves of their own."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three high: the solder (guessable), Gary (a gap that the scene reader found and nobody closed) and Duquesne (the same). THE CORE is all touched. Weakest item: 'every town the railroad reached' gained by cheap rails is told in a stem and a context, never keyed; Walter's question keys who LOST, which is worth having, so I ask for no swap. Two stems give different prices for kerosene in 1870 (26 cents and 23). No history question is asked again: the fall in Standard's price, which history keys, is only told here. (The lead's notes, which the brief says to read, name some of this unit's keys, so the blind picks were not fully blind; the reasons are what count.)"
+}
