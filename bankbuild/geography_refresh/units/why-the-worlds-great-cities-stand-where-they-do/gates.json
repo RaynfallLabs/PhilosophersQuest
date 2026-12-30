@@ -1,7 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE e56d74e5e4: no scene reader has read this stem"
+  "SCENE eda169f7b7: no scene reader has read this stem",
+  "SCENE eda169f7b7: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "7e2f508385": {
@@ -29,11 +30,11 @@
    "info": [],
    "flag": []
   },
-  "2c330a2078": {
+  "eda169f7b7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(102>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   },
@@ -81,5 +82,5 @@
    "flag": []
   }
  },
- "n_fail": 1
+ "n_fail": 2
 }

@@ -1,11 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE e257dccc94: no scene reader has read this stem",
-  "SCENE e257dccc94: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE db12ff1442: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 07815fc193: no scene reader has read this stem",
-  "SCENE d9a7826bf3: no scene reader has read this stem"
+  "SCENE 93d9015180: no scene reader has read this stem",
+  "SCENE 93d9015180: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "7a80ab8a82": {
@@ -20,11 +17,11 @@
    "info": [],
    "flag": []
   },
-  "9e908e2ce4": {
+  "93d9015180": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(89>85)"
+    "voice: too_long(90>85)"
    ],
    "flag": []
   },
@@ -77,5 +74,5 @@
    "flag": []
   }
  },
- "n_fail": 5
+ "n_fail": 2
 }

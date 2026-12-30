@@ -1,10 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE ae279f2126: no scene reader has read this stem",
-  "SCENE ae279f2126: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 7f51407045: no scene reader has read this stem",
-  "SCENE 3552a59897: no scene reader has read this stem"
+  "SCENE 1c2eab56a1: no scene reader has read this stem",
+  "SCENE 1c2eab56a1: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "60d04bff02": {
@@ -23,7 +21,7 @@
    "info": [],
    "flag": []
   },
-  "ae279f2126": {
+  "1c2eab56a1": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max deviation 18.4% > 15%"
@@ -90,5 +88,5 @@
    "flag": []
   }
  },
- "n_fail": 4
+ "n_fail": 2
 }

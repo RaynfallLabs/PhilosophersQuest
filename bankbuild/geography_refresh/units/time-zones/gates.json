@@ -1,12 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE 038d6b5a0c: no scene reader has read this stem",
-  "SCENE 28727716ed: no scene reader has read this stem",
-  "SCENE e37aa48269: no scene reader has read this stem",
-  "SCENE 0ddff441a1: no scene reader has read this stem",
-  "SCENE 0ddff441a1: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE bca5e144e7: no scene reader has read this stem"
+  "SCENE 64470289a3: no scene reader has read this stem",
+  "SCENE 64470289a3: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "038d6b5a0c": {
@@ -59,14 +55,14 @@
    "info": [],
    "flag": []
   },
-  "bca5e144e7": {
+  "64470289a3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(114>85)"
+    "voice: too_long(149>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 6
+ "n_fail": 2
 }

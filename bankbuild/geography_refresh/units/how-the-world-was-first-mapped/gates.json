@@ -1,10 +1,10 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE 1cb41a776e: no scene reader has read this stem",
-  "SCENE 1cb41a776e: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE a58cdf2394: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE ad68f01b48: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+  "SCENE cfb40bed56: no scene reader has read this stem",
+  "SCENE cfb40bed56: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
+  "SCENE f1d0b4a0ec: no scene reader has read this stem",
+  "SCENE f1d0b4a0ec: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "8dfb1b18c5": {
@@ -29,7 +29,7 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"jerusalem\""
    ]
   },
-  "1cb41a776e": {
+  "cfb40bed56": {
    "fail": [],
    "warn": [],
    "info": [
@@ -37,13 +37,13 @@
    ],
    "flag": []
   },
-  "a58cdf2394": {
+  "f1d0b4a0ec": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.33 > 1.30"
    ],
    "info": [
-    "voice: too_long(114>85)"
+    "voice: too_long(120>85)"
    ],
    "flag": []
   },

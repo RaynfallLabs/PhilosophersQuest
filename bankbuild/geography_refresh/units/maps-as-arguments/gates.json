@@ -1,12 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "SCENE fee656dc7b: no scene reader has read this stem",
-  "SCENE fee656dc7b: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE f6bc237f43: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 5fd4ba866c: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)",
-  "SCENE 9c4dd6c5a7: no scene reader has read this stem",
-  "SCENE 9c4dd6c5a7: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
+  "SCENE e9ed1c9c71: no scene reader has read this stem",
+  "SCENE e9ed1c9c71: mended, and no checker has passed it as it now stands (specs/CHECK_MEND.md)"
  ],
  "questions": {
   "2e0a6873d9": {
@@ -23,13 +19,11 @@
    "info": [],
    "flag": []
   },
-  "fee656dc7b": {
+  "e9ed1c9c71": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: Total record cost 1056 chars > tier 5 hard cap 1050 (target 1000 + 5%)",
-    "length_budget: length_budget: T5 total 1056 > hard_cap 1050 (budget 1000 + 5% grace)",
-    "voice: too_long(166>85)"
+    "voice: too_long(159>85)"
    ],
    "flag": []
   },
@@ -78,5 +72,5 @@
    "flag": []
   }
  },
- "n_fail": 6
+ "n_fail": 2
 }
