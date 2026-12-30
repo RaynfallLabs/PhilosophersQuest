@@ -64,7 +64,7 @@ from bankbuild.economics_refresh.common import (SIDES, STRANDS, SUBJECT, TIER_GR
 
 LINE_RE = re.compile(r'^\s+(FAIL|warn) ([0-9a-f]{10}) \(([^,]*), T(\d)\): (.*)$')
 INFO_ALWAYS = ('voice: short(', 'voice: long(', 'voice: too_long(',
-               'voice: closer_long(', 'voice: closer_too_long(',
+               'voice: closer_long(',          # closer_too_long FAILS: tests/test_house_voice.py does too
                'forcing_constraint:')
 INFO_LOW_TIERS = ('anti_rote:',)
 WARN_ALWAYS = ('no_keynesian_default:', 'no_fed_neutral_framing:')

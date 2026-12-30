@@ -36,6 +36,21 @@ Write `bankbuild/economics_refresh/units/<id>/repair.json` for each unit (never 
 Give the five fields whole, also those you did not change. Drop only when nothing honest
 will do: the bank needs the question.
 
+## Lessons of the five shipped banks (2026-12-30): 2,400 mended questions
+- **Do not say more than the source.** A flat word where the truth is "most" or "many" ("every",
+  "only", "never", "nothing"); one study told as if it held everywhere; a cause, a motive or a
+  circumstance that is only likely; a finding that a later study overturned. Look for the
+  exception before you write the flat word.
+- **A condition put in to shut out a wrong choice is often invented.** In a real case it needs a
+  source like any other fact. If none is found, change the wrong choice instead. (In a made-up
+  scene you may simply state it.)
+- **A wrong choice that the stem never shuts out** is the fault that readers find last. Read each
+  one as if it were true, and again whenever you widen or narrow what the question asks about.
+- Never tell of "a way around" a rule, "a trick" or "a problem" without saying what it was.
+- Never close with "What did he argue?" right after telling what he held.
+- A closing sentence of more than 30 words FAILS the gate.
+- A distance is a straight line unless the text says "by road".
+
 ## Rules
 As in your brief. Python only to write or parse JSON. No sub-agents, no git, no pytest.
 Your final message (under 120 words): per unit, repaired / dropped, and any fact you could

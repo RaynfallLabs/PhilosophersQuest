@@ -50,6 +50,15 @@ a new question. A `pass` may carry a `mend` too, for a small improvement worth h
 as a clause that closes a scene reader's `thin`). When it would take a new idea, a new fact you did not
 check, or a new set of choices, the verdict is `fail`.
 
+## Look hardest here (2026-12-30, from the five shipped banks)
+- A condition that the writer put in to shut out a wrong choice ("nobody made him", "the price
+  did not change") is often invented. In a real case, look for its source first.
+- Flat words ("every", "only", "never", "no other"): look for the one exception.
+- A cause or a motive that no source gives. One study told as if it held everywhere. A finding
+  that a later study overturned: search it again with a recent year.
+- A wrong choice that is true as well.
+- About one repair in fifteen is wrong itself, so check a repaired sentence as you would a new one.
+
 ## Rules
 - Do NOT spawn any sub-agents or workflows; do all the work in this agent.
 - Read the web with WebSearch and WebFetch only: do not download files to
