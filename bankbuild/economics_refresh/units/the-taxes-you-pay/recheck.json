@@ -1,0 +1,66 @@
+{
+ "unit": "the-taxes-you-pay",
+ "questions": {
+  "bc5768ff14": {
+   "verdict": "pass",
+   "why": "Context fixed: a tax on buying or owning a car does not ask about pay. Facts hold.",
+   "sources": [
+    "https://www.history.com/this-day-in-history/september-13/oprah-gives-away-nearly-300-new-cars",
+    "https://www.jalopnik.com/that-time-oprah-gave-276-people-free-cars-that-actually-1838106001"
+   ]
+  },
+  "0f9cd03c0a": {
+   "verdict": "pass",
+   "why": "Fixed: the count is of renters (311,607 for tax year 2023), 17 percent of rent is taken as property tax, and the furniture is gone. One answer fits.",
+   "sources": [
+    "https://www.house.mn.gov/hrd/pubs/ss/ssrptrp.pdf"
+   ]
+  },
+  "71f927b862": {
+   "verdict": "pass",
+   "why": "Fixed: the fall is measured against four neighbor states that stopped no tax (12 cents the next day, just under 30 cents after; 72 percent reached buyers), so the key holds and each rival fails by the price.",
+   "sources": [
+    "https://budgetmodel.wharton.upenn.edu/issues/2022/6/15/effects-of-a-state-gasoline-tax-holiday",
+    "https://www.cbsnews.com/amp/baltimore/news/drivers-dont-see-full-benefit-from-state-gas-tax-holidays",
+    "https://en.wikipedia.org/wiki/Fuel_taxes_in_the_United_States"
+   ]
+  },
+  "d42a46eaf1": {
+   "verdict": "pass",
+   "why": "Fixed: both results are told and the reason is asked, so no sum is left to do. The credit (20 percent of the first $10,000), the $4,000 deduction and the count of filers check.",
+   "sources": [
+    "https://www.gao.gov/assets/600/591661.txt"
+   ]
+  },
+  "3e60cca8fa": {
+   "verdict": "pass",
+   "why": "Fixed: the owners and customers are now in the stem, and the common belief stands in a man's mouth. The study gives workers about half; that the rest falls on owners or customers is Econlib's account.",
+   "sources": [
+    "https://www.zew.de/PU80495-1",
+    "https://www.econlib.org/library/Enc/CorporateTaxation.html"
+   ]
+  },
+  "bdf299a314": {
+   "verdict": "pass",
+   "why": "Fixed: the sum for each worker is set, and the same price either way is said, so only the tax is left to gain. The rule of 1954 and the growth of group insurance check.",
+   "sources": [
+    "https://ideas.repec.org/p/nbr/nberwo/7543.html"
+   ]
+  },
+  "44e0da9aa3": {
+   "verdict": "pass",
+   "why": "Context wording fixed; the stem and choices are as passed before.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Property_tax_in_the_United_States"
+   ]
+  },
+  "669548651e": {
+   "verdict": "pass",
+   "why": "Fixed: the store \"had\" a sign, and a likelier wrong choice stands in place of \"Nobody's\". The sign, the 8.4 percent and the reason (stores in Oregon) check, the article through a search report only.",
+   "sources": [
+    "https://www.pewtrusts.org/research-and-analysis/blogs/stateline/2012/04/18/how-two-state-tax-systems-have-and-havent-shaped-metro-portland",
+    "https://app.leg.wa.gov/RCW/default.aspx?cite=82.08.050"
+   ]
+  }
+ }
+}

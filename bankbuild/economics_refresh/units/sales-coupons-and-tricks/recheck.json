@@ -1,0 +1,147 @@
+{
+ "unit": "sales-coupons-and-tricks",
+ "questions": {
+  "46c8167b48": {
+   "verdict": "pass",
+   "why": "Fixed: the figure has its year. Nothing else changed.",
+   "sources": [
+    "https://purdue.edu/uns/html4ever/1999/990809.Binkley.surcharges.html"
+   ]
+  },
+  "3a9652fe10": {
+   "verdict": "pass",
+   "why": "Fixed: every shopper now buys as Ruth does, and the student must see what had paid for the turkeys.",
+   "sources": [
+    "https://www.nhpr.org/2023-11-22/why-turkey-prices-drop-at-thanksgiving-when-the-demand-is-highest",
+    "https://thehustle.co/originals/why-turkey-gets-cheaper-around-thanksgiving"
+   ]
+  },
+  "04825ca4c0": {
+   "verdict": "pass",
+   "why": "Fixed: \"for most goods\" is true of 2012, and the shorts, in the words of a woman who had worked there, take the place of the thinly sourced table.",
+   "sources": [
+    "https://www.cnbc.com/2013/07/24/some-of-jc-penneys-big-sales-are-misleading-say-employees.html",
+    "https://www.mprnews.org/story/2013/01/28/business/jc-penney-sales"
+   ]
+  },
+  "9e27297d1d": {
+   "verdict": "pass",
+   "why": "Fixed: the numbers are told and the question asks what the costly camera does; $170 fell to 22 percent, so only the key fits.",
+   "sources": [
+    "https://www.thewhyweproject.com/concepts/the-compromise-effect",
+    "https://fs.blog/how-williams-sonoma-inadvertently-sold-more-bread-machines/"
+   ]
+  },
+  "3e5b1caeda": {
+   "verdict": "pass",
+   "why": "Fixed: the count of failed TVs is given to Consumer Reports, and the stem says how Dana knows what the store earns.",
+   "sources": [
+    "https://insight.kellogg.northwestern.edu/article/extended-warranty-worth-it"
+   ]
+  },
+  "3dae51b739": {
+   "verdict": "pass",
+   "why": "Fixed: the use of coupons (71 percent of consumers said \"regularly\" in 1995) and the company's word on its prices are told. The mend only makes plain who gave up.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and it gave up after 14 months",
+     "new": "and the company gave up after 14 months"
+    }
+   ],
+   "sources": [
+    "https://supermarketnews.com/grocery-operations/p-g-ends-three-city-test-of-zero-couponing",
+    "https://www.spokesman.com/stories/1995/oct/29/coupons-big-after-century-of-clipping",
+    "https://scholar-dev.cloud.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9601/960112/01120054.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and it gave up after 14 months",
+     "new": "and the company gave up after 14 months"
+    }
+   ],
+   "was": "eafec6dea0"
+  },
+  "ce488b7ea6": {
+   "verdict": "pass",
+   "why": "The old error is fixed, but the scene reader's thin is open: without what the unsent papers were worth, \"kept it at $100, since that was what drew the buyers in\" can stand. TiVo's report gives an average of 57 percent and says that it reckoned its rebate costs by the share paid in like programs before.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "of every hundred buyers had sent for the money.",
+     "new": "of every hundred buyers had sent for the money. So on average a $100 rebate cost it about $57 for each box, and it reckoned the cost of a new offer by such counts."
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001088825/000119312505240039/d10q.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "of every hundred buyers had sent for the money.",
+     "new": "of every hundred buyers had sent for the money. So on average a $100 rebate cost it about $57 for each box, and it reckoned the cost of a new offer by such counts."
+    }
+   ],
+   "was": "d7e7d693a5"
+  },
+  "b223d16383": {
+   "verdict": "pass",
+   "why": "The figures are now true of both versions of the study, but the scene reader's thin is open: nothing in the stem weighs against readers who had come to like the paper. The added money faded \"as locked-in customers gradually left\" (Chicago Booth), and those subscribers \"rarely read the newspaper\" (Stanford).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "it brought the paper more money.",
+     "new": "it brought the paper more money, a gain that shrank as those readers left one by one."
+    },
+    {
+     "where": "context",
+     "old": "ended up paying for a paper that they did not want.",
+     "new": "ended up paying for a paper that they did not want, and those who stayed with it seldom opened it."
+    }
+   ],
+   "sources": [
+    "https://www.chicagobooth.edu/review/why-locking-subscribers-bad-business",
+    "https://gsb.stanford.edu/insights/auto-renew-snags-new-subscribers-its-not-good-way-keep-them",
+    "https://www.hec.edu/en/dare/brands-behaviors/automatic-renewal-can-cost-subscription-firms-subscribers-0"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "it brought the paper more money.",
+     "new": "it brought the paper more money, a gain that shrank as those readers left one by one."
+    },
+    {
+     "where": "context",
+     "old": "ended up paying for a paper that they did not want.",
+     "new": "ended up paying for a paper that they did not want, and those who stayed with it seldom opened it."
+    }
+   ],
+   "was": "aefdb432dd"
+  },
+  "527e6c1cd6": {
+   "verdict": "pass",
+   "why": "Sound and sourced ($3.09 \"never optimal\", $3.99 better), but the scene reader's thin is open: the stem tells what happens when the dollars change and not what happens when only the cents do. The text of the paper, seen through a search report only, says that demand is fairly inelastic while the left digit stays the same; the Booth page says that demand dropped when the dollar digit changed.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "as though it had gone up by more than 20 cents.",
+     "new": "as though it had gone up by more than 20 cents. When only the cents changed, a small rise put off far fewer."
+    }
+   ],
+   "sources": [
+    "https://www.chicagobooth.edu/review/many-retailers-are-making-basic-mispricing-mistake",
+    "https://ideas.repec.org/a/oup/restud/v90y2023i5p2612-2645..html",
+    "https://conversableeconomist.com/2020/02/27/left-number-bias-what-firms-havent-quite-figured-out/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "as though it had gone up by more than 20 cents.",
+     "new": "as though it had gone up by more than 20 cents. When only the cents changed, a small rise put off far fewer."
+    }
+   ],
+   "was": "d7119de6a7"
+  }
+ }
+}

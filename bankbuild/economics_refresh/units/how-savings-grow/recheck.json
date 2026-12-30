@@ -1,0 +1,70 @@
+{
+ "unit": "how-savings-grow",
+ "questions": {
+  "50caa4f4ec": {
+   "verdict": "pass",
+   "why": "Context fixed: she took hers out each January, and three quarters is said of the thirtieth year alone (155.81 of 205.81).",
+   "sources": [
+    "https://www.stlouisfed.org/publications/page-one-economics/2026/nov/compound-interest-how-time-helps-money-grow"
+   ]
+  },
+  "001ee0db76": {
+   "verdict": "pass",
+   "why": "Fixed: the context now says that a doubling time adds as much as all that was there before, and the line on money opens the stem.",
+   "sources": [
+    "https://herinst.org/envcontext/limits/simulations/growth.html"
+   ]
+  },
+  "d889d4cd7f": {
+   "verdict": "pass",
+   "why": "Fixed: the key says only \"less than it does now\", which is what certificates with no penalty show. \"Fewer savers would want one\" turns it round.",
+   "sources": [
+    "https://www.bankrate.com/banking/cds/no-penalty-cd/"
+   ]
+  },
+  "c4ff39c9e4": {
+   "verdict": "pass",
+   "why": "Fixed: compound interest is explained, and the question asks how it is counted. The ad of 1925 and the later names check.",
+   "sources": [
+    "https://quoteinvestigator.com/2019/09/09/interest/"
+   ]
+  },
+  "f5bd2679b4": {
+   "verdict": "pass",
+   "why": "Fixed: the sum is set against the years. By his count ten thousand pounds comes to about 1.3 million in a hundred years, under four million; \"the town of Boston\" is the will's own word.",
+   "sources": [
+    "https://ushistory.org/Franklin/biography/app09.htm"
+   ]
+  },
+  "6044d9ab05": {
+   "verdict": "pass",
+   "why": "Context fixed: \"never paid back in full\" is right, since a later ruler paid a part.",
+   "sources": [
+    "https://cdli.earth/cdli-tablet/651"
+   ]
+  },
+  "d7c74806f5": {
+   "verdict": "pass",
+   "why": "The gap is closed and the key is sound, but the treasurer gave the want of sureties as one reason for the few loans and also doubted that young married men gained by borrowing, so \"since few could find friends\" says too much; and \"answer for it\" had to be guessed.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "since few could find friends who would answer for it.",
+     "new": "in part since it was hard to find friends who would promise to pay if he did not."
+    }
+   ],
+   "sources": [
+    "https://cs.appstate.edu/sjg/class/1010/wc/finance/benfnote.html",
+    "https://ushistory.org/Franklin/biography/app09.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "since few could find friends who would answer for it.",
+     "new": "in part since it was hard to find friends who would promise to pay if he did not."
+    }
+   ],
+   "was": "6c21c3b174"
+  }
+ }
+}
