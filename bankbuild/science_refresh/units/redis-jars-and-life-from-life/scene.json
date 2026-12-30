@@ -15,5 +15,97 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b14"
+ },
+ "5c95a21c4e": {
+  "retell": "Kircher's recipe: soak dead flies in honey water, set them on warm copper, and worms appear and turn into flies. Redi says worms always have parents that left them there, and the honey water did only one thing.",
+  "guessed": [
+   "That the dish stood open so that live flies could come; easy to suppose"
+  ],
+  "could_be": [
+   "It drew live flies, which laid their eggs there",
+   "It fed the worms (but then it would not explain where they came from)"
+  ],
+  "fits": {
+   "It made the dead flies rot faster": "no, because rotting would not bring parents",
+   "It drew living flies to the dead ones": "yes: the parents that left the worms",
+   "It kept the dead flies soft and moist": "no, because that does not say where the worms come from, though it is a thing honey water could do",
+   "It turned the dead flies into worms": "no, because that is Kircher's side, which Redi denied"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "138c45b2c4": {
+  "retell": "Redi thinks maggots come from flies, not from rotting meat. Four sealed flasks of flesh had no maggots; four open ones swarmed. Suppose there had been only the sealed ones: what could a doubter say?",
+  "guessed": [
+   "That a doubter could blame the meat itself; with no open flask nothing shows that it could have had maggots"
+  ],
+  "could_be": [
+   "That this meat would have had no maggots anyway, flies or no flies",
+   "That sealing kept out the air that maggots need (but he could say that with the open flasks there as well)"
+  ],
+  "fits": {
+   "That this meat had made the maggots by itself": "no, because the sealed flasks had no maggots to explain",
+   "That flies had slipped in and left the maggots there": "no, because again there were no maggots",
+   "That this meat would have had no maggots anyway": "yes: with no open flask nothing shows that this meat could have had any",
+   "That the maggots had been in the meat from the start": "no, because none were ever seen in the sealed flasks"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "69fe916e0b": {
+  "retell": "Redi showed that meat gives maggots only where flies reach it. Then microscopes found tiny living things in water and broth, and some said that these arise by themselves. Why could his flasks not decide it?",
+  "guessed": [],
+  "could_be": [
+   "He had looked with bare eyes for maggots, so he could not have seen whether tiny things were in his sealed flasks",
+   "Keeping flies out does not keep out things so small"
+  ],
+  "fits": {
+   "He had kept his flasks for no more than a few days": "no, because he kept them for months",
+   "He had been shown to be wrong about the maggots": "no, because many agreed with him",
+   "He had used no open flasks to compare with the sealed ones": "no, because he had open ones",
+   "He had tested only for creatures that anyone can see": "yes: the new creatures are far too small for the eye"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "227854b895": {
+  "retell": "People thought meat bred maggots by itself. Redi put flesh in four flasks covered with paper and four left open. If the common belief was right, what should he have seen?",
+  "guessed": [],
+  "could_be": [
+   "Maggots in the covered flasks just as in the open ones"
+  ],
+  "fits": {
+   "Maggots in none of the flasks, whether sealed or open": "no, because the common belief says that rotting meat breeds them",
+   "Maggots in the sealed flasks and the open ones alike": "yes: meat rots in both",
+   "Maggots in the open flasks and none in the sealed ones": "no, because that is what his own idea foretells",
+   "Maggots in the sealed flasks and none in the open ones": "no, because neither idea foretells it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "ecb5ea3852": {
+  "retell": "Redi covers a vessel of meat with fine gauze. Smell gets out, flies cannot get in; they buzz about and land on the gauze. Where did maggots appear?",
+  "guessed": [],
+  "could_be": [
+   "On the gauze and not on the meat"
+  ],
+  "fits": {
+   "On the gauze and on the meat as well": "no, because no fly reached the meat",
+   "On neither the gauze nor the meat": "no, because flies landed on the gauze and leave maggots where they land",
+   "On the meat, but never on the gauze": "no, that is what the common belief would say",
+   "On the gauze, but never on the meat": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

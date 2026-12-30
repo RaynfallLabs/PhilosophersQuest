@@ -107,5 +107,40 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b15"
+ },
+ "ad9bf7ba98": {
+  "retell": "Bacteria counts double each 20 minutes; on an ordinary graph the points curve up more and more steeply. What does the shape say?",
+  "guessed": [],
+  "could_be": [
+   "The more there are, the faster the number grows",
+   "They double in each equal stretch of time"
+  ],
+  "fits": {
+   "The same number are added at every step": "no, that would be a straight line; 100, 200, 400 were added",
+   "The more there are, the more each step adds": "yes",
+   "Each one splits sooner than its parent did": "no, because the doubling time stays 20 minutes",
+   "New bacteria keep drifting in from the air": "no, that would not double the count each time"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "6213c1af47": {
+  "retell": "Hubble's mirror was polished very smooth but was slightly too flat at the edge before it left the factory. The plans were right, and the most trusted test passed it as perfect.",
+  "guessed": [],
+  "could_be": [
+   "The testing device itself was built wrong, so the mirror was ground to match a false guide"
+  ],
+  "fits": {
+   "The tool that checked its shape had been built wrong": "yes: the trusted test passed a wrong mirror",
+   "The mirror had bent in the shaking of the launch": "no, because it was wrong before it left the factory",
+   "The small second mirror had been set out of line": "no, because the blur was traced to the main mirror",
+   "The polishers had been given the wrong drawings": "no, because the plans were right"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

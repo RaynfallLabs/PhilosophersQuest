@@ -97,5 +97,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "be81307d45": {
+  "retell": "Forest-fire smoke has drifted far to a town. It holds gases and bits of soot from big flakes to very fine specks. Carbon monoxide has thinned out. Which part is the biggest threat still?",
+  "guessed": [
+   "That tiny specks go deepest into the lungs; the point tested"
+  ],
+  "could_be": [
+   "The finest specks",
+   "Carbon dioxide, for a pupil who thinks of it as bad"
+  ],
+  "fits": {
+   "The carbon monoxide gas": "no, because it has thinned to very low levels",
+   "The finest specks of soot and ash": "yes: small enough to be breathed deep into the lungs; taught in health lessons and the news",
+   "The carbon dioxide gas": "no, because we breathe it all the time; a grade 6 pupil knows that it is in the air and in breath",
+   "The largest flakes of soot and ash": "no, because big flakes fall out or are caught in the nose"
+  },
+  "left_asking": "Why the finest and not the biggest? They are small enough to go deep into the lungs, which is the thing a pupil has to know or work out to answer.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "f6508cbcdc": {
+  "retell": "More oil reaches the sea a little at a time from the land than from tanker wrecks, mostly dripped by cars on streets and lots, even in cities far from the coast. How does it get to the sea?",
+  "guessed": [],
+  "could_be": [
+   "Rain washes it off the pavement into drains, streams and rivers, and they carry it down to the sea"
+  ],
+  "fits": {
+   "Ships pump it out with their dirty water": "no, because this oil starts on the land",
+   "Wind lifts it and blows it out to sea": "no, because oil on a road does not blow away",
+   "It soaks down and seeps out under the sea": "no, because it falls on pavement, and some of it far inland",
+   "Rain washes it into drains and rivers": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

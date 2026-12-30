@@ -114,5 +114,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "ef8bb89411": {
+  "retell": "Cavendish measured the sideways pull of a 158 kg lead ball on a small ball, and knew Earth's pull on the same small ball and both distances. What could he get by comparing?",
+  "guessed": [
+   "That pull grows with mass; taught"
+  ],
+  "could_be": [
+   "How much matter is in Earth (its mass, or its density)"
+  ],
+  "fits": {
+   "How dense the rock of Earth's crust is": "no, because the pull is of the whole Earth and not of its crust",
+   "How many big balls' worth of mass Earth holds": "yes: pull goes with mass once distance is allowed for",
+   "How many big balls would fill Earth's whole volume": "no, sizes alone would give that; no pulls are needed",
+   "How much harder lead pulls than rock does": "no, because pull goes by mass and not by stuff"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
  }
 }

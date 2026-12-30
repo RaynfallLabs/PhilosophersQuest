@@ -1,51 +1,4 @@
 {
- "922cab06fe": {
-  "first": {
-   "question": "A film shows an egg rolling off a table and smashing on the floor. Run backwards, the film shows shell, yolk and white leaping up off the floor and closing into a whole egg on the table, something no one has ever seen happen. What keeps a broken egg from putting itself back together?",
-   "answer": "Its pieces have far more ways to lie scattered than joined",
-   "choices": [
-    "Its pieces have far more ways to lie scattered than joined",
-    "Putting it back together would take more energy than it has",
-    "The laws of motion work only forward, never in reverse",
-    "Gravity holds the pieces down and keeps them from rising"
-   ],
-   "context": "Each bump between two molecules obeys the laws of motion just as well run backwards, and the reversed film breaks no law of energy; what the egg obeys is the odds, since its pieces and the floor's warmth have vastly more ways to lie scattered than to come together, so entropy rises and the reverse is overwhelmingly unlikely rather than forbidden. Arthur Eddington called this one-way direction time's arrow in 1927, and why the universe began with entropy low enough for the arrow to start is still an open question."
-  },
-  "first_hash": "35ab157fb3",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "35ab157fb3",
-    "was": {
-     "question": "A film shows an egg rolling off a table and smashing on the floor. Run backwards, the film shows shell, yolk and white leaping up off the floor and closing into a whole egg on the table, something no one has ever seen happen. What keeps a broken egg from putting itself back together?",
-     "answer": "Its pieces have far more ways to lie scattered than joined",
-     "choices": [
-      "Its pieces have far more ways to lie scattered than joined",
-      "Putting it back together would take more energy than it has",
-      "The laws of motion work only forward, never in reverse",
-      "Gravity holds the pieces down and keeps them from rising"
-     ],
-     "context": "Each bump between two molecules obeys the laws of motion just as well run backwards, and the reversed film breaks no law of energy; what the egg obeys is the odds, since its pieces and the floor's warmth have vastly more ways to lie scattered than to come together, so entropy rises and the reverse is overwhelmingly unlikely rather than forbidden. Arthur Eddington called this one-way direction time's arrow in 1927, and why the universe began with entropy low enough for the arrow to start is still an open question."
-    },
-    "why": "'It would take more energy' stood, and so did one-way laws of motion. The stem now says that the matter and the energy are all still there, and shows by billiard balls that a single bump runs either way."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "'It would take more energy than it has' stands. Say that the energy of the fall is all still there, as warmth in the floor and the broken pieces, and that the laws of motion would allow the film to run backwards."
-  },
-  "check": {
-   "of": "c8bb27558fd0",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://briankoberlein.com/blog/quantum-egg/",
-    "https://en.wikipedia.org/wiki/Arrow_of_time",
-    "https://www.pbs.org/video/the-arrow-of-time-and-how-to-reverse-it-mnqgfq"
-   ]
-  }
- },
  "621769a3dc": {
   "first": {
    "question": "James Joule, a brewer in Salford, let weights fall to turn a paddle wheel in a can of water, and read the water's slight warming on a fine thermometer. He tried mercury too, and an iron wheel grinding on iron. Every way, close to 772 pounds falling one foot made enough heat to warm a pound of water by one degree Fahrenheit. What did that steady rate show?",
@@ -106,6 +59,69 @@
     "https://zenodo.org/record/2254280/files/article.pdf",
     "https://galileoandeinstein.phys.virginia.edu/more_stuff/TeachingHeat.htm",
     "https://www2.lawrence.edu/fast/STONEKIM/COURSES/Joule_1850.pdf"
+   ]
+  }
+ },
+ "3c63c34396": {
+  "first": {
+   "question": "A film shows an egg rolling off a table and smashing on the floor. Run backwards, the film shows shell, yolk and white leaping up off the floor and closing into a whole egg on the table, something no one has ever seen happen. What keeps a broken egg from putting itself back together?",
+   "answer": "Its pieces have far more ways to lie scattered than joined",
+   "choices": [
+    "Its pieces have far more ways to lie scattered than joined",
+    "Putting it back together would take more energy than it has",
+    "The laws of motion work only forward, never in reverse",
+    "Gravity holds the pieces down and keeps them from rising"
+   ],
+   "context": "Each bump between two molecules obeys the laws of motion just as well run backwards, and the reversed film breaks no law of energy; what the egg obeys is the odds, since its pieces and the floor's warmth have vastly more ways to lie scattered than to come together, so entropy rises and the reverse is overwhelmingly unlikely rather than forbidden. Arthur Eddington called this one-way direction time's arrow in 1927, and why the universe began with entropy low enough for the arrow to start is still an open question."
+  },
+  "first_hash": "35ab157fb3",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "35ab157fb3",
+    "was": {
+     "question": "A film shows an egg rolling off a table and smashing on the floor. Run backwards, the film shows shell, yolk and white leaping up off the floor and closing into a whole egg on the table, something no one has ever seen happen. What keeps a broken egg from putting itself back together?",
+     "answer": "Its pieces have far more ways to lie scattered than joined",
+     "choices": [
+      "Its pieces have far more ways to lie scattered than joined",
+      "Putting it back together would take more energy than it has",
+      "The laws of motion work only forward, never in reverse",
+      "Gravity holds the pieces down and keeps them from rising"
+     ],
+     "context": "Each bump between two molecules obeys the laws of motion just as well run backwards, and the reversed film breaks no law of energy; what the egg obeys is the odds, since its pieces and the floor's warmth have vastly more ways to lie scattered than to come together, so entropy rises and the reverse is overwhelmingly unlikely rather than forbidden. Arthur Eddington called this one-way direction time's arrow in 1927, and why the universe began with entropy low enough for the arrow to start is still an open question."
+    },
+    "why": "'It would take more energy' stood, and so did one-way laws of motion. The stem now says that the matter and the energy are all still there, and shows by billiard balls that a single bump runs either way."
+   },
+   {
+    "round": "m1",
+    "from": "922cab06fe",
+    "was": {
+     "question": "A film shows an egg rolling off a table and smashing on the floor. Run backwards, the film shows shell, yolk and white leaping up off the floor and closing into a whole egg on the table, something no one has ever seen happen. Yet nothing that the egg would need has gone. All of its shell, yolk and white are there. So is all the energy of its fall, now mostly a faint warmth in the floor, the air and the mess, and that is enough to lift the egg and mend it. A film of two billiard balls bumping looks just as right run backwards, and so would a film of two molecules. What keeps a broken egg from putting itself back together?",
+     "answer": "Its pieces have far more ways to lie scattered than joined",
+     "choices": [
+      "Its pieces have far more ways to lie scattered than joined",
+      "Putting it back together would take more energy than is left",
+      "The laws of motion work only forward, never in reverse",
+      "Gravity holds the pieces down and keeps them from rising"
+     ],
+     "context": "The reversed film breaks no law of energy and no law of motion. What the egg obeys is the odds. The warmth in the floor is the jostling of countless molecules, each going its own way, and they would all have to push together at one moment and send every piece to its own place. There are vastly more ways for them not to, so entropy rises, and the reverse is overwhelmingly unlikely rather than forbidden. Arthur Eddington called this one-way direction time's arrow in 1927, and why the universe began with entropy low enough for the arrow to start is still an open question."
+    },
+    "why": "reader: why should the number of ways matter?"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'It would take more energy than it has' stands. Say that the energy of the fall is all still there, as warmth in the floor and the broken pieces, and that the laws of motion would allow the film to run backwards."
+  },
+  "check": {
+   "of": "c8bb27558fd0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://briankoberlein.com/blog/quantum-egg/",
+    "https://en.wikipedia.org/wiki/Arrow_of_time",
+    "https://www.pbs.org/video/the-arrow-of-time-and-how-to-reverse-it-mnqgfq"
    ]
   }
  }

@@ -92,5 +92,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b15"
+ },
+ "3c8d7ef0ae": {
+  "retell": "Leavitt timed 25 pulsing stars (Cepheids) in one small galaxy, all about equally far away, and compared each star's cycle time with how bright it looks. Bigger ones pulse more slowly.",
+  "guessed": [
+   "That a bigger star gives more light; ordinary enough"
+  ],
+  "could_be": [
+   "The brighter the star, the longer its cycle"
+  ],
+  "fits": {
+   "The shorter its cycle, the brighter the star": "no, because bigger stars are slower and give more light",
+   "Every star kept the same length of cycle": "no, because the stem says bigger ones go more slowly",
+   "The longer its cycle, the brighter the star": "yes: bigger is slower, and at one distance bigger looks brighter",
+   "A star's cycle had no link to its brightness": "no, because size links the two"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "fe1c4420d5": {
+  "retell": "People thought the Sun was near the middle of the Milky Way. Shapley assumed the globular clusters swarm evenly round the galaxy's center, mapped 69, and found them crowded to one side, toward Sagittarius.",
+  "guessed": [],
+  "could_be": [
+   "The center of the galaxy lies far off toward Sagittarius, and the Sun is well out from it"
+  ],
+  "fits": {
+   "The Sun lies far from the galaxy's center": "yes: the hive's middle is off toward Sagittarius",
+   "The Sun lies close to the galaxy's center": "no, because then the clusters would be all around us",
+   "The clusters form a galaxy of their own": "no, because he took them as belonging to our galaxy",
+   "The clusters lie off to one side of the galaxy": "no, because he took them to swarm evenly round its center"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "1cfbf77cbc": {
+  "retell": "Penzias and Wilson's antenna has a hiss that is not their electronics, pigeons or joints. It is the same day and night, in every season, from everywhere in the sky and not only the Milky Way. What was it?",
+  "guessed": [],
+  "could_be": [
+   "Radiation left over from the hot early universe, the Big Bang"
+  ],
+  "fits": {
+   "The radio noise of New York City": "no, because it came equally from everywhere in the sky",
+   "The glow left over from the Big Bang": "yes: the only thing that would fill the whole sky evenly",
+   "The radio glow of the Milky Way": "no, because it was not only along that band",
+   "The radio glow of the Sun": "no, because it was as strong by night"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

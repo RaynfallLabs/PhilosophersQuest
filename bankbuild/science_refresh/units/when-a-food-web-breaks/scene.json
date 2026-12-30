@@ -60,5 +60,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "cc301d7cc7": {
+  "retell": "A cattle disease kept wildebeest few; tall grass stood, burned, and fires killed young trees. The disease was wiped out, the herds grew fourfold and ate the grass. What happened to the trees?",
+  "guessed": [],
+  "could_be": [
+   "Trees increased, since less grass meant fewer fires"
+  ],
+  "fits": {
+   "It rose, as fewer fires swept the grazed grass": "yes",
+   "It stayed the same, as the herds ate only grass": "no, because less grass means fewer fires, which had been killing young trees",
+   "It fell, as more fires swept the trampled grass": "no, because eaten grass burns less",
+   "It fell, as the herds stripped the young trees": "no, because they live mostly on grass"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "1c0084f0c9": {
+  "retell": "Wolves came back to Yellowstone after 70 years. Before, young willows and aspens were bitten short; after, some by streams grew taller. Some ecologists credit the wolves through their prey.",
+  "guessed": [
+   "That the prey is elk and that elk bite the young trees; common knowledge and pointed to by 'bitten off' and 'its prey'"
+  ],
+  "could_be": [
+   "Wolves killed or scared off elk, so fewer young trees were eaten"
+  ],
+  "fits": {
+   "They thinned out the bison whose hooves trampled the young trees": "no, because the trees had been bitten off, not trampled",
+   "They thinned out the elk that browsed on the young shoots": "yes",
+   "They thinned out the beavers whose dams drowned the young trees": "no, because the trees had been bitten off short, not drowned",
+   "They thinned out the mice that ate the seeds of the trees": "no, because the young trees were there and were bitten short"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
  }
 }

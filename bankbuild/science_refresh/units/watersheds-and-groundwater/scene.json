@@ -144,5 +144,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b14"
+ },
+ "42f62e4bf4": {
+  "retell": "A company's deep well next to a family's shallow well pumps day and night. Rain is normal. Within weeks the shallow well is dry and the deep one still gives.",
+  "guessed": [],
+  "could_be": [
+   "The pumping has drawn the water level in the ground below the bottom of the family's well"
+  ],
+  "fits": {
+   "The company's drilling shook loose mud into the well": "no, because the well is dry and it ran normally at first",
+   "The company's pumping emptied the whole aquifer": "no, because the company's well still gives all it wants",
+   "The company's pumping lowered the water table": "yes",
+   "The company's drilling cut off an underground stream": "no, because the well ran normally after the drilling and failed only with weeks of pumping"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

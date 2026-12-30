@@ -113,5 +113,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "7efa5c0301": {
+  "retell": "Cut DNA is set in a gel, a tangle of fibers with water, and current pulls it along. Longer pieces have more weight and more charge in step, so in plain water all go at one speed. Why do short ones go farthest in gel?",
+  "guessed": [],
+  "could_be": [
+   "Short pieces slip through the tangle more easily; long ones snag"
+  ],
+  "fits": {
+   "The gel's own charge holds long pieces back more": "no, because the gel has hardly any charge",
+   "Short pieces weigh less, so the pull moves them faster": "no, because charge falls in step and in water all go at one speed",
+   "Short pieces carry more charge for their length": "no, because charge goes in step with length",
+   "The gel's mesh holds long pieces back more": "yes: the tangle is what the gel adds to plain water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
  }
 }

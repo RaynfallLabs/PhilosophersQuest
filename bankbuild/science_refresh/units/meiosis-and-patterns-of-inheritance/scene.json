@@ -128,5 +128,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b15"
+ },
+ "eeb40b4f6a": {
+  "retell": "Landsteiner mixed serum and red cells and got three blood groups. A serum clumps cells with the B marker, B serum clumps cells with the A marker. Two students found four people whose cells clumped with both.",
+  "guessed": [],
+  "could_be": [
+   "Both markers, A and B"
+  ],
+  "fits": {
+   "Both the A marker and the B marker": "yes: A serum finds B and B serum finds A",
+   "Neither the A marker nor the B marker": "no, because then neither serum would clump them",
+   "A third marker, unlike both A and B": "no, because the two serums clump only B and A",
+   "One marker halfway between A and B": "no, by the rule given each serum clumps only its own marker"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
  }
 }

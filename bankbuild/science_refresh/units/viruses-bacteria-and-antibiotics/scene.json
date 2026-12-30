@@ -112,5 +112,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "7599982f46": {
+  "retell": "Fleming showed penicillin kills germs in dishes and does not hurt a healthy rabbit or mouse. Florey's team infected eight mice with deadly streptococci and gave four of them penicillin; the four lived, the others died.",
+  "guessed": [],
+  "could_be": [
+   "That penicillin can beat an infection inside a living animal"
+  ],
+  "fits": {
+   "That it would cure sick people as it cured mice": "no, because only mice were tried",
+   "That it did an animal no harm when injected": "no, because Fleming had shown that",
+   "That it could save an animal from an infection": "yes: Fleming's animals were healthy, these were infected",
+   "That it worked against streptococci, not only staphylococci": "no, because Fleming had killed streptococci in dishes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "2af904f629": {
+  "retell": "Fleming found penicillin, tried it on a rabbit and a mouse with no harm, took no patent and shared the mold. Two assistants and a team of chemists worked on it and gave up. For ten years almost no one used it on the sick. Why?",
+  "guessed": [
+   "What the assistants and chemists were trying to do: 'went to work on the substance' does not say"
+  ],
+  "could_be": [
+   "No one could get it out of the mold broth pure and lasting, in enough quantity",
+   "No one had thought of it as a medicine to put inside the body"
+  ],
+  "fits": {
+   "Most doctors doubted that germs cause disease": "no, because by 1929 all accepted it; taught",
+   "A patent kept other laboratories from making it": "no, because he took none and gave the mold away",
+   "No one could purify it before it broke down": "yes: two teams worked on it and gave up",
+   "It sickened the animals it was injected into": "no, because it did them no harm"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "Optional: say what the two teams were trying to do ('tried to get it pure' in place of 'went to work on the substance') if that does not give the answer away.",
+  "batch": "s4_b02"
  }
 }

@@ -137,5 +137,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b15"
+ },
+ "cc14b9a0e0": {
+  "retell": "Corn is pollinated by wind-blown pollen from any stalk, one grain for one kernel. Forty stalks in one row gave gappy ears; forty in a square of short rows gave full ones, with the same soil and water.",
+  "guessed": [],
+  "could_be": [
+   "Wind blowing across a single row carried most of the pollen away from all the silks, while in a square it lands on a neighbor"
+  ],
+  "fits": {
+   "Much of its pollen drifted off and missed the silks": "yes: a gap means that no pollen landed, and one row has no neighbors downwind",
+   "Its silks caught pollen from their own stalks": "no, because a plant's own pollen will do",
+   "Its stalks shaded one another from the sun": "no, because a single row is shaded less than a square, and gaps come from missing pollen",
+   "Too few bees came to carry pollen to its silks": "no, because the wind does it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

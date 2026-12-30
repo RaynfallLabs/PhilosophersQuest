@@ -41,5 +41,60 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "312eebf66a": {
+  "retell": "Tilman measured 207 plots for 11 years. In plots with many species the total was steadier, though each species in them swung more than those in poorer plots.",
+  "guessed": [],
+  "could_be": [
+   "When some species fell others rose and made up for them, so the total held"
+  ],
+  "fits": {
+   "All of its kinds shrank and grew together": "no, because then the total would swing too",
+   "Its commonest kind stayed the same every year": "no, because the species in those plots swung more",
+   "Its plants got more rain than those elsewhere": "no, because all had the same dry and wet years",
+   "When one kind shrank, others grew into its room": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "96dfed3c35": {
+  "retell": "Rice blast is a fungus whose spores drift between plants. Sticky rice catches it; hybrid resists. Farmers put single rows of sticky rice between groups of hybrid rows, and blast on the sticky rice fell by 94 percent.",
+  "guessed": [],
+  "could_be": [
+   "The hybrid rows stood in the way, so spores from one sticky row seldom reached the next and died on the hybrid"
+  ],
+  "fits": {
+   "The fungus left the sticky rice to feed on the hybrid": "no, because the hybrid resists it",
+   "The sticky rice caught resistance from the hybrid rice": "no, because a plant does not catch genes from its neighbor",
+   "The spores could no longer creep from root to root": "no, because the spores drift",
+   "Most spores now met plants the fungus could not infect": "yes: four to six rows of resisting plants round each single row"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "1b9c44c18b": {
+  "retell": "Late blight ruined Ireland's potatoes in 1845; the Lumper plants were all alike and had no gene to stop it. Later breeders found genes that resist it and bred them into potatoes. Where did they find them?",
+  "guessed": [
+   "That wild potatoes have more kinds of genes and can be crossed with farm ones; taught in a general way"
+  ],
+  "could_be": [
+   "In wild relatives of the potato",
+   "In old potato kinds from the Andes",
+   "In Lumpers that had lived through it (ruled out, all alike)"
+  ],
+  "fits": {
+   "In potatoes sprayed for years against it": "no, because spraying gives a plant no new genes",
+   "In seedlings raised from the Lumper's seeds": "no, because the Lumper had no such gene to pass on",
+   "In wild relatives of the potato": "yes",
+   "In the few Lumpers that escaped the rot": "no, because all Lumpers had the same genes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

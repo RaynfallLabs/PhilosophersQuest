@@ -92,54 +92,6 @@
    "note": "The quotations from Collins agree with the text sworn to in the court record. The accounts of Fauci's reply differ on what the piece \"debunks\" (\"this theory\" or \"[the GBD]\"), so it is right to quote the one word only."
   }
  },
- "e1ec19fd6b": {
-  "first": {
-   "question": "Anna Eva Hallin and her colleagues compared the reading tests of 97,073 Swedish pupils in grades 1 to 3, from before and during the pandemic, while Sweden's primary schools stayed open. In the Netherlands, where schools shut for eight weeks in 2020, Per Engzell's team had measured a loss of about a fifth of a school year. What did the Swedish team find?",
-   "answer": "Reading was no worse during the pandemic than before",
-   "choices": [
-    "Reading was no worse during the pandemic than before",
-    "Reading fell by about a fifth of a year, as in the Netherlands",
-    "Reading held up, except among pupils from poorer homes",
-    "Reading fell, but only among the youngest, in grade 1"
-   ],
-   "context": "Word reading and understanding were no lower than before, the share of weak readers did not grow, and pupils from poorer homes were not hit harder, so the authors concluded that open schools had served Sweden's young pupils well. In the Netherlands the loss had been up to 60 percent larger among pupils from less-educated homes. Open doors did not mean no disruption: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall Sweden's schools agency laid partly on the pandemic: sickness absence and short closures had disrupted teaching for two months or more in about one school in three."
-  },
-  "first_hash": "c7058f90bd",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "c7058f90bd",
-    "was": {
-     "question": "Anna Eva Hallin and her colleagues compared the reading tests of 97,073 Swedish pupils in grades 1 to 3, from before and during the pandemic, while Sweden's primary schools stayed open. In the Netherlands, where schools shut for eight weeks in 2020, Per Engzell's team had measured a loss of about a fifth of a school year. What did the Swedish team find?",
-     "answer": "Reading was no worse during the pandemic than before",
-     "choices": [
-      "Reading was no worse during the pandemic than before",
-      "Reading fell by about a fifth of a year, as in the Netherlands",
-      "Reading held up, except among pupils from poorer homes",
-      "Reading fell, but only among the youngest, in grade 1"
-     ],
-     "context": "Word reading and understanding were no lower than before, the share of weak readers did not grow, and pupils from poorer homes were not hit harder, so the authors concluded that open schools had served Sweden's young pupils well. In the Netherlands the loss had been up to 60 percent larger among pupils from less-educated homes. Open doors did not mean no disruption: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall Sweden's schools agency laid partly on the pandemic: sickness absence and short closures had disrupted teaching for two months or more in about one school in three."
-    },
-    "why": "Any of the four could have been the finding. Both findings are now told, with how each was measured, and the question asks what they suggest together; each wrong choice is contradicted by one study or by the way pupils were compared. New key."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Say that the team also looked at each grade and at pupils whose parents had little schooling, and found them all alike; or ask what the two studies side by side suggest about closing schools. As told, 'except among pupils from poorer homes' and 'only in grade 1' fit the stem, and only the paper itself could rule them out."
-  },
-  "check": {
-   "of": "a3c4d241ca48",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://researchportal.scu.edu.au/esploro/outputs/journalArticle/No-learning-loss-in-Sweden-during/991013296947802368",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8092566/",
-    "https://www.thelocal.se/20230516/swedish-reading-skills-fell-in-2021-despite-decision-to-keep-schools-open"
-   ],
-   "note": "The cause is drawn from two studies, but both teams drew it for their own country, and \"suggest\" in the stem and \"not prove it\" in the context keep the hedge."
-  }
- },
  "57d4be5fc2": {
   "first": {
    "question": "The National Assessment of Educational Progress (NAEP), a test given to samples of American pupils, showed in 2022 the largest falls in math scores at grades 4 and 8 since its math test began in 1990. Thomas Kane of Harvard and Sean Reardon of Stanford matched local test results to how long each school district had taught remotely in 2020-21. What did they report?",
@@ -493,6 +445,70 @@
      "the date, as framing asks"
     ]
    ]
+  }
+ },
+ "2ba155a6c9": {
+  "first": {
+   "question": "Anna Eva Hallin and her colleagues compared the reading tests of 97,073 Swedish pupils in grades 1 to 3, from before and during the pandemic, while Sweden's primary schools stayed open. In the Netherlands, where schools shut for eight weeks in 2020, Per Engzell's team had measured a loss of about a fifth of a school year. What did the Swedish team find?",
+   "answer": "Reading was no worse during the pandemic than before",
+   "choices": [
+    "Reading was no worse during the pandemic than before",
+    "Reading fell by about a fifth of a year, as in the Netherlands",
+    "Reading held up, except among pupils from poorer homes",
+    "Reading fell, but only among the youngest, in grade 1"
+   ],
+   "context": "Word reading and understanding were no lower than before, the share of weak readers did not grow, and pupils from poorer homes were not hit harder, so the authors concluded that open schools had served Sweden's young pupils well. In the Netherlands the loss had been up to 60 percent larger among pupils from less-educated homes. Open doors did not mean no disruption: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall Sweden's schools agency laid partly on the pandemic: sickness absence and short closures had disrupted teaching for two months or more in about one school in three."
+  },
+  "first_hash": "c7058f90bd",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c7058f90bd",
+    "was": {
+     "question": "Anna Eva Hallin and her colleagues compared the reading tests of 97,073 Swedish pupils in grades 1 to 3, from before and during the pandemic, while Sweden's primary schools stayed open. In the Netherlands, where schools shut for eight weeks in 2020, Per Engzell's team had measured a loss of about a fifth of a school year. What did the Swedish team find?",
+     "answer": "Reading was no worse during the pandemic than before",
+     "choices": [
+      "Reading was no worse during the pandemic than before",
+      "Reading fell by about a fifth of a year, as in the Netherlands",
+      "Reading held up, except among pupils from poorer homes",
+      "Reading fell, but only among the youngest, in grade 1"
+     ],
+     "context": "Word reading and understanding were no lower than before, the share of weak readers did not grow, and pupils from poorer homes were not hit harder, so the authors concluded that open schools had served Sweden's young pupils well. In the Netherlands the loss had been up to 60 percent larger among pupils from less-educated homes. Open doors did not mean no disruption: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall Sweden's schools agency laid partly on the pandemic: sickness absence and short closures had disrupted teaching for two months or more in about one school in three."
+    },
+    "why": "Any of the four could have been the finding. Both findings are now told, with how each was measured, and the question asks what they suggest together; each wrong choice is contradicted by one study or by the way pupils were compared. New key."
+   },
+   {
+    "round": "m1",
+    "from": "e1ec19fd6b",
+    "was": {
+     "question": "Sweden kept its primary schools open when the COVID-19 pandemic came in 2020. Anna Eva Hallin and her colleagues compared the reading tests of 97,073 pupils there, in grades 1 to 3, from before and during the pandemic, and found that reading was no worse than before. In the Netherlands schools shut for eight weeks that spring. Per Engzell's team compared the progress of primary pupils there with that of pupils in the three years before, and found them behind by about a fifth of a school year. What do the two studies suggest when they are set side by side?",
+     "answer": "Closed schools, not the pandemic alone, set pupils back",
+     "choices": [
+      "Closed schools, not the pandemic alone, set pupils back",
+      "Pupils fell behind whether their schools closed or not",
+      "Pupils learned as much at home as they did at school",
+      "Swedish schools taught reading better than Dutch ones"
+     ],
+     "context": "The virus reached both countries, but the loss showed where the schools had shut, and each team measured pupils against earlier pupils of the same country. Hallin's team concluded that open schools had served Sweden's young pupils well, those from poorer homes included; the Dutch loss had been up to 60 percent larger among pupils from less-educated homes. Two studies with different tests can suggest a cause but not prove it. Open doors did not mean no disruption, either: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall that Sweden's schools agency blamed partly on sickness and short closings, which had upset teaching for two months or more in about one school in three."
+    },
+    "why": "says what was tested"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the team also looked at each grade and at pupils whose parents had little schooling, and found them all alike; or ask what the two studies side by side suggest about closing schools. As told, 'except among pupils from poorer homes' and 'only in grade 1' fit the stem, and only the paper itself could rule them out."
+  },
+  "check": {
+   "of": "a3c4d241ca48",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://researchportal.scu.edu.au/esploro/outputs/journalArticle/No-learning-loss-in-Sweden-during/991013296947802368",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8092566/",
+    "https://www.thelocal.se/20230516/swedish-reading-skills-fell-in-2021-despite-decision-to-keep-schools-open"
+   ],
+   "note": "The cause is drawn from two studies, but both teams drew it for their own country, and \"suggest\" in the stem and \"not prove it\" in the context keep the hedge."
   }
  }
 }

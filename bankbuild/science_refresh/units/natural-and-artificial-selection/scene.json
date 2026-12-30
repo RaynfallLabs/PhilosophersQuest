@@ -74,5 +74,58 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "3abd154213": {
+  "retell": "Darwin kept pigeon breeds; breeders said each came from its own wild species. He crossed white fantails with black barbs, then the young with each other, and got a bird blue and barred like the wild rock pigeon. Other crosses did so too.",
+  "guessed": [
+   "That a lost feature coming back means it was inherited from an ancestor; the idea tested"
+  ],
+  "could_be": [
+   "All the breeds come from one wild species, the rock pigeon"
+  ],
+  "fits": {
+   "Each breed came from a wild bird of its own, as breeders said": "no, because white and black breeds would not then throw a blue barred rock pigeon",
+   "All the breeds came from one wild bird, the rock pigeon": "yes: many crosses bring back the same wild look",
+   "Only the fantail and the barb came from the rock pigeon": "no, because other crosses gave such birds too",
+   "The wild rock pigeon came from crosses between tame breeds": "no, tame breeds come from wild ones; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "76d3f99332": {
+  "retell": "Kettlewell frees marked pale and dark moths in a sooty wood, where more dark ones are caught again, and in a clean wood, where more pale ones are. What idea did the clean wood rule out that the sooty wood alone could not?",
+  "guessed": [],
+  "could_be": [
+   "That the dark form is simply hardier, or easier to trap, in any wood"
+  ],
+  "fits": {
+   "That both forms do equally well in any wood": "no, because the sooty wood had already ruled that out",
+   "That pale moths do better in any wood": "no, because the sooty wood had already ruled that out",
+   "That birds leave both forms alone in any wood": "no, because birds were seen eating moths in the sooty wood too",
+   "That dark moths do better in any wood": "yes: the sooty wood alone fits it, the clean one does not"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "d0f62729d2": {
+  "retell": "Breeders crossed roses and kept the bluest but never got true blue. Pansy blue needs a pigment made only with a certain gene. Roses have no such gene.",
+  "guessed": [],
+  "could_be": [
+   "Choosing can only bring out what the roses' genes already hold, and that gene was not there"
+  ],
+  "fits": {
+   "Choosing can keep a gene but never add a new one": "yes: roses have no such gene",
+   "Choosing takes more years than the breeders gave it": "no, because no number of years brings in a gene that is not there",
+   "Choosing buries a gene deeper with every cross": "no, because there was no such gene to bury",
+   "Choosing changes leaves and stems but not petals": "no, because they had got lilac and lavender petals"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

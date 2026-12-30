@@ -135,52 +135,6 @@
    ]
   }
  },
- "1f3e6196ae": {
-  "first": {
-   "question": "Thirteen judges, among them a vet, a circus manager, a cavalry officer, several schoolteachers and the director of the Berlin zoo, watched Wilhelm von Osten's horse, Clever Hans, answer questions by tapping a hoof. In September 1904 they reported that no tricks were involved. Oskar Pfungst, an assistant to the panel's leader, Carl Stumpf, went on testing the horse. What did his tests show about the judges' report?",
-   "answer": "No one cheated, yet Hans was not counting",
-   "choices": [
-    "No one cheated, yet Hans was not counting",
-    "No one cheated, and Hans really was counting",
-    "Von Osten cheated, giving Hans secret signs",
-    "A helper cheated, signaling from the crowd"
-   ],
-   "context": "The judges were right that no one was cheating: von Osten believed in his horse and charged nothing to watch him, and Hans did as well for strangers as for his owner. But ruling out tricks did not show that Hans could count, and Pfungst found that the answers came from the questioners, not from the horse. Finding no tricks had left the real question open."
-  },
-  "first_hash": "6c70b60409",
-  "steps": [
-   {
-    "round": "m2",
-    "from": "6c70b60409",
-    "was": {
-     "question": "Thirteen judges, among them a vet, a circus manager, a cavalry officer, several schoolteachers and the director of the Berlin zoo, watched Wilhelm von Osten's horse, Clever Hans, answer questions by tapping a hoof. In September 1904 they reported that no tricks were involved. Oskar Pfungst, an assistant to the panel's leader, Carl Stumpf, went on testing the horse. What did his tests show about the judges' report?",
-     "answer": "No one cheated, yet Hans was not counting",
-     "choices": [
-      "No one cheated, yet Hans was not counting",
-      "No one cheated, and Hans really was counting",
-      "Von Osten cheated, giving Hans secret signs",
-      "A helper cheated, signaling from the crowd"
-     ],
-     "context": "The judges were right that no one was cheating: von Osten believed in his horse and charged nothing to watch him, and Hans did as well for strangers as for his owner. But ruling out tricks did not show that Hans could count, and Pfungst found that the answers came from the questioners, not from the horse. Finding no tricks had left the real question open."
-    },
-    "why": "The stem said only that Pfungst went on testing. It now gives two findings that settle it: Hans answered him with the owner, the groom and the crowd away, so nobody was cheating, and failed when he could not see the asker, so he was not counting. Neither gives away a sibling's key. The context no longer says that Hans did as well for strangers as for his owner, which Pfungst's book denies."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "The stem says only that Pfungst 'went on testing', not what he did or saw, so cheating by the owner, honest counting and the key all fit. Say that Hans answered sums, that he failed when the asker did not know the answer or stood out of sight, and that askers relaxed at the right tap without knowing it."
-  },
-  "check": {
-   "of": "64f43ec4dee2",
-   "round": "k2",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://www.gutenberg.org/cache/epub/33936/pg33936.txt",
-    "https://en.wikipedia.org/wiki/Clever_Hans"
-   ]
-  }
- },
  "cdc0cd5537": {
   "first": {
    "question": "Oskar Pfungst watched Clever Hans's questioners closely as the horse tapped out answers with a hoof. Each questioner waited, tense, as the taps went on. Pfungst found that something the questioner did at the right count told Hans to stop. What was it?",
@@ -326,6 +280,68 @@
      "all the effects that were credited to the fluid.",
      "British idiom, hard to follow"
     ]
+   ]
+  }
+ },
+ "0430c914aa": {
+  "first": {
+   "question": "Thirteen judges, among them a vet, a circus manager, a cavalry officer, several schoolteachers and the director of the Berlin zoo, watched Wilhelm von Osten's horse, Clever Hans, answer questions by tapping a hoof. In September 1904 they reported that no tricks were involved. Oskar Pfungst, an assistant to the panel's leader, Carl Stumpf, went on testing the horse. What did his tests show about the judges' report?",
+   "answer": "No one cheated, yet Hans was not counting",
+   "choices": [
+    "No one cheated, yet Hans was not counting",
+    "No one cheated, and Hans really was counting",
+    "Von Osten cheated, giving Hans secret signs",
+    "A helper cheated, signaling from the crowd"
+   ],
+   "context": "The judges were right that no one was cheating: von Osten believed in his horse and charged nothing to watch him, and Hans did as well for strangers as for his owner. But ruling out tricks did not show that Hans could count, and Pfungst found that the answers came from the questioners, not from the horse. Finding no tricks had left the real question open."
+  },
+  "first_hash": "6c70b60409",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "6c70b60409",
+    "was": {
+     "question": "Thirteen judges, among them a vet, a circus manager, a cavalry officer, several schoolteachers and the director of the Berlin zoo, watched Wilhelm von Osten's horse, Clever Hans, answer questions by tapping a hoof. In September 1904 they reported that no tricks were involved. Oskar Pfungst, an assistant to the panel's leader, Carl Stumpf, went on testing the horse. What did his tests show about the judges' report?",
+     "answer": "No one cheated, yet Hans was not counting",
+     "choices": [
+      "No one cheated, yet Hans was not counting",
+      "No one cheated, and Hans really was counting",
+      "Von Osten cheated, giving Hans secret signs",
+      "A helper cheated, signaling from the crowd"
+     ],
+     "context": "The judges were right that no one was cheating: von Osten believed in his horse and charged nothing to watch him, and Hans did as well for strangers as for his owner. But ruling out tricks did not show that Hans could count, and Pfungst found that the answers came from the questioners, not from the horse. Finding no tricks had left the real question open."
+    },
+    "why": "The stem said only that Pfungst went on testing. It now gives two findings that settle it: Hans answered him with the owner, the groom and the crowd away, so nobody was cheating, and failed when he could not see the asker, so he was not counting. Neither gives away a sibling's key. The context no longer says that Hans did as well for strangers as for his owner, which Pfungst's book denies."
+   },
+   {
+    "round": "m1",
+    "from": "1f3e6196ae",
+    "was": {
+     "question": "Clever Hans, a horse in Berlin, answered sums and other questions by tapping a hoof, and many people suspected a trick. Thirteen judges, among them a vet, a circus manager and the director of the Berlin zoo, watched him with his owner, Wilhelm von Osten. In September 1904 they reported that no tricks were involved. They did not say whether the horse could reckon. Oskar Pfungst, an assistant to the panel's leader, went on testing Hans in a tent, away from the crowd. With von Osten and the groom gone, Hans soon answered Pfungst just as readily. But when large blinders kept the horse from seeing who was asking, he got nearly every answer wrong. What did the tests show?",
+     "answer": "No one cheated, yet Hans was not counting",
+     "choices": [
+      "No one cheated, yet Hans was not counting",
+      "No one cheated, and Hans really was counting",
+      "Von Osten cheated, giving Hans secret signs",
+      "A helper cheated, signaling from the crowd"
+     ],
+     "context": "The judges were right that no one was cheating. But a horse that could reckon would not have needed to see who was asking, and Hans did: with the same blinders on and the asker in sight, he was right about nine times in ten. He was taking his answers from the people in front of him. About forty people got some answers from him, Pfungst wrote, but at first he was dependable only with von Osten and one other man, until Pfungst made friends with him. Finding no tricks had left the real question open."
+    },
+    "why": "reader: the blinders might have hidden the sum"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says only that Pfungst 'went on testing', not what he did or saw, so cheating by the owner, honest counting and the key all fit. Say that Hans answered sums, that he failed when the asker did not know the answer or stood out of sight, and that askers relaxed at the right tap without knowing it."
+  },
+  "check": {
+   "of": "64f43ec4dee2",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/33936/pg33936.txt",
+    "https://en.wikipedia.org/wiki/Clever_Hans"
    ]
   }
  }

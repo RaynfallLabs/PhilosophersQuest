@@ -133,5 +133,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b14"
+ },
+ "3f34aecb7c": {
+  "retell": "Peach and nectarine are one species. A peach tree planted in 1815 bore only peaches, then one branch bore nectarines in 1824 and the next two years. Nectarine pits mostly give smooth fruit. How did the first nectarine come about?",
+  "guessed": [
+   "That 'the first nectarine' means the first one ever, and the Radford branch is the example to reason from"
+  ],
+  "could_be": [
+   "A change in a gene in one cell of a peach tree, from which a branch grew",
+   "A cross with another fruit (ruled out by one species, one branch)"
+  ],
+  "fits": {
+   "Cold weather kept a peach tree's fuzz from growing": "no, because it was one branch, year after year, and the pits pass it on",
+   "One gene changed in a peach tree": "yes: one branch, lasting, and inherited",
+   "A peach tree's chromosomes doubled": "no, because both have 16",
+   "A peach tree was crossed with a plum tree": "no, because the two are a single species and the branch grew on a peach tree"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "e207675735": {
+  "retell": "Mendel said factors come in twos and part when sex cells form. Sutton saw chromosomes in a grasshopper do just that. Only 23 chromosomes, though, and many more traits.",
+  "guessed": [],
+  "could_be": [
+   "The factors sit on the chromosomes, many on each"
+  ],
+  "fits": {
+   "A single chromosome carries many of them": "yes: few chromosomes, many traits",
+   "Each of them is spread over many chromosomes": "no, because then they would not part as a pair of partners does",
+   "A single chromosome is just one of them": "no, because there are far more traits than chromosomes",
+   "Every chromosome carries all of them": "no, because then a creature would have many copies of each and not two"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
  }
 }

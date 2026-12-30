@@ -116,5 +116,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "aae5943e6b": {
+  "retell": "A plant makes glucose and stores it as starch grains in its cells. Glucose dissolves in the watery cell, starch grains do not. Why store starch and not glucose?",
+  "guessed": [
+   "That dissolved stuff draws water into a cell; osmosis is taught by grade 9"
+  ],
+  "could_be": [
+   "Dissolved glucose would draw in water and swell the cell",
+   "Dissolved glucose would leak away out of the store",
+   "Starch packs into less room"
+  ],
+  "fits": {
+   "Packed in grains, it draws no extra water into the cells": "yes: only what is dissolved draws water in, and the stem says the grains do not dissolve",
+   "Packed in grains, it travels easily to the rest of the plant": "no, because grains that do not dissolve cannot travel in sap",
+   "Packed in grains, it gives energy without being broken down": "no, because food must be broken down to give energy; taught",
+   "Packed in grains, it also builds the walls of the cells": "no, because it is a store; walls are of cellulose, taught by grade 9"
+  },
+  "left_asking": "What would the extra water do? It would swell the cell; that is the taught idea the question applies.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

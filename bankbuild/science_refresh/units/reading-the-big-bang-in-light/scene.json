@@ -60,5 +60,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "01ae072e58": {
+  "retell": "In a cluster of about a thousand galaxies the galaxies move so fast that the gravity of the stars we see could not hold them. Yet clusters seem not to break up. So what?",
+  "guessed": [],
+  "could_be": [
+   "The cluster holds a great deal of matter that does not shine, whose gravity holds it",
+   "Gravity's law is different out there (the stem does not rule it out, but it is an odd reach)"
+  ],
+  "fits": {
+   "The cluster is flying apart and will scatter": "no, because he saw a sign that such swarms do not break up",
+   "Its stars hold less matter than they seem to": "no, that would make the gravity weaker still",
+   "Gravity does not reach from galaxy to galaxy": "no, because then nothing would hold it",
+   "Far more matter is there than can be seen": "yes: something has to supply the missing gravity"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "895d6e1290": {
+  "retell": "The early universe should have come out a quarter helium. Stars made the heavier elements and scattered them. Astronomers can measure helium in any glowing cloud, but choose clouds with few heavier elements to test the prediction. Why?",
+  "guessed": [
+   "That stars also make helium; taught, but the stem speaks only of heavier elements"
+  ],
+  "could_be": [
+   "Few heavier elements means that few stars have added their own helium, so the gas is nearly as it was at the start"
+  ],
+  "fits": {
+   "Their helium has had the least time to leak away": "no, because nothing speaks of leaking, and it has no tie to heavier elements",
+   "Their stars are too dim to drown out helium's light": "no, because hot, bright stars light these clouds",
+   "Their weak gravity cannot pull in helium from outside": "no, because the stem picks them for having few heavier elements, which weak gravity does not explain; a quick reader may be drawn by 'small galaxies'",
+   "Stars have added the least helium to them": "yes: few heavier elements means little star-made stuff; that stars make helium is taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

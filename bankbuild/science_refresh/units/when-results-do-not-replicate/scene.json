@@ -56,5 +56,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b14"
+ },
+ "49019b1d01": {
+  "retell": "Studies that find nothing stay in drawers. Three researchers followed 221 experiments whose plans had been checked for soundness; about two thirds of those that found nothing were never written up. They asked the authors why.",
+  "guessed": [],
+  "could_be": [
+   "They thought no journal would print a study that found nothing",
+   "They had lost interest or were busy with other work",
+   "They thought something had gone wrong with the study"
+  ],
+  "fits": {
+   "They thought that no journal would print such a result": "yes: it explains why nothing was written",
+   "Several journals had already turned their papers down": "no, because nothing had been written or sent",
+   "They had tested too few people to be sure of anything": "no, because the program had checked that",
+   "They had come to think that their methods were unsound": "no, because the program had checked that beforehand"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "e6b88286c3": {
+  "retell": "Nosek led a repeat of 100 psychology studies with care. Of 97 that had been significant, 35 were so again. A real effect can be missed by bad luck. What do the numbers show?",
+  "guessed": [],
+  "could_be": [
+   "Many of the first findings do not hold up as strongly as reported, though a miss does not prove any one of them false"
+  ],
+  "fits": {
+   "That the repeats were done with too little care": "no, because they asked the authors, used the same materials and tested enough people",
+   "That a single study cannot settle a question": "yes: neither a first study nor one repeat can",
+   "That the 62 other findings were false": "no, because a real effect can be missed by bad luck",
+   "That no finding in psychology can be trusted": "no, because 35 held up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

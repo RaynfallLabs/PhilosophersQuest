@@ -111,5 +111,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "21bd1636e4": {
+  "retell": "Gurdon asks if a gut cell still has the whole instructions. He kills an egg's nucleus with UV, puts in a gut-cell nucleus from a tadpole marked with one nucleolus instead of two, and a few eggs become tadpoles whose cells have one. Which doubt does the mark answer?",
+  "guessed": [
+   "That UV might fail and leave the egg's own nucleus alive; I can get it from 'to destroy its nucleus'"
+  ],
+  "could_be": [
+   "That the egg's own nucleus had survived the UV and made the tadpole",
+   "Not: that the donor was some odd cell and not true gut, since that would carry the mark as well"
+  ],
+  "fits": {
+   "That the light had harmed the rest of the egg": "no, because counting nucleoli says nothing about harm to the egg",
+   "That only a rare few gut nuclei could do it": "no, because the mark does not change how few succeeded",
+   "That a stray unspecialized cell gave the nucleus": "no, because a stray cell from the same marked tadpole would have one nucleolus too; takes a moment's thought but the stem says the tadpoles had the mutation",
+   "That the egg's own nucleus had built the tadpole": "yes: the egg's own would have shown two"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "e6f90117fc": {
+  "retell": "Chemotherapy goes all through the body and kills cells as they copy DNA or pull chromosomes apart. Patients lose hair and make fewer blood cells. Why those?",
+  "guessed": [],
+  "could_be": [
+   "Cells there divide often, so the drugs catch many of them dividing"
+  ],
+  "fits": {
+   "Their cells divide again and again": "yes: the drugs kill cells that copy DNA and part chromosomes",
+   "Their cells lie closest to the cancer": "no, because the drugs go everywhere, wherever the cancer is",
+   "Their cells no longer obey signals to stop": "no, because that is a cancer cell, and these parts are healthy",
+   "Their cells are the oldest in the body": "no, because parts that keep making hair and blood have new cells"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
  }
 }

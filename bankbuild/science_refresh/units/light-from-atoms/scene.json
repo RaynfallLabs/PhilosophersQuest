@@ -93,5 +93,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b14"
+ },
+ "c1ca456102": {
+  "retell": "Sunlight through a prism has two dark lines in the yellow just where a sodium flame shines two bright ones. Kirchhoff shone weak sunlight through a sodium flame (lines filled in), then full sunlight (lines got darker), so sodium with a brighter light behind it takes yellow out.",
+  "guessed": [
+   "That the Sun is built like the experiment: a bright inside with thinner gas in front of it. The last-but-one sentence leads me there, so it is the step being tested."
+  ],
+  "could_be": [
+   "There is sodium in the Sun's outer gas, with a brighter light behind it",
+   "The Sun contains sodium (in general)"
+  ],
+  "fits": {
+   "It lacks sodium, so those colors are missing": "no, because the flame shows that sodium in front of a bright light is what takes the yellow out",
+   "Its glowing surface is made mostly of sodium": "no, because glowing sodium gives bright lines, not dark ones",
+   "Its yellow light comes from burning sodium": "no, because the yellow is the part that is missing",
+   "Sodium gas lies above its glowing surface": "yes: it matches the flame with the bright light behind it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
  }
 }
