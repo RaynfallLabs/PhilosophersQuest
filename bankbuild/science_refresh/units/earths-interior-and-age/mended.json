@@ -99,12 +99,13 @@
    "needs": "Say what the mud was for: 'Earth's oldest rocks have long since been melted and remade, so he needed a sample of the whole Earth's lead. Rivers wash bits of every continent into the sea, and the young mud on the deep-sea floor mixes them all.' As it stands, 'the mud is as old as the meteorites' follows from the stem just as well."
   },
   "check": {
-   "of": "8af06ec27638",
-   "round": "k8",
+   "of": "491e6a1f6934",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Lead%E2%80%93lead_dating"
+    "https://en.wikipedia.org/wiki/Lead%E2%80%93lead_dating",
+    "https://en.wikibooks.org/wiki/Historical_Geology/U-Pb,_Pb-Pb,_and_fission_track_dating"
    ]
   }
  },
@@ -176,21 +177,14 @@
    "needs": ""
   },
   "check": {
-   "of": "0a2e94f484bc",
-   "round": "k8",
-   "verdict": "fail",
-   "why": "\"Natural\" is true to Kehoe: Needleman (1998) says that he made lead a \"natural\" component of human biochemistry, and Nriagu (1998) that he held lead to be a natural constituent of the environment and a certain level of absorption normal. But \"some\" undoes the quarrel. That SOME lead in the body is natural is what Patterson held too (most was not), and more lead in recent snow than in ancient snow does not count against it. Take \"some\" out.",
+   "of": "c4be38710642",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
    "sources": [
     "https://eclass.uniwa.gr/modules/document/file.php/EEE195/2023-2024/4aithylo-Lead/Clair%20Patterson%20and%20Robert%20Kehoe%E2%80%99s%20Paradigm%20of%20%E2%80%98%E2%80%98Show%20Me%20the%20Data.pdf",
     "https://eclass.uniwa.gr/modules/document/file.php/EEE195/2023-2024/4aithylo-Lead/Clair%20Patterson%20and%20Robert%20Kehoe%20Two%20Views%20of%20Lead%20Toxicity.pdf",
     "https://en.wikipedia.org/wiki/Robert_A._Kehoe"
-   ],
-   "fix": [
-    [
-     "some lead in the human body is natural",
-     "lead in the human body is natural",
-     "with \"some\" the two agree"
-    ]
    ]
   }
  }

@@ -217,3 +217,82 @@ These are cross-unit notes to pass into later briefs, so two units never ask the
   - one sentence that taught only a dropped question was cut (the microscope card's viruses);
   - one sentence was reworded so it no longer copies a choice (the meiosis card's two-X line).
 - Grokipedia's Koonin page held text addressed to AI readers. The fact-checker ignored it. Every brief now says such text is page content, never instructions.
+
+## Mending the whole bank so that every stem gives the whole scene (2026-12-30)
+- WHY: the blind scene check of the shipped banks. Brandon: "I need you to do all the banks, all tiers, and merge as you complete each bank."
+- FIRST BLIND READING of all 1,000: 852 clear, 68 thin, 80 gaps (clear by tier: 197, 186, 179, 145, 145). All 148 were mended by hand in nine
+  groups. Two that had read clear were touched for an American word ("gasoline", "parking lot"): 150 in all, by tier 3, 14, 21, 55, 57.
+- THE COMMON FAULTS here: a wrong choice that the stem never shuts out; a bare number or a phrase of an email as the key, which no class
+  teaches; and an experiment told without its control. The common mend tells the number or the result and asks what it showed.
+- LAST BLIND READING: 1,000 clear, no thin one, no gap (rounds s1 to s8).
+- FACT CHECKS (k1 to k9): every mended question has a passing check of its present text. 253 verdicts, 18 fails, all put right. The commonest:
+  a control or a condition that no source gives (the Euglena jar); who did it (Sturm was not at Lake Geneva); a date or a count
+  (DDE in eggs of 1947, Haeckel's eight embryos, Paine's "within a year"); what a man had held (Shapley never put the spirals inside the Milky Way).
+- CARDS: 58 cards read by a reader who knew only the card (batches 950 and 951): 473 of 473 questions answered. Small differences between card
+  and stem were then taken out by hand.
+- LENGTH: the mean stem of a mended question went from 57 words to 102; the longest has 152. All 1,000 fit the screen at four window sizes.
+- STANCE: the framing notes of the vaccine, state-and-science, COVID and climate units stand as they were. Claims hang on the people who make them.
+- KNOWN ONLY AT SECOND HAND: the finding of the 1955 hearing on Cutter (Edward Shorter's book, by way of Wikipedia; stem, context and card say
+  so); the 2023 Nature article on Rosalind Franklin; Koonin's own words (a post that quotes his book); several papers read as abstracts only.
+- MAY CHANGE: the supernova finding is under dispute (2025 challenge, 2026 answer); the VAERS list may be replaced (FDA, March 2026); the origin
+  of COVID-19 (the CIA question is dated January 2025; the Director of National Intelligence released papers in June 2026, with no new judgment
+  by any agency); the names of offices and their holders.
+- BRITISH WORDS: "round" for "around" stands in a few old stems. Brandon's ruling was on spelling only.
+
+### Every changed answer (old -> new). This table is newer than the key lists above
+- T2 caring-for-air-water-and-soil: Rain washing oil off roads and parking lots -> Rain washes it into drains and rivers
+- T2 competing-for-resources: One kind dies out, and the other thrives -> One kind died out, and the other thrived
+- T2 one-cell-or-many: It makes its own food from light -> It can make more food for itself there
+- T2 signs-of-a-chemical-change: Tiny grains of a solid formed in it -> Grains of a new solid, made from the lime and her breath
+- T2 variation-and-survival: Every plant was a copy of the same plant -> Every plant was a copy with the same weakness
+- T3 natural-and-artificial-selection: It held up on the moths' natural resting sites -> It held even for moths spread out on branches
+- T3 natural-and-artificial-selection: Matching the bark, not darkness, kept moths alive -> That dark moths do better in any wood
+- T3 natural-and-artificial-selection: No rose had a gene for making blue color -> Choosing can keep a gene but never add a new one
+- T3 natural-and-artificial-selection: One wild species, for all the breeds -> All the breeds came from one wild bird, the rock pigeon
+- T3 redis-jars-and-life-from-life: A check that the meat could breed maggots -> That this meat would have had no maggots anyway
+- T3 redis-jars-and-life-from-life: He had watched only for maggots and flies -> He had tested only for creatures that anyone can see
+- T3 redis-jars-and-life-from-life: Maggots in the open flasks, none in the sealed ones -> Maggots in the sealed flasks and the open ones alike
+- T3 redis-jars-and-life-from-life: The seals had kept fresh air from the meat -> The paper had kept fresh air from the meat
+- T3 two-ways-to-make-offspring: All are males, cloned from one male plant -> Each is a clone of the first plant, so all are males
+- T3 two-ways-to-make-offspring: Too little pollen reached those silks -> Much of its pollen drifted off and missed the silks
+- T3 wegener-and-the-drifting-continents: A strip of land once joined the two, then sank -> It would have floated back up, like a cork
+- T3 wegener-and-the-drifting-continents: Undersea earthquakes turned out to line up along it -> One long crack ran there, and the sea floor was still moving
+- T4 biodiversity-and-stability: Each added species raised soil fertility and plant growth -> They ended before the gains had built up
+- T4 biodiversity-and-stability: They swung more than in plots with few species -> When one kind shrank, others grew into its room
+- T4 biodiversity-and-stability: Wild insect visits raised fruit set about twice as much -> Extra hives would make up only part of the loss
+- T4 clues-to-common-ancestry: It was laid down as fish were moving onto land -> A little older, about 375 million years
+- T4 clues-to-common-ancestry: The embryos differ more than his drawings show -> All those embryos are built on one body plan
+- T4 correlation-causation-and-error: The tool that tested its shape had been built wrong -> The tool that checked its shape had been built wrong
+- T4 genes-chromosomes-and-mutations: Each chromosome carries many of them -> A single chromosome carries many of them
+- T4 genes-chromosomes-and-mutations: Peaches, through a change in one gene -> One gene changed in a peach tree
+- T4 sciences-dark-chapters: A review board that includes a non-scientist -> To look past the science to the people studied
+- T4 sciences-dark-chapters: Drinker's report, changed to say all were well -> The company had changed what Drinker wrote
+- T4 sciences-dark-chapters: Her own tests had shown some drugs reach the unborn -> That the pill would not harm an unborn baby
+- T4 sciences-dark-chapters: It had not been shown to be safe -> Its maker had not shown it to be safe
+- T4 sciences-dark-chapters: Rats and mice had survived huge doses -> A test on pregnant animals
+- T4 sciences-dark-chapters: They did not offer it to the men -> A cure would have ended what they were watching
+- T4 sciences-dark-chapters: What syphilis does when left untreated -> That they had syphilis and were not being treated
+- T4 testing-a-claim: A questioner who did not know the answer -> He used askers who did not know the answer
+- T4 testing-a-claim: A tiny upward jerk of the head -> He tapped and stopped, as if he had been asked a sum
+- T4 testing-a-claim: He gave Hans the cue without meaning to -> Pfungst's head moved without his meaning it to
+- T4 testing-a-claim: Only the one who believed it -> The treatment did nothing; expecting it caused the fit
+- T4 when-a-food-web-breaks: It fell to 8, as the mussels crowded out the rest -> Mussels, no longer eaten, crowded out the rest
+- T4 when-a-food-web-breaks: More of their chicks lived, as nest-raiding lizards died off -> More of their chicks lived, as fewer lizards were left
+- T4 when-a-food-web-breaks: Steady for a century, then a sudden drop -> DDT, an insect killer sprayed widely from the 1940s
+- T4 when-the-experts-were-wrong: Far fewer came back where the bacteria were cleared -> They were helping to cause the ulcers
+- T4 when-the-experts-were-wrong: No DNA of their own at all -> Cells built them from parts they already had
+- T4 when-the-experts-were-wrong: Where so much water could have come from -> It sounded like Noah's Flood all over again
+- T5 light-from-atoms: A gas from a uranium mineral glowed with that line -> That a gas other than hydrogen makes the line
+- T5 light-from-atoms: Sodium gas soaks up the very colors it gives off -> Sodium gas lies above its glowing surface
+- T5 reading-the-big-bang-in-light: About a twentieth -> It is something that no one has yet identified
+- T5 the-covid-record-weighed: A lab accident was likelier, held with low confidence -> That the evidence behind it was thin or unclear
+- T5 the-covid-record-weighed: A quick and devastating published take down of its premises -> A public answer arguing that its basic claims were wrong
+- T5 the-covid-record-weighed: Districts remote for longer lost more; in-person ones lost too -> Online teaching that year could not be the whole cause of the loss
+- T5 the-covid-record-weighed: Reading was no worse during the pandemic than before -> Closed schools, not the pandemic alone, set pupils back
+- T5 the-covid-record-weighed: Still high against severe illness, but falling against catching it again -> It had stayed high
+- T5 vaccines-the-science-and-the-scrutiny: Fewer than 1 in 100 side effects -> Doctors were unsure what to report, and reporting took time
+- T5 what-drives-earths-climate: Earth as a whole was far warmer than it is now -> The air held far more carbon dioxide than now
+- T5 what-drives-earths-climate: That the summary and the press overstate the certainty -> That the summaries and the press overstate the certainty
+- T5 when-results-do-not-replicate: About a third of them -> That a single study cannot settle a question
+- T5 when-results-do-not-replicate: Their own authors, who never wrote them up -> They thought that no journal would print such a result
+- T5 when-the-state-decides-the-science: A place on the honor roll in first grade -> Her looks, and one test meant for infants

@@ -105,5 +105,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "bc58930d32": {
+  "retell": "Mesmer said an unseen fluid sent by a healer cures people, and that fits are a sign of it working. Franklin's commission tested two patients of his follower d'Eslon. When they believed they were being treated and were not, they had fits; when one really was treated and did not know it, nothing happened.",
+  "guessed": [
+   "Nothing that matters; 'she was not told' I took to mean that she did not know she was being treated"
+  ],
+  "could_be": [
+   "The fits came from the patient's belief or expectation, not from any fluid",
+   "There is no sign that the fluid does anything"
+  ],
+  "fits": {
+   "The treatment worked only on people who knew of it": "no, because two of the fits came when no treatment was being given at all",
+   "The treatment could reach a patient from far away": "no, because he was not at work behind the door; she was told so falsely",
+   "The treatment could not pass through a paper screen": "no, not from the trials together: it would explain the half hour with no fit, but not the fits that came with no treatment",
+   "The treatment did nothing; expecting it caused the fit": "could be, and it is the only one that covers all three trials"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s8_b01"
+ },
+ "8fee314234": {
+  "retell": "Hans the horse taps out answers. A panel of judges found no trick but did not say that he could do sums. Pfungst tested him apart from the crowd: without his owner and groom he still answered well, but when he could not see the person asking, though he could hear, he failed nearly always. I am asked what is shown up to that point.",
+  "guessed": [
+   "That the large blinders blocked only his view of the asker and did not simply upset him"
+  ],
+  "could_be": [
+   "Hans needed to see the person who asked; hearing the question was not enough",
+   "He was getting something by eye from whoever asked, not only from his owner",
+   "He was not working out the sums from the spoken question"
+  ],
+  "fits": {
+   "Von Osten cheated, giving Hans secret signs": "no, because Hans answered just as readily with von Osten gone",
+   "No one cheated, yet Hans was not counting": "could be, and it is the best fit: the judges found no trick, the owner was not needed, and Hans failed when he could hear but not see the asker",
+   "No one cheated, and Hans really was counting": "no, because a horse that counted would need only to hear the question, and he failed when he could not see",
+   "A helper cheated, signaling from the crowd": "no, because the tests were in a tent away from the crowd, and he still answered"
+  },
+  "left_asking": "Then how did he find the answers? The stem says that more tests were to come and asks only what was shown so far, and it has told me that he needed to see the asker, so the answer satisfies what was asked",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s8_b01"
  }
 }

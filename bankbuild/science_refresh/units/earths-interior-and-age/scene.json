@@ -115,5 +115,47 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b14"
+ },
+ "ebe2563fd9": {
+  "retell": "No Earth rock is left from the beginning, so Patterson dated meteorites by their lead. Five of them fell on one line whose slope gives 4.55 billion years. He took deep-sea mud as an average sample of the Earth's lead, and it fell on the same line. I am asked what that match means.",
+  "guessed": [
+   "That lying on the same line means the same age and the same starting lead; the stem says that the line's steepness gives the age, so this is a short step"
+  ],
+  "could_be": [
+   "The Earth is as old as the meteorites, about 4.55 billion years",
+   "The Earth and the meteorites formed from the same material at the same time"
+  ],
+  "fits": {
+   "Earth formed at the same time as the meteorites": "could be, and it is the best fit: the line gives an age, and the Earth's lead lies on it",
+   "Earth and the meteorites hold the same amount of lead": "no, because the graph sets kinds of lead against each other; it is about the mix, not how much",
+   "Earth's oldest rocks are the same age as the meteorites": "no, because the stem says the first rocks are gone and none can tell the Earth's age",
+   "The mud had been brought to Earth by meteorites": "no, because the mud was washed and blown from many lands"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s8_b01"
+ },
+ "d04fd7f617": {
+  "retell": "Patterson, who had to build a clean room to keep stray lead out of his measurements, came to think that most lead in air and people is put there by man. Kehoe, who worked for the maker of the lead additive in gasoline, said that lead in the body is natural and harmless when low. I am asked which thing that Patterson found told most against Kehoe.",
+  "guessed": [
+   "What Patterson went out and measured; the stem names none of his findings, so I must know them or judge them from the choices"
+  ],
+  "could_be": [
+   "Old ice held far less lead than new snow, so the lead in the air rose with industry and gasoline",
+   "Bones of people long dead held far less lead than bodies today",
+   "Surface sea water held much more lead than deep water",
+   "The lead in the air matched the lead in gasoline"
+  ],
+  "fits": {
+   "Recent snow in Greenland held far more lead than ancient snow": "could be, and it is the best fit: it is the only one that compares now with the time before industry, so it shows that most of the lead is new",
+   "Meteorites and the most ancient rocks held lead of their own": "no, because it is true but shows that some lead is natural, which helps Kehoe if anyone",
+   "Fresh snow in Greenland held lead that had fallen out of the air": "no, because it shows there is lead in the air but not whether it is natural",
+   "Lead turned up even in the hair growing on his own head": "no, because Kehoe agreed that people have lead in them; it does not say where it came from"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s8_b01"
  }
 }

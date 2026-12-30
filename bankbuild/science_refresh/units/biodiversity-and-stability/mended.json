@@ -347,22 +347,14 @@
    "needs": "'Race T could attack every kind of corn equally well' also fits. Say that corn bred in another way stood nearly unharmed in the same summer, and that seed companies had bred most of the hybrids by way of the same line of plants; then the shared weakness is the only cause left."
   },
   "check": {
-   "of": "b9487b527aca",
-   "round": "k8",
+   "of": "cdef18a377b1",
+   "round": "k9",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Southern_corn_leaf_blight",
     "https://grokipedia.com/page/Southern_corn_leaf_blight",
     "https://plantpath.wisc.edu/wp-content/uploads/sites/320/2025/10/History-No.-2-Yellow-Leaf-Blight-of-Corn_csm-T-Text.txt"
-   ],
-   "note": "True: the seed (female) parent carried the Texas trait in 80 to 90 percent of hybrids. But \"a mother plant\" can be read as one plant for them all, which leans to the choice of copies of one plant, and the stem and choices come to 901 characters against the 900 of T4. The fix cures both.",
-   "fix": [
-    [
-     "for most hybrids they used a mother plant that shed no pollen",
-     "most hybrids had mother plants that shed no pollen",
-     "not one plant for all"
-    ]
    ]
   }
  }
