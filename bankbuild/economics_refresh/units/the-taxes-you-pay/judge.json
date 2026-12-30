@@ -1,0 +1,136 @@
+{
+ "unit": "the-taxes-you-pay",
+ "questions": {
+  "bc5768ff14": {
+   "verdict": "ok",
+   "blind_pick": "Part of what she had earned (right). I went by the low-paid winner owing less: only a tax on income looks at her pay. 'A gift' is what most people would say, and it pulls.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says that a tax on buying or owning a car 'would have been the same for every winner'. The fact-checker could not support it, since such taxes differ from state to state.",
+     "fix": "Context: 'A tax on buying or owning a car would not have asked what a winner's job paid.'"
+    }
+   ]
+  },
+  "4ee6a39f7d": {
+   "verdict": "ok",
+   "blind_pick": "More, since his old dollars are taxed as before (right), by laying the raise on top of the layers. The friend's warning is the real belief, and the second 'more' stops a guess by direction. 'He gets no aid that a raise could end' closes the case that belongs to T4.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It will be the same, since the tax takes all of the raise' is the weakest of the four: 22 cents is plainly not a dollar.",
+     "fix": "Optional: 'It will be the same, since the higher rate cancels out the raise'."
+    }
+   ]
+  },
+  "0ba35eebec": {
+   "verdict": "ok",
+   "blind_pick": "It goes up (right), by following one person and not the headline. 'The state takes in as much as before' is a very good wrong choice: the total taken for each one's share. The best question in the unit.",
+   "issues": []
+  },
+  "93be3797d4": {
+   "verdict": "revise",
+   "blind_pick": "Part of his rent had gone to the tax (right), from the stem's own words: the state 'asked him how much rent he had paid'. The furniture and the owning were struck out by clauses.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The STEM says 'more than 310,000 households'. The source counts renters (311,607 people), and roommates each get their own refund (factcheck.json). The error still stands in the draft.",
+     "fix": "'For the year 2023 it sent refunds of this kind to more than 310,000 people who rented their homes.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "THE LAST ONE STANDING. Two wrong choices fall to clauses: 'The tax falls as well on the furniture' to 'the people who own houses and land', and 'counts as owning it' to 'They did not own the homes that they lived in'. Only the schools and roads are left beside the key.",
+     "fix": "Change the furniture to 'He had paid other taxes, and the state counts them all together'. It is what a reader says who knows that everybody pays some tax, and it fails only when he asks why the state wanted to know the rent."
+    }
+   ]
+  },
+  "742aada43f": {
+   "verdict": "revise",
+   "blind_pick": "They had paid the tax when they bought it (right), by striking out: unsold gasoline ends the drivers, a stopped tax ends the state, and 'on each gallon of it' ends the lost trade. The scene reader got it in the same way.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'On the first morning' is wrong. Governor Hogan signed the law at 2 p.m. on March 18, 2022, and the tax stopped at once (factcheck.json).",
+     "fix": "If the stem is kept: 'When the thirty days began, the stations still had gasoline in the tanks under the ground, waiting to be sold.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the one fact that the stem held back (when the tax is handed over), and each wrong choice is ended by a clause. What the core asks for, that the DRIVER pays a tax he is never told of, is only said in passing.",
+     "fix": "Tell how the tax is handed over, and ask what the fall in the price shows. Stem: 'Maryland had a tax of about 36 cents on each gallon of gasoline. The company that brings gasoline to the stations sends the tax in, and a station pays it back as a part of what each load costs. A driver sees one price on the station's sign, and nothing there tells him of the tax. Gasoline had grown costly by March 2022, so the lawmakers stopped the tax for thirty days. The law did not make any station lower its price. Even so, the price on the signs soon fell by nearly 30 cents a gallon, and it stayed there for much of the thirty days. In that time gasoline itself had not become so much cheaper. What did the fall show about the tax?' Choices: 'Drivers had been paying most of it, inside the price' (key) / 'Stations had been paying most of it, out of their earnings' / 'Stations had been keeping most of it for themselves' / 'The companies had been paying most of it, before any was sold'. (862 characters; the limit is 930.) Three rivals each name another payer, and the student must follow the price. Before it is used, open the CBS page in F15 for how long the fall lasted, and source the clause on what gasoline did elsewhere (or cut it to what the page says)."
+    }
+   ]
+  },
+  "5bcdc8cf95": {
+   "verdict": "revise",
+   "blind_pick": "Less than $800 (right), by a sum: a tenth of $4,000 is $400.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem explains both words in full, gives the rate and asks 'How much', so what is left is arithmetic, which the bank does not ask (config, rulings: 'No arithmetic'). It also leaves the reader asking why he took the one that saves him less, as the scene reader did. The odd fact, that so many people took the bigger number and lost by it, is only in the context.",
+     "fix": "Tell the two results and ask why. Stem: 'Mr. Lopez pays $4,000 in 2010 for night classes in accounting. Once a year he fills out a tax return, the form on which a person works out his income tax. His income is taxed at 10 cents on the dollar. The law that year offers him help with what the classes cost, in one of two forms, and he may not take both. One is a credit of $800. The other is a deduction of $4,000. He takes the deduction, since it is the bigger number. It makes his tax $400 lower, and that is all that it will ever do for him. The credit would have made his tax $800 lower. Why did the bigger number do less?' Choices: 'It was taken off his income, and not off his tax' (key) / 'It was a loan, and he had to pay most of it back' / 'It was counted as income, and he was taxed on it' / 'It was for the college, and he got only a part of it'. (779 characters; the limit is 930.) The 10 cents and the $400 are there for a student to reason from. The wrong ones come from taking the help for a loan, for pay, or for the college's money. The context then says what a deduction and a credit are, and keeps the auditors' count."
+    }
+   ]
+  },
+  "c56bd81432": {
+   "verdict": "revise",
+   "blind_pick": "The owners and the customers (right), since a firm's money is somebody's. A child would say 'the firms themselves', and the words 'and no person at all' warn him off it.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's THIN is open. The stem never names an owner or a customer, so the key comes from nowhere, and it does not say why the firm itself is wrong, which is the real question.",
+     "fix": "Say where a firm's money goes, and put the common belief in a man's mouth. Stem: 'Each town in Germany sets its own rate for a tax on the profits of the firms there. The bill goes to the firm, and nobody else is ever sent one. The money that a firm takes in from its customers goes to its workers, to those who sell to it, and to its owners, who get what is left. Three economists went through twenty years of records from thousands of towns. When a town raised the tax, the pay of the workers in those firms fell behind the pay in other towns, though the law had said nothing about pay. By their count, about half of the tax had come out of the workers' pay. \"The other half, at least, was paid by firms and not by people,\" says a mayor. What has he missed about that half?' Choices: 'It left less for the owners, or the customers paid it' (key) / 'It was earned back by the firms, which could sell more' / 'It was put on the firms by law, and not on the workers' / 'It came out of the workers' pay too, a few years later'. (907 characters; the limit is 930.) The mayor is made up. The wrong ones: a firm can always sell its way out; the one the law names is the one who pays; the workers bear it all."
+    }
+   ]
+  },
+  "edad0378ca": {
+   "verdict": "revise",
+   "blind_pick": "More as insurance, less as wages (right), at once: one is taxed and the other is not. Nobody would pick more of the taxed kind.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's GAP is open. The stem begins with 'a firm with more money to spend on its workers', and such a firm could leave the wages alone and add insurance on top, which is one of the choices.",
+     "fix": "Fix the sum first: 'a firm had so much to spend on each worker, and no more'. It is in the rewrite below."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Once the gap is closed, 'add insurance on top' falls to a clause, 'more wages and less insurance' comes from no mistake at all, and the key is the plain result of the rule.",
+     "fix": "Tell what firms did, and ask what a worker gained by it. Stem: 'In the 1950s a firm had so much to spend on each worker, and no more. It could pay him all of it in wages. Or it could pay him less, and use the rest to buy health insurance for him, which pays a worker's doctor and hospital bills. A worker could also buy insurance himself, out of his wages. In 1954 Congress wrote into the tax law that what a firm spends on a worker's insurance does not count as his income, so he owes no income tax on it. He still owes the tax on his wages. No firm had to buy insurance, but many more did from then on. Say that a worker wanted insurance in any case. What did he gain by taking lower wages and letting his firm buy it?' Choices: 'The tax that he would have owed on that part of his pay' (key) / 'The whole price of the insurance, since the firm paid it' / 'Nothing, since his wages were lower by the same amount' / 'Nothing, unless he fell ill and had to use it'. (866 characters; the limit is 930.) 'The whole price' takes the insurance for a present; the two 'nothing' choices are what careful people say who have not seen the tax. The context may say that this is why so many firms did it."
+    }
+   ]
+  },
+  "44e0da9aa3": {
+   "verdict": "ok",
+   "blind_pick": "Fewer people who wanted a home on her street (right), by asking what the house would sell for. Each wrong choice belongs to another tax or to the loan, and none is touched by a clause. Two ideas of the grade are joined, and the answer surprises.",
+   "issues": []
+  },
+  "39742e0386": {
+   "verdict": "ok",
+   "blind_pick": "The buyers', with no untaxed store nearby (right), by asking why the store had been so kind. 'The store's, since it would still have had to send the tax in' is the real mistake (handing over taken for bearing).",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Put up a sign' in 2012: the article found the sign already there, and the fact-checker could not date it.",
+     "fix": "'In 2012 a furniture store in Vancouver had a sign in its window:'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Nobody's, since the taxes of the two states would have been equal' is the weakest choice, and 'a store may not pay' falls to 'The law allows this'.",
+     "fix": "Optional: 'The store's, since its sign had promised to pay it' in place of 'Nobody's'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every item of THE CORE is asked, and no two questions share a key. Five of ten stand. All ten were picked right blind, but the renters, the gasoline and the insurance came from the stem's own words or by striking out, and the night classes by a sum. The scene reader's gap (insurance) and thin stem (Germany) are both open. The fact-check's two errors in stems (households; the first morning) still stand in the draft. The open question of how high a tax should be is never keyed, and no party is named: Rosa's state is rightly made up. If Maryland, Mr. Lopez and the insurance are rewritten as proposed, the unit has three questions that tell an odd fact and ask what it shows or why, beside the applied ones, and that is a good mix. A man who earns nothing but owns land is not used; the grandmother does the same work."
+}

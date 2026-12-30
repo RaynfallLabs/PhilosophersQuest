@@ -1,0 +1,135 @@
+{
+ "unit": "how-savings-grow",
+ "questions": {
+  "50caa4f4ec": {
+   "verdict": "ok",
+   "blind_pick": "Interest on the interest left in (right), since that is all that Ida did not have. 'Interest on her first $1,000' is the mistake that matters, and it is there. The drawer makes simple interest something that can be seen.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says 'by emptying hers each January'. Ida took out only the $50 (factcheck.json). 'All that her account earned' is true of the thirtieth year alone.",
+     "fix": "Context: 'by taking hers out each January Ida had made it work that way', and '... of all that her account earned that year'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A reward that the bank pays' falls to 'and nothing more'.",
+     "fix": "Optional: 'From a higher rate, which the bank pays on a bigger sum'. It is closed too, by 'That never changes', but it is a belief that savers do hold."
+    }
+   ]
+  },
+  "5b8fd51fd0": {
+   "verdict": "revise",
+   "blind_pick": "One day (right), from 'every day the lily doubles'. 'About fifteen days' is what a first reading says. The hidden working part of the unit, in a picture that a child will retell.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context teaches something false: 'the last fourteen bring in as much as all the years before them'. In a doubling time the account gains as much as ALL that was in it, the first sum too: over 28 years at five percent $1,000 earns $1,000, and then $2,000 (factcheck.json; F4 has it right).",
+     "fix": "'At five percent a year they double about every fourteen years, and the last fourteen add as much as all that was there before them.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The sentence on money stands between the man's plan and the question about his pond, so the reader leaves the scene and must come back.",
+     "fix": "Begin with it: 'Money left alone at compound interest doubles again and again, though slowly. A French riddle for children shows what that is like. A man owns a pond ...', and cut it where it stands now."
+    }
+   ]
+  },
+  "d889d4cd7f": {
+   "verdict": "revise",
+   "blind_pick": "As much as on a savings account (right), since the promise is all that the bank was paying for. 'It would have to coax savers' is a strong wrong choice.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The key says too much, and the unit's own context speaks against it. Certificates that may be left on any day are really sold, and they 'often pay a little less than the rest', which is more than most savings accounts pay (factcheck.json). A sharp reader sees that the true answer is 'less than now', and it is not offered.",
+     "fix": "Key what is certain. Stem: 'Mr. Shah's bank has two kinds of account, and the government insures both of them alike. From a savings account he may take his money out on any day. With a certificate of deposit he promises to leave it there for two years, and if he breaks the promise he gives up some of the interest. The bank lends out the money from both. It pays him more on the certificate. Suppose that a new law let every saver break such a promise on any day and lose nothing by it. What would the bank most likely pay on a new certificate then?' Choices: 'Less than it does now, since it could not count on the money' (key) / 'Less than it does now, since fewer savers would want one' / 'As much as it does now, since it could lend the money out as before' / 'More than it does now, since it would have to coax savers to stay'. (770 characters; the limit is 930.) 'Fewer savers would want one' turns it round, since more would. Context: 'is very nearly a savings account' in place of 'is a savings account under another name'."
+    }
+   ]
+  },
+  "73ea84753c": {
+   "verdict": "revise",
+   "blind_pick": "Nothing, since it adds up the same (right), by plain logic: a wrong name does not make a claim wrong. I needed to know nothing about interest.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is a rule of good reasoning, not an idea of this unit. A student who has never heard of compound interest gets it, and one who gets it has learned nothing about savings.",
+     "fix": "Keep the story and ask for the idea. Stem: 'A poster at Rita's school says, \"Compound interest is the eighth wonder of the world,\" and under it stands the name of Albert Einstein, the physicist. With compound interest, what a saver earns stays in the account and earns interest too. Rita looks the line up. Nobody has found it in anything that Einstein wrote. The oldest copy that a researcher could find was printed in 1925, with no name. It was an ad for a company in Ohio that wanted people to bring in their savings. So the poster is wrong about Einstein, but the interest may still be a wonder. How can Rita best find out what it would do for $100 at five percent?' Choices: 'Take five percent, each year, of all that is there by then' (key) / 'Take five percent of $100, and multiply it by the years' / 'Find out who wrote the ad, and what he knew about money' / 'Find out how many people the ad brought to the company'. (847 characters; the limit is 930.) Two choices work it out, one of them by simple interest, which is the real mistake. Two still chase the author. No sum is asked for."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'Compound interest' is never explained, and each question is asked alone. The scene reader had to guess what it is.",
+     "fix": "The rewrite says it in one sentence: 'With compound interest, what a saver earns stays in the account and earns interest too.'"
+    }
+   ]
+  },
+  "daa6fe7579": {
+   "verdict": "ok",
+   "blind_pick": "As much as the last ten years would have brought (right), by laying the two roads side by side. My first pull was toward the first ten years, since those are the ones in which she waits. The best question of the three units: the common lesson (start young) with the reason that nobody gives.",
+   "issues": []
+  },
+  "34859f7759": {
+   "verdict": "revise",
+   "blind_pick": "They would begin with 31,000 pounds (right), by reading it off: 'left a thousand pounds' and 'go on lending the other 31,000' are both in the stem.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key only says again what the stem has told. The wrong choices are weak: the bridges are no reason, and interest on interest is true of both hundreds. The core's second half, that the YEARS matter more than the SUM, is not asked anywhere.",
+     "fix": "Set the sum against the years. Stem: 'Benjamin Franklin died in 1790 and left a thousand pounds to the town of Boston. It was to be lent to young tradesmen at five percent interest, and all that they paid back, interest too, was to be lent out again. By his count there would be 131,000 pounds after a hundred years. The city was then to spend 100,000 of that on such things as bridges, and to go on lending the other 31,000 at the same five percent. After a second hundred years, with nothing added, there would be over four million. Suppose that he had left ten times as much, but for one hundred years and no longer. By his way of counting, how would the end of it compare with four million?' Choices: 'Less, since a hundred more years do more than ten times the sum' (key) / 'More, since ten times the sum does more than a hundred more years' / 'More, since nothing would have been taken out for bridges' / 'About the same, since ten times the sum makes up for half the time'. (907 characters; the limit is 930.) The two mirror choices make the student weigh one against the other. (Checked: ten thousand pounds for a hundred years is about 1.3 million.) It tells why he chose two hundred years, which the scope asks for."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The city of Boston': it was a town until 1822, and the will says so (factcheck.json).",
+     "fix": "'To the town of Boston'. 'The city was then to spend' is right for a hundred years later."
+    }
+   ]
+  },
+  "655b2066f0": {
+   "verdict": "revise",
+   "blind_pick": "The years were gone (right), since the three others are no reasons at all. I could not say why it was so: a man who paid 'all that he owed' would pay the interest for his late years too.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's GAP is open. The stem does not say what a late man owed. If he owed interest for every late year, his money had been earning all along, and the key looks false. If he owed nothing on the late interest, the answer is that interest which was not paid could not be lent out again, and the key does not say so.",
+     "fix": "If that clause is only added, the key becomes interest on interest, which June and Ida have. Use the same will for another idea, in Franklin's own words: money at work against money that lies idle. Stem: 'Benjamin Franklin died in 1790 and left a thousand pounds to the town of Boston. It was to be lent to young tradesmen at five percent interest, and all that they paid back, interest too, was to be lent to others, for two hundred years. He hoped, he wrote, that \"no part of the money will at any time be dead.\" In time more of it had come back than the tradesmen of Boston wished to borrow. The treasurer put the rest into a company that paid a little more than five percent. In 1990 the fund held nearly $5 million. What would have made a part of the money dead, as Franklin meant the word?' Choices: 'Lying in a safe until a tradesman asked for it' (key) / 'Being spent by a tradesman on tools and a shop' / 'Being paid back sooner than a tradesman had promised' / 'Being put into a company, and not lent to a tradesman'. (787 characters; the limit is 930.) Wrong ones: spent money is lost (it is lent, and earns); money that comes back is finished (it goes out again); only the first plan counts. Check in the page of F16 and F17 that Boston had more than its tradesmen wished to borrow, and copy the quotation from the will. Philadelphia's thirty-four years and its $2 million then go in the context."
+    }
+   ]
+  },
+  "6044d9ab05": {
+   "verdict": "ok",
+   "blind_pick": "His payments were less than the interest (right), since he pays and still owes more. The surprise is real, and the stem closes fees, new loans, late payments and a changed rate.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says that the loan of barley was 'never paid back'. A part of it was (F19, corrected, and factcheck.json).",
+     "fix": "'... that a loan of barley, which the borrower could not pay back, had grown to many times what it was.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The loan stayed as it was' falls at once to 'a bigger debt than the last one did', so the near miss is not very near.",
+     "fix": "Optional: 'His payments had covered the interest, but the loan itself had come due'."
+    }
+   ]
+  },
+  "d806ea27ee": {
+   "verdict": "ok",
+   "blind_pick": "The year in which the bank paid her less (right), by setting each rate beside the prices. A true two-by-two, and the key goes against the first guess.",
+   "issues": []
+  },
+  "a368d2cd4c": {
+   "verdict": "ok",
+   "blind_pick": "A little less than $1,000 (right), from two months earned against six months owed. 'She can lose no more than the interest' is just what a careful person would think, and 'Nothing until the two years are over' is harsher than the key.",
+   "issues": []
+  }
+ },
+ "unit_notes": "The sides are four 'is', three 'used' and three 'abused', and the tags fit. A kid who read the unit would know what compound interest is, why to start young, and how it turns on a borrower. Five of ten stand. All ten were picked right blind, but Franklin in Boston was read off the stem, and Einstein came by plain logic. The one gap (Philadelphia) is open. Keys of one shape: the pond and Pilar both say that the last stretch does the most, and that is the limit. The rewrite of Boston asks the sum against the years, so it must not end in 'the last years do the most'. Franklin has two questions from one will, as the scope allows, if each has its own idea (years against sum; money at work against money that is idle). THE CORE: his funds in 1990 are told and never asked, and the rewrite puts Boston's in a stem. Cash in a jar while prices rise is keyed in T1 `when-prices-rise`, so leaving it out is right. Nothing is recommended, and nothing is preached. Of the errors that the fact-checker found, none is in a stem; the ones in contexts still stand in the draft."
+}

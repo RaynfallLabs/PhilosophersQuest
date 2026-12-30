@@ -1,0 +1,470 @@
+{
+ "unit": "sales-coupons-and-tricks",
+ "questions": {
+  "c9592b9dcd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The test: P&G stopped its coupons in Buffalo, Rochester and Syracuse, New York, in 1996 and ended the test after 14 months",
+     "result": "ok",
+     "source": "https://supermarketnews.com/grocery-operations/p-g-ends-three-city-test-of-zero-couponing",
+     "note": "Began in February 1996; the paper of April 21, 1997 reports the end of a '14-month test'"
+    },
+    {
+     "claim": "Few coupons were ever used, and that was the company's reason",
+     "result": "ok",
+     "source": "https://www.supermarketnews.com/independents-regional-grocers/p-g-finds-couponing-a-waste-says-its-president",
+     "note": "P&G's president: fewer than 2 percent of 300 billion coupons a year were used, 'a practice that fails 98.3% of the time'"
+    },
+    {
+     "claim": "The company said that it would give lower prices instead",
+     "result": "ok",
+     "source": "https://www.wral.com/story/jcpenney-and-tide-tried-to-get-rid-of-coupons-it-was-a-disaster/20172221/",
+     "note": "It said that it would pass its savings on as lower prices"
+    },
+    {
+     "claim": "Many shoppers were angry, and some called for a boycott",
+     "result": "ok",
+     "source": "https://couponsinthenews.com/2022/12/02/end-of-a-couponing-era-as-pg-retires-brandsaver-coupon-inserts/",
+     "note": "'the consumer uproar, the calls for boycotts'; 'threatened customer boycotts' in https://www.prnewsonline.com/procter-gamble-tightlipped-about-pr-surrounding-coupons-controversy"
+    },
+    {
+     "claim": "On average, shoppers paid about the same as in the year before",
+     "result": "ok",
+     "source": "https://supermarketnews.com/grocery-operations/p-g-ends-three-city-test-of-zero-couponing",
+     "note": "P&G's own statement, and the stem gives it as the company's report"
+    },
+    {
+     "claim": "Key: those who had used coupons paid more, the rest less",
+     "result": "ok",
+     "source": "https://www.prnewsonline.com/procter-gamble-tightlipped-about-pr-surrounding-coupons-controversy",
+     "note": "An inference, and the stem says 'most likely'. P&G's spokeswoman said that some shoppers paid less; with the same average, others must have paid more. The coupon as two prices for one good: https://www.econlib.org/archives/2012/08/price_discrimin_8.html"
+    },
+    {
+     "claim": "Wrong choices: the reverse; everyone paid more; nothing changed",
+     "result": "ok",
+     "source": "https://supermarketnews.com/grocery-operations/p-g-ends-three-city-test-of-zero-couponing",
+     "note": "All false: 'everyone paid more' cannot stand beside an unchanged average, and one price for all cannot leave each shopper where he was"
+    },
+    {
+     "claim": "Context: coupons came back to New York in 1997",
+     "result": "ok",
+     "source": "https://www.supermarketnews.com/supplier-news/10-suppliers-wegmans-set-settlement-of-coupon-suit",
+     "note": "P&G: 'back in New York since April 1997'"
+    }
+   ]
+  },
+  "6e55292213": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "A $100 rebate cost TiVo about $57 for each box sold, by its reports of 2005",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001088825/000119312505240039/d10q.htm",
+     "note": "'The redemption percentages from the most recent completed $100 programs have ranged from 50% to 67%, averaging 57%.' 57 percent of $100 is $57, less than $60 (Python)"
+    },
+    {
+     "claim": "Stem: 'TiVo owed $100 to every buyer who did so' (sent the form and the receipt in time)",
+     "result": "error",
+     "source": "https://forums.anandtech.com/threads/toshiba-sd-h400-dvd-player-with-tivo-no-fees.1515086",
+     "note": "Small, but false as stated. The terms of TiVo's $100 rebate of January 2005, copied in this forum post, also asked that the buyer's TiVo service be started and active for at least 30 days. A buyer who only mailed the form got nothing. Fix, which keeps the riddle whole: 'Then he had to start TiVo's service, fill in a form, mail it with his receipt before a certain day, and wait for a check.'"
+    },
+    {
+     "claim": "Key: many of the buyers never sent in the form",
+     "result": "ok",
+     "source": "https://zatznotfunny.com/2005-11/inside-tivo-rebates/amp/",
+     "note": "BusinessWeek: about 50,000 of 104,000 new subscribers failed to redeem. The same in https://en.wikipedia.org/wiki/Rebate_(marketing)"
+    },
+    {
+     "claim": "TiVo paid the checks out of its own money",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001088825/000119312505240039/d10q.htm",
+     "note": "It books the rebates against its own revenue"
+    },
+    {
+     "claim": "Wrong: fewer buyers; checks came when money was worth less; the stores gave up a part",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001088825/000119312505240039/d10q.htm",
+     "note": "All false here: the figure is for each box sold; 8 to 10 weeks cannot take 43 percent off a dollar's worth; TiVo bore the cost"
+    },
+    {
+     "claim": "Context: between 50 and 67 percent of buyers sent for the money in the latest $100 offers",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/0001088825/000119312505240039/d10q.htm",
+     "note": "The range runs across offers"
+    },
+    {
+     "claim": "Context: Hoover's British company, 1992, two plane tickets for 100 pounds spent, one form after another",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hoover_free_flights_promotion",
+     "note": "A receipt and a form within 14 days, a second form within 14 more, then the choice of flights within 30"
+    },
+    {
+     "claim": "Context: Hoover counted on few people finishing the forms",
+     "result": "ok",
+     "source": "https://thehustle.co/the-worst-sales-promotion-in-history/?amp=1",
+     "note": "It assumed that 'only a small fraction of purchasers would actually jump through the hoops'"
+    },
+    {
+     "claim": "Context: about 300,000 people asked, six times as many as expected",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hoover_free_flights_promotion",
+     "note": "50,000 expected, around 300,000 received. Other tellings differ (Grokipedia gives both 200,000 and 600,000), so 'about' must stay"
+    },
+    {
+     "claim": "Context: the flights cost it tens of millions of dollars",
+     "result": "ok",
+     "source": "https://thehustle.co/the-worst-sales-promotion-in-history/?amp=1",
+     "note": "About $72 million; other counts are near or above that"
+    }
+   ]
+  },
+  "f13bcabc28": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The unit price is the price of one ounce (one standard measure), given on the shelf tag beside the package price",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Unit_price",
+     "note": "'often' is right: not every state requires it"
+    },
+    {
+     "claim": "James Binkley, an economist, studied canned tuna across the United States",
+     "result": "ok",
+     "source": "https://purdue.edu/uns/html4ever/1999/990809.Binkley.surcharges.html",
+     "note": "Purdue, 1999, sales data from 54 grocery regions"
+    },
+    {
+     "claim": "An ounce often cost about 20 percent more in the 12-ounce can than in the 6-ounce can",
+     "result": "ok",
+     "source": "https://www.purdue.edu/uns/html4ever/1999/9910.Business.briefs.html",
+     "note": "'Two six-ounce cans are usually cheaper than one 12-ounce can'; 'Often the larger sizes are 20 percent more per ounce'"
+    },
+    {
+     "claim": "Many shoppers feel sure that a bigger package is always the better buy",
+     "result": "ok",
+     "source": "https://purdue.edu/uns/html4ever/1999/990809.Binkley.surcharges.html",
+     "note": "They wrongly take it so, and do not compare"
+    },
+    {
+     "claim": "Key: the stores would raise it, since nobody would put the can back",
+     "result": "ok",
+     "source": "https://purdue.edu/uns/html4ever/1999/990809.Binkley.surcharges.html",
+     "note": "The town is made up and the stem says 'most likely'. The study says that surcharges last because shoppers do not check. Note: grocers told Binkley that the makers set these prices, and he thought that probably right; the question asks only what a store would do with its own shelf price, so it stands"
+    },
+    {
+     "claim": "Wrong: lower it to win shoppers; lower it since so many sell; leave it, since it depends on cost",
+     "result": "ok",
+     "source": "https://purdue.edu/uns/html4ever/1999/990809.Binkley.surcharges.html",
+     "note": "All false in this town: nobody reads the tag, so a cut wins nobody, and the same tuna already sells at two prices an ounce"
+    },
+    {
+     "claim": "Context: people with higher pay were caught more often, since they were in a hurry",
+     "result": "ok",
+     "source": "https://www.purdue.edu/uns/html4ever/1999/9910.Business.briefs.html",
+     "note": "High demands on their time: 'They just grab something and go'"
+    }
+   ]
+  },
+  "b743cdfab3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Americans want far more turkeys at Thanksgiving, and stores pay more for them then",
+     "result": "ok",
+     "source": "https://www.nhpr.org/2023-11-22/why-turkey-prices-drop-at-thanksgiving-when-the-demand-is-highest",
+     "note": "Demand rises about 750 percent, and the wholesale price 'actually goes up this time of year'"
+    },
+    {
+     "claim": "Many stores sell frozen turkeys for less than they paid",
+     "result": "ok",
+     "source": "https://thehustle.co/originals/why-turkey-gets-cheaper-around-thanksgiving",
+     "note": "USDA's wholesale price was about 96 cents a pound while Walmart and Target sold for less. The USDA's own release of November 16, 2022 refused my reader. In some years the margin is thin and not negative (two cents a pound over cost, https://theconversation.com/an-economist-talks-turkey-5-facts-about-thanksgiving-pricing-107057), so 'many stores' is as far as it may go"
+    },
+    {
+     "claim": "Key: shoppers who come for a turkey and fill their carts",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Loss_leader",
+     "note": "The store absorbs the loss and earns on the other goods; pans, seasonings and soda in the Conversation article above"
+    },
+    {
+     "claim": "Wrong: the farmer gets less; nobody, since it sells so many; Ruth herself, since it raised the price first",
+     "result": "ok",
+     "source": "https://www.nhpr.org/2023-11-22/why-turkey-prices-drop-at-thanksgiving-when-the-demand-is-highest",
+     "note": "All false: the wholesale price goes up; a loss on each grows with the number sold; the store paid $20 and asks $12"
+    },
+    {
+     "claim": "Context: only about two in a hundred take the bargains and nothing else",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/eee/jouret/v86y2010i4p336-354.html",
+     "note": "'The extreme cherry picking segment is small (about 2% of all shoppers)', and loss leaders still add to earnings. An earlier count is 1.2 percent"
+    }
+   ]
+  },
+  "0a39e9fac0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A&W in the 1980s, a third-pound burger against McDonald's Quarter Pounder, at no higher price",
+     "result": "ok",
+     "source": "https://awrestaurants.com/blog/memories-history/the-truth-about-aws-third-pound-burger-and-the-major-math-mix-up/",
+     "note": "'For the same price'; Wikipedia says the same price in one place and less in another, and 'cost no more' covers both"
+    },
+    {
+     "claim": "People who tasted both liked A&W's better, yet it did not sell",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/food/why-no-one-wanted-aws-third-pound-burger",
+     "note": "It won blind taste tests"
+    },
+    {
+     "claim": "Alfred Taubman, the owner, had a research firm ask customers",
+     "result": "ok",
+     "source": "https://awrestaurants.com/blog/memories-history/the-truth-about-aws-third-pound-burger-and-the-major-math-mix-up/",
+     "note": "Then the owner; the firm was Yankelovich"
+    },
+    {
+     "claim": "More than half asked why they should pay as much for a third of a pound as for a quarter",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/food/why-no-one-wanted-aws-third-pound-burger",
+     "note": "'More than half of the participants in the Yankelovich focus groups questioned the price of our burger.' All of it goes back to Taubman's book"
+    },
+    {
+     "claim": "Key: the cost of an ounce of beef in each burger",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": "A third of a pound is 5.33 ounces and a quarter is 4, so at one price A&W's ounce cost less, and the lower number is the better buy"
+    },
+    {
+     "claim": "Wrong: the two prices; the part of a pound; how many liked each better",
+     "result": "ok",
+     "source": "https://awrestaurants.com/blog/memories-history/the-truth-about-aws-third-pound-burger-and-the-major-math-mix-up/",
+     "note": "None shows more beef for the money: the prices were alike, the part of a pound is what they misread, and taste says nothing of the amount"
+    },
+    {
+     "claim": "Context: Taubman wrote that the customer, good with fractions or not, is always right",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/food/why-no-one-wanted-aws-third-pound-burger",
+     "note": "'The customer, regardless of his or her proficiency with fractions, is always right'"
+    }
+   ]
+  },
+  "32998c0772": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "A European daily, trials of two or four weeks at 0 or 0.99 euros, one kind renewing and one ending by itself, given by chance",
+     "result": "ok",
+     "source": "https://bfi.uchicago.edu/insight/research-summary/sophisticated-consumers-with-inertia-long-term-implications-from-a-large-scale-field-experiment/",
+     "note": "The terms were randomized"
+    },
+    {
+     "claim": "About two million readers; about a quarter fewer took the kind that went on",
+     "result": "uncertain",
+     "source": "https://www.hec.edu/en/dare/brands-behaviors/automatic-renewal-can-cost-subscription-firms-subscribers-0",
+     "note": "True of the 2023 version (2.1 million readers, 24 percent fewer: https://bfi.uchicago.edu/insight/research-summary/sophisticated-consumers-with-inertia-long-term-implications-from-a-large-scale-field-experiment/). The authors' newer version, as HEC and the 2026 Wharton draft give it, has more than 1.4 million readers and 35 percent fewer. Fix that is true of both: 'Each of more than a million readers was shown ...' and 'At least a quarter fewer people took the kind that went on', or simply 'Far fewer people'"
+    },
+    {
+     "claim": "The paper charged the reader every month until he told it to stop",
+     "result": "ok",
+     "source": "https://gsb.stanford.edu/insights/auto-renew-snags-new-subscribers-its-not-good-way-keep-them",
+     "note": "It renewed into a paid subscription unless he canceled, and the study counts by the month (a 72 percent chance of not canceling in a given month). No page that I could open gives the offer's own words"
+    },
+    {
+     "claim": "Key: they expected that they would forget to stop it",
+     "result": "ok",
+     "source": "https://gsb.stanford.edu/insights/auto-renew-snags-new-subscribers-its-not-good-way-keep-them",
+     "note": "Consumers 'anticipate they might have this inertia later on, and account for it'. The authors speak of putting it off more than of forgetting; 'they expected that they would not get around to stopping it' would be closer"
+    },
+    {
+     "claim": "Wrong: had not seen that it would go on; did not want their reading to stop; could read the news elsewhere",
+     "result": "ok",
+     "source": "https://bfi.uchicago.edu/insight/research-summary/sophisticated-consumers-with-inertia-long-term-implications-from-a-large-scale-field-experiment/",
+     "note": "All false as the cause: readers who had not seen it would have taken both kinds alike; the kind that they avoided is the one that does not stop; news elsewhere was as true of both kinds"
+    },
+    {
+     "claim": "Context: about half of those who took it ended up paying for a paper that they did not want",
+     "result": "ok",
+     "source": "https://gsb.stanford.edu/insights/auto-renew-snags-new-subscribers-its-not-good-way-keep-them",
+     "note": "'Around half of the people who took an auto-renewal contract ended up paying for a subscription they didn't want.'"
+    },
+    {
+     "claim": "Context: the FTC advises writing the last day on a calendar",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/getting-out-free-trials-auto-renewals-negative-option-subscriptions",
+     "note": "'make a note on your calendar to remind you to cancel before the trial ends'"
+    }
+   ]
+  },
+  "e3c4cc15fe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two researchers, a women's clothing catalog in several versions, one item at $44, $49 and $54",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/yours-only-1999",
+     "note": "Anderson and Simester: 'Demand was almost identical at the $44 and $54' and 'significantly higher in the $49 condition'"
+    },
+    {
+     "claim": "Each version went to different customers",
+     "result": "ok",
+     "source": "https://www.chicagobooth.edu/review/yours-only-1999",
+     "note": "The page says 'different versions of the catalog' and does not say how they were mailed. It is how a split catalog test works, but the paper itself is behind a wall and I could not read the line"
+    },
+    {
+     "claim": "Three tests, and in each a nine brought in more orders; more for new items than for items sold in earlier years",
+     "result": "ok",
+     "source": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/",
+     "note": "The abstract says both"
+    },
+    {
+     "claim": "Key: buyers had seen no earlier price to judge it by",
+     "result": "ok",
+     "source": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/",
+     "note": "The authors: such endings 'may be more effective when customers have limited information'"
+    },
+    {
+     "claim": "Wrong: care less about price; had the older clothes already; new clothes better made",
+     "result": "ok",
+     "source": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/",
+     "note": "None explains why the NINE did more: caring less about price would weaken it, and the other two would move sales at every price alike"
+    },
+    {
+     "claim": "Context: 25 chains, and the step from $4.99 to $5.00 taken as more than 20 cents",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/oup/restud/v90y2023i5p2612-2645..html",
+     "note": "3,500 products, 25 American chains"
+    }
+   ]
+  },
+  "7ca33bf72a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Hundreds of sales a year, and hardly anyone paid the price on the tag",
+     "result": "ok",
+     "source": "https://www.dimensionlabs.io/blog/ending-coupons-everyday-low-pricing",
+     "note": "0.2 percent of revenue came at full price; 590 promotions in a year: https://fortune.com/2012/01/25/ron-johnsons-rx-for-jc-penney/"
+    },
+    {
+     "claim": "Ron Johnson had just taken over; in 2012 he cut the tags by about 40 percent",
+     "result": "ok",
+     "source": "https://www.mprnews.org/story/2013/01/28/business/jc-penney-sales",
+     "note": "He came in November 2011; the plan began in February 2012, 'permanently slashing prices on everything in the store by 40 percent'"
+    },
+    {
+     "claim": "Stem: he 'asked no more and no less than that'",
+     "result": "error",
+     "source": "https://www.mprnews.org/story/2013/01/28/business/jc-penney-sales",
+     "note": "Not true of the first half year. The plan itself had 12 monthlong sales, at about 30 percent off, and clearance prices on two Fridays a month (https://fortune.com/2012/01/25/ron-johnsons-rx-for-jc-penney/). He dropped the monthlong sales after about six months, and sales began to come back at the end of 2012 and in January 2013, before he left. Fix: 'He cut the prices on the tags by about 40 percent, and for most goods that was now the price.' The words before it, 'did away with nearly all of that', are right"
+    },
+    {
+     "claim": "In a year Penney lost a quarter of its sales, and soon Johnson lost his job",
+     "result": "ok",
+     "source": "https://sec.gov/Archives/edgar/data/1166126/000116612613000016/jcp-20130202x10k.htm",
+     "note": "Comparable store sales fell 25.2 percent in 2012, all sales 24.8 percent; he was out on April 8, 2013 (https://grokipedia.com/page/Ron_Johnson_(businessman))"
+    },
+    {
+     "claim": "The table: $150 in his time and did not sell; then $245, marked down to $150, and sold out",
+     "result": "uncertain",
+     "source": "https://mileniostadium.com/uncategorized/the-real-reason-most-prices-end-in-99-cents/",
+     "note": "One radio script (CBC) says so, and the stem says 'By one account'. The reports of the time bear out only half of it. As a search quotes them, TIME (May 2, 2013) and the Consumerist (April 30, 2013) say that the tag went from $150 to $245 within days, and that a buyer could get it for less by waiting for a sale or a coupon. Neither says that it was marked down to $150, that it had not sold, or that it sold out. Safer rebuild on what is sourced twice: tell that the tag rose from $150 to $245 within days after Johnson left, while the store brought back sales and coupons, and ask why a store would put up a tag that it expects few to pay. Key: it gives shoppers a higher price to compare the sale price with"
+    },
+    {
+     "claim": "Key, if the story is kept: what shoppers had to compare the $150 with",
+     "result": "ok",
+     "source": "https://mileniostadium.com/uncategorized/the-real-reason-most-prices-end-in-99-cents/",
+     "note": "It follows from the case as told: same table, same $150"
+    },
+    {
+     "claim": "Wrong: what a shopper saved; what the store earned; what a shopper got for his $150",
+     "result": "ok",
+     "source": "the stem itself",
+     "note": "All false as told: he paid $150 both times for the same table"
+    },
+    {
+     "claim": "Context: after Johnson left, Penney went back to sales and coupons",
+     "result": "ok",
+     "source": "https://www.wral.com/story/jcpenney-and-tide-tried-to-get-rid-of-coupons-it-was-a-disaster/20172221/",
+     "note": "Coupons came back quickly. Some sales had returned before he left, so 'went all the way back' would be exact"
+    }
+   ]
+  },
+  "4fa00b2d64": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two cameras at $170 and $240, half and half; with a third at $470, 22 percent took the $170 one and 57 percent the $240 one",
+     "result": "ok",
+     "source": "https://www.thewhyweproject.com/concepts/the-compromise-effect",
+     "note": "Simonson and Tversky, 1992: $169.99, $239.99 and $469.99; 106 and 115 people; 21 percent took the third"
+    },
+    {
+     "claim": "Key: with the third put away, the $170 one sells more and the $240 one less",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": "22 to 50 percent and 57 to 50 percent, for the same number of buyers"
+    },
+    {
+     "claim": "Wrong: the reverse; both sell more; neither changes",
+     "result": "ok",
+     "source": "https://www.thewhyweproject.com/concepts/the-compromise-effect",
+     "note": "All false by the same figures. The $240 one loses 7 points, so 'both' fails"
+    },
+    {
+     "claim": "Context: a kitchen store in America put a costlier bread machine beside its old one, and sales of the old one almost doubled",
+     "result": "ok",
+     "source": "https://fs.blog/how-williams-sonoma-inadvertently-sold-more-bread-machines/",
+     "note": "'Within a few weeks, sales had almost doubled.' Often retold, always at second hand; the prices differ from teller to teller, and the context rightly gives none"
+    }
+   ]
+  },
+  "238e85789e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "A plan sold at the register that starts when the maker's year ends",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Extended_warranty",
+     "note": "An optional contract that begins when the maker's own warranty runs out"
+    },
+    {
+     "claim": "$90 on a $400 TV is a likely price",
+     "result": "ok",
+     "source": "https://insight.kellogg.northwestern.edu/article/extended-warranty-worth-it",
+     "note": "22.5 percent of the price (Python), where the average plan was 24 percent"
+    },
+    {
+     "claim": "Key: few of them break while the plan lasts",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": "At nearly $400 for each new TV, the $90 plans are used up when about 23 in a hundred break; a store that earns well on them has far fewer. (Some owners also forget to claim, but no wrong choice says so)"
+    },
+    {
+     "claim": "Wrong: many break; a new one costs the store little; the store keeps the $90 either way",
+     "result": "ok",
+     "source": "the stem itself",
+     "note": "All false as told: many broken TVs would eat up the plans' money, and the stem gives 'nearly $400'"
+    },
+    {
+     "claim": "Context: 'A study of one large chain's sales found that only 5 to 8 TVs in a hundred failed'",
+     "result": "error",
+     "source": "https://insight.kellogg.northwestern.edu/article/extended-warranty-worth-it",
+     "note": "The study did not find that in the chain's sales. The sales (1998 to 2004) gave what people paid for plans; the failure rates came from Consumer Reports: 'They obtained TV failure rates from Consumer Reports, finding that TVs failed 5 to 8 percent of the time'. Fix: 'In a study of one large chain's plans, the magazine Consumer Reports gave the count of TVs that failed: only 5 to 8 in a hundred.'"
+    },
+    {
+     "claim": "Context: where 5 would fail, buyers acted as if 13 would",
+     "result": "ok",
+     "source": "https://insight.kellogg.northwestern.edu/article/extended-warranty-worth-it",
+     "note": "'when a product's actual failure rate was 5 percent, people behaved as if it was 13 percent'"
+    },
+    {
+     "claim": "Context: more than half of what they paid for a plan was profit",
+     "result": "ok",
+     "source": "https://insight.kellogg.northwestern.edu/article/extended-warranty-worth-it",
+     "note": "62 to 73 percent on TV plans"
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is false. The three errors are small and each has a one-line fix: TiVo's unnamed condition (stem), Penney's 'no more and no less' (stem), and who counted the broken TVs (context). The one weak story is Penney's table: the markdown to $150 and the sell-out rest on one radio script, and the reports of 2013 do not say either. Not opened: TIME's and the Consumerist's pieces on the table (certificate error; page gone) and the USDA release on turkeys (refused), the first two known through search quotations; the papers on the nine and on the trial are PDFs or walled, so they were checked by their abstracts and by the universities' own reports."
+}
