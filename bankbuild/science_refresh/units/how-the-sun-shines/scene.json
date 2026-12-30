@@ -91,5 +91,65 @@
   "verdict": "thin",
   "needs": "Say that the Sun's core makes only the kind that Davis's chlorine could catch. Without it I reach the answer only by striking out the other three choices, and it does not follow from what I was told.",
   "batch": "s3_b13"
+ },
+ "852b74b194": {
+  "retell": "Schwabe watched the Sun for 17 years for a hidden planet and noted every spot. No planet, but the sunspot record showed something.",
+  "guessed": [],
+  "could_be": [
+   "The number of spots rises and falls over about ten years",
+   "The Sun turns on its axis (known long before)"
+  ],
+  "fits": {
+   "Their number rose and fell over about ten years": "yes: the sunspot cycle that I learned of",
+   "Their number rose and fell with Mercury's trips round the Sun": "no, because Mercury goes round in 88 days and has no hold on the spots",
+   "Their number grew steadily over the seventeen years": "no, because the count goes up and down",
+   "Their number rose and fell with Earth's seasons": "no, because Earth's seasons do not touch the Sun"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "2001d9f6c6": {
+  "retell": "Carrington saw a white flare on the Sun; 17 hours later there were auroras far south, sparking telegraphs and a line that worked with no battery. Something was pushing a current through that wire.",
+  "guessed": [
+   "That the flare and the telegraph trouble are linked, which the stem lets me see"
+  ],
+  "could_be": [
+   "A magnetic storm: a blast from the Sun shook Earth's magnetic field, and the changing field drove a current in the wire",
+   "The auroras' own electricity",
+   "Lightning or static"
+  ],
+  "fits": {
+   "Lightning from thunderclouds along the line struck the wires": "no, because the stem speaks of auroras across two continents and not of thunderstorms",
+   "Earth's changing magnetic field drove it along the wires": "yes: a changing magnetic field drives a current in a wire, which I learned",
+   "Charge left by the batteries still filled the long wires": "no, because leftover charge would not last two hours",
+   "Charged particles from the Sun fell straight onto the wires": "could be, unless the stem shows that Earth's magnetism was shaken at that hour, or that the Sun's particles stop high in the air"
+  },
+  "left_asking": "How do we know that it was Earth's magnetism and not the Sun's particles hitting the wires?",
+  "verdict": "thin",
+  "needs": "Nothing in the stem speaks of magnetism, so particles from the Sun falling on the wires is just as natural a guess. Say that compass needles swung wildly in those same hours, or that the Sun's particles stop high in the air, where the auroras glow.",
+  "batch": "s3_b14"
+ },
+ "20c57196fc": {
+  "retell": "People knew that coal gives heat by burning. Kelvin showed in 1862 that the Sun cannot shine by burning. What was his ground?",
+  "guessed": [
+   "Whether he argued from how long the fuel would last or from the lack of air in space"
+  ],
+  "could_be": [
+   "Even a Sun made of coal would have burned out in a few thousand years",
+   "There is no oxygen in space for it to burn with",
+   "The Sun is far too hot for a fire"
+  ],
+  "fits": {
+   "It would have burned out in a few thousand years": "could be, if I know how fast the Sun gives off its heat; the stem says nothing of how long it has shone",
+   "It holds none of the oxygen that any burning needs": "could be, and the stem all but says so: burning needs oxygen 'from the air', and there is no air out there; it would have to say that Kelvin gave the Sun all the oxygen it wanted",
+   "No fire could stay lit in the cold of empty space": "no, because cold does not put a big fire out",
+   "Its ash would long since have smothered its fire": "no, because nobody has seen ash on the Sun"
+  },
+  "left_asking": "Why was it not simply that there is no oxygen out there to burn with?",
+  "verdict": "gap",
+  "needs": "The stem says that burning needs oxygen from the air, which points straight at 'it holds none of the oxygen', and nothing rules that out. Say that Kelvin gave the Sun all the oxygen it could need, then set the heat that it pours out each year against the heat in a lump of coal as big as the Sun.",
+  "batch": "s3_b15"
  }
 }

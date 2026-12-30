@@ -138,5 +138,23 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "eeb0a611ab": {
+  "retell": "A scraped knee scabs and heals with new skin. What makes the new skin?",
+  "guessed": [],
+  "could_be": [
+   "Skin cells near the wound divide and make more",
+   "The scab turns into skin (wrong)"
+  ],
+  "fits": {
+   "The scab, which slowly turns into skin": "no, because the scab falls off",
+   "Clear fluid that hardens under the scab": "no, because fluid is not cells",
+   "Skin cells around and beneath the wound": "yes: cells divide to make more",
+   "Blood cells that leak into the wound": "no, because blood cells do not turn into skin"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

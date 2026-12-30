@@ -124,5 +124,82 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "19eca78b63": {
+  "retell": "Hubble sorted galaxies by shape; spirals make young stars, ellipticals hardly any. I am asked what the ellipticals lack or what stops them.",
+  "guessed": [
+   "That stars are made from cold gas, which is taught"
+  ],
+  "could_be": [
+   "They have little cold gas left to make stars from",
+   "Their gas is too hot to collapse"
+  ],
+  "fits": {
+   "Its gravity is too weak to gather gas": "no, because a galaxy full of stars has plenty of gravity",
+   "Its stars are packed too close for new ones": "no, because the space between stars is vast in any galaxy",
+   "It has little gas and dust left to use": "yes: stars are made from gas and dust, and without them no new ones come",
+   "Its dim old stars cannot warm gas into stars": "no, because stars form from cold gas and need no warming by old stars"
+  },
+  "left_asking": "Where did the gas go? 'Left to use' tells me that it was used up",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "86cdac8df3": {
+  "retell": "Nearly all galaxies are moving away from ours, so a girl thinks we are at the center, where the Big Bang happened. Why is that wrong?",
+  "guessed": [],
+  "could_be": [
+   "Space itself is stretching everywhere, so every galaxy sees the others receding, and there is no center",
+   "The Big Bang happened everywhere, not at one spot"
+  ],
+  "fits": {
+   "The Milky Way is itself racing away from the true center": "no, because there is no true center",
+   "Light from the true center has not reached Earth yet": "no, because there is no true center to send light",
+   "The Big Bang went off at a point beyond the farthest galaxies": "no, because it did not go off at one point in space",
+   "From any galaxy, the others would seem to move away": "yes: so what we see does not mark us out"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "26989df08d": {
+  "retell": "Hubble found how far off galaxies are, put that beside their speeds, and in 1929 reported what he found.",
+  "guessed": [],
+  "could_be": [
+   "The farther a galaxy is, the faster it is moving away",
+   "All galaxies move away at one speed"
+  ],
+  "fits": {
+   "Every galaxy moves away at the same speed": "no, because he set speed beside distance and found that they go together",
+   "The farther the galaxy, the faster it moves toward Earth": "no, because galaxies are moving away",
+   "The nearer the galaxy, the faster it moves away": "no, because it is the other way round",
+   "The farther the galaxy, the faster it moves away": "yes: the first sign that the universe is expanding"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "8d784a0f1f": {
+  "retell": "Two men testing a horn antenna pick up a steady hiss from all over the sky, at all hours and seasons. There are pigeons in the horn too. What is the hiss?",
+  "guessed": [
+   "Whether the pigeons and their mess were cleared out and the hiss went on"
+  ],
+  "could_be": [
+   "The faint leftover glow of the Big Bang",
+   "Noise made by the pigeons' droppings in the horn",
+   "Noise in the antenna itself"
+  ],
+  "fits": {
+   "Warmth from the pigeons' droppings in the horn": "could be, unless the stem says that the nest and the droppings were cleared out and the hiss went on",
+   "The glow left over from the Big Bang": "yes, if I know the story: it comes from all over the sky alike",
+   "Radio waves given off by the Milky Way": "no, because the Milky Way is a band, and the hiss would be stronger that way",
+   "Static made by the antenna's own electronics": "could be, and it fits every fact given: the horn's own noise would be the same wherever it points, day and night; the stem would have to say that they had checked the electronics"
+  },
+  "left_asking": "How did they know that it was not the pigeons or the antenna itself?",
+  "verdict": "gap",
+  "needs": "A hiss that is the same wherever the horn points, at every hour and season, is just what the antenna's own electronics would make, and the pigeons are brought in and left hanging. Say that they checked every part of the electronics, drove out the pigeons and scrubbed out the horn, and that the hiss stayed.",
+  "batch": "s3_b15"
  }
 }

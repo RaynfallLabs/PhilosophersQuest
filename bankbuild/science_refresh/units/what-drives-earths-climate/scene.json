@@ -142,5 +142,48 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "bfa1d0b824": {
+  "retell": "In 2009 Gore said there was a 75 percent chance that the Arctic's summer ice could be all gone within five to seven years, crediting a scientist who said he did not know where the figure came from. I am asked what the ice in fact did up to 2016.",
+  "guessed": [
+   "That it is the satellites' picture of the Arctic sea ice in summer that is asked about"
+  ],
+  "could_be": [
+   "The ice shrank in some summers but never vanished",
+   "The ice hit a record low in 2012 and still covered millions of square kilometers",
+   "The ice grew back"
+  ],
+  "fits": {
+   "No ice at all in at least one summer": "no, because an ice-free Arctic summer would have been world news and I know it has not happened",
+   "Ice every summer, near its 1979 to 2000 average": "no, because I have learned that Arctic summer ice has been shrinking for decades",
+   "Ice every summer, below its 1979 to 2000 average": "yes: ice was there each summer but less of it than there used to be, as I learned",
+   "Ice every summer, above its 1979 to 2000 average": "no, because the Arctic has been warming"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "dd18122d04": {
+  "retell": "Milankovic worked out by hand how the sunlight at 65 north changes with three slow orbital cycles, and reasoned from it when an ice sheet grows. I am asked what condition he named.",
+  "guessed": [
+   "That his sunlight sums were by season"
+  ],
+  "could_be": [
+   "Cool summers, so the winter's snow does not all melt",
+   "Very cold winters",
+   "Less sunlight over the whole year",
+   "More snowfall"
+  ],
+  "fits": {
+   "Summers too cool to melt the winter's snow": "yes: snow that lasts through the summer piles up year on year",
+   "Winters that come when Earth is farthest from the Sun": "could be, unless I am told that it is the summer and not the winter that decides",
+   "Winters cold enough to pile up heavier snow": "could be, unless I am told that winters at 65 north are always cold enough for snow",
+   "Years in which the total sunlight falls sharply": "could be, since the stem says that the cycles 'change the sunlight reaching Earth'; it would have to say that the year's total hardly changes and only its share by season does"
+  },
+  "left_asking": "Why summers and not winters, or the year as a whole?",
+  "verdict": "thin",
+  "needs": "The stem says the cycles 'change the sunlight reaching Earth', so 'years in which the total sunlight falls sharply' reads like the plain answer, and colder winters look as good. Say that the cycles hardly change the year's total but shift it between the seasons, and that winters at 65 degrees north are always cold enough for snow.",
+  "batch": "s3_b14"
  }
 }

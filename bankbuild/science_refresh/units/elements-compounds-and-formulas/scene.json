@@ -155,5 +155,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "cec65f0712": {
+  "retell": "Splitting water by current always gives twice as much hydrogen gas as oxygen. Why two to one?",
+  "guessed": [
+   "That equal spaces of gas hold equal numbers of molecules"
+  ],
+  "could_be": [
+   "Each water molecule has two hydrogen atoms to one of oxygen",
+   "Hydrogen is lighter, so it takes more room (wrong)"
+  ],
+  "fits": {
+   "Hydrogen is lighter, so it spreads to fill more space": "no, because it is always exactly two to one, whatever the weight",
+   "Twice as much current flows to the hydrogen wire": "no, because the same current flows through both wires",
+   "Water holds two hydrogen atoms for each oxygen": "yes: H2O",
+   "A hydrogen atom is twice as big as an oxygen atom": "no, because hydrogen atoms are the smallest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

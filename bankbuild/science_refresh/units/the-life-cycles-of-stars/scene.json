@@ -137,5 +137,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "96061d4e59": {
+  "retell": "In 1054 Chinese astronomers saw a new star, bright by day for 23 days, gone in two years; a spreading gas cloud lies there now. What was it?",
+  "guessed": [],
+  "could_be": [
+   "A supernova, a star blowing up",
+   "A comet (does not leave such a cloud)"
+  ],
+  "fits": {
+   "A massive star exploding as a supernova": "yes: very bright, soon gone, and a spreading cloud left behind",
+   "A new star lighting up inside a nebula": "no, because a new star does not fade away in two years",
+   "A comet passing close to the Sun": "no, because a comet moves and leaves no spreading cloud there",
+   "A Sun-like star throwing off its outer layers": "no, because that is slow and would not shine by day"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "f5b7955e9c": {
+  "retell": "Two astronomers plotted stars' brightness against temperature and most fell in one band. The Sun will swell and leave the band. How will it differ from now, besides size?",
+  "guessed": [
+   "That the difference asked for is in brightness and surface temperature, the two axes"
+  ],
+  "could_be": [
+   "Brighter overall, but with a cooler, redder surface",
+   "Hotter and brighter (wrong)"
+  ],
+  "fits": {
+   "Brighter, with a hotter surface": "no, because a red giant's surface is cooler",
+   "Dimmer, with a cooler surface": "no, because so huge a star gives more light in all",
+   "Brighter, with a cooler surface": "yes: a red giant",
+   "Dimmer, with a hotter surface": "no, because it is brighter and cooler"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

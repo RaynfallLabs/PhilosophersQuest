@@ -133,5 +133,26 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "89e4258aeb": {
+  "retell": "Mohorovičić compares records of one 1909 quake: near stations got one P-wave, far ones got two, and the early one there was a wave no near station had. He has to explain the extra, faster arrival.",
+  "guessed": [
+   "That waves can dive, run along a deeper layer and come up again only far away"
+  ],
+  "could_be": [
+   "Some waves had gone down into a deeper layer where they travel faster and overtook the direct ones",
+   "There is a boundary between the crust and the mantle",
+   "There had been two quakes (weak: then near stations would show both)"
+  ],
+  "fits": {
+   "Below a certain depth, rock carries the waves faster": "yes: a wave that dives into faster rock and comes up again far off would win only at the far stations",
+   "Strong waves outrun weak ones over long distances": "no, because then near stations would have two waves as well, and a wave's speed goes by the rock, not its strength",
+   "Below a certain depth, the rock is melted, like magma": "no, because melted rock would slow the wave, and the new one came first",
+   "The quake broke twice, at two depths, moments apart": "no, because then the near stations would have recorded two P-waves too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

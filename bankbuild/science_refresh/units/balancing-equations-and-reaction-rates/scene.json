@@ -93,5 +93,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "fad0aa3fe0": {
+  "retell": "Hydrogen and oxygen burn to water in the Shuttle's engines; a student's equation has two oxygens on the left and one on the right. Balance it.",
+  "guessed": [],
+  "could_be": [
+   "2H2 + O2 → 2H2O"
+  ],
+  "fits": {
+   "2H2 + O2 → 2H2O": "yes: four H and two O on each side",
+   "H2 + O2 → 2H2O": "no, because there are two H on the left and four on the right",
+   "2H2 + 2O2 → 2H2O": "no, because there are four O on the left and two on the right",
+   "H2 + O2 → H2O2": "no, because it makes hydrogen peroxide and not water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "142cebecce": {
+  "retell": "Ten degrees more doubles the speed of many reactions, but the particles meet only 2 percent more often. So what else makes it faster?",
+  "guessed": [],
+  "could_be": [
+   "Many more of the collisions have enough energy to react"
+  ],
+  "fits": {
+   "Many more of the collisions are energetic enough to react": "yes: a small rise in heat gives many more hard hits",
+   "The particles break up into smaller pieces that move faster": "no, because particles do not break up at a mere 10 degrees more",
+   "The particles swell up and make larger targets to strike": "no, because particles do not swell",
+   "The energy a collision needs in order to react becomes smaller": "no, because that is what a catalyst does, not warmth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

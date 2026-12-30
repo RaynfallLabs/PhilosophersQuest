@@ -105,5 +105,40 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "f43e30f497": {
+  "retell": "A probe drifts away from Earth toward Mars; how does Earth's gravity on it change with distance?",
+  "guessed": [],
+  "could_be": [
+   "It gets weaker and weaker but never quite ends"
+  ],
+  "fits": {
+   "It ends as soon as the probe leaves the air": "no, because gravity does not need air",
+   "It weakens and weakens but never ends": "yes: gravity thins with distance and never reaches nothing",
+   "It weakens, then ends once past the Moon": "no, because there is no edge past the Moon",
+   "It weakens until the Sun's pull blocks it out": "no, because one pull does not block another"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "f7b8ed41c6": {
+  "retell": "A heavy pack is light on the Moon since its pull is a sixth of Earth's. Why is it weaker?",
+  "guessed": [],
+  "could_be": [
+   "The Moon has far less mass",
+   "It has no air (the wrong idea)"
+  ],
+  "fits": {
+   "It has far less mass than Earth": "yes: pull goes with mass",
+   "It has no air to press things down": "no, because air does not make gravity",
+   "It has no magnetic field like Earth's": "no, because magnetism is not gravity",
+   "It spins far more slowly than Earth": "no, because spin does not make gravity"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

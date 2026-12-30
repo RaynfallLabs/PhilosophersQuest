@@ -126,5 +126,40 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b08"
+ },
+ "efcb045d66": {
+  "retell": "A purple crystal lies at one side of a beaker's bottom and is heated from just below. The water there will move and carry the color. Which way?",
+  "guessed": [],
+  "could_be": [
+   "Up from the crystal, across the top and down the other side",
+   "Straight along the bottom (wrong)"
+  ],
+  "fits": {
+   "Up the heated side, across the top, down the far side": "yes: warm water rises, spreads, cools and sinks",
+   "Straight up the heated side, then it stays at the top": "no, because the water at the top is pushed along and cools",
+   "Up the far side, across the top, down the heated side": "no, because the heated side is where it rises",
+   "Out evenly in every direction from the crystal": "no, because moving water carries it one way far faster than it spreads"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "06c1342237": {
+  "retell": "A flask has a gap with the air pumped out. Which of the three ways of moving heat can hardly cross?",
+  "guessed": [],
+  "could_be": [
+   "Conduction and convection"
+  ],
+  "fits": {
+   "Convection and radiation": "no, because radiation crosses empty space",
+   "Conduction, convection and radiation": "no, because radiation crosses empty space",
+   "Conduction and convection": "yes: both need stuff to pass through",
+   "Conduction and radiation": "no, because radiation crosses empty space"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

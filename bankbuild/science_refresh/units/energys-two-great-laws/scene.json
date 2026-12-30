@@ -141,5 +141,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "91d9bb8be2": {
+  "retell": "A wheel with hinged weights that swing out on the falling side and fold in on the rising side ought to turn forever, but the pulls of the two sides cancel. I am asked what makes up for the weights being farther out.",
+  "guessed": [
+   "That what is asked is how the rising side, with its weights close in, can pull as hard"
+  ],
+  "could_be": [
+   "At any moment more weights are on the rising side than on the falling side",
+   "Friction at the axle (does not fit 'even out')"
+  ],
+  "fits": {
+   "Gravity pulls more weakly on weights far from the axle": "no, because gravity is the same across a wheel",
+   "The far-out side carries fewer of the weights": "yes: fewer weights far out balance more weights close in",
+   "The axle sits off-center, nearer the far-out side": "no, because nothing in the stem moves the axle from the center",
+   "Friction at the axle holds back the far-out side": "no, because friction slows both sides and is not a turning pull of one of them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

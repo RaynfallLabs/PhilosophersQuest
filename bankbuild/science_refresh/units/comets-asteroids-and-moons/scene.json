@@ -117,5 +117,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "3c80c35cac": {
+  "retell": "Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants. Why the different name?",
+  "guessed": [
+   "That the difference meant is what they are made of"
+  ],
+  "could_be": [
+   "They are made mostly of water, ammonia and methane, and not of hydrogen and helium",
+   "They are colder, being farther out",
+   "They are smaller"
+  ],
+  "fits": {
+   "A bigger share of their matter is the gases hydrogen and helium": "no, because that is what the gas giants are",
+   "Their insides are frozen solid all the way to the center": "no, because they are giants with clouds and storms, hot within",
+   "A thick, solid crust of ice lies beneath their clouds": "no, though the name tempts: the giants have no solid ground",
+   "A bigger share of their matter is water, methane and ammonia": "yes: those are the 'ices' in the name"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "6e3d4ba94c": {
+  "retell": "Two small bodies near the Sun: one stays a dark lump, the other grows a glowing head and tail. What in the comet does that?",
+  "guessed": [],
+  "could_be": [
+   "Its ice turns to gas in the Sun's heat and carries dust off with it",
+   "It catches fire (wrong)"
+  ],
+  "fits": {
+   "It sweeps up gas that lies near the Sun": "no, because the tail comes from the comet itself",
+   "The Sun's heat turns its ice into gas": "yes: a comet is ice and dust",
+   "Its rock glows red-hot in the Sun's heat": "no, because the bare rock beside it does not glow",
+   "The Sun's heat sets it burning like a torch": "no, because there is no air to burn in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

@@ -97,5 +97,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "4d7ce512e6": {
+  "retell": "A pet dog does tricks when its owner asks. How did it get to do so: was it born to, or taught?",
+  "guessed": [],
+  "could_be": [
+   "It learned, by practice with treats or praise",
+   "It was born knowing (the wrong idea)"
+  ],
+  "fits": {
+   "It is born with an instinct for it": "no, because puppies do not shake hands untaught",
+   "It is rewarded each time it does it": "yes: rewards teach it",
+   "It practices the trick on its own": "no, because a dog does not practice on its own what its owner asks for",
+   "It simply grows into it with age": "no, because age alone does not teach a trick"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "9461744a83": {
+  "retell": "Some safe behaviors are inborn and some are learned; pick a learned one.",
+  "guessed": [
+   "The behaviors are to come with the choices"
+  ],
+  "could_be": [
+   "Looking both ways before crossing a street"
+  ],
+  "fits": {
+   "Sneezing when dust tickles the nose": "no, because babies sneeze",
+   "Coughing when a crumb sticks in the throat": "no, because babies cough",
+   "Jerking back a hand that touches a hot pan": "no, because that is a reflex",
+   "Looking both ways before crossing a road": "yes: children are taught it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

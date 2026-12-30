@@ -121,5 +121,41 @@
   "verdict": "thin",
   "needs": "The noise itself: 'On the way both kinds of signal pick up noise, stray electrical hiss that blurs their shape.' Noise first turns up in the choices, and without that line 'the pulses pick up no noise at all' stands.",
   "batch": "s3_b11"
+ },
+ "5ecc4d40af": {
+  "retell": "Trumpeters on a moving railway car hold a note; those beside the track hear it higher as the train nears and lower as it leaves. Why higher on the way in?",
+  "guessed": [],
+  "could_be": [
+   "The sound waves ahead of the train were crowded together, so more reached the ear each second",
+   "It was louder as it came nearer (the wrong idea)"
+  ],
+  "fits": {
+   "The note grew louder, and a louder note sounds higher": "no, because loudness and pitch are different things",
+   "The sound rode with the train, so it arrived faster": "no, because sound's speed goes by the air, not the train",
+   "Each wave set out nearer, so the waves arrived bunched": "yes: bunched waves reach the ear more often each second, which is a higher note",
+   "The rushing air pushed the trumpets' note higher": "no, because the players held one steady note"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "0d6ea71f96": {
+  "retell": "Young put a thin card edgewise in a thin sunbeam; light passing its two sides met in the shadow and made bright and dark bands, and blocking one side ended them. What happens where it is dark?",
+  "guessed": [],
+  "could_be": [
+   "Waves from the two sides arrive out of step, crest on trough, and cancel",
+   "The light is blocked there (ruled out by blocking one side)"
+  ],
+  "fits": {
+   "The card's edges soaked up the light headed for those spots": "no, because then blocking one side would not end the bands",
+   "Particles from the two sides collided and knocked each other away": "no, because the fair reading is waves, and light passes through light",
+   "Light from the two sides met crest on trough and canceled": "yes: waves out of step cancel",
+   "Light from the two sides met and turned to heat there": "no, because light meeting light does not turn to heat"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

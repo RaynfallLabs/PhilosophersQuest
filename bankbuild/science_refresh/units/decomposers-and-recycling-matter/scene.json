@@ -115,5 +115,42 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "382beaadbd": {
+  "retell": "Worms tunnel in a gardener's soil and she is glad. What good do they do the plants?",
+  "guessed": [],
+  "could_be": [
+   "Their tunnels let air and water in",
+   "Their droppings feed the soil",
+   "They loosen the soil for roots"
+  ],
+  "fits": {
+   "They keep molds and bacteria away": "no, because worms do not keep them away",
+   "They press the soil down firm and tight": "no, because tunneling loosens soil",
+   "They eat the insects that harm roots": "no, because earthworms eat dead leaves and soil",
+   "Their droppings make the soil richer": "yes: worm droppings feed the soil"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "9d92579ee5": {
+  "retell": "Leaves rot faster in some places since bacteria and fungi do the rotting. Where would one rot fastest?",
+  "guessed": [],
+  "could_be": [
+   "Somewhere warm and damp, such as a rainforest floor",
+   "In a compost heap"
+  ],
+  "fits": {
+   "In a frozen field in winter": "no, because cold slows rot nearly to a stop",
+   "On a warm, damp forest floor": "yes: warmth and wet suit bacteria and fungi",
+   "On a cool, damp forest floor": "no, because cool is slower than warm",
+   "On a hot, dry desert floor": "no, because dry stops them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

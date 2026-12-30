@@ -104,5 +104,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "964ca9b4b2": {
+  "retell": "In a food chain drawn with arrows, which way do they point?",
+  "guessed": [],
+  "could_be": [
+   "From the thing eaten to the one that eats it",
+   "The way the energy goes"
+  ],
+  "fits": {
+   "Toward the stronger of the two": "no, because strength is not the point: a flea feeds on a dog",
+   "Toward the bigger of the two": "no, because size is not the point",
+   "Toward the living thing that eats": "yes: the arrow follows the food and its energy",
+   "Toward the living thing that is eaten": "no, because that is the wrong way round"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "f2a54b45bc": {
+  "retell": "Marsh: insects eat plants, frogs eat insects, herons eat frogs. The frogs nearly all die. What follows?",
+  "guessed": [],
+  "could_be": [
+   "More insects, so the plants suffer",
+   "Fewer herons"
+  ],
+  "fits": {
+   "Fewer insects": "no, because their eater is gone",
+   "More plants": "no, because more insects eat more plants",
+   "More insects": "yes: nobody is eating them",
+   "No change to the insects": "no, because frogs kept them down"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

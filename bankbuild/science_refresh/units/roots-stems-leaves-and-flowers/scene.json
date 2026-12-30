@@ -149,5 +149,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "79ae801c69": {
+  "retell": "An acorn grows from an oak's flower and holds a seed in a hard shell. Which plant part does a scientist call it?",
+  "guessed": [],
+  "could_be": [
+   "A fruit",
+   "A nut, which is a kind of fruit",
+   "A seed (the tempting wrong one)"
+  ],
+  "fits": {
+   "A fruit": "yes: it comes from a flower and holds a seed",
+   "A bulb": "no, because a bulb grows underground and holds no seed",
+   "A bud": "no, because a bud opens into a leaf or flower",
+   "A cone": "no, because cones are for pines"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

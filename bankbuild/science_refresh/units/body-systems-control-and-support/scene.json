@@ -127,5 +127,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "d26a0f7933": {
+  "retell": "The tallest man's pituitary, at the base of the brain, made too much growth hormone. How did it get from there to the leg bones?",
+  "guessed": [],
+  "could_be": [
+   "In the bloodstream",
+   "Along nerves (the wrong idea)"
+  ],
+  "fits": {
+   "It seeped from cell to cell down his body": "no, because that would be far too slow and is not how hormones go",
+   "It traveled in his blood": "yes: glands put hormones into the blood",
+   "It passed down his spinal cord": "no, because the spinal cord carries nerve signals",
+   "It ran down the nerves to his legs": "no, because nerves carry signals, not hormones"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "9f40fcdc52": {
+  "retell": "A dying diabetic boy has too much sugar in his blood; a shot of animal insulin brings it down in a day. How does insulin do that?",
+  "guessed": [],
+  "could_be": [
+   "It signals the body's cells to take sugar in from the blood",
+   "It breaks the sugar down itself (wrong)"
+  ],
+  "fits": {
+   "It lets the body's cells take sugar in from the blood": "yes: insulin opens the way into the cells",
+   "It stops the gut from taking in sugar from food": "no, because insulin works on the blood's sugar and cells, not the gut",
+   "It sends the extra sugar out through the kidneys": "no, because losing sugar in the urine is the sickness itself",
+   "It breaks the sugar down while it is still in the blood": "no, because a hormone is a message and does not do the breaking down"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

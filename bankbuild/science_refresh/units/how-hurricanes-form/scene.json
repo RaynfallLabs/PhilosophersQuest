@@ -136,5 +136,41 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "827ed3db90": {
+  "retell": "A pilot flew through a hurricane's violent ring into its calm, clear eye. Why are there no clouds there?",
+  "guessed": [],
+  "could_be": [
+   "Air sinks in the eye, and as it sinks it warms and its cloud droplets dry up",
+   "The spinning winds fling the clouds outward"
+  ],
+  "fits": {
+   "Its low pressure keeps clouds from forming": "no, because low pressure brings clouds elsewhere",
+   "Its air sinks, and sinking air makes no clouds": "yes: sinking air warms and dries",
+   "Cold air pools there and holds off the clouds": "no, because the stem speaks of no cold air, and hurricanes are warm",
+   "Its air rises too fast for clouds to form": "no, because rising air is what makes clouds"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "f9c41652da": {
+  "retell": "A storm born off Mexico in 1994 lasted a month, and partway through forecasters began calling it a typhoon. What had changed?",
+  "guessed": [],
+  "could_be": [
+   "It had crossed into the western Pacific (over the date line), where such storms are called typhoons",
+   "It had grown stronger (the wrong idea)"
+  ],
+  "fits": {
+   "It had grown larger than a hurricane can be": "no, because typhoons are not a larger kind",
+   "Its winds had grown faster than a hurricane's": "no, because the names do not go by wind speed at that level",
+   "It had begun to spin the other way round": "no, because it stayed north of the equator, by all that I can tell",
+   "It had moved into another part of the ocean": "yes: the same storm is a typhoon in the western Pacific"
+  },
+  "left_asking": "Which part? The western Pacific, as I know from class",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

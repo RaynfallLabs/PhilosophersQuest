@@ -128,5 +128,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "9c58eb82c2": {
+  "retell": "Deep rock is slowly heated and squeezed until it is a new, metamorphic rock. What goes on in it meanwhile?",
+  "guessed": [],
+  "could_be": [
+   "Its minerals change and regrow while it stays solid",
+   "Its grains line up in bands",
+   "It melts (wrong: that makes igneous rock)"
+  ],
+  "fits": {
+   "It dissolves in water, then dries hard": "no, because that is not heat and squeezing deep down",
+   "It stays solid, but its crystals regrow": "yes: metamorphic rock changes without melting",
+   "It melts, then cools and hardens again": "no, because melting makes igneous rock",
+   "It crumbles to sand, then is cemented again": "no, because that makes sedimentary rock"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

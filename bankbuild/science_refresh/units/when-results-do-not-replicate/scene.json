@@ -125,5 +125,24 @@
   "verdict": "gap",
   "needs": "Nothing points to who it was, and the mention of schools points at the wrong choice. Give the clue: the people who reported him worked beside him, were never allowed to see how the data were gathered, and noticed numbers too neat to be true; then ask who they were, or ask what they had seen that the reviewers could not.",
   "batch": "s3_b12"
+ },
+ "199196b084": {
+  "retell": "A star physicist published far too fast; a colleague saw that two of his graphs, from different experiments at different temperatures, had exactly the same random jitter. That cannot happen by chance.",
+  "guessed": [],
+  "could_be": [
+   "The data were made up or copied: they were not both real measurements",
+   "The same graph was put in twice by mistake",
+   "The jitter came from the instrument"
+  ],
+  "fits": {
+   "The two experiments had been run on the same day": "no, because random jitter differs even in two runs on one day",
+   "The two experiments had been run on one machine": "no, because the same machine still gives new random jitter each time",
+   "Both graphs came from a single set of data": "yes: only the same data can have the same random wiggles",
+   "His devices behaved alike at both temperatures": "no, because likeness of the devices would not make the random jitter the same"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

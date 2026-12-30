@@ -150,5 +150,23 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "71f7272a93": {
+  "retell": "Doll and Hill asked 40,000 doctors how much they smoked and followed them; the more smoking, the more lung-cancer deaths, step by step. What does that pattern tell us?",
+  "guessed": [],
+  "could_be": [
+   "It is strong evidence that smoking causes lung cancer",
+   "Smoking and cancer go together but one cannot say why"
+  ],
+  "fits": {
+   "It fits a link that chance made among so many doctors": "no, because with 40,000 doctors chance would not make such even steps",
+   "It fits doctors who played down how much they smoked": "no, because playing it down would not make the steps",
+   "It fits a cause that does more harm in bigger doses": "yes: more of the cause, more of the harm",
+   "It shows nothing, since a link alone never shows a cause": "no, because a link that climbs with the dose, in people followed for years, does say something"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

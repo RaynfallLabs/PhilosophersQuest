@@ -125,5 +125,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "e422397088": {
+  "retell": "An astronaut's mass must be checked in orbit, where a scale reads nothing. How is it done?",
+  "guessed": [],
+  "could_be": [
+   "A machine pulls or bounces him with a known force or spring, and times how he moves"
+  ],
+  "fits": {
+   "By working it out from his height and the size of his waist": "no, because that is a guess at volume or build, not mass",
+   "By balancing him against metal masses on a pan balance": "no, because a pan balance needs weight, and there is none",
+   "By giving him a known push and measuring his acceleration": "yes: force and acceleration give mass",
+   "By measuring how much space his body fills in a water tank": "no, because that gives volume, and water will not lie in a tank there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

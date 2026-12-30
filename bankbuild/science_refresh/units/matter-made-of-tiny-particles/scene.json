@@ -129,5 +129,27 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "19e2ab5a75": {
+  "retell": "A steel nail looks smooth and solid throughout. I am asked what it is 'like' deep inside, and I am not told in what way: what it is made of, how hard, how hot, what color.",
+  "guessed": [
+   "That the question is about particles too small to see"
+  ],
+  "could_be": [
+   "Made of tiny particles packed close together",
+   "Made of tiny crystals or grains",
+   "The same hard steel all through",
+   "With tiny spaces or holes in it"
+  ],
+  "fits": {
+   "Particles far too small to see": "yes: all matter is made of particles too small to see",
+   "Particles a magnifying glass can show": "no, because the particles of matter are too small for a magnifying glass",
+   "One solid piece with no parts": "no, because all matter is made of particles, though the word 'like' leaves room for this",
+   "Particles with air in the gaps": "no, because between the particles there is nothing, not air"
+  },
+  "left_asking": "Particles of what? And is that what 'like' was asking?",
+  "verdict": "thin",
+  "needs": "'What is the steel like, deep inside?' could ask for its hardness, its color, its heat or its grain. Ask what it is made of: 'If you could look closer and closer into the steel, far past what any magnifying glass shows, what would you find that it is made of?'",
+  "batch": "s3_b14"
  }
 }

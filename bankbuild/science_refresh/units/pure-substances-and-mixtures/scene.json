@@ -117,5 +117,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "828580ad23": {
+  "retell": "Hikers drink from a mountain spring. In a scientist's sense, is that water pure?",
+  "guessed": [],
+  "could_be": [
+   "No, it has minerals and air dissolved in it, so it is a mixture"
+  ],
+  "fits": {
+   "No, since rock minerals are dissolved in it": "yes: a mixture, however clean",
+   "Yes, since it comes straight from nature": "no, because natural is not the same as pure",
+   "No, since water is a compound, not an element": "no, because a compound can be a pure substance",
+   "Yes, since nothing has been added to it": "no, because the rock has put minerals in it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

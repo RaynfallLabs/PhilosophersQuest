@@ -163,5 +163,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "b5e88a5729": {
+  "retell": "A pea pod is to a botanist a fruit, and the peas in it are its seeds. Which part of the flower became the pod?",
+  "guessed": [],
+  "could_be": [
+   "The ovary"
+  ],
+  "fits": {
+   "The stamens": "no, because stamens make pollen",
+   "The petals": "no, because petals fall off",
+   "The sepals": "no, because sepals only wrap the bud",
+   "The ovary": "yes: the ovary holds the seeds and becomes the fruit"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

@@ -107,5 +107,47 @@
   "verdict": "thin",
   "needs": "That the push is the same for both: 'Every socket in the house gives the same voltage.' The stem only hints at it with 'in the same house', and 'it gets more voltage' stands for a reader who misses the hint.",
   "batch": "s3_b10"
+ },
+ "54f93346d1": {
+  "retell": "Faraday has an upright magnet in mercury and a hanging wire that dips in beside it; he runs a current down the wire, through the mercury. I must say how the wire moved.",
+  "guessed": [
+   "That the wire hung loosely, free to swing"
+  ],
+  "could_be": [
+   "It circled round and round the magnet",
+   "It swung toward the magnet or away from it and stayed there",
+   "It grew hot"
+  ],
+  "fits": {
+   "It swung onto the magnet and clung to it": "no, because the push on a current is sideways to the magnet's field, not toward the magnet",
+   "It swung away from the magnet and hung there": "no, because the push is sideways and goes on, so it would not simply hang away",
+   "It twitched once, then hung still beside it": "no, because the current keeps flowing, so the push keeps up",
+   "It circled the magnet while the current ran": "yes: the sideways push carries it round and round"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "af0a377cef": {
+  "retell": "Faraday has two coils on one iron ring; one is joined to a battery and the other only to a current meter. When did the needle move?",
+  "guessed": [
+   "That he also disconnected the battery"
+  ],
+  "could_be": [
+   "Only at the moment when the battery was connected, and again when it was cut off",
+   "All the while the battery was on (what he may have hoped)",
+   "Never"
+  ],
+  "fits": {
+   "Never, since no wire joined the two coils": "no, because a changing magnetic field needs no wire between",
+   "All the while the battery's current flowed": "no, because a steady current makes a steady field, which drives nothing",
+   "Only as the battery was connected, not disconnected": "no, because switching off changes the field as well",
+   "Only as the battery was connected or disconnected": "yes: only a change drives a current"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

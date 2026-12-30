@@ -130,5 +130,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "f8b4d87ec9": {
+  "retell": "Alpha particles on beryllium make a strange penetrating radiation that can knock protons out of wax. Chadwick measured how hard it hits various atoms and worked out what it is.",
+  "guessed": [
+   "That the hits tell the mass of whatever is hitting"
+  ],
+  "could_be": [
+   "Neutrons: particles with no charge and about the mass of a proton",
+   "Gamma rays (what others had thought)"
+  ],
+  "fits": {
+   "Gamma rays, a kind of light with great energy": "no, because light has no mass to knock heavy protons out so hard, though others thought so",
+   "Fast electrons thrown out of the beryllium": "no, because electrons are too light and are charged",
+   "Protons thrown out of the beryllium nuclei": "no, because charged protons would not get through so far",
+   "Neutral particles about as heavy as protons": "yes: no charge explains how far it goes, and a proton's mass how hard it hits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

@@ -107,5 +107,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "74f8246465": {
+  "retell": "Humps run along a rope past a ribbon tied at the middle. I must say how the ribbon itself moves.",
+  "guessed": [
+   "That the flicks are up and down, which 'humps' tells me"
+  ],
+  "could_be": [
+   "Up and down, staying at the same spot along the rope",
+   "Along with the humps to the far end (the wrong idea)"
+  ],
+  "fits": {
+   "It slides back and forth along the rope": "no, because it is tied on and the humps move it up and down",
+   "It inches forward a little with each hump": "no, because the rope itself does not travel",
+   "It rides along the rope to the far end": "no, because it is tied to one place on the rope",
+   "It rises and falls in one spot": "yes: the wave passes and the rope stays"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "77d42ecae7": {
+  "retell": "A bell's sound crosses a long hallway; how do the bits of air move as it goes by?",
+  "guessed": [],
+  "could_be": [
+   "Back and forth a little, in the direction the sound travels, staying about where they are",
+   "All the way down the hall (the wrong idea)"
+  ],
+  "fits": {
+   "Along the hallway, all the way to his ear": "no, because the air does not travel to him; the wave does",
+   "Not at all, as the sound slips past them": "no, because sound is the moving of the air",
+   "Up and down, across the sound's path": "no, because sound pushes along its path and not across it",
+   "Back and forth, each near its own place": "yes: they jostle and spring back"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

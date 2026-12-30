@@ -113,5 +113,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b07"
+ },
+ "00681cd038": {
+  "retell": "Hydrogen's lines are strong in Sirius, weak in the Sun and weaker in Betelgeuse. Payne used a theory of how atoms lose electrons to find what chiefly decides that strength.",
+  "guessed": [
+   "That atoms lose electrons through heat"
+  ],
+  "could_be": [
+   "The temperature of the star's surface",
+   "How much hydrogen the star holds (the wrong idea)"
+  ],
+  "fits": {
+   "How hot the star's surface is": "yes: heat is what knocks electrons loose, and Sirius is hot and Betelgeuse cool",
+   "How big the star is": "no, because size does not take electrons from atoms",
+   "How old the star is": "no, because age does not take electrons from atoms",
+   "How much hydrogen the star holds": "no, though it is the tempting one: the theory of atoms losing electrons is there to show that amount is not what sets the lines"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

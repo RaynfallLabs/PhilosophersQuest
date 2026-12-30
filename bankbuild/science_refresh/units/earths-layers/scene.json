@@ -96,5 +96,61 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "bdffbe8d5c": {
+  "retell": "Iron melts at 1,500 degrees at the surface, yet the much hotter iron at Earth's center is solid. Something about being at the center stops it from melting.",
+  "guessed": [],
+  "could_be": [
+   "The enormous pressure of everything above it"
+  ],
+  "fits": {
+   "The lack of any air or oxygen": "no, because melting does not need air",
+   "The pull of Earth's magnetic field": "no, because a magnetic field does not hold iron solid",
+   "The pressure so deep inside Earth": "yes: the weight of the whole Earth squeezes it",
+   "The nickel mixed in with the iron": "no, because mixing in another metal would not lift the melting point by thousands of degrees"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "cb8435a30a": {
+  "retell": "The young Earth was melted and its iron gathered at the center. Why there?",
+  "guessed": [],
+  "could_be": [
+   "Iron is denser than the melted rock, so it sank",
+   "Magnetism pulled it (wrong)"
+  ],
+  "fits": {
+   "Iron is magnetic, so it was pulled inward": "no, because hot melted iron is not magnetic, and the center is no magnet",
+   "Iron cooled first and hardened in the middle": "no, because it had to get to the middle first",
+   "Iron is denser than rock, so it sank": "yes: heavy stuff sinks in a melt",
+   "The Sun's heat drove the iron inward": "no, because the Sun does not push iron"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "cd07413950": {
+  "retell": "The mantle under the crust is hot, over 3,000 degrees at its foot. What state or manner is most of its rock in?",
+  "guessed": [
+   "That 'like' asks whether it is solid or melted"
+  ],
+  "could_be": [
+   "Solid, but it creeps very slowly",
+   "Liquid (the wrong idea)",
+   "Dense, dark rock"
+  ],
+  "fits": {
+   "Solid and rigid, like the crust above": "no, because the plates ride on a mantle that moves",
+   "Liquid, like the lava of a volcano": "no, because the mantle is not a sea of lava, though many think so",
+   "Half melted, like slushy snow": "no, because only small parts are partly melted",
+   "Solid, yet it flows very slowly": "yes: squeezed solid, yet creeping"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

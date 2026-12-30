@@ -89,5 +89,57 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "ba1e7368d6": {
+  "retell": "Water rushes down a dam's pipes and spins wheels. What sort of energy does the moving water have?",
+  "guessed": [],
+  "could_be": [
+   "Energy of motion (kinetic)",
+   "The energy of its height (before it falls)"
+  ],
+  "fits": {
+   "Mechanical energy": "yes: moving water has energy of motion, which is mechanical",
+   "Chemical energy": "no, because nothing burns or reacts",
+   "Electrical energy": "no, because electricity is made after the wheels turn",
+   "Sound energy": "no, because noise turns nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "25a9861767": {
+  "retell": "A flashlight's bulb takes electrical energy and shines. What does the energy become?",
+  "guessed": [],
+  "could_be": [
+   "Light, and some heat"
+  ],
+  "fits": {
+   "Light and chemical energy": "no, because nothing chemical is made in the bulb",
+   "Only light": "no, because a bulb also gets warm",
+   "Light and sound": "no, because a bulb is silent",
+   "Light and heat": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "0712be9448": {
+  "retell": "A phone gets the voice as an electrical signal; which part makes it sound?",
+  "guessed": [],
+  "could_be": [
+   "The speaker"
+  ],
+  "fits": {
+   "The antenna": "no, because that catches the signal",
+   "The microphone": "no, because that does the opposite",
+   "The speaker": "yes",
+   "The battery": "no, because that gives the power"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

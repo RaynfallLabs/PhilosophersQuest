@@ -145,5 +145,22 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "341bc44417": {
+  "retell": "A farmer finds a rock layer full of corals and starfish under a dry field. What was the place once?",
+  "guessed": [],
+  "could_be": [
+   "It was covered by a sea"
+  ],
+  "fits": {
+   "An ocean once covered it": "yes: corals and starfish live only in the sea",
+   "A glacier once covered it": "no, because ice holds no corals",
+   "A lake once covered it": "no, because corals and starfish do not live in fresh water",
+   "A river once ran across it": "no, because corals and starfish do not live in rivers"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

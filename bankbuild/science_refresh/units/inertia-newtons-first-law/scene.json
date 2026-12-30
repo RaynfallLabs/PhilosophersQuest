@@ -131,5 +131,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "e65c1ec3a4": {
+  "retell": "Two things float weightless in orbit: a big light box of foam and a small steel box full of tools. An astronaut shoves each and I must say which resists more.",
+  "guessed": [
+   "That the full toolbox has more mass than the foam box, plain from the words"
+  ],
+  "could_be": [
+   "The steel toolbox, because it has more mass",
+   "Neither, since both weigh nothing (the wrong idea)"
+  ],
+  "fits": {
+   "Neither, since neither has any weight": "no, because mass still resists a push with no weight",
+   "Neither, since nothing rubs against them": "no, because mass resists even with no friction",
+   "The foam box, since it is bigger": "no, because size alone does not decide; foam has little mass",
+   "The toolbox, since it has more mass": "yes: crammed with steel tools, it has more mass"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

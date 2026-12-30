@@ -125,5 +125,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "e650593947": {
+  "retell": "Four rocky planets near the Sun and four giants farther out: name the largest planet.",
+  "guessed": [],
+  "could_be": [
+   "Jupiter"
+  ],
+  "fits": {
+   "Saturn": "no, because it is the second largest",
+   "Uranus": "no, because it is smaller",
+   "Neptune": "no, because it is smaller",
+   "Jupiter": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "9f51813710": {
+  "retell": "The Moon shines at night; where does its light come from?",
+  "guessed": [],
+  "could_be": [
+   "The Sun, whose light it reflects"
+  ],
+  "fits": {
+   "It makes its own light, like a star": "no, because the Moon is no star",
+   "It glows with heat from deep inside": "no, because it is cold rock",
+   "It reflects light from the Sun": "yes",
+   "It stores sunlight and glows at night": "no, because rock does not store light"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

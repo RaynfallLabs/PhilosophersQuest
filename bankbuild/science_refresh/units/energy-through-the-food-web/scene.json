@@ -134,5 +134,23 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "d700b0ef21": {
+  "retell": "One oak feeds 2,000 insects that feed fewer birds. By count the oak is the smallest level; which is widest when it is drawn by energy?",
+  "guessed": [],
+  "could_be": [
+   "The oak, the producer level",
+   "The insects (the tempting wrong one)"
+  ],
+  "fits": {
+   "The insects": "no, because insects hold less energy than the tree that feeds them, though there are more of them",
+   "The birds": "no, because they are at the top",
+   "The tree": "yes: the producer holds the most energy",
+   "All three alike": "no, because energy is lost at each step"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

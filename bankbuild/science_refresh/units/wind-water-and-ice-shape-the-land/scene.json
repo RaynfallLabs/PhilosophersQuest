@@ -146,5 +146,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "cbcc129cf1": {
+  "retell": "Most changes to the land take thousands of years; pick the one that takes minutes.",
+  "guessed": [],
+  "could_be": [
+   "A landslide",
+   "An earthquake",
+   "A volcano's blast",
+   "A flash flood"
+  ],
+  "fits": {
+   "A glacier carving out a valley": "no, because it takes thousands of years",
+   "A landslide on a steep hillside": "yes: it comes down in minutes",
+   "A river building a delta at its mouth": "no, because it takes ages",
+   "The wind piling sand into a dune": "no, because it takes years"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

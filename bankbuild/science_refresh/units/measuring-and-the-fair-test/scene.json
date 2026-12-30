@@ -128,5 +128,60 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "2c792bc5b7": {
+  "retell": "A student measures a ball's bounce and is told to do the same drop three times. Why do it again?",
+  "guessed": [],
+  "could_be": [
+   "To see whether the result comes out the same, and is not a fluke or a slip",
+   "To get an average that is more reliable"
+  ],
+  "fits": {
+   "A test needs three tries to count": "no, because three is no magic number",
+   "Each drop comes out a little different": "yes: one drop alone may mislead, and several show how much they differ",
+   "The first drop is a practice drop": "no, because the first counts as much as the others",
+   "The highest bounce is the one to keep": "no, because picking the highest would be cheating"
+  },
+  "left_asking": "How do three drops help with that? Easy to see: one alone may mislead",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "8062571f8a": {
+  "retell": "Four students have questions for the science fair; I must pick the one that can be tested by a fair test and not by opinion.",
+  "guessed": [
+   "The four questions are to come with the choices"
+  ],
+  "could_be": [
+   "Any question in which one thing is changed and something is measured"
+  ],
+  "fits": {
+   "Is a rose a lovelier flower than a tulip?": "no, because it is a matter of taste",
+   "Should every school plant a garden of its own?": "no, because it is a matter of what people should do",
+   "Do bean plants grow taller in sun or shade?": "yes: change the light, keep the rest alike, and measure",
+   "How many seeds are in a sunflower's head?": "no, because that is only a count, with nothing changed and compared"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "206806948f": {
+  "retell": "A class tests whether bigger parachutes fall more slowly; they keep the load and height alike. Why?",
+  "guessed": [],
+  "could_be": [
+   "So that only the size differs and any difference in time must come from it",
+   "To make the test fair"
+  ],
+  "fits": {
+   "So both parachutes fall at the same speed": "no, because they want to see whether the speeds differ",
+   "So they need to drop each one only once": "no, because repeating is another matter",
+   "So the result agrees with their prediction": "no, because a test is not made to agree",
+   "So only the size can cause a difference": "yes: a fair test changes one thing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

@@ -108,5 +108,39 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "b7a95e8e18": {
+  "retell": "A boy measures a flagpole's shadow each hour from sunrise to sunset. How does its length go through the day?",
+  "guessed": [],
+  "could_be": [
+   "It shrinks until about midday, then grows again"
+  ],
+  "fits": {
+   "Short, then long, then short again": "no, because the low morning Sun makes long shadows",
+   "Long at first, then shorter all day": "no, because it grows again in the afternoon",
+   "Long, then short, then long again": "yes: low Sun, high Sun, low Sun",
+   "The same length all day long": "no, because the Sun moves across the sky"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "2fa1595243": {
+  "retell": "Earth spins on a line from pole to pole. Name the line.",
+  "guessed": [],
+  "could_be": [
+   "Its axis"
+  ],
+  "fits": {
+   "The axis": "yes",
+   "The equator": "no, because the equator runs round the middle",
+   "The orbit": "no, because the orbit is the path round the Sun",
+   "The horizon": "no, because the horizon is where the sky meets the land"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

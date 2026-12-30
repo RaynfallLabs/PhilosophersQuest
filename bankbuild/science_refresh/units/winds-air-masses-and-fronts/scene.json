@@ -152,5 +152,23 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "78ef16124e": {
+  "retell": "A fishing captain sees the air pressure falling fast overnight and still falling. What weather does that mean?",
+  "guessed": [],
+  "could_be": [
+   "A storm or bad weather is coming",
+   "Fair weather is coming (wrong)"
+  ],
+  "fits": {
+   "A high is moving in, with sinking air and calm": "no, because a high makes the pressure rise",
+   "Cool, heavy air is settling over the harbor": "no, because heavy air makes the pressure rise",
+   "A low is moving in, with rising air and storms": "yes: falling pressure means a low and storms",
+   "Damp, heavy air is settling over the harbor": "no, because damp air is lighter, and heavy air would raise the pressure"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
  }
 }

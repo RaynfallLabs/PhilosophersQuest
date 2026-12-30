@@ -56,5 +56,99 @@
   "verdict": "thin",
   "needs": "How the clumping works: 'Red cells can carry a marker, A or B, and serum clumps only cells with a marker that its own blood lacks; group O cells, which carry neither, were clumped by no one's serum.' Without it, cells clumped by both sera look like cells foreign to both, and 'a third marker' fits as well.",
   "batch": "s3_b10"
+ },
+ "cecb405a9b": {
+  "retell": "Sturtevant used how often crossing over parts two genes as a distance between them. For three genes, one distance was about the sum of the other two, as with three towns on one road.",
+  "guessed": [],
+  "could_be": [
+   "The genes lie in a line along the chromosome",
+   "One gene lies between the other two"
+  ],
+  "fits": {
+   "The genes are spaced evenly along the chromosome": "no, because the sum holds with uneven spacing too, so it cannot show even spacing",
+   "The genes shift place from one fly to the next": "no, because then the percentages would not add up",
+   "The genes lie in a clump, with no fixed order": "no, because distances in a clump would not add up like this",
+   "The genes lie in a line, each in a fixed place": "yes: distances add up only for points along one line"
+  },
+  "left_asking": "none about the answer (though 'Morgan' and 'the fly' come in with no word on who he was or that they bred fruit flies)",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "611466f659": {
+  "retell": "Victoria and two daughters never showed hemophilia, but one of her sons had it and those daughters had sons with it; no case was known before her. What sort of inheritance gives that?",
+  "guessed": [],
+  "could_be": [
+   "The faulty gene is on the X chromosome: the women carried it unharmed on one X, and sons with one X showed it",
+   "A new change in the gene began with Victoria or a parent"
+  ],
+  "fits": {
+   "Victoria carried the faulty gene on one of her X chromosomes": "yes: with one good X she stays well, and half of her children get the bad one",
+   "Victoria carried the faulty gene on both of her X chromosomes": "no, because then she would have been ill herself",
+   "The faulty gene arose new in Leopold, by chance": "no, because then Alice and Beatrice would not have carried it as well",
+   "Her husband, Prince Albert, carried the faulty gene and passed it on": "no, because a man with the gene is ill, and he gives a son his Y and not his X"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "492df4a3fb": {
+  "retell": "Two rival ideas on how blood groups pass down: two separate genes (A or not, B or not), or one gene with three forms of which each person has two. I need a family pattern that one idea allows and the other forbids.",
+  "guessed": [
+   "That the groups AB and O mean both and neither"
+  ],
+  "could_be": [
+   "Whether a parent with AB ever has a child with O (two genes allow it, one gene forbids it)",
+   "Whether AB and O parents have only A and B children"
+  ],
+  "fits": {
+   "Whether an AB parent ever has a group O child": "yes: with one gene an AB parent always hands on A or B, while with two genes it can hand on neither",
+   "Whether two group A parents ever have a group O child": "no, because both ideas allow it: each parent may hide a 'no A' or an O",
+   "Whether two group O parents ever have a group A child": "no, because both ideas forbid it, so it cannot part them",
+   "Whether an A parent and a B parent have an AB child": "no, because both ideas allow it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "783e854af3": {
+  "retell": "Morgan bred fruit flies; two genes on one X chromosome mostly pass down together, but now and then a young fly has one trait and not the other. He had to explain the exceptions.",
+  "guessed": [],
+  "could_be": [
+   "The two X chromosomes of the mother swapped pieces when eggs formed (crossing over)",
+   "A new mutation",
+   "The genes were on different chromosomes (the stem rules this out)"
+  ],
+  "fits": {
+   "A new mutation had changed one of the two genes": "no, because mutations are rare, and a mixing of both parents' traits is what was seen",
+   "One of the two genes had moved to another chromosome": "no, because the stem says that both lie on the X",
+   "The paired chromosomes had swapped matching pieces": "yes: crossing over, which I learned",
+   "Stray flies from other bottles had got mixed in": "no, because careful breeders keep their bottles apart, and it explains nothing about the two genes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "453bf5b797": {
+  "retell": "Mendel crossed round yellow with wrinkled green peas; the first generation was all round yellow; he let those self-pollinate and sorted 556 seeds. What share were round and green?",
+  "guessed": [],
+  "could_be": [
+   "3 in 16",
+   "1 in 16 (wrong)",
+   "a quarter (wrong)"
+  ],
+  "fits": {
+   "About three in sixteen": "yes: three quarters round times one quarter green",
+   "About one in sixteen": "no, because that is for wrinkled and green",
+   "About nine in sixteen": "no, because that is for round and yellow",
+   "About one in four": "no, because a quarter is for green in all"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }

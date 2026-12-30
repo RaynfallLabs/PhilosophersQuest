@@ -140,5 +140,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b13"
+ },
+ "ee011a045a": {
+  "retell": "Birds on an island have thin to thick beaks. Drought favored the thick; now rains bring small soft seeds. Which birds do best now?",
+  "guessed": [
+   "That thin beaks are better with small seeds"
+  ],
+  "could_be": [
+   "The thin-beaked birds",
+   "All alike, since anyone can eat soft seeds"
+  ],
+  "fits": {
+   "The thin-beaked birds": "yes: a thin beak suits small seeds, as I have learned of finches",
+   "The medium-beaked birds": "no, because nothing in the stem favors the middle",
+   "Thick- and thin-beaked birds alike": "could be, unless the stem says that a thick beak is slow or clumsy with small seeds: soft seeds can be eaten by any beak",
+   "The thick-beaked birds": "no, because their edge was with the hard seeds"
+  },
+  "left_asking": "Why can a thick beak not eat small soft seeds just as well?",
+  "verdict": "thin",
+  "needs": "Nothing says that a thick beak is worse with small seeds, so 'thick- and thin-beaked birds alike' is good sense: any beak can manage a soft seed. Say that a thick beak is slow and clumsy at picking up small seeds.",
+  "batch": "s3_b15"
  }
 }

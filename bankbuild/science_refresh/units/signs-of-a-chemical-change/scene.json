@@ -114,5 +114,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "5b016ff336": {
+  "retell": "Bending a glow stick breaks something inside, and shaking it makes it glow for hours with no battery. What gives the light?",
+  "guessed": [
+   "That the crack lets two liquids mix"
+  ],
+  "could_be": [
+   "A chemical reaction between liquids that mix when the inner tube breaks",
+   "Light stored up earlier (wrong)"
+  ],
+  "fits": {
+   "Sparks of static from the shaking": "no, because static would last only a moment",
+   "Daylight it soaked up and stored": "no, because it starts at the snap and not after lying in the sun",
+   "Heat from the snapping inside it": "no, because one small snap has no heat for hours of light",
+   "Two liquids reacting as they mix": "yes: the snap lets one liquid out into the other"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
  }
 }
