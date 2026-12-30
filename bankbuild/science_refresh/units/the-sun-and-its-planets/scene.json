@@ -1,0 +1,163 @@
+{
+ "bf15db996b": {
+  "retell": "Eight planets circle the Sun; I am asked which is nearest to it.",
+  "guessed": [],
+  "could_be": [
+   "Mercury"
+  ],
+  "fits": {
+   "Earth": "no, because it is third",
+   "Venus": "no, because it is second",
+   "Mercury": "could be, it is the nearest",
+   "Mars": "no, because it is fourth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "00c04492bd": {
+  "retell": "Mars keeps circling the Sun and does not fly off. What holds it?",
+  "guessed": [],
+  "could_be": [
+   "the Sun's gravity"
+  ],
+  "fits": {
+   "The Sun's gravity": "could be",
+   "Its own spinning": "no, because spinning does not hold a thing on a path",
+   "The Sun's magnetism": "no, because planets are held by gravity",
+   "Earth's gravity": "no, because Earth is too small and far off"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "444d79e2d5": {
+  "retell": "All giant planets have rings, but only one has bright ones that a small telescope shows. Which?",
+  "guessed": [],
+  "could_be": [
+   "Saturn"
+  ],
+  "fits": {
+   "Saturn": "could be",
+   "Neptune": "no, because its rings are faint",
+   "Jupiter": "no, because its rings are faint",
+   "Uranus": "no, because its rings are dark"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "094c3cd94e": {
+  "retell": "Planets range from frozen to scorching. Which has the hottest surface?",
+  "guessed": [],
+  "could_be": [
+   "Venus",
+   "Mercury, wrongly"
+  ],
+  "fits": {
+   "Venus": "could be; its thick air holds the heat",
+   "Mercury": "no, because it has no air to hold heat, as class teaches",
+   "Mars": "no, because it is cold",
+   "Earth": "no, because it is mild"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "042d1a9b46": {
+  "retell": "Mars looks red. What gives it the color?",
+  "guessed": [],
+  "could_be": [
+   "rusty iron in its dust and soil"
+  ],
+  "fits": {
+   "Rusty dust covers its ground": "could be",
+   "Hot lava covers its ground": "no, because Mars is cold",
+   "Its sky is full of red gas": "no, because its air is thin",
+   "Its rocks glow with heat": "no, because Mars is cold"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "2e08dea7cc": {
+  "retell": "The Sun looks much bigger and brighter than the night stars. Why?",
+  "guessed": [
+   "that the Sun is a star like them"
+  ],
+  "could_be": [
+   "it is far closer to Earth"
+  ],
+  "fits": {
+   "It is a different kind of thing than they are": "no, because the Sun is a star",
+   "It is much bigger than they are": "no, because many stars are bigger",
+   "It is much hotter than they are": "no, because many stars are hotter",
+   "It is much closer than they are": "could be: nearness"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "8df372dcea": {
+  "retell": "All eight planets have been studied. I am asked for the thing only Earth is known to have.",
+  "guessed": [
+   "What sort of thing is meant: air, water, life, a moon"
+  ],
+  "could_be": [
+   "Life",
+   "Oceans of liquid water on its surface",
+   "Air that we can breathe",
+   "Moving plates"
+  ],
+  "fits": {
+   "Gravity": "no, because every planet has it",
+   "Living things": "could be, and fits",
+   "Clouds in its sky": "no, because Venus and Jupiter have them",
+   "A moon": "no, because Mars and Jupiter have them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "e650593947": {
+  "retell": "Four rocky planets near the Sun and four giants farther out: name the largest planet.",
+  "guessed": [],
+  "could_be": [
+   "Jupiter"
+  ],
+  "fits": {
+   "Saturn": "no, because it is the second largest",
+   "Uranus": "no, because it is smaller",
+   "Neptune": "no, because it is smaller",
+   "Jupiter": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "9f51813710": {
+  "retell": "The Moon shines at night; where does its light come from?",
+  "guessed": [],
+  "could_be": [
+   "The Sun, whose light it reflects"
+  ],
+  "fits": {
+   "It makes its own light, like a star": "no, because the Moon is no star",
+   "It glows with heat from deep inside": "no, because it is cold rock",
+   "It reflects light from the Sun": "yes",
+   "It stores sunlight and glows at night": "no, because rock does not store light"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ }
+}

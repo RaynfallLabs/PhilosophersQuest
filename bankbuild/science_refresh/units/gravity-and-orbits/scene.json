@@ -1,0 +1,144 @@
+{
+ "52de76ca1e": {
+  "retell": "A craft coasts to the Moon while Earth, 81 times as heavy, and the Moon both pull; I am asked where the pulls match.",
+  "guessed": [],
+  "could_be": [
+   "much nearer the Moon than Earth, about nine-tenths of the way"
+  ],
+  "fits": {
+   "Much nearer the Moon than Earth": "could be, the weaker body must be closer to match",
+   "Exactly halfway between the two": "no, because at equal distance Earth pulls 81 times as hard",
+   "Much nearer Earth than the Moon": "no, because there Earth wins by even more",
+   "Nowhere, since Earth always pulls harder": "no, because close to the Moon the Moon wins"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "7e39da1be9": {
+  "retell": "Newton's imaginary cannon fires a ball so fast that it goes right round Earth without air to slow it. Why does it never reach the ground?",
+  "guessed": [],
+  "could_be": [
+   "Earth's surface curves away as fast as the ball falls",
+   "gravity is too weak there, wrongly"
+  ],
+  "fits": {
+   "It moves too fast for gravity to pull it down": "no, because gravity pulls on fast things too",
+   "Earth's spin keeps flinging it back upward": "no, because the ball is not touching Earth",
+   "It falls, but Earth's surface curves away beneath it": "could be",
+   "The force of the blast keeps holding it up": "no, because the blast is over once it leaves the cannon"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "eb83b5928c": {
+  "retell": "An astronaut on the station lets go of a pen, and it hangs beside her. Why?",
+  "guessed": [],
+  "could_be": [
+   "pen, astronaut and station are all falling around Earth together"
+  ],
+  "fits": {
+   "She, the pen and the station all fall together": "could be: free fall together",
+   "Earth's pull is far too weak that high up": "no, because at 400 km gravity is nearly as strong",
+   "There is no gravity at all out in space": "no, because gravity holds the station in orbit",
+   "The station's walls shut out Earth's pull": "no, because gravity cannot be shut out"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "5006395924": {
+  "retell": "Empty Skylab was slowed a bit on each lap by thin air. What would happen to it in time?",
+  "guessed": [],
+  "could_be": [
+   "it would sink lower and lower and fall back to Earth"
+  ],
+  "fits": {
+   "It would slow to a stop and hang in place": "no, because it cannot hang still in orbit",
+   "It would drift away into deep space": "no, because losing speed does not carry it off",
+   "It would climb slowly to a higher orbit": "no, because losing energy lowers it",
+   "It would sink lower and fall back to Earth": "could be: sinks and falls"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "55b679a601": {
+  "retell": "Two bowling balls sit near each other on a rack; does gravity pull them toward each other?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "yes, but far too weakly to move them"
+  ],
+  "fits": {
+   "Yes, but only the heavy ball pulls the light one": "no, because both pull each other",
+   "No, Earth's pull blocks out their pull": "no, because one pull does not block another",
+   "No, only planets and stars have gravity": "no, because all things with mass have gravity",
+   "Yes, but far too weakly to notice": "could be: tiny masses give a tiny pull"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "fd3a7fa255": {
+  "retell": "A 2 kg rock goes to the Moon with a pan balance and a spring scale; how do both read there?",
+  "guessed": [
+   "that the metal masses go along too, which the stem nearly says"
+  ],
+  "could_be": [
+   "the balance still says 2 kg, the scale says far less"
+  ],
+  "fits": {
+   "The balance reads the same; the scale reads less": "could be; both pans are pulled less alike, the spring is pressed less",
+   "Both read less than they did on Earth": "no, because the metal masses are pulled less too",
+   "Both read the same as they did on Earth": "no, because the Moon pulls less on the spring",
+   "The scale reads the same; the balance reads less": "no, because it is the wrong way round"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "f43e30f497": {
+  "retell": "A probe drifts away from Earth toward Mars; how does Earth's gravity on it change with distance?",
+  "guessed": [],
+  "could_be": [
+   "It gets weaker and weaker but never quite ends"
+  ],
+  "fits": {
+   "It ends as soon as the probe leaves the air": "no, because gravity does not need air",
+   "It weakens and weakens but never ends": "yes: gravity thins with distance and never reaches nothing",
+   "It weakens, then ends once past the Moon": "no, because there is no edge past the Moon",
+   "It weakens until the Sun's pull blocks it out": "no, because one pull does not block another"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "f7b8ed41c6": {
+  "retell": "A heavy pack is light on the Moon since its pull is a sixth of Earth's. Why is it weaker?",
+  "guessed": [],
+  "could_be": [
+   "The Moon has far less mass",
+   "It has no air (the wrong idea)"
+  ],
+  "fits": {
+   "It has far less mass than Earth": "yes: pull goes with mass",
+   "It has no air to press things down": "no, because air does not make gravity",
+   "It has no magnetic field like Earth's": "no, because magnetism is not gravity",
+   "It spins far more slowly than Earth": "no, because spin does not make gravity"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ }
+}

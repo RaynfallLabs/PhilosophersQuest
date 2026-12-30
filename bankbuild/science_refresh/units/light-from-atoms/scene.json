@@ -1,0 +1,136 @@
+{
+ "e273b76685": {
+  "retell": "Through a prism a hot filament gives all colors and neon gas only certain bright lines; I am asked what that says of neon's atoms.",
+  "guessed": [],
+  "could_be": [
+   "their electrons can hold only certain energies, so they give off only certain colors"
+  ],
+  "fits": {
+   "They give off every color, most too faint to see": "no, because sharp lines have dark gaps between them",
+   "They give off energy only in set amounts": "could be, each line is one amount of energy",
+   "They give off light only while the gas is burning": "no, because neon does not burn and the lines say nothing of it",
+   "They soak up most colors and give back the rest": "no, because no white light is being shone through the gas"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "3019b4e3f0": {
+  "retell": "Students burn metal salts on wires; each metal gives its own color, and a prism splits each into its own lines. Why does each element have its own colors?",
+  "guessed": [
+   "nothing; the electron idea is what is tested"
+  ],
+  "could_be": [
+   "electrons in each element's atoms have their own energy levels and give off light of set energies when they drop"
+  ],
+  "fits": {
+   "Its atoms' weight sets the colors that they give off": "no, because weight does not set the lines",
+   "It burns in the flame at a temperature of its own": "no, because all are in the same flame, and lines are not a burning temperature",
+   "Its electrons' energy levels are spaced in its own way": "could be: energy levels set the colors",
+   "It strains its own colors out of the flame's light": "no, because the flame gives almost no light to strain, and the salts color it themselves"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "7c0d76525a": {
+  "retell": "Fraunhofer split the light of the Moon, planets and bright stars; the Moon and planets show the Sun's lines, the stars show others; I must say where the stars' lines arose.",
+  "guessed": [
+   "the Moon and planets only reflect sunlight, so everything they share cannot come from our air or the glass"
+  ],
+  "could_be": [
+   "in the stars themselves, in their outer gases",
+   "in gas in space between the star and us"
+  ],
+  "fits": {
+   "In the prism, as their light passed through": "no, because the prism gave the Moon and planets the Sun's lines",
+   "In the lens, as their light was gathered": "no, because the same lens showed the planets with the Sun's lines",
+   "In Earth's air, as their light came down": "no, because the planets' light came through the same air",
+   "In the stars, before their light set out": "could be: only the source of the light is different"
+  },
+  "left_asking": "none; the planets in the same air and glass rule out the rest",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "a7bcb80c7d": {
+  "retell": "An electron falls from level three to one in one jump or in two; how do the two photons' energies together compare with the one?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "they add up to exactly the same"
+  ],
+  "fits": {
+   "Less, as a red photon carries less energy than ultraviolet": "no, because there is a second photon to add to the red",
+   "More, as two drops give off more energy than one": "no, because energy cannot come from nowhere",
+   "The same, as both ways start and end at the same levels": "could be: the total drop is the same",
+   "Less, as some energy is lost in the stop between drops": "no, because nothing in the atom takes the energy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "00681cd038": {
+  "retell": "Hydrogen's lines are strong in Sirius, weak in the Sun and weaker in Betelgeuse. Payne used a theory of how atoms lose electrons to find what chiefly decides that strength.",
+  "guessed": [
+   "That atoms lose electrons through heat"
+  ],
+  "could_be": [
+   "The temperature of the star's surface",
+   "How much hydrogen the star holds (the wrong idea)"
+  ],
+  "fits": {
+   "How hot the star's surface is": "yes: heat is what knocks electrons loose, and Sirius is hot and Betelgeuse cool",
+   "How big the star is": "no, because size does not take electrons from atoms",
+   "How old the star is": "no, because age does not take electrons from atoms",
+   "How much hydrogen the star holds": "no, though it is the tempting one: the theory of atoms losing electrons is there to show that amount is not what sets the lines"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "c1ca456102": {
+  "retell": "Sunlight through a prism has two dark lines in the yellow just where a sodium flame shines two bright ones. Kirchhoff shone weak sunlight through a sodium flame (lines filled in), then full sunlight (lines got darker), so sodium with a brighter light behind it takes yellow out.",
+  "guessed": [
+   "That the Sun is built like the experiment: a bright inside with thinner gas in front of it. The last-but-one sentence leads me there, so it is the step being tested."
+  ],
+  "could_be": [
+   "There is sodium in the Sun's outer gas, with a brighter light behind it",
+   "The Sun contains sodium (in general)"
+  ],
+  "fits": {
+   "It lacks sodium, so those colors are missing": "no, because the flame shows that sodium in front of a bright light is what takes the yellow out",
+   "Its glowing surface is made mostly of sodium": "no, because glowing sodium gives bright lines, not dark ones",
+   "Its yellow light comes from burning sodium": "no, because the yellow is the part that is missing",
+   "Sodium gas lies above its glowing surface": "yes: it matches the flame with the bright light behind it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "d6cb13f9e5": {
+  "retell": "A yellow line in sunlight fitted no known element; Lockyer said new element, Frankland said hydrogen in extreme heat and pressure. In 1895 Ramsay got a new gas out of a rock and it shone with the same line.",
+  "guessed": [
+   "that each element gives its own lines (taught by grade 9)"
+  ],
+  "could_be": [
+   "that the line belongs to an element of its own, found on Earth too, and not to hydrogen under strange conditions"
+  ],
+  "fits": {
+   "That a gas other than hydrogen makes the line": "could be, and is the one: the gas was new to chemists, so it was not hydrogen, and it gave the line",
+   "That hydrogen makes the line in great heat": "no, because the gas was a new one, not hydrogen",
+   "That the Sun is rich in the uranium mineral": "no, because it is the gas and not the mineral that gave the line",
+   "That the line in sunlight was no mistake": "true enough, but no, because the doubt was over what made the line and not over whether it was there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "batch": "s6_b01"
+ }
+}

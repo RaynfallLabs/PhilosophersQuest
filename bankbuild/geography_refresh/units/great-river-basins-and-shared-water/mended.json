@@ -1,0 +1,257 @@
+{
+ "eee00182d0": {
+  "first": {
+   "question": "The Danube begins where two small streams meet in Germany's Black Forest and ends in a great delta on the Black Sea, the largest river delta in the European Union. On the way it touches even Moldova, whose whole share of its bank is only about 480 meters long. Through or along how many countries does the Danube flow?",
+   "answer": "Ten countries",
+   "choices": [
+    "Six countries",
+    "Eight countries",
+    "Ten countries",
+    "Twelve countries"
+   ],
+   "context": "The Danube flows through or along ten countries: Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine. Its basin reaches into nine more, among them Slovenia, Switzerland and Poland, while the Rhine touches six."
+  },
+  "first_hash": "29d38e9673",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "29d38e9673",
+    "was": {
+     "question": "The Danube begins where two small streams meet in Germany's Black Forest and ends in a great delta on the Black Sea, the largest river delta in the European Union. On the way it touches even Moldova, whose whole share of its bank is only about 480 meters long. Through or along how many countries does the Danube flow?",
+     "answer": "Ten countries",
+     "choices": [
+      "Six countries",
+      "Eight countries",
+      "Ten countries",
+      "Twelve countries"
+     ],
+     "context": "The Danube flows through or along ten countries: Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine. Its basin reaches into nine more, among them Slovenia, Switzerland and Poland, while the Rhine touches six."
+    },
+    "why": "A bare count that nothing in the stem led to. The stem now tells the ten countries and Moldova's half kilometer, and asks why a country with no coast gave up land for it. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare count that nothing in the stem leads to: 8, 10 and 12 all fit. Ask instead for something that a reader can reason or know, such as which four capitals stand on it, or name most of the countries and leave the last to be found."
+  },
+  "check": {
+   "of": "458a8d07cad6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.moldpres.md/eng/other/on-september-12-2007-first-oil-tank-docked-in-giurgiulesti-",
+    "https://en.wikipedia.org/wiki/Port_of_Giurgiule%C8%99ti",
+    "https://ipn.md/en/marian-lupu-reiterates-highway-at-palanca-was-ceded-10-years-7967_991267.html",
+    "https://www.ebrd.com/home/news-and-events/news/2022/moldovas-strategic-danube-port-offers-a-lifeline-for-ukraine.html"
+   ]
+  }
+ },
+ "8bf8ad884d": {
+  "first": {
+   "question": "The Okavango River never reaches the sea. It spreads across the Kalahari in Botswana into a delta of channels, lagoons and islands, the thousandth site on the World Heritage List, and almost all its water is lost to the sun and the plants. Yet its floods spread widest from June to August, in the depth of Botswana's dry winter. Where does that flood water come from?",
+   "answer": "Rain that fell on Angola's highlands",
+   "choices": [
+    "Rain that fell on Angola's highlands",
+    "Rain that fell on the Congo rainforest",
+    "Snow that melted on the Drakensberg",
+    "Water that rose from under the Kalahari"
+   ],
+   "context": "The Okavango rises in the highlands of central Angola, where the rains fall from about November to April, and the flood creeps so slowly downriver and through the delta that it peaks months later, in Botswana's dry season, when the delta swells to two or three times its usual size. The Congo rainforest's rain feeds the Congo River; the Drakensberg, far to the south-east, feeds the Orange and the Tugela; and the delta's water sinks into the sand rather than rising from it."
+  },
+  "first_hash": "3757d540f2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3757d540f2",
+    "was": {
+     "question": "The Okavango River never reaches the sea. It spreads across the Kalahari in Botswana into a delta of channels, lagoons and islands, the thousandth site on the World Heritage List, and almost all its water is lost to the sun and the plants. Yet its floods spread widest from June to August, in the depth of Botswana's dry winter. Where does that flood water come from?",
+     "answer": "Rain that fell on Angola's highlands",
+     "choices": [
+      "Rain that fell on Angola's highlands",
+      "Rain that fell on the Congo rainforest",
+      "Snow that melted on the Drakensberg",
+      "Water that rose from under the Kalahari"
+     ],
+     "context": "The Okavango rises in the highlands of central Angola, where the rains fall from about November to April, and the flood creeps so slowly downriver and through the delta that it peaks months later, in Botswana's dry season, when the delta swells to two or three times its usual size. The Congo rainforest's rain feeds the Congo River; the Drakensberg, far to the south-east, feeds the Orange and the Tugela; and the delta's water sinks into the sand rather than rising from it."
+    },
+    "why": "The stem never said where the river rises, so rain from the Congo or springs under the desert fitted, and the real puzzle (why in the dry season?) was left open. It now tells that the water is Angola's rain and asks how it can arrive in winter. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say where the river rises and how slowly it comes: it begins in wet hills more than 1,000 km to the north-west, where the rain falls from December to March, and creeps for months over nearly flat land. The stem gives no source, so rain from the Congo or springs under the desert fit too."
+  },
+  "check": {
+   "of": "2a3861c4bd6d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Okavango_River",
+    "https://en.wikipedia.org/wiki/Okavango_Delta",
+    "https://link.springer.com/article/10.1007/s10661-023-11448-7",
+    "https://www.nationalgeographic.org/society/?p=18315"
+   ]
+  }
+ },
+ "f95c8eea21": {
+  "first": {
+   "question": "The Great Divide Basin spreads over nearly 4,000 square miles of sand dunes and bluffs in the Red Desert of southern Wyoming, where the little town of Wamsutter stands. It lies right on the Continental Divide, the line along the Rockies that parts the rain bound for the Pacific from the rain bound for the Atlantic. Where do the rain and snow that fall inside the basin end up?",
+   "answer": "In neither ocean: it dries up or soaks in",
+   "choices": [
+    "In both oceans: it splits at the Divide",
+    "In the Pacific, by way of the Green River",
+    "In the Atlantic, by way of the North Platte",
+    "In neither ocean: it dries up or soaks in"
+   ],
+   "context": "The Continental Divide splits in two and runs round the Great Divide Basin, so the water that falls inside has no way out to either ocean; it gathers in playas, shallow lakes that often lie dry, then dries up or soaks into the ground. The Green River, which rises on the western side of the Divide, drains to the Colorado, and the North Platte, which crosses Wyoming farther east, to the Missouri and the Mississippi."
+  },
+  "first_hash": "310ce45da2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "310ce45da2",
+    "was": {
+     "question": "The Great Divide Basin spreads over nearly 4,000 square miles of sand dunes and bluffs in the Red Desert of southern Wyoming, where the little town of Wamsutter stands. It lies right on the Continental Divide, the line along the Rockies that parts the rain bound for the Pacific from the rain bound for the Atlantic. Where do the rain and snow that fall inside the basin end up?",
+     "answer": "In neither ocean: it dries up or soaks in",
+     "choices": [
+      "In both oceans: it splits at the Divide",
+      "In the Pacific, by way of the Green River",
+      "In the Atlantic, by way of the North Platte",
+      "In neither ocean: it dries up or soaks in"
+     ],
+     "context": "The Continental Divide splits in two and runs round the Great Divide Basin, so the water that falls inside has no way out to either ocean; it gathers in playas, shallow lakes that often lie dry, then dries up or soaks into the ground. The Green River, which rises on the western side of the Divide, drains to the Colorado, and the North Platte, which crosses Wyoming farther east, to the Missouri and the Mississippi."
+    },
+    "why": "The stem put the basin 'right on' the Divide and never said that the Divide splits and goes round it, so 'both oceans' fitted best. One plain sentence now says so."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "As told, 'both oceans' fits better than the answer. Say that the Divide splits in two there and its branches run right round the basin, so that high ground stands on every side of it."
+  },
+  "check": {
+   "of": "1e4cbf8075db",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Great_Divide_Basin",
+    "https://en.wikipedia.org/wiki/Continental_divide",
+    "https://summitpost.org/great-divide-basin/320299",
+    "https://en.wikipedia.org/wiki/Wamsutter,_Wyoming"
+   ]
+  }
+ },
+ "2444a4e253": {
+  "first": {
+   "question": "In the rainforest of southern Venezuela, Alexander von Humboldt and Aimé Bonpland explored a waterway in 1800 that does what rivers almost never do. It breaks away from the upper Orinoco and carries part of the Orinoco's water south to the Rio Negro and on to the Amazon, joining two great river basins. Which waterway is it?",
+   "answer": "the Casiquiare",
+   "choices": [
+    "the Casiquiare",
+    "the Caroní",
+    "the Apure",
+    "the Guaviare"
+   ],
+   "context": "The Casiquiare, in Venezuela's Amazonas state, runs more than 300 km from the Orinoco to the Rio Negro, and it is the largest river on Earth that links two major river systems. The Caroní, the Apure and the Guaviare all flow into the Orinoco and stay in its basin."
+  },
+  "first_hash": "aeb272cc9c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aeb272cc9c",
+    "was": {
+     "question": "In the rainforest of southern Venezuela, Alexander von Humboldt and Aimé Bonpland explored a waterway in 1800 that does what rivers almost never do. It breaks away from the upper Orinoco and carries part of the Orinoco's water south to the Rio Negro and on to the Amazon, joining two great river basins. Which waterway is it?",
+     "answer": "the Casiquiare",
+     "choices": [
+      "the Casiquiare",
+      "the Caroní",
+      "the Apure",
+      "the Guaviare"
+     ],
+     "context": "The Casiquiare, in Venezuela's Amazonas state, runs more than 300 km from the Orinoco to the Rio Negro, and it is the largest river on Earth that links two major river systems. The Caroní, the Apure and the Guaviare all flow into the Orinoco and stay in its basin."
+    },
+    "why": "All four choices were local rivers that no class teaches, and nothing pointed to one. The stem now names the Casiquiare, tells what it does and asks which two great rivers it joins, with Venezuela's greatest river and northern Brazil to settle it. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "2444a4e253",
+    "was": {
+     "question": "Alexander von Humboldt, a German scientist, and Aimé Bonpland, a French botanist, traveled by boat on the Casiquiare in the year 1800. This river runs through the rainforest of southern Venezuela, and it does what rivers almost never do. It breaks away from Venezuela's greatest river, flows southwest for more than 300 km, and pours into a branch of a second giant, whose waters cross northern Brazil to the Atlantic. High ground nearly always parts one great river from the next, and a leading geographer in Paris had firmly denied that any such link existed. Which two great rivers does the Casiquiare join?",
+     "answer": "The Orinoco and the Amazon",
+     "choices": [
+      "The Orinoco and the Amazon",
+      "The Orinoco and the Magdalena",
+      "The Paraná and the Amazon",
+      "The Magdalena and the Paraná"
+     ],
+     "context": "The Casiquiare takes part of the upper Orinoco's water, by one measurement about 30 percent of it, and carries it to the Rio Negro, which flows on into the Amazon. It is the largest river on Earth that links two great river systems. The land there is so nearly flat that no high ridge keeps the two apart. Philippe Buache, the French king's geographer, had denied the link, but people who lived and traveled there already knew of it, and Humboldt's journey settled the matter in Europe. The Magdalena runs north through Colombia between two ranges of the Andes, and the Paraná runs south through Brazil, Paraguay and Argentina."
+    },
+    "why": "Philippe died in 1773"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The scene is well told, but all four choices are river names of Venezuela and Colombia that no class teaches, and nothing points to one. Name the Casiquiare in the stem and ask what it does that rivers almost never do, or which two great rivers it joins."
+  },
+  "check": {
+   "of": "2f640c6de91a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://dia.upenn.edu/en/maps/CNT0127",
+    "https://geographicus.com/P/RareMaps/buacheneuville",
+    "https://journals.openedition.org/cybergeo/25478",
+    "https://en.wikipedia.org/wiki/Casiquiare_canal"
+   ]
+  }
+ },
+ "b6c7b9e0db": {
+  "first": {
+   "question": "Six great rivers of the Indus system flow down from Tibet, the Himalaya and the mountains of Kashmir, a region that three countries each administer in part, onto the plains of the Punjab, whose Persian name means 'five waters'. After nine years of talks, with the World Bank's help, India and Pakistan signed the Indus Waters Treaty in 1960. How did the treaty share out the rivers?",
+   "answer": "Three of the six rivers to each country, whole",
+   "choices": [
+    "Three of the six rivers to each country, whole",
+    "Half of every river's flow to each country",
+    "Every river's upper reaches to India, the lower to Pakistan",
+    "Shares of all six rivers set by each country's farmland"
+   ],
+   "context": "The treaty gave India the three eastern rivers, the Ravi, the Beas and the Sutlej, and Pakistan the three western ones, the Indus, the Jhelum and the Chenab, which carry about four-fifths of the system's water. Each country was allowed some uses of the other's rivers, such as power stations that let the water run on. The Punjab's five waters are the Jhelum, the Chenab, the Ravi, the Beas and the Sutlej."
+  },
+  "first_hash": "f14aa8caa7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f14aa8caa7",
+    "was": {
+     "question": "Six great rivers of the Indus system flow down from Tibet, the Himalaya and the mountains of Kashmir, a region that three countries each administer in part, onto the plains of the Punjab, whose Persian name means 'five waters'. After nine years of talks, with the World Bank's help, India and Pakistan signed the Indus Waters Treaty in 1960. How did the treaty share out the rivers?",
+     "answer": "Three of the six rivers to each country, whole",
+     "choices": [
+      "Three of the six rivers to each country, whole",
+      "Half of every river's flow to each country",
+      "Every river's upper reaches to India, the lower to Pakistan",
+      "Shares of all six rivers set by each country's farmland"
+     ],
+     "context": "The treaty gave India the three eastern rivers, the Ravi, the Beas and the Sutlej, and Pakistan the three western ones, the Indus, the Jhelum and the Chenab, which carry about four-fifths of the system's water. Each country was allowed some uses of the other's rivers, such as power stations that let the water run on. The Punjab's five waters are the Jhelum, the Chenab, the Ravi, the Beas and the Sutlej."
+    },
+    "why": "The stem said nothing of the new border, or of why the rivers were not shared, so all four ways of sharing fitted. It now tells the scene and the division and asks the reason, with no verdict on either side. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the new border of 1947 cut across the rivers, that the two countries would not trust each other to run any one river together, and that some of the six lie nearer to India's farms and some nearer to Pakistan's. Now all four ways of sharing fit the stem."
+  },
+  "check": {
+   "of": "a32f6d89fa96",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Nothing to mend, for every line stands in the past tense. For the lead: India has held the treaty in abeyance since April 23, 2025, and on August 31, 2026 an arbitration court ruled that it may not; India rejects the court. The bank says nothing of it.",
+   "sources": [
+    "https://transboundarywaters.ceoas.oregonstate.edu/sites/transboundarywaters.ceoas.oregonstate.edu/files/Database/ResearchProjects/casestudies/indus.pdf",
+    "https://en.wikipedia.org/wiki/Indus_Waters_Treaty"
+   ]
+  }
+ }
+}

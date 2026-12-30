@@ -164,3 +164,8 @@ F35. Grokipedia, Carbon cycle: oceans about 38,000 GtC; atmosphere about 900 GtC
     https://grokipedia.com/page/Carbon_cycle
 
 Revision notes: the Arrhenius card no longer gives his doubling figure (a climate-sensitivity number, left to the T5 climate unit); it says he "calculated" the ice-age cooling, "enough, he thought" (F19-F21). The Keeling key says the gas built up "from one year to the next" (F24: two years of rise by 1960).
+
+## Added at the mending (2026-12-30)
+
+F36. Ash against sulfur, checked again. USGS: "Injected ash falls rapidly from the stratosphere", most of it within days to weeks, and it "has little impact on climate change"; carbon dioxide from a volcano is "a greenhouse gas" and "has the potential to promote global warming". A study of Tambora, Krakatau and Agung (Quaternary Research) lays the cooling of the years after such eruptions "primarily" to "the sulfate aerosols, rather than ... the silicate dust". Some of the very finest ash can hang on for months, so the stem says "most of" the ash. Climate modelers note that Tambora was the main cause of 1816's cold, not the only one: the Sun was also a little weak in those years (the Dalton minimum).
+    https://www.usgs.gov/programs/VHP/volcanoes-can-affect-climate ; https://www.cambridge.org/core/services/aop-cambridge-core/content/view/13CE8FA2B0EF3BE25951FB759F904446/S0033589400022444a.pdf ; https://climate.envsci.rutgers.edu/pdf/RaibleTambora_wcc407.pdf

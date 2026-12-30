@@ -1,0 +1,175 @@
+{
+ "c22990ec5c": {
+  "retell": "Oxygen gas is O2 and ozone O3, with different looks and smells. What are they to each other?",
+  "guessed": [
+   "What 'What are they?' wants: a name for the pair, or whether they are elements or compounds."
+  ],
+  "could_be": [
+   "two forms of the same element",
+   "allotropes",
+   "molecules"
+  ],
+  "fits": {
+   "An element and a compound": "no, because both hold only oxygen",
+   "Two different compounds": "no, because a compound needs two elements",
+   "Two forms of one element": "could be",
+   "Two different elements": "no, because both are written with O alone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "e5f0fa058e": {
+  "retell": "Ammonia gas, NH3. What atoms are in one molecule?",
+  "guessed": [
+   "that 'hold' means which atoms"
+  ],
+  "could_be": [
+   "one nitrogen atom and three hydrogen atoms"
+  ],
+  "fits": {
+   "Three nitrogen atoms and three hydrogen atoms": "no, because the 3 belongs to H only",
+   "One nitrogen atom and one hydrogen atom": "no, because the 3 is ignored",
+   "One nitrogen atom and three hydrogen atoms": "could be: reads the formula rightly",
+   "Three nitrogen atoms and one hydrogen atom": "no, because the 3 is put on the wrong atom"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "b22f25fdb7": {
+  "retell": "Quartz is SiO2, a crystal of bonded silicon and oxygen. What does the formula say about a grain?",
+  "guessed": [
+   "that a crystal has no separate molecules, so the formula is a ratio"
+  ],
+  "could_be": [
+   "it has two oxygen atoms for every silicon atom"
+  ],
+  "fits": {
+   "It has two silicon atoms for every oxygen atom": "no, because the 2 belongs to oxygen",
+   "It has two oxygen atoms for every silicon atom": "could be: a ratio through the whole crystal",
+   "It has one silicon atom and two oxygen atoms in all": "no, because a grain holds a vast number of atoms",
+   "It has as many silicon atoms as oxygen atoms": "no, because there is a 2"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "e649084bcc": {
+  "retell": "Glucose is the blood's sugar and its formula is C6H12O6; I am to count the kinds of element in it.",
+  "guessed": [
+   "nothing; I read the letters C, H and O"
+  ],
+  "could_be": [
+   "three (carbon, hydrogen, oxygen)"
+  ],
+  "fits": {
+   "Twelve elements": "no, because twelve counts only the carbon or hydrogen atoms",
+   "Twenty-four elements": "no, because twenty-four counts all the atoms",
+   "Six elements": "no, because six is a number of atoms of carbon or oxygen",
+   "Three elements": "could be: C, H and O are three letters"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "d1db74c21c": {
+  "retell": "Water can be split only so far before a bit stops being water. I am asked the name of the smallest bit that still is.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "A water molecule"
+  ],
+  "fits": {
+   "A single droplet, too small to see": "no, because a droplet can still be split",
+   "A single atom of water": "no, because water has no atom of its own",
+   "A single molecule of water": "could be, and fits",
+   "A single atom of oxygen": "no, because that is not water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "19dece65a3": {
+  "retell": "Dangerous sodium and chlorine make harmless salt; why is it safe?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a compound is a new substance with its own properties"
+  ],
+  "fits": {
+   "It is a mixture that keeps the two elements apart": "no, because it is a compound, not a mixture",
+   "It holds too little of each element to do harm": "no, because salt is made of nothing but the two",
+   "As a compound, it has properties all its own": "could be; a new substance with new properties",
+   "Its properties are a blend, milder than either element's": "no, because a compound's properties are not a blend"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "5d8565c22b": {
+  "retell": "By Dalton's atom theory of 1808, what is true of atoms in a gold bar?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "they are all alike, with the same mass",
+   "they cannot be split"
+  ],
+  "fits": {
+   "They can slowly turn into atoms of another metal": "no, because Dalton held that atoms do not change into others",
+   "They are each yellow and shiny, like gold": "no, because color belongs to the bar, not to one atom",
+   "They are all alike, with the same weight": "could be; one element, one kind of atom",
+   "They are the same atoms every metal has": "no, because each element has its own"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "cec65f0712": {
+  "retell": "Splitting water by current always gives twice as much hydrogen gas as oxygen. Why two to one?",
+  "guessed": [
+   "That equal spaces of gas hold equal numbers of molecules"
+  ],
+  "could_be": [
+   "Each water molecule has two hydrogen atoms to one of oxygen",
+   "Hydrogen is lighter, so it takes more room (wrong)"
+  ],
+  "fits": {
+   "Hydrogen is lighter, so it spreads to fill more space": "no, because it is always exactly two to one, whatever the weight",
+   "Twice as much current flows to the hydrogen wire": "no, because the same current flows through both wires",
+   "Water holds two hydrogen atoms for each oxygen": "yes: H2O",
+   "A hydrogen atom is twice as big as an oxygen atom": "no, because hydrogen atoms are the smallest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "5805cdbb78": {
+  "retell": "Chemists argue whether a compound's makeup changes with how it is formed. Proust compares copper carbonate made in his laboratory with some from the ground in Spain: copper has the same share by weight in both.",
+  "guessed": [],
+  "could_be": [
+   "Its elements are always in the same shares by weight, however it was made"
+  ],
+  "fits": {
+   "Its proportions depend on how and where it formed": "no, because the two samples were formed in different ways and matched",
+   "It holds its elements in fixed proportions": "yes",
+   "It holds an equal mass of each element": "no, because copper alone was just over half of three",
+   "Its proportions slowly drift as the years pass": "no, because the old one matched the new one"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ }
+}

@@ -178,3 +178,8 @@ F38. A cause need not bring its effect every time (a misreading for a wrong choi
 
 F39. More counting of the same pairing does not settle cause (a misreading for a wrong choice). Wikipedia, "Correlation does not imply causation": "correlation alone cannot be used as evidence for a cause-and-effect relationship"; "assumptions are always required to draw causal conclusions"; yet "Correlation is a valuable type of scientific evidence in fields such as medicine, psychology, and sociology." The wipers pairing holds steadily and is still the rain's doing (IEP, F23), so counting it more often would not show that the wipers cause crashes.
    https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation ; https://iep.utm.edu/fallacy/
+
+## Added in the mending (2026-12-28)
+
+F40. QUOTATIONS. What Mill meant by nature's "performances" ("Nature", 1874 text, just after "Killing ... Nature does once to every being that lives"): "Nature impales men, breaks them as if on the wheel, casts them to be devoured by wild beasts, burns them to death, crushes them with stones like the first christian martyr, starves them with hunger, freezes them with cold, poisons them by the quick or slow venom of her exhalations". And: "A single hurricane destroys the hopes of a season; a flight of locusts, or an inundation, desolates a district". So the deeds are nature's own (storm, hunger, cold), not things that nature drives people to do.
+   https://archive.org/stream/threeessaysonrel00mill_0/threeessaysonrel00mill_0_djvu.txt

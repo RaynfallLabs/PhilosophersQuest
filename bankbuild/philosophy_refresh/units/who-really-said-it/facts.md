@@ -158,3 +158,29 @@ F42. VICO (wrong choice for F32, in place of Gibbon). Giambattista Vico was born
 
 F43. SANTAYANA'S WAR YEARS, exactly. SEP (Santayana): when the war broke out he could not return to the mainland and "lived in London and then primarily at Oxford and Cambridge"; Grokipedia: he "resided in Oxford for the duration of the conflict". So contexts say "he spent the war in England, mostly at Oxford" (factcheck.json, 3aa7d8a9ae); a stem says only "in England", which fits Russell, Whitehead and Bradley too.
     https://plato.stanford.edu/entries/santayana/ ; https://grokipedia.com/page/George_Santayana
+
+## Added by the mender (p1_g48, 2026-12-28)
+
+F44. HALL ON VOLTAIRE AND HELVÉTIUS, more fully (The Friends of Voltaire, chapter "Helvétius: The Contradiction"). Before the burning Voltaire had grumbled at On the Mind: Helvétius had promised a book on the Mind and given a treatise on Matter, and had "put friendship among the bad passions". After it, the men who had hated the book "flocked round him now"; Voltaire "forgave him all injuries, intentional or unintentional"; "'What a fuss about an omelette!' he had exclaimed when he heard of the burning"; "'I disapprove of what you say, but I will defend to the death your right to say it,' was his attitude now."
+    https://www.gutenberg.org/cache/epub/56618/pg56618.txt
+
+F45. Other real affairs of Voltaire's (wrong choices for F44). He cleared the name of Jean Calas, a Protestant of Toulouse put to death in 1762 for the murder of his son; a quarrel with a nobleman drove him to England in 1726; he answered the Treatise of the Three Impostors, a secret book against all religion, in a verse letter of about 1770.
+    units/voltaire-candide-and-tolerance/facts.md
+
+F46. Other writers on ideas for a wide public (wrong choices for F8-F10). William James (11 January 1842 - 26 August 1910), American philosopher, taught at Harvard and wrote on habit in The Principles of Psychology (1890): living creatures are "bundles of habits". Dale Carnegie (24 November 1888 - 1 November 1955) taught public speaking from 1912 in night classes at the YMCA in New York; How to Win Friends and Influence People (1936). Bertrand Russell, British, A History of Western Philosophy (1945: F12).
+    https://grokipedia.com/page/William_James ; https://grokipedia.com/page/Dale_Carnegie ; https://grokipedia.com/page/Bertrand_Russell
+
+F47. ARISTOTLE'S ANSWER TO ANAXIMANDER (On the Heavens II.13, Stocks): the view is "ingenious but not true"; by that argument "everything, whatever it be, which is put at the centre, must stay there"; "Fire, then, will rest at the centre", "for the proof turns on no peculiar property of earth"; "movement to the centre is peculiar to earth", and "in the place to which a thing naturally moves, it will naturally rest". PLATO, by contrast, let Socrates accept the balance argument (Phaedo 108e-109a, Jowett): the earth "has no need of air or any similar force to be a support", but is kept there "by the equability of the surrounding heaven and by her own equipoise".
+    https://classics.mit.edu/Aristotle/heavens.2.ii.html ; https://www.gutenberg.org/cache/epub/1658/pg1658.txt
+
+F48. Epicurus of Athens's Garden (341-270 BC) taught that all things are made of atoms moving in the void (wrong choice for F47).
+    units/epicurus-and-the-cynics/facts.md F1
+
+F49. QUOTATION. WHAT BURKE'S PAMPHLET ARGUED (Thoughts on the Cause of the Present Discontents, 1770). The "King's friends" worked through a "Double Cabinet": an outward ministry that took the blame, and an inner circle that held the power. Just before the famous line: no man can flatter himself "that his single, unsupported, desultory, unsystematic endeavours, are of power to defeat the subtle designs and united cabals of ambitious citizens." Just after it: "It is not enough in a situation of trust in the commonwealth, that a man means well to his country; it is not enough that in his single person he never did an evil act, but always voted according to his conscience". And: "Party is a body of men united for promoting by their joint endeavours the national interest".
+    https://www.gutenberg.org/cache/epub/2173/pg2173.txt
+
+F50. QUOTATION. SANTAYANA'S REASON, later in "Tipperary" (Soliloquies in England, no. 25): "This war has given you your first glimpse of the ancient, fundamental, normal state of the world, your first taste of reality."
+    https://www.gutenberg.org/cache/epub/48429/pg48429.txt
+
+F51. Other philosophers of Spain and of Harvard (wrong choices for F29). José Ortega y Gasset (9 May 1883 - 18 October 1955), born in Madrid, professor of metaphysics at Madrid from 1910; The Revolt of the Masses (1930); no Harvard post. William James (F46) taught at Harvard and died in 1910. Alfred North Whitehead, an Englishman born at Ramsgate, moved to Harvard in 1924 (SEP).
+    https://grokipedia.com/page/José_Ortega_y_Gasset ; https://plato.stanford.edu/entries/whitehead/

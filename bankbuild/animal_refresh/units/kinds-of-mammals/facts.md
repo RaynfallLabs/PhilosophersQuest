@@ -92,3 +92,13 @@ F29. The galagos, or bushbabies, are "small, nocturnal primates belonging to the
 F30. Flittermouse is an old, now mostly dialect English name for a bat, from "flitter" + "mouse", after Middle Dutch vledermuys (like German Fledermaus); the fact-checker found no dictionary for F9's Old English "fudmus" ("flying mouse"), so the context uses flittermouse. Source: https://en.wiktionary.org/wiki/flittermouse
 
 F31. Correction to F18 for the hippo: "all four toes of each foot are functional and support the body" (ADW, Hippopotamidae); pigs, deer and cattle bear their weight on two toes. Source: https://animaldiversity.org/accounts/Hippopotamidae/
+
+## Added in the mending (2026-12-28)
+
+F32. The marks of a primate: "grasping hands and feet with opposable digits", "flattened nails rather than claws", "forward-facing eyes on the front of the skull". The ring-tailed lemur's fingers are "slender, padded ... semi-dexterous with flat, human-like nails" (only the second toe of each foot has a grooming claw). Gorillas are great apes, in the same order. A raccoon's paws have "sharp, nonretractable claws" and no opposable thumb. Sources: https://grokipedia.com/page/Primate ; https://en.wikipedia.org/wiki/Primate ; https://en.wikipedia.org/wiki/Ring-tailed_lemur ; https://en.wikipedia.org/wiki/Raccoon
+
+F33. Toes of the odd-toed: "The main axes of both the front and rear feet pass through the third toe, which is always the largest"; rhinos have three toes on every foot, horses "only a single toe" (the third), tapirs four in front and three behind. Source: https://en.wikipedia.org/wiki/Odd-toed_ungulate
+
+F34. How the babirusa's upper tusks turn (Macdonald, Leus and Hoare, Journal of Zoo and Aquarium Research 4(1), 2016, 44 skulls): the upper canines "begin life by pointing rostrally and slightly ventrally" (forward and a little down) and are then turned; the permanent teeth of the male rotate "through approximately 90 degrees, from pointing rostrally to pointing dorsally through the nasal skin", the socket turning with them. They grow throughout life; one idea is that they shield the face (Grokipedia). The lower tusks come out at the side of the mouth (Wikipedia, North Sulawesi babirusa, via search). Sources: https://www.pure.ed.ac.uk/ws/portalfiles/portal/23696453/Babirusa_tooth_growth_.pdf ; https://grokipedia.com/page/Babirusa ; https://en.wikipedia.org/wiki/North_Sulawesi_babirusa
+
+F35. The solenodon's grooves: a duct brings venom "from glands below the incisors" to the grooved second lower incisors (Encyclopedia.com); the bite serves "to immobilize prey" (Grokipedia). Source: https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/solenodons-solenodontidae ; https://grokipedia.com/page/Hispaniolan_solenodon

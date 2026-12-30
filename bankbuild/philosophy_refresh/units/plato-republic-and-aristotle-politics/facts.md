@@ -383,3 +383,26 @@ F38. Corrections from the factcheck, re-checked. (a) "a slave is a living posses
 
 F39. Why Darius's line is not a fair wrong choice for Aristotle (judge, checked in Jowett): Aristotle himself says a man of surpassing virtue should be king (III.13: "men like him should be kings in their state for life"; III.17: "then it is just that they should be the royal family and supreme over all") and ranks kingship first among the true forms (IV.2: "That which is the perversion of the first and most divine is necessarily the worst"), so "the very best man in the whole state" can be defended as his thought. Otanes's line from the same debate (3.80, Rawlinson, F28: "The rule of the many, on the other hand, has, in the first place, the fairest of names, to wit, isonomy") cannot: Aristotle counts the rule of the many for themselves (democracy) a corrupt form and calls the good rule of the many by the generic name "constitution" (polity, F17), never isonomy.
    http://classics.mit.edu/Aristotle/politics.3.three.html ; https://en.wikisource.org/wiki/History_of_Herodotus/Book_3
+
+## Added in the mending (2026-12-28)
+
+F40. Glaucon's terms (Republic II, 358b-d, Jowett): "Setting aside their rewards and results, I want to know what they are in themselves, and how they inwardly work in the soul"; Thrasymachus "seems to me, like a snake, to have been charmed by your voice sooner than he ought to have been", that is, he gave way to Socrates too soon at the end of Book I. So Socrates must defend justice without appeal to rewards or punishments.
+   http://classics.mit.edu/Plato/republic.3.ii.html
+
+F41. What Thrasymachus says of the tyrant (Republic I, 344b-c, Jowett): the man who takes away the citizens' property and makes slaves of them "is termed happy and blessed, not only by the citizens but by all who hear" of what he has done. Book IX answers him by looking into the tyrant's soul (F12).
+   http://classics.mit.edu/Plato/republic.2.i.html
+
+F42. The lot, as a wrong choice in the question on democracy. Politics IV.9 (Jowett): "the appointment of magistrates by lot is thought to be democratical, and the election of them oligarchical." A mark of democracies, then, but not what makes democracy a perversion in III.7: that is whom it serves (F17). Aristotle says that the many may rule for the common interest (polity, F17), so ignorance is not the reason either.
+   http://classics.mit.edu/Aristotle/politics.4.four.html
+
+F43. Rich and poor in the cities (Politics IV.11, 1296a, Jowett): "the poor and the rich quarrel with one another, and whichever side gets the better, instead of establishing a just or popular government, regards political supremacy as the prize of victory, and the one party sets up a democracy and the other an oligarchy."
+   http://classics.mit.edu/Aristotle/politics.4.four.html
+
+F44. The city like Sparta (Republic VIII, 547d, Jowett): in honour given to rulers, common meals and military training "this State will resemble the former", that is, the best city; it differs "in the fear of admitting philosophers to power" (F10). The kinds ranked below it are oligarchy, "resting on a valuation of property, in which the rich have power"; democracy, where "a man may say and do what he likes"; and tyranny.
+   http://classics.mit.edu/Plato/republic.9.viii.html
+
+F45. Aristotle's homely example against the guardians' shared children (Politics II.3, Jowett): "everybody is more inclined to neglect the duty which he expects another to fulfill; as in families many attendants are often less useful than a few." It follows straight on "that which is common to the greatest number has the least care bestowed upon it" (F22).
+   http://classics.mit.edu/Aristotle/politics.2.two.html
+
+F46. Politeia as an everyday word for any city's constitution. A treatise "attributed to the ancient Greek historian Xenophon" is titled Lakedaimonion Politeia, "describing the institutions, customs, and practices of the ancient Spartans" (Wikipedia); Sparta had "dual kings" (Grokipedia, Sparta). The Athenaion Politeia is "attributed to Aristotle or scholars in his Lyceum" and describes the political institutions of Athens, a democracy with no ruling king (Grokipedia). So the word did not mean a state without a king, nor the best city, nor justice.
+   https://en.wikipedia.org/wiki/Constitution_of_the_Lacedaemonians ; https://grokipedia.com/page/Sparta ; https://grokipedia.com/page/Constitution_of_the_Athenians_(Aristotle)

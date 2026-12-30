@@ -172,4 +172,20 @@ F32. More of Webber and Woodrow's abstract (2004, "Cassowary frugivory, seed def
 F33. The sword-billed hummingbird's bill is "8-12 centimetres" long (Wikipedia; Grokipedia 8-12 cm, F23); the 2014 paper's "up to 11-cm-long bills" understates the longest, so the stem says 8 to 12 cm.
   - https://en.wikipedia.org/wiki/Sword-billed_hummingbird
 F34. Pollinator fig-wasp males "team up" to "chew an escape tunnel for their females"; the males that fight over mates belong to the parasitic, non-pollinating fig wasps, which are "far less able to work together". No source reports pollinator males guarding the fig's opening.
+  - https://www.sciencedaily.com/releases/2011/12/111201105355.htm
+
+## Added in the mending (2026-12-28)
+F35. Darwin's reason (Orchids, 1862, pp. 197-202): the flowers are "like stars formed of snow-white wax"; the fertilisation of the plant depends on the length of the nectary; and if such great moths became extinct in Madagascar, "assuredly the Angraecum would become extinct". The idea of such a moth "was ridiculed and generally not believed to exist" (Wikipedia).
+  - https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html
+  - https://en.wikipedia.org/wiki/Angraecum_sesquipedale
+F36. Why length helps: on a flower with a short spur the moth's head "would not touch the flower obtaining the pollinarium"; a longer spur makes the moth push in, "allowing the head of the moth to touch the flower and become connected to the pollinarium".
+  - https://en.wikipedia.org/wiki/Angraecum_sesquipedale
+F37. The female fig wasp cannot free herself: "Neither type of fig wasp female is strong enough to make their own way out, so they need help from the males to do this"; the males "work together to chew an escape tunnel for their females, before crawling back into the fig to die". Male pollinator wasps also loosen pollen from the male flowers and help females out of their galls (Suleman 2011), so "gathers pollen for the females" is no longer a wrong choice.
   - https://www.sciencedaily.com/releases/2011/12/111201105355.htm
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC3367739
+F38. Cornell's account of Jander and Herre: the tree gives the grubs a safe place to grow and gets its pollen carried in return; it dropped figs that had no pollen, killing the young wasps inside; where the pollen only sticks to the wasp's body, the trees almost never dropped such figs.
+  - https://www.news.cornell.edu/stories/2010/01/figs-kill-wasp-larvae-when-wasps-do-not-pollinate-figs
+F39. "All yucca species except one depend on" yucca moths; the odd one is pollinated by bees. The flower's build means that cross-pollination "can't happen accidentally". The grown moths "do not eat".
+  - https://uwm.edu/field-station/bug-of-the-week/yucca-moth/
+F40. Renner's passionflowers: within the past 2-4 million years "some long-tubed Tacsonia species have given rise to new forms" with much shorter tubes, pollinated by short-billed hummingbirds (13 of 17 sampled) or bats (4), whose flowers are "pale-green or whitish, to which the eyes of nocturnally active bats are attuned". The team links the change to barriers that arose as the Andes rose, and notes that "some Tacsonia species have become extinct in certain areas where their sole pollinator no longer occurs".
+  - https://phys.org/news/2014-10-evolutionary-cul-de-sac.html

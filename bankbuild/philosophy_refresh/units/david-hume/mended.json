@@ -1,0 +1,412 @@
+{
+ "f9ffa2f2f4": {
+  "first": {
+   "question": "The lawyers of Edinburgh, the Faculty of Advocates, made David Hume keeper of their library in 1752. The post paid little, he wrote, but it gave him 'the command of a large library.' What did he then set out to write, the work that made him famous in his own lifetime?",
+   "answer": "A history of England",
+   "choices": [
+    "A dictionary of English",
+    "A history of Rome's decline",
+    "A history of Scotland",
+    "A history of England"
+   ],
+   "context": "Hume's History of England, from the invasion of Julius Caesar to the Revolution of 1688, came out in six volumes from 1754 to 1762 (the first to appear was titled The History of Great Britain); it met at first 'one cry of reproach', but it became the standard history of its day, the booksellers paid him more than any author before in England, and he was prized more as a historian and essayist than as a philosopher. Samuel Johnson's Dictionary of the English Language came out in 1755, and Hume's friend William Robertson published his History of Scotland in 1759; the first volume of Edward Gibbon's Decline and Fall of the Roman Empire appeared in 1776, the year Hume died."
+  },
+  "first_hash": "d939830a32",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d939830a32",
+    "was": {
+     "question": "The lawyers of Edinburgh, the Faculty of Advocates, made David Hume keeper of their library in 1752. The post paid little, he wrote, but it gave him 'the command of a large library.' What did he then set out to write, the work that made him famous in his own lifetime?",
+     "answer": "A history of England",
+     "choices": [
+      "A dictionary of English",
+      "A history of Rome's decline",
+      "A history of Scotland",
+      "A history of England"
+     ],
+     "context": "Hume's History of England, from the invasion of Julius Caesar to the Revolution of 1688, came out in six volumes from 1754 to 1762 (the first to appear was titled The History of Great Britain); it met at first 'one cry of reproach', but it became the standard history of its day, the booksellers paid him more than any author before in England, and he was prized more as a historian and essayist than as a philosopher. Samuel Johnson's Dictionary of the English Language came out in 1755, and Hume's friend William Robertson published his History of Scotland in 1759; the first volume of Edward Gibbon's Decline and Fall of the Roman Empire appeared in 1776, the year Hume died."
+    },
+    "why": "everything in the stem pointed to Scotland; the span of the story (Caesar in Kent to the Glorious Revolution) now settles it and his reason for writing it is told; the dictionary choice, dead beside a story, becomes France"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Everything in the stem (Edinburgh, its lawyers, its library) points to a history of Scotland, and nothing rules it out. Say that Hume was a Scottish philosopher whose first great book had hardly sold, and give a true fact about the work that sets it apart, or ask instead what he was better known for in his own day than his philosophy."
+  },
+  "check": {
+   "of": "165c92557445",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/mol"
+   ]
+  }
+ },
+ "5f398a2917": {
+  "first": {
+   "question": "People often speak of a combat between passion and reason, and say that reason has won when someone holds a strong desire in check. What did David Hume say happens in such a case?",
+   "answer": "A calm passion, mistaken for reason, beats a violent one",
+   "choices": [
+    "Reason, knowing the desire is bad, refuses to follow it",
+    "A calm passion, mistaken for reason, beats a violent one",
+    "The last passion to arise as one weighs the choice wins",
+    "Respect for the moral law, a feeling reason produces, wins"
+   ],
+   "context": "In A Treatise of Human Nature (1739-40), Book 2, Hume wrote that calm passions, such as kindness to children or 'the general appetite to good', are 'very readily taken for the determinations of reason', and that what we call strength of mind 'implies the prevalence of the calm passions above the violent'. Aristotle wrote that the self-controlled man, 'knowing that his appetites are bad, refuses on account of his rational principle to follow them'; Thomas Hobbes, that the will is simply the last appetite or aversion, the last passion, in deliberating; and Immanuel Kant, that duty moves us through respect for the moral law, a feeling 'self-wrought by a rational concept'."
+  },
+  "first_hash": "77953ef5ff",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "77953ef5ff",
+    "was": {
+     "question": "People often speak of a combat between passion and reason, and say that reason has won when someone holds a strong desire in check. What did David Hume say happens in such a case?",
+     "answer": "A calm passion, mistaken for reason, beats a violent one",
+     "choices": [
+      "Reason, knowing the desire is bad, refuses to follow it",
+      "A calm passion, mistaken for reason, beats a violent one",
+      "The last passion to arise as one weighs the choice wins",
+      "Respect for the moral law, a feeling reason produces, wins"
+     ],
+     "context": "In A Treatise of Human Nature (1739-40), Book 2, Hume wrote that calm passions, such as kindness to children or 'the general appetite to good', are 'very readily taken for the determinations of reason', and that what we call strength of mind 'implies the prevalence of the calm passions above the violent'. Aristotle wrote that the self-controlled man, 'knowing that his appetites are bad, refuses on account of his rational principle to follow them'; Thomas Hobbes, that the will is simply the last appetite or aversion, the last passion, in deliberating; and Immanuel Kant, that duty moves us through respect for the moral law, a feeling 'self-wrought by a rational concept'."
+    },
+    "why": "the stem did not say who Hume was or that he denied reason any power to move us, and never said what a calm passion is; it does now, and Hobbes's choice, which also left reason out, gives way to Descartes's will"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Hume, a Scottish thinker of the 1700s, held that reason alone never moves anybody to act and only shows us how to get what we want. Then the reader knows that he must look for a passion that wins, and that some passions are so quiet that we do not notice them."
+  },
+  "check": {
+   "of": "61b63c3e008f",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/t/2/3/3"
+   ]
+  }
+ },
+ "e1cc0f48ff": {
+  "first": {
+   "question": "Michel de Montaigne, Blaise Pascal, Jean-Jacques Rousseau and David Hume each wrote about custom and habit. Which line did Hume write?",
+   "answer": "Custom, then, is the great guide of human life.",
+   "choices": [
+    "Custom is a violent and treacherous schoolmistress.",
+    "Custom is a second nature which destroys the former.",
+    "Custom, then, is the great guide of human life.",
+    "The only habit the child should be allowed to contract is that of having no habits."
+   ],
+   "context": "Hume wrote it in An Enquiry Concerning Human Understanding (1748), Section 5: custom alone makes our experience useful, for it 'makes us expect, for the future, a similar train of events with those which have appeared in the past.' Montaigne's schoolmistress comes from his essay Of Custom, Pascal's second nature from his Pensées, and Rousseau's child with no habits from Emile (1762)."
+  },
+  "first_hash": "39d7e0ead4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "39d7e0ead4",
+    "was": {
+     "question": "Michel de Montaigne, Blaise Pascal, Jean-Jacques Rousseau and David Hume each wrote about custom and habit. Which line did Hume write?",
+     "answer": "Custom, then, is the great guide of human life.",
+     "choices": [
+      "Custom is a violent and treacherous schoolmistress.",
+      "Custom is a second nature which destroys the former.",
+      "Custom, then, is the great guide of human life.",
+      "The only habit the child should be allowed to contract is that of having no habits."
+     ],
+     "context": "Hume wrote it in An Enquiry Concerning Human Understanding (1748), Section 5: custom alone makes our experience useful, for it 'makes us expect, for the future, a similar train of events with those which have appeared in the past.' Montaigne's schoolmistress comes from his essay Of Custom, Pascal's second nature from his Pensées, and Rousseau's child with no habits from Emile (1762)."
+    },
+    "why": "a bare name with four lines on one subject; the stem now gives the question that Hume was asking and what each of the others thought of habit, so each line can be matched to its man"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare name with four lines on one subject. Say who Hume was and what he was asking: a Scottish thinker of the 1700s who asked why we expect the sun to rise tomorrow or bread to feed us, and said that no reasoning proves it. Then only one line sounds like him."
+  },
+  "check": {
+   "of": "2a570f09197a",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/e/5"
+   ]
+  }
+ },
+ "0769570d2f": {
+  "first": {
+   "question": "One philosopher wrote: \"That the sun will not rise tomorrow is no less intelligible a proposition, and implies no more contradiction, than the affirmation, that it will rise.\" Who wrote it?",
+   "answer": "David Hume",
+   "choices": [
+    "John Locke",
+    "George Berkeley",
+    "David Hume",
+    "Thomas Reid"
+   ],
+   "context": "David Hume wrote it in An Enquiry Concerning Human Understanding (1748), Section 4: since a sunless tomorrow involves no contradiction, reason alone cannot prove the sun will rise, and our sure expectation rests on experience and custom. Locke and Berkeley also built knowledge on experience, while the Scot Thomas Reid answered Hume by trusting the principles of common sense."
+  },
+  "first_hash": "3df7298b98",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3df7298b98",
+    "was": {
+     "question": "One philosopher wrote: \"That the sun will not rise tomorrow is no less intelligible a proposition, and implies no more contradiction, than the affirmation, that it will rise.\" Who wrote it?",
+     "answer": "David Hume",
+     "choices": [
+      "John Locke",
+      "George Berkeley",
+      "David Hume",
+      "Thomas Reid"
+     ],
+     "context": "David Hume wrote it in An Enquiry Concerning Human Understanding (1748), Section 4: since a sunless tomorrow involves no contradiction, reason alone cannot prove the sun will rise, and our sure expectation rests on experience and custom. Locke and Berkeley also built knowledge on experience, while the Scot Thomas Reid answered Hume by trusting the principles of common sense."
+    },
+    "why": "the stem never said what the line was for or put its old words plainly; it now does both and says who asked; Reid, whom no 8th grader has met, gives way to Adam Smith, a second Scot, so the land alone does not settle it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the line is for: this Scottish thinker of the 1700s asked how we can be sure of what has not happened yet, and said that only habit makes us expect it, never logic. Put 'intelligible' and 'implies no contradiction' in plain words. Reid is a name no 8th grader has met."
+  },
+  "check": {
+   "of": "47c059943c0e",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/e/4"
+   ]
+  }
+ },
+ "aad1815eb0": {
+  "first": {
+   "question": "David Hume asked how he could know that the bread on his table would nourish him, as the bread he had eaten before had done. He held that no argument from experience can prove that the future will be like the past. What reason did he give?",
+   "answer": "Because it would take for granted the very point in question",
+   "choices": [
+    "Because one case to the contrary can overturn any list of cases",
+    "Because claims about the future are not yet true or false",
+    "Because it would take for granted the very point in question",
+    "Because atoms swerve at random, at no set time or place"
+   ],
+   "context": "Hume wrote in An Enquiry Concerning Human Understanding (1748), Section 4, that every argument from experience proceeds 'upon the supposition, that the future will be conformable to the past', so to prove that supposition from experience would be 'going in a circle, and taking that for granted, which is the very point in question'; however regular nature has been so far, that alone proves nothing for the future, and the puzzle is now called the problem of induction. Francis Bacon called induction by a mere list of cases childish, 'exposed to peril from a contradictory instance'; Aristotle held that a claim that a sea-fight will happen tomorrow is not yet true or false; and the Epicureans taught that atoms swerve at random."
+  },
+  "first_hash": "7c81b5614a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7c81b5614a",
+    "was": {
+     "question": "David Hume asked how he could know that the bread on his table would nourish him, as the bread he had eaten before had done. He held that no argument from experience can prove that the future will be like the past. What reason did he give?",
+     "answer": "Because it would take for granted the very point in question",
+     "choices": [
+      "Because one case to the contrary can overturn any list of cases",
+      "Because claims about the future are not yet true or false",
+      "Because it would take for granted the very point in question",
+      "Because atoms swerve at random, at no set time or place"
+     ],
+     "context": "Hume wrote in An Enquiry Concerning Human Understanding (1748), Section 4, that every argument from experience proceeds 'upon the supposition, that the future will be conformable to the past', so to prove that supposition from experience would be 'going in a circle, and taking that for granted, which is the very point in question'; however regular nature has been so far, that alone proves nothing for the future, and the puzzle is now called the problem of induction. Francis Bacon called induction by a mere list of cases childish, 'exposed to peril from a contradictory instance'; Aristotle held that a claim that a sea-fight will happen tomorrow is not yet true or false; and the Epicureans taught that atoms swerve at random."
+    },
+    "why": "the reply that Hume was answering was missing, so the circle could not be seen and one contrary case was as good a reason; the stem now gives the reply and grants that the rule never failed; two choices replaced (Bacon's contrary case, the swerving atoms)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Put the reply that he was answering into the scene: someone says that the past has always been a good guide to the future, so we may trust it. Then the circle can be seen. As told, 'one contrary case can overturn any list' is also a sensible reason why past bread proves nothing."
+  },
+  "check": {
+   "of": "abaa14671944",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/e/4"
+   ]
+  }
+ },
+ "3ff094212b": {
+  "first": {
+   "question": "David Hume said his first book, A Treatise of Human Nature, 'fell dead-born from the press'. He decided that its failure 'had proceeded more from the manner than the matter', and that he had sent it to the printer too early. What did he do about it?",
+   "answer": "Rewrote its first part as a shorter, more readable book",
+   "choices": [
+    "Printed it with his critics' objections and his replies",
+    "Rewrote the whole of it as a dialogue between two speakers",
+    "Rewrote its first part as a shorter, more readable book",
+    "Revised it in Latin and had it printed abroad"
+   ],
+   "context": "Hume tells the story in My Own Life, written in April 1776 as he lay dying, calm and cheerful to the end: he 'cast the first part of that work anew' as An Enquiry Concerning Human Understanding (1748), and late in life asked readers to judge his philosophy by the later books. Descartes printed his critics' objections and his replies with his Meditations (1641), Berkeley rewrote his poorly received Principles as Three Dialogues (1713), and Hobbes revised Leviathan in Latin at Amsterdam (1668)."
+  },
+  "first_hash": "b3c67434db",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b3c67434db",
+    "was": {
+     "question": "David Hume said his first book, A Treatise of Human Nature, 'fell dead-born from the press'. He decided that its failure 'had proceeded more from the manner than the matter', and that he had sent it to the printer too early. What did he do about it?",
+     "answer": "Rewrote its first part as a shorter, more readable book",
+     "choices": [
+      "Printed it with his critics' objections and his replies",
+      "Rewrote the whole of it as a dialogue between two speakers",
+      "Rewrote its first part as a shorter, more readable book",
+      "Revised it in Latin and had it printed abroad"
+     ],
+     "context": "Hume tells the story in My Own Life, written in April 1776 as he lay dying, calm and cheerful to the end: he 'cast the first part of that work anew' as An Enquiry Concerning Human Understanding (1748), and late in life asked readers to judge his philosophy by the later books. Descartes printed his critics' objections and his replies with his Meditations (1641), Berkeley rewrote his poorly received Principles as Three Dialogues (1713), and Hobbes revised Leviathan in Latin at Amsterdam (1668)."
+    },
+    "why": "Hume was not placed and his old words were not explained; both are now told, and the dialogue choice, which was also a change of manner, gives way to one that the stem rules out"
+   },
+   {
+    "round": "q27",
+    "from": "3ff094212b",
+    "was": {
+     "question": "David Hume, a Scottish philosopher of the 1700s, was twenty-seven when he brought out the first two volumes of A Treatise of Human Nature. He had hoped for fame, but hardly anybody took notice. The work \"fell dead-born from the press,\" he wrote at the end of his life. Its failure, he decided, \"had proceeded more from the manner than the matter.\" He meant that his ideas were sound, but that he had put them badly. He had also been in too great a hurry to print them. What did he do about it?",
+     "answer": "Rewrote its first part as a shorter, more readable book",
+     "choices": [
+      "Printed it again, with his critics' objections and his replies",
+      "Waited until he was famous, then had it printed again unchanged",
+      "Rewrote its first part as a shorter, more readable book",
+      "Revised it in Latin for scholars and had it printed abroad"
+     ],
+     "context": "The new book was An Enquiry Concerning Human Understanding (1748). In it, he wrote, he \"cast the first part of that work anew,\" with shorter sentences and fewer hard words. Late in life he asked readers to judge his philosophy by his later books, and the Treatise was not printed again while he lived. It was René Descartes who printed his critics' objections with his own replies (1641), and Thomas Hobbes who revised his Leviathan in Latin and had it printed in Amsterdam (1668)."
+    },
+    "why": "not said by Hume himself"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place him (a Scottish philosopher of the 1700s, 28 or so when it came out), and put the old words plainly: hardly anyone noticed it, and he blamed the way it was written, long and hard to follow, and not its ideas. A dialogue is also a change of manner, so change that choice or say that the trouble was length and difficulty."
+  },
+  "check": {
+   "of": "acd6c4b2f828",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://davidhume.org/texts/mol",
+    "https://grokipedia.com/page/An_Enquiry_Concerning_Human_Understanding"
+   ]
+  }
+ },
+ "f9970c880c": {
+  "first": {
+   "question": "Epictetus, Seneca, Blaise Pascal and David Hume each wrote a famous line about the feelings that move us. Which line did Hume write?",
+   "answer": "Reason is, and ought only to be the slave of the passions.",
+   "choices": [
+    "Men are disturbed not by things, but by the views which they take of things.",
+    "Reason is, and ought only to be the slave of the passions.",
+    "The heart has its reasons, which reason does not know.",
+    "It is easier to banish dangerous passions than to rule them."
+   ],
+   "context": "Hume wrote it in A Treatise of Human Nature (1739-40), Book 2: reason alone can never move a person to act; a feeling sets what he wants, and reason only serves it. Epictetus's line comes from his Handbook, Seneca's from his essay On Anger, and Pascal's from his Pensées."
+  },
+  "first_hash": "15a8642d6d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "15a8642d6d",
+    "was": {
+     "question": "Epictetus, Seneca, Blaise Pascal and David Hume each wrote a famous line about the feelings that move us. Which line did Hume write?",
+     "answer": "Reason is, and ought only to be the slave of the passions.",
+     "choices": [
+      "Men are disturbed not by things, but by the views which they take of things.",
+      "Reason is, and ought only to be the slave of the passions.",
+      "The heart has its reasons, which reason does not know.",
+      "It is easier to banish dangerous passions than to rule them."
+     ],
+     "context": "Hume wrote it in A Treatise of Human Nature (1739-40), Book 2: reason alone can never move a person to act; a feeling sets what he wants, and reason only serves it. Epictetus's line comes from his Handbook, Seneca's from his essay On Anger, and Pascal's from his Pensées."
+    },
+    "why": "a bare name with four lines on one subject; the stem now tells whom he was answering and what he held about reason; Pascal's heart, which also sets feeling above reason, gives way to Descartes, and Seneca's line is now one that speaks of reason too, so the word is no tell"
+   },
+   {
+    "round": "q27",
+    "from": "9c5c7926ce",
+    "was": {
+     "question": "Most philosophers, ancient and modern, had said that a person ought to rule his actions by reason and keep his feelings down. David Hume, a Scottish philosopher of the 1700s, set out to show that they were wrong. Reason can find out facts, he said, and it can show us the way to a thing that we want. But it can never make us want anything, and so it can never move us to act by itself. The other three lines here are by Epictetus and Seneca, who were Stoics of the Roman Empire, and by René Descartes, a French philosopher of the 1600s. (In these lines a \"passion\" is a feeling or a desire.) Which line is Hume's?",
+     "answer": "Reason is, and ought only to be the slave of the passions.",
+     "choices": [
+      "Men are disturbed not by things, but by the views which they take of things.",
+      "Reason is, and ought only to be the slave of the passions.",
+      "There is no soul so weak, that it cannot, under proper direction, acquire absolute power over its passions.",
+      "Reason herself, who holds the reins, is only strong while she remains apart from the passions."
+     ],
+     "context": "Hume wrote it in A Treatise of Human Nature (1739-40), Book 2. A feeling sets the goal, he held, and reason serves it by finding the way there. He did not mean that people should follow every whim, for a calm feeling such as kindness is a passion too. Epictetus's line comes from his Handbook and Seneca's from his essay On Anger. The line about the weak soul is Descartes's, from The Passions of the Soul (1649), as Spinoza reported it."
+    },
+    "why": "\"ought\" is in the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare name with four lines on one subject. Say who Hume was (a Scottish philosopher of the 1700s) and whom he was answering: thinkers since the Greeks had said that reason should rule the feelings, and he held that reason alone never moves anyone to act. Pascal's line about the heart also fits as it stands."
+  },
+  "check": {
+   "of": "38e99f8f7e10",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/david-hume/facts.md (wording only, no new fact)"
+   ]
+  }
+ },
+ "ebebcbe210": {
+  "first": {
+   "question": "David Hume, a young Scot short of money, went to France in 1734 so that he could live cheaply and give all his time to study. He wrote most of A Treatise of Human Nature at La Flèche, the town whose Jesuit college had schooled René Descartes. On what did the book say the study of human nature must be built?",
+   "answer": "Experience and careful observation of how people behave",
+   "choices": [
+    "Ideas so clear and distinct they cannot be doubted",
+    "Experience and careful observation of how people behave",
+    "The beliefs of common sense that all sane people share",
+    "The motions of nerves and brain, as physicians study them"
+   ],
+   "context": "Hume's Introduction says the science of man must be 'laid on experience and observation', gathered 'from a cautious observation of human life' and 'men's behaviour in company, in affairs, and in their pleasures'; so in the very town where Descartes had been schooled, Hume built his book on experience, not on Descartes's clear and distinct ideas. The Scot Thomas Reid answered Hume with the beliefs of common sense in 1764, and the English physician David Hartley explained the mind by tiny vibrations in the nerves and brain (1749), a study Hume left to anatomists."
+  },
+  "first_hash": "528dae53cb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "528dae53cb",
+    "was": {
+     "question": "David Hume, a young Scot short of money, went to France in 1734 so that he could live cheaply and give all his time to study. He wrote most of A Treatise of Human Nature at La Flèche, the town whose Jesuit college had schooled René Descartes. On what did the book say the study of human nature must be built?",
+     "answer": "Experience and careful observation of how people behave",
+     "choices": [
+      "Ideas so clear and distinct they cannot be doubted",
+      "Experience and careful observation of how people behave",
+      "The beliefs of common sense that all sane people share",
+      "The motions of nerves and brain, as physicians study them"
+     ],
+     "context": "Hume's Introduction says the science of man must be 'laid on experience and observation', gathered 'from a cautious observation of human life' and 'men's behaviour in company, in affairs, and in their pleasures'; so in the very town where Descartes had been schooled, Hume built his book on experience, not on Descartes's clear and distinct ideas. The Scot Thomas Reid answered Hume with the beliefs of common sense in 1764, and the English physician David Hartley explained the mind by tiny vibrations in the nerves and brain (1749), a study Hume left to anatomists."
+    },
+    "why": "the stem told of cheap living and Descartes's town and leaned toward Descartes; it now says what Hume set out to do, what he found wrong and whose method he admired; the nerves-and-brain choice, which Newton's example would have made live, is replaced"
+   },
+   {
+    "round": "q27",
+    "from": "edbd3f9d4e",
+    "was": {
+     "question": "David Hume was a young Scot with little money and a great plan: he meant to find out how the human mind works. In 1734 he went to France, where he could live cheaply, and he wrote most of A Treatise of Human Nature in the town of La Flèche. René Descartes had gone to school there a century before, and Descartes had built his philosophy on pure thought. Hume was not content with that. In the systems of the most famous philosophers, he complained, the first principles had only been taken on trust. Isaac Newton had done better in the study of nature, for he would not guess at a law that the facts did not show him. Hume wanted to study human nature in the same spirit. On what did he say that study must be built?",
+     "answer": "Experience and careful observation of how people behave",
+     "choices": [
+      "Ideas so clear and distinct they cannot be doubted",
+      "Experience and careful observation of how people behave",
+      "The beliefs of common sense that all sane people share",
+      "The wisdom of Greece and Rome, found in the best old books"
+     ],
+     "context": "Hume's Introduction says that the science of man must be \"laid on experience and observation.\" He would gather his facts \"from a cautious observation of human life\" and from \"men's behaviour in company, in affairs, and in their pleasures.\" So in the very town where Descartes had been schooled, he set aside Descartes's own test of truth, the clear and distinct idea. Another Scot, Thomas Reid, answered Hume in 1764 with the beliefs of common sense."
+    },
+    "why": "about 120 years"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem tells of cheap living and of Descartes's town, which leads towards Descartes's own answer. Say what Hume set out to do: to study the mind as Newton had studied nature, against thinkers who spun systems out of their own heads."
+  },
+  "check": {
+   "of": "d8812e21c37f",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/David_Hume",
+    "https://assets.cambridge.org/97805218/43409/excerpt/9780521843409_excerpt.pdf"
+   ]
+  }
+ }
+}

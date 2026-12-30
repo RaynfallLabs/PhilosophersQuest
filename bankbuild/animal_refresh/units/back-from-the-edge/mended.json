@@ -1,0 +1,424 @@
+{
+ "8f98e86190": {
+  "first": {
+   "question": "Only 27 California condors were left by 1987, and all of them were in captivity. A condor pair lays a single egg, usually every other year. Keepers took the egg from each nest soon after it was laid, to hatch it in an incubator. What did many of the pairs do next?",
+   "answer": "Laid a second egg about a month later",
+   "choices": [
+    "Laid a second egg about a month later",
+    "Waited a year or more to lay again",
+    "Broke up and paired with new mates",
+    "Went on sitting on the empty nest"
+   ],
+   "context": "A pair that loses its egg early often lays a replacement four or five weeks later, sometimes even a third, a habit called double clutching; the keepers hatched the taken eggs and raised the chicks with hand puppets shaped like adult condors' heads. By December 2025 there were about 600 condors, most of them flying free."
+  },
+  "first_hash": "433e24aeed",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "433e24aeed",
+    "was": {
+     "question": "Only 27 California condors were left by 1987, and all of them were in captivity. A condor pair lays a single egg, usually every other year. Keepers took the egg from each nest soon after it was laid, to hatch it in an incubator. What did many of the pairs do next?",
+     "answer": "Laid a second egg about a month later",
+     "choices": [
+      "Laid a second egg about a month later",
+      "Waited a year or more to lay again",
+      "Broke up and paired with new mates",
+      "Went on sitting on the empty nest"
+     ],
+     "context": "A pair that loses its egg early often lays a replacement four or five weeks later, sometimes even a third, a habit called double clutching; the keepers hatched the taken eggs and raised the chicks with hand puppets shaped like adult condors' heads. By December 2025 there were about 600 condors, most of them flying free."
+    },
+    "why": "'Usually every other year' led straight to a wrong choice, and nothing said why a pair could lay again. The squabble of 1982, which showed it, is now told, and the question asks what use the biologists made of it. KEY CHANGED from the second egg to the reason for taking the first."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Usually every other year' leads straight to 'waited a year or more'. Say why the gap is so long (a chick needs its parents for over a year) and that many birds that lose an egg early in the season try again; then ask, or tell of the second egg and ask why the keepers took the first."
+  },
+  "check": {
+   "of": "53d78f424e34",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fws.gov/sites/default/files/documents/historic-news-releases/1982/19820409.PDF",
+    "https://www.fws.gov/species/california-condor-gymnogyps-californianus"
+   ]
+  }
+ },
+ "9bd5bf8d99": {
+  "first": {
+   "question": "Only 51 kākāpō were left by 1995, each bird fitted with a radio and moved to offshore islands. To help the females breed more often, the recovery team put out extra food for them. When the team checked the chicks of the well-fed mothers, what did it find?",
+   "answer": "Far more sons than daughters",
+   "choices": [
+    "Far more sons than daughters",
+    "Far more daughters than sons",
+    "About as many sons as daughters",
+    "Hardly any chicks of either sex"
+   ],
+   "context": "About seven in ten chicks of the fed mothers were sons, since a mother in good condition tends to raise sons, and a species short of females could not afford that. From 2001 the team gave unlimited food before mating only to females lighter than about 1.5 kilograms, and in the 2002 season the chicks came out close to half sons, half daughters."
+  },
+  "first_hash": "a080e4f8f3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a080e4f8f3",
+    "was": {
+     "question": "Only 51 kākāpō were left by 1995, each bird fitted with a radio and moved to offshore islands. To help the females breed more often, the recovery team put out extra food for them. When the team checked the chicks of the well-fed mothers, what did it find?",
+     "answer": "Far more sons than daughters",
+     "choices": [
+      "Far more sons than daughters",
+      "Far more daughters than sons",
+      "About as many sons as daughters",
+      "Hardly any chicks of either sex"
+     ],
+     "context": "About seven in ten chicks of the fed mothers were sons, since a mother in good condition tends to raise sons, and a species short of females could not afford that. From 2001 the team gave unlimited food before mating only to females lighter than about 1.5 kilograms, and in the 2002 season the chicks came out close to half sons, half daughters."
+    },
+    "why": "The stem never said what a kākāpō is or what the team was counting, and gave no reason for sons. The surprise is now told and the reason asked. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what a kākāpō is (a big, flightless night parrot of New Zealand) and that the team was counting males and females. Give the reason that leads to the answer: 'A big, strong male may father many chicks and a weak one none, while nearly every female breeds.' Then ask what extra food did to the mix of sons and daughters."
+  },
+  "check": {
+   "of": "b48d9cd04a68",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D",
+    "https://evolution.berkeley.edu/evo-news/conserving-the-kakapo",
+    "https://sciencenews.org/?p=420"
+   ]
+  }
+ },
+ "7578f60727": {
+  "first": {
+   "question": "Humpback whales that breed off Brazil numbered nearly 27,000 in 1830. Whalers caught nearly 25,000 of them early in the 1900s, and only about 450 were left by the mid-1950s; whaling on them stopped by 1972. Alexandre Zerbini's team set the old catch records beside modern surveys to estimate their numbers in 2019. How close had they come to their size before whaling?",
+   "answer": "About nine-tenths of it",
+   "choices": [
+    "About nine-tenths of it",
+    "About one-half of it",
+    "About one-tenth of it",
+    "About a quarter of it"
+   ],
+   "context": "The model put them at about 24,900 whales in 2019, some 93 percent of their numbers in 1830, and on course for about 99 percent by 2030. Humpbacks in many other oceans have also come back since hunting them stopped."
+  },
+  "first_hash": "9e92e3d989",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9e92e3d989",
+    "was": {
+     "question": "Humpback whales that breed off Brazil numbered nearly 27,000 in 1830. Whalers caught nearly 25,000 of them early in the 1900s, and only about 450 were left by the mid-1950s; whaling on them stopped by 1972. Alexandre Zerbini's team set the old catch records beside modern surveys to estimate their numbers in 2019. How close had they come to their size before whaling?",
+     "answer": "About nine-tenths of it",
+     "choices": [
+      "About nine-tenths of it",
+      "About one-half of it",
+      "About one-tenth of it",
+      "About a quarter of it"
+     ],
+     "context": "The model put them at about 24,900 whales in 2019, some 93 percent of their numbers in 1830, and on course for about 99 percent by 2030. Humpbacks in many other oceans have also come back since hunting them stopped."
+    },
+    "why": "A bare share to guess at. The recovery is now told, and the question asks how anyone could know the number of 1830, which a reader can reckon. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare share to guess at: a tenth, a quarter or a half would fit slow-breeding whales as well. Give how fast they grew in number once the hunting stopped (how many years to double) so that a reader can reckon it, or tell the result and ask what let them come back."
+  },
+  "check": {
+   "of": "e21b5b82dc69",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://repository.library.noaa.gov/view/noaa/24670/noaa_24670_DS1.pdf"
+   ]
+  }
+ },
+ "2c445fb181": {
+  "first": {
+   "question": "Every black-footed ferret born before 2020 descended from just seven animals, the only ones among 18 caught in Wyoming in the 1980s whose families lasted, so the species carried little genetic variety. A female named Elizabeth Ann, born in 2020, carries genetic variety that the descendants of those seven lack. Where did her genes come from?",
+   "answer": "Cells frozen from a long-dead ferret",
+   "choices": [
+    "Cells frozen from a long-dead ferret",
+    "A wild ferret from a newly found colony",
+    "Dried skin from an old museum specimen",
+    "A cross with a cousin, the steppe polecat"
+   ],
+   "context": "Elizabeth Ann is a clone of Willa, a wild female whose tissue was frozen at the San Diego Zoo's Frozen Zoo when she died in 1988; Willa left no living descendants, and her genome holds nearly three times the variety of today's ferrets. Two more clones of Willa were born in 2023, and one of them, Antonia, had kits of her own in 2024."
+  },
+  "first_hash": "15a4a94bb0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "15a4a94bb0",
+    "was": {
+     "question": "Every black-footed ferret born before 2020 descended from just seven animals, the only ones among 18 caught in Wyoming in the 1980s whose families lasted, so the species carried little genetic variety. A female named Elizabeth Ann, born in 2020, carries genetic variety that the descendants of those seven lack. Where did her genes come from?",
+     "answer": "Cells frozen from a long-dead ferret",
+     "choices": [
+      "Cells frozen from a long-dead ferret",
+      "A wild ferret from a newly found colony",
+      "Dried skin from an old museum specimen",
+      "A cross with a cousin, the steppe polecat"
+     ],
+     "context": "Elizabeth Ann is a clone of Willa, a wild female whose tissue was frozen at the San Diego Zoo's Frozen Zoo when she died in 1988; Willa left no living descendants, and her genome holds nearly three times the variety of today's ferrets. Two more clones of Willa were born in 2023, and one of them, Antonia, had kits of her own in 2024."
+    },
+    "why": "A newly found colony or a cross with a polecat fitted every word. The clone is now told, and the question asks what made it possible, with the need for whole genes to settle it. Same fact, key reworded."
+   },
+   {
+    "round": "p7",
+    "from": "267d1c050c",
+    "was": {
+     "question": "The last 18 black-footed ferrets known in the wild had been caught in Wyoming by 1987. Only seven of them left a family line, and every ferret born before 2020 came from those seven. A wild-caught female named Willa left no living young when she died in 1988. Yet in December 2020 a ferret named Elizabeth Ann was born with Willa's genes. She was a clone, made by moving the genes from a tiny bit of Willa's body into an egg of the domestic ferret, the kind kept as a pet. That works only if the genes are whole, and in a dead body they soon begin to break apart. How could Willa be copied 32 years after she died?",
+     "answer": "Some of her cells had been kept frozen",
+     "choices": [
+      "Some of her cells had been kept frozen",
+      "Her dried skin had been kept in a museum",
+      "Her bones had been kept in a laboratory",
+      "Her genes had been stored on a computer"
+     ],
+     "context": "Skin cells from Willa were frozen at the San Diego Zoo's Frozen Zoo in 1988, and deep cold keeps cells from breaking down. A domestic ferret carried the kit until it was born. Willa's genes hold nearly three times the variety found in today's black-footed ferrets, so her clones can give back some of what the species had lost. Two more clones of her were born in 2023, and one of them, Antonia, had kits of her own in 2024."
+    },
+    "why": "Willa was born before 2020"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that no wild colony has been found since the 1980s and that Elizabeth Ann is pure black-footed ferret, and that a zoo had kept something from a few of the 11 whose families died out. As it stands, a newly found colony or a cross with a polecat fits every word."
+  },
+  "check": {
+   "of": "722c3a859bfb",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://reviverestore.org/projects/black-footed-ferret/",
+    "https://www.nationalgeographic.com/animals/article/black-footed-ferret-clone-conservation-milestone",
+    "https://www.fws.gov/press-release/2021-02/genetic-research-boosts-black-footed-ferret-conservation-efforts"
+   ]
+  }
+ },
+ "c15c97edc8": {
+  "first": {
+   "question": "Arabian oryx bred in zoos were set free in the desert of Oman from 1982, ten years after the last wild ones were killed. About 400 roamed there by 1996. Then poachers moved in, and by 1998 only 136 were left. When biologists sorted the survivors into males and females, what did they find?",
+   "answer": "About four males to every female",
+   "choices": [
+    "About four males to every female",
+    "About four females to every male",
+    "About as many females as males",
+    "About two males to every female"
+   ],
+   "context": "Of the 136, 108 were males and only 28 females, and a herd can grow only as fast as its females bear calves, so the survivors were taken back into captivity to start a new breeding herd. In 2011 the Arabian oryx became the first animal once listed as Extinct in the Wild to recover to Vulnerable; about 1,200 now live wild."
+  },
+  "first_hash": "11daa6ca42",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "11daa6ca42",
+    "was": {
+     "question": "Arabian oryx bred in zoos were set free in the desert of Oman from 1982, ten years after the last wild ones were killed. About 400 roamed there by 1996. Then poachers moved in, and by 1998 only 136 were left. When biologists sorted the survivors into males and females, what did they find?",
+     "answer": "About four males to every female",
+     "choices": [
+      "About four males to every female",
+      "About four females to every male",
+      "About as many females as males",
+      "About two males to every female"
+     ],
+     "context": "Of the 136, 108 were males and only 28 females, and a herd can grow only as fast as its females bear calves, so the survivors were taken back into captivity to start a new breeding herd. In 2011 the Arabian oryx became the first animal once listed as Extinct in the Wild to recover to Vulnerable; about 1,200 now live wild."
+    },
+    "why": "The stem never said what the poachers were after, and only a number told four to one from two to one. The live trade and what the buyers wanted are now told, and the choices differ in kind. Same finding, key reworded."
+   },
+   {
+    "round": "p4",
+    "from": "b014acf813",
+    "was": {
+     "question": "Arabian oryx, white antelopes of the desert, had been wiped out in the wild when a few from zoo herds were set free in Oman in 1982. By 1996 just over 400 roamed there. Then poachers came in trucks. They are not known to have shot any oryx, but they ran them down and took them alive, to be sold to private zoos and collectors in other countries. Biologists believed that the buyers wanted oryx to breed from, and in a breeding herd one male is enough for several females. By September 1998 only about 138 oryx were left in the wild. What did the biologists find when they sorted them?",
+     "answer": "Nearly four in five were males",
+     "choices": [
+      "Nearly four in five were males",
+      "Nearly four in five were females",
+      "About as many were males as females",
+      "Nearly four in five were born in zoos"
+     ],
+     "context": "They counted 108 males and only 28 females, though before the poaching there had been about as many females as males. The poachers had taken calves at first, but later they went after grown females. A herd grows only as fast as its females bear calves, so the biologists brought some of the survivors into a guarded pen to start a new breeding herd. In 2011 the Arabian oryx became the first animal once listed as Extinct in the Wild to recover to Vulnerable, and about 1,200 now live wild."
+    },
+    "why": "sorted by what?; fits the new question"
+   },
+   {
+    "round": "p7",
+    "from": "4747972464",
+    "was": {
+     "question": "Arabian oryx, white antelopes of the desert, had been wiped out in the wild when a few from zoo herds were set free in Oman in 1982. By 1996 just over 400 roamed there. Then poachers came in trucks. They are not known to have shot any oryx, but they ran them down and took them alive, to be sold to private zoos and collectors in other countries. Biologists believed that the buyers wanted oryx to breed from, and in a breeding herd one male is enough for several females. By September 1998 only about 138 oryx were left in the wild. What did the biologists find when they counted how many were males and how many were females?",
+     "answer": "Nearly four in five were males",
+     "choices": [
+      "Nearly four in five were males",
+      "Nearly four in five were females",
+      "About as many were males as females",
+      "Not one female was left"
+     ],
+     "context": "They counted 108 males and only 28 females, though before the poaching there had been about as many females as males. The poachers had taken calves at first, but later they went after grown females. A herd grows only as fast as its females bear calves, so the biologists brought some of the survivors into a guarded pen to start a new breeding herd. In 2011 the Arabian oryx became the first animal once listed as Extinct in the Wild to recover to Vulnerable, and about 1,200 now live wild."
+    },
+    "why": "poaching began in February 1996; the count is from 2016"
+   },
+   {
+    "round": "p12",
+    "from": "c15c97edc8",
+    "was": {
+     "question": "Arabian oryx, white antelopes of the desert, had been wiped out in the wild when a few from zoo herds were set free in Oman in 1982. By October 1996 just over 400 roamed there. But earlier that year poachers had begun to come in trucks. They are not known to have shot any oryx, but they ran them down and took them alive, to be sold to private zoos and collectors in other countries. Biologists believed that the buyers wanted oryx to breed from, and in a breeding herd one male is enough for several females. By September 1998 only about 138 oryx were left in the wild. What did the biologists find when they counted how many were males and how many were females?",
+     "answer": "Nearly four in five were males",
+     "choices": [
+      "Nearly four in five were males",
+      "Nearly four in five were females",
+      "About as many were males as females",
+      "Not one female was left"
+     ],
+     "context": "They counted 108 males and only 28 females, though before the poaching there had been about as many females as males. The poachers had taken calves at first, but later they went after grown females. A herd grows only as fast as its females bear calves, so the biologists brought some of the survivors into a guarded pen to start a new breeding herd. In 2011 the Arabian oryx became the first animal once listed as Extinct in the Wild to recover to Vulnerable, and in 2016 about 1,200 were living wild."
+    },
+    "why": "the stem did not rule the old one out"
+   },
+   {
+    "round": "p16",
+    "from": "c15c97edc8",
+    "was": {
+     "question": "Arabian oryx, white antelopes of the desert, had been wiped out in the wild when a few from zoo herds were set free in Oman in 1982. By October 1996 just over 400 roamed there. But earlier that year poachers had begun to come in trucks. They are not known to have shot any oryx, but they ran them down and took them alive, to be sold to private zoos and collectors in other countries. Biologists believed that the buyers wanted oryx to breed from, and in a breeding herd one male is enough for several females. By September 1998 only about 138 oryx were left in the wild. What did the biologists find when they counted how many were males and how many were females?",
+     "answer": "Nearly four in five were males",
+     "choices": [
+      "Nearly four in five were males",
+      "Nearly four in five were females",
+      "About as many were males as females",
+      "Nearly two in three were females"
+     ],
+     "context": "They counted 108 males and only 28 females, though before the poaching there had been about as many females as males. The poachers had taken calves at first, but later they went after grown females. A herd grows only as fast as its females bear calves, so the biologists brought some of the survivors into a guarded pen to start a new breeding herd. In 2011 the Arabian oryx became the first animal once listed as Extinct in the Wild to recover to Vulnerable, and in 2016 about 1,200 were living wild."
+    },
+    "why": "worked out from the counts"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the poachers were after: they caught oryx alive, females and calves above all, to sell to people who kept private herds. Without that I would guess horned males were shot, and nothing at all tells four to one from two to one."
+  },
+  "check": {
+   "of": "3846c75f4fd1",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arabian_Oryx_Sanctuary",
+    "https://en.wikipedia.org/wiki/Arabian_oryx",
+    "https://doi.org/10.1046/j.1365-3008.1999.00062.x"
+   ]
+  }
+ },
+ "14483ea098": {
+  "first": {
+   "question": "Fewer than two dozen whooping cranes were left in the 1940s. Biologists began putting whooping crane eggs into the nests of sandhill cranes in Idaho in 1975, hoping the foster parents would raise a second wild flock of whoopers. The project ended in 1989, and that flock died out. What went wrong?",
+   "answer": "They never paired with their own kind",
+   "choices": [
+    "They never paired with their own kind",
+    "Their eggs would not hatch under sandhills",
+    "Their sandhill parents would not feed them",
+    "They never learned to fly south for winter"
+   ],
+   "context": "The sandhills hatched and raised the chicks, and 85 young from 289 eggs learned to migrate with them, but having grown up among sandhills the whoopers never paired with their own kind or raised young. The wild flock that winters in Texas, down to 15 birds in 1941, reached a record 557 in the winter of 2024-25."
+  },
+  "first_hash": "76d969e9de",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "76d969e9de",
+    "was": {
+     "question": "Fewer than two dozen whooping cranes were left in the 1940s. Biologists began putting whooping crane eggs into the nests of sandhill cranes in Idaho in 1975, hoping the foster parents would raise a second wild flock of whoopers. The project ended in 1989, and that flock died out. What went wrong?",
+     "answer": "They never paired with their own kind",
+     "choices": [
+      "They never paired with their own kind",
+      "Their eggs would not hatch under sandhills",
+      "Their sandhill parents would not feed them",
+      "They never learned to fly south for winter"
+     ],
+     "context": "The sandhills hatched and raised the chicks, and 85 young from 289 eggs learned to migrate with them, but having grown up among sandhills the whoopers never paired with their own kind or raised young. The wild flock that winters in Texas, down to 15 birds in 1941, reached a record 557 in the winter of 2024-25."
+    },
+    "why": "The stem never said that the eggs hatched, the chicks were fed and the young migrated, so any of these could have failed. All told, with how a crane chick learns its kind, and the question narrowed to why they raised no chicks. Same key, reworded."
+   },
+   {
+    "round": "p7",
+    "from": "a11abba6a3",
+    "was": {
+     "question": "Whooping cranes had nearly died out by the 1940s, and biologists hoped to start a second wild flock. From 1975 they put whooping crane eggs into the nests of sandhill cranes in Idaho. Sandhills are a smaller, grey kind of crane. They hatched the eggs and fed the chicks, and 85 young whoopers learned to migrate with them. But a crane chick tends to take the birds that raise it for its own kind. Whoopers can nest from about four years old, and some of these grew older than that. Yet they raised no chicks, and the project was ended in 1989. Why did these whoopers raise none?",
+     "answer": "They never chose one another as mates",
+     "choices": [
+      "They never chose one another as mates",
+      "They kept losing their way back north",
+      "They were all still too young to lay eggs",
+      "They had been fed too little to grow up"
+     ],
+     "context": "The young whoopers had taken sandhill cranes for their own kind, so when they were old enough to breed they did not pair with other whoopers. One male did pair with a sandhill, and the two had a mixed chick in 1992. Many of the young birds were also lost to predators, fences, power lines and disease, and the flock died out. The wild flock that winters in Texas, down to 15 birds in 1941, reached a record 557 in the winter of 2024-25."
+    },
+    "why": "one mated with a released female; a shortage of females also counted"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what went right: many eggs hatched, the sandhills fed the chicks, and the young flew south and back with them. Say that a crane chick learns from whoever raises it, and that no whooper chick was ever born to that flock. Now not learning to fly south fits just as well."
+  },
+  "check": {
+   "of": "c4612fe5656e",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://savingcranes.org/into-the-wild",
+    "https://conservationevidencejournal.com/actions/519",
+    "https://www.fws.gov/press-release/2026-06/service-estimates-540-whooping-cranes-wintered-texas-coast-2025-2026",
+    "https://audubon.org/news/the-saga-16-11-star-crossed-whooping-crane-now-mating-rehab"
+   ]
+  }
+ },
+ "d42ed2f143": {
+  "first": {
+   "question": "Black rats from a ship that ran aground in 1918 wiped the Lord Howe Island stick insect off its island. In 2001 a survey team found 24 large stick insects under a single shrub on Ball's Pyramid, a sea stack offshore, but they look noticeably different from the old museum specimens collected on Lord Howe. What did a comparison of their DNA show?",
+   "answer": "They are the same species as the museum insects",
+   "choices": [
+    "They are the same species as the museum insects",
+    "They are a separate species, found only on the rock",
+    "They are hybrids of two different stick insects",
+    "They are a cousin species that outlived the lost one"
+   ],
+   "context": "Their mitochondrial DNA differed from the museum insects' by less than one percent, no more than the museum insects differed among themselves, so the researchers concluded that the species had escaped extinction. Two pairs were taken off the rock in 2003, and Melbourne Zoo had bred more than 9,000 by 2012."
+  },
+  "first_hash": "4d2f88a2ac",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4d2f88a2ac",
+    "was": {
+     "question": "Black rats from a ship that ran aground in 1918 wiped the Lord Howe Island stick insect off its island. In 2001 a survey team found 24 large stick insects under a single shrub on Ball's Pyramid, a sea stack offshore, but they look noticeably different from the old museum specimens collected on Lord Howe. What did a comparison of their DNA show?",
+     "answer": "They are the same species as the museum insects",
+     "choices": [
+      "They are the same species as the museum insects",
+      "They are a separate species, found only on the rock",
+      "They are hybrids of two different stick insects",
+      "They are a cousin species that outlived the lost one"
+     ],
+     "context": "Their mitochondrial DNA differed from the museum insects' by less than one percent, no more than the museum insects differed among themselves, so the researchers concluded that the species had escaped extinction. Two pairs were taken off the rock in 2003, and Melbourne Zoo had bred more than 9,000 by 2012."
+    },
+    "why": "The one clue, that they look different, pointed to another species, and two choices were nearly the same. The small difference is now told, and the question asks what it was measured against. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The one clue, that they look different, points to another species, and 'a cousin species' and 'a separate species' are nearly the same choice. Say what was being asked, whether the lost insect was really found again, and that a body can change with food, damp and a tiny family's inbreeding; or tell that they are the same species and ask what it made possible."
+  },
+  "check": {
+   "of": "b5b8a73b0a76",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://oist.repo.nii.ac.jp/record/317/files/1-s2.0-S0960982217310989-main.pdf",
+    "https://en.wikipedia.org/wiki/Dryococelus_australis"
+   ]
+  }
+ }
+}

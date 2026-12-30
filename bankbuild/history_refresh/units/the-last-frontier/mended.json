@@ -1,0 +1,397 @@
+{
+ "f86f260c54": {
+  "first": {
+   "question": "Congress wanted a railroad to the Pacific, and it gave two companies loans and land to build one. Grenville Dodge, chief engineer of the Union Pacific, was told to go on, no matter what the cost. His men laid track on snow and ice in the mountains of Utah in the winter of 1868 to 1869, and he reckoned that the rush of that summer and winter cost over $10 million extra. James J. Hill took no loan and no land grant from Washington for his own road to the Pacific, the Great Northern. He built it a piece at a time, and each piece had to pay its way. A crash in 1893 broke the Union Pacific, and Hill's road came through it. What did Congress give the two older companies its loans and land for?",
+   "answer": "Every mile that they finished",
+   "choices": [
+    "Every month that they saved",
+    "Every town that they joined",
+    "Every mile that they finished",
+    "Every ton that they carried"
+   ],
+   "context": "Washington lent them $16,000 to $48,000 in bonds for each mile and gave them land beside it, so a mile was worth building whether or not a train would ever use it. Their crews met in Utah early in 1869 and went on grading past each other, some 200 miles side by side, until a meeting place was fixed at Promontory Summit. The road built for the payment went bankrupt. Hill's first railroad, in Minnesota, had come with a land grant, but his road to the Pacific had no land grant and no loan, so each stretch had to earn its keep, and it was built to last."
+  },
+  "first_hash": "58dbb05531",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "58dbb05531",
+    "was": {
+     "question": "Congress wanted a railroad to the Pacific, and it gave two companies loans and land to build one. Grenville Dodge, chief engineer of the Union Pacific, was told to go on, no matter what the cost. His men laid track on snow and ice in the mountains of Utah in the winter of 1868 to 1869, and he reckoned that the rush of that summer and winter cost over $10 million extra. James J. Hill took no loan and no land grant from Washington for his own road to the Pacific, the Great Northern. He built it a piece at a time, and each piece had to pay its way. A crash in 1893 broke the Union Pacific, and Hill's road came through it. What did Congress give the two older companies its loans and land for?",
+     "answer": "Every mile that they finished",
+     "choices": [
+      "Every month that they saved",
+      "Every town that they joined",
+      "Every mile that they finished",
+      "Every ton that they carried"
+     ],
+     "context": "Washington lent them $16,000 to $48,000 in bonds for each mile and gave them land beside it, so a mile was worth building whether or not a train would ever use it. Their crews met in Utah early in 1869 and went on grading past each other, some 200 miles side by side, until a meeting place was fixed at Promontory Summit. The road built for the payment went bankrupt. Hill's first railroad, in Minnesota, had come with a land grant, but his road to the Pacific had no land grant and no loan, so each stretch had to earn its keep, and it was built to last."
+    },
+    "why": "The first sentence had already said what the money was for, and nothing said that the two companies were racing or how they were paid. The stem now tells the race and the payment by the mile, and the question asks what it made the crews do. Hill moved to the context."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the two companies were building toward each other and racing. Ask 'How did Congress measure out the loans and land?', because 'what for' is already answered in the first sentence, and a prize for months saved would explain the rush too."
+  },
+  "check": {
+   "of": "d0403d4cc6bb",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.nps.gov/places/parallel-grading.htm",
+    "https://grokipedia.com/page/First_transcontinental_railroad",
+    "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t73t9hs1b.txt"
+   ]
+  }
+ },
+ "73177f05be": {
+  "first": {
+   "question": "About 300 people, most of them freed from slavery in Kentucky, came to Nicodemus, Kansas, in 1877 to claim farms under the Homestead Act. There was almost no timber there. Willina Hickman came the next spring. The men shouted that Nicodemus was in sight, and she looked \"with all the eyes I had\" and could not find it. Her husband pointed. She saw what he was pointing at, and she began to cry. What was it?",
+   "answer": "Smoke rising out of the ground",
+   "choices": [
+    "Wagons turned over for roofs",
+    "Smoke rising out of the ground",
+    "Tents made out of old quilts",
+    "Graves in a row by the river"
+   ],
+   "context": "The families lived in dugouts, rooms cut into the ground, and the smoke rose from them. She stayed. The first settlers had come too late the year before to plant a crop, and Native hunters on their way home shared their food with them that winter: Osage, by most accounts, and by their own nation's account Prairie Band Potawatomi. Across the West, historians say, about four to six in every ten people who claimed a homestead got the land in the end. In 1893 the historian Frederick Jackson Turner argued that free land on the frontier had made America democratic, and that the frontier was now closed."
+  },
+  "first_hash": "96cc56dec7",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "96cc56dec7",
+    "was": {
+     "question": "About 300 people, most of them freed from slavery in Kentucky, came to Nicodemus, Kansas, in 1877 to claim farms under the Homestead Act. There was almost no timber there. Willina Hickman came the next spring. The men shouted that Nicodemus was in sight, and she looked \"with all the eyes I had\" and could not find it. Her husband pointed. She saw what he was pointing at, and she began to cry. What was it?",
+     "answer": "Smoke rising out of the ground",
+     "choices": [
+      "Wagons turned over for roofs",
+      "Smoke rising out of the ground",
+      "Tents made out of old quilts",
+      "Graves in a row by the river"
+     ],
+     "context": "The families lived in dugouts, rooms cut into the ground, and the smoke rose from them. She stayed. The first settlers had come too late the year before to plant a crop, and Native hunters on their way home shared their food with them that winter: Osage, by most accounts, and by their own nation's account Prairie Band Potawatomi. Across the West, historians say, about four to six in every ten people who claimed a homestead got the land in the end. In 1893 the historian Frederick Jackson Turner argued that free land on the frontier had made America democratic, and that the frontier was now closed."
+    },
+    "why": "Smoke out of the ground made no sense to a reader who had not heard of dugouts. The odd sight is in the stem now, with the want of timber as the clue, and the question asks what it was."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the first families, having no wood, had dug their homes into the earth. Then the smoke and her tears both make sense. As it is I had to know of dugouts already."
+  },
+  "check": {
+   "of": "18ea87c72cb8",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The husband was the Reverend Daniel Hickman; the Park Service confirms the smoke, the words and the church of 1878.",
+   "sources": [
+    "https://www.nps.gov/features/nicodemus/nonflash.htm",
+    "https://www.nps.gov/people/daniel-hickman.htm",
+    "https://www.legendsofamerica.com/ks-nicodemus/"
+   ]
+  }
+ },
+ "fb2910a651": {
+  "first": {
+   "question": "Black Kettle's Cheyenne and their Arapaho neighbors were camped at Sand Creek, Colorado, in November 1864, and an American flag flew over his lodge. Colonel John Chivington's soldiers killed between 150 and 230 of them, most of them women and children. Captain Silas Soule had told his men not to fire. He testified against Chivington the next February, and that April he was shot dead in a Denver street. A committee of Congress condemned Chivington too, but no court ever tried him. What had put him out of reach since January?",
+   "answer": "He had left the army",
+   "choices": [
+    "He had gone to Mexico",
+    "He had left the army",
+    "He had won a seat in Congress",
+    "He had gone to fight in Virginia"
+   ],
+   "context": "Chivington left the service on January 6, 1865, days before Congress ordered an investigation, and so he was out of the army's reach. The committee wrote that it could \"hardly find fitting terms to describe his conduct,\" and he defended the attack until he died in 1894. An officer at Fort Lyon had told Black Kettle's people to camp at Sand Creek."
+  },
+  "first_hash": "66893159b2",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "66893159b2",
+    "was": {
+     "question": "Black Kettle's Cheyenne and their Arapaho neighbors were camped at Sand Creek, Colorado, in November 1864, and an American flag flew over his lodge. Colonel John Chivington's soldiers killed between 150 and 230 of them, most of them women and children. Captain Silas Soule had told his men not to fire. He testified against Chivington the next February, and that April he was shot dead in a Denver street. A committee of Congress condemned Chivington too, but no court ever tried him. What had put him out of reach since January?",
+     "answer": "He had left the army",
+     "choices": [
+      "He had gone to Mexico",
+      "He had left the army",
+      "He had won a seat in Congress",
+      "He had gone to fight in Virginia"
+     ],
+     "context": "Chivington left the service on January 6, 1865, days before Congress ordered an investigation, and so he was out of the army's reach. The committee wrote that it could \"hardly find fitting terms to describe his conduct,\" and he defended the attack until he died in 1894. An officer at Fort Lyon had told Black Kettle's people to camp at Sand Creek."
+    },
+    "why": "'Out of reach' sounded like Mexico, and nothing said whose court it was. The stem now says that Colorado charged no one and that army courts judge soldiers, so that the reader can work out what changed; three choices are replaced by live ones."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Gone to Mexico' is what 'out of reach' sounds like. Say that the case belonged to an army court, and that an army court could try only men who were still soldiers. Or say that he left the army in January and ask why that saved him."
+  },
+  "check": {
+   "of": "33c324c86348",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "One timeline has him mustered out on January 8, not 6; 'by the middle of January' holds either way.",
+   "sources": [
+    "https://www.nps.gov/sand/learn/timeline.htm",
+    "https://kclonewolf.com/sand-creek-timeline-07-1865.html",
+    "https://en.wikipedia.org/wiki/John_Chivington"
+   ]
+  }
+ },
+ "ab6c8a97d5": {
+  "first": {
+   "question": "Richard Henry Pratt, an army officer, opened a boarding school for Native children in an old barracks at Carlisle, Pennsylvania, in 1879. He meant to make them live like white Americans. The school cut the boys' braids and forbade the children to speak their own languages. Ota Kte, a Lakota boy, was in its first class, and there he was given a new name, Luther. How was it chosen?",
+   "answer": "He pointed at a word that he could not read",
+   "choices": [
+    "A minister chose it when he was baptized",
+    "He pointed at a word that he could not read",
+    "He drew it on a slip from a soldier's hat",
+    "Pratt gave him the name of an old friend"
+   ],
+   "context": "A blackboard was covered with writing, and an interpreter told the boys that each word was a white man's name. The teacher handed them a pointer in turn and told each to pick one. Ota Kte chose Luther, and she sewed the name to the back of his shirt. Pratt said in 1892, \"Kill the Indian in him, and save the man.\" Luther Standing Bear grew up to write four books in defense of his people's ways."
+  },
+  "first_hash": "10d28d3aea",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "10d28d3aea",
+    "was": {
+     "question": "Richard Henry Pratt, an army officer, opened a boarding school for Native children in an old barracks at Carlisle, Pennsylvania, in 1879. He meant to make them live like white Americans. The school cut the boys' braids and forbade the children to speak their own languages. Ota Kte, a Lakota boy, was in its first class, and there he was given a new name, Luther. How was it chosen?",
+     "answer": "He pointed at a word that he could not read",
+     "choices": [
+      "A minister chose it when he was baptized",
+      "He pointed at a word that he could not read",
+      "He drew it on a slip from a soldier's hat",
+      "Pratt gave him the name of an old friend"
+     ],
+     "context": "A blackboard was covered with writing, and an interpreter told the boys that each word was a white man's name. The teacher handed them a pointer in turn and told each to pick one. Ota Kte chose Luther, and she sewed the name to the back of his shirt. Pratt said in 1892, \"Kill the Indian in him, and save the man.\" Luther Standing Bear grew up to write four books in defense of his people's ways."
+    },
+    "why": "A baptism, a friend of Pratt's and a slip from a hat all fitted, and the key only made the reader ask what word, where, and who told him to point. The whole scene is in the stem now, and the question asks what the boy was choosing without being able to read it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the teacher had covered the blackboard with writing and called the boys up one by one, before any of them knew English. A baptism, a friend of Pratt's and a slip from a hat all fit the present stem."
+  },
+  "check": {
+   "of": "d5953c67c4e6",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://wintercounts.com/stories/first-days-at-carlisle-luther-standing-bear-chooses-a-name"
+   ]
+  }
+ },
+ "f999a40bd0": {
+  "first": {
+   "question": "Wovoka, a Paiute in Nevada, taught in 1889 that the dead and the bison would come back if people lived in peace and danced the Ghost Dance. Many Lakota took it up, and officials who feared a rising sent for the army. Colonel James Forsyth's 7th Cavalry surrounded Big Foot's band at Wounded Knee Creek, South Dakota, in December 1890, and killed between 150 and 300 people, many of them women and children. What had the soldiers been doing when it began?",
+   "answer": "Searching the camp for guns",
+   "choices": [
+    "Searching the camp for guns",
+    "Breaking up a Ghost Dance",
+    "Making the band sign a treaty",
+    "Trying to arrest Sitting Bull"
+   ],
+   "context": "The Lakota had handed over some of their guns when a rifle went off as soldiers seized it from one man. Indian police had already killed Sitting Bull two weeks before, on another reservation. General Nelson Miles called it \"a horrible massacre of women and children\" and took away Forsyth's command, but an inquiry cleared Forsyth, he was later made a general, and about twenty soldiers were given the Medal of Honor."
+  },
+  "first_hash": "b4fd6736e7",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b4fd6736e7",
+    "was": {
+     "question": "Wovoka, a Paiute in Nevada, taught in 1889 that the dead and the bison would come back if people lived in peace and danced the Ghost Dance. Many Lakota took it up, and officials who feared a rising sent for the army. Colonel James Forsyth's 7th Cavalry surrounded Big Foot's band at Wounded Knee Creek, South Dakota, in December 1890, and killed between 150 and 300 people, many of them women and children. What had the soldiers been doing when it began?",
+     "answer": "Searching the camp for guns",
+     "choices": [
+      "Searching the camp for guns",
+      "Breaking up a Ghost Dance",
+      "Making the band sign a treaty",
+      "Trying to arrest Sitting Bull"
+     ],
+     "context": "The Lakota had handed over some of their guns when a rifle went off as soldiers seized it from one man. Indian police had already killed Sitting Bull two weeks before, on another reservation. General Nelson Miles called it \"a horrible massacre of women and children\" and took away Forsyth's command, but an inquiry cleared Forsyth, he was later made a general, and about twenty soldiers were given the Medal of Honor."
+    },
+    "why": "The stem spoke only of fear of the dance, so breaking up a dance looked right. It now says why Big Foot's band was on the move and that the soldiers already held it, with work to do in its camp; two dead choices are replaced."
+   },
+   {
+    "round": "p9",
+    "from": "02d768fb57",
+    "was": {
+     "question": "Wovoka, a Paiute in Nevada, taught that the dead and the bison would come back if people lived in peace and danced the Ghost Dance. Many Lakota took it up in 1890, and officials who feared a rising sent for the army. That December Indian policemen killed the chief Sitting Bull, and Big Foot's band left its homes to find shelter with other Lakota. Colonel James Forsyth's 7th Cavalry stopped the band on the way and made it camp at Wounded Knee Creek, South Dakota, with soldiers and cannon all around. The next morning the soldiers set to work in the Lakota camp. A shot went off, and they opened fire and killed between 150 and 300 people, many of them women and children. What had the soldiers been doing?",
+     "answer": "Searching the camp for guns",
+     "choices": [
+      "Searching the camp for guns",
+      "Breaking up a Ghost Dance",
+      "Looking for stolen horses",
+      "Making the men sign away their land"
+     ],
+     "context": "The Lakota had handed over some of their guns, and the soldiers were looking for more when a rifle went off as two of them seized it from one man. Who fired next is still disputed. General Nelson Miles called it \"a horrible massacre of women and children\" and took away Forsyth's command, but an inquiry cleared Forsyth, he was later made a general, and about twenty soldiers were given the Medal of Honor."
+    },
+    "why": "shuts out the dance (F41, F59); the same"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem speaks only of fear of the dance, so 'Breaking up a Ghost Dance' looks right. Say that Big Foot's band had given itself up the day before and was camped under guard, and that a shot went off in the morning."
+  },
+  "check": {
+   "of": "855443915d39",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://ebsco.com/research-starters/history/wounded-knee-massacre",
+    "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre"
+   ]
+  }
+ },
+ "b5d650508d": {
+  "first": {
+   "question": "Soldiers stopped the families of the Nez Perce about 40 miles from Canada in the fall of 1877. Colonel Nelson Miles told Chief Joseph where the army would send his people if they gave up their guns, and Joseph agreed. General William Tecumseh Sherman overruled the promise. The army shipped more than 400 of them to Kansas and then to Indian Territory, where more than 100 died. Where had Miles said that they would go?",
+   "answer": "To the reservation in Idaho",
+   "choices": [
+    "To their old valley in Oregon",
+    "To the reservation in Idaho",
+    "To the lands of the Crow in Montana",
+    "To a new reservation in Dakota"
+   ],
+   "context": "Joseph went to Washington, D.C., in 1879 and told his listeners, \"Good words will not make good the promise of your war chief, General Miles.\" He pressed the government for eight years, and in 1885 it let the 268 who were left go back to the Northwest. Some went to Idaho, but Joseph's own band was sent to a reservation in what is now Washington State, and never to its valley in Oregon. The Apache leader Geronimo held out in the Southwest until 1886."
+  },
+  "first_hash": "4c97538f29",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4c97538f29",
+    "was": {
+     "question": "Soldiers stopped the families of the Nez Perce about 40 miles from Canada in the fall of 1877. Colonel Nelson Miles told Chief Joseph where the army would send his people if they gave up their guns, and Joseph agreed. General William Tecumseh Sherman overruled the promise. The army shipped more than 400 of them to Kansas and then to Indian Territory, where more than 100 died. Where had Miles said that they would go?",
+     "answer": "To the reservation in Idaho",
+     "choices": [
+      "To their old valley in Oregon",
+      "To the reservation in Idaho",
+      "To the lands of the Crow in Montana",
+      "To a new reservation in Dakota"
+     ],
+     "context": "Joseph went to Washington, D.C., in 1879 and told his listeners, \"Good words will not make good the promise of your war chief, General Miles.\" He pressed the government for eight years, and in 1885 it let the 268 who were left go back to the Northwest. Some went to Idaho, but Joseph's own band was sent to a reservation in what is now Washington State, and never to its valley in Oregon. The Apache leader Geronimo held out in the Southwest until 1886."
+    },
+    "why": "The stem never said where home was or why they fled, so four places fitted. It now tells the valley, the order to go to Idaho and how the flight began. The valley in Oregon is no longer a choice: some Nez Perce remembered the promise that way."
+   },
+   {
+    "round": "p11",
+    "from": "b5d650508d",
+    "was": {
+     "question": "Chief Joseph's band of Nez Perce lived in a valley in Oregon that white settlers wanted. In 1877 the army gave the band thirty days to move to a reservation in Idaho, with others of the nation. Joseph did not want a war, and he agreed. The band had reached Idaho when a few young men, most of them from another band, killed some settlers. The army attacked, and about 750 men, women and children fled toward Canada. Soldiers stopped them some 40 miles short of it. Colonel Nelson Miles told Joseph where he would send them if they gave up their guns, and they did. General William Tecumseh Sherman, who commanded the whole army, overruled him. The army shipped more than 400 of them to Kansas and then to Indian Territory, now Oklahoma, where more than 100 died. Where had Miles said that he would send them?",
+     "answer": "Back to Idaho",
+     "choices": [
+      "North into Canada",
+      "East to Dakota",
+      "Back to Idaho",
+      "South to Wyoming"
+     ],
+     "context": "Miles had said, as Joseph told it, \"I will spare your lives and send you to your reservation.\" Joseph went to Washington, D.C., in 1879 and told his listeners, \"Good words will not make good the promise of your war chief, General Miles.\" He pressed the government for eight years, and in 1885 it let the 268 who were left go back to the Northwest. Some went to Idaho, but Joseph's own band was sent to a reservation in what is now Washington State, and never to its valley in Oregon. The Apache leader Geronimo held out in the Southwest until 1886."
+    },
+    "why": "level with the others (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says where they came from or why they fled, so the Oregon valley fits as well. Say: 'The army had ordered Joseph's people out of their valley in Oregon and onto a reservation in Idaho, and when fighting broke out they fled for Canada.' Then ask what Miles promised or who broke it."
+  },
+  "check": {
+   "of": "789c41d922aa",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The reservation in Idaho lay west (and a little south) of the place in Montana where they stopped, so the direction is true. The other three were never promised.",
+   "sources": [
+    "https://www.nps.gov/parkhistory/online_books/nepe/greene/chap14c.htm",
+    "https://en.wikipedia.org/wiki/Battle_of_Bear_Paw"
+   ]
+  }
+ },
+ "2ef20f1878": {
+  "first": {
+   "question": "George Custer led soldiers into the Black Hills in 1874, two years before he died at the Little Bighorn, and his men found gold there. The treaty of 1868 had set the hills apart for the Lakota, so the army had orders to turn miners back. The Lakota would not sell. President Ulysses S. Grant met with members of his cabinet and his generals in November 1875 to settle what the army would do about the miners. What did he decide?",
+   "answer": "To keep the order but stop enforcing it",
+   "choices": [
+    "To cancel the order and open the hills",
+    "To let in miners who paid the Lakota",
+    "To jail any miner caught a second time",
+    "To keep the order but stop enforcing it"
+   ],
+   "context": "General Philip Sheridan passed the word on, and the decision was to stay \"confidential.\" After the Little Bighorn, Congress cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
+  },
+  "first_hash": "c8add24d8a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c8add24d8a",
+    "was": {
+     "question": "George Custer led soldiers into the Black Hills in 1874, two years before he died at the Little Bighorn, and his men found gold there. The treaty of 1868 had set the hills apart for the Lakota, so the army had orders to turn miners back. The Lakota would not sell. President Ulysses S. Grant met with members of his cabinet and his generals in November 1875 to settle what the army would do about the miners. What did he decide?",
+     "answer": "To keep the order but stop enforcing it",
+     "choices": [
+      "To cancel the order and open the hills",
+      "To let in miners who paid the Lakota",
+      "To jail any miner caught a second time",
+      "To keep the order but stop enforcing it"
+     ],
+     "context": "General Philip Sheridan passed the word on, and the decision was to stay \"confidential.\" After the Little Bighorn, Congress cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
+    },
+    "why": "Canceling the order fitted just as well. The stem now says that the treaty was law, that the government wanted the hills, and that the decision was kept secret, which an open cancellation could not be; the jail, which nobody who wanted the hills would choose, is replaced."
+   },
+   {
+    "round": "p12",
+    "from": "c76f98330d",
+    "was": {
+     "question": "George Custer led soldiers into the Black Hills in 1874, and they found gold. The hills belonged to the Lakota by a treaty of 1868, and a treaty is the law of the land, so the army was under orders to turn miners back. More than a thousand slipped in all the same. President Ulysses S. Grant's government wanted the hills and offered $6 million for them, but the Lakota would not sell. In November 1875 Grant met with members of his cabinet and his generals at the White House to settle what the army would do about the miners. People knew that they had met, but what he decided was kept secret. What was it?",
+     "answer": "To keep the order but stop enforcing it",
+     "choices": [
+      "To cancel the order and open the hills",
+      "To let in miners who paid the Lakota",
+      "To have soldiers dig the gold instead",
+      "To keep the order but stop enforcing it"
+     ],
+     "context": "The order \"should not be rescinded,\" General Philip Sheridan wrote to General Alfred Terry, but soldiers were to put up \"no fixed resistance\" to the miners going in. In public the treaty still stood, and miners poured into the hills. George Custer died at the Little Bighorn in the war that followed. Congress then cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
+    },
+    "why": "only one choice fits now (F55)"
+   },
+   {
+    "round": "p14",
+    "from": "2199d046d9",
+    "was": {
+     "question": "George Custer led soldiers into the Black Hills in 1874, and they found gold. The hills belonged to the Lakota by a treaty of 1868, and a treaty is the law of the land, so the army was under orders to turn miners back. More than a thousand slipped in all the same. President Ulysses S. Grant's government wanted the hills and offered $6 million for them, but the Lakota would not sell. In November 1875 Grant met with members of his cabinet and his generals at the White House to settle what the army would do about the miners. People knew that they had met, but what he decided was kept secret. In public nothing changed, and the hills were still closed to miners. What was it?",
+     "answer": "To keep the order but stop enforcing it",
+     "choices": [
+      "To cancel the order and open the hills",
+      "To let in miners who paid the Lakota",
+      "To have soldiers dig the gold instead",
+      "To keep the order but stop enforcing it"
+     ],
+     "context": "The order \"should not be rescinded,\" General Philip Sheridan wrote to General Alfred Terry, but soldiers were to put up \"no fixed resistance\" to the miners going in. In public the treaty still stood, and miners poured into the hills. George Custer died at the Little Bighorn in the war that followed. Congress then cut off the Lakota's food until they gave up the hills, and only about one man in ten signed, where the treaty asked for three in four. The Supreme Court ruled in 1980 that the nation must pay for the hills, and the Lakota have refused the money, now well over $1 billion, because they want the land."
+    },
+    "why": "'it' hung loose (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Canceling the order fits the stem just as well. Say what he wanted and what he feared: 'Grant wanted the hills for the country but did not want to be seen breaking the treaty, and the decision was kept secret.'"
+  },
+  "check": {
+   "of": "365612d65dd8",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "Only the last question changed, and it now names what is asked. Sheridan to Terry, November 9, 1875: the orders \"should not be rescinded, still no fixed resistance by the military should be made to the miners going in\"; that the meeting was held was public, what it settled was not.",
+   "sources": [
+    "https://johnbrownnotesandessays.blogspot.com/2016/11/ulysses-s-grant-launched-illegal-war.html",
+    "https://home.nps.gov/thro/learn/historyculture/the-us-army-and-the-sioux-part-3.htm"
+   ]
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "60d3405444": {
+  "retell": "Two groups time the same pendulum five times; one group's times agree closely and the other's are spread by three seconds; I am asked whose to trust.",
+  "guessed": [
+   "that the close group had no steady error"
+  ],
+  "could_be": [
+   "the group whose times agree closely"
+  ],
+  "fits": {
+   "Neither group, as both groups' times vary": "no, because every measurement varies a little",
+   "The group whose times agree closely": "could be, close agreement means careful timing",
+   "Either group, as each one ran five trials": "no, because the same number of trials did not give the same spread",
+   "The group whose spread shows how the swings really vary": "no, because it is the same pendulum and its swings do not vary by seconds"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "e861ce4415": {
+  "retell": "Four of five runs agree and one stops far short. What should she do about the short run?",
+  "guessed": [
+   "Whether anything was seen to go wrong with that run; the stem does not say."
+  ],
+  "could_be": [
+   "keep it in her notes, look for what went wrong and run it again",
+   "leave it out, wrongly",
+   "average it in"
+  ],
+  "fits": {
+   "Run the four long trials again to check them": "no, because those agree already",
+   "Erase it from her notes, as it spoils the pattern": "no, because that hides data",
+   "Look for a cause, then run that trial again": "could be",
+   "Average it in with the other four, just as it is": "no, because one odd run would drag the average off without her knowing why"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "2deca18b50": {
+  "retell": "Four matching dishes measure evaporation in a week; one leaks. What will the leaky one's result seem to show?",
+  "guessed": [],
+  "could_be": [
+   "more evaporation than really took place"
+  ],
+  "fits": {
+   "Less evaporation than really happened": "no, because the leak lowers the water, so it looks as if more went",
+   "The true evaporation, as the crack is too small to count": "no, because it seeps for a week",
+   "More evaporation than really happened": "could be: water lost by the leak is counted as evaporated",
+   "The true evaporation, as seeping is a kind of evaporating": "no, because seeping is still liquid"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "65d919d8c9": {
+  "retell": "A biologist writes that a pond is cloudy, green and smelly. I am asked what she has recorded.",
+  "guessed": [
+   "That the question wants the name of this kind of note"
+  ],
+  "could_be": [
+   "Observations",
+   "Qualitative data",
+   "Signs of pollution"
+  ],
+  "fits": {
+   "A prediction": "no, because she says what is, not what will be",
+   "An inference": "no, because she draws no conclusion",
+   "Quantitative data": "no, because there are no numbers",
+   "Qualitative data": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "0a2b7efe80": {
+  "retell": "Five timings of a car on a ramp differ a little; she averages. Why trust the average more than one run?",
+  "guessed": [
+   "that the small differences are chance errors in timing"
+  ],
+  "could_be": [
+   "small errors, some too high and some too low, partly cancel"
+  ],
+  "fits": {
+   "It picks out the run she timed most carefully": "no, because an average picks no single run",
+   "It shows just how far apart her five times are": "no, because that is the spread, not the average",
+   "It lets too-long and too-short times partly cancel": "could be; small errors both ways partly cancel",
+   "It gives the car's true time, with no error left at all": "no, because some error always stays"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "5b7bf36840": {
+  "retell": "Someone draws 5 mL of dye; what fraction of a liter is 1 mL?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "one thousandth"
+  ],
+  "fits": {
+   "A millionth of a liter": "no, because milli- is not a millionth",
+   "A thousandth of a liter": "could be; milli- means a thousandth",
+   "A tenth of a liter": "no, because that is a deciliter",
+   "A hundredth of a liter": "no, because that is a centiliter"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "86c0a62d87": {
+  "retell": "A spacecraft is lost at Mars. The builders sent figures for small thruster pushes, and the navigators' computers read each as about four and a half times too weak. Nothing aboard had failed. I am asked what was wrong with the figures.",
+  "guessed": [
+   "That a pound of force is about 4.45 newtons, or at least that a steady factor means a mix-up of units"
+  ],
+  "could_be": [
+   "They were in pounds when the computers took them for metric units",
+   "Someone had typed a wrong number or left out a step"
+  ],
+  "fits": {
+   "They came from a faulty thruster sensor": "no, because nothing aboard had failed",
+   "They were in English units, not metric": "could be, because the error was the same factor each time",
+   "They had two digits swapped by mistake": "no, because a swap would not give the same factor firing after firing",
+   "They were rounded off far too roughly": "no, because rounding would not make every push four and a half times weaker"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ }
+}

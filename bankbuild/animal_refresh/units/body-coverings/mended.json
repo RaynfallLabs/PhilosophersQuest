@@ -1,0 +1,47 @@
+{
+ "e1399b9d3d": {
+  "first": {
+   "question": "One kind of animal grows up to about a million hairs on a single square inch of its skin, the densest fur of any animal on Earth. A person has only about 100,000 hairs on the whole head. Which animal wears this fur?",
+   "answer": "The sea otter",
+   "choices": [
+    "The sea otter",
+    "The polar bear",
+    "The fur seal",
+    "The musk ox"
+   ],
+   "context": "The sea otter has no thick layer of blubber like a seal's, so it relies on its fur. Long guard hairs over a thick underfur hold a layer of air against its skin, and the otter spends hours grooming to keep the coat clean and fluffed."
+  },
+  "first_hash": "fdc4daf65a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fdc4daf65a",
+    "was": {
+     "question": "One kind of animal grows up to about a million hairs on a single square inch of its skin, the densest fur of any animal on Earth. A person has only about 100,000 hairs on the whole head. Which animal wears this fur?",
+     "answer": "The sea otter",
+     "choices": [
+      "The sea otter",
+      "The polar bear",
+      "The fur seal",
+      "The musk ox"
+     ],
+     "context": "The sea otter has no thick layer of blubber like a seal's, so it relies on its fur. Long guard hairs over a thick underfur hold a layer of air against its skin, and the otter spends hours grooming to keep the coat clean and fluffed."
+    },
+    "why": "Three other animals famous for fur fitted a bare number; the stem now says how this one lives and what it lacks."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One sentence on how it lives: it spends its life in cold sea water with no layer of fat under the skin, so its fur alone keeps it warm. Now the only clue is a number, and a fur seal, a musk ox and a polar bear are all famous for fur."
+  },
+  "check": {
+   "of": "4d999658b8cb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Sea_otter"
+   ]
+  }
+ }
+}

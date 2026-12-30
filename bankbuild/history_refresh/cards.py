@@ -7,6 +7,7 @@
      `py -m bankbuild.cards.judge score history <batch>`)
     py -m bankbuild.history_refresh.cards save <batch>
         -> units/<id>/card.json for every card that passes the gate AND full coverage
+(To test the cards of mended units again: `py -m bankbuild.mending.mend history cards <batch> <size>`.)
 
 Refresh batches are numbered from 901, clear of the 2026-10 rollout's batches.
 `_cards/` is scratch (untracked); a saved card.json is the unit's durable copy.

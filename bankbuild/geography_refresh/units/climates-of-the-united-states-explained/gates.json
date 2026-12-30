@@ -10,13 +10,15 @@
    "info": [],
    "flag": []
   },
-  "d2354e1283": {
+  "b4ef73bdd1": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.83 > 1.30",
     "place_anchor_check: soft-warn: place_anchor_check: stem names \"Lake Michigan\" without geographic anchor"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(104>85)"
+   ],
    "flag": []
   },
   "d07b1d91c0": {
@@ -25,20 +27,24 @@
    "info": [],
    "flag": []
   },
-  "2a7df7ac30": {
+  "13578eb2cc": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.83 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: long(81>70)"
+   ],
    "flag": []
   },
-  "e817c78ec6": {
+  "b4f2f44c37": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.80 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(110>85)"
+   ],
    "flag": []
   },
   "f5d89f3905": {
@@ -49,7 +55,7 @@
    "info": [],
    "flag": []
   },
-  "8069c22541": {
+  "a46d4a52c6": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.83 > 1.30"
@@ -57,7 +63,7 @@
    "info": [],
    "flag": []
   },
-  "feba715eb0": {
+  "0bd9db31d5": {
    "fail": [],
    "warn": [],
    "info": [
@@ -65,12 +71,12 @@
    ],
    "flag": []
   },
-  "87004b18ba": {
+  "981b5d13a0": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.33 > 1.30"
+   "warn": [],
+   "info": [
+    "voice: too_long(91>85)"
    ],
-   "info": [],
    "flag": []
   },
   "2630a81088": {
@@ -81,12 +87,12 @@
    "info": [],
    "flag": []
   },
-  "f2b10bd160": {
+  "f3777e85d0": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+   "warn": [],
+   "info": [
+    "voice: too_long(95>85)"
    ],
-   "info": [],
    "flag": []
   }
  },

@@ -202,3 +202,69 @@ Novus", a life of Cicero (1415), and De studiis et litteris, a letter on a liber
 Malatesta, Marchioness of Montefeltro" (about 1405-1406). Grokipedia lists no collection of women's lives by him;
 Boccaccio's Famous Women was the first such collection since ancient times (F28).
    https://grokipedia.com/page/Leonardo_Bruni ; https://en.wikipedia.org/wiki/De_Mulieribus_Claris
+
+## Added in the mending round (2026-12-27)
+
+F49. Why Heloise sent the forty-two questions (F7). Her covering letter (Problemata Heloissae, opening letter; English
+on Epistolae, Columbia University): Abelard had "exhorted us to listen to the word of God and devote ourselves to
+sacred studies"; "But we find ourselves greatly hampered in our studies by many perplexing questions, and our ignorance
+of sacred learning makes us love it less, the more unfruitful the task we have undertaken seems to us." The questions
+are sent "as they came up in the course of our daily studies", and she hopes "that you will not disdain the task of
+answering them." In plain words: what the nuns did not understand in the Bible, they came to love less.
+   https://epistolae.ctl.columbia.edu/letter/178.html
+
+F50. The attack and the veil (F4), Historia ch. VII-VIII (Bellows): Fulbert and his kinsmen thought that Abelard had
+deceived them by sending Heloise to the convent of Argenteuil; "Violently incensed, they laid a plot against me", and by
+night they had him cut. He became a monk of Saint-Denis; "Heloise had already, at my bidding, taken the veil and entered
+a convent."
+   https://sourcebooks.fordham.edu/basis/abelard-histcal.asp
+
+F51. Judging a deed by what comes of it (wrong choice for F5). Grokipedia, Utilitarianism: "the rightness or wrongness of
+actions is assessed by their outcomes"; Jeremy Bentham (1748-1832) is "credited with founding the school". That is some
+six hundred and fifty years after Heloise was born. Not her reason: what came of her deed was Abelard's ruin.
+   https://grokipedia.com/page/Utilitarianism
+
+F52. Where Hildegard saw viriditas (F14). Wikipedia, Viriditas (from Victoria Sweet): "the power of plants to put forth
+leaves and fruit", and "an analogous intrinsic power of human beings to grow and to heal". The soul: in the Book of Divine
+Works she warns that where people give up the green life of the virtues and of good deeds, "the power of our very soul will
+begin to fade and dry up" (quoted in The Marginalian; a loose modern translation, so the stem paraphrases it). The
+opposite is ariditas, dryness: "in terram confusionis et ariditatis", "into the land of confusion and drought" (Liber
+divinorum operum I.1, J. Jones's translation), life turned away from God.
+   https://en.wikipedia.org/wiki/Viriditas ; https://www.themarginalian.org/2025/01/07/hildegard-viriditas/ ;
+   https://www.bu.edu/pdme/jeannette-jones
+
+F53. Who asked Hildegard for advice (F16). Benedict XVI, 8 September 2010: "The popularity that surrounded Hildegard
+impelled many people to seek her advice"; "Many male and female monastic communities turned to her, as well as Bishops and
+Abbots." When Barbarossa "caused a schism in the Church by supporting at least three anti-popes", she wrote to him moved by
+her visions. The rival popes were set up from 1159, 1164 and 1168 (F17), so "in the 1160s".
+   https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100908.html
+
+F54. What the learned men said, City of Ladies I.27 (Richards): Christine asks her question because "men maintain that the
+mind of women can learn only a little." II.36 answers men "who claim it is not good for women to be educated" (F20).
+   https://archive.org/stream/christine-de-pizan-earl-jeffrey-richards-transl.-the-book-of-the-city-of-ladies-1982/ (I.27)
+
+F55. The Romance of the Rose as a dream (F22). Grokipedia: the Lover, at age twenty, dreams that he enters an enclosed garden,
+sets his heart on one rosebud and at last wins it; the Old Woman and other figures talk of love, marriage and women on the
+way. Wikipedia: an "allegorical dream vision" of a courtier's attempt to woo his beloved; "One of the most widely read works
+in France through the Renaissance". Its attackers, Christine among them, charged it with misogyny.
+   https://grokipedia.com/page/Roman_de_la_Rose ; https://en.wikipedia.org/wiki/Roman_de_la_Rose
+
+F56. Christine on Joan as a woman. Ditié de Jehanne d'Arc, stanza XXXIV (Kennedy and Varty, Oxford 1977): "Oh! What honour
+for the female sex!"; what Joan did is "something that 5000 men could not have done"; stanza XXXV: "A little girl of
+sixteen". (Another translation, on Wikipedia, has "ten thousand men": so "thousands of men".) Paris was still in English
+hands in July 1429 (F26); Charles VII, the French king, had not been crowned until Joan brought him to Reims (F27).
+   https://www.jeanne-darc.info/?p=24322 ; https://en.wikipedia.org/wiki/Ditie_de_Jehanne_d%27Arc
+
+F57. What the three crowned ladies carry, City of Ladies I.3, I.5, I.6 (Richards). Reason has a mirror in her right hand "in
+place of a scepter", and whoever looks into it gains "clear self-knowledge". Rectitude has "the straight ruler which
+separates right from wrong and shows the difference between good and evil." Justice has a vessel of fine gold, "made like a
+generous measure", "to measure out to each his rightful portion".
+   https://archive.org/stream/christine-de-pizan-earl-jeffrey-richards-transl.-the-book-of-the-city-of-ladies-1982/ (I.3-I.6)
+
+F58. Learning shown as ladies (wrong choice for F23). Martianus Capella (about 410-420) made the seven liberal arts into
+maids at a wedding: Grammar "an old woman with a knife for excising children's grammatical errors", Rhetoric "a tall woman
+with a dress decorated with figures of speech", and Dialectic, which is logic. The three were the first subjects of the
+schools, the trivium. (Prudence is no longer offered here: artists gave her a mirror too.)
+   https://en.wikipedia.org/wiki/De_nuptiis_Philologiae_et_Mercurii ; https://en.wikipedia.org/wiki/Trivium
+
+F59. Luke 12:47-48 (King James): "And that servant, which knew his lord's will, and prepared not himself, neither did according to his will, shall be beaten with many stripes. But he that knew not ... shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required." The source of the wrong choice "The more a person knows, the more blame a wrong deed brings".

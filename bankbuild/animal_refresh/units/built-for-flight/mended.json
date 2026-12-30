@@ -1,0 +1,176 @@
+{
+ "254b2797d7": {
+  "first": {
+   "question": "A gull's wing feathers are smooth, stiff blades that push against the air as it flaps. An ostrich, a bird that cannot fly, is covered instead in soft, fluffy plumes that ripple in the wind. What makes the ostrich's feathers so soft?",
+   "answer": "Their side branches have no hooks to lock together",
+   "choices": [
+    "Their side branches have no hooks to lock together",
+    "They have no central shaft for the branches to grow from",
+    "They are made of a softer material than a gull's",
+    "They are kept soft by oil the ostrich spreads on them"
+   ],
+   "context": "A feather has a central shaft with rows of side branches called barbs, and in a flying bird's feather tiny hooks along each barb catch on the next barb, zipping them into one smooth, stiff vane. An ostrich's feathers have a shaft but no such hooks, so they stay loose and fluffy, like down, and keep it warm. Every feather is made of the same keratin, and an ostrich has no oil gland for preening at all."
+  },
+  "first_hash": "deb52bd920",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "deb52bd920",
+    "was": {
+     "question": "A gull's wing feathers are smooth, stiff blades that push against the air as it flaps. An ostrich, a bird that cannot fly, is covered instead in soft, fluffy plumes that ripple in the wind. What makes the ostrich's feathers so soft?",
+     "answer": "Their side branches have no hooks to lock together",
+     "choices": [
+      "Their side branches have no hooks to lock together",
+      "They have no central shaft for the branches to grow from",
+      "They are made of a softer material than a gull's",
+      "They are kept soft by oil the ostrich spreads on them"
+     ],
+     "context": "A feather has a central shaft with rows of side branches called barbs, and in a flying bird's feather tiny hooks along each barb catch on the next barb, zipping them into one smooth, stiff vane. An ostrich's feathers have a shaft but no such hooks, so they stay loose and fluffy, like down, and keep it warm. Every feather is made of the same keratin, and an ostrich has no oil gland for preening at all."
+    },
+    "why": "The stem never said how a feather is built: it now tells the shaft and branches, how a gap in a gull's feather can be closed, and that an ostrich's feather has a shaft too, and asks what is missing (same fact, key and choices reworded)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how a feather is built: a shaft, with rows of thin side branches. Say that an ostrich plume has a shaft too and is made of the same stuff as a gull's. Then ask what is missing that lets the branches hang loose."
+  },
+  "check": {
+   "of": "7f9169604ffc",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Feather",
+    "https://en.wikipedia.org/wiki/Common_ostrich",
+    "https://en.wikipedia.org/wiki/Preening"
+   ]
+  }
+ },
+ "b3fa259f10": {
+  "first": {
+   "question": "A wandering albatross, with the longest wings of any living bird, crosses the windy Southern Ocean for hours at a time with hardly a flap. Some days the wind dies away and the sea lies flat and calm. What does the albatross usually do then?",
+   "answer": "It rests on the sea until the wind returns",
+   "choices": [
+    "It rests on the sea until the wind returns",
+    "It flaps on steadily, mile after mile",
+    "It glides on, as its wings need no wind",
+    "It flies to the nearest island to wait"
+   ],
+   "context": "An albatross's long, narrow wings are built for gliding on the wind and are poorly suited to long spells of flapping, so in a calm it settles on the water and waits for a breeze; it even needs a running start to take off. Needing wind is why albatrosses live mostly over the windy seas far from the equator."
+  },
+  "first_hash": "dc9085a32e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dc9085a32e",
+    "was": {
+     "question": "A wandering albatross, with the longest wings of any living bird, crosses the windy Southern Ocean for hours at a time with hardly a flap. Some days the wind dies away and the sea lies flat and calm. What does the albatross usually do then?",
+     "answer": "It rests on the sea until the wind returns",
+     "choices": [
+      "It rests on the sea until the wind returns",
+      "It flaps on steadily, mile after mile",
+      "It glides on, as its wings need no wind",
+      "It flies to the nearest island to wait"
+     ],
+     "context": "An albatross's long, narrow wings are built for gliding on the wind and are poorly suited to long spells of flapping, so in a calm it settles on the water and waits for a breeze; it even needs a running start to take off. Needing wind is why albatrosses live mostly over the windy seas far from the equator."
+    },
+    "why": "Flapping on was live until the reader knew what it costs: the stem now says that the wings are hard work to flap and that the bird lacks the muscle for it; the choice about gliding with no wind is changed for one that a kid must reason out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Flapping on is live until I am told what it costs. Say that such long, narrow wings are hard work to flap, and that the bird soon tires without wind to carry it."
+  },
+  "check": {
+   "of": "5d7261614439",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Albatross",
+    "https://www.whoi.edu/press-room/news-release/new-research-unlocks-clues-about-the-iconic-flight-of-the-wandering-albatross",
+    "https://elifesciences.org/articles/87016",
+    "https://science.uct.ac.za/media/192599"
+   ]
+  }
+ },
+ "6e8176939d": {
+  "first": {
+   "question": "Anders Hedenström's team at Lund University, in Sweden, fixed tiny data loggers to common swifts to record what each bird was doing, day and night. A year later, after the swifts had spent some ten months away in Africa and come back to breed, the team caught them again and read the loggers. What did they show?",
+   "answer": "They had taken almost no breaks from flying",
+   "choices": [
+    "They had taken almost no breaks from flying",
+    "They had taken a break most nights to roost",
+    "They had taken a break every day or two to drink",
+    "They had taken weeks-long breaks to feed"
+   ],
+   "context": "Even the swifts that came down now and then spent more than 99 percent of those ten months in the air, catching flying insects and drinking on the wing, and some never landed at all; others rested only for part of a night, or a whole night, in midwinter. The team suspects they sleep in flight too, but no one yet knows for sure."
+  },
+  "first_hash": "fdf4abd9f8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fdf4abd9f8",
+    "was": {
+     "question": "Anders Hedenström's team at Lund University, in Sweden, fixed tiny data loggers to common swifts to record what each bird was doing, day and night. A year later, after the swifts had spent some ten months away in Africa and come back to breed, the team caught them again and read the loggers. What did they show?",
+     "answer": "They had taken almost no breaks from flying",
+     "choices": [
+      "They had taken almost no breaks from flying",
+      "They had taken a break most nights to roost",
+      "They had taken a break every day or two to drink",
+      "They had taken weeks-long breaks to feed"
+     ],
+     "context": "Even the swifts that came down now and then spent more than 99 percent of those ten months in the air, catching flying insects and drinking on the wing, and some never landed at all; others rested only for part of a night, or a whole night, in midwinter. The team suspects they sleep in flight too, but no one yet knows for sure."
+    },
+    "why": "All four choices were ways a bird could spend ten months and the stem never said that landing was the point: it now tells how a swift eats and drinks, that no roost had been found in Africa, and what the team wanted to learn."
+   },
+   {
+    "round": "p3",
+    "from": "d2c1ffe264",
+    "was": {
+     "question": "A common swift is a small bird that eats flying insects and can even drink on the wing. Its tiny legs can cling to a wall, but it hardly ever settles on the ground. Swifts nest in Sweden in summer and then leave for Africa, and it is about ten months before they nest again. No one had ever found a place in Africa where they came down for the night. So Anders Hedenström's team fixed tiny recorders to some swifts to learn how often they stopped flying. A year later the team caught the birds again. What did the recorders show?",
+     "answer": "They had taken almost no breaks from flying",
+     "choices": [
+      "They had taken almost no breaks from flying",
+      "They had taken a break most nights to roost",
+      "They had taken a break every day or two to drink",
+      "They had taken weeks-long breaks to feed"
+     ],
+     "context": "Even the swifts that came down now and then spent more than 99 percent of those ten months in the air, and some never landed at all. The others rested only for part of a night, or a whole night, in midwinter. The team suspects that swifts sleep in flight too, but no one yet knows for sure."
+    },
+    "why": "swifts nest in North Africa; one bird rested four nights"
+   },
+   {
+    "round": "p8",
+    "from": "6e8176939d",
+    "was": {
+     "question": "A common swift is a small bird that eats flying insects and can even drink on the wing. Its tiny legs can cling to a wall, but it hardly ever settles on the ground. Swifts nest in Sweden in summer and then leave for Africa, and it is about ten months before they nest again. No one had ever found a place south of the Sahara where they came down for the night. So Anders Hedenström's team fixed tiny recorders to some swifts to learn how often they stopped flying. A year later the team caught the birds again. What did the recorders show?",
+     "answer": "They had taken almost no breaks from flying",
+     "choices": [
+      "They had taken almost no breaks from flying",
+      "They had taken a break most nights to roost",
+      "They had taken a break every day or two to drink",
+      "They had taken weeks-long breaks to feed"
+     ],
+     "context": "Even the swifts that came down now and then spent more than 99 percent of those ten months in the air, and some never landed at all. The others came down only for part of a night here and there, and one of them rested for four whole nights in February. The team suspects that swifts sleep in flight too, but no one yet knows for sure."
+    },
+    "why": "others rested whole nights too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices are ways a bird could spend ten months and nothing told settles it; 'what did they show?' does not even say that landing is the point. Say that people had long guessed that swifts hardly ever land, as nobody found where they roosted in Africa; or tell the ten months aloft and ask how a swift feeds or drinks."
+  },
+  "check": {
+   "of": "063f6dbfc889",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/swift-bird-10-month-migration",
+    "https://lup.lub.lu.se/record/223d24a5-e6c8-4ee1-b7ae-2d449e8d25ab",
+    "https://www.sci.news/biology/common-swifts-stay-ten-months-air-04324.html"
+   ]
+  }
+ }
+}

@@ -12,56 +12,66 @@
    ],
    "flag": []
   },
-  "fde112b309": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "c1e4ca7772": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "70a40baa28": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "8b2d52bdbb": {
+  "15e4701f08": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 322 > 320"
+    "length_budget: length_budget: stem 506 > 320",
+    "voice: too_long(93>85)"
    ],
    "flag": []
   },
-  "dc8bd11042": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.35 > 1.30"
-   ],
-   "info": [
-    "length_budget: length_budget: stem 345 > 320"
-   ],
-   "flag": []
-  },
-  "679ef50c69": {
+  "52c513b063": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 427 > 320",
-    "voice: long(77>70)"
+    "length_budget: length_budget: stem 490 > 320",
+    "voice: too_long(93>85)"
    ],
    "flag": []
   },
-  "f03bc37533": {
+  "1384c67d22": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 341 > 320"
+    "length_budget: length_budget: stem 505 > 320",
+    "voice: too_long(98>85)"
+   ],
+   "flag": []
+  },
+  "3702471db6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 649 > 320",
+    "voice: too_long(128>85)"
+   ],
+   "flag": []
+  },
+  "193fa69cc6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 571 > 320",
+    "voice: too_long(105>85)"
+   ],
+   "flag": []
+  },
+  "7791432a44": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 531 > 320",
+    "voice: too_long(99>85)"
+   ],
+   "flag": []
+  },
+  "da29573e3a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 679 > 320",
+    "voice: too_long(126>85)"
    ],
    "flag": []
   }

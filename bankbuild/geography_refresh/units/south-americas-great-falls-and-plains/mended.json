@@ -1,0 +1,109 @@
+{
+ "c382f1665b": {
+  "first": {
+   "question": "Angel Falls, which the Pemón people call Kerepakupai Merú, the waterfall of the deepest place, pours off the cliff of a flat-topped mountain. Its water runs on through smaller rivers into one of South America's great rivers, which meets the Atlantic through a delta of hundreds of channels. Which river is it?",
+   "answer": "the Orinoco",
+   "choices": [
+    "the Orinoco",
+    "the Amazon",
+    "the Essequibo",
+    "the Magdalena"
+   ],
+   "context": "Angel Falls' water flows into the Churún, then the Carrao and the Caroní, and the Caroní joins the Orinoco at Ciudad Guayana. The Orinoco crosses Venezuela to its delta beside Trinidad, while the Amazon's basin lies farther south, the Essequibo drains Guyana and the Magdalena flows north through Colombia to the Caribbean."
+  },
+  "first_hash": "6d49f27c4c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6d49f27c4c",
+    "was": {
+     "question": "Angel Falls, which the Pemón people call Kerepakupai Merú, the waterfall of the deepest place, pours off the cliff of a flat-topped mountain. Its water runs on through smaller rivers into one of South America's great rivers, which meets the Atlantic through a delta of hundreds of channels. Which river is it?",
+     "answer": "the Orinoco",
+     "choices": [
+      "the Orinoco",
+      "the Amazon",
+      "the Essequibo",
+      "the Magdalena"
+     ],
+     "context": "Angel Falls' water flows into the Churún, then the Carrao and the Caroní, and the Caroní joins the Orinoco at Ciudad Guayana. The Orinoco crosses Venezuela to its delta beside Trinidad, while the Amazon's basin lies farther south, the Essequibo drains Guyana and the Magdalena flows north through Colombia to the Caribbean."
+    },
+    "why": "The falls were never placed, and the Amazon also meets the Atlantic through many channels. Now the stem says that the river crosses Venezuela and ends near Trinidad."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The falls are never placed, and the Amazon is also a great river that meets the Atlantic through many channels. Say that Angel Falls is in Venezuela and that the river crosses that country."
+  },
+  "check": {
+   "of": "47f80edf65d0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angel_Falls",
+    "https://en.wikipedia.org/wiki/Orinoco"
+   ]
+  }
+ },
+ "b0d4ce858d": {
+  "first": {
+   "question": "On more than a hundred nights a year, lightning flickers for hours, many flashes a minute, where the Catatumbo River flows into a vast lake. Satellites count more lightning over this lake than anywhere else on Earth, and the region around it puts the lightning on its flag. Which lake is it?",
+   "answer": "Lake Maracaibo",
+   "choices": [
+    "Lake Maracaibo",
+    "Lake Victoria",
+    "Lake Titicaca",
+    "Lake Nicaragua"
+   ],
+   "context": "Lake Maracaibo, in north-western Venezuela, is a brackish lake that opens to the sea through a narrow strait, in a basin between the Perijá Mountains and the Mérida Andes; its lightning, long a beacon for sailors, shines on the flag of Zulia state. Lake Victoria lies in east-central Africa, Lake Titicaca high in the Andes and Lake Nicaragua in Central America."
+  },
+  "first_hash": "012331dcda",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "012331dcda",
+    "was": {
+     "question": "On more than a hundred nights a year, lightning flickers for hours, many flashes a minute, where the Catatumbo River flows into a vast lake. Satellites count more lightning over this lake than anywhere else on Earth, and the region around it puts the lightning on its flag. Which lake is it?",
+     "answer": "Lake Maracaibo",
+     "choices": [
+      "Lake Maracaibo",
+      "Lake Victoria",
+      "Lake Titicaca",
+      "Lake Nicaragua"
+     ],
+     "context": "Lake Maracaibo, in north-western Venezuela, is a brackish lake that opens to the sea through a narrow strait, in a basin between the Perijá Mountains and the Mérida Andes; its lightning, long a beacon for sailors, shines on the flag of Zulia state. Lake Victoria lies in east-central Africa, Lake Titicaca high in the Andes and Lake Nicaragua in Central America."
+    },
+    "why": "The stem named only the Catatumbo River, which no sixth grader can place. Now it puts the lake in Venezuela, open to the Caribbean."
+   },
+   {
+    "round": "p2",
+    "from": "fb3ab0ef4b",
+    "was": {
+     "question": "One vast lake lies in the northwest corner of Venezuela, on the north coast of South America, and a narrow strait joins it to the Caribbean Sea. Where the Catatumbo River flows into it, lightning flickers for hours on more than a hundred nights a year. Satellites have counted more lightning over each square mile of this lake than anywhere else on Earth, and the state around it puts lightning on its flag. Which lake is it?",
+     "answer": "Lake Maracaibo",
+     "choices": [
+      "Lake Maracaibo",
+      "Lake Victoria",
+      "Lake Titicaca",
+      "Lake Nicaragua"
+     ],
+     "context": "Lake Maracaibo lies in a basin with mountains on both sides. At night cool air slides down from the mountains and meets the warm, damp air over the water, and storms build where they meet. Sailors long used the glow as a beacon, and it shines on the flag of Zulia state. Lake Victoria lies in east-central Africa, Lake Titicaca high in the Andes between Peru and Bolivia, and Lake Nicaragua in Central America."
+    },
+    "why": "not every mile of it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "No 6th grader knows the Catatumbo River, and the stem names no continent, so Lake Victoria or Lake Nicaragua fits too. Say that the lake lies in the northwest corner of South America, open to the Caribbean Sea by a narrow strait."
+  },
+  "check": {
+   "of": "d4f2064c7845",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/"
+   ]
+  }
+ }
+}

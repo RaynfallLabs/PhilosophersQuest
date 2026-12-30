@@ -169,3 +169,19 @@ F37. Hoyle never accepted the Big Bang: he held its finite beginning "philosophi
 
 F38. Ellipticals range widely in mass: giants exceed 10^12 solar masses (up to about 10^13), while dwarf ellipticals hold about 10^7 to 10^9 solar masses of stars (Grokipedia). So the context gives enormous gravity to big ellipticals only.
     https://grokipedia.com/page/Elliptical_galaxy
+
+## Added at the mending (2026-12-30)
+
+F39. What Shapley assumed and what he overturned (Wikipedia, Globular cluster): he took "a roughly spherical distribution of globular clusters around the galaxy's center" and read the Sun's place from their "strongly asymmetrical distribution"; before him the Sun was thought to lie near the center, because ordinary stars looked evenly spread around it, and his result showed the Sun "relatively far from the center of the galaxy". (Dust in the disk hides the far stars, so star counts misled; the clusters lie mostly outside the disk and can be seen farther off.)
+    https://en.wikipedia.org/wiki/Globular_cluster
+
+F40. Why a slower Cepheid is a brighter one: "the natural period of oscillation is largely controlled by the average density", bigger Cepheids are thinner and so take longer to swell and shrink, and "Larger radii translate into larger surface areas, which for a fixed surface brightness means higher luminosity" (Astronomy magazine). Leavitt found the link in 1912 from the measurements alone; the reason came later. Astronomy Notes: the smaller RR Lyrae stars "have shorter periods and lower luminosities".
+    https://www.astronomy.com/?p=44250 ; https://www.astronomynotes.com/ismnotes/s5.htm
+
+F41. The two sides of 1920 again (Wikipedia, Great Debate): Shapley held that "the Milky Way is the entirety of the Universe", with spirals such as Andromeda "simply objects on the edge of the Milky Way itself", and put its width at about 300,000 light-years; Curtis held that the spirals were "in fact independent galaxies" and made the Milky Way about 30,000 light-years wide, a tenth of Shapley's figure. So 900,000 light-years lay far outside either man's Milky Way.
+    https://en.wikipedia.org/wiki/Great_Debate_(astronomy)
+
+## Added in mending, round m2 (sources read 2026-12-30)
+
+F42. How Penzias and Wilson ruled out the rest. "Was this noise really from the sky, or was it generated in their receiver?" They "measured the noisiness of the maser very precisely, using as a calibration standard a resistor immersed in liquid helium"; "evicted a pair of pigeons that had built a nest in the horn"; Wilson "climbed inside the horn and masked all the rivets and joints with metallic tape". "All this effort reduced the noise only slightly - perhaps half a degree" (Caltech, Engineering and Science, 1979). They "pointed the antenna at New York City and found it wasn't due to urban interference", and ruled out "radiation from our galaxy" (APS News, 2002). The noise "did not come from the Earth, the Sun, or our galaxy" (Wikipedia). Princeton lies 60 km (37 miles) away; Penzias heard by chance of the group's unpublished paper.
+    https://calteches.library.caltech.edu/574/03/wilson.pdf ; https://aps.org/publications/apsnews/200207/history.cfm ; https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation

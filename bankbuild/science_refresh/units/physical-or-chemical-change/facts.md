@@ -152,3 +152,8 @@ F34. Magnetizing iron is a physical change. Grokipedia lists among physical chan
     https://grokipedia.com/page/Physical_change ; https://www.ontariosciencecentre.ca/science-at-home/diy-science-fun/make-a-magnet
 
 M6. A new property means a new substance (author's judgment): students take a gained property, such as a nail's magnetism, for a sign of a chemical change.
+
+## Added at the mending (2026-12-30)
+
+F35. How we can tell that the film is made with sulfur and not oxygen. Clean air does silver no harm: silver is "remaining largely unaffected by exposure to air or water at room temperature" (Grokipedia) and "does not react with air, even at red heat" (Wikipedia), though dry air is 20.95% oxygen by volume. Beside a boiled egg it tarnishes at once: "Silver exposed to a freshly hard-boiled egg tarnishes within minutes rather than months, showing that the concentration of hydrogen sulfide from the egg is much higher than within a typical museum setting" (Canadian Conservation Institute). Hydrogen sulfide is a gas made of hydrogen and sulfur. The film holds silver, for "each time an object tarnishes and is cleaned, some silver is lost" (F10); so it is not dust or sulfur lying on top. (Strictly, a trace of oxygen and damp helps the sulfur gases do their work, and ozone can attack silver; the film is still the sulfide.)
+    https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html ; https://grokipedia.com/page/Silver ; https://en.wikipedia.org/wiki/Silver ; https://grokipedia.com/page/Atmosphere_of_Earth

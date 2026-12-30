@@ -398,3 +398,41 @@ F44. QUOTATIONS (re-checked). Pensées 233 after the doubter's plea (Trotter): "
 
 F45. Keyed-status update. This unit KEYS diversion (Q6: men chase games, the hunt, war and office to keep from thinking about death, misery and their own condition), so F19's "keyed by no unit" is out of date. The lead ruled that this unit keeps it and that the-renaissance-humanists' Ficino question (6ec66bb9ab) swaps its Pascal wrong choice for Horace's travellers who "change their climate, not their disposition" (done 2026-12-08). Leibniz's mill (F35) is no longer a choice here (the leibniz unit keys it); Descartes's machine that cannot answer in words (F21) stays as this unit's one choice keyed elsewhere in Q7.
    bankbuild/philosophy_refresh/lead_notes.md ; bankbuild/philosophy_refresh/units/pascal-the-thinking-reed/judge.json
+
+## Added in the mending (2026-12-27, round p1)
+
+F46. QUOTATIONS. The lost man in the universe, the setting of Pensées 206. No. 60 (Trotter): "First part: Misery of man without God. Second part: Happiness of man with God." No. 72: "let him regard himself as lost in this remote corner of nature"; "What is a man in the Infinite?"; the visible world is "only an imperceptible atom in the ample bosom of nature". No. 693: "when I regard the whole silent universe, and man without light, left to himself, and, as it were, lost in this corner of the universe", "I become terrified, like a man who should be carried in his sleep to a dreadful desert island". The telescope: Galileo's Sidereus Nuncius (1610) reported "over 70 previously unknown stars in Orion and Pleiades", and he "resolved the Milky Way's nebulous appearance into a multitude of faint stars, observable only through magnification" (Grokipedia). The notes were for winning over freethinkers who rejected religion (Grokipedia, Blaise Pascal).
+   https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_2 ; https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_11 ; https://grokipedia.com/page/Galileo_Galilei ; https://grokipedia.com/page/Blaise_Pascal
+
+F47. QUOTATIONS (wrong choices for F17). Thomas Aquinas, Summa Theologiae I, q. 2, a. 3: "The existence of God can be proved in five ways." John Locke, An Essay Concerning Human Understanding IV.19.14: "Reason must be our last judge and guide in everything." Both trust reason to settle what Pascal says it cannot settle. (Locke's line is a wrong choice in three later units and keyed by none.)
+   https://www.newadvent.org/summa/1002.htm ; bankbuild/philosophy_refresh/units/anselm-aquinas-and-arguments-for-god/facts.md (F17) ; bankbuild/philosophy_refresh/units/hume-the-fork-miracles-and-ought/facts.md (F19)
+
+F48. QUOTATIONS. What the doubters complained of, and the man who would like to believe, Pensées 233 (Trotter): "Who then will blame Christians for not being able to give a reason for their belief, since they profess a religion for which they cannot give a reason?"; "and then you complain that they do not prove it! If they proved it, they would not keep their word; it is in lacking proofs, that they are not lacking in sense." To the listener: "You would like to attain faith, and do not know the way; you would like to cure yourself of unbelief, and ask the remedy for it."
+   https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_3
+
+F49. QUOTATION (wrong choice for F16). Francis Bacon, Novum Organum (1620), Book I, aphorism 49: "The human understanding is no dry light, but receives an infusion from the will and affections"; "For what a man had rather were true he more readily believes." In plain words: people easily believe what they wish were true.
+   https://web.stanford.edu/~jsabol/certainty/readings/Bacon-NewOrganon2.pdf
+
+F50. QUOTATION, reported (wrong choice for F16). Protagoras, in Diogenes Laertius 9.51 (Hicks): "As to the gods, I have no means of knowing either that they exist or that they do not exist." (socrates-and-the-sophists KEYS it; the one choice keyed elsewhere in the heart question.) The choice adds the doubter's conclusion, not to decide, which the wager answers with "you must wager. It is not optional."
+   bankbuild/philosophy_refresh/units/socrates-and-the-sophists/facts.md (F21)
+
+F51. QUOTATIONS. Diversion, more of Pensées 139 (Trotter): of money won at play and the hare that men hunt, "we would not take these as a gift"; men spend "a whole day in chasing a hare which they would not have bought"; "the pains and perils to which they expose themselves at court or in war"; "the natural poverty of our feeble and mortal condition, so miserable that nothing can comfort us when we think of it closely"; "royalty is the finest position in the world", and yet (142) "let us leave a king all alone to reflect on himself", and "a king without diversion is a man full of wretchedness".
+   https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_2
+
+F52. What animals lack too (wrong choices for F3). Descartes, Discourse on the Method, Part V (Veitch), of joining words to make thoughts understood: "there is no other animal, however perfect or happily circumstanced, which can do the like"; "magpies and parrots can utter words like ourselves, and are yet unable to speak as we do". Aristotle, Politics I.2 (Jowett): "it is a characteristic of man that he alone has any sense of good and evil, of just and unjust, and the like". Reason: Pascal's own no. 340 puts the machine nearer to thought than the animals, so reason is not what animals have and it lacks.
+   https://www.gutenberg.org/files/59/59-h/59-h.htm (Part V) ; https://classics.mit.edu/Aristotle/politics.1.one.html
+
+F53. Descartes's world machine. Principles of Philosophy (1644) IV.188 (Veitch): "I have hitherto described this earth, and generally the whole visible world, as if it were merely a machine". SEP (Descartes' Physics): God gave matter its motion at the creation, and bodies pass motion on by contact, a "contact or impact model". (Descartes also held that God still conserves the world and its motion, Principles II.62, so the complaint is told as Pascal's, never as a fact about Descartes.)
+   https://www.gutenberg.org/cache/epub/4391/pg4391-images.html ; https://plato.stanford.edu/entries/descartes-physics/
+
+F54. QUOTATION. Pascal's own God, Pensées 556 (Trotter): "The God of Christians is not a God who is simply the author of mathematical truths, or of the order of the elements"; the God of Christians "is a God of love and of comfort, a God who fills the soul and heart of those whom He possesses".
+   https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_8
+
+F55. Other complaints about God's place in the world (wrong choices for F5). Leibniz, First Paper to Clarke (November 1715), against Newton's followers: "According to their Doctrine, God Almighty wants to wind up his Watch from Time to Time: Otherwise it would cease to move", and he must "even ... mend it, as a Clockmaker mends his Work". Spinoza, Ethics IV, Preface (Elwes): "the eternal and infinite Being, which we call God or Nature" (the spinoza unit KEYS it; the one choice keyed elsewhere). Arnauld's circle: F38.
+   https://newtonproject.ox.ac.uk/view/texts/normalized/THEM00226 ; bankbuild/philosophy_refresh/units/spinoza/facts.md (F13)
+
+F56. Why the editions differ. SEP (Pascal): the notes "gave no indication of the order in which they should be read", and later editors have never agreed on one numbering. The wager is no. 233 in Brunschvicg (1897) and no. 418 in Lafuma (F10, F17). Montaigne (wrong choice): the Essais were printed in 1580, and the 1588 edition added a third book and many additions.
+   https://plato.stanford.edu/entries/pascal/ ; bankbuild/philosophy_refresh/units/montaigne-what-do-i-know/facts.md (F7)
+
+F57. QUOTATIONS. The haste behind the long letter, Provincial Letter XVI (M'Crie), just before and after the line in F9: "Want of time must plead my excuse for both of these faults."; "You know the reason of this haste better than I do." So the joke's point: a short letter takes more work than a long one, and he had no time. Quote Investigator: Twain "did not use it according to the best available research".
+   https://www.gutenberg.org/cache/epub/73959/pg73959-images.html (Letter XVI) ; https://quoteinvestigator.com/2012/04/28/shorter-letter/

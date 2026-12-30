@@ -1,0 +1,201 @@
+{
+ "3d7d5253f8": {
+  "first": {
+   "question": "A cook switches on the kitchen light late at night, and brown cockroaches scatter for cover. One of them is pure white. What is the most likely reason it is white?",
+   "answer": "It has just shed its skin",
+   "choices": [
+    "It has just shed its skin",
+    "It is an albino, born white",
+    "It is a different, white kind",
+    "Its colour has faded with age"
+   ],
+   "context": "A young cockroach, a nymph, grows by shedding its stiff outer skin many times, and right after each molt, the last one into an adult included, it is soft and white. Within a few hours its new covering hardens and darkens to brown, so a white cockroach is no albino and no special kind."
+  },
+  "first_hash": "a8f93e6d2f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a8f93e6d2f",
+    "was": {
+     "question": "A cook switches on the kitchen light late at night, and brown cockroaches scatter for cover. One of them is pure white. What is the most likely reason it is white?",
+     "answer": "It has just shed its skin",
+     "choices": [
+      "It has just shed its skin",
+      "It is an albino, born white",
+      "It is a different, white kind",
+      "Its colour has faded with age"
+     ],
+     "context": "A young cockroach, a nymph, grows by shedding its stiff outer skin many times, and right after each molt, the last one into an adult included, it is soft and white. Within a few hours its new covering hardens and darkens to brown, so a white cockroach is no albino and no special kind."
+    },
+    "why": "An albino fitted as well: the stem now tells that the body was soft and that it turned hard and brown in a few hours; two dead choices replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "An albino fits as well. Add one sign that the white does not last, such as that by morning it will be as brown as the others, and that a cockroach's hard outer coat cannot stretch as it grows."
+  },
+  "check": {
+   "of": "5aca706e18c2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7467.html"
+   ]
+  }
+ },
+ "86a1d37385": {
+  "first": {
+   "question": "A silkworm caterpillar has eaten mulberry leaves for almost a month. Now it spends two or three days wrapping itself in a cocoon, swinging its head back and forth as it spins. What is the cocoon made of?",
+   "answer": "One unbroken thread of silk",
+   "choices": [
+    "One unbroken thread of silk",
+    "Hundreds of short silk threads",
+    "Silk woven around bits of leaf",
+    "Silk mixed with its own hairs"
+   ],
+   "context": "A silkworm spins its whole cocoon from one continuous thread of silk, hundreds of metres long, laid down in loops as it swings its head in figure eights. Inside the cocoon it becomes a pupa. Most butterflies make no cocoon: a butterfly's pupa is usually a bare chrysalis."
+  },
+  "first_hash": "0de26e030d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0de26e030d",
+    "was": {
+     "question": "A silkworm caterpillar has eaten mulberry leaves for almost a month. Now it spends two or three days wrapping itself in a cocoon, swinging its head back and forth as it spins. What is the cocoon made of?",
+     "answer": "One unbroken thread of silk",
+     "choices": [
+      "One unbroken thread of silk",
+      "Hundreds of short silk threads",
+      "Silk woven around bits of leaf",
+      "Silk mixed with its own hairs"
+     ],
+     "context": "A silkworm spins its whole cocoon from one continuous thread of silk, hundreds of metres long, laid down in loops as it swings its head in figure eights. Inside the cocoon it becomes a pupa. Most butterflies make no cocoon: a butterfly's pupa is usually a bare chrysalis."
+    },
+    "why": "Nothing said whether it was one thread or many: the stem now tells how the silk is wound off from a single end, and all four choices are ways a silk cocoon could be built."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Everyone knows it is silk; the real question is whether it is one thread or many. Say that the caterpillar hardly stops spinning, or that silk makers soften the cocoon in hot water, find a loose end and wind it onto a reel, and ask what they find."
+  },
+  "check": {
+   "of": "1bad17471708",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bombyx_mori",
+    "https://en.wikipedia.org/wiki/Sericulture"
+   ]
+  }
+ },
+ "4f6f911d85": {
+  "first": {
+   "question": "A dragonfly nymph lies still on the muddy floor of a pond, as it may for hours, waiting. A tadpole wriggles past, just within reach. What does the nymph seize it with?",
+   "answer": "A hinged lower lip that shoots out",
+   "choices": [
+    "A hinged lower lip that shoots out",
+    "A sticky tongue that flicks out",
+    "Two spiny front legs that snap shut",
+    "Jaws that open wide and suck it in"
+   ],
+   "context": "A dragonfly nymph's lower lip is long and hinged, folded under its head like a mask while it waits. It shoots out in a split second, grips the prey with a pair of hooks at its tip and pulls it back to the jaws."
+  },
+  "first_hash": "400d4c9082",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "400d4c9082",
+    "was": {
+     "question": "A dragonfly nymph lies still on the muddy floor of a pond, as it may for hours, waiting. A tadpole wriggles past, just within reach. What does the nymph seize it with?",
+     "answer": "A hinged lower lip that shoots out",
+     "choices": [
+      "A hinged lower lip that shoots out",
+      "A sticky tongue that flicks out",
+      "Two spiny front legs that snap shut",
+      "Jaws that open wide and suck it in"
+     ],
+     "context": "A dragonfly nymph's lower lip is long and hinged, folded under its head like a mask while it waits. It shoots out in a split second, grips the prey with a pair of hooks at its tip and pulls it back to the jaws."
+    },
+    "why": "Front legs, jaws or a tongue all fitted: turned round, so that the stem tells of the strange lip and asks what it is for."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Snapping front legs (as a mantis has) or gulping jaws fit the scene as well. Say that all six legs stay planted in the mud, and that something lies folded under its head like a mask until prey comes near."
+  },
+  "check": {
+   "of": "6c87da066767",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dragonfly",
+    "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/how-do-dragonfly-larvae-hunt"
+   ]
+  }
+ },
+ "45f857525e": {
+  "first": {
+   "question": "Once an insect's wings work, it never sheds its skin again, with one exception. This insect flies up on dull, cloudy wings, rests on a twig, and soon sheds its skin once more to fly on clear, shiny wings. Which insect is it?",
+   "answer": "The mayfly",
+   "choices": [
+    "The mayfly",
+    "The dragonfly",
+    "The cicada",
+    "The housefly"
+   ],
+   "context": "The mayfly is the only insect that molts after its wings already work. Its first winged stage, which anglers call a dun, has dull, hairy-edged wings; within about a day it sheds that skin and becomes the shiny-winged adult. Dragonflies, cicadas and houseflies never molt again once they have wings."
+  },
+  "first_hash": "15c09eb0c9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "15c09eb0c9",
+    "was": {
+     "question": "Once an insect's wings work, it never sheds its skin again, with one exception. This insect flies up on dull, cloudy wings, rests on a twig, and soon sheds its skin once more to fly on clear, shiny wings. Which insect is it?",
+     "answer": "The mayfly",
+     "choices": [
+      "The mayfly",
+      "The dragonfly",
+      "The cicada",
+      "The housefly"
+     ],
+     "context": "The mayfly is the only insect that molts after its wings already work. Its first winged stage, which anglers call a dun, has dull, hairy-edged wings; within about a day it sheds that skin and becomes the shiny-winged adult. Dragonflies, cicadas and houseflies never molt again once they have wings."
+    },
+    "why": "The one clue was an oddity that no class teaches: the stem now tells how the insect lives (in water, never eats once winged, soon dies); the housefly gave way to the mosquito."
+   },
+   {
+    "round": "p2",
+    "from": "45f857525e",
+    "was": {
+     "question": "Almost every insect stops shedding its skin once it can fly. One kind does it once more. This insect grows up under water. Then it flies up to a twig on dull, cloudy wings, and there it sheds its skin again. Its new wings are clear and shiny. It never eats after it gets its wings, and it soon dies. Which insect is it?",
+     "answer": "The mayfly",
+     "choices": [
+      "The mayfly",
+      "The dragonfly",
+      "The mosquito",
+      "The cicada"
+     ],
+     "context": "The mayfly is the only insect that molts after its wings already work. Its first winged stage, which anglers call a dun, cannot breed yet, so it has to molt once more. Dragonflies and mosquitoes grow up in water too, but they eat once they can fly, and they never molt again. A cicada grows up in the ground."
+    },
+    "why": "a few kinds already can"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say something of how it lives: it grew up under water for a year or so, and has only a day or two to live once it can fly. The stem's one fact is an oddity that no class teaches, and the cicada is the insect that a kid knows for skins left on twigs."
+  },
+  "check": {
+   "of": "1a677a88a8fe",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mayfly",
+    "https://grokipedia.com/page/Mayfly"
+   ]
+  }
+ }
+}

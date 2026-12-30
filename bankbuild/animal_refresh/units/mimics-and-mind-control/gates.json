@@ -2,27 +2,30 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "4652c2d73a": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.38 > 1.30"
-   ],
-   "info": [
-    "length_budget: length_budget: stem 378 > 360"
-   ],
-   "flag": []
-  },
-  "0e2be010bd": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "a36b9bcd8b": {
+  "f04284dd94": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 410 > 360"
+    "length_budget: length_budget: stem 551 > 360",
+    "voice: too_long(106>85)"
+   ],
+   "flag": []
+  },
+  "16d0a374f2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 633 > 360",
+    "voice: too_long(117>85)"
+   ],
+   "flag": []
+  },
+  "bdc2942523": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 692 > 360",
+    "voice: too_long(126>85)"
    ],
    "flag": []
   },
@@ -34,37 +37,49 @@
    ],
    "flag": []
   },
-  "2a9544b5bd": {
+  "6378fe5fa4": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 404 > 360",
-    "voice: long(71>70)"
+    "length_budget: length_budget: stem 676 > 360",
+    "voice: too_long(124>85)"
    ],
    "flag": []
   },
-  "9e09d717a7": {
+  "f128783906": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 698 > 360",
+    "voice: too_long(129>85)"
+   ],
    "flag": []
   },
-  "2c592f3149": {
+  "079ccf2364": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 660 > 360",
+    "voice: too_long(134>85)"
+   ],
    "flag": []
   },
-  "5c34c496a0": {
+  "5a328c384b": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 521 > 360",
+    "voice: too_long(100>85)"
+   ],
    "flag": []
   },
-  "585a96e70c": {
+  "fbf5b79f3a": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 680 > 360",
+    "voice: too_long(134>85)"
+   ],
    "flag": []
   }
  },

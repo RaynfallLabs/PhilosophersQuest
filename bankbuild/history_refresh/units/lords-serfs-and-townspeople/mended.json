@@ -1,0 +1,49 @@
+{
+ "25da24ff20": {
+  "first": {
+   "question": "The weavers of London had a guild, which joined all the masters of one craft. It had a charter from the king and made its own rules for the work. The city's cloth dealers and the king's lawyer accused it before the king's judges in 1321. They said that for thirty years the guild had been doing something for its own profit, to the grave harm of all the people. What was it doing?",
+   "answer": "Cutting down the number of looms",
+   "choices": [
+    "Selling cloth to the king's enemies",
+    "Mixing cheap hair into the wool",
+    "Hiding its cloth from the tax men",
+    "Cutting down the number of looms"
+   ],
+   "context": "The accusers counted 80 looms where there had been 380, and said that the guild let no one weave a cloth in fewer than four days, though two or three were often enough. Less cloth meant dearer cloth, and every buyer paid. A group that keeps prices up like this is a cartel, and the king's charter kept this one's rivals out: no one outside the guild could weave cloth in London. Guilds did look after their own: Southampton's sent sick members bread and wine."
+  },
+  "first_hash": "055e7daac1",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "055e7daac1",
+    "was": {
+     "question": "The weavers of London had a guild, which joined all the masters of one craft. It had a charter from the king and made its own rules for the work. The city's cloth dealers and the king's lawyer accused it before the king's judges in 1321. They said that for thirty years the guild had been doing something for its own profit, to the grave harm of all the people. What was it doing?",
+     "answer": "Cutting down the number of looms",
+     "choices": [
+      "Selling cloth to the king's enemies",
+      "Mixing cheap hair into the wool",
+      "Hiding its cloth from the tax men",
+      "Cutting down the number of looms"
+     ],
+     "context": "The accusers counted 80 looms where there had been 380, and said that the guild let no one weave a cloth in fewer than four days, though two or three were often enough. Less cloth meant dearer cloth, and every buyer paid. A group that keeps prices up like this is a cartel, and the king's charter kept this one's rivals out: no one outside the guild could weave cloth in London. Guilds did look after their own: Southampton's sent sick members bread and wine."
+    },
+    "why": "The stem hid that no outsider might weave in the city, and cheap hair in the wool fitted as well. The charge and the charter are now told, and the question keys what the reader asked: how fewer looms could pay. Key changed; the card already teaches it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that no one outside the guild might weave in the city, and that cloth had grown scarce or dear. Now 'mixing cheap hair into the wool' fits 'for its own profit, to the grave harm of all the people' just as well, with the cloth dealers first to complain."
+  },
+  "check": {
+   "of": "a015d873fe7d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://gutenberg.org/cache/epub/48588/pg48588-images.html",
+    "https://dl.tufts.edu/teiviewer/parent/d217r104q/chapter/c14s76"
+   ]
+  }
+ }
+}

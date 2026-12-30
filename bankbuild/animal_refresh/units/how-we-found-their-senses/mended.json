@@ -1,0 +1,295 @@
+{
+ "e00a1a3148": {
+  "first": {
+   "question": "A platypus dives for shrimp and insect larvae with its eyes, ears and nostrils tightly shut, sweeping its bill from side to side. Henning Scheich's team of German and Australian scientists hid batteries underwater, out of sight, where a platypus swam. What did the platypus do?",
+   "answer": "It sought them out and attacked them",
+   "choices": [
+    "It sought them out and attacked them",
+    "It swam past as if they were not there",
+    "It found them only by bumping into them",
+    "It nosed each one once, then let it be"
+   ],
+   "context": "A battery in water gives off a weak electric field, much as a shrimp's working muscles do, and nothing else gave the hidden batteries away. The 1986 test showed that the platypus's bill, with about 40,000 electric sensors, is an electric sense organ as well as a touch organ."
+  },
+  "first_hash": "8d3cf81da1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8d3cf81da1",
+    "was": {
+     "question": "A platypus dives for shrimp and insect larvae with its eyes, ears and nostrils tightly shut, sweeping its bill from side to side. Henning Scheich's team of German and Australian scientists hid batteries underwater, out of sight, where a platypus swam. What did the platypus do?",
+     "answer": "It sought them out and attacked them",
+     "choices": [
+      "It sought them out and attacked them",
+      "It swam past as if they were not there",
+      "It found them only by bumping into them",
+      "It nosed each one once, then let it be"
+     ],
+     "context": "A battery in water gives off a weak electric field, much as a shrimp's working muscles do, and nothing else gave the hidden batteries away. The 1986 test showed that the platypus's bill, with about 40,000 electric sensors, is an electric sense organ as well as a touch organ."
+    },
+    "why": "The stem did not say what the test was for or that shrimp give off electricity, and 'nosed each one once' fitted as well. It now tells the idea, the reason for batteries and what the result showed; the kid works out which act could show it. That one choice is replaced by one that would show only a sense of moving water."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the scientists wanted to know (how it finds food with eyes, ears and nose shut) and that a shrimp's muscles give off weak electricity as they work. Or tell that it hunted the batteries down and ask what that showed. As told, nosing each once and leaving it fits as well."
+  },
+  "check": {
+   "of": "3202647acbed",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.biologists.com/jeb/article/202/10/1447/8186/Electroreception-in-monotremes",
+    "https://ui.adsabs.harvard.edu/abs/1986Natur.319..401S/abstract",
+    "https://grokipedia.com/page/Platypus"
+   ]
+  }
+ },
+ "3834a49eca": {
+  "first": {
+   "question": "A small-spotted catshark hunting at night can find a plaice buried in the sand. Adrianus Kalmijn hid a plaice in a chamber of seawater jelly under the sand, which hid it from view and held back its scent and any stir of the water, and the shark still struck at it. Then he wrapped the chamber in a very thin sheet of plastic. What did the shark do?",
+   "answer": "It no longer went for the plaice",
+   "choices": [
+    "It no longer went for the plaice",
+    "It struck at the plaice as before",
+    "It struck only when the plaice moved",
+    "It found the plaice, but more slowly"
+   ],
+   "context": "Plastic does not carry electricity, so the thin sheet cut off the weak electric field the buried plaice gave off, and the shark's attacks stopped. Jelly made with seawater carries electricity just as seawater does, so with sight, scent and water movement all blocked, the fish's own electricity was what the shark had followed."
+  },
+  "first_hash": "2577fda5dc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2577fda5dc",
+    "was": {
+     "question": "A small-spotted catshark hunting at night can find a plaice buried in the sand. Adrianus Kalmijn hid a plaice in a chamber of seawater jelly under the sand, which hid it from view and held back its scent and any stir of the water, and the shark still struck at it. Then he wrapped the chamber in a very thin sheet of plastic. What did the shark do?",
+     "answer": "It no longer went for the plaice",
+     "choices": [
+      "It no longer went for the plaice",
+      "It struck at the plaice as before",
+      "It struck only when the plaice moved",
+      "It found the plaice, but more slowly"
+     ],
+     "context": "Plastic does not carry electricity, so the thin sheet cut off the weak electric field the buried plaice gave off, and the shark's attacks stopped. Jelly made with seawater carries electricity just as seawater does, so with sight, scent and water movement all blocked, the fish's own electricity was what the shark had followed."
+    },
+    "why": "The stem never said what plastic stops that jelly lets through. It now tells that a living fish gives off electricity, that jelly passes it and plastic stops it, and what sort of fish a plaice is; key and choices unchanged."
+   },
+   {
+    "round": "p2",
+    "from": "2db2848a32",
+    "was": {
+     "question": "The small-spotted catshark is a small shark that hunts on the sea floor at night. It can find a plaice, a kind of flatfish, even when the plaice lies buried in the sand. Adrianus Kalmijn wanted to know how. He shut a live plaice in a chamber made of stiff seawater jelly and buried it. The jelly hid the fish from view and held back its smell and any stir of the water, but the shark still struck at the right spot. One thing could still get out. A living fish gives off weak electricity, which passes through seawater jelly as easily as through the sea. Then Kalmijn covered the chamber with a very thin sheet of plastic, and plastic stops electricity. What did the shark do this time?",
+     "answer": "It no longer went for the plaice",
+     "choices": [
+      "It no longer went for the plaice",
+      "It struck at the plaice as before",
+      "It struck only when the plaice moved",
+      "It found the plaice, but more slowly"
+     ],
+     "context": "The plastic had shut in the last thing that gave the fish away. The shark had nothing left to follow, and its attacks stopped. Kalmijn had ruled out sight, smell and movement one after another, so what remained was the plaice's own electricity. Later he buried a pair of electrodes that gave off a weak current like a flatfish's, and the sharks attacked those just as they had attacked the fish."
+    },
+    "why": "it is active by day too; the jelly blocked all three"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that electricity passes through seawater jelly but not through plastic, and that every living fish gives off a faint electric field; then ask what the shark did. Or tell that the shark lost the plaice once the plastic was on, and ask what it had been sensing. Now I cannot tell why plastic should matter at all."
+  },
+  "check": {
+   "of": "8bb0442bfe30",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.biologists.com/jeb/article/213/7/1005/10112/A-BIOLOGICAL-FUNCTION-FOR-ELECTRORECEPTION-IN"
+   ]
+  }
+ },
+ "a2f608712c": {
+  "first": {
+   "question": "Aaron Krochmal and George Bakken tested western diamondback rattlesnakes in mazes and arenas, both with the heat-sensing pits on their faces working and with the pits blocked. With working pits, the snakes headed for one kind of spot more often than chance would explain; with blocked pits, no more often than chance. What was that spot?",
+   "answer": "A cool shelter to rest in",
+   "choices": [
+    "A cool shelter to rest in",
+    "A warm patch to bask on",
+    "A burrow with a mouse inside",
+    "A pool of water to drink"
+   ],
+   "context": "A cool spot gives off less heat radiation than the warmer ground around it, so the pits can pick out a cool refuge from a distance, just as they pick out a warm mouse. The pits were long thought to be for hunting alone; Krochmal and Bakken suggested that keeping the body at the right temperature, not hunting, may be how the pits first began."
+  },
+  "first_hash": "c3462ad8a5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c3462ad8a5",
+    "was": {
+     "question": "Aaron Krochmal and George Bakken tested western diamondback rattlesnakes in mazes and arenas, both with the heat-sensing pits on their faces working and with the pits blocked. With working pits, the snakes headed for one kind of spot more often than chance would explain; with blocked pits, no more often than chance. What was that spot?",
+     "answer": "A cool shelter to rest in",
+     "choices": [
+      "A cool shelter to rest in",
+      "A warm patch to bask on",
+      "A burrow with a mouse inside",
+      "A pool of water to drink"
+     ],
+     "context": "A cool spot gives off less heat radiation than the warmer ground around it, so the pits can pick out a cool refuge from a distance, just as they pick out a warm mouse. The pits were long thought to be for hunting alone; Krochmal and Bakken suggested that keeping the body at the right temperature, not hunting, may be how the pits first began."
+    },
+    "why": "Every clue in the old stem (heat pits) led to a warm patch or a mouse. The surprise is now told, with the hot desert and the cooled burrow, and the question asks how a heat sense can find a cool place. KEY CHANGED from 'A cool shelter to rest in'."
+   },
+   {
+    "round": "p2",
+    "from": "c7b94f7d2e",
+    "was": {
+     "question": "A rattlesnake has a small pit on each side of its face. The pits work a little like eyes, but they pick up rays of heat in place of light, and with them a snake can find a warm mouse in the dark. Western diamondback rattlesnakes live in hot deserts, and on a hot day they have to find somewhere cool. Aaron Krochmal and George Bakken put hot snakes in an arena with four man-made burrows, one of which they had cooled. The snakes made for the cool burrow from a metre away. When their pits were plugged, they could not find it. How does a cool burrow show up to pits that sense heat?",
+     "answer": "It gives off less heat than the other burrows",
+     "choices": [
+      "It gives off less heat than the other burrows",
+      "It gives off rays of cold, which reach the pits",
+      "It sends out a cool breeze, which reaches the pits",
+      "It bounces the snake's own heat back to the pits"
+     ],
+     "context": "Everything gives off some heat as invisible rays, and a cool thing gives off less than a warm one. To a snake's pits, a cool burrow among hot ones is like a dark patch on a bright wall. There is no such thing as a ray of cold. The nerve from a pit fires all the time. It speeds up when something warm is held in front of the snake, and slows down for an ice cube. The pits were long thought to be for hunting alone, but Krochmal and Bakken suggested that they may first have served to find a place at the right temperature."
+    },
+    "why": "also on plains and hills"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how hot it was: the mazes and arenas were as hot as a desert at midday, hot enough to kill a snake that stayed out, and no prey was in them. As told, heat pits lead straight to a warm patch or a mouse, and both fit."
+  },
+  "check": {
+   "of": "3b8078de8ecd",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.biologists.com/jeb/article/206/15/2526/20232/SHADE-SEEKERS-USE-THEIR-PITS"
+   ]
+  }
+ },
+ "24a1f191d1": {
+  "first": {
+   "question": "Kenneth Catania filmed star-nosed moles hunting with a high-speed camera. At its fastest a mole can judge and swallow a morsel in about an eighth of a second, feeling for food with the 22 fleshy rays of its star. When the star first brushed a morsel, what did the mole do before eating it?",
+   "answer": "Touched it with the two short rays above its mouth",
+   "choices": [
+    "Touched it with the two short rays above its mouth",
+    "Swept all 22 of its rays across it at once",
+    "Pinned it down under its broad front claws",
+    "Licked it first with the tip of its tongue"
+   ],
+   "context": "The two short rays just above the mouth are the star's fovea, with the richest supply of nerves; like an eye darting to bring a detail into sharp focus, the mole jumps its star to give a morsel a closer touch with them. The whole sequence can take as little as 120 milliseconds, which makes the star-nosed mole the fastest-eating mammal known."
+  },
+  "first_hash": "eba3b57651",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "eba3b57651",
+    "was": {
+     "question": "Kenneth Catania filmed star-nosed moles hunting with a high-speed camera. At its fastest a mole can judge and swallow a morsel in about an eighth of a second, feeling for food with the 22 fleshy rays of its star. When the star first brushed a morsel, what did the mole do before eating it?",
+     "answer": "Touched it with the two short rays above its mouth",
+     "choices": [
+      "Touched it with the two short rays above its mouth",
+      "Swept all 22 of its rays across it at once",
+      "Pinned it down under its broad front claws",
+      "Licked it first with the tip of its tongue"
+     ],
+     "context": "The two short rays just above the mouth are the star's fovea, with the richest supply of nerves; like an eye darting to bring a detail into sharp focus, the mole jumps its star to give a morsel a closer touch with them. The whole sequence can take as little as 120 milliseconds, which makes the star-nosed mole the fastest-eating mammal known."
+    },
+    "why": "The stem said that the mole feels with all 22 rays and never that some feel more finely, so the key came from nowhere. The jump to the two short rays is now told, with Catania's comparison to an eye, and the question asks why those two. KEY CHANGED from 'Touched it with the two short rays above its mouth'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the rays are not all alike: 'The long outer rays find things. The shortest ones, low in the middle, feel the finest detail, as the centre of your eye sees the sharpest.' As told, the mole feels with all 22, so sweeping all 22 over the food fits best."
+  },
+  "check": {
+   "of": "f8cf32a221e8",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scientificamerican.com/article/the-nose-takes-a-starring-role1",
+    "https://en.wikipedia.org/wiki/Star-nosed_mole"
+   ]
+  }
+ },
+ "78937a0708": {
+  "first": {
+   "question": "A honeybee's eyes, like a person's, have three kinds of colour receptor; a mantis shrimp's have twelve. Hanne Thoen's team rewarded a small reef mantis shrimp, Haptosquilla trispinosa, for striking at the right one of two coloured lights, then moved the two colours closer and closer. How well did it tell close colours apart?",
+   "answer": "Worse than both people and honeybees",
+   "choices": [
+    "Worse than both people and honeybees",
+    "Better than both people and honeybees",
+    "Better than honeybees, worse than people",
+    "Better than people, worse than honeybees"
+   ],
+   "context": "The shrimp failed once the colours were 15 to 25 nanometres apart in wavelength, where people can tell apart colours just a few nanometres apart, and honeybees and butterflies beat it too. Thoen's team suggest it reads all twelve receptors at once to recognise a colour quickly rather than finely, an idea not yet confirmed."
+  },
+  "first_hash": "fd3751d8d1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fd3751d8d1",
+    "was": {
+     "question": "A honeybee's eyes, like a person's, have three kinds of colour receptor; a mantis shrimp's have twelve. Hanne Thoen's team rewarded a small reef mantis shrimp, Haptosquilla trispinosa, for striking at the right one of two coloured lights, then moved the two colours closer and closer. How well did it tell close colours apart?",
+     "answer": "Worse than both people and honeybees",
+     "choices": [
+      "Worse than both people and honeybees",
+      "Better than both people and honeybees",
+      "Better than honeybees, worse than people",
+      "Better than people, worse than honeybees"
+     ],
+     "context": "The shrimp failed once the colours were 15 to 25 nanometres apart in wavelength, where people can tell apart colours just a few nanometres apart, and honeybees and butterflies beat it too. Thoen's team suggest it reads all twelve receptors at once to recognise a colour quickly rather than finely, an idea not yet confirmed."
+    },
+    "why": "Twelve receptors against three led straight to 'better than both', and the answer only raised the question of what twelve are for. The surprise and the team's idea are now told, and the question asks what the shrimp would gain. KEY CHANGED from 'Worse than both people and honeybees'."
+   },
+   {
+    "round": "p2",
+    "from": "b44624c1ad",
+    "was": {
+     "question": "People see colour with three kinds of receptor in their eyes. The brain compares what the three report, and so it can tell one shade from the next. A mantis shrimp has twelve kinds, so people expected it to see finer differences than any other animal. Hanne Thoen's team tested a small kind that lives on coral reefs. A shrimp saw two coloured lights, and got food if it struck the right one. As the team made the two colours more and more alike, the shrimp soon began to fail, though a person could still tell them apart easily. The team suggests that it does not compare at all, but reads all twelve receptors together as one pattern. A mantis shrimp lies in wait for its prey and strikes in an instant. What would it gain by seeing colour in this way?",
+     "answer": "It could recognise colours faster",
+     "choices": [
+      "It could recognise colours faster",
+      "It could see colours from farther off",
+      "It could see colours in dimmer light",
+      "It could remember more colours"
+     ],
+     "context": "Comparing takes the brain time and work. Justin Marshall, one of the team, thinks that a mantis shrimp skips it and matches the whole pattern to a colour that it knows, much as a satellite's computer does. That would suit a hunter with a small brain and very fast arms, but nobody has confirmed the idea yet. The kind that was tested, Haptosquilla trispinosa, failed once the colours were 15 to 25 nanometres apart in wavelength. People can tell colours only a few nanometres apart, and honeybees and butterflies also do better than the shrimp."
+    },
+    "why": "Squilla's family has only one; later work found some comparing; many go out hunting; his view has changed since; the later study, honestly told"
+   },
+   {
+    "round": "p3",
+    "from": "e0788ea63b",
+    "was": {
+     "question": "People see colour with three kinds of receptor in their eyes. The brain compares what the three report, and so it can tell one shade from the next. Many mantis shrimps have twelve kinds, so people expected them to see finer differences than any other animal can. Hanne Thoen's team tested a small kind that lives on coral reefs. A shrimp saw two coloured lights, and got food if it struck the right one. As the team made the two colours more and more alike, the shrimp soon began to fail, though a person could still tell them apart easily. The team suggested that it might not compare at all, but read all twelve receptors together as one pattern. A mantis shrimp strikes its prey in an instant. What would it gain by seeing colour in this way?",
+     "answer": "It could recognise colours faster",
+     "choices": [
+      "It could recognise colours faster",
+      "It could see colours from farther off",
+      "It could see colours in dimmer light",
+      "It could remember more colours"
+     ],
+     "context": "Comparing takes the brain time and work. Justin Marshall, one of the team, thought that a mantis shrimp might skip it and match the whole pattern to a colour that it knows, much as a satellite's computer does. That would suit a hunter with a small brain and very fast arms, but the idea is not proved. In 2025 Marshall and a colleague found signs that the shrimp does some comparing too. The kind that was tested, Haptosquilla trispinosa, failed once the colours were 15 to 25 nanometres apart in wavelength. People can tell colours only a few nanometres apart, and honeybees and butterflies also do better than the shrimp."
+    },
+    "why": "'any other animal' is unsourced; could be read backwards"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that people had expected twelve receptors to give the finest colour sight of all, that the shrimp began to fail while the two colours still looked plainly different to a person, and that it seems to name a colour at a glance and not to compare. Nothing now leads away from 'better than both'."
+  },
+  "check": {
+   "of": "979477a7c59b",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11744319/fullTextXML",
+    "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite"
+   ]
+  }
+ }
+}

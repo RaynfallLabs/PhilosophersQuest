@@ -45,20 +45,21 @@
   {
    "tier": 2,
    "topic": "signs-of-a-chemical-change",
-   "question": "A student blows gently through a straw into a test tube of clear limewater. Within a minute the liquid has turned cloudy and milky white. What makes it milky?",
-   "answer": "Tiny grains of a solid formed in it",
+   "question": "Limewater looks like plain water, but it has a chemical called lime dissolved in it. A student blows through a straw into a tube of limewater, and within a minute it turns cloudy and milky white. She blows just as long into a tube of plain water, and it stays clear. By the next day the milky tube is clear again, and a fine white powder lies at the bottom. What had made the limewater milky?",
+   "answer": "Grains of a new solid, made from the lime and her breath",
    "choices": [
-    "Tiny grains of a solid formed in it",
-    "Tiny bubbles of her breath caught in it",
-    "Tiny drops of mist from her warm breath",
-    "Tiny specks of dust she blew into it"
+    "Grains of a new solid, made from the lime and her breath",
+    "Bubbles of her breath, caught in the lime and the water",
+    "Drops of mist, formed from her warm, damp breath",
+    "Specks of dust, blown in along with her breath"
    ],
-   "context": "Carbon dioxide in her breath reacts with the lime dissolved in the water and makes calcium carbonate, the stuff of chalk and limestone, which does not dissolve. Its tiny white grains hang in the liquid: a solid that appears in a liquid this way is called a precipitate, and it is a clue to a new substance. Bubbles of breath rise and burst, leaving the water clear.",
+   "context": "Her breath holds carbon dioxide, which reacts with the dissolved lime and makes calcium carbonate, the stuff of chalk and limestone. It does not dissolve, so its tiny white grains hang in the liquid and then slowly sink. A solid that appears in a liquid this way is called a precipitate, and it is a clue to a new substance. Bubbles, mist or dust would have gone into the plain water too, and it stayed clear.",
    "facts": [
     "F12",
     "F13",
     "F14",
-    "F2"
+    "F2",
+    "F21"
    ],
    "grade_note": "A precipitate, a solid forming in a liquid, is one of the signs of chemical change named in TEKS 6.6E, and breath turning limewater milky is a classic classroom test."
   },
@@ -71,9 +72,9 @@
     "The copper reacting with air and rain",
     "Moss and algae growing over the copper",
     "Rain washing the shine off the copper",
-    "Sunlight fading the copper's colour"
+    "Sunlight fading the copper's color"
    ],
-   "context": "Copper slowly reacts with oxygen, carbon dioxide and water from the air and the rain, and builds a green crust called a patina, a new substance with a new colour. The patina clings tight and shields the copper beneath it, which is one reason a copper roof can last more than a hundred years.",
+   "context": "Copper slowly reacts with oxygen, carbon dioxide and water from the air and the rain, and builds a green crust called a patina, a new substance with a new color. The patina clings tight and shields the copper beneath it, which is one reason a copper roof can last more than a hundred years.",
    "facts": [
     "F15",
     "F2",
@@ -121,7 +122,7 @@
   {
    "tier": 2,
    "topic": "signs-of-a-chemical-change",
-   "question": "A geologist rubs a shiny, steel-grey lump of the mineral hematite across a rough white tile. It leaves a reddish-brown streak of fine powder behind. What is the reddish-brown powder?",
+   "question": "A geologist rubs a shiny, steel-gray lump of the mineral hematite across a rough white tile. It leaves a reddish-brown streak of fine powder behind. What is the reddish-brown powder?",
    "answer": "The same mineral, ground very fine",
    "choices": [
     "The same mineral, ground very fine",
@@ -129,7 +130,7 @@
     "Powder from the tile, stained red",
     "A different red rock inside the lump"
    ],
-   "context": "Rubbing only grinds the hematite into tiny grains, a physical change that makes no new substance, yet the powder of many minerals is a different colour from the lump. Geologists call that colour the streak and use it to tell minerals apart. So a colour change by itself is a clue to a new substance, never proof.",
+   "context": "Rubbing only grinds the hematite into tiny grains, a physical change that makes no new substance, yet the powder of many minerals is a different color from the lump. Geologists call that color the streak and use it to tell minerals apart. So a color change by itself is a clue to a new substance, never proof.",
    "facts": [
     "F19",
     "F20",
@@ -142,19 +143,21 @@
   {
    "tier": 2,
    "topic": "signs-of-a-chemical-change",
-   "question": "A burning log and a lit match both give off heat. In a lab, a teacher stirs two white powders together in a flask, and it turns so cold that the wet wooden block it stands on freezes fast to the glass. Can a change that turns cold on its own be a chemical change?",
+   "question": "A chemical change makes a new substance, and many such changes, like the burning of a log or a match, give off heat. In a lab, a teacher stirs two dry white powders together in a flask. The mixture turns to wet slush, and a sharp-smelling gas, ammonia, rises from it, though there was none in the flask before. The flask grows so cold that it freezes fast to the wet wooden block it stands on. There is no such stuff as cold: a thing turns cold when it loses heat. Can a change that turns this cold be a chemical change?",
    "answer": "Yes, some reactions take in heat",
    "choices": [
     "Yes, some reactions take in heat",
     "Yes, some reactions give off cold",
     "No, reactions only ever give off heat",
-    "No, only melting can make things colder"
+    "No, the powders must only have melted"
    ],
-   "context": "The two powders, barium hydroxide and ammonium chloride, react and make ammonia gas, water and a new solid, and the reaction draws in heat from everything around it, so the flask drops to about 20 degrees Celsius below zero. Cold is not a thing that flows out of the powders; the flask feels cold because heat leaves whatever touches it. A change in temperature either way can be a clue to a chemical change.",
+   "context": "The two powders, barium hydroxide and ammonium chloride, react and make ammonia gas, water and a new solid, so this is a chemical change. The reaction draws in heat from everything around it, and the flask drops to about 20 degrees Celsius below zero. Cold is not a thing that flows out of the powders; the flask feels cold because heat leaves whatever touches it. A change in temperature either way can be a clue to a chemical change.",
    "facts": [
+    "F1",
     "F9",
     "F10",
     "F11",
+    "F22",
     "M2",
     "M3"
    ],

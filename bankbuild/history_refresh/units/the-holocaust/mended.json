@@ -1,0 +1,436 @@
+{
+ "a3d1840fbc": {
+  "first": {
+   "question": "The governments of Cuba, the United States and Canada would not take in the more than 900 Jewish refugees aboard the motor ship (MS) St. Louis in 1939, and the ship turned back to Europe. A year later Chiune Sugihara, Japan's consul in Lithuania, wrote about 2,100 visas for refugees, mostly Jews, to pass through Japan. His ministry had told him to give them only to people who had leave to enter some other country. Many showed him a line that another consul had written for them. It said that certain far-off places asked for no visa, and it left out that one still had to ask leave to land there. Which of these places did it name?",
+   "answer": "Curaçao, a Dutch island in the Caribbean",
+   "choices": [
+    "Madagascar, a French island off Africa",
+    "Palestine, a land under British rule",
+    "Curaçao, a Dutch island in the Caribbean",
+    "The Philippines, islands under American rule"
+   ],
+   "context": "The other consul was Jan Zwartendijk of the Netherlands, and the line named Surinam too. The Dutch envoy in Riga, L. P. J. de Decker, had first written it, leaving out on purpose that the governor had to let them land, and Zwartendijk copied it more than 2,000 times. With his line and Sugihara's visas, people crossed the Soviet Union by train and went on by ship to Japan. The Germans and their Lithuanian helpers later murdered about 90 percent of the Jews of Lithuania. Captain Gustav Schröder of the St. Louis would not take his passengers back to Germany. Britain, France, Belgium and the Netherlands took them in, and after Hitler's armies conquered the last three the Nazis murdered 254 of them. Sugihara lost his post in 1947. The ministry spoke of a cut in its staff, and his wife said that it was for the visas."
+  },
+  "first_hash": "133463c8cb",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "133463c8cb",
+    "was": {
+     "question": "The governments of Cuba, the United States and Canada would not take in the more than 900 Jewish refugees aboard the motor ship (MS) St. Louis in 1939, and the ship turned back to Europe. A year later Chiune Sugihara, Japan's consul in Lithuania, wrote about 2,100 visas for refugees, mostly Jews, to pass through Japan. His ministry had told him to give them only to people who had leave to enter some other country. Many showed him a line that another consul had written for them. It said that certain far-off places asked for no visa, and it left out that one still had to ask leave to land there. Which of these places did it name?",
+     "answer": "Curaçao, a Dutch island in the Caribbean",
+     "choices": [
+      "Madagascar, a French island off Africa",
+      "Palestine, a land under British rule",
+      "Curaçao, a Dutch island in the Caribbean",
+      "The Philippines, islands under American rule"
+     ],
+     "context": "The other consul was Jan Zwartendijk of the Netherlands, and the line named Surinam too. The Dutch envoy in Riga, L. P. J. de Decker, had first written it, leaving out on purpose that the governor had to let them land, and Zwartendijk copied it more than 2,000 times. With his line and Sugihara's visas, people crossed the Soviet Union by train and went on by ship to Japan. The Germans and their Lithuanian helpers later murdered about 90 percent of the Jews of Lithuania. Captain Gustav Schröder of the St. Louis would not take his passengers back to Germany. Britain, France, Belgium and the Netherlands took them in, and after Hitler's armies conquered the last three the Nazis murdered 254 of them. Sugihara lost his post in 1947. The ministry spoke of a cut in its staff, and his wife said that it was for the visas."
+    },
+    "why": "We were never told whose consul wrote the line, so any empire's island fitted. The stem now says that he was the Dutch consul writing of Dutch lands, and why the refugees needed the line; the choices no longer name the ruling power, so the reader must know which one was Dutch. The St. Louis moved to the context."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say whose consul wrote the line: 'the consul of the Netherlands'. Then a reader can work it out; as it stands, the Philippines and Madagascar are just as likely. The St. Louis takes up room that this fact needs."
+  },
+  "check": {
+   "of": "2d084a1ee4a9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Small polish: Zwartendijk was the acting consul. Of the four islands only Curaçao was Dutch, so the key stands alone.",
+   "sources": [
+    "https://encyclopedia.ushmm.org/content/en/article/jan-zwartendijk"
+   ]
+  }
+ },
+ "df95780dc4": {
+  "first": {
+   "question": "Heinrich Himmler sent shooting squads, the Einsatzgruppen, into the Soviet Union behind Hitler's army. At Babyn Yar, a ravine in Kyiv, SS men led by Paul Blobel and German police, with Ukrainian police to help them, murdered Jewish men, women and children on September 29 and 30, 1941. They reported the number to Berlin: 33,771. The Red Army took Kyiv back in 1943, and a Soviet commission wrote a report on the murders. In February 1944 Georgy Aleksandrov, the Communist Party's chief of propaganda, went over the lines about that first day before they were printed. What did he change in them?",
+   "answer": "\"Jews\" became \"civilians\"",
+   "choices": [
+    "\"Ukrainians\" became \"Germans\"",
+    "\"Jews\" became \"civilians\"",
+    "\"Jews\" became \"Communists\"",
+    "\"Germans\" became \"Fascists\""
+   ],
+   "context": "Vyacheslav Molotov and Nikita Khrushchev had read the draft before him. It said that the Germans had \"committed mass murder of the Jewish population.\" The printed report said that they had brought \"thousands of civilians\" to the place. Stalin's government did not want to say that Hitler had marked out the Jews for death, and the monument that the Soviet authorities put there in 1976 did not name them either. Friedrich Jeckeln and Otto Rasch of the SS and General Kurt Eberhard had planned the killing. Their excuse was a set of explosions in the city, which Soviet mines had caused. The people had been told that they would be moved, and a later German report said that they \"still believed in their resettlement\" until the moment they were shot. Germans and their helpers murdered about 2 million Jews by shooting."
+  },
+  "first_hash": "e3e2b2ff2a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e3e2b2ff2a",
+    "was": {
+     "question": "Heinrich Himmler sent shooting squads, the Einsatzgruppen, into the Soviet Union behind Hitler's army. At Babyn Yar, a ravine in Kyiv, SS men led by Paul Blobel and German police, with Ukrainian police to help them, murdered Jewish men, women and children on September 29 and 30, 1941. They reported the number to Berlin: 33,771. The Red Army took Kyiv back in 1943, and a Soviet commission wrote a report on the murders. In February 1944 Georgy Aleksandrov, the Communist Party's chief of propaganda, went over the lines about that first day before they were printed. What did he change in them?",
+     "answer": "\"Jews\" became \"civilians\"",
+     "choices": [
+      "\"Ukrainians\" became \"Germans\"",
+      "\"Jews\" became \"civilians\"",
+      "\"Jews\" became \"Communists\"",
+      "\"Germans\" became \"Fascists\""
+     ],
+     "context": "Vyacheslav Molotov and Nikita Khrushchev had read the draft before him. It said that the Germans had \"committed mass murder of the Jewish population.\" The printed report said that they had brought \"thousands of civilians\" to the place. Stalin's government did not want to say that Hitler had marked out the Jews for death, and the monument that the Soviet authorities put there in 1976 did not name them either. Friedrich Jeckeln and Otto Rasch of the SS and General Kurt Eberhard had planned the killing. Their excuse was a set of explosions in the city, which Soviet mines had caused. The people had been told that they would be moved, and a later German report said that they \"still believed in their resettlement\" until the moment they were shot. Germans and their helpers murdered about 2 million Jews by shooting."
+    },
+    "why": "Nothing said why a Soviet official would touch a report on German crimes, and hiding the Ukrainian helpers fitted better than the key. The stem now gives Moscow's line (all Soviet peoples alike) and says that he edited to suit it; the choice on Ukrainians, which Soviet censors did act on, is gone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Moscow's line was: that all Soviet peoples had suffered alike under the Germans, and that no one people was to be named apart. As it stands, 'Ukrainians' to 'Germans' fits even better, since the stem has just told me of Ukrainian police. 'That first day' should also say September 29."
+  },
+  "check": {
+   "of": "2bf119121399",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Aleksandrov's words of 1947 were read in Baranova's paper (after Redlich 1995, p. 366) and match.",
+   "sources": [
+    "https://ukrainianjewishencounter.org/en/babyn-yar-history-and-memory-chapter-6/",
+    "https://files.iwm.at/jvfc/34_2_Baranova.pdf"
+   ]
+  }
+ },
+ "4b87413730": {
+  "first": {
+   "question": "Adolf Hitler had decided by December 1941 that the Jews of Europe would be murdered. On January 20, 1942, Reinhard Heydrich of the SS called fourteen other officials to a villa at Wannsee, in Berlin, to share out the work. Adolf Eichmann wrote the minutes of the Wannsee Conference. They count eleven million Jews, even those of Britain and Ireland, who were to be \"evacuated\" to the East, and these men knew that the word meant killed. Heydrich would send one group to a separate ghetto at Theresienstadt: Jews over 65, and those who had won high medals or been badly wounded in the last war. What did the minutes say that this would do?",
+   "answer": "It would stop the many pleas for them",
+   "choices": [
+    "It would repay their service to Germany",
+    "It would save trains that the army needed",
+    "It would give Germany hostages to trade",
+    "It would stop the many pleas for them"
+   ],
+   "context": "\"With this expedient solution, in one fell swoop many interventions will be prevented,\" the minutes say. An intervention was a plea to spare someone, often a German's plea for a Jew whom he knew. Himmler complained of such pleas to his SS generals in October 1943, and in that speech, which was recorded, he spoke of \"the evacuation of the Jews, the extermination of the Jewish people.\" Theresienstadt was no refuge: about 34,000 people died there, by the count of the United States Holocaust Memorial Museum, and the SS sent about 88,000 more away, of whom about 3,500 lived. Thirty copies of the minutes were made. The only one known to survive reached Robert Kempner, an American prosecutor, in 1947. Eichmann told his judges in 1961 that he had turned \"over-plain talk\" into \"office language.\""
+  },
+  "first_hash": "902d788f2e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "902d788f2e",
+    "was": {
+     "question": "Adolf Hitler had decided by December 1941 that the Jews of Europe would be murdered. On January 20, 1942, Reinhard Heydrich of the SS called fourteen other officials to a villa at Wannsee, in Berlin, to share out the work. Adolf Eichmann wrote the minutes of the Wannsee Conference. They count eleven million Jews, even those of Britain and Ireland, who were to be \"evacuated\" to the East, and these men knew that the word meant killed. Heydrich would send one group to a separate ghetto at Theresienstadt: Jews over 65, and those who had won high medals or been badly wounded in the last war. What did the minutes say that this would do?",
+     "answer": "It would stop the many pleas for them",
+     "choices": [
+      "It would repay their service to Germany",
+      "It would save trains that the army needed",
+      "It would give Germany hostages to trade",
+      "It would stop the many pleas for them"
+     ],
+     "context": "\"With this expedient solution, in one fell swoop many interventions will be prevented,\" the minutes say. An intervention was a plea to spare someone, often a German's plea for a Jew whom he knew. Himmler complained of such pleas to his SS generals in October 1943, and in that speech, which was recorded, he spoke of \"the evacuation of the Jews, the extermination of the Jewish people.\" Theresienstadt was no refuge: about 34,000 people died there, by the count of the United States Holocaust Memorial Museum, and the SS sent about 88,000 more away, of whom about 3,500 lived. Thirty copies of the minutes were made. The only one known to survive reached Robert Kempner, an American prosecutor, in 1947. Eichmann told his judges in 1961 that he had turned \"over-plain talk\" into \"office language.\""
+    },
+    "why": "The stem never said that anyone was pleading, and medals and wounds pointed to 'repay their service'. It now quotes the minutes' own reason, 'many interventions', gives Himmler's grumble as the clue, and asks the reader to read the office word, as 'evacuated' is read for him. Same fact, new key."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Germans who would not speak up for all Jews had been writing to officials to ask that this or that old neighbor or war hero be spared. The stem's medals and wounds, and its remark that the minutes used false words, point to 'It would repay their service to Germany'."
+  },
+  "check": {
+   "of": "ad0183095664",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The minutes tie 'many interventions' to this very ghetto, and Himmler's line of October 4, 1943 is quoted rightly.",
+   "sources": [
+    "https://avalon.law.yale.edu/imt/wannsee.asp",
+    "https://en.wikipedia.org/wiki/Posen_speeches"
+   ]
+  }
+ },
+ "d41a7ef05d": {
+  "first": {
+   "question": "The last Jews of the Warsaw ghetto fought the SS for almost a month in April and May 1943. Mordecai Anielewicz and some 700 fighters had pistols, a few rifles and homemade bombs, and the Germans had tanks and cannon. General Jürgen Stroop put down the Warsaw Ghetto Uprising by burning the ghetto house by house. One photograph from those weeks has been printed all over the world: a small boy in a cap holds up his hands, and an SS man with a gun stands behind him. Where does the picture come from?",
+   "answer": "A leather album made for Heinrich Himmler",
+   "choices": [
+    "The archive that Emanuel Ringelblum buried",
+    "The hidden camera of a Polish fireman",
+    "A leather album made for Heinrich Himmler",
+    "The knapsack of a German soldier shot there"
+   ],
+   "context": "Stroop had the album and two more like it made to show what he had done, and he called it \"The Jewish Quarter of Warsaw Is No More!\" He counted 56,065 Jews caught or killed. Robert Jackson, the chief American prosecutor at Nuremberg, told the court of the report and its leather binding. The boy's name is not known for certain. The SS man was Josef Blösche, and East Germany put him to death in 1969. A Polish fireman did take pictures of the burning ghetto in secret. Anielewicz died on May 8. \"The dream of my life has risen to become fact,\" he had written to a friend on April 23. \"Self-defense in the ghetto will have been a reality.\""
+  },
+  "first_hash": "6d86f586a1",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6d86f586a1",
+    "was": {
+     "question": "The last Jews of the Warsaw ghetto fought the SS for almost a month in April and May 1943. Mordecai Anielewicz and some 700 fighters had pistols, a few rifles and homemade bombs, and the Germans had tanks and cannon. General Jürgen Stroop put down the Warsaw Ghetto Uprising by burning the ghetto house by house. One photograph from those weeks has been printed all over the world: a small boy in a cap holds up his hands, and an SS man with a gun stands behind him. Where does the picture come from?",
+     "answer": "A leather album made for Heinrich Himmler",
+     "choices": [
+      "The archive that Emanuel Ringelblum buried",
+      "The hidden camera of a Polish fireman",
+      "A leather album made for Heinrich Himmler",
+      "The knapsack of a German soldier shot there"
+     ],
+     "context": "Stroop had the album and two more like it made to show what he had done, and he called it \"The Jewish Quarter of Warsaw Is No More!\" He counted 56,065 Jews caught or killed. Robert Jackson, the chief American prosecutor at Nuremberg, told the court of the report and its leather binding. The boy's name is not known for certain. The SS man was Josef Blösche, and East Germany put him to death in 1969. A Polish fireman did take pictures of the burning ghetto in secret. Anielewicz died on May 8. \"The dream of my life has risen to become fact,\" he had written to a friend on April 23. \"Self-defense in the ghetto will have been a reality.\""
+    },
+    "why": "Where the photograph was kept is an odd detail that nothing pointed to, and all four places fitted. The stem now tells it (Stroop's leather-bound report for Himmler) and asks what made such a report worth so much to the prosecutor. New key; the strand is evidence now."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four sources fit, and nothing in the stem points to the album. Say that Stroop was proud of the work and sent his chief a report on it with photographs his own men had taken; or ask what the Germans had taken the picture for."
+  },
+  "check": {
+   "of": "33a0e0257669",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Jackson's opening speech has both the leather-bound report with its photographs and 'the testimony of their foes'.",
+   "sources": [
+    "https://avalon.law.yale.edu/imt/11-21-45.asp"
+   ]
+  }
+ },
+ "a7aed34365": {
+  "first": {
+   "question": "Two Poles worked to find out what was done at Auschwitz. Witold Pilecki, an army officer, let the Germans catch him in September 1940 so that he could report from inside the camp. He broke out in 1943, and Poland's communist government shot him in 1948. Heinrich Himmler's SS had murdered people there for more than four years, and in 1945 a Soviet commission put the dead at four million. Franciszek Piper, a historian at the camp's museum, counted again and found about 1.1 million, nearly a million of them Jews. What did he mainly work from?",
+   "answer": "The records of the trains sent there",
+   "choices": [
+    "The records of the trains sent there",
+    "The camp's own books of the dead",
+    "The names sent in by their families",
+    "The memories of its former prisoners"
+   ],
+   "context": "The SS murdered most of the Jews within hours of their coming and wrote down no names for them. The books of the dead that survive hold about 69,000 names, all of prisoners who had been given numbers. The SS destroyed the camp's own lists of the trains, so Piper added up the lists left in the lands that the trains came from; for Greece there are even the railway's tickets. Where no list was left, as for most of Poland's Jews, he worked from how many people had lived in each ghetto. The Soviet commission had leaned on former prisoners and on a reckoning of how many the SS could have killed. Communist censors guarded its number, and the museum could not print its own research before 1990. Piper also counted some 70,000 to 75,000 Poles, 21,000 Roma and 15,000 Soviet prisoners of war."
+  },
+  "first_hash": "d9d7b06912",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d9d7b06912",
+    "was": {
+     "question": "Two Poles worked to find out what was done at Auschwitz. Witold Pilecki, an army officer, let the Germans catch him in September 1940 so that he could report from inside the camp. He broke out in 1943, and Poland's communist government shot him in 1948. Heinrich Himmler's SS had murdered people there for more than four years, and in 1945 a Soviet commission put the dead at four million. Franciszek Piper, a historian at the camp's museum, counted again and found about 1.1 million, nearly a million of them Jews. What did he mainly work from?",
+     "answer": "The records of the trains sent there",
+     "choices": [
+      "The records of the trains sent there",
+      "The camp's own books of the dead",
+      "The names sent in by their families",
+      "The memories of its former prisoners"
+     ],
+     "context": "The SS murdered most of the Jews within hours of their coming and wrote down no names for them. The books of the dead that survive hold about 69,000 names, all of prisoners who had been given numbers. The SS destroyed the camp's own lists of the trains, so Piper added up the lists left in the lands that the trains came from; for Greece there are even the railway's tickets. Where no list was left, as for most of Poland's Jews, he worked from how many people had lived in each ghetto. The Soviet commission had leaned on former prisoners and on a reckoning of how many the SS could have killed. Communist censors guarded its number, and the museum could not print its own research before 1990. Piper also counted some 70,000 to 75,000 Poles, 21,000 Roma and 15,000 Soviet prisoners of war."
+    },
+    "why": "The one fact that makes the trains the answer was missing: most of the dead were never written down. It is in the stem now, the camp's books (which it rules out) gave way to a live choice, and Pilecki, who did no work in this question, moved to the context."
+   },
+   {
+    "round": "p1",
+    "from": "b5c29f4300",
+    "was": {
+     "question": "Heinrich Himmler's SS murdered people at Auschwitz, a camp in conquered Poland, for more than four years. Nobody could say how many when the Red Army reached it in January 1945. The SS had killed most of the Jews a few hours after they arrived and had never written down their names, and it had destroyed papers before it fled. That spring a Soviet commission put the dead at four million. In the 1980s Franciszek Piper, a historian at the camp's museum, counted again, and he found about 1.1 million, nearly a million of them Jews. How could he count people whom the camp had never listed?",
+     "answer": "From the records of the trains sent there",
+     "choices": [
+      "From the records of the trains sent there",
+      "From the belongings that they left behind",
+      "From the names sent in by their families",
+      "From the memories of former prisoners"
+     ],
+     "context": "The trains had set out from other lands, and lists of them were left there; for Greece there are even the railway's tickets. Where no list was left, as for most of Poland's Jews, Piper worked from how many people had lived in each ghetto. The camp's own books of the dead that survive hold about 69,000 names, all of prisoners who had been given numbers. The Soviet commission had leaned on former prisoners and on a reckoning of how many the SS could have killed, and Communist censors guarded its number until 1990. Piper also counted some 70,000 to 75,000 Poles, 21,000 Roma and 15,000 Soviet prisoners of war. Witold Pilecki, a Polish officer, had let the Germans catch him in 1940 so that he could report from inside the camp."
+    },
+    "why": "the reader could not tell that any papers had survived; some trains came from inside Poland (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the SS killed most people within hours of their coming, and never wrote their names in the camp's books. Without that, the books of the dead are the natural answer, and the train records seem an odd choice."
+  },
+  "check": {
+   "of": "1660bceb4d4b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.auschwitz.org/en/stop-denial/number-of-auschwitz-victims/",
+    "https://www.auschwitz.org/en/history/the-number-of-victims/overall-numbers-by-ethnicity-or-category-of-deportee/"
+   ]
+  }
+ },
+ "e87b8176e9": {
+  "first": {
+   "question": "Georg Duckwitz, a German at the embassy in Copenhagen, told Danish politicians in September 1943 that Hitler's police were about to seize the Jews. Danes hid their neighbors and took about 7,200 of them to Sweden in fishing boats. The next summer Sweden sent Raoul Wallenberg to Budapest, where he gave thousands of Jews Swedish passes that could save them from being sent to the camps. Stalin's officers took him away in January 1945. Moscow told Sweden in 1947 that it did not know him, and in 1957 that he had died in its prison ten years before. What had it told Sweden in January 1945?",
+   "answer": "That its army was protecting him",
+   "choices": [
+    "That its army was protecting him",
+    "That the Germans had murdered him",
+    "That he was helping it feed the city",
+    "That it had caught him spying"
+   ],
+   "context": "Vladimir Dekanozov of the Soviet foreign ministry sent the message, and a day later Nikolai Bulganin, Stalin's deputy for defense, ordered the arrest. In 1947 Andrei Vyshinsky wrote that Wallenberg \"is not in the Soviet Union, and he is not known to us.\" The paper that Moscow showed in 1957 said that he had died suddenly in his cell on July 17, 1947. In 2000 Alexander Yakovlev, who led a Russian inquiry, said that he had been shot. No paper has proved it. The historian Randolph Braham reckons that Wallenberg saved 7,000 to 9,000 people. The Germans caught about 470 Jews in Denmark and sent them to Theresienstadt. Danish officials kept asking after them and sent food, and all but about 51 lived."
+  },
+  "first_hash": "bcb62e7f2d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "bcb62e7f2d",
+    "was": {
+     "question": "Georg Duckwitz, a German at the embassy in Copenhagen, told Danish politicians in September 1943 that Hitler's police were about to seize the Jews. Danes hid their neighbors and took about 7,200 of them to Sweden in fishing boats. The next summer Sweden sent Raoul Wallenberg to Budapest, where he gave thousands of Jews Swedish passes that could save them from being sent to the camps. Stalin's officers took him away in January 1945. Moscow told Sweden in 1947 that it did not know him, and in 1957 that he had died in its prison ten years before. What had it told Sweden in January 1945?",
+     "answer": "That its army was protecting him",
+     "choices": [
+      "That its army was protecting him",
+      "That the Germans had murdered him",
+      "That he was helping it feed the city",
+      "That it had caught him spying"
+     ],
+     "context": "Vladimir Dekanozov of the Soviet foreign ministry sent the message, and a day later Nikolai Bulganin, Stalin's deputy for defense, ordered the arrest. In 1947 Andrei Vyshinsky wrote that Wallenberg \"is not in the Soviet Union, and he is not known to us.\" The paper that Moscow showed in 1957 said that he had died suddenly in his cell on July 17, 1947. In 2000 Alexander Yakovlev, who led a Russian inquiry, said that he had been shot. No paper has proved it. The historian Randolph Braham reckons that Wallenberg saved 7,000 to 9,000 people. The Germans caught about 470 Jews in Denmark and sent them to Theresienstadt. Danish officials kept asking after them and sent food, and all but about 51 lived."
+    },
+    "why": "No class teaches Moscow's first message, and any of the four could have been it. The stem now tells that message and asks for the one that is taught, how he ended, with the doctor's note as the clue; it says who held the city and why they took him. The Danish rescue moved to the context."
+   },
+   {
+    "round": "p1",
+    "from": "541faef3ac",
+    "was": {
+     "question": "Sweden sent Raoul Wallenberg to Budapest in July 1944, after Hitler's men and the Hungarian police had sent more than 400,000 of Hungary's Jews to Auschwitz. He gave thousands of those who were left Swedish passes that could keep them off the trains. The Red Army took the city from the Germans that winter, and in January 1945 Stalin's officers, who suspected him of spying, took him away. Moscow had told Sweden that month that its army was protecting him. Sweden went on asking for him, and in 1947 Moscow said that it did not know him. In 1957, four years after Stalin's death, it changed its story again and gave Sweden a copy of a prison doctor's note. What did the note say?",
+     "answer": "That he had died ten years before",
+     "choices": [
+      "That he was at work in a camp in Siberia",
+      "That he had been let go in 1945",
+      "That he had died ten years before",
+      "That he did not want to go home"
+     ],
+     "context": "The note was dated July 17, 1947, so by Moscow's own paper he had been dead for a month when it wrote that he was \"not known to us.\" It said that he had died suddenly in his cell. Alexander Yakovlev, who led a Russian inquiry, said in 2000 that he had been shot, and no paper has proved it. The historian Randolph Braham reckons that Wallenberg saved 7,000 to 9,000 people. Sweden had taken in others the autumn before he set out: Georg Duckwitz, a German at the embassy in Copenhagen, gave a warning that Hitler's police were coming, and Danes carried about 7,200 Jews over the water in fishing boats."
+    },
+    "why": "a note of 1947 could not speak of ten years, and Moscow quoted it and gave no copy (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "No class teaches the first message, and any of the four could be it. Say that the Soviet army had just taken Budapest and that its first word to Sweden was a comforting one, which showed that it had him; or ask what Wallenberg did, and leave the Danish rescue to a question of its own."
+  },
+  "check": {
+   "of": "2d86028ec5d4",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://government.se/contentassets/fcff80f3361f446da8d240e777c894f2/raoul-wallenberg--report-of-the-swedish-russian-working-group.pdf",
+    "https://www.jta.org/archive/in-1957-after-additional-inquiries-the-soviet-government"
+   ]
+  }
+ },
+ "36b95094b9": {
+  "first": {
+   "question": "Hans Scholl and his friends in Munich wrote secret leaflets against Hitler and signed them the White Rose. The second one, in the summer of 1942, said that three hundred thousand Jews had been murdered in Poland since Germany conquered it. Hans's sister Sophie joined the group. On February 18, 1943, the university's caretaker, Jakob Schmid, saw the two leaving copies of the sixth leaflet there, seized them and gave them up. Judge Roland Freisler tried them on February 22, and they were put to death that same afternoon. Sophie Scholl was 21. That evening some 3,000 students met at the university. What did they do?",
+   "answer": "Cheered the man who had caught them",
+   "choices": [
+    "Cheered the man who had caught them",
+    "Stood in silence for the dead",
+    "Walked out on the Nazi who spoke",
+    "Burned what was left of the leaflets"
+   ],
+   "context": "Hundreds of them shouted and stamped for Schmid, a student who was there remembered, and he stood to take it with his arm stretched out. He was given 3,000 marks and a better post. Only weeks before, students had protested when Paul Giesler, the Nazi party's chief in Munich, insulted the women among them in a speech. The sixth leaflet got out all the same. Helmuth James von Moltke, a German lawyer who was against Hitler, sent the text to England through Scandinavia, and that summer the Royal Air Force began to drop millions of copies over Germany as \"The Manifesto of the Students of Munich.\" Christoph Probst died with the Scholls, and in April a court sentenced three more of the group to death. The second leaflet had said of any German who tried to clear himself of guilt for the murdered: \"he is guilty, guilty, guilty!\""
+  },
+  "first_hash": "b08d2e3efb",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b08d2e3efb",
+    "was": {
+     "question": "Hans Scholl and his friends in Munich wrote secret leaflets against Hitler and signed them the White Rose. The second one, in the summer of 1942, said that three hundred thousand Jews had been murdered in Poland since Germany conquered it. Hans's sister Sophie joined the group. On February 18, 1943, the university's caretaker, Jakob Schmid, saw the two leaving copies of the sixth leaflet there, seized them and gave them up. Judge Roland Freisler tried them on February 22, and they were put to death that same afternoon. Sophie Scholl was 21. That evening some 3,000 students met at the university. What did they do?",
+     "answer": "Cheered the man who had caught them",
+     "choices": [
+      "Cheered the man who had caught them",
+      "Stood in silence for the dead",
+      "Walked out on the Nazi who spoke",
+      "Burned what was left of the leaflets"
+     ],
+     "context": "Hundreds of them shouted and stamped for Schmid, a student who was there remembered, and he stood to take it with his arm stretched out. He was given 3,000 marks and a better post. Only weeks before, students had protested when Paul Giesler, the Nazi party's chief in Munich, insulted the women among them in a speech. The sixth leaflet got out all the same. Helmuth James von Moltke, a German lawyer who was against Hitler, sent the text to England through Scandinavia, and that summer the Royal Air Force began to drop millions of copies over Germany as \"The Manifesto of the Students of Munich.\" Christoph Probst died with the Scholls, and in April a court sentenced three more of the group to death. The second leaflet had said of any German who tried to clear himself of guilt for the murdered: \"he is guilty, guilty, guilty!\""
+    },
+    "why": "We were not told who called the meeting, so a silent vigil or a walkout fitted better than cheering. The stem now says that the Nazi student leaders called it and tells the odd fact, the cheering, and asks for whom, with his reward as the clue. Same fact, asked from the other end."
+   },
+   {
+    "round": "p1",
+    "from": "c0bbcf9cee",
+    "was": {
+     "question": "Hans Scholl and his friends at the University of Munich wrote secret leaflets against Hitler and signed them the White Rose. The second one, in the summer of 1942, told Germans that three hundred thousand Jews had been murdered in conquered Poland. Hans's sister Sophie joined the group. On February 18, 1943, the university's caretaker saw the two leaving copies of the sixth leaflet in the halls, seized them and handed them to Hitler's secret police. Judge Roland Freisler tried them on February 22 and had them put to death that same afternoon. That evening the Nazi student leaders called a meeting at the university, and some 3,000 came. Hundreds of them cheered and stamped their feet for one man, who was given a reward in money and a better job. Who was he?",
+     "answer": "The caretaker who had turned them in",
+     "choices": [
+      "The judge who had sentenced them",
+      "The caretaker who had turned them in",
+      "The Nazi chief who ruled the city",
+      "The professor who ran the university"
+     ],
+     "context": "Jakob Schmid stood to take the applause with his arm stretched out, and a student who was there called the meeting one of her most dreadful memories of those days. The Nazi student leaders had called the meeting to show that the university was loyal to Hitler. Only weeks before, students had protested when Paul Giesler, the Nazi party's chief in Munich, insulted the women among them in a speech. The sixth leaflet got out all the same: Helmuth James von Moltke, a German lawyer who was against Hitler, sent it to England, and that summer British planes dropped millions of copies over Germany. Christoph Probst died with the Scholls, and in April a court sentenced three more of the group to death."
+    },
+    "why": "plain words"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who called the meeting and who came: if it was the Nazi student leaders' rally, say so, and that the caretaker was brought in. As it stands, a silent vigil or a walkout fits, and is what a reader would sooner expect."
+  },
+  "check": {
+   "of": "96b68f206091",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "Only the word 'people' is new.",
+   "sources": []
+  }
+ },
+ "949ac72f35": {
+  "first": {
+   "question": "Raphael Lemkin, a lawyer from Poland, lost 49 relatives among the six million Jews whom Nazi Germany and its helpers murdered, about two of every three in Europe. He made the word genocide for a book of 1944. At the Nuremberg trials the prosecutors put his word in their charges, and they built their case mostly on the Nazis' own papers. The judges held in 1946 that an order was no excuse, and they sentenced twelve men to hang. But their judgment left Lemkin angry. He went to the United Nations, and in December 1948 it adopted a treaty against genocide. What does the treaty's first article say that the judges had not?",
+   "answer": "That it is a crime in peacetime too",
+   "choices": [
+    "That it must be punished with death",
+    "That it is a crime in peacetime too",
+    "That it is a crime to keep silent of it",
+    "That it covers political parties too"
+   ],
+   "context": "Genocide is a crime \"whether committed in time of peace or in time of war,\" the treaty says. The judges had said that they could not declare in general that the acts before 1939 were crimes against humanity, since no one had proved that they were tied to the war. Political groups stood in a draft of the treaty, and the Soviet Union and other governments had them taken out. \"There is no count in the Indictment that cannot be proved by books and records,\" the American prosecutor Robert Jackson had told the court. The Nazis and their helpers also killed around 3.3 million Soviet prisoners of war, around 1.8 million Poles who were not Jewish, at least 250,000 Roma and at least 250,000 disabled people, by the count of the United States Holocaust Memorial Museum. Fifty countries had signed the charter of the United Nations at San Francisco in June 1945. The day after the treaty it adopted the Universal Declaration of Human Rights, drawn up by a commission that Eleanor Roosevelt led."
+  },
+  "first_hash": "22f6993326",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "22f6993326",
+    "was": {
+     "question": "Raphael Lemkin, a lawyer from Poland, lost 49 relatives among the six million Jews whom Nazi Germany and its helpers murdered, about two of every three in Europe. He made the word genocide for a book of 1944. At the Nuremberg trials the prosecutors put his word in their charges, and they built their case mostly on the Nazis' own papers. The judges held in 1946 that an order was no excuse, and they sentenced twelve men to hang. But their judgment left Lemkin angry. He went to the United Nations, and in December 1948 it adopted a treaty against genocide. What does the treaty's first article say that the judges had not?",
+     "answer": "That it is a crime in peacetime too",
+     "choices": [
+      "That it must be punished with death",
+      "That it is a crime in peacetime too",
+      "That it is a crime to keep silent of it",
+      "That it covers political parties too"
+     ],
+     "context": "Genocide is a crime \"whether committed in time of peace or in time of war,\" the treaty says. The judges had said that they could not declare in general that the acts before 1939 were crimes against humanity, since no one had proved that they were tied to the war. Political groups stood in a draft of the treaty, and the Soviet Union and other governments had them taken out. \"There is no count in the Indictment that cannot be proved by books and records,\" the American prosecutor Robert Jackson had told the court. The Nazis and their helpers also killed around 3.3 million Soviet prisoners of war, around 1.8 million Poles who were not Jewish, at least 250,000 Roma and at least 250,000 disabled people, by the count of the United States Holocaust Memorial Museum. Fifty countries had signed the charter of the United Nations at San Francisco in June 1945. The day after the treaty it adopted the Universal Declaration of Human Rights, drawn up by a commission that Eleanor Roosevelt led."
+    },
+    "why": "The stem hid what had angered Lemkin, and the whole question hangs on it. It now says what the judges left out and why; the papers and the orders, which the question never used, went to make room."
+   },
+   {
+    "round": "p1",
+    "from": "d24b6807e5",
+    "was": {
+     "question": "Raphael Lemkin, a lawyer from Poland, lost 49 relatives among the six million Jews whom Nazi Germany and its helpers murdered, about two of every three in Europe. In a book of 1944 he made a word for such a crime: genocide. The judges of the Nuremberg trials sentenced twelve of Hitler's men to hang in 1946. But they would punish only what could be tied to the war. What Hitler's government had done to Germany's own Jews before 1939, when its men burned more than a thousand synagogues, they left out. That angered Lemkin. He went to the United Nations, and in December 1948 it adopted a treaty against genocide. What does the treaty's first article say that the judges had not?",
+     "answer": "That it is a crime in peacetime too",
+     "choices": [
+      "That it must be punished with death",
+      "That it is a crime in peacetime too",
+      "That it is a crime to keep silent of it",
+      "That it covers political parties too"
+     ],
+     "context": "Genocide is a crime \"whether committed in time of peace or in time of war,\" the treaty says. The judges had said that they could not call the acts before 1939 crimes against humanity, since nobody had proved that they were tied to the war. Political groups stood in a draft of the treaty, and the Soviet Union and other governments had them taken out. The Nazis and their helpers also killed around 3.3 million Soviet prisoners of war, around 1.8 million Poles who were not Jewish, at least 250,000 Roma and at least 250,000 disabled people, by the count of the United States Holocaust Memorial Museum. The day after the treaty the United Nations adopted the Universal Declaration of Human Rights, drawn up by a commission that Eleanor Roosevelt led."
+    },
+    "why": "the synagogues burned in 1938 (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what made him angry: the judges would punish only what the Nazis did in the course of the war, and left aside what they had done to Germany's Jews before 1939. The whole question hangs on that, and the stem hides it."
+  },
+  "check": {
+   "of": "1b537385f641",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://encyclopedia.ushmm.org/content/en/article/kristallnacht"
+   ]
+  }
+ }
+}

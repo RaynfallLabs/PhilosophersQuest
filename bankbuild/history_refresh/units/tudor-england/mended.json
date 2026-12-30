@@ -1,0 +1,161 @@
+{
+ "282046e959": {
+  "first": {
+   "question": "King Henry VIII had cut the Church in England off from the pope. His daughter Mary I was a Catholic, and she wanted to bring it back. Parliament agreed late in 1554, but first its members had to be promised one thing. What was it?",
+   "answer": "They could keep the monasteries' land",
+   "choices": [
+    "No Protestant would be burned",
+    "They could keep the monasteries' land",
+    "Priests could keep their wives",
+    "They could keep their English Bibles"
+   ],
+   "context": "Henry had closed some 800 monasteries between 1536 and 1541 and sold much of their land to pay for his wars. The lords and gentlemen who had bought it would take the pope back, but they would not give up the land, and the pope agreed. In the same months Parliament brought back the laws under which Mary's government burned Protestants."
+  },
+  "first_hash": "d62b51c445",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d62b51c445",
+    "was": {
+     "question": "King Henry VIII had cut the Church in England off from the pope. His daughter Mary I was a Catholic, and she wanted to bring it back. Parliament agreed late in 1554, but first its members had to be promised one thing. What was it?",
+     "answer": "They could keep the monasteries' land",
+     "choices": [
+      "No Protestant would be burned",
+      "They could keep the monasteries' land",
+      "Priests could keep their wives",
+      "They could keep their English Bibles"
+     ],
+     "context": "Henry had closed some 800 monasteries between 1536 and 1541 and sold much of their land to pay for his wars. The lords and gentlemen who had bought it would take the pope back, but they would not give up the land, and the pope agreed. In the same months Parliament brought back the laws under which Mary's government burned Protestants."
+    },
+    "why": "The stem never said that Henry had closed the monasteries and sold their land, so English Bibles fitted as well. The scene now tells it, with the promise, and asks why Parliament wanted it. Key changed; same fact and card sentence."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Henry 'had closed the monasteries and sold most of their land to nobles and gentlemen', the kind of men who sat in Parliament. The stem tells only of the break with the pope, so keeping their English Bibles also fits."
+  },
+  "check": {
+   "of": "cbb4ca901bc4",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dissolution_of_the_monasteries",
+    "https://en.wikipedia.org/wiki/Second_Statute_of_Repeal"
+   ]
+  }
+ },
+ "4a2029233d": {
+  "first": {
+   "question": "Queen Mary I brought back the old laws against heresy, and between 1555 and 1558 her government had about 280 Protestants burned to death. One had been archbishop of Canterbury. John Foxe, a Protestant, told their stories in a great book, and for many of them it says who they had been. What kind of people were most of these?",
+   "answer": "Craftsmen and farm workers",
+   "choices": [
+    "Bishops and priests",
+    "Lords and knights",
+    "Lawyers and merchants",
+    "Craftsmen and farm workers"
+   ],
+   "context": "Weavers, shoemakers, butchers and laborers were among the dead, and by most counts 56 were women. Protestants later named the queen Bloody Mary. Foxe's book, chained up in England's cathedrals for people to read, kept their anger at the Catholic Church alive for centuries."
+  },
+  "first_hash": "e3eae4aafd",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e3eae4aafd",
+    "was": {
+     "question": "Queen Mary I brought back the old laws against heresy, and between 1555 and 1558 her government had about 280 Protestants burned to death. One had been archbishop of Canterbury. John Foxe, a Protestant, told their stories in a great book, and for many of them it says who they had been. What kind of people were most of these?",
+     "answer": "Craftsmen and farm workers",
+     "choices": [
+      "Bishops and priests",
+      "Lords and knights",
+      "Lawyers and merchants",
+      "Craftsmen and farm workers"
+     ],
+     "context": "Weavers, shoemakers, butchers and laborers were among the dead, and by most counts 56 were women. Protestants later named the queen Bloody Mary. Foxe's book, chained up in England's cathedrals for people to read, kept their anger at the Catholic Church alive for centuries."
+    },
+    "why": "Mary's faith, heresy and 'kind of people' were left to be guessed. The stem now gives all three, and says who got away, which leaves the working people. Same key."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Mary was a Catholic who meant to bring England back to the pope's church after her father and brother had broken from it, and that heresy meant a belief that the church condemned. The stem uses the word as if I knew it, and never says what she was."
+  },
+  "check": {
+   "of": "73e7d8a25bb0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"About half\" holds: in the Wikipedia list drawn from Foxe, 100 of the first 205 people burned have a trade beside the name.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Protestant_martyrs_of_the_English_Reformation",
+    "https://en.wikipedia.org/wiki/Marian_exiles",
+    "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/martyrs"
+   ]
+  }
+ },
+ "55cf71bfcd": {
+  "first": {
+   "question": "Elizabeth I had made England Protestant again, and in 1570 Pope Pius V declared that she was no true queen and that her subjects need not obey her. Her government came to see Catholic priests as her enemies, above all the Englishmen who had trained abroad. Her judges sent more than a hundred priests to their deaths as traitors. What did a law of 1585 make it treason for such a priest to do?",
+   "answer": "To set foot in England",
+   "choices": [
+    "To speak against the queen",
+    "To set foot in England",
+    "To carry letters from the pope",
+    "To say the Catholic mass"
+   ],
+   "context": "A priest was spared only if he gave himself up within days and swore the queen's oath, and anyone who hid a priest could be put to death too. Elizabeth's minister William Cecil wrote that such men died for treason and not for their religion. William Allen, who trained them, answered that they suffered for their faith."
+  },
+  "first_hash": "ceee49f06c",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ceee49f06c",
+    "was": {
+     "question": "Elizabeth I had made England Protestant again, and in 1570 Pope Pius V declared that she was no true queen and that her subjects need not obey her. Her government came to see Catholic priests as her enemies, above all the Englishmen who had trained abroad. Her judges sent more than a hundred priests to their deaths as traitors. What did a law of 1585 make it treason for such a priest to do?",
+     "answer": "To set foot in England",
+     "choices": [
+      "To speak against the queen",
+      "To set foot in England",
+      "To carry letters from the pope",
+      "To say the Catholic mass"
+     ],
+     "context": "A priest was spared only if he gave himself up within days and swore the queen's oath, and anyone who hid a priest could be put to death too. Elizabeth's minister William Cecil wrote that such men died for treason and not for their religion. William Allen, who trained them, answered that they suffered for their faith."
+    },
+    "why": "Mass and the pope's letters fitted the law of 1585 as well as the key did. The stem now tells the odd law and asks for its cause, the pope's order of 1570. Key changed; the card already teaches it."
+   },
+   {
+    "round": "p4",
+    "from": "6ab1a7e6b5",
+    "was": {
+     "question": "Queen Mary I had Protestants burned as heretics, people whose beliefs the Church condemned. Her half-sister Elizabeth I made England Protestant again, and her judges sent Catholic priests to their deaths too, more than a hundred of them, but as traitors. Under a law of 1585 an Englishman who had trained abroad as a priest was guilty of treason if he so much as set foot in the country. William Cecil, the queen's minister, wrote that such men died for treason and not for their religion. What had Pope Pius V done in 1570 that let Cecil call them traitors?",
+     "answer": "Told her subjects not to obey her",
+     "choices": [
+      "Forbidden any prince to marry her",
+      "Shut all the churches in England",
+      "Told her subjects not to obey her",
+      "Demanded the monasteries' land back"
+     ],
+     "context": "The pope declared that Elizabeth was no true queen, and that he would put out of the Church anyone who obeyed her. After that her government treated a priest as the agent of an enemy, whether or not he had joined a plot. He was spared only if he gave himself up within days and swore the queen's oath, and anyone who hid a priest could be put to death too. William Allen, who trained many of these men abroad, answered Cecil that they suffered for their faith."
+    },
+    "why": "he wrote it in 1583 (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what was already punished: saying mass brought fines and prison, and bringing in the pope's letters was already treason. Then say that the law of 1585 went further. Now mass and letters both fit."
+  },
+  "check": {
+   "of": "fd31824c837a",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Cecil's pamphlet is dated December 17, 1583, so 'had already written' is right beside the law of 1585.",
+   "sources": [
+    "https://catalog.folger.edu/record/160680",
+    "https://www.papalencyclicals.net/pius05/p5regnans.htm",
+    "https://www.newadvent.org/cathen/15026b.htm"
+   ]
+  }
+ }
+}

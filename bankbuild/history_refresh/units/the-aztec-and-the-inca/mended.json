@@ -1,0 +1,96 @@
+{
+ "5275138f44": {
+  "first": {
+   "question": "Old men in Tenochtitlan gathered the boys of each neighborhood, and old women gathered the girls, all of them from about twelve to fourteen years old. They walked behind the children to a large house beside the temple, and a child who refused to go faced a harsh punishment. What were the children taught there?",
+   "answer": "To sing, dance and play music",
+   "choices": [
+    "To sing, dance and play music",
+    "To fight with clubs and shields",
+    "To read and paint books",
+    "To keep the temple fires burning"
+   ],
+   "context": "It was called the house of song, and the songs told of the gods and of the people's past. At about fifteen, boys of common families went on to a school that trained them for war. Nobles' sons went to a stricter school at a temple, to become priests and leaders."
+  },
+  "first_hash": "368f2a42b2",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "368f2a42b2",
+    "was": {
+     "question": "Old men in Tenochtitlan gathered the boys of each neighborhood, and old women gathered the girls, all of them from about twelve to fourteen years old. They walked behind the children to a large house beside the temple, and a child who refused to go faced a harsh punishment. What were the children taught there?",
+     "answer": "To sing, dance and play music",
+     "choices": [
+      "To sing, dance and play music",
+      "To fight with clubs and shields",
+      "To read and paint books",
+      "To keep the temple fires burning"
+     ],
+     "context": "It was called the house of song, and the songs told of the gods and of the people's past. At about fifteen, boys of common families went on to a school that trained them for war. Nobles' sons went to a stricter school at a temple, to become priests and leaders."
+    },
+    "why": "Nothing pointed to singing, and the temple pointed to the fires. The stem now says that the house taught songs and dances, and asks the reader's own question: why every child had to know them."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing points to singing, and the house beside the temple points to the fires. Say what the lessons were for: 'Every child had a part to take in the great feasts of the gods, and the lessons went on into the night.'"
+  },
+  "check": {
+   "of": "dc7ee94b1d9e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/pre-columbian-education",
+    "https://aztecglyphs.wired-humanities.org/node/2058"
+   ]
+  }
+ },
+ "70219cd0b7": {
+  "first": {
+   "question": "Spanish friars built a church and convent in Cusco on the walls of the Inca Temple of the Sun. An earthquake wrecked them in 1650, but the Inca walls beneath stood firm. The blocks in those walls had been fitted together with no mortar. How did Inca masons mostly shape such blocks?",
+   "answer": "Pounded them with harder stones",
+   "choices": [
+    "Cut them with iron chisels",
+    "Sawed them with wet sand and rope",
+    "Pounded them with harder stones",
+    "Split them with fire and cold water"
+   ],
+   "context": "The Inca had no iron. Bronze chisels did some of the finer work, but the main tool was a hammer of hard stone, and the masons tried each block in its place many times until it fit. In the 1980s an architect cut blocks in an Inca quarry himself and found that stone hammers were enough. An earthquake in 1950 brought down the tower of the rebuilt church, and the Inca walls still stand."
+  },
+  "first_hash": "b34bcc51c8",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b34bcc51c8",
+    "was": {
+     "question": "Spanish friars built a church and convent in Cusco on the walls of the Inca Temple of the Sun. An earthquake wrecked them in 1650, but the Inca walls beneath stood firm. The blocks in those walls had been fitted together with no mortar. How did Inca masons mostly shape such blocks?",
+     "answer": "Pounded them with harder stones",
+     "choices": [
+      "Cut them with iron chisels",
+      "Sawed them with wet sand and rope",
+      "Pounded them with harder stones",
+      "Split them with fire and cold water"
+     ],
+     "context": "The Inca had no iron. Bronze chisels did some of the finer work, but the main tool was a hammer of hard stone, and the masons tried each block in its place many times until it fit. In the 1980s an architect cut blocks in an Inca quarry himself and found that stone hammers were enough. An earthquake in 1950 brought down the tower of the rebuilt church, and the Inca walls still stand."
+    },
+    "why": "Sawing explained the close fit just as well. The stem now says that the Inca had no iron and gives the dents as the clue; iron chisels, which that rules out, became molds."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the Inca had no iron, and give the clue that proves the answer: 'Small dents cover the faces of the blocks.' Now sawing with wet sand and rope explains the close fit just as well."
+  },
+  "check": {
+   "of": "fc3cd4eafd99",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The hammer dents (\"pit scars\") on Inca walls were read in search extracts on Protzen's work, not in his own article.",
+   "sources": [
+    "https://drmsh.com/PaleoBabble/Inca Quarrying and Stonecutting.pdf",
+    "https://www.scientificamerican.com/article/inca-stonemasonry/"
+   ]
+  }
+ }
+}

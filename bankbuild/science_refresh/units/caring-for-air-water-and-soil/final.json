@@ -8,7 +8,7 @@
    "answer": "Burning fuels such as coal, gasoline and wood",
    "choices": [
     "Burning fuels such as coal, gasoline and wood",
-    "Spraying farm fields with fertiliser and weedkiller",
+    "Spraying farm fields with fertilizer and weedkiller",
     "Digging coal and rock out of open mines",
     "Burying rubbish and food scraps in landfills"
    ],
@@ -23,7 +23,7 @@
   {
    "tier": 2,
    "topic": "caring-for-air-water-and-soil",
-   "question": "Smoke from a great forest fire drifts over a town and turns the sky hazy. The smoke is a mixture of gases, among them carbon dioxide and carbon monoxide, and bits of soot and ash of every size. Health agencies warn that one part of it is the biggest threat to health. Which part?",
+   "question": "Smoke from a great forest fire drifts over a town many miles away and turns the sky hazy. The smoke is a mixture of gases, among them carbon dioxide and carbon monoxide, and of bits of soot and ash, from flakes big enough to see down to specks far finer than a hair. The poisonous carbon monoxide has thinned out to very low levels on the way. Health agencies warn that one part of the smoke is still the biggest threat to health. Which part?",
    "answer": "The finest specks of soot and ash",
    "choices": [
     "The finest specks of soot and ash",
@@ -31,13 +31,13 @@
     "The carbon monoxide gas",
     "The carbon dioxide gas"
    ],
-   "context": "The finest specks, under 2.5 thousandths of a millimetre across and about 30 times thinner than a hair, slip past the nose and throat deep into the lungs, and some pass into the blood. Larger flakes usually never reach the lungs, though they sting the eyes and throat. Carbon monoxide is a danger close to the flames but is found only in very low amounts a short way from them, and carbon dioxide is not among the pollutants the World Health Organization names as the most worrying.",
+   "context": "The finest specks, under 2.5 thousandths of a millimeter across and about 30 times thinner than a hair, slip past the nose and throat deep into the lungs, and some pass into the blood. Larger flakes usually never reach the lungs, though they sting the eyes and throat. Carbon monoxide is a danger close to the flames, but very little of it is found a short way off. Carbon dioxide is not among the pollutants that the World Health Organization names as the most worrying.",
    "facts": [
+    "F2",
     "F5",
     "F6",
     "F7",
     "F8",
-    "F2",
     "F29"
    ],
    "grade_note": "6th-grade units on air pollution teach smoke and soot as pollutants and why they harm health: the smallest particles reach deep into the lungs."
@@ -45,17 +45,18 @@
   {
    "tier": 2,
    "topic": "caring-for-air-water-and-soil",
-   "question": "A tanker wreck can spill thousands of tonnes of oil into the sea at once. Yet a 2022 study of the seas around North America found that more oil reaches them in another way, a little at a time. What was the biggest source?",
-   "answer": "Rain washing oil off roads and parking lots",
+   "question": "A tanker wreck can spill thousands of tons of oil into the sea at once. Yet a 2022 study of the seas around North America concluded that more oil reaches them a little at a time from the land, much of it dripped by cars and trucks onto paved streets and parking lots. Even cities far from the coast add their share. How does most of that oil get to the sea?",
+   "answer": "Rain washes it into drains and rivers",
    "choices": [
-    "Rain washing oil off roads and parking lots",
-    "Oil seeping up through cracks in the seabed",
-    "Ships pumping oily waste water overboard",
-    "Small, steady leaks from offshore oil rigs"
+    "Rain washes it into drains and rivers",
+    "Wind lifts it and blows it out to sea",
+    "It soaks down and seeps out under the sea",
+    "Ships pump it out with their dirty water"
    ],
-   "context": "Rain and melting snow wash oil from leaking cars, roads and parking lots into drains and rivers, and the rivers carry it to the sea; a National Academies report in 2022 ranked this runoff from the land first. Natural seeps from the seabed came second and spills third, and the oily discharges of ships are small.",
+   "context": "Rain and melting snow wash the oil off streets and parking lots into drains and rivers, and the rivers carry it to the sea. Small drips from a great many cars add up. The National Academies, which made the study, ranked this runoff from the land first, natural seeps from the seabed second and oil spills third, though it said that exact amounts are hard to measure. The oily discharges of ships are small.",
    "facts": [
-    "F9"
+    "F9",
+    "F33"
    ],
    "grade_note": "6th-grade units on water pollution teach that much of it comes from many small sources on land, such as oil that rain washes off roads."
   },
@@ -82,7 +83,7 @@
   {
    "tier": 2,
    "topic": "caring-for-air-water-and-soil",
-   "question": "At a sewage treatment plant, dirty water from a town's drains flows into long, deep tanks, and pumps bubble air through it for hours. What is the air for?",
+   "question": "At a sewage treatment plant, dirty water from a town's drains first stands in still tanks, where the heavy solids sink. What is left flows on into long, deep tanks. There, microbes, living things that only a microscope can show, clean the water by using the waste as food, while pumps bubble air through the water for hours. What is the air for?",
    "answer": "It brings oxygen to bacteria that eat the waste",
    "choices": [
     "It brings oxygen to bacteria that eat the waste",
@@ -90,11 +91,12 @@
     "It cools the water before it flows to a river",
     "It helps the heavy solid waste sink to the bottom"
    ],
-   "context": "Bacteria in the tanks feed on the waste and break it down, and like people they need oxygen to do it, so the plant keeps them alive and even sends some back into the tanks to keep their numbers up. The heavy solids were already left to sink in tanks of still water. Untreated sewage spreads diseases such as cholera and typhoid, and its rotting uses up the oxygen in rivers.",
+   "context": "The living things that clean the water are mostly bacteria, and like people they need oxygen. As they break the waste down they use the oxygen up, so the pumps must keep bringing more. The plant wants these bacteria alive, and it even sends some back into the tanks to keep their numbers up. Untreated sewage spreads diseases such as cholera and typhoid, and its rotting uses up the oxygen in rivers.",
    "facts": [
-    "F13",
-    "F12",
     "F11",
+    "F12",
+    "F13",
+    "F34",
     "M3"
    ],
    "grade_note": "6th-grade units on cleaning water teach the stages of a sewage treatment plant, in which bacteria break down the waste once the solids have settled."
@@ -120,7 +122,7 @@
   {
    "tier": 2,
    "topic": "caring-for-air-water-and-soil",
-   "question": "After the harvest, a farmer leaves the dead straw and stalks of her crop lying on the field instead of ploughing the ground bare. In the next heavy storm, her field loses far less soil than the bare field next door. What does the straw do?",
+   "question": "After the harvest, a farmer leaves the dead straw and stalks of her crop lying on the field instead of plowing the ground bare. In the next heavy storm, her field loses far less soil than the bare field next door. What does the straw do?",
    "answer": "It takes the blow of the falling raindrops",
    "choices": [
     "It takes the blow of the falling raindrops",

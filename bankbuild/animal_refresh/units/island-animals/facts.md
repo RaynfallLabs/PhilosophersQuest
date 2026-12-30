@@ -183,3 +183,34 @@ F34. How stoats and cats hunt (the kākāpō question's choices and context; the
 
 F35. Even the smaller moa took years to grow up: across the moa, juveniles reached skeletal maturity in about 5-10 years, the smaller Euryapteryx at around 4 years and the giant Dinornis in nearly a decade. So "about two years" is wrong for every moa, and the giant moa's figure stays "almost ten years" (F21).
   - https://grokipedia.com/page/Moa ("attaining skeletal maturity in nearly a decade"; "Juveniles reached skeletal maturity in 5–10 years, with smaller Euryapteryx species maturing around 4 years")
+
+## Added in the mending (2026-12-28)
+F36. On the big, humid Galápagos islands there is plenty of vegetation near the ground; on the islands with dry lowlands there is less ground-level vegetation, and there the tortoises are saddlebacks with longer necks. When a saddleback draws in its head and front legs, a large unprotected gap is left over the neck.
+  - https://en.wikipedia.org/wiki/Galápagos_tortoise ("islands with dry lowlands and less ground-level vegetation"; the humid islands "have abundant vegetation near the ground"; "a large unprotected gap remains over the neck")
+
+F37. The marine iguana gets rid of nearly all its extra salt through its nose: about 95 percent of the sodium and chloride it takes in and about 80 percent of the potassium leave by the nasal glands (Shoemaker and Nagy 1984, Physiological Zoology; read in a popular account, not in the paper). So "in its droppings" is wrong for most of the salt. Salt crystals form on the snout, and the head may look white with them.
+  - https://a-z-animals.com/articles/how-marine-iguanas-excrete-ocean-salt-through-their-snouts/ (read as a search result: about 95 percent of sodium and chloride, about 80 percent of potassium)
+  - https://en.wikipedia.org/wiki/Marine_iguana ("The head may appear white from encrusted salt")
+  - https://galapagosconservation.org.uk/species/marine-iguana/ (they "sneeze out the excess salt", "often forming salt crystals on the snout")
+
+F38. How Madagascar's meat-eaters came there (the 2003 study): Madagascar broke away from Africa about 165 million years ago and has been cut off from all other land for about 88 million years; the first true carnivorans appeared only about 42 million years ago. Scientists had thought that the island's native carnivorans came from two to four separate lines, each with its own crossing. The genes showed a single ancestor from Africa, which apparently floated over on drifting plants 24 to 18 million years ago. The fossa resembles a puma, the Malagasy mongooses a ferret.
+  - https://www.eurekalert.org/news-releases/873059 (Field Museum: "represented two to four separate lineages"; "apparently floating across the ocean barrier aboard wayward vegetation"; "broke away from Africa 165 million years ago"; isolated "for the past 88 million years"; "resembling a puma", "resembling a ferret")
+  - https://en.wikipedia.org/wiki/Carnivora ("Crown carnivorans first appeared around 42 million years ago")
+  - https://en.wikipedia.org/wiki/Eupleridae ("a single colonization event"; the ancestor came from Africa, "probably by rafting")
+
+F39. A feeding kiwi taps the ground with its bill as it walks and sniffs loudly; it can often be heard snuffling and snorting, which clears dirt from its nostrils. Research suggests that feeling the prey stir may matter even more to it than the smell.
+  - https://savethekiwi.nz/about-kiwi/kiwi-facts/an-unusual-beak/ ("As it walks, the kiwi taps the ground with its beak, probing the soil and sniffing loudly"; "snuffling and snorting loudly to clear dirt from their nostrils")
+
+F40. Why Haast's eagle grew so big (Bunce's team's own reasons, given as likely): New Zealand had no land mammals but bats before people came, so no hunting mammals competed with the eagle; the moa, plant-eaters of up to 200 kg, were there to be hunted. Before the DNA it had been placed beside the wedge-tailed eagle (about 4.5 kg).
+  - https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0030009 ("a complete lack of terrestrial predatory mammals in New Zealand"; "Factors that may have influenced such rapid morphological evolution include the size of potential prey"; "in the absence of mammalian predators, selection for large body size in an avian predator"; "skeletons of moa weighing up to 200 kg"; "placed H. moorei as a sister species to Aquila audax")
+
+F41. Turvey's own reading of the moa's rings: slow growth meant that the birds could not make up their losses fast enough once Polynesian hunters came, and may help explain why they died out so soon. Moa hunters' sites hold the bones of large numbers of butchered moa.
+  - https://nzherald.co.nz/nz/moa-driven-to-extinction-by-slow-growth/6WBRLB6AEYAFVAQ4FSEF3U7IIQ ("incapable of replacing its breeding population quickly enough to withstand the arrival of Maori hunters"; "All birds alive today reach full size within a year or so"; "the slowest-growing bird on record")
+  - https://en.wikipedia.org/wiki/Moa ("Polynesians arrived sometime before 1300 C.E., and all moa genera were soon driven to extinction by hunting")
+
+F42. Sicily in the dwarf elephant's day had few kinds of animal and no large hunters: cave lions, cave hyenas, wolves and brown bears came over only later, with the ancestors of the next, bigger elephant.
+  - https://en.wikipedia.org/wiki/Palaeoloxodon_falconeri ("depauperate fauna"; "the only major herbivore and was not subject to significant predation pressure"; later arrivals "including carnivores like cave hyenas, cave lions, grey wolves and brown bears")
+
+F43. Mauritius lies so far out that bats and sea mammals were the only mammals to reach it by themselves. Evertsz's birds could run very swiftly (so the fat, slow dodo is a myth here); the islet could be reached on foot at low tide.
+  - https://en.wikipedia.org/wiki/Wildlife_of_Mauritius ("The only mammals that could find their way to the island were bats and marine mammals")
+  - https://www.mdpi.com/2571-550x/3/1/4 (Evertsz: the birds could not fly but could "run very swiftly"; the islet, Île d'Ambre, within reach on foot at low tide)

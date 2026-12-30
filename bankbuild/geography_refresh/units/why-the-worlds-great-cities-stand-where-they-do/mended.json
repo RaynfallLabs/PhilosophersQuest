@@ -1,0 +1,126 @@
+{
+ "e56d74e5e4": {
+  "first": {
+   "question": "Sailors once called one Pacific port of South America the Jewel of the Pacific, for ships sailing round the continent by the Strait of Magellan or stormy Cape Horn stopped in its harbor to rest and trade. Its golden age of commerce ended after the Panama Canal opened in 1914. Which port was it?",
+   "answer": "Valparaíso",
+   "choices": [
+    "Valparaíso",
+    "Antofagasta",
+    "Arica",
+    "Coquimbo"
+   ],
+   "context": "Valparaíso, about 120 km north-west of Santiago, was the chief gateway for trade on South America's Pacific coast until 1914, and once the canal spared ships the voyage round the continent, its port's traffic fell. Antofagasta, founded in 1868, grew on the mines of the northern desert; Arica is Chile's northernmost city, near the border with Peru; and Coquimbo ships fruit and copper from its region."
+  },
+  "first_hash": "e42a318d6e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e42a318d6e",
+    "was": {
+     "question": "Sailors once called one Pacific port of South America the Jewel of the Pacific, for ships sailing round the continent by the Strait of Magellan or stormy Cape Horn stopped in its harbor to rest and trade. Its golden age of commerce ended after the Panama Canal opened in 1914. Which port was it?",
+     "answer": "Valparaíso",
+     "choices": [
+      "Valparaíso",
+      "Antofagasta",
+      "Arica",
+      "Coquimbo"
+     ],
+     "context": "Valparaíso, about 120 km north-west of Santiago, was the chief gateway for trade on South America's Pacific coast until 1914, and once the canal spared ships the voyage round the continent, its port's traffic fell. Antofagasta, founded in 1868, grew on the mines of the northern desert; Arica is Chile's northernmost city, near the border with Peru; and Coquimbo ships fruit and copper from its region."
+    },
+    "why": "Gives the name's meaning and the place in central Chile, which none of the other three ports fits."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "All four are ports of Chile that such a ship could have called at, and only the nickname tells them apart. Say that it is the port nearest to Santiago, the capital of Chile, or that its houses climb steep hills above the bay."
+  },
+  "check": {
+   "of": "9bd2dac783fb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Valpara%C3%ADso"
+   ]
+  }
+ },
+ "e888594203": {
+  "first": {
+   "question": "In the Middle Ages houses and shops crowded along London Bridge. The first bridge on this spot was the Romans', built about AD 50, and their town of Londinium stood at its northern end, within reach of ships from the sea. Why did the Romans cross the river at this spot?",
+   "answer": "It was the farthest point downstream that could be bridged",
+   "choices": [
+    "It was the farthest point downstream that could be bridged",
+    "It was where an older British town already stood by the river",
+    "It was the one place where the river could be forded",
+    "It was the place where the river meets the North Sea"
+   ],
+   "context": "The Romans bridged the Thames at the lowest point where a lasting bridge could stand, yet sea-going ships could still reach it, and until 1729 London Bridge was the only road crossing of the Thames below Kingston. Digs have found no British town on the spot before the Romans came; the river could be forded farther upstream, as at Oxford, the 'ford of the oxen', and the Thames meets the North Sea far to the east."
+  },
+  "first_hash": "38caf4ce17",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "38caf4ce17",
+    "was": {
+     "question": "In the Middle Ages houses and shops crowded along London Bridge. The first bridge on this spot was the Romans', built about AD 50, and their town of Londinium stood at its northern end, within reach of ships from the sea. Why did the Romans cross the river at this spot?",
+     "answer": "It was the farthest point downstream that could be bridged",
+     "choices": [
+      "It was the farthest point downstream that could be bridged",
+      "It was where an older British town already stood by the river",
+      "It was the one place where the river could be forded",
+      "It was the place where the river meets the North Sea"
+     ],
+     "context": "The Romans bridged the Thames at the lowest point where a lasting bridge could stand, yet sea-going ships could still reach it, and until 1729 London Bridge was the only road crossing of the Thames below Kingston. Digs have found no British town on the spot before the Romans came; the river could be forded farther upstream, as at Oxford, the 'ford of the oxen', and the Thames meets the North Sea far to the east."
+    },
+    "why": "Tells what the river was like above and below, and that no town stood there, so the three rivals fail and the key follows."
+   },
+   {
+    "round": "p3",
+    "from": "2c330a2078",
+    "was": {
+     "question": "The Romans invaded Britain in AD 43. Their ships used ports in Kent, south of the Thames, the great river of southern England, and their first capital in Britain, today's Colchester, lay to the north of it. About AD 50 they built a wooden bridge to join the two sides. At its north end rose Londinium, a town of traders where none had stood before, and it became London. Farther inland the river was narrower, and in places people could wade across. Closer to the sea it spread out wide among marshes. Why did the Romans put their bridge at this spot?",
+     "answer": "It was the farthest point downstream that could be bridged",
+     "choices": [
+      "It was the farthest point downstream that could be bridged",
+      "It was where an older British town already stood by the river",
+      "It was the only place where a bridge could be built",
+      "It was the spot where the river was at its narrowest"
+     ],
+     "context": "Downstream means toward the sea. A bridge farther inland would have sent travelers between Kent and Colchester a longer way round, and below this spot the river spread too wide over soft ground. The water here was also still deep enough for ships from the sea. Goods could come in by river and go out by road, and the town at the bridge grew on that trade."
+    },
+    "why": "why a crossing near the sea was worth having"
+   },
+   {
+    "round": "p4",
+    "from": "eda169f7b7",
+    "was": {
+     "question": "The Romans invaded Britain in AD 43. Their ships used ports in Kent, south of the Thames, the great river of southern England. Their first capital in Britain, today's Colchester, lay to the north of it. Both were over toward the east coast, so the nearer to the sea a road crossed the river, the shorter the trip between them. About AD 50 they built a wooden bridge to join the two sides. At its north end rose Londinium, a town of traders where none had stood before, and it became London. Farther inland the river was narrower, and in places people could wade across. Closer to the sea it spread out wide among marshes. Why did the Romans put their bridge at this spot?",
+     "answer": "It was the farthest point downstream that could be bridged",
+     "choices": [
+      "It was the farthest point downstream that could be bridged",
+      "It was where an older British town already stood by the river",
+      "It was the only place where a bridge could be built",
+      "It was the spot where the river was at its narrowest"
+     ],
+     "context": "Downstream means toward the sea. A bridge farther inland would have sent travelers between Kent and Colchester a longer way round, and below this spot the river spread too wide over soft ground. The water here was also still deep enough for ships from the sea. Goods could come in by river and go out by road, and the town at the bridge grew on that trade."
+    },
+    "why": "\"Both\" was unclear; \"they\" had drifted off"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells nothing of the river or its banks, so an older town or a ford fits as well. Say that below this spot the tidal Thames spread wide between soft marshes, while here firm gravel came close to the water on both sides, and that no town stood here before."
+  },
+  "check": {
+   "of": "e595eb9f85df",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Londinium",
+    "https://en.wikipedia.org/wiki/Londinium",
+    "https://en.wikipedia.org/wiki/London_Bridge"
+   ]
+  }
+ }
+}

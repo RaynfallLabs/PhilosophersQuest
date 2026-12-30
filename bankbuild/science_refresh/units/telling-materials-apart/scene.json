@@ -1,0 +1,148 @@
+{
+ "30b3b2a62a": {
+  "retell": "A home-made tester lights its bulb if an object lets electricity through; I must pick the object that does.",
+  "guessed": [],
+  "could_be": [
+   "anything of metal, such as a key or a coin"
+  ],
+  "fits": {
+   "A glass marble": "no, because glass does not carry electricity",
+   "A rubber band": "no, because rubber does not carry electricity",
+   "A steel paper clip": "could be, metal carries electricity",
+   "A plastic straw": "no, because plastic does not carry electricity"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "ae2249ab42": {
+  "retell": "Metal and wood on a bench have been in the same cold all night, yet the metal feels colder to a bare hand; I am asked why.",
+  "guessed": [],
+  "could_be": [
+   "metal draws heat out of the hand faster"
+  ],
+  "fits": {
+   "The metal is colder than the wooden seat": "no, because both stood in the same air all night",
+   "The wood makes a little heat of its own": "no, because a dead plank makes no heat",
+   "The metal draws heat from a hand faster": "could be, metal conducts well",
+   "The metal lets cold flow into a hand": "no, because heat flows and cold does not"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "ce54252946": {
+  "retell": "A student wants the volume of a jagged stone and has four tools. How can she do it?",
+  "guessed": [
+   "That the stone fits in the cylinder; 'small' tells me."
+  ],
+  "could_be": [
+   "drop it in the cylinder and see how much the water rises"
+  ],
+  "fits": {
+   "Set it on the balance and read its mass": "no, because mass is not volume",
+   "Sink it and see how far the water rises": "could be",
+   "Lay the ruler along its longest side": "no, because that gives a length",
+   "Wrap the string round it and measure the string": "no, because that gives a length"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "cdf0199023": {
+  "retell": "Things are dropped in water; some float, some sink. What decides?",
+  "guessed": [],
+  "could_be": [
+   "its density compared with water's"
+  ],
+  "fits": {
+   "How heavy it is for its size": "could be: density in plain words",
+   "How hard its material is": "no, because hard things may float or sink",
+   "How heavy it is altogether": "no, because a big log floats and a small pebble sinks",
+   "How big it is altogether": "no, because size alone does not settle it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "d245a0db27": {
+  "retell": "A girl puts on a wool hat on a cool evening and her head feels warm; how does the hat do it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it slows the heat of her own head from getting away by trapping air"
+  ],
+  "fits": {
+   "It soaks up warmth from the air": "no, because the evening air is colder than her head",
+   "It slows the heat leaving her head": "could be: wool is a poor conductor",
+   "It keeps making heat, like a heater": "no, because a hat makes no heat",
+   "It gives off heat stored in its wool": "no, because the wool was as cool as the room"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "3a4dd43fc4": {
+  "retell": "A geologist weighs her rocks in grams on a balance; what does the mass tell?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "how much matter is in it"
+  ],
+  "fits": {
+   "The amount of matter in it": "could be: mass is how much matter",
+   "What kind of rock it is": "no, because different rocks can have the same mass",
+   "The amount of space it fills": "no, because that is volume",
+   "How tightly packed its matter is": "no, because that is density"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "7546383462": {
+  "retell": "A mineral is not marked by a fingernail but is scratched by a steel knife; how hard is it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "harder than a fingernail and softer than steel"
+  ],
+  "fits": {
+   "Harder than a fingernail, harder than steel": "no, because steel scratched it",
+   "Harder than a fingernail, softer than steel": "could be: one fails and the other marks it",
+   "Softer than a fingernail, softer than steel": "no, because the fingernail left no mark",
+   "Softer than a fingernail, harder than steel": "no, because that cannot be with both tests"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "c909474c14": {
+  "retell": "Salt and fine white sand look alike in two dishes; which test parts them?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "stir each into water: salt dissolves, sand does not"
+  ],
+  "fits": {
+   "Hold a magnet over each dish": "no, because neither is drawn to a magnet",
+   "Test each with a battery and bulb": "no, because dry salt and dry sand both fail to light the bulb",
+   "Stir a pinch of each into water": "could be; salt dissolves and sand does not",
+   "Set each dish in the sunshine": "no, because neither changes in the sun"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ }
+}

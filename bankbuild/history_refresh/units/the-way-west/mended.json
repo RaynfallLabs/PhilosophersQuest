@@ -1,0 +1,175 @@
+{
+ "f3233f8472": {
+  "first": {
+   "question": "Davy Crockett was one of about 200 men who held an old mission in Texas in 1836 against General Santa Anna's Mexican army. On the thirteenth day Santa Anna's soldiers broke in and killed nearly all of them. Where did the 200 make their stand?",
+   "answer": "At the Alamo",
+   "choices": [
+    "At San Jacinto",
+    "At Goliad",
+    "At the Alamo",
+    "At Gonzales"
+   ],
+   "context": "About six weeks later Sam Houston's army charged at San Jacinto, shouting \"Remember the Alamo!\" It captured Santa Anna, and Texas won its independence from Mexico."
+  },
+  "first_hash": "63512e175d",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "63512e175d",
+    "was": {
+     "question": "Davy Crockett was one of about 200 men who held an old mission in Texas in 1836 against General Santa Anna's Mexican army. On the thirteenth day Santa Anna's soldiers broke in and killed nearly all of them. Where did the 200 make their stand?",
+     "answer": "At the Alamo",
+     "choices": [
+      "At San Jacinto",
+      "At Goliad",
+      "At the Alamo",
+      "At Gonzales"
+     ],
+     "context": "About six weeks later Sam Houston's army charged at San Jacinto, shouting \"Remember the Alamo!\" It captured Santa Anna, and Texas won its independence from Mexico."
+    },
+    "why": "The war itself was missing: whose Texas was, who rose up, against whom and what for."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "I could take this for Mexico invading the United States. Add one line on the war: 'Texas belonged to Mexico then, and the settlers there had risen up against Santa Anna's rule.'"
+  },
+  "check": {
+   "of": "ed36bfa2b5d2",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Texas_Revolution",
+    "https://en.wikipedia.org/wiki/Battle_of_the_Alamo"
+   ]
+  }
+ },
+ "95e9784c53": {
+  "first": {
+   "question": "James Marshall was building a sawmill for John Sutter in California when he saw something yellow shining in the mill's water channel. It was gold. The news went around the world, and tens of thousands of people hurried to California to dig for more. What nickname did these gold seekers get?",
+   "answer": "Forty-niners",
+   "choices": [
+    "Sooners",
+    "Homesteaders",
+    "Mountain men",
+    "Forty-niners"
+   ],
+   "context": "The name comes from 1849, the year that as many as 90,000 of them came. Few got rich. Mountain men trapped beaver in the Rockies, homesteaders claimed free farmland, and Sooners slipped early into Oklahoma."
+  },
+  "first_hash": "6f060ed52a",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "6f060ed52a",
+    "was": {
+     "question": "James Marshall was building a sawmill for John Sutter in California when he saw something yellow shining in the mill's water channel. It was gold. The news went around the world, and tens of thousands of people hurried to California to dig for more. What nickname did these gold seekers get?",
+     "answer": "Forty-niners",
+     "choices": [
+      "Sooners",
+      "Homesteaders",
+      "Mountain men",
+      "Forty-niners"
+     ],
+     "context": "The name comes from 1849, the year that as many as 90,000 of them came. Few got rich. Mountain men trapped beaver in the Rockies, homesteaders claimed free farmland, and Sooners slipped early into Oklahoma."
+    },
+    "why": "The nickname comes from a year and the stem gave none; it now has January 1848 and 'the next year'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the dates: Marshall saw the gold in January 1848, and most of the diggers set out for California the next year."
+  },
+  "check": {
+   "of": "de9d94181d10",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/California_gold_rush",
+    "https://grokipedia.com/page/California_gold_rush"
+   ]
+  }
+ },
+ "dc50399a9d": {
+  "first": {
+   "question": "Families bound for Oregon crossed about 2,000 miles of grassland, desert and mountains with teams of oxen. The white covers of their wagons looked like sails from far off, so people called the wagons prairie schooners. How did most of the travelers make the trip?",
+   "answer": "On foot, beside the wagon",
+   "choices": [
+    "In the wagon, with their things",
+    "On foot, beside the wagon",
+    "On horseback, ahead of the wagon",
+    "On mules, behind the wagon"
+   ],
+   "context": "The wagons were packed with flour, bacon and tools, and they had no springs, so riding was cramped and bumpy. Most people climbed in only when they were sick or worn out. The walk along the Oregon Trail took four to six months."
+  },
+  "first_hash": "36f962429c",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "36f962429c",
+    "was": {
+     "question": "Families bound for Oregon crossed about 2,000 miles of grassland, desert and mountains with teams of oxen. The white covers of their wagons looked like sails from far off, so people called the wagons prairie schooners. How did most of the travelers make the trip?",
+     "answer": "On foot, beside the wagon",
+     "choices": [
+      "In the wagon, with their things",
+      "On foot, beside the wagon",
+      "On horseback, ahead of the wagon",
+      "On mules, behind the wagon"
+     ],
+     "context": "The wagons were packed with flour, bacon and tools, and they had no springs, so riding was cramped and bumpy. Most people climbed in only when they were sick or worn out. The walk along the Oregon Trail took four to six months."
+    },
+    "why": "Riding in the wagon fitted best because the stem never said that the wagon was full and had no springs; both are told, and the choice they kill has a live replacement."
+   },
+   {
+    "round": "t5",
+    "from": "6749ac9cfe",
+    "was": {
+     "question": "Families in the 1840s set out for Oregon, about 2,000 miles away over grassland, desert and mountains. Oxen pulled each family's wagon, and its white cover looked like a sail from far off, so people called it a prairie schooner. Flour, bacon and tools left little room inside, and the wagon had no springs to soften the bumps. How did most of the travelers cover the 2,000 miles?",
+     "answer": "On foot, beside the wagon",
+     "choices": [
+      "In a second wagon, on benches",
+      "On foot, beside the wagon",
+      "On horseback, ahead of the wagon",
+      "On mules, behind the wagon"
+     ],
+     "context": "A family of four needed about half a ton of flour and bacon for the trip, so the food filled the wagon and the people walked. They climbed in only when they were sick or worn out. Some men rode ahead on horses to look for the way. The walk took four to six months."
+    },
+    "why": "nothing ruled out riding a horse or a mule"
+   },
+   {
+    "round": "t7",
+    "from": "d1c8af3978",
+    "was": {
+     "question": "Families in the 1840s set out for Oregon, about 2,000 miles away over grassland, desert and mountains. Slow oxen pulled each family's wagon, because horses and mules cost far more. Its white cover looked like a sail from far off, so people called it a prairie schooner. Flour, bacon and tools left little room inside, and the wagon had no springs to soften the bumps. How did most of the travelers cover the 2,000 miles?",
+     "answer": "On foot, beside the wagon",
+     "choices": [
+      "In a second wagon, on benches",
+      "On foot, beside the wagon",
+      "On horseback, ahead of the wagon",
+      "On mules, behind the wagon"
+     ],
+     "context": "A family of four needed about half a ton of flour and bacon for the trip, so the food filled the wagon and the people walked. They climbed in only when they were sick or worn out. Some men rode ahead on horses to look for the way. The walk took four to six months."
+    },
+    "why": "price was one reason of several"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what was in the wagons: they were packed to the top with flour, tools and bedding, they had no springs, and every extra pound wore out the oxen. As told, riding in the wagon fits the stem best of all."
+  },
+  "check": {
+   "of": "ac26ca30281f",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.nps.gov/oreg/learn/historyculture/oxen.htm",
+    "https://www.oregonencyclopedia.org/articles/oregon_trail"
+   ]
+  }
+ }
+}

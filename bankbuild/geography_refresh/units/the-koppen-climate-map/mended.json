@@ -1,0 +1,203 @@
+{
+ "2d88f5f31c": {
+  "first": {
+   "question": "Wladimir Köppen, a Russian-born German scientist whose daughter married Alfred Wegener, the champion of drifting continents, drew a world map dividing Earth's climates into five main groups. Rudolf Geiger revised it after Köppen died, so it is sometimes called the Köppen-Geiger map. What did Köppen draw the borders between his main climate groups to match?",
+   "answer": "The changes in natural plant cover",
+   "choices": [
+    "The changes in natural plant cover",
+    "The lines of latitude on the globe",
+    "The rise of the land into mountains",
+    "The paths of the prevailing winds"
+   ],
+   "context": "Köppen began as a botanist, and his main climate groups follow the great kinds of natural vegetation, from rainforest and desert to the northern forest and the tundra, so he set his borders by the warmth and the rain that mark where one kind of plant cover gives way to the next. That is why they wander across the lines of latitude instead of following them. Geiger made his changes in 1954 and 1961."
+  },
+  "first_hash": "b8072e57ae",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b8072e57ae",
+    "was": {
+     "question": "Wladimir Köppen, a Russian-born German scientist whose daughter married Alfred Wegener, the champion of drifting continents, drew a world map dividing Earth's climates into five main groups. Rudolf Geiger revised it after Köppen died, so it is sometimes called the Köppen-Geiger map. What did Köppen draw the borders between his main climate groups to match?",
+     "answer": "The changes in natural plant cover",
+     "choices": [
+      "The changes in natural plant cover",
+      "The lines of latitude on the globe",
+      "The rise of the land into mountains",
+      "The paths of the prevailing winds"
+     ],
+     "context": "Köppen began as a botanist, and his main climate groups follow the great kinds of natural vegetation, from rainforest and desert to the northern forest and the tundra, so he set his borders by the warmth and the rain that mark where one kind of plant cover gives way to the next. That is why they wander across the lines of latitude instead of following them. Geiger made his changes in 1954 and 1961."
+    },
+    "why": "The stem spent its room on his son-in-law, so lines of latitude were the best guess. It now says that he began as a botanist, that weather stations were few, and that he needed a sign on the land itself."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem spends its room on his son-in-law and leaves out the one fact that leads to the answer, so lines of latitude fit as well. Say that Köppen was trained as a botanist, and that weather stations were few in his day."
+  },
+  "check": {
+   "of": "2ae7b711a5f7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://hess.copernicus.org/articles/11/1633/2007/hess-11-1633-2007.pdf",
+    "https://en.wikipedia.org/wiki/Wladimir_K%C3%B6ppen",
+    "https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification"
+   ]
+  }
+ },
+ "f9edba905a": {
+  "first": {
+   "question": "The taiga, a vast forest of larch, spruce and pine, spreads in a broad belt across the north of North America, Europe and Asia, through lands of long, bitter winters and short, mild summers. Köppen placed the taiga in one of his five main groups. Which group is it?",
+   "answer": "the continental group",
+   "choices": [
+    "the continental group",
+    "the polar group",
+    "the temperate group",
+    "the dry group"
+   ],
+   "context": "The continental group needs a coldest month below freezing and a summer month above 10°C, and it spreads in broad belts across North America, Europe and Asia. It is almost missing from the Southern Hemisphere, apart from a few patches high in the mountains: there is almost no land at those distances from the equator, and the sea keeps what little there is mild, so no taiga grows there. Polar lands never reach 10°C in any month, and in temperate lands the coldest month stays above freezing."
+  },
+  "first_hash": "cb0e307934",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cb0e307934",
+    "was": {
+     "question": "The taiga, a vast forest of larch, spruce and pine, spreads in a broad belt across the north of North America, Europe and Asia, through lands of long, bitter winters and short, mild summers. Köppen placed the taiga in one of his five main groups. Which group is it?",
+     "answer": "the continental group",
+     "choices": [
+      "the continental group",
+      "the polar group",
+      "the temperate group",
+      "the dry group"
+     ],
+     "context": "The continental group needs a coldest month below freezing and a summer month above 10°C, and it spreads in broad belts across North America, Europe and Asia. It is almost missing from the Southern Hemisphere, apart from a few patches high in the mountains: there is almost no land at those distances from the equator, and the sea keeps what little there is mild, so no taiga grows there. Polar lands never reach 10°C in any month, and in temperate lands the coldest month stays above freezing."
+    },
+    "why": "The stem never said who Köppen was or what the five groups were groups of. Both are now told, and the summers warm enough for tall trees rule out the polar group."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Koppen was and what he grouped: the scientist Wladimir Koppen sorted the world's climates into five main groups by heat, cold and rain. The stem says 'five main groups' without ever saying groups of what."
+  },
+  "check": {
+   "of": "c45c2d339323",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification"
+   ]
+  }
+ },
+ "209087e4aa": {
+  "first": {
+   "question": "Mexico City stands high on the Mexican Central Plateau and Bogotá about 2,640 m up on a plateau in the Andes, both of them in the tropics. Many school maps add a highland group for mountains, but Köppen's own scheme has only five main groups. In which group does it place both cities?",
+   "answer": "the temperate group",
+   "choices": [
+    "the temperate group",
+    "the tropical group",
+    "the dry group",
+    "the continental group"
+   ],
+   "context": "Köppen's tropical group needs every month to average at least 18°C, but their height keeps both cities cooler: Mexico City's coldest months average about 15°C, and Bogotá stays near 14°C all year. They fall in his temperate group as subtropical highland climates; neither has a freezing month, as the continental group needs, and each gets about 850 to 880 mm of rain a year, too much for the dry group."
+  },
+  "first_hash": "dd69caa2db",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dd69caa2db",
+    "was": {
+     "question": "Mexico City stands high on the Mexican Central Plateau and Bogotá about 2,640 m up on a plateau in the Andes, both of them in the tropics. Many school maps add a highland group for mountains, but Köppen's own scheme has only five main groups. In which group does it place both cities?",
+     "answer": "the temperate group",
+     "choices": [
+      "the temperate group",
+      "the tropical group",
+      "the dry group",
+      "the continental group"
+     ],
+     "context": "Köppen's tropical group needs every month to average at least 18°C, but their height keeps both cities cooler: Mexico City's coldest months average about 15°C, and Bogotá stays near 14°C all year. They fall in his temperate group as subtropical highland climates; neither has a freezing month, as the continental group needs, and each gets about 850 to 880 mm of rain a year, too much for the dry group."
+    },
+    "why": "Two cities 'in the tropics' fitted the tropical group, for no temperature and no rule were given. The stem now gives the cities' months and what Köppen went by."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the weather and the rule: 'Köppen sorted places by their months' temperatures and rain, not by latitude or height, and in both cities every month averages about 13 to 19°C.' As told, two cities 'in the tropics' fit the tropical group."
+  },
+  "check": {
+   "of": "4b1301d815c0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mexico_City",
+    "https://en.wikipedia.org/wiki/Bogot%C3%A1",
+    "https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification"
+   ]
+  }
+ },
+ "384b8500b6": {
+  "first": {
+   "question": "Mohe, the northernmost city in China, counts among its villages Beiji, the North Pole Village, and its thermometer fell to -53.0°C in January 2023, then the lowest reading ever recorded in China. January there averages about -28°C. How are Mohe's rain and snow spread through the year?",
+   "answer": "Mostly in summer, with little in winter",
+   "choices": [
+    "Mostly in summer, with little in winter",
+    "Mostly in winter, with little in summer",
+    "Evenly, through every season of the year",
+    "Hardly at all, in any season of the year"
+   ],
+   "context": "Each winter, bitterly cold, dry air spreads out from Siberia over north-east China, so little snow falls, and most of Mohe's rain comes in summer: about 460 mm a year, more than 100 mm in July alone, but only about 4 to 7 mm in each of January and February. Köppen's map marks such a dry winter with a w."
+  },
+  "first_hash": "81f0d58ebf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "81f0d58ebf",
+    "was": {
+     "question": "Mohe, the northernmost city in China, counts among its villages Beiji, the North Pole Village, and its thermometer fell to -53.0°C in January 2023, then the lowest reading ever recorded in China. January there averages about -28°C. How are Mohe's rain and snow spread through the year?",
+     "answer": "Mostly in summer, with little in winter",
+     "choices": [
+      "Mostly in summer, with little in winter",
+      "Mostly in winter, with little in summer",
+      "Evenly, through every season of the year",
+      "Hardly at all, in any season of the year"
+     ],
+     "context": "Each winter, bitterly cold, dry air spreads out from Siberia over north-east China, so little snow falls, and most of Mohe's rain comes in summer: about 460 mm a year, more than 100 mm in July alone, but only about 4 to 7 mm in each of January and February. Köppen's map marks such a dry winter with a w."
+    },
+    "why": "The stem told only of cold, so deep winter snow or almost nothing all year fitted as well. It now gives the winds: dry air out of Siberia in winter, damp air from the Pacific side in the warm months."
+   },
+   {
+    "round": "p2",
+    "from": "7a70bf6e2c",
+    "was": {
+     "question": "Mohe, the northernmost city in China, lies among forests of larch near the border with Russia. Its thermometer fell to -53.0°C in January 2023, the lowest reading recorded in China up to that time. All winter its air comes out of the frozen middle of Siberia, and air so cold holds hardly any moisture. When the year warms up the wind turns, and damp air reaches Mohe from the direction of the Pacific. How are Mohe's rain and snow spread through the year?",
+     "answer": "Mostly in summer, with little in winter",
+     "choices": [
+      "Mostly in summer, with little in winter",
+      "Mostly in winter, with little in summer",
+      "Evenly, through every season of the year",
+      "Hardly at all, in any season of the year"
+     ],
+     "context": "Mohe gets about 460 mm of rain and snow a year. More than 100 mm of it falls in July alone, but only about 4 to 7 mm in each of January and February. So a place can be bitterly cold and still get very little snow in midwinter. Köppen's map marks such a dry winter with a w."
+    },
+    "why": "'all winter' is too sweeping"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells only of cold, so deep winter snow or almost nothing all year fits as well. Give the winds: in winter the air comes from the dry, frozen middle of Siberia, and in the warm months the wind turns and blows in from the Pacific."
+  },
+  "check": {
+   "of": "8ab534789041",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohe_City",
+    "https://www.chinadailyhk.com/hk/article/311660"
+   ]
+  }
+ }
+}

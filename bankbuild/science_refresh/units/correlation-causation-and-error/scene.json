@@ -1,0 +1,165 @@
+{
+ "51a807b00b": {
+  "retell": "Two hospitals, one with 45 births a day and one with 15; each marks days with more than 60 percent boys for a year. Which marks more?",
+  "guessed": [],
+  "could_be": [
+   "the small one, because small samples swing more",
+   "about the same, wrongly"
+  ],
+  "fits": {
+   "The large one, as it has more boys born in all": "no, because the count is of percents, not of boys",
+   "The large one, as more births give more chances of a run of boys": "no, because more births pull the share toward half",
+   "The small one, as small groups swing more by chance": "could be",
+   "Both about the same, as the odds of a boy never change": "no, because the size of the group matters"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "22b242dc56": {
+  "retell": "A girl who is truly 50 kilograms gets 53 on her home scale five times in a row. How would a scientist describe the readings?",
+  "guessed": [],
+  "could_be": [
+   "precise but not accurate"
+  ],
+  "fits": {
+   "Neither precise nor accurate": "no, because all five agree",
+   "Precise, but not accurate": "could be; they agree but are 3 kilograms off",
+   "Both precise and accurate": "no, because they are off the true mass",
+   "Accurate, but not precise": "no, because that is the wrong way round"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "e123c46d69": {
+  "retell": "Vigen's website shows odd matches between unrelated yearly numbers, such as pool drownings and Cage films 1999-2009. What best explains the match?",
+  "guessed": [
+   "that he searched through thousands of sets to find them; not told"
+  ],
+  "could_be": [
+   "chance: with enough sets of figures some will match",
+   "a third thing such as population or summer"
+  ],
+  "fits": {
+   "Both rose and fell with booms and slumps in jobs": "no, because jobs have no clear tie to Cage films",
+   "Both rose and fell with hot and cool summers": "no, because summers do not make Cage films",
+   "Out of thousands of pairs, a few match by chance": "could be: many pairs searched, a few will match",
+   "The drownings were counted wrongly in those years": "no, because records are public counts and nothing hints at error"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "c5db45f5b0": {
+  "retell": "Returning bombers had holes in wings and bodies but few in engines; Wald said to armor engines. Why?",
+  "guessed": [
+   "that all parts were about equally likely to be hit"
+  ],
+  "could_be": [
+   "planes hit in the engines did not come back to be counted"
+  ],
+  "fits": {
+   "Enemy gunners had learned to aim at the engines": "no, because aimed fire would put more holes in engines, not fewer, on those that came back",
+   "Engine holes had been patched before the counting": "no, because nothing says so, and it would not make engines the first need",
+   "Planes hit in the engines had mostly been lost": "could be; the missing holes are on the missing planes",
+   "Too few engine holes were seen to judge them safe": "no, because that says only 'we do not know', not 'armor them most'"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "71f7272a93": {
+  "retell": "Doll and Hill asked 40,000 doctors how much they smoked and followed them; the more smoking, the more lung-cancer deaths, step by step. What does that pattern tell us?",
+  "guessed": [],
+  "could_be": [
+   "It is strong evidence that smoking causes lung cancer",
+   "Smoking and cancer go together but one cannot say why"
+  ],
+  "fits": {
+   "It fits a link that chance made among so many doctors": "no, because with 40,000 doctors chance would not make such even steps",
+   "It fits doctors who played down how much they smoked": "no, because playing it down would not make the steps",
+   "It fits a cause that does more harm in bigger doses": "yes: more of the cause, more of the harm",
+   "It shows nothing, since a link alone never shows a cause": "no, because a link that climbs with the dose, in people followed for years, does say something"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "ad9bf7ba98": {
+  "retell": "Bacteria counts double each 20 minutes; on an ordinary graph the points curve up more and more steeply. What does the shape say?",
+  "guessed": [],
+  "could_be": [
+   "The more there are, the faster the number grows",
+   "They double in each equal stretch of time"
+  ],
+  "fits": {
+   "The same number are added at every step": "no, that would be a straight line; 100, 200, 400 were added",
+   "The more there are, the more each step adds": "yes",
+   "Each one splits sooner than its parent did": "no, because the doubling time stays 20 minutes",
+   "New bacteria keep drifting in from the air": "no, that would not double the count each time"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "6213c1af47": {
+  "retell": "Hubble's mirror was polished very smooth but was slightly too flat at the edge before it left the factory. The plans were right, and the most trusted test passed it as perfect.",
+  "guessed": [],
+  "could_be": [
+   "The testing device itself was built wrong, so the mirror was ground to match a false guide"
+  ],
+  "fits": {
+   "The tool that checked its shape had been built wrong": "yes: the trusted test passed a wrong mirror",
+   "The mirror had bent in the shaking of the launch": "no, because it was wrong before it left the factory",
+   "The small second mirror had been set out of line": "no, because the blur was traced to the main mirror",
+   "The polishers had been given the wrong drawings": "no, because the plans were right"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "cfc97d3ea6": {
+  "retell": "A 1999 study linked night lights with nearsightedness in children but did not check the parents. A second, larger study found no link and did check them. I am asked what it learned about parents that could explain the first link.",
+  "guessed": [
+   "Nothing: it must tie nearsighted parents to night lights"
+  ],
+  "could_be": [
+   "Nearsighted parents were more likely to leave a light on for their children"
+  ],
+  "fits": {
+   "Both kinds of parents used night lights equally often": "no, because that would not explain a link",
+   "Nearsighted parents more often had large families": "no, because it says nothing of lights",
+   "Nearsighted parents more often used night lights": "could be, because the children of such parents would have both the light and the bad eyes",
+   "Nearsighted parents more often kept bedrooms dark": "no, because that would give the opposite link"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "a6091cfda2": {
+  "retell": "Fisher said that lung cancer starts with a hidden stage that makes people want a soothing cigarette. What kind of explanation of the link is that?",
+  "guessed": [],
+  "could_be": [
+   "reverse causation: the cancer leads to smoking"
+  ],
+  "fits": {
+   "Reverse causation": "could be: the cancer comes first and leads to the smoking",
+   "Survivorship bias": "no, because nothing is said of who is missing from the count",
+   "A hidden third factor": "no, because the hidden thing is the cancer itself, not a third thing; tests the difference",
+   "A dose-response link": "no, because no doses are named"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ }
+}

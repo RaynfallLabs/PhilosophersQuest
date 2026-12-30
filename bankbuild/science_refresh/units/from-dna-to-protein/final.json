@@ -43,7 +43,7 @@
   {
    "tier": 5,
    "topic": "from-dna-to-protein",
-   "question": "Rosalind Franklin and her student Raymond Gosling made an X-ray photograph of DNA at King's College London in May 1952, later known as Photo 51. Its cross of dark spots marked a helix. Maurice Wilkins also worked on DNA at King's. James Watson, who was working out DNA's structure with Francis Crick at Cambridge, saw the photograph on a visit to King's in January 1953. How did he come to see it?",
+   "question": "Rosalind Franklin and her student Raymond Gosling made an X-ray photograph of DNA at King's College London in May 1952, later known as Photo 51. Its cross of dark spots marked a helix. Maurice Wilkins worked on DNA at King's too, but he and Franklin did not get on, and they worked apart. When she was about to leave for another college, Gosling passed the photograph to Wilkins, who was to take over the work. James Watson, who was working out DNA's structure with Francis Crick at Cambridge, came to King's on January 30, 1953. As he told it, he talked with Franklin first, and she grew angry when he hinted that she could not read her own results. How did he come to see the photograph that day?",
    "answer": "Wilkins showed it to him without telling her",
    "choices": [
     "Wilkins showed it to him without telling her",
@@ -51,19 +51,21 @@
     "Franklin showed it to him and explained it",
     "He took a print from her desk while she was away"
    ],
-   "context": "As Franklin prepared to leave King's, Gosling passed the photograph to Wilkins, who showed it to Watson without telling her: nothing was taken from her desk, but she was not asked, and Crick also saw her measurements in a report that Max Perutz passed him. Watson and Crick's paper thanked Wilkins, Franklin and their co-workers only for a knowledge of 'the general nature' of their unpublished results, while Franklin and Gosling's own paper ran in the same issue. Franklin died in 1958, aged 37, four years before Watson, Crick and Wilkins shared a Nobel Prize.",
+   "context": "Nothing was taken from her desk, but she was not asked, and she did not know of it at the time. Crick also saw her measurements, in a report that Max Perutz passed to him, and two scholars who went through the papers argued in 2023 that such data, hers and Wilkins's, did more for the model than the photograph did. Watson and Crick's paper thanked Wilkins, Franklin and their co-workers only for a knowledge of \"the general nature\" of their unpublished results, while Franklin and Gosling's own paper ran in the same issue. Franklin died in 1958, aged 37, four years before Watson, Crick and Wilkins shared a Nobel Prize.",
    "facts": [
     "F8",
     "F9",
     "F10",
-    "F11"
+    "F11",
+    "F27",
+    "F29"
    ],
    "grade_note": "Ninth-grade biology names Franklin, Watson and Crick for the double helix, and the honest account of how her photograph reached Watson is part of that story."
   },
   {
    "tier": 5,
    "topic": "from-dna-to-protein",
-   "question": "Watson and Crick's 1953 paper noted that their base pairing 'immediately suggests a possible copying mechanism for the genetic material.' Matthew Meselson and Franklin Stahl tested copying at the California Institute of Technology. They grew bacteria on heavy nitrogen, so their DNA was heavy, then moved them to ordinary nitrogen for one round of copying and sorted the DNA by density in a spinning tube. Suppose each old double helix stayed whole and each copy was built all new. What would the tube have shown?",
+   "question": "Watson and Crick's 1953 paper noted that their base pairing \"immediately suggests a possible copying mechanism for the genetic material.\" Matthew Meselson and Franklin Stahl tested copying at the California Institute of Technology. They grew bacteria on heavy nitrogen, so their DNA was heavy, then moved them to ordinary nitrogen for one round of copying and sorted the DNA by density in a spinning tube. Suppose each old double helix stayed whole and each copy was built all new. What would the tube have shown?",
    "answer": "Two bands, heavy and light, in equal amounts",
    "choices": [
     "Two bands, heavy and light, in equal amounts",
@@ -142,7 +144,7 @@
   {
    "tier": 5,
    "topic": "from-dna-to-protein",
-   "question": "Vernon Ingram, at Cambridge, compared haemoglobin, the protein that carries oxygen in red blood cells, from healthy people and from people with sickle-cell disease in 1956. He cut each with an enzyme into short pieces and sorted the pieces into a pattern of spots. The two patterns matched in every spot but one. What did that one piece of the sickle-cell protein hold?",
+   "question": "Vernon Ingram, at Cambridge, compared hemoglobin, the protein that carries oxygen in red blood cells, from healthy people and from people with sickle-cell disease in 1956. He cut each with an enzyme into short pieces and sorted the pieces into a pattern of spots. The two patterns matched in every spot but one. What did that one piece of the sickle-cell protein hold?",
    "answer": "One amino acid in place of another",
    "choices": [
     "One amino acid in place of another",
@@ -150,7 +152,7 @@
     "One extra amino acid added to the chain",
     "The same amino acids in a new order"
    ],
-   "context": "Ingram and his colleagues found that valine stood where glutamic acid should be, at the sixth place in each of haemoglobin's beta chains of 146 amino acids: the gene's word G-A-G had become G-T-G, one base swapped for another. Valine shuns water, so when the haemoglobin gives up its oxygen it sticks to its neighbours, and the molecules stack into long fibres that bend the cell into a stiff sickle. Ingram was the first to show that one changed amino acid in a protein can cause a disease.",
+   "context": "Ingram and his colleagues found that valine stood where glutamic acid should be, at the sixth place in each of hemoglobin's beta chains of 146 amino acids: the gene's word G-A-G had become G-T-G, one base swapped for another. Valine shuns water, so when the hemoglobin gives up its oxygen it sticks to its neighbors, and the molecules stack into long fibers that bend the cell into a stiff sickle. Ingram was the first to show that one changed amino acid in a protein can cause a disease.",
    "facts": [
     "F19",
     "F20"
@@ -177,7 +179,7 @@
   {
    "tier": 5,
    "topic": "from-dna-to-protein",
-   "question": "Alec Jeffreys, at the University of Leicester, saw on an X-ray film in September 1984 that DNA could be sorted into a pattern that differs from person to person, a DNA fingerprint. To make one, DNA is cut into pieces and set in a slab of gel, and an electric current pulls the pieces through it toward the positive end, since DNA carries a negative charge. A long piece carries more charge than a short one, yet the short pieces travel farthest. Why?",
+   "question": "Alec Jeffreys, at the University of Leicester in England, saw on an X-ray film in September 1984 that DNA can be sorted into a pattern that differs from person to person, a DNA fingerprint. To make one, DNA is cut into pieces and set in a slab of gel, a stiff jelly of tangled fibers and water with hardly any charge of its own. DNA carries a negative charge, so an electric current pulls the pieces through the gel toward the positive end. The longer a piece is, the more it weighs and the more charge it carries, all in step, so in plain water long and short pieces move at about the same speed. Why do the short pieces travel farthest in the gel?",
    "answer": "The gel's mesh holds long pieces back more",
    "choices": [
     "The gel's mesh holds long pieces back more",
@@ -185,10 +187,11 @@
     "Short pieces weigh less, so the pull moves them faster",
     "The gel's own charge holds long pieces back more"
    ],
-   "context": "Charge and size grow together, so in plain liquid long and short pieces of DNA move at about the same speed; the gel, a tangle of fibres that works like a sieve, slows the long pieces more by its mesh, not by any charge of its own, and the pieces spread out by size. Jeffreys's pieces came from repeated stretches of DNA whose lengths differ from person to person, so the bands fall in a different pattern for each person. In 1985 such a pattern showed that a boy whose family came from Ghana was closely related to his family in Britain.",
+   "context": "The gel works like a sieve: a short piece slips through the gaps between its fibers, while a long one keeps running into them, so the pieces spread out by size. Jeffreys's pieces came from repeated stretches of DNA whose lengths differ from person to person, so the bands fall in a different pattern for each person. In 1985 such a pattern showed that a boy whose family came from Ghana was closely related to his family in Britain.",
    "facts": [
     "F22",
-    "F23"
+    "F23",
+    "F28"
    ],
    "grade_note": "Ninth-grade biology teaches gel electrophoresis as the tool that sorts DNA by size, the basis of DNA fingerprinting."
   }

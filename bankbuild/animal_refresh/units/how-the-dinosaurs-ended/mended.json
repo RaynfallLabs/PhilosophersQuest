@@ -1,0 +1,306 @@
+{
+ "a9e6336492": {
+  "first": {
+   "question": "Small toothed dinosaurs, close kin of the birds, lived right up to the asteroid strike and then vanished, while some birds with toothless beaks came through it. Derek Larson's team, who studied the teeth of the toothed kinds, suggested that diet made the difference. Which food did they think kept the beaked birds alive?",
+   "answer": "Seeds",
+   "choices": [
+    "Seeds",
+    "Buds",
+    "Fruit",
+    "Nectar"
+   ],
+   "context": "With the sky darkened, plants stopped growing, but hardy seeds stayed good to eat until plants grew again; after forest fires today, seed-eating birds are often the first backboned animals back. Buds, fruit and nectar come only from living plants. Toothed birds died out too, and Daniel Field's team found that the birds which came through lived on the ground, as forests around the world collapsed."
+  },
+  "first_hash": "bd65c29a4d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bd65c29a4d",
+    "was": {
+     "question": "Small toothed dinosaurs, close kin of the birds, lived right up to the asteroid strike and then vanished, while some birds with toothless beaks came through it. Derek Larson's team, who studied the teeth of the toothed kinds, suggested that diet made the difference. Which food did they think kept the beaked birds alive?",
+     "answer": "Seeds",
+     "choices": [
+      "Seeds",
+      "Buds",
+      "Fruit",
+      "Nectar"
+     ],
+     "context": "With the sky darkened, plants stopped growing, but hardy seeds stayed good to eat until plants grew again; after forest fires today, seed-eating birds are often the first backboned animals back. Buds, fruit and nectar come only from living plants. Toothed birds died out too, and Daniel Field's team found that the birds which came through lived on the ground, as forests around the world collapsed."
+    },
+    "why": "The reader had to bring the dark himself. The stem now says that the dust shut out the sun and plants stopped growing, so only a food that keeps is left. Key kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the strike did: 'Dust and soot hid the sun for months or years, green plants died and nothing new grew.' Then buds, fruit and nectar fall away and the food that lies waiting in the ground is left. The stem leaves the reader to bring the dark."
+  },
+  "check": {
+   "of": "c027e69aba2e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.eurekalert.org/news-releases/588660",
+    "https://www.news.cornell.edu/stories/2018/05/asteroid-impact-grounded-bird-ancestors"
+   ]
+  }
+ },
+ "9a8e3ad66b": {
+  "first": {
+   "question": "Vegavis, a bird found on Vega Island off Antarctica, lived a few million years before the asteroid strike that ended the non-bird dinosaurs. A nearly complete skull, described in 2025, shows a slender, pointed beak, and the bird seems to have chased fish underwater, kicking with its feet. Its family line lives on today. Which living birds are its closest kin?",
+   "answer": "Ducks and geese",
+   "choices": [
+    "Ducks and geese",
+    "Loons and grebes",
+    "Penguins and petrels",
+    "Cormorants and gannets"
+   ],
+   "context": "The skull backs Julia Clarke, who named Vegavis in 2005, in placing it among the waterfowl, close kin of ducks and geese, though it dived as a grebe, a loon or a cormorant does today. It showed that lines of today's birds were already alive beside the last non-bird dinosaurs, ready to come through the extinction. Penguins are the famous Antarctic divers, but Vegavis was not one of their kin."
+  },
+  "first_hash": "1bea4ae215",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1bea4ae215",
+    "was": {
+     "question": "Vegavis, a bird found on Vega Island off Antarctica, lived a few million years before the asteroid strike that ended the non-bird dinosaurs. A nearly complete skull, described in 2025, shows a slender, pointed beak, and the bird seems to have chased fish underwater, kicking with its feet. Its family line lives on today. Which living birds are its closest kin?",
+     "answer": "Ducks and geese",
+     "choices": [
+      "Ducks and geese",
+      "Loons and grebes",
+      "Penguins and petrels",
+      "Cormorants and gannets"
+     ],
+     "context": "The skull backs Julia Clarke, who named Vegavis in 2005, in placing it among the waterfowl, close kin of ducks and geese, though it dived as a grebe, a loon or a cormorant does today. It showed that lines of today's birds were already alive beside the last non-bird dinosaurs, ready to come through the extinction. Penguins are the famous Antarctic divers, but Vegavis was not one of their kin."
+    },
+    "why": "Every clue led to the loons. The surprise is now told, with the old view that it bears on, and the question asks what it showed. Key changed from the ducks and geese."
+   },
+   {
+    "round": "p3",
+    "from": "747f4726f0",
+    "was": {
+     "question": "Some scientists argued that the groups of birds alive today all began after the asteroid strike that ended the non-bird dinosaurs. Then Julia Clarke's team studied Vegavis, a bird whose bones were found on an island off Antarctica. It dived for fish with a pointed beak, much as a loon does today, but its bones put it close to the ducks and geese. It lived a few million years before the strike. What did Vegavis show, in the team's view?",
+     "answer": "Some of today's bird groups are older than the strike",
+     "choices": [
+      "Some of today's bird groups are older than the strike",
+      "All of today's bird groups began after the strike",
+      "Today's ducks and geese came from early loons",
+      "Today's birds all came from one kind that dived"
+     ],
+     "context": "If Vegavis was kin to the ducks and geese, then their line had already begun while the last great dinosaurs were alive, and it came through the strike. An almost whole skull, described in 2025, backs Clarke's team, though some researchers place the bird farther from today's ducks. It looked like a loon because it lived like one, not because the two were close kin."
+    },
+    "why": "kinship disputed: the team's reading; 2026 study disagrees with her; disputed, so attributed to them"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Every clue leads to loons and grebes. Tell the surprise (it lived like a loon, yet its skull puts it by the ducks and geese) and ask why it looks so like a loon, or name what in the skull or brain showed its kin."
+  },
+  "check": {
+   "of": "3fbcd57ca9cc",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mdpi.com/1424-2818/18/2/82",
+    "https://www.jsg.utexas.edu/news/?p=24958",
+    "https://en.wikipedia.org/wiki/Vegavis"
+   ]
+  }
+ },
+ "3f00a43616": {
+  "first": {
+   "question": "Peter Sheehan and David Fastovsky sorted the backboned animals of eastern Montana's last dinosaur-age rocks into two groups: land animals, and the fish, frogs, turtles and crocodiles of rivers and ponds. About nine in ten kinds of river and pond animals turned up again above the boundary, against about one in eight kinds of land animals. What reason did they give?",
+   "answer": "Their food chains ran on dead plants washed in",
+   "choices": [
+    "Their food chains ran on dead plants washed in",
+    "Water plants kept on growing through the dark",
+    "The falling dust never settled on the water",
+    "Their eggs lay under water, safe from the cold"
+   ],
+   "context": "On land, food chains start with living plants, and they collapsed when the darkened sky stopped plants growing. In rivers and ponds much of the food starts as dead leaves and other plant matter washed in from the land, which lasted, so the animals there still had something to eat. Water plants need light as land plants do, and turtles and crocodiles lay their eggs on land."
+  },
+  "first_hash": "c264c53542",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c264c53542",
+    "was": {
+     "question": "Peter Sheehan and David Fastovsky sorted the backboned animals of eastern Montana's last dinosaur-age rocks into two groups: land animals, and the fish, frogs, turtles and crocodiles of rivers and ponds. About nine in ten kinds of river and pond animals turned up again above the boundary, against about one in eight kinds of land animals. What reason did they give?",
+     "answer": "Their food chains ran on dead plants washed in",
+     "choices": [
+      "Their food chains ran on dead plants washed in",
+      "Water plants kept on growing through the dark",
+      "The falling dust never settled on the water",
+      "Their eggs lay under water, safe from the cold"
+     ],
+     "context": "On land, food chains start with living plants, and they collapsed when the darkened sky stopped plants growing. In rivers and ponds much of the food starts as dead leaves and other plant matter washed in from the land, which lasted, so the animals there still had something to eat. Water plants need light as land plants do, and turtles and crocodiles lay their eggs on land."
+    },
+    "why": "The reader had to supply the whole disaster, and safe eggs under water fitted as well. The stem now tells the dark that lay over the whole world and the end of plant growth; two choices are changed for ones that this rules out. Same key, 'River' for 'Their'."
+   },
+   {
+    "round": "p3",
+    "from": "521feeea43",
+    "was": {
+     "question": "The dust of a great asteroid strike darkened the sky all around the world, and green plants stopped growing. The age of the dinosaurs was over. Peter Sheehan and David Fastovsky studied animal bones in eastern Montana, in the rocks from just before the strike and just after it. Only about one in eight kinds of land animals had come through. Of the fish, frogs, turtles and other backboned animals of the rivers and ponds, about nine in ten kinds had. What reason did the two give for the difference?",
+     "answer": "River food chains ran on dead plants washed in",
+     "choices": [
+      "River food chains ran on dead plants washed in",
+      "Water plants kept on growing through the dark",
+      "Rivers carried the dust away to the sea",
+      "River animals swam off to places with sun"
+     ],
+     "context": "On land, food chains start with living plants. When those stopped growing, they argued, the plant-eaters starved, and then the animals that hunted them. In rivers and ponds much of the food starts as dead leaves and other plant matter washed in from the land, and that lasted for a time. So small water animals still had something to eat, and so did the fish and turtles that ate them. Water plants need light just as land plants do."
+    },
+    "why": "they sorted others' published records"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what happened at the boundary: an asteroid struck, dust darkened the sky for months and green plants stopped growing. Without that the reader must supply the whole disaster, and safe eggs under water seems as good a reason."
+  },
+  "check": {
+   "of": "35a988bb0b1f",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://digitalcommons.uri.edu/geo_facpubs/108"
+   ]
+  }
+ },
+ "8fe3bd7b48": {
+  "first": {
+   "question": "The teeth of Purgatorius, a small mammal that ate insects and fruit, turn up in rocks of northeastern Montana laid down only about 105,000 to 139,000 years after the asteroid strike that ended the non-bird dinosaurs. It is one of the earliest known animals on the family line that leads to which living mammals?",
+   "answer": "Lemurs, monkeys and apes",
+   "choices": [
+    "Lemurs, monkeys and apes",
+    "Rats, mice and squirrels",
+    "Shrews, moles and hedgehogs",
+    "Opossums, kangaroos and koalas"
+   ],
+   "context": "Purgatorius is counted among the earliest primates, or as their closest early cousin, and the primate line leads to today's lemurs, monkeys and apes. Like most mammals that came through the extinction it was small, and it climbed trees for its fruit and insects once the forests had grown back."
+  },
+  "first_hash": "7a8bd5d8e4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7a8bd5d8e4",
+    "was": {
+     "question": "The teeth of Purgatorius, a small mammal that ate insects and fruit, turn up in rocks of northeastern Montana laid down only about 105,000 to 139,000 years after the asteroid strike that ended the non-bird dinosaurs. It is one of the earliest known animals on the family line that leads to which living mammals?",
+     "answer": "Lemurs, monkeys and apes",
+     "choices": [
+      "Lemurs, monkeys and apes",
+      "Rats, mice and squirrels",
+      "Shrews, moles and hedgehogs",
+      "Opossums, kangaroos and koalas"
+     ],
+     "context": "Purgatorius is counted among the earliest primates, or as their closest early cousin, and the primate line leads to today's lemurs, monkeys and apes. Like most mammals that came through the extinction it was small, and it climbed trees for its fruit and insects once the forests had grown back."
+    },
+    "why": "Small and insect-eating pointed straight at the shrews. The stem now gives the marks that scientists went by, teeth for fruit and a climber's ankles; the rodents (squirrels climb) and the opossums (they climb too) give way to animals that these marks shut out. Key kept."
+   },
+   {
+    "round": "p3",
+    "from": "8fe3bd7b48",
+    "was": {
+     "question": "Purgatorius was a small mammal, no bigger than a rat. It lived in what is now Montana soon after the asteroid strike that ended the non-bird dinosaurs. Many small mammals of its time had long, pointed teeth for cracking insects. Purgatorius ate insects too, but its teeth were shorter, with rounded bumps that were good for grinding fruit. Its ankles could turn in many directions, as a tree climber's can. Many scientists put it at or near the start of a family line that is still alive. Which animals belong to that line today?",
+     "answer": "Lemurs, monkeys and apes",
+     "choices": [
+      "Lemurs, monkeys and apes",
+      "Shrews, moles and hedgehogs",
+      "Cats, dogs and weasels",
+      "Rabbits, hares and pikas"
+     ],
+     "context": "Purgatorius is counted among the earliest primates, or as their closest early cousin, and the primate line leads to today's lemurs, monkeys and apes, and to people. Its teeth turn up in rocks laid down only about 105,000 to 139,000 years after the strike. For years teeth were all that anyone had. Then ankle bones smaller than a penny showed that it could climb, and so could reach fruit at the ends of branches."
+    },
+    "why": "later teeth are known too; jaw pieces were known too; the study says \"suggests\""
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The only clues, small and an eater of insects, point to the shrews. Say what was seen: 'It was the size of a mouse and looked like a shrew, but its back teeth had low, rounded bumps good for fruit, and its ankle bones turned freely, as a tree climber's do.' Then ask whose line it stands on."
+  },
+  "check": {
+   "of": "7d369166bfd9",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The corrections are right, but the card still states the climbing as a fact (\"a little tree-climber\"), where the context now says that the ankle bones suggest it.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4321231",
+    "https://phys.org/news/2015-01-fossil-ankles-earth-earliest-primates.html",
+    "https://washington.edu/news/2021/02/24/earliest-primate-fossils"
+   ],
+   "fix": [
+    [
+     "card: Purgatorius, a little tree-climber that fed on fruit and insects, left its teeth",
+     "Purgatorius, a little mammal that fed on fruit and insects and probably climbed trees, left its teeth",
+     "bones only suggest climbing"
+    ]
+   ]
+  }
+ },
+ "62b2acf784": {
+  "first": {
+   "question": "Ammonites and nautiloids, two kinds of sea animal with coiled, chambered shells, both swam the seas of the dinosaurs' last age. After the asteroid strike every ammonite died out, but the nautiloids, the line of today's chambered nautilus, came through. A long-standing idea looks for the reason in how the young of each began life. How did young ammonites differ from young nautiloids?",
+   "answer": "They hatched far smaller, from tiny eggs",
+   "choices": [
+    "They hatched far smaller, from tiny eggs",
+    "They hatched with no shell of their own",
+    "They were born live, not from eggs",
+    "They hatched as fast-swimming young"
+   ],
+   "context": "Ammonites laid vast numbers of tiny eggs, and each hatchling, about a millimetre across, already had a tiny shell and may have drifted in the plankton; nautiloids laid fewer, bigger, yolk-rich eggs, and their young hatched many times larger and ready to swim. Whether this explains their fates is still argued: a study presented at a 2026 meeting reported that the few ammonites that lingered briefly after the strike were those with the smallest eggs."
+  },
+  "first_hash": "f053fbefa2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f053fbefa2",
+    "was": {
+     "question": "Ammonites and nautiloids, two kinds of sea animal with coiled, chambered shells, both swam the seas of the dinosaurs' last age. After the asteroid strike every ammonite died out, but the nautiloids, the line of today's chambered nautilus, came through. A long-standing idea looks for the reason in how the young of each began life. How did young ammonites differ from young nautiloids?",
+     "answer": "They hatched far smaller, from tiny eggs",
+     "choices": [
+      "They hatched far smaller, from tiny eggs",
+      "They hatched with no shell of their own",
+      "They were born live, not from eggs",
+      "They hatched as fast-swimming young"
+     ],
+     "context": "Ammonites laid vast numbers of tiny eggs, and each hatchling, about a millimetre across, already had a tiny shell and may have drifted in the plankton; nautiloids laid fewer, bigger, yolk-rich eggs, and their young hatched many times larger and ready to swim. Whether this explains their fates is still argued: a study presented at a 2026 meeting reported that the few ammonites that lingered briefly after the strike were those with the smallest eggs."
+    },
+    "why": "Nothing said what the strike did to the sea or why the start of life should matter, and two choices were never shut out. The stem now tells both, and asks for the same difference from the nautiloid's side."
+   },
+   {
+    "round": "p3",
+    "from": "34bdd42545",
+    "was": {
+     "question": "Ammonites and nautiloids were sea animals that lived in coiled shells, as snails do. Both swam in the seas of the last dinosaurs. When the asteroid struck, its dust shut out the sun, and food in the sea ran short. In the end every kind of ammonite died out, but some nautiloids lived, and the chambered nautilus is still with us. The young of both hatched from eggs, already in a small shell. By one long-standing idea, a newly hatched nautiloid could go longer with little to eat than a newly hatched ammonite could. What did the young nautiloid have that the young ammonite lacked?",
+     "answer": "A far bigger body, built from a rich yolk",
+     "choices": [
+      "A far bigger body, built from a rich yolk",
+      "A thicker shell, to keep out the cold",
+      "Sharper eyes, to hunt in the dark",
+      "A home in a river, away from the sea"
+     ],
+     "context": "Nautiloids laid a few big eggs with plenty of yolk, and one kind from the dinosaurs' last age hatched at about 9 millimetres across. Ammonites laid huge numbers of tiny eggs, and a hatchling was only about a millimetre across. Whether this explains their fates is still argued. A study shown at a 2026 meeting reported that the few ammonites that lived on for a short time after the strike were those with the smallest eggs."
+    },
+    "why": "some last ammonites had straight shells"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the strike did to the sea: 'Dust shut out the sunlight, and the drifting life near the surface, food and home for the smallest young, mostly died. A young nautiloid hatched with a good store of yolk and could live deep down. Both hatched from eggs with a shell already begun.' Without it every choice fits and the answer explains nothing."
+  },
+  "check": {
+   "of": "ec9383988633",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.egu.eu/news/1742/another-clue-in-an-extinction-mystery-why-one-ancient-ocean-creature-survived-while-another-vanished/",
+    "https://www.earth.ox.ac.uk/node/4856816",
+    "https://en.wikipedia.org/wiki/Baculites"
+   ]
+  }
+ }
+}

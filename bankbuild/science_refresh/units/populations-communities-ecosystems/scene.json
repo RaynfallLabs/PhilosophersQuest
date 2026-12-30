@@ -1,0 +1,157 @@
+{
+ "9cf06b8b35": {
+  "retell": "An ecologist follows one fox through a winter. Which level of ecology is this?",
+  "guessed": [
+   "That the levels are organism, population, community, ecosystem; taught."
+  ],
+  "could_be": [
+   "the organism, a single individual"
+  ],
+  "fits": {
+   "An organism": "could be; one fox",
+   "An ecosystem": "no, because that takes in all life and the land",
+   "A community": "no, because that is many kinds together",
+   "A population": "no, because that is all the foxes of a place"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "ae73f67ec5": {
+  "retell": "A forest holds trees, deer, ferns and mushrooms. Which group in it is a population?",
+  "guessed": [
+   "That a population is all of one kind in a place; taught."
+  ],
+  "could_be": [
+   "all the sugar maples",
+   "all the deer"
+  ],
+  "fits": {
+   "Every sugar maple and beech in it": "no, because that is two kinds",
+   "Every sugar maple growing in it": "could be",
+   "Every tree of any kind growing in it": "no, because that is many kinds",
+   "One sugar maple and its own seedlings": "no, because that leaves out the rest of its kind"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "6fcfbd02ab": {
+  "retell": "One group is all the different living things under a log; the other is all the gray squirrels over many kilometers. Which is at the higher level of organization?",
+  "guessed": [
+   "That the levels run organism, population, community, ecosystem; taught."
+  ],
+  "could_be": [
+   "the log's group, a community"
+  ],
+  "fits": {
+   "The squirrels, since each is a larger animal": "no, because body size does not set the level",
+   "The log's group, since it holds many species": "could be; a community is above a population",
+   "Neither, since each group is one population": "no, because the log holds many kinds",
+   "The squirrels, since they cover far more ground": "no, because area does not set the level"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "73e30e11a2": {
+  "retell": "Bullfrogs of all ages live in two ponds too far apart for frogs to cross. How many populations?",
+  "guessed": [
+   "that a population is a group of one kind in one place that breeds together"
+  ],
+  "could_be": [
+   "two"
+  ],
+  "fits": {
+   "Two, the tadpoles and the grown frogs": "no, because young and old of a kind are one population",
+   "Four, the tadpoles and frogs of each pond": "no, because age does not divide a population",
+   "One, since all of them are bullfrogs": "no, because the two groups never meet or breed",
+   "Two, one in each pond, tadpoles included": "could be: one in each pond"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "5940a4e355": {
+  "retell": "A student lists the living things at a pond as its 'community' and names only animals; I am asked what is missing from the list.",
+  "guessed": [
+   "that a community means every living thing in the place and nothing non-living"
+  ],
+  "could_be": [
+   "the plants and algae, and the bacteria and fungi",
+   "the water, soil and sunlight, if I mix up community and ecosystem",
+   "nothing"
+  ],
+  "fits": {
+   "The people of the nearest town": "no, because the townspeople do not live in the pond",
+   "Its plants, algae and bacteria": "could be: she listed only animals and a community is all the living things",
+   "Nothing, since a community is its animals": "no, because plants live there too and count",
+   "Its water, mud and sunlight": "no, because a community is living things only, as class teaches"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "a6c9d10e1c": {
+  "retell": "Life is found from high air to the deepest trench; what is the name for all ecosystems together?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the biosphere"
+  ],
+  "fits": {
+   "The atmosphere": "no, because that is only the air",
+   "The biome": "no, because that is one kind of region",
+   "The hydrosphere": "no, because that is only the water",
+   "The biosphere": "could be: all the places where life is"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "fdbfa885a6": {
+  "retell": "A town holds people, animals, plants and bacteria; where do its people come in the ecologist's levels?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "one population in the town's community"
+  ],
+  "fits": {
+   "In a separate community of their own": "no, because they live among the others",
+   "In its community, as one population": "could be: all people of one place are a population",
+   "Outside its ecosystem, apart from nature": "no, because people are living things too",
+   "In its ecosystem, but not its community": "no, because a community is all the living things"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "c97729725e": {
+  "retell": "Nitrogen goes from soil to trees to leaves to rot and back; which level is studied?",
+  "guessed": [
+   "that the level is one of population, community, ecosystem, biosphere"
+  ],
+  "could_be": [
+   "the ecosystem, living and nonliving together"
+  ],
+  "fits": {
+   "The community": "no, because soil and nitrogen are not living things",
+   "The biosphere": "no, because it is one forest, not the whole Earth",
+   "The population": "no, because many kinds take part",
+   "The ecosystem": "could be; living things together with the soil"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ }
+}

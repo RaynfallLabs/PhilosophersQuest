@@ -22,9 +22,7 @@
   },
   "8fcaf07edd": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.31 > 1.30"
-   ],
+   "warn": [],
    "info": [],
    "flag": []
   },
@@ -52,11 +50,14 @@
    "info": [],
    "flag": []
   },
-  "fdc4daf65a": {
+  "e1399b9d3d": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.40 > 1.30"
+   ],
    "info": [
-    "length_budget: length_budget: stem 215 > 200"
+    "length_budget: length_budget: stem 308 > 200",
+    "voice: too_long(63>60)"
    ],
    "flag": []
   }

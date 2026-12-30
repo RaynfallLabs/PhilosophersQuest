@@ -1,0 +1,320 @@
+{
+ "4651a681f5": {
+  "first": {
+   "question": "An octopus has about 500 million nerve cells. Germán Sumbre's team severed the link between an octopus's arm and its brain, then stimulated the arm, mechanically or with electricity. What did the arm do?",
+   "answer": "Stretched out as in a normal reach",
+   "choices": [
+    "Stretched out as in a normal reach",
+    "Hung limp and hardly moved at all",
+    "Twitched here and there, in no order",
+    "Stiffened along its whole length"
+   ],
+   "context": "The arm's reach matched an octopus's own reaches almost exactly, so the team concluded that the plan for reaching is built into the nerves of the arm itself. About two-thirds of an octopus's nerve cells lie in its arms, not its head, and a cut-off arm can still move and respond to touch."
+  },
+  "first_hash": "c07abbc08f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c07abbc08f",
+    "was": {
+     "question": "An octopus has about 500 million nerve cells. Germán Sumbre's team severed the link between an octopus's arm and its brain, then stimulated the arm, mechanically or with electricity. What did the arm do?",
+     "answer": "Stretched out as in a normal reach",
+     "choices": [
+      "Stretched out as in a normal reach",
+      "Hung limp and hardly moved at all",
+      "Twitched here and there, in no order",
+      "Stiffened along its whole length"
+     ],
+     "context": "The arm's reach matched an octopus's own reaches almost exactly, so the team concluded that the plan for reaching is built into the nerves of the arm itself. About two-thirds of an octopus's nerve cells lie in its arms, not its head, and a cut-off arm can still move and respond to touch."
+    },
+    "why": "Limp, stiff and twitching all fitted; the result and what the team wanted to know are now told, and the question asks what it showed (key changed from what the arm did)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem counts the nerve cells but never says where they are, so limp, stiff or twitching all fit. Say that about two in three of them lie in the arms, not in the brain, and that the team wanted to know whether an arm needs the brain to steer it."
+  },
+  "check": {
+   "of": "ed2f2f27979f",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scientificamerican.com/article/octopus-arm-has-a-mind-of/",
+    "https://cris.huji.ac.il/en/publications/control-of-octopus-arm-extension-by-a-peripheral-motor-program/"
+   ]
+  }
+ },
+ "e3682e274a": {
+  "first": {
+   "question": "A grasshopper's blood washes round many thread-thin tubes, the Malpighian tubules, which draw wastes out of it. Where do the tubules empty what they collect?",
+   "answer": "Into its gut, to leave with its droppings",
+   "choices": [
+    "Into its gut, to leave with its droppings",
+    "Into a bladder, to leave as urine",
+    "Out through tiny holes along its body",
+    "Out through its skin, as a kind of sweat"
+   ],
+   "context": "The tubules open into the gut where its middle part meets its hind part. There the waste, mostly uric acid, joins the leftovers of the grasshopper's food, and the hind gut takes the water back, so the waste leaves as a thick, dry paste with the droppings, saving water. An earthworm, by contrast, has a pair of waste tubes in almost every segment, each opening through a pore in its body wall."
+  },
+  "first_hash": "a2b5c897bd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a2b5c897bd",
+    "was": {
+     "question": "A grasshopper's blood washes round many thread-thin tubes, the Malpighian tubules, which draw wastes out of it. Where do the tubules empty what they collect?",
+     "answer": "Into its gut, to leave with its droppings",
+     "choices": [
+      "Into its gut, to leave with its droppings",
+      "Into a bladder, to leave as urine",
+      "Out through tiny holes along its body",
+      "Out through its skin, as a kind of sweat"
+     ],
+     "context": "The tubules open into the gut where its middle part meets its hind part. There the waste, mostly uric acid, joins the leftovers of the grasshopper's food, and the hind gut takes the water back, so the waste leaves as a thick, dry paste with the droppings, saving water. An earthworm, by contrast, has a pair of waste tubes in almost every segment, each opening through a pore in its body wall."
+    },
+    "why": "A bladder fitted all that was said, and the answer only raised 'why there?'. Where the tubules empty is now told, with the dry droppings, and the question asks what the gut does with the water (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bladder fits all that is said. Add that a grasshopper never passes liquid: it has no bladder and lives on little water, and the one thing that leaves its body is a dry pellet with whitish waste in it. Then a reader can work out where the tubes must lead."
+  },
+  "check": {
+   "of": "5e789ca94670",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Malpighian_tubule_system",
+    "https://www.ndsu.edu/agriculture/sites/default/files/2022-10/topic2_volume9_report08.pdf"
+   ]
+  }
+ },
+ "1eb1e16d94": {
+  "first": {
+   "question": "George Romanes cut away all but one of the eight small sense organs round a moon jellyfish's rim, and waves of contraction still spread from that one round the whole bell. He then made a series of deep cuts across such a bell, each deeply overlapping the cuts on either side of it. What did the waves do when they reached the cuts?",
+   "answer": "They zigzagged on round every section",
+   "choices": [
+    "They zigzagged on round every section",
+    "They stopped at the first cut they met",
+    "They got past two or three cuts, then faded",
+    "They leapt across the gaps through the seawater"
+   ],
+   "context": "Romanes had expected two or three overlapping cuts to sever every nerve fibre running between them and block the waves, yet the waves went on zigzagging round and round the whole series of sections. He concluded that the conducting work could be done by almost any part of the tissue: a jellyfish's nerve net has no centre and no fixed route, so a signal finds another path round a cut. A wave does not cross a clean gap, though: when he cut the rim off a Sarsia jellyfish, the bell lay still while the cut-off rim went on beating."
+  },
+  "first_hash": "d6236468e1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d6236468e1",
+    "was": {
+     "question": "George Romanes cut away all but one of the eight small sense organs round a moon jellyfish's rim, and waves of contraction still spread from that one round the whole bell. He then made a series of deep cuts across such a bell, each deeply overlapping the cuts on either side of it. What did the waves do when they reached the cuts?",
+     "answer": "They zigzagged on round every section",
+     "choices": [
+      "They zigzagged on round every section",
+      "They stopped at the first cut they met",
+      "They got past two or three cuts, then faded",
+      "They leapt across the gaps through the seawater"
+     ],
+     "context": "Romanes had expected two or three overlapping cuts to sever every nerve fibre running between them and block the waves, yet the waves went on zigzagging round and round the whole series of sections. He concluded that the conducting work could be done by almost any part of the tissue: a jellyfish's nerve net has no centre and no fixed route, so a signal finds another path round a cut. A wave does not cross a clean gap, though: when he cut the rim off a Sarsia jellyfish, the bell lay still while the cut-off rim went on beating."
+    },
+    "why": "Stopping or fading fitted as well, since nothing said that flesh still joined the pieces; the zigzag is now told and the question asks what it showed (key changed from what the waves did)."
+   },
+   {
+    "round": "p7",
+    "from": "1eb1e16d94",
+    "was": {
+     "question": "A moon jellyfish swims by squeezing its bell. Each squeeze starts at one of eight small sense organs round the rim, and nerves spread it through the bell as a wave. George Romanes cut away all the organs but one, and waves still spread from that one round the whole bell. Then he made deep cuts in the bell, each reaching far past the ends of the cuts beside it, so that only a winding strip of flesh joined it all together. He expected the cuts to sever every nerve that ran across them and stop the wave. Instead it zigzagged along the strip, round and round the bell. What did this show about the wave?",
+     "answer": "It can go by almost any path that is open",
+     "choices": [
+      "It can go by almost any path that is open",
+      "It must follow one set line of nerves",
+      "It can jump over a cut through the seawater",
+      "It starts afresh in every piece of the bell"
+     ],
+     "context": "The nerves in a jellyfish's bell form a net, with no centre and no set lines. When one way is cut, the signal goes round by another, and Romanes found that almost any part of the net could do the work. A cut that goes right through does stop it. When he cut the whole rim off a Sarsia, another kind of jellyfish, the bell lay still while the rim went on beating by itself."
+    },
+    "why": "some jellyfish have nerve rings"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Stopping at the first cut or fading out fits as well. Say that a winding strip of whole flesh was left between the cuts, and that he wanted to know whether the wave needs a straight road or can go by any road; or tell that it zigzagged and ask what that showed about the jellyfish's nerves (a net, not lines)."
+  },
+  "check": {
+   "of": "df5c87ad0e6a",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/46607/pg46607.txt",
+    "https://elifesciences.org/articles/50084"
+   ]
+  }
+ },
+ "6f8cd349ea": {
+  "first": {
+   "question": "Fine tubes branch all through a planarian's body. Each begins at a flame cell, named for the tuft of hair-like cilia inside it that flickers like a candle flame. What job do the flame cells do for a planarian in a freshwater pond?",
+   "answer": "Pump out the water that seeps in",
+   "choices": [
+    "Pump out the water that seeps in",
+    "Spread food from its gut to its cells",
+    "Carry oxygen in to its inner cells",
+    "Pump its blood round its body"
+   ],
+   "context": "Fresh water keeps seeping into a planarian's soft body, and the beating cilia drive the extra water, with salts and wastes, down the tubes and out through tiny pores in its skin. A planarian has no blood at all: oxygen and food reach its cells by short trips from its skin and its branching gut."
+  },
+  "first_hash": "09c9e9e513",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "09c9e9e513",
+    "was": {
+     "question": "Fine tubes branch all through a planarian's body. Each begins at a flame cell, named for the tuft of hair-like cilia inside it that flickers like a candle flame. What job do the flame cells do for a planarian in a freshwater pond?",
+     "answer": "Pump out the water that seeps in",
+     "choices": [
+      "Pump out the water that seeps in",
+      "Spread food from its gut to its cells",
+      "Carry oxygen in to its inner cells",
+      "Pump its blood round its body"
+     ],
+     "context": "Fresh water keeps seeping into a planarian's soft body, and the beating cilia drive the extra water, with salts and wastes, down the tubes and out through tiny pores in its skin. A planarian has no blood at all: oxygen and food reach its cells by short trips from its skin and its branching gut."
+    },
+    "why": "Never said what a planarian is, how it breathes and feeds, or why water gets in; all are told, and the blood choice, dead once 'no blood' is said, is replaced by drinking."
+   },
+   {
+    "round": "p7",
+    "from": "bd1031d175",
+    "was": {
+     "question": "A planarian is a small flatworm that lives in ponds. It has no gills and no blood. Oxygen soaks in through its skin, and its gut branches all through its body, so food is never far from any cell. Its skin lets water through too, and the inside of its body is saltier than the pond. Fine tubes also run all through the worm and open to the outside through tiny pores. Each tube begins at a flame cell, named for a tuft of beating hairs inside it that flickers like a candle flame. What job do the flame cells do in a pond?",
+     "answer": "Pump out the water that seeps in",
+     "choices": [
+      "Pump out the water that seeps in",
+      "Draw in pond water for it to drink",
+      "Carry oxygen in to its inner cells",
+      "Spread food from its gut to its cells"
+     ],
+     "context": "Water moves toward the saltier side, so fresh water keeps seeping into a planarian's body. The beating hairs drive the extra water down the tubes and out through the pores, along with some salts and wastes. Without that the worm would swell. With water always coming in, its trouble is too much of it, and not too little."
+    },
+    "why": "others live in sea or soil"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a planarian is (a small flatworm with no blood, which breathes through its skin), and that the tubes open to the outside through tiny pores. Say that its body is saltier than the pond, and let the reader work out the rest."
+  },
+  "check": {
+   "of": "a9d67c186c5b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The stem is right now, but the card still calls the planarian 'a small pond flatworm', as if all lived in ponds.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Planarian",
+    "https://www.newworldencyclopedia.org/entry/Tricladida",
+    "https://grokipedia.com/page/Flame_cell"
+   ],
+   "fix": [
+    [
+     "card: A planarian, a small pond flatworm, has",
+     "A pond planarian, a small flatworm, has",
+     "others live in sea or soil"
+    ]
+   ]
+  }
+ },
+ "4f26151f50": {
+  "first": {
+   "question": "An insect's muscles get their air through branching tubes. Alexander Kaiser's team X-rayed living darkling beetles of four kinds, from a flour beetle of 2 milligrams to one nearly 700 times heavier, and measured the air tube that enters each hind leg through the opening where the leg joins the body. How did the tube's share of that opening compare between small beetles and big ones?",
+   "answer": "It grew larger in the bigger beetles",
+   "choices": [
+    "It grew larger in the bigger beetles",
+    "It stayed about the same at every size",
+    "It grew smaller in the bigger beetles",
+    "It was largest in the middle-sized beetles"
+   ],
+   "context": "The tube filled about 2 percent of the opening in the smallest beetle and 18 percent in the largest, while a mammal's lungs fill about the same share of its body at any size. Keeping room in the opening for nerves, tendons and blood, the team worked out from the trend that no beetle alive should be longer than about 16 centimetres, close to the 17 centimetres of the titan beetle, one of the biggest beetles alive: a sign that an insect's air tubes may set a limit on its size."
+  },
+  "first_hash": "78858edf25",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "78858edf25",
+    "was": {
+     "question": "An insect's muscles get their air through branching tubes. Alexander Kaiser's team X-rayed living darkling beetles of four kinds, from a flour beetle of 2 milligrams to one nearly 700 times heavier, and measured the air tube that enters each hind leg through the opening where the leg joins the body. How did the tube's share of that opening compare between small beetles and big ones?",
+     "answer": "It grew larger in the bigger beetles",
+     "choices": [
+      "It grew larger in the bigger beetles",
+      "It stayed about the same at every size",
+      "It grew smaller in the bigger beetles",
+      "It was largest in the middle-sized beetles"
+     ],
+     "context": "The tube filled about 2 percent of the opening in the smallest beetle and 18 percent in the largest, while a mammal's lungs fill about the same share of its body at any size. Keeping room in the opening for nerves, tendons and blood, the team worked out from the trend that no beetle alive should be longer than about 16 centimetres, close to the 17 centimetres of the titan beetle, one of the biggest beetles alive: a sign that an insect's air tubes may set a limit on its size."
+    },
+    "why": "Three results fitted and the stem never said why it mattered; the measurements are now told and the question asks what the team drew from them (key changed). A 2026 study that found no such limit in flight muscle is in the context and the card."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say why they measured it: air drifts slowly along these tubes, and the longer the tube, the harder it is to feed the far end; the team wondered what might limit an insect's size. As told, 'about the same at every size' and 'smaller' fit as well as the answer."
+  },
+  "check": {
+   "of": "dfe92a1a7bdb",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941816/",
+    "https://www.wits.ac.za/news/sources/health-news/2026/the-breathing-myth-that-misled-insect-biology.html",
+    "https://www.sciencedaily.com/releases/2026/04/260424233208.htm"
+   ]
+  }
+ },
+ "26052daf5b": {
+  "first": {
+   "question": "A moon jellyfish pulses slowly through the sea, and fine canals show through its clear bell, branching out like the spokes of a wheel from the middle to a ring that runs round the rim. What do the canals carry out to the rim?",
+   "answer": "Food digested in its stomach",
+   "choices": [
+    "Food digested in its stomach",
+    "Signals from its nerve net",
+    "Eggs and sperm to be shed",
+    "Air that helps it float"
+   ],
+   "context": "The canals are part of its gut: tiny beating hairs keep fluid flowing through them, carrying food digested in the stomach out across the bell to the ring canal at the rim, so the gut does the work that blood does in other animals. A moon jellyfish has no heart or blood vessels, and oxygen seeps in through its thin skin. Its eggs and sperm grow in four horseshoe-shaped gonads beside the stomach, and the males shed their sperm from the arms below the mouth."
+  },
+  "first_hash": "070abcf3c2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "070abcf3c2",
+    "was": {
+     "question": "A moon jellyfish pulses slowly through the sea, and fine canals show through its clear bell, branching out like the spokes of a wheel from the middle to a ring that runs round the rim. What do the canals carry out to the rim?",
+     "answer": "Food digested in its stomach",
+     "choices": [
+      "Food digested in its stomach",
+      "Signals from its nerve net",
+      "Eggs and sperm to be shed",
+      "Air that helps it float"
+     ],
+     "context": "The canals are part of its gut: tiny beating hairs keep fluid flowing through them, carrying food digested in the stomach out across the bell to the ring canal at the rim, so the gut does the work that blood does in other animals. A moon jellyfish has no heart or blood vessels, and oxygen seeps in through its thin skin. Its eggs and sperm grow in four horseshoe-shaped gonads beside the stomach, and the males shed their sperm from the arms below the mouth."
+    },
+    "why": "What lies in the middle and that it has no blood had to be supplied; both are told, and the eggs choice, which fitted as well, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a jellyfish has no heart and no blood, and that its mouth opens in the middle of the underside of the bell. Then the reader can work out what has to travel from the middle to the rim; now what lies in the middle must be supplied."
+  },
+  "check": {
+   "of": "f0a7df582806",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system",
+    "https://en.wikipedia.org/wiki/Aurelia_aurita"
+   ]
+  }
+ }
+}

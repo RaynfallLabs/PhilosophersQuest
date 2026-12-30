@@ -28,10 +28,15 @@ PICK = HERE / 'pick.json'
 FIELDS = ('tier', 'question', 'answer', 'choices', 'context', 'topic')
 
 
-def assemble() -> tuple[list[dict], dict, Counter, list[str]]:
+def drops() -> dict[str, str]:
     drop = dict((read_json(PICK, {}) or {}).get('drop', {}))
     for f in sorted(HERE.glob('pick_T*.json')):      # the per-tier picks (specs/PICK.md)
         drop.update((read_json(f, {}) or {}).get('drop', {}))
+    return drop
+
+
+def assemble() -> tuple[list[dict], dict, Counter, list[str]]:
+    drop = drops()
     questions, contexts, counts, missing = [], {}, Counter(), []
     for u in load_units():
         uid = u['id']

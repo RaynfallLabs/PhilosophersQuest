@@ -183,3 +183,51 @@ F46. The dialogue Douglass read (F4): "Dialogue between a Master and Slave", by 
 
 F47. Self-purchase, a real road out of slavery in Douglass's age: Richard Allen (born into slavery 14 February 1760 in Philadelphia) was allowed by his enslaver Stokeley Sturgis in 1780 to buy his and his brother's freedom for $2,000 in depreciated Continental currency, "to be paid over five years through extra labor on nights, Sundays, and holidays"; he worked as a bricklayer and completed the payments by August 1783. (A wrong choice for F4.)
     https://grokipedia.com/page/Richard_Allen_(bishop)
+
+## Added in the mending for the whole scene (2026-12-27)
+
+F48. What Joshua Speed had written (adds to F18). Lincoln to Speed, 24 August 1855, as Abraham Lincoln Online prints it from
+Basler: Speed had said that "sooner than yield your legal right to the slave -- especially at the bidding of those who are not
+themselves interested, you would see the Union dissolved." Lincoln: "I am not aware that any one is bidding you to yield that
+right; very certainly I am not. I leave that matter entirely to yourself." "I also acknowledge your rights and my obligations,
+under the constitution, in regard to your slaves." "It is hardly fair for you to assume, that I have no interest in a thing
+which has, and continually exercises, the power of making me miserable." Speed inherited a share of the slaves at Farmington,
+his father's estate (Grokipedia). In plain words: Speed said slavery was no affair of men who owned no slaves, and Lincoln
+answered that the sight of it hurt him.
+    http://www.abrahamlincolnonline.org/lincoln/speeches/speed.htm ; https://grokipedia.com/page/Joshua_Fry_Speed
+
+F49. The apple of gold (adds to F24): "There is something back of these, entwining itself more closely about the human heart."
+"Without this, as well as with it, we could have declared our independence of Great Britain; but without it, we could not, I
+think, have secured our free government and consequent prosperity. No oppressed people will fight and endure, as our fathers
+did, without the promise of something better than a mere change of masters." The Declaration closes: "we mutually pledge to
+each other our Lives, our Fortunes and our sacred Honor."
+    https://teachingamericanhistory.org/document/fragment-on-the-constitution-and-union/ ;
+    https://www.archives.gov/founding-docs/declaration-transcript
+
+F50. The close of Douglass's speech of 5 July 1852 (adds to F10): "Long established customs of hurtful character could formerly
+fence themselves in, and do their evil work with social impunity." "Oceans no longer divide, but link nations together." "From
+Boston to London is now a holiday excursion." "Wind, steam, and lightning are its chartered agents" (the steamship and the
+telegraph). "Intelligence is penetrating the darkest corners of the globe." "No abuse, no outrage whether in taste, sport or
+avarice, can now hide itself from the all-pervading light." In plain words: a nation can no longer keep up an old wrong out of
+sight of the rest of the world.
+    https://en.wikisource.org/wiki/What_to_the_Slave_is_the_Fourth_of_July%3F
+
+F51. The same speech on the signers (adds to F7): "The point from which I am compelled to view them is not, certainly, the most
+favorable; and yet I cannot contemplate their great deeds with less than admiration. They were statesmen, patriots and heroes,
+and for the good they did, and the principles they contended for, I will unite with you to honor their memory." Douglass's
+Narrative (1845) sold 5,000 copies within four months and nearly 30,000 by 1860 (Grokipedia).
+    https://en.wikisource.org/wiki/What_to_the_Slave_is_the_Fourth_of_July%3F ; https://grokipedia.com/page/Frederick_Douglass
+
+F52. Glasgow, 1860 (adds to F13): "Bear in mind, also, and the fact is an important one, that the framers of the Constitution sat
+with doors closed, and that this was done purposely, that nothing but the result of their labours should be seen, and that that
+result should be judged of by the people free from any of the bias shown in the debates."
+    https://teachingamericanhistory.org/document/the-constitution-of-the-united-states-is-it-pro-slavery-or-anti-slavery/
+
+F53. Peoria (adds to F16): Lincoln named the argument for Douglas's law as "the sacred right of self government", and answered:
+"whether it has such just application depends upon whether a negro is not or is a man."
+    https://www.nps.gov/liho/learn/historyculture/peoriaspeech.htm
+
+F54. The dialogue Douglass read (adds to F4), Narrative ch. 7: it gave the talk between master and slave "when the slave was
+retaken the third time"; "The slave was made to say some very smart as well as impressive things in reply to his master"; and
+"Every opportunity I got, I used to read this book."
+    https://www.gutenberg.org/files/23/23-h/23-h.htm (ch. VII)

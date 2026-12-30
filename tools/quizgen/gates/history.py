@@ -49,9 +49,10 @@ from tools.quizgen.gates.geography import (
 
 # Total-char budget per tier (stem + 4 choices). Context is uncapped.
 # Per HISTORY_FRAMEWORK.md + length_budget.py SUBJECT_TIER_BUDGETS["history"]:
-# {500, 620, 770, 900, 1100} -- matches cooking/animal/geography profile.
-# 50s subject timer (34 + 1.6*WIS @ WIS 10) supports this range comfortably.
-TOTAL_BUDGET = {1: 500, 2: 620, 3: 770, 4: 900, 5: 1100}
+# {600, 700, 770, 900, 1100}. Only math is timed, so what limits a stem is the quiz screen.
+# T1 and T2 raised from 500 and 620 to the repo's default budgets on 2026-12-27: a mended stem gives
+# the whole scene, and is never trimmed for its length (Brandon, 12-25).
+TOTAL_BUDGET = {1: 600, 2: 700, 3: 770, 4: 900, 5: 1100}
 BUDGET_GRACE = 1.05  # +5% per validate_gameplay.md "Primary gate"
 
 

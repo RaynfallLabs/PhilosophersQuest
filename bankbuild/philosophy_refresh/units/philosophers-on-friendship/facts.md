@@ -196,3 +196,41 @@ F53. Pythagoras's school "emphasized the transmigration of souls": the soul "is 
 
 F54. Epicurus on the wise man in pain, Diogenes Laertius 10.118 (Hicks, Wikisource): "Even on the rack the wise man is happy." and "When on the rack, however, he will give vent to cries and groans." In plain words: Epicurus taught that a wise man can be happy even when he is being tortured. His last letter (F50) shows the teaching in his own death.
    https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X
+
+## Added for the scene mend (2026-12-27)
+
+F55. Aristotle's life before his school: "In 367 BC, at the age of seventeen, Aristotle arrived in Athens and enrolled as a student at Plato's Academy"; "He remained there continuously for approximately twenty years, until Plato's death in 347 BC"; Philip II of Macedon "invited Aristotle to Pella, the Macedonian capital, to tutor his son Alexander, then aged 13"; "Upon returning to Athens in 335 BC following Alexander's accession, Aristotle founded the Lyceum" (Grokipedia). Epicurus (born 341 BC, F2) was about nineteen when Aristotle died in 322 BC.
+   https://grokipedia.com/page/Aristotle
+
+F56. QUOTATION. Nicomachean Ethics VIII.1 (Ross), who needs friends: friendship is "most necessary"; "even rich men and those in possession of office and of dominating power are thought to need friends most of all"; "what is the use of such prosperity without the opportunity of beneficence" (which is shown chiefly to friends); "in poverty and in other misfortunes men think friends are the only refuge"; "It helps the young, too, to keep from error; it aids older people by ministering to their needs".
+   https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html
+
+F57. QUOTATION. Epicurus, Vatican Sayings 34 (Peter Saint-Andre, 2010): "The use of friends is not that they are useful, but that we can trust in their usefulness." Cyril Bailey (1926): "It is not so much our friends' help that helps us, as it is the confidence of their help." In plain words: being sure that a friend will help is worth more to us than the help itself. Grokipedia (Epicurus): friendship gave "mutual trust", and in the Garden "collective support among friends" took the place of other provision.
+   https://monadnock.net/epicurus/vatican-sayings.html ; https://docs.epicureanfriends.com/texts/vaticansayings/start ; https://grokipedia.com/page/Epicurus
+
+F58. Cicero, On Friendship (Shuckburgh), on friends asked to do wrong. Ch. 10: "A refusal, though perfectly right, is attacked by those to whom they refuse compliance" "as a violation of the laws of friendship." Ch. 11: Vecellinus and Spurius Maelius: "ought their friends to have assisted them in their attempt to establish a tyranny?" Ch. 12: such men must be opposed "lest the idea should prevail that fidelity to a friend justifies even making war upon one's country." Blossius (ch. 11): "Even if he had wished you to set fire to the Capitol?" ... "I would have obeyed."
+   https://www.gutenberg.org/files/2808/2808.txt
+
+F59. Cicero, On Friendship (Shuckburgh), ch. 9, Laelius on Scipio (Africanus the Younger): "Did Africanus, for example, want anything of me?" "Not the least in the world! Neither did I of him." "In my case it was an admiration of his virtue, in his an opinion, may be, which he entertained of my character" that made them friends. Ch. 1: the talk is set "a few days after the death of Africanus."
+   https://www.gutenberg.org/files/2808/2808.txt
+
+F60. Cicero, On Friendship (Shuckburgh): ch. 5, by "good" men he means "those whose actions and lives leave no question as to their honour, purity, equity, and liberality"; ch. 18, what holds a friendship steady: "It is loyalty. Nothing that lacks this can be stable."; ch. 16, he turns down the view that "our affection to them should exactly correspond and equal theirs to us", an exact balance of services.
+   https://www.gutenberg.org/files/2808/2808.txt
+
+F61. QUOTATION (a wrong choice for Aristotle's line F10). Seneca, Moral Letters 9.5 (Gummere): "In this sense the wise man is self-sufficient, that he can do without friends, not that he desires to do without them." (Seneca adds, 9.3, that he still "desires friends".) Aristotle held that everyone needs them (F56).
+   https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_9
+
+F62. Epicurus on pleasure, pain, death and the mind. Diogenes Laertius 10.129 (Hicks): "Pleasure is our first and kindred good."; 10.137: "the flesh endures the storms of the present alone, the mind those of the past and future as well as the present. In this way also he holds mental pleasures to be greater than those of the body."; 10.125: death is "nothing to us", for "when death is come, we are not". The soul is "composed of fine atoms dispersed at death" (Grokipedia). IDOMENEUS of Lampsacus was "a friend and disciple of Epicurus" (Wikipedia; DL 10.25 lists him among the pupils).
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X ; https://grokipedia.com/page/Epicurus ; https://en.wikipedia.org/wiki/Idomeneus_of_Lampsacus
+
+F63. How Epicurus's friends lived in the Garden, Diogenes Laertius 10.11 (Hicks): "they were content with half a pint of thin wine and were, for the rest, thorough-going water-drinkers"; "In his correspondence he himself mentions that he was content with plain bread and water." Grokipedia: he praised "simple living".
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X ; https://grokipedia.com/page/Epicurus
+
+F64. More of the Analects on friends and faults (Legge). 4.26, the student Ziyou (Legge's "Tsze-yu"): "Between friends, frequent reproofs make the friendship distant." 17.24, the Master to Zigong: "He hates those who proclaim the evil of others." 1.8, the Master: "Have no friends not equal to yourself." (a wrong choice for Aristotle's line F10).
+   https://www.gutenberg.org/cache/epub/3330/pg3330.txt
+
+F65. A peck, dry measure, is about 8.8 liters, or about 2.3 US gallons (Wikipedia), about a bucketful. Cicero's salt proverb is in F11 and F20 (Falconer: "Men must eat many a peck of salt together before the claims of friendship are fulfilled"); Shuckburgh, ch. 19: "You must eat many a peck of salt with a man to be thorough friends with him."
+   https://en.wikipedia.org/wiki/Peck ; https://www.gutenberg.org/files/2808/2808.txt
+
+F66. What Confucius taught, in brief (Grokipedia): he looked back to "the sage-kings Yao and Shun" as models; li, "codified norms of behavior and ceremonial practices" (good manners and ceremony); filial piety, honor for parents, "a core virtue in Confucian ethics". His name in Chinese means "Master Kong", and the passages of the Analects open "The Master said" (F22; confucius-teacher-of-lu F1, F12). Laozi's book, by contrast, says "When we renounce learning we have no troubles" (Daodejing 20, Legge), and Mozi attacked costly ceremonies and mourning (confucius-teacher-of-lu F24, F31); Mencius lived some two centuries later (F37).
+   https://grokipedia.com/page/Confucius ; https://www.gutenberg.org/cache/epub/216/pg216-images.html ; https://grokipedia.com/page/Mozi

@@ -1,0 +1,63 @@
+{
+ "5df3765615": {
+  "first": {
+   "question": "Mount Ararat, a snow-capped volcano 5,137 m high, rises near the place where the borders of Armenia, Azerbaijan, Iran and Türkiye (Turkey) come close together. By an old tradition Noah's ark came to rest on it, and it is Armenia's national symbol: it stands on Armenia's coat of arms and towers over the skyline of Yerevan, Armenia's capital. In which country does Ararat stand?",
+   "answer": "Türkiye",
+   "choices": [
+    "Türkiye",
+    "Armenia",
+    "Iran",
+    "Azerbaijan"
+   ],
+   "context": "Ararat rises in the far east of Türkiye (Turkey), about 65 km south of Yerevan, and it is Türkiye's highest mountain. Armenians honor it as their nation's symbol, though it lies outside Armenia's borders; Iran's border runs close by, and so does Nakhchivan, a piece of Azerbaijan cut off from the rest of the country."
+  },
+  "first_hash": "149d153e6a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "149d153e6a",
+    "was": {
+     "question": "Mount Ararat, a snow-capped volcano 5,137 m high, rises near the place where the borders of Armenia, Azerbaijan, Iran and Türkiye (Turkey) come close together. By an old tradition Noah's ark came to rest on it, and it is Armenia's national symbol: it stands on Armenia's coat of arms and towers over the skyline of Yerevan, Armenia's capital. In which country does Ararat stand?",
+     "answer": "Türkiye",
+     "choices": [
+      "Türkiye",
+      "Armenia",
+      "Iran",
+      "Azerbaijan"
+     ],
+     "context": "Ararat rises in the far east of Türkiye (Turkey), about 65 km south of Yerevan, and it is Türkiye's highest mountain. Armenians honor it as their nation's symbol, though it lies outside Armenia's borders; Iran's border runs close by, and so does Nakhchivan, a piece of Azerbaijan cut off from the rest of the country."
+    },
+    "why": "Everything in the stem said Armenia: it now says that the mountain stands outside it and gives the lie of the right country; Georgia takes the dead choice's place, and the context tells how the border left the mountain on the far side."
+   },
+   {
+    "round": "p2",
+    "from": "5df3765615",
+    "was": {
+     "question": "Mount Ararat, a snow-capped volcano 5,137 m high, towers over the skyline of Yerevan, Armenia's capital. Armenians honor it as their nation's symbol, and by an old tradition Noah's ark came to rest on it. Yet the mountain stands outside Armenia. Armenia has four neighbors, Georgia, Azerbaijan, Iran and Türkiye (Turkey), and Ararat lies just over the border in the one that stretches west from there as far as Greece. In which country does it stand?",
+     "answer": "Türkiye",
+     "choices": [
+      "Türkiye",
+      "Georgia",
+      "Iran",
+      "Azerbaijan"
+     ],
+     "context": "Ararat rises in the far east of Türkiye (Turkey), about 65 km south of Yerevan, and it is Türkiye's highest mountain. The border, settled by treaty in 1921, follows the Aras River there, and the river flows between the city and the mountain. So a mountain that stands on Armenia's coat of arms lies on the other side of the line. Iran's border runs close by, and so does Nakhchivan, a piece of Azerbaijan cut off from the rest of the country."
+    },
+    "why": "measured, 56 km"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the mountain once lay in Armenian lands and that a border drawn after the First World War left it on the far side. Everything the stem tells now, the coat of arms, the skyline, the symbol, says Armenia, and the answer leaves the reader asking how."
+  },
+  "check": {
+   "of": "661546ca6d40",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Ararat"
+   ]
+  }
+ }
+}

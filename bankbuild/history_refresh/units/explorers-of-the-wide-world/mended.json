@@ -1,0 +1,109 @@
+{
+ "0f8bfa8730": {
+  "first": {
+   "question": "Christopher Columbus took his son Ferdinand, aged thirteen, on his last voyage in 1502. The sailors lived on ship's biscuit, a bread baked hard so that it would keep. In the heat and damp it filled with maggots. What did Ferdinand see many of the men do with it?",
+   "answer": "Wait until dark to eat it",
+   "choices": [
+    "Use it as bait to catch fish",
+    "Bake it a second time",
+    "Pick the maggots out one by one",
+    "Wait until dark to eat it"
+   ],
+   "context": "Ferdinand wrote that many men waited for darkness to eat their biscuit porridge, so \"that they might not see the maggots.\" Others were so used to maggots that they did not trouble to pick them out. Ship's biscuit fed sailors for hundreds of years."
+  },
+  "first_hash": "1388edc06b",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "1388edc06b",
+    "was": {
+     "question": "Christopher Columbus took his son Ferdinand, aged thirteen, on his last voyage in 1502. The sailors lived on ship's biscuit, a bread baked hard so that it would keep. In the heat and damp it filled with maggots. What did Ferdinand see many of the men do with it?",
+     "answer": "Wait until dark to eat it",
+     "choices": [
+      "Use it as bait to catch fish",
+      "Bake it a second time",
+      "Pick the maggots out one by one",
+      "Wait until dark to eat it"
+     ],
+     "context": "Ferdinand wrote that many men waited for darkness to eat their biscuit porridge, so \"that they might not see the maggots.\" Others were so used to maggots that they did not trouble to pick them out. Ship's biscuit fed sailors for hundreds of years."
+    },
+    "why": "Baking it again, picking it clean and using it for bait all fitted, and the answer only raised another why. The odd fact (they waited until dark) is now told, with their hunger, and the key is the reason."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the men were hungry, had little else to eat, and could not bear the sight of what was in it; or tell that they waited until dark and ask why. As told, baking it again, picking it clean or using it for bait all fit."
+  },
+  "check": {
+   "of": "3bd0f6ed5c96",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.history.com/articles/christopher-columbus-ships-caravels",
+    "https://www.gutenberg.org/cache/epub/8519/pg8519.html"
+   ]
+  }
+ },
+ "f796647abb": {
+  "first": {
+   "question": "Portugal's captains sailed farther and farther down the coast of Africa in the 1400s, and they came home with gold. King John II, who ruled from 1481, gave them a new goal. What did he send them to find?",
+   "answer": "A way to Asia by sea",
+   "choices": [
+    "The place where the Nile began",
+    "Good trees for building ships",
+    "A way to Asia by sea",
+    "The Fountain of Youth"
+   ],
+   "context": "Pepper, cinnamon and cloves came from Asia through the hands of many merchants, and they sold for high prices in Europe. A king with his own sea road could buy them where they grew. Portugal's ships found the way in 1498, three years after John died."
+  },
+  "first_hash": "d3da72fe26",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "d3da72fe26",
+    "was": {
+     "question": "Portugal's captains sailed farther and farther down the coast of Africa in the 1400s, and they came home with gold. King John II, who ruled from 1481, gave them a new goal. What did he send them to find?",
+     "answer": "A way to Asia by sea",
+     "choices": [
+      "The place where the Nile began",
+      "Good trees for building ships",
+      "A way to Asia by sea",
+      "The Fountain of Youth"
+     ],
+     "context": "Pepper, cinnamon and cloves came from Asia through the hands of many merchants, and they sold for high prices in Europe. A king with his own sea road could buy them where they grew. Portugal's ships found the way in 1498, three years after John died."
+    },
+    "why": "The reader was never told what the king was after, so the source of the Nile fitted too. The goal (a sea road to Asia) and the price of spices are now in the stem, and the key is the reason for the goal."
+   },
+   {
+    "round": "t7",
+    "from": "f796647abb",
+    "was": {
+     "question": "Portugal's captains sailed farther and farther down the coast of Africa in the 1400s, and they came home with gold. King John II, who ruled from 1481, gave them a new goal: to get around Africa and find a way by sea to Asia. Pepper and cinnamon came from there. People in Europe paid high prices for them, because the spices passed through the hands of many merchants, and each one added to the price. What did the king hope to do?",
+     "answer": "Buy spices where they grew",
+     "choices": [
+      "Grow the spices in Portugal",
+      "Buy spices where they grew",
+      "Hire the merchants as sailors",
+      "Sell the merchants faster ships"
+     ],
+     "context": "A king with his own sea road could leave out all the merchants in between. Portugal's ships got around the southern end of Africa in 1488, and they reached India in 1498, three years after John died. They came home with pepper and cinnamon."
+    },
+    "why": "a stronger wrong choice"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what he was after: spices sold for high prices in Europe, and they came by land through merchants who each took a share. Without it 'the place where the Nile began' fits a voyage down Africa too."
+  },
+  "check": {
+   "of": "66effe11b038",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new choice is ruled out by the stem: the king's goal is a sea way to Asia, and a tax would only raise the price again. No new fact to source.",
+   "sources": []
+  }
+ }
+}

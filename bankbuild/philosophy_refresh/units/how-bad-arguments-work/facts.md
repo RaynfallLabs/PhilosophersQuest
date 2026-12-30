@@ -171,3 +171,11 @@ F42. Ambiguity is not vagueness. Wikipedia (Vagueness): "a vague predicate is on
 
 F43. A fallacy's conclusion can still be true. Wikipedia (Argument from fallacy): the fallacy fallacy is "analyzing an argument and inferring that, since it contains a fallacy, its conclusion must be false"; "A fallacious argument ... can still have a consequent that happens to be true." (fallacies-about-big-ideas keys the fallacy fallacy; here it is one wrong choice.) Opium does bring sleep, so Moliere's candidate's conclusion is true and his reasoning still empty.
    https://en.wikipedia.org/wiki/Argument_from_fallacy
+
+## Added in the mending (2026-12-28)
+
+F44. QUOTATION. "Silver Blaze" (Memoirs of Sherlock Holmes, Project Gutenberg #834), Holmes on the silence: "a dog was kept in the stables, and yet, though some one had been in and had fetched out a horse, he had not barked enough to arouse the two lads in the loft. Obviously the midnight visitor was some one whom the dog knew well." So Holmes's reason stands in the story: a dog barks at a stranger, this one did not, so it knew the man.
+   https://www.gutenberg.org/files/834/834-h/834-h.htm
+
+F45. Alexinus's nickname and the man who tells the story. Diogenes Laertius 2.109 (R. D. Hicks, Wikisource): Alexinus of Elis was "a man very fond of controversy, for which reason he was called Elenxinus" (Wikipedia renders the nickname "the wrangler", F31). Diogenes Laertius himself is assumed to have lived in the first half of the 3rd century AD (Wikipedia), some five hundred years after Alexinus and Menedemus; his book gives the lives and opinions of the Greek philosophers.
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II ; https://en.wikipedia.org/wiki/Diogenes_La%C3%ABrtius

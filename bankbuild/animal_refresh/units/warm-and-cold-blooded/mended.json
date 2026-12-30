@@ -1,0 +1,352 @@
+{
+ "0a762f88c5": {
+  "first": {
+   "question": "Green iguanas, big plant-eating lizards from Central and South America, now live wild in south Florida. Now and then a winter cold snap drops the night air there to about 5 °C. What happens to many of the iguanas?",
+   "answer": "They stiffen and fall out of the trees",
+   "choices": [
+    "They stiffen and fall out of the trees",
+    "They shiver to keep their bodies warm",
+    "They burn extra food to keep themselves warm",
+    "Most of them die of the cold before morning"
+   ],
+   "context": "An iguana takes its warmth from its surroundings and cannot make its own heat as a mammal does, so the cold slows its whole body until it stiffens and loses its grip on the branches where it rests; most move again once the day warms them. Basking in the sun, an iguana can run about as warm as a person, which is why 'cold-blooded' is a poor name."
+  },
+  "first_hash": "11fb5ebf8d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "11fb5ebf8d",
+    "was": {
+     "question": "Green iguanas, big plant-eating lizards from Central and South America, now live wild in south Florida. Now and then a winter cold snap drops the night air there to about 5 °C. What happens to many of the iguanas?",
+     "answer": "They stiffen and fall out of the trees",
+     "choices": [
+      "They stiffen and fall out of the trees",
+      "They shiver to keep their bodies warm",
+      "They burn extra food to keep themselves warm",
+      "Most of them die of the cold before morning"
+     ],
+     "context": "An iguana takes its warmth from its surroundings and cannot make its own heat as a mammal does, so the cold slows its whole body until it stiffens and loses its grip on the branches where it rests; most move again once the day warms them. Basking in the sun, an iguana can run about as warm as a person, which is why 'cold-blooded' is a poor name."
+    },
+    "why": "The stem hid that an iguana makes no heat, sleeps in trees and gets up again, so 'most of them die' fitted; it now tells the fall and asks its cause (same fact, key reworded)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Most of them die of the cold before morning' could be true by the stem. Say that they sleep up in the branches, that an iguana makes no heat of its own, and that most are walking about again once the sun has warmed them."
+  },
+  "check": {
+   "of": "02a5ea72cd0f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/frozen-iguanas-falling-florida-freeze",
+    "https://wildlife.org/unusually-cold-florida-weather-causes-cold-stunned-iguanas/",
+    "https://grokipedia.com/page/Green_iguana"
+   ]
+  }
+ },
+ "569afb75eb": {
+  "first": {
+   "question": "The Etruscan shrew weighs about 2 grams, making it one of the smallest mammals alive, and it hunts insects and their larvae, mostly at night. Like every mammal, it is an endotherm, making its own body heat. How much food does it eat in a day?",
+   "answer": "About twice its own weight",
+   "choices": [
+    "About twice its own weight",
+    "About ten times its own weight",
+    "About half its own weight",
+    "About a tenth of its own weight"
+   ],
+   "context": "An Etruscan shrew eats about one and a half to two times its own weight every day, in meals an hour or two apart, and without food it dies within hours. Its tiny body has a great deal of skin for its bulk, so it loses heat fast and must burn food nonstop to replace it; its heart can beat about 1,500 times a minute."
+  },
+  "first_hash": "0518a9b1f2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0518a9b1f2",
+    "was": {
+     "question": "The Etruscan shrew weighs about 2 grams, making it one of the smallest mammals alive, and it hunts insects and their larvae, mostly at night. Like every mammal, it is an endotherm, making its own body heat. How much food does it eat in a day?",
+     "answer": "About twice its own weight",
+     "choices": [
+      "About twice its own weight",
+      "About ten times its own weight",
+      "About half its own weight",
+      "About a tenth of its own weight"
+     ],
+     "context": "An Etruscan shrew eats about one and a half to two times its own weight every day, in meals an hour or two apart, and without food it dies within hours. Its tiny body has a great deal of skin for its bulk, so it loses heat fast and must burn food nonstop to replace it; its heart can beat about 1,500 times a minute."
+    },
+    "why": "The key was a bare amount that 'half its own weight' fitted as well; the amount is now told and its reason asked (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'About half its own weight' is already a great deal and fits just as well. Give the reason that leads to the number: a body so small has a lot of skin for its size and loses heat very fast, its heart beats up to 1,500 times a minute or so, and it can starve within hours. Even so, half should give way to a choice farther from the truth."
+  },
+  "check": {
+   "of": "31233fc426c0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Etruscan_shrew"
+   ]
+  }
+ },
+ "813616584f": {
+  "first": {
+   "question": "Dominic McCafferty's team photographed emperor penguins with a heat-sensing camera at their breeding colony in Antarctica, in the freezing air of midwinter under a clear sky. Most of each bird is wrapped in thick feathers. What did the pictures show about the outside of that feather coat?",
+   "answer": "It was colder than the air around it",
+   "choices": [
+    "It was colder than the air around it",
+    "It was warmer than the air around it",
+    "It was just as cold as the air around it",
+    "It was nearly as warm as the bird's body"
+   ],
+   "context": "The feathers on the penguins' bodies were on average about 4 °C colder than the freezing air, because they gave off heat to a clear sky far colder still; only the head, flippers and feet were a little warmer than the air. The thick feathers trap so much air that hardly any of the bird's body heat gets through, so the penguin stays warm inside while the outside of its coat is colder than the air."
+  },
+  "first_hash": "b35906acff",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b35906acff",
+    "was": {
+     "question": "Dominic McCafferty's team photographed emperor penguins with a heat-sensing camera at their breeding colony in Antarctica, in the freezing air of midwinter under a clear sky. Most of each bird is wrapped in thick feathers. What did the pictures show about the outside of that feather coat?",
+     "answer": "It was colder than the air around it",
+     "choices": [
+      "It was colder than the air around it",
+      "It was warmer than the air around it",
+      "It was just as cold as the air around it",
+      "It was nearly as warm as the bird's body"
+     ],
+     "context": "The feathers on the penguins' bodies were on average about 4 °C colder than the freezing air, because they gave off heat to a clear sky far colder still; only the head, flippers and feet were a little warmer than the air. The thick feathers trap so much air that hardly any of the bird's body heat gets through, so the penguin stays warm inside while the outside of its coat is colder than the air."
+    },
+    "why": "Nobody could tell what a clear sky does, so 'just as cold as the air' fitted; the surprise is now told with its cause, and the stem asks what it shows of the coat (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the question is how warm the outside of the coat was, set against the air. Say what a clear sky does: on a clear night things give off heat to the sky, so that a car roof can grow frost while the air is still above freezing. Say too that very little of the bird's heat gets through the feathers."
+  },
+  "check": {
+   "of": "c3073d39ff23",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gla.ac.uk/news/archiveofnews/2013/march/headline_269875_en.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3645025",
+    "https://en.wikipedia.org/wiki/Radiative_cooling"
+   ]
+  }
+ },
+ "5ee07dd6b2": {
+  "first": {
+   "question": "A bumblebee sits on a flower on a cool spring morning, with the air at about 13 °C. Before it can fly, its thorax, the middle part of its body, must warm to at least 30 °C. About five minutes later it takes off. How has it warmed up?",
+   "answer": "It shivers hard, with its wings held still",
+   "choices": [
+    "It shivers hard, with its wings held still",
+    "It beats its wings fast while gripping the flower",
+    "It rubs its legs hard against its furry body",
+    "It hides deep in the flower's sheltering petals"
+   ],
+   "context": "A bumblebee warms up by shivering: the flight muscles that fill most of its thorax work against each other without moving the wings, so their energy turns to heat instead of flight. Insects are ectotherms, but this lets a bumblebee fly on mornings too cold for most bees."
+  },
+  "first_hash": "aaed2a5e31",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aaed2a5e31",
+    "was": {
+     "question": "A bumblebee sits on a flower on a cool spring morning, with the air at about 13 °C. Before it can fly, its thorax, the middle part of its body, must warm to at least 30 °C. About five minutes later it takes off. How has it warmed up?",
+     "answer": "It shivers hard, with its wings held still",
+     "choices": [
+      "It shivers hard, with its wings held still",
+      "It beats its wings fast while gripping the flower",
+      "It rubs its legs hard against its furry body",
+      "It hides deep in the flower's sheltering petals"
+     ],
+     "context": "A bumblebee warms up by shivering: the flight muscles that fill most of its thorax work against each other without moving the wings, so their energy turns to heat instead of flight. Insects are ectotherms, but this lets a bumblebee fly on mornings too cold for most bees."
+    },
+    "why": "Beating its wings fitted as well as shivering; the shivering is now told and the stem asks how muscles can work so hard with the wings still (key changed)."
+   },
+   {
+    "round": "p3",
+    "from": "5ee07dd6b2",
+    "was": {
+     "question": "A bumblebee sits on a flower on a cool spring morning, with the air at about 13 °C. It cannot fly until the muscles that fill its thorax, the middle part of its body, have warmed to about 30 °C. In flight, one set of these muscles lifts its wings, and another set pulls them down. To warm up, the bee shivers. Both sets of muscles work hard, and hard work makes heat. After about five minutes the bee is ready to fly. Yet all the while its wings have hardly moved. How can that be?",
+     "answer": "The two sets pull at the same time",
+     "choices": [
+      "The two sets pull at the same time",
+      "The two sets take turns to pull",
+      "The bee holds its wings down with its legs",
+      "Its wings are stiff from the cold air"
+     ],
+     "context": "If the sets took turns, the wings would beat, as they do in flight. When both pull at once, they work against each other, like two teams in a tug-of-war, so the wings hardly move and the work turns into heat. Insects take most of their warmth from around them, and a bumblebee warms itself in the sun too. But because it can also make heat in this way, it can fly in weather that keeps most other bees at home."
+    },
+    "why": "not true of all insects"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Beating its wings fits as well. Say what a watcher sees: the sun is not on it, and its wings do not stir, yet its body pumps and grows warm. Say too that the thorax is packed with the muscles that it flies with."
+  },
+  "check": {
+   "of": "8baf9356bd1a",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bumblebee",
+    "https://en.wikipedia.org/wiki/Insect_thermoregulation"
+   ]
+  }
+ },
+ "a2838c96c4": {
+  "first": {
+   "question": "A racehorse gallops hard on a hot afternoon, and white foam piles up on its sweaty neck where the reins rub. The foam comes from latherin, a protein in horse sweat that works like soap. What does latherin do for the horse?",
+   "answer": "It helps sweat spread along its hairs and dry",
+   "choices": [
+    "It helps sweat spread along its hairs and dry",
+    "It makes a foam that shades the skin from the sun",
+    "It keeps its long hairs from tangling as it runs",
+    "It makes its sweat taste bad to biting flies"
+   ],
+   "context": "Latherin lowers the surface tension of sweat, as soap does, so the sweat soaks along the hairs of the thick, waterproof coat instead of beading up, then spreads out and evaporates, carrying heat away; the foam where the reins rub is only a side effect. Few mammals besides horses and people cool off mainly by sweating."
+  },
+  "first_hash": "3bab5722dc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3bab5722dc",
+    "was": {
+     "question": "A racehorse gallops hard on a hot afternoon, and white foam piles up on its sweaty neck where the reins rub. The foam comes from latherin, a protein in horse sweat that works like soap. What does latherin do for the horse?",
+     "answer": "It helps sweat spread along its hairs and dry",
+     "choices": [
+      "It helps sweat spread along its hairs and dry",
+      "It makes a foam that shades the skin from the sun",
+      "It keeps its long hairs from tangling as it runs",
+      "It makes its sweat taste bad to biting flies"
+     ],
+     "context": "Latherin lowers the surface tension of sweat, as soap does, so the sweat soaks along the hairs of the thick, waterproof coat instead of beading up, then spreads out and evaporates, carrying heat away; the foam where the reins rub is only a side effect. Few mammals besides horses and people cool off mainly by sweating."
+    },
+    "why": "The stem left out that sweat cools only as it dries and that a horse's coat sheds water; both are told, and all four choices are now ways to cool a horse."
+   },
+   {
+    "round": "p3",
+    "from": "d5b70fc69d",
+    "was": {
+     "question": "On a hot afternoon a racehorse cools itself by sweating as it gallops. But sweat carries heat away only when it dries into the air. A horse's coat is thick and a little oily, and it sheds water, so the sweat might stay in beads down by the skin. A horse's sweat holds latherin, a protein that acts like soap. Where the reins rub, it even froths up into white foam. How does latherin help to cool the horse?",
+     "answer": "It helps sweat spread along the hairs",
+     "choices": [
+      "It helps sweat spread along the hairs",
+      "It makes a foam that shades the skin",
+      "It keeps the sweat from drying too fast",
+      "It makes the horse sweat for longer"
+     ],
+     "context": "Soapy water spreads out instead of beading up, and latherin does the same for sweat. The sweat runs along the hairs to the outside of the coat, dries there and takes heat with it. The foam, which shows mostly where something rubs, is only a side effect. Few mammals besides horses and people cool off mainly by sweating."
+    },
+    "why": "authors say \"probably\"; tested on surfaces, not hairs"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the trouble is: 'A horse cools itself by sweating, but sweat cools only as it dries, and a horse's coat is oily and sheds water.' As told, on a hot afternoon a foam that shades the skin sounds just as good."
+  },
+  "check": {
+   "of": "ae8ae92209fd",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The corrections are right: drops were tested on a water-repellent film, and the authors say 'presumably' and 'probably' of the hairs. The card could say so too.",
+   "sources": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005726",
+    "https://en.wikipedia.org/wiki/Latherin"
+   ],
+   "fix": [
+    [
+     "card: so the sweat can soak along the hairs,",
+     "so the sweat can probably soak along the hairs,",
+     "never tested on hairs"
+    ]
+   ]
+  }
+ },
+ "817fb8eae5": {
+  "first": {
+   "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
+   "answer": "Heat its muscles make, held in by its huge size",
+   "choices": [
+    "Heat its muscles make, held in by its huge size",
+    "Antifreeze in its blood that stops it chilling",
+    "Warm water held against its skin, like a wetsuit",
+    "Warmth stored up in the tropics before it left"
+   ],
+   "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
+  },
+  "first_hash": "3697ad7097",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3697ad7097",
+    "was": {
+     "question": "Leatherback sea turtles swim far north into cold seas, as far as the waters off Canada and Norway, to feed on jellyfish. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea around it. What keeps a leatherback so warm?",
+     "answer": "Heat its muscles make, held in by its huge size",
+     "choices": [
+      "Heat its muscles make, held in by its huge size",
+      "Antifreeze in its blood that stops it chilling",
+      "Warm water held against its skin, like a wetsuit",
+      "Warmth stored up in the tropics before it left"
+     ],
+     "context": "Swimming without rest, a leatherback makes heat in its big muscles, and its sheer size holds that heat in: a huge body has little skin for its bulk, so it cools slowly, and a layer of fat under the skin helps too. Young leatherbacks keep to warm seas; only the grown giants swim into icy water."
+    },
+    "why": "The stem never said how big it is or that other turtles go limp in such cold; how it keeps warm is now told and the stem asks what the warmth is good for, well clear of the denned bear's 'a big body loses heat slowly' (key changed)."
+   },
+   {
+    "round": "p3",
+    "from": "817fb8eae5",
+    "was": {
+     "question": "Green turtles and loggerheads grow about as warm or as cold as the sea around them. Where the water stays below about 10 °C, they grow so weak in time that they cannot swim, and they float helplessly at the surface. The leatherback, the largest of all turtles, is a reptile as well. But its hard-working muscles make heat, and a layer of fat and its great size help to hold that heat in. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea. What can a leatherback do because it keeps so warm?",
+     "answer": "Hunt in seas too cold for other turtles",
+     "choices": [
+      "Hunt in seas too cold for other turtles",
+      "Live on less food than other turtles",
+      "Stay under water for days at a time",
+      "Lay its eggs on cold northern beaches"
+     ],
+     "context": "Leatherbacks live mostly on jellyfish, and they follow them into cold northern waters, as far as Canada and Norway. All that heat has to be paid for in food: by one estimate a leatherback eats nearly three-quarters of its own weight in a day. It still nests on warm beaches, and young leatherbacks keep to warm seas until they have grown."
+    },
+    "why": "food fattens, not a heat bill"
+   },
+   {
+    "round": "p9",
+    "from": "817fb8eae5",
+    "was": {
+     "question": "Green turtles and loggerheads grow about as warm or as cold as the sea around them. Where the water stays below about 10 °C, they grow so weak in time that they cannot swim, and they float helplessly at the surface. The leatherback, the largest of all turtles, is a reptile as well. But its hard-working muscles make heat, and a layer of fat and its great size help to hold that heat in. One leatherback taken from water of about 7.5 °C had a body about 18 °C warmer than the sea. What can a leatherback do because it keeps so warm?",
+     "answer": "Hunt in seas too cold for other turtles",
+     "choices": [
+      "Hunt in seas too cold for other turtles",
+      "Live on less food than other turtles",
+      "Stay under water for days at a time",
+      "Lay its eggs on cold northern beaches"
+     ],
+     "context": "Leatherbacks live mostly on jellyfish, and they follow them into cold northern waters, as far as Canada and Norway. Off Canada they feed hard in summer and fatten up before they swim south again: by one estimate, each eats nearly three-quarters of its own weight in a day. They still nest on warm beaches, and young leatherbacks keep to warm seas until they have grown."
+    },
+    "why": "2018 study found much less"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what sort of body it has: 'It is the largest of all turtles, as heavy as a big horse, it swims almost without rest, and it may stay in the cold for months.' That gives the size to reason from and shuts out heat stored up in the tropics."
+  },
+  "check": {
+   "of": "894f3f10f465",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://link.springer.com/10.1038/s41598-018-29106-1",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3306388",
+    "https://en.wikipedia.org/wiki/Leatherback_sea_turtle"
+   ]
+  }
+ }
+}

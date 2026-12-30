@@ -44,7 +44,7 @@
    "tier": 2,
    "topic": "arthropods",
    "strand": "kinds",
-   "question": "A tick hatches from its egg on six tiny legs. Which group of animals does a tick belong to?",
+   "question": "A tick is a tiny animal that lives on blood. It hatches from its egg on six legs, climbs onto an animal and feeds. After that meal it sheds its skin and comes out with two more legs, which it keeps for the rest of its life. Which group of animals does a tick belong to?",
    "answer": "Arachnids",
    "choices": [
     "Arachnids",
@@ -52,10 +52,12 @@
     "Crustaceans",
     "Centipedes"
    ],
-   "context": "A tick is an arachnid, grouped with the mites and kin to spiders and scorpions. It gains a fourth pair of legs when it first molts, and a grown tick has eight legs and no antennae. People often mistake ticks for insects.",
+   "context": "Arachnids have eight legs, and a tick has eight from its first molt on. Its closest kin are the mites, and spiders and scorpions are its cousins. People often mistake ticks for insects, but a grown insect has six legs, and it has feelers on its head, which no arachnid has.",
    "facts": [
     "F12",
-    "F11"
+    "F11",
+    "F8",
+    "F28"
    ],
    "grade_note": "The 6th-grade arachnid list (spiders, scorpions, ticks, mites) is where a student learns a tick is not an insect; the six-legged larva tests that the grown animal decides its group."
   },
@@ -63,7 +65,7 @@
    "tier": 2,
    "topic": "arthropods",
    "strand": "kinds",
-   "question": "A pill bug, the little grey roly-poly that hides under garden stones, rolls into a tight ball when something touches it. Which group of animals does it belong to?",
+   "question": "A pill bug, the little gray roly-poly that hides under garden stones, rolls into a tight ball when something touches it. Which group of animals does it belong to?",
    "answer": "Crustaceans",
    "choices": [
     "Crustaceans",
@@ -83,20 +85,22 @@
    "tier": 2,
    "topic": "arthropods",
    "strand": "kinds",
-   "question": "A horseshoe crab crawls up a beach in late spring to lay its eggs in the sand, its domed shell wet from the waves. Which animals are its closest kin?",
+   "question": "A horseshoe crab crawls up a beach in late spring to lay its eggs in the sand. It has a hard, domed shell and jointed legs, but it is not a true crab. Crabs have feelers on their heads, and a horseshoe crab has none. It pushes food into its mouth with two small pincers. Which animals are its closest kin?",
    "answer": "Spiders and scorpions",
    "choices": [
     "Spiders and scorpions",
-    "Crabs and lobsters",
-    "Clams and snails",
-    "Beetles and cockroaches"
+    "Beetles and cockroaches",
+    "Centipedes and millipedes",
+    "Clams and snails"
    ],
-   "context": "Despite its name, the horseshoe crab is not a crab or any other crustacean. Like spiders and scorpions it has no antennae, and its first pair of limbs are chelicerae, small feeding limbs by its mouth (pincers in a horseshoe crab or a scorpion, fangs in a spider), so it belongs with them among the chelicerates.",
+   "context": "Horseshoe crabs, spiders and scorpions all lack feelers, while crabs, insects and centipedes have them. All three also have a special first pair of limbs by the mouth, called chelicerae. A spider's end in fangs, and a scorpion's and a horseshoe crab's are small pincers.",
    "facts": [
     "F16",
     "F17",
     "F3",
-    "F25"
+    "F8",
+    "F25",
+    "F26"
    ],
    "grade_note": "The 6th-grade arthropod groups single out the horseshoe crab as the 'crab' that is not a true crab."
   },
@@ -133,7 +137,7 @@
     "It never sheds its skin to grow",
     "It lost its own shell in a fight"
    ],
-   "context": "A hermit crab's front half is armoured like any crab's, but its long, curled rear body is soft, with no hard covering of its own, so it tucks it into an empty snail shell for protection from predators. It still sheds its skin as it grows, and when it outgrows its shell it must find a bigger one.",
+   "context": "A hermit crab's front half is armored like any crab's, but its long, curled rear body is soft, with no hard covering of its own, so it tucks it into an empty snail shell for protection from predators. It still sheds its skin as it grows, and when it outgrows its shell it must find a bigger one.",
    "facts": [
     "F18",
     "F27"
@@ -144,15 +148,15 @@
    "tier": 2,
    "topic": "arthropods",
    "strand": "bodies",
-   "question": "A young barnacle glues itself head-first to a rock and stays there for life, walled inside a little cone of hard plates. When the tide washes over it, a trapdoor at the top opens. How does it catch its food?",
+   "question": "A barnacle looks like a tiny snail stuck to a rock, but it is a cousin of crabs and shrimps. A young barnacle glues itself headfirst to the rock and builds a cone of hard plates around its body. It stays there for life, upside down. When the tide covers it, a trapdoor at the top opens. How does it catch the tiny creatures that drift past?",
    "answer": "It sweeps the water with feathery legs",
    "choices": [
     "It sweeps the water with feathery legs",
-    "It stings drifting prey with tentacles",
-    "It scrapes algae off the rock",
-    "It sucks water in through a siphon"
+    "It stings them with soft tentacles",
+    "It sucks them in through a long, thin tube",
+    "It flicks out a long, sticky tongue"
    ],
-   "context": "A barnacle is a crustacean, kin to crabs and shrimp, lying upside down in its shell with its forehead glued to the rock. It combs tiny drifting food from the water with its feathery legs and sweeps it to its mouth. Limpets scrape algae, anemones sting with tentacles and clams draw in water through siphons.",
+   "context": "A barnacle lies with its head at the bottom of the cone and its legs toward the door. It combs the water with its feathery legs and sweeps tiny bits of food down to its mouth. Sea anemones sting their prey with tentacles, and clams draw in water through a tube called a siphon.",
    "facts": [
     "F19",
     "F20"
@@ -163,19 +167,19 @@
    "tier": 2,
    "topic": "arthropods",
    "strand": "bodies",
-   "question": "A house centipede dashes across a basement floor and seizes a cockroach, and its venom soon stills the struggling roach. Which part of the centipede injects the venom?",
-   "answer": "Its first pair of legs",
+   "question": "A house centipede chases down a cockroach on a basement floor, and its venom soon stills the roach. The venom does not come from the centipede's tail or from its jaws. It flows out of legs that have turned into sharp claws. The claws reach forward, close to the centipede's mouth, ready to stab its prey. Which legs are they?",
+   "answer": "The first pair, just behind its head",
    "choices": [
-    "Its first pair of legs",
-    "Its long last pair of legs",
-    "A stinger at its tail end",
-    "Its two long antennae"
+    "The first pair, just behind its head",
+    "The last pair, at its tail end",
+    "The middle pair, halfway along",
+    "Every pair, from head to tail"
    ],
-   "context": "A centipede's first pair of legs has become a pair of curved venom claws just behind its head, with venom glands running to their tips; no other animal has them. Its long last legs are not used for walking, and its long antennae sense touch and smell; neither carries venom.",
+   "context": "A centipede's first pair of legs has become two curved venom claws, with a venom gland running to the tip of each. No other animal has them. A house centipede's last pair of legs is very long, but it uses those to feel things and to hold prey, not to inject venom.",
    "facts": [
     "F21",
     "F22",
-    "F26"
+    "F29"
    ],
    "grade_note": "Middle-school texts describe centipedes as fast hunters whose first pair of legs is changed into poison fangs."
   },

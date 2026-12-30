@@ -413,3 +413,90 @@ F42. Jefferson on Sidney's Discourses (1804 letter, per Grokipedia, Algernon Sid
 "probably the best elementary book of the principles of government, as founded in natural right" (the
 fact-checker's note; Founders Online would not load by fetch). The context keeps "probably".
     https://grokipedia.com/page/Algernon_Sidney
+
+## Added in the mending for the whole scene (2026-12-27)
+
+F43. Sidney the man, his book and his papers. He was "the second surviving son of Robert Sidney, 2nd Earl of
+Leicester" (Grokipedia). The Discourses were "Directly prompted by the 1680 publication of Sir Robert Filmer's
+Patriarcha" (Grokipedia). In 1683 his unpublished manuscripts were "seized from Sidney's study" (Grokipedia); his
+papers, the draft of the Discourses among them, were taken when he was arrested (Wikipedia). At his trial he argued
+that writing privately was his right so long as nothing was published, and Jeffreys ruled "Scribere est agere"
+("to write is to act") (Wikipedia). QUOTATION, Discourses ch. 3, sect. 21: "but he is a slave who serves the best
+and gentlest man in the world, as well as he who serves the worst". In plain words: a kind master is a master still.
+    https://grokipedia.com/page/Algernon_Sidney ; https://en.wikipedia.org/wiki/Algernon_Sidney ;
+    https://www.constitution.org/2-Authors/as/dcg_321.htm
+
+F44. QUOTATION. Robert Filmer, Patriarcha (printed 1680), ch. 1, sect. 1: "the greatest liberty in the world - if it
+be duly considered - is for a people to live under a monarch. It is the Magna Charta of this kingdom; all other shows
+or pretexts of liberty are but several degrees of slavery, and a liberty only to destroy liberty." (A 1680 copy at EEBO
+prints the first aside in round brackets.) Sect. 10: "If we compare the natural rights of a father with those of a king,
+we find them all one, without any difference at all but only in the latitude or extent of them"; "all the duties of a
+king are summed up in an universal fatherly care of his people." In plain words: a king rules his people as a father
+rules his children.
+    https://constitution.org/1-History/eng/patriarcha.htm ; https://quod.lib.umich.edu/e/eebo/A41310.0001.001/26:6?vid=31856
+
+F45. QUOTATION. Hobbes, Leviathan ch. 21 (the choice modernizes the spelling): "A Free-Man, is he, that in those things,
+which by his strength and wit he is able to do, is not hindred to doe what he has a will to." And: "Whether a
+Common-wealth be Monarchicall, or Popular, the Freedome is still the same." In plain words: a man is free when nothing
+stops him, whoever rules.
+    https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_21 ; https://standardebooks.org/ebooks/thomas-hobbes/leviathan/text/chapter-21
+
+F46. QUOTATION. John Milton, The Tenure of Kings and Magistrates (1649), first paragraph: "For indeed none can love
+freedom heartily, but good men; the rest love not freedom, but license."
+    https://oll.libertyfund.org/titles/milton-the-tenure-of-kings-and-magistrates ; https://en.wikiquote.org/wiki/John_Milton
+
+F47. QUOTATION. Montesquieu, The Spirit of the Laws XV.2: "Neither is it true that a freeman can sell himself. Sale
+implies a price; now when a person sells himself, his whole substance immediately devolves to his master; the master,
+therefore, in that case, gives nothing, and the slave receives nothing." In plain words: a slave's goods are his
+master's, so the price would go back to the buyer.
+    https://www.constitution.org/2-Authors/cm/sol_15.htm
+
+F48. Locke's exception. Second Treatise, sect. 85: "there is another sort of servants, which by a peculiar name we call
+slaves, who being captives taken in a just war, are by the right of nature subjected to the absolute dominion and
+arbitrary power of their masters." Sect. 24 calls slavery "the state of war continued, between a lawful conqueror and a
+captive".
+    https://www.gutenberg.org/files/7370/7370-h/7370-h.htm (Sect. 24, 85)
+
+F49. QUOTATION. John Austin (1790-1859), English jurist and barrister, first professor of jurisprudence at the University
+of London, The Province of Jurisprudence Determined (1832), Lecture V: "The existence of law is one thing; its merit or
+demerit is another." "A law, which actually exists, is a law, though we happen to dislike it".
+    https://plato.stanford.edu/entries/austin-john/
+
+F50. The letter to Tiffany (adds to F24). Isaac Hall Tiffany (1778-1859), an attorney of Schoharie, New York, wrote to
+Jefferson on 18 March 1819 and asked him to define the terms "liberty," "republic," "constitution," "government," and
+"politics" (Monticello's encyclopedia; Founders Online). Jefferson answered on 4 April 1819: "Of liberty I would say that,
+in the whole plenitude of its extent, it is unobstructed action according to our will. But rightful liberty is unobstructed
+action according to our will within limits drawn around us by the equal rights of others. I do not add 'within the limits of
+the law,' because law is often but the tyrant's will, and always so when it violates the right of an individual."
+    https://www.monticello.org/encyclopedia/isaac-h-tiffany (read in search results; the page refuses fetches) ;
+    https://founders.archives.gov/documents/Jefferson/03-14-02-0136 ; https://famguardian.org/Subjects/Politics/ThomasJefferson/jeff0100.htm ;
+    https://wist.info/jefferson-thomas/2084/
+
+F51. The two ancients in F28. ARISTOTLE: his school collected the constitutions of 158 cities (Diogenes Laertius 5.27), from
+which he drew the general principles of his Politics; Politics III.7 (Jowett): the true forms of government are those that
+"govern with a view to the common interest", and the rest are perversions. CICERO, consul in 63 BC, attacked Mark Antony's
+grabs at power in fourteen speeches, the Philippics (44-43 BC), was put on the list of men to be killed, and died on 7
+December 43 BC (Grokipedia). On the Republic III.22 (Barham): "There is a true law, a right reason, conformable to nature,
+universal, unchangeable, eternal"; "It is not one thing at Rome and another at Athens; one thing to-day and another
+to-morrow". PLATO's Republic draws a perfect city ruled by philosophers. SENECA was tutor and then adviser to the emperor Nero.
+    aristotle-who-studied-everything F9 ; plato-republic-and-aristotle-politics F17 ; relativism-and-its-answers F25 ;
+    the-stoics-what-is-up-to-us F7 ; https://grokipedia.com/page/Cicero ; http://classics.mit.edu/Aristotle/politics.3.three.html
+
+F52. How the Notes on the State of Virginia came to be written. Francois Barbe-Marbois, secretary of the French
+delegation in Philadelphia, sent a set of questions to each of the thirteen states in 1780; Jefferson, governor of Virginia
+1779-1781, answered for his state, finished a first version in 1781 and enlarged it in 1782-83; it was printed in Paris in 1785,
+the only full-length book he published in his lifetime (Wikipedia). Query XVIII: "The whole commerce between master and slave
+is a perpetual exercise of the most boisterous passions, the most unremitting despotism on the one part, and degrading
+submissions on the other. Our children see this, and learn to imitate it". Jefferson "owned over 600 slaves throughout his
+life" (Grokipedia). The Declaration (4 July 1776): "endowed by their Creator with certain unalienable Rights".
+    https://en.wikipedia.org/wiki/Notes_on_the_State_of_Virginia ; https://avalon.law.yale.edu/18th_century/jeffvir.asp ;
+    locke-jefferson-and-the-declaration F40 ; https://www.archives.gov/founding-docs/declaration-transcript
+
+F53. Anselm of Canterbury (about 1033 - 21 April 1109), monk and archbishop (a wrong choice for F6); Aquinas was twice regent
+master of theology at the University of Paris, first from 1256.
+    anselm-aquinas-and-arguments-for-god F1 ; aquinas-and-the-schoolmen F3
+
+F54. Governors of Virginia from 1776: Patrick Henry (1776-1779), Thomas Jefferson (1779-1781), Thomas Nelson Jr. (1781),
+Benjamin Harrison V (1781-1784), Patrick Henry again (1784-1786). Neither George Mason nor James Madison, the later
+president, was ever governor (Wikipedia, List of governors of Virginia).
+    https://en.wikipedia.org/wiki/List_of_governors_of_Virginia

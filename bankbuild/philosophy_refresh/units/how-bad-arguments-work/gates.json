@@ -2,11 +2,11 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "87cba61af4": {
+  "5892411efe": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(82>70)"
+    "voice: too_long(114>85)"
    ],
    "flag": []
   },
@@ -35,11 +35,11 @@
    ],
    "flag": []
   },
-  "0c271dc3ce": {
+  "8e864da718": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(34<40)"
+    "voice: short(38<40)"
    ],
    "flag": []
   },
@@ -63,21 +63,24 @@
    "info": [],
    "flag": []
   },
-  "45cc6ac3de": {
+  "15f52d6bfc": {
    "fail": [],
    "warn": [],
    "info": [
-    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)"
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: too_long(120>85)"
    ],
    "flag": []
   },
-  "57c172b628": {
+  "4f8c907b7f": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(101>85)"
+   ],
    "flag": []
   },
-  "3bc93a55ac": {
+  "f75e7d5779": {
    "fail": [],
    "warn": [],
    "info": [

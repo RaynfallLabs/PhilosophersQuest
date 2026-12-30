@@ -180,3 +180,38 @@ F33. The Reveries in English: no published English translation was read, so no q
     https://fr.wikisource.org/wiki/Les_R%C3%AAveries_du_promeneur_solitaire/Septi%C3%A8me_Promenade
 
 LEAD (540c4b29ff swap). René Descartes, Discourse on the Method (1637), Part V: two sure means tell a man from a machine, speech fitted to any meaning and acting from knowledge; by these the beasts are shown to have "no reason at all", and nature acts in them by the disposition of their organs, as a clock does. (The beast-machine view.) Rousseau, Discourse on Inequality, Part I: "I see nothing in any animal but an ingenious machine"; it is not so much understanding as free agency that marks man, and then self-improvement, the quality that "will admit of no dispute".
+
+## Added by the mender (p1, 2026-12-28)
+
+F34. QUOTATIONS. Discourse on the Arts and Sciences (Cole), Preface: "Setting myself up against all that is nowadays most admired" ... "I can expect no less than a universal outcry against me"; "I shall be at no pains to please either intellectuals or men of the world." First Part, on polite manners that hide bad morals: "Jealousy, suspicion, fear, coldness, reserve, hate and fraud lie constantly concealed under that uniform and deceitful veil of politeness".
+    https://www.gutenberg.org/files/46333/46333-h/46333-h.htm (Preface; First Part)
+
+F35. QUOTATIONS. Discourse on Inequality, First Part (Cole), the first human beings: "wandering up and down the forests, without industry, without speech, and without home"; "dispersed in the woods among other animals"; a "situation often preferable to our own"; the savage "can have neither foresight nor curiosity"; without the faculty of self-improvement man "would have spent his days insensibly in peace and innocence", but it, "successively producing in different ages his discoveries and his errors, his vices and his virtues, makes him at length a tyrant both over himself and over nature."
+    https://www.gutenberg.org/files/46333/46333-h/46333-h.htm (First Part)
+
+F36. Voltaire to Rousseau, 30 August 1755, on the Discourse on Inequality: he thanks him for his "new book against the human species" and says it "makes one long to go on all fours" (the Whitman College text; other English versions say "human race"). Voltaire had defended luxury in his poem Le Mondain, 1736 (voltaire-candide-and-tolerance F22). Montesquieu, The Spirit of the Laws (1748), and his praise of England's constitution: hobbes-locke-and-rousseau F25.
+    https://www.whitman.edu/VSA/letters/8.30.1755.html
+
+F37. QUOTATIONS. Adam Smith, The Theory of Moral Sentiments (1759), Part III, ch. 2: "Man naturally desires, not only to be loved, but to be lovely; or to be that thing which is the natural and proper object of love." The question quotes it to "lovely". Same chapter: "Nature, when she formed man for society, endowed him with an original desire to please, and an original aversion to offend his brethren." Hobbes too put the wish for esteem in human nature (Leviathan ch. 13): "in the nature of man, we find three principall causes of quarrel. First, Competition; Secondly, Diffidence; Thirdly, Glory." Hume treats the love of fame as a passion in A Treatise of Human Nature (F12).
+    https://www.econlib.org/library/Smith/smMS.html?chapter_num=4 ; https://www.gutenberg.org/files/3207/3207-h/3207-h.htm (ch. XIII) ; https://en.wikipedia.org/wiki/The_Theory_of_Moral_Sentiments (date)
+
+F38. QUOTATIONS. Emile, Book II (Foxley): "Let us lay it down as an incontrovertible rule that the first impulses of nature are always right;" "There is no original sin in the human heart, the how and why of the entrance of every vice can be traced." "This is one reason why I want to bring up Emile in the country", "far from the vile morals of the town, whose gilded surface makes them seductive and contagious to children". (The early education that is "merely negative": F15.)
+    https://www.gutenberg.org/cache/epub/5427/pg5427-images.html (Books I-II)
+
+F39. QUOTATION. Locke, Some Thoughts Concerning Education, sect. 217 (the last): the gentleman's little son, "whom, being then very little, I considered only as white paper, or wax, to be moulded and fashioned as one pleases". The white paper is history's key, so the question uses only the wax.
+    https://sourcebooks.fordham.edu/mod/1692locke-education.asp (sect. 217)
+
+F40. QUOTATIONS. Emile, Book III (Foxley), beside the Crusoe passage: "Let him learn in detail, not from books but from things, all that is necessary in such a case"; "Every substance in nature and every work of man must be judged in relation to his own use"; "Thus he should value iron far more than gold, and glass than diamonds". Book IV, on religion: at fifteen Emile "will not even know that he has a soul", and at eighteen "may not be ready to learn about it".
+    https://www.gutenberg.org/cache/epub/5427/pg5427-images.html (Books III-IV)
+
+F41. QUOTATIONS. Confessions, Book II (1903 translation): Marion answered "Ah, Rousseau! I thought you a good disposition—you render me very unhappy, but I would not be in your situation." "I could never take on me to discharge my heart of this weight in the bosom of a friend" ... "nor could the closest intimacy ever encourage me to it, even with Madam de Warens" ... "all I could do, was to own I had to accuse myself of an atrocious crime, but never said in what it consisted." Book VIII: he resolved "to pass in independence and poverty the little time I had to exist", gave up his post as cash-keeper in Paris and "made myself a copyist of music".
+    https://www.gutenberg.org/cache/epub/3913/pg3913-images.html (Books II, VIII)
+
+F42. QUOTATIONS. Discourse on Inequality, First Part (Cole): "a brute is, at the end of a few months, all he will ever be during his whole life" ... "his species, at the end of a thousand years, exactly what it was the first year of that thousand." Self-improvement in time "draws man out of his original state". Another old answer: Aristotle, Politics I.2 (Ellis): "in this particular man differs from other animals, that he alone has a perception of good and evil, of just and unjust".
+    https://www.gutenberg.org/files/46333/46333-h/46333-h.htm (First Part) ; https://www.gutenberg.org/files/6762/6762-h/6762-h.htm (I.2)
+
+F43. Confessions, Book VIII (1903 translation), after the opera: the Duke d'Aumont asked him "to be at the palace the next day at eleven o'clock" to be presented to the king. Diderot later "severely reproached me with my indifference about the pension", and it was their first serious quarrel.
+    https://www.gutenberg.org/cache/epub/3913/pg3913-images.html (Book VIII)
+
+F44. Confessions, Book VI (1903 translation), the wine and the bread at Lyons: "I could never drink without eating; the difficulty lay therefore, in procuring bread"; "how could a fine gentleman, with a sword at his side, enter a baker's shop to buy a small loaf of bread? it was utterly impossible." Wrong choice: Benjamin Franklin began his Autobiography in July and August 1771 at Twyford, England; first printed, in part and in French, in 1791 (Grokipedia).
+    https://www.gutenberg.org/cache/epub/3913/pg3913-images.html (Book VI) ; https://grokipedia.com/page/The_Autobiography_of_Benjamin_Franklin

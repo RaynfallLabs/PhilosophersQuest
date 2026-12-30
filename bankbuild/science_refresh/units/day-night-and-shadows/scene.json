@@ -1,0 +1,146 @@
+{
+ "b2b239c13e": {
+  "retell": "A stick's shadow points west in the early morning. Which way in the late afternoon?",
+  "guessed": [],
+  "could_be": [
+   "east"
+  ],
+  "fits": {
+   "Toward the south": "no, because the shadow lies opposite the Sun",
+   "Toward the east": "could be; the Sun is in the west by then",
+   "Toward the north": "no, because that is about noon",
+   "Toward the west": "no, because the Sun has crossed over"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "94338eff56": {
+  "retell": "Day and night follow each other without end in a town. What causes it?",
+  "guessed": [],
+  "could_be": [
+   "Earth spinning on its axis"
+  ],
+  "fits": {
+   "Earth circling the Sun": "no, because that takes a year",
+   "Earth spinning around": "could be",
+   "The Moon blocking the Sun": "no, because that is an eclipse",
+   "The Sun circling Earth": "no, because Earth goes round the Sun"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "497fce2fad": {
+  "retell": "Earth spins without stopping; how long is one turn?",
+  "guessed": [],
+  "could_be": [
+   "about 24 hours, one day"
+  ],
+  "fits": {
+   "About 365 days": "no, because that is the trip around the Sun",
+   "About 30 days": "no, because that is about the Moon's month",
+   "About 24 hours": "could be: a day",
+   "About 12 hours": "no, because that is half a turn"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "29d8a6ab78": {
+  "retell": "A girl's shadow lies in front of her on a sunny day. Which way is she facing?",
+  "guessed": [
+   "that the answer is 'away from the Sun' and not a compass direction"
+  ],
+  "could_be": [
+   "away from the Sun",
+   "north, at noon",
+   "west, in the morning"
+  ],
+  "fits": {
+   "Toward the Sun": "no, because then the shadow is behind her",
+   "Away from the Sun": "could be: shadow falls away from the Sun",
+   "With the Sun on her right": "no, because then the shadow is to her left",
+   "With the Sun on her left": "no, because then the shadow is to her right"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "5385df1a84": {
+  "retell": "The Sun seems to cross the sky each day; which way?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "from east to west"
+  ],
+  "fits": {
+   "From south to north": "no, because the Sun rises in the east",
+   "From north to south": "no, because the Sun rises in the east",
+   "From east to west": "could be: up in the east and down in the west",
+   "From west to east": "no, because that is backward"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "8b1fd9e1a2": {
+  "retell": "It is noon for a girl. I am asked the time for a boy on the opposite side of Earth.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Midnight"
+  ],
+  "fits": {
+   "Around noon": "no, because the Sun shines on the other side",
+   "Around sunrise": "no, because that is a quarter turn away",
+   "Around sunset": "no, because that is a quarter turn away",
+   "Around midnight": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "b7a95e8e18": {
+  "retell": "A boy measures a flagpole's shadow each hour from sunrise to sunset. How does its length go through the day?",
+  "guessed": [],
+  "could_be": [
+   "It shrinks until about midday, then grows again"
+  ],
+  "fits": {
+   "Short, then long, then short again": "no, because the low morning Sun makes long shadows",
+   "Long at first, then shorter all day": "no, because it grows again in the afternoon",
+   "Long, then short, then long again": "yes: low Sun, high Sun, low Sun",
+   "The same length all day long": "no, because the Sun moves across the sky"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "2fa1595243": {
+  "retell": "Earth spins on a line from pole to pole. Name the line.",
+  "guessed": [],
+  "could_be": [
+   "Its axis"
+  ],
+  "fits": {
+   "The axis": "yes",
+   "The equator": "no, because the equator runs round the middle",
+   "The orbit": "no, because the orbit is the path round the Sun",
+   "The horizon": "no, because the horizon is where the sky meets the land"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ }
+}

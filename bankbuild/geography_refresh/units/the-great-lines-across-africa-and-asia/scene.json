@@ -1,0 +1,155 @@
+{
+ "f7a54f53ae": {
+  "retell": "Salekhard, a town on the Arctic Circle in western Siberia east of the Urals, stands near the mouth of a great river; which?",
+  "guessed": [
+   "nothing: I need the order of Siberia's rivers from west to east"
+  ],
+  "could_be": [
+   "the Ob",
+   "the Yenisei, if I do not know which is farther west"
+  ],
+  "fits": {
+   "the Amur": "no, in the far east on China's border",
+   "the Lena": "no, in eastern Siberia",
+   "the Ob": "could be: the first great river east of the Urals",
+   "the Yenisei": "no, the next one east, in the middle of Siberia"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "b62403422a": {
+  "retell": "Null Island is the point in the sea where the equator meets the prime meridian; north from there the first land is at Tema, in the country of kente cloth; which country?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Ghana",
+   "Togo, Benin or Ivory Coast next to it, if I do not know kente"
+  ],
+  "fits": {
+   "Gabon": "no, on the equator and well east of the line",
+   "Côte d'Ivoire": "no, west of the line",
+   "Nigeria": "no, east of the line and not known for kente",
+   "Ghana": "could be: Tema and kente"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "2d6155c4b0": {
+  "retell": "The equator runs through a small town south-west of the capital of a landlocked country called the Pearl of Africa. Which country?",
+  "guessed": [],
+  "could_be": [
+   "Uganda",
+   "Rwanda, at a guess, but that is wholly south of the line"
+  ],
+  "fits": {
+   "Uganda": "yes, landlocked, on the equator, and called the Pearl of Africa",
+   "Rwanda": "no, it is just south of the equator",
+   "Ethiopia": "no, it is north of the equator",
+   "South Sudan": "no, it is north of the equator, and too new a country to be 'long called' anything"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "65ccc810aa": {
+  "retell": "A great Chinese city has a statue of five rams for a founding legend, and the Tropic of Cancer runs through its northern districts; name it.",
+  "guessed": [],
+  "could_be": [
+   "Guangzhou"
+  ],
+  "fits": {
+   "Chengdu": "no, because it is inland and north of the tropic",
+   "Shanghai": "no, because it is well north of the tropic",
+   "Wuhan": "no, because it is in the middle of China",
+   "Guangzhou": "could be: the great city of the south, on the tropic"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "6a4eacfdc6": {
+  "retell": "Beijing's latitude crosses the United States near the Kansas-Nebraska line; which US city is about as far north.",
+  "guessed": [
+   "that the line runs on level to a city far off to the east or west of Kansas"
+  ],
+  "could_be": [
+   "Philadelphia",
+   "Denver",
+   "Columbus",
+   "Indianapolis",
+   "New York, nearly"
+  ],
+  "fits": {
+   "Minneapolis": "no, because it is well north of Nebraska's southern edge",
+   "Miami": "no, because it is far to the south",
+   "Atlanta": "no, because it is south of Kansas",
+   "Philadelphia": "could be, it is about level with the Kansas-Nebraska line"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "0348c1445e": {
+  "retell": "A two-island country in the Gulf of Guinea, crossed by the equator, Portuguese until 1975, its larger island named for Saint Thomas.",
+  "guessed": [
+   "that Sao Tome is Portuguese for Saint Thomas"
+  ],
+  "could_be": [
+   "Sao Tome and Principe"
+  ],
+  "fits": {
+   "Cabo Verde": "no, because it is far to the northwest and has many islands",
+   "Seychelles": "no, because it is in the Indian Ocean",
+   "São Tomé and Príncipe": "could be, Sao Tome is Saint Thomas",
+   "Equatorial Guinea": "no, because it has land on the mainland and was Spanish"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "79a14f8f3d": {
+  "retell": "A very large island off southeast Africa in the Indian Ocean, crossed by the Tropic of Capricorn, where Vezo fishers sail canoes to a reef.",
+  "guessed": [],
+  "could_be": [
+   "Madagascar"
+  ],
+  "fits": {
+   "Zanzibar": "no, because it is small and near the equator",
+   "Sri Lanka": "no, because it is off India",
+   "Mauritius": "no, because it is tiny",
+   "Madagascar": "could be, the great island off southeast Africa"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "a2a0529d22": {
+  "retell": "On the equator at Pontianak the noon sun leans north or south most of the year, but on a few days in March and September it is straight overhead and crowds watch the shadows.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "shrink to nothing at noon"
+  ],
+  "fits": {
+   "Point north": "no, because the sun is straight overhead",
+   "Double": "no, because an overhead sun makes shadows shortest",
+   "Vanish": "could be; the light comes straight down",
+   "Grow longer": "no, because an overhead sun makes shadows shortest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ }
+}

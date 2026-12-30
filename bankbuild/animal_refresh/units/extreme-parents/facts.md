@@ -171,3 +171,45 @@ F33. Giant water bug brooding: in all belostomatids studied, brooding is needed,
   - https://www.cambridge.org/core/books/evolution-of-social-behaviour-in-insects-and-arachnids/evolution-of-paternal-care-in-the-giant-water-bugs-heteroptera-belostomatidae/351E8505E8A0D8F23A2A18526A03C497 (search summary: brooding obligatory; unattended eggs "invariably die if left in the open air or submersed")
   - https://www.scielo.sa.cr/pdf/rbt/v54n2/3840.pdf (search summary: surface brooding, brood pumping and brood stroking in Belostomatinae; brood stroking "not observed for Abedus herberti")
   - https://www.nationalgeographic.com/animals/article/single-dads-animals-fathers-day (Kate Boersma on Abedus herberti: "push-ups at the water surface to circulate water around the eggs")
+
+## Added in the mending (2026-12-28)
+F34. The emperor father's curd is "formed from deciduous tissue in the oesophagus" (tissue of his own that is shed); when relieved he walks back to the open water. He can feed the chick this way "for only 3 to 7 days". Some males at colonies near the ice edge may slip away to feed before the egg is laid, so their fast is shorter than the usual 115-120 days (hence "may have eaten nothing for about four months").
+  - https://www.open.edu/openlearn/nature-environment/natural-history/animals-the-extremes-polar-biology/content-section-3.2
+  - https://en.wikipedia.org/wiki/Emperor_penguin ("for only 3 to 7 days"; "fasted for around 120 days since arriving at the colony")
+  - https://www.popsci.com/emperor-penguins-fast-snack/ (search summary: Cape Washington study, 2018)
+
+F35. The pot-bellied (big-belly) seahorse lives in shallow water in "south-eastern Australia and New Zealand" and grows to 35 cm. In this species the lipid "yolk reserves being depleted by embryonic metabolism are replaced by the brooding father" (Skalkos, Van Dyke and Whittington 2020). The 2021 team viewed the pouch "under the microscope at various stages of pregnancy".
+  - https://en.wikipedia.org/wiki/Big-belly_seahorse
+  - https://ses.library.usyd.edu.au/handle/2123/31722 (abstract, via search summary)
+  - https://www.sydney.edu.au/news-opinion/news/2021/09/20/pregnant-male-seahorses-support-growing-babies-by-forming-placen.html
+
+F36. CORRECTS F13 and F31 for Astatotilapia burtoni: the mother eats no other food for about two weeks, but she commonly eats some of her own brood. Jake Sawecki and Peter Dijkstra (Biology Letters, November 2022, doi 10.1098/rsbl.2022.0319) removed all the eggs from about 80 newly spawned laboratory females, put about 25 back into the mouths of half of them, and counted later: 29 of 31 mothers (93 percent) had eaten at least some, about 40 percent of the brood on average, sometimes more than three-quarters. Mothers that had eaten more had higher antioxidant function in the liver. So the old key "Little or nothing" was not safe.
+  - https://www.nationalgeographic.com/animals/article/these-mom-fish-cannibalize-their-babies
+  - https://phys.org/news/2022-11-cichlid-fish-brood-mother-mouth.html ("93% of them had eaten at least some of their young"; "the mothers did not eat regular food")
+  - https://www.the-scientist.com/the-complex-lives-of-cichlid-fish-parents-73455 (Sawecki "returned exactly 25 of them to her mouth" and "sometimes found only 21 or fewer")
+
+F37. A later test in the same laboratory (Hartman, Mitchell and Dijkstra, microPublication Biology, November 2024) took the eggs away from mothers and fed them 0, 1 or 3 fry a day for a week: "liver antioxidant function in females was not affected by feeding treatment". It says that the lack of feeding "may prevent the female from replacing energy reserves and dietary antioxidants", and that the earlier counts suggested "that mothers may ingest some of their offspring". Females in Grone et al. 2012 were 4.1 to 6.0 cm long.
+  - https://micropublication.org/static/pdf/micropub-biology-001352.pdf (read in full)
+  - https://faculty.lsu.edu/maruskalab/files/publications/30_food_deprivation_explains_effects_of_mouthbrooding_on_ovaries.pdf
+
+F38. Darwin's frog is 2.2 to 3.1 cm long. The male takes the eggs into his mouth, "where they enter his vocal sac". It was once thought that he does not eat while brooding, but in 1888 G. B. Howes dissected a brooding male and "identified beetles and flies in his stomach". A vocal sac is open to the mouth by a slit on each side of the tongue; most male frogs have one. Caution: female Darwin's frogs call too (Serrano et al. 2020), so no stem says that only the male calls or that the female lacks the part.
+  - https://en.wikipedia.org/wiki/Darwin%27s_frog
+  - https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/vocal-sac-brooding-frogs-rhinodermatidae
+  - https://en.wikipedia.org/wiki/Vocal_sac
+  - https://repositorio.uchile.cl/handle/2250/178247 (females call; search summary)
+
+F39. An American toad's eggs hatch "in 3 to 12 days", and the tadpoles turn into toads in 50 to 65 days (other sources: about 6 to 10 weeks).
+  - https://en.wikipedia.org/wiki/American_toad
+
+F40. Kupfer's team compared brooding with non-brooding females of Boulengerula taitana: the outer skin is "up to twice as thick in brooding females as in non-brooding females and is full of nutritious fat". The young "depend entirely on this food source for perhaps as long as four weeks".
+  - https://www.sciencedaily.com/releases/2006/04/060414011559.htm
+
+F41. In the spider trials of F25 each tadpole was attached to a probe and slowly presented to a wandering spider in the field at La Selva, Costa Rica, and the team recorded whether the spider attacked it and whether it ate it.
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC4046375 (method via search summary on this pass; the page showed a browser check)
+
+F42. Eggs of Abedus herberti (and of Lethocerus medius) kept without a father: "neither species could remain in water or in air throughout development"; "brooding provides the proper balance between these two necessities" (Entomological Society of America meeting abstract, December 2007).
+  - https://studio.m-anage.com/esa/2007/techprogram/paper_30906.htm
+
+F43. Common Surinam toad young push out of the pockets as fully formed toadlets, "head for the water's surface to breathe", and "can start snapping at food right away".
+  - https://animals.sandiegozoo.org/index.php/node/124
+  - https://www.nationalgeographic.com/animals/amphibians/facts/surinam-toad ("fully formed, half-inch toadlets")

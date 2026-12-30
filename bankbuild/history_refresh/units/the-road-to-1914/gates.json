@@ -2,10 +2,12 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "9f7d14d7ef": {
+  "1468064ae9": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(109>85)"
+   ],
    "flag": []
   },
   "527e1dfa20": {
@@ -16,19 +18,19 @@
    ],
    "flag": []
   },
-  "6a80302758": {
+  "2d23a54988": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(78>70)"
+    "voice: too_long(107>85)"
    ],
    "flag": []
   },
-  "0209b756bc": {
+  "6ad2bf0cb3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(150>85)"
+    "voice: too_long(159>85)"
    ],
    "flag": []
   },
@@ -48,19 +50,19 @@
    ],
    "flag": []
   },
-  "833119b380": {
+  "270f29320b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(147>85)"
    ],
    "flag": []
   },
-  "ed6ff2e8a9": {
+  "5edd42b603": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(90>85)"
+    "voice: too_long(136>85)"
    ],
    "flag": []
   },
@@ -75,11 +77,11 @@
     "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
    ]
   },
-  "3197ad446f": {
+  "370a8bff73": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(124>85)"
+    "voice: too_long(135>85)"
    ],
    "flag": []
   },

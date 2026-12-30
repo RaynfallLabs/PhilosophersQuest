@@ -1,0 +1,136 @@
+{
+ "a979ea77bb": {
+  "retell": "Stapp was sped up to 632 mph in 5 seconds and stopped in 1.4 to test what a body can stand; I am asked which stage pushed hardest on him.",
+  "guessed": [],
+  "could_be": [
+   "the stop, because the same change of speed came in far less time"
+  ],
+  "fits": {
+   "The top speed, when he was moving at his fastest": "no, because steady speed presses on nobody",
+   "The stop, which changed his speed in the least time": "could be, 1.4 seconds against five",
+   "Start and stop alike, as both changed his speed equally": "no, because the times differ, the idea tested",
+   "The start, when the rockets drove him forward hard": "no, because it took five seconds to do what the stop undid in 1.4"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "28269a7320": {
+  "retell": "Barényi doubted that a safe car must be rigid; he built one with a stiff cabin and crumpling ends. How does the crumpling front protect people?",
+  "guessed": [],
+  "could_be": [
+   "it makes the stop take longer, so the force on them is smaller",
+   "it takes up the crash's energy"
+  ],
+  "fits": {
+   "It cuts the speed at which the car hits, so the crash is milder": "no, because the car has already hit when it crumples",
+   "It soaks up the car's momentum, so none of it reaches them": "no, because the people still have to be stopped",
+   "It makes the stop take less time, so the crash is over sooner": "no, because a quicker stop means a harder push",
+   "It makes the stop take longer, so the push on them is gentler": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "e0e900c697": {
+  "retell": "A girl jumps twice off the same wall, landing stiff the first time and bending her knees the second. Compare her change of momentum.",
+  "guessed": [
+   "that she falls to the same speed and ends at rest both times; the same wall is said"
+  ],
+  "could_be": [
+   "the same change, spread over a longer time with less force"
+  ],
+  "fits": {
+   "Smaller, since her bent knees soak up part of it": "no, because the change is fixed by speed at landing and stop",
+   "Smaller, since she takes longer to come to a stop": "no, because longer time cuts the force, not the change",
+   "Larger, since the ground pushes on her for longer": "no, because the force is smaller for the longer time",
+   "The same, since she lands just as fast and stops": "could be: same speed to rest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "17b2a36a11": {
+  "retell": "Two still skaters, he twice her mass, push off each other; how does the size of her momentum compare with his?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the same size, in opposite directions"
+  ],
+  "fits": {
+   "Half as big, since she has half his mass": "no, because she goes faster to make up for it",
+   "Just as big, since the total must stay zero": "could be: they started with none in all",
+   "Zero, like his, since the two started still": "no, because each one is moving",
+   "Twice as big, since she moves twice as fast": "no, because her smaller mass cancels the greater speed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "43bf4eeed6": {
+  "retell": "A ball struck head-on rolls off over the cloth and slows to rest; now nothing moves. A student may think the momentum vanished, against the law.",
+  "guessed": [
+   "That the slowing is by the cloth's friction, which I know from class"
+  ],
+  "could_be": [
+   "No: the cloth's friction passed the momentum to the table and the Earth",
+   "No: the law holds only when no outside force acts, and friction is one"
+  ],
+  "fits": {
+   "No, since momentum is kept only in collisions that bounce": "no, because momentum is kept in every collision when no outside force acts",
+   "No, since an outside force has acted on the balls": "yes: the cloth rubs on the ball from outside the pair, so their momentum need not stay",
+   "No, since the momentum has all turned into heat": "no, because momentum is not energy and cannot turn into heat",
+   "Yes, since total momentum can never change at all": "no, because the momentum of a pair can change when something outside pushes"
+  },
+  "left_asking": "Which outside force? The cloth's rubbing, which the stem lets me see",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "e20837b395": {
+  "retell": "Descartes said size times speed, added up, never changes. Two equal clay lumps hit head on, stick and stop, so by his sum the motion is gone. Huygens had a sum that stays the same even here, and I am asked what it took in.",
+  "guessed": [
+   "That giving opposite motions opposite signs makes the sum zero before and after",
+   "What is meant by a count 'worked out for hard bodies'"
+  ],
+  "could_be": [
+   "The direction of each body's motion",
+   "The square of the speed (which he also used for hard bodies, though it is not kept here)",
+   "The heat made in the crash"
+  ],
+  "fits": {
+   "The time each collision lasts": "no, because time does not make the lost motion come out even",
+   "The direction each body moves in": "could be, and fits: equal and opposite add to zero before and after",
+   "The push each body gives the other": "no, because a push is not a count of motion that is kept",
+   "The square of each body's speed": "no, because squares are never negative, so that sum too would drop to nothing when the lumps stop"
+  },
+  "left_asking": "none; opposite directions cancel before and after",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "20b3ce66d7": {
+  "retell": "A slow truck with 20 times the mass and a cyclist with 20 times the speed are braked by the same force. Which stops later?",
+  "guessed": [
+   "nothing; the masses and speeds are given"
+  ],
+  "could_be": [
+   "neither; they have the same momentum, so the same force stops them in the same time"
+  ],
+  "fits": {
+   "The truck, since its mass is far greater": "no, because its speed is as many times less",
+   "Neither, since the two carry equal momentum": "could be, and is the one: 20 times the mass at a twentieth of the speed, and the same force",
+   "The cyclist, since his speed is far greater": "no, because his mass is as many times less",
+   "The cyclist, since his energy is far greater": "no, because energy settles how far he goes before he stops, not how long he takes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "batch": "s6_b01"
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "5e55d709d3": {
+  "first": {
+   "question": "People counting animals on night drives through Everglades National Park in 1996 and 1997 met mammals of many kinds. Then Burmese pythons, escaped or freed pets, spread through the park. Michael Dorcas's team drove the same roads at night from 2003 to 2011, some 57,000 kilometres in all. Which animal did the team never see even once?",
+   "answer": "Rabbits",
+   "choices": [
+    "Rabbits",
+    "Raccoons",
+    "Opossums",
+    "Bobcats"
+   ],
+   "context": "The team saw no marsh rabbits, cottontails or foxes at all, while raccoon sightings fell by 99.3 percent, opossums by 98.9 and bobcats by 87.5. The losses were worst in the far south of the park, where pythons had lived longest, and the mammals were commonest outside the snakes' range, a pattern that pointed to the pythons."
+  },
+  "first_hash": "9ebd8819c8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9ebd8819c8",
+    "was": {
+     "question": "People counting animals on night drives through Everglades National Park in 1996 and 1997 met mammals of many kinds. Then Burmese pythons, escaped or freed pets, spread through the park. Michael Dorcas's team drove the same roads at night from 2003 to 2011, some 57,000 kilometres in all. Which animal did the team never see even once?",
+     "answer": "Rabbits",
+     "choices": [
+      "Rabbits",
+      "Raccoons",
+      "Opossums",
+      "Bobcats"
+     ],
+     "context": "The team saw no marsh rabbits, cottontails or foxes at all, while raccoon sightings fell by 99.3 percent, opossums by 98.9 and bobcats by 87.5. The losses were worst in the far south of the park, where pythons had lived longest, and the mammals were commonest outside the snakes' range, a pattern that pointed to the pythons."
+    },
+    "why": "Which of four animals was never seen was one line of a table. The numbers are now told, and the question asks what pointed to the pythons; the three places the team compared are laid out in the stem. KEY CHANGED from 'Rabbits'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four fit; it is one line of a table. Tell the findings (raccoons and opossums down by about 99 in 100, and not one rabbit seen) and ask what they show, or how the team could tell that the pythons were to blame: the losses were worst where the snakes had lived longest."
+  },
+  "check": {
+   "of": "4ab72d427880",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.usgs.gov/publications/severe-mammal-declines-coincide-proliferation-invasive-burmese-pythons-everglades",
+    "https://news.vt.edu/articles/2012/01/013112-cnre-pythonsineverglades.html"
+   ]
+  }
+ },
+ "94ebc7e807": {
+  "first": {
+   "question": "Robert McCleery's team fitted marsh rabbits with radio collars, released some in Everglades National Park and others at two sites outside it, and tracked them for about a year. In the park, Burmese pythons ate 77 percent of the rabbits that died. What most often killed the rabbits that died outside the park?",
+   "answer": "Bobcats, coyotes and other hunting mammals",
+   "choices": [
+    "Bobcats, coyotes and other hunting mammals",
+    "Hawks, owls and other birds of prey",
+    "Rattlesnakes and other native snakes",
+    "Burmese pythons, just as they did in the park"
+   ],
+   "context": "Outside the park no python killed a rabbit, and mammals such as bobcats and coyotes caused 71 percent of the deaths whose cause could be told. The comparison pointed to the pythons as the rabbits' main killer in the park, in place of the hunters that take them elsewhere."
+  },
+  "first_hash": "5d988c56b0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5d988c56b0",
+    "was": {
+     "question": "Robert McCleery's team fitted marsh rabbits with radio collars, released some in Everglades National Park and others at two sites outside it, and tracked them for about a year. In the park, Burmese pythons ate 77 percent of the rabbits that died. What most often killed the rabbits that died outside the park?",
+     "answer": "Bobcats, coyotes and other hunting mammals",
+     "choices": [
+      "Bobcats, coyotes and other hunting mammals",
+      "Hawks, owls and other birds of prey",
+      "Rattlesnakes and other native snakes",
+      "Burmese pythons, just as they did in the park"
+     ],
+     "context": "Outside the park no python killed a rabbit, and mammals such as bobcats and coyotes caused 71 percent of the deaths whose cause could be told. The comparison pointed to the pythons as the rabbits' main killer in the park, in place of the hunters that take them elsewhere."
+    },
+    "why": "Hawks, owls and snakes eat rabbits too, and nothing ruled them out. The whole result is now told, with why there were rabbits outside the park and how fast rabbits breed, and the question asks what the contrast shows. KEY CHANGED from 'Bobcats, coyotes and other hunting mammals'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that few or no pythons had reached the two places outside, and what hunters lived there. Hawks and snakes still fit after that, so the better question is about the contrast: tell that hunting mammals such as bobcats killed most of them outside, and ask why such mammals killed so few in the park, or what the test was meant to show."
+  },
+  "check": {
+   "of": "eb64a06ff0ad",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.usgs.gov/news/national-news-release/new-study-sheds-light-mammal-declines-everglades-national-park",
+    "https://www.cbsnews.com/news/burmese-pythons-are-taking-over-the-everglades"
+   ]
+  }
+ },
+ "9452a57727": {
+  "first": {
+   "question": "European starlings, descended from about a hundred birds freed in New York's Central Park in 1890 and 1891, now number tens of millions across North America. They often seize tree holes from bluebirds, woodpeckers and other birds that nest in them. Walter Koenig compared bird counts from before and after starlings reached each area, for 27 native hole-nesting kinds. What did the before-and-after counts show?",
+   "answer": "Little harm showed; only sapsuckers seemed to suffer",
+   "choices": [
+    "Little harm showed; only sapsuckers seemed to suffer",
+    "Little harm showed; only bluebirds seemed to suffer",
+    "Most kinds fell; only sapsuckers held their own",
+    "Most kinds fell; only bluebirds held their own"
+   ],
+   "context": "The counts gave little sign that starlings had cut the native birds' numbers: only the sapsuckers, a group of woodpeckers, showed declines that could be laid on starlings and were not contradicted by other data, and no decline of the bluebirds was laid on them. Starlings do take nest holes, and a fight can cost a native pair its nest, but the feared harm did not show across the continent."
+  },
+  "first_hash": "08a150a0f9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "08a150a0f9",
+    "was": {
+     "question": "European starlings, descended from about a hundred birds freed in New York's Central Park in 1890 and 1891, now number tens of millions across North America. They often seize tree holes from bluebirds, woodpeckers and other birds that nest in them. Walter Koenig compared bird counts from before and after starlings reached each area, for 27 native hole-nesting kinds. What did the before-and-after counts show?",
+     "answer": "Little harm showed; only sapsuckers seemed to suffer",
+     "choices": [
+      "Little harm showed; only sapsuckers seemed to suffer",
+      "Little harm showed; only bluebirds seemed to suffer",
+      "Most kinds fell; only sapsuckers held their own",
+      "Most kinds fell; only bluebirds held their own"
+     ],
+     "context": "The counts gave little sign that starlings had cut the native birds' numbers: only the sapsuckers, a group of woodpeckers, showed declines that could be laid on starlings and were not contradicted by other data, and no decline of the bluebirds was laid on them. Starlings do take nest holes, and a fight can cost a native pair its nest, but the feared harm did not show across the continent."
+    },
+    "why": "Two choices differed only in bluebird or sapsucker, which nobody could know, and the answer left the reader asking how the robbed birds got by. The finding is now told and the question asks that. KEY CHANGED from 'Little harm showed; only sapsuckers seemed to suffer'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Two choices differ only in bluebird or sapsucker, which no reader could know, and the stem names bluebirds and never sapsuckers. Say 'Many people blamed the starling for a great fall in the native birds,' ask 'What did the counts show?', and let the choices differ in how much harm was done, not in which bird."
+  },
+  "check": {
+   "of": "6721591b80e7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://nyis.info/wp-content/uploads/2024/06/Starlings-and-Cavity-Nesters-Koenig-2003.pdf",
+    "https://archive.org/download/biostor-200565/biostor-200565.pdf",
+    "https://archive.org/download/biostor-233729/biostor-233729.pdf",
+    "https://sora.unm.edu/node/2228"
+   ]
+  }
+ },
+ "fcf5541a69": {
+  "first": {
+   "question": "Brown tree snakes reached Guam, most likely as stowaways in military cargo, soon after the Second World War, and over the next decades the island's forest birds disappeared from more and more of it. Some suspected a disease. Julie Savidge set funnel traps baited with birds in forests across the island. Where did snakes raid the traps most often?",
+   "answer": "Where the wild birds had mostly vanished",
+   "choices": [
+    "Where the wild birds had mostly vanished",
+    "Where the wild birds were still plentiful",
+    "Where the forest was thickest and darkest",
+    "Equally often in every part of the island"
+   ],
+   "context": "Snakes raided the traps often where the birds were gone and seldom or never where they held on, the snake's spread across Guam matched the birds' retreat, and Savidge's tests found no disease to blame. The snakes stayed numerous by eating the island's plentiful small lizards as they finished off the birds, which had never faced such a hunter. Of Guam's 12 native forest birds, 10 have vanished from its forests."
+  },
+  "first_hash": "7943eb01f3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7943eb01f3",
+    "was": {
+     "question": "Brown tree snakes reached Guam, most likely as stowaways in military cargo, soon after the Second World War, and over the next decades the island's forest birds disappeared from more and more of it. Some suspected a disease. Julie Savidge set funnel traps baited with birds in forests across the island. Where did snakes raid the traps most often?",
+     "answer": "Where the wild birds had mostly vanished",
+     "choices": [
+      "Where the wild birds had mostly vanished",
+      "Where the wild birds were still plentiful",
+      "Where the forest was thickest and darkest",
+      "Equally often in every part of the island"
+     ],
+     "context": "Snakes raided the traps often where the birds were gone and seldom or never where they held on, the snake's spread across Guam matched the birds' retreat, and Savidge's tests found no disease to blame. The snakes stayed numerous by eating the island's plentiful small lizards as they finished off the birds, which had never faced such a hunter. Of Guam's 12 native forest birds, 10 have vanished from its forests."
+    },
+    "why": "The stem did not say what Savidge was testing, and a hunter might be expected where its food is. It now tells her idea, what the traps were for, that lizards fed the snakes all over the island, and that the traps proved her right. Key and choices unchanged."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what Savidge was testing: whether the snakes, and not a disease, had killed the birds. Then the map of raided traps means something. As told, she might only be asking where snakes hunt, and 'where birds were still plentiful' is a fair guess; 'where' could also mean what sort of forest."
+  },
+  "check": {
+   "of": "40783e50b092",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://agris.fao.org/search/en/records/65de3dc80f3e94b9e5cc5e21",
+    "https://cs.brynmawr.edu/Courses/cs361/spring2008/Readings/Rhodda1997.pdf"
+   ]
+  }
+ },
+ "924ec93e64": {
+  "first": {
+   "question": "Red imported fire ants reached Mobile, Alabama, from South America in the 1930s, probably in soil carried by ship. Sanford Porter's team counted fire ants along roadsides in 13 areas of South America and 12 of North America, and found 4 to 7 times as many in North America. Ruling out other causes one by one, which explanation did the team judge among the likeliest?",
+   "answer": "They left their parasites and other enemies behind",
+   "choices": [
+    "They left their parasites and other enemies behind",
+    "North America's weather suits the ants better",
+    "More North American colonies have several queens",
+    "North American counts were made in a busier season"
+   ],
+   "context": "The gap showed in lawns and pastures too, and season, habitat, weather and the number of queens did not explain it, so by elimination the team judged escape from natural enemies the likeliest cause. In South America fire ants live with diseases and parasites such as phorid flies, whose larvae grow inside a worker's head until it falls off, and several kinds of those flies now live in the southern United States, set loose to fight the ants."
+  },
+  "first_hash": "1f8717457e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1f8717457e",
+    "was": {
+     "question": "Red imported fire ants reached Mobile, Alabama, from South America in the 1930s, probably in soil carried by ship. Sanford Porter's team counted fire ants along roadsides in 13 areas of South America and 12 of North America, and found 4 to 7 times as many in North America. Ruling out other causes one by one, which explanation did the team judge among the likeliest?",
+     "answer": "They left their parasites and other enemies behind",
+     "choices": [
+      "They left their parasites and other enemies behind",
+      "North America's weather suits the ants better",
+      "More North American colonies have several queens",
+      "North American counts were made in a busier season"
+     ],
+     "context": "The gap showed in lawns and pastures too, and season, habitat, weather and the number of queens did not explain it, so by elimination the team judged escape from natural enemies the likeliest cause. In South America fire ants live with diseases and parasites such as phorid flies, whose larvae grow inside a worker's head until it falls off, and several kinds of those flies now live in the southern United States, set loose to fight the ants."
+    },
+    "why": "The stem said that causes were ruled out but not which, so the weather and the many queens both fitted. They are now named as ruled out, and the question asks what the ants had left behind, with choices that would each have the opposite effect. The key is the same fact in new words."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Name the causes that were ruled out: the team compared places with like weather, counted in like seasons, and the difference held whether colonies had one queen or many. Say too that at home the ants are plagued by flies and diseases, if that does not give it away. Now the weather and the many queens both fit."
+  },
+  "check": {
+   "of": "f10e759bf660",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://academic.oup.com/ee/article-abstract/26/2/373/2464512",
+    "https://www.ars.usda.gov/research/publications/publication/?seqNo115=64985"
+   ]
+  }
+ },
+ "21badc939e": {
+  "first": {
+   "question": "An angler hooked a northern snakehead, a toothy, air-breathing fish of China and Korea, in a pond in Crofton, Maryland, in 2002. When officials poisoned the pond, they found the fish had bred there. How had the snakeheads got there?",
+   "answer": "A man bought them live at a market and let them go",
+   "choices": [
+    "A man bought them live at a market and let them go",
+    "They wriggled across land from a nearby river",
+    "Their eggs rode in on the feet of wading birds",
+    "They escaped from a fish farm during a flood"
+   ],
+   "context": "A Maryland man had bought two live snakeheads at a fish market in New York City, kept them for a while, then tipped them into the pond, where they bred. Snakeheads were sold live in food markets and pet shops until the United States banned bringing them in in 2002, and only young ones may wriggle short distances over land; a breeding population has lived in the Potomac River since at least 2004."
+  },
+  "first_hash": "afd5681bd1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "afd5681bd1",
+    "was": {
+     "question": "An angler hooked a northern snakehead, a toothy, air-breathing fish of China and Korea, in a pond in Crofton, Maryland, in 2002. When officials poisoned the pond, they found the fish had bred there. How had the snakeheads got there?",
+     "answer": "A man bought them live at a market and let them go",
+     "choices": [
+      "A man bought them live at a market and let them go",
+      "They wriggled across land from a nearby river",
+      "Their eggs rode in on the feet of wading birds",
+      "They escaped from a fish farm during a flood"
+     ],
+     "context": "A Maryland man had bought two live snakeheads at a fish market in New York City, kept them for a while, then tipped them into the pond, where they bred. Snakeheads were sold live in food markets and pet shops until the United States banned bringing them in in 2002, and only young ones may wriggle short distances over land; a breeding population has lived in the Potomac River since at least 2004."
+    },
+    "why": "A fish farm in flood fitted everything told. That choice is gone, and the stem now rules out the rest: none in the river, none known to breed in the wild in America, a small pond far from any ship. It hints at why someone would buy the fish, and the context tells why he let them go. Key unchanged."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A fish farm in flood fits everything told. Say: 'Nobody farmed the fish anywhere near, and no river in America was known to hold them then. But in some city shops snakeheads were sold live for soup.' And tell, here or in the card, why he let them go: he had wanted them for a soup for his sick sister and no longer needed them."
+  },
+  "check": {
+   "of": "8027698ee9db",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://fws.gov/story/snakehead-dilemma",
+    "https://invasions.si.edu/nemesis/species_summary/166680",
+    "https://webarchive.library.unt.edu/web/20121014043820/http://www.dnr.state.md.us/irc/ssap_report.html",
+    "https://webarchive.library.unt.edu/eot2008/20090114025220/http://www.dnr.state.md.us/dnrnews/pressrelease2002/091802a.html",
+    "https://www.nbcnews.com/news/amp/wbna4864378"
+   ]
+  }
+ },
+ "59ce8a5986": {
+  "first": {
+   "question": "Hawaii's honeycreepers, birds found nowhere else, are dying of bird malaria, which mosquitoes spread. Feral pigs roam the same rain forests, and biologists say the pigs may play a key part in the disease. How do the pigs help it spread?",
+   "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+   "choices": [
+    "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+    "They carry the malaria in their own blood, and mosquitoes pick it up there",
+    "Mosquitoes hide in their bristles by day and ride with them to new valleys",
+    "Their rooting digs up mosquito eggs that lie buried in the forest soil"
+   ],
+   "context": "Pigs push over native tree ferns to eat the soft, starchy core, and the hollows they leave fill with rainwater, where even a small one can raise hundreds of mosquito larvae; Hawaii's malaria mosquito lays its eggs in rafts on standing water, not in soil. Bird malaria lives only in birds and in the mosquitoes that carry it, so the pigs never catch it; they build the mosquitoes' nurseries."
+  },
+  "first_hash": "6a08738ff5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6a08738ff5",
+    "was": {
+     "question": "Hawaii's honeycreepers, birds found nowhere else, are dying of bird malaria, which mosquitoes spread. Feral pigs roam the same rain forests, and biologists say the pigs may play a key part in the disease. How do the pigs help it spread?",
+     "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+     "choices": [
+      "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+      "They carry the malaria in their own blood, and mosquitoes pick it up there",
+      "Mosquitoes hide in their bristles by day and ride with them to new valleys",
+      "Their rooting digs up mosquito eggs that lie buried in the forest soil"
+     ],
+     "context": "Pigs push over native tree ferns to eat the soft, starchy core, and the hollows they leave fill with rainwater, where even a small one can raise hundreds of mosquito larvae; Hawaii's malaria mosquito lays its eggs in rafts on standing water, not in soil. Bird malaria lives only in birds and in the mosquitoes that carry it, so the pigs never catch it; they build the mosquitoes' nurseries."
+    },
+    "why": "Pigs as carriers fitted as well, and nothing said what the mosquitoes lack. The stem now says that this malaria lives only in birds and mosquitoes, that the mosquitoes need still water, and that these forests have little. Key and choices unchanged."
+   },
+   {
+    "round": "p2",
+    "from": "767921ff32",
+    "was": {
+     "question": "Hawaii's honeycreepers are small forest birds found nowhere else in the world. They are dying of bird malaria, which mosquitoes carry from one bird to the next. The malaria lives only in birds and in mosquitoes, and these mosquitoes lay their eggs on still water. In some of the mountain forests, though, the ground is young volcanic soil, and water soaks away into it so fast that there are hardly any pools. Pigs that have gone wild roam the same forests, and biologists say that they may play a key part in the disease. How do the pigs help it spread?",
+     "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+     "choices": [
+      "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+      "They carry the malaria in their own blood, and mosquitoes pick it up there",
+      "Mosquitoes hide in their bristles by day and ride with them to new valleys",
+      "Their rooting digs up mosquito eggs that lie buried in the forest soil"
+     ],
+     "context": "The pigs push over native tree ferns to eat the soft, starchy core, and each hollow that they leave holds a small pool after rain. Even a little one can raise hundreds of mosquito larvae. So the pigs make nurseries for mosquitoes in forests where they would otherwise find few. The pigs never catch the malaria themselves. Parks in Hawaii put up fences to keep them out."
+    },
+    "why": "low-country amakihi now tolerate it"
+   },
+   {
+    "round": "p7",
+    "from": "59ce8a5986",
+    "was": {
+     "question": "Hawaii's honeycreepers are small forest birds found nowhere else in the world. Many of them are dying of bird malaria, which mosquitoes carry from one bird to the next. The malaria lives only in birds and in mosquitoes, and these mosquitoes lay their eggs on still water. In some of the mountain forests, though, the ground is young volcanic soil, and water soaks away into it so fast that there are hardly any pools. Pigs that have gone wild roam the same forests, and biologists say that they may play a key part in the disease. How do the pigs help it spread?",
+     "answer": "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+     "choices": [
+      "They hollow out tree ferns, and mosquitoes breed in the rain that fills them",
+      "They carry the malaria in their own blood, and mosquitoes pick it up there",
+      "Mosquitoes hide in their bristles by day and ride with them to new valleys",
+      "Their rooting digs up mosquito eggs that lie buried in the forest soil"
+     ],
+     "context": "The pigs push over native tree ferns to eat the soft, starchy core, and each hollow that they leave holds a small pool after rain. Even a little one can raise hundreds of mosquito larvae. So the pigs make nurseries for mosquitoes in forests where they would otherwise find few. The pigs never catch the malaria themselves. Parks in Hawaii put up fences to keep them out."
+    },
+    "why": "nothing in the stem ruled the old one out"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Pigs as carriers of the malaria fits the stem as well. Say that this malaria lives only in birds and mosquitoes, and that rain soaks quickly into the forest floor, so that still water is scarce there."
+  },
+  "check": {
+   "of": "72cf58c43be1",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.usgs.gov/news/volcano-watch-mosquito-and-pig-cautionary-tale-two-alien-species",
+    "https://pubs.usgs.gov/publication/70175384"
+   ]
+  }
+ },
+ "2c5014943a": {
+  "first": {
+   "question": "Red lionfish from the Indian and Pacific Oceans, probably let loose from aquariums, have spread across the reefs of Florida, the Bahamas and the Caribbean. Mark Albins and Patrick Lyons watched them hunting small fish off the Bahamas. What does a lionfish do as it creeps up on a small fish?",
+   "answer": "It blows jets of water at the fish",
+   "choices": [
+    "It blows jets of water at the fish",
+    "It stabs the fish with its venomous spines",
+    "It lures the fish with a wriggling fin tip",
+    "It stuns the fish with a sharp click"
+   ],
+   "context": "Squeezing its cheeks, the lionfish puffs pulses of water at its prey, which may confuse it and often turn it to face the lionfish, ready to be swallowed head first; the two knew of no earlier report of a fish doing this to catch fish. Its venomous spines are for defence, and in one test a single lionfish cut the young fish settling on a small reef by 79 percent in five weeks."
+  },
+  "first_hash": "248dcd22e5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "248dcd22e5",
+    "was": {
+     "question": "Red lionfish from the Indian and Pacific Oceans, probably let loose from aquariums, have spread across the reefs of Florida, the Bahamas and the Caribbean. Mark Albins and Patrick Lyons watched them hunting small fish off the Bahamas. What does a lionfish do as it creeps up on a small fish?",
+     "answer": "It blows jets of water at the fish",
+     "choices": [
+      "It blows jets of water at the fish",
+      "It stabs the fish with its venomous spines",
+      "It lures the fish with a wriggling fin tip",
+      "It stuns the fish with a sharp click"
+     ],
+     "context": "Squeezing its cheeks, the lionfish puffs pulses of water at its prey, which may confuse it and often turn it to face the lionfish, ready to be swallowed head first; the two knew of no earlier report of a fish doing this to catch fish. Its venomous spines are for defence, and in one test a single lionfish cut the young fish settling on a small reef by 79 percent in five weeks."
+    },
+    "why": "The question could have been asking for anything, and a student knows only the spines. The jets are now told, with the two facts that explain them (how fish meet a current, and which way round they are swallowed), and the question asks what the jets are for. KEY CHANGED from 'It blows jets of water at the fish'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The question asks for anything at all, and the only thing a student knows of a lionfish is its venomous spines. Say that the spines are only for defence and that it swallows its prey whole, head first; tell that it puffs water at the small fish, and ask why (the fish turns to face the flow, so its head is toward the mouth)."
+  },
+  "check": {
+   "of": "14e22cbc440e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://int-res.com/abstracts/meps/v448/p1-5",
+    "https://datadryad.org/dataset/doi:10.5061/dryad.ncjsxktbd",
+    "https://www.practicalfishkeeping.co.uk/fishkeeping-news/lionfish-huff-and-puff-for-their-dinner/"
+   ]
+  }
+ },
+ "0d64ad709d": {
+  "first": {
+   "question": "Silver carp, Asian fish that leap as high as 3 metres when a boat motor roars past, now crowd the Mississippi and Illinois rivers. They came to the United States on purpose, to a fish farm in Arkansas in 1973, and most likely escaped into the rivers during floods. What job had they been brought to do?",
+   "answer": "Eat the algae clouding catfish ponds",
+   "choices": [
+    "Eat the algae clouding catfish ponds",
+    "Eat the weeds choking catfish ponds",
+    "Eat the snails that carry fish parasites",
+    "Eat the mosquito larvae in the ponds"
+   ],
+   "context": "Silver carp strain floating algae from the water through gill rakers fused into sponge-like plates, so fish farmers and wastewater plants used them to keep ponds clear. In the rivers they compete with native plankton eaters such as paddlefish and bigmouth buffalo. Grass carp were brought in for weeds, black carp for snails and mosquitofish for mosquito larvae."
+  },
+  "first_hash": "f17905548b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f17905548b",
+    "was": {
+     "question": "Silver carp, Asian fish that leap as high as 3 metres when a boat motor roars past, now crowd the Mississippi and Illinois rivers. They came to the United States on purpose, to a fish farm in Arkansas in 1973, and most likely escaped into the rivers during floods. What job had they been brought to do?",
+     "answer": "Eat the algae clouding catfish ponds",
+     "choices": [
+      "Eat the algae clouding catfish ponds",
+      "Eat the weeds choking catfish ponds",
+      "Eat the snails that carry fish parasites",
+      "Eat the mosquito larvae in the ponds"
+     ],
+     "context": "Silver carp strain floating algae from the water through gill rakers fused into sponge-like plates, so fish farmers and wastewater plants used them to keep ponds clear. In the rivers they compete with native plankton eaters such as paddlefish and bigmouth buffalo. Grass carp were brought in for weeds, black carp for snails and mosquitofish for mosquito larvae."
+    },
+    "why": "Other carp really were brought in for weeds and snails, and nothing told what this one eats. The stem now tells how a silver carp feeds and how fine its strainers are, which leaves only the algae. Key and choices unchanged."
+   },
+   {
+    "round": "p2",
+    "from": "85243925be",
+    "was": {
+     "question": "Silver carp are Asian fish that can leap as high as 3 metres when a motorboat roars past. They now crowd the Mississippi and Illinois rivers. A silver carp pumps water through strainers on its gills and swallows whatever they catch. The strainers work like a very fine sponge, and can hold back specks far too small for a person to see. A fish farmer in Arkansas brought the first silver carp to the United States in 1973, to do a job in his ponds. Some later escaped into the rivers, most likely in floods. What was the job?",
+     "answer": "Eat the algae clouding catfish ponds",
+     "choices": [
+      "Eat the algae clouding catfish ponds",
+      "Eat the weeds choking catfish ponds",
+      "Eat the snails that carry fish parasites",
+      "Eat the mosquito larvae in the ponds"
+     ],
+     "context": "The algae that turn a pond green and cloudy are tiny living specks that float in the water, just what a silver carp strains out. Fish farmers and sewage works used the carp to keep ponds clear. In the rivers the same skill does harm, for silver carp take plankton that native fish such as the paddlefish and the bigmouth buffalo live on. Other fish were brought in for the other three jobs: grass carp for weeds, black carp for snails and mosquitofish for mosquito larvae."
+    },
+    "why": "mosquitofish are native to America"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Snails and weeds fit just as well, and other Asian carp were in fact brought for those two jobs. Say what a silver carp eats or how: it has no teeth to crush or tear, and swims with its mouth open, straining the finest green specks from the water."
+  },
+  "check": {
+   "of": "408a1e6c7c88",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Silver_carp",
+    "https://en.wikipedia.org/wiki/Mosquitofish"
+   ]
+  }
+ }
+}

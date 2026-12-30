@@ -138,3 +138,8 @@ F30. The San Joaquin Valley's groundwater lies in thick, loose (unconsolidated) 
 
 F31. The Continental Divide of North America follows "the crest of the Rocky Mountains" and separates water bound for the Pacific from water bound for the Atlantic (the Gulf of Mexico included) and the Arctic (Grokipedia, Drainage divide, as read by the fact-check).
     https://grokipedia.com/page/Drainage_divide
+
+## Added in the mending (2026-12-30)
+
+F32. Read again for the dry-well question: "Pumping a well lowers the water level in and around the well to form a cone of depression in the water table. If the cone of depression extends to other nearby wells, the water level in those wells will be lowered." "The water level in a well can also be lowered if other wells near it are withdrawing water." Drilled wells can go down more than 1,000 feet, while a well where the water table lies near the surface may be shallow (USGS). So a deep well can go on giving water after a shallow one beside it has gone dry.
+    https://www.usgs.gov/special-topics/water-science-school/science/groundwater-wells

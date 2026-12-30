@@ -1,0 +1,189 @@
+{
+ "5c762c7bb4": {
+  "first": {
+   "question": "A sea star clings to a rock at low tide, its arms stiff, rough and knobbly to the touch. What holds its body firm?",
+   "answer": "Chalky plates under its skin",
+   "choices": [
+    "Chalky plates under its skin",
+    "A hard shell outside its skin",
+    "Fluid squeezed by its muscles",
+    "Stiff rods of gristle in its arms"
+   ],
+   "context": "A sea star's skeleton is inside its body: many small plates of a chalky mineral lie in its body wall under a thin living skin, and its knobs and spines grow from them. That sorts it with the animals whose skeleton is inside, like a fish, though it has no backbone; a crab wears its skeleton outside as a hard shell, and an earthworm is held firm only by fluid."
+  },
+  "first_hash": "43e3253607",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "43e3253607",
+    "was": {
+     "question": "A sea star clings to a rock at low tide, its arms stiff, rough and knobbly to the touch. What holds its body firm?",
+     "answer": "Chalky plates under its skin",
+     "choices": [
+      "Chalky plates under its skin",
+      "A hard shell outside its skin",
+      "Fluid squeezed by its muscles",
+      "Stiff rods of gristle in its arms"
+     ],
+     "context": "A sea star's skeleton is inside its body: many small plates of a chalky mineral lie in its body wall under a thin living skin, and its knobs and spines grow from them. That sorts it with the animals whose skeleton is inside, like a fish, though it has no backbone; a crab wears its skeleton outside as a hard shell, and an earthworm is held firm only by fluid."
+    },
+    "why": "\"Rough and knobbly\" sounded like a shell, and fluid was not shut out: the stem now says that living skin covers everything, that the arms bend and that a dried one keeps its shape; the gristle rods are changed for one long bone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Rough and knobbly to the touch' sounds like a shell on the outside. Say that soft living skin covers all of it, and that a dead one, dried right out, keeps its shape for years, which rules out the shell and the fluid."
+  },
+  "check": {
+   "of": "8cec47477e58",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "No source was found that says in so many words that a dried sea star keeps its shape. It follows from the network of chalky plates bound with collagen, and from the trade in dried ones, so it may stand.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ossicle_(echinoderm)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5554833",
+    "https://grokipedia.com/page/Starfish"
+   ]
+  }
+ },
+ "0e9328fcea": {
+  "first": {
+   "question": "The sea mouse, an oval animal about as long as a hand, creeps over muddy sand on the floor of the northeast Atlantic. Its back is hidden under a felt of fine hairs, and the bristles along its sides shimmer blue, green and bronze. Underneath, its body is a flat sole made of about forty segments in a row. Which animals are its closest kin?",
+   "answer": "Earthworms and ragworms",
+   "choices": [
+    "Earthworms and ragworms",
+    "Sea slugs and sea snails",
+    "Sea cucumbers and sea stars",
+    "Woodlice and shore crabs"
+   ],
+   "context": "Despite its fur and its name, the sea mouse is a bristle worm, a segmented worm like the ragworm and the earthworm: most of its forty or so segments carry a pair of bristly flaps, and its 'fur' is a mat of fine bristles too. Slugs, snails and sea cucumbers have no segments, and woodlice and crabs walk on jointed legs."
+  },
+  "first_hash": "20f02d7f73",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "20f02d7f73",
+    "was": {
+     "question": "The sea mouse, an oval animal about as long as a hand, creeps over muddy sand on the floor of the northeast Atlantic. Its back is hidden under a felt of fine hairs, and the bristles along its sides shimmer blue, green and bronze. Underneath, its body is a flat sole made of about forty segments in a row. Which animals are its closest kin?",
+     "answer": "Earthworms and ragworms",
+     "choices": [
+      "Earthworms and ragworms",
+      "Sea slugs and sea snails",
+      "Sea cucumbers and sea stars",
+      "Woodlice and shore crabs"
+     ],
+     "context": "Despite its fur and its name, the sea mouse is a bristle worm, a segmented worm like the ragworm and the earthworm: most of its forty or so segments carry a pair of bristly flaps, and its 'fur' is a mat of fine bristles too. Slugs, snails and sea cucumbers have no segments, and woodlice and crabs walk on jointed legs."
+    },
+    "why": "Segments in a row fitted woodlice and crabs too: the stem now says that it has no shell and no jointed legs, and what it walks on."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Segments in a row fit woodlice and crabs as well. Say that it has no jointed legs and no hard shell, only a soft body with a pair of bristly stumps on each segment."
+  },
+  "check": {
+   "of": "dd4258796449",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aphrodita_aculeata",
+    "https://www.marlin.ac.uk/species/detail/1697",
+    "https://en.wikipedia.org/wiki/Parapodium"
+   ]
+  }
+ },
+ "56a101cc21": {
+  "first": {
+   "question": "A harvestman stalks over a garden wall on eight very long, thin legs, picking up tiny insects and scraps of rotting plants. How is its body built?",
+   "answer": "In one oval piece, with no waist",
+   "choices": [
+    "In one oval piece, with no waist",
+    "In two parts, joined by a thin waist",
+    "In three parts: head, thorax, abdomen",
+    "In many segments, each with legs"
+   ],
+   "context": "A harvestman is an arachnid, kin to the spiders, but the two parts of its body are joined so broadly that it looks like a single oval, while a spider's two parts meet at a thin waist. Harvestmen spin no silk and have no venom glands at all, so the old tale that they are the most venomous animals in the world is a myth."
+  },
+  "first_hash": "e2109188c2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e2109188c2",
+    "was": {
+     "question": "A harvestman stalks over a garden wall on eight very long, thin legs, picking up tiny insects and scraps of rotting plants. How is its body built?",
+     "answer": "In one oval piece, with no waist",
+     "choices": [
+      "In one oval piece, with no waist",
+      "In two parts, joined by a thin waist",
+      "In three parts: head, thorax, abdomen",
+      "In many segments, each with legs"
+     ],
+     "context": "A harvestman is an arachnid, kin to the spiders, but the two parts of its body are joined so broadly that it looks like a single oval, while a spider's two parts meet at a thin waist. Harvestmen spin no silk and have no venom glands at all, so the old tale that they are the most venomous animals in the world is a myth."
+    },
+    "why": "Eight long legs on a wall said spider, and a spider has two parts: the stem now says that it is often taken for a spider and that its body shows it is not one."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that it is the daddy longlegs, that it is often taken for a spider and is not one, and ask what in its body shows that. As told, eight long thin legs on a wall says spider, and a spider has two parts."
+  },
+  "check": {
+   "of": "26926cd08112",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Opiliones",
+    "https://grokipedia.com/page/Opiliones"
+   ]
+  }
+ },
+ "2e9f365280": {
+  "first": {
+   "question": "Henry Astley filmed brittle stars crawling over sand in a pool in Belize. Each has five long arms round a small disc. Most of the time one arm pointed ahead while the two arms beside it rowed the animal along. When a brittle star changed direction, how did it do it?",
+   "answer": "It made a different arm its front",
+   "choices": [
+    "It made a different arm its front",
+    "It spun its disc to face the new way",
+    "It pivoted round on its front arm",
+    "It swung its front arm toward the new way"
+   ],
+   "context": "Astley found that a brittle star turns without rotating its body at all: it makes a different arm its new front, and the two arms beside that one take up the rowing. Built round a centre with no fixed front end, it can let any arm lead, while a fish or a dog must swing its whole body round to turn."
+  },
+  "first_hash": "b3542076e5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b3542076e5",
+    "was": {
+     "question": "Henry Astley filmed brittle stars crawling over sand in a pool in Belize. Each has five long arms round a small disc. Most of the time one arm pointed ahead while the two arms beside it rowed the animal along. When a brittle star changed direction, how did it do it?",
+     "answer": "It made a different arm its front",
+     "choices": [
+      "It made a different arm its front",
+      "It spun its disc to face the new way",
+      "It pivoted round on its front arm",
+      "It swung its front arm toward the new way"
+     ],
+     "context": "Astley found that a brittle star turns without rotating its body at all: it makes a different arm its new front, and the two arms beside that one take up the rowing. Built round a centre with no fixed front end, it can let any arm lead, while a fish or a dog must swing its whole body round to turn."
+    },
+    "why": "Turning the disc or swinging the front arm fitted as well: the stem now says what a brittle star is, that it has no head, that its arms are alike and that the disc did not turn; two wrong choices are new."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a brittle star is (a slim-armed cousin of the sea star) and that it has no head and no front end: all five arms are alike. As told, turning its disc or swinging the front arm, as an animal with a front would, fits as well."
+  },
+  "check": {
+   "of": "216136852efa",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.biologists.com/jeb/article/215/11/1923/10888/Getting-around-when-you-re-round-quantitative",
+    "https://archive2.news.brown.edu/2007-2015/articles/2012/05/brittlestar.html"
+   ]
+  }
+ }
+}

@@ -153,3 +153,14 @@ F40. QUOTATION. The Art of War I.3-6 (Giles, Internet Classics Archive, checked)
 
 F41. QUOTATION. Confucius, Analects 13.29 (Legge, Project Gutenberg #3330, checked again): "Let a good man teach the people seven years, and they may then likewise be employed in war." (Recorded in F25; now used as a wrong choice in 02dd74dbb2.) 13.30 checked again: "To lead an uninstructed people to war, is to throw them away."
    https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
+
+## Added in the mending (round p1, 2026-12-27), each checked on the web now with WebFetch
+
+F42. QUOTATIONS. The Art of War (Giles), more of what the mended stems tell. III.1: "In the practical art of war, the best thing of all is to take the enemy's country whole and intact; to shatter and destroy it is not so good. So, too, it is better to recapture an army entire than to destroy it, to capture a regiment, a detachment or a company entire than to destroy them." (This is the reason that III.2, F10, gives with its "Hence".) I.24: "Attack him where he is unprepared, appear where you are not expected." II.2: "If you lay siege to a town, you will exhaust your strength." II.3-4: "if the campaign is protracted, the resources of the State will not be equal to the strain"; then "your strength exhausted and your treasure spent". IX.42: "If soldiers are punished before they have grown attached to you, they will not prove submissive; and, unless submissive, then will be practically useless." (It goes on: once they are attached, punishments must still be enforced.)
+   http://classics.mit.edu/Tzu/artwar.html
+
+F43. QUOTATIONS. The Art of War XIII (Giles), the spies. XIII.2: "to remain in ignorance of the enemy's condition simply because one grudges the outlay of a hundred ounces of silver in honors and emoluments, is the height of inhumanity." XIII.7: "Hence the use of spies, of whom there are five classes: (1) Local spies; (2) inward spies; (3) converted spies; (4) doomed spies; (5) surviving spies." XIII.9-11: local spies are "the inhabitants of a district"; inward spies are "officials of the enemy"; converted spies means "getting hold of the enemy's spies and using them for our own purposes."
+   http://classics.mit.edu/Tzu/artwar.html
+
+F44. QUOTATION. SHANG YANG (died 338 BC), the reformer who helped the state of Qin become a leading power, Book of Lord Shang 17.3 (Pines, in SEP, checked again; F32): "To prevent wrongdoing and stop transgressions, nothing is better than making punishments heavy." Now used as a wrong choice in 02dd74dbb2, where the stem says that punishing soldiers too soon loses them (F42, IX.42), which this line cannot answer; it is still kept away from the palace drill.
+   https://plato.stanford.edu/entries/chinese-legalism/

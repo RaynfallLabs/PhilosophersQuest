@@ -175,3 +175,44 @@ F47. William Penn: born 14 October 1644 (Old Style; Wikipedia gives 24 October, 
 
 F48. QUOTATION. Voltaire, Letters Concerning the English Nation (London, 1733; in French as Lettres philosophiques, 1734), Letter VI, "On the Presbyterians" (Morley's edition, Letters on England): at the Royal Exchange of London, "There the Jew, the Mahometan, and the Christian transact together, as though they all professed the same religion, and give the name of infidel to none but bankrupts." The letter ends: "If one religion only were allowed in England, the Government would very possibly become arbitrary; if there were but two, the people would cut one another's throats; but as there are such a multitude, they all live happy and in peace." In plain words (the Royal Exchange): men of every faith learn to live at peace by trading side by side. The voltaire-candide-and-tolerance unit uses this letter in its card and contexts only and keys neither line. (A wrong choice for F17's sects.)
     https://www.gutenberg.org/cache/epub/2445/pg2445.txt ; bankbuild/philosophy_refresh/units/voltaire-candide-and-tolerance/facts.md (F3, F5)
+
+## Mending round p1 (2026-12-27): facts added for the scenes, each read on the web
+
+F49. What stirred up Williams's ship letter. James D. Knowles, Memoir of Roger Williams (Boston, 1834), ch. XXI: a paper had been sent to the town claiming that it was "blood-guiltiness, and against the rule of the Gospel" to punish transgressors; Knowles adds that some newcomers, drawn to Rhode Island by its liberty, wanted to cast off all restraint, and that Williams "could not remain silent". The letter itself opens by calling it "a mistake" that he had ever written anything that tends to "such an infinite liberty of conscience" (UCF anthology text; F7). Two years later William Harris argued that a man following his conscience need not submit to "any human order amongst men" (Wikipedia).
+    https://gutenberg.org/cache/epub/63358/pg63358-images.html ; https://pressbooks.online.ucf.edu/americanliteratureanthology/chapter/rodger-williams/ ; https://en.wikipedia.org/wiki/William_Harris_(settler)
+
+F50. How Providence was governed: "From the beginning, a majority vote of the heads of households governed the new settlement, but only in civil things" (Wikipedia; compare F46).
+    https://en.wikipedia.org/wiki/Roger_Williams
+
+F51. QUOTATION. Letter Concerning Toleration (Popple): "For the truth certainly would do well enough if she were once left to shift for herself." Also "penalties are no way capable to produce such belief."
+    https://www.constitution.org/jl/tolerati.htm
+
+F52. How an oath worked. Sir Edward Coke's Institutes (early 1600s) defined it as calling on Almighty God as witness, and by the common law one who did not believe in God could not testify (search extracts from a Cambridge article and a law review; pages not opened). MTSU First Amendment Encyclopedia, on early American courts: people who swore to tell the truth were "recognizing that God would judge them if they lied". Grokipedia (F13): for Locke, oaths lose their binding force without belief in divine judgment. Atheists were shut out of office by oaths as late as Charles Bradlaugh in 1880 (Wikipedia, Oath).
+    https://firstamendment.mtsu.edu/article/religious-tests-for-witnesses/ ; https://en.wikipedia.org/wiki/Oath
+
+F53. "Things indifferent": church rites "neither commanded nor forbidden in the Word of God" and "not regarded as essential to faith" (Wikipedia, Adiaphora). The IEP on the Two Tracts: Locke held that God "has relinquished" such rites "to the discretion of the magistrate"; Bagshaw's friends and pupils had stolen priests' surplices (a surplice is a minister's white robe). A Cambridge chapter on Locke's early writings names "the use of surplice by the ministers" as a matter in dispute; both men took such things to be indifferent and differed over who should settle them.
+    https://en.wikipedia.org/wiki/Adiaphora ; https://iep.utm.edu/locke-po/ ; https://www.cambridge.org/core/product/101DEDCEDCEC8E58CE18F83EBAD0B4EF/core-reader
+
+F54. The civil war "arose from irreconcilable disputes over governance, taxation, religion", and "Religious divisions played a critical role" (Grokipedia). Charles II was restored in May 1660 and entered London on 29 May (Wikipedia).
+    https://grokipedia.com/page/English_Civil_War ; https://en.wikipedia.org/wiki/Stuart_Restoration
+
+F55. QUOTATION. Letter Concerning Toleration (Popple), near the end: "It is not the diversity of opinions (which cannot be avoided), but the refusal of toleration" to those of different opinions that has produced the wars in the Christian world upon account of religion.
+    https://www.constitution.org/jl/tolerati.htm
+
+F56. The law that Jefferson attacked in Query XVII: "By our own act of assembly of 1705, c. 30, if a person brought up in the Christian religion denies the being of a God, or the Trinity, ... he is punishable on the first offence by incapacity to hold any office or employment", and on the second by disability to sue and "by three years imprisonment, without bail."
+    https://press-pubs.uchicago.edu/founders/documents/amendI_religions40.html
+
+F57. Jefferson was governor of Virginia from 1 June 1779 to June 1781, and minister in France from 1784-85 to 1789; his bill passed on 16 January 1786 "largely through James Madison's advocacy" while he was abroad (Grokipedia). Notes on the State of Virginia was his "only full-length book" (Grokipedia). Patrick Henry was governor from 1776 to 1779 and again from 1784 to 1786 (Grokipedia).
+    https://grokipedia.com/page/Thomas_Jefferson ; https://grokipedia.com/page/Notes_on_the_State_of_Virginia ; https://grokipedia.com/page/Patrick_Henry
+
+F58. The censors of ancient Rome: two at a time, charged with "supervising public morality through the regimen morum" and able "to expel unworthy senators for ethical lapses" (Grokipedia).
+    https://grokipedia.com/page/Roman_censor
+
+F59. QUOTATION. George Mason's draft of the religion article: "All Men should enjoy the fullest Toleration in the Exercise of Religion, according to the Dictates of Conscience." Madison "thought Mason's draft did not go far enough"; to him "toleration" meant that a government "could grant—or deny—citizens the full extent of their liberties" (Bill of Rights Institute). Heritage Foundation: it implied that the exercise of faith was a gift from government (search extract). Encyclopedia Virginia gives another shade: the new words were meant to cover all religious practice, not mere toleration of faiths outside Anglicanism. Madison was 25.
+    https://www.billofrightsinstitute.org/activities/handout-a-the-american-journey-from-religious-toleration-to-religious-liberty ; https://encyclopediavirginia.org/primary-documents/madisons-amendments-to-the-declaration-of-rights-may-29-june-12-1776/
+
+F60. CORRECTION TO F23 (who gave the license). Encyclopedia Virginia: many Separate Baptists "had refused to obtain legally required preaching licenses", which "usually specified places of worship"; "Dozens of their ministers were jailed before the American Revolution." John Blair's letter of 1768 says that "the General Court only have power to grant licenses" (Benedict's Baptist history). So the license came from a court of the colony, not from the established church as MTSU says; the card is changed.
+    https://encyclopediavirginia.org/entries/baptists-in-colonial-virginia/ ; https://www.reformedreader.org/history/benedict/baptistdenomination/virginiaorigins05.htm
+
+F61. Madison "won election to the Virginia House of Delegates in 1784", and on 8 June 1789 he introduced in the First Congress the amendments that became the Bill of Rights (Wikipedia; Grokipedia).
+    https://en.wikipedia.org/wiki/James_Madison ; https://grokipedia.com/page/James_Madison

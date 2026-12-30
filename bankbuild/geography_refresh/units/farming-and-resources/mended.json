@@ -1,0 +1,205 @@
+{
+ "5c9933e330": {
+  "first": {
+   "question": "In the rainforests of the Amazon and Congo basins, many farm families clear a patch of forest, burn the felled trees and plant their crops. After a few years they move on to clear a new patch, and the old one is left to grow back into forest for ten years or more. Why does a cleared patch give good harvests for only a few years?",
+   "answer": "Heavy rains wash the nutrients out of its soil",
+   "choices": [
+    "Heavy rains wash the nutrients out of its soil",
+    "Heavy rains leave its soil too soggy for roots",
+    "Ash from the burned trees slowly poisons its soil",
+    "The hot sun turns its soil too salty for crops"
+   ],
+   "context": "Rainforest soils are mostly old and poor: much of the forest's store of nutrients is held in its plants, the ash of the burned trees feeds the first crops, and the heavy rains soon leach what is left out of the soil. Salt builds up in the soils of dry lands, where more water evaporates than rain brings, while in rainy lands the rain washes it out. In the hills of north-east India this way of farming is called jhum."
+  },
+  "first_hash": "15aedd8de2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "15aedd8de2",
+    "was": {
+     "question": "In the rainforests of the Amazon and Congo basins, many farm families clear a patch of forest, burn the felled trees and plant their crops. After a few years they move on to clear a new patch, and the old one is left to grow back into forest for ten years or more. Why does a cleared patch give good harvests for only a few years?",
+     "answer": "Heavy rains wash the nutrients out of its soil",
+     "choices": [
+      "Heavy rains wash the nutrients out of its soil",
+      "Heavy rains leave its soil too soggy for roots",
+      "Ash from the burned trees slowly poisons its soil",
+      "The hot sun turns its soil too salty for crops"
+     ],
+     "context": "Rainforest soils are mostly old and poor: much of the forest's store of nutrients is held in its plants, the ash of the burned trees feeds the first crops, and the heavy rains soon leach what is left out of the soil. Salt builds up in the soils of dry lands, where more water evaporates than rain brings, while in rainy lands the rain washes it out. In the hills of north-east India this way of farming is called jhum."
+    },
+    "why": "The stem never said that the soil is poor or that the ash feeds the first crops, so the ash could be the poison and the good first harvests made no sense. Both are now told; the answer is left to be reasoned."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that in a rainforest most of the nutrients are held in the trees and not in the thin soil, and that the ash of the burned trees feeds the first crops. Without that a reader can believe that the ash is the poison."
+  },
+  "check": {
+   "of": "ef06e1998b07",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Shifting_cultivation",
+    "https://en.wikipedia.org/wiki/Leaching_(agriculture)"
+   ]
+  }
+ },
+ "9b92df49cb": {
+  "first": {
+   "question": "The Wodaabe, Fulani cattle herders of the Sahel, are known for the Gerewol, a festival at which young men dance in finery to win the favor of young women, and they move their herds with the seasons. Where do they take the herds while the summer rains fall?",
+   "answer": "North, to new grass near the desert's edge",
+   "choices": [
+    "North, to new grass near the desert's edge",
+    "South, to the wetter grass of the savanna",
+    "To the floodplains along the Niger River",
+    "Deep into the Sahara, to its oases"
+   ],
+   "context": "Herders move north in the summer rains, to pastures near the Sahara that the rains turn green, and south in the dry season to the savanna and the river valleys, the Niger's among them. As the rains end, Wodaabe and Tuareg herders gather in northern Niger for the Cure Salée, the salt cure, where the herds are refreshed at salt flats and pools before the long walk south."
+  },
+  "first_hash": "89bd1dd647",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "89bd1dd647",
+    "was": {
+     "question": "The Wodaabe, Fulani cattle herders of the Sahel, are known for the Gerewol, a festival at which young men dance in finery to win the favor of young women, and they move their herds with the seasons. Where do they take the herds while the summer rains fall?",
+     "answer": "North, to new grass near the desert's edge",
+     "choices": [
+      "North, to new grass near the desert's edge",
+      "South, to the wetter grass of the savanna",
+      "To the floodplains along the Niger River",
+      "Deep into the Sahara, to its oases"
+     ],
+     "context": "Herders move north in the summer rains, to pastures near the Sahara that the rains turn green, and south in the dry season to the savanna and the river valleys, the Niger's among them. As the rains end, Wodaabe and Tuareg herders gather in northern Niger for the Cure Salée, the salt cure, where the herds are refreshed at salt flats and pools before the long walk south."
+    },
+    "why": "The Sahel was never placed, and 'south, to the wetter grass' was the sensible guess. The stem now places it and says what the rains bring to the south, the rivers and the Sahara, so that only the north is left."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Place the Sahel and say what the rains do: 'the dry belt between the Sahara and the wetter savanna; its northern edge is bare for most of the year and turns green only in the summer rains, while the south then fills with planted fields and biting flies.' As told, 'South, to the wetter grass' is the sensible guess."
+  },
+  "check": {
+   "of": "6db06cfb68e4",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Wodaabe",
+    "https://en.wikipedia.org/wiki/Wodaabe",
+    "https://www.dandc.eu/en/article/conflicts-between-crop-farmers-and-migratory-herders-contribute-destabilisation-sahel"
+   ]
+  }
+ },
+ "4fc5e0de57": {
+  "first": {
+   "question": "By the count of the Organization of the Petroleum Exporting Countries (OPEC), Venezuela holds larger proven oil reserves than any other country. Most of that oil is extra-heavy, so thick that it must be upgraded or thinned with lighter oil before it can flow through a pipeline. Where does most of it lie?",
+   "answer": "In a belt just north of the Orinoco River",
+   "choices": [
+    "In a belt just north of the Orinoco River",
+    "In the highlands just south of the Orinoco",
+    "Around Lake Maracaibo, in the north-west",
+    "Under the sea off the Caribbean coast"
+   ],
+   "context": "The Orinoco Belt runs about 600 km along the north side of the river and covers some 55,000 square km; by a count of 2016 it held about three-quarters of Venezuela's proven reserves. Those reserves leapt in the late 2000s, when the belt's heavy oil was judged worth producing."
+  },
+  "first_hash": "9ee495f1da",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9ee495f1da",
+    "was": {
+     "question": "By the count of the Organization of the Petroleum Exporting Countries (OPEC), Venezuela holds larger proven oil reserves than any other country. Most of that oil is extra-heavy, so thick that it must be upgraded or thinned with lighter oil before it can flow through a pipeline. Where does most of it lie?",
+     "answer": "In a belt just north of the Orinoco River",
+     "choices": [
+      "In a belt just north of the Orinoco River",
+      "In the highlands just south of the Orinoco",
+      "Around Lake Maracaibo, in the north-west",
+      "Under the sea off the Caribbean coast"
+     ],
+     "context": "The Orinoco Belt runs about 600 km along the north side of the river and covers some 55,000 square km; by a count of 2016 it held about three-quarters of Venezuela's proven reserves. Those reserves leapt in the late 2000s, when the belt's heavy oil was judged worth producing."
+    },
+    "why": "Lake Maracaibo and the sea floor both fitted. The stem now sets Maracaibo aside, tells how the oil crept south to the old rock and where the river runs, so the place can be worked out; the Andes replace Maracaibo among the choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Lake Maracaibo and the sea floor both fit the stem. Say that the old fields in the north-west, pumped for a century, hold mostly lighter oil, and that the thick oil lies in another part of the country."
+  },
+  "check": {
+   "of": "14131ec832ac",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.osti.gov/biblio/5939155",
+    "https://www.searchanddiscovery.com/documents/2006/06088houston_abs/abstracts/castellanos02.htm",
+    "https://en.wikipedia.org/wiki/Carabobo_Field",
+    "https://statranker.org/economy/resources-mining/oil-reserves-by-country-2026-proven-crude-oil-reserves-at-end-2025/"
+   ]
+  }
+ },
+ "cb809f1fa1": {
+  "first": {
+   "question": "Iron ore was found in 1927 more than 120 km north of the steel city of Baotou, at a deposit that proved to be the largest known store of rare-earth metals on Earth. These metals go into the strong magnets of wind turbines and electric cars. In which part of China does the deposit lie?",
+   "answer": "Inner Mongolia",
+   "choices": [
+    "Inner Mongolia",
+    "Heilongjiang",
+    "Xinjiang",
+    "Sichuan"
+   ],
+   "context": "The deposit is Bayan Obo, 'rich ovoo', named for the stone cairns that serve as shrines in Mongolian folk religion; it holds more than 80 percent of China's rare-earth reserves, and its ore is processed in Baotou. China mined about 69 percent of the world's rare earths in 2025; Mountain Pass, in California, gave about 70 percent of the world's supply until the early 1980s and led the world's output into the late 1980s."
+  },
+  "first_hash": "f5966d0830",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f5966d0830",
+    "was": {
+     "question": "Iron ore was found in 1927 more than 120 km north of the steel city of Baotou, at a deposit that proved to be the largest known store of rare-earth metals on Earth. These metals go into the strong magnets of wind turbines and electric cars. In which part of China does the deposit lie?",
+     "answer": "Inner Mongolia",
+     "choices": [
+      "Inner Mongolia",
+      "Heilongjiang",
+      "Xinjiang",
+      "Sichuan"
+     ],
+     "context": "The deposit is Bayan Obo, 'rich ovoo', named for the stone cairns that serve as shrines in Mongolian folk religion; it holds more than 80 percent of China's rare-earth reserves, and its ore is processed in Baotou. China mined about 69 percent of the world's rare earths in 2025; Mountain Pass, in California, gave about 70 percent of the world's supply until the early 1980s and led the world's output into the late 1980s."
+    },
+    "why": "Baotou was not placed and nothing else pointed to any part of China. The stem now gives the grassland, the Gobi, the distance from Beijing and the herders' shrines; the wrong choices are now other herding lands, all far from Beijing, in place of Heilongjiang, which few students can place."
+   },
+   {
+    "round": "p3",
+    "from": "178f46b729",
+    "was": {
+     "question": "The largest known store of rare-earth metals on Earth lies under dry grassland not far from the Gobi Desert, about 580 km to the west and north of Beijing, China's capital. These metals go into the strong magnets of wind turbines and electric cars. The place is called Bayan Obo, a name in the language of the grassland's herders, who heap up stones into shrines that they call obo. Iron ore was found there in 1927, and the ore still goes south to the steel city of Baotou. Which part of China is it in?",
+     "answer": "Inner Mongolia",
+     "choices": [
+      "Inner Mongolia",
+      "Eastern Xinjiang",
+      "Northern Tibet",
+      "Western Sichuan"
+     ],
+     "context": "Bayan Obo means \"rich ovoo\" in the Mongolian language; ovoo is another spelling of the word for the stone cairns that serve as shrines in Mongolian folk religion. The country of Mongolia lies a little way to the north. Bayan Obo holds more than 80 percent of China's rare-earth reserves, and since 1957 the metals have been drawn from what is left when the ore is worked for iron. China mined about 69 percent of the world's rare earths in 2025. Herders graze their animals on the grasslands of Tibet and western Sichuan too, but Xinjiang and Tibet lie in the far west and Sichuan in the southwest, all of them more than twice as far from Beijing."
+    },
+    "why": "2026 Sichuan find may lower share; awkward"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Baotou is not placed and nothing else points to any part of China: no border, river, landscape or people. Say that the deposit lies on dry grassland not far from the border with the country of Mongolia, or that Baotou stands on the great northern bend of the Yellow River."
+  },
+  "check": {
+   "of": "f47a37a7632b",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Bayan_Obo_Mining_District",
+    "https://en.wikipedia.org/wiki/Bayan_Obo_Mining_District"
+   ]
+  }
+ }
+}

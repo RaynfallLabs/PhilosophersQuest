@@ -1,0 +1,283 @@
+{
+ "cfb13649d5": {
+  "first": {
+   "question": "King Afonso of Kongo, in central Africa, wrote to the king of Portugal in July 1526. Every day, he said, thieves were seizing his people, even the sons of nobles and his own relatives, and selling them to Portuguese merchants. He wanted no trade in slaves in his kingdom. He asked for no more merchants and no more of their goods. What did he say that Kongo needed from Portugal?",
+   "answer": "Priests and schoolteachers",
+   "choices": [
+    "Soldiers and gunners",
+    "Shipbuilders and sailors",
+    "Judges and lawyers",
+    "Priests and schoolteachers"
+   ],
+   "context": "Afonso had been a Christian since 1491. He asked for priests, a few people to teach in schools, and wine and flour for the Mass. He had sold captives of war to the Portuguese himself. He named three of his officials to check that no free person was sold, but merchants found ways around them, and the trade went on."
+  },
+  "first_hash": "a5e80ef716",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "a5e80ef716",
+    "was": {
+     "question": "King Afonso of Kongo, in central Africa, wrote to the king of Portugal in July 1526. Every day, he said, thieves were seizing his people, even the sons of nobles and his own relatives, and selling them to Portuguese merchants. He wanted no trade in slaves in his kingdom. He asked for no more merchants and no more of their goods. What did he say that Kongo needed from Portugal?",
+     "answer": "Priests and schoolteachers",
+     "choices": [
+      "Soldiers and gunners",
+      "Shipbuilders and sailors",
+      "Judges and lawyers",
+      "Priests and schoolteachers"
+     ],
+     "context": "Afonso had been a Christian since 1491. He asked for priests, a few people to teach in schools, and wine and flour for the Mass. He had sold captives of war to the Portuguese himself. He named three of his officials to check that no free person was sold, but merchants found ways around them, and the trade went on."
+    },
+    "why": "Nothing led to priests, and a king whose people are seized would want soldiers. The letter's request is now in the context; the stem tells what was lawful in Kongo and what was not, and asks what his officials had to check. NEW KEY; card changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Afonso was a Christian, had made his kingdom Christian, and had sent young nobles to study in Portugal. By the stem alone, a king whose people are being seized would ask for soldiers."
+  },
+  "check": {
+   "of": "a42adf5b7f36",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://religionandslavery.org/ps%3A-afonso-i-to-portugal",
+    "https://en.wikipedia.org/wiki/Afonso_I_of_Kongo"
+   ]
+  }
+ },
+ "25cb3dd98d": {
+  "first": {
+   "question": "Osei Bonsu was king of Asante, in today's Ghana, and his kingdom had grown strong partly by selling captives to European captains. Then Britain forbade its ships to carry slaves from 1807. In 1820 the king told a British consul that he wanted the trade back. The people who had ended it did not know his country, he said, and he asked a question about them. What did he ask?",
+   "answer": "Why they had thought it good before",
+   "choices": [
+    "What they would pay him for his losses",
+    "Why they had thought it good before",
+    "Which other goods they would buy",
+    "Who had paid them to give it up"
+   ],
+   "context": "Osei Bonsu said, as the consul, Joseph Dupuis, wrote it down, that he did not make war to catch slaves \"like a thief\", but that when he beat a king he took that king's people. He killed some of them, he said, and he sold the rest or gave them to his captains. The kings of Dahomey, farther east, also lived by the trade. European captains bought, and African kings and merchants sold."
+  },
+  "first_hash": "6b165c4f71",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6b165c4f71",
+    "was": {
+     "question": "Osei Bonsu was king of Asante, in today's Ghana, and his kingdom had grown strong partly by selling captives to European captains. Then Britain forbade its ships to carry slaves from 1807. In 1820 the king told a British consul that he wanted the trade back. The people who had ended it did not know his country, he said, and he asked a question about them. What did he ask?",
+     "answer": "Why they had thought it good before",
+     "choices": [
+      "What they would pay him for his losses",
+      "Why they had thought it good before",
+      "Which other goods they would buy",
+      "Who had paid them to give it up"
+     ],
+     "context": "Osei Bonsu said, as the consul, Joseph Dupuis, wrote it down, that he did not make war to catch slaves \"like a thief\", but that when he beat a king he took that king's people. He killed some of them, he said, and he sold the rest or gave them to his captains. The kings of Dahomey, farther east, also lived by the trade. European captains bought, and African kings and merchants sold."
+    },
+    "why": "The stem never said that the British had been buyers for over a century or that they now called the trade wrong; both are in, with his own puzzlement at the change, which only the key answers. 'Who had paid them' fitted, so it is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that British captains had been among his people's best buyers for more than a hundred years, and that the British now called the trade wicked. The stem says only 'European captains', so I must join it up myself, and 'who had paid them' is still in play."
+  },
+  "check": {
+   "of": "90f57920ddf2",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/79736/pg79736-images.html"
+   ]
+  }
+ },
+ "d8e2c23d88": {
+  "first": {
+   "question": "The British ship Zong was carrying captives over the Middle Passage to Jamaica in late 1781 when the crew of Captain Luke Collingwood threw about 130 living Africans into the sea. The sailors said that the ship was short of water. The case came before a jury in London in March 1783. What did the jurors have to decide?",
+   "answer": "Whether insurers must pay the ship's owners",
+   "choices": [
+    "Whether the sailors were guilty of murder",
+    "Whether the captives still alive were free",
+    "Whether insurers must pay the ship's owners",
+    "Whether the captain's heirs must pay a fine"
+   ],
+   "context": "The owners, a group of Liverpool merchants led by William Gregson, claimed 30 pounds for each person, as they would for lost cargo, and the jury found for them. Judges then ordered a new trial, because rain had fallen and the crew had still gone on killing. No record shows that it was ever held, and no one was tried for murder."
+  },
+  "first_hash": "ce2fcd4687",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ce2fcd4687",
+    "was": {
+     "question": "The British ship Zong was carrying captives over the Middle Passage to Jamaica in late 1781 when the crew of Captain Luke Collingwood threw about 130 living Africans into the sea. The sailors said that the ship was short of water. The case came before a jury in London in March 1783. What did the jurors have to decide?",
+     "answer": "Whether insurers must pay the ship's owners",
+     "choices": [
+      "Whether the sailors were guilty of murder",
+      "Whether the captives still alive were free",
+      "Whether insurers must pay the ship's owners",
+      "Whether the captain's heirs must pay a fine"
+     ],
+     "context": "The owners, a group of Liverpool merchants led by William Gregson, claimed 30 pounds for each person, as they would for lost cargo, and the jury found for them. Judges then ordered a new trial, because rain had fallen and the crew had still gone on killing. No record shows that it was ever held, and no one was tried for murder."
+    },
+    "why": "'The case' let the reader picture a murder trial. The stem now says that no one was charged, who sued whom and for what, and how it ended; the question asks for the reason, that the law counted people as cargo. NEW KEY; card changed."
+   },
+   {
+    "round": "p2",
+    "from": "329f1a86e7",
+    "was": {
+     "question": "The British slave ship Zong was on its way to Jamaica late in 1781 when the crew of Captain Luke Collingwood threw about 130 living Africans into the sea. The ship was short of water, the sailors said. In England no one was charged with murder. It was the ship's owners who went to court, in London in March 1783, against the men who had insured the voyage. They wanted 30 pounds for each person thrown overboard, and the jury said that the insurers must pay. Why did English law let the owners win?",
+     "answer": "It counted the captives as cargo",
+     "choices": [
+      "It called the drownings an accident",
+      "It had no force on the open sea",
+      "It counted the captives as cargo",
+      "It let captains punish as they chose"
+     ],
+     "context": "The owners, a group of Liverpool merchants led by William Gregson, could claim nothing for a captive who died of sickness, but they could claim for one thrown out to save the ship, as for any other goods. The jury, said the judge, Lord Mansfield, had no doubt that \"the Case of Slaves was the same as if Horses had been thrown over board.\" Judges later ordered a new trial, because rain had fallen and the crew had still gone on killing. No record shows that it was ever held, and no one was ever tried for murder."
+    },
+    "why": "how the insurance worked (F53)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'The case' does not say who went to court or against whom, so I pictured a murder trial. Say that no sailor was charged with killing anyone, and that it was the ship's owners who went to court; then ask what they wanted."
+  },
+  "check": {
+   "of": "33c710261d31",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zong_massacre"
+   ]
+  }
+ },
+ "085f490562": {
+  "first": {
+   "question": "European captains took goods to West Africa to pay for captives and carried the captives to the Americas, and ships brought home the crops that enslaved people grew. The three voyages together are called the triangular trade. African merchants were careful buyers. In the 1700s English captains paid them with one kind of goods more than any other. What was it?",
+   "answer": "Cloth",
+   "choices": [
+    "Guns",
+    "Rum",
+    "Cloth",
+    "Iron"
+   ],
+   "context": "By value, more than half of what England shipped to Africa in the 1700s was cloth. Much of it had been woven in India, and African buyers turned away goods that did not suit them. Kings bought guns as well, and used them in the wars that took more captives."
+  },
+  "first_hash": "969841d022",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "969841d022",
+    "was": {
+     "question": "European captains took goods to West Africa to pay for captives and carried the captives to the Americas, and ships brought home the crops that enslaved people grew. The three voyages together are called the triangular trade. African merchants were careful buyers. In the 1700s English captains paid them with one kind of goods more than any other. What was it?",
+     "answer": "Cloth",
+     "choices": [
+      "Guns",
+      "Rum",
+      "Cloth",
+      "Iron"
+     ],
+     "context": "By value, more than half of what England shipped to Africa in the 1700s was cloth. Much of it had been woven in India, and African buyers turned away goods that did not suit them. Kings bought guns as well, and used them in the wars that took more captives."
+    },
+    "why": "Guns fitted as well, and 'more than any other' had no measure. The stem now measures by worth, says that guns were a much smaller part, and tells how the buyers chose; beads take the place of guns."
+   },
+   {
+    "round": "p2",
+    "from": "cf0718d2c6",
+    "was": {
+     "question": "European captains carried goods to West Africa, traded them for captives and took the captives to the Americas. Ships brought the crops that enslaved people grew back to Europe. This was called the triangular trade. African merchants knew the tastes of their own stretch of coast, which changed with time, and they turned away goods that did not suit. Kings bought guns for their wars, but guns were a much smaller part of the trade. One kind of goods was worth more than everything else that English ships brought in the 1700s put together. What was it?",
+     "answer": "Cloth",
+     "choices": [
+      "Beads",
+      "Rum",
+      "Cloth",
+      "Iron"
+     ],
+     "context": "Nearly two thirds of what England shipped to Africa in the 1700s, by value, was cloth. Much of it was cotton woven in India, and buyers on one part of the coast wanted other colors and patterns than buyers on the next. Kings paid for their guns with captives, and used the guns in the wars that took more captives."
+    },
+    "why": "rum and iron fitted too (F35, F45, F55); India sent beads too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Guns fit the stem just as well, and most of us are taught guns first. Say how it is measured and what the buyers looked at, for example: by value it was more than half of all that the English sent, and a merchant would refuse a cargo whose colors and patterns were out of fashion on his coast."
+  },
+  "check": {
+   "of": "683a58e311dc",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Much of it made in India\" holds: Indian cotton alone was about 30 percent of all exports in the middle of the 1700s. (Both sources were read as search extracts: textiles about 67 percent of British exports to Africa, 1699 to 1808.)",
+   "sources": [
+    "https://statista.com/statistics/1070554/british-exports-africa-1699-1808",
+    "https://blogs.lse.ac.uk/africaatlse/2013/06/27/indian-cotton-textiles-in-the-eighteenth-century-atlantic-economy"
+   ]
+  }
+ },
+ "e3f22e2f62": {
+  "first": {
+   "question": "Olaudah Equiano published his life story in London in 1789. When he was eleven, he wrote, two men and a woman climbed the wall of his family's home in West Africa and carried him off with his sister. He passed from one African master to another for months, until he came to the coast and was put on a slave ship. Some of the Africans who had brought him aboard tried to cheer him. What did he ask them about the ship's white sailors?",
+   "answer": "Whether the sailors would eat them",
+   "choices": [
+    "Whether the sailors had his sister",
+    "Whether the sailors would eat them",
+    "Whether the sailors would sell them again",
+    "Whether the sailors would take them home"
+   ],
+   "context": "They told him no. The hold, he wrote, was so hot and so crowded that the captives almost suffocated, and many of them fell sick and died. Some historians doubt that he was born in Africa: the record of his baptism in 1759 says \"born in Carolina\", and Vincent Carretta thinks that he may have made up his African childhood. Others answer that much of it fits what is known of West Africa, and that a clerk can be wrong."
+  },
+  "first_hash": "b8a995a2c4",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b8a995a2c4",
+    "was": {
+     "question": "Olaudah Equiano published his life story in London in 1789. When he was eleven, he wrote, two men and a woman climbed the wall of his family's home in West Africa and carried him off with his sister. He passed from one African master to another for months, until he came to the coast and was put on a slave ship. Some of the Africans who had brought him aboard tried to cheer him. What did he ask them about the ship's white sailors?",
+     "answer": "Whether the sailors would eat them",
+     "choices": [
+      "Whether the sailors had his sister",
+      "Whether the sailors would eat them",
+      "Whether the sailors would sell them again",
+      "Whether the sailors would take them home"
+     ],
+     "context": "They told him no. The hold, he wrote, was so hot and so crowded that the captives almost suffocated, and many of them fell sick and died. Some historians doubt that he was born in Africa: the record of his baptism in 1759 says \"born in Carolina\", and Vincent Carretta thinks that he may have made up his African childhood. Others answer that much of it fits what is known of West Africa, and that a clerk can be wrong."
+    },
+    "why": "The stem named his sister and never said that she was gone, and gave no cause for his fear. It now says that they were parted, that he had never heard of white men, and what he saw on deck."
+   },
+   {
+    "round": "p4",
+    "from": "e3f22e2f62",
+    "was": {
+     "question": "Olaudah Equiano published his life story in London in 1789. When he was eleven, he wrote, kidnappers carried him and his sister off from their home in West Africa. The two were parted, and he was sold from one African master to another until he came to the coast and was put on a slave ship. He had never heard of the sea or of white men. On the deck he saw a great copper pot boiling, and near it a crowd of Africans chained together, with sorrow in every face. He fainted. When he came to, some of the Africans who had brought him aboard tried to cheer him. What did he ask them about the white sailors?",
+     "answer": "Whether the sailors would eat him",
+     "choices": [
+      "Whether the sailors would sell him again",
+      "Whether the sailors would eat him",
+      "Whether the sailors would take him home",
+      "Whether the sailors would feed him"
+     ],
+     "context": "They told him no. Later, below deck, people of his own nation told him that they were all being taken to the white people's country to work. The hold, he wrote, was so hot and so crowded that the captives almost suffocated, and many of them fell sick and died. Some historians doubt that he was born in Africa: the record of his baptism in 1759 says \"born in Carolina\", and Vincent Carretta thinks that he may have made up his African childhood. Others answer that much of it fits what is known of West Africa, and that a clerk can be wrong."
+    },
+    "why": "Equiano does not say where (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that his sister had already been parted from him, that he had never seen a white man, and what he saw on deck that frightened him. The stem brings in the sister and never says where she went, so 'whether the sailors had his sister' fits it best."
+  },
+  "check": {
+   "of": "8e3aabd13b0c",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Dropping 'below deck' is right: Equiano says only 'in a little time after, amongst the poor chained men'.",
+   "sources": [
+    "https://www.gutenberg.org/files/15399/15399-h/15399-h.htm",
+    "https://housedivided.dickinson.edu/sites/teagle/?p=278"
+   ]
+  }
+ }
+}

@@ -69,7 +69,7 @@ from bankbuild.geography_refresh.common import (STRANDS, SUBJECT, TIER_GRADE, UN
 
 LINE_RE = re.compile(r'^\s+(FAIL|warn) ([0-9a-f]{10}) \(([^,]*), T(\d)\): (.*)$')
 INFO_ALWAYS = ('length_budget:', 'voice: short(', 'voice: long(', 'voice: too_long(',
-               'voice: closer_long(', 'voice: closer_too_long(',
+               'voice: closer_long(',
                'forcing_constraint:')
 INFO_LOW_TIERS = ('anti_rote:',)
 # The content gate's own strict parity, and its wonder signal: warnings.
@@ -117,7 +117,8 @@ def unit_problems(u: dict, lines: dict[str, dict], qs: list[dict]) -> list[str]:
     answers = [str(q.get('answer', '')).strip().lower() for q in qs]
     for a in sorted({a for a in answers if answers.count(a) > 1}):
         errs.append(f'two questions key the same answer: "{a}"')
-    return errs
+    from bankbuild.mending.gate import scene_problems
+    return errs + scene_problems(SUBJECT, u, qs)
 
 
 def run(kind_pref: tuple[str, ...] = ('final', 'draft'), write: set[str] | None = None) -> dict:

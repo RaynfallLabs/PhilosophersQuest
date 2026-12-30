@@ -1,0 +1,450 @@
+{
+ "1406fa9ee0": {
+  "first": {
+   "question": "A Greek thinker of the 400s BC wrote words usually translated: \"Man is the measure of all things, of the things which are, that they are, and of the things which are not, that they are not.\" Who was he?",
+   "answer": "Protagoras of Abdera",
+   "choices": [
+    "Protagoras of Abdera",
+    "Gorgias of Leontini",
+    "Democritus of Abdera",
+    "Anaxagoras of Clazomenae"
+   ],
+   "context": "Protagoras of Abdera, a paid teacher of the kind called a sophist, wrote it in the 400s BC, and Plato's Theaetetus (152a) explains it: as each thing appears to me, so it is for me, and as it appears to you, so it is for you. Democritus came from the same city but held that sweet and bitter exist only by convention, while atoms and the void are real."
+  },
+  "first_hash": "63139b1bb4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "63139b1bb4",
+    "was": {
+     "question": "A Greek thinker of the 400s BC wrote words usually translated: \"Man is the measure of all things, of the things which are, that they are, and of the things which are not, that they are not.\" Who was he?",
+     "answer": "Protagoras of Abdera",
+     "choices": [
+      "Protagoras of Abdera",
+      "Gorgias of Leontini",
+      "Democritus of Abdera",
+      "Anaxagoras of Clazomenae"
+     ],
+     "context": "Protagoras of Abdera, a paid teacher of the kind called a sophist, wrote it in the 400s BC, and Plato's Theaetetus (152a) explains it: as each thing appears to me, so it is for me, and as it appears to you, so it is for you. Democritus came from the same city but held that sweet and bitter exist only by convention, while atoms and the void are real."
+    },
+    "why": "The bare line was all the reader had: the stem now says who the man was, what he sold and what the line means; Anaxagoras gives way to a third paid teacher, Prodicus."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The bare line is all I am given. Add who he was and what it meant: a travelling teacher who took pay for teaching young men to argue, and who held that the same wind is cold to one who feels cold and not to one who does not."
+  },
+  "check": {
+   "of": "b5f0659181d6",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/1726/1726-h/1726-h.htm",
+    "https://plato.stanford.edu/entries/protagoras/"
+   ]
+  }
+ },
+ "d4f208b88c": {
+  "first": {
+   "question": "Plato let Socrates make the best case he could for Protagoras in the dialogue Theaetetus. If what seems so to each man is so for him, what can a wise teacher like Protagoras still do for his pupils?",
+   "answer": "Make their beliefs better, though not truer, as a doctor heals the sick",
+   "choices": [
+    "Make their beliefs better, though not truer, as a doctor heals the sick",
+    "Help them bring their own ideas to birth, as a midwife delivers a child",
+    "Teach them to speak well, though never promising to teach them virtue",
+    "Teach them to tell apart words that seem to mean the same thing"
+   ],
+   "context": "Speaking for Protagoras (Theaetetus 166d-167c), Socrates said the wise man changes what appears bad to a man into what appears good, as a doctor's drugs change the bitter taste of a sick man's food, so that his beliefs become \"better, and not truer\". Earlier in the same dialogue Socrates called himself a midwife who helps young men bring their ideas to birth; in Plato's Meno, Gorgias is said to laugh at teachers who promise virtue and to hold that men should be taught to speak; and Prodicus of Ceos taught the fine differences between words that seem alike."
+  },
+  "first_hash": "655a2cbaa8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "655a2cbaa8",
+    "was": {
+     "question": "Plato let Socrates make the best case he could for Protagoras in the dialogue Theaetetus. If what seems so to each man is so for him, what can a wise teacher like Protagoras still do for his pupils?",
+     "answer": "Make their beliefs better, though not truer, as a doctor heals the sick",
+     "choices": [
+      "Make their beliefs better, though not truer, as a doctor heals the sick",
+      "Help them bring their own ideas to birth, as a midwife delivers a child",
+      "Teach them to speak well, though never promising to teach them virtue",
+      "Teach them to tell apart words that seem to mean the same thing"
+     ],
+     "context": "Speaking for Protagoras (Theaetetus 166d-167c), Socrates said the wise man changes what appears bad to a man into what appears good, as a doctor's drugs change the bitter taste of a sick man's food, so that his beliefs become \"better, and not truer\". Earlier in the same dialogue Socrates called himself a midwife who helps young men bring their ideas to birth; in Plato's Meno, Gorgias is said to laugh at teachers who promise virtue and to hold that men should be taught to speak; and Prodicus of Ceos taught the fine differences between words that seem alike."
+    },
+    "why": "The stem never placed Protagoras or stated the puzzle; both are now told, and each wrong choice (once other men's lines that could have fitted) now breaks the rule or leaves the pay unexplained."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Protagoras (a famous paid teacher of the 400s BC who said that man is the measure of all things) and state the puzzle: if nobody's belief is ever false, why should anyone pay for a wise man's teaching? Say that the task is to answer that puzzle on his own terms."
+  },
+  "check": {
+   "of": "b555f8b5d2b0",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/1726/1726-h/1726-h.htm",
+    "https://plato.stanford.edu/entries/plato-theaetetus/"
+   ]
+  }
+ },
+ "29e7aedba0": {
+  "first": {
+   "question": "Herodotus told how King Darius of Persia asked some Greeks what price would make them eat their dead fathers, then asked the Callatiae of India, who ate their dead parents, what would make them burn their fathers instead. Each people was horrified by the other's custom. Herodotus agreed with a poet's line, often translated \"Custom is the king of all.\" Which poet wrote it?",
+   "answer": "Pindar",
+   "choices": [
+    "Pindar",
+    "Homer",
+    "Hesiod",
+    "Sophocles"
+   ],
+   "context": "Herodotus of Halicarnassus told the story in Book 3 of his Histories, in the 400s BC, to show that every people thinks its own customs best, so only a madman would mock another's sacred ways. The line is by Pindar of Thebes, the poet of victory odes; its Greek word nomos means both custom and law."
+  },
+  "first_hash": "cb6a56178f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cb6a56178f",
+    "was": {
+     "question": "Herodotus told how King Darius of Persia asked some Greeks what price would make them eat their dead fathers, then asked the Callatiae of India, who ate their dead parents, what would make them burn their fathers instead. Each people was horrified by the other's custom. Herodotus agreed with a poet's line, often translated \"Custom is the king of all.\" Which poet wrote it?",
+     "answer": "Pindar",
+     "choices": [
+      "Pindar",
+      "Homer",
+      "Hesiod",
+      "Sophocles"
+     ],
+     "context": "Herodotus of Halicarnassus told the story in Book 3 of his Histories, in the 400s BC, to show that every people thinks its own customs best, so only a madman would mock another's sacred ways. The line is by Pindar of Thebes, the poet of victory odes; its Greek word nomos means both custom and law."
+    },
+    "why": "The key was a poet's name that nothing pointed to: the line is now told as Pindar's, and the question asks what Herodotus took the story to show. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing points to the poet, and the name is a scrap that no class teaches. Tell that the line is Pindar's and ask what Herodotus thought the story proved: that each people holds its own customs to be the best. Or place the poet (he wrote songs for winners at the Olympic games)."
+  },
+  "check": {
+   "of": "c183a1a5b217",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_History_of_Herodotus_(Macaulay)/Book_III",
+    "https://en.wikipedia.org/wiki/Pindar"
+   ]
+  }
+ },
+ "f7b99ed77c": {
+  "first": {
+   "question": "Cultural relativists such as the American anthropologist Ruth Benedict held that each society's ways of life are equally valid, and drew from this a lesson of tolerance. Their critics, among them the American philosopher James Rachels, tested the view on a man who spoke out against slavery in a land where almost everyone accepted it. What did the critics say cultural relativism must conclude about him?",
+   "answer": "That he was in the wrong, simply for going against his own society's approval",
+   "choices": [
+    "That he was in the wrong, simply for going against his own society's approval",
+    "That he was right for himself, since what seems right to each man is right for him",
+    "That he was right, since his people later came round to his view",
+    "That he was neither right nor wrong, since no one may judge a society's ways"
+   ],
+   "context": "On cultural relativism, a man who opposes slavery in a slave-holding land is wrong simply for disagreeing with his society, and the end of slavery is change, never progress; James Rachels and other critics took that as a reason to reject the theory, since progress needs a standard that holds before and after. A relativist may bite the bullet and call moral progress an illusion; more often he replies that the reformers appealed to values their own society already held."
+  },
+  "first_hash": "9ee907af9c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9ee907af9c",
+    "was": {
+     "question": "Cultural relativists such as the American anthropologist Ruth Benedict held that each society's ways of life are equally valid, and drew from this a lesson of tolerance. Their critics, among them the American philosopher James Rachels, tested the view on a man who spoke out against slavery in a land where almost everyone accepted it. What did the critics say cultural relativism must conclude about him?",
+     "answer": "That he was in the wrong, simply for going against his own society's approval",
+     "choices": [
+      "That he was in the wrong, simply for going against his own society's approval",
+      "That he was right for himself, since what seems right to each man is right for him",
+      "That he was right, since his people later came round to his view",
+      "That he was neither right nor wrong, since no one may judge a society's ways"
+     ],
+     "context": "On cultural relativism, a man who opposes slavery in a slave-holding land is wrong simply for disagreeing with his society, and the end of slavery is change, never progress; James Rachels and other critics took that as a reason to reject the theory, since progress needs a standard that holds before and after. A relativist may bite the bullet and call moral progress an illusion; more often he replies that the reformers appealed to values their own society already held."
+    },
+    "why": "\"Equally valid\" and \"tolerance\" made \"neither right nor wrong\" fit better than the key: the stem now gives the relativist's measure of right, in Benedict's own words, and that choice now denies the measure outright."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "What 'right' means to a relativist: that a deed is right when the doer's own society approves of it, and there is no other measure. With only 'equally valid' and 'a lesson of tolerance' in the stem, 'neither right nor wrong, since no one may judge a society's ways' fits better than the key."
+  },
+  "check": {
+   "of": "fc229abf5496",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "note": "Not confirmed at the source: that a few relativists call moral progress an illusion. The facts sheet quotes the Internet Encyclopedia for it ('insist that moral progress is a chimera'), but that page would not open (HTTP 500, twice). The rest was checked.",
+   "sources": [
+    "https://faculty.uca.edu/rnovy/Rachels--Cultural%20Relativism.htm",
+    "https://plato.stanford.edu/entries/moral-relativism/",
+    "https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/201/Benedict,%20Anthropology.pdf"
+   ]
+  }
+ },
+ "27aa411691": {
+  "first": {
+   "question": "Four writers each wrote a sentence about law and justice. Which one did Martin Luther King Jr. write in his Letter from Birmingham Jail?",
+   "answer": "An unjust law is a code that is out of harmony with the moral law.",
+   "choices": [
+    "An unjust law is a code that is out of harmony with the moral law.",
+    "By a good law, I mean not a just law: for no law can be unjust.",
+    "The existence of law is one thing; its merit and demerit another.",
+    "There is a true law, a right reason, conformable to nature, universal, unchangeable, eternal."
+   ],
+   "context": "King wrote it in April 1963, adding that in the terms of St. Thomas Aquinas an unjust law is a human law not rooted in eternal law and natural law, so being legal is not the same as being right. Thomas Hobbes wrote that no law can be unjust (Leviathan, 1651), John Austin split a law's existence from its merit (1832), and the Roman Cicero wrote of a true law of nature."
+  },
+  "first_hash": "f4a18ffe22",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f4a18ffe22",
+    "was": {
+     "question": "Four writers each wrote a sentence about law and justice. Which one did Martin Luther King Jr. write in his Letter from Birmingham Jail?",
+     "answer": "An unjust law is a code that is out of harmony with the moral law.",
+     "choices": [
+      "An unjust law is a code that is out of harmony with the moral law.",
+      "By a good law, I mean not a just law: for no law can be unjust.",
+      "The existence of law is one thing; its merit and demerit another.",
+      "There is a true law, a right reason, conformable to nature, universal, unchangeable, eternal."
+     ],
+     "context": "King wrote it in April 1963, adding that in the terms of St. Thomas Aquinas an unjust law is a human law not rooted in eternal law and natural law, so being legal is not the same as being right. Thomas Hobbes wrote that no law can be unjust (Leviathan, 1651), John Austin split a law's existence from its merit (1832), and the Roman Cicero wrote of a true law of nature."
+    },
+    "why": "A bare name and four lines on one subject, with Cicero's fitting too: the stem now tells why King was in jail and the question he was answering, and Lincoln's plea to obey even bad laws takes the place of Cicero's line."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say why he was in jail: he had marched against segregation in 1963 in the face of a court order, and he was answering clergymen who asked how he could break some laws and tell others to obey. A reader who does not bring that has a bare name and four lines on one subject, and Cicero's fits him too."
+  },
+  "check": {
+   "of": "eaa28ef10a1d",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://people.uncw.edu/schmidt/201Stuff/F14/B%20SophistSocrates/MLK%20letter.html",
+    "https://kinginstitute.stanford.edu/letter-birmingham-jail",
+    "https://www.abrahamlincolnonline.org/lincoln/speeches/lyceum.htm"
+   ]
+  }
+ },
+ "c24c877fdb": {
+  "first": {
+   "question": "C. S. Lewis, a teacher of English at Magdalen College, Oxford, gave three lectures in 1943 that answered a school English textbook. The textbook taught that calling a waterfall sublime only describes the speaker's own feelings. What did Lewis say teaching of that kind produces?",
+   "answer": "Men without chests",
+   "choices": [
+    "Men without chests",
+    "Men without qualities",
+    "Hollow men",
+    "Last men"
+   ],
+   "context": "Lewis held that such teaching starves the trained feelings without which \"the intellect is powerless against the animal organism\", and wrote: \"We make men without chests and expect of them virtue and enterprise.\" The lectures became The Abolition of Man (1943); \"The Hollow Men\" is a poem by T. S. Eliot, the \"last man\" is Nietzsche's, and The Man Without Qualities is a novel by Robert Musil."
+  },
+  "first_hash": "ac838e5e15",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ac838e5e15",
+    "was": {
+     "question": "C. S. Lewis, a teacher of English at Magdalen College, Oxford, gave three lectures in 1943 that answered a school English textbook. The textbook taught that calling a waterfall sublime only describes the speaker's own feelings. What did Lewis say teaching of that kind produces?",
+     "answer": "Men without chests",
+     "choices": [
+      "Men without chests",
+      "Men without qualities",
+      "Hollow men",
+      "Last men"
+     ],
+     "context": "Lewis held that such teaching starves the trained feelings without which \"the intellect is powerless against the animal organism\", and wrote: \"We make men without chests and expect of them virtue and enterprise.\" The lectures became The Abolition of Man (1943); \"The Hollow Men\" is a poem by T. S. Eliot, the \"last man\" is Nietzsche's, and The Man Without Qualities is a novel by Robert Musil."
+    },
+    "why": "All four choices were odd phrases and nothing pointed to one: the stem now explains \"sublime\", gives the head, belly and chest, tells the phrase, and asks what it means. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four are strange phrases and nothing points to one. Say that he pictured a person as a head that thinks, a belly that wants, and between them the seat of trained feeling. Better, give the phrase 'men without chests' and ask what he meant by it. Also say what 'sublime' means: grand enough to fill one with awe."
+  },
+  "check": {
+   "of": "e69a388f0ffd",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fadedpage.com/books/20150135/20150135.txt",
+    "https://en.wikipedia.org/wiki/The_Abolition_of_Man"
+   ]
+  }
+ },
+ "422e679ead": {
+  "first": {
+   "question": "In an appendix to The Abolition of Man, C. S. Lewis set side by side moral rules from peoples far apart, among them ancient Egyptians, Babylonians, Hindus, Norsemen and Romans, to show that they share one core. What name, borrowed from an ancient teaching, did he give to that shared moral law?",
+   "answer": "The Tao",
+   "choices": [
+    "The Tao",
+    "The Dharma",
+    "The Logos",
+    "Ma'at"
+   ],
+   "context": "Lewis used the Chinese word Tao, \"the Way\", for an objective order of value, in which \"certain attitudes are really true, and others really false.\" Dharma is the Hindu order of duty, Logos the Greek name for the reason that orders the world, and Ma'at the Egyptian order of truth and justice."
+  },
+  "first_hash": "cba11099c7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cba11099c7",
+    "was": {
+     "question": "In an appendix to The Abolition of Man, C. S. Lewis set side by side moral rules from peoples far apart, among them ancient Egyptians, Babylonians, Hindus, Norsemen and Romans, to show that they share one core. What name, borrowed from an ancient teaching, did he give to that shared moral law?",
+     "answer": "The Tao",
+     "choices": [
+      "The Tao",
+      "The Dharma",
+      "The Logos",
+      "Ma'at"
+     ],
+     "context": "Lewis used the Chinese word Tao, \"the Way\", for an objective order of value, in which \"certain attitudes are really true, and others really false.\" Dharma is the Hindu order of duty, Logos the Greek name for the reason that orders the world, and Ma'at the Egyptian order of truth and justice."
+    },
+    "why": "The old list named Egyptians and Hindus but no Chinese, so Ma'at and Dharma fitted better than the key: all four peoples are now in the list, and the stem says what the word means."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the word means in its own teaching (the Way that the world goes, and that people ought to follow) and put the Chinese among the peoples. The list names Egyptians and Hindus, so Ma'at and the Dharma fit the stem better than the key."
+  },
+  "check": {
+   "of": "4f392590c49b",
+   "round": "k14",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fadedpage.com/books/20150135/20150135.txt",
+    "https://en.wikipedia.org/wiki/The_Abolition_of_Man"
+   ]
+  }
+ },
+ "66b2b8d1a1": {
+  "first": {
+   "question": "None of the books of Protagoras of Abdera has come down whole, and fewer than ten fragments of his own words are thought genuine. How did those fragments reach us?",
+   "answer": "Later writers such as Plato and Sextus Empiricus quoted them",
+   "choices": [
+    "Later writers such as Plato and Sextus Empiricus quoted them",
+    "A pupil wrote down his talks, as Arrian did for Epictetus",
+    "A papyrus of his book Truth was dug up at Oxyrhynchus in Egypt",
+    "A follower carved them on a wall, as Diogenes of Oenoanda did for Epicurus"
+   ],
+   "context": "Plato's Theaetetus, Aristotle's Metaphysics and the skeptic Sextus Empiricus, writing some six hundred years later, preserve his famous line, so Protagoras is read largely through his critics. Papyri from Oxyrhynchus gave back parts of another sophist's book, Antiphon's On Truth; Arrian wrote down the talks of the Stoic Epictetus; and Diogenes of Oenoanda had Epicurus's teaching carved on the wall of a portico."
+  },
+  "first_hash": "854284a7b2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "854284a7b2",
+    "was": {
+     "question": "None of the books of Protagoras of Abdera has come down whole, and fewer than ten fragments of his own words are thought genuine. How did those fragments reach us?",
+     "answer": "Later writers such as Plato and Sextus Empiricus quoted them",
+     "choices": [
+      "Later writers such as Plato and Sextus Empiricus quoted them",
+      "A pupil wrote down his talks, as Arrian did for Epictetus",
+      "A papyrus of his book Truth was dug up at Oxyrhynchus in Egypt",
+      "A follower carved them on a wall, as Diogenes of Oenoanda did for Epicurus"
+     ],
+     "context": "Plato's Theaetetus, Aristotle's Metaphysics and the skeptic Sextus Empiricus, writing some six hundred years later, preserve his famous line, so Protagoras is read largely through his critics. Papyri from Oxyrhynchus gave back parts of another sophist's book, Antiphon's On Truth; Arrian wrote down the talks of the Stoic Epictetus; and Diogenes of Oenoanda had Epicurus's teaching carved on the wall of a portico."
+    },
+    "why": "\"Fragments\" made the reader picture torn papyrus, and nothing could tell him that none was found: the stem now tells how the sentences came down, and asks what it means that his critics saved them. KEY CHANGED."
+   },
+   {
+    "round": "q37",
+    "from": "4f3b6d6a4b",
+    "was": {
+     "question": "Protagoras was a famous Greek teacher of the 400s BC. All of his books have been lost, and only a few single sentences of his are left. Later writers had copied them into books of their own. Plato quoted the best known of them about fifty years after Protagoras died, and Aristotle quoted it too. Scholars accept the sentence as Protagoras's own words. But Plato and Aristotle each quoted it in order to show that it was wrong, and most of the others who wrote about Protagoras were quarreling with him as well. What does this mean for someone who wants to know why Protagoras believed it?",
+     "answer": "His case for it reaches us mainly as his opponents told it",
+     "choices": [
+      "His case for it reaches us mainly as his opponents told it",
+      "His real words are gone, and only a rough summary is left",
+      "He never said it, and his enemies made it up to shame him",
+      "He took it back once he had heard what was wrong with it"
+     ],
+     "context": "Fewer than ten of Protagoras's own sentences are thought genuine, and none of his books can be read to see how he argued for them. Plato was fair enough to have Socrates make the best defense he could for Protagoras before refuting him, but even that defense was written by Plato. Sextus Empiricus, a Greek doctor who lived some six hundred years after Protagoras, quoted the sentence as well, and he too argued against it. A careful reader asks of every report who wrote it, and what the writer was trying to prove."
+    },
+    "why": "says what he believed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Fragment' makes me picture a torn scrap of papyrus, so the papyrus fits best, and I could never know that none was found. Say who he was (a Sophist, a paid teacher, in Greece about 2,450 years ago) and that a fragment here is a single sentence, such as 'Man is the measure of all things'. Better, ask about what he said."
+  },
+  "check": {
+   "of": "689fb0d7da56",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/protagoras/"
+   ]
+  }
+ },
+ "c5a0b6ce62": {
+  "first": {
+   "question": "Many thinkers have answered Protagoras's teaching that whatever seems so to a man is so for him. Which answer did Socrates give to that teaching in Plato's Theaetetus?",
+   "answer": "If every belief is true, so is the belief that his rule is false",
+   "choices": [
+    "If every belief is true, so is the belief that his rule is false",
+    "Disagreement about right and wrong does not prove there is no truth",
+    "Peoples far apart in time and place agree on the core of right and wrong",
+    "Each argument meets one of equal force against it, so judgment is suspended"
+   ],
+   "context": "In the Theaetetus (171a), Socrates turned Protagoras's rule on itself: most people believe Protagoras is wrong, so if every belief is true, he must admit that his own view is false. The argument is called the peritrope, the \"turning around\"; the other answers came much later, from the skeptic Sextus Empiricus, C. S. Lewis and James Rachels."
+  },
+  "first_hash": "33ade66e46",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "33ade66e46",
+    "was": {
+     "question": "Many thinkers have answered Protagoras's teaching that whatever seems so to a man is so for him. Which answer did Socrates give to that teaching in Plato's Theaetetus?",
+     "answer": "If every belief is true, so is the belief that his rule is false",
+     "choices": [
+      "If every belief is true, so is the belief that his rule is false",
+      "Disagreement about right and wrong does not prove there is no truth",
+      "Peoples far apart in time and place agree on the core of right and wrong",
+      "Each argument meets one of equal force against it, so judgment is suspended"
+     ],
+     "context": "In the Theaetetus (171a), Socrates turned Protagoras's rule on itself: most people believe Protagoras is wrong, so if every belief is true, he must admit that his own view is false. The argument is called the peritrope, the \"turning around\"; the other answers came much later, from the skeptic Sextus Empiricus, C. S. Lewis and James Rachels."
+    },
+    "why": "Four answers with no hint of how Socrates went about it: the stem now says that the rule covers every belief and sets up the test, and the wrong choices are three other things that Protagoras might be made to say."
+   },
+   {
+    "round": "q38",
+    "from": "c5a0b6ce62",
+    "was": {
+     "question": "Protagoras, a Greek teacher of the 400s BC, held that nobody is ever mistaken. Whatever a man believes, on any subject at all, is true for him. In Plato's dialogue the Theaetetus, Socrates puts this teaching to a test. Most people, he points out, do not accept it. They think that some men know things and that others get them wrong, and so in a war, a sickness or a storm at sea they look for a man who knows. They think that Protagoras himself has got this wrong. What, Socrates asks, must Protagoras say about these people if he holds to what he taught?",
+     "answer": "That they are right, so his own teaching is false",
+     "choices": [
+      "That they are wrong, since they have not understood his teaching",
+      "That they are right, so his own teaching is false",
+      "That the larger side decides what is true, so he is outvoted",
+      "That neither side can be proved right, so nobody should judge"
+     ],
+     "context": "If every belief is true, so is the belief that Protagoras is mistaken. Socrates calls this the best of the joke, for Protagoras \"admits that the opinions of all men are true.\" To call his critics wrong would break his own rule, and a rule that makes every man right has no need to count votes. The argument is known as the peritrope, Greek for \"turning around.\" Defenders of Protagoras answer that his teaching is false only for those who reject it and is still true for him, and scholars argue over whether that saves it. Holding back all judgment was the way of the later skeptics, such as Sextus Empiricus."
+    },
+    "why": "Socrates himself counts heads, 171a; fits new choice; text counts"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Protagoras was (a paid teacher from abroad, famous in Athens) and that his rule covers every belief, not only right and wrong. Add that Socrates turned the rule upon itself by pointing out that most people think Protagoras is wrong. Now a reader is asked to choose among four answers with no hint of how Socrates went about it."
+  },
+  "check": {
+   "of": "5796e6d7bd81",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/protagoras/",
+    "https://www.gutenberg.org/files/1726/1726-h/1726-h.htm"
+   ]
+  }
+ }
+}

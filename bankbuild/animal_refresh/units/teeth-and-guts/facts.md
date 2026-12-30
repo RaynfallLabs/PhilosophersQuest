@@ -157,3 +157,12 @@ F28. In a bird the gizzard is "the second chamber of the stomach, following the 
 F29. The giraffe family's nearest kin are disputed: Grokipedia makes Giraffidae the sister group of the deer, but Wikipedia, citing the 2019 genome study of 44 ruminant species (Chen et al., Science), makes it the sister group of the pronghorn (Antilocapridae), as the fact-check reported. The giraffe is told only as an even-toed hoofed mammal among the cud-chewers (Ruminantia, F14) with cattle and deer. Sources: https://en.wikipedia.org/wiki/Giraffe ; https://grokipedia.com/page/Giraffe
 
 F30. Cecotrophy is a daily routine: most rabbits produce cecotropes "once per 24 hours", "typically occurring 1-2 times daily", mostly by day "when they are in burrows or secluded"; diets high in protein or energy reduce the appetite for them. Grokipedia also says regular cecotrophy "prevents dysbiosis by sustaining microbial equilibrium" and "promotes hygiene by preventing the nutrient-rich pellets from contacting soil", so "to settle an upset stomach" and "to keep its burrow clean" are never wrong choices. No source ties it to fattening for winter or to hiding scent from predators. Source: https://grokipedia.com/page/Cecotrope
+
+
+## Added in the mending (2026-12-28)
+
+F31. The gizzard's "walls contract powerfully and knead their contents", and a tough inner lining keeps it from injury (Fabre, on Spallanzani's hens and turkeys: the turkey "showed not the slightest discomfort"). Spallanzani himself put the grinding down to the gizzard's "strong pressure" (Dissertations, search extract). Sources: https://hackernoon.com/the-gizzard ; https://archive.org/stream/dissertationsrel01spal/dissertationsrel01spal_djvu.txt
+
+F32. How a python gapes: "the two halves of the lower jaw flare out to the sides", and "the skin and tissue in between stretch to accommodate the food"; Bruce Jayne found that the stretch between the jaw bones makes up about 43 per cent (later 56 to 59 per cent) of a Burmese python's gape. So stretchy skin is never a wrong choice. Sources: https://www.scientificamerican.com/article/heres-how-a-python-jaw-can-fit-a-whole-deer1/ ; https://journals.ku.edu/reptilesandamphibians/article/view/21867
+
+F33. A person's lower jaw forms as two sides that fuse at the chin during the first year of life, so it is one bone, hinged to the skull on each side. Source: https://en.wikipedia.org/wiki/Mandible

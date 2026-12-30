@@ -2,46 +2,54 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "5231a6758b": {
+  "327535ceed": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 333 > 320"
+    "length_budget: length_budget: stem 488 > 320",
+    "voice: too_long(90>85)"
    ],
    "flag": []
   },
-  "bf0946b4a0": {
+  "71afc3de84": {
    "fail": [],
-   "warn": [],
-   "info": [],
+   "warn": [
+    "length_parity: length_parity: max deviation 16.3% > 15%"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 520 > 320",
+    "voice: too_long(94>85)"
+   ],
    "flag": []
   },
-  "7d61a2a6f1": {
+  "f1c8c49281": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 448 > 320",
-    "voice: long(76>70)"
+    "length_budget: length_budget: stem 610 > 320",
+    "voice: too_long(110>85)"
    ],
    "flag": []
   },
-  "af3f400023": {
+  "21acec0e59": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 401 > 320"
+    "length_budget: length_budget: stem 478 > 320",
+    "voice: too_long(86>85)"
    ],
    "flag": []
   },
-  "385f958b61": {
+  "34003a34ba": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 386 > 320"
+    "length_budget: length_budget: stem 541 > 320",
+    "voice: too_long(93>85)"
    ],
    "flag": []
   },
-  "1bc3b05eaf": {
+  "e17946e489": {
    "fail": [],
    "warn": [],
    "info": [
@@ -49,29 +57,39 @@
    ],
    "flag": []
   },
-  "bcf43dfdb6": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "fff140a180": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "30050338c0": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "b95ce98030": {
+  "b66949f1f3": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 335 > 320"
+    "length_budget: length_budget: stem 613 > 320",
+    "voice: too_long(115>85)"
+   ],
+   "flag": []
+  },
+  "781cae9bd5": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 613 > 320",
+    "voice: too_long(111>85)"
+   ],
+   "flag": []
+  },
+  "c35ff7d3e6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 609 > 320",
+    "voice: too_long(115>85)"
+   ],
+   "flag": []
+  },
+  "9733d01a60": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 686 > 320",
+    "voice: too_long(128>85)"
    ],
    "flag": []
   }

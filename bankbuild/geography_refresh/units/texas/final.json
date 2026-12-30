@@ -27,7 +27,7 @@
    "tier": 3,
    "topic": "texas",
    "strand": "climate",
-   "question": "Jasper County, among the pine forests of East Texas, gets about 60 inches of rain in an average year. On the map of four natural regions that Texas schools use, one region gets less than 12 inches a year in most places, under a fifth of that. Which region is it?",
+   "question": "Winds off the sea bring wet air to the pine forests of East Texas, where Jasper County gets about 60 inches of rain in an average year. Farther and farther west, less and less rain falls. On the map that Texas schools use, the state has four natural regions. The one at the far western end, beyond the Pecos River, is mostly desert, with less than 12 inches a year in most places, yet the highest peak in Texas stands there. Which region is it?",
    "answer": "the Mountains and Basins",
    "choices": [
     "the Mountains and Basins",
@@ -35,12 +35,14 @@
     "the North Central Plains",
     "the Coastal Plains"
    ],
-   "context": "Rain thins across Texas from east to west, to fewer than 10 inches a year in the desert at the state's far western tip. The Mountains and Basins, west of the Pecos River, get less than 12 inches in most places and are the only part of Texas with true mountain ranges; the Great Plains, to their north and east, get about 15 to 31 inches.",
+   "context": "The Mountains and Basins are the only part of Texas with true mountain ranges, and they lie in the Chihuahuan Desert. At the state's western tip fewer than 10 inches of rain fall in a year. The Great Plains, next to them on the north and east, get about 15 to 31 inches. The North Central Plains lie in the middle of the state, and the Coastal Plains run down to the Gulf of America (Gulf of Mexico), where the wet winds come from.",
    "facts": [
     "F1",
     "F2",
     "F3",
-    "F4"
+    "F4",
+    "F35",
+    "F36"
    ],
    "hook": "60 inches of rain in the East Texas pines against under 12 in the driest region",
    "grade_note": "TEKS 7.8A asks Texas 7th graders to locate and compare the four regions, and the rain that thins from east to west is the first way they are compared."
@@ -57,7 +59,7 @@
     "Houston",
     "Port Arthur"
    ],
-   "context": "Galveston stands on a barrier island about 50 miles south-east of Houston, and in 1900 its highest ground stood less than 9 feet above the sea, so the storm's surge of more than 15 feet swept over the whole island. Officials most often give the toll as 8,000.",
+   "context": "Galveston stands on a barrier island about 50 miles southeast of Houston, and in 1900 its highest ground stood less than 9 feet above the sea, so the storm's surge of more than 15 feet swept over the whole island. Officials most often give the toll as 8,000.",
    "facts": [
     "F1",
     "F22",
@@ -71,20 +73,21 @@
    "tier": 3,
    "topic": "texas",
    "strand": "places",
-   "question": "Fort Worth calls itself the city 'where the West begins', and every day cowhands drive a herd of longhorn steers through its old Stockyards. On the map of four natural regions that Texas schools use, in which region does Fort Worth stand?",
-   "answer": "the North Central Plains",
+   "question": "After the Civil War, cowboys walked great herds of longhorn cattle from the ranches of South Texas to the railroads in Kansas. Their trail ran north through Fort Worth, a young town on the North Central Plains of Texas that no railroad had reached yet. The walk took about two months, and the crews had to find food and gear along the way. More than 80 miles beyond the town, the trail crossed the Red River and went on through Indian Territory, the land set aside for Native nations. Crew after crew stopped at Fort Worth, so many that it was nicknamed \"Cowtown.\" Why did they stop there?",
+   "answer": "It was the last sizable town for a long way",
    "choices": [
-    "the North Central Plains",
-    "the Great Plains",
-    "the Coastal Plains",
-    "the Mountains and Basins"
+    "It was the last sizable town for a long way",
+    "Trains there could take the cattle to market",
+    "The herds had to cross the Red River there",
+    "Meatpackers there bought most of the cattle"
    ],
-   "context": "Fort Worth stands on the Grand Prairie, a strip of open grassland between two belts of woods called the Cross Timbers, in the North Central Plains, which reach west to the Caprock. The Great Plains begin above the Caprock, farther west, and the Coastal Plains lie to the east and south.",
+   "context": "The crews rested at Fort Worth and bought food and gear, for no other town of its size stood on the trail for more than 100 miles ahead. The railroad came in 1876, and the big stockyards and meatpackers followed. Fort Worth calls itself the city \"where the West begins,\" and every day cowhands still drive a herd of longhorns through its old Stockyards.",
    "facts": [
-    "F1",
-    "F2",
     "F20",
-    "F21"
+    "F21",
+    "F37",
+    "F38",
+    "F39"
    ],
    "hook": "Cowtown, 'where the West begins', with its daily longhorn drive",
    "grade_note": "TEKS 7.8A asks Texas 7th graders to locate the four regions and 7.8B their major cities; the curriculum map puts Fort Worth in the North Central Plains."
@@ -101,7 +104,7 @@
     "Carlsbad Caverns",
     "White Sands"
    ],
-   "context": "Big Bend National Park is named for the great bend the Rio Grande makes along its southern edge, where the river forms about 118 miles of the border with Mexico. The Chisos Mountains in its middle are often called the only mountain range in the country that lies wholly inside a national park. Guadalupe Mountains National Park lies far to the north-west, and Carlsbad Caverns and White Sands lie in New Mexico.",
+   "context": "Big Bend National Park is named for the great bend the Rio Grande makes along its southern edge, where the river forms about 118 miles of the border with Mexico. The Chisos Mountains in its middle are often called the only mountain range in the country that lies wholly inside a national park. Guadalupe Mountains National Park lies far to the northwest, and Carlsbad Caverns and White Sands lie in New Mexico.",
    "facts": [
     "F11",
     "F12",
@@ -125,7 +128,7 @@
     "Emory Peak",
     "Mount Livermore"
    ],
-   "context": "Guadalupe Peak rises 8,751 feet in the Guadalupe Mountains, near the New Mexico line. El Capitan, the great cliff-faced peak at the range's south-west tip, is about 8,100 feet high; Emory Peak (about 7,800 feet) tops the Chisos Mountains and Mount Livermore (8,378 feet) the Davis Mountains.",
+   "context": "Guadalupe Peak rises 8,751 feet in the Guadalupe Mountains, near the New Mexico line. El Capitan, the great cliff-faced peak at the range's southwest tip, is about 8,100 feet high; Emory Peak (about 7,800 feet) tops the Chisos Mountains and Mount Livermore (8,378 feet) the Davis Mountains.",
    "facts": [
     "F9",
     "F10",
@@ -139,7 +142,7 @@
    "tier": 3,
    "topic": "texas",
    "strand": "land",
-   "question": "A high tableland covers about 32,000 square miles of north-western Texas and eastern New Mexico. Francisco Vázquez de Coronado crossed it in 1541 and wrote that he found no end to it anywhere he went. On its eastern side it ends at the Caprock, a steep cliff that canyons such as Palo Duro cut into. What is this tableland called?",
+   "question": "A high tableland covers about 32,000 square miles of northwestern Texas and eastern New Mexico. Francisco Vázquez de Coronado crossed it in 1541 and wrote that he found no end to it anywhere he went. On its eastern side it ends at the Caprock, a steep cliff that canyons such as Palo Duro cut into. What is this tableland called?",
    "answer": "the Llano Estacado",
    "choices": [
     "the Llano Estacado",
@@ -147,7 +150,7 @@
     "the Rolling Plains",
     "the Colorado Plateau"
    ],
-   "context": "The Llano Estacado, Spanish for the 'Staked Plains' (some say 'palisaded plains', for the cliffs that wall it like a fort), is one of the largest tablelands in North America, and Amarillo, Lubbock, Midland and Odessa stand on it. The Rolling Plains lie below the Caprock to the east, and to the south the Llano blends into the Edwards Plateau; the Colorado Plateau lies far to the north-west, round the Four Corners.",
+   "context": "The Llano Estacado, Spanish for the \"Staked Plains\" (some say \"palisaded plains,\" for the cliffs that wall it like a fort), is one of the largest tablelands in North America, and Amarillo, Lubbock, Midland and Odessa stand on it. The Rolling Plains lie below the Caprock to the east, and to the south the Llano blends into the Edwards Plateau; the Colorado Plateau lies far to the northwest, round the Four Corners.",
    "facts": [
     "F16",
     "F17",
@@ -193,7 +196,7 @@
     "the Trinity River",
     "the Guadalupe River"
    ],
-   "context": "The Colorado of Texas shares only its name, Spanish for 'reddish', with the river of the Grand Canyon far to the west. The Brazos runs about 1,280 miles when it is measured from the head of its longest dry draw in New Mexico; the Trinity flows through Fort Worth and Dallas, and the Guadalupe winds through the Hill Country to San Antonio Bay, but none of the three flows through Austin.",
+   "context": "The Colorado of Texas shares only its name, Spanish for \"reddish,\" with the river of the Grand Canyon far to the west. The Brazos runs about 1,280 miles when it is measured from the head of its longest dry draw in New Mexico; the Trinity flows through Fort Worth and Dallas, and the Guadalupe winds through the Hill Country to San Antonio Bay, but none of the three flows through Austin.",
    "facts": [
     "F27",
     "F28",

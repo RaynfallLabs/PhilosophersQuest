@@ -1,0 +1,49 @@
+{
+ "7ce2e2b902": {
+  "first": {
+   "question": "At the hearing on Carrie Buck in 1924, a social worker said that her baby daughter, Vivian, had 'a look about it that is not quite normal'. Arthur Estabrook of the Eugenics Record Office testified that Vivian had failed the usual test for a baby of about six months. The Supreme Court upheld Carrie's sterilization in 1927, counting Vivian as a third generation. What did Vivian's school record later show?",
+   "answer": "A place on the honor roll in first grade",
+   "choices": [
+    "A place on the honor roll in first grade",
+    "A grade skipped for her quick reading",
+    "A prize for arithmetic in her second year",
+    "A move to a special class for slow learners"
+   ],
+   "context": "Vivian was placed on the honor roll in April 1931, and Stephen Jay Gould, who studied her school records, called her 'a perfectly normal, quite average student'; she died of an infection at eight in 1932. A social worker's remark and one failed test of a baby of about seven months stood as the evidence for the third generation in Justice Oliver Wendell Holmes's line, 'Three generations of imbeciles are enough.' California alone sterilized about 20,000 people under such laws, and the Court has never expressly overturned the case."
+  },
+  "first_hash": "84c7a43c60",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "84c7a43c60",
+    "was": {
+     "question": "At the hearing on Carrie Buck in 1924, a social worker said that her baby daughter, Vivian, had 'a look about it that is not quite normal'. Arthur Estabrook of the Eugenics Record Office testified that Vivian had failed the usual test for a baby of about six months. The Supreme Court upheld Carrie's sterilization in 1927, counting Vivian as a third generation. What did Vivian's school record later show?",
+     "answer": "A place on the honor roll in first grade",
+     "choices": [
+      "A place on the honor roll in first grade",
+      "A grade skipped for her quick reading",
+      "A prize for arithmetic in her second year",
+      "A move to a special class for slow learners"
+     ],
+     "context": "Vivian was placed on the honor roll in April 1931, and Stephen Jay Gould, who studied her school records, called her 'a perfectly normal, quite average student'; she died of an infection at eight in 1932. A social worker's remark and one failed test of a baby of about seven months stood as the evidence for the third generation in Justice Oliver Wendell Holmes's line, 'Three generations of imbeciles are enough.' California alone sterilized about 20,000 people under such laws, and the Court has never expressly overturned the case."
+    },
+    "why": "Third generation of what, and why Carrie, were never told, and the honor roll could only be guessed from three like it. The stem now tells the law, the charge and the honor roll, and asks what the evidence about a seven-month-old had been; her age and the state of science rule out the rest. New key, from the old context."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Virginia wanted to sterilize Carrie as 'feeble-minded', a trait that the eugenicists held was inherited, and that the Court counted her mother, Carrie and Vivian as three generations of it. Then ask something a reader can reach (what did Vivian's ordinary-to-good marks show about the testimony?); as it stands the honor roll, the skipped grade and the arithmetic prize all fit alike and can only be guessed between."
+  },
+  "check": {
+   "of": "900bb32443bd",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://encyclopediavirginia.org/entries/buck-v-bell-1927/",
+    "https://en.wikipedia.org/wiki/Buck_v._Bell",
+    "https://dnalc.cshl.edu/view/15837-Vivian-Dobbs.html"
+   ]
+  }
+ }
+}

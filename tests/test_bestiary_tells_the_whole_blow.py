@@ -93,11 +93,16 @@ def test_every_listed_type_is_one_the_page_can_tell():
     assert not stray, stray
 
 
-def test_the_stirge_swarm_and_the_beetle_say_it():
-    rows = dict(affinity.bestiary_rows(MONS['stirge_swarm']))
-    assert rows['shrugs_off'] == 'Shrugs Off: Slash, Pierce'
-    assert rows['resisted'] == 'Resists: Blunt'
-    assert rows['weak'] == 'Weak To: Fire, Cold'
+def test_the_swarms_and_the_beetle_say_it():
+    # A stirge is as large as a fist: a blade resisted, not shrugged off
+    # (Brandon 2026-12-27; the floor-1 hero starts with a shortsword).
+    stirge = dict(affinity.bestiary_rows(MONS['stirge_swarm']))
+    assert 'shrugs_off' not in stirge
+    assert stirge['resisted'].startswith('Resists: ')
+    assert set(stirge['resisted'][len('Resists: '):].split(', ')) == {'Slash', 'Pierce', 'Blunt'}
+    assert stirge['weak'] == 'Weak To: Fire, Cold'
+    scarab = dict(affinity.bestiary_rows(MONS['scarab_swarm']))
+    assert scarab['shrugs_off'] == 'Shrugs Off: Slash, Pierce'
     beetle = dict(affinity.bestiary_rows(MONS['giant_beetle']))
     assert beetle['resisted'] == 'Resists: Slash'
     assert beetle['weak'] == 'Weak To: Blunt'
@@ -166,11 +171,11 @@ def test_the_bestiary_page_of_an_unknown_kind_keeps_it_back(game):
 
 def test_a_studied_corpse_shows_every_row(game):
     from food_system import make_corpse
-    corpse = make_corpse('stirge_swarm', 1, 1)
-    corpse.monster_def = MONS['stirge_swarm']
+    corpse = make_corpse('scarab_swarm', 1, 1)
+    corpse.monster_def = MONS['scarab_swarm']
     _identity, mechanics, _lore = game._lore_corpse_lines(corpse, 5)
     texts = [str(t[0]) for t in mechanics]
-    for _k, text in affinity.bestiary_rows(MONS['stirge_swarm']):
+    for _k, text in affinity.bestiary_rows(MONS['scarab_swarm']):
         assert text in texts, text
 
 

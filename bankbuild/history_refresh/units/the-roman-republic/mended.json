@@ -1,0 +1,95 @@
+{
+ "db53fae7a6": {
+  "first": {
+   "question": "Rome's patricians, the noble families, once held all the high offices, and a common man, a plebeian, could be locked up for his debts. The plebeians won officers of their own, called tribunes, about 494 BC. How did they make the patricians agree, as the Roman historian Livy tells it?",
+   "answer": "They left Rome and camped on a hill",
+   "choices": [
+    "They left Rome and camped on a hill",
+    "They burned down the Senate's hall",
+    "They held the consuls' sons hostage",
+    "They paid the nobles a yearly tax"
+   ],
+   "context": "Rome could not fill its army without the plebeians, so the patricians had to bargain. A tribune could stop an unfair act by a consul or the Senate. The word for that is still used: veto, Latin for \"I forbid.\""
+  },
+  "first_hash": "1ef92c0397",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "1ef92c0397",
+    "was": {
+     "question": "Rome's patricians, the noble families, once held all the high offices, and a common man, a plebeian, could be locked up for his debts. The plebeians won officers of their own, called tribunes, about 494 BC. How did they make the patricians agree, as the Roman historian Livy tells it?",
+     "answer": "They left Rome and camped on a hill",
+     "choices": [
+      "They left Rome and camped on a hill",
+      "They burned down the Senate's hall",
+      "They held the consuls' sons hostage",
+      "They paid the nobles a yearly tax"
+     ],
+     "context": "Rome could not fill its army without the plebeians, so the patricians had to bargain. A tribune could stop an unfair act by a consul or the Senate. The word for that is still used: veto, Latin for \"I forbid.\""
+    },
+    "why": "The reader could not see why nobles would care about a camp on a hill, and hostages or a fire fitted as well. The walk-out is now told whole, and the question asks why it worked. (Key changed; one card sentence reworded to say that most soldiers were plebeians.)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the nobles stood to lose: 'Enemies were near, and most of Rome's foot soldiers were plebeians.' Taking hostages or burning a hall also fits as told, so add that no blood was shed. The better question may be why the walkout worked."
+  },
+  "check": {
+   "of": "b0d2d7dd441c",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_2",
+    "https://en.wikipedia.org/wiki/First_secessio_plebis"
+   ]
+  }
+ },
+ "77431c3c73": {
+  "first": {
+   "question": "Rome's laws were once unwritten, and only patrician priests could say what they were. The plebeians demanded laws that everyone could read. About 450 BC the Romans engraved their first written laws on bronze and set them up in the Forum. What were they called?",
+   "answer": "The Twelve Tables",
+   "choices": [
+    "The Laws of Solon",
+    "The Twelve Tables",
+    "The Edict of Milan",
+    "The Code of Justinian"
+   ],
+   "context": "With the Twelve Tables on public view, every citizen could see the rules a judge was meant to follow. Solon wrote laws for Athens. The Edict of Milan and the Code of Justinian came from Roman emperors many centuries later."
+  },
+  "first_hash": "06c520a191",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "06c520a191",
+    "was": {
+     "question": "Rome's laws were once unwritten, and only patrician priests could say what they were. The plebeians demanded laws that everyone could read. About 450 BC the Romans engraved their first written laws on bronze and set them up in the Forum. What were they called?",
+     "answer": "The Twelve Tables",
+     "choices": [
+      "The Laws of Solon",
+      "The Twelve Tables",
+      "The Edict of Milan",
+      "The Code of Justinian"
+     ],
+     "context": "With the Twelve Tables on public view, every citizen could see the rules a judge was meant to follow. Solon wrote laws for Athens. The Edict of Milan and the Code of Justinian came from Roman emperors many centuries later."
+    },
+    "why": "Neither 'patrician' nor 'plebeian' was explained, so the quarrel was dark. Both words, the Forum and what the plebeians stood to gain are now told."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who the two sides are, in a word each: priests from the noble families, the patricians, and the common people, the plebeians. As told, a reader who has not met the words does not see what the quarrel was."
+  },
+  "check": {
+   "of": "af7fcc748811",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Twelve_Tables"
+   ]
+  }
+ }
+}

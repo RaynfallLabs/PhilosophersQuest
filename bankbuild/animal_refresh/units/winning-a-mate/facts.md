@@ -168,3 +168,34 @@ F35. Girard, Elias and Kasumovic, "Female preference for multi-modal courtship: 
   - https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rspb.2015.2222&format=json&resultType=core (abstract)
   - https://pmc.ncbi.nlm.nih.gov/articles/PMC4685782/ (full text)
   - https://en.wikipedia.org/wiki/Maratus_volans
+
+## Added in the mending (2026-12-28)
+F36. The upper train (Yorzinski et al. 2013): in the wild, dense vegetation "can obscure the lower train of a peacock", and displaying males are often "dispersed across a large area in tall vegetation"; the team hid the lower part behind a black sheet 0.8 m tall, and the hens then looked more at the upper train and walked up to it. Conclusion: peahens "use the upper train as a long-distance attraction signal".
+  - https://journals.biologists.com/jeb/article/216/16/3035/11559/Through-their-eyes-selective-attention-in-peahens
+
+F37. The gold test (McCoy et al. 2018): "Remarkably, the super black feathers retained their velvety black appearance even after sputter coating with gold", "whereas the normal black feathers appeared gold". So the black does not come from the pigment at the surface but from the shape. The cape feathers of Lophorina are among the five super blacks; its own back feathers are ordinary black.
+  - https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5760687/fullTextXML
+  - https://www.nature.com/nature-index/news/birds-of-paradise-reveal-a-dark-secret
+
+F38. The blue-footed booby usually lays one to three eggs, four or five days apart; both parents sit on the eggs and feed the chicks; when food is short the later, smaller chick is the first to die.
+  - https://en.wikipedia.org/wiki/Blue-footed_booby
+
+F39. The túngara frog is 25-35 mm long. "When males are alone, they produce mostly simple calls, but when they are in choruses, they increase their call complexity". "Frog-eating bats (Ryan et al. 1982) and blood-sucking midges (Bernal et al. 2006) feed on túngara frogs and locate them by homing in on the advertisement call; both have a strong preference for calls with chucks to those without chucks." The preference was found by playing recorded calls. (Whether chucks also cost more energy: a small cost at most; no question keys it.)
+  - https://en.wikipedia.org/wiki/T%C3%BAngara_frog
+  - https://sites.utexas.edu/the-ryan-lab/wp-content/uploads/sites/5921/2024/12/2024bes-1.pdf (Behavioral Ecology and Sociobiology 2024, doi 10.1007/s00265-024-03470-7)
+  - https://link.springer.com/doi/10.1007/s00265-015-1949-2 (bats given a choice of two speakers)
+
+F40. Why a female bowerbird startles (Patricelli et al. 2002, full text): "Males must display intensely to be attractive, but these displays involve sudden movements and are similar to male-male aggression displays and so may be perceived as threatening by females"; startling "can disrupt or end courtship". The 2006 paper's abstract: males "displayed at significantly lower intensity after robots were startled" than when they were not.
+  - https://science.umd.edu/biology/borgialab/bbnature.pdf
+  - 2006 abstract, doi 10.1016/j.anbehav.2005.03.029 (read through a library catalogue record)
+
+F41. What playing dead wins (Hansen, Gonzalez, Toft and Bilde, Behavioral Ecology 19: 546-551, 2008, full text): the male mates while the female eats the gift; females sometimes attack him or try "to steal the gift and escape without copulation"; in thanatosis he "holds on to the gift with his chelicerae but otherwise remains completely motionless with his legs fully extended while being dragged over the substrate by the female". 89 percent of males that played dead before mating went on to mate, against 40 percent of those that did not (this corrects "under 30 percent" in F21, which is Wikipedia's figure). It was first suggested as a defence against being eaten, but neither the female's fierceness nor the male's weakness made it commoner, so the authors take it for a way to win a mating.
+  - https://www.ucm.es/data/cont/media/www/pag-33468/2008_BehavEcol_19_546.pdf
+
+F42. The manakin's note (Bostwick and Prum 2005, full text): "nonvocal"; the long Ting is "a sustained, violinlike note"; the shafts of some inner wing feathers are greatly enlarged, clublike and twisted, and the one beside them ends in a "thin, stiff blade" that bends to touch them; it rubs across 6 to 8 low ridges twice in each shake; the feathers swing at 106-107 Hz, so "a frequency multiplier of 14 is needed" for the note of 1.49 kHz; the thick shafts resonate. The two wings also knock together on each shake, so "he claps his wings" is not used as a wrong choice. A cricket makes its chirp the same way, "by rubbing together sound-making apparatus in its wings".
+  - https://prumlab.yale.edu/sites/default/files/bostwick_n_prum_2005_courting.pdf
+  - https://www.news.cornell.edu/stories/2005/07/rare-south-american-bird-sings-its-feathers-attract-mate-cornell-researcher-finds
+
+F43. A bighorn's horn: "an interior portion of bone (an extension of the skull) is covered by an exterior sheath" of keratin, "similar to human fingernails". In the 2016 models the bone core is "a thin cortical bone shell filled with foam-like trabecular bone".
+  - https://www.nps.gov/articles/hornsvantlers.htm
+  - https://digitalcommons.memphis.edu/facpubs/12548 (abstract of Drake et al. 2016)

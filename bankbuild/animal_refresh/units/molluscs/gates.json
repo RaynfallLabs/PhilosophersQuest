@@ -8,37 +8,45 @@
    "info": [],
    "flag": []
   },
-  "73ce036564": {
+  "c3b2469a11": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 385 > 240",
+    "voice: too_long(73>70)"
+   ],
+   "flag": []
+  },
+  "504cb92048": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max deviation 18.0% > 15%"
+    "length_parity: length_parity: max deviation 15.2% > 15%"
    ],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 335 > 240",
+    "voice: too_long(72>70)"
+   ],
    "flag": []
   },
-  "88ff059edb": {
+  "92957c2c35": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(29<30)"
+    "length_budget: length_budget: stem 438 > 240",
+    "voice: too_long(83>70)"
    ],
    "flag": []
   },
-  "cbad0dd007": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "fee59420b4": {
+  "fbacef9e0b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(24<30)"
+    "length_budget: length_budget: stem 470 > 240",
+    "voice: too_long(89>70)"
    ],
    "flag": []
   },
-  "9a18cfa31e": {
+  "1211b3598c": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.57 > 1.30"
@@ -48,32 +56,39 @@
    ],
    "flag": []
   },
-  "e2ba8c0452": {
+  "c03ba3fb98": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "a8c7511a73": {
+  "e8986fa4c4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(29<30)"
+    "length_budget: length_budget: stem 346 > 240",
+    "voice: long(65>55)"
    ],
    "flag": []
   },
-  "f3bebe3594": {
+  "67db32d6ca": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.48 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 444 > 240",
+    "voice: too_long(84>70)"
+   ],
+   "flag": []
+  },
+  "88e0dfd17d": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 265 > 240"
+    "length_budget: length_budget: stem 371 > 240",
+    "voice: too_long(76>70)"
    ],
-   "flag": []
-  },
-  "cbe2092402": {
-   "fail": [],
-   "warn": [],
-   "info": [],
    "flag": []
   }
  },

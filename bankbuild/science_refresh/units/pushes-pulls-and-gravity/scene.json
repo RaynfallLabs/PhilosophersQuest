@@ -1,0 +1,163 @@
+{
+ "dc2ec7a7b1": {
+  "retell": "Wind starts a ball and a fence stops it, and each is called a force; I am asked for the meaning of force.",
+  "guessed": [],
+  "could_be": [
+   "a push or a pull"
+  ],
+  "fits": {
+   "A push or a pull": "could be, it covers both the gust and the fence",
+   "Something an object holds": "no, because the wind and the fence act on the ball from outside",
+   "A kind of motion": "no, because the force changes the motion and is not the motion",
+   "A burst of energy": "no, because the fence gives the ball no burst of energy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "862733b9c2": {
+  "retell": "A boy pushes a heavy crate that will not move; I am asked why it stays still.",
+  "guessed": [],
+  "could_be": [
+   "friction from the floor pushes back just as hard, so the forces balance"
+  ],
+  "fits": {
+   "His push is too weak to be a force": "no, because any push is a force",
+   "The floor pushes back on it just as hard": "could be, balanced forces keep a thing still",
+   "The air around it holds it in place": "no, because air gives way",
+   "No push can move a crate that heavy": "no, because a bigger push would"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "5d6c503bf6": {
+  "retell": "Two teams pull a rope equally and it does not move. What must happen for it to move?",
+  "guessed": [],
+  "could_be": [
+   "one team must pull harder than the other"
+  ],
+  "fits": {
+   "Both teams must pull harder than before": "no, because the pulls would still balance",
+   "Gravity must stop holding the rope down": "no, because gravity is not what holds it in place",
+   "Both teams must keep pulling for longer": "no, because the pulls would still balance",
+   "One team must pull harder than the other": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "3e1853012d": {
+  "retell": "A book has lain still on a shelf for a year. Is gravity still pulling on it?",
+  "guessed": [],
+  "could_be": [
+   "yes, and the shelf pushes up just as hard"
+  ],
+  "fits": {
+   "No, the shelf blocks gravity's pull": "no, because nothing blocks gravity",
+   "Yes, just as hard as if it were falling": "could be",
+   "Yes, but more weakly than if it were falling": "no, because its weight is the same either way",
+   "No, gravity stops once a thing is still": "no, because gravity always pulls"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "96060defa5": {
+  "retell": "A boy drops a rock from a tall ladder and gravity pulls all the way. What of its speed?",
+  "guessed": [],
+  "could_be": [
+   "it gets faster and faster"
+  ],
+  "fits": {
+   "It speeds up all the way down": "could be: gravity keeps adding speed",
+   "It starts fast, then slows down": "no, because it starts from rest",
+   "It falls at one steady speed": "no, because gravity keeps pulling",
+   "It speeds up, then holds steady": "no, because that needs a long fall through air; a ladder is too short"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "82de92e9ae": {
+  "retell": "People live all round the Earth; why do those on the 'underside' not fall off?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "gravity pulls everyone toward Earth's center"
+  ],
+  "fits": {
+   "The push of Earth's spin": "no, because spin would fling them off if anything",
+   "The weight of the air above them": "no, because air presses from all sides",
+   "A pull toward Earth's center": "could be: gravity makes down the way to the center",
+   "The pull of Earth's magnetism": "no, because people are not magnetic"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "8da6c43613": {
+  "retell": "A kicked ball rolls over grass and slows to a stop; what stops it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "friction with the grass"
+  ],
+  "fits": {
+   "Friction pushing against its motion": "could be: grass rubs on it",
+   "Gravity pulling it back to a stop": "no, because gravity pulls down and not back",
+   "The force of his kick running out": "no, because a kick is over once the foot leaves",
+   "Moving things stopping on their own": "no, because moving things keep moving unless pushed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "99e9b060ac": {
+  "retell": "One car, one ramp, two floors: bare wood and shaggy carpet; where does it roll farther?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "farther on the wood, for the carpet has more friction"
+  ],
+  "fits": {
+   "Shorter on the carpet, which makes more friction": "could be; shaggy carpet drags on the wheels",
+   "Longer on the carpet, which grips the wheels better": "no, because grip that slows the wheels shortens the roll",
+   "The same on both, since the ramp is the same": "no, because the floors differ",
+   "Shorter on the wood, which makes more friction": "no, because bare wood is the smoother"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "8467cd7599": {
+  "retell": "A puck slides north; one tap should turn it to the west. Which side is hit?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the east side"
+  ],
+  "fits": {
+   "Its west side": "no, because that pushes it east",
+   "Its north side": "no, because that pushes it south",
+   "Its south side": "no, because that only speeds it north",
+   "Its east side": "could be; a push from the east sends it west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ }
+}

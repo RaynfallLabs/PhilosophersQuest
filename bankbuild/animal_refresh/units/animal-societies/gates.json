@@ -2,11 +2,12 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "17e993a46d": {
+  "91d8a6b840": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(28<40)"
+    "length_budget: length_budget: stem 482 > 280",
+    "voice: too_long(95>85)"
    ],
    "flag": []
   },
@@ -18,34 +19,43 @@
    ],
    "flag": []
   },
-  "39ddaa0861": {
+  "b8e00065b1": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 340 > 280"
+    "length_budget: length_budget: stem 508 > 280",
+    "voice: too_long(95>85)"
    ],
    "flag": []
   },
-  "e4c45ed58e": {
+  "7f2c8aa6dc": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 304 > 280"
+    "length_budget: Total record cost 857 chars > tier 3 hard cap 808 (target 770 + 5%)",
+    "length_budget: length_budget: stem 694 > 280",
+    "voice: too_long(126>85)"
    ],
    "flag": []
   },
-  "8422d700b5": {
+  "c333099208": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(39<40)"
+    "length_budget: length_budget: stem 510 > 280",
+    "voice: too_long(100>85)"
    ],
    "flag": []
   },
-  "2d03e5e369": {
+  "dd42ee31e4": {
    "fail": [],
-   "warn": [],
-   "info": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.33 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 490 > 280",
+    "voice: too_long(86>85)"
+   ],
    "flag": []
   },
   "1f27205082": {
@@ -54,10 +64,12 @@
    "info": [],
    "flag": []
   },
-  "19155888f8": {
+  "dd10fdf71c": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 352 > 280"
+   ],
    "flag": []
   },
   "2f79be5347": {

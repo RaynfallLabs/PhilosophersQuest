@@ -1,0 +1,476 @@
+{
+ "7d79440aa4": {
+  "first": {
+   "question": "One French thinker had a medal struck for himself, and he took as his motto a question that he said he bore with the emblem of a pair of scales: 'What do I know?' Who was he?",
+   "answer": "Michel de Montaigne",
+   "choices": [
+    "René Descartes",
+    "Michel de Montaigne",
+    "Jean Bodin",
+    "Blaise Pascal"
+   ],
+   "context": "Michel de Montaigne had his medal engraved in the 1570s with his age, the Greek word for 'I abstain' and 'Que sais-je?', and wrote of the scales in his 'Apology for Raymond Sebond': his was the doubt of the ancient sceptics, which he had found in the writings of Sextus Empiricus. René Descartes, who read Montaigne, doubted only to reach a certainty, 'I think, therefore I am'; Blaise Pascal's scepticism is traditionally traced to his reading of Montaigne; Jean Bodin wrote on the sovereign state."
+  },
+  "first_hash": "a6e800b79f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a6e800b79f",
+    "was": {
+     "question": "One French thinker had a medal struck for himself, and he took as his motto a question that he said he bore with the emblem of a pair of scales: 'What do I know?' Who was he?",
+     "answer": "Michel de Montaigne",
+     "choices": [
+      "René Descartes",
+      "Michel de Montaigne",
+      "Jean Bodin",
+      "Blaise Pascal"
+     ],
+     "context": "Michel de Montaigne had his medal engraved in the 1570s with his age, the Greek word for 'I abstain' and 'Que sais-je?', and wrote of the scales in his 'Apology for Raymond Sebond': his was the doubt of the ancient sceptics, which he had found in the writings of Sextus Empiricus. René Descartes, who read Montaigne, doubted only to reach a certainty, 'I think, therefore I am'; Blaise Pascal's scepticism is traditionally traced to his reading of Montaigne; Jean Bodin wrote on the sovereign state."
+    },
+    "why": "No century, no man and no word on the scales, so Descartes and Pascal fitted; the wars, the retired judge, the Greek doubters and what the scales weigh are now told."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the age and the man: he lived in the 1500s, while Catholics and Protestants in France were killing each other, each sure of being right, and he wrote short pieces about himself. Descartes and Pascal both fit the stem as it is."
+  },
+  "check": {
+   "of": "4027fc2570d4",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/montaigne/"
+   ],
+   "note": "Sources differ on the medal: SEP puts both the Greek word and \"Que sais-je?\" on it, while other accounts of the 1576 medal name only the Greek word, the arms and the scales. The wording follows SEP and was there before the mend, so it stands."
+  }
+ },
+ "9dc5ea1450": {
+  "first": {
+   "question": "Michel de Montaigne wrote about animals in the longest chapter of his Essays, the 'Apology for Raymond Sebond'. Which line about animals is his?",
+   "answer": "When I play with my cat who knows whether I do not make her more sport than she makes me?",
+   "choices": [
+    "The other animals exist for the sake of man, the tame for use and food.",
+    "When I play with my cat who knows whether I do not make her more sport than she makes me?",
+    "It is nature which acts in them according to the disposition of their organs.",
+    "It is dangerous to make man see too clearly his equality with the brutes without showing him his greatness."
+   ],
+   "context": "Montaigne asked how man could know the inner motions of animals, or by what comparison he judged them stupid, and added of his cat: 'We mutually divert one another with our play.' Aristotle held that the other animals exist for the sake of man; René Descartes, about sixty years after Montaigne, that animals act only by the build of their organs, as a clock does; and Blaise Pascal, who knew Montaigne's book well, warned against showing man his likeness to the beasts without showing him his greatness."
+  },
+  "first_hash": "0b50b240e0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0b50b240e0",
+    "was": {
+     "question": "Michel de Montaigne wrote about animals in the longest chapter of his Essays, the 'Apology for Raymond Sebond'. Which line about animals is his?",
+     "answer": "When I play with my cat who knows whether I do not make her more sport than she makes me?",
+     "choices": [
+      "The other animals exist for the sake of man, the tame for use and food.",
+      "When I play with my cat who knows whether I do not make her more sport than she makes me?",
+      "It is nature which acts in them according to the disposition of their organs.",
+      "It is dangerous to make man see too clearly his equality with the brutes without showing him his greatness."
+     ],
+     "context": "Montaigne asked how man could know the inner motions of animals, or by what comparison he judged them stupid, and added of his cat: 'We mutually divert one another with our play.' Aristotle held that the other animals exist for the sake of man; René Descartes, about sixty years after Montaigne, that animals act only by the build of their organs, as a clock does; and Blaise Pascal, who knew Montaigne's book well, warned against showing man his likeness to the beasts without showing him his greatness."
+    },
+    "why": "A bare name faced four lines on animals; the stem now says who he was and what he thought of human pride over the beasts, which each wrong line clashes with."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who he was (a French writer of the 1500s) and what he thought: he laughed at people for being so sure that they stand far above the beasts, when they cannot know what goes on in an animal's mind. As told, a bare name faces four lines on animals."
+  },
+  "check": {
+   "of": "e4e2fd45e669",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_II/Chapter_XII"
+   ]
+  }
+ },
+ "ffd047eb52": {
+  "first": {
+   "question": "Michel de Montaigne, Francis Bacon, Blaise Pascal and René Descartes each wrote a line about books, study or writing. Which line is Montaigne's?",
+   "answer": "Thus, reader, myself am the matter of my book.",
+   "choices": [
+    "Studies serve for delight, for ornament, and for ability.",
+    "Eloquence is a painting of thought.",
+    "I entirely abandoned the study of letters.",
+    "Thus, reader, myself am the matter of my book."
+   ],
+   "context": "Montaigne wrote it in the short note 'To the Reader' at the front of his Essays (1580): he wrote for his kinsfolk and friends, 'for it is myself I paint.' 'Studies serve for delight' opens Francis Bacon's essay 'Of Studies'; the line on eloquence is from Blaise Pascal's Pensées; and René Descartes wrote in his Discourse on the Method that, once free of his teachers, he gave up the study of letters for the great book of the world."
+  },
+  "first_hash": "fe63b1d999",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fe63b1d999",
+    "was": {
+     "question": "Michel de Montaigne, Francis Bacon, Blaise Pascal and René Descartes each wrote a line about books, study or writing. Which line is Montaigne's?",
+     "answer": "Thus, reader, myself am the matter of my book.",
+     "choices": [
+      "Studies serve for delight, for ornament, and for ability.",
+      "Eloquence is a painting of thought.",
+      "I entirely abandoned the study of letters.",
+      "Thus, reader, myself am the matter of my book."
+     ],
+     "context": "Montaigne wrote it in the short note 'To the Reader' at the front of his Essays (1580): he wrote for his kinsfolk and friends, 'for it is myself I paint.' 'Studies serve for delight' opens Francis Bacon's essay 'Of Studies'; the line on eloquence is from Blaise Pascal's Pensées; and René Descartes wrote in his Discourse on the Method that, once free of his teachers, he gave up the study of letters for the great book of the world."
+    },
+    "why": "Four bare names and four lines on books; the stem now tells who he was and what the note says, and Horace's boast replaces a line of Pascal's that nothing ruled out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who Montaigne was: a French nobleman of the 1500s who left public life for his tower and wrote short pieces, the first 'essays', on his own habits, fears and tastes. Four bare names with four lines about books leave only a guess."
+  },
+  "check": {
+   "of": "58aad685b070",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3581/pg3581-images.html"
+   ]
+  }
+ },
+ "5ff5713a49": {
+  "first": {
+   "question": "Michel de Montaigne was the first writer to call his pieces 'essais', and from his book English took its name for this kind of writing, the 'essay'. What does the French word mean, and why did it suit his writing?",
+   "answer": "Attempts, for in each he put his own judgment to the test",
+   "choices": [
+    "Thoughts, for they were notes toward a book he never finished",
+    "Meditations, for in them he reasoned step by step to certainty",
+    "Attempts, for in each he put his own judgment to the test",
+    "Letters, for each was written to a friend as a guide to living"
+   ],
+   "context": "Essais comes from the French verb essayer, 'to attempt' or 'to test': in each chapter Montaigne tried out his judgment on a subject without claiming the last word, and Francis Bacon took up the name for his own Essays in 1597. 'Thoughts' (Pensées) names Pascal's unfinished notes, 'Meditations' Descartes's reasoning to certainty, and the letters of guidance on living well are Seneca's Moral Letters to his friend Lucilius."
+  },
+  "first_hash": "238d2c6893",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "238d2c6893",
+    "was": {
+     "question": "Michel de Montaigne was the first writer to call his pieces 'essais', and from his book English took its name for this kind of writing, the 'essay'. What does the French word mean, and why did it suit his writing?",
+     "answer": "Attempts, for in each he put his own judgment to the test",
+     "choices": [
+      "Thoughts, for they were notes toward a book he never finished",
+      "Meditations, for in them he reasoned step by step to certainty",
+      "Attempts, for in each he put his own judgment to the test",
+      "Letters, for each was written to a friend as a guide to living"
+     ],
+     "context": "Essais comes from the French verb essayer, 'to attempt' or 'to test': in each chapter Montaigne tried out his judgment on a subject without claiming the last word, and Francis Bacon took up the name for his own Essays in 1597. 'Thoughts' (Pensées) names Pascal's unfinished notes, 'Meditations' Descartes's reasoning to certainty, and the letters of guidance on living well are Seneca's Moral Letters to his friend Lucilius."
+    },
+    "why": "It said nothing of who he was or how he wrote, so letters to a friend suited as well; his range, his changes of mind and \"I do not teach\" now rule out the three."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place him (a French nobleman of the 1500s who shut himself up in his tower with his books) and say how he wrote: on any subject that struck him, from cannibals to thumbs, changing his mind as he went and laying down no rules. As told, letters to a friend would suit just as well for a reader with no French."
+  },
+  "check": {
+   "of": "660d48284191",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_III/Chapter_II"
+   ]
+  }
+ },
+ "c3d09a1697": {
+  "first": {
+   "question": "Michel de Montaigne wrote one chapter of his Essays on how a person ought to face death. What did he urge his readers to do?",
+   "answer": "Keep it often in their thoughts, so that it loses its strangeness",
+   "choices": [
+    "Win lasting fame, so that a great part of them would never die",
+    "Hold it off with medicine, which might one day conquer the weakness of age",
+    "Ready their souls for the next world by keeping a good conscience",
+    "Keep it often in their thoughts, so that it loses its strangeness"
+   ],
+   "context": "The chapter is titled 'That to study philosophy is to learn to die', a saying of Cicero's. Montaigne mocked the common remedy, 'not to think on't', and wrote: 'Let us disarm him of his novelty and strangeness... and have nothing so frequent in our thoughts as death', for, in Seneca's words, he who has learned to die has unlearned to serve. Horace hoped his poems would keep a great part of him alive, Descartes that medicine might free people from the weakness of age, and Thomas à Kempis bade readers ready their souls with a good conscience."
+  },
+  "first_hash": "8f1c77f60d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8f1c77f60d",
+    "was": {
+     "question": "Michel de Montaigne wrote one chapter of his Essays on how a person ought to face death. What did he urge his readers to do?",
+     "answer": "Keep it often in their thoughts, so that it loses its strangeness",
+     "choices": [
+      "Win lasting fame, so that a great part of them would never die",
+      "Hold it off with medicine, which might one day conquer the weakness of age",
+      "Ready their souls for the next world by keeping a good conscience",
+      "Keep it often in their thoughts, so that it loses its strangeness"
+     ],
+     "context": "The chapter is titled 'That to study philosophy is to learn to die', a saying of Cicero's. Montaigne mocked the common remedy, 'not to think on't', and wrote: 'Let us disarm him of his novelty and strangeness... and have nothing so frequent in our thoughts as death', for, in Seneca's words, he who has learned to die has unlearned to serve. Horace hoped his poems would keep a great part of him alive, Descartes that medicine might free people from the weakness of age, and Thomas à Kempis bade readers ready their souls with a good conscience."
+    },
+    "why": "It said nothing of him, of what people around him did or of where he looked for his answer, so a good conscience fitted; his brother's death, the fear and the Roman philosophers are now told."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who Montaigne was (a French nobleman of the 1500s who had lost his dearest friend and lived through plague and civil war) and that he saw people cross themselves at the very word 'death' and refuse to think of it. As told, a Christian of his day might well have urged a good conscience."
+  },
+  "check": {
+   "of": "c6405f6ac149",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_XIX"
+   ]
+  }
+ },
+ "87161efa88": {
+  "first": {
+   "question": "Michel de Montaigne sold his seat as a judge in the high court of Bordeaux in 1570, and on his thirty-eighth birthday, early in 1571, withdrew to his château and the library in its tower. Within a few years he had begun the Essays. Why, he said, did he begin to write?",
+   "answer": "He wrote down the wild fancies his idle mind bred, to make it ashamed",
+   "choices": [
+    "He hoped a book of advice would win back the favour of his city's rulers",
+    "He wrote down the wild fancies his idle mind bred, to make it ashamed",
+    "He wished to write letters to the long-dead Roman authors he loved best",
+    "He meant to picture an imagined island where all goods were held in common"
+   ],
+   "context": "Montaigne told it in 'Of Idleness': he had retired to spend his last years 'in privacy and repose', but his idle mind ran off 'like a horse that has broke from his rider' and bred 'chimaeras and fantastic monsters', so 'I have begun to commit them to writing, hoping in time to make it ashamed of itself.' The Essays were first printed at Bordeaux in 1580. Niccolò Machiavelli wrote The Prince on his farm to win back the Medici's favour; Petrarch wrote letters to Cicero and Virgil centuries after their deaths; and Thomas More pictured the island of Utopia, where goods are held in common."
+  },
+  "first_hash": "ed2580be41",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ed2580be41",
+    "was": {
+     "question": "Michel de Montaigne sold his seat as a judge in the high court of Bordeaux in 1570, and on his thirty-eighth birthday, early in 1571, withdrew to his château and the library in its tower. Within a few years he had begun the Essays. Why, he said, did he begin to write?",
+     "answer": "He wrote down the wild fancies his idle mind bred, to make it ashamed",
+     "choices": [
+      "He hoped a book of advice would win back the favour of his city's rulers",
+      "He wrote down the wild fancies his idle mind bred, to make it ashamed",
+      "He wished to write letters to the long-dead Roman authors he loved best",
+      "He meant to picture an imagined island where all goods were held in common"
+     ],
+     "context": "Montaigne told it in 'Of Idleness': he had retired to spend his last years 'in privacy and repose', but his idle mind ran off 'like a horse that has broke from his rider' and bred 'chimaeras and fantastic monsters', so 'I have begun to commit them to writing, hoping in time to make it ashamed of itself.' The Essays were first printed at Bordeaux in 1580. Niccolò Machiavelli wrote The Prince on his farm to win back the Medici's favour; Petrarch wrote letters to Cicero and Virgil centuries after their deaths; and Thomas More pictured the island of Utopia, where goods are held in common."
+    },
+    "why": "What he found in his retirement was missing, so letters to dead Romans suited a lonely reader; the stem now says that he hoped for calm and got the opposite."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what he found when he got there: he had hoped that his mind would settle down in the quiet, and it did not. As it stands, a lonely man among old books might well write letters to dead Romans."
+  },
+  "check": {
+   "of": "17afc6d5896d",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_I/Chapter_VIII"
+   ]
+  }
+ },
+ "e9692910c2": {
+  "first": {
+   "question": "Michel de Montaigne lived through France's wars of religion in the late 1500s, when Catholics and Protestants killed one another, and he served two terms as mayor of Bordeaux in the middle of them. His own time, he wrote, abounded in 'incredible examples of this vice, through the licence of our civil wars.' Which vice did he call 'the very extreme of all vices'?",
+   "answer": "Cruelty",
+   "choices": [
+    "Treachery",
+    "Greed",
+    "Cruelty",
+    "Anger"
+   ],
+   "context": "In 'Of Cruelty' Montaigne wrote: 'Amongst other vices, I mortally hate cruelty, both by nature and judgment, as the very extreme of all vices.' He could not watch a chicken's neck wrung without distress, and held that even in justice anything beyond a simple death was pure cruelty. The wars ran from 1562 to 1598; Montaigne, a Catholic, was trusted by the Catholic king Henry III and by the Protestant Henry of Navarre alike."
+  },
+  "first_hash": "6f1b7e9629",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6f1b7e9629",
+    "was": {
+     "question": "Michel de Montaigne lived through France's wars of religion in the late 1500s, when Catholics and Protestants killed one another, and he served two terms as mayor of Bordeaux in the middle of them. His own time, he wrote, abounded in 'incredible examples of this vice, through the licence of our civil wars.' Which vice did he call 'the very extreme of all vices'?",
+     "answer": "Cruelty",
+     "choices": [
+      "Treachery",
+      "Greed",
+      "Cruelty",
+      "Anger"
+     ],
+     "context": "In 'Of Cruelty' Montaigne wrote: 'Amongst other vices, I mortally hate cruelty, both by nature and judgment, as the very extreme of all vices.' He could not watch a chicken's neck wrung without distress, and held that even in justice anything beyond a simple death was pure cruelty. The wars ran from 1562 to 1598; Montaigne, a Catholic, was trusted by the Catholic king Henry III and by the Protestant Henry of Navarre alike."
+    },
+    "why": "Civil wars are as full of treachery as of killing, and telling what he saw would give \"Cruelty\" away; the stem now names the vice and asks what he saw that made him call it the worst."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Civil wars are as full of treachery as of killing. Say what he wrote of seeing: men who hacked others apart and thought up new torments with no gain in view, for the pleasure of watching."
+  },
+  "check": {
+   "of": "f73b0ccbb875",
+   "round": "k15",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Essays_of_Montaigne/Book_II/Chapter_XI"
+   ]
+  }
+ },
+ "e24b78f98e": {
+  "first": {
+   "question": "Michel de Montaigne met three Tupinamba men from Brazil at Rouen, people who killed and ate the enemies they took in war, and he wrote about them in his essay 'Of Cannibals'. What lesson did he draw?",
+   "answer": "Each man calls barbarous whatever is not the custom of his own land",
+   "choices": [
+    "Some peoples are slaves by nature, born to be ruled by others",
+    "Each man calls barbarous whatever is not the custom of his own land",
+    "The arts and sciences, not soil or climate, set some peoples above others",
+    "A people's seeming dullness comes from a bad upbringing, not its nature"
+   ],
+   "context": "In 'Of Cannibals' (about 1580) Montaigne wrote that 'every one gives the title of barbarism to everything that is not in use in his own country.' He still called the Tupinamba barbarous by the rules of reason, but not beside his own countrymen, who tortured living neighbours 'under colour of piety and religion.' Aristotle held some peoples slaves by nature; Francis Bacon, that the arts, not soil or climate, set Europe above the New Indies; and Francisco de Vitoria, lecturing at Salamanca in 1539, that the American Indians' seeming dullness came from a bad upbringing, not from their nature."
+  },
+  "first_hash": "bba1411661",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bba1411661",
+    "was": {
+     "question": "Michel de Montaigne met three Tupinamba men from Brazil at Rouen, people who killed and ate the enemies they took in war, and he wrote about them in his essay 'Of Cannibals'. What lesson did he draw?",
+     "answer": "Each man calls barbarous whatever is not the custom of his own land",
+     "choices": [
+      "Some peoples are slaves by nature, born to be ruled by others",
+      "Each man calls barbarous whatever is not the custom of his own land",
+      "The arts and sciences, not soil or climate, set some peoples above others",
+      "A people's seeming dullness comes from a bad upbringing, not its nature"
+     ],
+     "context": "In 'Of Cannibals' (about 1580) Montaigne wrote that 'every one gives the title of barbarism to everything that is not in use in his own country.' He still called the Tupinamba barbarous by the rules of reason, but not beside his own countrymen, who tortured living neighbours 'under colour of piety and religion.' Aristotle held some peoples slaves by nature; Francis Bacon, that the arts, not soil or climate, set Europe above the New Indies; and Francisco de Vitoria, lecturing at Salamanca in 1539, that the American Indians' seeming dullness came from a bad upbringing, not from their nature."
+    },
+    "why": "It did not say who he was, what the French thought of the Tupinamba or what they were doing at home, on which the lesson leans; the dead Vitoria choice is reworded so that it answers the scene."
+   },
+   {
+    "round": "q40",
+    "from": "3b994d7d53",
+    "was": {
+     "question": "Michel de Montaigne was a French writer of the late 1500s. His countrymen were horrified by the Tupinamba of Brazil, who killed and ate the enemies they took in war, and called such people savages. Montaigne talked with three of the Tupinamba when they came to the French city of Rouen. He had also seen Frenchmen torture their neighbors in the name of religion. In his essay \"Of Cannibals\" he set the one beside the other. What lesson did he draw?",
+     "answer": "Each man calls barbarous whatever is not the custom of his own land",
+     "choices": [
+      "Some peoples are slaves by nature, born to be ruled by others",
+      "Each man calls barbarous whatever is not the custom of his own land",
+      "The arts and sciences, not soil or climate, set some peoples above others",
+      "Such peoples seem backward because they were badly brought up, not by nature"
+     ],
+     "context": "Montaigne wrote that \"every one gives the title of barbarism to everything that is not in use in his own country.\" He did not excuse the Tupinamba: by the rules of reason he still called them barbarous, but less so than his own countrymen, since he thought it worse to torture a living man than to eat a dead one. Aristotle held that some peoples are slaves by nature, and Francis Bacon that the arts set Europe above the New Indies. Francisco de Vitoria, who taught at Salamanca in Spain, said in 1539 that the American Indians seemed dull only because of a bad upbringing."
+    },
+    "why": "He talked with only one; Vitoria: \"for the most part\""
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place him and his neighbours: a French writer of the 1500s, when most Europeans called the people of the New World savages, while Frenchmen were burning and torturing one another over religion."
+  },
+  "check": {
+   "of": "c98b0e6b63bc",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://teachingamericanhistory.org/document/de-indis/",
+    "https://www.gutenberg.org/cache/epub/3586/pg3586-images.html",
+    "bankbuild/philosophy_refresh/units/montaigne-what-do-i-know/facts.md"
+   ]
+  }
+ },
+ "5c4be72b9f": {
+  "first": {
+   "question": "Michel de Montaigne's father gave him a German tutor who spoke to him only in Latin, and the household did the same, so that the boy was past six before he understood any French. How did this upbringing show in the Essays he wrote as a man?",
+   "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+   "choices": [
+    "He wrote them in Latin, so that the learned of every land could read them",
+    "He filled them with lines quoted from the Roman poets and thinkers",
+    "He wrote them in verse, as Lucretius had written his poem on nature",
+    "He set them out as talks between friends, as Cicero had done"
+   ],
+   "context": "The Essays, written in French prose, carry more than a thousand quotations from the classics, many from Seneca, Cicero and Lucretius; Montaigne said his first love among books was Ovid's Metamorphoses, read as a boy. Erasmus, two generations before him, wrote all his books in Latin; Lucretius wrote Epicurus's philosophy as a Latin poem, and Cicero set his as dialogues between friends."
+  },
+  "first_hash": "ad23fc6fa7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ad23fc6fa7",
+    "was": {
+     "question": "Michel de Montaigne's father gave him a German tutor who spoke to him only in Latin, and the household did the same, so that the boy was past six before he understood any French. How did this upbringing show in the Essays he wrote as a man?",
+     "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+     "choices": [
+      "He wrote them in Latin, so that the learned of every land could read them",
+      "He filled them with lines quoted from the Roman poets and thinkers",
+      "He wrote them in verse, as Lucretius had written his poem on nature",
+      "He set them out as talks between friends, as Cicero had done"
+     ],
+     "context": "The Essays, written in French prose, carry more than a thousand quotations from the classics, many from Seneca, Cicero and Lucretius; Montaigne said his first love among books was Ovid's Metamorphoses, read as a boy. Erasmus, two generations before him, wrote all his books in Latin; Lucretius wrote Epicurus's philosophy as a Latin poem, and Cicero set his as dialogues between friends."
+    },
+    "why": "Nothing said that he wrote in French, so \"in Latin\" was the natural answer; the stem now says it, and two live choices replace the Latin and the verse that it kills."
+   },
+   {
+    "round": "q40",
+    "from": "4c502664b3",
+    "was": {
+     "question": "Michel de Montaigne was the son of a French nobleman in the 1500s. His father gave him a German tutor who spoke to him only in Latin, the language of ancient Rome, and everyone else in the house had to do the same. The boy learned it with no rules, no whipping and no tears, and he was past six before he understood any French. As a man he wrote his Essays in French and in his own voice, about the life around him. How did this upbringing show in them?",
+     "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+     "choices": [
+      "He left the Romans out of them, for he had come to hate their language",
+      "He filled them with lines quoted from the Roman poets and thinkers",
+      "He set them in ancient Rome, among its generals and its emperors",
+      "He wrote them as talks between friends, as Cicero had written his books"
+     ],
+     "context": "The Essays carry more than a thousand quotations from the classics, many of them from Seneca, Cicero and Lucretius. The Romans had been his company since he was small: his first taste for books, he said, came from the fables of Ovid's Metamorphoses, a Latin poem. He chose all the same to write in French, so that more people could read him, and he let the Romans speak in his pages in their own words. Cicero, a Roman statesman, did set out his philosophy as talks between friends."
+    },
+    "why": "Montaigne himself denies that motive"
+   },
+   {
+    "round": "q45",
+    "from": "4c502664b3",
+    "was": {
+     "question": "Michel de Montaigne was the son of a French nobleman in the 1500s. His father gave him a German tutor who spoke to him only in Latin, the language of ancient Rome, and everyone else in the house had to do the same. The boy learned it with no rules, no whipping and no tears, and he was past six before he understood any French. As a man he wrote his Essays in French and in his own voice, about the life around him. How did this upbringing show in them?",
+     "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+     "choices": [
+      "He left the Romans out of them, for he had come to hate their language",
+      "He filled them with lines quoted from the Roman poets and thinkers",
+      "He set them in ancient Rome, among its generals and its emperors",
+      "He wrote them as talks between friends, as Cicero had written his books"
+     ],
+     "context": "The Essays carry more than a thousand quotations from the classics, many of them from Seneca, Cicero and Lucretius. The Romans had been his company since he was small: his first taste for books, he said, came from the fables of Ovid's Metamorphoses, a Latin poem. He chose all the same to write in French, the language of his own day, and he let the Romans speak in his pages in their own words. Cicero, a Roman statesman, did set out his philosophy as talks between friends."
+    },
+    "why": "shuts out the talks between friends"
+   },
+   {
+    "round": "q46",
+    "from": "46a16a8a0b",
+    "was": {
+     "question": "Michel de Montaigne was the son of a French nobleman in the 1500s. His father gave him a German tutor who spoke to him only in Latin, the language of ancient Rome, and everyone else in the house had to do the same. The boy learned it with no rules, no whipping and no tears, and he was past six before he understood any French. As a man he wrote his Essays in French. He alone speaks in them, straight to the reader, about himself and the life around him. How did this upbringing show in them?",
+     "answer": "He filled them with lines quoted from the Roman poets and thinkers",
+     "choices": [
+      "He left the Romans out of them, for he had come to hate their language",
+      "He filled them with lines quoted from the Roman poets and thinkers",
+      "He set them in ancient Rome, among its generals and its emperors",
+      "He wrote them as talks between friends, as Cicero had written his books"
+     ],
+     "context": "The Essays carry more than a thousand quotations from the classics, many of them from Seneca, Cicero and Lucretius. The Romans had been his company since he was small: his first taste for books, he said, came from the fables of Ovid's Metamorphoses, a Latin poem. He chose all the same to write in French, the language of his own day, and he let the Romans speak in his pages in their own words. Cicero, a Roman statesman, did set out his philosophy as talks between friends."
+    },
+    "why": "\"alone\" denies the quoted Romans"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who he was (a French nobleman of the 1500s who wrote about himself) and that he wrote the Essays in French, the language of his neighbours. Without that, 'He wrote them in Latin' is the most natural answer for a boy whose first language was Latin."
+  },
+  "check": {
+   "of": "37cf092c2fe4",
+   "round": "k18",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Michel_de_Montaigne",
+    "https://en.wikipedia.org/wiki/Michel_de_Montaigne",
+    "https://plato.stanford.edu/entries/montaigne/"
+   ]
+  }
+ }
+}

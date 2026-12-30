@@ -1,0 +1,64 @@
+{
+ "0db8df094a": {
+  "first": {
+   "question": "Roman builders raised a stone bridge across a river valley in what is now southern France, almost 2,000 years ago. It stands about 160 feet high, with three rows of arches, one on top of another. What did they build it to carry across the valley?",
+   "answer": "Water for a town",
+   "choices": [
+    "Stone for a temple",
+    "Soldiers for a fort",
+    "Water for a town",
+    "Grain for a market"
+   ],
+   "context": "The bridge, now called the Pont du Gard, is part of an aqueduct, a stone channel for water. It brought spring water about 30 miles to the town of Nîmes for its fountains, baths and houses. Rome itself had eleven aqueducts in the end."
+  },
+  "first_hash": "8376f5f2c9",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "8376f5f2c9",
+    "was": {
+     "question": "Roman builders raised a stone bridge across a river valley in what is now southern France, almost 2,000 years ago. It stands about 160 feet high, with three rows of arches, one on top of another. What did they build it to carry across the valley?",
+     "answer": "Water for a town",
+     "choices": [
+      "Stone for a temple",
+      "Soldiers for a fort",
+      "Water for a town",
+      "Grain for a market"
+     ],
+     "context": "The bridge, now called the Pont du Gard, is part of an aqueduct, a stone channel for water. It brought spring water about 30 miles to the town of Nîmes for its fountains, baths and houses. Rome itself had eleven aqueducts in the end."
+    },
+    "why": "Nothing ruled out soldiers or carts on the bridge. The stem now says what was on top of it (a narrow covered channel that ran downhill to a town), and the wrong choices are things that a town would want by such a channel."
+   },
+   {
+    "round": "t7",
+    "from": "0db8df094a",
+    "was": {
+     "question": "Roman builders raised a stone bridge almost 2,000 years ago across a river valley in what is now southern France. It stands about 160 feet high, with three rows of arches, one on top of another. No road ran over it. Along the top was a covered channel only about four feet wide. The channel was some 30 miles long in all, and it ran a little downhill the whole way to the town of Nîmes. What did it bring to the town?",
+     "answer": "Water for its fountains and baths",
+     "choices": [
+      "Olive oil for its lamps and kitchens",
+      "Grain for its mills and bakers",
+      "Water for its fountains and baths",
+      "Wine for its inns and feasts"
+     ],
+     "context": "The bridge, now called the Pont du Gard, is part of an aqueduct, a stone channel for water. The water flowed by its own weight from a spring about 30 miles away, so the builders kept the channel high where it crossed the valley. Rome itself had eleven aqueducts in the end."
+    },
+    "why": "the spring's distance was wrong"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Romans built bridges for soldiers and carts too, and nothing here rules them out. Add what is on top: 'Along the top runs a covered channel only about four feet wide, and it slopes down a little all the way.' Naming the bridge (the Pont du Gard) would help as well."
+  },
+  "check": {
+   "of": "c8d07c1909f5",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pont_du_Gard"
+   ]
+  }
+ }
+}

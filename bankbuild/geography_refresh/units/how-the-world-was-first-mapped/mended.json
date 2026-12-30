@@ -1,0 +1,283 @@
+{
+ "a5b046a2df": {
+  "first": {
+   "question": "Roaring rapids on the St. Lawrence River beside the island of Montreal stopped Jacques Cartier's journey upstream in 1535. More than a century later, the story goes, when La Salle, who owned the land above the rapids, set off to find a way west to Asia, people mocked his dream with a French name for the place, and the rapids still carry it. Which land does the name mean?",
+   "answer": "China",
+   "choices": [
+    "China",
+    "India",
+    "Japan",
+    "Persia"
+   ],
+   "context": "Lachine is French 'la Chine', China, and the rapids, the town beside them and the Lachine Canal, opened in 1825 to carry boats around them, all keep the name; the Mohawk community of Kahnawake faces Montreal across the rapids. In 1674 Louis Jolliet's canoe overturned here, and the map he had drawn of the Mississippi was lost."
+  },
+  "first_hash": "493db95787",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "493db95787",
+    "was": {
+     "question": "Roaring rapids on the St. Lawrence River beside the island of Montreal stopped Jacques Cartier's journey upstream in 1535. More than a century later, the story goes, when La Salle, who owned the land above the rapids, set off to find a way west to Asia, people mocked his dream with a French name for the place, and the rapids still carry it. Which land does the name mean?",
+     "answer": "China",
+     "choices": [
+      "China",
+      "India",
+      "Japan",
+      "Persia"
+     ],
+     "context": "Lachine is French 'la Chine', China, and the rapids, the town beside them and the Lachine Canal, opened in 1825 to carry boats around them, all keep the name; the Mohawk community of Kahnawake faces Montreal across the rapids. In 1674 Louis Jolliet's canoe overturned here, and the map he had drawn of the Mississippi was lost."
+    },
+    "why": "The stem kept back the name that would settle it, so India and Japan fitted. The name and its meaning are now told, and the question asks why people mocked La Salle with China. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the name, Lachine, or a mark of the land he sought, such as its silk and porcelain or its emperor in Beijing. The stem says there is a French name and keeps it back, so India and Japan, which are also in Asia, fit as well."
+  },
+  "check": {
+   "of": "e641440245b6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "http://www.biographi.ca/en/bio/cavelier_de_la_salle_rene_robert_1E.html",
+    "https://en.wikipedia.org/wiki/Lachine,_Quebec"
+   ]
+  }
+ },
+ "ad68f01b48": {
+  "first": {
+   "question": "George Vancouver, charting the inland waters of the Pacific Northwest in May 1792, named the great snowy peak above them for his friend Peter Rainier, a navy captain who never visited that coast. The Lushootseed-speaking peoples below had long called the mountain by names of their own, and one of them, in English spelling, became a Washington city's name. Which city took that name?",
+   "answer": "Tacoma",
+   "choices": [
+    "Tacoma",
+    "Seattle",
+    "Spokane",
+    "Yakima"
+   ],
+   "context": "Tacoma takes its name from one of the mountain's Lushootseed names, written in English as Tacoma or Tahoma; it is often translated 'snow-covered mountain', though sources differ and some give 'mother of waters'. In 1890 the US Board on Geographic Names chose Rainier for the peak, though many in Tacoma wanted Mount Tacoma. Seattle is named for Chief Seattle, a Duwamish and Suquamish leader, and Spokane and Yakima for the Spokane and Yakama peoples."
+  },
+  "first_hash": "ad28c22f5c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ad28c22f5c",
+    "was": {
+     "question": "George Vancouver, charting the inland waters of the Pacific Northwest in May 1792, named the great snowy peak above them for his friend Peter Rainier, a navy captain who never visited that coast. The Lushootseed-speaking peoples below had long called the mountain by names of their own, and one of them, in English spelling, became a Washington city's name. Which city took that name?",
+     "answer": "Tacoma",
+     "choices": [
+      "Tacoma",
+      "Seattle",
+      "Spokane",
+      "Yakima"
+     ],
+     "context": "Tacoma takes its name from one of the mountain's Lushootseed names, written in English as Tacoma or Tahoma; it is often translated 'snow-covered mountain', though sources differ and some give 'mother of waters'. In 1890 the US Board on Geographic Names chose Rainier for the peak, though many in Tacoma wanted Mount Tacoma. Seattle is named for Chief Seattle, a Duwamish and Suquamish leader, and Spokane and Yakima for the Spokane and Yakama peoples."
+    },
+    "why": "All four choices were Washington cities with Native names, and the stem placed none of them. It now says that the city is a port on the same waters, 30 miles south of Seattle, with the mountain in view, which leaves only the key; Seattle, now in the stem, gave way to Walla Walla."
+   },
+   {
+    "round": "p2",
+    "from": "596e93b598",
+    "was": {
+     "question": "George Vancouver, a British captain, was charting the inland waters of the Pacific Northwest in May 1792. He named a great snowy mountain there for his friend Peter Rainier, a navy captain who never visited that coast. The Lushootseed-speaking peoples who lived by those waters already had names of their own for the mountain. Later a port city grew up on the same waters, about 30 miles south of Seattle, with the mountain in full view. It took its name from one of those older names. Which city is it?",
+     "answer": "Tacoma",
+     "choices": [
+      "Tacoma",
+      "Spokane",
+      "Yakima",
+      "Walla Walla"
+     ],
+     "context": "The mountain's old name has been written in English as both Tacoma and Tahoma. It is often translated \"snow-covered mountain\", though sources differ. Many people in the city wanted the peak to be called Mount Tacoma, but in 1890 the US Board on Geographic Names chose Rainier. Spokane, Yakima and Walla Walla also have Native names, but all three lie inland, on the far side of the Cascade Range. Spokane and Yakima are named for the Spokane and Yakama peoples."
+    },
+    "why": "25 in a straight line"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four are Washington cities with native names, and the stem gives neither the sound of the mountain's name nor the city's place. Add the old spelling or the place: 'one of them, written Tahoma by some, ... a port city on Puget Sound in full view of the mountain', and note that Seattle bears a chief's name."
+  },
+  "check": {
+   "of": "0c07944c98ce",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tacoma,_Washington"
+   ]
+  }
+ },
+ "cfb40bed56": {
+  "first": {
+   "question": "Sailors of Genoa, Venice and Majorca carried portolan charts, drawn in ink on vellum, that traced the coasts of the Mediterranean and the Black Sea in close detail, with the names of harbors written in along the shore. Webs of straight lines fan out from wind roses painted across the open sea. What were those lines for?",
+   "answer": "finding the heading to sail between ports",
+   "choices": [
+    "finding the heading to sail between ports",
+    "marking the lines of latitude and longitude",
+    "showing the currents that carry ships along",
+    "showing the depth of the water near the shore"
+   ],
+   "context": "Each line from a wind rose is a rhumb line, one steady compass bearing: a pilot found the line running from his harbor toward the next and steered that heading. These medieval charts carry no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude; the oldest that survives, the Carta Pisana, was drawn about 1280."
+  },
+  "first_hash": "0c4f787d4b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0c4f787d4b",
+    "was": {
+     "question": "Sailors of Genoa, Venice and Majorca carried portolan charts, drawn in ink on vellum, that traced the coasts of the Mediterranean and the Black Sea in close detail, with the names of harbors written in along the shore. Webs of straight lines fan out from wind roses painted across the open sea. What were those lines for?",
+     "answer": "finding the heading to sail between ports",
+     "choices": [
+      "finding the heading to sail between ports",
+      "marking the lines of latitude and longitude",
+      "showing the currents that carry ships along",
+      "showing the depth of the water near the shore"
+     ],
+     "context": "Each line from a wind rose is a rhumb line, one steady compass bearing: a pilot found the line running from his harbor toward the next and steered that heading. These medieval charts carry no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude; the oldest that survives, the Carta Pisana, was drawn about 1280."
+    },
+    "why": "A wind rose was never explained and no compass was named, so winds or currents fitted. The stem now says what the star's points stand for and that the sailors had the compass; the wrong choices name three other things a pilot wants to know."
+   },
+   {
+    "round": "p2",
+    "from": "a7eb9f7728",
+    "was": {
+     "question": "Sailors of Genoa, Venice and Majorca in the 1300s carried portolan charts, drawn in ink on calfskin. The charts showed the coasts of the Mediterranean and the Black Sea in close detail, with harbor names written in along the shore. Wind roses were drawn out on the open sea. A wind rose is a star whose points stand for north, south, east, west and the directions between them, and from every point a straight line ran on across the chart. By then these sailors also had the magnetic compass. What would a pilot use those lines for?",
+     "answer": "finding the heading to sail between ports",
+     "choices": [
+      "finding the heading to sail between ports",
+      "finding the ship's latitude and longitude",
+      "finding where the currents ran strongest",
+      "finding how deep the water was near shore"
+     ],
+     "context": "Each line from a wind rose keeps one steady compass direction. A pilot looked for a line that ran from his harbor toward the next one, or close beside that course, and then held his ship to that direction by the compass. Scholars still argue over details of how the charts were made and used. The charts had no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude. The oldest that survives, the Carta Pisana, was drawn about 1280."
+    },
+    "why": "star roses came later; not every chart had them"
+   },
+   {
+    "round": "p3",
+    "from": "1cb41a776e",
+    "was": {
+     "question": "Sailors of Genoa, Venice and Majorca in the 1400s carried portolan charts, drawn in ink on calfskin. The charts showed the coasts of the Mediterranean and the Black Sea in close detail, with harbor names written in along the shore. On many charts, wind roses were drawn out on the open sea. A wind rose is a star whose points stand for north, south, east, west and the directions between them, and from every point a straight line ran on across the chart. By then these sailors also had the magnetic compass. What would a pilot use those lines for?",
+     "answer": "finding the heading to sail between ports",
+     "choices": [
+      "finding the heading to sail between ports",
+      "finding the ship's latitude and longitude",
+      "finding where the currents ran strongest",
+      "finding how deep the water was near shore"
+     ],
+     "context": "Each line from a wind rose keeps one steady compass direction. A pilot looked for a line that ran from his harbor toward the next one, or close beside that course, and then held his ship to that direction by the compass. Scholars still argue over details of how the charts were made and used. The charts had no grid of latitude and longitude, though Portuguese chartmakers later added lines of latitude. The oldest that survives, the Carta Pisana, was drawn about 1280."
+    },
+    "why": "no source shows 'many'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a wind rose is (a star whose points show north, south and the directions between) and that these sailors had begun to steer by the magnetic compass. Without that the lines from 'wind roses' could be taken for winds or currents."
+  },
+  "check": {
+   "of": "1b8b9b542744",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Portolan_chart"
+   ]
+  }
+ },
+ "7b3f1914cb": {
+  "first": {
+   "question": "Portuguese navigators named one headland the Cape of Needles: by one account their compass needles there pointed true north, by another its coast bristles with needle-like rocks and reefs. Scores of ships have been wrecked off it. It is the southernmost point of its continent, and the line between two oceans is drawn from it. Which cape is it?",
+   "answer": "Cape Agulhas",
+   "choices": [
+    "Cape Agulhas",
+    "the Cape of Good Hope",
+    "Cape Point",
+    "Cape Horn"
+   ],
+   "context": "Cape Agulhas, Cabo das Agulhas in Portuguese, is Africa's true southern tip, about 55 km farther south than the more famous Cape of Good Hope and Cape Point beside it, and the boundary between the Atlantic and Indian oceans is traditionally drawn south from it. Its lighthouse has warned ships since 1849."
+  },
+  "first_hash": "1e3923ced9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1e3923ced9",
+    "was": {
+     "question": "Portuguese navigators named one headland the Cape of Needles: by one account their compass needles there pointed true north, by another its coast bristles with needle-like rocks and reefs. Scores of ships have been wrecked off it. It is the southernmost point of its continent, and the line between two oceans is drawn from it. Which cape is it?",
+     "answer": "Cape Agulhas",
+     "choices": [
+      "Cape Agulhas",
+      "the Cape of Good Hope",
+      "Cape Point",
+      "Cape Horn"
+     ],
+     "context": "Cape Agulhas, Cabo das Agulhas in Portuguese, is Africa's true southern tip, about 55 km farther south than the more famous Cape of Good Hope and Cape Point beside it, and the boundary between the Atlantic and Indian oceans is traditionally drawn south from it. Its lighthouse has warned ships since 1849."
+    },
+    "why": "The stem hid the continent, so Cape Horn fitted, and the key was a name with nothing to catch hold of. Cape Agulhas is now told, with the story of its name, and the question asks for the famous cape that people take for the tip. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "530d97a9c9",
+    "was": {
+     "question": "Portuguese sailors worked their way down the coast of Africa in the 1400s, looking for a sea road to India. They named the southernmost point of Africa the Cape of Needles, known today as Cape Agulhas. By one account they saw their compasses point to true north there, and by another the name came from sharp rocks along the shore. Mapmakers end the Atlantic Ocean at this cape and begin the Indian Ocean. Yet many people wrongly take another, more famous cape for the southern tip of Africa. That one lies about 90 miles farther west and a little north, not far from Cape Town. Which cape is it?",
+     "answer": "the Cape of Good Hope",
+     "choices": [
+      "the Cape of Good Hope",
+      "the Horn of Africa",
+      "Cape Horn",
+      "Cape Bojador"
+     ],
+     "context": "A ship going south past the Cape of Good Hope still has about 55 km farther south to go before it is level with Cape Agulhas. The story goes that Bartolomeu Dias called the famous cape the Cape of Storms, and that King John II of Portugal gave it a happier name, for it promised a way to India. The Horn of Africa juts out at the continent's eastern end, and Cape Bojador is on the coast of Western Sahara, in the northwest. Cape Horn is not in Africa at all, but at the southern end of South America."
+    },
+    "why": "gold was the first aim"
+   },
+   {
+    "round": "p3",
+    "from": "a58cdf2394",
+    "was": {
+     "question": "Portuguese sailors worked their way down the coast of Africa in the 1400s, looking for gold and, in time, for a sea road to India. They named the southernmost point of Africa the Cape of Needles, known today as Cape Agulhas. By one account they saw their compasses point to true north there, and by another the name came from sharp rocks along the shore. Mapmakers end the Atlantic Ocean at this cape and begin the Indian Ocean. Yet many people wrongly take another, more famous cape for the southern tip of Africa. That one lies about 90 miles farther west and a little north, not far from Cape Town. Which cape is it?",
+     "answer": "the Cape of Good Hope",
+     "choices": [
+      "the Cape of Good Hope",
+      "the Horn of Africa",
+      "Cape Horn",
+      "Cape Bojador"
+     ],
+     "context": "A ship going south past the Cape of Good Hope still has about 55 km farther south to go before it is level with Cape Agulhas. The story goes that Bartolomeu Dias called the famous cape the Cape of Storms, and that King John II of Portugal gave it a happier name, for it promised a way to India. The Horn of Africa juts out at the continent's eastern end, and Cape Bojador is on the coast of Western Sahara, in the northwest. Cape Horn is not in Africa at all, but at the southern end of South America."
+    },
+    "why": "why that gave the name"
+   },
+   {
+    "round": "p5",
+    "from": "f1d0b4a0ec",
+    "was": {
+     "question": "Portuguese sailors worked their way down the coast of Africa in the 1400s, looking for gold and, in time, for a sea road to India. They named the southernmost point of Africa the Cape of Needles, known today as Cape Agulhas. By one account the needles of their compasses pointed to true north there, as they seldom did elsewhere, and by another the name came from sharp rocks along the shore. Mapmakers end the Atlantic Ocean at this cape and begin the Indian Ocean. Yet many people wrongly take another, more famous cape for the southern tip of Africa. That one lies about 90 miles farther west and a little north, not far from Cape Town. Which cape is it?",
+     "answer": "the Cape of Good Hope",
+     "choices": [
+      "the Cape of Good Hope",
+      "the Horn of Africa",
+      "Cape Horn",
+      "Cape Bojador"
+     ],
+     "context": "A ship going south past the Cape of Good Hope still has about 55 km farther south to go before it is level with Cape Agulhas. The story goes that Bartolomeu Dias called the famous cape the Cape of Storms, and that King John II of Portugal gave it a happier name, for it promised a way to India. The Horn of Africa juts out at the continent's eastern end, and Cape Bojador is on the coast of Western Sahara, in the northwest. Cape Horn is not in Africa at all, but at the southern end of South America."
+    },
+    "why": "a kid thinks a compass always points true"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Name the continent: 'the southernmost point of Africa'. Cape Horn too is a ship-wrecking southern tip where two oceans are parted, and only 'Portuguese' speaks against it."
+  },
+  "check": {
+   "of": "26523eddd43a",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.usgs.gov/faqs/what-declination",
+    "https://grokipedia.com/page/Magnetic_declination",
+    "https://grokipedia.com/page/Cape_Agulhas",
+    "https://en.wikipedia.org/wiki/Cape_Agulhas",
+    "https://rutter-blog.blogspot.com/2020/07/the-mystery-of-needles.html"
+   ]
+  }
+ }
+}

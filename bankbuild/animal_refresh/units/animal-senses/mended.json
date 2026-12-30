@@ -1,0 +1,208 @@
+{
+ "0bd9638c19": {
+  "first": {
+   "question": "Taste buds are the tiny sensors an animal tastes with. One of these animals has them not only in its mouth but over nearly the whole outside of its body. Which animal is it?",
+   "answer": "The channel catfish",
+   "choices": [
+    "The channel catfish",
+    "The great white shark",
+    "The garter snake",
+    "The bullfrog"
+   ],
+   "context": "A channel catfish has taste buds all over its skin, thickest on its whiskers, so it has been nicknamed a 'swimming tongue' and can taste its way to food in muddy water. A shark's taste buds line its mouth and throat, and a frog tastes with its tongue."
+  },
+  "first_hash": "734a1be9c3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "734a1be9c3",
+    "was": {
+     "question": "Taste buds are the tiny sensors an animal tastes with. One of these animals has them not only in its mouth but over nearly the whole outside of its body. Which animal is it?",
+     "answer": "The channel catfish",
+     "choices": [
+      "The channel catfish",
+      "The great white shark",
+      "The garter snake",
+      "The bullfrog"
+     ],
+     "context": "A channel catfish has taste buds all over its skin, thickest on its whiskers, so it has been nicknamed a 'swimming tongue' and can taste its way to food in muddy water. A shark's taste buds line its mouth and throat, and a frog tastes with its tongue."
+    },
+    "why": "Only somebody who had heard the fact could choose; the stem now says how it lives, and the shark and the snake give way to animals of muddy rivers."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One line on how it lives, so that a reader can reason to it: 'It feeds at night on the bottom of muddy rivers, where it can hardly see.' As told, only somebody who has heard the fact can choose, and a bullfrog with its thin wet skin seems as good."
+  },
+  "check": {
+   "of": "6b8ac370ac38",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Turtles' taste buds: found on the tongue in the two pond turtles that were studied (red-eared slider, Trachemys adiutrix), none reported on the skin. No study of the snapping turtle itself turned up; nothing suggests that it differs.",
+   "sources": [
+    "https://www.fws.gov/species/channel-catfish-ictalurus-punctatus",
+    "https://en.wikipedia.org/wiki/Channel_catfish",
+    "https://link.springer.com/article/10.1186/s12917-024-03879-2"
+   ]
+  }
+ },
+ "0c18a7d970": {
+  "first": {
+   "question": "A barn owl's pale face is shaped like a heart, ringed with stiff feathers that curve inward like a shallow dish. What does that dish do for the owl as it hunts at night?",
+   "answer": "Funnels faint sounds to its ears",
+   "choices": [
+    "Funnels faint sounds to its ears",
+    "Gathers moonlight into its eyes",
+    "Shields its eyes from the wind",
+    "Keeps its face warm on cold nights"
+   ],
+   "context": "The feathered dish catches faint sounds and steers them to the owl's ear openings, hidden just behind its eyes, much as a person's outer ears do. With it a barn owl can catch a mouse in total darkness by sound alone."
+  },
+  "first_hash": "cb49fe83f2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cb49fe83f2",
+    "was": {
+     "question": "A barn owl's pale face is shaped like a heart, ringed with stiff feathers that curve inward like a shallow dish. What does that dish do for the owl as it hunts at night?",
+     "answer": "Funnels faint sounds to its ears",
+     "choices": [
+      "Funnels faint sounds to its ears",
+      "Gathers moonlight into its eyes",
+      "Shields its eyes from the wind",
+      "Keeps its face warm on cold nights"
+     ],
+     "context": "The feathered dish catches faint sounds and steers them to the owl's ear openings, hidden just behind its eyes, much as a person's outer ears do. With it a barn owl can catch a mouse in total darkness by sound alone."
+    },
+    "why": "Gathering moonlight fitted a dish as well; the stem now says that the owl hunts where there is no light at all."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Gathering moonlight fits a dish as well. One sentence settles it: a barn owl can catch a mouse hidden under grass, or in a room with no light at all."
+  },
+  "check": {
+   "of": "4078b8d468a4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Barn_owl",
+    "https://en.wikipedia.org/wiki/Facial_disc",
+    "https://www.barnowltrust.org.uk/barn-owl-facts/barn-owl-hearing/"
+   ]
+  }
+ },
+ "de6abae28e": {
+  "first": {
+   "question": "A male field cricket chirps in the grass, and a female walks straight toward his song. Where are her ears?",
+   "answer": "On her front legs",
+   "choices": [
+    "On her front legs",
+    "On her antennae",
+    "On the sides of her head",
+    "On the sides of her belly"
+   ],
+   "context": "A cricket hears with tiny eardrums on its front legs, just below the knee, and a female finds a singing male by turning toward the sound. Its antennae feel and smell, and its cousin the grasshopper keeps its ears on the sides of its belly."
+  },
+  "first_hash": "932f87690e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "932f87690e",
+    "was": {
+     "question": "A male field cricket chirps in the grass, and a female walks straight toward his song. Where are her ears?",
+     "answer": "On her front legs",
+     "choices": [
+      "On her front legs",
+      "On her antennae",
+      "On the sides of her head",
+      "On the sides of her belly"
+     ],
+     "context": "A cricket hears with tiny eardrums on its front legs, just below the knee, and a female finds a singing male by turning toward the sound. Its antennae feel and smell, and its cousin the grasshopper keeps its ears on the sides of its belly."
+    },
+    "why": "Belly and antennae were true of other insects and nothing told pointed to the cricket's own; one clue now settles it, for an ear that swings forward with a step can only be on a leg."
+   },
+   {
+    "round": "p2",
+    "from": "dc40d0b5ae",
+    "was": {
+     "question": "A male field cricket chirps in the grass, and a female walks straight toward his song. With each step she takes, one of her ears swings forward while the other stays where it is. Where are her ears?",
+     "answer": "On her front legs",
+     "choices": [
+      "On her front legs",
+      "On her antennae",
+      "On the sides of her head",
+      "On the sides of her belly"
+     ],
+     "context": "A cricket hears with tiny eardrums on its front legs, just below the knee, so an ear moves whenever that leg takes a step. A female finds a singing male by turning toward the sound. Her antennae feel and smell, and her cousin the grasshopper keeps its ears on the sides of its belly."
+    },
+    "why": "The planted leg moves too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The belly (a grasshopper's place) and the feelers (a mosquito's) are true of other insects, and nothing told points to the cricket's own. Give one fact that settles it, such as that her cousin the grasshopper hears with its belly but a cricket does not, or that she can turn each ear toward the song by moving where she stands."
+  },
+  "check": {
+   "of": "bded7e547a89",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3896795",
+    "https://www.zoo.cam.ac.uk/research/groups/neurobiology-acoustic-communication/motor-control-of-phonotactic-behaviour"
+   ]
+  }
+ },
+ "28d0b27b97": {
+  "first": {
+   "question": "A golden eagle weighs about as much as a big house cat, yet it can spot a rabbit moving in the grass more than a kilometre away. How big are its eyes, compared with a person's?",
+   "answer": "About the same size",
+   "choices": [
+    "About the same size",
+    "About half the size",
+    "About a quarter the size",
+    "About twice the size"
+   ],
+   "context": "A golden eagle's eyes are roughly as big as a person's, about 2.5 centimetres across: huge for a bird of its weight. Its sight is about twice as sharp as ours. The biggest eyes on land, a horse's or an ostrich's, are about twice that size."
+  },
+  "first_hash": "16562566be",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "16562566be",
+    "was": {
+     "question": "A golden eagle weighs about as much as a big house cat, yet it can spot a rabbit moving in the grass more than a kilometre away. How big are its eyes, compared with a person's?",
+     "answer": "About the same size",
+     "choices": [
+      "About the same size",
+      "About half the size",
+      "About a quarter the size",
+      "About twice the size"
+     ],
+     "context": "A golden eagle's eyes are roughly as big as a person's, about 2.5 centimetres across: huge for a bird of its weight. Its sight is about twice as sharp as ours. The biggest eyes on land, a horse's or an ostrich's, are about twice that size."
+    },
+    "why": "A bare size that nothing led to; the stem now tells the size and asks what it is good for (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare size that nothing leads to: half as big fits the small bird, twice as big fits the far sight. Tell that its eyes are about as big as a grown person's though the bird weighs less than a tenth as much, and ask what that does for it, or what it cannot do with eyes so big (turn them in its head)."
+  },
+  "check": {
+   "of": "5192d613a0ad",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Watch for danger behind its head' is safely wrong: in the one eagle whose field of view was measured (the short-toed eagle, Martin and Katzir 1999) there is a blind area about 100 degrees wide behind and above the head, whatever the popular '340 degrees' says.",
+   "sources": [
+    "https://grokipedia.com/page/Golden_eagle",
+    "https://en.wikipedia.org/wiki/Eagle_eye",
+    "https://karger.com/article/doi/10.1159/000006582",
+    "https://www.iowadnr.gov/news-release/2016-02-18/cool-things-you-should-know-about-golden-eagles"
+   ]
+  }
+ }
+}

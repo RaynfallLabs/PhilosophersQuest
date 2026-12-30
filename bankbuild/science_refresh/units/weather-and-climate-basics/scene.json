@@ -1,0 +1,162 @@
+{
+ "c357038555": {
+  "retell": "Muggy air is full of invisible water vapor. What is the amount of vapor called?",
+  "guessed": [],
+  "could_be": [
+   "humidity"
+  ],
+  "fits": {
+   "Precipitation": "no, because that is rain or snow",
+   "Temperature": "no, because that is warmth",
+   "Humidity": "could be",
+   "Air pressure": "no, because that is the weight of air"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "4b296fbfb4": {
+  "retell": "Ana visits a desert town on a day of heavy rain though the guide calls the climate dry. What does that day show?",
+  "guessed": [],
+  "could_be": [
+   "the day's weather, which does not change the climate"
+  ],
+  "fits": {
+   "Weather and climate are the same thing": "no, because they are not the same",
+   "The town's climate has turned from dry to wet": "no, because one day does not change a climate",
+   "The guide was wrong to call the climate dry": "no, because one day proves nothing",
+   "One day's weather can differ from the climate": "could be: a day is weather, climate is the long run"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "fe091a9a50": {
+  "retell": "A wind vane steadies in a breeze. What does its arrow point at?",
+  "guessed": [],
+  "could_be": [
+   "where the wind is coming from"
+  ],
+  "fits": {
+   "Where the wind is coming from": "could be: it points into the wind",
+   "Which way is north": "no, because that is a compass",
+   "Where the wind is going to": "no, because the tail is pushed downwind",
+   "How strong the wind is": "no, because it shows no strength"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "49171f2d3d": {
+  "retell": "The air presses on the ground. Which tool measures the pressure?",
+  "guessed": [],
+  "could_be": [
+   "a barometer"
+  ],
+  "fits": {
+   "Thermometer": "no, because that is for heat",
+   "Hygrometer": "no, because that is for dampness",
+   "Barometer": "could be: barometer",
+   "Anemometer": "no, because that is for wind speed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "f62f365e71": {
+  "retell": "A wind blows from sea to land on a hot sunny afternoon; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the land heats faster than the sea, its air rises, and cooler sea air moves in"
+  ],
+  "fits": {
+   "The Sun warms the sea faster than the land": "no, because water warms slowly",
+   "The waves push the air toward the shore": "no, because waves are made by wind and not the other way",
+   "The Sun warms the land faster than the sea": "could be: warm air rises over land and sea air flows in",
+   "Water evaporating from the sea pushes air ashore": "no, because the wind comes from the difference in warmth"
+  },
+  "left_asking": "how warm land makes a wind, but warm air rising is taught by now",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "e1d63e6f2e": {
+  "retell": "Cups on arms spin around on a pole when the air moves and never point one way. I am asked what is measured.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "The speed of the wind"
+  ],
+  "fits": {
+   "How much rain falls": "no, because no rain stays in the cups",
+   "Which way the wind blows": "no, because it never settles to point one way",
+   "How fast the wind blows": "could be, because moving air makes it whirl",
+   "How damp the air is": "no, because it is the moving of the air that turns it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "6d271e2ba7": {
+  "retell": "Puffy flat-bottomed white clouds on a sunny day; which kind?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "cumulus"
+  ],
+  "fits": {
+   "Stratus": "no, because stratus is a flat gray sheet",
+   "Cumulonimbus": "no, because that is a tall storm cloud",
+   "Cumulus": "could be: puffy heaps",
+   "Cirrus": "no, because cirrus is thin and wispy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "7b8d8ee26a": {
+  "retell": "A low, flat gray sheet of cloud covers the sky all day and drizzles. Name it.",
+  "guessed": [],
+  "could_be": [
+   "stratus",
+   "nimbostratus"
+  ],
+  "fits": {
+   "Cumulonimbus": "no, because that is a tall storm cloud",
+   "Cumulus": "no, because that is puffy",
+   "Cirrus": "no, because that is high and wispy",
+   "Stratus": "could be; a low flat sheet"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "f7c30a0e25": {
+  "retell": "Cirrus clouds are forecast. What will they look like?",
+  "guessed": [],
+  "could_be": [
+   "thin, wispy, white and high"
+  ],
+  "fits": {
+   "Dark towers that flash with lightning": "no, because that is cumulonimbus",
+   "Puffy white heaps with flat bottoms": "no, because that is cumulus",
+   "Thin white wisps high in the sky": "could be: cirrus",
+   "A flat gray sheet low over the land": "no, because that is stratus"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ }
+}

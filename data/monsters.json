@@ -20029,7 +20029,9 @@
       }
     ],
     "resistances": [
-      "blunt"
+      "blunt",
+      "slash",
+      "pierce"
     ],
     "weaknesses": [
       "fire",
@@ -20054,10 +20056,7 @@
     "frequency": 9,
     "pack": true,
     "thac0_lore": 21,
-    "shrugs_off": [
-      "slash",
-      "pierce"
-    ],
+    "shrugs_off": [],
     "status_immune": [
       "charmed",
       "paralyzed",

@@ -4,7 +4,7 @@
   {
    "tier": 5,
    "topic": "how-germs-were-proven",
-   "question": "Ignaz Semmelweis worked in the two maternity clinics of Vienna General Hospital in the 1840s. Doctors and medical students delivered the babies in the First Clinic, which lost about one mother in ten to childbed fever; midwives delivered them in the Second, which lost fewer than one in twenty-five. A woman in labour went to whichever clinic was taking patients that day, as the two took turns, a day at a time. What did that turn-taking rule out?",
+   "question": "Ignaz Semmelweis worked in the two maternity clinics of Vienna General Hospital in the 1840s. Doctors and medical students delivered the babies in the First Clinic, which lost about one mother in ten to childbed fever; midwives delivered them in the Second, which lost fewer than one in twenty-five. A woman in labor went to whichever clinic was taking patients that day, as the two took turns, a day at a time. What did that turn-taking rule out?",
    "answer": "That one clinic was sent the sicker women",
    "choices": [
     "That one clinic was sent the sicker women",
@@ -47,16 +47,18 @@
   {
    "tier": 5,
    "topic": "how-germs-were-proven",
-   "question": "Ignaz Semmelweis believed that matter from the corpses dissected at his Vienna hospital, carried to the mothers on the hands of doctors and students, caused childbed fever. He made them wash in chlorinated lime from May 1847, and deaths in his clinic fell from 18.3 percent in April to 1.2 percent in July. Johann Klein, the head of the clinic, never accepted the idea, and critics raised an objection that was hard to answer. What could Semmelweis not show them?",
+   "question": "Doctors and students at Vienna's General Hospital went straight from cutting up corpses to delivering babies. Ignaz Semmelweis, an assistant there, believed that some matter from the corpses, carried on their hands, gave the mothers childbed fever. Soap left the smell of corpses on their hands, but chlorinated lime took it off, so from May 1847 he made them wash in that. Deaths in their clinic fell from 18.3 percent in April to 1.2 percent in July, and they stayed low all through 1848. He also had years of counts from this clinic and from the one beside it, where midwives worked. But Johann Klein, the head of the clinic, never accepted the idea, and he wanted more than counts. What could Semmelweis not show him?",
    "answer": "What the matter was, and how it did harm",
    "choices": [
     "What the matter was, and how it did harm",
-    "That the low death rate held through 1848",
-    "How his clinic's deaths ran in the years before",
-    "That the lime took the corpse smell off the hands"
+    "That fewer mothers died where midwives worked",
+    "That some matter clung to hands washed with soap",
+    "How his clinic's deaths ran in the years before"
    ],
-   "context": "Semmelweis had chosen the lime because it took off the corpse smell that soap left, and he had years of counts, the midwives' clinic to compare with and a low rate through 1848, but no mechanism: no one could yet see or name what was being carried, and Klein wanted more than statistics. The washing worked all the same, and germ theory explained it after his death. Shunned by much of his profession, he died in an asylum in Vienna in 1865, aged 47, of an infected wound on his hand.",
+   "context": "Counts could show that the washing worked, but not why. No one could yet see or name what was being carried, and even Semmelweis, who spoke of particles from the corpses, took them for dead, rotting matter, not for living germs. Germ theory explained his washing only after his death. Shunned by much of his profession, he died in an asylum in Vienna in 1865, aged 47, of an infected wound on his hand.",
    "facts": [
+    "F5",
+    "F6",
     "F9",
     "F10",
     "F11",
@@ -89,40 +91,43 @@
   {
    "tier": 5,
    "topic": "how-germs-were-proven",
-   "question": "John Snow persuaded the parish to take the handle off the Broad Street pump on 8 September 1854, and the outbreak soon died away. Many retellings end the story there, with the handle as the proof. Snow himself wrote that the removal could not settle whether the well still held the poison by then. Why not?",
+   "question": "John Snow, a London doctor, held that cholera is swallowed in tainted water. When it broke out in the streets of Soho at the end of August 1854, he looked into 83 deaths of the first few days. Nearly all of those people had lived close to the Broad Street pump, and most of them had drunk from it. Within a week three quarters of the people of the area had fled. Snow persuaded the parish to take the handle off the pump on September 8, and the outbreak soon died away. Many retellings end the story there, with the handle as the proof. Snow himself wrote that it was impossible to decide whether the well still held the cholera poison by that day or had already come free of it. Why could he not tell what taking the handle off had done?",
    "answer": "Deaths had already been falling for days before it",
    "choices": [
     "Deaths had already been falling for days before it",
-    "Every other pump in Soho was shut on that same day",
-    "The handle was put back on within a few days",
-    "Most of the dead had never once drunk from that pump"
+    "Deaths went on at the same rate for weeks after it",
+    "Most of the dead had never once drunk from that pump",
+    "The pump had given no water since the outbreak began"
    ],
-   "context": "Fatal attacks had dropped from 143 on 1 September to 12 on the day the handle came off, partly because many people had fled. When deaths are already falling, a step taken at that moment cannot show that it was the step that stopped them. Snow's real evidence was the pattern of who drank the water and who fell ill.",
+   "context": "Fatal attacks had dropped from 143 on September 1 to 12 on the day the handle came off, partly because so many people had fled. When deaths are already falling, a step taken at that moment cannot show that it was the step that stopped them. Snow's real evidence was the pattern of who drank the water and who fell ill.",
    "facts": [
+    "F13",
     "F14",
-    "F17"
+    "F17",
+    "F40"
    ],
    "grade_note": "Judging evidence in ninth grade includes spotting a trend already under way, and the pump handle is the famous case where the popular story overclaims."
   },
   {
    "tier": 5,
    "topic": "how-germs-were-proven",
-   "question": "Félix Pouchet, Louis Pasteur's rival, defended spontaneous generation, the idea that life can arise from lifeless matter. He held that life needs the oxygen in air to arise, so broth sealed away from the air proved nothing to him. Pasteur boiled broth in a flask whose neck he had drawn out into a long S-shaped bend, open at the tip, and the broth stayed clear for months. Why did that neck answer Pouchet?",
+   "question": "Félix Pouchet, Louis Pasteur's rival, held that life can arise by itself from lifeless matter, so long as it has the oxygen in air. Broth that was boiled and sealed up could stay clear, with nothing growing in it, but that proved nothing to him, for no fresh air could get in. Pasteur thought that the life in spoiled broth comes from microbes that ride in on dust. In 1861 he told of broth he had boiled in a flask whose neck was drawn out into a long S-shaped bend, open at the tip. It stayed clear for months. When he snapped the neck off such a flask, the broth quickly turned cloudy with microbes. Why did the bent neck answer Pouchet?",
    "answer": "Air could reach the broth, but dust stuck in the bend",
    "choices": [
     "Air could reach the broth, but dust stuck in the bend",
-    "Air could reach the broth, but the bend dried it first",
-    "Air could reach the broth, but the bend cooled it first",
+    "No air could reach the broth, and so no dust could",
+    "Air and dust could reach the broth, but only slowly",
     "Air could reach the broth, but its life force stuck in the bend"
    ],
-   "context": "Air moved freely in and out of the open neck, so the oxygen Pouchet said life needs reached the broth, yet the broth stayed clear, because dust and the microbes on it settled on the moist glass of the bend. Theodor Schwann had earlier fed boiled broth heated air, which left critics room to say the heat had changed it; Pasteur's air was untouched. The bend never kept the air out, nor dried or cooled it: the life in spoiled broth comes from specks carried in the air, not from the air itself or a life force in it.",
+   "context": "Air moved freely in and out of the open neck, so the oxygen Pouchet asked for reached the broth, yet nothing grew, because dust and the microbes on it settled on the moist glass of the bend. The broken neck let the dust fall straight in. Theodor Schwann had earlier fed boiled broth heated air, which left critics room to say that the heat had changed it; Pasteur's air was untouched. Pasteur concluded that specks carried in the air, not the air itself or a life force in it, bring the life into spoiled broth.",
    "facts": [
     "F1",
     "F19",
     "F20",
     "F21",
     "F22",
-    "F35"
+    "F35",
+    "F41"
    ],
    "grade_note": "Ninth graders learn to design a test that answers a specific objection, and the swan-neck flask is the textbook example of a design that does."
   },

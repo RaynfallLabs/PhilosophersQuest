@@ -1,0 +1,162 @@
+{
+ "c12d183b74": {
+  "retell": "The north magnetic pole was found on Canada's Arctic coast in 1831 and has since moved over the islands and out onto the Arctic Ocean; toward which land is it going now?",
+  "guessed": [
+   "that leaving Canada across the Arctic Ocean means heading for the far side"
+  ],
+  "could_be": [
+   "Siberia (Russia)",
+   "Greenland",
+   "Alaska",
+   "Svalbard or Norway"
+  ],
+  "fits": {
+   "Iceland": "no, because it lies in the Atlantic, not across the Arctic Ocean from Canada",
+   "Siberia": "yes: straight across the Arctic Ocean from Canada",
+   "Alaska": "no, or hardly: it is beside Canada, not across the ocean",
+   "Greenland": "no, or hardly: it is beside Canada's islands"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "08991989fa": {
+  "retell": "The shortest path on a globe follows a great circle, which has the Earth's center as its own; I am asked which lines of latitude are great circles.",
+  "guessed": [],
+  "could_be": [
+   "only the equator"
+  ],
+  "fits": {
+   "The equator and the Tropics": "no, because the Tropics are smaller circles whose center is not the Earth's",
+   "The equator and the Arctic and Antarctic Circles": "no, because those circles are smaller still",
+   "Every line of latitude": "no, because they shrink toward the poles",
+   "The equator and no other": "yes: the only one with its center at the Earth's center"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
+ },
+ "815855f8bd": {
+  "retell": "Harrison's sea watch kept almost perfect time on a voyage to Jamaica; which two things did it let navigators compare to get longitude?",
+  "guessed": [
+   "That the watch was kept on the time of the home port",
+   "That longitude had been the unsolved problem"
+  ],
+  "could_be": [
+   "the time at home with the local time by the sun",
+   "speed with hours sailed"
+  ],
+  "fits": {
+   "The ship's speed with the speed of the current": "no, because that does not need a watch true for months",
+   "The noon Sun's height with its height at home": "no, because that gives latitude and needs no watch",
+   "The ship's hours of daylight with those at home": "no, because that also changes with latitude",
+   "The ship's noon with the time at home": "could be: a watch that keeps home time gives the difference"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "d08f60edc1": {
+  "retell": "Yacht navigators measure distance by the latitude scale on the side of the chart, each degree in sixty minutes; how far is one minute?",
+  "guessed": [
+   "That a degree of latitude is the same length nearly everywhere"
+  ],
+  "could_be": [
+   "one nautical mile, about 1.85 km"
+  ],
+  "fits": {
+   "One ordinary mile": "no, because sailors use their own mile",
+   "One nautical league": "no, because a league is three nautical miles",
+   "One cable length": "no, because that is a tenth of a nautical mile",
+   "One nautical mile": "could be: that is how the nautical mile was set"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "0c01cd4ce4": {
+  "retell": "From a Roman lighthouse in north-west Spain I bore through the center of the Earth. Where do I come out?",
+  "guessed": [],
+  "could_be": [
+   "New Zealand",
+   "Australia, if I am careless",
+   "China, as the old joke has it"
+  ],
+  "fits": {
+   "Argentina": "no, it is in the west like Spain, so not opposite",
+   "New Zealand": "yes, about as far south as this is north and half the world round",
+   "Madagascar": "no, not far enough round the globe nor far enough south",
+   "Australia": "no, too far north and west, though a careless reader would pick it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "45eabdf3e3": {
+  "retell": "Medallions with Arago's name run in one straight north-south line across Paris and through its observatory; he had measured the line as far as the Balearics.",
+  "guessed": [
+   "that the line is a meridian, which north-south and the observatory point to"
+  ],
+  "could_be": [
+   "the Paris Meridian"
+  ],
+  "fits": {
+   "A river buried under the streets": "no, because no river runs dead straight on over the mountains of Spain",
+   "France's old prime meridian": "could be, a north-south line through the observatory, measured by an astronomer",
+   "An old Roman road out of the city": "no, because it goes on to islands in the sea",
+   "The route of the first Métro line": "no, because Arago died in 1853 and measured it far beyond the city"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "126e181789": {
+  "retell": "In 1707 a British fleet sailing home from Gibraltar gets one sight of the noon sun, learns how far north it is, then sails on under cloud for a day and a half thinking it is at the open mouth of the Channel, and hits the Scilly rocks. I am asked how they had kept track of their place after that noon.",
+  "guessed": [
+   "that the ships could still measure speed and heading (a log line and a compass); the stem only says what they could not use",
+   "that they were heading north and east for the Channel, which I take from Gibraltar to Portsmouth",
+   "whether they might have dropped a weighted line to feel for the bottom; nothing says so either way"
+  ],
+  "could_be": [
+   "by reckoning from their speed, their heading and the hours sailed since the last known place",
+   "by measuring the depth with a lead line",
+   "by guessing from the wind and the current"
+  ],
+  "fits": {
+   "From a clock that kept the time in London": "no, because no clock of that day could keep true time on a rolling ship",
+   "From their speed, heading and hours sailed": "could be; it needs no sky and no land, and it is the only one of the four that works under cloud at sea",
+   "From the height of the sun, read every hour": "no, because the clouds closed in again soon after noon",
+   "From lighthouses that they passed at night": "no, because they were out of sight of any land, and a passed light would have warned them of the rocks"
+  },
+  "left_asking": "How did a day and a half of reckoning go so far wrong? It is the next question and not a hole in this one, for gales and guessed speeds explain it.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s6_b01"
+ },
+ "53cba5300e": {
+  "retell": "At Greenwich in London the old zero line, set by Airy's telescope in 1850, was laid out by taking 'straight up' from a level pool of mercury. GPS measures from the center of the whole Earth, and its zero line falls about 100 meters east. The line was drawn carefully and the land has hardly moved, so something else shifted it.",
+  "guessed": [
+   "That gravity is what tugs on the mercury, and that uneven hills and rock pull it slightly sideways",
+   "That a small tilt in 'straight up' at the telescope makes a shift of 100 meters on the ground"
+  ],
+  "could_be": [
+   "The uneven pull of gravity near Greenwich tilted the mercury, so Airy's 'straight up' did not point away from the Earth's center"
+  ],
+  "fits": {
+   "The ground there has slid far to the west": "no, because the stem says the land has drifted only a few meters",
+   "Gravity there pulls slightly to one side": "could be, and fits: the mercury settles to whatever tugs on it and the weight of rock around is uneven",
+   "The telescope there was aimed carelessly": "no, because the stem says the line was drawn with great care",
+   "The phones there are wrong by 100 meters": "no, because the stem says a phone finds its place to within a few meters"
+  },
+  "left_asking": "how a small sideways pull comes to 100 meters on the ground, but that is a smaller question than the one asked, and the mercury and the uneven rock already tell how it works",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s10_b01"
+ }
+}

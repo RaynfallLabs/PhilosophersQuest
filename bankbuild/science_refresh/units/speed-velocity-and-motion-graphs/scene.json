@@ -1,0 +1,153 @@
+{
+ "9fb9274707": {
+  "retell": "A boy walks to a shop and his distance-time line is flat for five minutes in the middle; I am asked what he was doing then.",
+  "guessed": [
+   "that distance is measured from his house"
+  ],
+  "could_be": [
+   "standing still"
+  ],
+  "fits": {
+   "Standing still in one spot": "could be, time passes and distance does not change",
+   "Walking back toward his house": "no, because the line would fall",
+   "Walking at one steady speed": "no, because the line would rise",
+   "Walking along level ground": "no, because the graph is not a picture of the hill"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "25221bd43d": {
+  "retell": "A car goes round a long bend at a steady speed. Is it accelerating?",
+  "guessed": [
+   "That accelerating means any change of velocity, direction included; that is what is tested."
+  ],
+  "could_be": [
+   "yes, since its direction keeps changing",
+   "no, if I think only of speed"
+  ],
+  "fits": {
+   "Yes, since its direction changes": "could be; velocity includes direction",
+   "No, since its speed stays the same": "no, because velocity still changes",
+   "Yes, since it is moving very fast": "no, because fast is not the same as accelerating",
+   "No, since only speeding up counts": "no, because slowing and turning count too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "b7c6056330": {
+  "retell": "Two sisters run at steady speeds, the younger starting 10 meters ahead; their lines on a distance-time graph cross; I must say what the crossing means.",
+  "guessed": [
+   "that both start at the same moment"
+  ],
+  "could_be": [
+   "they are at the same place at the same moment: the older one catches the younger"
+  ],
+  "fits": {
+   "They are running at the same speed": "no, because equal speeds would give lines that never meet",
+   "They are side by side on the track": "could be: same distance at the same time",
+   "The younger sister is pulling ahead": "no, because the younger is being caught",
+   "They are swapping lanes on the track": "no, because the graph shows distance and not lanes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "72c13ce4d3": {
+  "retell": "A girl rides at 20 km/h whenever she moves but rests half an hour halfway; how does her average for the whole trip compare with 20?",
+  "guessed": [
+   "nothing; the whole trip includes the rest"
+  ],
+  "could_be": [
+   "lower than 20"
+  ],
+  "fits": {
+   "Lower, since the rest shortens the distance ridden": "no, because the road to her grandmother's is as long as ever",
+   "The same, since stops are left out of an average": "no, because the whole trip was asked for",
+   "The same, since she always rides at that speed": "no, because she does not ride through the rest",
+   "Lower, since the rest adds time but no distance": "could be: more time for the same distance"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "34941d91a0": {
+  "retell": "A tram's distance-time line starts steep and keeps rising less and less steeply; what is the tram doing?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "slowing down while still moving on"
+  ],
+  "fits": {
+   "It is speeding up": "no, because then the line would get steeper",
+   "It is slowing down": "could be: a flatter line is a slower tram",
+   "It holds one steady speed": "no, because then the line would be straight",
+   "It is coming over a hill": "no, because the graph is of distance and not of height"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "7fe0e6a0f8": {
+  "retell": "A bus on a straight street slows from 40 to 10 km/h; is that acceleration?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "yes, its velocity is changing"
+  ],
+  "fits": {
+   "Yes, since its speed is changing": "could be; any change of speed is acceleration",
+   "No, since it is slowing down": "no, because slowing is a change of speed too",
+   "Yes, since it is still moving forward": "no, because moving alone is not accelerating",
+   "No, since it is not turning": "no, because turning is only one way to accelerate"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "1c976468fe": {
+  "retell": "Two riders leave together; both lines are straight and Mia's is steeper; what is shown?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Mia rides faster than Ben, each at a steady speed"
+  ],
+  "fits": {
+   "Mia rides faster than Ben": "could be; steeper means more distance in the same time",
+   "Mia rides more slowly than Ben": "no, because that turns the graph round",
+   "Mia speeds up while Ben holds steady": "no, because both lines are straight",
+   "Mia rides up a steeper hill": "no, because the line is a graph, not a road"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "c19c9411e8": {
+  "retell": "The report gives how fast the storm moves and nothing else; a teacher says that is speed and not velocity. I am to name the missing piece.",
+  "guessed": [],
+  "could_be": [
+   "The direction in which the storm is moving"
+  ],
+  "fits": {
+   "How far the storm has traveled": "no, because distance is not part of velocity",
+   "Which way the storm is heading": "yes: velocity is speed with a direction",
+   "How long the storm has been moving": "no, because time is not part of velocity",
+   "Whether the storm is speeding up": "no, because that is acceleration"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ }
+}

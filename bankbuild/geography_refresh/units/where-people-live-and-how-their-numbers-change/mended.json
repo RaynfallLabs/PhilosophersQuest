@@ -1,0 +1,49 @@
+{
+ "843a97dcf7": {
+  "first": {
+   "question": "Adult nappies were outselling babies' nappies in one country's shops by the mid-2010s. Its people are the oldest of any large country, for half of them are older than about 49, and its numbers have been falling since about 2010. Which country is it?",
+   "answer": "Japan",
+   "choices": [
+    "Japan",
+    "Italy",
+    "Germany",
+    "Spain"
+   ],
+   "context": "Japan's median age is about 49 to 50, only tiny Monaco's is higher, and nearly three Japanese in ten are 65 or older. Italy, at about 48, comes close behind, and Germany and Spain are both about 47."
+  },
+  "first_hash": "b9b5003296",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b9b5003296",
+    "was": {
+     "question": "Adult nappies were outselling babies' nappies in one country's shops by the mid-2010s. Its people are the oldest of any large country, for half of them are older than about 49, and its numbers have been falling since about 2010. Which country is it?",
+     "answer": "Japan",
+     "choices": [
+      "Japan",
+      "Italy",
+      "Germany",
+      "Spain"
+     ],
+     "context": "Japan's median age is about 49 to 50, only tiny Monaco's is higher, and nearly three Japanese in ten are 65 or older. Italy, at about 48, comes close behind, and Germany and Spain are both about 47."
+    },
+    "why": "'Nappies' is British and the stem never said who wears the adult ones. It now says diapers and why adults need them, and the disputed 'outselling by the mid-2010s' gave way to one company's dated decision."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Nappies' is the British word, and an American student may not know it: say 'diapers', and that they are worn by very old people who need them."
+  },
+  "check": {
+   "of": "0f4f5f395717",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://fortune.com/2024/03/28/japans-population-old-diaper-manufacturer-oji-holdings-adults-babies/",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_median_age",
+    "https://www.nonwovens-industry.com/contents/view_breaking-news/2024-04-01/oji-holdings-to-stop-producing-baby-diapers-in-japan"
+   ]
+  }
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "9d99c788c2": {
+  "first": {
+   "question": "Roman owners fastened iron collars around the necks of some of their slaves, and about 45 of the collars survive. One of them, made about 1,600 years ago, is in a museum in Rome. It still has a bronze tag with words cut into it. What do the words say?",
+   "answer": "The wearer has run away and must be held",
+   "choices": [
+    "The wearer is for sale, and at what price",
+    "The wearer is on an errand and may pass",
+    "The wearer has run away and must be held",
+    "The wearer is a thief and must be watched"
+   ],
+   "context": "The tag says, \"I have run away; hold me. When you have brought me back to my master Zoninus, you will receive a gold coin.\" Historians guess that about one person in ten in the whole empire was a slave, and two or three in ten in Italy. Most had been captured in war or born to a slave mother."
+  },
+  "first_hash": "12860f6722",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "12860f6722",
+    "was": {
+     "question": "Roman owners fastened iron collars around the necks of some of their slaves, and about 45 of the collars survive. One of them, made about 1,600 years ago, is in a museum in Rome. It still has a bronze tag with words cut into it. What do the words say?",
+     "answer": "The wearer has run away and must be held",
+     "choices": [
+      "The wearer is for sale, and at what price",
+      "The wearer is on an errand and may pass",
+      "The wearer has run away and must be held",
+      "The wearer is a thief and must be watched"
+     ],
+     "context": "The tag says, \"I have run away; hold me. When you have brought me back to my master Zoninus, you will receive a gold coin.\" Historians guess that about one person in ten in the whole empire was a slave, and two or three in ten in Italy. Most had been captured in war or born to a slave mother."
+    },
+    "why": "Nothing said that the collar could not come off, whom the tag was for, or why, so a pass or a thief's label fit. All of that is told, with the promised coin, and the question asks what the coin was for. The key gives the same fact, what the tag asks, in new words."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem does not say why only some slaves wore a collar or who was meant to read the tag, so a thief's label or a pass could fit. Add: 'The collar could not be taken off, and the tag was meant for any stranger who met the slave far from his master's house.'"
+  },
+  "check": {
+   "of": "9246e02dd2ff",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Owners did this to slaves whom they did not trust' is loose: the sources tie the collars to escape, not to distrust in general ('potential or actual escape attempts', Trimble). It is not false, and the context gives the exact reason. The tag does not say whether the wearer was a man or a woman.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zoninus_collar",
+    "https://daily.jstor.org/slave-collars-in-ancient-rome/"
+   ]
+  }
+ },
+ "e456fc5506": {
+  "first": {
+   "question": "Roman builders raised an aqueduct 93 feet high at Segovia, in Spain, about 1,900 years ago. They stacked up more than 20,000 blocks of granite and used no mortar, the paste that holds bricks together. It still stands, and it carried water until 1973. What holds the stones up?",
+   "answer": "The stones in its arches press on each other",
+   "choices": [
+    "Iron pins join each stone to the next one",
+    "Melted lead was poured between the stones",
+    "A core of concrete runs through the middle",
+    "The stones in its arches press on each other"
+   ],
+   "context": "The stones of an arch are cut like wedges and lean on each other in a curve, so the weight above only squeezes them tighter. Other peoples knew the arch long before, but the Romans were the first to use it widely. Roman builders did pin some walls with iron: the Colosseum's outer wall held about 300 tons of iron clamps."
+  },
+  "first_hash": "a81a690235",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "a81a690235",
+    "was": {
+     "question": "Roman builders raised an aqueduct 93 feet high at Segovia, in Spain, about 1,900 years ago. They stacked up more than 20,000 blocks of granite and used no mortar, the paste that holds bricks together. It still stands, and it carried water until 1973. What holds the stones up?",
+     "answer": "The stones in its arches press on each other",
+     "choices": [
+      "Iron pins join each stone to the next one",
+      "Melted lead was poured between the stones",
+      "A core of concrete runs through the middle",
+      "The stones in its arches press on each other"
+     ],
+     "context": "The stones of an arch are cut like wedges and lean on each other in a curve, so the weight above only squeezes them tighter. Other peoples knew the arch long before, but the Romans were the first to use it widely. Roman builders did pin some walls with iron: the Colosseum's outer wall held about 300 tons of iron clamps."
+    },
+    "why": "The stem never said that the aqueduct stands on arches, or that no metal joined the blocks, so iron and lead both fit. Both are told now, and the question asks how the top of an arch stays up. The key says the same thing in new words; new wrong choices, each wrong by the stem."
+   },
+   {
+    "round": "t6",
+    "from": "09e18b3095",
+    "was": {
+     "question": "Roman builders brought water to Segovia, a town in Spain, about 1,900 years ago. Their stone channel, called an aqueduct, crosses a valley on two rows of arches, as high as 93 feet. They stacked up more than 20,000 blocks of granite and used nothing to join them: no metal, and no mortar, the paste that holds bricks together. Under the top of each arch there is only air. The channel carried water until 1973, and the arches still stand today. What keeps the stones up there from falling?",
+     "answer": "The stones on each side press them tight",
+     "choices": [
+      "They are cut from a lighter kind of stone",
+      "They hang from the channel above them",
+      "The stones on each side press them tight",
+      "The weight of the water holds them down"
+     ],
+     "context": "The stones of an arch are cut like wedges and set in a curve, so each one is squeezed between its neighbors. The stones piled on top only squeeze them tighter. Other peoples knew the arch long before, but the Romans were the first to use it widely. Thirty-six of Segovia's arches were broken in a war in 1072 and built again in the 1400s."
+    },
+    "why": "the wedge shape of the stones, the secret of an arch, was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that no iron and no lead held the blocks together either, and that the water ran along the top of two rows of arches, so that the question is how an arch stands with nothing to bind it."
+  },
+  "check": {
+   "of": "0416ae02c8f1",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Stem and choices come to 727 characters, over the 700 that MEND.md allows for T2; that is for the check script, not a fault of the scene. If it must be cut, 'and the arches still stand today' can go.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aqueduct_of_Segovia",
+    "https://en.wikipedia.org/wiki/Voussoir",
+    "https://en.wikipedia.org/wiki/Arch"
+   ]
+  }
+ },
+ "cf00d51990": {
+  "first": {
+   "question": "Lists made in the AD 300s count the buildings of the city of Rome, part by part. They show only about 1,800 private houses in the whole city. Where did most of its people live?",
+   "answer": "In rented rooms in tall apartment houses",
+   "choices": [
+    "In wooden huts outside the city walls",
+    "In small rooms in their masters' houses",
+    "In rented rooms in tall apartment houses",
+    "In free houses built by the emperors"
+   ],
+   "context": "Many of these buildings stood four to six floors high, with shops along the street, and rich owners took the rent. The rooms at the top cost the least: they were the smallest, and most tenants there had to carry up their water from a fountain. If a fire began below, wrote the Roman poet Juvenal, the last to burn was the man under the roof tiles."
+  },
+  "first_hash": "58b6d3a473",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "58b6d3a473",
+    "was": {
+     "question": "Lists made in the AD 300s count the buildings of the city of Rome, part by part. They show only about 1,800 private houses in the whole city. Where did most of its people live?",
+     "answer": "In rented rooms in tall apartment houses",
+     "choices": [
+      "In wooden huts outside the city walls",
+      "In small rooms in their masters' houses",
+      "In rented rooms in tall apartment houses",
+      "In free houses built by the emperors"
+     ],
+     "context": "Many of these buildings stood four to six floors high, with shops along the street, and rich owners took the rent. The rooms at the top cost the least: they were the smallest, and most tenants there had to carry up their water from a fountain. If a fire began below, wrote the Roman poet Juvenal, the last to burn was the man under the roof tiles."
+    },
+    "why": "The stem did not say how many people there were, that most were free, or what a private house was, so slaves' rooms could have held most of them. All three are told, with the want of ground that made Rome build high. Same key; two wrong choices changed."
+   },
+   {
+    "round": "t7",
+    "from": "cf00d51990",
+    "was": {
+     "question": "Hundreds of thousands of people lived crowded inside the city of Rome in the AD 300s. Most of them were free, but few were rich. Lists made at that time count the city's buildings, part by part, and they show only about 1,800 private houses, each the home of a wealthy family and its slaves. There was not enough ground in the city for every family to have a house. Where did most of the people live?",
+     "answer": "In rented rooms in tall apartment houses",
+     "choices": [
+      "In wooden huts along the river Tiber",
+      "In rented rooms in tall apartment houses",
+      "As servants in the homes of the rich",
+      "In free houses built by the emperors"
+     ],
+     "context": "Vitruvius, a Roman builder, wrote that the ground floors could not hold so many people, so the city had to build high. Many apartment houses stood four to six floors high, with shops along the street, and rich owners took the rent. The rooms at the top cost the least: they were the smallest, and most tenants there had to carry up their water from a fountain. If a fire began below, wrote the Roman poet Juvenal, the last to burn was the man under the roof tiles."
+    },
+    "why": "his time was not told"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that hundreds of thousands of people lived inside the city, most of them free but not rich, and that a 'private house' was one rich family's home. Otherwise 'in small rooms in their masters' houses' could hold most of them."
+  },
+  "check": {
+   "of": "bfcc582f402f",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "Vitruvius wrote about 25 BC and the lists are of the AD 300s, so 'more than 300 years before' is a little more exact.",
+   "sources": [
+    "https://www.tertullian.org/fathers/chronography_of_354_14_regions_of_rome.htm",
+    "https://en.wikipedia.org/wiki/Insula_(building)"
+   ]
+  }
+ },
+ "4e5f322be7": {
+  "first": {
+   "question": "King Philip V of Macedon wrote to a Greek city about 215 BC and told it to learn from the Romans. He pointed to what they did with a slave whose master set him free. What did the Romans do with such a man?",
+   "answer": "They made him a citizen",
+   "choices": [
+    "They trained him as a soldier",
+    "They gave him a small farm",
+    "They sent him to his homeland",
+    "They made him a citizen"
+   ],
+   "context": "A slave whom a Roman citizen freed in the proper legal way became a citizen too. He could vote, though he could not hold high office, and children born to him afterward had all the rights of citizens. In Athens a freed slave stayed an outsider, and hardly any ever became citizens."
+  },
+  "first_hash": "d4d7777fc9",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "d4d7777fc9",
+    "was": {
+     "question": "King Philip V of Macedon wrote to a Greek city about 215 BC and told it to learn from the Romans. He pointed to what they did with a slave whose master set him free. What did the Romans do with such a man?",
+     "answer": "They made him a citizen",
+     "choices": [
+      "They trained him as a soldier",
+      "They gave him a small farm",
+      "They sent him to his homeland",
+      "They made him a citizen"
+     ],
+     "context": "A slave whom a Roman citizen freed in the proper legal way became a citizen too. He could vote, though he could not hold high office, and children born to him afterward had all the rights of citizens. In Athens a freed slave stayed an outsider, and hardly any ever became citizens."
+    },
+    "why": "The reason for the letter was missing, so a farm, a journey home or the army all fit. The stem now says that the city was short of people and had taken back the rights it gave to foreigners. Same key; the journey home and the army, dead or arguable now, are replaced."
+   },
+   {
+    "round": "t7",
+    "from": "bb32231d2d",
+    "was": {
+     "question": "Wars had left the Greek city of Larissa short of people. King Philip V of Macedon, who had power over it, told it to give the foreigners living there the full rights of its own people. The city did so, but later it took those rights away again. Philip wrote again, about 215 BC, and told the city to learn from the Romans. They took outsiders in, he said, even a slave whose master had set him free. What did the Romans do with such a man?",
+     "answer": "They made him a citizen",
+     "choices": [
+      "They paid him to stay in Rome",
+      "They gave him a small farm",
+      "They let him live free of taxes",
+      "They made him a citizen"
+     ],
+     "context": "A slave whom a Roman citizen freed in the proper legal way became a citizen too. He could vote, and children born to him afterward had all the rights of citizens, though he himself could not hold high office. Philip thought that he could, and was wrong about that. In Athens a freed slave stayed an outsider, and hardly any ever became citizens."
+    },
+    "why": "who the outsiders were"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The reason for the letter is missing, and a farm, a journey home or a place in the army would all fit. Say 'Wars had left the city short of people, yet it would not let newcomers join it as equals. The Romans, he wrote, even let such a man hold office.'"
+  },
+  "check": {
+   "of": "ffe82cd38012",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Columbia translation of the letters refuses the fetch tool. 'Greeks from other cities' rests on the unit's fact sheet (F51: the Thessalians and other Greeks who lived there) and agrees with an earlier checker's reading.",
+   "sources": [
+    "https://emanualaltegeschichte.blogs.uni-hamburg.de/wp-content/uploads/Ein-K%C3%B6nigsbrief-Philipps-V.-Leitfragen-und-Kommentar.pdf",
+    "http://www.attalus.org/docs/sig2/s543.html"
+   ]
+  }
+ }
+}

@@ -144,3 +144,11 @@ F31. Bohr and Pauli: they agreed with Chandrasekhar's papers but "were not willi
 
 F32. Eddington's own work: "He derived the mass-luminosity relation" for main-sequence stars, and his stellar-interior work culminated "in his 1926 monograph The Internal Constitution of the Stars"; "His most celebrated achievement was organizing and leading the 1919 solar eclipse expeditions" (Grokipedia, Arthur Eddington). His arguments carried "Eddington's fame and charisma" (MacTutor).
     https://grokipedia.com/page/Arthur_Eddington ; https://mathshistory.st-andrews.ac.uk/HistTopics/Chandrasekhar_Eddington/
+
+## Added at the mending (2026-12-30)
+
+F33. A white dwarf in plain words: "about as massive as the Sun, yet only slightly bigger than the Earth" (NASA, Imagine the Universe); most hold about half to seven-tenths of the Sun's mass (F9), and Sirius B holds about a whole Sun's (F10).
+    https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html
+
+F34. What Chandrasekhar said in January 1935 and what he did not. His talk gave the exact equation for white dwarfs and implied that a star above the critical mass could not end as one; in his 1935 papers he supposed that such stars would shed mass until they fell below the limit. It was Eddington, speaking next, who took up what would become of a star that did not, and said "I think there should be a law of Nature to prevent a star from behaving in this absurd way!" (MacTutor, St Andrews; F24: he called the collapse "absurd in the physical world"). So the stem gives the collapse to Eddington's reading of the limit, never to Chandrasekhar's talk. The prevailing view, Eddington's too, was that every star would end as a white dwarf.
+    https://mathshistory.st-andrews.ac.uk/HistTopics/Chandrasekhar_Eddington/ ; https://en.wikipedia.org/wiki/Chandrasekhar%E2%80%93Eddington_dispute

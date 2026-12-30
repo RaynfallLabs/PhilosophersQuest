@@ -1,0 +1,153 @@
+{
+ "ee37ac9f0b": {
+  "retell": "The compass end marked N is drawn toward a place in the Arctic called the North Magnetic Pole; I am asked what kind of pole this place really is.",
+  "guessed": [
+   "That N on the needle means it is a north pole, and opposite poles attract; both are taught."
+  ],
+  "could_be": [
+   "a south pole",
+   "a north pole, by its name, if I do not think it through"
+  ],
+  "fits": {
+   "A south pole, since unlike poles attract": "could be; it draws the needle's north end",
+   "Neither, since plain iron draws either end": "no, because then the S end would point there as readily",
+   "A north pole, since like poles attract": "no, because like poles push apart",
+   "A north pole, since it lies in the far north": "no, because the name of the place is not the kind of pole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "77cd0e6e93": {
+  "retell": "A shop's back door is held shut by an electromagnet in the frame pulling on a steel plate. The power goes off; what becomes of the pull?",
+  "guessed": [
+   "that there is no backup battery",
+   "that the lock has no spring bolt: the stem says no moving parts"
+  ],
+  "could_be": [
+   "the grip vanishes and the door can be pushed open",
+   "a faint leftover magnetism (tiny)"
+  ],
+  "fits": {
+   "It vanishes at once, so the door comes free": "could be: an electromagnet is a magnet only while current flows",
+   "It lasts about a minute, as the coil runs down": "no, because a coil stores almost nothing",
+   "It holds on, so the door stays locked": "no, because without current there is no magnet, and no moving bolt to stay shut",
+   "It fades slowly, so the door comes free in hours": "no, because the magnetism does not linger for hours"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "cecfa85c4d": {
+  "retell": "A balloon rubbed on hair sticks to a wall that has no overall charge. What holds it?",
+  "guessed": [],
+  "could_be": [
+   "the balloon's charge pushes like charges in the wall's surface away and draws opposite ones nearer, so the wall pulls it",
+   "static electricity"
+  ],
+  "fits": {
+   "The rubbing has turned it into a weak magnet": "no, because rubbing does not make magnets",
+   "Its charge flows into the wall and holds it there": "no, because if charge flowed off the pull would end",
+   "Air pressure pins it flat against the wall": "no, because the pull began with rubbing",
+   "Its charge draws the wall's opposite charges nearer": "could be: induced charge in the wall"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "4d2e8efc0b": {
+  "retell": "A student's electromagnet, 20 turns, lifts six clips; she changes one thing at a time. Which change makes it stronger?",
+  "guessed": [
+   "the changes are in the choices"
+  ],
+  "could_be": [
+   "more turns",
+   "more current from another battery"
+  ],
+  "fits": {
+   "Swapping the iron nail for a copper nail": "no, because copper is not magnetic",
+   "Pulling the nail out, leaving the coil alone": "no, because the iron strengthens it",
+   "Turning the battery round to reverse the current": "no, because reversing only swaps the poles",
+   "Winding more turns of the same wire on the nail": "could be: more turns"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "61c7777626": {
+  "retell": "A small bar magnet a few centimeters away swings a compass away from north. Why does it beat Earth?",
+  "guessed": [],
+  "could_be": [
+   "a magnet's field is strong close up; Earth's field at the surface is weak"
+  ],
+  "fits": {
+   "Its magnetism is a different kind from Earth's": "no, because magnetism is all one kind",
+   "It is close, and magnetism fades with distance": "could be: nearness",
+   "It is a stronger magnet than the whole of Earth": "no, because Earth is by far the greater magnet in all",
+   "It shields the needle from Earth's magnetism": "no, because the magnet adds its pull and shields nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "39d98c79c1": {
+  "retell": "Gilbert carried a tilting needle over a ball-shaped magnet from its middle to its pole; how did it lie along the way?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "flat at the middle, tilting more and more, upright at the pole"
+  ],
+  "fits": {
+   "Pointing straight down into the ball all the way along": "no, because at the middle both poles pull alike",
+   "Level at the middle, dipping more steeply near the pole": "could be: like a dip needle from equator to pole",
+   "Dipping steeply at the middle, lying level at the pole": "no, because that is backward",
+   "Lying level all the way, pointing along the surface": "no, because over a pole it is drawn straight in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "76305809c8": {
+  "retell": "Oersted held a wire over a compass needle; when current flowed the needle swung. I am asked what it showed.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "An electric current makes a magnetic field around it"
+  ],
+  "fits": {
+   "The battery's metal plates were magnets themselves": "no, because the needle moved only when current flowed",
+   "The current in the wire made a magnetic field": "could be, and fits",
+   "Some current leaked from the wire into the needle": "no, because the wire did not touch the needle",
+   "The needle's own field made a current in the wire": "no, because the battery made the current"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "5ca6c8051d": {
+  "retell": "A balloon rubbed on hair ends up negative and the hair positive; neither had a charge before; the protons stayed put.",
+  "guessed": [],
+  "could_be": [
+   "Moved electrons from the hair to the balloon"
+  ],
+  "fits": {
+   "Moved protons from his hair onto the balloon": "no, because the protons stayed put",
+   "Moved electrons from the balloon onto his hair": "no, because then the balloon would be positive",
+   "Moved protons from the balloon onto his hair": "no, because the protons stayed put",
+   "Moved electrons from his hair onto the balloon": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ }
+}

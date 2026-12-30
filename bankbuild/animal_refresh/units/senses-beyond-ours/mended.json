@@ -1,0 +1,204 @@
+{
+ "54db5941ff": {
+  "first": {
+   "question": "A loggerhead sea turtle paddles through the open sea, and a European robin hops across a garden lawn. They are very different animals, yet both have a sense that people do not seem to share. What can both of them sense?",
+   "answer": "Earth's magnetic field",
+   "choices": [
+    "Earth's magnetic field",
+    "The body heat of prey",
+    "The electricity of prey",
+    "The faint pull of the Moon"
+   ],
+   "context": "Sea turtles and many migrating birds, the European robin among them, sense Earth's magnetic field, which way it tilts and how strong it is, and use it to find their way, much like a compass. A loggerhead even seems to carry the magnetic feel of the beach where it hatched. Whether people have any such sense is still unproven."
+  },
+  "first_hash": "b698503e10",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b698503e10",
+    "was": {
+     "question": "A loggerhead sea turtle paddles through the open sea, and a European robin hops across a garden lawn. They are very different animals, yet both have a sense that people do not seem to share. What can both of them sense?",
+     "answer": "Earth's magnetic field",
+     "choices": [
+      "Earth's magnetic field",
+      "The body heat of prey",
+      "The electricity of prey",
+      "The faint pull of the Moon"
+     ],
+     "context": "Sea turtles and many migrating birds, the European robin among them, sense Earth's magnetic field, which way it tilts and how strong it is, and use it to find their way, much like a compass. A loggerhead even seems to carry the magnetic feel of the beach where it hatched. Whether people have any such sense is still unproven."
+    },
+    "why": "The stem never said that both make long journeys or what the sense is for, so the Moon's pull fitted: both journeys and the use of the sense are now told, and three wrong choices are new."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that both make long journeys, the turtle across an ocean and the robin by night over Europe, and hold their course with no landmark in sight. The stem shows only a robin on a lawn, so nothing says that finding the way is what they share."
+  },
+  "check": {
+   "of": "ce080f30d8ae",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/European_robin",
+    "https://grokipedia.com/page/Loggerhead_sea_turtle",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3774234",
+    "https://link.springer.com/doi/10.1007/s10336-005-0046-0"
+   ],
+   "note": "Night flight holds: radio-tracked robins at the Courish Spit on the Baltic left after dusk, and the papers call the robin a nocturnal migrant (read in search extracts). A tracked loggerhead crossed the other way, from Mexico to Japan, and young ones hatched in Japan reach Mexico."
+  }
+ },
+ "7daa2d3405": {
+  "first": {
+   "question": "An elephantnose fish hunts worms and insect larvae at night in a muddy African river, where the water is too murky to see far. How does it sense the riverbed around it?",
+   "answer": "It feels changes in its own electric field",
+   "choices": [
+    "It feels changes in its own electric field",
+    "It sends out clicks and listens for the echoes",
+    "It gives off light that shines on the mud",
+    "It feels the warmth of worms buried there"
+   ],
+   "context": "An organ at the base of its tail sends out weak electric pulses that wrap the fish in an electric field. Sensors in its skin, packed most thickly on its long, trunk-like chin, feel how worms and stones bend that field; the 'trunk' is not a nose at all but part of its mouth."
+  },
+  "first_hash": "64967ab5c6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "64967ab5c6",
+    "was": {
+     "question": "An elephantnose fish hunts worms and insect larvae at night in a muddy African river, where the water is too murky to see far. How does it sense the riverbed around it?",
+     "answer": "It feels changes in its own electric field",
+     "choices": [
+      "It feels changes in its own electric field",
+      "It sends out clicks and listens for the echoes",
+      "It gives off light that shines on the mud",
+      "It feels the warmth of worms buried there"
+     ],
+     "context": "An organ at the base of its tail sends out weak electric pulses that wrap the fish in an electric field. Sensors in its skin, packed most thickly on its long, trunk-like chin, feel how worms and stones bend that field; the 'trunk' is not a nose at all but part of its mouth."
+    },
+    "why": "Echoes fitted just as well and nothing hinted at electricity: turned round, so the stem tells the wonder (the weak electric field) and asks how it finds a worm. Key changed, the same fact."
+   },
+   {
+    "round": "p2",
+    "from": "e35303bc24",
+    "was": {
+     "question": "An elephantnose fish hunts worms at night on the bed of an African river, where the water is too dark and muddy to see far. An organ in its tail makes weak electricity. This spreads out round the fish as an electric field, like an invisible cloud. The field is far too weak to stun a worm, but sensors all over the fish's skin can feel it. How does the field help the fish find a worm in the mud?",
+     "answer": "The worm bends the field, and the fish notices",
+     "choices": [
+      "The worm bends the field, and the fish notices",
+      "The field jolts the worm, and it jumps out",
+      "The field lights up the worm for the fish to see",
+      "The field pulls the worm up out of the mud"
+     ],
+     "context": "A worm or a stone lets electricity through more easily or less easily than the water does, so the field changes shape around it. The skin sensors pick up the change. They are packed most thickly on the fish's long chin, which it sweeps along just above the river bed. The chin looks like an elephant's trunk, but it is part of the mouth and not a nose. The organ that makes the electricity is built from changed muscle."
+    },
+    "why": "on much of it, not all"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Rule out the dolphin's way and point to this one: the fish makes no sound as it hunts; an organ near its tail, made from changed muscle, gives off weak pulses all the time, and its skin is full of sense organs that notice when a stone or a worm disturbs them."
+  },
+  "check": {
+   "of": "4ad38f46fce2",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peters%27s_elephantnose_fish"
+   ]
+  }
+ },
+ "2a4b70ff69": {
+  "first": {
+   "question": "A star-nosed mole hunts for worms and insect larvae in the dark, waterlogged tunnels of a marsh, its eyes too tiny to help. Around its nostrils sit 22 fleshy pink rays, in constant motion as it explores. What do the rays do?",
+   "answer": "They feel for prey by touch",
+   "choices": [
+    "They feel for prey by touch",
+    "They pick up the smell of prey",
+    "They taste the mud for prey",
+    "They sense the warmth of prey"
+   ],
+   "context": "The star is a touch organ, among the most sensitive known: its 22 rays carry about 25,000 tiny touch domes, wired to the mole's brain by some 100,000 nerve fibres. The mole smells with the nostrils in the middle of the star, even underwater, by blowing out bubbles and sniffing them back in."
+  },
+  "first_hash": "21aaa776e4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "21aaa776e4",
+    "was": {
+     "question": "A star-nosed mole hunts for worms and insect larvae in the dark, waterlogged tunnels of a marsh, its eyes too tiny to help. Around its nostrils sit 22 fleshy pink rays, in constant motion as it explores. What do the rays do?",
+     "answer": "They feel for prey by touch",
+     "choices": [
+      "They feel for prey by touch",
+      "They pick up the smell of prey",
+      "They taste the mud for prey",
+      "They sense the warmth of prey"
+     ],
+     "context": "The star is a touch organ, among the most sensitive known: its 22 rays carry about 25,000 tiny touch domes, wired to the mole's brain by some 100,000 nerve fibres. The mole smells with the nostrils in the middle of the star, even underwater, by blowing out bubbles and sniffing them back in."
+    },
+    "why": "The rays sit round the nostrils, so smell fitted as well: the stem now tells how the mole taps them on the mud and that their bumps answer to pressing."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One line on what the rays do as it goes: 'It taps the star against the mud a dozen times a second, and each ray is covered in thousands of tiny bumps.' They sit round the nostrils, so smell fits the stem just as well."
+  },
+  "check": {
+   "of": "546e27623820",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Star-nosed_mole",
+    "https://as.vanderbilt.edu/catanialab/?p=106"
+   ]
+  }
+ },
+ "0257f1d8d3": {
+  "first": {
+   "question": "An African elephant at a waterhole leans forward up onto its toes and lifts one foot into the air. What is it doing?",
+   "answer": "Feeling far-off rumbles in the ground",
+   "choices": [
+    "Feeling far-off rumbles in the ground",
+    "Standing tall to look far over the grass",
+    "Resting one leg after a long walk",
+    "Cooling the sole of its foot"
+   ],
+   "context": "Elephants' rumbles and footsteps travel through the ground as well as the air, carrying for kilometres, and an elephant picks them up with sensors in the pads of its feet and the tip of its trunk. Herds that felt other elephants' alarm calls played through the ground froze and bunched together."
+  },
+  "first_hash": "d483ba32a7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d483ba32a7",
+    "was": {
+     "question": "An African elephant at a waterhole leans forward up onto its toes and lifts one foot into the air. What is it doing?",
+     "answer": "Feeling far-off rumbles in the ground",
+     "choices": [
+      "Feeling far-off rumbles in the ground",
+      "Standing tall to look far over the grass",
+      "Resting one leg after a long walk",
+      "Cooling the sole of its foot"
+     ],
+     "context": "Elephants' rumbles and footsteps travel through the ground as well as the air, carrying for kilometres, and an elephant picks them up with sensors in the pads of its feet and the tip of its trunk. Herds that felt other elephants' alarm calls played through the ground froze and bunched together."
+    },
+    "why": "As told, one elephant was resting a leg: the stem now shows a whole herd stopping as if to listen, with its ears flat, so the feet must be doing the work."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "As told, it is resting a leg after a walk. Say what is odd about the moment: 'It has stopped drinking and stands stock-still, and so do the others of its herd, though there is nothing in sight and nothing that a person can hear. Some time later another herd comes in from far away.' Then the foot's task can be reasoned out."
+  },
+  "check": {
+   "of": "14e2e9f24194",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds",
+    "https://grokipedia.com/page/Seismic_communication"
+   ]
+  }
+ }
+}

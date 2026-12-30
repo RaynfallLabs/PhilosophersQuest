@@ -1,0 +1,329 @@
+{
+ "f8b1f42444": {
+  "first": {
+   "question": "King George III's Proclamation of 1763 drew a line along the Appalachian Mountains that October, while Pontiac and other Native leaders were attacking his forts. No colonist was to settle beyond it. London wanted no more such wars, but many Americans had fought the French for that very land, and George Washington was one of them. What did he do about the land beyond the line in September 1767?",
+   "answer": "Asked a friend to pick out the best of it in secret",
+   "choices": [
+    "Asked a friend to pick out the best of it in secret",
+    "Led a party of Virginia families over the mountains",
+    "Gave up his claims to it and told the king so",
+    "Called on Virginia's assembly to defy the ban"
+   ],
+   "context": "Washington told William Crawford to look for good tracts \"under the pretence of hunting other Game\" and to keep the matter \"a profound Secret.\" He thought that the Proclamation was only \"a temporary expedient to quiet the Minds of the Indians.\" Many settlers crossed the line without waiting for it to be lifted."
+  },
+  "first_hash": "fd8a9905bc",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "fd8a9905bc",
+    "was": {
+     "question": "King George III's Proclamation of 1763 drew a line along the Appalachian Mountains that October, while Pontiac and other Native leaders were attacking his forts. No colonist was to settle beyond it. London wanted no more such wars, but many Americans had fought the French for that very land, and George Washington was one of them. What did he do about the land beyond the line in September 1767?",
+     "answer": "Asked a friend to pick out the best of it in secret",
+     "choices": [
+      "Asked a friend to pick out the best of it in secret",
+      "Led a party of Virginia families over the mountains",
+      "Gave up his claims to it and told the king so",
+      "Called on Virginia's assembly to defy the ban"
+     ],
+     "context": "Washington told William Crawford to look for good tracts \"under the pretence of hunting other Game\" and to keep the matter \"a profound Secret.\" He thought that the Proclamation was only \"a temporary expedient to quiet the Minds of the Indians.\" Many settlers crossed the line without waiting for it to be lifted."
+    },
+    "why": "The stem did not say that he wanted the land for himself, or whether he acted in secret. It now tells the secret letter and asks what the reader was left asking: why bother, if the land was closed? The ban's end is the key."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Washington wanted western land for himself and thought that the king's line would not last. The stem leaves me to guess whether he acted for himself or for Virginia, and in the open or not, so that a speech to the assembly fits too."
+  },
+  "check": {
+   "of": "ebc150020855",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The letter bears out every new clause: marking the land, the hunting pretence, the secret, the fear of blame and of rivals, and a ban that 'must fall of course in a few years'. The Proclamation forbids purchase and settlement 'without our especial leave and Licence'.",
+   "sources": [
+    "https://encyclopediavirginia.org/primary-documents/letter-from-george-washington-to-william-crawford-september-17-1767/",
+    "https://avalon.law.yale.edu/18th_century/proc1763.asp"
+   ]
+  }
+ },
+ "0a3f9d1729": {
+  "first": {
+   "question": "Turtleheart and Mamaltee, envoys of the Delaware people, came to Fort Pitt in June 1763, during Pontiac's war, and urged the British to leave. William Trent, a trader in the fort, wrote in his journal what the men there had given them: \"two Blankets and an Handkerchief out of the Small Pox Hospital. I hope it will have the desired effect.\" Captain Simeon Ecuyer commanded the fort. What other record shows that it was done on purpose?",
+   "answer": "A bill sent to the army, which the army paid",
+   "choices": [
+    "An order sent by General Amherst before the visit",
+    "A bill sent to the army, which the army paid",
+    "A letter of regret from Ecuyer to the Delaware",
+    "A confession that Trent made to a court"
+   ],
+   "context": "The bill was for replacing things taken \"to Convey the Smallpox to the Indians\"; Ecuyer signed it, and General Thomas Gage approved it. General Jeffery Amherst did urge that smallpox be sent among the Native nations, but he wrote two weeks after the visit and did not know what the men at the fort had done. Smallpox was already in the fort, and probably among the Native nations too, and it killed many Native people that year, so no one can say whether the blankets spread it."
+  },
+  "first_hash": "7f8c5545ed",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7f8c5545ed",
+    "was": {
+     "question": "Turtleheart and Mamaltee, envoys of the Delaware people, came to Fort Pitt in June 1763, during Pontiac's war, and urged the British to leave. William Trent, a trader in the fort, wrote in his journal what the men there had given them: \"two Blankets and an Handkerchief out of the Small Pox Hospital. I hope it will have the desired effect.\" Captain Simeon Ecuyer commanded the fort. What other record shows that it was done on purpose?",
+     "answer": "A bill sent to the army, which the army paid",
+     "choices": [
+      "An order sent by General Amherst before the visit",
+      "A bill sent to the army, which the army paid",
+      "A letter of regret from Ecuyer to the Delaware",
+      "A confession that Trent made to a court"
+     ],
+     "context": "The bill was for replacing things taken \"to Convey the Smallpox to the Indians\"; Ecuyer signed it, and General Thomas Gage approved it. General Jeffery Amherst did urge that smallpox be sent among the Native nations, but he wrote two weeks after the visit and did not know what the men at the fort had done. Smallpox was already in the fort, and probably among the Native nations too, and it killed many Native people that year, so no one can say whether the blankets spread it."
+    },
+    "why": "Trent's line already showed purpose, a bill for blankets meant nothing until its words were given, and Amherst was wrong only by a date. The stem now gives the bill and its words and asks what it adds to one trader's word: the army's own officers were in it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Trent's own line already shows purpose, so say why a second record matters, and ask what the bill said the blankets were for. Amherst is wrong only because his letters came after the visit, a date that no reader could know; he is the name that classes attach to this story."
+  },
+  "check": {
+   "of": "cac511916c2c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Gage had followed Amherst as commander in America when he approved the bill, so 'the army's top general had ordered it' is safe only because of 'ordered'. Keep that word.",
+   "sources": [
+    "https://www.history.com/articles/colonists-native-americans-smallpox-blankets",
+    "https://en.wikipedia.org/wiki/Siege_of_Fort_Pitt"
+   ]
+  }
+ },
+ "63f134a6b2": {
+  "first": {
+   "question": "George Grenville, who led King George III's government in 1765, was short of money. The French and Indian War had nearly doubled Britain's debt, and people in Britain had been paying a stamp tax since 1694. His Stamp Act now put one on Americans' newspapers, licenses, court papers and playing cards. What did the act say that the money was for?",
+   "answer": "Defending the colonies themselves",
+   "choices": [
+    "Paying off the debt from the war",
+    "Paying the king's governors in America",
+    "Building new warships for the navy",
+    "Defending the colonies themselves"
+   ],
+   "context": "The act's own words were \"defending, protecting, and securing\" the colonies, where Britain now kept about 10,000 soldiers, and London thought it fair that Americans should pay a share. Men from nine colonies met that October as the Stamp Act Congress and answered that only their own assemblies could tax them."
+  },
+  "first_hash": "a91e4b86b9",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "a91e4b86b9",
+    "was": {
+     "question": "George Grenville, who led King George III's government in 1765, was short of money. The French and Indian War had nearly doubled Britain's debt, and people in Britain had been paying a stamp tax since 1694. His Stamp Act now put one on Americans' newspapers, licenses, court papers and playing cards. What did the act say that the money was for?",
+     "answer": "Defending the colonies themselves",
+     "choices": [
+      "Paying off the debt from the war",
+      "Paying the king's governors in America",
+      "Building new warships for the navy",
+      "Defending the colonies themselves"
+     ],
+     "context": "The act's own words were \"defending, protecting, and securing\" the colonies, where Britain now kept about 10,000 soldiers, and London thought it fair that Americans should pay a share. Men from nine colonies met that October as the Stamp Act Congress and answered that only their own assemblies could tax them."
+    },
+    "why": "The stem named only the war debt, so it argued for a wrong choice. It now names the soldiers too, says how a stamp tax works, and says that the money was to be spent in America, which rules out the debt; the dead warships choice is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The only need for money that the stem gives is the war debt, so it argues for a wrong choice. Say that Britain now meant to keep about 10,000 soldiers in America, and that somebody had to pay for them as well as for the old debt."
+  },
+  "check": {
+   "of": "47894d25e46e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stamp_Act_1765",
+    "https://www.let.rug.nl/usa/outlines/history-1963/the-winning-of-independence/taxation-without-representation-at-issue.php"
+   ]
+  }
+ },
+ "62f5531b1d": {
+  "first": {
+   "question": "Parliament put taxes on glass, paint, paper and tea in 1767. The money from these Townshend duties was to pay the king's governors and judges, and anger spread through the colonies. Ezra Stiles, a minister in Newport, Rhode Island, opened his house to dozens of women one day in April 1769, and about 600 people came to watch them. What were the women doing?",
+   "answer": "Spinning yarn from flax",
+   "choices": [
+    "Signing a promise to drink no tea",
+    "Spinning yarn from flax",
+    "Praying for the taxes to end",
+    "Sewing shirts for the militia"
+   ],
+   "context": "Thirty-seven women spun at their wheels, with flax that they had brought, and made 94 skeins of yarn that day. Colonists had stopped buying British goods, so cloth made at home was cloth not bought from England, and newspapers called women who spun for the cause Daughters of Liberty. In 1770 Parliament dropped the new taxes, but it kept the one on tea."
+  },
+  "first_hash": "1f0fbf6ca1",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1f0fbf6ca1",
+    "was": {
+     "question": "Parliament put taxes on glass, paint, paper and tea in 1767. The money from these Townshend duties was to pay the king's governors and judges, and anger spread through the colonies. Ezra Stiles, a minister in Newport, Rhode Island, opened his house to dozens of women one day in April 1769, and about 600 people came to watch them. What were the women doing?",
+     "answer": "Spinning yarn from flax",
+     "choices": [
+      "Signing a promise to drink no tea",
+      "Spinning yarn from flax",
+      "Praying for the taxes to end",
+      "Sewing shirts for the militia"
+     ],
+     "context": "Thirty-seven women spun at their wheels, with flax that they had brought, and made 94 skeins of yarn that day. Colonists had stopped buying British goods, so cloth made at home was cloth not bought from England, and newspapers called women who spun for the cause Daughters of Liberty. In 1770 Parliament dropped the new taxes, but it kept the one on tea."
+    },
+    "why": "The stem never said that the colonists had stopped buying British goods, so a promise to drink no tea fitted best. It now tells the boycott and the spinning, and asks what the one had to do with the other."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the colonists struck back by refusing to buy British goods, and that most of their cloth had come from Britain. As it stands, a promise to drink no tea fits better than the answer, since tea is one of the taxed goods named."
+  },
+  "check": {
+   "of": "637c8e558268",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Stiles's diary has the 37 wheels, the 94 skeins, about 600 visitors and the gift of the yarn to him. The question asks how such a day could help, not what these women meant by it, which is right: the diary gives no political purpose.",
+   "sources": [
+    "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t55d8zs94.txt",
+    "https://www.masshist.org/revolution/non_importation.php"
+   ]
+  }
+ },
+ "17c2b75026": {
+  "first": {
+   "question": "The East India Company of London was close to ruin in 1773, with about 17 million pounds of tea lying unsold. Its directors asked Parliament for help, and Lord North's government passed the Tea Act for them. The Company could now ship its own tea straight to America and sell it there through a few merchants whom it picked. An older tax of threepence on each pound stayed in place, and smugglers were selling Dutch tea that paid no tax at all. What would the act do to the price of the Company's tea in America?",
+   "answer": "Cut it below the smugglers' price",
+   "choices": [
+    "Cut it, but not to the smugglers' price",
+    "Raise it to pay the Company's debts",
+    "Cut it below the smugglers' price",
+    "Raise it by adding a second tax"
+   ],
+   "context": "The Company no longer had to sell its tea at auction in London, and it got back the tax that it had paid there, so its tea could sell for about two shillings a pound, about a penny less than the smugglers' tea. Parliament had given it a privilege that no American merchant had, and the tea merchants it did not pick, honest traders and smugglers alike, stood to lose their trade. Two sons of the royal governor were among those it picked in Boston, and whoever bought the cheap tea would be paying Parliament's tax."
+  },
+  "first_hash": "95580c5ff5",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "95580c5ff5",
+    "was": {
+     "question": "The East India Company of London was close to ruin in 1773, with about 17 million pounds of tea lying unsold. Its directors asked Parliament for help, and Lord North's government passed the Tea Act for them. The Company could now ship its own tea straight to America and sell it there through a few merchants whom it picked. An older tax of threepence on each pound stayed in place, and smugglers were selling Dutch tea that paid no tax at all. What would the act do to the price of the Company's tea in America?",
+     "answer": "Cut it below the smugglers' price",
+     "choices": [
+      "Cut it, but not to the smugglers' price",
+      "Raise it to pay the Company's debts",
+      "Cut it below the smugglers' price",
+      "Raise it by adding a second tax"
+     ],
+     "context": "The Company no longer had to sell its tea at auction in London, and it got back the tax that it had paid there, so its tea could sell for about two shillings a pound, about a penny less than the smugglers' tea. Parliament had given it a privilege that no American merchant had, and the tea merchants it did not pick, honest traders and smugglers alike, stood to lose their trade. Two sons of the royal governor were among those it picked in Boston, and whoever bought the cheap tea would be paying Parliament's tax."
+    },
+    "why": "Nothing told the reader how taxed tea could undersell untaxed tea, and the stem argued for the wrong cut. It now tells how the tea was sold before and what it would cost after, and keys the privilege itself, which is what the act is known for."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the act took away: the duty that the tea had paid in England was given back, and the London merchants who had each taken a profit were cut out. As it stands, the stem's last sentence argues for 'Cut it, but not to the smugglers' price'."
+  },
+  "check": {
+   "of": "827e4d5735af",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The stance (a privilege from Parliament for one failing company) is kept in the key and the context.",
+   "sources": [
+    "https://grokipedia.com/page/Tea_Act",
+    "https://en.wikipedia.org/wiki/Boston_Tea_Party"
+   ]
+  }
+ },
+ "59655741bc": {
+  "first": {
+   "question": "Parliament punished Boston for the ruined tea with the laws of 1774 that American schoolbooks call the Intolerable Acts. One of them closed the port until the town had paid. Other colonies sent rice, sheep and grain, and men from twelve colonies met in Philadelphia as the First Continental Congress. It agreed that Americans would bring in no goods from Britain from December on, and voters in every county and town were to choose a committee to watch over the agreement. What did the Congress tell the committees to do about a merchant who broke it?",
+   "answer": "Print his name in the newspaper",
+   "choices": [
+    "Fine him the price of the goods",
+    "Tar and feather him in public",
+    "Take away his right to vote",
+    "Print his name in the newspaper"
+   ],
+   "context": "The Congress wanted all such men \"publicly known\" as \"the enemies of American liberty,\" and no one was to deal with them. British goods almost stopped coming in 1775, and in many places the committees began to do the work of a government. London had meant to make Boston stand alone. Another of the laws of 1774 said that the towns of Massachusetts, beyond their yearly meeting and their elections, could not meet without the governor's leave."
+  },
+  "first_hash": "c519192963",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c519192963",
+    "was": {
+     "question": "Parliament punished Boston for the ruined tea with the laws of 1774 that American schoolbooks call the Intolerable Acts. One of them closed the port until the town had paid. Other colonies sent rice, sheep and grain, and men from twelve colonies met in Philadelphia as the First Continental Congress. It agreed that Americans would bring in no goods from Britain from December on, and voters in every county and town were to choose a committee to watch over the agreement. What did the Congress tell the committees to do about a merchant who broke it?",
+     "answer": "Print his name in the newspaper",
+     "choices": [
+      "Fine him the price of the goods",
+      "Tar and feather him in public",
+      "Take away his right to vote",
+      "Print his name in the newspaper"
+     ],
+     "context": "The Congress wanted all such men \"publicly known\" as \"the enemies of American liberty,\" and no one was to deal with them. British goods almost stopped coming in 1775, and in many places the committees began to do the work of a government. London had meant to make Boston stand alone. Another of the laws of 1774 said that the towns of Massachusetts, beyond their yearly meeting and their elections, could not meet without the governor's leave."
+    },
+    "why": "Fines and tar and feathers fitted as well, and the answer only made the reader ask why a name in the paper was a punishment. The stem now says that the Congress had no courts, police or fines, tells the newspaper, and asks what it was meant to bring about."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Fines and tar and feathers fit the stem just as well. Say that the Congress had no courts, no police and no power to fine or jail anyone, so the committees had to make his neighbors stop dealing with him; then ask how."
+  },
+  "check": {
+   "of": "aae0063aaa91",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Article 11 has both steps: publish the case 'in the gazette', then 'break off all dealings with him or her'.",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/contcong_10-20-74.asp"
+   ]
+  }
+ },
+ "ea9c45ba48": {
+  "first": {
+   "question": "Patrick Henry stood up in a church in Richmond in March 1775 and urged Virginia to arm itself against Britain. William Wirt, a lawyer, put the speech into his life of Henry in 1817, with its last words, \"give me liberty, or give me death!\" Schoolbooks have copied it from him ever since. What did Wirt have to work from?",
+   "answer": "What old men remembered of the speech",
+   "choices": [
+    "What Henry had told him before he died",
+    "What old men remembered of the speech",
+    "The notes of the meeting's own clerk",
+    "A newspaper report from that same week"
+   ],
+   "context": "No one had taken the speech down. Wirt wrote to men who had heard it thirty years and more before, and St. George Tucker, a judge, sent him the part that he could recall; Wirt filled in the rest. Those who were there agreed that the speech was powerful, but no one can be sure how many of the words are Henry's own."
+  },
+  "first_hash": "7a28a9f1ab",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7a28a9f1ab",
+    "was": {
+     "question": "Patrick Henry stood up in a church in Richmond in March 1775 and urged Virginia to arm itself against Britain. William Wirt, a lawyer, put the speech into his life of Henry in 1817, with its last words, \"give me liberty, or give me death!\" Schoolbooks have copied it from him ever since. What did Wirt have to work from?",
+     "answer": "What old men remembered of the speech",
+     "choices": [
+      "What Henry had told him before he died",
+      "What old men remembered of the speech",
+      "The notes of the meeting's own clerk",
+      "A newspaper report from that same week"
+     ],
+     "context": "No one had taken the speech down. Wirt wrote to men who had heard it thirty years and more before, and St. George Tucker, a judge, sent him the part that he could recall; Wirt filled in the rest. Those who were there agreed that the speech was powerful, but no one can be sure how many of the words are Henry's own."
+    },
+    "why": "The stem did not say that Henry was dead or that nothing had been printed, so a clerk's notes and a newspaper still fitted. It now tells how Wirt got the speech and asks the question the answer used to raise: are they Henry's words?"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say: 'No one had printed the speech in 1775, and Henry was dead before Wirt began his book.' The forty-two years are a hint, but a clerk's notes or a newspaper still fit."
+  },
+  "check": {
+   "of": "dba01fdc594b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Give_me_liberty,_or_give_me_death!"
+   ]
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "8ec6211833": {
+  "retell": "Starlings follow a fixed number of near neighbors however far off; in a computer, birds that follow only those within a fixed distance lose each other when a hunter strikes and stretches the flock.",
+  "guessed": [
+   "nothing; once neighbors are farther off than the set distance, there is nobody to follow"
+  ],
+  "could_be": [
+   "a bird pushed beyond the set distance had no neighbors left to heed and flew off alone"
+  ],
+  "fits": {
+   "A bird followed only the one just in front of it": "no, because it heeded all within the set distance",
+   "A bird in the crush had too many others to follow": "no, because the lost birds were alone, not crowded",
+   "A bird left behind had nobody close enough to follow": "could be; past the set distance it heeds nobody",
+   "A bird watched the hunter and forgot the others": "no, because the birds follow a rule in a computer, and the rule says nothing of that"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b02"
+ },
+ "ba81dec40c": {
+  "retell": "Sea insects sit on the water in crowds or alone; fish they cannot see peck from below at one at a time; a crowd is pecked about as often as a lone one, so each member is pecked far less.",
+  "guessed": [
+   "nothing; the pecks are shared out among a hundred"
+  ],
+  "could_be": [
+   "the same few strikes were shared among many insects",
+   "each was likely to have a neighbor taken instead"
+  ],
+  "fits": {
+   "The size of the crowd scared most of the fish away": "no, because the crowd was struck at as often as a lone one",
+   "The fish grew confused and struck less often": "no, because the crowd was struck at as often as a lone one",
+   "The same strikes were shared among more insects": "could be; as many pecks among a hundred",
+   "More eyes gave an earlier warning of the fish": "no, because the insects cannot see the fish coming"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b02"
+ },
+ "591bfd0dee": {
+  "retell": "Sheep with trackers move away from a dog as a flock, and inside it each pushes for the middle; Hamilton's idea is that each looks to its own safety.",
+  "guessed": [
+   "nothing; in the middle there are others between it and the dog"
+  ],
+  "could_be": [
+   "other sheep stand between it and the dog, so another is taken first"
+  ],
+  "fits": {
+   "It makes the flock look bigger to the dog": "no, because by Hamilton's idea each looks to itself, not the flock",
+   "It has the most room to turn and run": "no, because the middle is the most crowded place",
+   "It has the clearest view of the dog": "no, because the others block the view",
+   "It has other sheep between itself and the dog": "could be; it is safer at the others' cost"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b02"
+ },
+ "96e47907b4": {
+  "retell": "Ostriches lift their heads now and then to watch for lions; in a group each does so less, yet the group is a little safer than a lone bird.",
+  "guessed": [
+   "that when one bird sees a lion the others notice and run; the stem does not say so"
+  ],
+  "could_be": [
+   "with several birds looking at odd moments, one head or another is up more of the time",
+   "a group can fight or confuse a lion"
+  ],
+  "fits": {
+   "While one head was down, another might be up": "could be; they look up at odd moments, so between them they watch more",
+   "A group could drive any lion off with kicks": "no, because the stem is about looking up, and 'any lion' is too much",
+   "A lion would not go near more than one bird": "no, because lions did attack groups in his reckoning",
+   "One bird kept its head up for all the rest": "no, because every bird lifted its head only now and then"
+  },
+  "left_asking": "none; when one bird sees the lion and runs, the others will notice",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r8_b02"
+ },
+ "699063ff8e": {
+  "retell": "Wolves on Isle Royale eat moose in winter. Ravens steal meat from the kill. A pair loses 37 percent of a moose and a pack of six only 17, though the moose are the same size and the ravens take the same weight each day.",
+  "guessed": [
+   "That a pair eats more slowly than six, so the carcass lies there for more days"
+  ],
+  "could_be": [
+   "Two wolves take more days to finish a moose, so the ravens have more days to steal"
+  ],
+  "fits": {
+   "Two wolves need more days to finish a moose": "could be; the same loss each day over more days makes a bigger share",
+   "Two wolves draw a bigger crowd of ravens": "no, because the ravens took the same weight each day from both",
+   "Two wolves bring down smaller moose than six": "no, because each moose was the same size",
+   "Two wolves drive off fewer ravens than six": "no, because the ravens took the same weight each day from both"
+  },
+  "left_asking": "none; the same loss each day over more days is a bigger share",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r9_b01"
+ },
+ "bf5d5b9e91": {
+  "retell": "Swallow nests are packed in colonies, small or huge. Blood-sucking bugs crawl between nests, and bigger colonies have more bugs per nest. The Browns sprayed half the nests in each colony and weighed chicks. In which colonies did the bugs make a difference?",
+  "guessed": [
+   "That in small colonies the bugs were too few to matter to a chick's weight."
+  ],
+  "could_be": [
+   "The large colonies",
+   "All of the colonies, but most of all the large ones"
+  ],
+  "fits": {
+   "In middle-sized colonies, but no others": "no, because bugs per nest went on rising with the size of the colony",
+   "In large colonies, but not small ones": "could be, since the large ones had the most bugs in each nest",
+   "In colonies that had hardly any bugs": "no, because with hardly any bugs the spray would change nothing",
+   "In small colonies, but not large ones": "no, because the small ones had the fewest bugs in each nest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
+ },
+ "476699b166": {
+  "retell": "In the lean season a lone lioness and a group of five or six eat equally well, while groups of two to four eat less. A lone one can catch a warthog; a buffalo is huge and deadly.",
+  "guessed": [
+   "That a buffalo takes about five or six lionesses.",
+   "That lionesses share what they kill, so a warthog among three is a small meal."
+  ],
+  "could_be": [
+   "Too many to live on a shared warthog and too few to bring down a buffalo",
+   "They were hurt trying for buffalo",
+   "They let one another do the work"
+  ],
+  "fits": {
+   "Too many to share a warthog, too few to kill a buffalo": "could be, and it explains both why one does well and why five or six do",
+   "Too many to creep up unseen on a warthog or a buffalo": "no, because five or six would then do worse still",
+   "Too few to keep hyenas away from a warthog or a buffalo": "no, because one alone would then do worst",
+   "Too many mouths to feed, even on a whole buffalo": "no, because five or six would then do worse still"
+  },
+  "left_asking": "Why then hunt in threes at all? Worth a line on the card, but the answer stands without it.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r10_b01"
+ }
+}

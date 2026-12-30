@@ -157,3 +157,8 @@ F34. Carl Correns and the four o'clock: Grokipedia (Dominance) says the pattern 
 
 F35. Segregation: "the two alleles for each gene in a diploid organism separate from each other, such that each gamete receives only one allele"; a parent with one dominant and one recessive allele makes gametes 50 percent of each (Grokipedia, Mendelian inheritance, worked example). So meiosis passes on the dominant copy no more often than the recessive one, and does not keep "the stronger copy" (the misconception used as a wrong choice).
     https://grokipedia.com/page/Mendelian_inheritance ; https://grokipedia.com/page/Meiosis
+
+## Added in mending, round m1 (sources read 2026-12-30)
+
+F36. How the clumping works, as the stem now tells it: ABO typing marks "the presence of one, both, or neither of the A and B antigens on erythrocytes" (red cells); Landsteiner in 1901 found that A blood's serum clumps B cells and never its own, that B's serum clumps A cells, and that C's (later O's) serum clumps both; "there exist at least two different types of agglutinins, one in A, another one in B, and both together in C" (Wikipedia, ABO blood group system; see also F20). "As a rule" in the stem covers the rare serum with some other antibody in it.
+    https://en.wikipedia.org/wiki/ABO_blood_group_system

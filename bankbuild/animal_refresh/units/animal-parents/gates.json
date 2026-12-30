@@ -10,10 +10,15 @@
    "info": [],
    "flag": []
   },
-  "dadb10f705": {
+  "e460317dc9": {
    "fail": [],
-   "warn": [],
-   "info": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.95 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 239 > 200",
+    "voice: long(49>45)"
+   ],
    "flag": []
   },
   "b02d686677": {
@@ -52,10 +57,10 @@
    "info": [],
    "flag": []
   },
-  "eca9b5cda2": {
+  "5d54d51d47": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.38 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.08 > 1.30"
    ],
    "info": [],
    "flag": []

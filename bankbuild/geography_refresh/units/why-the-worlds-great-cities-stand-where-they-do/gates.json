@@ -10,10 +10,11 @@
    "info": [],
    "flag": []
   },
-  "b0379573fe": {
+  "04d6123a89": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 1.50 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.50 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=1126 jaccard=1.00"
    ],
    "info": [],
    "flag": [
@@ -26,10 +27,12 @@
    "info": [],
    "flag": []
   },
-  "38caf4ce17": {
+  "e888594203": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(130>85)"
+   ],
    "flag": []
   },
   "ec254f853f": {
@@ -50,19 +53,21 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"kabul\""
    ]
   },
-  "f291d100cb": {
+  "71597fb33d": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "858e9e61b7": {
+  "e56d74e5e4": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.20 > 1.30",
     "answer_collision: Answer collides with 1 other question(s); top match idx=264 jaccard=1.00"
    ],
-   "info": [],
+   "info": [
+    "voice: long(77>70)"
+   ],
    "flag": []
   },
   "e629614f5a": {

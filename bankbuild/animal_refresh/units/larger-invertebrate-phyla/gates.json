@@ -2,35 +2,45 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "d7d93f2c8a": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "013320a546": {
+  "dc38ca3ef1": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 387 > 360"
+    "length_budget: length_budget: stem 619 > 360",
+    "voice: too_long(113>85)"
    ],
    "flag": []
   },
-  "8be0c57137": {
+  "18c1281890": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 662 > 360",
+    "voice: too_long(127>85)"
+   ],
+   "flag": []
+  },
+  "f0322e5511": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max deviation 17.6% > 15%"
    ],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 493 > 360",
+    "voice: too_long(97>85)"
+   ],
    "flag": []
   },
-  "977098e126": {
+  "9a4cfbed0f": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 649 > 360",
+    "voice: too_long(120>85)"
+   ],
    "flag": []
   },
-  "71f93d4187": {
+  "b63f7ac82b": {
    "fail": [],
    "warn": [],
    "info": [
@@ -38,28 +48,32 @@
    ],
    "flag": []
   },
-  "ed2a641af0": {
+  "55090f0247": {
    "fail": [],
    "warn": [],
    "info": [
-    "forcing_constraint: forcing_constraint: stem too sparse (10 content tokens)",
-    "voice: short(29<40)"
+    "length_budget: length_budget: stem 483 > 360",
+    "voice: too_long(92>85)"
    ],
    "flag": []
   },
-  "2ddd51f3ae": {
+  "22b53b0589": {
    "fail": [],
    "warn": [],
    "info": [
-    "forcing_constraint: forcing_constraint: stem too sparse (13 content tokens)",
-    "voice: short(31<40)"
+    "length_budget: length_budget: stem 592 > 360",
+    "voice: too_long(118>85)"
    ],
    "flag": []
   },
-  "b4c5faa11a": {
+  "fcf5216f1a": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 586 > 360",
+    "voice: too_long(106>85)",
+    "voice: closer_long(21)"
+   ],
    "flag": []
   },
   "edc03161e1": {

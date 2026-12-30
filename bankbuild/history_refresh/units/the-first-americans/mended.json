@@ -1,0 +1,159 @@
+{
+ "a503652c95": {
+  "first": {
+   "question": "The Mohawk, Oneida, Onondaga, Cayuga and Seneca raided and fought one another for years in what is now New York. Then, their people tell, a man called the Peacemaker and a fine speaker named Hiawatha persuaded all five nations to join in one league. Fifty chiefs sat in its council. Who picked those chiefs?",
+   "answer": "The leading women of the clans",
+   "choices": [
+    "The bravest young warriors",
+    "The leading women of the clans",
+    "The chiefs of the strongest nation",
+    "The wives of the last chiefs"
+   ],
+   "context": "The leading woman of a clan, a group of related families, is called a clan mother. The clan mothers picked the chiefs and could take the office away from a bad one, and a chief's title passed down through his mother's family, not his wife's. The league ended the fighting among the five nations, and many scholars think that it began in the 1400s."
+  },
+  "first_hash": "1e4283345a",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "1e4283345a",
+    "was": {
+     "question": "The Mohawk, Oneida, Onondaga, Cayuga and Seneca raided and fought one another for years in what is now New York. Then, their people tell, a man called the Peacemaker and a fine speaker named Hiawatha persuaded all five nations to join in one league. Fifty chiefs sat in its council. Who picked those chiefs?",
+     "answer": "The leading women of the clans",
+     "choices": [
+      "The bravest young warriors",
+      "The leading women of the clans",
+      "The chiefs of the strongest nation",
+      "The wives of the last chiefs"
+     ],
+     "context": "The leading woman of a clan, a group of related families, is called a clan mother. The clan mothers picked the chiefs and could take the office away from a bad one, and a chief's title passed down through his mother's family, not his wife's. The league ended the fighting among the five nations, and many scholars think that it began in the 1400s."
+    },
+    "why": "The stem said nothing of clans or of descent through the mother, so warriors or a chief's wife fitted as well. Both are now in the stem, and the wrong choices are the ways other peoples chose."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how these nations were built: 'Each nation was made up of large families called clans, and a child belonged to the mother's clan.' Without a word on clans, the warriors or the last chiefs' wives fit as well."
+  },
+  "check": {
+   "of": "0ad67dfc8b08",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iroquois",
+    "https://grokipedia.com/page/Iroquois"
+   ]
+  }
+ },
+ "bbc54262f7": {
+  "first": {
+   "question": "Cahokia was the biggest city north of Mexico about 900 years ago, and it stood near the Mississippi River. Its people built one giant platform there, 100 feet high, that covered about as much ground as the Great Pyramid in Egypt. How did they build it?",
+   "answer": "They piled up earth, one basket at a time",
+   "choices": [
+    "They stacked stone blocks, dragged from the hills",
+    "They laid red bricks, baked in big ovens",
+    "They cut steps into a hill that was already there",
+    "They piled up earth, one basket at a time"
+   ],
+   "context": "It took millions of baskets of soil and clay. The great mound had a flat top with a large wooden building on it, and more than a hundred smaller mounds stood around it. About 80 of Cahokia's mounds still stand."
+  },
+  "first_hash": "087ce4144d",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "087ce4144d",
+    "was": {
+     "question": "Cahokia was the biggest city north of Mexico about 900 years ago, and it stood near the Mississippi River. Its people built one giant platform there, 100 feet high, that covered about as much ground as the Great Pyramid in Egypt. How did they build it?",
+     "answer": "They piled up earth, one basket at a time",
+     "choices": [
+      "They stacked stone blocks, dragged from the hills",
+      "They laid red bricks, baked in big ovens",
+      "They cut steps into a hill that was already there",
+      "They piled up earth, one basket at a time"
+     ],
+     "context": "It took millions of baskets of soil and clay. The great mound had a flat top with a large wooden building on it, and more than a hundred smaller mounds stood around it. About 80 of Cahokia's mounds still stand."
+    },
+    "why": "Set beside the Great Pyramid, the platform sounded like stone. The stem now says what the builders lacked, that the land was flat, and that rain makes the sides slide, which stone, brick and logs do not explain; logs replace the hill that flat land rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what they had to work with: the city stood on flat, muddy river land with little stone to hand, and its people had no carts, horses or oxen."
+  },
+  "check": {
+   "of": "87b1d0b6fe81",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Slumps after heavy rain are recorded from about 1956 on, in 1984-85 and in 2004-05.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Monks_Mound",
+    "https://grokipedia.com/page/Cahokia"
+   ]
+  }
+ },
+ "a3e592a1c2": {
+  "first": {
+   "question": "Carvers of the Tlingit and the Haida, on the Pacific coast of Alaska and Canada, cut ravens, bears and whales one above another into a single cedar log. Some of these totem poles stood 60 feet tall. What did a pole like this tell people about?",
+   "answer": "The history of one family or clan",
+   "choices": [
+    "The gods that the village prayed to",
+    "The history of one family or clan",
+    "The animals that hunters caught most",
+    "The stars that guided their canoes"
+   ],
+   "context": "Most of the animals were crests, the signs of one family or of a clan, which is a group of families with the same ancestors. A pole could tell who its owners were and what had happened to the family long ago. Some Christian missionaries took the poles for idols, but no one prayed to them."
+  },
+  "first_hash": "609d4b383f",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "609d4b383f",
+    "was": {
+     "question": "Carvers of the Tlingit and the Haida, on the Pacific coast of Alaska and Canada, cut ravens, bears and whales one above another into a single cedar log. Some of these totem poles stood 60 feet tall. What did a pole like this tell people about?",
+     "answer": "The history of one family or clan",
+     "choices": [
+      "The gods that the village prayed to",
+      "The history of one family or clan",
+      "The animals that hunters caught most",
+      "The stars that guided their canoes"
+     ],
+     "context": "Most of the animals were crests, the signs of one family or of a clan, which is a group of families with the same ancestors. A pole could tell who its owners were and what had happened to the family long ago. Some Christian missionaries took the poles for idols, but no one prayed to them."
+    },
+    "why": "The stem never said who wanted a pole or where it stood, so the village's gods fitted. It now gives both and says that nobody prayed to the poles; the dead choices are replaced by live ones about the chief."
+   },
+   {
+    "round": "t4",
+    "from": "f11ec37a0a",
+    "was": {
+     "question": "A rich chief of the Haida or the Tlingit, on the Pacific coast of Canada and Alaska in the 1800s, had a carver cut ravens, bears and whales one above another into a tall cedar log. The totem pole stood in front of the chief's house, where every visitor saw it. Some Christian missionaries thought that the people prayed to such poles, but they did not. What did a pole tell a visitor about?",
+     "answer": "The history of the chief's family or clan",
+     "choices": [
+      "The animals that the chief had hunted",
+      "The history of the chief's family or clan",
+      "The goods that the chief had to trade",
+      "The laws that the chief had made"
+     ],
+     "context": "Most of the animals were crests, the signs of one family or of a clan, which is a group of families with the same ancestors. A pole could tell who its owners were and what had happened to the family long ago. Some of the poles stood 60 feet tall, each cut from a single log."
+    },
+    "why": "nothing tied the animals to the family"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who wanted the pole and where it stood: 'A rich chief paid the carver, and the pole was set up in front of his house for every visitor to see.' Without that, gods of the village fits just as well."
+  },
+  "check": {
+   "of": "322a88b547c5",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new sentence is true: crests belong to particular families or clans, and the raising of a pole affirmed the right to them.",
+   "sources": [
+    "https://indigenousfoundations.arts.ubc.ca/totem_poles/",
+    "https://en.wikipedia.org/wiki/Totem_pole"
+   ]
+  }
+ }
+}

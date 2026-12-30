@@ -1,0 +1,96 @@
+{
+ "33b000442a": {
+  "first": {
+   "question": "John Brown led 18 men, Black and white, into Harpers Ferry, Virginia, one night in October 1859 and seized the United States armory there. Marines under Colonel Robert E. Lee broke in and captured him less than two days later, and Virginia hanged him that December. What had Brown planned to do after taking the town?",
+   "answer": "Arm enslaved people and fight on from the mountains",
+   "choices": [
+    "Arm enslaved people and fight on from the mountains",
+    "Carry guns west to the free-state men in Kansas",
+    "March on Richmond and overthrow the governor",
+    "Burn the armory so the South could not use it"
+   ],
+   "context": "Brown had ordered 950 pikes for the people he hoped would join him, but few did. In Kansas in 1856 his men had killed five proslavery settlers. Ralph Waldo Emerson said he would \"make the gallows as glorious as the cross,\" while the Richmond Enquirer wrote that the raid had \"advanced the cause of Disunion, more than any other event.\""
+  },
+  "first_hash": "6215b29c38",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6215b29c38",
+    "was": {
+     "question": "John Brown led 18 men, Black and white, into Harpers Ferry, Virginia, one night in October 1859 and seized the United States armory there. Marines under Colonel Robert E. Lee broke in and captured him less than two days later, and Virginia hanged him that December. What had Brown planned to do after taking the town?",
+     "answer": "Arm enslaved people and fight on from the mountains",
+     "choices": [
+      "Arm enslaved people and fight on from the mountains",
+      "Carry guns west to the free-state men in Kansas",
+      "March on Richmond and overthrow the governor",
+      "Burn the armory so the South could not use it"
+     ],
+     "context": "Brown had ordered 950 pikes for the people he hoped would join him, but few did. In Kansas in 1856 his men had killed five proslavery settlers. Ralph Waldo Emerson said he would \"make the gallows as glorious as the cross,\" while the Richmond Enquirer wrote that the raid had \"advanced the cause of Disunion, more than any other event.\""
+    },
+    "why": "The stem never said who Brown was. It now gives his war on slavery, the killings in Kansas and the spare weapons, which only one choice explains; the Kansas and the burning choices are replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says who John Brown was. One clause would do it: that he hated slavery and had already killed for the free side in Kansas. Without it, a raid to carry guns to Kansas or to overthrow the governor fits what I am told."
+  },
+  "check": {
+   "of": "0375316f286e",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "Eighteen men, 198 guns (Sharps carbines, a short rifle) and 950 pikes at the Maryland farm, taken on the morning of October 18: all hold. He meant to hold the town only for a short time, so that wrong choice is false.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Brown%27s_raid_on_Harpers_Ferry",
+    "https://www.nps.gov/articles/john-browns-raid.htm"
+   ]
+  }
+ },
+ "76705c2a70": {
+  "first": {
+   "question": "Major Robert Anderson held Fort Sumter, in the harbor of Charleston, South Carolina, with about 85 men when Abraham Lincoln became president in March 1861. Confederate guns ringed the fort, and Anderson could hold out for only about six weeks more. The army's top general and most of the cabinet advised Lincoln that month to give it up. What did he decide to do?",
+   "answer": "Send food only, and tell the governor it was coming",
+   "choices": [
+    "Send food only, and tell the governor it was coming",
+    "Slip two thousand soldiers into the fort by night",
+    "Order his warships to fire on the guns at Charleston",
+    "Offer to sell the fort to South Carolina for a fair price"
+   ],
+   "context": "Jefferson Davis, the Confederate president, ordered his general to take the fort before the food ships arrived, and the war began when the general's guns opened fire on April 12, 1861. Anderson surrendered after 34 hours. Lincoln called for 75,000 volunteers, and four more slave states joined the Confederacy."
+  },
+  "first_hash": "b776b05120",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b776b05120",
+    "was": {
+     "question": "Major Robert Anderson held Fort Sumter, in the harbor of Charleston, South Carolina, with about 85 men when Abraham Lincoln became president in March 1861. Confederate guns ringed the fort, and Anderson could hold out for only about six weeks more. The army's top general and most of the cabinet advised Lincoln that month to give it up. What did he decide to do?",
+     "answer": "Send food only, and tell the governor it was coming",
+     "choices": [
+      "Send food only, and tell the governor it was coming",
+      "Slip two thousand soldiers into the fort by night",
+      "Order his warships to fire on the guns at Charleston",
+      "Offer to sell the fort to South Carolina for a fair price"
+     ],
+     "context": "Jefferson Davis, the Confederate president, ordered his general to take the fort before the food ships arrived, and the war began when the general's guns opened fire on April 12, 1861. Anderson surrendered after 34 hours. Lincoln called for 75,000 volunteers, and four more slave states joined the Confederacy."
+    },
+    "why": "The stem hid that food was what would run out, soldiers slipped in by night fitted, and the answer raised the real question: why only food, and why warn the other side? The deed is now told and the reason keyed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that it was food that would run out in six weeks, and that Lincoln did not want to fire the first shot nor give up the fort. Slipping in soldiers by night fits a garrison of 85 men with guns all round."
+  },
+  "check": {
+   "of": "f90e90838aa6",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The message is fairly put. The gain is told as a result and not as a trick.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+    "https://www.americanheritage.com/showdown-sumter"
+   ]
+  }
+ }
+}

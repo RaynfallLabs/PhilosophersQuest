@@ -181,3 +181,29 @@ F42. Beccaria's first public post: "In November 1768, he was appointed to the ch
 
 F43. Montesquieu, Spirit of Laws VI.17 (Nugent, 1758 printing): after "I was going to say that it might suit despotic states, where whatever inspires fear is the properest spring of government", he begins a remark on the slaves of the Greeks and Romans and breaks off, saying the voice of nature cries out against him; he also notes that a well-governed nation (England) does without torture. So he raised the despotic-states point only to drop it: he too was against torture.
     https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_VI
+
+## Added by the mender (p1, 2026-12-28)
+
+F44. QUOTATIONS. Blackstone, Commentaries IV.27, straight after the "ten guilty persons" line: "And sir Matthew Hale in particular lays down two rules, most prudent and necessary to be observed: 1. Never to convict a man for stealing the goods of a person unknown, merely because he will give no account how he came by them, unless an actual felony be proved of such goods: and, 2. Never to convict any person of murder or manslaughter, till at least the body be found dead; on account of two instances he mentions, where persons were executed for the murder of others, who were then alive, but missing."
+    https://avalon.law.yale.edu/18th_century/blackstone_bk4ch27.asp
+
+F45. The Boston Massacre: five civilians were killed on 5 March 1770; the soldiers were tried for murder amid "public hostility toward the defendants", and the verdicts came "despite public outrage"; six were acquitted, two convicted of manslaughter and branded, none put to death (Grokipedia). Ages in 1764: Beccaria 26 (F1, F3), Blackstone 41 (F6), Voltaire 69 (born 21 November 1694, Wikipedia); Montesquieu had died on 10 February 1755 (hobbes-locke-and-rousseau F25).
+    https://grokipedia.com/page/Boston_Massacre ; https://en.wikipedia.org/wiki/Voltaire
+
+F46. QUOTATIONS. Beccaria ch. XXVII, on cruelty that fails: "In proportion as punishments become more cruel, the minds of men ... grow hardened and insensible"; "the wheel terrifies no more than formerly the prison"; "The countries and times most notorious for severity of punishments, were always those in which the most bloody and inhuman" acts were done "and the most atrocious crimes were committed"; a small sure punishment works better than a severe one "attended with the hopes of escaping". Ch. XII, the intent of punishments: "to prevent the criminal from doing further injury to society, and to prevent others from committing the like offence." Breaking on the wheel was a public execution (Wikipedia); in France Jean Calas died so on 10 March 1762 (voltaire-candide-and-tolerance F25). English law's 160 capital crimes: F21.
+    https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments/Chapter_XXVII ; https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments/Chapter_XII ; https://en.wikipedia.org/wiki/Breaking_wheel
+
+F47. QUOTATIONS. Beccaria ch. XLVI, "Of Pardons": to show that crimes are sometimes pardoned is "to nourish the flattering hope of impunity"; "Let, then, the executors of the laws be inexorable", but let the legislator be humane.
+    https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments/Chapter_XLVI
+
+F48. QUOTATIONS. Beccaria ch. XXVIII, why long labour deters more than death: "our sensibility is more easily and more powerfully affected by weak but repeated impressions" than by a violent but momentary one; "The terrors of death make so slight an impression" that people soon forget them. He grants that if "all the miserable moments in the life of a slave were collected into one point", "it would be a more cruel punishment than any other", but they are spread over his whole life; it is "more terrible to the spectator than to the sufferer himself".
+    https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments/Chapter_XXVIII
+
+F49. QUOTATIONS. Beccaria ch. XVI: judges act as if "pain should be the test of truth, as if truth resided in the muscles and fibres of a wretch in torture"; under torture "the case of the innocent is worse than that of the guilty". The rack was a wooden frame with rollers on which a prisoner's body was stretched (Wikipedia).
+    https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments/Chapter_XVI ; https://en.wikipedia.org/wiki/Rack_(torture)
+
+F50. QUOTATIONS. Blackstone, Commentaries I.1, what "absolute" means: "By the absolute rights of individuals we mean those which are so in their primary and strictest sense; such as would belong to their persons merely in a state of nature, and which every man is entitled to enjoy whether out of society or in it." Among the "auxiliary subordinate rights" that guard the three: "A third subordinate right of every Englishman is that of applying to the courts of justice for redress of injuries", and "the right of petitioning the king, or either house of parliament, for the redress of grievances."
+    https://avalon.law.yale.edu/18th_century/blackstone_bk1ch1.asp
+
+F51. The Commentaries were "the first methodical treatise on the common law suitable for a lay readership since at least the Middle Ages"; Blackstone "for the first time made the common law readable and understandable by non-lawyers"; the book was "required reading for most lawyers in the Colonies" (Wikipedia).
+    https://en.wikipedia.org/wiki/Commentaries_on_the_Laws_of_England

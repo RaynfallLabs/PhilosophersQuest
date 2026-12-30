@@ -1,0 +1,359 @@
+{
+ "00dd86f576": {
+  "first": {
+   "question": "Pythagoras lived about 2,500 years ago. He was born on the Greek island of Samos, and when a tyrant seized power there, he sailed west to Croton in southern Italy rather than live under him, and gathered followers of his own. More than a century later, Plato wrote that Pythagoras was especially honoured for one thing he left behind. What was it?",
+   "answer": "A way of life that bore his name",
+   "choices": [
+    "Long poems that all Greeks learned",
+    "A way of life that bore his name",
+    "Useful inventions for crafts and trades",
+    "A book setting out all his teachings"
+   ],
+   "context": "In his Republic, Plato wrote that Pythagoras \"was himself especially honored\" for handing down a way of life, and that his followers still called a certain way of life \"the Pythagorean\". Homer left only his poems, Plato said, and Thales left useful inventions; as far as scholars can tell, Pythagoras wrote no book at all, and his teaching passed by word of mouth until the later Pythagorean Philolaus wrote it down."
+  },
+  "first_hash": "b3db2a5a59",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b3db2a5a59",
+    "was": {
+     "question": "Pythagoras lived about 2,500 years ago. He was born on the Greek island of Samos, and when a tyrant seized power there, he sailed west to Croton in southern Italy rather than live under him, and gathered followers of his own. More than a century later, Plato wrote that Pythagoras was especially honoured for one thing he left behind. What was it?",
+     "answer": "A way of life that bore his name",
+     "choices": [
+      "Long poems that all Greeks learned",
+      "A way of life that bore his name",
+      "Useful inventions for crafts and trades",
+      "A book setting out all his teachings"
+     ],
+     "context": "In his Republic, Plato wrote that Pythagoras \"was himself especially honored\" for handing down a way of life, and that his followers still called a certain way of life \"the Pythagorean\". Homer left only his poems, Plato said, and Thales left useful inventions; as far as scholars can tell, Pythagoras wrote no book at all, and his teaching passed by word of mouth until the later Pythagorean Philolaus wrote it down."
+    },
+    "why": "Nothing shut out a book or inventions: the stem now says that he wrote nothing and that his followers, though scattered, still stood out a century later; three choices are now what other thinkers left."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that he left no writings, which shuts out the book, and that in Plato's day men still called themselves by his name. A line on how they lived (they shared their goods and kept strict rules) would make the answer mean something."
+  },
+  "check": {
+   "of": "986c91b0724f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The burning is sound, but the old accounts differ on the details, and facts.md F10 says that questions put it \"by the old accounts\". \"In the end, by the old accounts, enemies burned the house ...\" would keep that rule.",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.11.x.html",
+    "https://tertullian.org/fathers/porphyry_life_of_pythagoras_02_text.htm",
+    "https://grokipedia.com/page/Pythagoras"
+   ]
+  }
+ },
+ "074c5ea9f5": {
+  "first": {
+   "question": "The writer Nicomachus, about six hundred years after Pythagoras, told the story of how Pythagoras first found that notes which sound sweet together follow simple numbers. One day, by the story, he heard such notes by chance as he walked along, and went to see what was making them. What was it?",
+   "answer": "Hammers striking a blacksmith's anvil",
+   "choices": [
+    "Birds calling to one another in the trees",
+    "The wind whistling through hollow reeds",
+    "Hammers striking a blacksmith's anvil",
+    "A tortoise shell with strings stretched over it"
+   ],
+   "context": "Nicomachus wrote that Pythagoras heard hammers in a smithy ringing in harmony and found that their weights stood in simple ratios, such as 2 to 1. It is a legend, since hammers do not really sound that way, though strings of different lengths do. The Roman poet Lucretius thought people first learned music from birdsong and from the wind in the reeds, and a Greek myth says the god Hermes made the first lyre from a tortoise shell."
+  },
+  "first_hash": "0568142bc3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0568142bc3",
+    "was": {
+     "question": "The writer Nicomachus, about six hundred years after Pythagoras, told the story of how Pythagoras first found that notes which sound sweet together follow simple numbers. One day, by the story, he heard such notes by chance as he walked along, and went to see what was making them. What was it?",
+     "answer": "Hammers striking a blacksmith's anvil",
+     "choices": [
+      "Birds calling to one another in the trees",
+      "The wind whistling through hollow reeds",
+      "Hammers striking a blacksmith's anvil",
+      "A tortoise shell with strings stretched over it"
+     ],
+     "context": "Nicomachus wrote that Pythagoras heard hammers in a smithy ringing in harmony and found that their weights stood in simple ratios, such as 2 to 1. It is a legend, since hammers do not really sound that way, though strings of different lengths do. The Roman poet Lucretius thought people first learned music from birdsong and from the wind in the reeds, and a Greek myth says the god Hermes made the first lyre from a tortoise shell."
+    },
+    "why": "Birds, reeds and strings can all be heard on a walk: the stem now gives the next step of the story (a workshop, ringing tools that he weighed), and the choices are four kinds of workshop."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Birds, reeds, strings and hammers all make notes that one could hear on a walk, so this is a guess. Tell the next step of the story: he weighed the things that made the notes and found that their weights stood in simple numbers, such as two to one."
+  },
+  "check": {
+   "of": "b4567fe7e592",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pythagorean_hammers",
+    "https://plato.stanford.edu/entries/pythagoras/"
+   ]
+  }
+ },
+ "b52247a80e": {
+  "first": {
+   "question": "Aristotle reported an idea about the heavens and the Earth that the followers of Pythagoras held, and then argued that it was not true. Which idea was theirs?",
+   "answer": "The planets make music as they move.",
+   "choices": [
+    "The Sun is a red-hot stone, not a god.",
+    "The planets make music as they move.",
+    "The Earth's roots go down forever.",
+    "The fast-whirling sky holds the Earth still."
+   ],
+   "context": "In his book On the Heavens, Aristotle wrote that the Pythagoreans said the moving stars and planets make a harmony that no one notices, because the sound has been in our ears since birth, as coppersmiths stop hearing their own hammering. In the same book he reported Xenophanes's earth that has \"pushed its roots to infinity\" and Empedocles's earth held still by the swift motion of the heavens, while Anaxagoras called the Sun a red-hot stone."
+  },
+  "first_hash": "acbb5f243e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "acbb5f243e",
+    "was": {
+     "question": "Aristotle reported an idea about the heavens and the Earth that the followers of Pythagoras held, and then argued that it was not true. Which idea was theirs?",
+     "answer": "The planets make music as they move.",
+     "choices": [
+      "The Sun is a red-hot stone, not a god.",
+      "The planets make music as they move.",
+      "The Earth's roots go down forever.",
+      "The fast-whirling sky holds the Earth still."
+     ],
+     "context": "In his book On the Heavens, Aristotle wrote that the Pythagoreans said the moving stars and planets make a harmony that no one notices, because the sound has been in our ears since birth, as coppersmiths stop hearing their own hammering. In the same book he reported Xenophanes's earth that has \"pushed its roots to infinity\" and Empedocles's earth held still by the swift motion of the heavens, while Anaxagoras called the Sun a red-hot stone."
+    },
+    "why": "Nothing pointed to one of the four, and 'the heavens and the Earth' leaned to a wrong one: the stem now gives their reason (planets keep the same numbers as notes), and all four choices are about the planets."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing points to one of the four; 'the heavens and the Earth' leans to the whirling sky that holds the Earth still. Say that the Pythagoreans had found that the notes of a string follow simple numbers and believed that numbers rule the whole sky too, then ask what they said that the planets do."
+  },
+  "check": {
+   "of": "4123682701a1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+   ]
+  }
+ },
+ "f2e28b6fa0": {
+  "first": {
+   "question": "Cicero, a Roman writer, disliked a habit of one Greek teacher's followers. When asked why something they claimed was true, they would only answer, \"He himself said so.\" Cicero complained that this let a teacher's word win without any reason. Who was \"he\"?",
+   "answer": "Pythagoras",
+   "choices": [
+    "Socrates",
+    "Thales",
+    "Pythagoras",
+    "Plato"
+   ],
+   "context": "Cicero wrote in On the Nature of the Gods that \"he himself\" meant Pythagoras, and that his followers let authority win \"unsupported by reason.\" The Latin form of the words, ipse dixit, still names a claim that rests on nothing but someone's say-so. Socrates, Plato and Thales are not linked with the saying."
+  },
+  "first_hash": "c07e8eff57",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c07e8eff57",
+    "was": {
+     "question": "Cicero, a Roman writer, disliked a habit of one Greek teacher's followers. When asked why something they claimed was true, they would only answer, \"He himself said so.\" Cicero complained that this let a teacher's word win without any reason. Who was \"he\"?",
+     "answer": "Pythagoras",
+     "choices": [
+      "Socrates",
+      "Thales",
+      "Pythagoras",
+      "Plato"
+     ],
+     "context": "Cicero wrote in On the Nature of the Gods that \"he himself\" meant Pythagoras, and that his followers let authority win \"unsupported by reason.\" The Latin form of the words, ipse dixit, still names a claim that rests on nothing but someone's say-so. Socrates, Plato and Thales are not linked with the saying."
+    },
+    "why": "Nothing was told about the teacher: the stem now says where and when he taught and what his brotherhood was like, which fits only one of the four for a kid who has learned about them."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Something about the teacher: that he led a brotherhood in southern Italy with strict rules and secrets, whose members held that all things are number. As told, Plato, Socrates and Thales fit as well."
+  },
+  "check": {
+   "of": "1fb8d1a0deb5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Pythagoras"
+   ]
+  }
+ },
+ "73c8cb2368": {
+  "first": {
+   "question": "Pythagoras's followers learned his teaching as short questions with fixed answers, handed down by word of mouth. One question asked, \"What is the most beautiful?\" What was the answer they learned?",
+   "answer": "Harmony",
+   "choices": [
+    "Number",
+    "Happiness",
+    "Harmony",
+    "Medicine"
+   ],
+   "context": "Iamblichus recorded the answer, harmony, beside others the followers learned: the wisest thing is number, the wisest skill among people is medicine, and the most excellent thing is happiness. Harmony, notes fitted together by number, was what the Pythagoreans heard in music and even in the turning heavens."
+  },
+  "first_hash": "e1352f01dc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e1352f01dc",
+    "was": {
+     "question": "Pythagoras's followers learned his teaching as short questions with fixed answers, handed down by word of mouth. One question asked, \"What is the most beautiful?\" What was the answer they learned?",
+     "answer": "Harmony",
+     "choices": [
+      "Number",
+      "Happiness",
+      "Harmony",
+      "Medicine"
+     ],
+     "context": "Iamblichus recorded the answer, harmony, beside others the followers learned: the wisest thing is number, the wisest skill among people is medicine, and the most excellent thing is happiness. Harmony, notes fitted together by number, was what the Pythagoreans heard in music and even in the turning heavens."
+    },
+    "why": "'Number' was what anyone would say: the stem now gives it as the answer to another of the questions, with what they had found about sweet notes; the choice 'Number' is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Number' is the answer that anyone who has heard of Pythagoras would give, and nothing in the stem rules it out. Say that another of the questions, 'What is the wisest?', had the answer 'Number', and that he had found that notes which sound well together stand in simple ratios."
+  },
+  "check": {
+   "of": "e69ea9324efd",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/files/63300/old/63300-h/63300-h.htm"
+   ]
+  }
+ },
+ "182e6f9fe2": {
+  "first": {
+   "question": "The followers of Pythagoras at Croton lived by rules and short sayings that he taught them. An old report says that Pythagoras was the first to use one famous saying about friends. Which saying was it?",
+   "answer": "Friends have all things in common.",
+   "choices": [
+    "Speak no ill of a friend, nor even of an enemy.",
+    "Friends have all things in common.",
+    "A friend is a single soul dwelling in two bodies.",
+    "Be more ready to visit friends in adversity than in prosperity."
+   ],
+   "context": "By a report of Timaeus that Diogenes Laertius passed on, Pythagoras was the first to say it, and his followers did put all their belongings into one common store. Diogenes Laertius also tells that Aristotle, asked what a friend is, answered that he is a single soul dwelling in two bodies, and he gives the other two sayings to Pittacus and Chilon, two of the Seven Sages of Greece."
+  },
+  "first_hash": "274c75c977",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "274c75c977",
+    "was": {
+     "question": "The followers of Pythagoras at Croton lived by rules and short sayings that he taught them. An old report says that Pythagoras was the first to use one famous saying about friends. Which saying was it?",
+     "answer": "Friends have all things in common.",
+     "choices": [
+      "Speak no ill of a friend, nor even of an enemy.",
+      "Friends have all things in common.",
+      "A friend is a single soul dwelling in two bodies.",
+      "Be more ready to visit friends in adversity than in prosperity."
+     ],
+     "context": "By a report of Timaeus that Diogenes Laertius passed on, Pythagoras was the first to say it, and his followers did put all their belongings into one common store. Diogenes Laertius also tells that Aristotle, asked what a friend is, answered that he is a single soul dwelling in two bodies, and he gives the other two sayings to Pittacus and Chilon, two of the Seven Sages of Greece."
+    },
+    "why": "Four sayings on friends with nothing to choose between them: the stem now tells how the followers lived, from one store, and asks for the saying behind that rule; Chilon's hard line is changed for Solon's plainer one."
+   },
+   {
+    "round": "q4",
+    "from": "bd2b4db700",
+    "was": {
+     "question": "The followers of Pythagoras lived by his rules at Croton, in southern Italy, about 2,500 years ago. No one who joined them kept money or goods for himself. All of it went into one store, and the whole group lived from that. An old report says that Pythagoras was the first to say the words behind this rule. They became a famous saying about friends. Which saying was it?",
+     "answer": "Friends have all things in common.",
+     "choices": [
+      "Speak no ill of a friend, nor even of an enemy.",
+      "Friends have all things in common.",
+      "A friend is a single soul dwelling in two bodies.",
+      "In giving advice seek to help, not to please, your friend."
+     ],
+     "context": "To have a thing in common is to own it together. The report comes from an old historian, Timaeus, and Diogenes Laertius passed it on, adding that the followers did put all their belongings into one common stock. He also tells that Aristotle, asked what a friend is, answered that he is a single soul dwelling in two bodies. The other two sayings belong to Pittacus and Solon, two of the Seven Sages of Greece."
+    },
+    "why": "the report claims it, and other reports differ"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Four sayings on friends and nothing to choose between them; 'a single soul in two bodies' even sounds like the man who taught that souls move. Say that those who joined him put their goods into one store and lived together, then ask for the saying that went with it."
+  },
+  "check": {
+   "of": "f3980dc67035",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII"
+   ]
+  }
+ },
+ "e017d042e8": {
+  "first": {
+   "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
+   "answer": "Order",
+   "choices": [
+    "Emptiness",
+    "Order",
+    "Boundlessness",
+    "Wanderer"
+   ],
+   "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
+  },
+  "first_hash": "2353912db6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2353912db6",
+    "was": {
+     "question": "Pythagoras was said to be the first to call the whole universe a kosmos, the Greek word that English borrowed as \"cosmos\". What did the Greek word mean?",
+     "answer": "Order",
+     "choices": [
+      "Emptiness",
+      "Order",
+      "Boundlessness",
+      "Wanderer"
+     ],
+     "context": "Kosmos meant order or arrangement, a fitting name for a man who believed that number puts everything in its place; Diogenes Laertius reported that Pythagoras first used it for the universe, though others gave the honour to Parmenides or the poet Hesiod. Chaos meant a gap or emptiness, the boundless was Anaximander's name for the source of all things, and planet comes from the Greek for wanderer."
+    },
+    "why": "A kid thinks of space and picks 'boundlessness' or 'emptiness': the stem now says who he was and what he saw in the universe; 'Wanderer', which nobody would pick, is replaced."
+   },
+   {
+    "round": "q4",
+    "from": "3c731c139c",
+    "was": {
+     "question": "Pythagoras, a Greek thinker of about 2,500 years ago, found that notes which sound sweet together follow simple numbers. He believed that the stars follow numbers too, each one keeping to its own path and its own time as it circles the sky. An old report says that he was the first to call the whole universe a kosmos, a Greek word that English borrowed as \"cosmos\". What did the word mean to the Greeks?",
+     "answer": "Order",
+     "choices": [
+      "Emptiness",
+      "Order",
+      "Boundlessness",
+      "Night"
+     ],
+     "context": "The Greeks used kosmos for things set in good order, such as soldiers drawn up in their ranks. It was a fitting name for a world in which number puts everything in its place. Diogenes Laertius passed on the report about Pythagoras, though others gave the honor to Parmenides or to the poet Hesiod. The Greek word for a gap or emptiness was chaos, the very opposite of kosmos."
+    },
+    "why": "a doubted tradition was told as fact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Pythagoras was and what he had noticed: a Greek thinker of about 2,500 years ago who found that numbers lie behind the notes of music, and thought that they lay behind the movements of the stars too. As it stands, a fifth grader thinks of space and picks 'boundlessness' or 'emptiness'."
+  },
+  "check": {
+   "of": "d89abec9fecd",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII"
+   ]
+  }
+ }
+}

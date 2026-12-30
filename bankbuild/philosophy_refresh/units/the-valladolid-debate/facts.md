@@ -484,3 +484,45 @@ controversia entre Fray Bartolomé de las Casas [...] y Doctor Ginés de Sepúlv
 read this round says what the print contains (Soto's summary is widely said to be in it, but unconfirmed), so a
 'how did the arguments reach readers' question was not written: Soto's summary may itself be the channel.
     https://es.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas (offset 100000) ; https://en.wikipedia.org/wiki/Valladolid_debate
+
+
+## Added in the mending round p1 (2026-12-27; every page read this round)
+
+F41. The conquests behind Vitoria's lectures. Tenochtitlan, the Aztec capital, surrendered to Hernan Cortes on
+13 August 1521. In Peru Francisco Pizarro took the Inca ruler Atahualpa at Cajamarca on 16 November 1532, had him
+put to death on 26 July 1533, and reached Cuzco on 15 November 1533. So by the middle of the 1530s Spain had
+conquered the Aztecs and the Incas, and Vitoria taught at Salamanca all through the conquest of Peru.
+    https://grokipedia.com/page/Fall_of_Tenochtitlan ; https://grokipedia.com/page/Spanish_conquest_of_the_Inca_Empire
+
+F42. Vitoria's own example for the right of travel (De Indis, Third Section, fourth proof of the first title): "it
+would not be lawful for the French to prevent the Spanish from traveling or even from living in France, or vice
+versa, provided this in no way enured to their hurt and the visitors did no injury." His first proof is the law of
+nations (jus gentium): "it is reckoned among all nations inhumane to treat visitors and foreigners badly without
+some special cause". On trade: the aborigines "can no more keep off the Spaniards from trade than Christians can
+keep off other Christians".
+    https://www.constitution.org/victoria/victoria_4.htm (offset 90000)
+
+F43. The Only Way, more exactly (Wikipedia, re-read): conversion had to be voluntary and based on knowledge and
+understanding of the faith, and conversions made without adequate understanding were invalid. The Franciscans, led by
+Toribio de Benavente "Motolinia", sometimes baptized thousands of Indians in a day, and Las Casas opposed it. He was a
+chaplain in the conquest of Cuba in 1513.
+    https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas (offset 20000)
+
+F44. QUOTATION. Aquinas, Summa Theologiae II-II, q. 10, a. 10: "dominion and authority are institutions of human law,
+while the distinction between faithful and unbelievers arises from the Divine law. Now the Divine law which is the law
+of grace, does not do away with human law which is the law of natural reason." So the difference between believers and
+unbelievers, by itself, does not take away the dominion of unbelievers. Vitoria cites him (II-II, q. 66, a. 8): "St.
+Thomas says that unbelievers cannot be deprived of their property" on the ground of unbelief alone. Aquinas was a
+Dominican friar, as Vitoria was; John Duns Scotus and William of Ockham were Franciscans (aquinas-and-the-schoolmen
+and masters-of-the-medieval-schools fact sheets).
+    https://www.newadvent.org/summa/3010.htm ; https://www.constitution.org/victoria/victoria_4.htm
+
+F45. QUOTATION. Augustine, City of God, Book XIX, ch. 15: "But by nature, as God first created us, no one is the slave
+either of man or of sin." The opposite of Aristotle's slaves by nature (wrong choice in the question on Sepulveda's life).
+    https://www.newadvent.org/fathers/120119.htm
+
+F46. QUOTATION (wrong choice in the On the Law of War question). Pope Urban II at Clermont, 1095, as the chronicler
+Fulcher of Chartres reports the speech: "Let those who have been accustomed unjustly to wage private warfare against the
+faithful now go against the infidels"; "Let those who have been fighting against their brothers and relatives now fight
+in a proper way against the barbarians." A reported speech: say so in the context.
+    https://sourcebooks.fordham.edu/source/urban2-5vers.asp

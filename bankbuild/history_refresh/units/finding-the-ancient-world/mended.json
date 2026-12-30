@@ -1,0 +1,161 @@
+{
+ "ed7ff3d92e": {
+  "first": {
+   "question": "Heinrich Schliemann took an old poem, Homer's Iliad, as his guide to the lost city of Troy. He dug into a hill in what is now Turkey in the 1870s, found gold and announced that it had belonged to Troy's King Priam. Scholars later showed that he was wrong. What had he done?",
+   "answer": "Dug right down past Homer's Troy",
+   "choices": [
+    "Dug in a hill far from Homer's Troy",
+    "Opened the tomb of a later king",
+    "Dug right down past Homer's Troy",
+    "Mistaken a Roman town for Homer's Troy"
+   ],
+   "context": "The hill held the ruins of nine cities, each built on top of the last, and in a dig what lies deeper is usually older. Schliemann found the gold near the bottom, in a city about 1,000 years too old to be Priam's. Scholars now look for Homer's Troy in one of the later cities above it, and his men had cut a great trench right through those."
+  },
+  "first_hash": "266cf4cedd",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "266cf4cedd",
+    "was": {
+     "question": "Heinrich Schliemann took an old poem, Homer's Iliad, as his guide to the lost city of Troy. He dug into a hill in what is now Turkey in the 1870s, found gold and announced that it had belonged to Troy's King Priam. Scholars later showed that he was wrong. What had he done?",
+     "answer": "Dug right down past Homer's Troy",
+     "choices": [
+      "Dug in a hill far from Homer's Troy",
+      "Opened the tomb of a later king",
+      "Dug right down past Homer's Troy",
+      "Mistaken a Roman town for Homer's Troy"
+     ],
+     "context": "The hill held the ruins of nine cities, each built on top of the last, and in a dig what lies deeper is usually older. Schliemann found the gold near the bottom, in a city about 1,000 years too old to be Priam's. Scholars now look for Homer's Troy in one of the later cities above it, and his men had cut a great trench right through those."
+    },
+    "why": "The stem never said that the hill was the right one or that nine cities lay in it, so a wrong hill and a later tomb fitted. Both facts, and the gold's age, have come forward; the choices that they killed are replaced by ones that a reader must think through."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the hill was the right place, and that people had built one town on top of the ruins of another there for some 3,000 years. Say too that what he got wrong was which town the gold came from."
+  },
+  "check": {
+   "of": "c0277d96e3ae",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Heinrich_Schliemann",
+    "https://en.wikipedia.org/wiki/Troy"
+   ]
+  }
+ },
+ "1616de5103": {
+  "first": {
+   "question": "Visitors to Pompeii can see the shapes of people lying just as they died when Mount Vesuvius erupted in AD 79. Giuseppe Fiorelli, who was in charge of the digging, brought out the first of these shapes in 1863. What are they?",
+   "answer": "Plaster poured into hollows in the ash",
+   "choices": [
+    "Bodies that the heat turned to stone",
+    "Statues carved where the dead had lain",
+    "Bodies dried hard by the hot ash",
+    "Plaster poured into hollows in the ash"
+   ],
+   "context": "The ash set hard around the dead, and over the centuries their bodies rotted away and left hollows. Fiorelli had plaster poured in and left to harden, and then his workmen cleared the ash away. More than 100 people have been cast at Pompeii, and a dog too."
+  },
+  "first_hash": "00fe0ddbdb",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "00fe0ddbdb",
+    "was": {
+     "question": "Visitors to Pompeii can see the shapes of people lying just as they died when Mount Vesuvius erupted in AD 79. Giuseppe Fiorelli, who was in charge of the digging, brought out the first of these shapes in 1863. What are they?",
+     "answer": "Plaster poured into hollows in the ash",
+     "choices": [
+      "Bodies that the heat turned to stone",
+      "Statues carved where the dead had lain",
+      "Bodies dried hard by the hot ash",
+      "Plaster poured into hollows in the ash"
+     ],
+     "context": "The ash set hard around the dead, and over the centuries their bodies rotted away and left hollows. Fiorelli had plaster poured in and left to harden, and then his workmen cleared the ash away. More than 100 people have been cast at Pompeii, and a dog too."
+    },
+    "why": "\"Brought out\" sounded like digging up a body, and nothing said that the bodies were gone, so stone and dried bodies fitted. The stem says that they rotted away and that Fiorelli made the shapes, and the folds of the clothes rule out anything shaped by hand."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the ash packed hard around the dead and that their flesh then rotted away, and say that Fiorelli 'made' the first shape, not that he 'brought it out', which sounds like digging up a body. That also rules out stone and dried bodies."
+  },
+  "check": {
+   "of": "ab53f2febaef",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.historyskills.com/classroom/ancient-history/pompeii-plaster-casts",
+    "https://the-past.com/review/museum/the-plaster-casts-of-pompeii/",
+    "https://en.wikipedia.org/wiki/Giuseppe_Fiorelli"
+   ]
+  }
+ },
+ "9c4bfeb466": {
+  "first": {
+   "question": "As the story is usually told, a Bedouin shepherd was looking for a lost goat near the Dead Sea in 1947 when he threw a stone into a cave and heard a jar break. Inside he found old leather scrolls wrapped in linen, and searchers later found hundreds more in caves nearby. What did scholars find among these Dead Sea Scrolls?",
+   "answer": "The oldest known books of the Hebrew Bible",
+   "choices": [
+    "The oldest known books of the New Testament",
+    "The oldest known books of the Hebrew Bible",
+    "The oldest known letters of King Herod",
+    "The oldest known maps of Jerusalem"
+   ],
+   "context": "They were the oldest copies of those books ever found, about 1,000 years older than any known before. One holds the whole Book of Isaiah, and most of its differences from later copies are small ones, such as spelling. No book of the New Testament was among them, but there were pieces of every book of the Hebrew Bible but Esther."
+  },
+  "first_hash": "a2e6341353",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "a2e6341353",
+    "was": {
+     "question": "As the story is usually told, a Bedouin shepherd was looking for a lost goat near the Dead Sea in 1947 when he threw a stone into a cave and heard a jar break. Inside he found old leather scrolls wrapped in linen, and searchers later found hundreds more in caves nearby. What did scholars find among these Dead Sea Scrolls?",
+     "answer": "The oldest known books of the Hebrew Bible",
+     "choices": [
+      "The oldest known books of the New Testament",
+      "The oldest known books of the Hebrew Bible",
+      "The oldest known letters of King Herod",
+      "The oldest known maps of Jerusalem"
+     ],
+     "context": "They were the oldest copies of those books ever found, about 1,000 years older than any known before. One holds the whole Book of Isaiah, and most of its differences from later copies are small ones, such as spelling. No book of the New Testament was among them, but there were pieces of every book of the Hebrew Bible but Esther."
+    },
+    "why": "The stem said only \"old\", so the New Testament and King Herod's letters fitted. It now says whose writings they were, what they were about and when they were copied; Herod and the maps give way to two other holy books."
+   },
+   {
+    "round": "t7",
+    "from": "284bda397b",
+    "was": {
+     "question": "As the story is usually told, a Bedouin shepherd was looking for a lost goat near the Dead Sea in 1947 when he threw a stone into a cave and heard a jar break. Inside were old leather scrolls wrapped in linen, and searchers later found hundreds more in caves nearby. Jews had hidden these writings about their faith there some 1,900 years before, and nearly all had been copied out before Jesus was born. What did scholars find among the Dead Sea Scrolls?",
+     "answer": "The oldest known books of the Hebrew Bible",
+     "choices": [
+      "The oldest known books of the New Testament",
+      "The oldest known books of the Hebrew Bible",
+      "The oldest known pages of the Quran",
+      "The oldest known sayings of the Buddha"
+     ],
+     "context": "They were the oldest copies of those books ever found, about 1,000 years older than any known before. One holds the whole Book of Isaiah, and most of its differences from later copies are small ones, such as spelling. There were pieces of every book of the Hebrew Bible but Esther. The New Testament tells of Jesus and his followers, and no book of it was there."
+    },
+    "why": "'nearly all' was more than the record bears"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem says only 'old', so the New Testament fits as well. Say 'Jews had hidden them there about 1,900 years before, and many had been copied out before Jesus was born.'"
+  },
+  "check": {
+   "of": "3ddf3accaed0",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.nationalgeographic.com/premium/article/dead-sea-scrolls-origins-christianity",
+    "https://rsc.byu.edu/new-testament-history-culture-society/dead-sea-scrolls-new-testament",
+    "https://www.bartehrman.com/dead-sea-scrolls/"
+   ]
+  }
+ }
+}

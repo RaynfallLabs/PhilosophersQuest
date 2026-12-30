@@ -476,3 +476,26 @@ rejecting Anselm. It replaces Cleanthes's line (F33) as a wrong choice, because 
 I q. 2 a. 1 (the fool can think that God is not, so "God exists" is not self-evident to us) sits too near it.
    https://en.wikipedia.org/wiki/William_of_Ockham ; https://grokipedia.com/page/William_of_Ockham ;
    https://www.newadvent.org/summa/1002.htm
+
+## Added in the mending (2026-12-27, round p1)
+
+F45. The Monologion's condition and its reader. IEP: theology in those days was carried on "primarily through citation and
+interpretation of Scripture and patristic authorities"; the monks asked that "nothing whatsoever in these matters should
+be made convincing" by the authority of Scripture; Anselm "largely ignored Lanfranc's misgivings about the method of the
+Monologion". Chapter 1 (Deane): "If any man, either from ignorance or unbelief, has no knowledge of the existence of one
+Nature", he "can at least convince himself of these truths in great part" by reason alone, even with ordinary mental
+powers. SEP: the proofs "are intended to be convincing even to unbelievers", "by reason alone". Preface: the book
+"contains nothing that is inconsistent with the writings of the Holy Fathers".
+   https://iep.utm.edu/anselm/ ; https://sourcebooks.fordham.edu/basis/anselm-monologium.asp ; https://plato.stanford.edu/entries/anselm/
+
+F46. QUOTATIONS. Proslogion ch. 1, a prayer (Deane, Fordham wording): "teach my heart where and how it may seek you, where
+and how it may find you"; "Teach me to seek you, and reveal yourself to me, when I seek you"; just before the line in F6
+Anselm longs to understand in some degree God's truth, "which my heart believes and loves". Tertullian, The Prescription
+Against Heretics, ch. 7 (F29), the wrong choice: "With our faith, we desire no further belief."
+   https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp ; https://www.newadvent.org/fathers/0311.htm
+
+F47. QUOTATIONS. Summa Theologiae I, q. 2. Art. 1: "this proposition, 'God exists,' of itself is self-evident", but not to
+us, "because we do not know the essence of God". Objection 1 there is Damascene's: "the knowledge of God is naturally
+implanted in all"; Aquinas answers that it is so only in a general and confused way (the wrong choice "plain to
+everyone" is therefore not his view). Art. 2: "from every effect the existence of its proper cause can be demonstrated".
+   https://www.newadvent.org/summa/1002.htm

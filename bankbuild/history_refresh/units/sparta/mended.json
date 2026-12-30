@@ -1,0 +1,187 @@
+{
+ "937bd98eca": {
+  "first": {
+   "question": "Every citizen of Sparta was a soldier, and he trained for war most of his life. For a long time no other Greek city had an army to match it. The Greek thinker Aristotle wrote that one people was always waiting for the Spartans to have bad luck. Which people was it?",
+   "answer": "The helots, who farmed Sparta's land",
+   "choices": [
+    "The people of Argos, who lived next door",
+    "The Athenians, who had the best fleet",
+    "The helots, who farmed Sparta's land",
+    "The Persians, who had the largest army"
+   ],
+   "context": "The helots were Greeks whom Sparta had conquered, and they far outnumbered the Spartans. They grew the food, because Spartan law kept citizens from farming, trade and crafts. Fear that they would rise is one reason why Sparta kept every citizen a soldier, and after a great earthquake about 464 BC they did rise, and held a mountain for years."
+  },
+  "first_hash": "90db6a6467",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "90db6a6467",
+    "was": {
+     "question": "Every citizen of Sparta was a soldier, and he trained for war most of his life. For a long time no other Greek city had an army to match it. The Greek thinker Aristotle wrote that one people was always waiting for the Spartans to have bad luck. Which people was it?",
+     "answer": "The helots, who farmed Sparta's land",
+     "choices": [
+      "The people of Argos, who lived next door",
+      "The Athenians, who had the best fleet",
+      "The helots, who farmed Sparta's land",
+      "The Persians, who had the largest army"
+     ],
+     "context": "The helots were Greeks whom Sparta had conquered, and they far outnumbered the Spartans. They grew the food, because Spartan law kept citizens from farming, trade and crafts. Fear that they would rise is one reason why Sparta kept every citizen a soldier, and after a great earthquake about 464 BC they did rise, and held a mountain for years."
+    },
+    "why": "Nothing said that the people lived inside Sparta's land, that it had conquered them or that they outnumbered it, so Argos and Athens fit as well. All of that is told now, and the question asks for their name. The key is still the helots, as one word."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that these people lived inside Sparta's own land, that Sparta had conquered them and that they far outnumbered the Spartans. The stem speaks only of armies and other cities, so a beaten neighbor like Argos, or Athens, fits it just as well; the choice should also say that the helots were forced to farm."
+  },
+  "check": {
+   "of": "817fefabbf32",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Leak from a sibling, not new with this mend: the ephors question of the same unit (b51480e4c4) says in its stem that Sparta 'made its people helots. The helots had to farm for the Spartans and give up a share of every harvest', which hands a reader this one-word key. Now that the name alone is asked, the lead may want that stem to say 'these people' or to accept the overlap.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Helots"
+   ]
+  }
+ },
+ "5748bf4bba": {
+  "first": {
+   "question": "The men who trained Sparta's boys to be soldiers gave them too little to eat, and they did it on purpose. The boys had to find the rest for themselves, wrote Xenophon, a Greek who knew Sparta well. How were they expected to get it?",
+   "answer": "By stealing it",
+   "choices": [
+    "By hunting for it",
+    "By stealing it",
+    "By growing it",
+    "By begging for it"
+   ],
+   "context": "The boys crept into gardens and dining halls, the Greek writer Plutarch says. A boy who was caught was whipped, not for stealing but for doing it badly. Xenophon wrote that hunger and theft were meant to make the boys clever and ready for war."
+  },
+  "first_hash": "1253de5290",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "1253de5290",
+    "was": {
+     "question": "The men who trained Sparta's boys to be soldiers gave them too little to eat, and they did it on purpose. The boys had to find the rest for themselves, wrote Xenophon, a Greek who knew Sparta well. How were they expected to get it?",
+     "answer": "By stealing it",
+     "choices": [
+      "By hunting for it",
+      "By stealing it",
+      "By growing it",
+      "By begging for it"
+     ],
+     "context": "The boys crept into gardens and dining halls, the Greek writer Plutarch says. A boy who was caught was whipped, not for stealing but for doing it badly. Xenophon wrote that hunger and theft were meant to make the boys clever and ready for war."
+    },
+    "why": "Hunting suits young soldiers as well as stealing, and the answer made the reader ask why trainers would want theft. The stealing and its purpose are told, and the question asks about the odd part, the whipping. KEY CHANGED; the card already teaches it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Hunting suits young soldiers just as well. Say what the training was for and what the rule was: 'It was meant to make them sly and quick, and a boy who was caught at it was whipped for being clumsy.'"
+  },
+  "check": {
+   "of": "89c9fd2ab61d",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/files/1178/1178-h/1178-h.htm",
+    "https://classics.mit.edu/Plutarch/lycurgus.html"
+   ]
+  }
+ },
+ "645126c830": {
+  "first": {
+   "question": "King Philip of Macedon, the father of Alexander the Great, was making himself master of Greece. He wrote to warn the Spartans that he would drive them all from their homes should he ever march into their land. The Spartans sent back a single word, the Greek writer Plutarch says. What was it?",
+   "answer": "\"If\"",
+   "choices": [
+    "\"Come\"",
+    "\"Enough\"",
+    "\"Why\"",
+    "\"If\""
+   ],
+   "context": "Philip's letter had begun, \"If I invade Laconia,\" and the Spartans threw his own first word back at him. Laconia was the name of Sparta's land, and a short, sharp answer is still called laconic. Philip did march into Laconia in 338 BC, but he never took the city of Sparta."
+  },
+  "first_hash": "42955e3ae3",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "42955e3ae3",
+    "was": {
+     "question": "King Philip of Macedon, the father of Alexander the Great, was making himself master of Greece. He wrote to warn the Spartans that he would drive them all from their homes should he ever march into their land. The Spartans sent back a single word, the Greek writer Plutarch says. What was it?",
+     "answer": "\"If\"",
+     "choices": [
+      "\"Come\"",
+      "\"Enough\"",
+      "\"Why\"",
+      "\"If\""
+     ],
+     "context": "Philip's letter had begun, \"If I invade Laconia,\" and the Spartans threw his own first word back at him. Laconia was the name of Sparta's land, and a short, sharp answer is still called laconic. Philip did march into Laconia in 338 BC, but he never took the city of Sparta."
+    },
+    "why": "'Come' was just as brave, because the stem hid that the reply was a word from Philip's own letter. That is now said, with what the word did, and the three wrong words are ones a threat might hold."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'Come' is just as brave and fits just as well, and the joke is lost because the stem hides the word that they threw back. Add: 'They picked one small word out of his own letter and sent it back to him', so that the reader hears the doubt in it."
+  },
+  "check": {
+   "of": "7da92001cc55",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Laconic_phrase"
+   ]
+  }
+ },
+ "d3adbe4475": {
+  "first": {
+   "question": "Epaminondas, a general from the city of Thebes, beat Sparta's army at Leuctra in 371 BC. Soon afterward he marched into the lands that Sparta ruled, and because of what he did there Sparta was never a great power again. What did he do?",
+   "answer": "He freed many of the people who grew its food",
+   "choices": [
+    "He burned the city of Sparta to the ground",
+    "He gave its poorest citizens the right to vote",
+    "He took its king back to Thebes in chains",
+    "He freed many of the people who grew its food"
+   ],
+   "context": "They were the helots of Messenia, Greeks whom the Spartans had forced to farm for them for more than 200 years, and Epaminondas built them a city of their own with strong walls; the helots of Laconia, Sparta's own land, were not freed. Sparta lost about a third of its land, and by then it had few citizens left to fight: fewer than 1,000, Aristotle wrote. Epaminondas never took the city itself."
+  },
+  "first_hash": "eb8046db94",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "eb8046db94",
+    "was": {
+     "question": "Epaminondas, a general from the city of Thebes, beat Sparta's army at Leuctra in 371 BC. Soon afterward he marched into the lands that Sparta ruled, and because of what he did there Sparta was never a great power again. What did he do?",
+     "answer": "He freed many of the people who grew its food",
+     "choices": [
+      "He burned the city of Sparta to the ground",
+      "He gave its poorest citizens the right to vote",
+      "He took its king back to Thebes in chains",
+      "He freed many of the people who grew its food"
+     ],
+     "context": "They were the helots of Messenia, Greeks whom the Spartans had forced to farm for them for more than 200 years, and Epaminondas built them a city of their own with strong walls; the helots of Laconia, Sparta's own land, were not freed. Sparta lost about a third of its land, and by then it had few citizens left to fight: fewer than 1,000, Aristotle wrote. Epaminondas never took the city itself."
+    },
+    "why": "The stem never said what Sparta's power stood on, so burning the city explained its fall better than the key. The freeing is told, with the fact that he never took the city, and the question asks why it mattered. KEY CHANGED; a sentence added to the card."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Sparta's power stood on: 'Sparta's men trained for war all their lives, because a conquered people was forced to do their farm work.' Add that he never took the city itself. As told, burning Sparta to the ground explains 'never a great power again' better than the key does."
+  },
+  "check": {
+   "of": "a7086519d685",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Epaminondas"
+   ]
+  }
+ }
+}

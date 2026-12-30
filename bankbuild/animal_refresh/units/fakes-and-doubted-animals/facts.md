@@ -205,3 +205,20 @@ F42. The Herrick brothers of Douglas, Wyoming, made the first jackalope in the 1
 
 F43. A chick "emerges after a brief three weeks of incubation" (about 21 days); its heart starts beating at about 42-44 hours, and feathers show after about the tenth day. So a platypus young at the stage of a 36-hour chick (F22) had barely begun.
   - https://extension.msstate.edu/agriculture/livestock/poultry/stages-chick-embryo-development
+
+## Added in the mending (2026-12-28)
+F44. Gemmell on the eel DNA (September 2019): "our data doesn't reveal their size, but the sheer quantity of the material says that we can't discount the possibility that there may be giant eels in Loch Ness". The samples came "from throughout the loch, including the surface and deep water".
+  - https://www.upi.com/top_news/world-news/2019/09/05/loch-ness-monster-may-have-been-giant-eel-scientist-says/1641567703565
+  - https://theconversation.com/have-scientists-finally-killed-off-the-loch-ness-monster-123075 ("Plenty of eel DNA doesn't confirm that Nessie is a giant eel - only that there are lots of eels")
+
+F45. The modern legend of the Loch Ness monster began in 1933 (a sighting on April 14, the Inverness Courier on May 2). A surviving plesiosaur and a giant eel are both old theories.
+  - https://grokipedia.com/page/Loch_Ness_Monster
+
+F46. Ouwens's 1912 paper, read in full: the 2.20 m specimen with "a photograph and the skin"; a collector then brought back animals of 2.90 m and 2.80 m and two young of about 1 m; "In walking, they do not touch the ground, neither with the chest nor with the belly"; "The neck is rather long and extraordinarily mobile"; "Tongue very long and yellow"; keeled scales in 97 and 218 rows. Van Steyn's informants on Flores spoke of an unusually large Varanus that people called "Boeaja darat" (land crocodile). The tongue is deeply forked. A crocodile's tongue is held down by a membrane, so it cannot be put out, and its back is armoured with large bony plates.
+  - https://archive.org/download/biostor-111321/biostor-111321.pdf
+  - https://en.wikipedia.org/wiki/Komodo_dragon ("long, yellow, deeply forked tongue")
+  - https://grokipedia.com/page/Komodo_dragon ("rough, overlapping scales")
+  - https://en.wikipedia.org/wiki/Crocodile
+
+F47. CORRECTS F20 and F40: George Shaw did soak the platypus. His own report of 1799 says that "the edges of the rictus, the insertion, &c., when tried by the test of maceration in water, so as to render every part completely moveable seem perfectly natural; nor can the most accurate examination of expert anatomists discover any deception in this particular". He "almost" doubted "the testimony of my own eyes with respect to the structure of this animal's beak". In 1800 he wrote that two more specimens sent by Governor Hunter had "completely dissipated" his suspicions. The first four specimens sent to England were dried skins. The scissors and stitches are told by later writers (F20, F40); Burrell, who quotes Shaw at length, does not mention them.
+  - https://gutenberg.org/ebooks/78386.txt.utf-8 (Harry Burrell, The Platypus, 1927, chapter II, quoting Shaw)

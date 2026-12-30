@@ -2,10 +2,12 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "d3da72fe26": {
+  "f796647abb": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(82>60)"
+   ],
    "flag": []
   },
   "59deefa568": {
@@ -76,11 +78,11 @@
    ],
    "flag": []
   },
-  "1388edc06b": {
+  "0f8bfa8730": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(49>45)"
+    "voice: too_long(73>60)"
    ],
    "flag": []
   }

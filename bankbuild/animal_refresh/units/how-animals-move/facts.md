@@ -94,3 +94,11 @@ F27. A boa's or python's pelvic spurs ("vestigial legs") are "made up of the rem
 F28. In a hopping kangaroo the ankle extensor tendons (the Achilles, the gastrocnemius and plantaris tendons together) store and return the elastic energy; "the ankle was primarily responsible for both the storage and release of energy during the stride", while "the knee did almost no negative work, and the hip did very little". No source names knee cartilage, thigh muscles or foot pads as the spring. Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC12707815/ (Thornton et al. 2025) ; https://grokipedia.com/page/Red_kangaroo
 
 F29. Gibbons come down from the trees "only rarely and briefly", mainly to cross water or to escape predators (Grokipedia); they "rarely descend to the ground", and when they do they walk on two feet with their arms raised for balance (National Geographic). The often-quoted 55 km/h (35 mph) brachiation speed and the 15 m swing (Wikipedia, National Geographic) have no measurement behind them that the fact-check could find, so neither is keyed or stated. Sources: https://grokipedia.com/page/Gibbon ; https://www.nationalgeographic.com/animals/mammals/facts/gibbons ; https://en.wikipedia.org/wiki/Gibbon
+
+## Added at mending (2026-12-28)
+
+F30. Whales and dolphins come from hoofed land mammals that walked on four legs; they took to the water about 50 million years ago, and living ones keep only "internal, rudimentary hind limbs". Source: https://en.wikipedia.org/wiki/Evolution_of_cetaceans
+
+F31. A squid that is getting away jets tail first: in fast escape jetting the funnel is "always being pointed anteriorly" (toward the head and arms) "and travel is backwards". Its mouth opens into a long oesophagus that "leads to a muscular stomach", not into the mantle. Source: https://en.wikipedia.org/wiki/Squid
+
+F32. A snake is not slimy: "snakeskin has a smooth, dry texture"; its belly scales let it "grip surfaces". Creeping in a straight line it "flexes its body only when turning". Sources: https://en.wikipedia.org/wiki/Snake ; https://en.wikipedia.org/wiki/Rectilinear_locomotion

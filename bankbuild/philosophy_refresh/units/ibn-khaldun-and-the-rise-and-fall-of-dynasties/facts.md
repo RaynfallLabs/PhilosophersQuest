@@ -472,3 +472,53 @@ F46. Tokhtamysh (Grokipedia): "khan of the Golden Horde from 1378 to 1395", "die
 "sacked Moscow" in 1382; Timur routed him at the Kondurcha River (1391) and the Terek River (1395); after
 1399 he lived in exile. So he was alive about 1400, but never besieged Damascus.
    https://grokipedia.com/page/Tokhtamysh
+
+## Added in the mending (2026-12-27; WebFetch and WebSearch)
+
+F47. QUOTATION. The surface of history and what lies beneath. Muqaddimah, Foreword (Rosenthal): "on the surface
+history is no more than information about political events, dynasties, and occurrences of the remote past"; its
+inner meaning "involves speculation and an attempt to get at the truth", "subtle explanation of the causes and
+origins of existing things" and "deep knowledge of the how and why of events", and so it is "firmly rooted in
+philosophy". His own book tells "how and why dynasties and civilization originate". Later historians "merely
+copied the (older historians) and followed their example".
+   https://www.muslimphilosophy.com/ik/Muqaddimah/IntroMaterial/Foreword.htm
+
+F48. The mistake of the beaten. Ch. 2, sec. 22 (Rosenthal), more of F15: the soul sees perfection in the victor,
+either because it is awed by him or because it "erroneously assumes that its own subservience" to him comes from
+his perfection and not from "the nature of defeat"; it may also think that he won by his "customs and manners"
+and not by "group feeling or great fortitude". So the copying rests, in part, on a mistake about why they lost.
+Spain: the Christian advances had "reduced Muslim territories to a mountainous enclave in the south", the emirate
+of Granada (Grokipedia).
+   https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter2/Ch_2_22.htm ; https://grokipedia.com/page/Emirate_of_Granada
+
+F49. City walls and desert tribes. Ch. 2, sec. 5 (Rosenthal): desert people are more given to courage than city
+people, for they live without walls, gates or militias and defend themselves: "Fortitude has become a character
+quality of theirs, and courage their nature." City people leave their defense to "the governor and ruler who rules
+them", his soldiers and their walls. Ch. 2, sec. 7: cities are guarded by walls and government troops; a desert
+tribe by its own young men, and well only if it is a "closely-knit group of common descent" (F10).
+   https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter2/Ch_2_05.htm ; https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter2/Ch_2_07.htm
+
+F50. The heirs who cannot fight. Ch. 3, sec. 12 (Rosenthal), more of F12: the later generation has forgotten
+desert life "as if it had never existed"; "People forget to protect and defend themselves and to press their
+claims"; when a claimant comes, he "will encounter no one capable of repelling him." Grokipedia (Ibn Khaldun): he
+found the pattern in North Africa's own past (Almoravids, Almohads and others): desert groups conquer settled
+states, and city luxury then weakens them.
+   https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_12.htm ; https://grokipedia.com/page/Ibn_Khaldun
+
+F51. The plague and the old book. Introduction (Rosenthal), more of F3: "Cities and buildings were laid waste".
+Al-Mas'udi's Muruj adh-dhahab (Meadows of Gold) described the peoples and lands of East and West in his day and
+"became the basic reference work for historians"; "there is need at this time that someone should systematically
+set down" the state of the world again; Ibn Khaldun himself will do what he can "here in the Maghrib".
+Grokipedia (Al-Masudi): c. 896-956; the book was finished about 947, revised by 956. So it was some 420 to 430
+years old when Ibn Khaldun wrote in 1377.
+   https://www.muslimphilosophy.com/ik/Muqaddimah/IntroMaterial/Introduction.htm ; https://grokipedia.com/page/Al-Masudi
+
+F52. Augustine's view of history (a wrong choice). Grokipedia (The City of God): history "unfolds linearly from
+creation through the incarnation" to its end and is "providentially directed"; the two cities are "intermingled
+throughout history but destined for ultimate separation at the final judgment".
+   https://grokipedia.com/page/The_City_of_God
+
+F53. Hegel's view of history (a wrong choice; hegel-and-schopenhauer F14 has the sources and keys it): "The History
+of the world is none other than the progress of the consciousness of Freedom" (Sibree). Lectures at Berlin in the
+1820s, printed 1837.
+   https://en.wikiquote.org/wiki/Georg_Wilhelm_Friedrich_Hegel ; https://en.wikipedia.org/wiki/Lectures_on_the_Philosophy_of_History

@@ -14,10 +14,13 @@
    "info": [],
    "flag": []
   },
-  "93a9c3ac1b": {
+  "732add5400": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 352 > 240",
+    "voice: long(67>55)"
+   ],
    "flag": []
   },
   "c7ef4a97ef": {
@@ -32,11 +35,16 @@
    "info": [],
    "flag": []
   },
-  "405a571c31": {
+  "39692a625f": {
    "fail": [],
    "warn": [],
-   "info": [],
-   "flag": []
+   "info": [
+    "length_budget: length_budget: stem 463 > 240",
+    "voice: too_long(92>70)"
+   ],
+   "flag": [
+    "tell:key_noun_leak: answer word 'chicks' is in the stem and no distractor"
+   ]
   },
   "11dce85dd3": {
    "fail": [],
@@ -44,11 +52,12 @@
    "info": [],
    "flag": []
   },
-  "4d9ed25524": {
+  "3973744a98": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(29<30)"
+    "length_budget: length_budget: stem 375 > 240",
+    "voice: too_long(78>70)"
    ],
    "flag": []
   },
@@ -58,10 +67,13 @@
    "info": [],
    "flag": []
   },
-  "5a4a872c7d": {
+  "b40681d7b6": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 382 > 240",
+    "voice: too_long(79>70)"
+   ],
    "flag": []
   }
  },

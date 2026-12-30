@@ -1,0 +1,174 @@
+{
+ "cfce941815": {
+  "retell": "Two giant stars differ in color, one orange-red and one blue-white. What do the colors show?",
+  "guessed": [],
+  "could_be": [
+   "their surface temperatures; blue-white Rigel is hotter"
+  ],
+  "fits": {
+   "Rigel is far larger than Betelgeuse": "no, because color does not show size",
+   "Rigel is far closer to Earth than Betelgeuse": "no, because color does not show distance",
+   "Rigel's surface is far hotter than Betelgeuse's": "could be; blue is hotter",
+   "Betelgeuse's surface is far hotter than Rigel's": "no, because red stars are the cooler"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "8f6e6e1a90": {
+  "retell": "Stars form only in the coldest, densest clumps of nebulae, not in the warmer gas. Why in the cold clumps?",
+  "guessed": [
+   "That warm gas pushes outward more; taught."
+  ],
+  "could_be": [
+   "cold gas pushes outward too weakly to hold up against its own gravity",
+   "it is denser so gravity is stronger"
+  ],
+  "fits": {
+   "Gas gains extra gravity as it cools down": "no, because gravity depends on mass",
+   "Cold gas is pulled together by the nebula's magnetism": "no, because gravity makes stars",
+   "Cold gas is drawn in by the gravity of nearby stars": "no, because the clump falls in on itself",
+   "Cold gas pushes back too weakly to resist gravity": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "e07eb03036": {
+  "retell": "Sirius B is hotter than the Sun yet gives under a tenth of the light; why so dim?",
+  "guessed": [
+   "that the light given off is its true output and not how it looks from here"
+  ],
+  "could_be": [
+   "it is very small, about as big as Earth, so has little surface to shine from"
+  ],
+  "fits": {
+   "It is a newborn star, not yet fully alight": "no, because a star so hot is well alight",
+   "Only small patches of its surface are hot": "no, because its surface as a whole is said to be hot",
+   "It is tiny, about the size of Earth": "could be: a small surface gives little light in all",
+   "Its strong gravity traps most of its light": "no, because only a black hole does that"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "9d4071711c": {
+  "retell": "A star of 16 Suns has far more fuel but lasts ten million years against the Sun's ten billion. I am asked why it burns out sooner.",
+  "guessed": [
+   "That a heavier star is hotter and denser at its center, so it burns faster"
+  ],
+  "could_be": [
+   "It uses up its fuel far faster",
+   "It loses its fuel into space",
+   "It can only use a small part of its fuel"
+  ],
+  "fits": {
+   "Its bigger surface burns its fuel far faster": "no, because stars burn fuel in the core, not at the surface",
+   "Its fuel is a kind that burns away faster": "no, because both burn hydrogen",
+   "Its hotter core burns its fuel far faster": "could be, and fits",
+   "Its gravity crushes it before its fuel runs out": "no, because the crush comes after the fuel is gone; taught"
+  },
+  "left_asking": "why its core is hotter, which its great mass answers",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "f5b7955e9c": {
+  "retell": "Two astronomers plotted stars' brightness against temperature and most fell in one band. The Sun will swell and leave the band. How will it differ from now, besides size?",
+  "guessed": [
+   "That the difference asked for is in brightness and surface temperature, the two axes"
+  ],
+  "could_be": [
+   "Brighter overall, but with a cooler, redder surface",
+   "Hotter and brighter (wrong)"
+  ],
+  "fits": {
+   "Brighter, with a hotter surface": "no, because a red giant's surface is cooler",
+   "Dimmer, with a cooler surface": "no, because so huge a star gives more light in all",
+   "Brighter, with a cooler surface": "yes: a red giant",
+   "Dimmer, with a hotter surface": "no, because it is brighter and cooler"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "ea78f07c79": {
+  "retell": "A white dwarf is held up by its electrons' push. Chandrasekhar says the push fails above 1.4 Suns. Eddington, who accepted white dwarfs, thought what that meant for a heavier dead star was absurd.",
+  "guessed": [],
+  "could_be": [
+   "That a heavier star would go on shrinking under its own gravity without end, until not even light got out"
+  ],
+  "fits": {
+   "A dead star collapsing with nothing to halt it": "yes: gravity pulls in and the only push has given way",
+   "A dead star swelling back up into a giant": "no, because the push loses to gravity",
+   "A dead star as small as Earth but as heavy as the Sun": "no, because that is a white dwarf, which he accepted",
+   "A dead star blowing itself apart in a blast": "no, because nothing in the stem pushes outward once the limit is passed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "d883984b45": {
+  "retell": "Herschel called round glowing clouds planetary nebulae after their looks. A small hot white star sits in the middle of the Ring. What is the ring made of or from?",
+  "guessed": [
+   "that it is what the star gave off; the star at the center hints"
+  ],
+  "could_be": [
+   "the outer gas layers that a dying star shed",
+   "gas and dust left from a star's birth",
+   "remains of a supernova"
+  ],
+  "fits": {
+   "Gas and dust where new planets are forming": "no, because the name is explained as a mere look, which warns me off",
+   "Gas cast off by a dying Sun-like star": "could be: a hot white core at the center is a white dwarf, as grade 8 teaches",
+   "Gas blasted out when a massive star exploded": "could be, unless told that such a star is what a Sun-like star leaves; an exploded star leaves a neutron star",
+   "Gas and dust where new stars are being born": "no, because one tiny white-hot old star is at its center, not many young ones"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "44f8ca37de": {
+  "retell": "In 1054 Chinese astronomers saw a new star, bright by day for 23 days, gone in two years; a spreading gas cloud lies there now. What was it?",
+  "guessed": [],
+  "could_be": [
+   "A supernova, a star blowing up",
+   "A comet (does not leave such a cloud)"
+  ],
+  "fits": {
+   "A massive star exploding as a supernova": "yes: very bright, soon gone, and a spreading cloud left behind",
+   "A new star lighting up inside a nebula": "no, because a new star does not fade away in two years",
+   "A comet passing close to the Sun": "no, because a comet moves and leaves no spreading cloud there",
+   "A Sun-like star throwing off its outer layers": "no, because that is slow and would not shine by day"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "5be85e3c94": {
+  "retell": "Bell found radio pulses from one spot in the sky every 1.337 seconds and the team joked about little green men; what was sending them?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a spinning neutron star, a pulsar"
+  ],
+  "fits": {
+   "A young star flaring as it forms": "no, because a flare is not regular",
+   "Two stars circling close round each other": "no, because two ordinary stars could not circle in a second",
+   "A neutron star spinning very fast": "could be: a small spinning star sweeps a beam",
+   "A white dwarf swelling and shrinking": "no, unless a white dwarf can throb so fast; I know the name pulsar goes with neutron stars"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ }
+}

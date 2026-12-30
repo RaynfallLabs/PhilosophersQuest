@@ -190,3 +190,20 @@ F53. Thrasybulus, tyrant of Miletus: Periander of Corinth sent a messenger to as
 
 F54. Croesus, the last king of Lydia (reigned about 560-546 BC), at Sardis "displayed his vast treasures and asked Solon whom he ranked as the most fortunate" of men; Solon named Tellus the Athenian (Herodotus, Book 1; Grokipedia, Croesus). The-seven-sages-and-delphi tells this scene in a stem and keys Solon's reason; here Croesus's asking is the one story from another unit among the wrong choices.
    https://grokipedia.com/page/Croesus
+
+## Added in the mending (2026-12-27), each checked on the web now
+
+F55. QUOTATION. Philosophy was a Greek subject. *De Natura Deorum* 1.8 (Rackham, Loeb): many men trained in Greek learning "were unable to share their acquisitions with their fellow-citizens", because they doubted that what they had learned from the Greeks could be put into Latin; Cicero answers that "even in richness of vocabulary the Greeks do not surpass us." The same page has F4's words: "I was languishing in idle retirement", "an autocratic form of government had become inevitable", and that to expound philosophy to his fellow-countrymen "was actually my duty in the interests of the commonwealth."
+   https://handbook.epicureanfriends.com/Library/Text-Cicero-OnTheNatureOfTheGods-Rackham/ (Rackham's text) ; https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Natura_Deorum/1A*.html
+
+F56. QUOTATIONS. The Dream of Scipio in W. D. Pearman's translation (1883): Africanus shows the earth "from a place on high, full of stars, and bright and shining"; "the earth itself appeared to me so small, that it grieved me to think of our empire"; he tells his grandson to "look aloft and fix your gaze on this our resting-place and eternal home" and not to "enslave thyself to the rumours of the rabble." The dream is set in 149 BC (Grokipedia); Africanus had died in 183 BC (F19), and Scipio Aemilianus was his grandson by adoption. In plain words: do not set your heart on being famous on so small an earth.
+   https://www.tertullian.org/fathers/cicero_dream_of_scipio_02_trans.htm ; https://grokipedia.com/page/Somnium_Scipionis
+
+F57. The feast of Damocles in Betts's translation (*Tusculan Disputations* 5.61-62): a golden couch, sideboards of silver and gold, garlands, perfumes and rich food; the sword hung from the ceiling by a single horsehair; Damocles stopped reaching for the table and asked the tyrant to let him go.
+   https://www.livius.org/sources/content/cicero/tusculan-deputations/damocles/
+
+F58. QUOTATION. The soul comes apart with the body, Lucretius, Book 3 (about 3.445-456, Leonard): "Besides we feel that mind to being comes / Along with body, with body grows and ages"; "Therefore it suits that even the soul's dissolved, / Like smoke, into the lofty winds of air".
+   http://classics.mit.edu/Carus/nature_things.3.iii.html
+
+F59. QUOTATION. The problem behind the swerve, Lucretius, Book 2 (about 2.251-262, Leonard): "Again, if ev'r all motions are co-linked, / And from the old ever arise the new / In fixed order", then "Whence this free will for creatures o'er the lands". And nature needs no gods (about 2.1090-1093): "Then, Nature, delivered from every haughty lord, / And forthwith free, is seen to do all things / Herself and through herself of own accord, / Rid of all gods." In plain words: if each motion only follows from the one before, and people are made of moving atoms, nothing anyone does is free.
+   http://classics.mit.edu/Carus/nature_things.2.ii.html

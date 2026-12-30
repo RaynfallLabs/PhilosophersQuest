@@ -1,0 +1,203 @@
+{
+ "54bc4c8523": {
+  "first": {
+   "question": "Kiritimati (Christmas Island), in Kiribati, is often called the largest coral atoll on Earth by land area. It lies about 2,160 km south of Honolulu. When it is noon on a Tuesday in Honolulu, what time is it on Kiritimati?",
+   "answer": "Noon on Wednesday",
+   "choices": [
+    "Noon on Wednesday",
+    "Noon on Tuesday",
+    "Noon on Monday",
+    "11:00 on Wednesday morning"
+   ],
+   "context": "Kiribati moved its eastern islands, Kiritimati among them, from nearly a day behind the islands of its capital onto the capital's date at the start of 1995, dropping Saturday 31 December 1994, so the date line now bends east round the whole country. Kiritimati keeps the world's most advanced time zone, 14 hours ahead of Coordinated Universal Time (UTC), the reference every zone counts from, and Honolulu keeps 10 hours behind it, so the two show the same hour a full day apart."
+  },
+  "first_hash": "1cb80ae1bf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1cb80ae1bf",
+    "was": {
+     "question": "Kiritimati (Christmas Island), in Kiribati, is often called the largest coral atoll on Earth by land area. It lies about 2,160 km south of Honolulu. When it is noon on a Tuesday in Honolulu, what time is it on Kiritimati?",
+     "answer": "Noon on Wednesday",
+     "choices": [
+      "Noon on Wednesday",
+      "Noon on Tuesday",
+      "Noon on Monday",
+      "11:00 on Wednesday morning"
+     ],
+     "context": "Kiribati moved its eastern islands, Kiritimati among them, from nearly a day behind the islands of its capital onto the capital's date at the start of 1995, dropping Saturday 31 December 1994, so the date line now bends east round the whole country. Kiritimati keeps the world's most advanced time zone, 14 hours ahead of Coordinated Universal Time (UTC), the reference every zone counts from, and Honolulu keeps 10 hours behind it, so the two show the same hour a full day apart."
+    },
+    "why": "KEY CHANGED. Nothing in the stem told that Kiribati had moved to the other date, so noon on Tuesday was the sensible answer: the odd fact is now told in full, and the question asks what it was for."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The one fact that decides is missing: in the 1990s Kiribati moved the International Date Line to run east of all its islands, so that the whole country keeps one day, while Hawaii stayed on the other side. Without it, an island due south of Honolulu shares its clock and its day, and 'Noon on Tuesday' is the sensible answer."
+  },
+  "check": {
+   "of": "6cdb5dce7bf5",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/International_Date_Line",
+    "https://en.wikipedia.org/wiki/Time_in_Kiribati"
+   ]
+  }
+ },
+ "eaaba7f890": {
+  "first": {
+   "question": "Nepal sets its clocks by a line of longitude through Gauri Sankar, a twin-peaked mountain about 100 km north-east of Kathmandu, whose name Hindus link with the god Shiva and his consort Gauri. India, next door, keeps one time zone for its whole land. How do Nepal's clocks compare with India's?",
+   "answer": "A quarter hour ahead",
+   "choices": [
+    "A quarter hour ahead",
+    "A quarter hour behind",
+    "Half an hour ahead",
+    "Half an hour behind"
+   ],
+   "context": "Nepal's clocks run 5 hours 45 minutes ahead of Coordinated Universal Time (UTC), a quarter hour ahead of India's 5 hours 30 minutes: Nepal kept India's time until 1986, then set its clocks forward 15 minutes. It is one of very few zones set 45 minutes off the hour."
+  },
+  "first_hash": "53c79b4261",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "53c79b4261",
+    "was": {
+     "question": "Nepal sets its clocks by a line of longitude through Gauri Sankar, a twin-peaked mountain about 100 km north-east of Kathmandu, whose name Hindus link with the god Shiva and his consort Gauri. India, next door, keeps one time zone for its whole land. How do Nepal's clocks compare with India's?",
+     "answer": "A quarter hour ahead",
+     "choices": [
+      "A quarter hour ahead",
+      "A quarter hour behind",
+      "Half an hour ahead",
+      "Half an hour behind"
+     ],
+     "context": "Nepal's clocks run 5 hours 45 minutes ahead of Coordinated Universal Time (UTC), a quarter hour ahead of India's 5 hours 30 minutes: Nepal kept India's time until 1986, then set its clocks forward 15 minutes. It is one of very few zones set 45 minutes off the hour."
+    },
+    "why": "KEY CHANGED. A quarter hour or a half hour could only be guessed: the stem now tells the quarter hour and how a clock line works, and asks where Nepal's line must lie to give it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that India's clocks follow a line a little less than 4 degrees of longitude to the west of Nepal's, and that the Earth turns one degree in four minutes; then a 9th grader can work the quarter hour out. As told, a quarter and a half hour are both guesses."
+  },
+  "check": {
+   "of": "dc3894169a23",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+    "https://timeanddate.com/time/zone/nepal",
+    "https://en.wikipedia.org/wiki/UTC%2B05:45"
+   ]
+  }
+ },
+ "13bc45d130": {
+  "first": {
+   "question": "Beijing's time is the one official clock for all of China. In Xinjiang, a vast region in China's far west, the sun rises and sets far later by that clock than it does in Beijing. Many people there also keep an unofficial local time. How does it compare with Beijing's?",
+   "answer": "Two hours behind",
+   "choices": [
+    "Two hours behind",
+    "One hour behind",
+    "Three hours behind",
+    "Four hours behind"
+   ],
+   "context": "Xinjiang Time is 6 hours ahead of Coordinated Universal Time (UTC), two hours behind Beijing's 8 and the same as Kyrgyzstan's next door; some local offices and television channels use it, while government offices keep Beijing's time. By Beijing's clock the winter sun can rise there as late as about 10 in the morning, and it stands highest over Ürümqi, the region's capital, at about 2 in the afternoon."
+  },
+  "first_hash": "04bf36db04",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "04bf36db04",
+    "was": {
+     "question": "Beijing's time is the one official clock for all of China. In Xinjiang, a vast region in China's far west, the sun rises and sets far later by that clock than it does in Beijing. Many people there also keep an unofficial local time. How does it compare with Beijing's?",
+     "answer": "Two hours behind",
+     "choices": [
+      "Two hours behind",
+      "One hour behind",
+      "Three hours behind",
+      "Four hours behind"
+     ],
+     "context": "Xinjiang Time is 6 hours ahead of Coordinated Universal Time (UTC), two hours behind Beijing's 8 and the same as Kyrgyzstan's next door; some local offices and television channels use it, while government offices keep Beijing's time. By Beijing's clock the winter sun can rise there as late as about 10 in the morning, and it stands highest over Ürümqi, the region's capital, at about 2 in the afternoon."
+    },
+    "why": "\"Far later\" fitted two, three or four hours: the stem now gives the distance and the speed at which noon moves west, so that the two hours can be worked out. The dead three hours gave way to two hours ahead."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the distance that settles the number: 'Its capital, Urumqi, lies nearly 30 degrees of longitude west of Beijing, and the Earth turns 15 degrees an hour.' 'Far later' fits two, three or four hours."
+  },
+  "check": {
+   "of": "961c32c14796",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xinjiang_Time",
+    "https://en.wikipedia.org/wiki/Time_in_China"
+   ]
+  }
+ },
+ "33018c4959": {
+  "first": {
+   "question": "The Amundsen-Scott South Pole Station, run by the United States, stands on stilts that can be jacked up as drifting snow piles around them, and there the sun rises and sets just once a year. Every line of longitude meets at the pole, so no time zone fits it better than any other. Whose time does the station keep?",
+   "answer": "New Zealand time",
+   "choices": [
+    "New Zealand time",
+    "Chilean time",
+    "US Eastern time",
+    "Greenwich Mean Time"
+   ],
+   "context": "The station keeps New Zealand time, summer daylight saving included, because its people and supplies fly in through McMurdo Station from Christchurch, on New Zealand's South Island: its clocks follow the planes, not any line of longitude."
+  },
+  "first_hash": "68c7c7b6e6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "68c7c7b6e6",
+    "was": {
+     "question": "The Amundsen-Scott South Pole Station, run by the United States, stands on stilts that can be jacked up as drifting snow piles around them, and there the sun rises and sets just once a year. Every line of longitude meets at the pole, so no time zone fits it better than any other. Whose time does the station keep?",
+     "answer": "New Zealand time",
+     "choices": [
+      "New Zealand time",
+      "Chilean time",
+      "US Eastern time",
+      "Greenwich Mean Time"
+     ],
+     "context": "The station keeps New Zealand time, summer daylight saving included, because its people and supplies fly in through McMurdo Station from Christchurch, on New Zealand's South Island: its clocks follow the planes, not any line of longitude."
+    },
+    "why": "KEY CHANGED. That the station is American pointed to US Eastern time, and nothing pointed to New Zealand: the odd fact is now told, and the question asks for its reason, with each wrong reason ruled out."
+   },
+   {
+    "round": "p3",
+    "from": "33018c4959",
+    "was": {
+     "question": "The Amundsen-Scott South Pole Station stands on stilts that can be jacked up as the snow piles higher around them. The United States built the first station at the pole in 1956 and has kept one there ever since. The sun rises and sets only once a year there, and every line of longitude meets at the pole, so neither the sun nor the map tells the crew what hour to keep. The station's clocks are set to New Zealand time, although the tip of South America reaches much nearer to the pole than New Zealand does. Some vegetables are grown indoors, but the rest of the food, the fuel and the crew themselves all have to be brought in. Why does the station keep New Zealand time?",
+     "answer": "People and goods reach it by way of New Zealand",
+     "choices": [
+      "People and goods reach it by way of New Zealand",
+      "New Zealand is the nearest country to the pole",
+      "Builders from New Zealand set up the first station",
+      "The sun rises there when it does in New Zealand"
+     ],
+     "context": "Planes on skis fly to the pole from McMurdo Station, the big American base on the coast of Antarctica, and McMurdo is supplied from Christchurch, on New Zealand's South Island. With one clock for all three places, nobody has to work out what hour it is at the other end of a flight. The pole even moves its clocks forward for New Zealand's summer. Regular flights stop in the dark months of winter, when about 40 to 50 people stay on alone."
+    },
+    "why": "heavy cargo comes by ship"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how people and food get there: every flight comes by way of McMurdo Station on the coast, which is itself supplied from the city of Christchurch. The stem says only that the United States runs the place, which points to US Eastern time, and the answer leaves the reader asking why."
+  },
+  "check": {
+   "of": "cf46ce86fc4a",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
+    "https://en.wikipedia.org/wiki/McMurdo_Station"
+   ]
+  }
+ }
+}

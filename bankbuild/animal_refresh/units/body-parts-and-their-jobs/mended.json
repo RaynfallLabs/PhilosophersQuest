@@ -1,0 +1,139 @@
+{
+ "552c72af8f": {
+  "first": {
+   "question": "A hippo spends the hot African day lying in a river to keep cool, and comes out at dusk to graze. How does it keep breathing?",
+   "answer": "Its nostrils sit on top of its head",
+   "choices": [
+    "Its nostrils sit on top of its head",
+    "Its lungs hold one breath for hours",
+    "Its fat lets it float with its nose up",
+    "Its wet skin takes in air from the water"
+   ],
+   "context": "A hippo's nostrils, eyes and ears all sit high on its head, so it can breathe, watch and listen with nearly all of its body under the water. It cannot float, because its heavy bones make it sink; when it goes right under, its nostrils close and it must come up for air within about six minutes."
+  },
+  "first_hash": "20476b1e05",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "20476b1e05",
+    "was": {
+     "question": "A hippo spends the hot African day lying in a river to keep cool, and comes out at dusk to graze. How does it keep breathing?",
+     "answer": "Its nostrils sit on top of its head",
+     "choices": [
+      "Its nostrils sit on top of its head",
+      "Its lungs hold one breath for hours",
+      "Its fat lets it float with its nose up",
+      "Its wet skin takes in air from the water"
+     ],
+     "context": "A hippo's nostrils, eyes and ears all sit high on its head, so it can breathe, watch and listen with nearly all of its body under the water. It cannot float, because its heavy bones make it sink; when it goes right under, its nostrils close and it must come up for air within about six minutes."
+    },
+    "why": "It was not clear how much of the hippo was under water or that it cannot float; the stem now says both, and the floating choice, which fitted, is gone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that nearly all of its body is under the water, and that a hippo is too heavy to float and stands or lies on the river bed; as told, floating with its nose up fits too, and I cannot tell how much of it is covered."
+  },
+  "check": {
+   "of": "80c25719a35d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Hippopotamus"
+   ]
+  }
+ },
+ "75b4a7b728": {
+  "first": {
+   "question": "A giraffe's neck alone can be about 2 metres long, longer than most men are tall. How many bones are in it?",
+   "answer": "Seven",
+   "choices": [
+    "Seven",
+    "Four",
+    "Eighteen",
+    "Forty"
+   ],
+   "context": "A giraffe's neck holds seven bones, the same number as a mouse's, a person's and almost every other mammal's. Each of the giraffe's neck bones is simply very long, often more than 25 centimetres."
+  },
+  "first_hash": "f07d137d81",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f07d137d81",
+    "was": {
+     "question": "A giraffe's neck alone can be about 2 metres long, longer than most men are tall. How many bones are in it?",
+     "answer": "Seven",
+     "choices": [
+      "Seven",
+      "Four",
+      "Eighteen",
+      "Forty"
+     ],
+     "context": "A giraffe's neck holds seven bones, the same number as a mouse's, a person's and almost every other mammal's. Each of the giraffe's neck bones is simply very long, often more than 25 centimetres."
+    },
+    "why": "A bare number that every clue led away from; the stem now tells the seven bones and asks how so few can do it (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One sentence that gives the number a reason: a giraffe has as many neck bones as a person, a mouse or nearly any other mammal, only each is far longer."
+  },
+  "check": {
+   "of": "f4d74d9c8f83",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Giraffe"
+   ]
+  }
+ },
+ "3d48cb49c1": {
+  "first": {
+   "question": "A brown pelican plunges headfirst into the sea from high in the air and bobs back up with fish in its big, stretchy throat pouch. What must it do before it can swallow them?",
+   "answer": "Tip its bill down to drain the water",
+   "choices": [
+    "Tip its bill down to drain the water",
+    "Fly back to dry land to eat in peace",
+    "Wait for the fish to stop wriggling",
+    "Shake each fish hard to stun it first"
+   ],
+   "context": "The pouch scoops up fish and seawater together, as much as about 11 litres of it, so the pelican tips its bill down and lets the water run out of the corners of its mouth, then swallows the fish whole right there. It does not store or carry fish in its pouch."
+  },
+  "first_hash": "33723880ee",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "33723880ee",
+    "was": {
+     "question": "A brown pelican plunges headfirst into the sea from high in the air and bobs back up with fish in its big, stretchy throat pouch. What must it do before it can swallow them?",
+     "answer": "Tip its bill down to drain the water",
+     "choices": [
+      "Tip its bill down to drain the water",
+      "Fly back to dry land to eat in peace",
+      "Wait for the fish to stop wriggling",
+      "Shake each fish hard to stun it first"
+     ],
+     "context": "The pouch scoops up fish and seawater together, as much as about 11 litres of it, so the pelican tips its bill down and lets the water run out of the corners of its mouth, then swallows the fish whole right there. It does not store or carry fish in its pouch."
+    },
+    "why": "The stem told only of fish; it now says that the pouch fills with more seawater than the bird could drink or carry, and one choice that the water did not touch was changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem says only that there are fish in the pouch. Say how much the pouch holds, that it opens like a net under the water, and that it comes up bulging and far too heavy for the bird to lift its head or fly."
+  },
+  "check": {
+   "of": "b5121c1c5d15",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalzoo.si.edu/node/6826",
+    "https://utmsi.utexas.edu/science-and-the-sea/radio-program/brown-pelicans/",
+    "https://animals.howstuffworks.com/birds/pelican-bill-vs-belly1.htm"
+   ]
+  }
+ }
+}

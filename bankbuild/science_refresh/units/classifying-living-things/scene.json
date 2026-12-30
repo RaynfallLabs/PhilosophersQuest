@@ -1,0 +1,153 @@
+{
+ "51bfe22646": {
+  "retell": "A tree key asks about leaf arrangement and lobes; the student's leaves are single, staggered and deeply lobed.",
+  "guessed": [],
+  "could_be": [
+   "oak"
+  ],
+  "fits": {
+   "Ash": "no, because the leaves are not in pairs",
+   "Maple": "no, because the leaves are not in pairs",
+   "Beech": "no, because the leaves have lobes",
+   "Oak": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "2b49aa3747": {
+  "retell": "Ranks shared: rose with Christmas rose = class, with moss = kingdom, with apple = family, with nettle = order. Which is closest kin to the rose?",
+  "guessed": [
+   "that the order of ranks is known from class: kingdom, phylum, class, order, family"
+  ],
+  "could_be": [
+   "the apple"
+  ],
+  "fits": {
+   "The apple tree": "could be: family is the smallest shared rank of the four",
+   "The stinging nettle": "no, because order is wider than family",
+   "The moss": "no, because kingdom is the widest",
+   "The Christmas rose": "no, because class is wider than order"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "5b25e4bc84": {
+  "retell": "Three bee names: Apis mellifera, Apis cerana, Bombus terrestris. What do the names show?",
+  "guessed": [
+   "that the first word is the genus"
+  ],
+  "could_be": [
+   "the two honey bees are in one genus, and the bumblebee in another"
+  ],
+  "fits": {
+   "All three bees share a genus": "no, because Bombus is a different first name",
+   "The two honey bees share a genus": "could be: both are Apis",
+   "The two honey bees are one species": "no, because their second names differ",
+   "Each bee is in a genus of its own": "no, because two share Apis"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "c6efd9acb5": {
+  "retell": "Three reports name cats by common and Latin names; which two are the same species?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the Chile one and the Florida one"
+  ],
+  "fits": {
+   "All three of the reports": "no, because one has another Latin name",
+   "The Chile and Florida reports": "could be: both are Puma concolor",
+   "The South America and Florida reports": "no, because they share only the word panther",
+   "The Chile and South America reports": "no, because Puma concolor and Panthera onca differ"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "4641c08f0e": {
+  "retell": "Linnaeus put people in one order with apes and monkeys in 1758; on what did he base it?",
+  "guessed": [
+   "nothing; it was a century before Darwin"
+  ],
+  "could_be": [
+   "likeness of their bodies",
+   "shared descent, if I forget the date"
+  ],
+  "fits": {
+   "Descent from a shared ancestor": "no, because that idea came a century later",
+   "Features their bodies share": "could be: he sorted by likeness",
+   "The sounds and calls they make": "no, because people talk and apes do not",
+   "Habits and diets they share": "no, because people and monkeys live differently"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "bc78819b1d": {
+  "retell": "Methane-making microbes look like bacteria and were counted as such. Woese and Fox find that their RNA is as unlike bacteria's as it is unlike a plant's or a mouse's. I am asked what they concluded.",
+  "guessed": [
+   "That being so unlike in RNA means a branch of its own"
+  ],
+  "could_be": [
+   "They are not bacteria but a third great group of living things"
+  ],
+  "fits": {
+   "They are an unusual kind of bacteria": "no, because their RNA is as far from bacteria's as from a mouse's",
+   "They are a one-celled kind of fungus": "no, because it is just as far from yeast's",
+   "They are a separate branch of life": "could be, because they are far from all the others alike",
+   "They are a very simple kind of plant": "no, because it is just as far from a plant's"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "a1239e0065": {
+  "retell": "A sign shows four animals named something-fish; only one is truly a fish. Which?",
+  "guessed": [
+   "The four names are to come with the choices"
+  ],
+  "could_be": [
+   "Whichever has a backbone, gills and fins, against starfish, jellyfish, crayfish, cuttlefish"
+  ],
+  "fits": {
+   "The lungfish": "yes: it has a backbone, fins and gills as well as a lung",
+   "The jellyfish": "no, because it has no backbone",
+   "The cuttlefish": "no, because it is kin to the squid",
+   "The starfish": "no, because it is kin to the sea urchin"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "890e9844bb": {
+  "retell": "Linnaeus put the tomato with the potato in Solanum; Miller moved it to a genus of its own and botanists kept to that; DNA then showed the tomato nearer to the potato than the eggplant, which is in Solanum.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "that it belongs in Solanum, as Linnaeus had it"
+  ],
+  "fits": {
+   "It belongs in the potato's genus": "could be, and is the one: it is nearer to the potato than the eggplant, which is in that genus",
+   "It belongs in a genus of its own": "no, because a genus that takes in the eggplant and the potato must take in what lies closer",
+   "It belongs in the chili pepper's genus": "no, because nothing says that it is close to the chili",
+   "It belongs in the tobacco plant's genus": "no, because nothing says that it is close to tobacco"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "batch": "s6_b01"
+ }
+}

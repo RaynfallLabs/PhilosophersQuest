@@ -1,0 +1,137 @@
+{
+ "63f901d117": {
+  "retell": "Newton compared how far the Moon falls in a second with how far an apple does; the Moon is 60 times as far off and falls 1/3,600 as much. What does that show about Earth's pull?",
+  "guessed": [
+   "That 3,600 is 60 times 60; I can do that."
+  ],
+  "could_be": [
+   "it weakens with the square of the distance",
+   "it reaches the Moon"
+  ],
+  "fits": {
+   "It weakens with the square root of the distance": "no, because the root of 60 is about 8",
+   "It weakens with the square of the distance": "could be; 60 times 60 is 3,600",
+   "It weakens in step with the distance": "no, because that would give 1/60",
+   "It weakens with the cube of the distance": "no, because that would give 1/216,000"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "345cd9717c": {
+  "retell": "Saturn is ten times as far from the Sun as Earth but takes 29 years, not 10, for one trip. Why so long?",
+  "guessed": [],
+  "could_be": [
+   "its path is longer and it also moves more slowly, because the Sun pulls it less"
+  ],
+  "fits": {
+   "It moves as fast as Earth, but winds along in small loops": "no, because planets do not loop",
+   "It moves as fast as Earth, but on a far longer oval": "no, because the same speed on a path ten times longer would give 10 years",
+   "It moves more slowly, as its great mass holds it back": "no, because mass does not set the speed of an orbit",
+   "It moves more slowly, as the pull out there is weaker": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "17c02ecb60": {
+  "retell": "Kepler worked for years on Tycho's records of where Mars was, to find the shape of its orbit; he published a shape in 1609 that suits every planet.",
+  "guessed": [
+   "that Tycho Brahe was an astronomer who had recorded Mars; 'sightings' says enough",
+   "that people had believed in circles; not said"
+  ],
+  "could_be": [
+   "the orbit is an ellipse with the Sun at one focus"
+  ],
+  "fits": {
+   "An ellipse, with the Sun at its center": "no, because the Sun sits at a focus, not the center",
+   "A circle, with the Sun off its center": "no, because that is the older picture, and he hunted a new true shape",
+   "An ellipse, with the Sun off its center": "could be: ellipse with the Sun at a focus, which is off its center",
+   "An egg shape, with the Sun near its broad end": "no, because he tried an egg and dropped it; ordinary schooling gives ellipse"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "93b947050a": {
+  "retell": "Uranus ran ahead of and then behind its predicted path. Le Verrier worked out the cause, and Galle pointed a telescope where he said and proved him right. I am asked what he had worked out.",
+  "guessed": [
+   "Nothing; an unseen body at a spot in the sky follows"
+  ],
+  "could_be": [
+   "Where an unknown planet, Neptune, lay, whose pull was tugging at Uranus"
+  ],
+  "fits": {
+   "An unseen moon of its own was tugging at it": "no, because a moon would go round with it and Galle would have looked at Uranus",
+   "An unseen planet farther out was pulling on it": "could be, and fits: Neptune",
+   "A passing comet had knocked it off course": "no, because the drift went on for years, forward and then back",
+   "An unseen planet nearer the Sun was pulling on it": "no, because Neptune, the planet found, lies beyond Uranus; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "c37e4df042": {
+  "retell": "Northern winter is 89 days, summer 94, and Earth is nearest the Sun in January; why is winter shorter?",
+  "guessed": [
+   "nothing; the clue is given"
+  ],
+  "could_be": [
+   "Earth moves faster along its orbit when nearer the Sun"
+  ],
+  "fits": {
+   "Earth's tilt shortens the season tipped away from the Sun": "no, because the tilt makes the cold, not the length",
+   "Earth moves faster along its path when nearer the Sun": "could be; nearer means faster, and January is in the winter",
+   "Earth spins faster on its axis when nearer the Sun": "no, because the day's length does not change so",
+   "The winter season takes in February, the calendar's shortest month": "no, because the Sun's path, not the calendar, marks the solstice and equinox"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "ef8bb89411": {
+  "retell": "Cavendish measured the sideways pull of a 158 kg lead ball on a small ball, and knew Earth's pull on the same small ball and both distances. What could he get by comparing?",
+  "guessed": [
+   "That pull grows with mass; taught"
+  ],
+  "could_be": [
+   "How much matter is in Earth (its mass, or its density)"
+  ],
+  "fits": {
+   "How dense the rock of Earth's crust is": "no, because the pull is of the whole Earth and not of its crust",
+   "How many big balls' worth of mass Earth holds": "yes: pull goes with mass once distance is allowed for",
+   "How many big balls would fill Earth's whole volume": "no, sizes alone would give that; no pulls are needed",
+   "How much harder lead pulls than rock does": "no, because pull goes by mass and not by stuff"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "2a0956d385": {
+  "retell": "Kepler's best Mars model missed a few of Tycho's sightings by eight arcminutes, and he threw it out; why was that gap too big?",
+  "guessed": [
+   "how exact Tycho's sightings were, which the stem does not give"
+  ],
+  "could_be": [
+   "he trusted Tycho's sightings to be far more exact than that",
+   "he thought planets must move in perfect paths",
+   "he already had a better model"
+  ],
+  "fits": {
+   "Tycho's own errors were far smaller than the gap": "could be: so exact an observer could not be that far wrong",
+   "Ptolemy's old circles had missed by less than that": "no, because the old circles were known to be off, and he says this model was the best",
+   "Galileo's telescope had shown the same gap": "no, because the telescope came later and has nothing to do with this gap",
+   "Tycho had checked every sighting through a telescope": "no, because Tycho worked before the telescope"
+  },
+  "left_asking": "how small Tycho's errors were, but the answer gives enough",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ }
+}

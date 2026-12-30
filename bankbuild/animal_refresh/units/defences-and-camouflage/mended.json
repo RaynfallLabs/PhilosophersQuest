@@ -1,0 +1,109 @@
+{
+ "d65298e465": {
+  "first": {
+   "question": "A leaf insect clings to a bush in a Southeast Asian forest. It is flat and green, with lines on its wings like the veins of a leaf. Some kinds even copy a leaf that has been damaged. What do the edges of their bodies look like?",
+   "answer": "Bites chewed out of them",
+   "choices": [
+    "Bites chewed out of them",
+    "Rips torn by the wind",
+    "Curls dried by the sun",
+    "Holes punched by hail"
+   ],
+   "context": "In some leaf insects the edges of the body look as if hungry insects had taken bites out of a real leaf, and the leaf insect rocks as it walks, like a leaf in the wind. Its cousin the stick insect looks like a twig and keeps still all day."
+  },
+  "first_hash": "2adf3557d7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2adf3557d7",
+    "was": {
+     "question": "A leaf insect clings to a bush in a Southeast Asian forest. It is flat and green, with lines on its wings like the veins of a leaf. Some kinds even copy a leaf that has been damaged. What do the edges of their bodies look like?",
+     "answer": "Bites chewed out of them",
+     "choices": [
+      "Bites chewed out of them",
+      "Rips torn by the wind",
+      "Curls dried by the sun",
+      "Holes punched by hail"
+     ],
+     "context": "In some leaf insects the edges of the body look as if hungry insects had taken bites out of a real leaf, and the leaf insect rocks as it walks, like a leaf in the wind. Its cousin the stick insect looks like a twig and keeps still all day."
+    },
+    "why": "Rips and curls were damage as well as bites; the stem now says what does the damage in that forest."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Rips fit a damaged leaf as well as bites do. Say what sort of damage is copied without naming it: in that forest caterpillars and beetles are at the leaves all year, and hardly a leaf stays whole. Then ask what the edges look like."
+  },
+  "check": {
+   "of": "186aabba6df1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Phylliidae"
+   ]
+  }
+ },
+ "07c50aeee2": {
+  "first": {
+   "question": "A long-spined sea urchin rests in a crack in a coral reef, with only its long, sharp spines sticking out. A big fish swims over it, and the fish's shadow falls across the urchin. What does the urchin do with its spines?",
+   "answer": "Turns them to point at the fish",
+   "choices": [
+    "Turns them to point at the fish",
+    "Shoots a few off at the fish",
+    "Rattles them to warn the fish",
+    "Folds them flat against its body"
+   ],
+   "context": "A long-spined sea urchin senses the shadow and swings its sharp spines round toward the danger, so the fish meets a bristle of points. Each spine sits on a small ball-and-socket joint, so it can lean in any direction."
+  },
+  "first_hash": "60635ab810",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "60635ab810",
+    "was": {
+     "question": "A long-spined sea urchin rests in a crack in a coral reef, with only its long, sharp spines sticking out. A big fish swims over it, and the fish's shadow falls across the urchin. What does the urchin do with its spines?",
+     "answer": "Turns them to point at the fish",
+     "choices": [
+      "Turns them to point at the fish",
+      "Shoots a few off at the fish",
+      "Rattles them to warn the fish",
+      "Folds them flat against its body"
+     ],
+     "context": "A long-spined sea urchin senses the shadow and swings its sharp spines round toward the danger, so the fish meets a bristle of points. Each spine sits on a small ball-and-socket joint, so it can lean in any direction."
+    },
+    "why": "Shooting or rattling the spines fitted for a 10-year-old; the stem now says how the spines are joined and that the fish eats urchins, and the rattling choice is changed."
+   },
+   {
+    "round": "p2",
+    "from": "a485cd0f4a",
+    "was": {
+     "question": "A long-spined sea urchin rests in a crack in a coral reef. Its body is a small round shell, and its sharp spines can grow four times as long as the shell is wide. Each spine is joined to the shell so that it can swing, like an arm at the shoulder. A fish that eats urchins swims above it, and the urchin senses the fish's shadow. What does the urchin do with its spines?",
+     "answer": "Turns them to point at the fish",
+     "choices": [
+      "Turns them to point at the fish",
+      "Shoots a few off at the fish",
+      "Pulls them inside its shell",
+      "Folds them flat against its body"
+     ],
+     "context": "The urchin swings its sharp spines round toward the danger, so the fish meets a bristle of points. Each spine sits on a small ball-and-socket joint, so it can lean in any direction. No sea urchin shoots its spines."
+    },
+    "why": "the shell only holds the body; too sweeping; snapping is sourced"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Shooting spines, as porcupines are said to do, or rattling them fits for a ten-year-old. Say that some fish eat urchins, that the spines are fixed to its shell at joints that let them swing, and that its skin can feel a shadow."
+  },
+  "check": {
+   "of": "054977748b95",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://research-information.bris.ac.uk/ws/files/163630297/jeb176271.full.pdf",
+    "https://en.wikipedia.org/wiki/Diadema_paucispinum"
+   ]
+  }
+ }
+}

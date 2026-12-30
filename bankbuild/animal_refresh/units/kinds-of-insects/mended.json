@@ -1,0 +1,244 @@
+{
+ "3eb93bb021": {
+  "first": {
+   "question": "A pale, soft-bodied termite chews a tunnel through a fallen log on the forest floor, eating the dead wood as it goes, while many of its nestmates do the same nearby. Which insects are termites' closest kin?",
+   "answer": "Cockroaches",
+   "choices": [
+    "Cockroaches",
+    "Ants",
+    "Earwigs",
+    "Bark beetles"
+   ],
+   "context": "Termites are cockroaches that live in colonies: a DNA study in 2007 confirmed that their closest living kin is a wood-eating cockroach that lives in rotting logs. People have long called termites 'white ants', but they are not ants; ants, like bees, came from wasps."
+  },
+  "first_hash": "5bd0ec104c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5bd0ec104c",
+    "was": {
+     "question": "A pale, soft-bodied termite chews a tunnel through a fallen log on the forest floor, eating the dead wood as it goes, while many of its nestmates do the same nearby. Which insects are termites' closest kin?",
+     "answer": "Cockroaches",
+     "choices": [
+      "Cockroaches",
+      "Ants",
+      "Earwigs",
+      "Bark beetles"
+     ],
+     "context": "Termites are cockroaches that live in colonies: a DNA study in 2007 confirmed that their closest living kin is a wood-eating cockroach that lives in rotting logs. People have long called termites 'white ants', but they are not ants; ants, like bees, came from wasps."
+    },
+    "why": "The only clues, nestmates and wood, pointed at ants and bark beetles. The stem now says that termites are not ants, how each hatches, and what their kin look like. 'Ants' and 'Earwigs' gave way to 'Wasps' and 'Crickets'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The only clues, nestmates and wood-eating, point at ants and bark beetles. Say that termites live in colonies as ants do but are no kin of ants, and give a fact that leads on: the young hatch as small copies of the grown ones, with no grub or pupa, and DNA settled the matter."
+  },
+  "check": {
+   "of": "12d9ccd712b4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Termite",
+    "https://www.discoverwildlife.com/wildlife/insects-invertebrates/termites-are-cockroaches"
+   ]
+  }
+ },
+ "ff1d80ce53": {
+  "first": {
+   "question": "A housefly zigzags around a kitchen and lands on the rim of a cup. Most insects fly on four wings, but a housefly has only two. What has become of its back pair?",
+   "answer": "Two tiny knobs that keep it steady",
+   "choices": [
+    "Two tiny knobs that keep it steady",
+    "Two flaps hooked to its front wings",
+    "Two folds tucked under its front wings",
+    "Two stubs that no longer do anything"
+   ],
+   "context": "A fly's back wings have shrunk into halteres, tiny knobs on stalks that beat as it flies and sense each twist and turn, so the fly can hold itself steady; without them it cannot keep steady in the air. A bee's back wings are still wings, hooked to the front pair, and a beetle folds its back wings under hard front ones."
+  },
+  "first_hash": "841cdec95d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "841cdec95d",
+    "was": {
+     "question": "A housefly zigzags around a kitchen and lands on the rim of a cup. Most insects fly on four wings, but a housefly has only two. What has become of its back pair?",
+     "answer": "Two tiny knobs that keep it steady",
+     "choices": [
+      "Two tiny knobs that keep it steady",
+      "Two flaps hooked to its front wings",
+      "Two folds tucked under its front wings",
+      "Two stubs that no longer do anything"
+     ],
+     "context": "A fly's back wings have shrunk into halteres, tiny knobs on stalks that beat as it flies and sense each twist and turn, so the fly can hold itself steady; without them it cannot keep steady in the air. A bee's back wings are still wings, hooked to the front pair, and a beetle folds its back wings under hard front ones."
+    },
+    "why": "Nothing in the stem ruled out useless stubs. It now tells the odd fact (the back wings are knobs) and what happens to a fly without them, and asks what they do. Key changed from what they are to what they are for."
+   },
+   {
+    "round": "p2",
+    "from": "ff1d80ce53",
+    "was": {
+     "question": "Most insects fly on four wings, but a housefly flies on only two. Its back wings have shrunk to a pair of little knobs on stalks. They are far too small to lift it, yet they beat whenever it flies. Scientists took the knobs off some flies to see what they were for. Those flies could still take off, but at once they tumbled about as if they could not tell up from down. What do the knobs do for a fly?",
+     "answer": "They sense each tilt and turn it makes",
+     "choices": [
+      "They sense each tilt and turn it makes",
+      "They sense walls and ceilings up ahead",
+      "They pick up the scent of food in the air",
+      "They hear the wings of other flies nearby"
+     ],
+     "context": "The knobs are called halteres. When a fly tips or turns in the air, its beating knobs are pushed a little to one side. The fly feels the push and straightens itself in an instant. That is how it can zigzag around a kitchen and still land neatly on the rim of a cup."
+    },
+    "why": "'each' is too sweeping; its eyes do much too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what happens without them: a fly that loses what is left of its back pair tumbles and cannot fly straight. As told, two useless stubs is the natural answer to 'what has become of its back pair?'."
+  },
+  "check": {
+   "of": "643e9fac9337",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Halteres",
+    "https://newsarchive.berkeley.edu/news/berkeleyan/1998/0415/flies.html",
+    "https://case.edu/news/understanding-neurological-code-behind-how-flies-fly"
+   ],
+   "note": "The card still said \"every\".",
+   "fix": [
+    [
+     "card: and sense every twist and turn, so",
+     "and sense its twists and turns, so",
+     "'every' is too sweeping"
+    ]
+   ]
+  }
+ },
+ "82ae688da7": {
+  "first": {
+   "question": "A velvet ant, fuzzy and red-and-black with no wings, scurries across a sandy yard in Georgia on a hot summer afternoon. Which kind of insect is it?",
+   "answer": "A wasp",
+   "choices": [
+    "A wasp",
+    "An ant",
+    "A bee",
+    "A beetle"
+   ],
+   "context": "A velvet ant is a wasp. The females, like this one, never grow wings and run over the ground, while the males have wings and look like ordinary wasps. A female's sting is so painful that the eastern velvet ant is nicknamed the cow killer, though no one has shown that it kills cows."
+  },
+  "first_hash": "6da43d7c0f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6da43d7c0f",
+    "was": {
+     "question": "A velvet ant, fuzzy and red-and-black with no wings, scurries across a sandy yard in Georgia on a hot summer afternoon. Which kind of insect is it?",
+     "answer": "A wasp",
+     "choices": [
+      "A wasp",
+      "An ant",
+      "A bee",
+      "A beetle"
+     ],
+     "context": "A velvet ant is a wasp. The females, like this one, never grow wings and run over the ground, while the males have wings and look like ordinary wasps. A female's sting is so painful that the eastern velvet ant is nicknamed the cow killer, though no one has shown that it kills cows."
+    },
+    "why": "Fuzzy pointed to a bee and no wings to an ant. The stem now says it is no ant and gives the marks of a wasp: winged males, a sting, and young that eat insects and not pollen. 'An ant' was dead, so 'A fly' takes its place."
+   },
+   {
+    "round": "p2",
+    "from": "492e16c306",
+    "was": {
+     "question": "A furry red-and-black insect with no wings runs across a sandy yard in Georgia. People call her a velvet ant, but she is not an ant. The males of her kind have wings. She carries a long, painful sting, and she lays her eggs in the underground nests of other insects. Bees raise their young on pollen and nectar, but hers eat the grubs that they find in the nest. Which kind of insect is she?",
+     "answer": "A wasp",
+     "choices": [
+      "A wasp",
+      "A bee",
+      "A beetle",
+      "A fly"
+     ],
+     "context": "A velvet ant is a wasp that lives alone. The females never grow wings and run over the ground, so people took them for ants, while the males look like ordinary wasps. A female's sting hurts so much that the eastern velvet ant is nicknamed the cow killer, though no one has shown that it kills cows."
+    },
+    "why": "each eats one, no searching"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Fuzzy points to a bee, no wings to an ant, and nothing points to a wasp. Say that it is not an ant in spite of its name, and add a wasp's trait: only the females lack wings, they carry a fierce sting, and they lay their eggs on the young of other insects in their nests."
+  },
+  "check": {
+   "of": "baedb38b7a76",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://mdc.mo.gov/index%2Ephp/node/219225",
+    "https://grokipedia.com/page/Dasymutilla_occidentalis"
+   ]
+  }
+ },
+ "667887967e": {
+  "first": {
+   "question": "A giant weta creeps along a branch at night on an island off New Zealand. It cannot fly, and it is one of the heaviest insects on Earth: one female full of eggs weighed about 70 grams, more than a sparrow. Which insects are its closest kin?",
+   "answer": "Crickets",
+   "choices": [
+    "Crickets",
+    "Beetles",
+    "Cockroaches",
+    "Stick insects"
+   ],
+   "context": "Wetas are kin to the crickets, and are sometimes called giant flightless crickets; they belong with the grasshoppers and katydids among the insects with big back legs built for jumping. New Zealand's eleven kinds of giant weta live nowhere else; the biggest, the wetapunga, can neither fly nor jump."
+  },
+  "first_hash": "88f548ef3d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "88f548ef3d",
+    "was": {
+     "question": "A giant weta creeps along a branch at night on an island off New Zealand. It cannot fly, and it is one of the heaviest insects on Earth: one female full of eggs weighed about 70 grams, more than a sparrow. Which insects are its closest kin?",
+     "answer": "Crickets",
+     "choices": [
+      "Crickets",
+      "Beetles",
+      "Cockroaches",
+      "Stick insects"
+     ],
+     "context": "Wetas are kin to the crickets, and are sometimes called giant flightless crickets; they belong with the grasshoppers and katydids among the insects with big back legs built for jumping. New Zealand's eleven kinds of giant weta live nowhere else; the biggest, the wetapunga, can neither fly nor jump."
+    },
+    "why": "Heavy, flightless and creeping on a branch pointed to beetles and stick insects. The stem now gives the weta's looks, above all its thick back legs, the sign of the cricket group."
+   },
+   {
+    "round": "p2",
+    "from": "667887967e",
+    "was": {
+     "question": "A giant weta creeps through the trees at night on an island off New Zealand, looking for leaves to eat. It cannot fly, and it is one of the heaviest insects on Earth. One female full of eggs weighed about 70 grams, more than a sparrow. A weta has long, thin feelers. Its back legs are much bigger and thicker than the other four, and they are set with spines. Which insects are its closest kin?",
+     "answer": "Crickets",
+     "choices": [
+      "Crickets",
+      "Beetles",
+      "Cockroaches",
+      "Stick insects"
+     ],
+     "context": "Its big back legs show which family it belongs to. Crickets, katydids and grasshoppers all have back legs built for jumping, and wetas belong with them; they are sometimes called giant flightless crickets. The biggest kind, the wetapunga, can neither fly nor jump. New Zealand's eleven kinds of giant weta live nowhere else."
+    },
+    "why": "the unit says 'group'; mole crickets hardly jump"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The only clues, heavy and flightless, point to beetles, and creeping on a branch at night to stick insects. Tell its looks: 'Its back legs are long and thick, bent up high beside its body and set with spines, and its feelers are longer than its body.'"
+  },
+  "check": {
+   "of": "e12af2d55281",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Giant_weta",
+    "https://grokipedia.com/page/Orthoptera",
+    "https://collections.tepapa.govt.nz/topic/1356"
+   ]
+  }
+ }
+}

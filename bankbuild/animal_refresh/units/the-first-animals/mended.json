@@ -1,0 +1,529 @@
+{
+ "8447b50f88": {
+  "first": {
+   "question": "Joseph Whiteaves described a curved, segmented fossil from Canada's Cambrian rocks in 1892, with a row of spikes along one edge. Almost a century passed before scientists showed it was one of the two grasping arms at the front of Anomalocaris, a great hunter of the Cambrian seas. What had Whiteaves taken the fossil for?",
+   "answer": "The body of a shrimp-like animal",
+   "choices": [
+    "The body of a shrimp-like animal",
+    "The tail of a scorpion-like animal",
+    "The leg of a giant trilobite",
+    "The arm of a squid-like animal"
+   ],
+   "context": "Whiteaves took each arm for the headless body of a shrimp-like crustacean, and the name he gave, Anomalocaris, means 'unlike other shrimp'. The round mouth of a close kin was once named as a jellyfish and its body as a sea cucumber, until Harry Whittington and Derek Briggs showed in 1985 that the parts belonged to great swimming hunters."
+  },
+  "first_hash": "8b7bb40a3e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8b7bb40a3e",
+    "was": {
+     "question": "Joseph Whiteaves described a curved, segmented fossil from Canada's Cambrian rocks in 1892, with a row of spikes along one edge. Almost a century passed before scientists showed it was one of the two grasping arms at the front of Anomalocaris, a great hunter of the Cambrian seas. What had Whiteaves taken the fossil for?",
+     "answer": "The body of a shrimp-like animal",
+     "choices": [
+      "The body of a shrimp-like animal",
+      "The tail of a scorpion-like animal",
+      "The leg of a giant trilobite",
+      "The arm of a squid-like animal"
+     ],
+     "context": "Whiteaves took each arm for the headless body of a shrimp-like crustacean, and the name he gave, Anomalocaris, means 'unlike other shrimp'. The round mouth of a close kin was once named as a jellyfish and its body as a sea cucumber, until Harry Whittington and Derek Briggs showed in 1985 that the parts belonged to great swimming hunters."
+    },
+    "why": "A trilobite's leg and a scorpion's tail fitted as well, and no class teaches what he thought. The stem now gives his own reading of the joints and spikes, and all three wrong choices are animals without jointed limbs. Same key, reworded."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A trilobite's leg and a scorpion's tail are curved, segmented and spiky too, and no class teaches what he thought. Give what led him: 'It was found by itself, with no head. He took the segments for a whole body and the spikes along the edge for the small legs under it.' Then ask what sort of animal he believed he had."
+  },
+  "check": {
+   "of": "010ddc2c239b",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://burgess-shale.rom.on.ca/fossils/anomalocaris-canadensis/",
+    "https://en.wikipedia.org/wiki/Anomalocaris",
+    "https://undsci.berkeley.edu/this-is-not-the-shrimp-youre-looking-for/"
+   ]
+  }
+ },
+ "13e0226123": {
+  "first": {
+   "question": "Harry Whittington showed his drawing of Opabinia to a meeting of paleontologists in Oxford in 1972, and the room burst out laughing. The little Cambrian animal had five eyes on top of its head and a long, bendy nozzle tipped with a spiny claw. Where do most paleontologists place Opabinia among the animals today?",
+   "answer": "On the early line leading to arthropods",
+   "choices": [
+    "On the early line leading to arthropods",
+    "In a phylum of its own, now extinct",
+    "Among the crustaceans, near fairy shrimp",
+    "Among the bristle worms, the annelids"
+   ],
+   "context": "Whittington found that Opabinia fit no living phylum, and Stephen Jay Gould made it one of his 'weird wonders'. Later finds placed it just below Anomalocaris on the line that leads to today's arthropods, among early relatives that branched off before the living groups took shape. Charles Walcott had filed it with the crustaceans and thought it suggested a worm ancestor."
+  },
+  "first_hash": "e0e5fac313",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e0e5fac313",
+    "was": {
+     "question": "Harry Whittington showed his drawing of Opabinia to a meeting of paleontologists in Oxford in 1972, and the room burst out laughing. The little Cambrian animal had five eyes on top of its head and a long, bendy nozzle tipped with a spiny claw. Where do most paleontologists place Opabinia among the animals today?",
+     "answer": "On the early line leading to arthropods",
+     "choices": [
+      "On the early line leading to arthropods",
+      "In a phylum of its own, now extinct",
+      "Among the crustaceans, near fairy shrimp",
+      "Among the bristle worms, the annelids"
+     ],
+     "context": "Whittington found that Opabinia fit no living phylum, and Stephen Jay Gould made it one of his 'weird wonders'. Later finds placed it just below Anomalocaris on the line that leads to today's arthropods, among early relatives that branched off before the living groups took shape. Charles Walcott had filed it with the crustaceans and thought it suggested a worm ancestor."
+    },
+    "why": "Everything told pointed to a dead branch of its own. The stem now gives what it shares with Anomalocaris and how that one ties to the arthropods, and says that it had no jointed legs. Same key, reworded."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Everything told (five eyes, a nozzle, a room laughing) points to a dead branch of its own, which is what people long thought. Say what the rest of the body was like (rows of flaps on a body in rings, eyes like an insect's), or say that later finds gave it close relations, and then ask."
+  },
+  "check": {
+   "of": "7a5f519b7f00",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "In the card, only four of Opabinia's five eyes are known to have stood on stalks.",
+   "sources": [
+    "https://burgess-shale.rom.on.ca/fossils/opabinia-regalis/",
+    "https://burgess-shale.rom.on.ca/fossils/anomalocaris-canadensis/",
+    "https://en.wikipedia.org/wiki/Opabinia"
+   ],
+   "fix": [
+    [
+     "card: Opabinia had five eyes on stalks and a long, flexible snout",
+     "Opabinia had five eyes, four stalked, and a long, flexible snout",
+     "the fifth had no stalk"
+    ]
+   ]
+  }
+ },
+ "a1f5ad22ed": {
+  "first": {
+   "question": "Simon Conway Morris first drew Hallucigenia in 1977 upside down, propped on its spines, with its legs waving above it like tentacles. Martin Smith and Jean-Bernard Caron showed in 2015 that it had been drawn back to front as well. What had been taken for its head?",
+   "answer": "A stain that oozed from its body",
+   "choices": [
+    "A stain that oozed from its body",
+    "A sac of eggs at its rear end",
+    "A smaller animal lying beside it",
+    "A clump of mud pressed against it"
+   ],
+   "context": "Lars Ramsköld and Hou Xianguang had already turned it over in 1991, using its kin from China, so that the spines stood along its back as armour. The blob taken for its head was a dark stain of decay fluids or gut contents that oozed out as the body was flattened in burial, and the real head, at the other end, had a pair of simple eyes above a mouth ringed with teeth."
+  },
+  "first_hash": "819c530dda",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "819c530dda",
+    "was": {
+     "question": "Simon Conway Morris first drew Hallucigenia in 1977 upside down, propped on its spines, with its legs waving above it like tentacles. Martin Smith and Jean-Bernard Caron showed in 2015 that it had been drawn back to front as well. What had been taken for its head?",
+     "answer": "A stain that oozed from its body",
+     "choices": [
+      "A stain that oozed from its body",
+      "A sac of eggs at its rear end",
+      "A smaller animal lying beside it",
+      "A clump of mud pressed against it"
+     ],
+     "context": "Lars Ramsköld and Hou Xianguang had already turned it over in 1991, using its kin from China, so that the spines stood along its back as armour. The blob taken for its head was a dark stain of decay fluids or gut contents that oozed out as the body was flattened in burial, and the real head, at the other end, had a pair of simple eyes above a mouth ringed with teeth."
+    },
+    "why": "The stem never said what the creature or the false head looked like, or that the bodies were pressed flat. All told, with the real head and where the blot lay. The eggs, which could have come out at the same end, are gone. Same key, reworded."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Hallucigenia was (a worm of the ancient sea, no longer than a fingertip, with legs and spines, known from bodies pressed flat in mud). Say that at one end of many of the fossils is a dark, round blot that has no eyes or mouth. Then ask what the blot really was."
+  },
+  "check": {
+   "of": "05b49988a31e",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.cam.ac.uk/research/news/newly-discovered-ring-of-teeth-helps-determine-what-common-ancestor-of-moulting-animals-looked-like",
+    "https://en.wikipedia.org/wiki/Hallucigenia"
+   ]
+  }
+ },
+ "1b47b7114d": {
+  "first": {
+   "question": "Dickinsonia, a flat, quilted oval of the Ediacaran sea floor, the age just before the Cambrian, lived about 558 million years ago. For decades scientists argued whether it was a giant single cell, a lichen, a failed experiment of life or an animal. In 2018 Ilya Bobrovskiy's team found fossils of it in Russian sea cliffs that still held traces of its molecules. Which molecule in them convinced most researchers?",
+   "answer": "Cholesterol",
+   "choices": [
+    "Cholesterol",
+    "Chlorophyll",
+    "Cellulose",
+    "Haemoglobin"
+   ],
+   "context": "About 93 percent of the steroid molecules in the largest fossil came from cholesterol, a fat that animal cells make, while the rock around it held mostly the molecules of green algae. Paula Welander noted that the reading rests on only animals making cholesterol, which fits current data; most researchers now count Dickinsonia among the oldest known animals, though some still doubt that the cholesterol was its own."
+  },
+  "first_hash": "d6eac088cf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d6eac088cf",
+    "was": {
+     "question": "Dickinsonia, a flat, quilted oval of the Ediacaran sea floor, the age just before the Cambrian, lived about 558 million years ago. For decades scientists argued whether it was a giant single cell, a lichen, a failed experiment of life or an animal. In 2018 Ilya Bobrovskiy's team found fossils of it in Russian sea cliffs that still held traces of its molecules. Which molecule in them convinced most researchers?",
+     "answer": "Cholesterol",
+     "choices": [
+      "Cholesterol",
+      "Chlorophyll",
+      "Cellulose",
+      "Haemoglobin"
+     ],
+     "context": "About 93 percent of the steroid molecules in the largest fossil came from cholesterol, a fat that animal cells make, while the rock around it held mostly the molecules of green algae. Paula Welander noted that the reading rests on only animals making cholesterol, which fits current data; most researchers now count Dickinsonia among the oldest known animals, though some still doubt that the cholesterol was its own."
+    },
+    "why": "The stem never said what the molecule convinced them of, or that proteins do not last. It now says that it was a fat and that it marked an animal. Key kept."
+   },
+   {
+    "round": "p15",
+    "from": "66f8b2fc2b",
+    "was": {
+     "question": "Dickinsonia was a flat, ribbed oval that lived on the sea floor about 558 million years ago, when most living things were still soft. For decades scientists argued over what it was: an animal, a giant single cell, or a lichen, which is a fungus living together with algae. In 2018 Ilya Bobrovskiy's team found some in sea cliffs in Russia that still held traces of its molecules. Most of what a body is made of, its proteins included, breaks down far sooner than that. But fats can leave traces in rock for hundreds of millions of years, and animals mostly make different ones from those of fungi and plants. The fat that the team found persuaded most scientists that Dickinsonia had been an animal. What was it?",
+     "answer": "Cholesterol",
+     "choices": [
+      "Cholesterol",
+      "Chlorophyll",
+      "Cellulose",
+      "Hemoglobin"
+     ],
+     "context": "Cholesterol helps to build the thin skin around nearly every animal cell. In the largest fossil, about 93 percent of the molecules in its chemical family, the steroids, had come from it. The rock just above and below held mostly the kind that points to green algae. Of the others, hemoglobin is a protein of the blood, and plants and algae make chlorophyll and cellulose. Some scientists still doubt that the cholesterol was Dickinsonia's own."
+    },
+    "why": "most were persuaded before that; 2018 is the paper's year"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that they were convinced it was an animal, and that of all a body's molecules only fats last so many millions of years. Without that, haemoglobin from animal blood fits as well, and chlorophyll would have settled it another way."
+  },
+  "check": {
+   "of": "83653ce98da6",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/news-ediacaran-ancient-life-fossil-dickinsonia",
+    "https://en.wikipedia.org/wiki/Dickinsonia"
+   ]
+  }
+ },
+ "61b6be2604": {
+  "first": {
+   "question": "Kimberella, a soft oval animal up to 15 centimetres long, crept over the sea floor about 555 million years ago. Beside some of its fossils in the cliffs of Russia's White Sea, the rock is scored with fans of fine grooves. What do many researchers read the grooves as?",
+   "answer": "Marks of its mouthparts scraping up food",
+   "choices": [
+    "Marks of its mouthparts scraping up food",
+    "Tracks of its many legs as it crawled",
+    "Scratches from a hunter that attacked it",
+    "Ripples left by currents around its body"
+   ],
+   "context": "The fans spread from where Kimberella's front end lay, and Mikhail Fedonkin, James Gehling and others read them as the marks of a feeding organ raking food from the mat of microbes on the sea floor, much as a snail's rasping tongue does. Molecules in its fossils later showed a gut that held green algae and bacteria. First described as a jellyfish, Kimberella may be an early mollusc, though that is still argued."
+  },
+  "first_hash": "76e5eaa241",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "76e5eaa241",
+    "was": {
+     "question": "Kimberella, a soft oval animal up to 15 centimetres long, crept over the sea floor about 555 million years ago. Beside some of its fossils in the cliffs of Russia's White Sea, the rock is scored with fans of fine grooves. What do many researchers read the grooves as?",
+     "answer": "Marks of its mouthparts scraping up food",
+     "choices": [
+      "Marks of its mouthparts scraping up food",
+      "Tracks of its many legs as it crawled",
+      "Scratches from a hunter that attacked it",
+      "Ripples left by currents around its body"
+     ],
+     "context": "The fans spread from where Kimberella's front end lay, and Mikhail Fedonkin, James Gehling and others read them as the marks of a feeding organ raking food from the mat of microbes on the sea floor, much as a snail's rasping tongue does. Molecules in its fossils later showed a gut that held green algae and bacteria. First described as a jellyfish, Kimberella may be an early mollusc, though that is still argued."
+    },
+    "why": "The stem never said how it moved or what there was to eat, and an attack by a hunter fitted. The foot, the mat, the pairs and the head end are told, and the hunter is replaced by the creature's own footprints. Key kept."
+   },
+   {
+    "round": "p15",
+    "from": "61b6be2604",
+    "was": {
+     "question": "Kimberella was a soft, oval animal, up to 15 centimeters long, that lived about 555 million years ago. It seems to have crept over the sea floor on one broad foot, as a slug creeps over the ground. A thin mat of microbes carpeted the sea floor where it lived. In the cliffs by Russia's White Sea, the rock beside some of its fossils is marked with fans of fine grooves. The grooves run in pairs, and each fan opens out from where the animal's head end lay. What do many scientists think that the grooves are?",
+     "answer": "Marks of its mouthparts scraping up food",
+     "choices": [
+      "Marks of its mouthparts scraping up food",
+      "Tracks of its legs as it walked away",
+      "Prints of the foot that it crept on",
+      "Ripples that the water made around it"
+     ],
+     "context": "The mat was its food. James Gehling's team thinks that Kimberella stretched out a long mouthpart with two hard teeth and raked the mat toward itself, stroke after stroke, much as a snail rasps at algae. Molecules in its fossils later showed that its gut had held green algae and bacteria. It was first described as a jellyfish. It may have been an early relative of snails and the other mollusks, though that is still argued."
+    },
+    "why": "the strokes may have differed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how it lived and what lay there: 'The sea floor was carpeted with a thin mat of microbes, and no hunter is known from that time.' The marks of an attack then fall away, and a reader can reason from a mat of food to a fan of scrapes."
+  },
+  "check": {
+   "of": "b2694cf0b62e",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kimberella",
+    "https://en.wikipedia.org/wiki/Kimberichnus"
+   ],
+   "note": "The context now says only 'somewhat as a snail rasps', but the card still makes the two strokes the same. Wikipedia, after Ivantsov: the teeth 'were dragged towards the organism, not pushed away as in molluscs'. The fix changes the card's sentence in `teaches`; the card stays at 750 words.",
+   "fix": [
+    [
+     "card: raking up food from the mat of microbes, as a snail's rasping tongue does.",
+     "raking up food from the mat of microbes, somewhat like a snail's rasping tongue.",
+     "card should match the context"
+    ]
+   ]
+  }
+ },
+ "2810b6b425": {
+  "first": {
+   "question": "Trilobites crawled the Cambrian sea floor in jointed armour, and even the earliest of them had compound eyes built of many lenses, like a fly's. Some trilobite eyes held more than 15,000 lenses, packed side by side under one clear cover. What have trilobite experts long held the lenses were made of?",
+   "answer": "Clear calcite crystal",
+   "choices": [
+    "Clear calcite crystal",
+    "Clear chitin skin",
+    "Clear protein jelly",
+    "Clear silica glass"
+   ],
+   "context": "Experts have long read each trilobite lens as a single clear crystal of calcite, the mineral of limestone, set with the crystal's axis along the lens, the one direction in which calcite does not split light into a double image; the fossil lenses are calcite today. In 2019 Johan Lindgren's team found that the chitin lenses of 54-million-year-old crane flies had turned to calcite in the rock, and argued that trilobite lenses may have been mostly organic in life, so the old view is being tested again."
+  },
+  "first_hash": "8a28028987",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8a28028987",
+    "was": {
+     "question": "Trilobites crawled the Cambrian sea floor in jointed armour, and even the earliest of them had compound eyes built of many lenses, like a fly's. Some trilobite eyes held more than 15,000 lenses, packed side by side under one clear cover. What have trilobite experts long held the lenses were made of?",
+     "answer": "Clear calcite crystal",
+     "choices": [
+      "Clear calcite crystal",
+      "Clear chitin skin",
+      "Clear protein jelly",
+      "Clear silica glass"
+     ],
+     "context": "Experts have long read each trilobite lens as a single clear crystal of calcite, the mineral of limestone, set with the crystal's axis along the lens, the one direction in which calcite does not split light into a double image; the fossil lenses are calcite today. In 2019 Johan Lindgren's team found that the chitin lenses of 54-million-year-old crane flies had turned to calcite in the rock, and argued that trilobite lenses may have been mostly organic in life, so the old view is being tested again."
+    },
+    "why": "\"Like a fly's\" pointed to a wrong choice, and the answer only made the reader ask how an animal could see through stone. The calcite is told, with the doubt, and the stem asks how it could work. KEY CHANGED: from the mineral to how its axis lay."
+   },
+   {
+    "round": "p15",
+    "from": "2810b6b425",
+    "was": {
+     "question": "Trilobites were hard-shelled sea animals, distant kin of crabs and insects. Most had eyes built of many small lenses side by side, as a fly's are. Experts have long held that each lens was one clear crystal of calcite, the mineral of limestone, though some now ask whether the lenses turned to crystal only after death. Calcite does an odd thing to light. In most directions it splits a ray in two, so that whatever is seen through it looks double. Along one line through the crystal, called its axis, the light goes through unsplit. Experts checked which way that axis lay in the fossil lenses. What did they find that would have helped a trilobite not to see double?",
+     "answer": "It ran from the front of the lens to the back",
+     "choices": [
+      "It ran from the front of the lens to the back",
+      "It ran from the left of the lens to the right",
+      "It ran from the top of the lens to the bottom",
+      "It ran a different way in each of the lenses"
+     ],
+     "context": "Light passes through a lens from the front to the back, so with the axis lying that way little of it was split. Light that came in at a slant could still have been. Some trilobite eyes held more than 15,000 lenses. In 2019 Johan Lindgren's team found crane flies 54 million years old whose lenses, not crystal in life, had turned to calcite in the rock, and argued that trilobite lenses too may have been made mostly of living stuff. Two other experts answered in 2021 that evidence for this is lacking."
+    },
+    "why": "it fans out near edges"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Like a fly's' points to chitin, which is a wrong choice. Say what sets the trilobite apart: its armour was hardened with the same mineral as a clam shell, and its lenses, unlike an insect's, often lie in the rock still clear and whole. Say in a few words why 'have long held' is there, if the matter is now disputed."
+  },
+  "check": {
+   "of": "5d969c574203",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8027602/fullTextXML",
+    "https://www.sciencedaily.com/releases/2019/08/190815101550.htm"
+   ]
+  }
+ },
+ "90a5dca05e": {
+  "first": {
+   "question": "Anomalocaris, probably the biggest animal swimming in the Cambrian seas, carried two spiny grasping arms at the front of its head. In 2023 Russell Bicknell's team built a 3D computer model of one of its arms and tested how it would hold up and move. What prey did they conclude the arms were built for?",
+   "answer": "Soft-bodied swimmers in open water",
+   "choices": [
+    "Soft-bodied swimmers in open water",
+    "Hard-shelled swimmers in open water",
+    "Soft-bodied crawlers on the sea floor",
+    "Hard-shelled trilobites on the sea floor"
+   ],
+   "context": "The model's spines were fragile and would have bent or broken against hard shells, and the arms cut through the water best held out straight, the build of a fast hunter of soft prey swimming above the sea floor. Anomalocaris had long been pictured cracking trilobites; the team suggests large trilobites with crushing legs did much of that damage. The study reads the arm's build, not a meal, so the diet is still an inference."
+  },
+  "first_hash": "251e2fac86",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "251e2fac86",
+    "was": {
+     "question": "Anomalocaris, probably the biggest animal swimming in the Cambrian seas, carried two spiny grasping arms at the front of its head. In 2023 Russell Bicknell's team built a 3D computer model of one of its arms and tested how it would hold up and move. What prey did they conclude the arms were built for?",
+     "answer": "Soft-bodied swimmers in open water",
+     "choices": [
+      "Soft-bodied swimmers in open water",
+      "Hard-shelled swimmers in open water",
+      "Soft-bodied crawlers on the sea floor",
+      "Hard-shelled trilobites on the sea floor"
+     ],
+     "context": "The model's spines were fragile and would have bent or broken against hard shells, and the arms cut through the water best held out straight, the build of a fast hunter of soft prey swimming above the sea floor. Anomalocaris had long been pictured cracking trilobites; the team suggests large trilobites with crushing legs did much of that damage. The study reads the arm's build, not a meal, so the diet is still an inference."
+    },
+    "why": "The result of the test was left out, and trilobites were the best guess. The old picture and both results are told; the soft and the swimming follow. Key and choices kept."
+   },
+   {
+    "round": "p15",
+    "from": "d3eb40839b",
+    "was": {
+     "question": "Anomalocaris was a big hunter that swam in the Cambrian seas about 508 million years ago. It had two long arms at the front of its head, with thin spines along the underside. On the sea floor below crawled trilobites, animals with hard shells, and for years Anomalocaris was pictured crushing them. Russell Bicknell's team tested that idea in 2023 with a computer model of one arm. In the model the spines would have bent or broken on anything as hard as a trilobite's shell. The water held the arm back least when it was stretched straight out ahead, a good pose for a fast chase above the sea floor. What prey did the team conclude that the arms were built for?",
+     "answer": "Soft-bodied swimmers in open water",
+     "choices": [
+      "Soft-bodied swimmers in open water",
+      "Hard-shelled swimmers in open water",
+      "Soft-bodied crawlers on the sea floor",
+      "Hard-shelled trilobites on the sea floor"
+     ],
+     "context": "Spines so easily broken suit soft prey, and arms held out for speed suit prey that swims. Some trilobites do have healed wounds from a hunter's bite, and one of the team suggests that other, larger trilobites with strong crushing legs did much of that damage. The study read the build of an arm and not the remains of a meal, so what Anomalocaris really ate is still worked out from clues."
+    },
+    "why": "the study found bending only"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The result of the test is left out, and hard trilobites are the best guess. Say that people had long pictured it crushing trilobites, that in the model the long thin spines would have broken on a hard shell, and that it swam fastest with the arms held straight out in front; then ask."
+  },
+  "check": {
+   "of": "04d9c7a9ba19",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1098/rspb.2023.0638&resultType=core&format=json",
+    "https://www.nhm.ac.uk/discover/news/2023/july/cambrian-apex-predator-probably-preferred-soft-bodied-prey.html"
+   ]
+  }
+ },
+ "955149331a": {
+  "first": {
+   "question": "Charles Walcott described Pikaia, a small, flattened Cambrian animal about four centimetres long, as a bristle worm in 1911, reading the bands across its body as a worm's segments. Simon Conway Morris and Jean-Bernard Caron examined 114 specimens in 2012. What did they find the bands to be?",
+   "answer": "V-shaped blocks of muscle",
+   "choices": [
+    "V-shaped blocks of muscle",
+    "Overlapping plates of armour",
+    "Rows of slits for breathing",
+    "Lines of yearly growth"
+   ],
+   "context": "Walcott's simple lines turned out to be about a hundred V-shaped blocks of muscle, the kind that run along a fish's side and mark the chordates, the phylum of fish and people. A 2024 study by Giovanni Mussini's team argued the fossil had been drawn upside down, which put a nerve cord along its back, another chordate sign; whether it had a notochord is still argued. Pikaia was an early side branch of the chordates, not our direct ancestor."
+  },
+  "first_hash": "a8e7b53272",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a8e7b53272",
+    "was": {
+     "question": "Charles Walcott described Pikaia, a small, flattened Cambrian animal about four centimetres long, as a bristle worm in 1911, reading the bands across its body as a worm's segments. Simon Conway Morris and Jean-Bernard Caron examined 114 specimens in 2012. What did they find the bands to be?",
+     "answer": "V-shaped blocks of muscle",
+     "choices": [
+      "V-shaped blocks of muscle",
+      "Overlapping plates of armour",
+      "Rows of slits for breathing",
+      "Lines of yearly growth"
+     ],
+     "context": "Walcott's simple lines turned out to be about a hundred V-shaped blocks of muscle, the kind that run along a fish's side and mark the chordates, the phylum of fish and people. A 2024 study by Giovanni Mussini's team argued the fossil had been drawn upside down, which put a nerve cord along its back, another chordate sign; whether it had a notochord is still argued. Pikaia was an early side branch of the chordates, not our direct ancestor."
+    },
+    "why": "The stem never said how it moved or what became of the worm idea, and slits or plates fitted. The V shape, the fish, the soft body and the eel-like swimming are told, and the bands' job settles what they were. Same key, shorter."
+   },
+   {
+    "round": "p15",
+    "from": "9c6052f595",
+    "was": {
+     "question": "Pikaia was a small sea animal, about 4 centimeters long and flattened from side to side, that lived about 508 million years ago. Bands ran across its body, and in 1911 Charles Walcott took them for the rings of a worm. A century later Simon Conway Morris and Jean-Bernard Caron looked closely at 114 of the fossils. They counted about a hundred bands, one behind another from the front of the body to the back, and each band was bent into a V. Fish have zigzag bands much like them, just under the skin. Pikaia had no bones and no armor, and it seems to have swum as an eel does, by throwing its body into curves. What were the bands?",
+     "answer": "Blocks of muscle",
+     "choices": [
+      "Blocks of muscle",
+      "Ribs of hard bone",
+      "Folds of loose skin",
+      "Slits for breathing"
+     ],
+     "context": "The muscles on each side pulled in turn and bent the body one way and then the other. The flakes of a cooked fish are blocks of the same kind. They are one of the signs that led most scientists to count Pikaia as an early member of the chordates, the great group that takes in fish and people. In 2024 Giovanni Mussini's team argued that the fossils had long been read upside down. Pikaia was a side branch and not our direct ancestor."
+    },
+    "why": "the front ones were not"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how it moved (it swam by bending its flat body from side to side) and that it had a stiff rod along its back, or tell that the bands were V-shaped blocks of muscle like those in a fish fillet and ask what this made of the 'worm'. As told, rows of breathing slits or plates fit too."
+  },
+  "check": {
+   "of": "39785dbd3e9e",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pikaia"
+   ]
+  }
+ },
+ "f5df335ab2": {
+  "first": {
+   "question": "Most buried animals still rot: microbes in the mud break down their soft parts and leave only shells, bones and teeth. Yet the Burgess Shale of Canada and the older Chengjiang beds of China keep Cambrian worms, guts, gills and legs as thin dark films. What do Robert Gaines and colleagues argue stopped the rot?",
+   "answer": "A seal that starved the microbes of oxygen and sulfate",
+   "choices": [
+    "A seal that starved the microbes of oxygen and sulfate",
+    "Deep cold that slowed the microbes nearly to a stop",
+    "Salty water that killed the microbes like a pickle",
+    "A sea in which decay microbes had not yet evolved"
+   ],
+   "context": "Mud slumping into deeper water buried the animals within hours to days, and a crust of cement formed at the top of each bed and sealed the mud. In Cambrian seas low in sulfate, with little oxygen at the bottom, the microbes of decay ran short of the chemicals they need to break down flesh. Once burrowing animals churned the sea floor, such films became rare in younger rocks."
+  },
+  "first_hash": "732c4b23be",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "732c4b23be",
+    "was": {
+     "question": "Most buried animals still rot: microbes in the mud break down their soft parts and leave only shells, bones and teeth. Yet the Burgess Shale of Canada and the older Chengjiang beds of China keep Cambrian worms, guts, gills and legs as thin dark films. What do Robert Gaines and colleagues argue stopped the rot?",
+     "answer": "A seal that starved the microbes of oxygen and sulfate",
+     "choices": [
+      "A seal that starved the microbes of oxygen and sulfate",
+      "Deep cold that slowed the microbes nearly to a stop",
+      "Salty water that killed the microbes like a pickle",
+      "A sea in which decay microbes had not yet evolved"
+     ],
+     "context": "Mud slumping into deeper water buried the animals within hours to days, and a crust of cement formed at the top of each bed and sealed the mud. In Cambrian seas low in sulfate, with little oxygen at the bottom, the microbes of decay ran short of the chemicals they need to break down flesh. Once burrowing animals churned the sea floor, such films became rare in younger rocks."
+    },
+    "why": "Nothing pointed to a seal, and sulfate was a new word in the answer. The stem now tells what the microbes need, where it comes from and that there was a crust. KEY CHANGED: from what stopped the rot to how the crust did it."
+   },
+   {
+    "round": "p15",
+    "from": "c0fb80e743",
+    "was": {
+     "question": "Two famous beds of rock, one in Canada and one in China, still show the soft parts of animals that died more than 500 million years ago: whole worms, guts, gills and legs, kept as thin dark films. Soft parts usually rot within weeks, even under mud, because microbes there eat them. To do it the microbes need oxygen or, where there is none, sulfate, a salt in sea water. Both seep down into the mud from the sea. In these beds fine mud had buried the animals fast, and soon a hard crust of limy cement formed on top of the mud. Robert Gaines and his colleagues think that the crust stopped the rot. How, in their view, did it do so?",
+     "answer": "It cut the microbes off from the sea water above",
+     "choices": [
+      "It cut the microbes off from the sea water above",
+      "It made the sea water above too salty for microbes",
+      "It filled the mud with lime that killed the microbes",
+      "It kept the mud under it too cold for the microbes"
+     ],
+     "context": "Shut in under the crust, the microbes ran short of what they needed, and the rot stopped early. The seas of that age held little sulfate to begin with, and there was little oxygen at the bottom. Later, once burrowing animals churned up the sea floor, films like these became rare. Other studies suggest that certain clays in the mud also helped, by poisoning the microbes."
+    },
+    "why": "some can use other things"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem points to a seal over salt or cold, and sulfate is a new word in the answer. Say that microbes in mud live on oxygen, or on sulfate, a salt that seeps down from the sea water, that these were ordinary warm seas, and that the beds have a hard limy crust laid down early on top of the mud."
+  },
+  "check": {
+   "of": "498a448a1a3d",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.1111784109&resultType=core&format=json",
+    "https://www.eurekalert.org/news-releases/862236"
+   ]
+  }
+ }
+}

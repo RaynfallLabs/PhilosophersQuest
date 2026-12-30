@@ -187,4 +187,27 @@ F44. Another study, Axel Newton and colleagues (Communications Biology 4: 51, 20
   - https://www.sci.news/biology/thylacine-gray-wolf-cranial-convergence-09325.html
   - https://www.doi.org/10.1038/s42003-020-01569-x
 F45. Turtles are the sister group of the archosaurs (Archelosauria), splitting from them about 255 million years ago, so crocodilians are closer kin to birds than turtles are, but not "much" closer.
-  - https://grokipedia.com/page/Archelosauria ("recovered turtles as the sister group to archosaurs"; about 255 million years ago)
+  - https://grokipedia.com/page/Archelosauria ("recovered turtles as the sister group to archosaurs"; about 255 million years ago)
+
+## Added in the mending (2026-12-28)
+F46. The hyrax's look and odd parts: a stocky build "that superficially resembles rodents such as marmots or groundhogs"; "a prominent pair of long, pointed tusk-like upper incisors, which are reminiscent of the elephant"; "flattened nails on the tips of their digits, rather than the curved, elongated claws usually seen on mammals"; "most mammalian tusks develop from the canines".
+  - https://grokipedia.com/page/Hyrax
+  - https://en.wikipedia.org/wiki/Rock_hyrax
+  - https://en.wikipedia.org/wiki/Hyrax
+F47. The hyena's place by DNA: Koepfli and colleagues (Molecular Phylogenetics and Evolution 38, 2006: 603-620) read four nuclear gene segments and the whole mitochondrial cytochrome b gene, and found the hyenas and the mongooses (with Madagascar's carnivores) to be sister groups among the cat-like carnivores, parted about 29.2 million years ago (abstract). Wikipedia: hyenas are "wolf-like in build", like the dogs "due to convergent evolution", and the spotted hyena catches prey "by wearing them down in long chases". The two-roomed ear bone of the cat-like branch is NOT used: in hyenas its dividing wall is hard to see and how it forms is disputed (Semenov 1996).
+  - https://www.pubmed.gov/16503281/
+  - https://en.wikipedia.org/wiki/Hyena
+  - https://animaldiversity.org/accounts/Hyaenidae
+F48. The red panda's head and body are 51-64 cm long and it weighs 3.7-6.4 kg, not much more than a big house cat (the comparison is ours). "Early classifications oscillated between Procyonidae and Ursidae"; genes place it nearest the raccoons, skunks and weasels, as the first branch of that group to part from the rest.
+  - https://grokipedia.com/page/Red_panda
+  - https://en.wikipedia.org/wiki/Red_panda
+F49. The North American porcupine "migrated from South America, where all New World porcupines or hystricomorphs evolved", during the Great American Interchange, "after the Isthmus of Panama rose 3 million years ago" (a 2024 study puts the move at about 3-4 million years ago).
+  - https://en.wikipedia.org/wiki/North_American_porcupine
+  - https://en.wikipedia.org/wiki/Erethizon
+F50. "The giant anteater has no teeth"; it eats mainly ants and termites with "its long, sticky tongue", and its coat hairs are long. Pangolins eat mostly ants and termites, have no teeth and have a tongue "like those of the giant anteater". (The aardwolf, a hyena, also licks up termites, so the stem says "No cat, dog or sloth", not "none of their kin".)
+  - https://en.wikipedia.org/wiki/Giant_anteater
+  - https://en.wikipedia.org/wiki/Pangolin
+F51. What the blubber means: it is "only found in animals capable of maintaining body temperatures independent of ambient conditions" (NC State release); "At a minimum, the presence of blubber implies that ichthyosaurs could maintain a steady body temperature", though it is "not conclusive evidence for warm-bloodedness like that in modern mammals" (National Geographic). The living animals that have it are warm-bodied ones of the sea such as whales, seals and leatherback turtles (Smithsonian, search result). The team suggests that ichthyosaurs lost the scaly skin of other reptiles.
+  - https://news.ncsu.edu/?p=479853
+  - https://www.nationalgeographic.com/science/article/incredible-jurassic-ichthyosaur-fossil-preserves-skin-blubber
+  - https://www.smithsonianmag.com/science-nature/whales-and-dolphins-prehistoric-fish-lizards-kept-warm-blubber-180970958/ (search result)

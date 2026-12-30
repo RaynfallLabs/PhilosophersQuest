@@ -2,11 +2,11 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "d087ddb591": {
+  "6479bcc8a8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(57>45)"
+    "voice: too_long(84>60)"
    ],
    "flag": []
   },
@@ -55,10 +55,12 @@
     "a bare number answers a \"how much / what percentage\" stem (Wonder Pattern 4: key a named thing, or let the stem build the number)"
    ]
   },
-  "8dec9f9c67": {
+  "bf43ef06a1": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(68>60)"
+   ],
    "flag": []
   },
   "ec7e9e3d4a": {

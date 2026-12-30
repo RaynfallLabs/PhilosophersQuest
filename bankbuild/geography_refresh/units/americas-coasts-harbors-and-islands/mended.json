@@ -1,0 +1,50 @@
+{
+ "f530268d4e": {
+  "first": {
+   "question": "Diamond Shoals, sandbars hidden under the waves and always shifting, reach about 8 miles out to sea from one cape. With hurricanes and nor'easters, they have sunk hundreds of ships in the waters known as the Graveyard of the Atlantic. From which cape do the shoals reach out?",
+   "answer": "Cape Hatteras",
+   "choices": [
+    "Cape Hatteras",
+    "Cape Lookout",
+    "Cape Fear",
+    "Cape May"
+   ],
+   "context": "Diamond Shoals reach out from Cape Hatteras, where the National Park Service reckons more than 1,000 ships have been lost; the Union ironclad Monitor sank in a storm about 16 miles off the cape in 1862. The Graveyard of the Atlantic takes in much of the North Carolina coast, with Cape Fear's Frying Pan Shoals among its other dangers, while Cape Lookout ends the Core Banks to the south and Cape May stands in New Jersey at the mouth of Delaware Bay."
+  },
+  "first_hash": "79fbd89d92",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "79fbd89d92",
+    "was": {
+     "question": "Diamond Shoals, sandbars hidden under the waves and always shifting, reach about 8 miles out to sea from one cape. With hurricanes and nor'easters, they have sunk hundreds of ships in the waters known as the Graveyard of the Atlantic. From which cape do the shoals reach out?",
+     "answer": "Cape Hatteras",
+     "choices": [
+      "Cape Hatteras",
+      "Cape Lookout",
+      "Cape Fear",
+      "Cape May"
+     ],
+     "context": "Diamond Shoals reach out from Cape Hatteras, where the National Park Service reckons more than 1,000 ships have been lost; the Union ironclad Monitor sank in a storm about 16 miles off the cape in 1862. The Graveyard of the Atlantic takes in much of the North Carolina coast, with Cape Fear's Frying Pan Shoals among its other dangers, while Cape Lookout ends the Core Banks to the south and Cape May stands in New Jersey at the mouth of Delaware Bay."
+    },
+    "why": "Places the cape at the bend of the Outer Banks and gives its striped lighthouse, since Lookout and Fear have shoals on the same coast."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place the cape: the outermost bend of North Carolina's Outer Banks, where the tall striped lighthouse stands. Cape Lookout and Cape Fear are on the same coast with wrecking shoals of their own, and the stem names no state or island to tell them apart."
+  },
+  "check": {
+   "of": "d8c12827f037",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cape_Hatteras",
+    "https://www.nps.gov/caha/learn/historyculture/shipwrecks.htm",
+    "https://www.nps.gov/articles/000/hatteras-lighthouse-restoration-update-fall-2026.htm",
+    "https://en.wikipedia.org/wiki/USS_Monitor"
+   ]
+  }
+ }
+}

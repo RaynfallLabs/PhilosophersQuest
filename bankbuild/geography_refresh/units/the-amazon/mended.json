@@ -1,0 +1,265 @@
+{
+ "6a8d716889": {
+  "first": {
+   "question": "Manaus, often called the largest city on the Amazon, has its waterfront and busy port on the bank of a great tributary, about 10 km above the point where that tributary joins the main stream. Which tributary is it?",
+   "answer": "the Rio Negro",
+   "choices": [
+    "the Rio Negro",
+    "the Madeira",
+    "the Tapajós",
+    "the Xingu"
+   ],
+   "context": "Manaus spreads along the Rio Negro, the Amazon's second-largest tributary, and a bridge about 3.6 km long, opened in 2011, crosses it there, while no bridge crosses the Amazon's own main stream. The Tapajós and the Xingu join the Amazon hundreds of kilometers to the east."
+  },
+  "first_hash": "196d40b955",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "196d40b955",
+    "was": {
+     "question": "Manaus, often called the largest city on the Amazon, has its waterfront and busy port on the bank of a great tributary, about 10 km above the point where that tributary joins the main stream. Which tributary is it?",
+     "answer": "the Rio Negro",
+     "choices": [
+      "the Rio Negro",
+      "the Madeira",
+      "the Tapajós",
+      "the Xingu"
+     ],
+     "context": "Manaus spreads along the Rio Negro, the Amazon's second-largest tributary, and a bridge about 3.6 km long, opened in 2011, crosses it there, while no bridge crosses the Amazon's own main stream. The Tapajós and the Xingu join the Amazon hundreds of kilometers to the east."
+    },
+    "why": "Nothing in the stem marked this river from three others. Now its tea-dark water and its naming for color are told, and only one of the four names is a color word."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Four real tributaries of the Amazon and not one fact about the river itself. Say that its water is dark as tea and runs beside the muddy Amazon for miles before the two mix, and that its name comes from that color."
+  },
+  "check": {
+   "of": "2868db35d832",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rio_Negro_(Amazon)",
+    "https://en.wikipedia.org/wiki/Meeting_of_Waters",
+    "https://www.iflscience.com/the-amazon-is-the-worlds-second-longest-river-and-it-doesnt-have-a-single-bridge-heres-why-83308"
+   ]
+  }
+ },
+ "3b83c14220": {
+  "first": {
+   "question": "Fortunes from the rubber trade paid for a grand opera house deep in the rainforest, the Teatro Amazonas, opened in 1896 with Italian marble inside and a dome of 36,000 tiles in green, yellow and blue. Ocean-going ships reach its city about 1,500 km upriver from the sea. Which city is it?",
+   "answer": "Manaus",
+   "choices": [
+    "Manaus",
+    "Belém",
+    "Iquitos",
+    "Santarém"
+   ],
+   "context": "The Teatro Amazonas still stands in central Manaus, its dome painted in the colors of Brazil's flag, and its stage curtain shows the Meeting of the Waters near the city. The tiles of its dome came from Alsace (now in France), its steel from Glasgow and its marble from Carrara in Italy."
+  },
+  "first_hash": "4c3327cf2f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4c3327cf2f",
+    "was": {
+     "question": "Fortunes from the rubber trade paid for a grand opera house deep in the rainforest, the Teatro Amazonas, opened in 1896 with Italian marble inside and a dome of 36,000 tiles in green, yellow and blue. Ocean-going ships reach its city about 1,500 km upriver from the sea. Which city is it?",
+     "answer": "Manaus",
+     "choices": [
+      "Manaus",
+      "Belém",
+      "Iquitos",
+      "Santarém"
+     ],
+     "context": "The Teatro Amazonas still stands in central Manaus, its dome painted in the colors of Brazil's flag, and its stage curtain shows the Meeting of the Waters near the city. The tiles of its dome came from Alsace (now in France), its steel from Glasgow and its marble from Carrara in Italy."
+    },
+    "why": "The stem named no country and Iquitos was a rubber town on the same river. Now it gives Brazil, the distance from the sea and the size; Santarém, which only a local fact ruled out, gives way to Brasília."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Name the country and the river: the largest city of Brazil's rainforest, where the dark Rio Negro joins the Amazon. The stem says only 'deep in the rainforest' and 'upriver', and Iquitos in Peru was a rubber city on the same river."
+  },
+  "check": {
+   "of": "b66db28a9a70",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amazon_Theatre",
+    "https://en.wikipedia.org/wiki/Manaus"
+   ]
+  }
+ },
+ "a2af896629": {
+  "first": {
+   "question": "About half a million people live in a river port on the upper Amazon that is often called the largest city in the world that no road reaches. People and goods arrive by boat or by plane, and small ocean-going ships sail about 3,600 km up from the Atlantic to its docks. Which city is it?",
+   "answer": "Iquitos",
+   "choices": [
+    "Iquitos",
+    "Manaus",
+    "Belém",
+    "Pucallpa"
+   ],
+   "context": "Iquitos, known as the capital of the Peruvian Amazon, has no road to the rest of Peru, and in one riverside neighborhood many wooden houses float on rafts that rise and fall with the river. Manaus and Belém are bigger, but highways reach them, and Pucallpa, on the Ucayali, has been linked to Lima by road since 1945."
+  },
+  "first_hash": "c1ed4c289b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c1ed4c289b",
+    "was": {
+     "question": "About half a million people live in a river port on the upper Amazon that is often called the largest city in the world that no road reaches. People and goods arrive by boat or by plane, and small ocean-going ships sail about 3,600 km up from the Atlantic to its docks. Which city is it?",
+     "answer": "Iquitos",
+     "choices": [
+      "Iquitos",
+      "Manaus",
+      "Belém",
+      "Pucallpa"
+     ],
+     "context": "Iquitos, known as the capital of the Peruvian Amazon, has no road to the rest of Peru, and in one riverside neighborhood many wooden houses float on rafts that rise and fall with the river. Manaus and Belém are bigger, but highways reach them, and Pucallpa, on the Ucayali, has been linked to Lima by road since 1945."
+    },
+    "why": "The stem never said the country, so Manaus fit, and only a local fact ruled out Pucallpa. Now Peru and its rainforest are named, and the Peruvian wrong choices are cities a student can place."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Name the country: it is in the rainforest of north-eastern Peru, far upstream of Brazil's Manaus. The stem places the city only on 'the upper Amazon'."
+  },
+  "check": {
+   "of": "121257d5e6fb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iquitos",
+    "https://en.wikipedia.org/wiki/Amazon_River"
+   ]
+  }
+ },
+ "893c0c3210": {
+  "first": {
+   "question": "Gathering rivers from Bolivia, the biggest tributary of the Amazon flows north along part of the border between Bolivia and Brazil, and its water runs brown with mud washed down from the Andes. Which river is it?",
+   "answer": "the Madeira",
+   "choices": [
+    "the Madeira",
+    "the Rio Negro",
+    "the Tapajós",
+    "the Xingu"
+   ],
+   "context": "The Madeira, whose name is Portuguese for wood, carries about 15 percent of all the water in the Amazon's basin, and joins the Amazon about 145 km east of Manaus. The Rio Negro is the second-largest tributary, and the Tapajós and the Xingu are clear rivers that flow north from the highlands of central Brazil."
+  },
+  "first_hash": "a884cf2007",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a884cf2007",
+    "was": {
+     "question": "Gathering rivers from Bolivia, the biggest tributary of the Amazon flows north along part of the border between Bolivia and Brazil, and its water runs brown with mud washed down from the Andes. Which river is it?",
+     "answer": "the Madeira",
+     "choices": [
+      "the Madeira",
+      "the Rio Negro",
+      "the Tapajós",
+      "the Xingu"
+     ],
+     "context": "The Madeira, whose name is Portuguese for wood, carries about 15 percent of all the water in the Amazon's basin, and joins the Amazon about 145 km east of Manaus. The Rio Negro is the second-largest tributary, and the Tapajós and the Xingu are clear rivers that flow north from the highlands of central Brazil."
+    },
+    "why": "No sixth grader has met four Amazon tributaries by name, and nothing pointed to one. Now the Madeira is told, and the question asks where its mud comes from: the stem gives the countries where it starts and the clear rivers of the Brazilian highlands."
+   },
+   {
+    "round": "p2",
+    "from": "4b9888eeaa",
+    "was": {
+     "question": "The Madeira, the biggest river that flows into the Amazon, is brown with mud. It gathers most of its water from rivers that start in Bolivia and Peru, far to the west, where rain washes loose soil down steep slopes. Other great rivers that join the Amazon from the south, such as the Xingu, begin in the old, worn highlands of central Brazil and are known for their clear water. Where does most of the Madeira's mud come from?",
+     "answer": "the mountainsides of the Andes",
+     "choices": [
+      "the mountainsides of the Andes",
+      "the highlands of central Brazil",
+      "the Guiana Highlands of Venezuela",
+      "the Atacama Desert of Chile"
+     ],
+     "context": "Rain on the eastern side of the Andes carries soil down into the streams that become the Madeira. Scientists reckon that nine-tenths or more of the mud in the Amazon itself began in those mountains. The highlands of Brazil are very old, hard rock with little loose soil left, so the rivers that start there run clearer. The Guiana Highlands lie north of the Amazon, and the Atacama gets almost no rain to wash soil anywhere. The Madeira's name is Portuguese for wood."
+    },
+    "why": "about half, by the gauges; direction from the river's mouth; source: compacted ground, little sediment"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A sixth grader has met neither the Madeira nor the Xingu nor the Tapajós, and nothing points to one of them. Say that its name is the Portuguese word for wood, for the tree trunks it carries down in flood, and that the other big southern tributaries run clear."
+  },
+  "check": {
+   "of": "5df8f2af5f1e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Madeira_River"
+   ]
+  }
+ },
+ "f552fd6099": {
+  "first": {
+   "question": "Belém, a port city just south of the equator, gets rain in every month of the year, and even its driest month, September, brings about 120 mm (nearly 5 inches). At what time of day does the rain fall there most often?",
+   "answer": "in the afternoon",
+   "choices": [
+    "in the afternoon",
+    "in the morning",
+    "in the late evening",
+    "around midnight"
+   ],
+   "context": "Through the morning the sun heats the damp air over Belém, and by afternoon tall clouds bring heavy showers and thunderstorms, a rhythm found across the hot, wet Amazon near the equator. Belém's rainiest months run from December to May."
+  },
+  "first_hash": "110cf2240b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "110cf2240b",
+    "was": {
+     "question": "Belém, a port city just south of the equator, gets rain in every month of the year, and even its driest month, September, brings about 120 mm (nearly 5 inches). At what time of day does the rain fall there most often?",
+     "answer": "in the afternoon",
+     "choices": [
+      "in the afternoon",
+      "in the morning",
+      "in the late evening",
+      "around midnight"
+     ],
+     "context": "Through the morning the sun heats the damp air over Belém, and by afternoon tall clouds bring heavy showers and thunderstorms, a rhythm found across the hot, wet Amazon near the equator. Belém's rainiest months run from December to May."
+    },
+    "why": "The stem told how much rain falls and nothing of what makes it, so any hour fit. Now the morning sun, the rising air and the clouds of the hottest hours are told."
+   },
+   {
+    "round": "p2",
+    "from": "f552fd6099",
+    "was": {
+     "question": "Belém is a port in northern Brazil, so close to the equator that the midday sun climbs high overhead all year. From early morning the sun heats the wet forest and the rivers around the city. Warm, damp air rises, cools and piles up into clouds, and by the hottest hours of the day those clouds stand as tall as mountains. Taking the year as a whole, at what time of day does rain fall there most often?",
+     "answer": "in the afternoon",
+     "choices": [
+      "in the afternoon",
+      "in the morning",
+      "in the late evening",
+      "around midnight"
+     ],
+     "context": "Scientists who counted Belém's rain hour by hour from 2003 to 2015 found that it peaks at about four in the afternoon. In the drier months, damp wind off the sea helps to set the storms off. The rain does not keep to a clock, though: some days have none, and in June and July much of it falls at night. No month there is dry, and even September, the driest, brings about 120 mm, nearly 5 inches."
+    },
+    "why": "what all the sources share"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells how much rain falls but nothing of what makes it, so any hour fits, and the 'why' matters more than the hour. Add: 'Most mornings there begin bright, and the sun heats the wet ground and the forest, sending warm, damp air upward', or ask why the rain comes in the afternoon."
+  },
+  "check": {
+   "of": "f6ed6197da81",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ojs.ufgd.edu.br/rbclima/article/view/14078",
+    "https://oliberal.com/belem/por-que-chove-tanto-em-belem-especialista-explica-esse-fenomeno-1.817528",
+    "https://en.wikipedia.org/wiki/Belém"
+   ]
+  }
+ }
+}

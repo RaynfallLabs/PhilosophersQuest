@@ -12,7 +12,7 @@
     "About one in every twenty",
     "About ninety-nine in every hundred"
    ],
-   "context": "About 5 of the 99 false ideas pass by chance beside the 1 true one, so about five of every six passes are false, though each cleared the same bar; ninety-nine in a hundred is the share of all the ideas tested that are false, not of the passes. That was the point of Ioannidis's paper 'Why Most Published Research Findings Are False': when few of the ideas tested are true, even a fair test passes more flukes than truths, and his remedies were larger studies, studies registered before they begin, and judging the whole body of evidence. Leah Jager and Jeffrey Leek argued in 2014 that his model rested on assumptions rather than data, and estimated the false share in top medical journals at about 14 percent.",
+   "context": "About 5 of the 99 false ideas pass by chance beside the 1 true one, so about five of every six passes are false, though each cleared the same bar; ninety-nine in a hundred is the share of all the ideas tested that are false, not of the passes. That was the point of Ioannidis's paper \"Why Most Published Research Findings Are False\": when few of the ideas tested are true, even a fair test passes more flukes than truths, and his remedies were larger studies, studies registered before they begin, and judging the whole body of evidence. Leah Jager and Jeffrey Leek argued in 2014 that his model rested on assumptions rather than data, and estimated the false share in top medical journals at about 14 percent.",
    "facts": [
     "F1",
     "F2",
@@ -44,38 +44,40 @@
   {
    "tier": 5,
    "topic": "when-results-do-not-replicate",
-   "question": "Brian Nosek, a psychologist at the University of Virginia, led about 270 researchers in repeating 100 studies printed in 2008 in three leading psychology journals, consulting the original authors as they went. Ninety-seven of the originals had reported a significant result, one unlikely to arise by chance alone. When the team reported in 2015, how many of those 97 had come out significant again?",
-   "answer": "About a third of them",
+   "question": "Brian Nosek, a psychologist at the University of Virginia, wanted to know how well his field's findings hold up when others repeat them. He led about 270 researchers in repeating 100 studies printed in 2008 in three leading psychology journals. They asked the first authors for advice, used the same materials where they could, and tested enough people to have a good chance of catching each effect. Ninety-seven of the first studies had reported a significant result, one unlikely to arise by chance alone. In 2015 the team reported that only 35 of those 97 had come out significant again. Even a real effect can be missed by bad luck in a repeat. What do those numbers show?",
+   "answer": "That a single study cannot settle a question",
    "choices": [
-    "About a third of them",
-    "About two thirds of them",
-    "Nearly all of them",
-    "About one in ten of them"
+    "That a single study cannot settle a question",
+    "That the 62 other findings were false",
+    "That the repeats were done with too little care",
+    "That no finding in psychology can be trusted"
    ],
-   "context": "Thirty-five of the 97 did, about 36 percent, and the effects the repeats found were on average about half the size first reported. Nosek's team wrote that it could not say whether each failure meant the original effect was false, or whether the repeat had missed a real effect or differed from the original in some unnoticed way.",
+   "context": "Some first results may have been flukes, and some repeats may have missed a real effect or differed from the original in a way that no one noticed. Nosek's team said that it could not tell which, case by case. The effects in the repeats were on average about half the size first reported. In 2016 Daniel Gilbert and three colleagues argued that so many failures could be expected by chance even if every first finding were true; Nosek's side answered that neither a hopeful nor a gloomy verdict was yet warranted. Either way, the way to find out is to test again, and with more people.",
    "facts": [
     "F7",
     "F8",
-    "F9"
+    "F9",
+    "F32"
    ],
    "grade_note": "Ninth-grade science names replicable results as a core scientific value, and this project is the best-known measurement of how often published results replicate."
   },
   {
    "tier": 5,
    "topic": "when-results-do-not-replicate",
-   "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn played 20 students either the Beatles song 'When I'm Sixty-Four' or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: going by their birth dates, the Beatles listeners were nearly a year and a half younger. What did the three set out to show?",
+   "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn had 20 students listen to either the Beatles song \"When I'm Sixty-Four\" or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: the Beatles listeners were nearly a year and a half younger. No song can change a birth date, as the three well knew, and yet they had made up nothing. They had gone on adding students until the result came out significant. They had asked many other questions too, and only afterwards picked one, the father's age, and corrected the numbers to allow for it. They had also left a third group of listeners out of their report of the result. Researchers in their field often did such things in good faith. What did the three set out to show?",
    "answer": "That common ways of handling data can make a false result look real",
    "choices": [
     "That common ways of handling data can make a false result look real",
     "That many results in their field had been made up by their own authors",
-    "That no single study, however careful, can be trusted on its own",
-    "That a song can make its listeners feel younger than they are"
+    "That a song can make its listeners feel younger than they are",
+    "That no study, however carefully it is planned, can ever be trusted"
    ],
-   "context": "The data were real, but the three handled them in ways common in their field: they added students until the result crossed the line, chose afterwards which measure to adjust for, and left out one of the groups they had tested. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking, and the three answered it with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data.",
+   "context": "Later in the same paper the three laid all of this bare. Each choice looked harmless, but each was one more chance for luck to cross the line. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent that a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking. The three did not accuse their colleagues of cheating. They answered the problem with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data.",
    "facts": [
     "F10",
     "F11",
-    "F29"
+    "F29",
+    "F33"
    ],
    "grade_note": "Ninth graders learn to judge an investigation by how its data were analysed, and this deliberately absurd study is the standard demonstration of p-hacking."
   },
@@ -101,18 +103,19 @@
   {
    "tier": 5,
    "topic": "when-results-do-not-replicate",
-   "question": "Robert Rosenthal, a psychologist, named the 'file drawer problem' in 1979: studies that find nothing go unpublished, so the journals lean toward success. Annie Franco, Neil Malhotra and Gabor Simonovits followed 221 experiments run through one funded program from 2002 to 2012, to see what became of those that found nothing. Most of those were never published. What, mostly, kept them out of print?",
-   "answer": "Their own authors, who never wrote them up",
+   "question": "Robert Rosenthal, a psychologist, named the \"file drawer problem\" in 1979: studies that find nothing tend to stay in a drawer, where no reader hears of them. Annie Franco, Neil Malhotra and Gabor Simonovits followed 221 experiments run through one American program from 2002 to 2012. The program had checked every plan beforehand, for sound methods and for enough people tested. Yet of the experiments that found nothing, about two thirds had never been written up, so no journal ever saw them. The three asked the authors why, and 26 who had written nothing answered in detail. What reason did most of the 26 give?",
+   "answer": "They thought that no journal would print such a result",
    "choices": [
-    "Their own authors, who never wrote them up",
-    "Journal editors, who turned them down",
-    "Peer reviewers, who judged their methods poor",
-    "The program's funders, who held them back"
+    "They thought that no journal would print such a result",
+    "They had come to think that their methods were unsound",
+    "They had tested too few people to be sure of anything",
+    "Several journals had already turned their papers down"
    ],
-   "context": "Nearly two thirds of the studies that found nothing were never even written up: some authors expected journals to reject them, and others simply lost interest. Strong results were about 40 percentage points more likely to be published than null ones, so a reader of the journals alone sees far more of the ideas that worked than of those that failed. The three called for studies to be registered before they are run.",
+   "context": "Fifteen of the 26 had dropped the work because they thought a study that found nothing could not be published, even when they found it interesting themselves; most of the rest had turned to other projects. Strong results were about 40 percentage points more likely to be published than null ones, so a reader of the journals alone sees far more of the ideas that worked than of those that failed. Yet among the studies that did get written up, the three found no clear link between a strong result and being published. They called for studies to be registered before they are run.",
    "facts": [
     "F13",
-    "F14"
+    "F14",
+    "F34"
    ],
    "grade_note": "Ninth graders learn honest reporting as a scientific value, and the file drawer shows how leaving out dull results bends the published record."
   },
@@ -138,20 +141,21 @@
   {
    "tier": 5,
    "topic": "when-results-do-not-replicate",
-   "question": "Peer reviewers, experts who read a paper before a journal prints it, passed dozens of Diederik Stapel's papers in leading journals. Stapel, a Dutch social psychologist, had made up their data, which he said came from contacts at schools. Who first reported him, in 2011?",
+   "question": "Diederik Stapel, a Dutch social psychologist, made up the numbers behind dozens of papers. Peer reviewers, experts who read a paper before a journal prints it, let them through. He told those who worked with him that the answers had been collected at schools and had come straight to him, and he handed them finished files of numbers to study. He was reported at last in August 2011. The three who did it had kept watch for months, until they had gathered enough oddities in his numbers to show that something was wrong. They had much to lose if they were wrong, for their own careers hung on him. Who were they?",
    "answer": "Young researchers he was supervising",
    "choices": [
     "Young researchers he was supervising",
-    "Statisticians at another university who checked his numbers",
-    "A lab that tried and failed to repeat his work",
-    "A journal editor who checked up on his schools"
+    "Statisticians at another university",
+    "Rivals who had failed to repeat his work",
+    "Journal editors who had called his schools"
    ],
-   "context": "In late August 2011 three young researchers he supervised took their doubts to the head of the department, Marcel Zeelenberg; asked to name his schools, Stapel said they did not exist. Reviewers see the write-up, not the raw data, and the investigators found that his data had a telltale look: large effects, few missing or odd scores, and hypotheses that were rarely wrong. Pim Levelt, who led one of the inquiries, said that 'the scientific checks and balances process has failed at several levels'; the final report of 2012 counted 55 fraudulent publications.",
+   "context": "The three took their doubts to the head of the department, Marcel Zeelenberg, and when Stapel was asked to name his schools he said that they did not exist. Reviewers had seen only the write-up, not the files, though the final report of 2012 said that they should have noticed impossible results in the printed tables too. It praised the three for showing more courage than the professors around them, two of whom had thought his data too good to be true. It counted 55 fraudulent publications.",
    "facts": [
     "F18",
     "F19",
     "F20",
-    "F21"
+    "F21",
+    "F35"
    ],
    "grade_note": "Ninth graders learn sceptical review and honest reporting as scientific values, and Stapel's case shows what peer review cannot check and who could."
   },

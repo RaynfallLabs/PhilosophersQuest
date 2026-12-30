@@ -1,0 +1,255 @@
+{
+ "da8f894a16": {
+  "first": {
+   "question": "George Washington called out nearly 13,000 militia in 1794 and rode part of the way with them, but no rebel army came out to fight. This was the Whiskey Rebellion. Farmers in western Pennsylvania had burned the home of John Neville, the tax inspector. They turned their grain into whiskey because it was easier to carry over the mountains, and in 1791 Congress had taxed whiskey to help pay the states' war debts. Big distillers could pay less on each gallon than small ones. What else about the tax was hard on the farmers?",
+   "answer": "It had to be paid in cash",
+   "choices": [
+    "It had to be paid on grain as well",
+    "It had to be paid in cash",
+    "It went back to the end of the war",
+    "It let each farm keep only one still"
+   ],
+   "context": "Cash was scarce over the mountains, and people there used whiskey itself as money. A farmer charged with breaking the law had to answer in a court in Philadelphia, about 300 miles from Pittsburgh. Two men were sentenced to hang for treason, and Washington pardoned them both."
+  },
+  "first_hash": "8f66496162",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "8f66496162",
+    "was": {
+     "question": "George Washington called out nearly 13,000 militia in 1794 and rode part of the way with them, but no rebel army came out to fight. This was the Whiskey Rebellion. Farmers in western Pennsylvania had burned the home of John Neville, the tax inspector. They turned their grain into whiskey because it was easier to carry over the mountains, and in 1791 Congress had taxed whiskey to help pay the states' war debts. Big distillers could pay less on each gallon than small ones. What else about the tax was hard on the farmers?",
+     "answer": "It had to be paid in cash",
+     "choices": [
+      "It had to be paid on grain as well",
+      "It had to be paid in cash",
+      "It went back to the end of the war",
+      "It let each farm keep only one still"
+     ],
+     "context": "Cash was scarce over the mountains, and people there used whiskey itself as money. A farmer charged with breaking the law had to answer in a court in Philadelphia, about 300 miles from Pittsburgh. Two men were sentenced to hang for treason, and Washington pardoned them both."
+    },
+    "why": "The stem never said how these farmers lived, so cash did not look like a hardship. Coins were scarce and whiskey was used as money: that is in the stem now, told in order, and the question sets the farmers beside the East, where the other three rules would have weighed the same."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how these farmers lived: they traded goods with each other, and few coins ever came over the mountains. A reader today pays for everything with money and would not see what was hard about it."
+  },
+  "check": {
+   "of": "b85fa37ff8c9",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Treasury's tax bureau has all of it: payment in cash only, whiskey used to pay for goods, the lower rate per gallon for big distillers, the court in Philadelphia.",
+   "sources": [
+    "https://www.ttb.gov/public-information/whiskey-rebellion",
+    "https://en.wikipedia.org/wiki/Whiskey_Rebellion"
+   ]
+  }
+ },
+ "8a30aa3ed7": {
+  "first": {
+   "question": "Two parties grew out of the quarrel between Alexander Hamilton and Thomas Jefferson in George Washington's cabinet: the Federalists behind Hamilton, who wanted a strong national government, and the Democratic-Republicans behind Jefferson, who feared one. Each side had a newspaper. Philip Freneau's paper opened in October 1791, and it was soon attacking Hamilton's plans and Washington himself, while Jefferson was still secretary of state. Hamilton told the public in 1792 what Jefferson had done for Freneau. What was it?",
+   "answer": "Put him on the government's payroll",
+   "choices": [
+    "Paid for his printing press",
+    "Let him print it in a government building",
+    "Had the mail carry his paper for nothing",
+    "Put him on the government's payroll"
+   ],
+   "context": "Hamilton made the charge in the rival paper, the Gazette of the United States, and signed it only \"T. L.\" Freneau was paid $250 a year as a translator in Jefferson's own department, though Jefferson told Washington that he had never tried to steer what the paper printed. Hamilton helped the rival paper with money. Jefferson's followers called themselves Republicans, but they are not today's party of that name."
+  },
+  "first_hash": "80a5f8a8d3",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "80a5f8a8d3",
+    "was": {
+     "question": "Two parties grew out of the quarrel between Alexander Hamilton and Thomas Jefferson in George Washington's cabinet: the Federalists behind Hamilton, who wanted a strong national government, and the Democratic-Republicans behind Jefferson, who feared one. Each side had a newspaper. Philip Freneau's paper opened in October 1791, and it was soon attacking Hamilton's plans and Washington himself, while Jefferson was still secretary of state. Hamilton told the public in 1792 what Jefferson had done for Freneau. What was it?",
+     "answer": "Put him on the government's payroll",
+     "choices": [
+      "Paid for his printing press",
+      "Let him print it in a government building",
+      "Had the mail carry his paper for nothing",
+      "Put him on the government's payroll"
+     ],
+     "context": "Hamilton made the charge in the rival paper, the Gazette of the United States, and signed it only \"T. L.\" Freneau was paid $250 a year as a translator in Jefferson's own department, though Jefferson told Washington that he had never tried to steer what the paper printed. Hamilton helped the rival paper with money. Jefferson's followers called themselves Republicans, but they are not today's party of that name."
+    },
+    "why": "KEY CHANGED. Four favors to an editor all fitted, and the key was a detail that nobody could reason to. The job is told in the stem now, and the question asks what Hamilton made of it, which is why the affair mattered."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Free mail, a government room and a paid-for press all fit the stem. Say that Freneau needed a living while he got the paper going, and that Jefferson had posts to fill in his own department; and let the answer name the job (a translator)."
+  },
+  "check": {
+   "of": "ae0364a165bb",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The 'T. L.' letter of July 25, 1792 asks whether the salary is paid 'for translations; or for publications', so the key is what he hinted.",
+   "sources": [
+    "https://founders.archives.gov/documents/Hamilton/01-12-02-0086",
+    "https://founders.archives.gov/documents/Jefferson/01-20-02-0374-0001",
+    "https://grokipedia.com/page/Philip_Freneau"
+   ]
+  }
+ },
+ "e999a367b9": {
+  "first": {
+   "question": "George and Martha Washington held Ona Judge as a slave in the president's house in Philadelphia. She learned that she was to be given to a granddaughter, and in May 1796 she walked out while they were at dinner and sailed to New Hampshire. Washington had signed the Fugitive Slave Act three years before. It said that an owner must take a runaway before a judge or magistrate and prove his claim. What did Washington do instead?",
+   "answer": "Asked a customs officer there to seize her",
+   "choices": [
+    "Asked the governor there to arrest her",
+    "Asked a senator there to talk her into returning",
+    "Asked a customs officer there to seize her",
+    "Asked the army to search the town for her"
+   ],
+   "context": "Washington sent the request through Oliver Wolcott, who had followed Hamilton at the Treasury, and the officer, Joseph Whipple, reported that she would return if she were promised her freedom when the Washingtons died. Washington called that \"totally inadmissible,\" and in 1799 he sent a nephew of his wife's after her, but she hid. Asked in old age if she was sorry, she said, \"No, I am free, and have, I trust been made a child of God by the means.\""
+  },
+  "first_hash": "d6c0676452",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d6c0676452",
+    "was": {
+     "question": "George and Martha Washington held Ona Judge as a slave in the president's house in Philadelphia. She learned that she was to be given to a granddaughter, and in May 1796 she walked out while they were at dinner and sailed to New Hampshire. Washington had signed the Fugitive Slave Act three years before. It said that an owner must take a runaway before a judge or magistrate and prove his claim. What did Washington do instead?",
+     "answer": "Asked a customs officer there to seize her",
+     "choices": [
+      "Asked the governor there to arrest her",
+      "Asked a senator there to talk her into returning",
+      "Asked a customs officer there to seize her",
+      "Asked the army to search the town for her"
+     ],
+     "context": "Washington sent the request through Oliver Wolcott, who had followed Hamilton at the Treasury, and the officer, Joseph Whipple, reported that she would return if she were promised her freedom when the Washingtons died. Washington called that \"totally inadmissible,\" and in 1799 he sent a nephew of his wife's after her, but she hid. Asked in old age if she was sorry, she said, \"No, I am free, and have, I trust been made a child of God by the means.\""
+    },
+    "why": "KEY CHANGED. A governor or a senator fitted as well as a customs officer, and the answer only raised the real question: why go round his own law? What he did is told in the stem now, and the reason is keyed."
+   },
+   {
+    "round": "p5",
+    "from": "41ef61ced4",
+    "was": {
+     "question": "George and Martha Washington held Ona Judge as a slave in the president's house in Philadelphia. She learned that she was to be given to a granddaughter, and in May 1796 she walked out while they were at dinner and sailed to New Hampshire. Washington himself had signed the law on runaways, the Fugitive Slave Act, three years before. It said that an owner, or a man he sent, must take a runaway before a judge and prove his claim. Washington went to no judge. He had his secretary of the treasury ask the customs officer in her new town to seize her and put her on a ship. What did he avoid by staying away from the judge?",
+     "answer": "The attention that a court case would draw",
+     "choices": [
+      "The journey that every owner had to make",
+      "The fine that a court took from every owner",
+      "The attention that a court case would draw",
+      "The price that a judge would set for her"
+     ],
+     "context": "A court case would have gone on the public record. Washington wrote that he would rather give her up than cause a riot, or even \"uneasy sensations in the minds of well disposed Citizens.\" The officer, Joseph Whipple, did not seize her, and reported that she would return if she were promised her freedom when the Washingtons died. Washington called that \"totally inadmissible,\" and in 1799 he sent a nephew of his wife's after her, but she hid. Asked in old age if she was sorry, she said, \"No, I am free, and have, I trust been made a child of God by the means.\""
+    },
+    "why": "why attention would hurt him (F37, F65, F66)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The governor and the senator fit just as well. Say that he wanted it done without noise and turned to his secretary of the treasury, who had men in every port."
+  },
+  "check": {
+   "of": "44e0255600dc",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "By 1796 Pennsylvania and all of New England had ended slavery or begun to, New York and New Jersey had not, so 'most Northern states' holds.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ona_Judge",
+    "https://encyclopediavirginia.org/primary-documents/letter-from-george-washington-to-joseph-whipple-november-28-1796/"
+   ]
+  }
+ },
+ "a78bd81829": {
+  "first": {
+   "question": "William Duer had been Alexander Hamilton's assistant at the Treasury. He and other speculators borrowed all they could in the winter of 1791-92 to buy up government bonds and bank shares, and prices climbed. Prices fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
+   "answer": "The new national Bank lent freely, then called in its loans",
+   "choices": [
+    "London's bankers lent freely, then asked for their gold",
+    "The Treasury printed paper money, then stopped taking it",
+    "The new national Bank lent freely, then called in its loans",
+    "Congress promised to pay the war debt, then put it off"
+   ],
+   "context": "The Bank of the United States opened in December 1791, and by the end of January it had about $2.7 million out in loans. In February it began to call them in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+  },
+  "first_hash": "29799cffe9",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "29799cffe9",
+    "was": {
+     "question": "William Duer had been Alexander Hamilton's assistant at the Treasury. He and other speculators borrowed all they could in the winter of 1791-92 to buy up government bonds and bank shares, and prices climbed. Prices fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
+     "answer": "The new national Bank lent freely, then called in its loans",
+     "choices": [
+      "London's bankers lent freely, then asked for their gold",
+      "The Treasury printed paper money, then stopped taking it",
+      "The new national Bank lent freely, then called in its loans",
+      "Congress promised to pay the war debt, then put it off"
+     ],
+     "context": "The Bank of the United States opened in December 1791, and by the end of January it had about $2.7 million out in loans. In February it began to call them in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+    },
+    "why": "The stem never said which bank or that it had just opened, and London's bankers fitted the same shape. The Bank's opening, what a speculator does and what the bonds were now stand in the stem; London is replaced; Congress 'broke its word', which it did not; the context says why the Bank called its loans in."
+   },
+   {
+    "round": "p5",
+    "from": "bdfa03bcc2",
+    "was": {
+     "question": "William Duer, once Alexander Hamilton's assistant at the Treasury, was a speculator: he bought things only to sell them again when the price rose. Hamilton had planned a Bank of the United States, and it opened its doors in December 1791. That winter Duer and others like him borrowed all they could to buy shares of the Bank and government bonds, which were promises by Congress to pay its war debt. Prices climbed into January. They fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
+     "answer": "The new national Bank lent freely, then called in its loans",
+     "choices": [
+      "A war in Europe sent gold here, then peace took it away",
+      "The Treasury printed paper money, then stopped taking it",
+      "The new national Bank lent freely, then called in its loans",
+      "Congress promised to pay the war debt, then broke its word"
+     ],
+     "context": "By the end of January the Bank had about $2.7 million out in loans, and the coin in its vaults was running down. In February it began to call loans in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+    },
+    "why": "what the Bank was for (F18); the old choice fitted 'promises by Congress'"
+   },
+   {
+    "round": "p9",
+    "from": "bbc2e9b47b",
+    "was": {
+     "question": "William Duer, once Alexander Hamilton's assistant at the Treasury, was a speculator: he bought things only to sell them again when the price rose. Hamilton had planned a Bank of the United States, which would make loans in paper money of its own, and it opened in December 1791. That winter Duer and others like him borrowed all they could to buy shares of the Bank and government bonds, which were promises by Congress to pay its war debt. Prices climbed into January. They fell hard in March 1792, in the first great crash of the country's markets. Duer could not pay what he owed, and he died a prisoner for debt seven years later. What had fed the boom and then ended it?",
+     "answer": "The new national Bank lent freely, then called in its loans",
+     "choices": [
+      "A war in Europe sent gold here, then peace took it away",
+      "The Treasury printed paper money, then stopped taking it",
+      "The new national Bank lent freely, then called in its loans",
+      "Congress paid off its war debt, then borrowed all over again"
+     ],
+     "context": "By the end of January the Bank had about $2.7 million out in loans, and the coin in its vaults was running down. In February it began to call loans in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+    },
+    "why": "why the Bank pulled back (F18); room"
+   },
+   {
+    "round": "p10",
+    "from": "59437b941f",
+    "was": {
+     "question": "William Duer, once Alexander Hamilton's assistant at the Treasury, was a speculator: he bought things only to sell them again when the price rose. Hamilton had planned a Bank of the United States, which would make loans in paper money of its own, and it opened in December 1791. That winter Duer and others like him borrowed all they could to buy shares of the Bank and government bonds, which paid for the war debt. Prices climbed into January. But people kept bringing the Bank's paper back to trade it for coin, and by March a third of its coin was gone. That month prices fell hard, in the first great crash of the country's markets, and Duer went to prison for debt. What had fed the boom and then ended it?",
+     "answer": "The new national Bank lent freely, then called in its loans",
+     "choices": [
+      "A war in Europe sent gold here, then peace took it away",
+      "The Treasury printed paper money, then stopped taking it",
+      "The new national Bank lent freely, then called in its loans",
+      "Congress paid off its war debt, then borrowed all over again"
+     ],
+     "context": "By the end of January the Bank had about $2.7 million out in loans, and the coin in its vaults was running down. In February it began to call loans in, and men who had bought with borrowed money had to sell. Easy credit had made the boom, and the boom could not outlast it."
+    },
+    "why": "the bonds replaced the debt (checker: fail)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem says 'bank shares' but never which bank. Say that Hamilton's Bank of the United States had opened its doors in December 1791; as it stands, London's bankers fit the same shape."
+  },
+  "check": {
+   "of": "feae7990236d",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"The war debt in a new form\" is right: under the act of 1790 holders turned in the old war certificates and were given federal bonds. Congress did not pay the debt off in these years, so that choice stays false.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Funding_Act_of_1790",
+    "https://en.wikipedia.org/wiki/Panic_of_1792"
+   ]
+  }
+ }
+}

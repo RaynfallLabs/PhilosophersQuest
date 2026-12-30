@@ -1,0 +1,63 @@
+{
+ "86c0a62d87": {
+  "first": {
+   "question": "The Mars Climate Orbiter, an American spacecraft, reached Mars in September 1999, flew far too low into the planet's air and was lost. Engineers at the company that built it had sent the mission's navigators figures for every small thruster firing. What did the review board find wrong with those figures?",
+   "answer": "They were in English units, not metric",
+   "choices": [
+    "They were in English units, not metric",
+    "They were rounded off far too roughly",
+    "They had two digits swapped by mistake",
+    "They came from a faulty thruster sensor"
+   ],
+   "context": "The builders' software gave each thruster's push in pound-force seconds, an English unit, while the navigators' software expected newton-seconds, the metric unit, so the craft's path was worked out wrong and it passed only about 57 kilometers above Mars. Mix-ups like this are why scientists everywhere share one system of units, the International System (SI), the modern metric system."
+  },
+  "first_hash": "ea07707af3",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ea07707af3",
+    "was": {
+     "question": "The Mars Climate Orbiter, an American spacecraft, reached Mars in September 1999, flew far too low into the planet's air and was lost. Engineers at the company that built it had sent the mission's navigators figures for every small thruster firing. What did the review board find wrong with those figures?",
+     "answer": "They were in English units, not metric",
+     "choices": [
+      "They were in English units, not metric",
+      "They were rounded off far too roughly",
+      "They had two digits swapped by mistake",
+      "They came from a faulty thruster sensor"
+     ],
+     "context": "The builders' software gave each thruster's push in pound-force seconds, an English unit, while the navigators' software expected newton-seconds, the metric unit, so the craft's path was worked out wrong and it passed only about 57 kilometers above Mars. Mix-ups like this are why scientists everywhere share one system of units, the International System (SI), the modern metric system."
+    },
+    "why": "A bad sensor, swapped digits and rough rounding all fitted: the stem now says that nothing aboard had failed and that every push came out weaker by the same factor."
+   },
+   {
+    "round": "m1",
+    "from": "c773c8e1d7",
+    "was": {
+     "question": "The Mars Climate Orbiter, an American spacecraft, flew far too low into the air of Mars in September 1999 and was lost. The engineers who built it had been sending the mission's navigators figures for the push of its small thruster firings. Nothing aboard had failed. Yet for every firing, the navigators' computers took the push to be about four and a half times weaker than it was. What was wrong with the figures?",
+     "answer": "They were in English units, not metric",
+     "choices": [
+      "They were in English units, not metric",
+      "They were rounded off far too roughly",
+      "They had two digits swapped by mistake",
+      "They came from a faulty thruster sensor"
+     ],
+     "context": "The builders' software gave each push in pound-force seconds, an English unit, while the navigators' software expected newton-seconds, the metric unit, and one pound of force is about 4.45 newtons. So the craft's path was worked out wrong, and it passed only about 57 kilometers above Mars. The navigators had noticed in April that the figures looked odd, but the mix-up was found only after the craft was lost. Scientists everywhere share one system of units, the International System (SI), the modern metric system, to prevent mix-ups like this."
+    },
+    "why": "files unused for four months"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bad sensor, swapped digits and rough rounding all fit the stem. Say that the thrusters and sensors had worked and the arithmetic was right, yet the navigators' program read every push as about four and a half times weaker than it was; then ask what was wrong with the figures."
+  },
+  "check": {
+   "of": "251d8018d70c",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
+   ]
+  }
+ }
+}

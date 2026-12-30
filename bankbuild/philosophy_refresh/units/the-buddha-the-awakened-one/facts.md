@@ -175,3 +175,23 @@ F45. QUOTATION. DN 16 (Vajira and Story), Part 5: when Ananda asks how they shou
 
 F46. Monks did not farm: the Bhikkhu Patimokkha, Pacittiya 10 (Thanissaro Bhikkhu's translation): "Should any bhikkhu dig soil or have it dug, it is to be confessed." And before the rains rule they walked on tour "alike during winter, summer, and the rainy season" (Mahavagga III.1.2, F16): the cold season did not stop them, and the rule's stated reason was the crushed green growth and small creatures of the rains. Wrong choices for the rains-retreat question.
    https://dhammatalks.org/vinaya/bhikkhu-pati.html ; https://www.wisdomlib.org/buddhism/book/vinaya-2-the-mahavagga/d/doc370109.html
+
+## Added in the scene mending (2026-12-27)
+
+F47. WHY THEY STARVED. The austerities were "bodily torment aimed at purifying the mind and transcending desire"; the five companions "shared his commitment to rigorous self-mortification" and later scorned him "as a backslider" (Grokipedia, Gautama_Buddha). In MN 36 (Thanissaro) the five hoped "If Gotama, our contemplative, achieves some higher state, he will tell us"; when he took "some solid food: some rice & porridge" they "were disgusted and left me". (The milk rice was the gift of Sujata, a woman of the village, F9.)
+   https://grokipedia.com/page/Gautama_Buddha ; https://www.accesstoinsight.org/tipitaka/mn/mn.036.than.html
+
+F48. Dhammapada 1-2 (Buddharakkhita): "Mind precedes all mental states. Mind is their chief; they are all mind-wrought. If with an impure mind a person speaks or acts suffering follows him like the wheel that follows the foot of the ox." "... If with a pure mind a person speaks or acts happiness follows him like his never-departing shadow." So the book opens with the teaching that suffering and happiness both start in a person's own mind.
+   https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.01.budd.html
+
+F49. THE ARMIES OF MARA. In the Padhana Sutta (Sn 3.2, Thanissaro) the Buddha tells of his striving as a war with Mara, the tempter: "Sensual passions are your first army. Your second is called Discontent. Your third is Hunger & Thirst. Your fourth is called Craving. Fifth is Sloth & Drowsiness. Sixth is called Terror." "That army of yours, that the world with its devas can't overcome, I will smash with discernment". So tradition tells of a battle he fought with craving and fear.
+   https://www.accesstoinsight.org/tipitaka/kn/snp/snp.3.02.than.html
+
+F50. CHANTING TOGETHER. The oral tradition "persisted for over four centuries"; accuracy rested on "rigorous memorization techniques employed by bhikkhus", on bhanakas ("chanting experts for specific texts") and on "periodic communal recitations reinforcing uniformity"; the First Council "emphasized communal verification to prevent deviations" (Grokipedia, Pali_Canon).
+   https://grokipedia.com/page/Pali_Canon
+
+F51. THE MONKS' RULES ON LIVING THINGS (Bhikkhu Patimokkha, Thanissaro): Pacittiya 11, "The damaging of a living plant is to be confessed"; Pacittiya 61, "Should any bhikkhu intentionally deprive an animal of life, it is to be confessed." The people's complaint about the rains was that the monks "crush the green herbs", "hurt vegetable life" and "destroy the life of many small living things" (Mahavagga III.1.2, F16); Grokipedia (Vassa) speaks of small animals "stirred by the rains".
+   https://www.accesstoinsight.org/tipitaka/vin/sv/bhikkhu-pati.html ; https://www.wisdomlib.org/buddhism/book/vinaya-2-the-mahavagga/d/doc370109.html ; https://grokipedia.com/page/Vassa
+
+F52. THE LAST SCENE (DN 16, Vajira and Story): "Now I am frail, Ananda, old, aged, far gone in years. This is my eightieth year, and my life is spent"; after Cunda's meal "a dire sickness fell upon him"; five hundred monks were with him at the end; he had told them earlier too, "All compounded things are subject to vanish", and that "with all that is dear and beloved there must be change, separation, and severance". A compounded thing is one put together from parts or causes.
+   https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html

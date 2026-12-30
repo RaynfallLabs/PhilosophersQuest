@@ -1,0 +1,48 @@
+{
+ "4f4616c804": {
+  "first": {
+   "question": "James Hutton saw 'no vestige of a beginning' in the rocks, and no one in his day knew Earth's age in years. Geologists know it now, and the geologic time scale starts with Earth's birth. About how old is Earth?",
+   "answer": "About 4.6 billion years",
+   "choices": [
+    "About 4.6 billion years",
+    "About 13.8 billion years",
+    "About 100 million years",
+    "About 5 million years"
+   ],
+   "context": "Earth and the rest of the solar system formed about 4.6 billion years ago. About 13.8 billion years is the age of the whole universe, far older than Earth. In the 1800s Lord Kelvin, working from how fast Earth cools, gave it 20 to 400 million years, and John Phillips, from how fast mud piles up, about 96 million: both far too young."
+  },
+  "first_hash": "d75f3f8347",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d75f3f8347",
+    "was": {
+     "question": "James Hutton saw 'no vestige of a beginning' in the rocks, and no one in his day knew Earth's age in years. Geologists know it now, and the geologic time scale starts with Earth's birth. About how old is Earth?",
+     "answer": "About 4.6 billion years",
+     "choices": [
+      "About 4.6 billion years",
+      "About 13.8 billion years",
+      "About 100 million years",
+      "About 5 million years"
+     ],
+     "context": "Earth and the rest of the solar system formed about 4.6 billion years ago. About 13.8 billion years is the age of the whole universe, far older than Earth. In the 1800s Lord Kelvin, working from how fast Earth cools, gave it 20 to 400 million years, and John Phillips, from how fast mud piles up, about 96 million: both far too young."
+    },
+    "why": "Hutton was named as if the reader knew him, and 'in his day' had no date. The stem now says who he was, when he wrote and what his line means."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Hutton is used as if I knew him, and 'in his day' has no date. Say 'James Hutton, a Scottish geologist, wrote in 1788 that he saw ...'."
+  },
+  "check": {
+   "of": "f7814840f3ce",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/James_Hutton",
+    "https://grokipedia.com/page/Age_of_Earth"
+   ]
+  }
+ }
+}

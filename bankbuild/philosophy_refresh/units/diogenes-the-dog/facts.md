@@ -158,3 +158,29 @@ F43. Protagoras's start, Aulus Gellius, Attic Nights 5.3 (Rolfe): in his youth h
 
 F44. QUOTATION. Heraclitus, Diogenes Laertius 9.1 (Hicks): "Much learning does not teach understanding; else would it have taught Hesiod and Pythagoras, or, again, Xenophanes and Hecataeus." (A wrong choice for Diogenes's own line; no unit keys it.)
    https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX
+
+## Added in the mending (2026-12-27)
+
+F45. Diogenes on pride of birth. DL 6.72 (Hicks): he ridiculed good birth and fame and all such distinctions, "calling them showy ornaments of vice"; "The only true commonwealth was, he said, that which is as wide as the universe."
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI
+
+F46. What a city meant to a Greek man. Stanford Encyclopedia, Cosmopolitanism: in the Greek political culture of the time "a man identifies himself first and foremost as a citizen of a particular polis or city", with loyalty to its defense, its justice and its common good; Diogenes, by calling himself a citizen of the world and not of Sinope, turned that down. IEP (Cynics): to Greek men "citizenship was of utmost value".
+   https://plato.stanford.edu/entries/cosmopolitanism/ ; https://iep.utm.edu/cynics/
+
+F47. A foreigner in Athens. Wikipedia (Metic): a metic was a foreign resident of Athens; "Metics typically shared the burdens of citizenship without any of its privileges"; citizenship "was a matter of inheritance and not of place of birth", and a metic became a citizen only by a rare gift of the city. So Diogenes of Sinope was a foreigner in Athens.
+   https://en.wikipedia.org/wiki/Metic
+
+F48. How he lived. DL 6.22 (Hicks): he slept in his folded cloak, "carried a wallet to hold his victuals" (a wallet here is a bag; the cup he threw away came out of it, F10), and "used any place for any purpose, for breakfasting, sleeping, or conversing." DL 6.38: he called himself "A homeless exile, to his country dead. A wanderer who begs his daily bread." IEP: the Cynics had a "mendicant lifestyle" (they begged). DL 6.63: asked what he had gained from philosophy, "This at least, if nothing else, to be prepared for every fortune." The Cynics' name "may have begun as an insult" (IEP).
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI ; https://iep.utm.edu/cynics/
+
+F49. QUOTATION. Diogenes and King Philip. DL 6.43 (Hicks), citing Dionysius the Stoic: after the battle of Chaeronea (338 BC, where Philip of Macedon beat Athens and Thebes) he was seized and "dragged off to Philip", and asked who he was, he replied, "A spy upon your insatiable greed." For this he was "admired and set free."
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI ; https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(338_BC)
+
+F50. Analects 16.13 (Legge): Confucius told his son, "If you do not learn the rules of Propriety, your character cannot be established" (confucius-teachings F17). In plain words: a good character begins with learning good manners. (A wrong choice for Diogenes's rule: he broke the rules of good manners.)
+   https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
+
+F51. Socrates's way. Stanford Encyclopedia, Socrates: he is famous "despite having written nothing"; he "refused all his life to take money for what he did"; he was "usually to be found in the marketplace and other public areas", "questioning people about what matters most."
+   https://plato.stanford.edu/entries/socrates/
+
+F52. Exile as a blessing. Musonius Rufus, a Roman Stoic teacher who was himself exiled, *That Exile Is Not an Evil* (Lecture 9): exile was "an absolute blessing as it was to Diogenes, who by his exile was transformed from an ordinary citizen into a philosopher"; instead of sitting idle in Sinope he "busied himself in Greece, and in the pursuit of virtue came to surpass the philosophers." The line in Diogenes's own mouth is DL 6.49 (F4), "Nay, it was through that, you miserable fellow, that I came to be a philosopher"; the question leaves off the opening "Nay".
+   https://sites.google.com/site/thestoiclife/the_teachers/musonius-rufus/lectures/09 ; https://en.wikipedia.org/wiki/Gaius_Musonius_Rufus

@@ -191,3 +191,29 @@ F47. Frances Power Cobbe, born 4 December 1822 in Dublin, died 5 April 1904 at H
 
 F48. On Liberty was published in 1859 "under his name alone" (Wikipedia, On Liberty: after Harriet's death Mill chose to "publish it, under his name alone, and to 'consecrate it to her memory'"); every edition's title page reads "By John Stuart Mill" (Wikisource's fourth edition, 1869, shows only his name), and a 2026 Hackett edition was the first to add her name beside his (Wikipedia). The Subjection of Women, by contrast, was written in 1860-61 and held back until 1869 (F23).
     https://en.wikipedia.org/wiki/On_Liberty ; https://en.wikisource.org/wiki/On_Liberty
+
+## Added at mending (2026-12-28)
+
+F49. QUOTATIONS. On Liberty ch. IV, not indifference: "It would be a great misunderstanding of this doctrine, to suppose that it is one of selfish indifference"; "Instead of any diminution, there is need of a great increase of disinterested exertion to promote the good of others. But disinterested benevolence can find other instruments to persuade people to their good, than whips and scourges, either of the literal or the metaphorical sort." Mill allows others to avoid such a man, "though not to parade the avoidance", and to warn friends against him, so public shaming to make him give way is not allowed (and F7 counts "the moral coercion of public opinion" as compulsion).
+    https://www.gutenberg.org/files/34901/34901-h/34901-h.htm (ch. IV)
+
+F50. QUOTATIONS. On Liberty ch. II, what becomes of a true belief that is never disputed: "The words which convey it, cease to suggest ideas"; "there remain only a few phrases retained by rote"; "the shell and husk only of the meaning is retained"; "The doctrines have no hold on ordinary believers"; teachers and learners "go to sleep at their post" when no enemy is in the field.
+    https://www.gutenberg.org/files/34901/34901-h/34901-h.htm (ch. II)
+
+F51. QUOTATION. On Liberty ch. II, truth can lose: "History teems with instances of truth put down by persecution."
+    https://www.gutenberg.org/files/34901/34901-h/34901-h.htm (ch. II)
+
+F52. QUOTATION. On Liberty ch. I, Mill's standard (just after F11): "I regard utility as the ultimate appeal on all ethical questions; but it must be utility in the largest sense, grounded on the permanent interests of man as a progressive being." In plain words: he judges a custom by whether it helps mankind forward. Ch. I also tells that rulers were once held to stand against the people whom they ruled, and that now "society is itself the tyrant" at times (F12).
+    https://www.gutenberg.org/files/34901/34901-h/34901-h.htm (ch. I)
+
+F53. Abrams v. United States: five defendants had been convicted for printing and handing out leaflets in New York, one of them against sending American troops into the Russian Civil War, and were given three to twenty years; Holmes dissented (Wikipedia).
+    https://en.wikipedia.org/wiki/Abrams_v._United_States
+
+F54. The other three who wrote for women. Wollstonecraft opened a girls' school at Newington Green in 1784 (wollstonecraft-and-the-rights-of-woman F2) and asked for a rational education for girls (its F8, F9). Caroline Norton's husband, George Norton, took their three sons away in March 1836 to his family in Surrey, "denying her any access"; her Letter to the Queen came in 1855 (Grokipedia). The Declaration of Sentiments was "Modeled explicitly after the United States Declaration of Independence" (Grokipedia).
+    https://grokipedia.com/page/Caroline_Norton ; https://grokipedia.com/page/Declaration_of_Sentiments
+
+F55. QUOTATIONS. Mill on working with Harriet, Autobiography ch. VII: two people who have "their thoughts and speculations completely in common"; "all my published writings were as much her work as mine", and this already "during many of the years of confidential friendship which preceded" the marriage (SEP). They met in 1830 and married in 1851 (F2).
+    https://www.gutenberg.org/files/10378/10378-h/10378-h.htm (ch. VII) ; https://plato.stanford.edu/entries/harriet-mill/
+
+F56. The Reform Bill of 1867 "enfranchised part of the urban male working class in England and Wales for the first time" (Wikipedia); farm workers waited until the Act of 1884 carried "the 1867 concessions from the boroughs to the countryside" (Wikipedia). QUOTATIONS, Mill, 20 May 1867 (Hansard): "an extension of the suffrage which can excite no party or class feeling in this House", which can "give no umbrage to the keenest asserter of the claims either of property or of numbers"; if only the owners of 5,000 pounds a year could vote, the poorest man "might, and now and then would, acquire the suffrage", but "neither birth, nor fortune, nor merit, nor exertion, nor intellect" can give a woman a voice; "There is no other example of an exclusion which is absolute." He names the maxim "that taxation and representation should be co-extensive".
+    https://en.wikipedia.org/wiki/Reform_Act_1867 ; https://en.wikipedia.org/wiki/Representation_of_the_People_Act_1884 ; https://api.parliament.uk/historic-hansard/commons/1867/may/20/clauses-3-4-progress-may-17

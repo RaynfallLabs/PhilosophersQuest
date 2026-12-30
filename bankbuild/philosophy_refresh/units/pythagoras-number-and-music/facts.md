@@ -132,3 +132,20 @@ F34. QUOTATION. Sayings about friends given to three of the Seven Sages by Dioge
 
 F35. QUOTATION (reported). Aristotle on friends, Diogenes Laertius 5.20 (Hicks): "To the query, 'What is a friend?' his reply was, 'A single soul dwelling in two bodies.'" (Keyed by philosophers-on-friendship; here it is the one lure another unit keys.)
    https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_V
+
+## Added in the mending (2026-12-27)
+
+F36. What other thinkers left their followers (wrong choices for the way of life). Plato "lived in the Academy, which is a gymnasium outside the walls, in a grove named after a certain hero, Hecademus" (Diogenes Laertius 3.7, Hicks), and taught there. Epicurus's will has his heirs "place the garden and all that pertains to it at the disposal of Hermarchus and the members of his society ... to live and study in", and lets them "live in the house in Melite" (Diogenes Laertius 10.17). Aristotle left his library with his pupil Theophrastus: Neleus "inherited the library of Theophrastus, which included that of Aristotle" (Strabo 13.1.54, Loeb; how-the-ancients-reached-us F33).
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X ; https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/13A3*.html
+
+F37. After the attack at Croton the followers were "lonely, saddened and dispersed"; Pythagoras "left no book", and each man kept his own notes and memories (Porphyry, Life 57-58, Guthrie). Grokipedia has the survivors scattered "across southern Italy and beyond" (F10).
+   https://tertullian.org/fathers/porphyry_life_of_pythagoras_02_text.htm
+
+F38. The hammers in detail (Wikipedia, Pythagorean hammers): Pythagoras "ran into the forge to conduct experiments"; "he could associate the pitches with the weights of the hammers, which he measured precisely"; "The hammers weighed 12, 9, 8, and 6 pounds respectively"; the 12 and the 6 "were in a ratio of 2:1, which is the ratio of the octave". The carpenter, the weaver and the potter are plain wrong guesses.
+   https://en.wikipedia.org/wiki/Pythagorean_hammers
+
+F39. Why the planets should sound, and Aristotle's answer (On the Heavens II.9, Stocks): "their speeds, as measured by their distances, are in the same ratios as musical concordances", so the sound of their circling is a harmony. Aristotle: "melodious and poetical as the theory is, it cannot be a true account of the facts"; "Excessive noises, we know, shatter the solid bodies even of inanimate things: the noise of thunder, for instance, splits rocks and the strongest of bodies"; a sound in proportion to the size of the stars would reach us many times stronger than thunder, and we feel nothing of the kind.
+   http://classics.mit.edu/Aristotle/heavens.2.ii.html
+
+F40. Other early Greek ideas of the lights in the sky (wrong choices, said of "the planets" there). Anaximenes: the sun and moon are "broad, flat disks resembling leaves", and the sun, moon and stars "ride streams of air around the world" (Grokipedia); IEP gives the image of fiery leaves floating on the air. Anaxagoras (Hippolytus, Refutation I.8.6, in Burnet): "The sun and the moon and all the stars are fiery stones carried round by the rotation of the aether." Anaximander: "wheels of fire encircled by mist, with apertures revealing their light" (Grokipedia).
+   https://grokipedia.com/page/Anaximenes_of_Miletus ; https://iep.utm.edu/anaximenes/ ; https://en.wikisource.org/wiki/Early_Greek_Philosophy/Anaxagoras_of_Klazomenai ; https://grokipedia.com/page/Anaximander

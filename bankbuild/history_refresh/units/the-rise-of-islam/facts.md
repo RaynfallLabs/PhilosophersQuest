@@ -86,3 +86,6 @@ Who Muhammad was and what Muslims believe about him (Gabriel, the last prophet);
 
 ## LEAD ENTRIES, after the tone audit
 - F-LEAD. THE QURAYZA, 627: Muslim writers (Ibn Ishaq and others) tell that the Jewish tribe surrendered after the war with Mecca, that Sa'd ibn Mu'adh, named as judge, sentenced the men to death, and that it was done. Counts run from about 400 to 900 and some scholars doubt the story, so print no count and say who tells it. https://en.wikipedia.org/wiki/Siege_of_Banu_Qurayza ; https://en.wikishia.net/view/Battle_of_Banu_Qurayza
+
+## Added at the mending (round m1, 2026-12-27)
+- F52. THE KAABA BEFORE 630: "a site of worship for various Arabian Bedouin tribes, who would make pilgrimage once every lunar year"; Hubal was the chief idol of Mecca. https://en.wikipedia.org/wiki/Kaaba

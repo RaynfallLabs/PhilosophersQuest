@@ -168,3 +168,38 @@ F42. Candide's ban, as both sources agree: "By the end of February 1759, the Gra
 
 F43. Ferney, wording: "a safe distance from the authorities in Paris" is a Wikipedia editor's phrase (Château de Voltaire), not a quotation of Voltaire or of any named writer, so the revised context gives it in plain words without quote marks (F8).
     https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Voltaire
+
+## Mending round p1 (2026-12-27): facts added for the scenes, each read on the web
+
+F44. Louis XIV's Edict of Fontainebleau (October 1685) forbade French Protestants to meet for worship "in any public or private venue"; men who persisted could be sent to the galleys. Protestants could not worship openly by law until the 1780s (Grokipedia).
+    https://grokipedia.com/page/Edict_of_Fontainebleau
+
+F45. The order of the Letters on the English (Morley ed.): I-IV "On the Quakers", V "On the Church of England", VI "On the Presbyterians", VII "On the Socinians, or Arians, or Antitrinitarians", then VIII "On the Parliament", IX "On the Government", X "On Trade", XI "On Inoculation", XII Bacon, XIII Locke. So the first seven are on religion.
+    https://www.gutenberg.org/files/2445/2445-h/2445-h.htm
+
+F46. Rousseau "had moved into Mme. d'Epinay's cottage on April 9, 1756" (Will and Ariel Durant, Rousseau and Revolution), called the Hermitage; he wrote that he "left cities, never to reside in them again" and that the forest of Montmorency "was almost at my door" (Confessions, Book IX; the Gutenberg translation misprints the month as August). The letter to Voltaire followed on 18 August 1756 and argued that most evils are of our own making (Durant). His teaching: humans are born with a disposition to goodness, "but society perverts this" (Grokipedia).
+    https://erenow.org/modern/rousseau-revolution-a-history-of-civilization-in-france-england-and-germany-from-1756-and-in-the-remainder-of-europe-from-1715-1789/38.php ; https://www.gutenberg.org/cache/epub/3909/pg3909-images.html ; https://grokipedia.com/page/Jean-Jacques_Rousseau
+
+F47. Candide, ch. 30 (1918 translation), on the little farm: "Candide, Martin, and Pangloss sometimes disputed about morals and metaphysics"; when they were not disputing, "time hung so heavily upon their hands" that the old woman asked whether their past sufferings were worse than doing nothing. After the Turk's words all set to work: Cunegonde "became an excellent pastry cook", Paquette "worked at embroidery", the old woman "looked after the linen", and Friar Giroflée became a joiner.
+    https://www.gutenberg.org/files/19942/19942-h/19942-h.htm (ch. 30)
+
+F48. The Chevalier de La Barre (François-Jean de la Barre, born 12 September 1745), a young nobleman, was put to death at Abbeville on 1 July 1766. He was convicted of singing "impious, execrable and blasphemous songs" and of not taking off his hat as a Corpus Christi procession passed; Voltaire's Philosophical Dictionary, found in his room, was thrown on the pyre with his body. Voltaire wrote two accounts of the case (1766, 1775) and hosted another of the accused, Gaillard d'Etallonde, at Ferney (Wikipedia; Grokipedia agrees on the charges and the book).
+    https://en.wikipedia.org/wiki/Fran%C3%A7ois-Jean_de_la_Barre ; https://grokipedia.com/page/Fran%C3%A7ois-Jean_de_la_Barre
+
+F49. QUOTATIONS (French; my plain English). The verse letter of F23 calls the author a "pauvre ennemi de l'essence suprême" (poor enemy of the supreme being). "Corrige le valet, mais respecte le maître. / Dieu ne doit point pâtir des sottises du prêtre : / Reconnaissons ce Dieu, quoique très-mal servi. / De lézards et de rats mon logis est rempli ; / Mais l'architecte existe": God should not suffer for the follies of the priest; my house is full of lizards and rats, but the architect exists. And: "et ton nouveau fermier, / Pour ne pas croire en Dieu, va-t-il mieux te payer ?": will your new tenant farmer pay you better for not believing in God?
+    https://fr.wikisource.org/wiki/%C3%89p%C3%AEtres_(Voltaire)/%C3%89p%C3%AEtre_104
+
+F50. What Voltaire did for the Calas family: he published pamphlets, organized fundraising and pressed for a review; on 9 March 1765 the judges unanimously declared Calas innocent, and the king gave the family money (Grokipedia, Jean Calas). Wikipedia (Treatise on Tolerance): Calas "never confessed to the crime that completely lacked evidence". The treatise condemned religious fanaticism.
+    https://grokipedia.com/page/Jean_Calas ; https://en.wikipedia.org/wiki/Treatise_on_Tolerance
+
+F51. How Ferney worked. S. G. Tallentyre (Evelyn Beatrice Hall), The Life of Voltaire (1903): Ferney was in France, but "three and a half miles" from Geneva; he could mock the Genevans "as freely as if the three miles were three hundred", and "if one offended France", "what more simple than to drive into Geneva?" Grokipedia says much the same (F8). Wikipedia (Ferney-Voltaire): his theatres there drew "rich people from Geneva to watch his plays".
+    https://gutenberg.org/cache/epub/56476/pg56476-images.html ; https://en.wikipedia.org/wiki/Ferney-Voltaire
+
+F52. Geneva burned Candide: "The Great Council of Geneva almost at once (March 5) ordered it to be burned" (Will Durant, quoted in Wikipedia, Candide; 1759).
+    https://en.wikipedia.org/wiki/Candide
+
+F53. QUOTATION. Letters on England, Letter XIII, right after F6's line: "Mr. Locke has displayed the human soul in the same manner as an excellent anatomist explains the springs of the human body." The letter says that Locke "destroyed innate ideas" and held that "ideas enter the mind through the senses."
+    https://www.gutenberg.org/files/2445/2445-h/2445-h.htm (Letter XIII)
+
+F54. Locke had studied medicine and was Lord Ashley's physician from 1667; his Second Treatise lets a people resist a ruler who goes beyond his trust (units toleration-and-religious-freedom F8 and hobbes-locke-and-rousseau).
+    https://grokipedia.com/page/John_Locke

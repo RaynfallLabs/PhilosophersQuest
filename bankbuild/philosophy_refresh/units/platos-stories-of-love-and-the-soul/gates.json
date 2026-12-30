@@ -18,10 +18,12 @@
    ],
    "flag": []
   },
-  "9081367e30": {
+  "0be87afd8b": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(95>70)"
+   ],
    "flag": []
   },
   "152c19548c": {
@@ -30,17 +32,19 @@
    "info": [],
    "flag": []
   },
-  "5770210c13": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "fa912ac744": {
+  "aefffda482": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(18<30)"
+    "voice: too_long(90>70)"
+   ],
+   "flag": []
+  },
+  "297089f16f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(74>70)"
    ],
    "flag": []
   },
@@ -50,10 +54,12 @@
    "info": [],
    "flag": []
   },
-  "5e403b3d27": {
+  "68be263d30": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(101>70)"
+   ],
    "flag": []
   },
   "46179e5188": {
@@ -62,19 +68,20 @@
    "info": [],
    "flag": []
   },
-  "885ec5b26f": {
+  "bfd8697194": {
    "fail": [],
    "warn": [],
    "info": [
-    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)"
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: too_long(95>70)"
    ],
    "flag": []
   },
-  "064cc6d29a": {
+  "2553300bdc": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(25<30)"
+    "voice: too_long(82>70)"
    ],
    "flag": []
   }

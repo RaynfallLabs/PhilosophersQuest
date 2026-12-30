@@ -1,0 +1,299 @@
+{
+ "357f119f74": {
+  "first": {
+   "question": "In the Tibet region of China, the Yarlung Tsangpo makes a hairpin bend round the peak of Namjagbarwa (Namcha Barwa) before it leaves China. Its gorge round that bend is counted the deepest canyon on land. How does its greatest depth, from the peaks down to the river, compare with the Grand Canyon's?",
+   "answer": "About three times the depth",
+   "choices": [
+    "About one and a half times the depth",
+    "About twice the depth",
+    "About three times the depth",
+    "About four times the depth"
+   ],
+   "context": "Round the bend the gorge averages about 5,000 m deep, and at its deepest it measures 6,009 m between the riverbed and the peaks of Namjagbarwa, 7,782 m high, and Gyala Peri. The Grand Canyon is a little over a mile deep, about 1,829 m at its deepest, so the gorge is about three times as deep."
+  },
+  "first_hash": "3fb2539292",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3fb2539292",
+    "was": {
+     "question": "In the Tibet region of China, the Yarlung Tsangpo makes a hairpin bend round the peak of Namjagbarwa (Namcha Barwa) before it leaves China. Its gorge round that bend is counted the deepest canyon on land. How does its greatest depth, from the peaks down to the river, compare with the Grand Canyon's?",
+     "answer": "About three times the depth",
+     "choices": [
+      "About one and a half times the depth",
+      "About twice the depth",
+      "About three times the depth",
+      "About four times the depth"
+     ],
+     "context": "Round the bend the gorge averages about 5,000 m deep, and at its deepest it measures 6,009 m between the riverbed and the peaks of Namjagbarwa, 7,782 m high, and Gyala Peri. The Grand Canyon is a little over a mile deep, about 1,829 m at its deepest, so the gorge is about three times as deep."
+    },
+    "why": "KEY CHANGED. Neither depth was given, so the number could only be guessed: the stem now tells both depths and the height of the river and the plateau, and asks what the figure is counted from."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Neither depth is given, so 1.5, 2, 3 and 4 times all fit and the reader can only guess a number. Give both depths to compare (the gorge about 6,000 m from the peaks to the river, the Grand Canyon about 1,800 m), or ask what makes the gorge so deep."
+  },
+  "check": {
+   "of": "8d4569bfa0b8",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Yarlung_Tsangpo_Grand_Canyon",
+    "https://en.wikipedia.org/wiki/Yarlung_Tsangpo_Grand_Canyon",
+    "https://www.livescience.com/planet-earth/geology/yarlung-tsangpo-the-deepest-canyon-on-land-hides-a-tree-taller-than-asia-the-statue-of-liberty"
+   ]
+  }
+ },
+ "0cc29d183c": {
+  "first": {
+   "question": "The Vasyugan Swamp, about 53,000 km² and larger than Switzerland, is the largest swamp in the Northern Hemisphere, yet it covers only a small part of a lowland so flat that more than half of it lies less than 100 m above sea level. By many measures this plain is the largest unbroken lowland on Earth. Which plain is it?",
+   "answer": "the West Siberian Plain",
+   "choices": [
+    "the West Siberian Plain",
+    "the North European Plain",
+    "the Great Plains",
+    "the North China Plain"
+   ],
+   "context": "The West Siberian Plain, about 2.6 million km², stretches from the Ural Mountains to the Yenisei, and its great rivers drain it north to the Arctic Ocean. Europe's, North America's and China's great plains are broad as well, but none holds a swamp the size of the Vasyugan."
+  },
+  "first_hash": "7e46c6ad2d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7e46c6ad2d",
+    "was": {
+     "question": "The Vasyugan Swamp, about 53,000 km² and larger than Switzerland, is the largest swamp in the Northern Hemisphere, yet it covers only a small part of a lowland so flat that more than half of it lies less than 100 m above sea level. By many measures this plain is the largest unbroken lowland on Earth. Which plain is it?",
+     "answer": "the West Siberian Plain",
+     "choices": [
+      "the West Siberian Plain",
+      "the North European Plain",
+      "the Great Plains",
+      "the North China Plain"
+     ],
+     "context": "The West Siberian Plain, about 2.6 million km², stretches from the Ural Mountains to the Yenisei, and its great rivers drain it north to the Arctic Ocean. Europe's, North America's and China's great plains are broad as well, but none holds a swamp the size of the Vasyugan."
+    },
+    "why": "The swamp was placed only in the Northern Hemisphere, and the North European Plain is low and boggy too: the stem now puts the lowland in Russia, east of the Urals. Three far-off plains gave way to its real neighbors."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place the Vasyugan Swamp: say that it is in Russia, or that the plain lies east of the Ural Mountains. The stem says only 'the Northern Hemisphere', and the North European Plain is huge, low and boggy too."
+  },
+  "check": {
+   "of": "3643efd57ad2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/West_Siberian_Plain",
+    "https://en.wikipedia.org/wiki/Vasyugan_Swamp",
+    "https://en.wikipedia.org/wiki/East_European_Plain"
+   ]
+  }
+ },
+ "6ed5bd2767": {
+  "first": {
+   "question": "Afar miners cut slabs of salt in a lowland whose floor sinks more than 100 m below sea level, and camel caravans carry them to market. Nearby, the hot springs of Dalol (Dallol) stain the ground yellow, green and orange, and from 1960 to 1966 a weather station at Dalol, now a ghost town, recorded the highest yearly average temperature on record for anywhere people lived. Which lowland is it?",
+   "answer": "the Danakil Depression",
+   "choices": [
+    "the Danakil Depression",
+    "the Qattara Depression",
+    "the Turpan Depression",
+    "the Caspian Depression"
+   ],
+   "context": "The Danakil Depression runs through Ethiopia's Afar Region into Eritrea, its lowest ground about 125 m below sea level, and Dalol's weather station averaged about 34.6 °C over those years. Egypt's Qattara Depression sinks to 133 m below sea level and the Caspian Depression to 132 m, and China's Turpan Depression also lies below the sea, but none is as hot through the year."
+  },
+  "first_hash": "099976e20d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "099976e20d",
+    "was": {
+     "question": "Afar miners cut slabs of salt in a lowland whose floor sinks more than 100 m below sea level, and camel caravans carry them to market. Nearby, the hot springs of Dalol (Dallol) stain the ground yellow, green and orange, and from 1960 to 1966 a weather station at Dalol, now a ghost town, recorded the highest yearly average temperature on record for anywhere people lived. Which lowland is it?",
+     "answer": "the Danakil Depression",
+     "choices": [
+      "the Danakil Depression",
+      "the Qattara Depression",
+      "the Turpan Depression",
+      "the Caspian Depression"
+     ],
+     "context": "The Danakil Depression runs through Ethiopia's Afar Region into Eritrea, its lowest ground about 125 m below sea level, and Dalol's weather station averaged about 34.6 °C over those years. Egypt's Qattara Depression sinks to 133 m below sea level and the Caspian Depression to 132 m, and China's Turpan Depression also lies below the sea, but none is as hot through the year."
+    },
+    "why": "KEY CHANGED. The place was never set in a country, and only a strange name decided: the stem now names the Danakil Depression, places it, and asks where its salt came from."
+   },
+   {
+    "round": "p2",
+    "from": "8f1a1e0810",
+    "was": {
+     "question": "The Danakil Depression is a desert lowland in the north of Ethiopia, not far from the Red Sea. Its floor sinks more than 100 m below sea level, and a block of higher ground shuts it off from the coast. In the middle of it lies a bed of salt more than 500 m thick. Afar miners cut the salt into slabs, and camel caravans carry them to market. Around the edges of the lowland, high and dry, stand the reefs of corals that died long ago. What do those reefs suggest about how the salt got there?",
+     "answer": "The sea flooded in, then dried away",
+     "choices": [
+      "The sea flooded in, then dried away",
+      "Rivers washed it down from the highlands",
+      "Winds blew it in as spray from the coast",
+      "Volcanoes threw it up from deep below"
+     ],
+     "context": "Corals live in the sea, so their reefs mark where its shore once ran. The Red Sea broke into the lowland at least four times, the last of them perhaps 130,000 years ago. When the water was cut off it dried up and left its salt behind, and later waters dissolved some of that salt and spread it again. The lowland is as hot as it is low. At Dalol (Dallol) a weather station averaged about 34.6 °C from 1960 to 1966, the highest yearly average on record for any place where people have lived."
+    },
+    "why": "it reaches into Eritrea"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that it is in the north of Ethiopia, near the Red Sea; as told, the reader must know where the Afar live to rule out Egypt's Qattara Depression."
+  },
+  "check": {
+   "of": "dabc9829b0d5",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Danakil_Depression"
+   ]
+  }
+ },
+ "e14ec14255": {
+  "first": {
+   "question": "Each autumn, around the middle of the eighth lunar month, crowds line a river's banks to watch the Silver Dragon, a wall of incoming tide up to 9 m high that races upstream at up to 40 km an hour. People have gathered to watch it for some 2,000 years, and by many measures it is the largest tidal bore on Earth. Which river is it?",
+   "answer": "the Qiantang River",
+   "choices": [
+    "the Qiantang River",
+    "the Yangtze River",
+    "the Pearl River",
+    "the Mekong River"
+   ],
+   "context": "The Qiantang reaches the sea through Hangzhou Bay, which narrows from about 100 km wide to about 20 km, and since the Ming dynasty Haining has been the chief place to watch its bore, the largest on Earth. The Yangtze, the Pearl and the Mekong have none to match it."
+  },
+  "first_hash": "b68f7838d3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b68f7838d3",
+    "was": {
+     "question": "Each autumn, around the middle of the eighth lunar month, crowds line a river's banks to watch the Silver Dragon, a wall of incoming tide up to 9 m high that races upstream at up to 40 km an hour. People have gathered to watch it for some 2,000 years, and by many measures it is the largest tidal bore on Earth. Which river is it?",
+     "answer": "the Qiantang River",
+     "choices": [
+      "the Qiantang River",
+      "the Yangtze River",
+      "the Pearl River",
+      "the Mekong River"
+     ],
+     "context": "The Qiantang reaches the sea through Hangzhou Bay, which narrows from about 100 km wide to about 20 km, and since the Ming dynasty Haining has been the chief place to watch its bore, the largest on Earth. The Yangtze, the Pearl and the Mekong have none to match it."
+    },
+    "why": "KEY CHANGED. Only a name that hardly anyone is taught decided, and the Yangtze fitted as well: the stem now names and places the river and gives the widths of the bay, and asks what the bay does to the tide."
+   },
+   {
+    "round": "p2",
+    "from": "b332ea5d8a",
+    "was": {
+     "question": "Each autumn crowds gather at Haining, in eastern China, to watch the tide come up the Qiantang River. It comes as a wall of water up to 9 m high, racing against the current. A tide that runs up a river in this way is called a tidal bore, and by many measures this one is the largest on Earth. Yet where the same tide first comes in from the open sea, it rises only about 3 m. From there it travels up Hangzhou Bay, just south of Shanghai. The bay is about 100 km wide at the sea and about 20 km wide at its inner end, where the river begins. What does the bay do to the tide?",
+     "answer": "It crowds the water into less and less room",
+     "choices": [
+      "It crowds the water into less and less room",
+      "It spreads the water out into a thin sheet",
+      "It holds the water back for days at a time",
+      "It adds the water of many rivers to the tide"
+     ],
+     "context": "The bay is shaped like a funnel, and its floor grows shallower toward the river. With the shores closing in, the water piles up. The tide rises about 3 m on average at the mouth of the bay and about 6 m at its inner end, and farther up the river it turns into the wall that people call the Silver Dragon. It is at its biggest around the middle of the eighth month of China's lunar calendar, and Haining has been the chief place to watch it since the Ming dynasty."
+    },
+    "why": "a river ends there"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Place the river: in eastern China, where a wide bay south of Shanghai narrows like a funnel toward Hangzhou. The stem never names the country, and a student who guesses China from the dragon will say the Yangtze, since hardly anyone is taught the name Qiantang."
+  },
+  "check": {
+   "of": "5499198b239e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hangzhou_Bay",
+    "https://www.nationalgeographic.com/science/article/tidal-bores-qiantang-china-rivers-environment-spd",
+    "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.782640/full"
+   ]
+  }
+ },
+ "75a93d726b": {
+  "first": {
+   "question": "Geographers borrowed the local name of one stony limestone upland for every landscape of sinkholes, caves and rivers that vanish underground. On that upland a river sinks into one of the world's largest underground canyons and flows on unseen for 34 km, while a cold wind, the bora, sweeps the stony fields above. Which upland lent its name?",
+   "answer": "the Kras",
+   "choices": [
+    "the Kras",
+    "the Burren",
+    "the Causses",
+    "the Nullarbor"
+   ],
+   "context": "The Kras (Carso in Italian), a plateau on Slovenia's border with Italy above the Adriatic, gave German and then English the word karst, and at its Škocjan Caves the Reka River disappears underground. The Burren in Ireland, the Causses in France and the Nullarbor in Australia are limestone lands of the same kind."
+  },
+  "first_hash": "2ef625af3a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2ef625af3a",
+    "was": {
+     "question": "Geographers borrowed the local name of one stony limestone upland for every landscape of sinkholes, caves and rivers that vanish underground. On that upland a river sinks into one of the world's largest underground canyons and flows on unseen for 34 km, while a cold wind, the bora, sweeps the stony fields above. Which upland lent its name?",
+     "answer": "the Kras",
+     "choices": [
+      "the Kras",
+      "the Burren",
+      "the Causses",
+      "the Nullarbor"
+     ],
+     "context": "The Kras (Carso in Italian), a plateau on Slovenia's border with Italy above the Adriatic, gave German and then English the word karst, and at its Škocjan Caves the Reka River disappears underground. The Burren in Ireland, the Causses in France and the Nullarbor in Australia are limestone lands of the same kind."
+    },
+    "why": "The upland was never placed and the word it lent was left out, so the Burren and the Causses fitted as well: the stem now gives both the border and the word. The Nullarbor, a flat plain in Australia, gave way to an upland of Slovenia."
+   },
+   {
+    "round": "p2",
+    "from": "75a93d726b",
+    "was": {
+     "question": "Geographers have one word, karst, for every landscape of sinkholes, caves and rivers that vanish underground. The word began as the name of a single place, a stony limestone upland on the border of Slovenia and Italy, above the Adriatic Sea. One river there sinks into a great cave and flows on unseen for 34 km. Germans wrote the name of the upland in their own way, and English took the word from them. What do the Slovenes call the upland?",
+     "answer": "the Kras",
+     "choices": [
+      "the Kras",
+      "the Burren",
+      "the Causses",
+      "the Pohorje"
+     ],
+     "context": "The Italians call it the Carso. The Slovene name Kras became Karst in German, and English borrowed that late in the 1800s. The river is the Reka, which goes underground at the Škocjan Caves, in one of the largest underground canyons known. The Pohorje is another upland of Slovenia, but it is not made of limestone. The Burren in Ireland and the Causses in France are limestone lands of the same kind as the Kras."
+    },
+    "why": "German form is not from Kras"
+   },
+   {
+    "round": "p3",
+    "from": "75a93d726b",
+    "was": {
+     "question": "Geographers have one word, karst, for every landscape of sinkholes, caves and rivers that vanish underground. The word began as the name of a single place, a stony limestone upland on the border of Slovenia and Italy, above the Adriatic Sea. One river there sinks into a great cave and flows on unseen for 34 km. Germans wrote the name of the upland in their own way, and English took the word from them. What do the Slovenes call the upland?",
+     "answer": "the Kras",
+     "choices": [
+      "the Kras",
+      "the Burren",
+      "the Causses",
+      "the Pohorje"
+     ],
+     "context": "The Italians call it the Carso. The German form of the name is Karst, and English borrowed that late in the 1800s. The river is the Reka, which goes underground at the Škocjan Caves, in one of the largest underground canyons known. The Pohorje is another upland of Slovenia, but it is not made of limestone. The Burren in Ireland and the Causses in France are limestone lands of the same kind as the Kras."
+    },
+    "why": "dictionaries give 1902 or 1900-05"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say where the upland is (on the border of Slovenia and Italy, above the Adriatic) or give the word it lent, karst; a reader who does not know where the bora blows cannot rule out the Causses or the Burren."
+  },
+  "check": {
+   "of": "69409a5ab4c4",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/karst",
+    "https://www.dictionary.com/browse/karst",
+    "https://en.wikipedia.org/wiki/Karst"
+   ]
+  }
+ }
+}

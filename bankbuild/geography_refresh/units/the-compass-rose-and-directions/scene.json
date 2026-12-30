@@ -1,0 +1,149 @@
+{
+ "237ec396dc": {
+  "retell": "A huge pavement circle in Lisbon points to the eight directions; the same drawing is on maps. What is the drawing called?",
+  "guessed": [],
+  "could_be": [
+   "compass rose",
+   "wind rose"
+  ],
+  "fits": {
+   "a compass rose": "yes, it points in the eight directions",
+   "a map legend": "no, that explains the symbols",
+   "a scale bar": "no, that shows distance",
+   "a north arrow": "no, that points only north"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "39759e6c95": {
+  "retell": "Dashed lines mean trails on one map and state borders on another. Where on the map do I look to find out what they mean?",
+  "guessed": [],
+  "could_be": [
+   "the legend or key"
+  ],
+  "fits": {
+   "the title": "no, that says what the map is of",
+   "the scale bar": "no, that is for distance",
+   "the legend": "yes, it explains the symbols",
+   "the compass rose": "no, that is for directions"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "2b31c71f4b": {
+  "retell": "The Mall runs from the Capitol in the east to the Lincoln Memorial in the west. A map is printed with north to the right. Which edge is the Lincoln Memorial toward?",
+  "guessed": [],
+  "could_be": [
+   "the top"
+  ],
+  "fits": {
+   "the left edge": "no, that is south",
+   "the right edge": "no, that is north",
+   "the bottom edge": "no, that is east, where the Capitol is",
+   "the top edge": "could be: with north to the right, west is up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "00733e3e3b": {
+  "retell": "A train goes from Washington, D.C., to Boston; which way is that?",
+  "guessed": [
+   "Where the two cities lie, which is what is tested"
+  ],
+  "could_be": [
+   "north-east"
+  ],
+  "fits": {
+   "Southeast": "no, because that is the open sea",
+   "Northeast": "could be: Boston is up the coast",
+   "Northwest": "no, because that is inland",
+   "Southwest": "no, because that is the way back"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "1b539d7860": {
+  "retell": "A plane flies from Mexico City to Chicago; which way does it mostly go?",
+  "guessed": [],
+  "could_be": [
+   "north",
+   "north-east"
+  ],
+  "fits": {
+   "South": "no, because that is the way back",
+   "North": "could be: the United States is north of Mexico",
+   "East": "no, because Chicago is only a little to the east",
+   "West": "no, because Chicago is not west of Mexico City"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
+ "466a5ec49f": {
+  "retell": "Families set out from Independence, Missouri, for Oregon by wagon; which way did they mostly go?",
+  "guessed": [],
+  "could_be": [
+   "west",
+   "north-west"
+  ],
+  "fits": {
+   "East": "no, because that is back toward the start",
+   "North": "no, because Oregon is far more to the west than to the north",
+   "West": "could be: Oregon is on the Pacific",
+   "South": "no, because Oregon is not to the south"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
+ "1e280d9c99": {
+  "retell": "I fly from Orlando to Nassau. In which direction?",
+  "guessed": [
+   "That the Bahamas lie off the southeast coast of Florida: I have to know the map."
+  ],
+  "could_be": [
+   "southeast",
+   "east",
+   "south"
+  ],
+  "fits": {
+   "Northeast": "no, that is the open Atlantic",
+   "Northwest": "no, that is back over the land",
+   "Southeast": "could be: the Bahamas lie off Florida's southeast coast",
+   "Southwest": "no, that is the Gulf of Mexico"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
+ },
+ "a8287d9931": {
+  "retell": "Cape Flattery looks out on the Pacific where a strait divides the US from Canada. Which corner of the 48 states is it in?",
+  "guessed": [
+   "That the Makah Reservation is in Washington state: the Pacific and Canada tell me enough"
+  ],
+  "could_be": [
+   "the north-west"
+  ],
+  "fits": {
+   "Southwest": "no, that borders Mexico",
+   "Southeast": "no, that is Florida",
+   "Northeast": "no, that is on the Atlantic",
+   "Northwest": "yes, the Pacific and Canada meet there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ }
+}

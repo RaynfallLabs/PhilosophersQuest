@@ -468,3 +468,32 @@ undermining the war effort"; his "seeming idiocy and suspected subversion" gave 
     https://en.wikipedia.org/wiki/The_Good_Soldier_%C5%A0vejk
 
 LEAD. "Live Not by Lies" was dated by his wife, not by him: in The Oak and the Calf (pp. 388-389, quoted by Russian Wikipedia, "Жить не по лжи") Natalia Solzhenitsyn decides on 13 February 1974, the day after his arrest, to release it at once and to "mark it with yesterday's date". Used in be96efdba5 (stem: "it went out dated 12 February 1974").
+
+## Added in the mending of the scenes (round p1, 2026-12-28; WebFetch only)
+
+F42. Arendt on the camps and on superfluous men (SEP, "Hannah Arendt"): the camps "serve as laboratories in which the fundamental belief of totalitarianism that everything is possible is being verified" (OT 437); total domination aims to reduce human beings to a "bundle of reactions" (OT 438); the aim is "to make men superfluous" (OT 445).
+    https://plato.stanford.edu/entries/arendt/
+
+F43. Arendt on Eichmann in court (SEP, "Hannah Arendt", 6.1): she saw a "clown" rather than a "monster" (EJ 54), who relied on "stock phrases and clichés"; "banality of evil" describes "the character and the motives of the doer Eichmann", not the nature of his deeds; his "inability to think" (EJ 49).
+    https://plato.stanford.edu/entries/arendt/
+
+F44. Eichmann from Argentina to the dock. He reached Buenos Aires on 14 July 1950 and was seized on 11 May 1960 (Wikipedia, Adolf Eichmann). At the trial he "repeatedly claimed he was 'merely a little cog in the machinery'" (Wikipedia, Eichmann trial). The Sassen talks were held at Sassen's home in Buenos Aires over several Sundays, with others present; on them Eichmann said that he "didn't care about the Jews deported to Auschwitz, whether they lived or died" and that he would have been satisfied had 10.3 million Jews been killed (translations differ, so the bank gives this in paraphrase only) (Wikipedia, Willem Sassen).
+    https://en.wikipedia.org/wiki/Adolf_Eichmann ; https://en.wikipedia.org/wiki/Eichmann_trial ; https://en.wikipedia.org/wiki/Willem_Sassen
+
+F45. What an open society is, and why these three are its enemies. Popper, Introduction to vol. 1: the open society "sets free the critical powers of man" and "rejects the absolute authority of the merely established and the merely traditional"; historicism is the belief that history "is controlled by specific historical or evolutionary laws" by which man's destiny can be foretold; its modern forms go "back directly to the philosophy of Hegel". Grokipedia: the open society "emerges from the Socratic tradition of questioning authority"; Plato's city is "a rigid, hierarchical state ruled by guardians"; critics call Popper's reading of Plato anachronistic. Wikipedia: Popper "indicts Plato, Hegel, and Marx for relying on historicism"; Plato believed "in an ideal state that does not change".
+    https://dn720708.ca.archive.org/0/items/in.ernet.dli.2015.187315/2015.187315.The-Open-Society-And-Its-Enemiesvol-1_djvu.txt ; https://grokipedia.com/page/The_Open_Society_and_Its_Enemies ; https://en.wikipedia.org/wiki/The_Open_Society_and_Its_Enemies
+
+F46. Why "Who should rule?" is the wrong question (Open Society vol. 1, ch. 7, section I, just before the replacement in F20): "political rulers are not always sufficiently 'good' or 'wise'"; it is "not at all easy to get a government on whose goodness and wisdom one can implicitly rely"; political thought should prepare "for the worst leaders, and hope for the best". Later in the chapter: whoever adopts Plato's principle that the best should rule must go on to design "institutions for the selection of future leaders".
+    (same Internet Archive text of vol. 1 as F45)
+
+F47. QUOTATION (a wrong choice of the Solzhenitsyn quote question). George Orwell, Nineteen Eighty-Four (1949), Part One, ch. 3: "'Who controls the past,' ran the Party slogan, 'controls the future: who controls the present controls the past.'"
+    https://gutenberg.net.au/ebooks01/0100021h.html
+
+F48. QUOTATION (a wrong choice of the Solzhenitsyn quote question). Mao Zedong, leader of China's Communists: "Political power grows out of the barrel of a gun", first at a party meeting on 7 August 1927, again in a speech of 6 November 1938 ("Problems of War and Strategy").
+    https://en.wikipedia.org/wiki/Political_power_grows_out_of_the_barrel_of_a_gun
+
+F49. The greengrocer's poster (Havel, tr. Paul Wilson; same text as F30): "That poster was delivered to our greengrocer from the enterprise headquarters along with the onions and carrots." "the overwhelming majority of shopkeepers never think about the slogans they put in their windows"; of the people who pass, "they don't read the slogan at all".
+    https://hac.bard.edu/amor-mundi/the-power-of-the-powerless-vaclav-havel-2011-12-23
+
+F50. Havel's plays were banned from the theatres of Czechoslovakia after 1968; "For political reasons, he was not accepted into any post-secondary school with a humanities program"; he had found work "in Prague's theatre world as a stagehand" (Wikipedia).
+    https://en.wikipedia.org/wiki/V%C3%A1clav_Havel

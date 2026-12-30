@@ -1,0 +1,314 @@
+{
+ "acbd26002a": {
+  "first": {
+   "question": "A biologist has caught lizards for years in the deserts and grasslands of the American Southwest, checking whether each is male or female. Of one kind, every lizard she has caught was female, and so was every young one hatched from that kind's eggs. Which lizard is it?",
+   "answer": "The New Mexico whiptail",
+   "choices": [
+    "The New Mexico whiptail",
+    "The western whiptail",
+    "The Texas horned lizard",
+    "The desert spiny lizard"
+   ],
+   "context": "The New Mexico whiptail has no males: each female lays eggs that hatch with no father, into daughters that are near copies of her. The kind began as a cross between two other whiptails, the little striped whiptail and the western whiptail, and both of those have males and females."
+  },
+  "first_hash": "06ab34d38a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "06ab34d38a",
+    "was": {
+     "question": "A biologist has caught lizards for years in the deserts and grasslands of the American Southwest, checking whether each is male or female. Of one kind, every lizard she has caught was female, and so was every young one hatched from that kind's eggs. Which lizard is it?",
+     "answer": "The New Mexico whiptail",
+     "choices": [
+      "The New Mexico whiptail",
+      "The western whiptail",
+      "The Texas horned lizard",
+      "The desert spiny lizard"
+     ],
+     "context": "The New Mexico whiptail has no males: each female lays eggs that hatch with no father, into daughters that are near copies of her. The kind began as a cross between two other whiptails, the little striped whiptail and the western whiptail, and both of those have males and females."
+    },
+    "why": "Two whiptails among the choices and nothing to tell them apart; a name nobody could reason to. The all-female kind is now told, with a real group far from home, and the question asks what follows from it. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Two of the choices are whiptails and nothing in the stem tells them apart, so a reader who knows that some whiptails are all female still has to guess. Say what is special: 'This kind began when lizards of two other kinds mated, and its females lay eggs that hatch with no father'; or put another sort of lizard in place of the western whiptail."
+  },
+  "check": {
+   "of": "72ce333ed089",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://scholarsarchive.byu.edu/wnan/vol67/iss3/14",
+    "https://azgfd-hdms.s3.amazonaws.com/public/abstracts/Aspidoscelis_neomexicanus.pdf",
+    "https://en.wikipedia.org/wiki/New_Mexico_whiptail"
+   ]
+  }
+ },
+ "cee860a074": {
+  "first": {
+   "question": "A wingless female aphid on a rosebush in early summer gives birth to a live daughter, though there is no male aphid anywhere on the bush. Under a microscope, something can be seen inside the newborn daughter's body. What is it?",
+   "answer": "Her own young, already growing",
+   "choices": [
+    "Her own young, already growing",
+    "A sac of yolk to feed her at first",
+    "Eggs that must wait for a male",
+    "A store of plant sap from her mother"
+   ],
+   "context": "In spring and summer aphid mothers need no males: each gives birth to live daughters, and the granddaughters have already begun to grow inside the daughters before they are born. That is how a rosebush can swarm with aphids in a few weeks. In autumn the mothers bear males and egg-laying females, and their eggs wait out the winter."
+  },
+  "first_hash": "4228b08a48",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4228b08a48",
+    "was": {
+     "question": "A wingless female aphid on a rosebush in early summer gives birth to a live daughter, though there is no male aphid anywhere on the bush. Under a microscope, something can be seen inside the newborn daughter's body. What is it?",
+     "answer": "Her own young, already growing",
+     "choices": [
+      "Her own young, already growing",
+      "A sac of yolk to feed her at first",
+      "Eggs that must wait for a male",
+      "A store of plant sap from her mother"
+     ],
+     "context": "In spring and summer aphid mothers need no males: each gives birth to live daughters, and the granddaughters have already begun to grow inside the daughters before they are born. That is how a rosebush can swarm with aphids in a few weeks. In autumn the mothers bear males and egg-laying females, and their eggs wait out the winter."
+    },
+    "why": "'What is it?' could mean anything in her body. The stem now sets the puzzle that the answer solves: young need about ten days inside a mother, yet she gives birth as soon as she is grown. Key kept."
+   },
+   {
+    "round": "p3",
+    "from": "cee860a074",
+    "was": {
+     "question": "A pea aphid, a tiny insect that sucks sap, gives birth to a live daughter on a bean plant. It is summer, when a mother needs no male. A pea aphid takes about ten days to form inside its mother. Yet this daughter will be grown up within two weeks, and then she will give birth almost at once, with no wait of ten days. A scientist looks inside the newborn with a microscope and sees how she can be so quick. What is there?",
+     "answer": "Her own young, already growing",
+     "choices": [
+      "Her own young, already growing",
+      "A sac of yolk to help her grow",
+      "Eggs that must wait for a male",
+      "A store of sap from her mother"
+     ],
+     "context": "The newborn's own young have started to grow before she is even born, so three generations sit one inside another. She does not have to wait and start a family later. That is how a few aphids can cover a plant in a few weeks. In autumn the mothers bear males and egg-laying females, and their eggs wait out the winter."
+    },
+    "why": "warm places have no eggs"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the question is about: that the daughter will also breed without a male and will give birth herself in little more than a week, so fast that people wondered how. As told, 'what is it?' could be asking for anything in her body, and a sac of yolk fits a newborn well."
+  },
+  "check": {
+   "of": "f77ca253918c",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Telescoping_generations",
+    "https://doi.org/10.1186/1471-2164-13-76"
+   ]
+  }
+ },
+ "4fa3acc061": {
+  "first": {
+   "question": "Flora, a Komodo dragon at Chester Zoo in England, had never shared her home with a male, yet in 2006 she laid eleven eggs, and young dragons hatched from several of them. Genetic tests showed that the young had no father at all. What sex were the young dragons?",
+   "answer": "All of them males",
+   "choices": [
+    "All of them males",
+    "All of them females",
+    "Half of them males",
+    "Most of them females"
+   ],
+   "context": "In a Komodo dragon the female carries two different sex chromosomes and the male two alike. A fatherless egg doubles one set of its mother's chromosomes, so it can only grow into a male, and all of Flora's young were sons. Scientists think a female can switch to this way of making young when no male is near, and back again when one is."
+  },
+  "first_hash": "58a0ef8ad2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "58a0ef8ad2",
+    "was": {
+     "question": "Flora, a Komodo dragon at Chester Zoo in England, had never shared her home with a male, yet in 2006 she laid eleven eggs, and young dragons hatched from several of them. Genetic tests showed that the young had no father at all. What sex were the young dragons?",
+     "answer": "All of them males",
+     "choices": [
+      "All of them males",
+      "All of them females",
+      "Half of them males",
+      "Most of them females"
+     ],
+     "context": "In a Komodo dragon the female carries two different sex chromosomes and the male two alike. A fatherless egg doubles one set of its mother's chromosomes, so it can only grow into a male, and all of Flora's young were sons. Scientists think a female can switch to this way of making young when no male is near, and back again when one is."
+    },
+    "why": "With no father a reader expects copies of the mother, so daughters. The stem now gives the Z and W rule in plain words, and the reader can work the answer out. Key kept."
+   },
+   {
+    "round": "p3",
+    "from": "d344e619ef",
+    "was": {
+     "question": "Flora, a Komodo dragon at Chester Zoo in England, had never shared a home with any male. Yet in 2006 she laid eleven eggs, and young dragons hatched from several of them. Tests showed that they had no father. A Komodo dragon's sex depends on two chromosomes, tiny bundles that carry genes. A male has two of the kind called Z. A female has one Z and one of the kind called W. Each of Flora's eggs got only one of her two, and that one was then copied to make a pair. An egg with two Ws cannot develop. What sex were her young?",
+     "answer": "All of them males",
+     "choices": [
+      "All of them males",
+      "All of them females",
+      "Half of them males",
+      "Most of them females"
+     ],
+     "context": "An egg that got a Z ended up with two Zs, and that makes a male. An egg that got a W ended up with two Ws and never developed. So all of Flora's young were sons, though their only parent was a mother. They were not copies of her, because each egg had only half of her genes, doubled. Scientists think that a female can have young in this way when no male is near, and in the usual way when one is."
+    },
+    "why": "sources differ: 11 or 25"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Copies of the mother would be females, so the stem leads me wrong. Give the rule: a female Komodo dragon has two different sex chromosomes, Z and W, a male has two Zs, an egg gets only one of them, which was then doubled, and an egg with two Ws cannot live."
+  },
+  "check": {
+   "of": "c44c3243636a",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Komodo_dragon",
+    "https://www.scientificamerican.com/article/strange-but-true-komodo-d"
+   ]
+  }
+ },
+ "5666f43150": {
+  "first": {
+   "question": "A Linckia sea star on a Pacific reef sheds one of its arms. The arm breaks off about 2.5 centimetres out from the centre of the sea star's body, so it keeps no part of that centre. About a year later, what has become of the two pieces?",
+   "answer": "Both pieces are now whole sea stars",
+   "choices": [
+    "Both pieces are now whole sea stars",
+    "The sea star has a new arm; the arm died",
+    "The arm has a new body; the sea star died",
+    "Neither piece lived long after the break"
+   ],
+   "context": "Linckia sea stars shed arms so often that biologists count it as a way of making young. The arm crawls off on its own and grows a new centre and tiny new arms, looking for months like a comet with a tail, while the parent heals and grows a new arm. Most sea stars can rebuild a whole body only from a piece that keeps part of the centre."
+  },
+  "first_hash": "61e530a32c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "61e530a32c",
+    "was": {
+     "question": "A Linckia sea star on a Pacific reef sheds one of its arms. The arm breaks off about 2.5 centimetres out from the centre of the sea star's body, so it keeps no part of that centre. About a year later, what has become of the two pieces?",
+     "answer": "Both pieces are now whole sea stars",
+     "choices": [
+      "Both pieces are now whole sea stars",
+      "The sea star has a new arm; the arm died",
+      "The arm has a new body; the sea star died",
+      "Neither piece lived long after the break"
+     ],
+     "context": "Linckia sea stars shed arms so often that biologists count it as a way of making young. The arm crawls off on its own and grows a new centre and tiny new arms, looking for months like a comet with a tail, while the parent heals and grows a new arm. Most sea stars can rebuild a whole body only from a piece that keeps part of the centre."
+    },
+    "why": "The stem stressed that the arm had no part of the centre, which read as the reason it would die. It now says how other sea stars fare and that Linckia makes young this way; the mouth that the arm must regrow is explained in the context."
+   },
+   {
+    "round": "p3",
+    "from": "e25ea0c830",
+    "was": {
+     "question": "A Linckia sea star creeps over a Pacific reef and slowly pulls itself in two. One arm walks one way, the rest of the body walks the other, and after about an hour the arm comes off. The mouth is in the centre of the body, so the arm has none. Most kinds of sea star can grow a new arm, but an arm with no piece of the centre cannot grow a new body. Linckia is different. It sheds arms so often that biologists count this as one of its ways of making young. About a year later, what has become of the two pieces?",
+     "answer": "Both pieces are now whole sea stars",
+     "choices": [
+      "Both pieces are now whole sea stars",
+      "The sea star has a new arm; the arm died",
+      "The arm has a new body; the sea star died",
+      "Neither piece lived long after the break"
+     ],
+     "context": "One sea star has become two. The old body grows a new arm, and the shed arm grows a new centre with tiny new arms of its own. For months it looks like a comet with a tail. It cannot eat at first, but a mouth is one of the first things that it grows. After ten months its new arms are still only about a centimetre long."
+    },
+    "why": "shuts out death by infection; many shed arms do die"
+   },
+   {
+    "round": "p8",
+    "from": "557dd07839",
+    "was": {
+     "question": "A Linckia sea star creeps over a Pacific reef and slowly pulls itself in two. One arm walks one way, the rest of the body walks the other, and after about an hour the arm comes off. In about ten days the wound on each of them heals. The mouth is in the centre of the body, so the arm has none. Most kinds of sea star can grow a new arm, but an arm with no piece of the centre cannot grow a new body. Linckia is different. It sheds arms so often that biologists count this as one of its ways of making young. About a year later, what has become of the two pieces?",
+     "answer": "Both pieces are now whole sea stars",
+     "choices": [
+      "Both pieces are now whole sea stars",
+      "The sea star has a new arm; the arm died",
+      "The arm has a new body; the sea star died",
+      "Neither piece lived long after the break"
+     ],
+     "context": "One sea star has become two. Many shed arms die of infection in the first days, but an arm whose wound has healed is likelier to live. The old body grows a new arm, and the shed arm grows a new centre with tiny new arms of its own. For months it looks like a comet with a tail. It cannot eat at first, but a mouth is one of the first things that it grows. After ten months its new arms are still only about a centimetre long."
+    },
+    "why": "plainer; \"them\" had no clear meaning; one study, one place"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem stresses that the arm has no part of the centre, which reads as the reason it would die, and that is one of the choices. Say how it stands with others: in most sea stars a lost arm can do nothing without a piece of the centre, but Linckia sheds arms on purpose, and it is one of its ways to breed."
+  },
+  "check": {
+   "of": "b19c52819089",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Asexual_reproduction_in_starfish",
+    "https://en.wikipedia.org/wiki/Linckia_multifora",
+    "https://www.floridamuseum.ufl.edu/iz/2012/11/07/from-the-field-in-the-sea-comets-become-stars/"
+   ]
+  }
+ },
+ "c3ea34dd1c": {
+  "first": {
+   "question": "Many reef corals send tiny bundles floating up to the sea's surface, each holding both a colony's eggs and its sperm. Russell Babcock and Andrew Heyward, two young coral scientists, studied four kinds of reef coral on the Great Barrier Reef in 1984, each of which makes both eggs and sperm. What did they find about the eggs of all four kinds?",
+   "answer": "Most were fertilised by other colonies' sperm",
+   "choices": [
+    "Most were fertilised by other colonies' sperm",
+    "Most were fertilised by their own colony's sperm",
+    "Most grew into young with no sperm at all",
+    "Most died unless sperm met them within minutes"
+   ],
+   "context": "Cross-fertilisation was the main way in all four kinds, and one, Montipora digitata, took no sperm from its own colony at all; the eggs could still be fertilised at least six hours after spawning. In the corals that send up bundles, spawning within the same few hours lets an egg meet sperm from other colonies when the bundles break apart at the surface. Babcock was one of the young team, with Peter Harrison, who in 1981 first recorded many of the reef's corals spawning together."
+  },
+  "first_hash": "beffd6969e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "beffd6969e",
+    "was": {
+     "question": "Many reef corals send tiny bundles floating up to the sea's surface, each holding both a colony's eggs and its sperm. Russell Babcock and Andrew Heyward, two young coral scientists, studied four kinds of reef coral on the Great Barrier Reef in 1984, each of which makes both eggs and sperm. What did they find about the eggs of all four kinds?",
+     "answer": "Most were fertilised by other colonies' sperm",
+     "choices": [
+      "Most were fertilised by other colonies' sperm",
+      "Most were fertilised by their own colony's sperm",
+      "Most grew into young with no sperm at all",
+      "Most died unless sperm met them within minutes"
+     ],
+     "context": "Cross-fertilisation was the main way in all four kinds, and one, Montipora digitata, took no sperm from its own colony at all; the eggs could still be fertilised at least six hours after spawning. In the corals that send up bundles, spawning within the same few hours lets an egg meet sperm from other colonies when the bundles break apart at the surface. Babcock was one of the young team, with Peter Harrison, who in 1981 first recorded many of the reef's corals spawning together."
+    },
+    "why": "Nothing said what the two wanted to know, and eggs packed with sperm pointed to a wrong choice. The stem now gives the puzzle (why let go together, if each colony has both?), what they did and what it bears on. Same finding, key reworded."
+   },
+   {
+    "round": "p3",
+    "from": "1682a53215",
+    "was": {
+     "question": "Reef corals are animals that live joined together in colonies, and a colony stays fixed to the reef for life. It cannot go looking for a mate. In many kinds each colony makes both eggs and sperm, so it might seem to need no other. Yet colonies of the same kind, all over a reef, let their eggs and sperm go into the sea at almost the same time. Andrew Heyward and Russell Babcock tested four such kinds from the Great Barrier Reef. They kept some eggs with sperm from their own colony only. To others they added eggs and sperm from another colony. The result helps to explain the timing. What was it?",
+     "answer": "More eggs grew when two colonies mixed",
+     "choices": [
+      "More eggs grew when two colonies mixed",
+      "More eggs grew when a colony was alone",
+      "Just as many eggs grew either way",
+      "Hardly any eggs grew either way"
+     ],
+     "context": "In all four kinds more eggs were fertilised, and began to grow, when another colony's sperm was there. One kind took no sperm from its own colony at all. So a coral that let its eggs go by itself might lose most of them. Eggs and sperm last only a few hours in the sea, and when all the colonies of a kind let go together, they have the best chance to meet."
+    },
+    "why": "mushroom corals live singly"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the two were asking: they mixed eggs with sperm of the same colony, and with sperm of other colonies of the same kind, to see which would make young. As told, 'what did they find about the eggs' could be asking for anything, and eggs and sperm in one bundle point to a wrong choice."
+  },
+  "check": {
+   "of": "4bdcd4d010c4",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://researchonline.jcu.edu.au/24209/",
+    "https://en.wikipedia.org/wiki/Mushroom_coral"
+   ]
+  }
+ }
+}

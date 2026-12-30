@@ -1,0 +1,200 @@
+{
+ "1b2c1cc4a6": {
+  "first": {
+   "question": "Repeaters stand along a long telephone cable, each one strengthening the fading signal before passing it on. An analog cable carries a call as a smooth wave shaped like the sound of the voice. A digital cable carries it as a code of on-and-off pulses, ones and zeros. Why does the digital call arrive clearer after many repeaters?",
+   "answer": "Each repeater sends out fresh pulses, dropping the noise",
+   "choices": [
+    "Each repeater sends out fresh pulses, dropping the noise",
+    "Each repeater boosts the pulses more than the noise",
+    "The pulses travel faster than the smooth wave does",
+    "The pulses pick up no noise at all along the cable"
+   ],
+   "context": "A pulse is either on or off, so a repeater only has to decide which, and noise too small to change that answer is dropped as it sends out a clean new pulse; an analog repeater amplifies the noise along with the voice, so the noise piles up stage after stage. Digital signals do pick up noise, but shrug it off up to that limit, and extra check bits catch many errors beyond it. Storing works the same way: each copy of a copy of a cassette tape grows hissier, while a digital recording can be copied again and again without loss."
+  },
+  "first_hash": "c1ec6b28da",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c1ec6b28da",
+    "was": {
+     "question": "Repeaters stand along a long telephone cable, each one strengthening the fading signal before passing it on. An analog cable carries a call as a smooth wave shaped like the sound of the voice. A digital cable carries it as a code of on-and-off pulses, ones and zeros. Why does the digital call arrive clearer after many repeaters?",
+     "answer": "Each repeater sends out fresh pulses, dropping the noise",
+     "choices": [
+      "Each repeater sends out fresh pulses, dropping the noise",
+      "Each repeater boosts the pulses more than the noise",
+      "The pulses travel faster than the smooth wave does",
+      "The pulses pick up no noise at all along the cable"
+     ],
+     "context": "A pulse is either on or off, so a repeater only has to decide which, and noise too small to change that answer is dropped as it sends out a clean new pulse; an analog repeater amplifies the noise along with the voice, so the noise piles up stage after stage. Digital signals do pick up noise, but shrug it off up to that limit, and extra check bits catch many errors beyond it. Storing works the same way: each copy of a copy of a cassette tape grows hissier, while a digital recording can be copied again and again without loss."
+    },
+    "why": "Noise first turned up in the choices. The stem now says what it is and that both calls pick it up and start out equally clear. The half-true choice 'boosts the pulses more than the noise' is changed for one that the equal start rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The noise itself: 'On the way both kinds of signal pick up noise, stray electrical hiss that blurs their shape.' Noise first turns up in the choices, and without that line 'the pulses pick up no noise at all' stands."
+  },
+  "check": {
+   "of": "5ece70fed5b4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Repeater",
+    "https://en.wikipedia.org/wiki/Digital_signal"
+   ]
+  }
+ },
+ "3be330aa93": {
+  "first": {
+   "question": "Charles Kao, an engineer at a laboratory in Harlow, England, argued in 1966 that a fiber of very pure glass could carry light for kilometers. Light sent into such a fiber runs along its central core of glass, striking the core's edge again and again. Why does the light not leak out of the core there?",
+   "answer": "It meets the edge at too glancing an angle to cross",
+   "choices": [
+    "It meets the edge at too glancing an angle to cross",
+    "A thin mirror coating round the core sends it back in",
+    "The core is too thin for light to slip out of it",
+    "Glass so pure lets no light out of the core"
+   ],
+   "context": "The core is wrapped in glass in which light travels a little faster, and light meeting that boundary at a glancing angle cannot cross it, so all of it is reflected back in: total internal reflection, with no mirror needed. Purity does a different job. Kao traced the fibers' heavy losses to traces of iron and water in the glass, which soaked up the light along the way and could be removed; Corning made a fiber purer than his target in 1970, and Kao shared the 2009 Nobel Prize in Physics."
+  },
+  "first_hash": "b57a8b4b95",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b57a8b4b95",
+    "was": {
+     "question": "Charles Kao, an engineer at a laboratory in Harlow, England, argued in 1966 that a fiber of very pure glass could carry light for kilometers. Light sent into such a fiber runs along its central core of glass, striking the core's edge again and again. Why does the light not leak out of the core there?",
+     "answer": "It meets the edge at too glancing an angle to cross",
+     "choices": [
+      "It meets the edge at too glancing an angle to cross",
+      "A thin mirror coating round the core sends it back in",
+      "The core is too thin for light to slip out of it",
+      "Glass so pure lets no light out of the core"
+     ],
+     "context": "The core is wrapped in glass in which light travels a little faster, and light meeting that boundary at a glancing angle cannot cross it, so all of it is reflected back in: total internal reflection, with no mirror needed. Purity does a different job. Kao traced the fibers' heavy losses to traces of iron and water in the glass, which soaked up the light along the way and could be removed; Corning made a fiber purer than his target in 1970, and Kao shared the 2009 Nobel Prize in Physics."
+    },
+    "why": "The stem never said what lies round the core, so a mirror could not be ruled out. It now says that the core is wrapped in a second clear glass with nothing between them, and that a window lets light through."
+   },
+   {
+    "round": "m1",
+    "from": "23b968262b",
+    "was": {
+     "question": "Charles Kao, an engineer at a laboratory in Harlow, England, argued in 1966 that a fiber of very pure glass could carry light for kilometers. The fiber's core is wrapped in a second glass, just as clear, that lets light go a little faster. The two glasses touch, with nothing between them. Light sent in at one end runs along the core, striking its edge again and again. Light passes easily enough through a windowpane. Why does it not pass out of the core here, into the glass around it?",
+     "answer": "It meets the edge at too glancing an angle to cross",
+     "choices": [
+      "It meets the edge at too glancing an angle to cross",
+      "A thin mirror coating at the edge sends it back in",
+      "The core is too thin for light to slip out of it",
+      "Glass so pure lets no light out of the core"
+     ],
+     "context": "Light that meets a boundary with a faster material at a glancing angle cannot cross it, so all of it is reflected back in: total internal reflection, with no mirror needed. Light that struck the edge more nearly head-on would pass out, as it does through a window. Purity does a different job. Kao traced the fibers' heavy losses to traces of iron and water in the glass, which soaked up the light along the way and could be removed; Corning made a fiber purer than his target in 1970, and Kao shared the 2009 Nobel Prize in Physics."
+    },
+    "why": "\"just as clear\" is unsourced"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what is round the core: 'The core is wrapped in a second clear glass that light travels through a little faster, and there is no mirror anywhere in the fiber.' As told, a mirror coating is a fact about the fiber that the reader has no way to rule out."
+  },
+  "check": {
+   "of": "0985ca0dc5db",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": []
+  }
+ },
+ "285d6bcd30": {
+  "first": {
+   "question": "Ian Donald, a Glasgow professor of midwifery, took fibroid tumors and an ovarian cyst removed from patients to a boilermaker's works at Renfrew in 1955. There a machine found hidden cracks in steel by the echoes of ultrasound pulses, and he tried it on the specimens, with a large steak for comparison. A cyst is a thin-walled sac of fluid. What echoes did the cyst give?",
+   "answer": "Echoes from its near and far walls only",
+   "choices": [
+    "Echoes from its near and far walls only",
+    "Echoes that faded steadily with depth",
+    "One strong echo from its near wall only",
+    "Echoes packed thickly from wall to wall"
+   ],
+   "context": "Fluid has no boundaries inside it, so the pulse sends back nothing until it reaches the cyst's far wall, leaving a clear gap on the screen; a solid tumor, in Donald's words, gave echoes that weakened steadily the deeper the sound went. Later his scanner showed that a woman thought to be dying of stomach cancer had a huge, harmless cyst instead, which surgeons removed. Donald, John MacVicar and Tom Brown published their scans in 1958, among them the first published ultrasound image of an unborn baby."
+  },
+  "first_hash": "7ab326d439",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7ab326d439",
+    "was": {
+     "question": "Ian Donald, a Glasgow professor of midwifery, took fibroid tumors and an ovarian cyst removed from patients to a boilermaker's works at Renfrew in 1955. There a machine found hidden cracks in steel by the echoes of ultrasound pulses, and he tried it on the specimens, with a large steak for comparison. A cyst is a thin-walled sac of fluid. What echoes did the cyst give?",
+     "answer": "Echoes from its near and far walls only",
+     "choices": [
+      "Echoes from its near and far walls only",
+      "Echoes that faded steadily with depth",
+      "One strong echo from its near wall only",
+      "Echoes packed thickly from wall to wall"
+     ],
+     "context": "Fluid has no boundaries inside it, so the pulse sends back nothing until it reaches the cyst's far wall, leaving a clear gap on the screen; a solid tumor, in Donald's words, gave echoes that weakened steadily the deeper the sound went. Later his scanner showed that a woman thought to be dying of stomach cancer had a huge, harmless cyst instead, which surgeons removed. Donald, John MacVicar and Tom Brown published their scans in 1958, among them the first published ultrasound image of an unborn baby."
+    },
+    "why": "The stem now says what Donald wanted to find out and how the machine works: an echo wherever the sound passes into a new material, while the rest goes on. The steak, which did no work, is gone."
+   },
+   {
+    "round": "m1",
+    "from": "52cb5a8e8f",
+    "was": {
+     "question": "Ian Donald, a professor of midwifery in Glasgow, wanted to know whether echoes could tell a solid tumor from a sac of fluid. In 1955 he took some of each, removed from patients, to a boilermaker's works at Renfrew, where a machine found hidden cracks in steel. It sends out short pulses of sound too high to hear. Wherever a pulse passes from one material into another, part of it bounces back as an echo and the rest goes on. Among the things he tried was a large cyst, a thin-walled sac with nothing but fluid inside. What echoes did the cyst give?",
+     "answer": "Echoes from its near and far walls only",
+     "choices": [
+      "Echoes from its near and far walls only",
+      "Echoes that faded steadily with depth",
+      "One strong echo from its near wall only",
+      "Echoes packed thickly from wall to wall"
+     ],
+     "context": "Fluid has no boundaries inside it, so after the near wall nothing came back until the pulse reached the far one, and the screen showed a clear gap. A solid tumor, in Donald's words, gave echoes that weakened steadily the deeper the sound went, so the two could be told apart. Later his scanner showed that a woman thought to be dying of stomach cancer had a huge, harmless cyst instead, which surgeons removed. Donald, John MacVicar and Tom Brown published their scans in 1958, among them the first published ultrasound image of an unborn baby."
+    },
+    "why": "there was one cyst; follows from the change above"
+   },
+   {
+    "round": "m1",
+    "from": "a2b32c2be1",
+    "was": {
+     "question": "Ian Donald, a professor of midwifery in Glasgow, wanted to know whether echoes could tell a solid tumor from a sac of fluid. In 1955 he took solid tumors and one large cyst, all removed from patients, to a boilermaker's works at Renfrew, where a machine found hidden cracks in steel. It sends out short pulses of sound too high to hear. Wherever a pulse passes from one material into another, part of it bounces back as an echo and the rest goes on. The cyst was a thin-walled sac with nothing but fluid inside. What echoes did the cyst give?",
+     "answer": "Echoes from its near and far walls only",
+     "choices": [
+      "Echoes from its near and far walls only",
+      "Echoes that faded steadily with depth",
+      "One strong echo from its near wall only",
+      "Echoes packed thickly from wall to wall"
+     ],
+     "context": "Fluid has no boundaries inside it, so after the near wall nothing came back until the pulse reached the far one, and the screen showed a clear gap. A solid tumor, in Donald's words, gave echoes that weakened steadily the deeper the sound went, so the two could be told apart. Later his scanner showed that a woman thought to be dying of stomach cancer had a huge, harmless cyst instead, which surgeons removed. Donald, John MacVicar and Tom Brown published their scans in 1958, among them the first published ultrasound image of an unborn baby."
+    },
+    "why": "American words"
+   },
+   {
+    "round": "m1",
+    "from": "9c670d17a3",
+    "was": {
+     "question": "Ian Donald, a professor of midwifery in Glasgow, wanted to know whether echoes could tell a solid tumor from a sac of fluid. In 1955 he took solid tumors and one large cyst, all removed from patients, to a boiler factory at Renfrew, where a machine found hidden cracks in steel. It sends out short pulses of sound too high to hear. Wherever a pulse passes from one material into another, part of it bounces back as an echo and the rest goes on. The cyst was a thin-walled sac with nothing but fluid inside. What echoes did the cyst give?",
+     "answer": "Echoes from its near and far walls only",
+     "choices": [
+      "Echoes from its near and far walls only",
+      "Echoes that faded steadily with depth",
+      "One strong echo from its near wall only",
+      "Echoes packed thickly from wall to wall"
+     ],
+     "context": "Fluid has no boundaries inside it, so after the near wall nothing came back until the pulse reached the far one, and the screen showed a clear gap. A solid tumor, in Donald's words, gave echoes that weakened steadily the deeper the sound went, so the two could be told apart. Later his scanner showed that a woman thought to be dying of stomach cancer had a huge, harmless cyst instead, which surgeons removed. Donald, John MacVicar and Tom Brown published their scans in 1958, among them the first published ultrasound image of an unborn baby."
+    },
+    "why": "tense, and what 'it' was"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what Donald wanted to find out (whether echoes could tell a solid tumor from a sac of fluid inside a patient) and how the machine works (a pulse echoes wherever it passes from one material into another, and the rest of it goes on)."
+  },
+  "check": {
+   "of": "8d22f1af3c90",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ian_Donald"
+   ]
+  }
+ }
+}

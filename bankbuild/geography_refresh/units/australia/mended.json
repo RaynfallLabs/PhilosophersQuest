@@ -1,0 +1,113 @@
+{
+ "04ffba0101": {
+  "first": {
+   "question": "The Yolngu people of one region in Australia's tropical north make the yidaki, the instrument most of the world calls the didgeridoo, from branches that termites have hollowed out. Their homeland was set aside as an Aboriginal reserve in 1931, and much of it is Aboriginal land today. Which region is it?",
+   "answer": "Arnhem Land",
+   "choices": [
+    "Arnhem Land",
+    "the Kimberley",
+    "Cape York",
+    "the Pilbara"
+   ],
+   "context": "Arnhem Land covers about 97,000 square km in the north-east corner of the Northern Territory, and visitors need a permit from the Northern Land Council to enter most of it. A rock painting on the northern edge of the Arnhem Land plateau shows the instrument being played. The Kimberley and the Pilbara lie in Western Australia, and Cape York is the continent's northern tip."
+  },
+  "first_hash": "b5218f818b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b5218f818b",
+    "was": {
+     "question": "The Yolngu people of one region in Australia's tropical north make the yidaki, the instrument most of the world calls the didgeridoo, from branches that termites have hollowed out. Their homeland was set aside as an Aboriginal reserve in 1931, and much of it is Aboriginal land today. Which region is it?",
+     "answer": "Arnhem Land",
+     "choices": [
+      "Arnhem Land",
+      "the Kimberley",
+      "Cape York",
+      "the Pilbara"
+     ],
+     "context": "Arnhem Land covers about 97,000 square km in the north-east corner of the Northern Territory, and visitors need a permit from the Northern Land Council to enter most of it. A rock painting on the northern edge of the Arnhem Land plateau shows the instrument being played. The Kimberley and the Pilbara lie in Western Australia, and Cape York is the continent's northern tip."
+    },
+    "why": "Only the region's name decided it, beside two others in the same tropical north. Now Arnhem Land is told with its hook, and the question asks what a traveler meets there: Aboriginal land whose owners decide who comes in."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The Kimberley and Cape York are also in the tropical north with much Aboriginal land, so for a grade 6 reader only the name decides. Say that it is in the north-east of the Northern Territory, or name Arnhem Land and ask which part of Australia it is in."
+  },
+  "check": {
+   "of": "ea1d1fb5a22b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arnhem_Land",
+    "https://grokipedia.com/page/Arnhem_Land",
+    "https://www.nlc.org.au/permits",
+    "https://eastarnhemland.com.au/plan/access-permits",
+    "https://ablis.business.gov.au/service/ag/northern-land-council-permits/36109"
+   ]
+  }
+ },
+ "2fd26e15b9": {
+  "first": {
+   "question": "Canberra, Australia's capital, spreads around a lake made by damming a river, with Parliament House set into a hilltop beneath a giant flagpole. Why was it built to be the nation's capital?",
+   "answer": "To settle a rivalry between two great cities",
+   "choices": [
+    "To settle a rivalry between two great cities",
+    "To stand at the very center of the continent",
+    "To draw settlers far into the dry interior",
+    "To sit beside the country's longest river"
+   ],
+   "context": "Sydney and Melbourne, Australia's two largest cities, each wanted to be the capital, so the constitution of 1901 put it in New South Wales but at least 160 km (100 miles) from Sydney, and Parliament met in Melbourne until Canberra was ready in 1927. Canberra lies in the south-east, about 150 km from the sea and far from the middle of the continent, and its lake was made by damming the Molonglo River."
+  },
+  "first_hash": "9b8c3604c1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9b8c3604c1",
+    "was": {
+     "question": "Canberra, Australia's capital, spreads around a lake made by damming a river, with Parliament House set into a hilltop beneath a giant flagpole. Why was it built to be the nation's capital?",
+     "answer": "To settle a rivalry between two great cities",
+     "choices": [
+      "To settle a rivalry between two great cities",
+      "To stand at the very center of the continent",
+      "To draw settlers far into the dry interior",
+      "To sit beside the country's longest river"
+     ],
+     "context": "Sydney and Melbourne, Australia's two largest cities, each wanted to be the capital, so the constitution of 1901 put it in New South Wales but at least 160 km (100 miles) from Sydney, and Parliament met in Melbourne until Canberra was ready in 1927. Canberra lies in the south-east, about 150 km from the sea and far from the middle of the continent, and its lake was made by damming the Molonglo River."
+    },
+    "why": "The stem described a lake and a flagpole and gave nothing that bears on why. Now it gives 1901, the two largest cities, Parliament's years in Melbourne and where the site lay, which rule out the other three."
+   },
+   {
+    "round": "p2",
+    "from": "a0998b16ee",
+    "was": {
+     "question": "Six British colonies joined in 1901 to form one country, Australia. Its two largest cities were Sydney and Melbourne, and for some years Parliament met in Melbourne. Then Australia chose a stretch of sheep country in the southeast, between those two and about 150 km from the coast, and built its capital, Canberra, there. Why did it build a new city instead of using an old one?",
+     "answer": "Neither big city would give way to the other",
+     "choices": [
+      "Neither big city would give way to the other",
+      "The capital had to stand at the center",
+      "No other city had room for a parliament",
+      "The capital had to have a deep harbor"
+     ],
+     "context": "Sydney and Melbourne each wanted to be the capital. The constitution of 1901 settled it with a bargain: the capital would lie in Sydney's state, New South Wales, but at least 160 km (100 miles) from Sydney, and Parliament would sit in Melbourne until it was ready. The site was chosen in 1908, and Parliament moved in 1927. Canberra now spreads around a lake made by damming a small river, the Molonglo."
+    },
+    "why": "150 km is by road"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem describes the lake and the flagpole but gives nothing that bears on why. Say that when Australia's colonies joined as one country in 1901, Sydney and Melbourne were its largest cities, and that Canberra was built on sheep land between them."
+  },
+  "check": {
+   "of": "bcba4cbadc28",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Canberra",
+    "https://en.wikipedia.org/wiki/History_of_Canberra"
+   ]
+  }
+ }
+}

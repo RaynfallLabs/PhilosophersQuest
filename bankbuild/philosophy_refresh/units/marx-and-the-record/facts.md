@@ -233,3 +233,43 @@ Strauss 2-3 million, per Wikipedia). About 30 to 40 million is near the Great Ch
 The judge's "6.5 to 10 million" was not used because Bellamy's 6.7-15.5 million overlaps it.
     https://en.wikipedia.org/wiki/Mass_killings_under_communist_regimes ; https://grokipedia.com/page/Great_Chinese_Famine
 
+## Added at the mending (2026-12-28)
+
+F43. Hegel's Spirit in plain words (hegel-and-schopenhauer F3, F14, F43): "World history is the exhibition of spirit striving to attain knowledge of its own nature"; the laws, states and beliefs of each age show how far it has come. Marx turned this over (F5, F6).
+    https://www.marxists.org/reference/archive/hegel/works/hi/introduction.htm
+
+F44. QUOTATIONS. What the worker makes, 1844 Manuscripts, "Estranged Labour" (Milligan): "The worker puts his life into the object; but now his life no longer belongs to him but to the object." "It means that the life which he has conferred on the object confronts him as something hostile and alien." If his product is alien to him, "then this can only be because it belongs to some other man than the worker." Marx, born 5 May 1818, wrote this between April and August 1844 (F11), so in his mid-twenties, after the Prussian government had shut the newspaper that he edited (F3).
+    https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm
+
+F45. Opium as a medicine in Marx's day: laudanum (opium in alcohol) was sold without a prescription until the early 1900s and used against pain; Wikipedia (Opium of the people): Marx saw religion as doing for people what opium does for the sick or injured: it "reduced people's immediate suffering". Marx, born 5 May 1818, was twenty-five in February 1844. The flowers and the chain, whole (F13's page): "Criticism has plucked the imaginary flowers on the chain not in order that man shall continue to bear that chain without fantasy or consolation, but so that he shall throw off the chain and pluck the living flower."
+    https://en.wikipedia.org/wiki/Laudanum ; https://en.wikipedia.org/wiki/Opium_of_the_people ; https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm
+
+F46. Marx and Feuerbach. Engels, Ludwig Feuerbach, ch. 1, on The Essence of Christianity: "Enthusiasm was general; we all became at once Feuerbachians. How enthusiastically Marx greeted the new conception and how much - in spite of all critical reservations - he was influenced by it, one may read in The Holy Family." Feuerbach died on 13 September 1872 (F30), Marx on 14 March 1883 (F1). Engels's foreword of 1888 does not say that he changed any word of the theses.
+    https://www.marxists.org/archive/marx/works/1886/ludwig-feuerbach/ch01.htm ; https://www.marxists.org/archive/marx/works/1886/ludwig-feuerbach/foreword.htm
+
+F47. QUOTATIONS. How Engels learned what he wrote of, The Condition of the Working Class in England, dedication "To the Working-Classes of Great-Britain" (15 March 1845): "I wanted to see you in your own homes, to observe you in your everyday life"; "I forsook the company and the dinner-parties, the port-wine and champagne of the middle-classes, and devoted my leisure-hours almost exclusively to the intercourse with plain Working-Men". Born 28 November 1820, he was twenty-two when he came to Manchester in December 1842 (F8).
+    https://www.marxists.org/archive/marx/works/1845/condition-working-class/ch00.htm
+
+F48. QUOTATIONS. The German reader, Capital vol. 1, Preface of 1867 (Moore and Aveling): "If, however, the German reader shrugs his shoulders at the condition of the English industrial and agricultural labourers, or in optimist fashion comforts himself with the thought that in Germany things are not nearly so bad; I must plainly tell him, 'De te fabula narratur!'" The marxists.org page adds in brackets "It is of you that the story is told. - Horace"; the line is from Horace, Satires 1.1.69-70. The preface also says that where factories did stand in Germany things were "much worse than in England, because the counterpoise of the Factory Acts is wanting" (so no wrong choice may say that German mills were already worse).
+    https://www.marxists.org/archive/marx/works/1867-c1/p1.htm ; https://classicalstudies.org/horace-communist-marx%E2%80%99s-capital-satire
+
+F49. Alexander Herzen (born 6 April 1812, died 21 January 1870), Russian writer: he held that Russia's peasant communes could be the base of a socialism of its own, "potentially bypassing the exploitative phases of capitalism" (Grokipedia). In plain words: a land of farms might pass the factory age by. Keyed by no unit (wrong choice for the London question, in place of Cobden).
+    https://grokipedia.com/page/Alexander_Herzen
+
+F50. The Gotha program and Marx's reply. The congress met at Gotha, 22-27 May 1875, and joined two parties into the Socialist Workers' Party of Germany; its program asked, among much else, for universal suffrage and for state help to producers' co-operatives (Grokipedia). Marx wrote his critique of the draft in April or early May (F21). QUOTATIONS (part I, marxists.org): a communist society as it first comes out of capitalism is "still stamped with the birthmarks of the old society from whose womb it emerges"; "This equal right is an unequal right for unequal labor"; "one worker is married, another is not; one has more children than another".
+    https://grokipedia.com/page/Gotha_Program ; https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm
+
+F51. Francois-Noel (Gracchus) Babeuf (23 November 1760 - 27 May 1797), leader of the Conspiracy of the Equals in the French Revolution, executed: goods held in common, "communal storehouses for produce", the same for all, "one education, one nourishment" (Grokipedia). In plain words: the same share for everyone. Keyed by no unit (wrong choice for the motto question, in place of the co-operatives).
+    https://grokipedia.com/page/Fran%C3%A7ois-No%C3%ABl_Babeuf
+
+F52. How the greatest number died. Stephen Kotkin, "Communism's Bloody Century", The Wall Street Journal, 3 November 2017, as Wikipedia quotes him: "Though communism has killed huge numbers of people intentionally, even more of its victims have died from starvation as a result of its cruel projects of social engineering." The farms and the grain: in China "vast rural communes that dismantled private farming" and "excessive state grain seizures" under Mao's Great Leap Forward, 1959-1961, with most scholars' estimates about 30-36 million dead (Grokipedia, Great Chinese Famine; F42); in the Soviet Union under Stalin, collective farms and "mandatory deliveries that often exceeded local harvests" (Grokipedia, Holodomor). The Black Book's counts leave out battle deaths in wars between states (Grokipedia).
+    https://en.wikipedia.org/wiki/Stephen_Kotkin ; https://en.wikipedia.org/wiki/Mass_killings_under_communist_regimes ; https://grokipedia.com/page/Great_Chinese_Famine ; https://grokipedia.com/page/Holodomor ; https://grokipedia.com/page/The_Black_Book_of_Communism
+
+F53. QUOTATIONS. Popper, The Poverty of Historicism (archive.org scan). Preface: "if there is such a thing as growing human knowledge, then we cannot anticipate to-day what we shall know only tomorrow." The Preface traces historicist thought "from Heraclitus and Plato to Hegel and Marx"; section 1 calls Marx "a famous historicist". Section 11, the historicist's question: "If it is possible for astronomy to predict eclipses, why should it not be possible for sociology to predict revolutions?" That whoever could foretell tomorrow's knowledge would have it already is the Preface's point in plain words, not a quotation.
+    https://archive.org/stream/karl-r.-popper-the-poverty-of-historicism/Karl%20R.%20Popper%20-%20The%20Poverty%20of%20Historicism_djvu.txt
+
+F54. QUOTATION (Thesis III, W. Lough's translation): "The materialist doctrine concerning the changing of circumstances and upbringing forgets that circumstances are changed by men and that it is essential to educate the educator himself. This doctrine must, therefore, divide society into two parts, one of which is superior to society. The coincidence of the changing of circumstances and of human activity or self-changing can be conceived and rationally understood only as revolutionary practice." Engels's 1888 version adds Robert Owen as the example.
+    https://www.marxists.org/archive/marx/works/1845/theses/theses.htm ; https://www.marxists.org/archive/marx/works/1845/theses/engels.htm
+
+F55. Marx agreed that circumstances shape people: "circumstances make men just as much as men make circumstances" (The German Ideology, 1845-46, with Engels, Part I B).
+    https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm

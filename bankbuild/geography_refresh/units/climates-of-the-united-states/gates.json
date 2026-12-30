@@ -38,20 +38,22 @@
    "info": [],
    "flag": []
   },
-  "4b0d3d9f87": {
+  "b78785cb7d": {
    "fail": [],
    "warn": [
-    "answer_collision: Answer collides with 1 other question(s); top match idx=80 jaccard=1.00"
+    "answer_collision: Answer collides with 2 other question(s); top match idx=80 jaccard=1.00"
    ],
    "info": [
     "voice: long(47>45)"
    ],
    "flag": []
   },
-  "1d522d5025": {
+  "db76aff01b": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(67>60)"
+   ],
    "flag": []
   },
   "5feb23a78d": {

@@ -75,21 +75,30 @@
   "171f66ef1e": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.27 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.27 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=43 jaccard=1.00"
    ],
    "info": [],
    "flag": []
   },
-  "dfa3e6e262": {
+  "f1e9b0d5fb": {
    "fail": [],
-   "warn": [],
-   "info": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.37 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 401 > 280",
+    "voice: long(81>70)"
+   ],
    "flag": []
   },
-  "4d20cb913f": {
+  "e6796f23cb": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 438 > 280",
+    "voice: long(80>70)"
+   ],
    "flag": []
   }
  },

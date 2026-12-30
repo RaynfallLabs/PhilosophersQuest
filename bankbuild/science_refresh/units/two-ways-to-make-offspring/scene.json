@@ -1,0 +1,177 @@
+{
+ "98b3cf1ccb": {
+  "retell": "A plant has long, narrow, red, scentless flowers with much thin nectar deep down; I am asked which animal pollinates it.",
+  "guessed": [
+   "that birds see red well and scarcely smell, while bees and moths follow scent"
+  ],
+  "could_be": [
+   "a hummingbird",
+   "a butterfly with a long tongue"
+  ],
+  "fits": {
+   "A bumblebee": "no, because bees see red poorly, follow scent and cannot reach down a long narrow tube",
+   "A hawk moth": "no, because moths come at night to pale, strongly scented flowers",
+   "A nectar-feeding bat": "no, because bats want large, pale, strong-smelling flowers",
+   "A hummingbird": "could be, since red, no scent, long tube and much thin nectar all suit it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "a89704083f": {
+  "retell": "A biologist cuts a flatworm in two and keeps both halves in clean water; I am asked what becomes of them in weeks.",
+  "guessed": [],
+  "could_be": [
+   "each half grows back what it lacks and becomes a whole worm",
+   "only the head half lives"
+  ],
+  "fits": {
+   "Both pieces die within a few days": "no, because the flatworm is the schoolbook case of regrowth",
+   "Each piece grows into a whole worm": "could be, planarians regrow what is lost",
+   "Each piece heals over but stays half a worm": "no, because they regrow",
+   "Only the head piece grows a new tail": "no, because the tail piece grows a head too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "fd18798b8c": {
+  "retell": "A bacterium grows and splits into two; I am asked how the genes of the two compare with the first one's.",
+  "guessed": [
+   "that the loop is copied before the split"
+  ],
+  "could_be": [
+   "each has a full copy, the same as the first"
+  ],
+  "fits": {
+   "One has the old genes and one has new genes": "no, because each copy is half old and half new, and both read the same",
+   "Both have the same genes as the first cell": "could be, the loop is copied before the split",
+   "Each has a new mix of the first cell's genes": "no, because there is one parent and no mixing",
+   "Each has half of the first cell's genes": "no, because half the genes would not run a cell"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "eb824ef750": {
+  "retell": "A buttercup looks plain yellow to us but ultraviolet shows a dark center and pale tips. What is the pattern for?",
+  "guessed": [
+   "That bees see ultraviolet light; the stem does not say it but it is taught."
+  ],
+  "could_be": [
+   "it guides bees to the nectar and pollen",
+   "it soaks up sunlight to warm the flower",
+   "it guards the middle from sunburn"
+  ],
+  "fits": {
+   "It soaks up light to make food": "no, because petals do not make food",
+   "It guides bees to the nectar": "could be; bees see ultraviolet",
+   "It draws moths to it at night": "no, because there is no ultraviolet at night to speak of",
+   "It warns leaf-eating insects away": "no, because the pattern is on petals and points inward"
+  },
+  "left_asking": "none; class teaches that bees see ultraviolet light",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "6c1e8fb4df": {
+  "retell": "Yeast makes copies of itself by budding while food is plentiful; when food is short it can reproduce sexually and make spores. I am asked how that switch helps in hard times.",
+  "guessed": [
+   "That spores are tough and can wait without food",
+   "That sexual reproduction mixes genes, so the young differ"
+  ],
+  "could_be": [
+   "The spores are tough and can last until food returns",
+   "The offspring vary, so some may suit the new conditions",
+   "Fewer new cells means less food needed"
+  ],
+  "fits": {
+   "Its offspring get only the best genes, so they are fitter": "no, because genes are shuffled by chance, not picked",
+   "Its offspring copy the parent, so none is weaker": "no, because that is budding, not the sexual way",
+   "Its offspring vary, so some may suit the change": "could be, and fits: sexual reproduction mixes genes",
+   "Its offspring come faster, so more survive": "no, because food is short, and nothing says the sexual way is faster"
+  },
+  "left_asking": "what the spores do for the yeast, a smaller question",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "f8b0de7001": {
+  "retell": "Bread is cooled, sliced and bagged, and a week later it is moldy though nothing moldy touched it. I am asked where the mold came from.",
+  "guessed": [
+   "That mold spores drift in the air, and that baking would kill any in the dough"
+  ],
+  "could_be": [
+   "Spores that landed from the air as it cooled and was sliced",
+   "The knife or the hands",
+   "The bread itself turning into mold",
+   "Spores in the flour"
+  ],
+  "fits": {
+   "Bacteria in the bread turning into mold": "no, because one living thing does not turn into another",
+   "Baker's yeast left alive in the bread": "no, because the oven kills it, and yeast is not that mold",
+   "The bread itself as it went stale": "no, because living things come from living things",
+   "Spores carried onto it by the air": "could be, and fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "b5e88a5729": {
+  "retell": "A pea pod is to a botanist a fruit, and the peas in it are its seeds. Which part of the flower became the pod?",
+  "guessed": [],
+  "could_be": [
+   "The ovary"
+  ],
+  "fits": {
+   "The stamens": "no, because stamens make pollen",
+   "The petals": "no, because petals fall off",
+   "The sepals": "no, because sepals only wrap the bud",
+   "The ovary": "yes: the ovary holds the seeds and becomes the fruit"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "cc14b9a0e0": {
+  "retell": "Corn is pollinated by wind-blown pollen from any stalk, one grain for one kernel. Forty stalks in one row gave gappy ears; forty in a square of short rows gave full ones, with the same soil and water.",
+  "guessed": [],
+  "could_be": [
+   "Wind blowing across a single row carried most of the pollen away from all the silks, while in a square it lands on a neighbor"
+  ],
+  "fits": {
+   "Much of its pollen drifted off and missed the silks": "yes: a gap means that no pollen landed, and one row has no neighbors downwind",
+   "Its silks caught pollen from their own stalks": "no, because a plant's own pollen will do",
+   "Its stalks shaded one another from the sun": "no, because a single row is shaded less than a square, and gaps come from missing pollen",
+   "Too few bees came to carry pollen to its silks": "no, because the wind does it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "e4b70a18c3": {
+  "retell": "Only one wild plant of this cycad was ever found, a male, and all those in gardens come from its shoots. A seed needs a male and a female. I am asked why no seed has ever formed.",
+  "guessed": [
+   "That a plant grown from a shoot has the sex of its parent"
+  ],
+  "could_be": [
+   "They are all copies of the one male, so there is no female"
+  ],
+  "fits": {
+   "The females among them bear their cones too late in the year": "no, because all come from one male, so there are no females",
+   "Plants raised from shoots are neither male nor female": "no, because a cycad is always one or the other",
+   "The females among them grow too far from the males": "no, because all come from one male",
+   "Each is a clone of the first plant, so all are males": "could be, and it follows from the shoots"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ }
+}

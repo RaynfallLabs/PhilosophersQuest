@@ -1,0 +1,338 @@
+{
+ "2454c9c5e1": {
+  "first": {
+   "question": "Lawyers and writers have long weighed how many guilty people it is better to let go free than to punish one innocent person, and they named different numbers. Which version did William Blackstone write in his Commentaries on the Laws of England?",
+   "answer": "It is better that ten guilty persons escape, than that one innocent suffer.",
+   "choices": [
+    "It is better five guilty persons should escape unpunished, than one innocent person should die.",
+    "It is better that ten guilty persons escape, than that one innocent suffer.",
+    "One would much rather that twenty guilty persons should escape the punishment of death, than that one innocent person should be condemned.",
+    "It is better 100 guilty persons should escape than that one innocent person should suffer."
+   ],
+   "context": "Blackstone wrote it in Book 4, chapter 27 (1769), in a rule that evidence drawn from circumstances must be admitted cautiously, 'for the law holds' it: the rule was older than his book. Sir John Fortescue had said twenty about 1470 (the words are those of a 1775 English translation of his Latin), the judge Matthew Hale, who died in 1676, wrote five in a book printed after his death, and Benjamin Franklin wrote a hundred in a letter of 1785."
+  },
+  "first_hash": "f4360e2da2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f4360e2da2",
+    "was": {
+     "question": "Lawyers and writers have long weighed how many guilty people it is better to let go free than to punish one innocent person, and they named different numbers. Which version did William Blackstone write in his Commentaries on the Laws of England?",
+     "answer": "It is better that ten guilty persons escape, than that one innocent suffer.",
+     "choices": [
+      "It is better five guilty persons should escape unpunished, than one innocent person should die.",
+      "It is better that ten guilty persons escape, than that one innocent suffer.",
+      "One would much rather that twenty guilty persons should escape the punishment of death, than that one innocent person should be condemned.",
+      "It is better 100 guilty persons should escape than that one innocent person should suffer."
+     ],
+     "context": "Blackstone wrote it in Book 4, chapter 27 (1769), in a rule that evidence drawn from circumstances must be admitted cautiously, 'for the law holds' it: the rule was older than his book. Sir John Fortescue had said twenty about 1470 (the words are those of a 1775 English translation of his Latin), the judge Matthew Hale, who died in 1676, wrote five in a book printed after his death, and Benjamin Franklin wrote a hundred in a letter of 1785."
+    },
+    "why": "Only the number parted the four lines, and nothing pointed to it. Turned round: the stem gives Blackstone's line and the cases that he told beside it, and asks what the rule means for a jury in doubt. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Only the number parts the four choices and nothing in the stem points to it. Place Blackstone (an English judge whose book of the 1760s taught law to the American founders), give his 'ten to one', and ask what the rule means for a court that is not sure, or why he held it."
+  },
+  "check": {
+   "of": "8db572552e1f",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/blackstone_bk4ch27.asp"
+   ]
+  }
+ },
+ "beac5835f6": {
+  "first": {
+   "question": "John Adams rose in a Boston court in December 1770 to defend the British soldiers charged with murder after the Boston Massacre. He said he would apologize for taking their side only in another writer's words: 'If I can but be the instrument of preserving one life, his blessing and tears of transport, shall be a sufficient consolation to me, for the contempt of all mankind.' Whose words did Adams borrow?",
+   "answer": "Cesare Beccaria",
+   "choices": [
+    "William Blackstone",
+    "Baron de Montesquieu",
+    "Cesare Beccaria",
+    "Voltaire"
+   ],
+   "context": "Adams quoted, in shortened form, the English translation (1767) of Cesare Beccaria's On Crimes and Punishments, where Beccaria hoped his defence of 'the rights of mankind' might save 'one unfortunate victim of tyranny, or of ignorance'. The Italian book was only six years old, yet it had reached Boston; Adams quoted Blackstone too in the same argument, and a commentary by Voltaire was printed with Beccaria's book."
+  },
+  "first_hash": "93d6af1c93",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "93d6af1c93",
+    "was": {
+     "question": "John Adams rose in a Boston court in December 1770 to defend the British soldiers charged with murder after the Boston Massacre. He said he would apologize for taking their side only in another writer's words: 'If I can but be the instrument of preserving one life, his blessing and tears of transport, shall be a sufficient consolation to me, for the contempt of all mankind.' Whose words did Adams borrow?",
+     "answer": "Cesare Beccaria",
+     "choices": [
+      "William Blackstone",
+      "Baron de Montesquieu",
+      "Cesare Beccaria",
+      "Voltaire"
+     ],
+     "context": "Adams quoted, in shortened form, the English translation (1767) of Cesare Beccaria's On Crimes and Punishments, where Beccaria hoped his defence of 'the rights of mankind' might save 'one unfortunate victim of tyranny, or of ignorance'. The Italian book was only six years old, yet it had reached Boston; Adams quoted Blackstone too in the same argument, and a commentary by Voltaire was printed with Beccaria's book."
+    },
+    "why": "All four wrote on law and could have said it. The stem now tells what the writer's book argued, how old he was and that he hid his name, why Adams needed an apology, and what \"his\" and \"transport\" mean."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Voltaire, Blackstone and Montesquieu all wrote on law and could have said it. Say that the writer was a young nobleman of Milan whose short book of 1764 argued against torture and the death penalty, and explain that 'his' is the man saved and that 'transport' is joy."
+  },
+  "check": {
+   "of": "9907c905c180",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cesare_Beccaria",
+    "https://grokipedia.com/page/Boston_Massacre"
+   ]
+  }
+ },
+ "9bc9e7d695": {
+  "first": {
+   "question": "Thinkers from ancient Greece to the 1700s argued about what punishment is for and how the law should be applied. Which view was Cesare Beccaria's?",
+   "answer": "Punishment that is certain deters crime more than punishment that is severe",
+   "choices": [
+    "A criminal must be punished only because he did wrong, never to serve another good",
+    "Punishment heals the wrongdoer's soul, as medicine heals the body",
+    "Punishment that is certain deters crime more than punishment that is severe",
+    "A judge should correct the law where its general words fail to fit a case"
+   ],
+   "context": "Beccaria wrote in On Crimes and Punishments (1764) that 'crimes are more effectually prevented by the certainty, than the severity of punishment', and Blackstone repeated it in his Commentaries, crediting 'an ingenious writer'. Punishment for desert alone was Kant's view (1797), punishment as 'the medicine of our vice' Plato's in the Gorgias, and the judge's correction of the law Aristotle's equity, a power Beccaria denied to judges in criminal cases."
+  },
+  "first_hash": "b803247f59",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b803247f59",
+    "was": {
+     "question": "Thinkers from ancient Greece to the 1700s argued about what punishment is for and how the law should be applied. Which view was Cesare Beccaria's?",
+     "answer": "Punishment that is certain deters crime more than punishment that is severe",
+     "choices": [
+      "A criminal must be punished only because he did wrong, never to serve another good",
+      "Punishment heals the wrongdoer's soul, as medicine heals the body",
+      "Punishment that is certain deters crime more than punishment that is severe",
+      "A judge should correct the law where its general words fail to fit a case"
+     ],
+     "context": "Beccaria wrote in On Crimes and Punishments (1764) that 'crimes are more effectually prevented by the certainty, than the severity of punishment', and Blackstone repeated it in his Commentaries, crediting 'an ingenious writer'. Punishment for desert alone was Kant's view (1797), punishment as 'the medicine of our vice' Plato's in the Gorgias, and the judge's correction of the law Aristotle's equity, a power Beccaria denied to judges in criminal cases."
+    },
+    "why": "A bare name with four views. The stem now places Beccaria, tells what the courts of his day believed and why it failed, and asks for his answer. The same idea is keyed in fresh words; Kant's view, which is no way to prevent crime, gave way to pardons, which Beccaria opposed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare name with four views. Say who Beccaria was and what he faced: an Italian who wrote in 1764, when courts punished small crimes with savage penalties and yet many criminals were never caught or were let off, and who asked only what would stop the next crime."
+  },
+  "check": {
+   "of": "28205a3e192f",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments/Chapter_XXVII",
+    "https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments/Chapter_XLVI"
+   ]
+  }
+ },
+ "922244c496": {
+  "first": {
+   "question": "Cesare Beccaria argued in On Crimes and Punishments that the death penalty is 'neither necessary nor useful.' What punishment did he propose in its place for the gravest crimes?",
+   "answer": "Hard labour for the rest of the criminal's life",
+   "choices": [
+    "Transportation for life to a colony across the sea",
+    "Solitude in a prison cell, so that he would repent",
+    "A payment of money to the victim's family",
+    "Hard labour for the rest of the criminal's life"
+   ],
+   "context": "Beccaria held that 'it is not the intenseness of the pain that has the greatest effect on the mind, but its continuance': an execution is 'a terrible but momentary spectacle', while a man condemned to labour for life is a lasting example to others. Britain shipped convicts to its colonies in place of hanging them, but Beccaria proposed labour for life, not transportation; Philadelphia's reformers later shut prisoners alone in cells to repent, and the old Germanic laws let a killer pay the dead man's kin."
+  },
+  "first_hash": "8ba2dbfead",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8ba2dbfead",
+    "was": {
+     "question": "Cesare Beccaria argued in On Crimes and Punishments that the death penalty is 'neither necessary nor useful.' What punishment did he propose in its place for the gravest crimes?",
+     "answer": "Hard labour for the rest of the criminal's life",
+     "choices": [
+      "Transportation for life to a colony across the sea",
+      "Solitude in a prison cell, so that he would repent",
+      "A payment of money to the victim's family",
+      "Hard labour for the rest of the criminal's life"
+     ],
+     "context": "Beccaria held that 'it is not the intenseness of the pain that has the greatest effect on the mind, but its continuance': an execution is 'a terrible but momentary spectacle', while a man condemned to labour for life is a lasting example to others. Britain shipped convicts to its colonies in place of hanging them, but Beccaria proposed labour for life, not transportation; Philadelphia's reformers later shut prisoners alone in cells to repent, and the old Germanic laws let a killer pay the dead man's kin."
+    },
+    "why": "His reason was missing, so a colony or a lonely cell fitted as well. The stem now gives it: the punishment must be seen, and for years. A colony and a cell are out of sight, and a whipping (in place of the fine, which nobody took for the gravest crimes) is soon over."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Place Beccaria (a young Italian of Milan, 1764) and give his reason: a quick death is soon forgotten, while a long example before people's eyes keeps them from crime. As told, a prison colony or a lonely cell fits as well. The reason would also make a better question than the punishment."
+  },
+  "check": {
+   "of": "c04bf850bac9",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments/Chapter_XXVIII"
+   ]
+  }
+ },
+ "e659644a1e": {
+  "first": {
+   "question": "Four thinkers of the 1600s and 1700s wrote about the torture of suspects to force a confession. Which line did Cesare Beccaria write?",
+   "answer": "By this method, the robust will escape, and the feeble be condemned.",
+   "choices": [
+    "Torture is to be used but as means of conjecture, and light, in the further examination and search of truth.",
+    "The trial by rack is utterly unknown to the law of England.",
+    "By this method, the robust will escape, and the feeble be condemned.",
+    "I was going to say that it might suit despotic states, where whatever inspires fear is the properest spring of government."
+   ],
+   "context": "Beccaria wrote it in his chapter on torture (1764): pain tests a body's strength, not guilt, so a strong criminal goes free and a weak innocent confesses. Thomas Hobbes allowed torture as a means of conjecture but not as testimony (Leviathan, 1651); Montesquieu wrote the line about despotic states (1748) only to break off, saying the voice of nature cried out against him; and Blackstone wrote the one about England (1769), where he praised Beccaria's mockery of torture as 'an exquisite piece of raillery'."
+  },
+  "first_hash": "1903e94275",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1903e94275",
+    "was": {
+     "question": "Four thinkers of the 1600s and 1700s wrote about the torture of suspects to force a confession. Which line did Cesare Beccaria write?",
+     "answer": "By this method, the robust will escape, and the feeble be condemned.",
+     "choices": [
+      "Torture is to be used but as means of conjecture, and light, in the further examination and search of truth.",
+      "The trial by rack is utterly unknown to the law of England.",
+      "By this method, the robust will escape, and the feeble be condemned.",
+      "I was going to say that it might suit despotic states, where whatever inspires fear is the properest spring of government."
+     ],
+     "context": "Beccaria wrote it in his chapter on torture (1764): pain tests a body's strength, not guilt, so a strong criminal goes free and a weak innocent confesses. Thomas Hobbes allowed torture as a means of conjecture but not as testimony (Leviathan, 1651); Montesquieu wrote the line about despotic states (1748) only to break off, saying the voice of nature cried out against him; and Blackstone wrote the one about England (1769), where he praised Beccaria's mockery of torture as 'an exquisite piece of raillery'."
+    },
+    "why": "Beccaria and his stand were not told, so any line on torture fitted. The stem now places him, says what he set out to show, and gives a word on each of the other three, so that every line can be matched to its man."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who Beccaria was and where he stood: a young nobleman of Milan who wrote a short book in 1764 against the cruel courts of his day, when judges could lawfully torture a suspect until he confessed. Without that, three other lines on torture fit as well."
+  },
+  "check": {
+   "of": "31c21bfdffb3",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments/Chapter_XVI",
+    "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)/Book_VI"
+   ]
+  }
+ },
+ "369d8b5dba": {
+  "first": {
+   "question": "William Blackstone wrote that 'the principal aim of society is to protect individuals in the enjoyment of those absolute rights' that belong to them. Which rights did he name?",
+   "answer": "Personal security, personal liberty and private property",
+   "choices": [
+    "Life, liberty and the pursuit of happiness",
+    "Personal security, personal liberty and private property",
+    "Free elections, free speech in Parliament and no cruel punishments",
+    "Freedom of religion, of speech, of the press and of assembly"
+   ],
+   "context": "Blackstone named them in Book 1, chapter 1 of the Commentaries (1765): security covers a person's life, limbs, body, health and good name, and liberty means going where one wishes without imprisonment except by due course of law. The pursuit of happiness is in Jefferson's Declaration (1776), free elections and the ban on cruel punishments in the English Bill of Rights (1689), and the four freedoms in the First Amendment (1791)."
+  },
+  "first_hash": "5a4dfb78c3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5a4dfb78c3",
+    "was": {
+     "question": "William Blackstone wrote that 'the principal aim of society is to protect individuals in the enjoyment of those absolute rights' that belong to them. Which rights did he name?",
+     "answer": "Personal security, personal liberty and private property",
+     "choices": [
+      "Life, liberty and the pursuit of happiness",
+      "Personal security, personal liberty and private property",
+      "Free elections, free speech in Parliament and no cruel punishments",
+      "Freedom of religion, of speech, of the press and of assembly"
+     ],
+     "context": "Blackstone named them in Book 1, chapter 1 of the Commentaries (1765): security covers a person's life, limbs, body, health and good name, and liberty means going where one wishes without imprisonment except by due course of law. The pursuit of happiness is in Jefferson's Declaration (1776), free elections and the ban on cruel punishments in the English Bill of Rights (1689), and the four freedoms in the First Amendment (1791)."
+    },
+    "why": "\"Absolute\" was not explained and Blackstone was not placed, so Jefferson's three fitted as well. The stem now gives his own meaning of the word, and each wrong choice mixes one such right with two that need a government."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place him and the word: an English judge whose Commentaries (1765) laid out the law of England and were read all over the American colonies, and who called rights 'absolute' when a man would have them by nature even if he lived alone. As told, 'Life, liberty and the pursuit of happiness' or the English Bill of Rights could be what he named."
+  },
+  "check": {
+   "of": "0fd84ec08eb5",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/blackstone_bk1ch1.asp",
+    "https://en.wikipedia.org/wiki/Commentaries_on_the_Laws_of_England"
+   ]
+  }
+ },
+ "71b8857c5b": {
+  "first": {
+   "question": "Edmund Burke, pleading in Parliament in March 1775 for peace with the American colonies, said that no people studied law as the colonists did, and that the study taught them to 'snuff the approach of tyranny in every tainted breeze.' He had heard, he said, that 'they have sold nearly as many of' one law book 'in America as in England.' Which book did he name?",
+   "answer": "Commentaries on the Laws of England",
+   "choices": [
+    "The Spirit of the Laws",
+    "Institutes of the Laws of England",
+    "Commentaries on the Laws of England",
+    "On Crimes and Punishments"
+   ],
+   "context": "Burke named Blackstone's Commentaries in his Speech on Conciliation with America (22 March 1775); over a thousand copies had been sold in the colonies before Americans printed their own edition in 1771-72. Sir Edward Coke's Institutes was the older English law book, and Montesquieu's and Beccaria's books were read in America too, but Burke's witness is to Blackstone's."
+  },
+  "first_hash": "1b9ce516e1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1b9ce516e1",
+    "was": {
+     "question": "Edmund Burke, pleading in Parliament in March 1775 for peace with the American colonies, said that no people studied law as the colonists did, and that the study taught them to 'snuff the approach of tyranny in every tainted breeze.' He had heard, he said, that 'they have sold nearly as many of' one law book 'in America as in England.' Which book did he name?",
+     "answer": "Commentaries on the Laws of England",
+     "choices": [
+      "The Spirit of the Laws",
+      "Institutes of the Laws of England",
+      "Commentaries on the Laws of England",
+      "On Crimes and Punishments"
+     ],
+     "context": "Burke named Blackstone's Commentaries in his Speech on Conciliation with America (22 March 1775); over a thousand copies had been sold in the colonies before Americans printed their own edition in 1771-72. Sir Edward Coke's Institutes was the older English law book, and Montesquieu's and Beccaria's books were read in America too, but Burke's witness is to Blackstone's."
+    },
+    "why": "Coke's Institutes, the older English law book, fitted as well. The stem now says that the book was new, that it covers the laws of England, and that people who were not lawyers could read it."
+   },
+   {
+    "round": "q28",
+    "from": "5725584fa8",
+    "was": {
+     "question": "Edmund Burke rose in Parliament, in London, in March 1775 to plead for peace with the American colonies. In no country in the world, perhaps, was the law so widely studied, he said, and the study had taught the colonists to \"snuff the approach of tyranny in every tainted breeze.\" He had heard that \"nearly as many\" copies of one law book had been sold over there as in England. It was a new book, whose last volume had come out only six years before. It went through the laws of England from one end to the other, and people who were not lawyers could read it and understand it. Which book was it?",
+     "answer": "Commentaries on the Laws of England",
+     "choices": [
+      "The Spirit of the Laws",
+      "Institutes of the Laws of England",
+      "Commentaries on the Laws of England",
+      "On Crimes and Punishments"
+     ],
+     "context": "Burke named the Commentaries, by William Blackstone, in his Speech on Conciliation with America. More than a thousand copies had been sold in the colonies before printers in Philadelphia brought out an edition of their own in 1771 and 1772. The Institutes, by Sir Edward Coke, was a book on English law too, but its first part was almost 150 years old. The Spirit of the Laws was by Montesquieu, a Frenchman, and On Crimes and Punishments by Beccaria, an Italian. Colonists read them both, but neither one sets out the laws of England."
+    },
+    "why": "two titles are about the laws of England; the stem names him now"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Mark the book out from the Institutes, the older English law book that colonists also studied: say that it was new, by an Oxford professor of law, its last volume only about six years old, and that it set out the whole law in plain English. The stem now fits both of the English law books."
+  },
+  "check": {
+   "of": "b5e568bc8d8d",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Commentaries_on_the_Laws_of_England",
+    "https://www.gutenberg.org/files/5655/5655-h/5655-h.htm"
+   ]
+  }
+ }
+}

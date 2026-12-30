@@ -1,0 +1,356 @@
+{
+ "ea94b56862": {
+  "first": {
+   "question": "A lancelet, a finger-length animal that swims like a little fish, keeps a notochord, a nerve cord, throat slits and a tail all its life. Frédéric Delsuc's team compared 146 genes from many kinds of animal to find which animals without a backbone are the closest living kin of the vertebrates. Which did the genes point to?",
+   "answer": "Sea squirts and other tunicates",
+   "choices": [
+    "Sea squirts and other tunicates",
+    "Lancelets, shaped like little fish",
+    "Sea stars and other echinoderms",
+    "Octopuses, squid and cuttlefish"
+   ],
+   "context": "The genes grouped the tunicates with the vertebrates, and later studies with far larger sets of genes agree, with the lancelets branching off first among the chordates. Biologists had long taken the fish-shaped lancelet for the vertebrates' nearest kin, and some textbooks still give that older view."
+  },
+  "first_hash": "350f459b9b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "350f459b9b",
+    "was": {
+     "question": "A lancelet, a finger-length animal that swims like a little fish, keeps a notochord, a nerve cord, throat slits and a tail all its life. Frédéric Delsuc's team compared 146 genes from many kinds of animal to find which animals without a backbone are the closest living kin of the vertebrates. Which did the genes point to?",
+     "answer": "Sea squirts and other tunicates",
+     "choices": [
+      "Sea squirts and other tunicates",
+      "Lancelets, shaped like little fish",
+      "Sea stars and other echinoderms",
+      "Octopuses, squid and cuttlefish"
+     ],
+     "context": "The genes grouped the tunicates with the vertebrates, and later studies with far larger sets of genes agree, with the lancelets branching off first among the chordates. Biologists had long taken the fish-shaped lancelet for the vertebrates' nearest kin, and some textbooks still give that older view."
+    },
+    "why": "Every clue spoke for the lancelet, which was marked wrong. The surprise is now told and the question asks how it can be so (key changed); the sea squirt's own larva is told in the sibling's stem, so the old key could not stand."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Every clue in the stem speaks for the lancelet, a choice marked wrong. Say that zoologists had long picked the lancelet for its looks, and that the genes gave a surprise; and give a clue to the rival: its tadpole-like young has the same four parts and loses most of them when it settles down on a rock."
+  },
+  "check": {
+   "of": "4b3a9702ef9e",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olfactores"
+   ]
+  }
+ },
+ "e4448ab3e9": {
+  "first": {
+   "question": "A hagfish has a skull but no backbone, and for that some biologists have left it out of the vertebrates. Kinya Ota's team found tiny nodules of cartilage in the tail of the inshore hagfish, set where a shark's vertebrae would be, and saw the hagfish embryo make cells much like those that build a shark's vertebrae. What did the team conclude?",
+   "answer": "Hagfish lost most of a backbone their ancestors had",
+   "choices": [
+    "Hagfish lost most of a backbone their ancestors had",
+    "Hagfish were only just starting to evolve a backbone",
+    "Hagfish grow a full backbone, then lose it as adults",
+    "Hagfish are closer kin to sharks than to lampreys"
+   ],
+   "context": "The team read the nodules as true vertebrae, shrunk away along most of the body, and wrote that the hagfish can no longer be left out of the vertebrates just for lacking a backbone, though they called for more work to be sure. Lampreys too have small pieces of cartilage above the notochord, and DNA places hagfish and lampreys together as each other's closest kin."
+  },
+  "first_hash": "083a8155ee",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "083a8155ee",
+    "was": {
+     "question": "A hagfish has a skull but no backbone, and for that some biologists have left it out of the vertebrates. Kinya Ota's team found tiny nodules of cartilage in the tail of the inshore hagfish, set where a shark's vertebrae would be, and saw the hagfish embryo make cells much like those that build a shark's vertebrae. What did the team conclude?",
+     "answer": "Hagfish lost most of a backbone their ancestors had",
+     "choices": [
+      "Hagfish lost most of a backbone their ancestors had",
+      "Hagfish were only just starting to evolve a backbone",
+      "Hagfish grow a full backbone, then lose it as adults",
+      "Hagfish are closer kin to sharks than to lampreys"
+     ],
+     "context": "The team read the nodules as true vertebrae, shrunk away along most of the body, and wrote that the hagfish can no longer be left out of the vertebrates just for lacking a backbone, though they called for more work to be sure. Lampreys too have small pieces of cartilage above the notochord, and DNA places hagfish and lampreys together as each other's closest kin."
+    },
+    "why": "Small lumps fitted a beginning as well as a remnant; the lampreys' and sharks' pieces and the shared ancestor now settle it. Key reworded to fit a plainer question; the shark-kin choice was dead and is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Tiny nodules fit 'only just starting' as well as 'lost most of it'. Give the fact that settles it: the hagfish's nearest kin, the lampreys, have more pieces of backbone, so the ancestor of both, and of the sharks, already had one."
+  },
+  "check": {
+   "of": "4754d0f0bb1b",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/ncomms1355&resultType=core&format=json",
+    "https://en.wikipedia.org/wiki/Hagfish"
+   ]
+  }
+ },
+ "de016f51bc": {
+  "first": {
+   "question": "A green sea turtle's skull has no openings behind its eyes, the pattern called anapsid, and turtles were long placed with the extinct anapsid reptiles, apart from every other living reptile. Zhuo Wang's team read the genomes of the green sea turtle and a soft-shell turtle. Which living animals did the turtles' DNA place closest to them?",
+   "answer": "The crocodiles and the birds",
+   "choices": [
+    "The crocodiles and the birds",
+    "The lizards and the snakes",
+    "The tuatara of New Zealand",
+    "All the other reptiles equally"
+   ],
+   "context": "The genomes put the turtles beside the line of the crocodiles and birds, splitting from it some 250 to 270 million years ago, and other gene studies agree; the old view had put turtles on a branch of their own, as far from crocodiles as from lizards. Most biologists now think turtles came from reptiles with openings behind the eyes and later closed them up. Lizards and snakes sit on another branch of the reptiles, with the tuatara."
+  },
+  "first_hash": "b4ecccd26f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b4ecccd26f",
+    "was": {
+     "question": "A green sea turtle's skull has no openings behind its eyes, the pattern called anapsid, and turtles were long placed with the extinct anapsid reptiles, apart from every other living reptile. Zhuo Wang's team read the genomes of the green sea turtle and a soft-shell turtle. Which living animals did the turtles' DNA place closest to them?",
+     "answer": "The crocodiles and the birds",
+     "choices": [
+      "The crocodiles and the birds",
+      "The lizards and the snakes",
+      "The tuatara of New Zealand",
+      "All the other reptiles equally"
+     ],
+     "context": "The genomes put the turtles beside the line of the crocodiles and birds, splitting from it some 250 to 270 million years ago, and other gene studies agree; the old view had put turtles on a branch of their own, as far from crocodiles as from lizards. Most biologists now think turtles came from reptiles with openings behind the eyes and later closed them up. Lizards and snakes sit on another branch of the reptiles, with the tuatara."
+    },
+    "why": "Nothing in the stem led to crocodiles and birds, and the reader asked where the openings went. The DNA is now told and the question asks how the solid skull is explained (key changed; the card already teaches it)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the DNA upset the old view and give one fact that leads to the right branch and not to the lizards, such as that the closest group includes animals very unlike a turtle, with a four-chambered heart. Now lizards and snakes, or the old view borne out, fit just as well."
+  },
+  "check": {
+   "of": "c1cb3a97e8be",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://snsb.de/en/schildkroeten-stammbaum/",
+    "https://www.frontiersin.org/articles/10.3389/feart.2019.00013",
+    "https://en.wikipedia.org/wiki/Turtle"
+   ]
+  }
+ },
+ "4d0f563e2e": {
+  "first": {
+   "question": "A lancelet lies half-buried in the sand of a shallow sea floor, dug in tail first, with only its front end poking out. Tiny beating hairs keep water flowing in at its mouth and out through the many slits in the wall of its throat. What do those slits mainly do for it?",
+   "answer": "Sieve tiny bits of food from the water",
+   "choices": [
+    "Sieve tiny bits of food from the water",
+    "Take oxygen from the water, as gills do",
+    "Flush extra salt out of its blood",
+    "Squirt out jets that help it dig"
+   ],
+   "context": "Mucus catches the food on the bars between the slits and carries it to the gut. Biologists who measured every surface a lancelet could breathe through found the bars do very little of its breathing: most of its oxygen seeps in through the thin lining of the chamber round its throat and through its skin."
+  },
+  "first_hash": "fd59596e56",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fd59596e56",
+    "was": {
+     "question": "A lancelet lies half-buried in the sand of a shallow sea floor, dug in tail first, with only its front end poking out. Tiny beating hairs keep water flowing in at its mouth and out through the many slits in the wall of its throat. What do those slits mainly do for it?",
+     "answer": "Sieve tiny bits of food from the water",
+     "choices": [
+      "Sieve tiny bits of food from the water",
+      "Take oxygen from the water, as gills do",
+      "Flush extra salt out of its blood",
+      "Squirt out jets that help it dig"
+     ],
+     "context": "Mucus catches the food on the bars between the slits and carries it to the gut. Biologists who measured every surface a lancelet could breathe through found the bars do very little of its breathing: most of its oxygen seeps in through the thin lining of the chamber round its throat and through its skin."
+    },
+    "why": "Slits with water running out are just what a fish's gills are, so breathing fitted as well; the measurements now rule it out, and that choice is replaced. The salt choice is dropped because a 2022 study found salt-handling cells there."
+   },
+   {
+    "round": "p7",
+    "from": "b19dd9b63e",
+    "was": {
+     "question": "A lancelet is a small animal with no backbone, shaped like a thin, see-through fish about as long as a finger. It lies half-buried in the sand of a shallow sea floor, dug in tail first, with only its front end poking out. Small beating hairs keep water flowing in at its mouth and out through the many slits in the wall of its throat. They look like the gill slits of a fish. But biologists who measured one European kind worked out how much oxygen each part of its body could let in. The bars between the slits came to only about 4 percent of the whole. The skin and the lining of the chamber round the throat made up nearly all the rest. What do the slits mainly do for it?",
+     "answer": "Sieve tiny bits of food from the water",
+     "choices": [
+      "Sieve tiny bits of food from the water",
+      "Squirt out jets that help it dig",
+      "Keep its body cool in the warm sand",
+      "Taste the water for passing enemies"
+     ],
+     "context": "Mucus catches the food on the bars between the slits and carries it to the gut. A lancelet is so small and thin that enough oxygen can soak in through its skin and linings. In 2022 another team found cells there of a kind that balances the salts in an animal's body, so the slits may have a second job."
+    },
+    "why": "seven words shared with card"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what a lancelet is (a small fish-shaped animal without a backbone, thin enough to see through) and that enough oxygen soaks in through its skin. As told, slits in the throat with water running out are just what a fish's gills are, and the wrong choice fits as well as the answer."
+  },
+  "check": {
+   "of": "5ab48a91703e",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ouci.dntb.gov.ua/works/4Nmzvav7",
+    "https://cob.silverchair.com/jeb/article-pdf/203/22/3381/2608713/jexbio_203_22_3381.pdf",
+    "https://www.nature.com/articles/s41586-022-05331-7"
+   ]
+  }
+ },
+ "278e7e4662": {
+  "first": {
+   "question": "Hair and milk glands mark a living mammal, but they leave no trace in most fossils. A paleontologist has a small fossil skull with its jaws, and must decide whether it was a true mammal or one of the mammals' older cousins. Which feature would show that it was a mammal?",
+   "answer": "A lower jaw of one bone on each side",
+   "choices": [
+    "A lower jaw of one bone on each side",
+    "Teeth of different shapes along its jaws",
+    "A bony palate between mouth and nose",
+    "One opening in the skull behind each eye"
+   ],
+   "context": "Each half of a mammal's lower jaw is a single bone hinged straight to the skull, while two bones of its ancestors' old jaw joint became the hammer and anvil of its middle ear, making three ear bones where a lizard or a bird has one. The mammals' older cynodont cousins already had teeth of different shapes and a bony palate, and their whole line, Dimetrodon included, had one opening behind each eye."
+  },
+  "first_hash": "4692180c49",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4692180c49",
+    "was": {
+     "question": "Hair and milk glands mark a living mammal, but they leave no trace in most fossils. A paleontologist has a small fossil skull with its jaws, and must decide whether it was a true mammal or one of the mammals' older cousins. Which feature would show that it was a mammal?",
+     "answer": "A lower jaw of one bone on each side",
+     "choices": [
+      "A lower jaw of one bone on each side",
+      "Teeth of different shapes along its jaws",
+      "A bony palate between mouth and nose",
+      "One opening in the skull behind each eye"
+     ],
+     "context": "Each half of a mammal's lower jaw is a single bone hinged straight to the skull, while two bones of its ancestors' old jaw joint became the hammer and anvil of its middle ear, making three ear bones where a lizard or a bird has one. The mammals' older cynodont cousins already had teeth of different shapes and a bony palate, and their whole line, Dimetrodon included, had one opening behind each eye."
+    },
+    "why": "All four choices were true of a mammal's skull, and nobody is taught which the older cousins shared. The jaw is now told and the question asks what became of the old hinge bones (key changed; the card already teaches it)."
+   },
+   {
+    "round": "p7",
+    "from": "278e7e4662",
+    "was": {
+     "question": "Hair and milk glands mark a living mammal, but they seldom leave a trace in rock, so paleontologists who find a fossil skull look at the jaw. In the mammals' older cousins, each side of the lower jaw was made of several bones. Two small bones, one in the jaw and one in the skull, met to make the hinge that the jaw swung on. In a mammal, each side of the lower jaw is a single bone, and it meets the skull at a new hinge. The two bones of the old hinge were not lost. Fossils show them growing smaller until they had left the jaw for another job. A lizard's ear or a bird's has one small bone in it, and a mammal's ear has three. What do the two old hinge bones do in a mammal now?",
+     "answer": "They help to carry sound inside its ears",
+     "choices": [
+      "They help to carry sound inside its ears",
+      "They hold the roots of its back teeth",
+      "They hold up the outer part of its ears",
+      "They shut its nose off from its mouth"
+     ],
+     "context": "The two bones became the hammer and the anvil of the mammal's middle ear, which pass sound along to the third ear bone, the stirrup. The stirrup is the one that a lizard or a bird has too. The mammals' older cousins already had teeth of several shapes and a bony roof to the mouth, so neither of those is enough to prove that a fossil was a mammal. Fossils suggest that the change from jaw to ear came about more than once."
+    },
+    "why": "the oldest had no such roof"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four are true of a mammal's skull, and no class teaches which of them the older cousins shared. Say that the cousins already had teeth of several shapes, a bony palate and a single opening behind each eye, and that some of the tiny bones of a mammal's ear once did another job in the older animals."
+  },
+  "check": {
+   "of": "5ccf22274e8a",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Evolution_of_mammalian_auditory_ossicles",
+    "https://en.wikipedia.org/wiki/Cynodontia"
+   ]
+  }
+ },
+ "0f32bc158e": {
+  "first": {
+   "question": "A sea squirt begins life as a tadpole-shaped larva with every feature that marks a chordate. After a few days of swimming it fixes itself by the head to a rock and changes shape. Which chordate feature does the grown sea squirt keep?",
+   "answer": "Slits in the wall of its throat",
+   "choices": [
+    "Slits in the wall of its throat",
+    "A stiff rod running along its back",
+    "A hollow nerve cord along its back",
+    "A tail that runs on past its anus"
+   ],
+   "context": "As it changes shape, the larva loses its tail, its notochord (the stiff rod) and its nerve cord, keeping only a small nerve centre, so the old saying that a sea squirt eats its own brain goes too far. Only the slits in its throat stay with it for life."
+  },
+  "first_hash": "2c3298b55b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2c3298b55b",
+    "was": {
+     "question": "A sea squirt begins life as a tadpole-shaped larva with every feature that marks a chordate. After a few days of swimming it fixes itself by the head to a rock and changes shape. Which chordate feature does the grown sea squirt keep?",
+     "answer": "Slits in the wall of its throat",
+     "choices": [
+      "Slits in the wall of its throat",
+      "A stiff rod running along its back",
+      "A hollow nerve cord along its back",
+      "A tail that runs on past its anus"
+     ],
+     "context": "As it changes shape, the larva loses its tail, its notochord (the stiff rod) and its nerve cord, keeping only a small nerve centre, so the old saying that a sea squirt eats its own brain goes too far. Only the slits in its throat stay with it for life."
+    },
+    "why": "The stem never said what the four marks are or how the grown animal lives; both are told, so a student can work out which mark is still of use. 'Most kinds' because a few have tailless young."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how the grown one lives: a soft bag fixed to a rock that never moves again, draws seawater in and strains its food out of it. Then a student can work out which feature is still of use."
+  },
+  "check": {
+   "of": "1c999c59a6b0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ascidiacea"
+   ]
+  }
+ },
+ "41edf2f918": {
+  "first": {
+   "question": "Vincent Zintzen's team lowered baited cameras to the sea floor off northern New Zealand, as deep as 1,200 metres. Sharks and big bony fish lunged at the hagfish feeding there, biting them or trying to suck them in. In under half a second each hagfish shot out slime, and every attacker let go. How did the slime make them let go?",
+   "answer": "It clogged their mouths and gills, choking them",
+   "choices": [
+    "It clogged their mouths and gills, choking them",
+    "It glued their jaws shut, so they could not bite",
+    "It stung them with a poison carried in the mucus",
+    "It used up the oxygen in the water around them"
+   ],
+   "context": "The films showed each attacker gagging and heaving its gill arches as it spat the hagfish out, while the hagfish swam off unhurt and often went on feeding. The slime swells in seawater up to 10,000 times over, strung with fine threads, and a hagfish can tie itself in a knot and slide the knot along its body to wipe the slime off."
+  },
+  "first_hash": "0f3ddaa789",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0f3ddaa789",
+    "was": {
+     "question": "Vincent Zintzen's team lowered baited cameras to the sea floor off northern New Zealand, as deep as 1,200 metres. Sharks and big bony fish lunged at the hagfish feeding there, biting them or trying to suck them in. In under half a second each hagfish shot out slime, and every attacker let go. How did the slime make them let go?",
+     "answer": "It clogged their mouths and gills, choking them",
+     "choices": [
+      "It clogged their mouths and gills, choking them",
+      "It glued their jaws shut, so they could not bite",
+      "It stung them with a poison carried in the mucus",
+      "It used up the oxygen in the water around them"
+     ],
+     "context": "The films showed each attacker gagging and heaving its gill arches as it spat the hagfish out, while the hagfish swam off unhurt and often went on feeding. The slime swells in seawater up to 10,000 times over, strung with fine threads, and a hagfish can tie itself in a knot and slide the knot along its body to wipe the slime off."
+    },
+    "why": "Poison and glue fitted as well as choking; the stem now says that the slime is nearly all seawater, not sticky and with no sign of poison, and how a fish breathes."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A poison in the slime would make them let go too. Say that it was no poison: 'The slime is harmless to touch, and the attackers swam off unhurt, shaking their heads.' A reminder that a shark and a fish must keep water flowing in at the mouth to breathe would give the reason."
+  },
+  "check": {
+   "of": "d0438767071d",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.vliz.be/imisdocs/publications/ocrd/227727.pdf",
+    "https://nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html"
+   ]
+  }
+ }
+}

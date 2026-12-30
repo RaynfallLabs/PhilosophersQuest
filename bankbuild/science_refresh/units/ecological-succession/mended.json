@@ -1,0 +1,48 @@
+{
+ "7824782066": {
+  "first": {
+   "question": "Henry Chandler Cowles walked inland from the shore of Lake Michigan in the 1890s, across dune after dune. Beach grass grew on the dunes nearest the water. Farther back stood cottonwoods, then pines, and on the dunes farthest from the lake, an oak forest. What did Cowles conclude these bands of plants were?",
+   "answer": "Stages that a young dune passes through over time",
+   "choices": [
+    "Stages that a young dune passes through over time",
+    "Separate groups, each kept to its own kind of sand",
+    "Separate groups, each kept to its own climate",
+    "Remains of one forest that the lake wind cut back"
+   ],
+   "context": "The lake built its dunes one after another as the shore moved out, so the dunes farthest inland were the oldest. Cowles read the line of communities in space as a line in time: given the centuries, a beach-grass dune would hold cottonwoods, then pines and at last oaks, each community building the soil for the next. His study, published in 1899, helped found the idea of primary succession."
+  },
+  "first_hash": "590e7b95ad",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "590e7b95ad",
+    "was": {
+     "question": "Henry Chandler Cowles walked inland from the shore of Lake Michigan in the 1890s, across dune after dune. Beach grass grew on the dunes nearest the water. Farther back stood cottonwoods, then pines, and on the dunes farthest from the lake, an oak forest. What did Cowles conclude these bands of plants were?",
+     "answer": "Stages that a young dune passes through over time",
+     "choices": [
+      "Stages that a young dune passes through over time",
+      "Separate groups, each kept to its own kind of sand",
+      "Separate groups, each kept to its own climate",
+      "Remains of one forest that the lake wind cut back"
+     ],
+     "context": "The lake built its dunes one after another as the shore moved out, so the dunes farthest inland were the oldest. Cowles read the line of communities in space as a line in time: given the centuries, a beach-grass dune would hold cottonwoods, then pines and at last oaks, each community building the soil for the next. His study, published in 1899, helped found the idea of primary succession."
+    },
+    "why": "The fact that makes the answer follow was missing: the dunes stand in order of age. The stem now says so, and says that all are heaped from beach sand on one shore, which rules out different sand, different climate and a lost forest. The context and card now give the order as Cowles's reading, which later ecologists have questioned."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The fact that makes the answer follow is missing, so different sand for each band, or a forest cut back by the wind, fits as well. Say that the lake keeps building new dunes at the water's edge, so that the farther back a dune stands, the older it is."
+  },
+  "check": {
+   "of": "1ce7c733caf0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.science20.com/tropical_ecology_notes/rethinking_the_way_we_study_ecological_succession",
+    "https://en.wikipedia.org/wiki/Henry_Chandler_Cowles"
+   ]
+  }
+ }
+}

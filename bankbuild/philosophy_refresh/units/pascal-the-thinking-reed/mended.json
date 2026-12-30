@@ -1,0 +1,475 @@
+{
+ "81576795cd": {
+  "first": {
+   "question": "Blaise Pascal lived in the 1600s, the century in which the telescope was first turned on the night sky. Which line did he write about the universe?",
+   "answer": "The eternal silence of these infinite spaces frightens me.",
+   "choices": [
+    "The most beautiful is the universe, for it is God's workmanship.",
+    "The eternal silence of these infinite spaces frightens me.",
+    "Philosophy is written in this grand book, the universe, which stands continually open to our gaze.",
+    "The starry heavens above me and the moral law within me."
+   ],
+   "context": "Pascal wrote it in his Pensées (fragment 206): endless space that says nothing back brings fear, though scholars still debate whether the frightened \"me\" is Pascal himself or the unbeliever he was writing for. Thales, as Diogenes Laertius reports him, called the universe God's most beautiful work; Galileo wrote of the grand book of the universe in The Assayer (1623); and Immanuel Kant's starry heavens, in 1788, filled him with awe, not fear."
+  },
+  "first_hash": "c0f37ee790",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c0f37ee790",
+    "was": {
+     "question": "Blaise Pascal lived in the 1600s, the century in which the telescope was first turned on the night sky. Which line did he write about the universe?",
+     "answer": "The eternal silence of these infinite spaces frightens me.",
+     "choices": [
+      "The most beautiful is the universe, for it is God's workmanship.",
+      "The eternal silence of these infinite spaces frightens me.",
+      "Philosophy is written in this grand book, the universe, which stands continually open to our gaze.",
+      "The starry heavens above me and the moral law within me."
+     ],
+     "context": "Pascal wrote it in his Pensées (fragment 206): endless space that says nothing back brings fear, though scholars still debate whether the frightened \"me\" is Pascal himself or the unbeliever he was writing for. Thales, as Diogenes Laertius reports him, called the universe God's most beautiful work; Galileo wrote of the grand book of the universe in The Assayer (1623); and Immanuel Kant's starry heavens, in 1788, filled him with awe, not fear."
+    },
+    "why": "The telescope pointed at Galileo's line, and nothing said who Pascal was or why the sky should frighten anyone. The stem now gives his faith, the book he was planning and what these notes are about, so only the line of fear fits."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The century of the telescope points straight at the Galileo line, 'this grand book, the universe', and the Kant line is about the stars too. Say who Pascal was (a French mathematician and a devout Christian who wrote notes on how small and lost man is without God) and that the telescope had shown a sky with no end and no sign of a place for us."
+  },
+  "check": {
+   "of": "e2c2c0b673da",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_3",
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_2"
+   ]
+  }
+ },
+ "d9f19731b3": {
+  "first": {
+   "question": "Blaise Pascal set down an argument about whether a person should believe in God. Which line did he write in that argument?",
+   "answer": "If you gain, you gain all; if you lose, you lose nothing.",
+   "choices": [
+    "Depth in philosophy bringeth men's minds about to religion.",
+    "It is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.",
+    "For I do not seek to understand that I may believe, but I believe in order to understand.",
+    "If you gain, you gain all; if you lose, you lose nothing."
+   ],
+   "context": "In the argument called his wager (Pensées, fragment 233), Pascal granted that \"reason can decide nothing here,\" yet held that \"you must wager,\" and weighed the choice like a game of heads or tails: a person who stakes his life on God risks little and may win an endless happy life, so \"Wager, then, without hesitation that He is.\" Francis Bacon wrote that depth in philosophy brings men to religion (Essays, \"Of Atheism\"), W. K. Clifford demanded evidence for every belief (1877), and Anselm wrote that he believed in order to understand (Proslogion, about 1078)."
+  },
+  "first_hash": "8de608feea",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8de608feea",
+    "was": {
+     "question": "Blaise Pascal set down an argument about whether a person should believe in God. Which line did he write in that argument?",
+     "answer": "If you gain, you gain all; if you lose, you lose nothing.",
+     "choices": [
+      "Depth in philosophy bringeth men's minds about to religion.",
+      "It is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.",
+      "For I do not seek to understand that I may believe, but I believe in order to understand.",
+      "If you gain, you gain all; if you lose, you lose nothing."
+     ],
+     "context": "In the argument called his wager (Pensées, fragment 233), Pascal granted that \"reason can decide nothing here,\" yet held that \"you must wager,\" and weighed the choice like a game of heads or tails: a person who stakes his life on God risks little and may win an endless happy life, so \"Wager, then, without hesitation that He is.\" Francis Bacon wrote that depth in philosophy brings men to religion (Essays, \"Of Atheism\"), W. K. Clifford demanded evidence for every belief (1877), and Anselm wrote that he believed in order to understand (Proslogion, about 1078)."
+    },
+    "why": "The stem did not say which side he took or what kind of argument it was. It now says that reason cannot settle it, that each must live one way or the other, and which way he argued. Lines by Aquinas and Locke, which trust reason to settle it, replace those of Anselm and Bacon, which a reader could defend."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Pascal was and how the argument runs: a French mathematician of the 1600s who had worked on games of chance, and who granted that reason alone cannot settle whether God exists, yet held that each of us must choose how to live. The stem does not say which side he took or what sort of argument it was."
+  },
+  "check": {
+   "of": "6cb667af7058",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_3",
+    "https://plato.stanford.edu/entries/pascal-wager/"
+   ]
+  }
+ },
+ "c283e79893": {
+  "first": {
+   "question": "Blaise Pascal wrote in his Pensées: \"The heart has its reasons, which reason does not know.\" What did he mean?",
+   "answer": "Some truths, God above all, are known by the heart, not by proof",
+   "choices": [
+    "Reason only serves the feelings, which decide what each person wants",
+    "Love is blind, and lovers cannot see the foolish things they do",
+    "Some truths, God above all, are known by the heart, not by proof",
+    "Thinking takes place in the heart, and the brain only cools the blood"
+   ],
+   "context": "Pascal went on (fragment 278): \"It is the heart which experiences God, and not the reason. This, then, is faith.\" That reason only serves the feelings is David Hume's view (1739), the lovers who cannot see their own follies are Shakespeare's, in The Merchant of Venice, and it was Aristotle who placed thought in the heart and made the brain a cooler of the blood."
+  },
+  "first_hash": "de1283eaa1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "de1283eaa1",
+    "was": {
+     "question": "Blaise Pascal wrote in his Pensées: \"The heart has its reasons, which reason does not know.\" What did he mean?",
+     "answer": "Some truths, God above all, are known by the heart, not by proof",
+     "choices": [
+      "Reason only serves the feelings, which decide what each person wants",
+      "Love is blind, and lovers cannot see the foolish things they do",
+      "Some truths, God above all, are known by the heart, not by proof",
+      "Thinking takes place in the heart, and the brain only cools the blood"
+     ],
+     "context": "Pascal went on (fragment 278): \"It is the heart which experiences God, and not the reason. This, then, is faith.\" That reason only serves the feelings is David Hume's view (1739), the lovers who cannot see their own follies are Shakespeare's, in The Merchant of Venice, and it was Aristotle who placed thought in the heart and made the brain a cooler of the blood."
+    },
+    "why": "The line was cut loose from its occasion, and it could mean love or feelings that rule us. The stem now says whom he was answering and what they complained of. Hume's and Aristotle's ideas give way to two answers that a doubter would give."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The line is cut loose from its occasion, and most people today use it of love or of feelings that rule us, so three choices fit. Say who he was and what he was writing: a French mathematician of the 1600s, who knew what a proof can do, making notes for a book to defend the Christian faith against doubters."
+  },
+  "check": {
+   "of": "4986973dba63",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_4",
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_3"
+   ]
+  }
+ },
+ "4af9b0c0f9": {
+  "first": {
+   "question": "In Blaise Pascal's wager, the listener grants the argument but says he is \"so made that I cannot believe.\" \"What, then, would you have me do?\" he asks. What did Pascal advise?",
+   "answer": "Do as the faithful do, with holy water and Masses, till faith follows",
+   "choices": [
+    "Doubt everything he can, and build again only on what he finds certain",
+    "Do as the faithful do, with holy water and Masses, till faith follows",
+    "Hold back judgement on both sides, and find peace without believing",
+    "Study more proofs of God, until reason leaves him no doubt"
+   ],
+   "context": "Pascal told him to learn from those who had been bound like him and were, in Pascal's words, \"cured of an ill\" he wished to be cured of: \"by acting as if they believed, taking the holy water, having masses said,\" for \"even this will naturally make you believe.\" He was to convince himself \"not by increase of proofs of God, but by the abatement of your passions\" (Pensées, fragment 233), so more proofs were the road Pascal turned him from. Doubting everything to build again on certainty was René Descartes's method, and holding back judgement to reach peace of mind was the way of the ancient sceptics (Sextus Empiricus)."
+  },
+  "first_hash": "c3f887aff4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c3f887aff4",
+    "was": {
+     "question": "In Blaise Pascal's wager, the listener grants the argument but says he is \"so made that I cannot believe.\" \"What, then, would you have me do?\" he asks. What did Pascal advise?",
+     "answer": "Do as the faithful do, with holy water and Masses, till faith follows",
+     "choices": [
+      "Doubt everything he can, and build again only on what he finds certain",
+      "Do as the faithful do, with holy water and Masses, till faith follows",
+      "Hold back judgement on both sides, and find peace without believing",
+      "Study more proofs of God, until reason leaves him no doubt"
+     ],
+     "context": "Pascal told him to learn from those who had been bound like him and were, in Pascal's words, \"cured of an ill\" he wished to be cured of: \"by acting as if they believed, taking the holy water, having masses said,\" for \"even this will naturally make you believe.\" He was to convince himself \"not by increase of proofs of God, but by the abatement of your passions\" (Pensées, fragment 233), so more proofs were the road Pascal turned him from. Doubting everything to build again on certainty was René Descartes's method, and holding back judgement to reach peace of mind was the way of the ancient sceptics (Sextus Empiricus)."
+    },
+    "why": "The stem never said what the wager is or what the man could not believe. Two sentences now tell it, and that he would like to believe. The fact and the key stay."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One sentence on the wager itself: Pascal, a French mathematician of the 1600s, argued that a man should bet on God, since he may win everything and has little to lose. The stem never says what the argument is or what the man cannot believe."
+  },
+  "check": {
+   "of": "6c4b75dbca9c",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_3"
+   ]
+  }
+ },
+ "848788b3cf": {
+  "first": {
+   "question": "Blaise Pascal wrote that \"all the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.\" So they seek out gambling, the hunt, war and high office. Why, in his view, do people chase such things?",
+   "answer": "To keep from thinking about death, misery and their own condition",
+   "choices": [
+    "To win power after power, from a restless desire that ends only in death",
+    "To gain pleasure, which is the beginning and end of the happy life",
+    "To get rich, since men are by nature greedy for gain",
+    "To keep from thinking about death, misery and their own condition"
+   ],
+   "context": "Pascal called such pastimes diversion: hunters seek \"the chase, and not the quarry\", and men who cannot conquer \"death, misery, ignorance\" have decided \"not to think of them at all\" (Pensées, fragments 139 and 168). The restless desire of power after power is Thomas Hobbes's (Leviathan, 1651), pleasure as the beginning and end of the happy life is Epicurus's, and the view that men are by nature covetous is Niccolò Machiavelli's (The Prince, chapter 17)."
+  },
+  "first_hash": "436cbfd8ca",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "436cbfd8ca",
+    "was": {
+     "question": "Blaise Pascal wrote that \"all the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.\" So they seek out gambling, the hunt, war and high office. Why, in his view, do people chase such things?",
+     "answer": "To keep from thinking about death, misery and their own condition",
+     "choices": [
+      "To win power after power, from a restless desire that ends only in death",
+      "To gain pleasure, which is the beginning and end of the happy life",
+      "To get rich, since men are by nature greedy for gain",
+      "To keep from thinking about death, misery and their own condition"
+     ],
+     "context": "Pascal called such pastimes diversion: hunters seek \"the chase, and not the quarry\", and men who cannot conquer \"death, misery, ignorance\" have decided \"not to think of them at all\" (Pensées, fragments 139 and 168). The restless desire of power after power is Thomas Hobbes's (Leviathan, 1651), pleasure as the beginning and end of the happy life is Epicurus's, and the view that men are by nature covetous is Niccolò Machiavelli's (The Prince, chapter 17)."
+    },
+    "why": "A restless desire for power fitted war and high office. The stem now gives Pascal's own evidence that no prize explains it: the hare nobody would take as a gift, the trouble and danger, and the king who has the highest place and is wretched when left alone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The 'restless desire' for power fits war, high office and a man who cannot sit still. Add what Pascal noticed: a man will hunt a hare all day that he would not take as a gift, so it is the chase that he wants and not the prize."
+  },
+  "check": {
+   "of": "4a91b0972660",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_2"
+   ]
+  }
+ },
+ "fc8f47440b": {
+  "first": {
+   "question": "While still in his teens, at Rouen in Normandy, Blaise Pascal began building one of the first calculating machines, to spare his father, the king's tax commissioner there, his endless sums. Years later, in his Pensées, Pascal compared such a machine with living things. What did he write?",
+   "answer": "It comes nearer to thought than any animal, yet shows no will",
+   "choices": [
+    "Like a watch moved by springs and wheels, it has an artificial life",
+    "It could never arrange its words to answer what is said to it, as men do",
+    "It works as our bodies do, machines that wind their own springs",
+    "It comes nearer to thought than any animal, yet shows no will"
+   ],
+   "context": "Pascal wrote that the arithmetical machine \"produces effects which approach nearer to thought than all the actions of animals\" but \"does nothing which would enable us to attribute will to it\" (fragment 340): the young inventor of the 1640s came to see what calculating lacks. Artificial life in engines of springs and wheels is Thomas Hobbes's idea (Leviathan, 1651), the machine that cannot answer in words is René Descartes's (Discourse on the Method, 1637), and the human body as \"a machine which winds its own springs\" is Julien Offray de La Mettrie's (Man a Machine, 1747)."
+  },
+  "first_hash": "0c99f28ebd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0c99f28ebd",
+    "was": {
+     "question": "While still in his teens, at Rouen in Normandy, Blaise Pascal began building one of the first calculating machines, to spare his father, the king's tax commissioner there, his endless sums. Years later, in his Pensées, Pascal compared such a machine with living things. What did he write?",
+     "answer": "It comes nearer to thought than any animal, yet shows no will",
+     "choices": [
+      "Like a watch moved by springs and wheels, it has an artificial life",
+      "It could never arrange its words to answer what is said to it, as men do",
+      "It works as our bodies do, machines that wind their own springs",
+      "It comes nearer to thought than any animal, yet shows no will"
+     ],
+     "context": "Pascal wrote that the arithmetical machine \"produces effects which approach nearer to thought than all the actions of animals\" but \"does nothing which would enable us to attribute will to it\" (fragment 340): the young inventor of the 1640s came to see what calculating lacks. Artificial life in engines of springs and wheels is Thomas Hobbes's idea (Leviathan, 1651), the machine that cannot answer in words is René Descartes's (Discourse on the Method, 1637), and the human body as \"a machine which winds its own springs\" is Julien Offray de La Mettrie's (Man a Machine, 1747)."
+    },
+    "why": "The stem did not say what the machine was compared with or what the question was, so any line on machines fitted. It now gives the first half of his judgment and asks for the second; the wrong choices are things that animals lack too. Same fact, key reworded as the thing missing."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the quarrel was: Descartes had said that animals are only machines without thought, and people were asking whether a machine could think. Say that the living things are animals. Then his line, on what a machine has and what it lacks, has something to answer."
+  },
+  "check": {
+   "of": "99fb3a406001",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_6"
+   ]
+  }
+ },
+ "4f54dd9a55": {
+  "first": {
+   "question": "Blaise Pascal met René Descartes in Paris in 1647, and the two argued over whether truly empty space can exist. Pascal's niece later recalled that he often said, \"I cannot forgive Descartes.\" What was his complaint?",
+   "answer": "He wanted God only to set the world moving, then had no more need of him",
+   "choices": [
+    "He claimed some ideas are born in the mind, not learned through the senses",
+    "He proved God from clear ideas, then trusted clear ideas because of God",
+    "He wanted God only to set the world moving, then had no more need of him",
+    "He would not see that thinking is only a motion in the brain"
+   ],
+   "context": "His niece Marguerite Périer recalled that he often said Descartes \"had to make Him give a fillip to set the world in motion; beyond this, he has no further need of God,\" a remark later printed among his Pensées (fragment 77); among his own notes is the line \"Descartes useless and uncertain.\" Pierre Gassendi questioned Descartes's ideas born in the mind, Antoine Arnauld, Pascal's friend at Port-Royal, found a circle in his reasoning, and Thomas Hobbes held that thinking is only motion in the brain."
+  },
+  "first_hash": "2f6d9a9663",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2f6d9a9663",
+    "was": {
+     "question": "Blaise Pascal met René Descartes in Paris in 1647, and the two argued over whether truly empty space can exist. Pascal's niece later recalled that he often said, \"I cannot forgive Descartes.\" What was his complaint?",
+     "answer": "He wanted God only to set the world moving, then had no more need of him",
+     "choices": [
+      "He claimed some ideas are born in the mind, not learned through the senses",
+      "He proved God from clear ideas, then trusted clear ideas because of God",
+      "He wanted God only to set the world moving, then had no more need of him",
+      "He would not see that thinking is only a motion in the brain"
+     ],
+     "context": "His niece Marguerite Périer recalled that he often said Descartes \"had to make Him give a fillip to set the world in motion; beyond this, he has no further need of God,\" a remark later printed among his Pensées (fragment 77); among his own notes is the line \"Descartes useless and uncertain.\" Pierre Gassendi questioned Descartes's ideas born in the mind, Antoine Arnauld, Pascal's friend at Port-Royal, found a circle in his reasoning, and Thomas Hobbes held that thinking is only motion in the brain."
+    },
+    "why": "The stem told of the quarrel over empty space, so the complaint was looked for there. It now gives Pascal's faith, Descartes's world machine and what the complaint was about; the wrong choices are now all complaints about God's place, told plainly."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells of the quarrel over empty space, so I looked for the complaint there, and it was about something else. Say that Pascal was a man of deep Christian faith and that this complaint was about the place of God in Descartes's picture of a world that runs like a machine."
+  },
+  "check": {
+   "of": "aa434900b78e",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_2",
+    "bankbuild/philosophy_refresh/units/pascal-the-thinking-reed/facts.md (F42, F53)"
+   ]
+  }
+ },
+ "f3bb1bcd9e": {
+  "first": {
+   "question": "\"I have made this one longer only because I did not have the leisure to make it shorter.\" The line is often credited to Mark Twain, but Blaise Pascal wrote it in French about two centuries earlier. In which letter did he write it?",
+   "answer": "One of his Provincial Letters, against the Jesuits' moral teaching",
+   "choices": [
+    "A letter to Pierre de Fermat on dividing the stakes of an unfinished game",
+    "A letter to Chancellor Séguier presenting his new calculating machine",
+    "One of his Provincial Letters, against the Jesuits' moral teaching",
+    "A letter to his sister on the meaning of their father's death"
+   ],
+   "context": "Pascal wrote this near the end of the sixteenth Provincial Letter (4 December 1656); the English is a literal rendering of his French. The eighteen letters, printed under the false name Louis de Montalte, defended his Port-Royal friend Antoine Arnauld and mocked what he saw as the Jesuit moralists' excuses for sin. No one has found the line in Twain's writings, and the French writer Guez de Balzac had recorded a similar quip a few years before Pascal; Pascal's other letters went to Fermat on games of chance (1654), to Chancellor Séguier on his machine (1645) and to his sister after their father's death (1651)."
+  },
+  "first_hash": "10a1931a28",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "10a1931a28",
+    "was": {
+     "question": "\"I have made this one longer only because I did not have the leisure to make it shorter.\" The line is often credited to Mark Twain, but Blaise Pascal wrote it in French about two centuries earlier. In which letter did he write it?",
+     "answer": "One of his Provincial Letters, against the Jesuits' moral teaching",
+     "choices": [
+      "A letter to Pierre de Fermat on dividing the stakes of an unfinished game",
+      "A letter to Chancellor Séguier presenting his new calculating machine",
+      "One of his Provincial Letters, against the Jesuits' moral teaching",
+      "A letter to his sister on the meaning of their father's death"
+     ],
+     "context": "Pascal wrote this near the end of the sixteenth Provincial Letter (4 December 1656); the English is a literal rendering of his French. The eighteen letters, printed under the false name Louis de Montalte, defended his Port-Royal friend Antoine Arnauld and mocked what he saw as the Jesuit moralists' excuses for sin. No one has found the line in Twain's writings, and the French writer Guez de Balzac had recorded a similar quip a few years before Pascal; Pascal's other letters went to Fermat on games of chance (1654), to Chancellor Séguier on his machine (1645) and to his sister after their father's death (1651)."
+    },
+    "why": "Any of his four letters could have been the long one. The stem now tells the quarrel, the haste and where the line stands (the old key), keeps the false credit to Twain, and asks what the joke means. New key."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any of the four letters could be the long one. Tell the scene: in 1656-57 Pascal was in a public quarrel, bringing out one unsigned letter after another in haste while the police looked for the printer. Or turn it round: say it is from the Provincial Letters and ask what he meant, or whom the letters were against."
+  },
+  "check": {
+   "of": "4a079c39e3cf",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://quoteinvestigator.com/2012/04/28/shorter-letter/",
+    "bankbuild/philosophy_refresh/units/pascal-the-thinking-reed/facts.md (F9, F57)"
+   ]
+  }
+ },
+ "7d49e8514d": {
+  "first": {
+   "question": "A night of religious experience in November 1654 turned Blaise Pascal's life toward his faith, and in his last years he gathered notes for a book defending Christianity. He died in Paris in 1662, aged 39, after years of illness. What became of those notes?",
+   "answer": "His family and friends sorted them and printed them eight years later",
+   "choices": [
+    "They were lost, until a scholar found a copy in a monastery",
+    "His family and friends sorted them and printed them eight years later",
+    "They survive only as short sayings quoted in the books of later writers",
+    "He asked that they be burned, but they were published against his wish"
+   ],
+   "context": "Pascal had tied his notes into bundles but left no order for them; his sister Gilberte kept the papers, and the Port-Royal circle, with his nephew Étienne Périer among the editors, published them in 1670 as the Pensées, or \"Thoughts\". A copy of Lucretius's lost poem was found in a monastery in 1417; Heraclitus survives only in other writers' quotations; and Virgil, dying with his Aeneid unfinished, asked that it be burned, but the emperor Augustus had it published."
+  },
+  "first_hash": "5e88c5fc7b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5e88c5fc7b",
+    "was": {
+     "question": "A night of religious experience in November 1654 turned Blaise Pascal's life toward his faith, and in his last years he gathered notes for a book defending Christianity. He died in Paris in 1662, aged 39, after years of illness. What became of those notes?",
+     "answer": "His family and friends sorted them and printed them eight years later",
+     "choices": [
+      "They were lost, until a scholar found a copy in a monastery",
+      "His family and friends sorted them and printed them eight years later",
+      "They survive only as short sayings quoted in the books of later writers",
+      "He asked that they be burned, but they were published against his wish"
+     ],
+     "context": "Pascal had tied his notes into bundles but left no order for them; his sister Gilberte kept the papers, and the Port-Royal circle, with his nephew Étienne Périer among the editors, published them in 1670 as the Pensées, or \"Thoughts\". A copy of Lucretius's lost poem was found in a monastery in 1417; Heraclitus survives only in other writers' quotations; and Virgil, dying with his Aeneid unfinished, asked that it be burned, but the emperor Augustus had it published."
+    },
+    "why": "Nothing pointed to one fate of the notes over another, so a reader could only guess. The stem now tells what became of them (the old key) and gives the odd thing that came of his early death, two numbers for one note, and asks its cause. New key."
+   },
+   {
+    "round": "q21b",
+    "from": "35f94f3b57",
+    "was": {
+     "question": "Blaise Pascal, a French mathematician, spent his last years on notes for a book in defense of the Christian faith. He died in Paris in 1662, aged thirty-nine, before he could write it. His sister kept the papers, and in 1670 his family and friends printed the notes. The book is known as the Pensées, which means \"Thoughts\" in French. A reader today meets something odd. The same note, on betting that God exists, is number 233 in one edition and number 418 in another. The numbers are the editors' own. Why do the editors not agree?",
+     "answer": "Pascal never said in what order the notes should go",
+     "choices": [
+      "Pascal never said in what order the notes should go",
+      "Pascal numbered the notes twice, in two different orders",
+      "Pascal went on changing the book each time it was printed",
+      "Only bits of the notes survive, quoted by later writers"
+     ],
+     "context": "Pascal had tied his notes into bundles, but he left no word of how they should follow one another. Every editor since has had to choose an order for himself, so scholars name the edition when they give a number. The note on betting is famous today as Pascal's wager. Another French writer, Michel de Montaigne, did go on adding to his book as it was printed again. The book of Heraclitus, in ancient Greece, is lost, and all that is left of it is what later writers quoted."
+    },
+    "why": "he did tell friends the order; they left many out; what he did and left undone"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem points to one fate over another; the reader can only guess. Say that he left them as hundreds of loose scraps, some cut up and sewn into bundles, and name the Pensees ('Thoughts'). Better: tell what became of them and ask what the book argues, or whose it is."
+  },
+  "check": {
+   "of": "1dae85c60a0b",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://iep.utm.edu/pascal-b/",
+    "https://en.wikipedia.org/wiki/Pens%C3%A9es"
+   ]
+  }
+ },
+ "4f5aec6b24": {
+  "first": {
+   "question": "One thinker set the weakness of the human body against the power of the mind: \"Man is but a reed, the most feeble thing in nature; but he is a thinking reed.\" A drop of water can kill him, the writer went on, and yet \"all our dignity consists, then, in thought.\" Who wrote it?",
+   "answer": "Blaise Pascal",
+   "choices": [
+    "René Descartes",
+    "Michel de Montaigne",
+    "Blaise Pascal",
+    "Francis Bacon"
+   ],
+   "context": "Blaise Pascal wrote it in the notes published after his death as the Pensées (fragment 347), and drew from it a rule for life: \"Let us endeavour, then, to think well; this is the principle of morality.\" René Descartes called himself a thinking thing, but the reed is Pascal's; Michel de Montaigne and Francis Bacon wrote before him: Montaigne died in 1592, and Bacon in 1626, when Pascal was a small child."
+  },
+  "first_hash": "a8e823c5a5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a8e823c5a5",
+    "was": {
+     "question": "One thinker set the weakness of the human body against the power of the mind: \"Man is but a reed, the most feeble thing in nature; but he is a thinking reed.\" A drop of water can kill him, the writer went on, and yet \"all our dignity consists, then, in thought.\" Who wrote it?",
+     "answer": "Blaise Pascal",
+     "choices": [
+      "René Descartes",
+      "Michel de Montaigne",
+      "Blaise Pascal",
+      "Francis Bacon"
+     ],
+     "context": "Blaise Pascal wrote it in the notes published after his death as the Pensées (fragment 347), and drew from it a rule for life: \"Let us endeavour, then, to think well; this is the principle of morality.\" René Descartes called himself a thinking thing, but the reed is Pascal's; Michel de Montaigne and Francis Bacon wrote before him: Montaigne died in 1592, and Bacon in 1626, when Pascal was a small child."
+    },
+    "why": "Nothing told Pascal from Descartes. The stem now draws the man without his name: the boy geometer, the night of 1654, his illness and his unfinished defense of Christianity. Hobbes takes the place of Montaigne, whom \"the 1600s\" rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who wrote it and why: a French mathematician of the 1600s who had built a calculating machine, then turned to religion, and left these words among the notes for an unfinished defence of the Christian faith. The bare line on the dignity of thought sounds just as much like Descartes."
+  },
+  "check": {
+   "of": "b288f9dbff16",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Blaise_Pascal/Thoughts/Section_6",
+    "https://plato.stanford.edu/entries/pascal/"
+   ]
+  }
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "1f75b721c1": {
+  "first": {
+   "question": "Edwin Smith, an American, bought an old scroll in Luxor, in Egypt, in 1862. A scribe had copied it out about 1600 BC. It takes up 48 cases, one after another, and tells the reader how to look at each one, what to say and what to do. What were most of the cases?",
+   "answer": "Broken bones and deep wounds",
+   "choices": [
+    "Quarrels for a judge to settle",
+    "Broken bones and deep wounds",
+    "Fevers blamed on evil spirits",
+    "Bodies to be made into mummies"
+   ],
+   "context": "It is the oldest known book on surgery. The doctor is to set broken bones straight and stitch up deep cuts, and he says of each case that he will treat it, that he will struggle with it, or that it is not to be treated. Egyptian healers often used magic spells as well, but these cases hardly use any."
+  },
+  "first_hash": "139f3a8c1a",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "139f3a8c1a",
+    "was": {
+     "question": "Edwin Smith, an American, bought an old scroll in Luxor, in Egypt, in 1862. A scribe had copied it out about 1600 BC. It takes up 48 cases, one after another, and tells the reader how to look at each one, what to say and what to do. What were most of the cases?",
+     "answer": "Broken bones and deep wounds",
+     "choices": [
+      "Quarrels for a judge to settle",
+      "Broken bones and deep wounds",
+      "Fevers blamed on evil spirits",
+      "Bodies to be made into mummies"
+     ],
+     "context": "It is the oldest known book on surgery. The doctor is to set broken bones straight and stitch up deep cuts, and he says of each case that he will treat it, that he will struggle with it, or that it is not to be treated. Egyptian healers often used magic spells as well, but these cases hardly use any."
+    },
+    "why": "The stem never said that it was a doctor's book, so a judge or an embalmer fitted. It says so now, and tells how sickness was treated, so that the lack of spells points to injuries."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that it is a doctor's scroll, so a judge's quarrels and an embalmer's bodies fit 'cases'. Say it: 'It is one of the oldest doctor's books in the world. It starts at the top of the head and works down the body, and it hardly ever turns to magic.' That last part is needed to rule out fevers and spirits."
+  },
+  "check": {
+   "of": "a050b8039ea7",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The cases are mostly injuries, in order from the head down, with almost no magic. None of the wrong choices is a case in the scroll. The date 1600 BC is the usual one; Grokipedia gives 1700.",
+   "sources": [
+    "https://grokipedia.com/page/Edwin_Smith_Papyrus"
+   ]
+  }
+ },
+ "fe345f906b": {
+  "first": {
+   "question": "The craftsmen who cut and painted the tombs of Egypt's kings were paid in grain. About 1157 BC the officials of King Ramesses III let the pay run almost three weeks late. The men went past the guards, saying, \"We are hungry.\" What did they do next?",
+   "answer": "They sat down by a temple and would not work",
+   "choices": [
+    "They broke into a temple and carried off its grain",
+    "They sat down by a temple and would not work",
+    "They went north to work for another master",
+    "They sent their wives to beg from the king"
+   ],
+   "context": "This is the first strike that anyone is known to have written down. A scribe named Amennakht recorded it on papyrus. The officials paid the grain they owed, but it ran late again, and the men stopped work again."
+  },
+  "first_hash": "f911702662",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "f911702662",
+    "was": {
+     "question": "The craftsmen who cut and painted the tombs of Egypt's kings were paid in grain. About 1157 BC the officials of King Ramesses III let the pay run almost three weeks late. The men went past the guards, saying, \"We are hungry.\" What did they do next?",
+     "answer": "They sat down by a temple and would not work",
+     "choices": [
+      "They broke into a temple and carried off its grain",
+      "They sat down by a temple and would not work",
+      "They went north to work for another master",
+      "They sent their wives to beg from the king"
+     ],
+     "context": "This is the first strike that anyone is known to have written down. A scribe named Amennakht recorded it on papyrus. The officials paid the grain they owed, but it ran late again, and the men stopped work again."
+    },
+    "why": "Hungry men past the guards might have broken into a store. That choice is gone, and the stem says that the deed was the first of its kind on record and that it worked, which praying, begging and leaving were not."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Hungry men who are owed grain and have just gone past the guards could well break into a store; nothing rules it out. Point to the right thing: 'They took nothing and hurt no one, but the king's tomb could not be finished without them. It is the first time on record that workers did this.'"
+  },
+  "check": {
+   "of": "0aad84c9fbe3",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Within a week' is safe: the men walked out on day 10, and grain came on day 12 by the papyrus as translated, or day 17 by Wikipedia. They took their wives with them on a later day, but nobody sent the wives to beg.",
+   "sources": [
+    "https://libcom.org/article/records-strike-egypt-under-ramses-iii-c1157bce",
+    "https://en.wikipedia.org/wiki/Deir_el-Medina_strikes"
+   ]
+  }
+ },
+ "aff965162c": {
+  "first": {
+   "question": "Naunakhte, a free woman of Egypt, went before her village court about 1145 BC. The law let an Egyptian woman own land, make contracts and go to court in her own name. In Athens, centuries later, a woman needed a man of her family to act for her. What did Naunakhte use her right to do?",
+   "answer": "Cut some of her children out of her will",
+   "choices": [
+    "Divorce a husband who had beaten her",
+    "Win back a field that her brother had taken",
+    "Cut some of her children out of her will",
+    "Buy the freedom of a slave she loved"
+   ],
+   "context": "She had raised eight children, and some of them had not looked after her. \"I have grown old, and see, they are not taking care of me in turn,\" she told the court, and her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
+  },
+  "first_hash": "619af3a4b4",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "619af3a4b4",
+    "was": {
+     "question": "Naunakhte, a free woman of Egypt, went before her village court about 1145 BC. The law let an Egyptian woman own land, make contracts and go to court in her own name. In Athens, centuries later, a woman needed a man of her family to act for her. What did Naunakhte use her right to do?",
+     "answer": "Cut some of her children out of her will",
+     "choices": [
+      "Divorce a husband who had beaten her",
+      "Win back a field that her brother had taken",
+      "Cut some of her children out of her will",
+      "Buy the freedom of a slave she loved"
+     ],
+     "context": "She had raised eight children, and some of them had not looked after her. \"I have grown old, and see, they are not taking care of me in turn,\" she told the court, and her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
+    },
+    "why": "All four deeds fitted a woman going to court. The will is told in the stem now, with the family behind it, and the question asks for her reason, which her own words point to."
+   },
+   {
+    "round": "t7",
+    "from": "8913eaf652",
+    "was": {
+     "question": "Naunakhte, a free woman of Egypt, had eight children. The law of Egypt let a woman own things and go to court in her own name, which a woman of Athens could not do even centuries later. So about 1145 BC Naunakhte went before her village court to say who should have her goods when she died. She reminded the court that she had raised all eight, and that now she was old. Then she left some of them out. Why did she do that?",
+     "answer": "They were not taking care of her",
+     "choices": [
+      "They were daughters, not sons",
+      "They had married without her leave",
+      "They had quarreled over her land",
+      "They were not taking care of her"
+     ],
+     "context": "\"I have grown old, and see, they are not taking care of me in turn,\" she said. Those who had helped her would have her things, and those who had given her nothing would get nothing from her. Her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
+    },
+    "why": "women of Athens could own some things"
+   },
+   {
+    "round": "t10",
+    "from": "58765fd27d",
+    "was": {
+     "question": "Naunakhte, a free woman of Egypt, had eight children. The law of Egypt let a woman own land and go to court in her own name. In Athens, even centuries later, a man of her family had to go for her. So about 1145 BC Naunakhte went before her village court to say who should have her goods when she died. She reminded the court that she had raised all eight, and that now she was old. Then she left some of them out. Why did she do that?",
+     "answer": "They were not taking care of her",
+     "choices": [
+      "They were daughters, not sons",
+      "They had married without her leave",
+      "They had quarreled over her land",
+      "They were not taking care of her"
+     ],
+     "context": "\"I have grown old, and see, they are not taking care of me in turn,\" she said. Those who had helped her would have her things, and those who had given her nothing would get nothing from her. Her words were written down on papyrus. She lived in the village of the craftsmen who cut the tombs of Egypt's kings."
+    },
+    "why": "it could be read as her own family"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Tell her story, since no class teaches it and all four choices fit: 'She had brought up eight children, and now that she was old some of them looked after her and others gave her nothing.' Then ask what she told the court to do."
+  },
+  "check": {
+   "of": "c3c2e2eeadab",
+   "round": "k22",
+   "verdict": "pass",
+   "why": "",
+   "note": "True: Athenian women could not appear as litigants and were represented by their kyrios, a husband or the closest male relative.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Women_in_Classical_Athens"
+   ]
+  }
+ }
+}

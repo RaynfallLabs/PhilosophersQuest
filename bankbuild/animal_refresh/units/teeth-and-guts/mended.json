@@ -1,0 +1,158 @@
+{
+ "7f0b9e5071": {
+  "first": {
+   "question": "Lazzaro Spallanzani, an Italian naturalist of the 1700s, fixed twelve steel needles into a ball of lead with their points sticking out and had a turkey swallow it. A day and a half later he found the ball in the bird's gizzard, the second chamber of its stomach. What had become of the needles?",
+   "answer": "Their points had been snapped off",
+   "choices": [
+    "Their points had been snapped off",
+    "They had stabbed through the gizzard",
+    "They were still sharp and unharmed",
+    "Stomach juices had dissolved them"
+   ],
+   "context": "Birds have no teeth, and the thick, muscular walls of the gizzard grind their food instead, often with swallowed grit; the turkey's gizzard broke off the needle points and was left unwounded. Spallanzani's hens and capons ground hollow glass balls to small fragments in about three hours, and an ostrich carries pebbles in its gizzard to do the same work."
+  },
+  "first_hash": "3e7151ebe8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3e7151ebe8",
+    "was": {
+     "question": "Lazzaro Spallanzani, an Italian naturalist of the 1700s, fixed twelve steel needles into a ball of lead with their points sticking out and had a turkey swallow it. A day and a half later he found the ball in the bird's gizzard, the second chamber of its stomach. What had become of the needles?",
+     "answer": "Their points had been snapped off",
+     "choices": [
+      "Their points had been snapped off",
+      "They had stabbed through the gizzard",
+      "They were still sharp and unharmed",
+      "Stomach juices had dissolved them"
+     ],
+     "context": "Birds have no teeth, and the thick, muscular walls of the gizzard grind their food instead, often with swallowed grit; the turkey's gizzard broke off the needle points and was left unwounded. Spallanzani's hens and capons ground hollow glass balls to small fragments in about three hours, and an ostrich carries pebbles in its gizzard to do the same work."
+    },
+    "why": "Stabbed walls and dissolving juices both fitted. Told what a gizzard is and does, what he wanted to see, and that the bird stayed well."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what he wanted to know and what a gizzard is: 'He wanted to see how strong the gizzard is, the thick-walled bag of muscle where a bird with no teeth has its food ground up'; and that the turkey showed no harm. As told, 'a chamber of its stomach' points to juices, and stabbed walls fit too."
+  },
+  "check": {
+   "of": "59b8896042e5",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/dissertationsrel01spal/dissertationsrel01spal_djvu.txt",
+    "https://hackernoon.com/the-gizzard"
+   ]
+  }
+ },
+ "7a69149817": {
+  "first": {
+   "question": "A giant panda in the mountain forests of central China spends 10 to 16 hours a day eating bamboo, up to about 38 kilograms of it, and crushes the tough stalks with big, flat molars. Why does it need to eat so much?",
+   "answer": "Its gut, like a meat-eater's, gets little from it",
+   "choices": [
+    "Its gut, like a meat-eater's, gets little from it",
+    "It is fattening up to sleep through the winter",
+    "Its four-chambered stomach must be kept full",
+    "It roams far every day, burning energy fast"
+   ],
+   "context": "A giant panda is a bear, and its gut is still short and simple like a meat-eater's, with no special chamber where microbes can work on plants, so it digests only about a sixth of the bamboo it eats. It has no cow's stomach, does not hibernate, and moves about much less than other bears, which saves energy."
+  },
+  "first_hash": "bdce320afe",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bdce320afe",
+    "was": {
+     "question": "A giant panda in the mountain forests of central China spends 10 to 16 hours a day eating bamboo, up to about 38 kilograms of it, and crushes the tough stalks with big, flat molars. Why does it need to eat so much?",
+     "answer": "Its gut, like a meat-eater's, gets little from it",
+     "choices": [
+      "Its gut, like a meat-eater's, gets little from it",
+      "It is fattening up to sleep through the winter",
+      "Its four-chambered stomach must be kept full",
+      "It roams far every day, burning energy fast"
+     ],
+     "context": "A giant panda is a bear, and its gut is still short and simple like a meat-eater's, with no special chamber where microbes can work on plants, so it digests only about a sixth of the bamboo it eats. It has no cow's stomach, does not hibernate, and moves about much less than other bears, which saves energy."
+    },
+    "why": "A reader who knows that bears stuff themselves before winter had good reason to pick that. The stem now says that a panda is a bear, eats like this all year and does not sleep through the winter; the winter choice was replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that it is a bear and that it eats like this all the year round and never sleeps through the winter. A reader who knows that other bears stuff themselves before winter has a good reason to pick that."
+  },
+  "check": {
+   "of": "8d498c5075f7",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Giant_panda",
+    "https://www.nationalgeographic.com/science/article/111017-pandas-bamboo-bacteria-plants-meat-bears-animals-science",
+    "https://sciencedaily.com/releases/2015/07/150709144856.htm"
+   ]
+  }
+ },
+ "9e28eab45b": {
+  "first": {
+   "question": "Biologists near Naples, Florida, watched a Burmese python about 4.5 metres long swallow a whole white-tailed deer that weighed about two-thirds as much as the snake. The deer was far wider than the python's head. What lets a python open its mouth so wide?",
+   "answer": "The two halves of its lower jaw spread apart",
+   "choices": [
+    "The two halves of its lower jaw spread apart",
+    "It pulls its lower jaw right out of joint",
+    "Its jaws are bendy cartilage, like a shark's",
+    "Its jaws hold no bone, only stretchy muscle"
+   ],
+   "context": "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart, and each half meets the skull at another movable joint. Snakes do not unhinge or dislocate their jaws, though the old saying claims they do; their mouths are simply very stretchy."
+  },
+  "first_hash": "cf44adb1b7",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cf44adb1b7",
+    "was": {
+     "question": "Biologists near Naples, Florida, watched a Burmese python about 4.5 metres long swallow a whole white-tailed deer that weighed about two-thirds as much as the snake. The deer was far wider than the python's head. What lets a python open its mouth so wide?",
+     "answer": "The two halves of its lower jaw spread apart",
+     "choices": [
+      "The two halves of its lower jaw spread apart",
+      "It pulls its lower jaw right out of joint",
+      "Its jaws are bendy cartilage, like a shark's",
+      "Its jaws hold no bone, only stretchy muscle"
+     ],
+     "context": "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart, and each half meets the skull at another movable joint. Snakes do not unhinge or dislocate their jaws, though the old saying claims they do; their mouths are simply very stretchy."
+    },
+    "why": "Most readers have been told that the jaw comes out of joint, and nothing warned against it. The stem now says that it does not and how our own jaw is made; that choice gave way to folding teeth."
+   },
+   {
+    "round": "p3",
+    "from": "7f1e60719d",
+    "was": {
+     "question": "Biologists near Naples, Florida, watched a Burmese python about 4.5 metres long swallow a whole white-tailed deer, which was far wider than the snake's head. An old story says that a snake puts its jaw out of joint to do this. It does not: the joints at the back of its jaws hold. A person's lower jaw is one solid bone, so our mouths could never do the same. What lets the python's mouth stretch so wide?",
+     "answer": "The two halves of its lower jaw spread apart",
+     "choices": [
+      "The two halves of its lower jaw spread apart",
+      "Its lower jaw is only muscle, with no bone",
+      "Its jaws are bendy cartilage, like a shark's",
+      "Its teeth fold down flat to leave more room"
+     ],
+     "context": "A snake's lower jaw is two separate bones, joined at the chin only by a stretchy ligament, so the halves can spread apart, and each half meets the skull at another movable joint. The skin between them stretches too. The deer weighed about two-thirds as much as the python, which needed about half an hour to swallow the second half of it."
+    },
+    "why": "each half has several bones"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that people often think that a snake unhooks its jaw but that the joints at the back stay in place, or that its bite is as strong straight after the meal. Most readers have been told the wrong story, and nothing in the stem warns against it."
+  },
+  "check": {
+   "of": "d900e22ae6a2",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nhm.ac.uk/discover/snakes-senses-stretchy-jaws-deadly-venom.html",
+    "https://en.wikipedia.org/wiki/Snake",
+    "https://goodmorningamerica.com/amp/news/story/florida-biologists-prove-invasive-burmese-pythons-swallowing-deer-115143021"
+   ]
+  }
+ }
+}

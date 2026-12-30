@@ -90,7 +90,7 @@
    "tier": 2,
    "topic": "latitude-and-longitude",
    "strand": "maps",
-   "question": "Iceland, an island of glaciers and black-sand beaches, counts as one of the countries of Europe. Where on the globe does the whole of Iceland lie?",
+   "question": "Iceland, an island of glaciers and black-sand beaches, counts as one of the countries of Europe. It lies out in the Atlantic Ocean, about 800 km beyond the coast of Scotland, on the way to Greenland. Its mainland stops just short of the Arctic Circle. The prime meridian runs through Greenwich, in London. Measured by the great lines of the globe, where does the whole of Iceland lie?",
    "answer": "North of the equator, west of the prime meridian",
    "choices": [
     "North of the equator, west of the prime meridian",
@@ -98,12 +98,13 @@
     "North of the Arctic Circle, west of the prime meridian",
     "North of the Arctic Circle, east of the prime meridian"
    ],
-   "context": "All of Iceland lies in the Northern and Western Hemispheres: the prime meridian runs through Greenwich, in London, far to its east, although most of Europe lies in the Eastern Hemisphere. Iceland's mainland lies just below the Arctic Circle, and only small islands off its north coast reach beyond it.",
+   "context": "All of Iceland lies in both the Northern and the Western Hemispheres. Most of Europe lies east of the prime meridian, in the Eastern Hemisphere, but Iceland is so far out in the ocean that the line passes well to its east. Only small islands off its north coast reach past the Arctic Circle.",
    "facts": [
     "F13",
     "F14",
     "F15",
-    "F29"
+    "F29",
+    "F32"
    ],
    "hook": "Iceland's glaciers and black-sand beaches",
    "grade_note": "G6.M1: which hemispheres a place lies in, read from the equator and the prime meridian; Europe's westernmost land tests the idea."
@@ -135,7 +136,7 @@
    "tier": 2,
    "topic": "latitude-and-longitude",
    "strand": "maps",
-   "question": "Salvador, a Brazilian port, is famous for the Pelourinho, its old quarter of colourful colonial buildings, now a World Heritage Site. Suppose you take off from Salvador and fly due north for an hour. What happens to your latitude and your longitude along the way?",
+   "question": "Salvador, a Brazilian port, is famous for the Pelourinho, its old quarter of colorful colonial buildings, now a World Heritage Site. Suppose you take off from Salvador and fly due north for an hour. What happens to your latitude and your longitude along the way?",
    "answer": "The latitude changes; the longitude stays the same",
    "choices": [
     "The latitude changes; the longitude stays the same",
@@ -176,19 +177,20 @@
    "tier": 2,
    "topic": "latitude-and-longitude",
    "strand": "maps",
-   "question": "Latitude counts up from 0 at the equator to 90 at each pole. Ushuaia, in Argentina, is the world's main port of departure for expeditions to the Antarctic Peninsula, and Quebec City, in Canada, holds its winter carnival around a palace built of ice. Which city's latitude is higher, and why?",
+   "question": "Latitude counts up from 0 at the equator to 90 at each pole. Quebec City, in Canada, holds its winter carnival around a palace built of ice, and it lies about 5,200 km (3,200 miles) north of the equator. Ushuaia, in Argentina, is the world's main port for trips to the Antarctic Peninsula, and it lies about 6,100 km (3,800 miles) south of the equator. Which city's latitude is higher, and why?",
    "answer": "Ushuaia's, as it lies farther from the equator",
    "choices": [
     "Ushuaia's, as it lies farther from the equator",
-    "Quebec City's, as it lies farther from the equator",
-    "Quebec City's, as Canada lies so far north",
-    "Neither: both lie equally far from the equator"
+    "Ushuaia's, as it lies south of the equator",
+    "Quebec City's, as it lies north of the equator",
+    "Neither, as they lie on opposite sides of the equator"
    ],
-   "context": "Latitude counts the same way south of the equator as north of it, so the place farther from the equator has the higher latitude. Ushuaia, near the southern tip of South America, lies much farther from the equator than Quebec City does.",
+   "context": "Latitude counts the same way south of the equator as north of it, so north or south makes no difference to which number is higher. What counts is the distance from the equator, and Ushuaia, near the southern tip of South America, lies about 900 km farther from it than Quebec City does.",
    "facts": [
     "F2",
     "F23",
-    "F24"
+    "F24",
+    "F33"
    ],
    "hook": "Ushuaia's Antarctic voyages; Quebec City's ice palace",
    "grade_note": "G6.M1: latitude from 0 at the equator to 90 at each pole, in both hemispheres; 6th graders compare places north and south."

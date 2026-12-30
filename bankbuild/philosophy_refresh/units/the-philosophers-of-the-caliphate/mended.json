@@ -1,0 +1,448 @@
+{
+ "de70e8afd3": {
+  "first": {
+   "question": "In al-Kindi's circle in Baghdad, a book called the Theology of Aristotle was put into Arabic, and for centuries it went under Aristotle's name. In truth it was a reworking of another philosopher who wrote in Greek. Whose writings was it drawn from?",
+   "answer": "Plotinus",
+   "choices": [
+    "Plotinus",
+    "Plato",
+    "Proclus",
+    "Philo"
+   ],
+   "context": "The Theology of Aristotle is an Arabic paraphrase of parts of Plotinus's Enneads; its preface says the Christian Ibn Na'ima al-Himsi translated it and al-Kindi corrected it, in the 800s. Through it al-Kindi and Avicenna met Plotinus's picture of all things flowing from the One, though Avicenna doubted that Aristotle wrote it. A second book wrongly given to Aristotle, the Book of Causes, came from Proclus."
+  },
+  "first_hash": "c5d54e7139",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c5d54e7139",
+    "was": {
+     "question": "In al-Kindi's circle in Baghdad, a book called the Theology of Aristotle was put into Arabic, and for centuries it went under Aristotle's name. In truth it was a reworking of another philosopher who wrote in Greek. Whose writings was it drawn from?",
+     "answer": "Plotinus",
+     "choices": [
+      "Plotinus",
+      "Plato",
+      "Proclus",
+      "Philo"
+     ],
+     "context": "The Theology of Aristotle is an Arabic paraphrase of parts of Plotinus's Enneads; its preface says the Christian Ibn Na'ima al-Himsi translated it and al-Kindi corrected it, in the 800s. Through it al-Kindi and Avicenna met Plotinus's picture of all things flowing from the One, though Avicenna doubted that Aristotle wrote it. A second book wrongly given to Aristotle, the Book of Causes, came from Proclus."
+    },
+    "why": "Proclus fitted every word: said what the book teaches and when and where its real author taught; Plato, ruled out by the new stem, gave way to Epictetus."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing points to the man, and Proclus fits every word. Say what the book teaches (that all things flow out from the One, as light flows from the sun, and that the soul longs to return) and that its real author taught in Rome in the 200s. Say also who al-Kindi was."
+  },
+  "check": {
+   "of": "8c6daa161ba0",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/al-kindi/",
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F3, F4, F5, F34, F40, F41"
+   ]
+  }
+ },
+ "7ae2dd9f9e": {
+  "first": {
+   "question": "Avicenna wrote in his autobiography that, as a young man in Bukhara, he failed again and again to understand Aristotle's Metaphysics, until a short book on what the Metaphysics was aiming at made it clear to him. He gave alms to the poor the next day in thanks, and his own metaphysics, his thinking about being and its first causes, owes much to the book's author. Who wrote it?",
+   "answer": "Al-Farabi",
+   "choices": [
+    "Al-Farabi",
+    "Al-Kindi",
+    "Averroes",
+    "Al-Ghazali"
+   ],
+   "context": "Avicenna tells the story in his autobiography: he had read the Metaphysics some forty times, and the little book, bought for three dirhams in the booksellers' market, was al-Farabi's short work on its aims. Al-Kindi had written more than a century earlier, while al-Ghazali and Averroes were born after Avicenna died."
+  },
+  "first_hash": "00ac73b1c0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "00ac73b1c0",
+    "was": {
+     "question": "Avicenna wrote in his autobiography that, as a young man in Bukhara, he failed again and again to understand Aristotle's Metaphysics, until a short book on what the Metaphysics was aiming at made it clear to him. He gave alms to the poor the next day in thanks, and his own metaphysics, his thinking about being and its first causes, owes much to the book's author. Who wrote it?",
+     "answer": "Al-Farabi",
+     "choices": [
+      "Al-Farabi",
+      "Al-Kindi",
+      "Averroes",
+      "Al-Ghazali"
+     ],
+     "context": "Avicenna tells the story in his autobiography: he had read the Metaphysics some forty times, and the little book, bought for three dirhams in the booksellers' market, was al-Farabi's short work on its aims. Al-Kindi had written more than a century earlier, while al-Ghazali and Averroes were born after Avicenna died."
+    },
+    "why": "Placed Avicenna and dated the little book's author against him, which shuts out al-Kindi before and the other two after."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place both men: Avicenna, a Persian philosopher and doctor born about 980; the guide was by a philosopher who had died some decades before, famous in the Muslim world for explaining Aristotle's logic and thought. As it stands Al-Kindi fits too, and nothing dates the two who came later."
+  },
+  "check": {
+   "of": "2db6ae93f8ae",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F6, F14, F15, F23, F24"
+   ]
+  }
+ },
+ "5f62bbd02e": {
+  "first": {
+   "question": "Avicenna, born near Bukhara about a thousand years ago, earned his living as a physician and minister to princes in the Persian cities of Hamadan and Isfahan. He gave his great book of philosophy a doctor's title, al-Shifa', The Book of Healing. What did he mean the book to heal?",
+   "answer": "The soul, of its ignorance",
+   "choices": [
+    "The soul, of its ignorance",
+    "The body, of its sicknesses",
+    "The city, of its disorders",
+    "The heart, of its doubts"
+   ],
+   "context": "The Arabic title, al-Shifa', means the cure: the book's four parts, on logic, natural science, mathematics and metaphysics, were meant to heal the soul of ignorance through knowledge, and Avicenna put his medicine into a different book, the Canon. Al-Farabi compared the philosopher's care of a city to a physician's care of a body, and al-Ghazali told how God healed his heart of doubt."
+  },
+  "first_hash": "ae0dfeb028",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ae0dfeb028",
+    "was": {
+     "question": "Avicenna, born near Bukhara about a thousand years ago, earned his living as a physician and minister to princes in the Persian cities of Hamadan and Isfahan. He gave his great book of philosophy a doctor's title, al-Shifa', The Book of Healing. What did he mean the book to heal?",
+     "answer": "The soul, of its ignorance",
+     "choices": [
+      "The soul, of its ignorance",
+      "The body, of its sicknesses",
+      "The city, of its disorders",
+      "The heart, of its doubts"
+     ],
+     "context": "The Arabic title, al-Shifa', means the cure: the book's four parts, on logic, natural science, mathematics and metaphysics, were meant to heal the soul of ignorance through knowledge, and Avicenna put his medicine into a different book, the Canon. Al-Farabi compared the philosopher's care of a city to a physician's care of a body, and al-Ghazali told how God healed his heart of doubt."
+    },
+    "why": "Said what the book holds, so that ignorance is what it cures; 'the heart, of its doubts', which knowledge might cure too, became 'griefs'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the book holds: logic, the study of nature, mathematics and metaphysics, all that a learned man could know. Without that 'the heart, of its doubts' is just as good a thing for philosophy to heal."
+  },
+  "check": {
+   "of": "98093f28d13b",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/The_Book_of_Healing",
+    "https://plato.stanford.edu/entries/al-kindi/",
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F13, F16, F45"
+   ]
+  }
+ },
+ "a0a8b077b3": {
+  "first": {
+   "question": "One philosopher of the Islamic world answered critics who said that Muslims should not learn from the books of the ancient Greeks. 'We must not be ashamed to admire the truth or to acquire it, from wherever it comes,' he wrote. 'Even if it should come from far-flung nations and foreign peoples ...' Who wrote these words?",
+   "answer": "Al-Kindi",
+   "choices": [
+    "Al-Kindi",
+    "Al-Farabi",
+    "Avicenna",
+    "Ibn Khaldun"
+   ],
+   "context": "Al-Kindi wrote it in the first chapter of On First Philosophy, about AD 840, for the caliph al-Mu'tasim in Baghdad, while the caliphs' scholars were turning the Greek philosophers into Arabic. Al-Farabi and Avicenna built on the same Greek books a century and more later, and Ibn Khaldun wrote his Muqaddimah in North Africa in the 1300s."
+  },
+  "first_hash": "f3c78a9c7f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f3c78a9c7f",
+    "was": {
+     "question": "One philosopher of the Islamic world answered critics who said that Muslims should not learn from the books of the ancient Greeks. 'We must not be ashamed to admire the truth or to acquire it, from wherever it comes,' he wrote. 'Even if it should come from far-flung nations and foreign peoples ...' Who wrote these words?",
+     "answer": "Al-Kindi",
+     "choices": [
+      "Al-Kindi",
+      "Al-Farabi",
+      "Avicenna",
+      "Ibn Khaldun"
+     ],
+     "context": "Al-Kindi wrote it in the first chapter of On First Philosophy, about AD 840, for the caliph al-Mu'tasim in Baghdad, while the caliphs' scholars were turning the Greek philosophers into Arabic. Al-Farabi and Avicenna built on the same Greek books a century and more later, and Ibn Khaldun wrote his Muqaddimah in North Africa in the 1300s."
+    },
+    "why": "The line had no time or place, so any Muslim reader of the Greeks could have written it: gave Baghdad in the 800s, the translators and the quarrel."
+   },
+   {
+    "round": "q17",
+    "from": "91774488f9",
+    "was": {
+     "question": "Scholars in Baghdad were putting the books of the ancient Greeks into Arabic in the 800s, for the caliphs who ruled the Islamic empire. An Arab nobleman worked among them, and about 840 he wrote a book of philosophy of his own. Some people scorned Greek learning because it was foreign. 'We must not be ashamed to admire the truth or to acquire it, from wherever it comes,' he answered. 'Even if it should come from far-flung nations and foreign peoples ...' Who was he?",
+     "answer": "Al-Kindi",
+     "choices": [
+      "Al-Kindi",
+      "Al-Farabi",
+      "Avicenna",
+      "Ibn Khaldun"
+     ],
+     "context": "Al-Kindi wrote it in the first chapter of On First Philosophy, a book for the caliph al-Mu'tasim. He is called the first philosopher of the Arabic tradition, and he argued that to a person who seeks the truth, nothing ranks above it. Al-Farabi, born about 870, and Avicenna, born about 980, built on the same Greek books after him. Ibn Khaldun wrote his Muqaddimah in North Africa in the 1300s."
+    },
+    "why": "house style: double quotation marks"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give his time and place: he worked in Baghdad in the 800s, while the caliphs were having the Greek books put into Arabic for the first time. As it stands Al-Farabi or Avicenna, who both built on the Greeks, could have written the line."
+  },
+  "check": {
+   "of": "5e9a65d977d8",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md (nothing but quotation marks changed; each quotation stands in the sheet)"
+   ]
+  }
+ },
+ "cfaae39c4f": {
+  "first": {
+   "question": "Al-Farabi wrote a book about the best community people can build and the man fit to rule it. Which line did he write in it?",
+   "answer": "The 'ignorant' city is the city whose inhabitants do not know true felicity.",
+   "choices": [
+    "The 'ignorant' city is the city whose inhabitants do not know true felicity.",
+    "Justice being taken away, then, what are kingdoms but great robberies?",
+    "The chief foundations of all states, new as well as old or composite, are good laws and good arms.",
+    "Dynasties have a natural life span like individuals."
+   ],
+   "context": "In The Virtuous City, finished in Damascus in 943, al-Farabi called a city 'ignorant' when its people do not know true felicity, or happiness, 'the thought of it never having occurred to them'; the wicked city, by contrast, knows the good but does not do it. The robberies line is Augustine's, from The City of God; good laws and good arms are Machiavelli's, from The Prince; and dynasties that age like people are Ibn Khaldun's, from his Muqaddimah."
+  },
+  "first_hash": "1a3ef197d2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1a3ef197d2",
+    "was": {
+     "question": "Al-Farabi wrote a book about the best community people can build and the man fit to rule it. Which line did he write in it?",
+     "answer": "The 'ignorant' city is the city whose inhabitants do not know true felicity.",
+     "choices": [
+      "The 'ignorant' city is the city whose inhabitants do not know true felicity.",
+      "Justice being taken away, then, what are kingdoms but great robberies?",
+      "The chief foundations of all states, new as well as old or composite, are good laws and good arms.",
+      "Dynasties have a natural life span like individuals."
+     ],
+     "context": "In The Virtuous City, finished in Damascus in 943, al-Farabi called a city 'ignorant' when its people do not know true felicity, or happiness, 'the thought of it never having occurred to them'; the wicked city, by contrast, knows the good but does not do it. The robberies line is Augustine's, from The City of God; good laws and good arms are Machiavelli's, from The Prince; and dynasties that age like people are Ibn Khaldun's, from his Muqaddimah."
+    },
+    "why": "A bare name with four lines on states: said who he was and the one test by which he judged a city, so that only one line sounds like him."
+   },
+   {
+    "round": "q17",
+    "from": "cfaae39c4f",
+    "was": {
+     "question": "Al-Farabi was a Muslim philosopher of the 900s who had read Plato and Aristotle. In his book The Virtuous City he asked what makes a city good. It is not honor, he thought, or power over others. In the best city, people understand what human life is for, and they help one another to reach it. He measured every other city against that one, and he sorted those that fall short into kinds. Which line comes from his book?",
+     "answer": "The 'ignorant' city is the city whose inhabitants do not know true felicity [happiness].",
+     "choices": [
+      "The 'ignorant' city is the city whose inhabitants do not know true felicity [happiness].",
+      "Justice being taken away, then, what are kingdoms but great robberies?",
+      "The chief foundations of all states, new as well as old or composite, are good laws and good arms.",
+      "Dynasties have a natural life span like individuals."
+     ],
+     "context": "Al-Farabi held that human life is for true happiness, which the soul reaches in full only after this life. The people of an 'ignorant' city have never even had the thought of it. In a 'wicked' city they know it and do not live by it. The line on robberies is from Augustine's City of God, where the test of a kingdom is justice. Good laws and good arms are from Machiavelli's The Prince, and dynasties that age like people are from the Muqaddimah of Ibn Khaldun."
+    },
+    "why": "\"city\" stands only in the key; the context follows the choice; house style: double quotation marks"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who al-Farabi was (a Muslim thinker of the 900s who read Plato and Aristotle) and what he held: that a city is best when its people help one another to reach true happiness, and that it needs a wise ruler to show the way. The line on kingdoms without justice fits a book on the best community as well as his own."
+  },
+  "check": {
+   "of": "b71a5e79c747",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/1232/1232-h/1232-h.htm (The Prince, ch. V, Marriott)",
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md"
+   ],
+   "note": "The new line is Machiavelli's, word for word (Marriott: \"And he who becomes master ...\"), but it is not in this unit's facts.md, where the quote rule wants every quotation recorded with its place: The Prince, ch. V."
+  }
+ },
+ "11c5cbcab8": {
+  "first": {
+   "question": "In The Virtuous City, al-Farabi described the best city of all, whose citizens work together to reach true happiness. Who did he say should rule it?",
+   "answer": "A philosopher who also receives God's revelation as a prophet",
+   "choices": [
+    "A philosopher who also receives God's revelation as a prophet",
+    "A prince who knows how to be both a fox and a lion",
+    "A king born to his throne, who holds his right to rule from God",
+    "A king, a council of nobles and the people, each checking the others"
+   ],
+   "context": "Al-Farabi took Plato's philosopher-king and made him a prophet as well: a man of the finest mind and character, to whom God grants revelation through the Active Intellect. The fox and the lion are Machiavelli's prince, the king born to rule by God's will is the divine right James I of England claimed, and the blend of king, nobles and people checking one another is the mixed government Polybius praised in Rome."
+  },
+  "first_hash": "4487e5c639",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4487e5c639",
+    "was": {
+     "question": "In The Virtuous City, al-Farabi described the best city of all, whose citizens work together to reach true happiness. Who did he say should rule it?",
+     "answer": "A philosopher who also receives God's revelation as a prophet",
+     "choices": [
+      "A philosopher who also receives God's revelation as a prophet",
+      "A prince who knows how to be both a fox and a lion",
+      "A king born to his throne, who holds his right to rule from God",
+      "A king, a council of nobles and the people, each checking the others"
+     ],
+     "context": "Al-Farabi took Plato's philosopher-king and made him a prophet as well: a man of the finest mind and character, to whom God grants revelation through the Active Intellect. The fox and the lion are Machiavelli's prince, the king born to rule by God's will is the divine right James I of England claimed, and the blend of king, nobles and people checking one another is the mixed government Polybius praised in Rome."
+    },
+    "why": "Placed him and Plato, and said what the ruler must know and do, which birth alone cannot give; the context now says why he must be both."
+   },
+   {
+    "round": "q17",
+    "from": "aec9e3f00e",
+    "was": {
+     "question": "Al-Farabi, a Muslim philosopher of the 900s, had read Plato, and like Plato he described the best city of all. He called it the virtuous city. Its people work together to reach true happiness. Most of them, he thought, cannot work out by reason alone what that happiness is. So the city needs a ruler who knows it for himself, and who can also teach it to everyone, the learned and the simple. Who did he say should rule?",
+     "answer": "A philosopher who also receives God's revelation as a prophet",
+     "choices": [
+      "A philosopher who also receives God's revelation as a prophet",
+      "A prince who knows how to be both a fox and a lion",
+      "A king born to his throne, who holds his right to rule from God",
+      "A king, a council of nobles and the people, each checking the others"
+     ],
+     "context": "Plato had wanted philosophers for kings. Al-Farabi, who believed that God sends prophets, made his ruler both. As a philosopher the ruler knows the truth by proof. As a prophet he can put it into images that all his people can follow. The fox and the lion are the models for Machiavelli's prince. The king born to rule by God's will is the divine right that James I of England claimed, and the blend of king, nobles and people is the mixed government that Polybius praised in Rome."
+    },
+    "why": "\"philosopher\" stands only in the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who he was, a Muslim philosopher of the 900s who had learned from Plato that the wise should rule and from his own faith that God sends prophets. Say too that the ruler must know what true happiness is and be able to teach it to everyone; otherwise a king chosen by God fits."
+  },
+  "check": {
+   "of": "75e0b3b05326",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md"
+   ]
+  }
+ },
+ "44f0a18617": {
+  "first": {
+   "question": "'One of us must suppose that he was just created at a stroke, fully developed and perfectly formed,' one philosopher wrote: a man with his sight veiled, 'floating in the air', his limbs held apart so that they do not feel each other. Such a man, he argued, would still affirm that he exists, though not that he has limbs, a heart or a brain. Who wrote this?",
+   "answer": "Avicenna",
+   "choices": [
+    "Avicenna",
+    "René Descartes",
+    "Al-Ghazali",
+    "Al-Farabi"
+   ],
+   "context": "Avicenna set out his floating man at the opening of the book on the soul in The Book of Healing, about a thousand years ago, to show that the self a person knows is not his body. René Descartes reached a like certainty, 'I am, I exist', some six hundred years later, and al-Ghazali, who doubted his senses, found his certainty in a light from God."
+  },
+  "first_hash": "7acef85e24",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7acef85e24",
+    "was": {
+     "question": "'One of us must suppose that he was just created at a stroke, fully developed and perfectly formed,' one philosopher wrote: a man with his sight veiled, 'floating in the air', his limbs held apart so that they do not feel each other. Such a man, he argued, would still affirm that he exists, though not that he has limbs, a heart or a brain. Who wrote this?",
+     "answer": "Avicenna",
+     "choices": [
+      "Avicenna",
+      "René Descartes",
+      "Al-Ghazali",
+      "Al-Farabi"
+     ],
+     "context": "Avicenna set out his floating man at the opening of the book on the soul in The Book of Healing, about a thousand years ago, to show that the self a person knows is not his body. René Descartes reached a like certainty, 'I am, I exist', some six hundred years later, and al-Ghazali, who doubted his senses, found his certainty in a light from God."
+    },
+    "why": "Descartes fitted every word: gave the writer's land, age and trade, and what the floating man was meant to show."
+   },
+   {
+    "round": "q17",
+    "from": "8614caff12",
+    "was": {
+     "question": "A court physician in Persia, about a thousand years ago, wanted to show that a person's self is not his body. 'One of us must suppose that he was just created at a stroke, fully developed and perfectly formed,' he wrote. The man's eyes are covered. He hangs in empty air, with his limbs held apart so that no part of him feels another. Such a man, the physician argued, would know that he exists, yet he would not know that he has arms or legs, a heart or a brain. Who was this physician?",
+     "answer": "Avicenna",
+     "choices": [
+      "Avicenna",
+      "René Descartes",
+      "Al-Ghazali",
+      "Al-Farabi"
+     ],
+     "context": "Avicenna set out his 'floating man' at the start of the part on the soul in The Book of Healing. If the man is sure of himself and knows nothing of his body, Avicenna reasoned, then the two cannot be the same thing. René Descartes, a Frenchman, reached a like certainty, 'I am, I exist', some six hundred years later. Al-Ghazali, a religious teacher born after Avicenna died, doubted his senses and found his certainty in a light from God."
+    },
+    "why": "house style: double quotation marks"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the writer an age and a place (a physician and philosopher of Persia, about the year 1000) and his purpose, to show that the soul is something other than the body. As it stands, Descartes, who doubted his body and not himself, fits every word."
+  },
+  "check": {
+   "of": "0905415d7f81",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md (nothing but quotation marks changed; each quotation stands in the sheet)"
+   ]
+  }
+ },
+ "465291cafb": {
+  "first": {
+   "question": "Avicenna called a tree, a horse, a man and even the whole world only 'possible', and God alone 'necessary'. What did he mean by calling a thing 'possible'?",
+   "answer": "Nothing in what it is makes it exist, so something else must give it existence",
+   "choices": [
+    "Nothing in what it is makes it exist, so something else must give it existence",
+    "It began to exist at a certain moment, so someone must have made it",
+    "It holds the power to become something else, as bronze can become a statue",
+    "It either exists now or will exist at some time to come"
+   ],
+   "context": "For Avicenna a possible thing, taken by itself, neither must exist nor must not, so a cause outside it must make it exist; even an endless chain of such things would need a cause beyond the chain, the one Necessary Existent, God. He held that the world is possible in this sense and yet has always existed, so 'possible' did not mean 'began', which was al-Kindi's way of arguing. Bronze that can become a statue is Aristotle's picture of potential, and 'what either is or will be' was how the Greek logician Diodorus Cronus defined the possible."
+  },
+  "first_hash": "61c7cccb69",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "61c7cccb69",
+    "was": {
+     "question": "Avicenna called a tree, a horse, a man and even the whole world only 'possible', and God alone 'necessary'. What did he mean by calling a thing 'possible'?",
+     "answer": "Nothing in what it is makes it exist, so something else must give it existence",
+     "choices": [
+      "Nothing in what it is makes it exist, so something else must give it existence",
+      "It began to exist at a certain moment, so someone must have made it",
+      "It holds the power to become something else, as bronze can become a statue",
+      "It either exists now or will exist at some time to come"
+     ],
+     "context": "For Avicenna a possible thing, taken by itself, neither must exist nor must not, so a cause outside it must make it exist; even an endless chain of such things would need a cause beyond the chain, the one Necessary Existent, God. He held that the world is possible in this sense and yet has always existed, so 'possible' did not mean 'began', which was al-Kindi's way of arguing. Bronze that can become a statue is Aristotle's picture of potential, and 'what either is or will be' was how the Greek logician Diodorus Cronus defined the possible."
+    },
+    "why": "'It began' set the world apart from God just as well: placed him and said that he held the world to have no beginning and still called it possible."
+   },
+   {
+    "round": "q17",
+    "from": "9ec901b427",
+    "was": {
+     "question": "Avicenna, a philosopher and court physician in Persia about a thousand years ago, sorted everything there is into two kinds. God alone he called 'necessary', since God could not fail to exist. A tree, a horse and a man he called only 'possible'. He said the same of the whole world, though in his view it had never had a first day but had been there always. He did not mean that a tree might not really be there. What did he mean by calling a thing 'possible'?",
+     "answer": "Nothing in what it is makes it exist, so something else must give it existence",
+     "choices": [
+      "Nothing in what it is makes it exist, so something else must give it existence",
+      "It began to exist at a certain moment, so someone must have made it",
+      "It holds the power to become something else, as bronze can become a statue",
+      "It either exists now or will exist at some time to come"
+     ],
+     "context": "A person can know exactly what a horse is and still not know whether there are any horses, so a horse needs a cause to make it exist. Even an endless chain of such things, Avicenna argued, would need a cause outside the chain. That is the one Necessary Existent, God, whose very nature is to exist. To argue that the world began and so was made was al-Kindi's way. Bronze that can become a statue is Aristotle's picture of what a thing has the power to be, and 'what either is or will be' was how the Greek logician Diodorus Cronus defined the possible."
+    },
+    "why": "the source's own words; house style: double quotation marks"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'It began to exist at a certain moment, so someone must have made it' also sets trees and the world apart from God, and nothing in the stem shuts it out. Place him (a Persian doctor and philosopher of about the year 1000) and say that he thought the world had always existed and still called it only 'possible'."
+  },
+  "check": {
+   "of": "4a9072209929",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/diodorus-cronus/",
+    "bankbuild/philosophy_refresh/units/the-philosophers-of-the-caliphate/facts.md F37, F38"
+   ]
+  }
+ }
+}

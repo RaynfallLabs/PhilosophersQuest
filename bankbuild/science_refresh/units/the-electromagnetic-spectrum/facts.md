@@ -131,3 +131,8 @@ F28. Radio waves' wavelengths, about 100 km down to 1 mm (F13), are far longer t
 
 F29. Gamma rays pass through "human tissue" and need "dense materials like lead or concrete" to stop them (F20), but they are weakened on the way through (the judge's note), so they "pass deep through" flesh and bone rather than "straight through".
     https://grokipedia.com/page/Gamma_ray
+
+## Added at the mend (2026-12-30)
+
+F30. Herschel's own account of the test beyond the red (Phil. Trans. 90, 1800): three thermometers stood on one small paper-covered stand on a table and all settled at the room's temperature. He set No. 1 half an inch beyond the last visible red, in line with the colors, and Nos. 2 and 3 beside it on the same stand but out of the line of the spectrum, "both which were to be my standards". In 10 minutes No. 1 rose 6 1/2 degrees Fahrenheit, while the two standards hardly moved (within about a quarter of a degree). At 1 inch out the rise was 5 1/4 degrees, at 1 1/2 inches 3 1/8. IPAC, APS News and the Linda Hall Library also tell of the two controls, their bulbs blackened alike.
+    https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107057/ ; https://www.aps.org/apsnews/2024/02/william-herschel-invisible-light ; https://www.lindahall.org/about/news/scientist-of-the-day/william-herschel-4/ (all read)

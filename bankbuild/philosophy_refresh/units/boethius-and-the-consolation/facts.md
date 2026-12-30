@@ -408,3 +408,76 @@ F35. Correction to the attribution in F24(b), checked in the source: Cicero, Tus
 line is one Theophrastus praised, not shown to be his own words (the fact-checker notes the maxim is
 the tragic poet Chaeremon's); the context says only that he was blamed for praising it.
    https://www.gutenberg.org/files/14988/14988-h/14988-h.htm (Book V, sect. IX)
+
+## Added in the mending (2026-12-27, round p1)
+
+F36. Boethius was a Christian. SEP: in three of his four Theological Treatises he "uses his logical equipment to
+tackle problems of Christian doctrine", and the fourth is "a straightforward statement of Christian doctrine, a sort
+of confession of faith"; yet in the Consolation "Boethius the character says nothing which is explicitly Christian".
+Grokipedia: the book works "without explicit Christian references".
+   https://plato.stanford.edu/entries/boethius/ ; https://grokipedia.com/page/On_the_Consolation_of_Philosophy
+
+F37. QUOTATIONS (James). What he had lost and what he had left. Book I, ch. IV: he is "stripped of my honours, stained
+in repute". Book I, ch. III: "I beheld my nurse, Philosophy, whose halls I had frequented from my youth up." Book II,
+ch. IV: Philosophy counts up what he still has: Symmachus "is safe and unharmed", his wife "yet lives", and "What shall
+I say of thy sons and their consular dignity".
+   https://www.gutenberg.org/files/14328/14328-h/14328-h.htm (Book I, ch. III-IV; Book II, ch. IV)
+
+F38. QUOTATION (James), Book II, ch. I, Philosophy to the prisoner: "Thou deemest Fortune to have changed towards thee;
+thou mistakest. Such ever were her ways, ever such her nature." In plain words: change is Fortune's very nature. The
+wheel line (F14) closes the same chapter.
+   https://www.gutenberg.org/files/14328/14328-h/14328-h.htm (Book II, ch. I)
+
+F39. QUOTATIONS (James), Book V. Ch. III, the worry: "too much of a paradox and a contradiction that God should know
+all things" and yet there be free will. Ch. VI, after the definition of eternity (F19): what lives in time is "a present
+proceeding from the past to the future"; "To-morrow's state it grasps not yet, while it has already lost yesterday's";
+a thing in time, "although, as Aristotle deemed of the world, it never have either beginning or end", is still not
+rightly called eternal; the eternal "includes and possesses the whole fulness of unending life at once", with nothing
+future absent and nothing past escaped. Ch. VI, the close: "God, who foreknoweth all things, still looks down from above";
+"the freedom of man's will stands unshaken".
+   https://www.gutenberg.org/files/14328/14328-h/14328-h.htm (Book V, ch. III, VI)
+
+F40. QUOTATIONS (James), Book IV. Ch. I, his complaint: "virtue not only lacks its reward, but is even thrust down and
+trampled under the feet of the wicked". Ch. II, Philosophy's picture of two men who must do the same thing: one walks on
+his feet, the other "tries to walk on his hands, which of the two wouldst thou rightly esteem the stronger?"; "since both
+seek good, but while the one sort attain it, the other attain it not", the good have power and the wicked have none. In
+plain words: the wicked are weak because they fail at what everyone is trying to do.
+   https://www.gutenberg.org/files/14328/14328-h/14328-h.htm (Book IV, ch. I-II)
+
+F41. What the Isagoge is about. Grokipedia: written at the request of his student Chrysaorius, a Roman senator, to "address
+the needs of novices studying Aristotle"; it explains genus (animal), species (human), difference (rational), property
+(able to laugh) and accident, with Socrates and Plato as individuals under the species human; on the questions about
+universals Porphyry says that a full treatment "requires another greater investigation". SEP (Porphyry): chapters on
+the five items; its tree runs from substance down to animal, man, and such individuals as Socrates.
+   https://grokipedia.com/page/Isagoge ; https://plato.stanford.edu/entries/porphyry/
+
+F42. Other answers on where happiness lies (wrong choices for F16). (a) Aristotle, Nicomachean Ethics X.7-8 (Ross):
+"Happiness, therefore, must be some form of contemplation"; "the philosopher will more than any other be happy". In plain
+words: a life of study. (b) Epicurus, Principal Doctrines 27 (Hicks): "Of all the means which are procured by wisdom to
+ensure happiness throughout the whole of life, by far the most important is the acquisition of friends"
+(philosophers-on-friendship F14, which keys it: the one keyed-elsewhere wrong choice in its question).
+   https://classics.mit.edu/Aristotle/nicomachaen.10.x.html ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X
+
+F43. Other reasons for calling the wicked weak (wrong choices for F17 and F40; none is what "every person is trying to
+do"). Socrates in Plato's Republic I (Jowett): could "a band of robbers and thieves, or any other gang of evil-doers"
+act at all "if they injured one another?"; "injustice creates divisions and hatreds and fighting". Mencius 4A
+(Grokipedia): "a ruler who oppresses his people to the utmost will himself be slain". That death takes a man's riches is
+a commonplace.
+   https://classics.mit.edu/Plato/republic.2.i.html ; https://grokipedia.com/page/Mencius
+
+F44. Logic in the schools of the early Middle Ages. Logic, or dialectic, was one of the three subjects of the trivium,
+with grammar and rhetoric: composing sound arguments and identifying fallacious ones (Wikipedia, Trivium). SEP (Medieval
+Philosophy, 2.2 and 4.2): logic was "at first known from encyclopaedic accounts and Roman textbooks", and from the late
+tenth century was studied through Boethius's translations of and commentaries on the Isagoge, the Categories and On
+Interpretation; the curriculum was "a couple of Aristotle's works, supplemented by Porphyry and Boethius". So teachers
+CAME TO use Boethius's Aristotle; never say that they all did so from the start.
+   https://en.wikipedia.org/wiki/Trivium ; https://plato.stanford.edu/entries/medieval-philosophy/
+
+F45. Isidore's Etymologies (F29c) was the first attempt by a Christian writer at a "summa of universal knowledge"
+(Wikipedia). Aristotle disagreed with his teacher Plato on much, above all on the Forms (Nicomachean Ethics I.6:
+platos-cave-and-the-forms, facts.md).
+   https://en.wikipedia.org/wiki/Isidore_of_Seville ; https://classics.mit.edu/Aristotle/nicomachaen.1.i.html
+
+F46. The Stoics' cycle (wrong choice for F19). SEP: "the cosmos goes through a cycle of endless recurrence with periods of
+conflagration". In plain words: the world comes round again and again. It is not what Boethius means by eternity.
+   https://plato.stanford.edu/entries/stoicism/

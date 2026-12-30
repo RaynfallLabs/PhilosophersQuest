@@ -2,47 +2,55 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "2d449abe09": {
+  "a8cb1ec46c": {
    "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 2.60 > 1.30",
-    "answer_collision: Answer collides with 1 other question(s); top match idx=40 jaccard=1.00"
+   "warn": [],
+   "info": [
+    "voice: too_long(129>85)"
    ],
-   "info": [],
    "flag": []
   },
-  "6959065451": {
+  "a49b48b019": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 3.50 > 1.30",
     "answer_collision: Answer collides with 2 other question(s); top match idx=15 jaccard=1.00"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(122>85)"
+   ],
    "flag": [
-    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"antarctica\""
+    "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"antarctica\"",
+    "tell:stem_echoes: answer text appears verbatim in the stem"
    ]
   },
-  "944e9b209c": {
+  "a81e39338d": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(114>85)"
+   ],
    "flag": []
   },
-  "4aaa8bcf22": {
+  "a32754a5fa": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.32 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(112>85)"
+   ],
    "flag": []
   },
-  "503eaa62b4": {
+  "e804acf145": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(116>85)"
+   ],
    "flag": []
   },
-  "a69232f7c6": {
+  "e7b17a7535": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.67 > 1.30"
@@ -54,7 +62,7 @@
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.40 > 1.30",
-    "answer_collision: Answer collides with 1 other question(s); top match idx=662 jaccard=1.00"
+    "answer_collision: Answer collides with 1 other question(s); top match idx=754 jaccard=1.00"
    ],
    "info": [
     "voice: long(72>70)"
@@ -73,10 +81,12 @@
    ],
    "flag": []
   },
-  "99e6048033": {
+  "a48f26c06a": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
    "flag": []
   }
  },

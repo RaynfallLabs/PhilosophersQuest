@@ -23,28 +23,30 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"mexico city\""
    ]
   },
-  "f88dd39224": {
+  "dc4025315a": {
    "fail": [],
    "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "25d90b0cdc": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.60 > 1.30"
-   ],
    "info": [
-    "voice: long(58>55)"
+    "voice: too_long(79>70)"
    ],
    "flag": []
   },
-  "fa3e27484d": {
+  "1f3737fc8d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(69>55)"
+   ],
+   "flag": []
+  },
+  "9be2787d3c": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.62 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(72>70)"
+   ],
    "flag": []
   },
   "71b5bc3b01": {
@@ -63,13 +65,13 @@
    "info": [],
    "flag": []
   },
-  "f08896e3c9": {
+  "4806e4c020": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.33 > 1.30"
+    "length_parity: length_parity: max/min ratio 1.91 > 1.30"
    ],
    "info": [
-    "voice: long(66>55)"
+    "voice: too_long(84>70)"
    ],
    "flag": []
   },

@@ -1,0 +1,300 @@
+{
+ "1cdef78f9b": {
+  "first": {
+   "question": "Nat Turner, who was held as a slave in Virginia, led a band that grew to about sixty from farm to farm in August 1831. They killed about 55 white men, women and children. White mobs and militia then killed Black people, from about three dozen to 200 or more by historians' counts, and many of them had had no part in it. Virginia's House of Delegates argued for two weeks the next January over ending slavery in the state, and a motion to act on it failed, 73 to 58. What did the lawmakers then forbid every Black person in Virginia to do, slave or free?",
+   "answer": "To preach",
+   "choices": [
+    "To be baptized",
+    "To own a horse",
+    "To preach",
+    "To work for wages"
+   ],
+   "context": "Turner was a preacher, and he said that signs from God had told him to rise. A law of March 1832 set up to 39 lashes for any Black person, ordained or not, who preached or held a meeting. Thomas Jefferson's grandson had offered a plan to end slavery by slow steps, and Virginia's lawmakers did not take the question up again before the Civil War. The state had hanged Turner in November."
+  },
+  "first_hash": "37ac60bb29",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "37ac60bb29",
+    "was": {
+     "question": "Nat Turner, who was held as a slave in Virginia, led a band that grew to about sixty from farm to farm in August 1831. They killed about 55 white men, women and children. White mobs and militia then killed Black people, from about three dozen to 200 or more by historians' counts, and many of them had had no part in it. Virginia's House of Delegates argued for two weeks the next January over ending slavery in the state, and a motion to act on it failed, 73 to 58. What did the lawmakers then forbid every Black person in Virginia to do, slave or free?",
+     "answer": "To preach",
+     "choices": [
+      "To be baptized",
+      "To own a horse",
+      "To preach",
+      "To work for wages"
+     ],
+     "context": "Turner was a preacher, and he said that signs from God had told him to rise. A law of March 1832 set up to 39 lashes for any Black person, ordained or not, who preached or held a meeting. Thomas Jefferson's grandson had offered a plan to end slavery by slow steps, and Virginia's lawmakers did not take the question up again before the Civil War. The state had hanged Turner in November."
+    },
+    "why": "The stem never said that Turner was a preacher, which is the whole reason for the law. It now tells the ban and asks why the lawmakers feared preaching; the key is the reason."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that Turner was a preacher whose followers took him for a prophet, and that is the whole reason for the law. Say it and ask why the lawmakers forbade preaching, or at least say that they blamed how he had won his followers."
+  },
+  "check": {
+   "of": "2d2b18ef8ae2",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Governor Floyd's message of December 6, 1831 has both quotations. Turner hid alone in holes that he dug, and no source speaks of churches buying guns.",
+   "sources": [
+    "https://encyclopediavirginia.org/primary-documents/excerpts-from-governor-john-floyds-message-to-the-general-assembly-december-6-1831/",
+    "https://docsouth.unc.edu/neh/turner/turner.html",
+    "https://encyclopediavirginia.org/entries/virginia-slavery-debate-of-1831-1832-the/"
+   ]
+  }
+ },
+ "86a437a323": {
+  "first": {
+   "question": "William Lloyd Garrison started an antislavery newspaper, The Liberator, in Boston in 1831, and he called for every slave to be set free at once. \"I will be heard,\" he wrote in the first number. A crowd gathered at a women's antislavery meeting there in October 1835, looking for a speaker from England who had stayed away. It caught Garrison, tied a rope around him and dragged him through the streets, until Mayor Theodore Lyman and others got him away. What did the mayor do with him that night?",
+   "answer": "Locked him up in the jail",
+   "choices": [
+    "Put him on a ship for England",
+    "Hid him in his own house",
+    "Locked him up in the jail",
+    "Fined him and sent him home"
+   ],
+   "context": "The mayor had Garrison arrested for disturbing the peace, to keep him safe, and let him go the next day. Garrison wrote on the wall of his cell that he was there to be saved from a \"respectable and influential\" mob, which was after him for preaching that \"all men are created equal.\" In 1834 three-quarters of his paper's subscribers were Black. Such mobs were not only Boston's. One in Alton, in the free state of Illinois, shot Elijah Lovejoy, a minister who printed against slavery, as he guarded his new printing press in 1837."
+  },
+  "first_hash": "c0ee517d7e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c0ee517d7e",
+    "was": {
+     "question": "William Lloyd Garrison started an antislavery newspaper, The Liberator, in Boston in 1831, and he called for every slave to be set free at once. \"I will be heard,\" he wrote in the first number. A crowd gathered at a women's antislavery meeting there in October 1835, looking for a speaker from England who had stayed away. It caught Garrison, tied a rope around him and dragged him through the streets, until Mayor Theodore Lyman and others got him away. What did the mayor do with him that night?",
+     "answer": "Locked him up in the jail",
+     "choices": [
+      "Put him on a ship for England",
+      "Hid him in his own house",
+      "Locked him up in the jail",
+      "Fined him and sent him home"
+     ],
+     "context": "The mayor had Garrison arrested for disturbing the peace, to keep him safe, and let him go the next day. Garrison wrote on the wall of his cell that he was there to be saved from a \"respectable and influential\" mob, which was after him for preaching that \"all men are created equal.\" In 1834 three-quarters of his paper's subscribers were Black. Such mobs were not only Boston's. One in Alton, in the free state of Illinois, shot Elijah Lovejoy, a minister who printed against slavery, as he guarded his new printing press in 1837."
+    },
+    "why": "A rescuer would sooner hide him at home, and the answer (jail) only raised the question why. The jail is now in the stem, with the mayor at the door, and the question asks the reason."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A rescuer would sooner hide him in his own house, and that fits as well. Say: 'The crowd was still after him, and the mayor wanted walls that it could not break through.' Or put the jail in the stem and ask why he was put there."
+  },
+  "check": {
+   "of": "7ea2d0e00695",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Lyman's words at the door, the charge and the release next day are in an eyewitness's letter, and the New England Historical Society says that the jail was 'for his safety'.",
+   "sources": [
+    "https://www.masshist.org/beehiveblog/2022/07/eyewitnesses-to-history-the-attack-on-william-lloyd-garrison/",
+    "https://newenglandhistoricalsociety.com/boston-gentlemen-riot-for-slavery/"
+   ]
+  }
+ },
+ "4da4808598": {
+  "first": {
+   "question": "Sarah and Angelina Grimké grew up in Charleston, South Carolina, the daughters of a judge who held slaves. Both moved north and spoke against slavery in public. Angelina married Theodore Weld, and in 1839 the three of them brought out a book, American Slavery As It Is, to answer people who said that slaves were treated well. The sisters read for about six hours a day, for six months, to find the proof for it. What were they reading?",
+   "answer": "Newspapers from the South",
+   "choices": [
+    "Letters from runaway slaves",
+    "Newspapers from the South",
+    "Sermons by Southern ministers",
+    "Account books from plantations"
+   ],
+   "context": "By Weld's count the sisters went through 20,000 newspapers. Slaveholders placed notices in the papers that told how to know a runaway. One in New Orleans in 1838 said that a man named George \"had on his neck an iron collar.\" Most of the newspapers were to be kept at an office in New York, so that anyone who doubted the book could come and look. It sold 100,000 copies in a year, and Harriet Beecher Stowe drew on it for Uncle Tom's Cabin."
+  },
+  "first_hash": "2f027c49e0",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "2f027c49e0",
+    "was": {
+     "question": "Sarah and Angelina Grimké grew up in Charleston, South Carolina, the daughters of a judge who held slaves. Both moved north and spoke against slavery in public. Angelina married Theodore Weld, and in 1839 the three of them brought out a book, American Slavery As It Is, to answer people who said that slaves were treated well. The sisters read for about six hours a day, for six months, to find the proof for it. What were they reading?",
+     "answer": "Newspapers from the South",
+     "choices": [
+      "Letters from runaway slaves",
+      "Newspapers from the South",
+      "Sermons by Southern ministers",
+      "Account books from plantations"
+     ],
+     "context": "By Weld's count the sisters went through 20,000 newspapers. Slaveholders placed notices in the papers that told how to know a runaway. One in New Orleans in 1838 said that a man named George \"had on his neck an iron collar.\" Most of the newspapers were to be kept at an office in New York, so that anyone who doubted the book could come and look. It sold 100,000 copies in a year, and Harriet Beecher Stowe drew on it for Uncle Tom's Cabin."
+    },
+    "why": "Letters from runaways fitted as well as newspapers, and the answer left the reader asking what in a Southern paper could prove cruelty. The stem now names the papers and quotes a notice; the key is why a slaveholder would print it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that they wanted proof in the slaveholders' own words, so that nobody could call it a lie. Otherwise letters from runaways fit best. Better still, name the newspapers and ask what in them gave the proof (the notices for runaways, with their scars and brands)."
+  },
+  "check": {
+   "of": "c4aa207888b8",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Read in the book: 'Ranaway, the negro George--he had on his neck an iron collar', placed by Ferdinand Lemos in the New Orleans Bee, January 29, 1838. It is an owner's notice of a runaway and not a jailer's, so the key holds.",
+   "sources": [
+    "https://docsouth.unc.edu/neh/weld/weld.html"
+   ]
+  }
+ },
+ "51e694a7bc": {
+  "first": {
+   "question": "Dealers had shipped Cinqué and fifty-two other Africans to Cuba, where two Spaniards bought them. The Africans took over the schooner that was carrying them along the coast of Cuba, the Amistad, in July 1839 and tried to sail home, but she came to Long Island instead, and the navy seized her. Spain wanted the Africans back, and President Martin Van Buren took its side. John Quincy Adams spoke for them in the Supreme Court for more than eight hours, and the Court set them free in 1841. What reason did it give?",
+   "answer": "Spain's laws had banned the slave trade",
+   "choices": [
+    "America's laws had banned the slave trade",
+    "The Declaration called all men equal",
+    "They had landed in a state without slavery",
+    "Spain's laws had banned the slave trade"
+   ],
+   "context": "Justice Joseph Story wrote that the Africans \"never were the lawful slaves\" of the two men. Spain's laws called the trade in people from Africa \"a heinous crime,\" and the papers that said otherwise were false. The ship belonged to her captain, Ramón Ferrer, and the Africans had killed him and the cook when they took her. Adams had argued from the Declaration of Independence, but the Court did not say that slavery itself was against the law. Abolitionists raised the money for a ship, and 35 of the Africans reached Sierra Leone in January 1842."
+  },
+  "first_hash": "f8bcefac4d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "f8bcefac4d",
+    "was": {
+     "question": "Dealers had shipped Cinqué and fifty-two other Africans to Cuba, where two Spaniards bought them. The Africans took over the schooner that was carrying them along the coast of Cuba, the Amistad, in July 1839 and tried to sail home, but she came to Long Island instead, and the navy seized her. Spain wanted the Africans back, and President Martin Van Buren took its side. John Quincy Adams spoke for them in the Supreme Court for more than eight hours, and the Court set them free in 1841. What reason did it give?",
+     "answer": "Spain's laws had banned the slave trade",
+     "choices": [
+      "America's laws had banned the slave trade",
+      "The Declaration called all men equal",
+      "They had landed in a state without slavery",
+      "Spain's laws had banned the slave trade"
+     ],
+     "context": "Justice Joseph Story wrote that the Africans \"never were the lawful slaves\" of the two men. Spain's laws called the trade in people from Africa \"a heinous crime,\" and the papers that said otherwise were false. The ship belonged to her captain, Ramón Ferrer, and the Africans had killed him and the cook when they took her. Adams had argued from the Declaration of Independence, but the Court did not say that slavery itself was against the law. Abolitionists raised the money for a ship, and 35 of the Africans reached Sierra Leone in January 1842."
+    },
+    "why": "Nothing said whose law counted, so America's ban and New York's free soil fitted as well. The stem now says that Spain ruled Cuba, that slavery was lawful there, what the treaty asked, and that the Court found them never lawful slaves even in Cuba."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Cuba belonged to Spain, that Spain's treaty with America called for the return of lawful property, and that the Africans had been brought over from Africa only weeks before. America's own ban on the slave trade is just as true and fits the stem as well."
+  },
+  "check": {
+   "of": "720fbbab8802",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Story's opinion rests on Spain's own law, finds the papers a fraud and says that the act of 1819 does not apply. New York's law was argued by the Africans' lawyer, but the Court gave it as no ground, so that wrong choice is false.",
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/40/518",
+    "https://grokipedia.com/page/United_States_v._The_Amistad"
+   ]
+  }
+ },
+ "c0aca970e1": {
+  "first": {
+   "question": "Harriet Jacobs, who was held as a slave in Edenton, North Carolina, ran from Dr. James Norcom in 1835, and he hunted far and wide for her. She was in the same town all the time, in a space under the roof of her grandmother's storeroom. It was nine feet long and seven feet wide, and too low to stand up in, and she stayed there for nearly seven years. What did she do to throw him off?",
+   "answer": "Had letters mailed to him from New York",
+   "choices": [
+    "Had letters mailed to him from New York",
+    "Had a friend swear that she had died",
+    "Had a notice put in a Boston paper",
+    "Had her clothes found beside the sea"
+   ],
+   "context": "A friend gave Jacobs a scrap of a New York newspaper, so that she could learn the names of some streets, and a sailor carried her letters north. She watched her children through a hole that she had bored in the wall. She got away by boat in 1842, and her book, Incidents in the Life of a Slave Girl, came out in 1861. Many scholars took it for a novel by a white woman until Jean Fagan Yellin proved in the 1980s that Jacobs had written it and that it was true."
+  },
+  "first_hash": "56e26e5763",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "56e26e5763",
+    "was": {
+     "question": "Harriet Jacobs, who was held as a slave in Edenton, North Carolina, ran from Dr. James Norcom in 1835, and he hunted far and wide for her. She was in the same town all the time, in a space under the roof of her grandmother's storeroom. It was nine feet long and seven feet wide, and too low to stand up in, and she stayed there for nearly seven years. What did she do to throw him off?",
+     "answer": "Had letters mailed to him from New York",
+     "choices": [
+      "Had letters mailed to him from New York",
+      "Had a friend swear that she had died",
+      "Had a notice put in a Boston paper",
+      "Had her clothes found beside the sea"
+     ],
+     "context": "A friend gave Jacobs a scrap of a New York newspaper, so that she could learn the names of some streets, and a sailor carried her letters north. She watched her children through a hole that she had bored in the wall. She got away by boat in 1842, and her book, Incidents in the Life of a Slave Girl, came out in 1861. Many scholars took it for a novel by a white woman until Jean Fagan Yellin proved in the 1980s that Jacobs had written it and that it was true."
+    },
+    "why": "A notice in a Boston paper fitted as well as letters. The stem now says that she could write, that she wanted him to look far away, and what she took from a scrap of newspaper; the Boston choice is gone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that she could write and that friends carried things in and out for her, and that Norcom kept on believing her alive and far away. Now a notice in a Boston paper fits as well as letters from New York."
+  },
+  "check": {
+   "of": "06510fdbeaab",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Chapters 21 and 25 bear out Norcom's trips to New York, the half sheet of the New York Herald, the sailor and the false letter that Norcom read out. The answers were to go to Boston, and no choice touches that.",
+   "sources": [
+    "https://americanliterature.com/author/harriet-jacobs/book/incidents-in-the-life-of-a-slave-girl/chapter-xxv-competition-in-cunning",
+    "https://americanliterature.com/author/harriet-jacobs/book/incidents-in-the-life-of-a-slave-girl/chapter-xxi-the-loophole-of-retreat"
+   ]
+  }
+ },
+ "8f5db58461": {
+  "first": {
+   "question": "About three in four white families in the slave states owned no slaves in 1860, by historians' count, and most of them stood by slavery all the same. Senator John C. Calhoun of South Carolina had told the Senate in 1837 that slavery was not an evil but \"a positive good.\" He spoke in 1848 of what it did for a white man who owned no one. What did he say it did?",
+   "answer": "It made him an equal of the rich",
+   "choices": [
+    "It gave him hope of owning slaves",
+    "It raised the price of his crops",
+    "It made him an equal of the rich",
+    "It kept the taxes on his land low"
+   ],
+   "context": "\"With us the two great divisions of society are not the rich and poor, but white and black,\" Calhoun said, and he put the poor white man with the rich one in \"the upper class.\" Historians add that many such men hoped to own slaves one day. The slave states held nearly four million people as slaves in 1860. James Henry Hammond, another senator from South Carolina, had boasted two years before that \"cotton is king,\" and cotton made up more than half of all that the country sold abroad."
+  },
+  "first_hash": "74695b3443",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "74695b3443",
+    "was": {
+     "question": "About three in four white families in the slave states owned no slaves in 1860, by historians' count, and most of them stood by slavery all the same. Senator John C. Calhoun of South Carolina had told the Senate in 1837 that slavery was not an evil but \"a positive good.\" He spoke in 1848 of what it did for a white man who owned no one. What did he say it did?",
+     "answer": "It made him an equal of the rich",
+     "choices": [
+      "It gave him hope of owning slaves",
+      "It raised the price of his crops",
+      "It made him an equal of the rich",
+      "It kept the taxes on his land low"
+     ],
+     "context": "\"With us the two great divisions of society are not the rich and poor, but white and black,\" Calhoun said, and he put the poor white man with the rich one in \"the upper class.\" Historians add that many such men hoped to own slaves one day. The slave states held nearly four million people as slaves in 1860. James Henry Hammond, another senator from South Carolina, had boasted two years before that \"cotton is king,\" and cotton made up more than half of all that the country sold abroad."
+    },
+    "why": "The hope of owning slaves, which class teaches, fitted as well, and the old answer only raised the question how. The stem now gives Calhoun's claim and rules that hope out; the key is his reason."
+   },
+   {
+    "round": "p8",
+    "from": "8f5db58461",
+    "was": {
+     "question": "About three in four white families in the slave states owned no slaves in 1860, by historians' count, and most of them stood by slavery all the same. John C. Calhoun, a senator from South Carolina who had called slavery \"a positive good,\" gave the Senate one reason in 1848. In the South, he said, even a poor white man who owned no one belonged to \"the upper class,\" and rich planters treated him as an equal. Calhoun did not mean that the poor man had money, or that he would own slaves one day. How did slavery make him the equal of a rich man, as Calhoun saw it?",
+     "answer": "Both stood above every Black person",
+     "choices": [
+      "Both paid the same tax on their land",
+      "Both stood above every Black person",
+      "Both got the same price for their cotton",
+      "Both could vote in the same elections"
+     ],
+     "context": "\"With us the two great divisions of society are not the rich and poor, but white and black,\" Calhoun said. Historians give other reasons too: many such men hoped to own slaves one day, and many feared a slave revolt. The slave states held nearly four million people as slaves in 1860. James Henry Hammond, another senator from South Carolina, had boasted two years before that \"cotton is king,\" and cotton made up more than half of all that the country sold abroad."
+    },
+    "why": "the old choice was largely true (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The hope of owning slaves fits just as well and is a reason that class gives. Give Calhoun's thought: in the South, he said, the great divide ran between white and black and not between rich and poor. Then ask what that did for a white man who owned no one."
+  },
+  "check": {
+   "of": "8c3caf5bcaf2",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new wrong choice (the army) is not in the speech and was not so in 1848.",
+   "sources": [
+    "https://constitutingamerica.org/speech-on-the-oregon-bill-by-john-c-calhoun-reprinted-from-the-u-s-constitution-a-reader-published-by-hillsdale-college/",
+    "https://en.wikiquote.org/wiki/John_C._Calhoun"
+   ]
+  }
+ }
+}

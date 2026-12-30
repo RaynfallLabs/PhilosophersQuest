@@ -1,0 +1,143 @@
+{
+ "ee36352313": {
+  "first": {
+   "question": "Christianity, a faith that seeks followers among all peoples, spread out from Jerusalem across the Roman world, and over the centuries it became a faith found around the globe. By many counts, which continent is home to the most Christians?",
+   "answer": "Africa",
+   "choices": [
+    "Africa",
+    "Europe",
+    "South America",
+    "North America"
+   ],
+   "context": "In 1910 about two in three of the world's Christians lived in Europe. By the Pew Research Center's count for 2020, about 31 percent now live in Africa south of the Sahara alone, against 24 percent in Latin America and 22 percent in Europe, and a 2018 count by Gordon-Conwell Theological Seminary also put Africa ahead of both."
+  },
+  "first_hash": "3824e13eee",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3824e13eee",
+    "was": {
+     "question": "Christianity, a faith that seeks followers among all peoples, spread out from Jerusalem across the Roman world, and over the centuries it became a faith found around the globe. By many counts, which continent is home to the most Christians?",
+     "answer": "Africa",
+     "choices": [
+      "Africa",
+      "Europe",
+      "South America",
+      "North America"
+     ],
+     "context": "In 1910 about two in three of the world's Christians lived in Europe. By the Pew Research Center's count for 2020, about 31 percent now live in Africa south of the Sahara alone, against 24 percent in Latin America and 22 percent in Europe, and a 2018 count by Gordon-Conwell Theological Seminary also put Africa ahead of both."
+    },
+    "why": "The stem gave nothing that pointed to Africa. The odd fact is now told in the stem, with its numbers, and the question asks for its cause. NEW KEY (and a new card sentence)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four continents fit, and the stem's own story points at Europe. Say that it changed: 'In 1900 most Christians lived in Europe. Since then the faith has grown fastest in the continent whose population has also grown fastest', or ask what moved the center of Christianity south."
+  },
+  "check": {
+   "of": "06bde363186b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/",
+    "https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa"
+   ]
+  }
+ },
+ "12448e38db": {
+  "first": {
+   "question": "Poland held Europe's largest Jewish community in 1939, about 3.3 million people, one Pole in ten. Judaism, a faith tied mostly to one people, began in the land of Israel, and over the centuries its people settled in many lands. Today nearly half of the world's Jews live in Israel, and about four in ten live in one other country. Which country is it?",
+   "answer": "the United States",
+   "choices": [
+    "the United States",
+    "the United Kingdom",
+    "France",
+    "Canada"
+   ],
+   "context": "In the Holocaust, Nazi Germany murdered about nine in ten of Poland's Jews, and most of the survivors later left Poland. By the Pew Research Center's count for 2020, about 46 percent of the world's Jews live in Israel and about four in ten in the United States, 85 percent in all. France, Canada and the United Kingdom each have a few hundred thousand."
+  },
+  "first_hash": "8d05028bfc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8d05028bfc",
+    "was": {
+     "question": "Poland held Europe's largest Jewish community in 1939, about 3.3 million people, one Pole in ten. Judaism, a faith tied mostly to one people, began in the land of Israel, and over the centuries its people settled in many lands. Today nearly half of the world's Jews live in Israel, and about four in ten live in one other country. Which country is it?",
+     "answer": "the United States",
+     "choices": [
+      "the United States",
+      "the United Kingdom",
+      "France",
+      "Canada"
+     ],
+     "context": "In the Holocaust, Nazi Germany murdered about nine in ten of Poland's Jews, and most of the survivors later left Poland. By the Pew Research Center's count for 2020, about 46 percent of the world's Jews live in Israel and about four in ten in the United States, 85 percent in all. France, Canada and the United Kingdom each have a few hundred thousand."
+    },
+    "why": "The stem went from Poland in 1939 to today with nothing between, so nothing led to the answer. It now tells the Holocaust and the great crossing of the Atlantic, which rules out France and the United Kingdom."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say in a clause that the Germans murdered most of them in the Holocaust and that many who had left Europe, before and after, had crossed the Atlantic. The stem opens with 1939 and then jumps to 'today' as if nothing had come between, which is a bigger question than the one it asks."
+  },
+  "check": {
+   "of": "52575b7c6815",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.jewishvirtuallibrary.org/a-century-of-immigration-1820-1924-judaic-treasures",
+    "https://webarchive.library.unt.edu/eot2008/20080916073247/http:/memory.loc.gov/learn/features/immig/polish5.html"
+   ]
+  }
+ },
+ "0630bfd667": {
+  "first": {
+   "question": "Sikhism began about five centuries ago in the Punjab, the 'land of five rivers' now divided between India and Pakistan, and most Sikhs still live in India. By most counts the largest Sikh community outside India lives in one country where, in the city of Brampton, about one person in four is a Sikh. Which country is it?",
+   "answer": "Canada",
+   "choices": [
+    "Canada",
+    "the United Kingdom",
+    "the United States",
+    "Australia"
+   ],
+   "context": "Canada's 2021 census counted about 770,000 Sikhs, about one Canadian in fifty, and Brampton lies in the Toronto area of Ontario. The United Kingdom's censuses of 2021 and 2022 counted about 535,000 Sikhs and Australia's 2021 census about 210,000, and most estimates for the United States run lower than Canada's count."
+  },
+  "first_hash": "a1a0fb0b09",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a1a0fb0b09",
+    "was": {
+     "question": "Sikhism began about five centuries ago in the Punjab, the 'land of five rivers' now divided between India and Pakistan, and most Sikhs still live in India. By most counts the largest Sikh community outside India lives in one country where, in the city of Brampton, about one person in four is a Sikh. Which country is it?",
+     "answer": "Canada",
+     "choices": [
+      "Canada",
+      "the United Kingdom",
+      "the United States",
+      "Australia"
+     ],
+     "context": "Canada's 2021 census counted about 770,000 Sikhs, about one Canadian in fifty, and Brampton lies in the Toronto area of Ontario. The United Kingdom's censuses of 2021 and 2022 counted about 535,000 Sikhs and Australia's 2021 census about 210,000, and most estimates for the United States run lower than Canada's count."
+    },
+    "why": "Only the name of Brampton pointed to Canada. The stem now tells how Sikhs first saw the country: a land of the British Empire that a train crosses from the Pacific toward the Atlantic can only be Canada."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Only knowing where Brampton is decides, and its name sounds English, so the United Kingdom fits as well. Give a clue to the country: Sikhs came to its Pacific coast from about 1900 to work in the sawmills, and they now make up about one in fifty of all its people."
+  },
+  "check": {
+   "of": "cd05205c6a22",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Canadian Encyclopedia (Paldi; a search extract) bears out the ship to Vancouver, the train across Canada to Quebec, the sailing to England and the tales told back in Hong Kong. Some other accounts have Sikh soldiers cross Canada on the way home from the Jubilee; the stem says nothing that this would make false.",
+   "sources": [
+    "https://thecanadianencyclopedia.ca/en/article/paldi",
+    "https://en.wikipedia.org/wiki/Kesur_Singh",
+    "https://en.wikipedia.org/wiki/Sikhism_in_Canada",
+    "https://en.wikipedia.org/wiki/Sikhism_in_the_United_States"
+   ]
+  }
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "b8e013c54b": {
+  "first": {
+   "question": "At a cattle show in Belgium, a Belgian Blue bull stands beside an ordinary beef bull. His shoulders, back and thighs bulge in rounded lumps, a build breeders call double muscling, and he carries far less fat than his neighbour. What gives Belgian Blues this build?",
+   "answer": "A broken gene that normally brakes muscle growth",
+   "choices": [
+    "A broken gene that normally brakes muscle growth",
+    "Muscle-building hormones that farmers give the calves",
+    "A diet packed with extra protein from birth",
+    "An extra copy of a gene that speeds muscle growth"
+   ],
+   "context": "Belgian Blues inherit a broken myostatin gene, which normally makes a protein that tells muscles when to stop growing; with the brake gone, their muscles grow extra fibres. Mice bred without the same gene grew muscles two to three times as heavy, and whippets that carry one broken copy are among the fastest racers."
+  },
+  "first_hash": "401d7f9b00",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "401d7f9b00",
+    "was": {
+     "question": "At a cattle show in Belgium, a Belgian Blue bull stands beside an ordinary beef bull. His shoulders, back and thighs bulge in rounded lumps, a build breeders call double muscling, and he carries far less fat than his neighbour. What gives Belgian Blues this build?",
+     "answer": "A broken gene that normally brakes muscle growth",
+     "choices": [
+      "A broken gene that normally brakes muscle growth",
+      "Muscle-building hormones that farmers give the calves",
+      "A diet packed with extra protein from birth",
+      "An extra copy of a gene that speeds muscle growth"
+     ],
+     "context": "Belgian Blues inherit a broken myostatin gene, which normally makes a protein that tells muscles when to stop growing; with the brake gone, their muscles grow extra fibres. Mice bred without the same gene grew muscles two to three times as heavy, and whippets that carry one broken copy are among the fastest racers."
+    },
+    "why": "An extra gene that speeds growth fitted as well as a broken brake; the stem now tells that the gene is broken and what followed, and asks what the gene is for. Key turned round, same fact."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "An extra gene that speeds growth and a broken gene that brakes it both fit, and no class teaches which. Say that in every calf the body makes something that tells the muscles when to stop growing, and that calves of this breed have the build from birth on ordinary feed."
+  },
+  "check": {
+   "of": "a02d0c165c84",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC24998",
+    "https://en.wikipedia.org/wiki/Belgian_Blue",
+    "https://genome.cshlp.org/content/genome/7/9/910.full.pdf"
+   ]
+  }
+ },
+ "02717ca4fe": {
+  "first": {
+   "question": "American alligator mothers in Louisiana pile up mounds of plants for nests, some on raised banks called levees and some out in the wet marsh. Mark Ferguson and Ted Joanen found that the eggs in levee nests warmed to about 34 °C, and those in marsh nests to about 30 °C. What did they find hatched from the two kinds of nest?",
+   "answer": "Males on the levees, females in the marsh",
+   "choices": [
+    "Males on the levees, females in the marsh",
+    "Females on the levees, males in the marsh",
+    "Half of each sex in both kinds of nest",
+    "Males in both, but more on the levees"
+   ],
+   "context": "An alligator's sex is not set when the egg is laid: the nest's warmth in the middle weeks of incubation decides it, and Ferguson and Joanen's incubated eggs hatched all females at 30 °C or below and all males at 34 °C or above. Later work found that the very hottest alligator eggs tend to hatch females again."
+  },
+  "first_hash": "1b0a89ade9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1b0a89ade9",
+    "was": {
+     "question": "American alligator mothers in Louisiana pile up mounds of plants for nests, some on raised banks called levees and some out in the wet marsh. Mark Ferguson and Ted Joanen found that the eggs in levee nests warmed to about 34 °C, and those in marsh nests to about 30 °C. What did they find hatched from the two kinds of nest?",
+     "answer": "Males on the levees, females in the marsh",
+     "choices": [
+      "Males on the levees, females in the marsh",
+      "Females on the levees, males in the marsh",
+      "Half of each sex in both kinds of nest",
+      "Males in both, but more on the levees"
+     ],
+     "context": "An alligator's sex is not set when the egg is laid: the nest's warmth in the middle weeks of incubation decides it, and Ferguson and Joanen's incubated eggs hatched all females at 30 °C or below and all males at 34 °C or above. Later work found that the very hottest alligator eggs tend to hatch females again."
+    },
+    "why": "Which way round it goes was a toss-up and the stem never said that it was about sex; it now tells what hatched and asks when the sex is settled. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that the question is about males and females, and which way round it goes is a toss-up (in many turtles the warm eggs give females). Tell what hatched from each nest and ask what settles a young alligator's sex, or what a run of hot summers would do."
+  },
+  "check": {
+   "of": "f0dadb288006",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/6558127",
+    "https://link.springer.com/article/10.1038/296850a0",
+    "https://grokipedia.com/page/Temperature-dependent_sex_determination"
+   ]
+  }
+ },
+ "be2f80659e": {
+  "first": {
+   "question": "A loggerhead sea turtle lays about a hundred eggs in one nest on a sandy beach. Biologists have split eggs like these between two incubators, one held at a steady 32 °C and the other at 28 °C, so that eggs from the same mother develop at different temperatures. What hatches from the two incubators?",
+   "answer": "Females from the warm eggs, males from the cool",
+   "choices": [
+    "Females from the warm eggs, males from the cool",
+    "Males from the warm eggs, females from the cool",
+    "Half of each sex from both of the incubators",
+    "Females from both incubators, but more from the warm"
+   ],
+   "context": "In loggerheads warm sand makes females and cool sand makes males, and a steady 30 °C gives about equal numbers, so the warmth of the eggs, not a difference in their genes, decides. Warmer beaches may tip the balance toward females."
+  },
+  "first_hash": "da634dca15",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "da634dca15",
+    "was": {
+     "question": "A loggerhead sea turtle lays about a hundred eggs in one nest on a sandy beach. Biologists have split eggs like these between two incubators, one held at a steady 32 °C and the other at 28 °C, so that eggs from the same mother develop at different temperatures. What hatches from the two incubators?",
+     "answer": "Females from the warm eggs, males from the cool",
+     "choices": [
+      "Females from the warm eggs, males from the cool",
+      "Males from the warm eggs, females from the cool",
+      "Half of each sex from both of the incubators",
+      "Females from both incubators, but more from the warm"
+     ],
+     "context": "In loggerheads warm sand makes females and cool sand makes males, and a steady 30 °C gives about equal numbers, so the warmth of the eggs, not a difference in their genes, decides. Warmer beaches may tip the balance toward females."
+    },
+    "why": "The stem said only 'what hatches' and gave no sign of which way it goes; it now tells what each warmth gives and asks what rain does on a real beach. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the question is about, and give one sign of which way it goes: 'A sea turtle's sex is not set when the egg is laid. On the hottest beaches biologists now find hardly a male among the hatchlings.' 'What hatches?' could be about size or number, and nothing in the stem tells the answer from its opposite."
+  },
+  "check": {
+   "of": "bc3010010c9b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.doi.org/10.3354/ESR00684",
+    "https://www.cbsnews.com/news/climate-change-impacts-loggerhead-sea-turtle-sex-determination",
+    "https://www.fau.edu/news/2026/sea-turtle-release-sex-ratios/",
+    "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle"
+   ]
+  }
+ },
+ "4aba0448b2": {
+  "first": {
+   "question": "A zoo takes in a flock of American flamingos, every bird a deep pinkish red. The keepers feed them a healthy diet of grain-based pellets, and the birds stay well. What happens to their colour?",
+   "answer": "They fade toward white as new feathers grow in",
+   "choices": [
+    "They fade toward white as new feathers grow in",
+    "They stay just as red, since their genes set it",
+    "They turn white within the first few days",
+    "They grow redder as the birds get older"
+   ],
+   "context": "A flamingo makes no pink of its own: it takes carotenoid pigments from the algae and tiny shrimp it eats and lays them into each feather as the feather grows. Without them each moult brings paler feathers, so zoos mix a pigment such as canthaxanthin into the food; chicks hatch grey and turn pink over two or three years of eating."
+  },
+  "first_hash": "f97b5e461e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f97b5e461e",
+    "was": {
+     "question": "A zoo takes in a flock of American flamingos, every bird a deep pinkish red. The keepers feed them a healthy diet of grain-based pellets, and the birds stay well. What happens to their colour?",
+     "answer": "They fade toward white as new feathers grow in",
+     "choices": [
+      "They fade toward white as new feathers grow in",
+      "They stay just as red, since their genes set it",
+      "They turn white within the first few days",
+      "They grow redder as the birds get older"
+     ],
+     "context": "A flamingo makes no pink of its own: it takes carotenoid pigments from the algae and tiny shrimp it eats and lays them into each feather as the feather grows. Without them each moult brings paler feathers, so zoos mix a pigment such as canthaxanthin into the food; chicks hatch grey and turn pink over two or three years of eating."
+    },
+    "why": "Nothing said where the color comes from or that the pellets lacked it, and zoos often add it; the stem now says both, and why the change cannot be quick."
+   },
+   {
+    "round": "p2",
+    "from": "7b503fb9ca",
+    "was": {
+     "question": "American flamingos in the wild are a deep pinkish red, and the algae and tiny shrimp that they eat are full of red and orange pigments. A zoo takes in a wild flock and feeds it on grain pellets. The pellets keep the birds healthy, but they hold none of those pigments, and nobody adds any. A full-grown feather is dead, like the hair on a person's head, so the body can no longer put anything into it or take anything out. What happens to the color of the flock?",
+     "answer": "It fades toward white as new feathers grow in",
+     "choices": [
+      "It fades toward white as new feathers grow in",
+      "It drains out of the old feathers in a few days",
+      "It stays as red as ever, set by the birds' genes",
+      "It deepens to a darker red as the birds grow older"
+     ],
+     "context": "A flamingo makes no pink of its own. It takes the pigments, called carotenoids, from its food and lays them into each feather while the feather is growing. The old red feathers stay until they are shed, and the ones that replace them come in pale. So zoos mix a pigment such as canthaxanthin into the food. Chicks hatch gray and turn pink over two or three years of eating."
+    },
+    "why": "flamingos rub colored oil on; sunlight fades grown flamingo feathers"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that nothing was put in: 'The pellets hold none of the algae and tiny shrimps that the birds ate in the wild, and nothing is added in their place.' Zoos often put colour in the feed, so a reader who knows that, or who trusts 'healthy diet', would say the birds stay red."
+  },
+  "check": {
+   "of": "9f6b0fcf31c3",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/American_flamingo",
+    "https://grokipedia.com/page/Flamingo"
+   ]
+  }
+ },
+ "79cc519daa": {
+  "first": {
+   "question": "A desert locust nymph raised alone is green and shy and keeps away from other locusts. Raised in a crowd, it turns black and yellow and seeks company, the first step toward a swarm. Stephen Simpson's team stroked lone nymphs with a fine paintbrush, a few seconds every minute for four hours, each nymph on one body part. Touching which part made them seek company?",
+   "answer": "The outer side of a hind leg",
+   "choices": [
+    "The outer side of a hind leg",
+    "The long feelers on its head",
+    "Its face and its mouthparts",
+    "The pads of its growing wings"
+   ],
+   "context": "Only strokes on the outside of a hind leg's thigh turned the nymphs sociable; strokes on the feelers, face, mouthparts, wing pads and six other places did not. In a crowd locusts keep jostling one another's hind legs, and the touches release serotonin in the nervous system, which can switch a lone locust to the swarming kind of behaviour within hours."
+  },
+  "first_hash": "076917468a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "076917468a",
+    "was": {
+     "question": "A desert locust nymph raised alone is green and shy and keeps away from other locusts. Raised in a crowd, it turns black and yellow and seeks company, the first step toward a swarm. Stephen Simpson's team stroked lone nymphs with a fine paintbrush, a few seconds every minute for four hours, each nymph on one body part. Touching which part made them seek company?",
+     "answer": "The outer side of a hind leg",
+     "choices": [
+      "The outer side of a hind leg",
+      "The long feelers on its head",
+      "Its face and its mouthparts",
+      "The pads of its growing wings"
+     ],
+     "context": "Only strokes on the outside of a hind leg's thigh turned the nymphs sociable; strokes on the feelers, face, mouthparts, wing pads and six other places did not. In a crowd locusts keep jostling one another's hind legs, and the touches release serotonin in the nervous system, which can switch a lone locust to the swarming kind of behaviour within hours."
+    },
+    "why": "Nothing in the stem led to the leg over the feelers or the wings; the stem now tells which spot it was and asks why it makes a good signal. Key changed."
+   },
+   {
+    "round": "p2",
+    "from": "3c09ed906a",
+    "was": {
+     "question": "A young desert locust raised alone is shy and keeps away from other locusts. Raised in a crowd, where locusts jostle one another, it seeks company, the first step toward a swarm. Stephen Simpson's team wanted to know which touch makes the change. They stroked lone locusts with a fine paintbrush, each on one part of its body, a few seconds every minute for four hours. Strokes on the face, the feelers and eight other parts did not change them. Strokes on the outside of a back leg did. Why might a touch there be a better sign of a crowd than a touch on the face?",
+     "answer": "A locust hardly ever rubs itself there",
+     "choices": [
+      "A locust hardly ever rubs itself there",
+      "A locust often rubs itself clean there",
+      "A locust brushes leaves there as it walks",
+      "A locust is often seized there by hunters"
+     ],
+     "context": "A locust touches its own face, feelers and belly over and over as it eats, walks and cleans itself, so a touch there tells it nothing. A touch on the outside of its hind leg most likely comes from another locust. That is the team's own explanation. The touches release serotonin, a chemical messenger in the nerves, which can turn a shy locust to the ways of a swarm within hours."
+    },
+    "why": "lower back leg did not; paper says only less effective"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the reason that leads there: nymphs in a crowd walk packed side by side and bump and jostle one another's flanks all day, and the brush was meant to copy that. Even then the wing pads are on the sides too; say that one, or ask why touch on the leg tells a locust that it is in a crowd."
+  },
+  "check": {
+   "of": "6d82ee2e0d60",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC31149/",
+    "https://www.sciencenews.org/article/touching-legs-turns-shy-locusts-gregarious"
+   ]
+  }
+ }
+}

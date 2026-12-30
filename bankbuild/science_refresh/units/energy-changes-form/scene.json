@@ -1,0 +1,145 @@
+{
+ "49ce602a30": {
+  "retell": "Wind drives a mill and coal makes electricity; I am asked where the energy in both began.",
+  "guessed": [],
+  "could_be": [
+   "the Sun"
+  ],
+  "fits": {
+   "Earth's hot core": "no, because wind comes from sun-warmed air and coal from old plants",
+   "Earth's spinning": "no, because spin only bends the wind and makes no coal",
+   "The Moon": "no, because the Moon drives tides and not wind or coal",
+   "The Sun": "could be, it warms the air and fed the plants that became coal"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "718bf2f525": {
+  "retell": "A desk fan blows; what energy change happens in the motor?",
+  "guessed": [
+   "That the fan runs on electricity."
+  ],
+  "could_be": [
+   "electrical energy to motion"
+  ],
+  "fits": {
+   "Electrical energy into motion": "could be",
+   "Motion into electrical energy": "no, because that is a generator",
+   "Thermal energy into motion": "no, because the fan does not run on heat",
+   "Chemical energy into motion": "no, because a desk fan is plugged in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "ba098c2519": {
+  "retell": "A switched-off flashlight has a new battery. In what form is the energy stored?",
+  "guessed": [],
+  "could_be": [
+   "chemical energy"
+  ],
+  "fits": {
+   "Light energy": "no, because it is switched off",
+   "Chemical energy": "could be",
+   "Thermal energy": "no, because a battery is not stored heat",
+   "Electrical energy": "no, because that comes only when the current flows"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "c8a4aea049": {
+  "retell": "Solar panels run a school's lamps on sunny days; I name the energy change in the panels.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "light energy into electrical energy"
+  ],
+  "fits": {
+   "Heat into electrical energy": "no, because the panels run on light and not on warmth",
+   "Light into electrical energy": "could be: light in, electricity out",
+   "Electrical energy into light": "no, because that is what the lamps do",
+   "Chemical energy into electrical energy": "no, because there is no battery or fuel in the panel"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "d1ba8aba88": {
+  "retell": "Several forms of energy are listed; what is energy?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the ability to do work or cause change"
+  ],
+  "fits": {
+   "A fuel that is burned to give off heat": "no, because light and sound are not fuels",
+   "The ability to do work or cause change": "could be; it covers all the forms",
+   "A kind of matter that takes up space": "no, because energy is not matter",
+   "A push or a pull that acts on an object": "no, because that is a force"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "ba1e7368d6": {
+  "retell": "Water rushes down a dam's pipes and spins wheels. What sort of energy does the moving water have?",
+  "guessed": [],
+  "could_be": [
+   "Energy of motion (kinetic)",
+   "The energy of its height (before it falls)"
+  ],
+  "fits": {
+   "Mechanical energy": "yes: moving water has energy of motion, which is mechanical",
+   "Chemical energy": "no, because nothing burns or reacts",
+   "Electrical energy": "no, because electricity is made after the wheels turn",
+   "Sound energy": "no, because noise turns nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "25a9861767": {
+  "retell": "A flashlight's bulb takes electrical energy and shines. What does the energy become?",
+  "guessed": [],
+  "could_be": [
+   "Light, and some heat"
+  ],
+  "fits": {
+   "Light and chemical energy": "no, because nothing chemical is made in the bulb",
+   "Only light": "no, because a bulb also gets warm",
+   "Light and sound": "no, because a bulb is silent",
+   "Light and heat": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "0712be9448": {
+  "retell": "A phone gets the voice as an electrical signal; which part makes it sound?",
+  "guessed": [],
+  "could_be": [
+   "The speaker"
+  ],
+  "fits": {
+   "The antenna": "no, because that catches the signal",
+   "The microphone": "no, because that does the opposite",
+   "The speaker": "yes",
+   "The battery": "no, because that gives the power"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ }
+}

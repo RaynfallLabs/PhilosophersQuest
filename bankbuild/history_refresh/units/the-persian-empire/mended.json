@@ -1,0 +1,266 @@
+{
+ "a7d719bf6a": {
+  "first": {
+   "question": "The Royal Road ran about 1,600 miles across the Persian Empire, from Susa to Sardis. A traveler on foot needed three months. King Darius's messengers rode in relays, with fresh horses and riders waiting along the way. About how long did a message take, as historians reckon it?",
+   "answer": "One week",
+   "choices": [
+    "Two days",
+    "One week",
+    "Three weeks",
+    "Six weeks"
+   ],
+   "context": "Historians put it at seven to nine days. Herodotus wrote that neither snow nor rain nor heat nor darkness stopped these riders. A version of his words is carved on a great post office in New York City."
+  },
+  "first_hash": "e586ef8b85",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "e586ef8b85",
+    "was": {
+     "question": "The Royal Road ran about 1,600 miles across the Persian Empire, from Susa to Sardis. A traveler on foot needed three months. King Darius's messengers rode in relays, with fresh horses and riders waiting along the way. About how long did a message take, as historians reckon it?",
+     "answer": "One week",
+     "choices": [
+      "Two days",
+      "One week",
+      "Three weeks",
+      "Six weeks"
+     ],
+     "context": "Historians put it at seven to nine days. Herodotus wrote that neither snow nor rain nor heat nor darkness stopped these riders. A version of his words is carved on a great post office in New York City."
+    },
+    "why": "The number could only be guessed (three weeks fits too), so the week is told and the question asks for the reason behind it, the relay. KEY CHANGED; the card's sentence already teaches it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Three weeks also fits, at about 75 miles a day. Give the reader the means to work it out: 'The message never stopped, day or night, and could cover more than 200 miles between one sunrise and the next.'"
+  },
+  "check": {
+   "of": "92f45655fe9a",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Seven to nine days, ninety days on foot, fresh horses and riders at the stations: all sourced, and 200 miles a day is the right sum.",
+   "sources": [
+    "https://grokipedia.com/page/Royal_Road"
+   ]
+  }
+ },
+ "59501cecf1": {
+  "first": {
+   "question": "Clerks at Persepolis wrote on clay tablets what the workers of King Darius were given in grain and wine, women as well as men. A woman who had just had a baby got a special ration, and some mothers got twice as much as others. What made the difference?",
+   "answer": "Whether the baby was a boy or a girl",
+   "choices": [
+    "Whether the baby was her first child",
+    "Whether the baby was a boy or a girl",
+    "Whether the father was in the army",
+    "Whether the mother came from Persia"
+   ],
+   "context": "The mother of a boy got twice as much as the mother of a girl. In some work groups, though, a woman in charge drew more wine than any of the men. Diggers found the tablets in 1933, and they show that the king's officials fed and paid the workers and kept count of it all."
+  },
+  "first_hash": "4d81a016ae",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "4d81a016ae",
+    "was": {
+     "question": "Clerks at Persepolis wrote on clay tablets what the workers of King Darius were given in grain and wine, women as well as men. A woman who had just had a baby got a special ration, and some mothers got twice as much as others. What made the difference?",
+     "answer": "Whether the baby was a boy or a girl",
+     "choices": [
+      "Whether the baby was her first child",
+      "Whether the baby was a boy or a girl",
+      "Whether the father was in the army",
+      "Whether the mother came from Persia"
+     ],
+     "context": "The mother of a boy got twice as much as the mother of a girl. In some work groups, though, a woman in charge drew more wine than any of the men. Diggers found the tablets in 1933, and they show that the king's officials fed and paid the workers and kept count of it all."
+    },
+    "why": "Nothing pointed to 'a boy or a girl', no class teaches it, and no source gives the reason, so it moves to the context. The same tablets' other fact is keyed, one a reader can reason to: pay went by rank, so she held a high one. KEY CHANGED; the card already teaches it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem points to the answer and no class teaches it, so all four choices are a guess. Give the fact and ask what it shows (mothers of boys got twice as much as mothers of girls: what does that tell us of the king's officials?), or tell that kings wanted sons to grow into soldiers and workers."
+  },
+  "check": {
+   "of": "4d12206bbacd",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The source calls this woman a supervisor and gives 30 quarts for her, 20 and 10 for the men listed beside her. Special skill could also raise a ration, so never offer that as a wrong choice.",
+   "sources": [
+    "https://achaemenica.org/articles/the-persepolis-fortification-tablets"
+   ]
+  }
+ },
+ "bb9b73b7cb": {
+  "first": {
+   "question": "The Greek writer Herodotus told how Persian boys were trained from the age of five until they were twenty. They were taught only three things, he said. One was to ride a horse, and another was to shoot with a bow. What was the third?",
+   "answer": "To tell the truth",
+   "choices": [
+    "To read and write",
+    "To obey the king",
+    "To tell the truth",
+    "To swim a river"
+   ],
+   "context": "Persians thought that telling a lie was the most shameful thing a man could do, Herodotus said, and that owing money came next. He was writing about a people the Greeks had fought."
+  },
+  "first_hash": "2425ad2cd6",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "2425ad2cd6",
+    "was": {
+     "question": "The Greek writer Herodotus told how Persian boys were trained from the age of five until they were twenty. They were taught only three things, he said. One was to ride a horse, and another was to shoot with a bow. What was the third?",
+     "answer": "To tell the truth",
+     "choices": [
+      "To read and write",
+      "To obey the king",
+      "To tell the truth",
+      "To swim a river"
+     ],
+     "context": "Persians thought that telling a lie was the most shameful thing a man could do, Herodotus said, and that owing money came next. He was writing about a people the Greeks had fought."
+    },
+    "why": "Nothing hinted that the third thing was not a skill, so reading and swimming fit as well. The stem now says that it was a rule, gives Herodotus's own clue about debt, and the choices are all rules."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Reading, swimming and obeying the king all fit, and nothing hints that the third thing is not a skill. Add what Herodotus says of the Persians: 'They thought it shameful to owe money, he said, because a man in debt is sure to do something worse', or say that the third was a matter of honor."
+  },
+  "check": {
+   "of": "6c7c4ca9cc95",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Herodotus 1.136 and 1.138 say this, the reason about debt included, and Darius's words on lies stand at Behistun.",
+   "sources": [
+    "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.136.1-1.137.1",
+    "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/1.137.2-1.138.2",
+    "https://en.wikisource.org/wiki/The_Sculptures_and_Inscription_of_Darius_the_Great_on_the_Rock_of_Behist%C3%BBn_in_Persia/Annotated/The_Persian_Text"
+   ]
+  }
+ },
+ "eed053a8e5": {
+  "first": {
+   "question": "King Darius began a great hall at Persepolis, and carvers covered its stairs with figures of people from 23 nations of his empire. Each group wore the clothes of its own land. How did the carvers show these conquered peoples?",
+   "answer": "Bringing gifts, led by the hand",
+   "choices": [
+    "Kneeling, with ropes on their necks",
+    "Riding to war, with bows drawn",
+    "Hauling stone, with bent backs",
+    "Bringing gifts, led by the hand"
+   ],
+   "context": "No one on the stairs is bound. That was the empire as its kings wanted it seen, with every people glad to serve. When provinces rebelled Darius crushed them, and on a cliff at Behistun he had nine captives carved with ropes around their necks."
+  },
+  "first_hash": "9bd5c5267b",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "9bd5c5267b",
+    "was": {
+     "question": "King Darius began a great hall at Persepolis, and carvers covered its stairs with figures of people from 23 nations of his empire. Each group wore the clothes of its own land. How did the carvers show these conquered peoples?",
+     "answer": "Bringing gifts, led by the hand",
+     "choices": [
+      "Kneeling, with ropes on their necks",
+      "Riding to war, with bows drawn",
+      "Hauling stone, with bent backs",
+      "Bringing gifts, led by the hand"
+     ],
+     "context": "No one on the stairs is bound. That was the empire as its kings wanted it seen, with every people glad to serve. When provinces rebelled Darius crushed them, and on a cliff at Behistun he had nine captives carved with ropes around their necks."
+    },
+    "why": "'These conquered peoples' pointed to the ropes and nothing ruled them out. The odd fact (no ropes, gifts, led by the hand) is told against what other kings carved, and the question asks what it meant. KEY CHANGED; the card already teaches it."
+   },
+   {
+    "round": "t2",
+    "from": "e534dcf2cc",
+    "was": {
+     "question": "King Darius of Persia began a great hall at Persepolis about 518 BC. Many kings before him, in Egypt and elsewhere, had their beaten enemies carved in stone as prisoners tied with ropes. On the stairs of this hall are people from 23 nations that Persia ruled, and nobody is tied. They wear the clothes of their own lands and bring the king gifts, and a court official leads each group in by the hand. What were the carvings meant to say about these peoples?",
+     "answer": "They were glad to serve the king",
+     "choices": [
+      "They had all become Persians",
+      "They lived in fear of the king",
+      "They were free to rule themselves",
+      "They were glad to serve the king"
+     ],
+     "context": "The stairs show the empire as its kings wanted it seen. The peoples were not always glad. When provinces rebelled Darius crushed them, and on a cliff at Behistun he had nine captives carved with ropes around their necks."
+    },
+    "why": "'free to rule themselves' stood open"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that kings of Assyria before him had carved beaten peoples bound or dying, and that Darius wanted his empire to look like one that its peoples were glad to serve. 'These conquered peoples' alone points to the ropes, and nothing in the stem rules them out."
+  },
+  "check": {
+   "of": "5c7f2cd56d2f",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "'the king who rules them' closes the door on 'free to rule themselves'. Nothing else is new.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Behistun_Inscription"
+   ]
+  }
+ },
+ "bd712a45ba": {
+  "first": {
+   "question": "Cyrus the Great took Babylon in 539 BC and had his own account of it written on a clay barrel, now called the Cyrus Cylinder. He had found the statues of many gods in the city. What did he say he had done with them?",
+   "answer": "Sent them back to their own temples",
+   "choices": [
+    "Set them all up in one great temple",
+    "Carried them to Persia to honor them",
+    "Sent them back to their own temples",
+    "Covered them with gold from the palace"
+   ],
+   "context": "Babylon's last king had brought many of the statues in from other cities. Cyrus let the peoples he conquered keep their own gods and customs, and that helped him to rule them. The cylinder is a king's praise of himself, so historians check it against other records."
+  },
+  "first_hash": "9c6cea99b9",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "9c6cea99b9",
+    "was": {
+     "question": "Cyrus the Great took Babylon in 539 BC and had his own account of it written on a clay barrel, now called the Cyrus Cylinder. He had found the statues of many gods in the city. What did he say he had done with them?",
+     "answer": "Sent them back to their own temples",
+     "choices": [
+      "Set them all up in one great temple",
+      "Carried them to Persia to honor them",
+      "Sent them back to their own temples",
+      "Covered them with gold from the palace"
+     ],
+     "context": "Babylon's last king had brought many of the statues in from other cities. Cyrus let the peoples he conquered keep their own gods and customs, and that helped him to rule them. The cylinder is a king's praise of himself, so historians check it against other records."
+    },
+    "why": "The stem never said that the statues came from other cities, nor what Cyrus stood to gain; both moved forward from the context, and the dead choices (gilding) changed for ones a conqueror might really do."
+   },
+   {
+    "round": "t7",
+    "from": "bd712a45ba",
+    "was": {
+     "question": "Cyrus, king of Persia, took the great city of Babylon in 539 BC. He found statues of many gods there that Babylon's last king had brought in from other cities. Those cities were under Cyrus now, and he wanted their people to accept him as their king. He had his own account of what he did with the statues written on a clay barrel, now called the Cyrus Cylinder. What did he say he had done?",
+     "answer": "Sent them back to their own temples",
+     "choices": [
+      "Set them up in one temple in Babylon",
+      "Carried them to Persia as war prizes",
+      "Sent them back to their own temples",
+      "Melted them down for their gold"
+     ],
+     "context": "Cyrus let the peoples he conquered keep their own gods and customs, and that helped him to rule them. On the cylinder he asked the gods that he had sent home to ask every day that he might live long. The cylinder is a king's praise of himself, so historians check it against other records."
+    },
+    "why": "the sentence tripped"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the last king of Babylon had carried the gods of other towns into the city, and that their people wanted them back. As it stands I took them for Babylon's own gods, and gilding them, housing them together or taking them to Persia fits as well."
+  },
+  "check": {
+   "of": "0d82409fa146",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/"
+   ]
+  }
+ }
+}

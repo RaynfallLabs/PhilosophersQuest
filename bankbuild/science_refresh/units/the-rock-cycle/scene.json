@@ -1,0 +1,151 @@
+{
+ "9f3b65bb20": {
+  "retell": "Granite hardens deep underground but stands bare on mountains. How did it come up?",
+  "guessed": [],
+  "could_be": [
+   "the land was lifted and the rock on top wore away",
+   "it was erupted, wrongly"
+  ],
+  "fits": {
+   "A volcano blasted it up from deep underground": "no, because magma that erupts does not make granite",
+   "An earthquake heaved it up all in a single day": "no, because kilometers of rise takes ages",
+   "It melted again and flowed up to the surface": "no, because then it would be lava rock",
+   "The rock above it wore away as the land rose": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "3c0c7153b7": {
+  "retell": "Magma pushes into limestone and bakes the limestone beside it for ages. What rock does the limestone turn into?",
+  "guessed": [
+   "That it is baked but not melted; the stem says baked."
+  ],
+  "could_be": [
+   "marble"
+  ],
+  "fits": {
+   "Granite": "no, because that comes from the magma itself",
+   "Marble": "could be",
+   "Quartzite": "no, because that comes from sandstone",
+   "Slate": "no, because that comes from shale"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "57752512b6": {
+  "retell": "Granite has big crystals and basalt tiny ones, though both come from melted rock. What made the difference?",
+  "guessed": [],
+  "could_be": [
+   "how fast the melt cooled"
+  ],
+  "fits": {
+   "How hot the melted rock was": "no, because crystals grow by slow cooling",
+   "How long ago the rock first formed": "no, because age does not change the crystals",
+   "How hard the rock was squeezed": "no, because these are igneous, not squeezed, rocks",
+   "How fast the melted rock cooled": "could be"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "7baee6ced0": {
+  "retell": "The deep ocean floor's solid rock is mostly one kind; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "basalt"
+  ],
+  "fits": {
+   "Granite": "no, because granite makes the continents",
+   "Obsidian": "no, because obsidian is a rare glass",
+   "Limestone": "no, because limestone lies on top and dissolves in the deep",
+   "Basalt": "could be: ocean crust is basalt"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "79f973f128": {
+  "retell": "Rock changed by heat and pressure now melts, rises and hardens into granite; which rock-cycle change is that?",
+  "guessed": [
+   "nothing; I must know the two words"
+  ],
+  "could_be": [
+   "metamorphic rock into igneous rock"
+  ],
+  "fits": {
+   "Metamorphic rock becoming sedimentary rock": "no, because melting and hardening do not make sediment",
+   "Metamorphic rock becoming igneous rock": "could be: heat-and-pressure rock melts and hardens",
+   "Sedimentary rock becoming igneous rock": "no, because the starting rock was already changed by heat and pressure",
+   "Sedimentary rock becoming metamorphic rock": "no, because granite comes from melt"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "32e63c2fe8": {
+  "retell": "Slate splits into sheets and was made by heat and pressure from an older rock; which?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "shale"
+  ],
+  "fits": {
+   "Basalt": "no, because basalt does not split so",
+   "Sandstone": "no, because that turns to quartzite",
+   "Shale": "could be: clay layers make sheets",
+   "Limestone": "no, because that turns to marble"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "f0c1841451": {
+  "retell": "Rocks fall into three great kinds; what is the sorting by?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "how the rock formed"
+  ],
+  "fits": {
+   "How old the rock is": "no, because each kind has old and young rocks",
+   "What color the rock is": "no, because each kind has many colors",
+   "How the rock formed": "could be; melted, laid down or changed by heat and pressure",
+   "How hard the rock is": "no, because each kind has hard and soft rocks"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "9c58eb82c2": {
+  "retell": "Deep rock is slowly heated and squeezed until it is a new, metamorphic rock. What goes on in it meanwhile?",
+  "guessed": [],
+  "could_be": [
+   "Its minerals change and regrow while it stays solid",
+   "Its grains line up in bands",
+   "It melts (wrong: that makes igneous rock)"
+  ],
+  "fits": {
+   "It dissolves in water, then dries hard": "no, because that is not heat and squeezing deep down",
+   "It stays solid, but its crystals regrow": "yes: metamorphic rock changes without melting",
+   "It melts, then cools and hardens again": "no, because melting makes igneous rock",
+   "It crumbles to sand, then is cemented again": "no, because that makes sedimentary rock"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ }
+}

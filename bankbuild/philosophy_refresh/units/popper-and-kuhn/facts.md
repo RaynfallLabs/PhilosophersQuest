@@ -468,3 +468,46 @@ Samuelson; a study by Azoulay and others in the American Economic Review (August
 Science Advance One Funeral at a Time?" (a question; F33's "Science advances one funeral at a time" as
 its title is corrected here).
    https://en.wikipedia.org/wiki/Planck%27s_principle
+
+## Added in the mending (2026-12-28)
+
+F43. The schoolteacher. Grokipedia: Popper "worked as a secondary school teacher of science subjects in Vienna from
+approximately 1930 until 1937", so when Logik der Forschung came out late in 1934 (F15). Grokipedia on his point: universal
+laws "cannot be conclusively verified by any finite number of confirming instances"; "past white swans do not preclude
+future black ones". A theory that passes its tests is "corroborated (but never verified)" (SEP, F14).
+   https://grokipedia.com/page/Karl_Popper ; https://plato.stanford.edu/entries/popper/
+
+F44. Popper on moral rules, and the war. Jeremy Waldron, "Making Sense of Critical Dualism" (1985), on Popper's Open Society:
+"norms and decisions, Popper asserts, cannot be derived from facts". He left Vienna for New Zealand in 1937 (F2), before the
+German army marched into Austria in March 1938, and wrote The Open Society and Its Enemies there during the war
+(witnesses-against-tyranny). That moral rules were among his examples at Cambridge is his own account (F38). Wittgenstein's
+side: clear up the words and "the philosophical problems should completely disappear" (Investigations 133; wittgenstein F45).
+   https://gretchen.law.nyu.edu/fac-chapt/1660 ; https://grokipedia.com/page/Karl_Popper ; https://en.wikipedia.org/wiki/Wittgenstein%27s_Poker
+
+F45. QUOTATIONS. What Aristotle meant by motion. Kuhn, "What Are Scientific Revolutions?" (The Road Since Structure, 2000, pp.
+16-18): "Looking up, I gazed abstractedly out the window of my room ... Suddenly the fragments in my head sorted themselves out
+in a new way"; "When the term 'motion' occurs in Aristotelian physics, it refers to change in general, not just to the change
+of position of a physical body. Change of position, the exclusive subject of mechanics for Galileo and Newton, is one of a number
+of subcategories of motion for Aristotle. Others include growth (the transformation of an acorn to an oak), alterations of
+intensity (the heating of an iron bar), and a number of more general qualitative changes (the transition from sickness to
+health)."; "All varieties of change are seen as like each other, as constituting a single natural family." The date: "on a
+summer day in 1947" (IEP), when Conant had invited him to help with a course that taught science through historical cases. SEP
+(Aristotle's Natural Philosophy): Aristotle speaks of four kinds of change, "in substance, in quality, in quantity and in place".
+   https://intellectualmathematics.com/dl/HPS.pdf (p. 3, the passage reprinted) ; https://iep.utm.edu/kuhn-ts/ ; https://plato.stanford.edu/entries/aristotle-natphil/
+
+F46. Mopping up. SSR sect. III, p. 24: "Few people who are not actually practitioners of a mature science realize how much mop-up
+work of this sort a paradigm leaves to be done or quite how fascinating such work can prove in the execution."; the next lines:
+"Mopping-up operations are what engage most scientists throughout their careers. They constitute what I am here calling normal
+science."; p. 25: "Attempts to increase the accuracy and scope with which facts like these are known" fill much of its
+literature. IEP: "Much of normal science involves mopping up"; it gives the shift from the Earth-centered to the sun-centered
+universe as a major revolution, which Copernicus's book began.
+   https://archive.org/details/thomas-s.-kuhn-the-structure-of-scientific-revolutions ; https://iep.utm.edu/kuhn-ts/
+
+F47. QUOTATIONS. Mercury, and scientists in a crisis. SSR sect. VIII, p. 77: "Though they may begin to lose faith and then to
+consider alternatives, they do not renounce the paradigm that has led them into crisis."; pp. 80-81: "No one seriously questioned
+Newtonian theory because of the long-recognized discrepancies between predictions from that theory and both the speed of sound
+and the motion of Mercury."; the second "vanished with the general theory of relativity after a crisis that it had had no role in
+creating." The anomaly "was first recognized in 1859 as a problem in celestial mechanics, by Urbain Le Verrier", who suggested a
+hidden planet, Vulcan; "Many searches were conducted for Vulcan", and none was found; Einstein's theory accounted for Mercury in
+1915 (Wikipedia). IEP: "a community must first have an alternative candidate to take the original paradigm's place".
+   https://archive.org/details/thomas-s.-kuhn-the-structure-of-scientific-revolutions ; https://en.wikipedia.org/wiki/Tests_of_general_relativity ; https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet) ; https://iep.utm.edu/kuhn-ts/

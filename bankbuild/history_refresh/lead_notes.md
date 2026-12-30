@@ -941,3 +941,22 @@ All eleven keys hold, and every mend of the fact-check is printed as it gives it
 - `build_bank.py --write` archived the old bank (checked equal to it) and wrote the new one: commit 99318eb4. The old bank's 10 + 9 + 1 baseline entries, two singular-they exceptions and two titles left with it.
 - Full suite, one process, `--run-slow`, as CI runs it: 12,151 passed, 12 skipped.
 - Report: `HISTORY_REFRESH_REPORT_2026_12_25.md` in the worktree root. Not merged, tagged or pushed: Brandon's call.
+
+### Mending tiers 3 to 5 so that every stem gives the whole scene (2026-12-27)
+- WHY: a blind scene check of the five shipped banks (`SCENE_CHECK_OF_SHIPPED_BANKS_REPORT.md`) found history the worst. Brandon: "Mend tiers 3 to 5".
+- FIRST BLIND READING of all 600: 229 clear, 134 thin, 237 with a gap. All 371 that were not clear were mended by hand, none kept: 88 in tier 3, 125 in tier 4, 158 in tier 5. 276 were right at the first try, 95 needed more than one. 259 have a new right answer or a reworded one.
+- THE COMMON FAULT was a quiz of recall in the clothes of a story: the stem hid the interesting fact and asked for it. The common mend tells that fact outright and asks what it means or why it happened.
+- LAST BLIND READING: 600 clear, no thin one, no gap. Twelve rounds of re-reading (r2 to r13).
+- FACT CHECKS (k1 to k12): every mended question has a passing check of its present text. 18 failed on the way, and all were put right.
+- CARDS: 77 cards changed or were tested again; a reader who knew only the card answered 591 of 591 questions of those units.
+- LENGTH: the mean stem of a mended question went from 82 words to 119. History is not timed. At 1280x720 every question fits the quiz screen without scrolling; at 960x540 six scroll.
+- LESSONS: (1) a question moved from one place to a whole country can make a dead choice true (the Great Leap: grain WAS traded for machines), so check the choices again after any change of scope. (2) A checker's date can belong to the next man on the page (the Los Angeles Chamber's words). (3) A key that a judge or a party disputes is asked as what he said, never as plain fact. (4) A wrong choice that the stem's own facts invite is the commonest gap: change the choice before adding a sentence.
+
+### Mending tiers 1 and 2 (2026-12-27)
+- Brandon: "I need you to do all the banks, all tiers, and merge as you complete each bank. So finish tier 1 and 2 for history, merge, then move on to philosophy, etc".
+- FIRST BLIND READING of all 400: 257 clear, 75 thin, 68 with a gap (tier 1: 167 / 27 / 6; tier 2: 90 / 48 / 62). All 143 that were not clear were mended, none kept: 33 in tier 1, 110 in tier 2. The mean stem of a mended question went from 50 words to 80.
+- RE-READING: rounds s2 to s8. FACT CHECKS k20 to k22: 143 checked, 10 failed; after those were put right 35 changed ones were checked again and 2 failed; the last 11 all passed.
+- CARDS: the cards of the 43 changed units, batches 965 and 966.
+- LENGTH: the character limit of stem and choices went up from 500 to 600 in tier 1 and from 620 to 700 in tier 2 (the repo's own default), because the whole scene did not fit. History is not timed.
+- LESSONS: (1) a checker's small wording can itself be wrong ("They wrote to the president", once "each day" was cut, was true), so whatever a checker rewrites is checked again. (2) When a question fails twice on the same point, stop adding clues and turn it round: tell the odd fact and ask how it came about (Kush's pyramids, the Goths' hunger). (3) A comparison of numbers can seldom be settled from a scene. (4) An added wrong choice must be tried against the new clue too ("Sold off the land" fitted the officers' greed).
+- `bankbuild/mending/` now holds the scene and mending tools for every grade-aligned bank; the history ones are thin wrappers.

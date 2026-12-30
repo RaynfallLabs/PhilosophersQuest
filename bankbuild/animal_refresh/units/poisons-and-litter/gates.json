@@ -2,62 +2,78 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "e7b3820174": {
+  "fcd4a70846": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 348 > 320"
+    "length_budget: length_budget: stem 516 > 320",
+    "voice: too_long(99>85)"
    ],
    "flag": []
   },
-  "9ebcf707ca": {
+  "d500cfa4b4": {
    "fail": [],
-   "warn": [],
-   "info": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.40 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 616 > 320",
+    "voice: too_long(113>85)"
+   ],
    "flag": []
   },
-  "85330896ac": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "43f3522902": {
+  "f0cb2eba57": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 360 > 320"
+    "length_budget: length_budget: stem 464 > 320",
+    "voice: long(85>70)"
    ],
    "flag": []
   },
-  "eafa765377": {
+  "fb0b722ae7": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 427 > 320"
+    "length_budget: length_budget: stem 658 > 320",
+    "voice: too_long(114>85)"
    ],
    "flag": []
   },
-  "6c0641291a": {
+  "c131b4bc85": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 349 > 320"
+    "length_budget: length_budget: stem 666 > 320",
+    "voice: too_long(118>85)"
    ],
    "flag": []
   },
-  "24946d3917": {
+  "c9aed6c137": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 397 > 320"
+    "length_budget: length_budget: stem 610 > 320",
+    "voice: too_long(113>85)"
    ],
    "flag": []
   },
-  "6dfdbdfd8f": {
+  "1d752aeaf6": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 657 > 320",
+    "voice: too_long(114>85)"
+   ],
+   "flag": []
+  },
+  "27702ad50e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 520 > 320",
+    "voice: too_long(95>85)"
+   ],
    "flag": []
   }
  },

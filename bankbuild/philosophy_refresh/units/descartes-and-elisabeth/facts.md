@@ -172,3 +172,32 @@ F43. Elisabeth's illness and the letters on happiness (1645). SEP: Descartes's l
 
 F44. QUOTATION (wrong choice). Lucretius, On the Nature of Things III, "The Soul Is Mortal" (W. E. Leonard, Gutenberg #785): "Besides we feel that mind to being comes / Along with body, with body grows and ages." In plain words: the mind is born with the body, and grows and ages with it. (philosophy-in-latin keys other Lucretius passages, the fear of death and the mirror of time; not this one.)
    https://www.gutenberg.org/cache/epub/785/pg785-images.html (Book III)
+
+## Added in the mending (2026-12-27)
+
+F45. QUOTATIONS. Why he sought a method, Discourse Part I (Veitch): at the end of his studies "I found myself involved in so many doubts and errors"; of philosophy, "it had been cultivated for many ages by the most distinguished men", and yet there is "not a single matter within its sphere which is not still in dispute"; his desire was "to know how to distinguish the true from the false".
+   https://www.gutenberg.org/files/59/59-h/59-h.htm (Part I)
+
+F46. QUOTATIONS. From doubt to the two things, Discourse Part IV (Veitch): "I observed that I could suppose that I had no body, and that there was no world nor any place in which I might be; but that I could not therefore suppose that I was not"; "I thence concluded that I was a substance whose whole essence or nature consists only in thinking", so that the mind "is wholly distinct from the body". In plain words: he could suppose away his body and the world, but not himself while he was thinking, and from that he concluded that mind and body are two things.
+   https://www.gutenberg.org/files/59/59-h/59-h.htm (Part IV)
+
+F47. QUOTATIONS. What the demon can and cannot do (Veitch, Lancaster text). Med. I sec. 2: to "withhold belief from what is not entirely certain and indubitable"; sec. 12: he will consider himself as "without hands, eyes, flesh, blood, or any of the senses". Med. II sec. 3: "Doubtless, then, I exist, since I am deceived; and, let him deceive me as he may, he can never bring it about that I am nothing, so long as I shall be conscious that I am something." The demon is only supposed ("I will suppose, then").
+   https://www.lancaster.ac.uk/users/philosophy/courses/211/meditationssinglefile.htm (Med. I, II)
+
+F48. QUOTATIONS. The wax stays the same wax, Med. II sec. 11 (Veitch): "Does the same wax still remain after this change? It must be admitted that it does remain; no one doubts it, or judges otherwise." What he knew so clearly in it "could be nothing of all that I observed by means of the senses", since all that fell under taste, smell, sight, touch and hearing is changed, "and yet the same wax remains".
+   https://www.lancaster.ac.uk/users/philosophy/courses/211/meditationssinglefile.htm (Med. II)
+
+F49. The puzzle behind the pineal gland (SEP archive, sec. 2): "Since we see only one thing with two eyes, and hear only one voice with two ears", the two impressions must unite in one part of the body before the soul considers them. The Passions of the Soul: "We need to recognize that the soul is really joined to the whole body", though it does its work most particularly in one part.
+   https://plato.stanford.edu/archives/sum2026/entries/pineal-gland/
+
+F50. Animals and skill, Discourse Part V (Veitch): "there are many animals which manifest more industry than we in certain of their actions", but this "does not prove that they are endowed with mind"; "it rather proves that they are destitute of reason"; it shows not only "that the brutes have less reason than man, but that they have none at all"; we must not suppose "with certain of the ancients, that the brutes speak, although we do not understand their language". Of the bones, muscles, nerves and other parts "that are found in the body of each animal", he says that such a body is "a machine made by the hands of God, which is incomparably better arranged" than any machine of human invention. In plain words: an animal is a machine, far finer than a clock.
+   https://www.gutenberg.org/files/59/59-h/59-h.htm (Part V)
+
+F51. The Jesuits (the Society of Jesus) are a Catholic religious order of priests, founded by Ignatius of Loyola and approved by Pope Paul III in 1540, known for their network of colleges, the first at Messina in 1548 (Grokipedia: "clerics regular").
+   https://grokipedia.com/page/Jesuits
+
+F52. Elisabeth's reason, first letter, May 1643 (French, Adam and Tannery): "toute determination de mouuement se fait par la pulsion de la chose mue"; "L'attouchement est requis aux deux premieres conditions, & l'extension a la troisiesme"; and contact "me paroist incompatible auec vne chose immaterielle". In plain words: a thing is set moving by a push, a push needs touch, and touch seemed to her impossible for a thing without matter.
+   https://fr.wikisource.org/wiki/Correspondance_avec_%C3%89lisabeth/%C3%89lisabeth_%C3%A0_Descartes_-_La_Haye,_16_mai_1643
+
+F53. Royal women who talked philosophy (wrong choices). Christina of Sweden (born December 1626), daughter of Gustavus Adolphus, queen from 1632, ruled in her own right from December 1644 to 1654; her letters with Descartes began in 1646 (Grokipedia). Sophie Charlotte (30 October 1668 - 1 February 1705), Electress of Brandenburg, first Queen in Prussia (1701), friend and correspondent of Leibniz (Grokipedia, Wikipedia); her mother, Sophia, was a daughter of Frederick V and Elizabeth Stuart, so she was Elisabeth's niece (Wikipedia). Caroline of Ansbach (1683-1737), Princess of Wales from 1714 and queen from 1727, wrote to Leibniz and passed on the Leibniz-Clarke letters of 1715-1716 (Grokipedia). In 1643 the first was sixteen and already queen; the other two were not yet born.
+   https://grokipedia.com/page/Christina,_Queen_of_Sweden ; https://grokipedia.com/page/Sophia_Charlotte_of_Hanover ; https://en.wikipedia.org/wiki/Sophia_Charlotte_of_Hanover ; https://grokipedia.com/page/Caroline_of_Ansbach

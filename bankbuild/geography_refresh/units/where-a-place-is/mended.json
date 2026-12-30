@@ -1,0 +1,94 @@
+{
+ "0411037404": {
+  "first": {
+   "question": "Ships crossing Panama by its canal, about 80 km long, are spared the long voyage around South America. A ship from the Atlantic side enters the canal at Colón, on the Caribbean coast, and leaves it at Balboa, part of Panama City, on the Pacific. In which direction does Balboa lie from Colón?",
+   "answer": "Southeast",
+   "choices": [
+    "Southeast",
+    "Southwest",
+    "West",
+    "Northwest"
+   ],
+   "context": "The Isthmus of Panama bends like a sideways S, so the canal runs from north-west to south-east, and a ship crossing from the Atlantic to the Pacific comes out farther east than where it went in. Most of the Pacific lies west of the Americas, which is why so many people expect the Pacific end to lie west of Colón."
+  },
+  "first_hash": "4d7253e928",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4d7253e928",
+    "was": {
+     "question": "Ships crossing Panama by its canal, about 80 km long, are spared the long voyage around South America. A ship from the Atlantic side enters the canal at Colón, on the Caribbean coast, and leaves it at Balboa, part of Panama City, on the Pacific. In which direction does Balboa lie from Colón?",
+     "answer": "Southeast",
+     "choices": [
+      "Southeast",
+      "Southwest",
+      "West",
+      "Northwest"
+     ],
+     "context": "The Isthmus of Panama bends like a sideways S, so the canal runs from north-west to south-east, and a ship crossing from the Atlantic to the Pacific comes out farther east than where it went in. Most of the Pacific lies west of the Americas, which is why so many people expect the Pacific end to lie west of Colón."
+    },
+    "why": "The bend of the land is the whole reason and it was left out, so west and southwest fitted as well: the surprise is now told and the question asks for its cause."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The bend of the land is the whole reason and it is left out. Say: 'At the canal the neck of land does not run north and south but curls round from west to east, with the Caribbean on its northern side and the Pacific on its southern', or give the direction and ask what makes it so."
+  },
+  "check": {
+   "of": "eca675a58094",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Panama_Canal",
+    "https://grokipedia.com/page/Isthmus_of_Panama"
+   ]
+  }
+ },
+ "f860977ff8": {
+  "first": {
+   "question": "The Brenner Pass, about 1,370 m up, is one of the lowest of the great passes over the main chain of the Alps. A Roman road once ran over it, and today a motorway and a railway carry trucks and trains across it, on one of the main routes between northern and southern Europe. Which two countries meet at the pass?",
+   "answer": "Austria and Italy",
+   "choices": [
+    "Austria and Italy",
+    "Switzerland and Italy",
+    "Germany and Austria",
+    "Switzerland and Germany"
+   ],
+   "context": "The border of Austria and Italy runs across the Brenner, with Innsbruck to the north and Bolzano to the south. The pass has been a road through the wall of the Alps since Roman times, and Austria, like Switzerland, has no coast of its own."
+  },
+  "first_hash": "bb8d408269",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bb8d408269",
+    "was": {
+     "question": "The Brenner Pass, about 1,370 m up, is one of the lowest of the great passes over the main chain of the Alps. A Roman road once ran over it, and today a motorway and a railway carry trucks and trains across it, on one of the main routes between northern and southern Europe. Which two countries meet at the pass?",
+     "answer": "Austria and Italy",
+     "choices": [
+      "Austria and Italy",
+      "Switzerland and Italy",
+      "Germany and Austria",
+      "Switzerland and Germany"
+     ],
+     "context": "The border of Austria and Italy runs across the Brenner, with Innsbruck to the north and Bolzano to the south. The pass has been a road through the wall of the Alps since Roman times, and Austria, like Switzerland, has no coast of its own."
+    },
+    "why": "All that was said of the pass fitted one between Switzerland and Italy too: it now lies east of Switzerland on the road from Innsbruck to Verona, and the dead Swiss and German pair became Germany and Italy."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Put one known place on the road: 'The road climbs from Innsbruck on the north side and comes down toward Verona on the south.' As told, all that is said fits a pass between Switzerland and Italy too."
+  },
+  "check": {
+   "of": "e667f29a8e4a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brenner_Pass",
+    "https://grokipedia.com/page/Brenner_Pass"
+   ]
+  }
+ }
+}

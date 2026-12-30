@@ -1,0 +1,348 @@
+{
+ "8cb47bdd72": {
+  "first": {
+   "question": "Tens of thousands of people lived in one city of Mesopotamia about 3100 BC, and it was probably the largest city on Earth. Its people left some of the oldest writing ever found. Which city was it?",
+   "answer": "Uruk",
+   "choices": [
+    "Babylon",
+    "Uruk",
+    "Nineveh",
+    "Ur"
+   ],
+   "context": "Uruk stood near the Euphrates in Sumer, the south of today's Iraq, and a brick wall about six miles long later ran around it. Its potters used a turning wheel, and its scribes drew some of the first known pictures of wagons. Ur, Babylon and Nineveh each had a turn as the world's largest city, but much later."
+  },
+  "first_hash": "97da310ab5",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "97da310ab5",
+    "was": {
+     "question": "Tens of thousands of people lived in one city of Mesopotamia about 3100 BC, and it was probably the largest city on Earth. Its people left some of the oldest writing ever found. Which city was it?",
+     "answer": "Uruk",
+     "choices": [
+      "Babylon",
+      "Uruk",
+      "Nineveh",
+      "Ur"
+     ],
+     "context": "Uruk stood near the Euphrates in Sumer, the south of today's Iraq, and a brick wall about six miles long later ran around it. Its potters used a turning wheel, and its scribes drew some of the first known pictures of wagons. Ur, Babylon and Nineveh each had a turn as the world's largest city, but much later."
+    },
+    "why": "Ur fitted as well as Uruk: it is now told of in the context, and Akkad, a later city, takes its place; the stem says where and what these first cities were"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Ur is the Sumerian city that a sixth grader hears of most, and nothing here tells the two apart. Give one more mark of the city: 'Later stories made the hero Gilgamesh its king and praised its great walls.'"
+  },
+  "check": {
+   "of": "adac475630c2",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Uruk",
+    "https://en.wikipedia.org/wiki/Proto-cuneiform",
+    "https://en.wikipedia.org/wiki/Akkad_(city)"
+   ]
+  }
+ },
+ "dca69d41c0": {
+  "first": {
+   "question": "The Tigris and the Euphrates rose in April and May, and the farmers of Sumer built banks of earth to hold the water back. Why could a flood in those months ruin a farmer?",
+   "answer": "His grain was almost ready to cut",
+   "choices": [
+    "His fields had just been plowed",
+    "His seed had just been planted",
+    "His young plants had just come up",
+    "His grain was almost ready to cut"
+   ],
+   "context": "Sumer's farmers planted in the fall and cut their barley and wheat in the spring. Egypt's farmers had better luck, since the Nile rose in the summer, after their harvest. The farmers of Sumer also dug canals to lead water to dry fields, and so much work done together helped cities to grow there."
+  },
+  "first_hash": "243191ce7d",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "243191ce7d",
+    "was": {
+     "question": "The Tigris and the Euphrates rose in April and May, and the farmers of Sumer built banks of earth to hold the water back. Why could a flood in those months ruin a farmer?",
+     "answer": "His grain was almost ready to cut",
+     "choices": [
+      "His fields had just been plowed",
+      "His seed had just been planted",
+      "His young plants had just come up",
+      "His grain was almost ready to cut"
+     ],
+     "context": "Sumer's farmers planted in the fall and cut their barley and wheat in the spring. Egypt's farmers had better luck, since the Nile rose in the summer, after their harvest. The farmers of Sumer also dug canals to lead water to dry fields, and so much work done together helped cities to grow there."
+    },
+    "why": "the stem never said when they sowed, so new seed or young plants fitted: it now gives the fall sowing, the winter's growth and why the rivers rose; three choices reworked to match"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Sumer's farmers sowed their barley in the autumn and that it grew through the mild winter, since the summer was too hot and dry. As told, new seed or young plants in April fit just as well."
+  },
+  "check": {
+   "of": "1ae90298f07f",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Agriculture_in_Mesopotamia"
+   ]
+  }
+ },
+ "cf54e288ec": {
+  "first": {
+   "question": "A Sumerian story about 4,000 years old tells of a boy at the tablet house, a school for scribes. In one day the men in charge caned him for talking, for standing up and for going out. Then his own teacher caned him as well. What did the teacher complain of?",
+   "answer": "His bad handwriting",
+   "choices": [
+    "His careless sums",
+    "His slow reading",
+    "His bad handwriting",
+    "His forgotten lesson"
+   ],
+   "context": "The teacher told him, \"Your hand is not good.\" So the boy asked his father to invite the man home, and the father gave him wine, new clothes and a ring; the teacher then wished the boy the highest place among all the pupils. Real pupils spent years copying hundreds of signs onto clay."
+  },
+  "first_hash": "cba2a0a27d",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "cba2a0a27d",
+    "was": {
+     "question": "A Sumerian story about 4,000 years old tells of a boy at the tablet house, a school for scribes. In one day the men in charge caned him for talking, for standing up and for going out. Then his own teacher caned him as well. What did the teacher complain of?",
+     "answer": "His bad handwriting",
+     "choices": [
+      "His careless sums",
+      "His slow reading",
+      "His bad handwriting",
+      "His forgotten lesson"
+     ],
+     "context": "The teacher told him, \"Your hand is not good.\" So the boy asked his father to invite the man home, and the father gave him wine, new clothes and a ring; the teacher then wished the boy the highest place among all the pupils. Real pupils spent years copying hundreds of signs onto clay."
+    },
+    "why": "nothing pointed to the writing: the teacher's own words, 'Your hand is not good', are now in the stem with what the boys did all day, and the question asks what he meant"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Point to the thing that he was caned for: his teacher looked over the tablet that the boy had just copied out, and caned him as well. As told, slow reading and a forgotten lesson fit just as well, and nobody can know the story."
+  },
+  "check": {
+   "of": "93b02b9b372c",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://cyh.rrchnm.org/primary-sources/408.html"
+   ]
+  }
+ },
+ "417e4ef03b": {
+  "first": {
+   "question": "People today count in tens, and so did the ancient Egyptians. The Sumerians built their numbers on a different count. Star-watchers in Babylon and then in Greece kept using it, and it still helps to tell the time on every clock. How did the Sumerians count?",
+   "answer": "In sixties",
+   "choices": [
+    "In twelves",
+    "In twenty-fours",
+    "In thirties",
+    "In sixties"
+   ],
+   "context": "Astronomers who used the old count of sixty split the hour into sixty minutes and the minute into sixty seconds. A circle has 360 degrees, which is six sixties. The twelve and the twenty-four on our clocks go back to the Egyptians, who divided the night into twelve parts and then the day."
+  },
+  "first_hash": "ffd9f66b2f",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "ffd9f66b2f",
+    "was": {
+     "question": "People today count in tens, and so did the ancient Egyptians. The Sumerians built their numbers on a different count. Star-watchers in Babylon and then in Greece kept using it, and it still helps to tell the time on every clock. How did the Sumerians count?",
+     "answer": "In sixties",
+     "choices": [
+      "In twelves",
+      "In twenty-fours",
+      "In thirties",
+      "In sixties"
+     ],
+     "context": "Astronomers who used the old count of sixty split the hour into sixty minutes and the minute into sixty seconds. A circle has 360 degrees, which is six sixties. The twelve and the twenty-four on our clocks go back to the Egyptians, who divided the night into twelve parts and then the day."
+    },
+    "why": "'tell the time on every clock' fitted twelve and twenty-four too: the stem now points to the minutes and says what counting in tens means"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A clock has twelve hours and a day has twenty-four, and star-watchers have twelve signs, so three choices fit 'tell the time on every clock'. Point to the right part: 'it still sets how we split an hour into minutes, and a minute into seconds.'"
+  },
+  "check": {
+   "of": "8d012c787c59",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sexagesimal"
+   ]
+  }
+ },
+ "935372a238": {
+  "first": {
+   "question": "Umma and Lagash were neighboring cities of Sumer, and each had its own ruler, its own army and its own god. They fought on and off for about 150 years. No earlier war between two states is so well recorded. What was the long quarrel about?",
+   "answer": "A fertile plain and its water",
+   "choices": [
+    "A gold mine and its road",
+    "A rich temple and its treasure",
+    "A fertile plain and its water",
+    "A river harbor and its ships"
+   ],
+   "context": "Hardly any rain fell in Sumer, so most fields needed water from a canal. The two cities quarreled over the good farmland that lay between them and the canal that watered it. Each Sumerian city ruled itself and the land around it, which is why historians call them city-states."
+  },
+  "first_hash": "e94c95a44f",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "e94c95a44f",
+    "was": {
+     "question": "Umma and Lagash were neighboring cities of Sumer, and each had its own ruler, its own army and its own god. They fought on and off for about 150 years. No earlier war between two states is so well recorded. What was the long quarrel about?",
+     "answer": "A fertile plain and its water",
+     "choices": [
+      "A gold mine and its road",
+      "A rich temple and its treasure",
+      "A fertile plain and its water",
+      "A river harbor and its ships"
+     ],
+     "context": "Hardly any rain fell in Sumer, so most fields needed water from a canal. The two cities quarreled over the good farmland that lay between them and the canal that watered it. Each Sumerian city ruled itself and the land around it, which is why historians call them city-states."
+    },
+    "why": "nothing said that Sumer was dry, and 'its own god' pointed to the temple: the quarrel is now told, and the question asks why watered land was worth it (KEY CHANGED)"
+   },
+   {
+    "round": "t7",
+    "from": "935372a238",
+    "was": {
+     "question": "Umma and Lagash were neighboring cities of Sumer, a flat land in what is now Iraq, about 4,500 years ago. Each had its own ruler and its own army. Between them lay a wide plain of good soil, with a canal that led river water to its fields, and the two cities fought over that plain on and off for about 150 years. Why was watered land worth so long a war?",
+     "answer": "Hardly any rain fell in Sumer",
+     "choices": [
+      "Most of Sumer was rocky hills",
+      "Its canal let ships reach the sea",
+      "Hardly any rain fell in Sumer",
+      "River mud often held gold"
+     ],
+     "context": "Only four to eight inches of rain fell there in a year, too little to farm on, so the farmers lived by their canals. No earlier war between two states is so well recorded, though Lagash wrote most of the record and gave its own side. Each Sumerian city ruled itself and the land around it, which is why historians call them city-states."
+    },
+    "why": "canals there did carry boats"
+   },
+   {
+    "round": "t10",
+    "from": "935372a238",
+    "was": {
+     "question": "Umma and Lagash were neighboring cities of Sumer, a flat land in what is now Iraq, about 4,500 years ago. Each had its own ruler and its own army. Between them lay a wide plain of good soil, with a canal that led river water to its fields, and the two cities fought over that plain on and off for about 150 years. Why was watered land worth so long a war?",
+     "answer": "Hardly any rain fell in Sumer",
+     "choices": [
+      "Most of Sumer was rocky hills",
+      "Its canal was always full of fish",
+      "Hardly any rain fell in Sumer",
+      "River mud often held gold"
+     ],
+     "context": "Only four to eight inches of rain fell there in a year, too little to farm on, so the farmers lived by their canals. No earlier war between two states is so well recorded, though Lagash wrote most of the record and gave its own side. Each Sumerian city ruled itself and the land around it, which is why historians call them city-states."
+    },
+    "why": "the marshes did give fish"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem does not say where Sumer was, when this happened, or what the land was like, and 'its own god' points me to the temple. Add: 'Sumer lay in what is now Iraq, where little rain falls, and this was about 4,500 years ago.'"
+  },
+  "check": {
+   "of": "c80cd275cacd",
+   "round": "k22",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new wrong choice is false: the southern plain had no good timber and brought it in from outside, and the stem says that the plain was fields. (Umma did keep some riverside woods, known from records about 400 years later, so keep the words 'thick' and 'for timber'.)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gu-Edin",
+    "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
+    "https://en.wikipedia.org/wiki/Sumer",
+    "https://www.penn.museum/sites/expedition?p=25989",
+    "https://ocb.uni-tuebingen.de/Record/KEI00055185"
+   ]
+  }
+ },
+ "3638636212": {
+  "first": {
+   "question": "Enheduanna was a conqueror's daughter, and her father made her high priestess of the moon god at Ur about 2300 BC. Rebels are said to have driven her from the city for a time, but she came back. A carved stone disk still shows her at a ceremony. What is she often called today?",
+   "answer": "The first author known by name",
+   "choices": [
+    "The first queen known by name",
+    "The first doctor known by name",
+    "The first general known by name",
+    "The first author known by name"
+   ],
+   "context": "Enheduanna was the daughter of Sargon of Akkad. Her name stands in a set of temple hymns and in a poem that tells how she lost her place at Ur and won it back. Most of the copies we have were made about 500 years later, and some scholars doubt that she wrote them all."
+  },
+  "first_hash": "87896f6748",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "87896f6748",
+    "was": {
+     "question": "Enheduanna was a conqueror's daughter, and her father made her high priestess of the moon god at Ur about 2300 BC. Rebels are said to have driven her from the city for a time, but she came back. A carved stone disk still shows her at a ceremony. What is she often called today?",
+     "answer": "The first author known by name",
+     "choices": [
+      "The first queen known by name",
+      "The first doctor known by name",
+      "The first general known by name",
+      "The first author known by name"
+     ],
+     "context": "Enheduanna was the daughter of Sargon of Akkad. Her name stands in a set of temple hymns and in a poem that tells how she lost her place at Ur and won it back. Most of the copies we have were made about 500 years later, and some scholars doubt that she wrote them all."
+    },
+    "why": "the stem never said that she wrote anything: it now names the hymns and the poem; the rebels and the disk move to the context"
+   },
+   {
+    "round": "t7",
+    "from": "3638636212",
+    "was": {
+     "question": "Enheduanna was a conqueror's daughter, and her father made her high priestess of the moon god at Ur, a city in what is now Iraq, about 2300 BC. Hymns in praise of the temples and a long poem to a goddess carry her name, and scribes were still copying them about 500 years later. What is she often called today?",
+     "answer": "The first author known by name",
+     "choices": [
+      "The first queen known by name",
+      "The first doctor known by name",
+      "The first historian known by name",
+      "The first author known by name"
+     ],
+     "context": "The long poem tells how rebels drove her out of Ur and how she won her place back. A carved stone disk found at Ur still shows her at a ceremony. Most of the copies of her works that we have were made about 500 years after her time, and some scholars doubt that she wrote them all."
+    },
+    "why": "the note told the stem's 500 years again"
+   },
+   {
+    "round": "t10",
+    "from": "3638636212",
+    "was": {
+     "question": "Enheduanna was a conqueror's daughter, and her father made her high priestess of the moon god at Ur, a city in what is now Iraq, about 2300 BC. Hymns in praise of the temples and a long poem to a goddess carry her name, and scribes were still copying them about 500 years later. What is she often called today?",
+     "answer": "The first author known by name",
+     "choices": [
+      "The first queen known by name",
+      "The first doctor known by name",
+      "The first historian known by name",
+      "The first author known by name"
+     ],
+     "context": "The long poem tells how rebels drove her out of Ur and how she won her place back. A carved stone disk found at Ur still shows her at a ceremony. The copies that we have are so much later than she was that some scholars doubt that she wrote them all."
+    },
+    "why": "'them' pointed at the copies"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that hymns to the gods were copied out by scribes for centuries afterwards with her name on them. As told, a ruler's daughter with power in a great city could as well be the first queen known by name."
+  },
+  "check": {
+   "of": "8dd29a333a89",
+   "round": "k22",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new sentence is true and clearer: some scholars (Lambert, Foster, Delnero) question whether the works are hers, and the copies are 500 years or more later.",
+   "sources": [
+    "https://grokipedia.com/page/Enheduanna"
+   ]
+  }
+ }
+}

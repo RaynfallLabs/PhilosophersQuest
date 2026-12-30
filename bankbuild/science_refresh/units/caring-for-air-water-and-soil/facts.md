@@ -136,3 +136,11 @@ F31. Close behind a windbreak the wind is cut by half or more: Utah State Univer
 
 F32. Crop residue "absorbs raindrop impact and keeps the wind off the soil surface", and "By protecting the soil surface, surface crusting is also reduced, improving infiltration and decreasing runoff"; bare tilled soil is the one open to raindrop impact, "causing erosion and surface crusting" (University of Nebraska-Lincoln Extension). Residue protects by taking the raindrops' blow and slowing runoff, not by its weight.
     https://water.unl.edu/article/crop-production/residue-management ; https://grokipedia.com/page/Soil_erosion
+
+## Added at the mending (2026-12-30)
+
+F33. How the oil gets from the land to the sea, in the National Academies' words: "Most of this pollution occurs through water from rain or snowmelt carrying oil", and "Runoff from highways, parking lots, vehicle washing, and vehicle fluid leaks all contribute"; rivers deliver it to the ocean. Second are natural seeps and third are spills; "Quantifying exact amounts and the contribution of specific activities remains difficult due to a lack of data." (Page read again for the mending; F9 has the ranking.) Cities far inland count too: the report reckons the runoff from the inland river basins, such as the Mississippi's, by the area of their cities (Appendix C, read as a search excerpt). It is an estimate, so the study "concluded" or "estimated".
+    https://www.nationalacademies.org/news/2022/09/land-based-runoff-remains-top-source-of-oil-in-the-ocean-says-new-report ; https://www.nationalacademies.org/read/26410/chapter/15
+
+F34. The order of the steps at a sewage plant, and why the air must keep coming: in the first tanks the solids settle and are pumped out; then air is pumped through the water, for "As organic matter decays, it uses up oxygen. Aeration replenishes the oxygen" (USGS). An Ohio EPA training manual: air is added to give oxygen to the living organisms as they break down the wastes (read as a search excerpt). The air also stirs the tank, so "stirring" is never a wrong choice.
+    https://www.usgs.gov/water-science-school/science/a-visit-a-wastewater-treatment-plant ; https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/28/documents/opcert/Class-A-Training-Manual-Complete.pdf

@@ -1,0 +1,454 @@
+{
+ "63c3ebad0e": {
+  "first": {
+   "question": "After Socrates was put to death, Plato travelled for years. In southern Italy he became a close friend of Archytas, a general who led the Greek city of Tarentum, and of the thinkers around him. Plato already loved one study, learned a great deal more of it from them, and put it at the heart of the learning at his school. Which study was it?",
+   "answer": "Mathematics",
+   "choices": [
+    "Mathematics",
+    "Medicine",
+    "Speech-making",
+    "Warfare"
+   ],
+   "context": "Archytas was a follower of Pythagoras and the first to solve the old puzzle of doubling a cube, and Plato surely learned much mathematics from him. Croton in southern Italy was famous for its doctors and athletes and Sicily for the art of speech-making, but mathematics, above all geometry, is what Plato's school prized."
+  },
+  "first_hash": "e74dd49453",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e74dd49453",
+    "was": {
+     "question": "After Socrates was put to death, Plato travelled for years. In southern Italy he became a close friend of Archytas, a general who led the Greek city of Tarentum, and of the thinkers around him. Plato already loved one study, learned a great deal more of it from them, and put it at the heart of the learning at his school. Which study was it?",
+     "answer": "Mathematics",
+     "choices": [
+      "Mathematics",
+      "Medicine",
+      "Speech-making",
+      "Warfare"
+     ],
+     "context": "Archytas was a follower of Pythagoras and the first to solve the old puzzle of doubling a cube, and Plato surely learned much mathematics from him. Croton in southern Italy was famous for its doctors and athletes and Sicily for the art of speech-making, but mathematics, above all geometry, is what Plato's school prized."
+    },
+    "why": "The one thing told of Archytas pointed to warfare: the stem now says that his circle followed Pythagoras, and why Plato prized the study, which closes the other three."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who 'the thinkers around him' were: followers of Pythagoras, who held that number lies behind all things. The only thing told of Archytas is that he was a general and led a city, and that points to warfare or speech-making."
+  },
+  "check": {
+   "of": "59ff03c4fda1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.8.vii.html",
+    "https://plato.stanford.edu/entries/archytas/"
+   ]
+  }
+ },
+ "b03a8735c5": {
+  "first": {
+   "question": "On his first visit to Syracuse in Sicily, Plato told its ruler, Dionysius I, to his face that tyrants have less courage than any other men, and that only the just live happy lives. By the old stories, what did the angry ruler do to Plato?",
+   "answer": "He had him taken away and sold as a slave",
+   "choices": [
+    "He had him taken away and sold as a slave",
+    "He sent him to dig in the stone quarries",
+    "He had him locked up in an iron cage",
+    "He sat him under a sword hung by one hair"
+   ],
+   "context": "Diogenes Laertius and Plutarch both tell that Dionysius had a Spartan captain, Pollis, sell Plato as a slave on the island of Aegina; Diogenes adds that Anniceris of Cyrene paid for his freedom and sent him home to Athens. The same ruler sent the poet Philoxenus to the stone quarries for mocking his poems and, as Cicero tells it, seated the flatterer Damocles beneath a sword hung by a single horsehair; by one report Alexander the Great kept Callisthenes in an iron cage."
+  },
+  "first_hash": "b154c9137e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b154c9137e",
+    "was": {
+     "question": "On his first visit to Syracuse in Sicily, Plato told its ruler, Dionysius I, to his face that tyrants have less courage than any other men, and that only the just live happy lives. By the old stories, what did the angry ruler do to Plato?",
+     "answer": "He had him taken away and sold as a slave",
+     "choices": [
+      "He had him taken away and sold as a slave",
+      "He sent him to dig in the stone quarries",
+      "He had him locked up in an iron cage",
+      "He sat him under a sword hung by one hair"
+     ],
+     "context": "Diogenes Laertius and Plutarch both tell that Dionysius had a Spartan captain, Pollis, sell Plato as a slave on the island of Aegina; Diogenes adds that Anniceris of Cyrene paid for his freedom and sent him home to Athens. The same ruler sent the poet Philoxenus to the stone quarries for mocking his poems and, as Cicero tells it, seated the flatterer Damocles beneath a sword hung by a single horsehair; by one report Alexander the Great kept Callisthenes in an iron cage."
+    },
+    "why": "All four punishments fitted an angry tyrant: the stem now tells the sale and keys what the tyrant's jest meant, which ties the deed to Plato's teaching."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four punishments fit an angry tyrant, and Syracuse did put prisoners in its quarries, so a reader can only guess. Tell the sale in the stem and ask what came of it (a man who knew him bought him and set him free), or give the ruler's jest, that a just man would be happy even so."
+  },
+  "check": {
+   "of": "0eb0c2fea125",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The key echoes \"just man\" and \"happy\" from the stem, but the stem tells the reader to turn Plato's own words round, so it is reasoning and not a tell.",
+   "sources": [
+    "https://classics.mit.edu/Plutarch/dion.html",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III"
+   ]
+  }
+ },
+ "610d7fff0d": {
+  "first": {
+   "question": "When young Dionysius II came to power in Syracuse, Plato's friend Dion begged Plato to come and teach the new ruler philosophy. Plato was about sixty and doubted the young man, but he sailed all the same. Why did he go?",
+   "answer": "He feared being all words and no deeds",
+   "choices": [
+    "He feared being all words and no deeds",
+    "He hoped to grow rich at the ruler's court",
+    "He wanted to see the craters of Mount Etna",
+    "He had been banished from his city, Athens"
+   ],
+   "context": "The Seventh Letter, which may be Plato's own, says he went from shame, lest he seem to himself a mere man of words who never acted, and Plutarch's Life of Dion says the same; he hoped that setting one ruler right might heal all Sicily. Aristippus, another follower of Socrates, went to the same court for money; Diogenes Laertius says Plato's first voyage, years before, was made to see the island and the craters of Etna; and Plato was never banished. The young ruler soon sent Dion away, and Plato's hopes came to nothing."
+  },
+  "first_hash": "0bea16443c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0bea16443c",
+    "was": {
+     "question": "When young Dionysius II came to power in Syracuse, Plato's friend Dion begged Plato to come and teach the new ruler philosophy. Plato was about sixty and doubted the young man, but he sailed all the same. Why did he go?",
+     "answer": "He feared being all words and no deeds",
+     "choices": [
+      "He feared being all words and no deeds",
+      "He hoped to grow rich at the ruler's court",
+      "He wanted to see the craters of Mount Etna",
+      "He had been banished from his city, Athens"
+     ],
+     "context": "The Seventh Letter, which may be Plato's own, says he went from shame, lest he seem to himself a mere man of words who never acted, and Plutarch's Life of Dion says the same; he hoped that setting one ruler right might heal all Sicily. Aristippus, another follower of Socrates, went to the same court for money; Diogenes Laertius says Plato's first voyage, years before, was made to see the island and the craters of Etna; and Plato was never banished. The young ruler soon sent Dion away, and Plato's hopes came to nothing."
+    },
+    "why": "Nothing said what the deeds were: the stem now tells that his ideas had never been tried in a real city, and each wrong choice clashes with something told."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Plato had long written that cities would be well ruled only when philosophers became kings or kings became philosophers, and that Syracuse was a rich Greek city in Sicily. Then 'all words and no deeds' answers something."
+  },
+  "check": {
+   "of": "44ee45ebb102",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"No city had ever tried his ideas\" rests on the Seventh Letter (\"if ever anyone was to try to carry out in practice my ideas about laws and constitutions\"); it is safe.",
+   "sources": [
+    "https://classics.mit.edu/Plato/seventh_letter.html",
+    "https://classics.mit.edu/Plutarch/dion.html"
+   ]
+  }
+ },
+ "5a53984a8a": {
+  "first": {
+   "question": "\"The state in which the law is above the rulers, and the rulers are the inferiors of the law, has salvation.\" An old Greek writer set down these words in his last book, after his hopes of teaching the rulers of Syracuse had come to nothing. Who was he?",
+   "answer": "Plato",
+   "choices": [
+    "Plato",
+    "Aristotle",
+    "Herodotus",
+    "Xenophon"
+   ],
+   "context": "Plato wrote it in the Laws, his longest book, which by an ancient report was still on wax tablets when he died and was copied out afterwards by Philip of Opus; an unnamed Athenian speaks the line. Herodotus wrote that law was the Spartans' master, Aristotle wrote on government in his Politics, and Xenophon wrote a dialogue in which Hiero, a ruler of Syracuse, talks with a poet, but only Plato went there to teach a ruler."
+  },
+  "first_hash": "75be57c142",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "75be57c142",
+    "was": {
+     "question": "\"The state in which the law is above the rulers, and the rulers are the inferiors of the law, has salvation.\" An old Greek writer set down these words in his last book, after his hopes of teaching the rulers of Syracuse had come to nothing. Who was he?",
+     "answer": "Plato",
+     "choices": [
+      "Plato",
+      "Aristotle",
+      "Herodotus",
+      "Xenophon"
+     ],
+     "context": "Plato wrote it in the Laws, his longest book, which by an ancient report was still on wax tablets when he died and was copied out afterwards by Philip of Opus; an unnamed Athenian speaks the line. Herodotus wrote that law was the Spartans' master, Aristotle wrote on government in his Politics, and Xenophon wrote a dialogue in which Hiero, a ruler of Syracuse, talks with a poet, but only Plato went there to teach a ruler."
+    },
+    "why": "Syracuse was the one clue and was not placed, and the old line was hard for a fifth grader: the stem now says what the line means and what he went to Syracuse for; Socrates replaces Herodotus."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Syracuse is the one clue that marks him, and a fifth grader may think of New York. Say that it was a rich Greek city in Sicily under a tyrant, and that he had sailed there hoping to make a philosopher of its ruler. A plain gloss on 'inferiors of the law has salvation' (the state is safe when the law stands over its rulers) would help too."
+  },
+  "check": {
+   "of": "d2dfb9cd2a62",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/laws.4.iv.html",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III"
+   ]
+  }
+ },
+ "dcf3986e45": {
+  "first": {
+   "question": "Plato was born to a noble family in Athens about 428 BC, while his city was at war with Sparta, and as a young man he meant to help govern it. Then a band of cruel rulers that counted two of his relatives seized the city, and a few years later the restored democracy put Socrates to death. By a letter that comes down under his name, what did these years lead Plato to decide?",
+   "answer": "That all the cities he knew were badly governed",
+   "choices": [
+    "That all the cities he knew were badly governed",
+    "That Sparta's strict laws made it the best city",
+    "That Athens's democracy was a model for Greece",
+    "That only men of property should rule the city"
+   ],
+   "context": "Athens lost the war in 404 BC, when Plato was in his twenties; the Thirty, who counted two of his relatives, then ruled by terror, and in 399 BC the restored democracy put Socrates to death. The Seventh Letter, which may be Plato's own, says he saw that all the cities of his day were 'one and all misgoverned', and that their troubles would not end until philosophers ruled or rulers became philosophers. Critias, the Thirty's leader, admired Sparta's laws, Pericles had called Athens's democracy 'a pattern to others', and the Thirty kept full citizenship for 3,000 men of property."
+  },
+  "first_hash": "cf75dc2dc8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cf75dc2dc8",
+    "was": {
+     "question": "Plato was born to a noble family in Athens about 428 BC, while his city was at war with Sparta, and as a young man he meant to help govern it. Then a band of cruel rulers that counted two of his relatives seized the city, and a few years later the restored democracy put Socrates to death. By a letter that comes down under his name, what did these years lead Plato to decide?",
+     "answer": "That all the cities he knew were badly governed",
+     "choices": [
+      "That all the cities he knew were badly governed",
+      "That Sparta's strict laws made it the best city",
+      "That Athens's democracy was a model for Greece",
+      "That only men of property should rule the city"
+     ],
+     "context": "Athens lost the war in 404 BC, when Plato was in his twenties; the Thirty, who counted two of his relatives, then ruled by terror, and in 399 BC the restored democracy put Socrates to death. The Seventh Letter, which may be Plato's own, says he saw that all the cities of his day were 'one and all misgoverned', and that their troubles would not end until philosophers ruled or rulers became philosophers. Critias, the Thirty's leader, admired Sparta's laws, Pericles had called Athens's democracy 'a pattern to others', and the Thirty kept full citizenship for 3,000 men of property."
+    },
+    "why": "The famous half was missing and Sparta stayed a fair guess: the stem now tells who Socrates was and that every city he knew was badly governed, and keys the cure the letter gives."
+   },
+   {
+    "round": "q1",
+    "from": "8b3461debb",
+    "was": {
+     "question": "Plato was born to a noble family in Athens about 2,400 years ago, and he meant to help govern his city. First a few cruel men, two of his own relatives among them, seized Athens and ruled by terror. Then the people took it back, and a jury of citizens condemned Socrates, his friend and teacher, to death. A letter that may be Plato's own says he looked at every other city he knew and found them all badly governed too. What did he decide would cure them?",
+     "answer": "Rule by philosophers, lovers of wisdom",
+     "choices": [
+      "Rule by soldiers, as in the city of Sparta",
+      "Rule by philosophers, lovers of wisdom",
+      "Rule by all the people, voting together",
+      "Rule by a few men of noble family"
+     ],
+     "context": "The Seventh Letter says that the troubles of cities would never end until true philosophers came to power, or until those in power became true philosophers. Plato had watched the few rule Athens by terror, and he had watched the many kill Socrates, the best man he knew. Changing how many people ruled had cured nothing, so he asked for rulers of another kind, men who loved wisdom."
+    },
+    "why": "what the bad rulers lacked was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Socrates was his teacher and friend, and that Plato looked at other cities besides Athens and saw the same faults; otherwise Sparta's laws remain a fair guess. Better still, ask what he decided would cure it: that philosophers must rule."
+  },
+  "check": {
+   "of": "7a97d32ba0c3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Stem plus choices is 670 characters, 10 over the T1 limit of 660. \"Rule by soldiers, as in the city of Sparta\" could lose \"the city of\".",
+   "sources": [
+    "https://classics.mit.edu/Plato/seventh_letter.html"
+   ]
+  }
+ },
+ "376259482b": {
+  "first": {
+   "question": "By an old story, young Plato heard Socrates talking one day in Athens and chose to follow him from then on. Then he fed something to the fire, calling out an old line with his own name put in: \"Come hither, O fire-god, Plato now has need of thee.\" What did he burn?",
+   "answer": "The poems and plays he had written",
+   "choices": [
+    "The poems and plays he had written",
+    "The pictures he had painted",
+    "The speeches he had written for the courts",
+    "The books of a teacher Athens had banned"
+   ],
+   "context": "Diogenes Laertius, writing some 600 years later, tells that Plato was about to enter a tragedy in the contest at the theatre of Dionysus when he heard Socrates there, and that he burned his poems and became Socrates's pupil at about twenty. The line is the call to the smith-god Hephaestus in Homer's Iliad, with Plato's name in place of Thetis's. Plato also painted as a youth, but the story burns only his poems; speeches for the courts were the trade of writers such as Lysias; and by a later story, which scholars doubt, Athens burned Protagoras's books in the marketplace."
+  },
+  "first_hash": "3d7e293604",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3d7e293604",
+    "was": {
+     "question": "By an old story, young Plato heard Socrates talking one day in Athens and chose to follow him from then on. Then he fed something to the fire, calling out an old line with his own name put in: \"Come hither, O fire-god, Plato now has need of thee.\" What did he burn?",
+     "answer": "The poems and plays he had written",
+     "choices": [
+      "The poems and plays he had written",
+      "The pictures he had painted",
+      "The speeches he had written for the courts",
+      "The books of a teacher Athens had banned"
+     ],
+     "context": "Diogenes Laertius, writing some 600 years later, tells that Plato was about to enter a tragedy in the contest at the theatre of Dionysus when he heard Socrates there, and that he burned his poems and became Socrates's pupil at about twenty. The line is the call to the smith-god Hephaestus in Homer's Iliad, with Plato's name in place of Thetis's. Plato also painted as a youth, but the story burns only his poems; speeches for the courts were the trade of writers such as Lysias; and by a later story, which scholars doubt, Athens burned Protagoras's books in the marketplace."
+    },
+    "why": "Nothing said what he had written, so anything could have burned: the stem now tells the contest and the burning, and keys why he did it."
+   },
+   {
+    "round": "q4",
+    "from": "b7e98e2dfb",
+    "was": {
+     "question": "Plato wrote poems and plays when he was young. At about twenty he was going to enter a tragedy, a serious play, in a contest at the theater in Athens. By an old story, he stopped outside to hear Socrates, who spent his days asking people how they should live. Then Plato burned all his poems and plays, calling out, \"Come hither, O fire-god, Plato now has need of thee.\" Why did he do it?",
+     "answer": "He wanted to follow Socrates, not write plays",
+     "choices": [
+      "He hoped the god would help him win the prize",
+      "The judges had laughed at his play",
+      "He wanted to follow Socrates, not write plays",
+      "Socrates had written far better plays"
+     ],
+     "context": "Diogenes Laertius, who told the story some 600 years later, says that Plato then became the pupil of Socrates. Even his farewell to poetry was a line of poetry: in Homer's Iliad the same words call the smith-god Hephaestus because the goddess Thetis needs him, and Plato put his own name in place of hers. He gave the rest of his life to philosophy."
+    },
+    "why": "a legend was told as fact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing says what Plato did before that day; speeches, pictures and books all burn. Say that he had hoped to win a name in the theatre and was on his way to enter a contest there when he heard Socrates."
+  },
+  "check": {
+   "of": "54eb3ef0b32d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III"
+   ]
+  }
+ },
+ "171e566d8d": {
+  "first": {
+   "question": "Plato's book the Laws, which he was still writing in old age, sets out how a new city should be governed. What does the book say happens to any human being who is given supreme power over others?",
+   "answer": "He fills with pride and does wrong",
+   "choices": [
+    "He fills with pride and does wrong",
+    "He becomes the happiest of all men",
+    "He rightly takes more, being stronger",
+    "He is loved if he does his people good"
+   ],
+   "context": "In the Laws, the speaker says that no human nature given supreme power can order human affairs \"and not overflow with insolence and wrong\". In his Republic the sophist Thrasymachus calls the tyrant the happiest of men, and in his Gorgias Callicles claims that the stronger should have more; Plato wrote both views in order to argue against them. That a ruler who does good will be loved is the poet Simonides's advice to a tyrant in Xenophon's Hiero."
+  },
+  "first_hash": "1e1c41bf40",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1e1c41bf40",
+    "was": {
+     "question": "Plato's book the Laws, which he was still writing in old age, sets out how a new city should be governed. What does the book say happens to any human being who is given supreme power over others?",
+     "answer": "He fills with pride and does wrong",
+     "choices": [
+      "He fills with pride and does wrong",
+      "He becomes the happiest of all men",
+      "He rightly takes more, being stronger",
+      "He is loved if he does his people good"
+     ],
+     "context": "In the Laws, the speaker says that no human nature given supreme power can order human affairs \"and not overflow with insolence and wrong\". In his Republic the sophist Thrasymachus calls the tyrant the happiest of men, and in his Gorgias Callicles claims that the stronger should have more; Plato wrote both views in order to argue against them. That a ruler who does good will be loved is the poet Simonides's advice to a tyrant in Xenophon's Hiero."
+    },
+    "why": "'He is loved if he does good' is true of a good king and nothing ruled it out: the stem now tells the tale of Cronos, who would not trust a city to any man."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Plato was (an Athenian, the pupil of Socrates) and that the book explains why even a good man should not be put above the laws. As it stands, 'he is loved if he does his people good' is true of a good king and nothing rules it out."
+  },
+  "check": {
+   "of": "2df30fe0cf28",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/laws.4.iv.html"
+   ]
+  }
+ },
+ "4e9a622280": {
+  "first": {
+   "question": "A letter that comes down under Plato's name says that Dionysius II, the young ruler of Syracuse, wrote a handbook of the deepest teachings he had heard from Plato and passed it off as his own. The letter answers that understanding of such things is lit in the soul suddenly, \"by a flame that leaps to it from another.\" What does the letter mean?",
+   "answer": "It grows from years of talk and study together",
+   "choices": [
+    "It grows from years of talk and study together",
+    "It begins with what the eyes and ears show",
+    "It comes from taking a great teacher's word for it",
+    "It comes from learning the great poets by heart"
+   ],
+   "context": "The Seventh Letter says such knowledge cannot be written down like other subjects: it comes 'after much converse about the matter itself and a life lived together', so no handbook could hold it. Scholars still argue over whether Plato wrote the letter. Aristotle taught that knowing begins with the senses, Cicero faulted the Pythagoreans, who settled every question by quoting Pythagoras, and some Athenian fathers made their sons learn Homer by heart to make them good."
+  },
+  "first_hash": "9120cf5c4c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9120cf5c4c",
+    "was": {
+     "question": "A letter that comes down under Plato's name says that Dionysius II, the young ruler of Syracuse, wrote a handbook of the deepest teachings he had heard from Plato and passed it off as his own. The letter answers that understanding of such things is lit in the soul suddenly, \"by a flame that leaps to it from another.\" What does the letter mean?",
+     "answer": "It grows from years of talk and study together",
+     "choices": [
+      "It grows from years of talk and study together",
+      "It begins with what the eyes and ears show",
+      "It comes from taking a great teacher's word for it",
+      "It comes from learning the great poets by heart"
+     ],
+     "context": "The Seventh Letter says such knowledge cannot be written down like other subjects: it comes 'after much converse about the matter itself and a life lived together', so no handbook could hold it. Scholars still argue over whether Plato wrote the letter. Aristotle taught that knowing begins with the senses, Cicero faulted the Pythagoreans, who settled every question by quoting Pythagoras, and some Athenian fathers made their sons learn Homer by heart to make them good."
+    },
+    "why": "The stem said 'suddenly' and the key said 'years', and a teacher's word fitted the flame too: the stem now tells that one talk and a book both fall short, and each wrong choice clashes with it."
+   },
+   {
+    "round": "q4",
+    "from": "501bc380e3",
+    "was": {
+     "question": "Dionysius II, the young ruler of Syracuse in Sicily, heard Plato, the philosopher of Athens, explain his deepest ideas just once. Then he wrote a handbook of them and called it his own. A letter that may be Plato's answers him. Plato has written no book on these things and never will, it says, for the light of understanding is lit in one soul \"by a flame that leaps to it from another.\" By this answer, how does a person come to understand such things?",
+     "answer": "By talking and studying with others for years",
+     "choices": [
+      "By learning one wise book by heart",
+      "By talking and studying with others for years",
+      "By hearing a great teacher once",
+      "By thinking alone, far from other people"
+     ],
+     "context": "The letter says the light comes only \"after much converse about the matter itself and a life lived together\". Converse means talk. When two people have thought hard side by side for a long time, one of them suddenly sees, as a cold lamp catches fire from a lit one. So no handbook could hold what Plato taught, and one talk could not give it. Scholars still argue over whether Plato wrote the letter himself."
+    },
+    "why": "known only from a disputed letter"
+   },
+   {
+    "round": "q5",
+    "from": "c111b14ebd",
+    "was": {
+     "question": "A letter that may be Plato's own tells of Dionysius II, the young ruler of Syracuse in Sicily. He heard Plato, the philosopher of Athens, explain his deepest ideas just once, it says, and then he wrote a handbook of them and called it his own. The letter answers that Plato has written no book on these things and never will, for the light of understanding is lit in one soul \"by a flame that leaps to it from another.\" By this answer, how does a person come to understand such things?",
+     "answer": "By talking and studying with others for years",
+     "choices": [
+      "By learning one wise book by heart",
+      "By talking and studying with others for years",
+      "By hearing a great teacher once",
+      "By thinking alone, far from other people"
+     ],
+     "context": "The letter says the light comes only \"after much converse about the matter itself and a life lived together\". Converse means talk. When two people have thought hard side by side for a long time, one of them suddenly sees, as a cold lamp catches fire from a lit one. So no handbook could hold what Plato taught, and one talk could not give it. Scholars still argue over whether Plato wrote the letter himself."
+    },
+    "why": "nothing said why one hearing was not enough; the stem now rules the old choice out outright"
+   },
+   {
+    "round": "q10",
+    "from": "839f748290",
+    "was": {
+     "question": "A letter that may be Plato's own tells of Dionysius II, the young ruler of Syracuse in Sicily. He heard Plato, the philosopher of Athens, explain his deepest ideas just once, it says, and then he wrote a handbook of them and called it his own. One talk was far too little, the letter answers, and Plato himself has written no book on these things and never will. The light of understanding is lit in one soul \"by a flame that leaps to it from another.\" By this answer, how does a person come to understand such things?",
+     "answer": "By talking and studying with others for years",
+     "choices": [
+      "By learning one wise book by heart",
+      "By talking and studying with others for years",
+      "By waiting for old age to bring it",
+      "By thinking alone, far from other people"
+     ],
+     "context": "The letter says the light comes only \"after much converse about the matter itself and a life lived together\". Converse means talk. When two people have thought hard side by side for a long time, one of them suddenly sees, as a cold lamp catches fire from a lit one. So no handbook could hold what Plato taught, and one talk could not give it. Scholars still argue over whether Plato wrote the letter himself."
+    },
+    "why": "an echo of the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says 'suddenly' and the answer says 'years', and nothing in the stem joins them; taking a great teacher's word for it fits the flame as well. Give the words just before the flame: that it comes only after long talk about the thing itself and a life lived together."
+  },
+  "check": {
+   "of": "8c50b0ccfff9",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The echo ('talk') is gone and the sense is the letter's ('on that one occasion and never again'). Stem and choices come to 674 characters, over this tier's 660, as they were before (671). If it must fit: for 'and then he wrote a handbook of them and called it his own' put 'and then he wrote his own handbook of them' (658).",
+   "sources": [
+    "https://classics.mit.edu/Plato/seventh_letter.html"
+   ]
+  }
+ }
+}

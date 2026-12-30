@@ -18,12 +18,14 @@
    "info": [],
    "flag": []
   },
-  "79fbd89d92": {
+  "f530268d4e": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.62 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(97>85)"
+   ],
    "flag": []
   },
   "a37cf04ceb": {
@@ -69,7 +71,7 @@
    "info": [],
    "flag": []
   },
-  "03e389d7d6": {
+  "0935460216": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.67 > 1.30"

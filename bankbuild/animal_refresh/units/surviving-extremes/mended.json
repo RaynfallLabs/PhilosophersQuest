@@ -1,0 +1,378 @@
+{
+ "b7ff745458": {
+  "first": {
+   "question": "An Arctic ground squirrel hibernates for seven months or more in a burrow under the Alaskan tundra. Brian Barnes implanted small temperature transmitters in these squirrels and let them hibernate outdoors. At the coldest point of their winter, what did the transmitters show about their bodies?",
+   "answer": "They fell below freezing, yet did not freeze",
+   "choices": [
+    "They fell below freezing, yet did not freeze",
+    "They cooled almost to freezing, but no lower",
+    "They froze solid, as a wood frog does",
+    "They cooled only a few degrees, as a bear does"
+   ],
+   "context": "The squirrels' core temperature fell as low as -2.9 degrees Celsius, below the point where water turns to ice, yet their body fluids stayed liquid: they were supercooled. Every few weeks a squirrel warms itself back up for less than a day; squirrels that fail to do so die."
+  },
+  "first_hash": "a9004df5f0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a9004df5f0",
+    "was": {
+     "question": "An Arctic ground squirrel hibernates for seven months or more in a burrow under the Alaskan tundra. Brian Barnes implanted small temperature transmitters in these squirrels and let them hibernate outdoors. At the coldest point of their winter, what did the transmitters show about their bodies?",
+     "answer": "They fell below freezing, yet did not freeze",
+     "choices": [
+      "They fell below freezing, yet did not freeze",
+      "They cooled almost to freezing, but no lower",
+      "They froze solid, as a wood frog does",
+      "They cooled only a few degrees, as a bear does"
+     ],
+     "context": "The squirrels' core temperature fell as low as -2.9 degrees Celsius, below the point where water turns to ice, yet their body fluids stayed liquid: they were supercooled. Every few weeks a squirrel warms itself back up for less than a day; squirrels that fail to do so die."
+    },
+    "why": "Every clue led to 'just above freezing', the way of other hibernators. The stem now tells the surprise and what Barnes's blood tests showed, and asks how it is possible. NEW KEY; the card has a sentence for it."
+   },
+   {
+    "round": "p3",
+    "from": "8396893c6e",
+    "was": {
+     "question": "An Arctic ground squirrel hibernates for seven months or more in a burrow under the Alaskan tundra, where the soil around it falls several degrees below freezing. Its heart slows to a few beats a minute. Most hibernators never cool below the freezing point. Brian Barnes put small temperature transmitters inside these squirrels, and the coldest body was nearly 3 degrees Celsius below it, yet it had not frozen. He tested the blood of squirrels that cold. It held no antifreeze, and it was no saltier or sweeter than usual. What is the best explanation for how the squirrels stayed unfrozen?",
+     "answer": "Their blood had no tiny specks for ice to form on",
+     "choices": [
+      "Their blood had no tiny specks for ice to form on",
+      "Their blood raced round too fast for ice to form",
+      "Their thick winter fat kept the deep cold outside",
+      "Their bodies had lost nearly all of their water"
+     ],
+     "context": "Ice needs something to start on, such as a speck or a tiny crystal. The best explanation so far is that the squirrel clears such specks from its blood, which can then be supercooled: chilled below freezing and still liquid. A squirrel cannot stay so cold all winter. Every few weeks it warms itself back up for less than a day, and squirrels that fail to do so die."
+    },
+    "why": "tested below zero, found no sign; far colder water freezes alone"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Every other hibernator that a student knows stops just above freezing, so the best reasoner picks that. Tell that the soil round the nest falls far below freezing and that the squirrels' bodies fell to about 3 degrees below; then ask why they did not turn to ice, or what they do every few weeks to stay alive."
+  },
+  "check": {
+   "of": "3ccd0da16dfa",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://scilit.net/publications/3242917877e4537c9e97cdae4a73e159",
+    "https://uaf.edu/centennial/uaf100/ideas/frozen-squirrels.php"
+   ]
+  }
+ },
+ "86e3726fb8": {
+  "first": {
+   "question": "Knut Schmidt-Nielsen studied camels in the Sahara, where a camel may go days without a drink under a blazing sun. He took the temperatures of camels kept short of water every few hours, day and night. How did a thirsty camel's body temperature change?",
+   "answer": "It rose through the day, then fell again at night",
+   "choices": [
+    "It rose through the day, then fell again at night",
+    "It held almost steady all day, as a person's does",
+    "It fell as the day grew hotter, cooled by sweat",
+    "It climbed all day and stayed high through the night"
+   ],
+   "context": "A thirsty camel's temperature can swing by more than 6 degrees Celsius in a day, from about 34 degrees at dawn to 40 or more by afternoon. Letting heat build up in its big body by day and shedding it in the cold desert night, the camel needs far less water for sweating; its hump stores fat, not water."
+  },
+  "first_hash": "ad17f11b6d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ad17f11b6d",
+    "was": {
+     "question": "Knut Schmidt-Nielsen studied camels in the Sahara, where a camel may go days without a drink under a blazing sun. He took the temperatures of camels kept short of water every few hours, day and night. How did a thirsty camel's body temperature change?",
+     "answer": "It rose through the day, then fell again at night",
+     "choices": [
+      "It rose through the day, then fell again at night",
+      "It held almost steady all day, as a person's does",
+      "It fell as the day grew hotter, cooled by sweat",
+      "It climbed all day and stayed high through the night"
+     ],
+     "context": "A thirsty camel's temperature can swing by more than 6 degrees Celsius in a day, from about 34 degrees at dawn to 40 or more by afternoon. Letting heat build up in its big body by day and shedding it in the cold desert night, the camel needs far less water for sweating; its hump stores fat, not water."
+    },
+    "why": "What the camel stands to lose was missing: the stem now says that an even temperature is paid for in sweat, and that desert nights are cold. The choice that needed sweat was then dead, so it is replaced."
+   },
+   {
+    "round": "p3",
+    "from": "86e3726fb8",
+    "was": {
+     "question": "A person in the heat of the Sahara keeps an even body temperature by sweating, and pays for it in water. A camel can sweat too, but it may have to go for days without a drink. Knut Schmidt-Nielsen went to the desert to learn how camels manage, through days of blazing sun and nights that turn cold. He took the temperatures of camels kept short of water every few hours, day and night. How did a thirsty camel's body temperature change?",
+     "answer": "It rose through the day, then fell again at night",
+     "choices": [
+      "It rose through the day, then fell again at night",
+      "It held steady day and night, as a person's does",
+      "It rose a little higher each day until it drank",
+      "It fell a little lower each day until it drank"
+     ],
+     "context": "A thirsty camel's temperature can swing by more than 6 degrees Celsius, from about 34 degrees at dawn to 40 or more by afternoon. Instead of sweating the day's heat away, it stores much of it in its big body and sheds it in the cold of the night, so it spends far less water. Its hump holds fat, not water."
+    },
+    "why": "the old one is partly true; keeps the pair alike"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the camel stands to lose: a person in such heat keeps an even temperature by sweating, and sweat is water that a thirsty camel cannot spare. Then a reader can reason that it lets the heat build up and gives it off in the cold night."
+  },
+  "check": {
+   "of": "c80caa6cb3f0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biology.duke.edu/news/studying-extreme-environments-knut-schmidt-nielsen-reoriented-biology",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4270234"
+   ]
+  }
+ },
+ "f2ba505232": {
+  "first": {
+   "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
+   "answer": "In naps, deep down during its dives",
+   "choices": [
+    "In naps, deep down during its dives",
+    "In naps, afloat at the surface between dives",
+    "In naps, hanging upright near the surface",
+    "Not at all, until it is back ashore"
+   ],
+   "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
+  },
+  "first_hash": "3c7d6ae7cd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3c7d6ae7cd",
+    "was": {
+     "question": "A northern elephant seal spends months at sea on each long feeding trip, diving again and again. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. How does an elephant seal sleep out at sea?",
+     "answer": "In naps, deep down during its dives",
+     "choices": [
+      "In naps, deep down during its dives",
+      "In naps, afloat at the surface between dives",
+      "In naps, hanging upright near the surface",
+      "Not at all, until it is back ashore"
+     ],
+     "context": "Its naps last about ten minutes, inside dives about half an hour long. A seal first glides down in steady, slow-wave sleep; then, in rapid-eye-movement (REM) sleep, its muscles go slack and it rolls upside down and drifts in a slow spiral, like a falling leaf. Deep down it is safer from the sharks and killer whales near the surface, where it stays only a minute or two to breathe, and it averages about two hours of sleep a day at sea."
+    },
+    "why": "An air-breather would seem to nap best afloat, and nothing spoke against it. The stem now gives the danger at the surface, the minute or two spent there and the ten-minute naps, which cannot fit into it."
+   },
+   {
+    "round": "p3",
+    "from": "1981a673f1",
+    "was": {
+     "question": "A northern elephant seal spends months at sea on each long feeding trip. It breathes air, but it comes up for only a minute or two at a time. Sharks and killer whales can catch it most easily at the surface. Then it dives again, for about half an hour. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. The caps showed that the seals did sleep at sea, about two hours a day in all, in naps of some ten minutes each. Where did they take these naps?",
+     "answer": "Deep under water, partway through a dive",
+     "choices": [
+      "Deep under water, partway through a dive",
+      "Afloat at the surface, between two dives",
+      "Hanging upright, just below the surface",
+      "Hauled out on a beach, halfway through a trip"
+     ],
+     "context": "A seal first glides down in steady, slow-wave sleep. Then, in rapid-eye-movement (REM) sleep, its muscles go slack, and it rolls upside down and drifts in a slow spiral, like a falling leaf. Down there it is safer from the hunters near the surface. On land, in the breeding season, it sleeps about ten hours a day."
+    },
+    "why": "the source says over ten"
+   },
+   {
+    "round": "p10",
+    "from": "1981a673f1",
+    "was": {
+     "question": "A northern elephant seal spends months at sea on each long feeding trip. It breathes air, but it comes up for only a minute or two at a time. Sharks and killer whales can catch it most easily at the surface. Then it dives again, for about half an hour. Jessica Kendall-Bar's team fitted young seals with soft caps that recorded their brain waves as they swam. The caps showed that the seals did sleep at sea, about two hours a day in all, in naps of some ten minutes each. Where did they take these naps?",
+     "answer": "Deep under water, partway through a dive",
+     "choices": [
+      "Deep under water, partway through a dive",
+      "Afloat at the surface, between two dives",
+      "Hanging upright, just below the surface",
+      "Hauled out on a beach, halfway through a trip"
+     ],
+     "context": "A seal first glides down in steady, slow-wave sleep. Then, in rapid-eye-movement (REM) sleep, its muscles go slack, and it rolls upside down and drifts in a slow spiral, like a falling leaf. Down there it is safer from the hunters near the surface. On land, in the breeding season, it sleeps more than ten hours a day."
+    },
+    "why": "the caps did not show it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "An animal that breathes air would seem to nap best afloat, and nothing told speaks against it. Say that great white sharks and orcas hunt seals near the surface, that a seal spends only a minute or two there between dives, and that it can hold its breath for half an hour or more."
+  },
+  "check": {
+   "of": "cd77bb0cee64",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://news.ucsc.edu/2023/04/sleeping-seals/",
+    "https://nationalgeographic.com/animals/article/elephant-seals-sleep-two-hours-california-ocean"
+   ]
+  }
+ },
+ "2205878c0d": {
+  "first": {
+   "question": "The Saharan silver ant stays in its nest through the cool desert morning and comes out to forage around midday, for only about ten minutes, when the sand can reach 70°C. The ant itself begins to fail at about 53°C. Why does it wait for the hottest part of the day?",
+   "answer": "Its lizard hunters are sheltering from the heat",
+   "choices": [
+    "Its lizard hunters are sheltering from the heat",
+    "Its underground nest grows too hot to stay in",
+    "The high sun shows it the way back home",
+    "The flowers it sips from open at midday"
+   ],
+   "context": "At midday the lizards that hunt it hide from the heat, leaving the ant a few safe minutes to gather insects and other small animals the heat has killed. Its silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, keeping it cooler than it would be without them."
+  },
+  "first_hash": "24b34ff901",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "24b34ff901",
+    "was": {
+     "question": "The Saharan silver ant stays in its nest through the cool desert morning and comes out to forage around midday, for only about ten minutes, when the sand can reach 70°C. The ant itself begins to fail at about 53°C. Why does it wait for the hottest part of the day?",
+     "answer": "Its lizard hunters are sheltering from the heat",
+     "choices": [
+      "Its lizard hunters are sheltering from the heat",
+      "Its underground nest grows too hot to stay in",
+      "The high sun shows it the way back home",
+      "The flowers it sips from open at midday"
+     ],
+     "context": "At midday the lizards that hunt it hide from the heat, leaving the ant a few safe minutes to gather insects and other small animals the heat has killed. Its silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, keeping it cooler than it would be without them."
+    },
+    "why": "What the ant eats and what eats it were missing, so the hunter in the answer came from nowhere. The stem now tells both and asks what makes the hour safe; the morning in the nest rules out 'eaten its fill' and 'hunts by night'."
+   },
+   {
+    "round": "p3",
+    "from": "557b76f443",
+    "was": {
+     "question": "The Saharan silver ant gathers insects that have died of the heat. A small lizard digs its burrow close to the ants' nests, and it snaps up any ant that it can catch. All through the cool morning the ants stay below. Then, around midday, when the sand can reach 70°C, hundreds of them pour out together for about ten minutes. An ant itself begins to fail at about 53°C. Why is so deadly an hour the safest one for them?",
+     "answer": "The lizard has gone underground to escape the heat",
+     "choices": [
+      "The lizard has gone underground to escape the heat",
+      "The lizard has eaten its fill of ants by then",
+      "The lizard sleeps all day and hunts only at night",
+      "The lizard cannot swallow ants that are so hot"
+     ],
+     "context": "The lizard cannot stand as much heat as the ants can. Once it has hidden, they have a few minutes to work before the heat drives them in as well; if they came out earlier, it would catch them. Their silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, which keeps an ant cooler than it would be without them."
+    },
+    "why": "it would not catch all"
+   },
+   {
+    "round": "p10",
+    "from": "557b76f443",
+    "was": {
+     "question": "The Saharan silver ant gathers insects that have died of the heat. A small lizard digs its burrow close to the ants' nests, and it snaps up any ant that it can catch. All through the cool morning the ants stay below. Then, around midday, when the sand can reach 70°C, hundreds of them pour out together for about ten minutes. An ant itself begins to fail at about 53°C. Why is so deadly an hour the safest one for them?",
+     "answer": "The lizard has gone underground to escape the heat",
+     "choices": [
+      "The lizard has gone underground to escape the heat",
+      "The lizard has eaten its fill of ants by then",
+      "The lizard sleeps all day and hunts only at night",
+      "The lizard cannot swallow ants that are so hot"
+     ],
+     "context": "The lizard cannot stand as much heat as the ants can. Once it has hidden, they have a few minutes to work before the heat drives them in as well; if they came out earlier, it would still be out to catch them. Their silver hairs, each shaped like a tiny prism, bounce sunlight away and give off heat, which keeps an ant cooler than it would be without them."
+    },
+    "why": "a few scouts keep watch"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what it eats and what eats it: it runs out to gather insects that the heat has killed, and a desert lizard often waits near the nest to snap up ants. Now the flowers and the sun as a guide cannot be ruled out, and the enemy in the answer comes from nowhere."
+  },
+  "check": {
+   "of": "b4f748385c39",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.downtoearth.org.in/environment/ants-forage-at-safe-temperatures-30205",
+    "https://www.nature.com/articles/357586a0",
+    "https://en.wikipedia.org/wiki/Saharan_silver_ant"
+   ]
+  }
+ },
+ "0785f1168a": {
+  "first": {
+   "question": "Bar-headed geese that winter near sea level in India fly north across the Himalayas each spring, climbing 4,000 to 6,000 metres in a single day. At 5,500 metres the air holds only about half the oxygen it does at sea level. Lucy Hawkes's team followed the geese with satellite tags. When did most of them make the climb?",
+   "answer": "At night and in the cool early morning",
+   "choices": [
+    "At night and in the cool early morning",
+    "In the afternoon, on winds blowing upslope",
+    "At midday, in the warmest air of the day",
+    "When strong winds blew from behind them"
+   ],
+   "context": "Cold night air is denser, so at a given height it acts like air some hundreds of metres lower: more for the wings to push on and more oxygen in each breath, and the night winds are calm. The tags also showed the geese threading the valleys rather than crossing the summits; the highest any goose flew on the spring flight north was 6,540 metres."
+  },
+  "first_hash": "4aa3d13ab3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4aa3d13ab3",
+    "was": {
+     "question": "Bar-headed geese that winter near sea level in India fly north across the Himalayas each spring, climbing 4,000 to 6,000 metres in a single day. At 5,500 metres the air holds only about half the oxygen it does at sea level. Lucy Hawkes's team followed the geese with satellite tags. When did most of them make the climb?",
+     "answer": "At night and in the cool early morning",
+     "choices": [
+      "At night and in the cool early morning",
+      "In the afternoon, on winds blowing upslope",
+      "At midday, in the warmest air of the day",
+      "When strong winds blew from behind them"
+     ],
+     "context": "Cold night air is denser, so at a given height it acts like air some hundreds of metres lower: more for the wings to push on and more oxygen in each breath, and the night winds are calm. The tags also showed the geese threading the valleys rather than crossing the summits; the highest any goose flew on the spring flight north was 6,540 metres."
+    },
+    "why": "'When' could mean hour, weather or wind, and the day's upslope winds pointed the wrong way. The stem now tells that they climb at night and asks how that helps with thin air. NEW KEY, already taught by the card."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'When' could mean hour, weather or wind, and all four fit. Ask 'At what time of day'. Say that these geese flap all the way and do not soar, that hard flapping heats them up, and that cold air is thicker, so that it gives more lift and more oxygen in each breath."
+  },
+  "check": {
+   "of": "4b1ea68671d5",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scientificamerican.com/article/olympians-of-the-sky/",
+    "https://www.usgs.gov/publications/trans-himalayan-flights-bar-headed-geese-anser-indicus",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3574432"
+   ]
+  }
+ },
+ "cd95e3a088": {
+  "first": {
+   "question": "Ingemar Jönsson's team sent dried tardigrades, tiny animals called water bears, each shrunk into a barrel-shaped tun, into orbit on the outside of a spacecraft for ten days. Back on Earth the tuns were soaked in water to wake them. Many woke and later laid eggs, but many others never recovered. What killed most of the ones that died?",
+   "answer": "Ultraviolet light from the Sun",
+   "choices": [
+    "Ultraviolet light from the Sun",
+    "The vacuum around the spacecraft",
+    "Cosmic rays striking their bodies",
+    "The bitter cold of outer space"
+   ],
+   "context": "Tardigrades that faced only the vacuum and cosmic rays survived about as well as those kept on the ground, and many later laid eggs. Unfiltered sunlight in space carries ultraviolet light over a thousand times stronger than at Earth's surface, and under all of it only three survived; a dried tun, its body almost shut down, also outlasts cold far below any on Earth."
+  },
+  "first_hash": "d8abfef32f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d8abfef32f",
+    "was": {
+     "question": "Ingemar Jönsson's team sent dried tardigrades, tiny animals called water bears, each shrunk into a barrel-shaped tun, into orbit on the outside of a spacecraft for ten days. Back on Earth the tuns were soaked in water to wake them. Many woke and later laid eggs, but many others never recovered. What killed most of the ones that died?",
+     "answer": "Ultraviolet light from the Sun",
+     "choices": [
+      "Ultraviolet light from the Sun",
+      "The vacuum around the spacecraft",
+      "Cosmic rays striking their bodies",
+      "The bitter cold of outer space"
+     ],
+     "context": "Tardigrades that faced only the vacuum and cosmic rays survived about as well as those kept on the ground, and many later laid eggs. Unfiltered sunlight in space carries ultraviolet light over a thousand times stronger than at Earth's surface, and under all of it only three survived; a dried tun, its body almost shut down, also outlasts cold far below any on Earth."
+    },
+    "why": "All four causes fitted, and the reader asked how anyone could tell. The stem now tells the three dangers and the verdict, and asks for the comparison that proves it. NEW KEY; the card is changed to teach it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices fit. Say that every tun met the cold, the lack of air and the cosmic rays, that some lay behind filters or in the shade, and that most of these woke; then ask what killed the others."
+  },
+  "check": {
+   "of": "ca6629f8c5c3",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://scientificamerican.com/article/first-animal-that-can-survive-in-space",
+    "https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space",
+    "https://phys.org/news140092992.html",
+    "https://elib.dlr.de/55523/"
+   ]
+  }
+ }
+}

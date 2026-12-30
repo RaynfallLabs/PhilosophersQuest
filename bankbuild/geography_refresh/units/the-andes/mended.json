@@ -1,0 +1,217 @@
+{
+ "aeb1f90c46": {
+  "first": {
+   "question": "Aconcagua, about 6,960 m high, is the highest mountain anywhere outside Asia, and climbers come from around the world to try for its summit. In which country does it stand?",
+   "answer": "Argentina",
+   "choices": [
+    "Argentina",
+    "Chile",
+    "Peru",
+    "Bolivia"
+   ],
+   "context": "Aconcagua stands wholly inside Mendoza Province in western Argentina, only about 15 km from the border with Chile, which is why many people place it in Chile. It is one of the Seven Summits, the highest peaks of the seven continents."
+  },
+  "first_hash": "9eff974984",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9eff974984",
+    "was": {
+     "question": "Aconcagua, about 6,960 m high, is the highest mountain anywhere outside Asia, and climbers come from around the world to try for its summit. In which country does it stand?",
+     "answer": "Argentina",
+     "choices": [
+      "Argentina",
+      "Chile",
+      "Peru",
+      "Bolivia"
+     ],
+     "context": "Aconcagua stands wholly inside Mendoza Province in western Argentina, only about 15 km from the border with Chile, which is why many people place it in Chile. It is one of the Seven Summits, the highest peaks of the seven continents."
+    },
+    "why": "The stem gave no continent, no range and nothing that leaned to Argentina over Chile: it now places the peak in the Andes, on the eastern side of the border, in a country that reaches the Atlantic."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place the mountain: in the Andes of South America, just east of the border with Chile, or near the wine city of Mendoza. The stem gives no continent, no range and nothing that leans to Argentina over Chile."
+  },
+  "check": {
+   "of": "64031977f806",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/cerro-aconcagua-3542",
+    "https://grokipedia.com/page/Aconcagua",
+    "https://www.andeshandbook.org/en/montanismo/cerro/25/edited"
+   ]
+  }
+ },
+ "80a8b17197": {
+  "first": {
+   "question": "Quito, Ecuador's capital, lies only about 25 km south of the equator. Yet its afternoons are mild, with average highs of about 20°C, and its nights are cool all year round. What keeps Quito from being hot?",
+   "answer": "It sits high in the Andes",
+   "choices": [
+    "It sits high in the Andes",
+    "A cold sea current runs past it",
+    "Thick rainforest shades it",
+    "Cool winds blow in off the Pacific"
+   ],
+   "context": "Quito lies about 2,850 m up in a narrow Andean valley, and the air there stays cool, so the city has spring-like weather all year. The cold Humboldt Current cools the air along parts of South America's Pacific coast, but Quito lies inland, up in the mountains, and its cool air comes from its height."
+  },
+  "first_hash": "aaf61f433e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "aaf61f433e",
+    "was": {
+     "question": "Quito, Ecuador's capital, lies only about 25 km south of the equator. Yet its afternoons are mild, with average highs of about 20°C, and its nights are cool all year round. What keeps Quito from being hot?",
+     "answer": "It sits high in the Andes",
+     "choices": [
+      "It sits high in the Andes",
+      "A cold sea current runs past it",
+      "Thick rainforest shades it",
+      "Cool winds blow in off the Pacific"
+     ],
+     "context": "Quito lies about 2,850 m up in a narrow Andean valley, and the air there stays cool, so the city has spring-like weather all year. The cold Humboldt Current cools the air along parts of South America's Pacific coast, but Quito lies inland, up in the mountains, and its cool air comes from its height."
+    },
+    "why": "Ecuador has a Pacific coast and the stem did not say that Quito is inland, so sea winds and a cold current fitted too: it now does, and tells that beaches just as near the equator are hot."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that Quito is inland, and Ecuador has a Pacific coast, so sea winds and a cold current fit as well. Say that Quito lies far from the sea, and that Guayaquil, Ecuador's port, is hot all year at nearly the same distance from the equator."
+  },
+  "check": {
+   "of": "f629f7430aac",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://weatherspark.com/y/18305/Average-Weather-in-Pedernales-Ecuador-Year-Round"
+   ]
+  }
+ },
+ "79099c55c0": {
+  "first": {
+   "question": "Mount Everest, in the Himalaya, rises highest above sea level. Earth, though, bulges outward around the equator, and the summit that reaches farthest from Earth's center belongs to a snow-capped volcano close to the equator. Which volcano is it?",
+   "answer": "Chimborazo",
+   "choices": [
+    "Chimborazo",
+    "Cotopaxi",
+    "Kilimanjaro",
+    "Mount Kenya"
+   ],
+   "context": "Chimborazo, Ecuador's highest mountain, stands just south of the equator, where the bulge lifts its summit more than 2 km farther from Earth's center than Everest's. Cotopaxi, Kilimanjaro and Mount Kenya are lower peaks, so their summits do not reach as far."
+  },
+  "first_hash": "3fd29ead5a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3fd29ead5a",
+    "was": {
+     "question": "Mount Everest, in the Himalaya, rises highest above sea level. Earth, though, bulges outward around the equator, and the summit that reaches farthest from Earth's center belongs to a snow-capped volcano close to the equator. Which volcano is it?",
+     "answer": "Chimborazo",
+     "choices": [
+      "Chimborazo",
+      "Cotopaxi",
+      "Kilimanjaro",
+      "Mount Kenya"
+     ],
+     "context": "Chimborazo, Ecuador's highest mountain, stands just south of the equator, where the bulge lifts its summit more than 2 km farther from Earth's center than Everest's. Cotopaxi, Kilimanjaro and Mount Kenya are lower peaks, so their summits do not reach as far."
+    },
+    "why": "All four choices were snowy volcanoes near the equator, so only the name decided: the stem now names Chimborazo and tells the puzzle of its two heights, and the key is the reason (the bulge, which the old stem gave away). KEY CHANGED from Chimborazo."
+   },
+   {
+    "round": "p2",
+    "from": "1fabcfc567",
+    "was": {
+     "question": "Chimborazo, a snow-capped volcano in the Andes of Ecuador, stands close to the equator. Measured from the level of the sea, its summit is about 2,600 m lower than the summit of Mount Everest, far to the north in the Himalaya of Asia. Measured from the center of Earth, though, Chimborazo's summit is the farthest point of all, Everest's included. How can both be true?",
+     "answer": "Earth bulges outward around its middle",
+     "choices": [
+      "Earth bulges outward around its middle",
+      "Earth bulges outward at its two poles",
+      "Everest has sunk since it was first measured",
+      "Chimborazo rises from the deep sea floor"
+     ],
+     "context": "Earth is not a perfect ball: its spin makes it a little thicker at the equator than from pole to pole. Chimborazo, Ecuador's highest mountain, stands on that bulge, so its summit lies more than 2 km farther from Earth's center than Everest's. Everest is still the highest mountain above the level of the sea."
+    },
+    "why": "direction measured from the equator"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place it: 'in the Andes of South America, the highest mountain of Ecuador'. As told, all four choices are snowy volcanoes close to the equator."
+  },
+  "check": {
+   "of": "b09ae04d6272",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/highestpoint.html"
+   ]
+  }
+ },
+ "34662e0c78": {
+  "first": {
+   "question": "The Uros people make their homes out on Lake Titicaca, on the border of Peru and Bolivia, a lake about 3,800 m up that is often called the highest navigable lake in the world. How do the Uros live on the water?",
+   "answer": "on floating islands built of reeds",
+   "choices": [
+    "on floating islands built of reeds",
+    "in houses raised on wooden stilts",
+    "in houseboats anchored near shore",
+    "on rocky islands linked by bridges"
+   ],
+   "context": "The Uros pile up layers of totora reeds from the lake to make their islands, adding fresh reeds on top as the bottom ones rot, and they build their houses and boats of reeds too. The islands cluster near the port of Puno in Peru."
+  },
+  "first_hash": "1c484c71e9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1c484c71e9",
+    "was": {
+     "question": "The Uros people make their homes out on Lake Titicaca, on the border of Peru and Bolivia, a lake about 3,800 m up that is often called the highest navigable lake in the world. How do the Uros live on the water?",
+     "answer": "on floating islands built of reeds",
+     "choices": [
+      "on floating islands built of reeds",
+      "in houses raised on wooden stilts",
+      "in houseboats anchored near shore",
+      "on rocky islands linked by bridges"
+     ],
+     "context": "The Uros pile up layers of totora reeds from the lake to make their islands, adding fresh reeds on top as the bottom ones rot, and they build their houses and boats of reeds too. The islands cluster near the port of Puno in Peru."
+    },
+    "why": "Nothing set the answer apart from stilts or houseboats: the stem now says that trees are scarce, that a tall plant crowds the shallows, and that the families make their own ground, whose bottom rots. 'Some families', since most Uros now live on land; the card says so too."
+   },
+   {
+    "round": "p2",
+    "from": "34662e0c78",
+    "was": {
+     "question": "Lake Titicaca lies about 3,800 m up in the Andes, on the border of Peru and Bolivia. Trees are scarce on the high plain around it, but totora, a tall water plant, grows thick in the lake's shallows. Some families of the Uros people live out on the water, on ground that they make themselves. They must keep adding a fresh layer on top, for the bottom slowly rots away. How do these families live on the lake?",
+     "answer": "on floating islands built of reeds",
+     "choices": [
+      "on floating islands built of reeds",
+      "in houses raised on wooden stilts",
+      "in houseboats anchored near shore",
+      "on rocky islands linked by bridges"
+     ],
+     "context": "Totora is a reed. The Uros lay cut reeds over thick, floating mats of totora roots to make their islands, and they build houses and boats of reeds too. In the past an island could be moved away when danger came. By a count made in 2011 about 1,200 Uros lived on some 60 of these islands, near the port of Puno in Peru; many more live on land."
+    },
+    "why": "2011 count is out of date"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that hardly any trees grow at that height but that tall, buoyant reeds crowd the lake's shallows, and that the Uros could move their homes away from enemies. Nothing in the stem now sets the answer apart from stilts or houseboats."
+  },
+  "check": {
+   "of": "f7cc14e73137",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://andina.pe/agencia/noticia-censos-nacionales-2025-inei-inicia-jornada-las-islas-flotantes-los-uros-puno-1047523.aspx",
+    "https://www.gob.pe/en/institucion/inei/noticias/1260071-inei-inicia-los-censos-nacionales-2025-en-las-islas-flotantes-de-los-uros-en-puno"
+   ]
+  }
+ }
+}

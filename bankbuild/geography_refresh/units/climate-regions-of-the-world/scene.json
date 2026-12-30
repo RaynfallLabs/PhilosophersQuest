@@ -1,0 +1,166 @@
+{
+ "c6288b540e": {
+  "retell": "A graph shows a place about 25°C all year with rain in every month, at least 50 mm; I pick the place.",
+  "guessed": [
+   "how heavy the wetter months are: 'near empty' and 'about 50 mm or more' give only the lowest bar"
+  ],
+  "could_be": [
+   "a rainforest city such as Singapore, Manaus, Iquitos or Kuala Lumpur",
+   "an island in the trade winds such as Hilo or Suva"
+  ],
+  "fits": {
+   "Kano, in northern Nigeria": "no, because it is near the Sahara's edge and has a long dry season",
+   "Darwin, in northern Australia": "no, because it has a wet season and a dry one",
+   "Mumbai, on India's west coast": "no, because the monsoon brings nearly all its rain in a few months",
+   "Kisangani, on the Congo River": "could be: it is in the rainforest near the equator"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ },
+ "9b6fe8ddd0": {
+  "retell": "Konya is on a high plateau in Turkey, dry with some snow in winter, but wheat grows round it. What is its climate region?",
+  "guessed": [
+   "That about 325 mm is too little for forest and too much for a true desert"
+  ],
+  "could_be": [
+   "steppe, or semi-arid",
+   "Mediterranean, since this is Turkey",
+   "desert"
+  ],
+  "fits": {
+   "steppe": "yes, dry grassland inland, too dry for woods but good for wheat",
+   "humid continental": "no, 325 mm is not humid",
+   "Mediterranean": "could be to a reader who thinks of Turkey's coast, but the high inland plateau with winter snow rules it out",
+   "desert": "no, wheat grows there and a desert gets less than about 250 mm"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "99c2504b7d": {
+  "retell": "Bogor on Java is hot, about the same every month, and rainy all year. I must pick another city in Southeast Asia with the same climate.",
+  "guessed": [
+   "That 'climate region' means the tropical rainforest type on a climate map"
+  ],
+  "could_be": [
+   "Singapore",
+   "Kuala Lumpur",
+   "Any city near the equator with rain in every month"
+  ],
+  "fits": {
+   "Kuching, Malaysia": "could be, because Malaysia lies close to the equator, where rain falls in every month",
+   "Phnom Penh, Cambodia": "no, because it has a long dry season",
+   "Hanoi, Vietnam": "no, because it has a cool winter",
+   "Ho Chi Minh City, Vietnam": "no, because it has a dry season, though it is as hot all year"
+  },
+  "left_asking": "Where is Kuching? (On Borneo, near the equator.) Malaysia's place on the map is enough to get there.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "08ad140b09": {
+  "retell": "Shanghai is hot and muggy in summer, cool in winter and rainy all year; which American city has the same climate?",
+  "guessed": [
+   "that the east coasts of continents at the same distance from the equator share a climate"
+  ],
+  "could_be": [
+   "Atlanta",
+   "Charleston",
+   "New Orleans",
+   "Houston",
+   "Washington, D.C."
+  ],
+  "fits": {
+   "Minneapolis": "no, far too cold in winter",
+   "New Orleans": "could be: hot, muggy, rain all year, mild winter, great storms",
+   "Milwaukee": "no, too cold in winter",
+   "Los Angeles": "no, dry summers"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "c453da8830": {
+  "retell": "Houston and another great city are equally far from the equator and equally hot in July, but the other gets almost no rain; which?",
+  "guessed": [
+   "nothing about where the other city is"
+  ],
+  "could_be": [
+   "Cairo",
+   "Riyadh, a bit farther south and hotter",
+   "Phoenix, but it is farther north and wetter",
+   "Kuwait City"
+  ],
+  "fits": {
+   "Wuhan": "no, wet like Houston",
+   "New Delhi": "no, it has the monsoon rain",
+   "Cairo": "could be: a great desert city at that distance from the equator",
+   "Shiraz": "no, dry, but it has winter rain, though I must weigh 25 mm to see it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "4705cb996c": {
+  "retell": "Harbin in north-east China has bitter winters and warm, rainy summers though it is as far north as mild Venice; what climate region is it in?",
+  "guessed": [
+   "why it is so much colder than Venice: far inland winds are not said, but the climate facts are"
+  ],
+  "could_be": [
+   "humid continental",
+   "continental",
+   "subarctic, if I did not weigh the warm summers"
+  ],
+  "fits": {
+   "tundra": "no, tundra has no warm summer",
+   "subarctic": "no, its summers are short and cool, though I must weigh the word 'warm' to see it",
+   "humid continental": "could be: bitter winter and warm, wet summer",
+   "marine west coast": "no, that has mild winters"
+  },
+  "left_asking": "Why is it so much colder than Venice? A fair next question, but the climate facts given settle this one",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b07"
+ },
+ "1bd7c4b854": {
+  "retell": "Tokyo has a rainy season in June and July, hot summers, typhoons in autumn and a mild January with little snow; which climate region is that?",
+  "guessed": [],
+  "could_be": [
+   "humid subtropical"
+  ],
+  "fits": {
+   "marine west coast": "no, because summers there are cool and Japan is on the east side of its continent",
+   "tropical wet": "no, because January is only 5 degrees",
+   "humid subtropical": "could be: hot wet summer, mild winter",
+   "humid continental": "no, because its winters are long and freezing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "dd4d222c0f": {
+  "retell": "Yellowknife in northern Canada has very cold winters and short mild summers, with spruce and birch woods; farther north no trees grow; Siberia has the same climate.",
+  "guessed": [
+   "The name of the region between the tundra and the prairie kind; it has to be known"
+  ],
+  "could_be": [
+   "subarctic"
+  ],
+  "fits": {
+   "humid continental": "no, because that is Winnipeg's, with a longer summer",
+   "steppe": "no, because woods grow there",
+   "subarctic": "could be; bitter winters, short summers and spruce woods",
+   "tundra": "no, because trees still grow there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ }
+}

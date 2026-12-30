@@ -413,3 +413,31 @@ F47. Wrong choices for F46 (none keyed by any unit): Epicurus, Letter to Menoece
     https://classics.mit.edu/Epicurus/menoec.html ; https://www.gutenberg.org/files/5682/5682-h/5682-h.htm ; https://www.gutenberg.org/cache/epub/51356/pg51356-images.html
 
 Revision notes: 642cc0e71b (the "walk beside me" misattribution, F22) is dropped; who-really-said-it teaches misattribution. Pascal's diversion (F25) and Machiavelli (F38) are no longer used as wrong choices; Sartre's politics (F39) stay in the context of 1b225e1fc7 only. Keyed-elsewhere wrong choices after the revision (one per question at most): fef1a965f7 Pascal's silence; 4f37a32516 Kierkegaard's faith (Isaac); 1b225e1fc7 Hobbes's no right to rebel; 3a1800aacc Marcel's coinage (sartre-and-beauvoir); 372915fdf7 Marx's Thesis XI (if marx-and-the-record keys it). Neither "One must imagine Sisyphus happy" nor the essay's opening line appears in any stem, choice or context.
+
+## Mending facts (added 2026-12-28, round p1)
+
+F48. Cut off, 1942-1944. Tuberculosis brought Camus from Algeria to the French mountains in 1942 on medical advice (London Review of Books: a doctor "advised him to spend the winter in the French mountains"; French Wikipedia: at Le Chambon-sur-Lignon "en 1942-1943", where he found matter for La Peste). His wife Francine went back to Oran in October. The Allied landings in North Africa (8 November 1942) cut him off from his family (London Review of Books), and the Germans then occupied the south of France (Wikipedia, Case Anton). "Francine stayed in Algeria from 1942 until 1944" and rejoined him after the Liberation of Paris (EBSCO). He was "working away at La Peste" meanwhile (London Review of Books). At the outbreak of war the army had refused him because of his tuberculosis (Wikipedia; Grokipedia).
+    https://www.lrb.co.uk/v19/n20/rw-johnson/mediterranean-man ; https://ebsco.com/research-starters/history/albert-camus ; https://en.wikipedia.org/wiki/Case_Anton ; https://fr.wikipedia.org/wiki/Albert_Camus ; https://en.wikipedia.org/wiki/Albert_Camus
+
+F49. The Plague, the story. The first warnings are "met with denial", and officials are "slow to accept that the situation is serious"; the town is quarantined; Cottard "becomes wealthy as a major smuggler"; people are cut off from those they love, and are reunited when the gates open; Rambert, a visiting journalist, wants to get back to the woman he loves in Paris (Wikipedia); Tarrou starts "volunteer sanitation squads" (Grokipedia). The reading of the plague as the Occupation "gained traction immediately after the book's 1947 publication" (Grokipedia); Camus "made no effort to conceal" that it could be read so (IEP).
+    https://en.wikipedia.org/wiki/The_Plague_(novel) ; https://grokipedia.com/page/The_Plague_(novel) ; https://iep.utm.edu/camus/
+
+F50. QUOTATIONS. The Sisyphus chapter again (O'Brien, Hanover text): the stone "would fall back of its own weight"; Sisyphus is "powerless and rebellious"; his wretched condition "is what he thinks of during his descent"; "If this myth is tragic, that is because its hero is conscious"; "Where would his torture be, indeed, if at every step the hope of succeeding upheld him?"; "His fate belongs to him"; "The workman of today works everyday in his life at the same tasks, and his fate is no less absurd."
+    https://history.hanover.edu/courses/excerpts/111camus.html
+
+F51. QUOTATIONS. The Rebel, Part One (Bower; archive.org text): "What is a rebel? A man who says no"; "A slave who has taken orders all his life, suddenly decides that he cannot obey some new command"; the slave asserts himself "for the sake of everyone in the world", for something he has "in common with other men"; "I rebel - therefore we exist."
+    https://archive.org/stream/in.ernet.dli.2015.507721/2015.507721.The-Rebel_djvu.txt
+
+F52. Frantz Fanon (a wrong choice for F15, in place of Hannah Arendt): born 20 July 1925 at Fort-de-France, Martinique; a psychiatrist in Algeria from 1953 to January 1957; his first book, Black Skin, White Masks, came out in 1952, and The Wretched of the Earth, which defends the right of colonized people to use violence, in 1961. Not keyed by any unit.
+    https://en.wikipedia.org/wiki/Frantz_Fanon
+
+F53. QUOTATIONS. The Nobel banquet speech, City Hall, Stockholm, 10 December 1957, on his generation: "These men, who were born at the beginning of the First World War, who were twenty when Hitler came to power" were "confronted as a completion of their education with the Spanish Civil War, the Second World War, the world of concentration camps", and "must today rear their sons and create their works in a world threatened by nuclear destruction."
+    https://speakola.com/arts/tag/ALGIERS ; https://www.nobelprize.org/prizes/literature/1957/camus/speech/ (refused the fetch; the search result shows the same text)
+
+F54. The 1945 interview again: "I am not an existentialist"; he and Sartre were surprised to see their names linked; the only book of ideas he had published, The Myth of Sisyphus, was aimed against existentialist philosophers (Philosophy Now, no. 115). Being and Nothingness (1943) had 722 pages (Grokipedia). Sartre and Camus were still friends in 1945 (F18: the break was in 1952).
+    https://www.philosophynow.org/issues/115/Why_Camus_Was_Not_An_Existentialist ; https://grokipedia.com/page/Being_and_Nothingness
+
+F55. The Albert Camus Society on the sport line, once more: Camus thought that politicians and religious leaders often wrapped morality in complicated systems, sometimes to serve their own interests; the ethic he meant is loyalty to friends, courage and playing fair.
+    https://www.camus-society.com/camus-football
+
+F56. CORRECTION to every fact above on Camus and the label "existentialist". Two interviews, not one. (1) Les Nouvelles litteraires, 15 November 1945: "No, I am not an existentialist"; he and Sartre differed, and his one book of ideas was aimed at the existentialist philosophers. (2) Servir, 20 December 1945 (OEuvres completes II, p. 659): "I am not a philosopher. I do not believe sufficiently in reason to believe in a system." The Stanford Encyclopedia runs the two together. Found by the fact-checker of round k13 (Carlos Levy on Persee; a note in Esprit; Michel Onfray, L'ordre libertaire, p. 16).

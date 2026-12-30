@@ -25,7 +25,7 @@
    "tier": 1,
    "topic": "three-teachers-of-athens",
    "strand": "words",
-   "question": "Aristotle opened one of his books with a famous line. Which line was it?",
+   "question": "Aristotle, a Greek thinker of about 2,400 years ago, studied almost everything, from the stars to fish. His book the Metaphysics searches for the deepest causes of things. It opens with a famous line about people. A sign that the line is true, he wrote next, is that people love to look at things even when they gain nothing by it. What is the line?",
    "answer": "All men by nature desire to know.",
    "choices": [
     "All men by nature desire to know.",
@@ -33,9 +33,12 @@
     "The unexamined life is not worth living.",
     "You cannot step twice into the same stream."
    ],
-   "context": "Aristotle began his Metaphysics with these words, and his own life fit them: he studied almost everything. \"Man is the measure of all things\" was said by Protagoras, the line about the stream is how Plato reported Heraclitus, and the line about the unexamined life is Socrates's.",
+   "context": "Aristotle began the Metaphysics with these words. He saw the wish to know even in small things, such as the pleasure people take in simply looking, and his own life fit the line. \"Man is the measure of all things\" was said by Protagoras, and the line about the stream is how Plato reported Heraclitus. The line about the unexamined life was spoken at a trial in Athens, and Plato wrote it down.",
    "facts": [
+    "F14",
+    "F15",
     "F16",
+    "F42",
     "F20",
     "F21",
     "F6"
@@ -46,7 +49,7 @@
    "tier": 1,
    "topic": "three-teachers-of-athens",
    "strand": "ideas",
-   "question": "Socrates waited in an Athens prison to drink poison hemlock, and his friend Crito came with a plan to help him escape. Socrates answered that what matters most is \"not living, but living well.\" What did he mean?",
+   "question": "An Athens court had sentenced the philosopher Socrates to death, and he was in prison, waiting to drink poison. His old friend Crito had men ready to get him out, and friends far away who would keep him safe. But running away meant breaking the law of Athens. Socrates said no, and told Crito that what matters most is \"not living, but living well.\" What did he mean?",
    "answer": "Doing what is right matters more than staying alive.",
    "choices": [
     "Doing what is right matters more than staying alive.",
@@ -54,9 +57,12 @@
     "Enjoying life matters more than living a long time.",
     "Getting everything one wants matters more than self-control."
    ],
-   "context": "In Plato's Crito, Socrates said that living well and living rightly are the same thing, so he would not run away if running away was wrong. Valuing an enjoyable life over a long one was Epicurus's idea, living as simply as possible was the way of Diogenes, and getting everything one wants is what Callicles argues for in Plato's Gorgias.",
+   "context": "In Plato's Crito, Socrates said that living well and living rightly are the same thing. The only question left for him was whether running away would be wrong. He judged that it would, so he stayed. Valuing an enjoyable life over a long one was Epicurus's idea, living as simply as possible was the way of Diogenes, and getting everything one wants is what Callicles argues for in Plato's Gorgias.",
    "facts": [
+    "F5",
+    "F7",
     "F8",
+    "F43",
     "F22",
     "F23",
     "F27"
@@ -89,7 +95,7 @@
    "tier": 1,
    "topic": "three-teachers-of-athens",
    "strand": "lives",
-   "question": "Socrates lived all his life in Athens, a democracy, where the citizens ran the city themselves and any citizen could stand up in the assembly and speak his mind. How did Socrates spend his days there?",
+   "question": "Socrates lived in Athens about 2,400 years ago. The city was a democracy, where any citizen was free to speak his mind. Many men there were sure that they were wise, and Socrates wanted to find out whether it was true. How did he spend his days trying to find out?",
    "answer": "Questioning anyone he met in the marketplace",
    "choices": [
     "Coaching rich young men to win debates, for a fee",
@@ -97,10 +103,11 @@
     "Lecturing to students in a grove outside the walls",
     "Sharing secret teachings with sworn followers"
    ],
-   "context": "In the agora, the marketplace of Athens, Socrates questioned politicians, poets, craftsmen and anyone else who would answer him, using the freedom to speak that the democracy gave every citizen; yet in 399 BC a jury of about 500 citizens of that same democracy sentenced him to death. Coaching young men to win debates for a fee was the trade of the paid teachers called sophists, Plato and Aristotle lectured at their schools in groves outside the city walls, and the followers of Pythagoras swore to keep his teachings secret.",
+   "context": "In the agora, the marketplace of Athens, Socrates questioned politicians, poets, craftsmen and anyone else who would answer him, and he found that many who thought themselves wise were not. He used the freedom to speak that the democracy gave every citizen; yet in 399 BC a jury of about 500 citizens of that same democracy sentenced him to death. Coaching young men to win debates for a fee was the trade of the paid teachers called sophists, Plato and Aristotle lectured at their schools in groves outside the city walls, and the followers of Pythagoras swore to keep his teachings secret.",
    "facts": [
     "F36",
     "F37",
+    "F44",
     "F3",
     "F5",
     "F38",
@@ -114,20 +121,22 @@
    "tier": 1,
    "topic": "three-teachers-of-athens",
    "strand": "lives",
-   "question": "Socrates lived in Athens about 2,400 years ago, more than a hundred years after the first Greek philosophers. The Roman writer Cicero later said that Socrates was the first to do something. What was it?",
-   "answer": "Ask how to live, instead of studying the stars",
+   "question": "The first Greek philosophers asked about the sun, the stars and what all things are made of. More than a hundred years later, Socrates told the people of Athens that they cared too much for money and fame. The Roman writer Cicero said that Socrates was the first to bring philosophy down from the heavens and into people's homes. What did Socrates ask about?",
+   "answer": "What is good, and how people should live",
    "choices": [
-    "Teach that the Earth is round like a ball, not flat",
-    "Predict an eclipse of the sun, when day turns to night",
-    "Ask how to live, instead of studying the stars",
-    "Charge young men a fee for teaching them"
+    "What the sun and the moon are made of",
+    "What to say in court to win over a jury",
+    "What is good, and how people should live",
+    "What makes a city rich and its army strong"
    ],
-   "context": "Cicero wrote that Socrates was the first to bring philosophy down from the heavens into cities and homes, to ask about life and about good and evil; the philosophers before him, beginning with Thales more than a century earlier, had studied the stars and what the world is made of. Thales was said to be the first to predict an eclipse of the sun, Pythagoras the first to call the Earth round, and Protagoras, a paid teacher of Socrates's own time, the first to charge a fee.",
+   "context": "Cicero, writing about 350 years after Socrates died, said that he made philosophy ask about life, and about good and evil. The philosophers before him, beginning with Thales, had studied the stars and what the world is made of. At his trial Socrates was accused of teaching that the sun is a stone, and he answered that this was Anaxagoras's idea, not his own. How to win over a jury was what the paid teachers called sophists taught.",
    "facts": [
     "F40",
     "F41",
     "F1",
-    "F25"
+    "F45",
+    "F46",
+    "F38"
    ],
    "grade_note": "Placing Socrates about 2,400 years ago, a century after the first Greek philosophers, is the 5th-grade timeline; what he did with philosophy in that age, turning it from the sky to how people should live, is the one big idea a 10-year-old can carry away."
   },
@@ -141,9 +150,9 @@
     "Love of wisdom",
     "Love of argument",
     "Love of beauty",
-    "Love of honour"
+    "Love of honor"
    ],
-   "context": "Philosophy joins two Greek words, philos, loving, and sophia, wisdom. Greek made other \"love of\" words the same way: philologia, love of argument and learning, philokalia, love of beauty, and philotimia, love of honour. Plato sorted people by what they love most: wisdom, honour or gain.",
+   "context": "Philosophy joins two Greek words, philos, loving, and sophia, wisdom. Greek made other \"love of\" words the same way: philologia, love of argument and learning, philokalia, love of beauty, and philotimia, love of honor. Plato sorted people by what they love most: wisdom, honor or gain.",
    "facts": [
     "F18",
     "F19",
@@ -155,7 +164,7 @@
    "tier": 1,
    "topic": "three-teachers-of-athens",
    "strand": "ideas",
-   "question": "Teachers still use a way of teaching named after Socrates, the Socratic method. What does a teacher using it do?",
+   "question": "Socrates lived in Athens about 2,400 years ago. He wrote no books, and he said that he was never anyone's teacher. He wanted people to think things out for themselves. Yet teachers still use his way of teaching, and they call it the Socratic method. What does a teacher who uses it do?",
    "answer": "Asks one question after another",
    "choices": [
     "Asks one question after another",
@@ -163,9 +172,12 @@
     "Has students learn poems by heart",
     "Has students read lessons from books"
    ],
-   "context": "Socrates taught by asking question after question; in Plato's dialogue Meno he says he is not teaching a boy anything, only asking him. Long display speeches were the way of the paid teachers called sophists, Athenian schoolboys learned the poets by heart, and in Plato's Phaedrus Socrates complains that a written book cannot answer a question.",
+   "context": "Socrates asked one question after another, so that the other person had to find the answer, or find out that he did not know it. In Plato's dialogue Meno he says he is not teaching a boy anything, only asking him. Long display speeches were the way of the paid teachers called sophists, Athenian schoolboys learned the poets by heart, and in Plato's Phaedrus Socrates complains that a written book cannot answer a question.",
    "facts": [
+    "F1",
+    "F2",
     "F4",
+    "F47",
     "F24",
     "F31",
     "F32"
@@ -176,18 +188,21 @@
    "tier": 1,
    "topic": "three-teachers-of-athens",
    "strand": "lives",
-   "question": "Socrates is the main figure in most of the books that Plato wrote. What kind of books are they?",
-   "answer": "Conversations written like plays",
+   "question": "Socrates wrote nothing down. He spent his days in Athens talking with people about what they believed. Plato, who knew him, later wrote many books, and Socrates is the main figure in most of them. Plato himself never says a word in them. How did Plato write these books?",
+   "answer": "As conversations written like plays",
    "choices": [
-    "Conversations written like plays",
-    "Long poems about gods and heroes",
-    "Histories of the wars of the Greeks",
-    "Stories of the lives of famous men"
+    "As conversations written like plays",
+    "As letters from Socrates to his friends",
+    "As lessons, with Plato explaining his ideas",
+    "As long poems about gods and heroes"
    ],
-   "context": "Plato wrote dialogues: conversations set down like plays, in which Socrates questions the people he meets and Plato himself never speaks. Long poems about gods and heroes were Homer's, Thucydides wrote the history of the great war between Athens and Sparta, and Plutarch told the lives of famous Greeks and Romans some four centuries after Plato.",
+   "context": "Plato's books are called dialogues. In them Socrates talks with the people he meets, and each speaker has his say, as in a play. Plato never steps in to tell readers who is right, so they are drawn into thinking it through for themselves. Long poems about gods and heroes were Homer's.",
    "facts": [
-    "F34",
+    "F2",
+    "F3",
     "F9",
+    "F34",
+    "F48",
     "F35"
    ],
    "grade_note": "That Plato wrote his books as conversations starring his teacher is the first thing 5th-grade units on Greek thinkers say about his work, and the four kinds of Greek books are concrete to a 10-year-old."

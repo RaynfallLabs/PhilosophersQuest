@@ -4,7 +4,7 @@
   {
    "tier": 5,
    "topic": "reading-the-big-bang-in-light",
-   "question": "Astronomers measure a galaxy's red shift from the dark lines in its spectrum, each of which marks one exact colour of light. In the light of one distant galaxy, every line has moved toward red, and every wave reaches Earth twice as long as when it set out. What do astronomers read from that doubling?",
+   "question": "Astronomers measure a galaxy's red shift from the dark lines in its spectrum, each of which marks one exact color of light. In the light of one distant galaxy, every line has moved toward red, and every wave reaches Earth twice as long as when it set out. What do astronomers read from that doubling?",
    "answer": "Distances between galaxies have doubled since then",
    "choices": [
     "Distances between galaxies have doubled since then",
@@ -12,7 +12,7 @@
     "The light has slowed to half its speed on the trip",
     "Dust along the way has reddened the galaxy's light"
    ],
-   "context": "Light's waves stretch with space itself as the universe expands, so waves twice as long mean that the distances between galaxies have doubled while the light was travelling: the universe was then half its present size. A galaxy itself does not swell, because its own gravity holds it together, and light's speed in empty space never changes. Dust reddens a galaxy's colour by soaking up more blue light than red, but it cannot move the lines; only a true red shift moves them.",
+   "context": "Light's waves stretch with space itself as the universe expands, so waves twice as long mean that the distances between galaxies have doubled while the light was traveling: the universe was then half its present size. A galaxy itself does not swell, because its own gravity holds it together, and light's speed in empty space never changes. Dust reddens a galaxy's color by soaking up more blue light than red, but it cannot move the lines; only a true red shift moves them.",
    "facts": [
     "F1",
     "F2",
@@ -44,22 +44,23 @@
   {
    "tier": 5,
    "topic": "reading-the-big-bang-in-light",
-   "question": "Fred Hoyle and his allies, who never accepted the Big Bang, held that the background glow was starlight soaked up and given off again by specks of dust in space. John Mather's team on the Cosmic Background Explorer (COBE) satellite, launched in 1989, measured the glow's brightness at each wavelength. It fitted almost perfectly the curve of a blackbody, the smooth glow that a perfect absorber of light gives off by its heat alone. Why did that fit count against the dust?",
+   "question": "The sky glows faintly with microwaves from every direction. Most astronomers took this glow for heat left over from the Big Bang. Fred Hoyle, who never accepted the Big Bang, held that it was starlight, soaked up by specks of dust in space and given off again. Dust does warm in starlight, and it lies both close to stars and far from them. Anything solid, however cold, gives off a glow that makes a smooth curve on a graph, strongest at one wavelength, and each temperature has a curve of its own. John Mather's team measured the sky's glow with the Cosmic Background Explorer (COBE) satellite, launched in 1989. It fitted the curve of one single temperature almost perfectly. Why did that fit count against the dust?",
    "answer": "Dust at many temperatures would blend many curves",
    "choices": [
     "Dust at many temperatures would blend many curves",
-    "Dust gives off no light at the glow's wavelengths",
+    "Dust at so low a temperature gives off no glow",
     "Dust would glow in bright lines, not a smooth curve",
-    "Starlight passes through dust without warming it"
+    "Dust soaks up starlight without growing any warmer"
    ],
-   "context": "A blackbody's curve is set by its temperature alone, whatever it is made of, and the glow matched one curve at 2.725 degrees above absolute zero to within 50 parts in a million; specks of dust scattered near and far, some warmer and some cooler, would add up to a blend that no single curve fits. Dust does soak up starlight, warming to between 10 and 100 degrees above absolute zero, and gives off a smooth glow at these wavelengths, so it fails for none of the other reasons. The Big Bang explains the pure curve as light that was once in balance with the hot, dense gas of the young universe.",
+   "context": "Dust near a star is warmer than dust far from one, so its glow would be a mixture of many curves, and no single curve fits such a mixture. The glow of the sky matched one curve, at 2.725 degrees above absolute zero, to within 50 parts in a million. Hoyle and his allies turned to tiny whiskers of iron, which could blend the light far more evenly than ordinary dust, but few other astronomers were persuaded that space holds a haze of them. The Big Bang explains the glow as light that was once in balance with the hot, dense gas of the young universe.",
    "facts": [
     "F8",
     "F10",
     "F11",
     "F12",
     "F13",
-    "F32"
+    "F32",
+    "F37"
    ],
    "grade_note": "Ninth graders learn to ask which result would tell two explanations apart, and COBE's curve is the measurement that settled the background glow's origin."
   },
@@ -86,36 +87,39 @@
   {
    "tier": 5,
    "topic": "reading-the-big-bang-in-light",
-   "question": "Calculations of the universe's first few minutes predict that its ordinary matter came out about three-quarters hydrogen and one-quarter helium by mass. Astronomers test the prediction in glowing clouds of gas in small galaxies that hold very few elements heavier than helium. Why do they choose such clouds?",
+   "question": "Calculations of the universe's first few minutes predict that its ordinary matter came out about three-quarters hydrogen and one-quarter helium by mass. The heavier elements, such as carbon and oxygen, came later. Stars made them, and many of those stars scattered them into the gas of space when they died. Astronomers can measure the helium in glowing clouds of gas, lit up by hot, bright stars inside them, whether a cloud is rich in heavier elements or poor in them. To test the prediction, though, they choose clouds in small galaxies that hold very few heavier elements. Why do they choose such clouds?",
    "answer": "Stars have added the least helium to them",
    "choices": [
     "Stars have added the least helium to them",
     "Their weak gravity cannot pull in helium from outside",
-    "Heavy elements would hide the light of helium",
+    "Their stars are too dim to drown out helium's light",
     "Their helium has had the least time to leak away"
    ],
-   "context": "Stars burn hydrogen into helium and also forge the heavier elements, so gas worked over by many stars carries extra helium, while clouds with almost no heavy elements are nearly as the first minutes left them. There the helium comes out near 24.5 percent by mass, close to the prediction, and the first minutes made about ten times more helium than all the stars since. Fred Hoyle himself, with Roger Tayler in 1964, argued that the universe holds too much helium for its stars to have made.",
+   "context": "Stars burn hydrogen into helium as well as forging the heavier elements, so a cloud with few heavier elements is one that stars have done little to, and its helium is nearly as the first minutes left it. There the helium comes out near 24.5 percent by mass, close to the prediction. By one estimate the first minutes made about ten times more helium than all the stars since. Fred Hoyle, who never accepted the Big Bang, himself argued with Roger Tayler in 1964 that the universe holds too much helium for its stars to have made.",
    "facts": [
+    "F8",
     "F17",
     "F18",
     "F19",
-    "F20"
+    "F20",
+    "F36"
    ],
    "grade_note": "HS-ESS1-2 names the three-quarters hydrogen, one-quarter helium match as evidence for the Big Bang, and choosing gas that stars have least changed is a ninth-grade lesson in ruling out another source."
   },
   {
    "tier": 5,
    "topic": "reading-the-big-bang-in-light",
-   "question": "Every star, planet and cloud of gas that astronomers have ever seen is made of ordinary matter, the stuff of atoms. The Wilkinson Microwave Anisotropy Probe (WMAP), launched in 2001, and the European Planck satellite after it mapped the ripples in the background glow far more finely than before. How strong the ripples are at each size depends on what the universe is made of. How much of it does ordinary matter make up?",
-   "answer": "About a twentieth",
+   "question": "The oldest light that reaches Earth is a faint glow of microwaves, left over from the young universe, that comes from every part of the sky. It has ripples in it, patches a tiny bit warmer or cooler than the rest, and how strong they are at each size depends on what the universe is made of. NASA's Wilkinson Microwave Anisotropy Probe (WMAP), launched in 2001, and the European satellite Planck after it mapped the ripples finely. Both found that ordinary matter, everything made of atoms, whether it shines or not, comes to just one twentieth or so of all the matter and energy in the universe. What is all the rest?",
+   "answer": "It is something that no one has yet identified",
    "choices": [
-    "About a twentieth",
-    "About a quarter",
-    "About half",
-    "Nearly all of it"
+    "It is something that no one has yet identified",
+    "It is gas too thin and cold to give off any light",
+    "It is dead stars too dark for telescopes to see",
+    "It is single atoms spread all through empty space"
    ],
-   "context": "Planck's map of 2013 put ordinary matter, the atoms, at about 4.9 percent, dark matter at about 26.8 percent and dark energy at about 68.3 percent, and the universe's age at 13.8 billion years; WMAP had found much the same. Dark matter's pull and dark energy's push show in what they do, but neither has been identified, so about 95 percent of the universe is stuff whose nature no one yet knows. The data hold an honest puzzle too: the expansion rate worked out from the glow disagrees with the rate measured from nearby galaxies.",
+   "context": "Thin gas, dead stars and stray atoms are all ordinary matter, so they are counted in the twentieth already. Planck's map of 2013 put ordinary matter at about 4.9 percent, dark matter at about 26.8 percent and dark energy at about 68.3 percent. Astronomers know those two by what they do, dark matter by its pull and dark energy by the speeding up of the universe's expansion, but what either one is, no one yet knows. The data hold another open puzzle: the expansion rate worked out from the glow disagrees with the rate that most teams measure from nearby galaxies.",
    "facts": [
+    "F9",
     "F16",
     "F24",
     "F27"
@@ -125,34 +129,35 @@
   {
    "tier": 5,
    "topic": "reading-the-big-bang-in-light",
-   "question": "Fritz Zwicky worked out in 1933, from the shifts in their light that Edwin Hubble and Milton Humason had measured, how fast the galaxies of the Coma Cluster, a swarm of more than a thousand, move about inside it. They darted about at some 1,000 kilometres a second, far faster than the gravity of all the cluster's stars could hold together. What did Zwicky conclude?",
+   "question": "Fritz Zwicky, an astronomer in California, studied the Coma Cluster in 1933, a swarm of at least a thousand galaxies. From the shifts in their light that others had measured, he worked out how fast the galaxies dart about inside it: some 1,000 kilometers a second. The gravity of all the cluster's shining stars was far too weak to hold galaxies moving so fast. But he saw a sign that such swarms do not break up. If they did, lone galaxies ought to be racing through space at speeds like that, and astronomers had found none that did. What did Zwicky conclude?",
    "answer": "Far more matter is there than can be seen",
    "choices": [
     "Far more matter is there than can be seen",
     "The cluster is flying apart and will scatter",
-    "Gravity pulls harder over such vast distances",
-    "The measured speeds must be far too high"
+    "Its stars hold less matter than they seem to",
+    "Gravity does not reach from galaxy to galaxy"
    ],
-   "context": "Zwicky called the unseen stuff dunkle Materie, dark matter, and his idea was overlooked for decades. Modern studies confirm his inference and put dark matter at about nine-tenths of the cluster's mass, though what it is remains unknown. A few physicists still test a rival idea, that gravity itself works differently where its pull is very weak.",
+   "context": "If the cluster holds together though the pull of its stars is far too weak, something unseen must be adding to the pull. Zwicky called it dunkle Materie, dark matter, and he called the puzzle unsolved; for decades few took it up. Modern studies confirm his inference and put dark matter at about nine-tenths of the cluster's mass, though what it is remains unknown. A few physicists still test a rival idea, that gravity itself works differently where its pull is very weak.",
    "facts": [
     "F21",
     "F24",
-    "F28"
+    "F28",
+    "F33"
    ],
    "grade_note": "Ninth graders reason from measured motion to the mass that gravity needs, and Zwicky's cluster is the first evidence for dark matter, an honest open question."
   },
   {
    "tier": 5,
    "topic": "reading-the-big-bang-in-light",
-   "question": "Vera Rubin and Kent Ford measured how fast glowing clouds of gas circle the centre of the Andromeda Galaxy, out to its edges, and reported in 1970. Around the Sun, which holds almost all of the Solar System's mass, Neptune circles far more slowly than Mercury. In Andromeda the outer clouds circle about as fast as the inner ones. What did that show about the galaxy's mass?",
+   "question": "Vera Rubin and Kent Ford measured how fast glowing clouds of gas circle the center of the Andromeda Galaxy, out to its edges, and reported in 1970. Around the Sun, which holds almost all of the Solar System's mass, Neptune circles far more slowly than Mercury. In Andromeda the outer clouds circle about as fast as the inner ones. What did that show about the galaxy's mass?",
    "answer": "Much of it lies far out, where little light shines",
    "choices": [
     "Much of it lies far out, where little light shines",
-    "Nearly all of it sits in the bright centre",
+    "Nearly all of it sits in the bright center",
     "It is spread out through the disk just as its starlight is",
     "There is less of it than its starlight suggests"
    ],
-   "context": "If most of the mass sat in the bright centre, or were spread out as the starlight is, the outer clouds would circle more slowly, as Neptune does; keeping their speed means the mass inside their orbits keeps growing outward, so the galaxy must sit in a vast halo of unseen matter, five to ten times the mass that can be seen. Rubin and others found the same flat curves in galaxy after galaxy, 21 spirals in one study of 1980. Rubin herself did not rule out other explanations, and what dark matter is remains unknown: no detector has yet confirmed a particle of it.",
+   "context": "If most of the mass sat in the bright center, or were spread out as the starlight is, the outer clouds would circle more slowly, as Neptune does; keeping their speed means the mass inside their orbits keeps growing outward, so the galaxy must sit in a vast halo of unseen matter, five to ten times the mass that can be seen. Rubin and others found the same flat curves in galaxy after galaxy, 21 spirals in one study of 1980. Rubin herself did not rule out other explanations, and what dark matter is remains unknown: no detector has yet confirmed a particle of it.",
    "facts": [
     "F22",
     "F23",
@@ -164,20 +169,22 @@
   {
    "tier": 5,
    "topic": "reading-the-big-bang-in-light",
-   "question": "A Type Ia supernova, the blast of one kind of exploding star, peaks at nearly the same brightness every time, so how bright one looks shows how far away it is. Saul Perlmutter's team, and a rival team with Brian Schmidt and Adam Riess, measured distant ones, expecting gravity to be slowing the universe's expansion. In 1998 both teams found the distant supernovae fainter than expected. What did they conclude?",
+   "question": "A Type Ia supernova is one kind of exploding star. Each peaks at nearly the same brightness, so how faint one looks shows how far away it is. Saul Perlmutter's team, and a rival team led by Brian Schmidt with Adam Riess in it, used distant ones to trace how the universe has grown. Astronomers knew that space is expanding, and they expected gravity to be slowing it down. In 1998 both teams reported a surprise. The supernovae were fainter even than a steady expansion, with no slowing at all, would make them. Ordinary dust would have reddened their light, and the teams saw too little reddening to blame it. What did they conclude?",
    "answer": "The expansion has been speeding up",
    "choices": [
     "The expansion has been speeding up",
     "The expansion has been slowing even faster",
-    "Dust between the galaxies had dimmed them",
-    "Such stars exploded more dimly long ago"
+    "The expansion has kept to one steady pace",
+    "The expansion has come to a complete stop"
    ],
-   "context": "Fainter meant farther: at the same red shift, the light had been travelling longer than a slowing expansion allows, so the universe grew more slowly long ago than it does now, and the expansion has been speeding up for the last 5 or 6 billion years. Astronomers correct for dust by the way it reddens light as it dims it, later studies found no strong sign that such stars were dimmer long ago, and maps of galaxies and of the background glow have since given the same answer. Perlmutter, Schmidt and Riess shared the 2011 Nobel Prize in Physics, and the cause was named dark energy, but what it is, no one yet knows.",
+   "context": "Fainter meant farther. The light had been traveling longer than even a steady expansion allows, so the universe must have grown more slowly long ago than it has since. The teams also compared the light of near and distant blasts and found them alike. The cause was named dark energy, though what it is, no one yet knows, and Perlmutter, Schmidt and Riess shared the 2011 Nobel Prize in Physics. In 2025 a team in South Korea argued that such blasts were dimmer long ago and that the expansion is now slowing; an international team, Riess and Schmidt among them, answered in 2026 that the speeding up holds, and the argument goes on.",
    "facts": [
     "F25",
     "F26",
     "F27",
-    "F30"
+    "F30",
+    "F34",
+    "F35"
    ],
    "grade_note": "Ninth-grade science teaches reading distance from a standard candle's brightness, and the 1998 supernovae are the evidence that the expansion is speeding up, with its cause still open."
   }

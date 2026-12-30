@@ -1,0 +1,146 @@
+{
+ "694ed54b14": {
+  "retell": "A mitt stops a fastball; I am asked which way net force and acceleration point while it slows.",
+  "guessed": [],
+  "could_be": [
+   "both backward, against the ball's motion, toward the pitcher"
+  ],
+  "fits": {
+   "The force forward, the acceleration back": "no, because acceleration follows the net force",
+   "Both of them forward, the way it flew": "no, because then it would speed up",
+   "Both of them back toward the pitcher": "could be, it is slowing",
+   "The force back, the acceleration forward": "no, because acceleration follows the net force"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "6bb36c25da": {
+  "retell": "A dad pulls one girl on a light sled on smooth ice, then the same girl and two friends of the same mass. How much harder must he pull for the same acceleration?",
+  "guessed": [
+   "that the sled's mass and the friction are small enough to ignore: 'light' and 'smooth ice' say so"
+  ],
+  "could_be": [
+   "three times as hard"
+  ],
+  "fits": {
+   "Just as hard as before": "no, because more mass needs more force for the same acceleration",
+   "Three times as hard": "could be: three girls, three times the mass on a light sled",
+   "Twice as hard": "no, because two climb on, making three girls, not two",
+   "A little harder, for the extra friction": "no, because it is the mass that counts and the ice is smooth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "46adde2b1d": {
+  "retell": "A rocket in deep space burns with steady thrust while it loses most of its mass as fuel. How does its acceleration change?",
+  "guessed": [],
+  "could_be": [
+   "it grows as the mass falls"
+  ],
+  "fits": {
+   "It drops to zero once the craft is fast": "no, because the push goes on",
+   "It grows as the craft gets lighter": "could be: same force, less mass",
+   "It stays the same, as the push does": "no, because the mass falls",
+   "It shrinks as the fuel runs low": "no, because less mass means more, not less"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "93ce58ca98": {
+  "retell": "A ball is kicked along flat grass and rolls away; the boot touches it for a split second. When is it fastest?",
+  "guessed": [],
+  "could_be": [
+   "just as it leaves the boot"
+  ],
+  "fits": {
+   "The instant it leaves his boot": "could be: the push has ended and nothing has yet slowed it",
+   "Just as his boot first strikes it": "no, because it has barely started",
+   "A moment after it leaves his boot": "no, because after the boot there is only friction",
+   "Midway through the boot's push on it": "no, because the boot is still pushing it faster"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "7fcc917549": {
+  "retell": "A cart of fixed mass is pulled at 1, 2, 3 and 4 newtons with almost no friction; the graph of acceleration against pull has what shape?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a straight line rising from zero"
+  ],
+  "fits": {
+   "A line that rises, then levels off": "no, because nothing holds it back at a larger pull",
+   "A straight line rising from zero": "could be: twice the pull gives twice the acceleration",
+   "A curve that grows ever steeper": "no, because equal steps of force give equal steps of acceleration",
+   "A flat line lying along zero": "no, because a pulled cart does accelerate"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "9c223d0d70": {
+  "retell": "On the airless Moon Scott is about to drop a hammer and a feather; pull and mass are both so many times larger for the hammer. Compare their accelerations.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the same"
+  ],
+  "fits": {
+   "A little more than the feather's": "no, because pull and mass grew by just the same number of times",
+   "The same as the feather's": "could be; the same pull for each bit of mass",
+   "Many times the feather's": "no, because it forgets the hammer's larger mass",
+   "Far less than the feather's": "no, because it forgets the hammer's larger pull"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "3b6251df27": {
+  "retell": "A tackler of twice the mass hits a ball carrier; they push on each other far harder than the ground does. Compare accelerations.",
+  "guessed": [
+   "nothing; the ground is set aside"
+  ],
+  "could_be": [
+   "the carrier's is twice as large, the opposite way"
+  ],
+  "fits": {
+   "It is twice the tackler's": "could be; the same push on half the mass",
+   "It is four times the tackler's": "no, because the mass is only half, not a quarter",
+   "It is half the tackler's": "no, because that turns the rule round",
+   "It is just the same as the tackler's": "no, because the masses differ"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "e422397088": {
+  "retell": "An astronaut's mass must be checked in orbit, where a scale reads nothing. How is it done?",
+  "guessed": [],
+  "could_be": [
+   "A machine pulls or bounces him with a known force or spring, and times how he moves"
+  ],
+  "fits": {
+   "By working it out from his height and the size of his waist": "no, because that is a guess at volume or build, not mass",
+   "By balancing him against metal masses on a pan balance": "no, because a pan balance needs weight, and there is none",
+   "By giving him a known push and measuring his acceleration": "yes: force and acceleration give mass",
+   "By measuring how much space his body fills in a water tank": "no, because that gives volume, and water will not lie in a tank there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ }
+}

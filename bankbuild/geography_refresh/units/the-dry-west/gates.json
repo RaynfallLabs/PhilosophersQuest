@@ -34,12 +34,14 @@
    "info": [],
    "flag": []
   },
-  "f0818f5887": {
+  "6f7ff0a29e": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.36 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "voice: too_long(94>85)"
+   ],
    "flag": []
   },
   "7958e3ee9a": {
@@ -74,10 +76,12 @@
    "info": [],
    "flag": []
   },
-  "d2591ae356": {
+  "7e3d3ed9d1": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(94>85)"
+   ],
    "flag": []
   }
  },

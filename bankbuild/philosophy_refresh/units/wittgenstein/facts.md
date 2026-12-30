@@ -412,3 +412,80 @@ fortune, trained as a teacher and taught in village schools until 1926, worked f
 built his sister's house (1926-28), and returned to philosophy only in 1929 (SEP: gardener, teacher, architect;
 F7, F8, F10).
    https://plato.stanford.edu/entries/wittgenstein/ ; https://en.wikipedia.org/wiki/Ludwig_Wittgenstein
+
+## Added in the mending (2026-12-28)
+
+F40. Who "them" were. Malcolm, A Memoir (1958), on the last night: "Before losing consciousness he said to Mrs.
+Bevan (who was with him throughout the night) 'Tell them I've had a wonderful life!' By 'them' he undoubtedly meant
+his close friends." Then the lines of F37 ("I am inclined to believe that his life was fiercely unhappy"). Read in the
+archive.org full text.
+   https://archive.org/details/norman-malcolm-georg-henrik-wright-ludwig-wittgenstein-ludwig-wittgenstein-a-memoir
+
+F41. How he lived. Georg Henrik von Wright, a friend and pupil, in the "Biographical Sketch" printed with Malcolm's
+Memoir: "One of his first steps after his return from the war was to give away all his money. Henceforth a great
+simplicity, at times even an extreme frugality, became characteristic of his life."; of his rooms, "A bed, a table, and
+a few deckchairs were all he had of furniture"; "Tolstoy exercised a strong influence on Wittgenstein's view of life,
+and also led him to study the Gospels."; "From 1920 to 1926 he taught in various remote villages in the districts of
+Schneeberg and Semmering in Lower Austria"; "This suited his wish for a simple and secluded life. In other ways it did
+not suit him well."; "The author of the Tractatus thought he had solved all philosophical problems. It was consistent
+with this view that he should give up philosophy." (He also thought of entering a monastery, and worked as a gardener's
+assistant with the monks at Hutteldorf: so no wrong choice may say that he turned to a monastery.)
+   https://archive.org/details/norman-malcolm-georg-henrik-wright-ludwig-wittgenstein-ludwig-wittgenstein-a-memoir
+
+F42. Any language can be put into any other. Tractatus 3.343 (Ogden): "Definitions are rules for the translation of one
+language into another. Every correct symbolism must be translatable into every other according to such rules. It is this
+which all have in common." So 5.6 speaks of language as such, not of German against English (F16).
+   https://people.umass.edu/klement/tlp/tlp.html ; https://www.gutenberg.org/files/5740/5740-t/5740-t.tex
+
+F43. What the ladder is for. Tractatus 4.112 (Ogden): "Philosophy is not a theory but an activity." SEP (Wittgenstein,
+2.3-2.4): the book is to be used in order to climb on it, so as to "see the world rightly", and after that it "must be
+recognized as nonsense and be thrown away"; interpreters disagree: older readings held that it points to something that
+cannot be said, more recent ones "tend to take nonsense more seriously as exactly that - nonsense".
+   https://people.umass.edu/klement/tlp/tlp.html ; https://plato.stanford.edu/entries/wittgenstein/
+
+F44. QUOTATIONS, Philosophical Investigations (Anscombe). Section 6, on the builders' language of section 2: "But in the
+language of section 2 it is not the purpose of the words to evoke images."; "Don't you understand the call 'Slab!' if you
+act upon it in such-and-such a way?" Section 23 lists language-games: giving orders, making a joke, "Asking, thanking,
+cursing, greeting, praying." Section 27: "Think of exclamations alone, with their completely different functions. Water!
+Away! Ow! Help! Fine! No! Are you inclined still to call these words 'names of objects'?" Section 244: "A child has hurt
+himself and he cries; and then adults talk to him and teach him exclamations and, later, sentences." Section 246: "other
+people very often know when I am in pain." (So the beetle is no doubt about other minds: F34.)
+   archive.org/details/philosophicalinvestigations_20191119 (6, 23, 27, 244, 246)
+
+F45. "What is time?" and the muddle. Investigations 89 quotes Augustine (Confessions XI.14): "quid est ergo tempus? si nemo
+ex me quaerat scio; si quaerenti explicare velim, nescio" (what, then, is time? if nobody asks me, I know; if I want to
+explain it to one who asks, I do not know). Section 90: "Our investigation is therefore a grammatical one", clearing away
+"Misunderstandings concerning the use of words". 126: "Since everything lies open to view there is nothing to explain. For
+what is hidden, for example, is of no interest to us." 133: "the philosophical problems should completely disappear." (The
+talk of dinners and trains in the question is an illustration, not his.) The fly-bottle was a real glass trap: "Flies
+enter the bottle in search of food and are then unable to escape", since they make for the light and not for the dark top
+where the entry hole is (Wikipedia, Fly-killing device).
+   archive.org/details/philosophicalinvestigations_20191119 (89, 90, 126, 133) ; https://en.wikipedia.org/wiki/Fly-killing_device
+
+F46. Tolstoy in the war. Wikipedia: he found Tolstoy's The Gospel in Brief at a bookshop in Tarnow and carried it
+everywhere, so that his fellow soldiers knew him as "the man with the gospels"; Grokipedia: he carried it constantly and
+said that it "virtually kept [him] alive". Tolstoy "was a Russian count, army officer, and author"; he took to "renouncing
+aristocratic luxuries to emulate the simplicity of Russian peasants", "engaged in manual farm labor, plowing fields and
+shoemaking at Yasnaya Polyana", and argued in What I Believe (1884) that "property ownership itself was intrinsically
+evil" (Grokipedia, Leo Tolstoy).
+   https://en.wikipedia.org/wiki/Ludwig_Wittgenstein ; https://grokipedia.com/page/Ludwig_Wittgenstein ; https://grokipedia.com/page/Leo_Tolstoy
+
+F47. Wrong choices for the last words. Karl Popper, born in Vienna in July 1902 and so a boy in the First World War, taught
+at the London School of Economics from 1946 and died in 1994 (popper-and-kuhn F1, F2). Martin Heidegger served the last ten
+months of that war for Germany, mostly in a weather unit, taught at Marburg and Freiburg, and died at Freiburg in 1976
+(Wikipedia). Bertrand Russell opposed the war and died in 1970 (F29).
+   https://en.wikipedia.org/wiki/Martin_Heidegger ; https://grokipedia.com/page/Karl_Popper
+
+F48. The man Frege named. Russell wrote to Frege on 16 June 1902 about the contradiction in his system, by which "the laws of
+arithmetic" were to "be derived solely from logical principles"; Frege answered on 22 June, "acknowledging the antinomy's
+severity" (Grokipedia, Gottlob Frege; Wikipedia, Russell's paradox). In 1910 Russell was "reappointed lecturer at Trinity
+College, Cambridge"; 1911: "Meets Wittgenstein" (SEP, Russell). Principia Mathematica came out in 1910, 1912 and 1913, with
+Whitehead, who had taught Russell at Trinity and who left for London in 1910 (bertrand-russell F8, F9). Wittgenstein came to
+Russell's rooms at Trinity on 18 October 1911, and by November Russell had decided that he was a genius (Wikipedia). G. H.
+Hardy (7 February 1877 - 1 December 1947), mathematician, was a Fellow of Trinity from 1900 and lecturer in mathematics there
+1906-1919 (Grokipedia). G. E. Moore's main field was ethics (Wikipedia). The maths bank keeps the paradox itself: it is named
+here only as "a contradiction", and is not keyed.
+   https://grokipedia.com/page/Gottlob_Frege ; https://en.wikipedia.org/wiki/Russell%27s_paradox ; https://plato.stanford.edu/entries/russell/ ; https://en.wikipedia.org/wiki/Ludwig_Wittgenstein ; https://grokipedia.com/page/G._H._Hardy ; https://en.wikipedia.org/wiki/G._E._Moore
+
+F49. The Blue Book (dictated 1933-34), on "What is length?", "What is meaning?": "We are up against one of the great sources of philosophical bewilderment: a substantive makes us look for a thing that corresponds to it." It says the same of the noun "time" (p. 6). "Table" beside "time" is our illustration.
+    https://faculty.fiu.edu/~hauptli/Wittgenstein'sBlueBook.html

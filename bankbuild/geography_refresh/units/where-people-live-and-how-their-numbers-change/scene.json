@@ -1,0 +1,120 @@
+{
+ "26f97ab5f2": {
+  "retell": "A small country has half its people crowded round the capital and the lowest birth rate of any country in 2023. I am to name it.",
+  "guessed": [
+   "Which part of the world it is in",
+   "Why births are so few; not needed to name it"
+  ],
+  "could_be": [
+   "South Korea",
+   "Japan or Singapore if I did not know the figures"
+  ],
+  "fits": {
+   "Japan": "no, because Tokyo's area holds less than half its people, and its birth rate is low but not the lowest",
+   "North Korea": "no, because Pyongyang is not so big and its birth rate is not the lowest",
+   "South Korea": "could be, and Seoul's crowding and the record low birth rate are both in the news",
+   "Italy": "no, because Rome holds only a small share of Italians"
+  },
+  "left_asking": "Why do so few there have children? It does not matter more than naming the country.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "74478003d2": {
+  "retell": "An independent country of grass, mountains and desert has the fewest people for its land. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Mongolia"
+  ],
+  "fits": {
+   "Kazakhstan": "no, more people for its land, though it has the same kinds of land",
+   "Australia": "no, a little more crowded and not known for this",
+   "Namibia": "no, close, but a little more crowded",
+   "Mongolia": "could be: the emptiest country"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "a753f696ab": {
+  "retell": "A population pyramid shows ages; one country has the youngest people of all, half under about 15, and a desert town called Agadez. Name the country.",
+  "guessed": [
+   "which part of Africa Agadez is in; the stem does not say Africa or the Sahara"
+  ],
+  "could_be": [
+   "Niger",
+   "Mali or Chad, if I did not know Agadez"
+  ],
+  "fits": {
+   "Nigeria": "no, not a desert in the north, and not the very youngest",
+   "Chad": "no, very young too and with desert in the north, but Agadez is not there",
+   "Niger": "could be: the youngest country of all, and Agadez",
+   "Mali": "no, very young too, but its famous desert town is Timbuktu"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "22fe627a64": {
+  "retell": "India's people nearly doubled in number from 1951 to 1981; I am asked why.",
+  "guessed": [
+   "that the growth came from births and deaths and not from migration"
+  ],
+  "could_be": [
+   "death rates fell while birth rates stayed high",
+   "families had more children than before",
+   "people moved in from neighboring lands",
+   "better harvests"
+  ],
+  "fits": {
+   "Its birth rate rose fast while its death rate stayed high": "no, because it was deaths that changed after 1950; that is the idea tested",
+   "Its birth rate and its death rate both fell fast": "no, because then the number would not have grown so",
+   "Its birth rate and its death rate both stayed high": "no, because the two would nearly cancel",
+   "Its death rate fell fast while its birth rate stayed high": "yes: the second stage of population change, as taught in 9th grade"
+  },
+  "left_asking": "Why did the death rate fall? (vaccines, the war on malaria, food in bad years); a good next question, but the answer fits what is taught",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
+ },
+ "f8db4bfd92": {
+  "retell": "If half of all Americans moved into Iowa it would be as crowded as the most crowded of the larger countries; which country?",
+  "guessed": [
+   "The US population, about 335 million, to do the sum"
+  ],
+  "could_be": [
+   "Bangladesh"
+  ],
+  "fits": {
+   "Bangladesh": "could be: about 1,150 people on each square km",
+   "Japan": "no, because it is far less crowded",
+   "the Netherlands": "no, because it has about half as many to the square km",
+   "India": "no, because it has far more land for its people"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
+ "843a97dcf7": {
+  "retell": "A company in one country gave up baby diapers for adult ones, because births are few and the old are many; half its people are over 49 and its numbers have fallen since about 2010.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Japan"
+  ],
+  "fits": {
+   "Japan": "could be; the oldest large country, shrinking since about 2010",
+   "Spain": "no, because it is not the oldest large country",
+   "Italy": "no, though it is old too; the median of 49 and 'the oldest of any large country' belong to Japan",
+   "Germany": "no, because its number has not been falling since 2010"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ }
+}

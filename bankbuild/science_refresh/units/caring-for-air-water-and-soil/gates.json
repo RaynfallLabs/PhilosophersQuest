@@ -8,16 +8,22 @@
    "info": [],
    "flag": []
   },
-  "bc4ca1fe25": {
+  "be81307d45": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: Total record cost 554 chars > tier 2 hard cap 504 (target 480 + 5%)",
+    "voice: too_long(85>70)"
+   ],
    "flag": []
   },
-  "6918892ad7": {
+  "f6508cbcdc": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: Total record cost 512 chars > tier 2 hard cap 504 (target 480 + 5%)",
+    "voice: too_long(72>70)"
+   ],
    "flag": []
   },
   "7d82ea1906": {
@@ -26,11 +32,12 @@
    "info": [],
    "flag": []
   },
-  "0dd40430a7": {
+  "972a26e9c4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(29<30)"
+    "length_budget: Total record cost 534 chars > tier 2 hard cap 504 (target 480 + 5%)",
+    "voice: long(63>55)"
    ],
    "flag": []
   },
@@ -40,7 +47,7 @@
    "info": [],
    "flag": []
   },
-  "7d51873cf9": {
+  "830ebfbee4": {
    "fail": [],
    "warn": [],
    "info": [],

@@ -1,0 +1,116 @@
+{
+ "09a68fc8d3": {
+  "retell": "Surgeons tied off chest arteries for angina; Cobb gave some patients only the skin cuts, told no one which they had, and as many got better in each group. What did it show?",
+  "guessed": [],
+  "could_be": [
+   "the tying itself did nothing; people felt better from believing they had been treated",
+   "both operations worked"
+  ],
+  "fits": {
+   "The patients' chest pain had been imagined all along": "no, because they had a real lack of blood to the heart",
+   "Both the tying and the skin cuts had mended the heart": "no, because a cut in the skin does not reach the heart",
+   "The tying of the arteries added nothing to the relief": "could be; that is just what equal results say",
+   "Any small operation on the chest can cure angina": "no, because feeling better is not being cured"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "ca6813493b": {
+  "retell": "In a trial for MS some patients had real plasma exchange and some a fake; two doctors examined each, one who knew and one who did not. Only those who knew saw a benefit. What does it show?",
+  "guessed": [],
+  "could_be": [
+   "knowing the treatment biased the doctors' scores",
+   "the treatment probably did not work"
+  ],
+  "fits": {
+   "Knowing the treatment had tilted the doctors' scores": "could be: same patients, same day, only the knowledge differed",
+   "The sham treatment had made its patients worse": "no, because both doctors would have seen that",
+   "The patients' belief in the treatment had made them better": "no, because both doctors would have seen that",
+   "The blinded doctors had missed a benefit the others saw": "no, because an unblinded doctor is the one with cause to see what he hopes for; tests blinding"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "72abaf6135": {
+  "retell": "In the 1954 trial 57 per 100,000 dummy children and 16 per 100,000 vaccinated ones got paralytic polio; a school of 1,000 runs the test alone and sees no polio in either half; what does that show?",
+  "guessed": [
+   "nothing; I can work out that under one case was to be expected"
+  ],
+  "could_be": [
+   "nothing either way, for the school is too small",
+   "that the vaccine makes no difference, if I am careless"
+  ],
+  "fits": {
+   "Nothing either way, as so few cases were to be expected": "could be: 57 in 100,000 comes to less than one child in 500",
+   "That polio had not reached the school that season": "no, because no cases in so few children happens by luck anyway",
+   "That the vaccine failed, since the dummy half did as well": "no, because the dummy half would have had none or one in any case",
+   "That the school's children were already immune to polio": "no, because nothing tells us that they were immune"
+  },
+  "left_asking": "none; the rates in the stem let me count the cases to expect",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "86981d2a1d": {
+  "retell": "Lind kept twelve like cases in one berth on one diet and gave each pair its own remedy; the fruit pair mended fastest. What do the other five pairs rule out?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "that time, rest, the berth or the shared diet did the healing"
+  ],
+  "fits": {
+   "That those two had been the mildest cases to begin with": "no, because the other pairs say nothing about how sick the two were; he chose like cases for that",
+   "That luck alone had made those two mend faster": "no, because two men are few and luck is not ruled out",
+   "That rest and the ship's food alone had healed the two": "could be; the others had the same rest and food and did not mend so",
+   "That the oranges alone would have healed the two as fast": "no, because no pair had oranges alone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "1a411d63c2": {
+  "retell": "Lind chose who got what and gave seawater to the sickest; a doctor could match groups by hand, but today chance deals the patients out. I am asked what chance adds to matching.",
+  "guessed": [
+   "nothing; the matching is on how sick they are, which can be seen"
+  ],
+  "could_be": [
+   "it evens out the differences nobody knows of or can measure",
+   "it keeps the doctor's own wishes out of the choice"
+  ],
+  "fits": {
+   "It makes the patients a fair sample of all the sick": "no, because who gets into the trial is not what is dealt out by chance",
+   "It evens out, on average, differences no one checked": "could be; matching only evens out what the doctor can see and measure",
+   "It keeps each patient from knowing his own treatment": "no, because that is blinding, and chance does not do it",
+   "It makes the two groups alike in every way": "no, because twelve patients or a thousand can still differ by luck"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "cb2e97ae52": {
+  "retell": "Beecher said a third were eased by dummy pills; later readers of the same trials found no proof. Which other group would show the pill's own work?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "patients given no pill or treatment at all"
+  ],
+  "fits": {
+   "Healthy people given the dummy pill, followed the same way": "no, because they had no illness to get over",
+   "Patients given no pill at all, followed the same way": "could be; they show how many mend with nothing at all",
+   "Patients given the real drug, followed the same way": "no, because that shows what the drug does beyond the dummy",
+   "Patients told openly that their pill was a dummy": "no, because they still get a dummy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ }
+}

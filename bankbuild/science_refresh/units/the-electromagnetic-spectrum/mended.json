@@ -1,0 +1,48 @@
+{
+ "f9aef6e714": {
+  "first": {
+   "question": "William Herschel spread sunlight into its colors with a glass prism in 1800 and moved a thermometer with a blackened bulb from color to color. Its readings climbed from violet to red. Then he set the bulb in the dark just beyond the red, and it read warmer than in any color. What was warming the thermometer there?",
+   "answer": "Rays in sunlight that eyes cannot see",
+   "choices": [
+    "Rays in sunlight that eyes cannot see",
+    "The room, growing warmer as he worked",
+    "The glass prism, warmed by the Sun",
+    "Its black paint, which warms even in the dark"
+   ],
+   "context": "Two more thermometers, blackened the same way, lay out of the light the whole time, and every color read warmer than they did, so neither the room nor the black paint was warming the bulb. Herschel found that the invisible rays reflect and bend through glass just as light does. They are now known to be a kind of light: he called them calorific rays, and today they are called infrared."
+  },
+  "first_hash": "ec10b398be",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ec10b398be",
+    "was": {
+     "question": "William Herschel spread sunlight into its colors with a glass prism in 1800 and moved a thermometer with a blackened bulb from color to color. Its readings climbed from violet to red. Then he set the bulb in the dark just beyond the red, and it read warmer than in any color. What was warming the thermometer there?",
+     "answer": "Rays in sunlight that eyes cannot see",
+     "choices": [
+      "Rays in sunlight that eyes cannot see",
+      "The room, growing warmer as he worked",
+      "The glass prism, warmed by the Sun",
+      "Its black paint, which warms even in the dark"
+     ],
+     "context": "Two more thermometers, blackened the same way, lay out of the light the whole time, and every color read warmer than they did, so neither the room nor the black paint was warming the bulb. Herschel found that the invisible rays reflect and bend through glass just as light does. They are now known to be a kind of light: he called them calorific rays, and today they are called infrared."
+    },
+    "why": "The stem now gives the two other thermometers, which rule out the room, the prism and the paint."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The readings rose all the while he worked, so a warming room fits. Say that two other thermometers set to the side, out of the colors, stayed as they were."
+  },
+  "check": {
+   "of": "10cd415b762a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-107057/",
+    "https://www.aps.org/apsnews/2024/02/william-herschel-invisible-light"
+   ]
+  }
+ }
+}

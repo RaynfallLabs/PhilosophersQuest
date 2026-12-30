@@ -1,0 +1,97 @@
+{
+ "2af904f629": {
+  "first": {
+   "question": "Alexander Fleming named his mold's bacteria-killing substance penicillin in a paper of 1929. Yet for about ten years after that, almost no one used it to treat a sick person. What held it back?",
+   "answer": "No one could purify it before it broke down",
+   "choices": [
+    "No one could purify it before it broke down",
+    "It harmed white blood cells as well as germs",
+    "A patent kept other laboratories from making it",
+    "It sickened the animals it was injected into"
+   ],
+   "context": "Penicillin falls apart quickly, and neither Fleming's assistants nor Harold Raistrick's team in 1932 could get it out of the mold broth pure. It did not harm white blood cells, nor the mice and rabbits Fleming injected, and no patent stood in the way: Fleming sent samples of his mold to other researchers, and patents on ways of making penicillin came only in the 1940s, in the United States. From 1939 Ernst Chain, Howard Florey and Norman Heatley at Oxford found how to extract and keep it, the work that the press long credited to Fleming alone."
+  },
+  "first_hash": "bc80562be2",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "bc80562be2",
+    "was": {
+     "question": "Alexander Fleming named his mold's bacteria-killing substance penicillin in a paper of 1929. Yet for about ten years after that, almost no one used it to treat a sick person. What held it back?",
+     "answer": "No one could purify it before it broke down",
+     "choices": [
+      "No one could purify it before it broke down",
+      "It harmed white blood cells as well as germs",
+      "A patent kept other laboratories from making it",
+      "It sickened the animals it was injected into"
+     ],
+     "context": "Penicillin falls apart quickly, and neither Fleming's assistants nor Harold Raistrick's team in 1932 could get it out of the mold broth pure. It did not harm white blood cells, nor the mice and rabbits Fleming injected, and no patent stood in the way: Fleming sent samples of his mold to other researchers, and patents on ways of making penicillin came only in the 1940s, in the United States. From 1939 Ernst Chain, Howard Florey and Norman Heatley at Oxford found how to extract and keep it, the work that the press long credited to Fleming alone."
+    },
+    "why": "Harm to animals and a patent explained the ten years as well. The stem now says that the animals were unharmed, that no patent was taken and that chemists tried and gave up; the white-blood-cell choice gives way to one that schooling rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "What Fleming had already found: 'He had injected it into a rabbit and a mouse and dropped it on white blood cells, and it harmed none of them; he took out no patent.' Without it, sick animals or harmed white cells explain the ten years just as well to a reader who does not know the story."
+  },
+  "check": {
+   "of": "65c83091573c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The writer feared that the key comes mostly by striking out. The reason is the real and the main one: a paper in Nature of 1944 (seen in a search extract) says that Fleming, and also Clutterbuck, Lovell and Raistrick, \"concluded that penicillin is a very unstable substance and therefore not likely to be a practicable antiseptic, and the matter rested there\" until 1939. The stem's two groups who gave up point to it.",
+   "sources": [
+    "https://nature.com/articles/153040a0.pdf",
+    "https://grokipedia.com/page/Discovery_of_penicillin",
+    "https://en.wikipedia.org/wiki/History_of_penicillin"
+   ]
+  }
+ },
+ "7599982f46": {
+  "first": {
+   "question": "Howard Florey's team at Oxford, among them Ernst Chain and Norman Heatley, gave eight mice a deadly dose of streptococcus bacteria on 25 May 1940, then gave four of them penicillin. By the early hours of the next morning, all four untreated mice were dead and the four treated ones were alive. What did this show that Alexander Fleming's own tests had not?",
+   "answer": "That it could save an animal from an infection",
+   "choices": [
+    "That it could save an animal from an infection",
+    "That it did an animal no harm when injected",
+    "That it worked against streptococci, not only staphylococci",
+    "That it would cure sick people as it cured mice"
+   ],
+   "context": "Fleming had shown that penicillin worked against streptococci as well as staphylococci in a dish and did injected mice and rabbits no harm, but he never treated an infected animal, the crucial step; the four untreated mice proved the dose of bacteria was deadly. Whether it would cure people too had still to be tried, and the first patients were treated early in 1941. The 1945 Nobel Prize went to Fleming, Florey and Chain, and the rule of three winners at most left Heatley out."
+  },
+  "first_hash": "0a3e5014e4",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0a3e5014e4",
+    "was": {
+     "question": "Howard Florey's team at Oxford, among them Ernst Chain and Norman Heatley, gave eight mice a deadly dose of streptococcus bacteria on 25 May 1940, then gave four of them penicillin. By the early hours of the next morning, all four untreated mice were dead and the four treated ones were alive. What did this show that Alexander Fleming's own tests had not?",
+     "answer": "That it could save an animal from an infection",
+     "choices": [
+      "That it could save an animal from an infection",
+      "That it did an animal no harm when injected",
+      "That it worked against streptococci, not only staphylococci",
+      "That it would cure sick people as it cured mice"
+     ],
+     "context": "Fleming had shown that penicillin worked against streptococci as well as staphylococci in a dish and did injected mice and rabbits no harm, but he never treated an infected animal, the crucial step; the four untreated mice proved the dose of bacteria was deadly. Whether it would cure people too had still to be tried, and the first patients were treated early in 1941. The 1945 Nobel Prize went to Fleming, Florey and Chain, and the rule of three winners at most left Heatley out."
+    },
+    "why": "The stem never said what Fleming's own tests had been, so two other choices fitted. It now says that he had killed streptococci in dishes and had injected healthy animals without harm."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Fleming had done: he had seen the mold's juice kill many kinds of bacteria, streptococci among them, in glass dishes, and had injected it into healthy animals without harm, but had never treated a sick one. Without that, two other choices fit."
+  },
+  "check": {
+   "of": "6ae30d72b4b9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_penicillin",
+    "https://grokipedia.com/page/Discovery_of_penicillin",
+    "https://www.path.ox.ac.uk/centenary/our-history/the-discovery-of-penicillin"
+   ]
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "7ad2936e2a": {
+  "retell": "New York State's Capitol has a famously costly stairway. Which city is the state's capital?",
+  "guessed": [
+   "That it may not be New York City."
+  ],
+  "could_be": [
+   "Albany",
+   "New York City to one who does not know"
+  ],
+  "fits": {
+   "Albany": "could be: it is the state capital",
+   "Buffalo": "no, not the capital",
+   "Rochester": "no, not the capital",
+   "New York City": "no, the largest city but not the state capital, which is what is being tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
+ },
+ "ac4e16c836": {
+  "retell": "The Freedom Trail runs through the capital of Massachusetts. Which city?",
+  "guessed": [],
+  "could_be": [
+   "Boston"
+  ],
+  "fits": {
+   "Worcester": "no, not the capital",
+   "Boston": "yes",
+   "Salem": "no, not the capital",
+   "Springfield": "no, not the capital"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "29737a2aec": {
+  "retell": "The Liberty Bell is on show in a hall near Independence Hall. Which city?",
+  "guessed": [
+   "That the country is the United States; it says only the country"
+  ],
+  "could_be": [
+   "Philadelphia"
+  ],
+  "fits": {
+   "New York City": "no, because Independence Hall is not there",
+   "Philadelphia": "could be: the home of Independence Hall",
+   "Boston": "no, because Independence Hall is not there",
+   "Washington, D.C.": "no, because Independence Hall is not there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "2b9fc007a6": {
+  "retell": "Vermont's capital is the smallest state capital, with Ceres on its gold dome. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Montpelier"
+  ],
+  "fits": {
+   "Augusta": "no, Maine",
+   "Concord": "no, New Hampshire",
+   "Montpelier": "could be: Vermont's capital",
+   "Burlington": "no, Vermont's largest city and not the capital"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ },
+ "2d590f61e2": {
+  "retell": "The Statue of Liberty stands on an island in a great harbor where immigrants came; which city?",
+  "guessed": [],
+  "could_be": [
+   "New York"
+  ],
+  "fits": {
+   "New York City": "could be: the statue's harbor",
+   "Boston": "no, because the statue is not there",
+   "Philadelphia": "no, because the statue is not there",
+   "Baltimore": "no, because the statue is not there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
+ "c5e558aa10": {
+  "retell": "Acadia National Park has granite mountains by the Atlantic, and the sun strikes its highest one first in the country for part of the year. I am asked which state.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Maine"
+  ],
+  "fits": {
+   "Maine": "could be, and it is the easternmost state",
+   "New Hampshire": "no, because it has only a scrap of coast",
+   "New York": "no, because it is farther south and west",
+   "Massachusetts": "no, because it is farther south and west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "ea8e4854a6": {
+  "retell": "A sandy strip shaped like a bent arm sticks out from Massachusetts into the Atlantic. Name it.",
+  "guessed": [],
+  "could_be": [
+   "Cape Cod"
+  ],
+  "fits": {
+   "Cape Henlopen": "no, in Delaware",
+   "Cape Ann": "no, in Massachusetts but short and rocky",
+   "Cape Cod": "could be: the bent arm of Massachusetts",
+   "Cape May": "no, in New Jersey"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b10"
+ }
+}

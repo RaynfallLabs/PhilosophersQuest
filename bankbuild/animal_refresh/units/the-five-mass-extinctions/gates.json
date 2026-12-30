@@ -2,64 +2,76 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "f89597e8e8": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "98b221edbc": {
+  "b4dd0c4204": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 419 > 360"
+    "length_budget: length_budget: stem 698 > 360",
+    "voice: too_long(130>85)"
    ],
    "flag": []
   },
-  "2f78772f8e": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "ca71b4d67c": {
+  "0230cae3f6": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 372 > 360"
+    "length_budget: length_budget: stem 755 > 360",
+    "voice: too_long(127>85)"
    ],
    "flag": []
   },
-  "6374b17d8d": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.48 > 1.30"
-   ],
-   "info": [
-    "length_budget: length_budget: stem 376 > 360"
-   ],
-   "flag": []
-  },
-  "7603d6a16f": {
+  "eeec0f9b7b": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 375 > 360"
+    "length_budget: length_budget: stem 576 > 360",
+    "voice: too_long(105>85)"
    ],
    "flag": []
   },
-  "84d10efcfa": {
+  "a0623c0296": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 392 > 360"
+    "length_budget: length_budget: stem 646 > 360",
+    "voice: too_long(121>85)"
    ],
    "flag": []
   },
-  "eb0f09289b": {
+  "80bb87b286": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 667 > 360",
+    "voice: too_long(114>85)"
+   ],
+   "flag": []
+  },
+  "8f59680820": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 579 > 360",
+    "voice: too_long(103>85)"
+   ],
+   "flag": []
+  },
+  "3153bbd02f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 626 > 360",
+    "voice: too_long(106>85)"
+   ],
+   "flag": []
+  },
+  "0cdf61620f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 682 > 360",
+    "voice: too_long(125>85)"
+   ],
    "flag": []
   }
  },

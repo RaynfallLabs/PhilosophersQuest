@@ -1,0 +1,93 @@
+{
+ "4345b27dfd": {
+  "first": {
+   "question": "Turf-roofed wooden houses crowd Tinganes, a small point of land in a North Atlantic capital where an assembly first met in Viking times. Ringed by the ocean, the town was never warmer than 22°C or colder than -11°C from 1961 to 2021, and its warmest month averages only about 7°C above its coldest. Which capital is it?",
+   "answer": "Tórshavn",
+   "choices": [
+    "Reykjavík",
+    "Nuuk",
+    "Tórshavn",
+    "St. John's"
+   ],
+   "context": "Tórshavn, capital of the Faroe Islands, lies about halfway between Iceland and Norway, and the ocean all round keeps its winters mild and its summers cool; its assembly, which first met on Tinganes, moved to the town square in 1856. Reykjavík's warmest month is about 11°C above its coldest, Nuuk's about 16°C and St. John's about 21°C, and all three have known cold below -24°C."
+  },
+  "first_hash": "052ca8e66b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "052ca8e66b",
+    "was": {
+     "question": "Turf-roofed wooden houses crowd Tinganes, a small point of land in a North Atlantic capital where an assembly first met in Viking times. Ringed by the ocean, the town was never warmer than 22°C or colder than -11°C from 1961 to 2021, and its warmest month averages only about 7°C above its coldest. Which capital is it?",
+     "answer": "Tórshavn",
+     "choices": [
+      "Reykjavík",
+      "Nuuk",
+      "Tórshavn",
+      "St. John's"
+     ],
+     "context": "Tórshavn, capital of the Faroe Islands, lies about halfway between Iceland and Norway, and the ocean all round keeps its winters mild and its summers cool; its assembly, which first met on Tinganes, moved to the town square in 1856. Reykjavík's warmest month is about 11°C above its coldest, Nuuk's about 16°C and St. John's about 21°C, and all three have known cold below -24°C."
+    },
+    "why": "Reykjavík fitted all that a student could know (a North Atlantic capital, turf houses, a Viking assembly). The stem now names and places the Faroe Islands and says why the sea keeps the weather even."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Reykjavík fits all that a student could know (North Atlantic, turf houses, a Viking assembly); only the name Tinganes or the thermometer figures decide. Place it: the capital of eighteen steep green islands between Scotland and Iceland that govern themselves under the Danish crown and are named for their sheep."
+  },
+  "check": {
+   "of": "0e5665fb3242",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/T%C3%B3rshavn"
+   ]
+  }
+ },
+ "b39d38de0c": {
+  "first": {
+   "question": "A violent wind rushing down from the high mountains through the Linth valley fanned the fire that destroyed about two-thirds of the Swiss town of Glarus, nearly 600 buildings, in May 1861. Which wind was it?",
+   "answer": "the foehn",
+   "choices": [
+    "the mistral",
+    "the bora",
+    "the sirocco",
+    "the foehn"
+   ],
+   "context": "The foehn is a warm, dry wind that pours down the far side of a mountain range, famous in the valleys of the Alps, and in German its name, Föhn, is also the everyday word for a hair dryer. The word comes from Favonius, the Romans' mild west wind. The mistral and the bora are cold winds, and the sirocco blows out of the Sahara."
+  },
+  "first_hash": "d0ef1f6e53",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d0ef1f6e53",
+    "was": {
+     "question": "A violent wind rushing down from the high mountains through the Linth valley fanned the fire that destroyed about two-thirds of the Swiss town of Glarus, nearly 600 buildings, in May 1861. Which wind was it?",
+     "answer": "the foehn",
+     "choices": [
+      "the mistral",
+      "the bora",
+      "the sirocco",
+      "the foehn"
+     ],
+     "context": "The foehn is a warm, dry wind that pours down the far side of a mountain range, famous in the valleys of the Alps, and in German its name, Föhn, is also the everyday word for a hair dryer. The word comes from Favonius, the Romans' mild west wind. The mistral and the bora are cold winds, and the sirocco blows out of the Sahara."
+    },
+    "why": "The stem said only 'violent', and the bora rushes down from mountains as well. It now says that this wind comes down warm and very dry, which is what marks the foehn."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the wind was warm and very dry, warming as it sank from the Alps and drying the wooden houses; that is what a foehn is, and why the town burned, and the stem says only 'violent'."
+  },
+  "check": {
+   "of": "fce2867a5bc0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glarus",
+    "https://en.wikipedia.org/wiki/Foehn_wind"
+   ]
+  }
+ }
+}

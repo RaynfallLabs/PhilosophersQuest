@@ -1,0 +1,190 @@
+{
+ "282d417dda": {
+  "first": {
+   "question": "James Madison asked Congress for war with Britain in June 1812, partly because the British navy seized American ships that traded with France. Congress declared war on June 18. Two days before, a minister in London had told Parliament that the orders behind those seizures would be suspended, but news took weeks to cross the ocean, and Madison did not hear that they were gone until August. The War of 1812 had begun. Britain offered a truce, and Madison turned it down. What else did he say that Britain had to give up first?",
+   "answer": "Its impressment of sailors at sea",
+   "choices": [
+    "Its aid to Native nations in the West",
+    "Its impressment of sailors at sea",
+    "Its rules against American ships in the Caribbean",
+    "Its claim to the best fishing grounds"
+   ],
+   "context": "Impressment meant that British captains stopped American ships and forced sailors into the Royal Navy, saying that the men were really British. Historians put the number of Americans taken at 6,000 to 10,000. Britain would not promise to stop, so the war went on for more than two years, and the treaty that ended it never mentioned the sailors."
+  },
+  "first_hash": "448747f377",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "448747f377",
+    "was": {
+     "question": "James Madison asked Congress for war with Britain in June 1812, partly because the British navy seized American ships that traded with France. Congress declared war on June 18. Two days before, a minister in London had told Parliament that the orders behind those seizures would be suspended, but news took weeks to cross the ocean, and Madison did not hear that they were gone until August. The War of 1812 had begun. Britain offered a truce, and Madison turned it down. What else did he say that Britain had to give up first?",
+     "answer": "Its impressment of sailors at sea",
+     "choices": [
+      "Its aid to Native nations in the West",
+      "Its impressment of sailors at sea",
+      "Its rules against American ships in the Caribbean",
+      "Its claim to the best fishing grounds"
+     ],
+     "context": "Impressment meant that British captains stopped American ships and forced sailors into the Royal Navy, saying that the men were really British. Historians put the number of Americans taken at 6,000 to 10,000. Britain would not promise to stop, so the war went on for more than two years, and the treaty that ended it never mentioned the sailors."
+    },
+    "why": "The stem pointed at none of the other causes that school teaches. It now says that the second wrong was done by the navy, at sea, and was not about trade, which rules out aid on land and the Caribbean trade; the story runs in order, and the context says why Britain took the men."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "School gives two other causes of 1812, impressment and British aid to the Indians, and the stem points at neither. Say that his other complaint was also about what the British navy did at sea."
+  },
+  "check": {
+   "of": "22e23b76978e",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Madison would not take the truce of August 1812 unless Britain also gave up impressment. Aid to Native nations and the fishing grounds were not wrongs done at sea by the navy, and the Caribbean rules were about trade.",
+   "sources": [
+    "https://founders.archives.gov/documents/Madison/03-05-02-0130",
+    "https://www.nps.gov/articles/niagara-frontier.htm",
+    "https://en.wikipedia.org/wiki/Origins_of_the_War_of_1812"
+   ]
+  }
+ },
+ "68cac8e7a6": {
+  "first": {
+   "question": "Andrew Jackson, the hero of New Orleans, won the most votes in the election of 1824, both from the people and from the electors. John Quincy Adams came second, and he became president. Soon Adams made Henry Clay his secretary of state, a post that each of the last three presidents had once held. Jackson's followers cried that Adams and Clay had struck a \"corrupt bargain.\" How had Adams come to be president?",
+   "answer": "The House of Representatives chose him",
+   "choices": [
+    "Henry Clay's electors switched to him",
+    "The Supreme Court ruled for him",
+    "The House of Representatives chose him",
+    "The electors met and voted again"
+   ],
+   "context": "Four men had won electors, and Jackson's 99 were short of the 131 that a winner needed, so the Constitution let the House choose, with one vote for each state. Clay was Speaker of the House, and he backed Adams, who won 13 of the 24 states; both men denied any bargain. Four years later Jackson beat Adams by 178 electors to 83."
+  },
+  "first_hash": "8aa246c271",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "8aa246c271",
+    "was": {
+     "question": "Andrew Jackson, the hero of New Orleans, won the most votes in the election of 1824, both from the people and from the electors. John Quincy Adams came second, and he became president. Soon Adams made Henry Clay his secretary of state, a post that each of the last three presidents had once held. Jackson's followers cried that Adams and Clay had struck a \"corrupt bargain.\" How had Adams come to be president?",
+     "answer": "The House of Representatives chose him",
+     "choices": [
+      "Henry Clay's electors switched to him",
+      "The Supreme Court ruled for him",
+      "The House of Representatives chose him",
+      "The electors met and voted again"
+     ],
+     "context": "Four men had won electors, and Jackson's 99 were short of the 131 that a winner needed, so the Constitution let the House choose, with one vote for each state. Clay was Speaker of the House, and he backed Adams, who won 13 of the 24 states; both men denied any bargain. Four years later Jackson beat Adams by 178 electors to 83."
+    },
+    "why": "The stem never said that nobody had more than half of the electors, or what Clay had to give, so his electors fitted better than the House. The count is given (Clay's 37 would not have been enough), and Clay is named as Speaker; the second vote of the electors gives way to the Senate."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Jackson had the most electors 'but not more than half of them, as the Constitution requires', and that Clay had also run, or was Speaker, so that the bargain makes sense. Now 'Clay's electors switched to him' fits the stem better than the key."
+  },
+  "check": {
+   "of": "59deffcffe8e",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "99, 84, 41, 37 and 131 are right, and so are the top three and Clay's three states (Kentucky, Missouri, Ohio). The Senate only chooses a vice president.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1824_United_States_presidential_election"
+   ]
+  }
+ },
+ "a1060b75fd": {
+  "first": {
+   "question": "South Carolina declared two federal tariffs null and void inside its borders in November 1832. The tariffs made every buyer pay more for woolen cloth and iron, to help the mill owners of the North. John C. Calhoun, who had secretly written the state's protest of 1828, said in a letter of 1830 that the tariff was \"the occasion, rather than the real cause\" of the quarrel, and that the real cause was slavery. Andrew Jackson asked Congress for power to use the army. What did the other slave states do in this Nullification Crisis?",
+   "answer": "Refused to take its side",
+   "choices": [
+    "Refused to take its side",
+    "Declared the tariffs void as well",
+    "Sent it soldiers for a war",
+    "Called for a Southern nation"
+   ],
+   "context": "Alabama's lawmakers called nullification \"unsound in theory and dangerous in practice.\" Congress gave Jackson his Force Bill and passed Henry Clay's bill to lower the tariff bit by bit until 1842, and South Carolina took back its ordinance. It left the Union over slavery in 1860, and that time ten other slave states followed."
+  },
+  "first_hash": "762d466d4d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "762d466d4d",
+    "was": {
+     "question": "South Carolina declared two federal tariffs null and void inside its borders in November 1832. The tariffs made every buyer pay more for woolen cloth and iron, to help the mill owners of the North. John C. Calhoun, who had secretly written the state's protest of 1828, said in a letter of 1830 that the tariff was \"the occasion, rather than the real cause\" of the quarrel, and that the real cause was slavery. Andrew Jackson asked Congress for power to use the army. What did the other slave states do in this Nullification Crisis?",
+     "answer": "Refused to take its side",
+     "choices": [
+      "Refused to take its side",
+      "Declared the tariffs void as well",
+      "Sent it soldiers for a war",
+      "Called for a Southern nation"
+     ],
+     "context": "Alabama's lawmakers called nullification \"unsound in theory and dangerous in practice.\" Congress gave Jackson his Force Bill and passed Henry Clay's bill to lower the tariff bit by bit until 1842, and South Carolina took back its ordinance. It left the Union over slavery in 1860, and that time ten other slave states followed."
+    },
+    "why": "KEY CHANGED. Calhoun's line drew the reader to a wrong choice, and the answer left him asking why the other slave states stayed away. That they did is in the stem now, and Alabama's own reason is keyed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Calhoun's line pulls me toward the wrong answer and then the right one is left without a reason. Say that South Carolina called on the other slave states for help, and give a word on what they thought of one state striking down a federal law."
+  },
+  "check": {
+   "of": "789b731e3419",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Read in the resolutions of January 12, 1833 themselves: the tariff is 'unequal, unjust, oppressive', and nullification leads 'to anarchy and civil discord, and finally to the dissolution of the Union'.",
+   "sources": [
+    "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=fk88g8g25h.txt",
+    "https://en.wikipedia.org/wiki/Nullification_crisis"
+   ]
+  }
+ },
+ "f96a067b75": {
+  "first": {
+   "question": "Buyers rushed for western land in the 1830s, and the government sold about 20 million acres in 1836, against fewer than 3 million in 1830. Andrew Jackson ordered that July that public land be paid for in gold or silver. The boom broke the next May in the Panic of 1837, and hard times lasted into the 1840s. The Whigs, the party of Henry Clay, blamed Jackson. But his order only showed what had been wrong with the boom all along. What was it?",
+   "answer": "Banks had lent out far more paper than they had coin",
+   "choices": [
+    "The Treasury had printed paper money to pay its debts",
+    "Banks had lent out far more paper than they had coin",
+    "The mint had put less and less silver in the dollar",
+    "The land office had let buyers pay years later"
+   ],
+   "context": "Banks then printed their own paper money, called notes, and promised gold or silver for it to anyone who asked. They \"lent out their notes to speculators,\" Jackson told Congress, and the notes came back from the land offices \"to be lent out again and again.\" The Second Bank had done it too: by Jackson's figures, its loans grew from $42 million to $70 million in sixteen months of 1831 and 1832. The crash was the reckoning. Banks in New York were running out of coin and stopped paying it for their notes on May 10, 1837, and small farmers who had bought land on credit often lost it."
+  },
+  "first_hash": "c538e2bfa6",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c538e2bfa6",
+    "was": {
+     "question": "Buyers rushed for western land in the 1830s, and the government sold about 20 million acres in 1836, against fewer than 3 million in 1830. Andrew Jackson ordered that July that public land be paid for in gold or silver. The boom broke the next May in the Panic of 1837, and hard times lasted into the 1840s. The Whigs, the party of Henry Clay, blamed Jackson. But his order only showed what had been wrong with the boom all along. What was it?",
+     "answer": "Banks had lent out far more paper than they had coin",
+     "choices": [
+      "The Treasury had printed paper money to pay its debts",
+      "Banks had lent out far more paper than they had coin",
+      "The mint had put less and less silver in the dollar",
+      "The land office had let buyers pay years later"
+     ],
+     "context": "Banks then printed their own paper money, called notes, and promised gold or silver for it to anyone who asked. They \"lent out their notes to speculators,\" Jackson told Congress, and the notes came back from the land offices \"to be lent out again and again.\" The Second Bank had done it too: by Jackson's figures, its loans grew from $42 million to $70 million in sixteen months of 1831 and 1832. The crash was the reckoning. Banks in New York were running out of coin and stopped paying it for their notes on May 10, 1837, and small farmers who had bought land on credit often lost it."
+    },
+    "why": "The stem never said what buyers had been paying with, so pay-later sales or Treasury paper fitted as well. What a bank note was, and that the land was bought with borrowed ones, stand in the stem now; the pay-later choice, which that rules out, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how the land had been bought: buyers borrowed from local banks, which handed them the banks' own printed notes, and the land offices took those notes. As it stands, pay-later sales or Treasury paper fit just as well."
+  },
+  "check": {
+   "of": "763dbf604735",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The key is the Austrian answer, as the framing asks, and the new wrong choice is not given as a cause anywhere.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Panic_of_1837",
+    "https://en.wikipedia.org/wiki/Specie_Circular"
+   ]
+  }
+ }
+}

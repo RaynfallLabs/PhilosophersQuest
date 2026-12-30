@@ -81,7 +81,7 @@
   {
    "tier": 3,
    "topic": "classifying-living-things",
-   "question": "A sign at a public aquarium names four animals of sea and river whose English names all end in 'fish', each with a picture and a few lines about where it lives. Biologists count only one of the four as a true fish. Which one is it?",
+   "question": "A sign at a public aquarium names four animals of sea and river whose English names all end in \"fish,\" each with a picture and a few lines about where it lives. Biologists count only one of the four as a true fish. Which one is it?",
    "answer": "The lungfish",
    "choices": [
     "The lungfish",
@@ -89,7 +89,7 @@
     "The starfish",
     "The jellyfish"
    ],
-   "context": "A true fish has a backbone, and the lungfish is a bony fish that gulps air with lungs as well as breathing with gills. The jellyfish is a cousin of the corals, the starfish of the sea urchins, and the cuttlefish of the squid and octopus; the cuttlefish's 'bone' is an inner shell, and none of the three has a backbone.",
+   "context": "A true fish has a backbone, and the lungfish is a bony fish that gulps air with lungs as well as breathing with gills. The jellyfish is a cousin of the corals, the starfish of the sea urchins, and the cuttlefish of the squid and octopus; the cuttlefish's \"bone\" is an inner shell, and none of the three has a backbone.",
    "facts": [
     "F17"
    ],
@@ -117,25 +117,26 @@
   {
    "tier": 3,
    "topic": "classifying-living-things",
-   "question": "Methane-making microbes live in wetlands and in the guts of cattle, and under a microscope they are tiny single cells shaped like rods and balls. Carl Woese and George Fox, at the University of Illinois, compared their ribosomal RNA, a molecule found in the cells of every living thing, with that of other living things. What did the comparison, published in 1977, show?",
+   "question": "Some microbes make methane gas in wetlands and in the guts of cattle. They are single cells with no nucleus, most of them shaped like rods or balls, and biologists had always counted them as bacteria. Carl Woese and George Fox, at the University of Illinois, compared their ribosomal RNA, a molecule found in the cells of every living thing. They reported in 1977 that the methane-makers' RNA was about as unlike the RNA of ordinary bacteria as it was unlike that of a plant, a mouse, or yeast, which is a fungus. What did they conclude about the methane-makers?",
    "answer": "They are a separate branch of life",
    "choices": [
     "They are a separate branch of life",
     "They are an unusual kind of bacteria",
-    "They are the ancestors of all bacteria",
-    "They are a kind of one-celled fungus"
+    "They are a very simple kind of plant",
+    "They are a one-celled kind of fungus"
    ],
-   "context": "The methane-makers had been counted as bacteria, since they are single cells with no nucleus, but the code of their ribosomal RNA set them apart from bacteria as well as from plants and animals, so they form a separate branch of life, now called the archaea. Many scientists doubted it at first. In 1990 Woese proposed three domains above the kingdoms: Bacteria, Archaea and Eukarya.",
+   "context": "If the methane-makers were bacteria, their RNA should have been far closer to that of other bacteria than to that of a plant or a mouse. It was not, so Woese and Fox gave them a branch of their own, now called the archaea. Many scientists doubted it at first, for the cells look so much like bacteria. In 1990 Woese and two colleagues proposed three domains above the kingdoms: Bacteria, Archaea and Eukarya, the living things whose cells have a nucleus.",
    "facts": [
     "F21",
-    "F22"
+    "F22",
+    "F28"
    ],
    "grade_note": "Seventh-grade classification now teaches the three domains, and Woese's comparison of a molecule shared by all cells is how the third was found."
   },
   {
    "tier": 3,
    "topic": "classifying-living-things",
-   "question": "Carl Linnaeus placed the tomato in the genus Solanum, beside the potato, in 1753. Philip Miller, chief gardener of the Chelsea Physic Garden in London, soon moved it into the genus Lycopersicon, and for about two centuries botanists kept the tomatoes there, apart from the potato. Then botanists compared the DNA of the tomato and its relatives in the nightshade family, among them the potato, chili peppers and tobacco. What did the DNA show about the tomato?",
+   "question": "Carl Linnaeus placed the tomato in the genus Solanum, beside the potato, in 1753. A genus is a group of closely related species. Philip Miller, a London gardener, soon named a new genus for the tomato, Lycopersicon, and for nearly two centuries most botanists kept it there, apart from the potato. From the 1990s on, botanists compared the DNA of plants across the nightshade family, which takes in chili peppers and tobacco too. The tomato proved a closer cousin of the potato than the eggplant is, and the eggplant is a Solanum as well. What did that show about the tomato?",
    "answer": "It belongs in the potato's genus",
    "choices": [
     "It belongs in the potato's genus",
@@ -143,11 +144,12 @@
     "It belongs in the tobacco plant's genus",
     "It belongs in the chili pepper's genus"
    ],
-   "context": "The DNA showed the tomato and the potato to be very close relatives within Solanum, so Linnaeus had placed it rightly, and the tomato is Solanum lycopersicum again; chili peppers and tobacco belong to other genera of the same family. Groupings once made by comparing features by eye are now tested against DNA, which can confirm them or overturn them.",
+   "context": "If the eggplant belongs with the potato in Solanum, then the tomato, which is closer still, must belong there too. So Linnaeus had placed it rightly, and botanists call it Solanum lycopersicum again. Studies of DNA suggest that the eggplant's line parted from that of the tomato and the potato about 15 million years ago. A study of 2025 found that the potato's own line began about 9 million years ago, when plants of the tomato's line crossed with another wild Solanum. Chili peppers and tobacco belong to other genera of the same family. Groupings once made by eye are now tested against DNA, which can confirm them or overturn them.",
    "facts": [
     "F14",
     "F15",
-    "F27"
+    "F27",
+    "F29"
    ],
    "grade_note": "Seventh grade notes that DNA comparison has reshaped classification, and the tomato is a clear case of DNA settling where a species belongs."
   }

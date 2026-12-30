@@ -1,0 +1,154 @@
+{
+ "a0dabc5cfe": {
+  "first": {
+   "question": "Hogsheads, wooden barrels each packed with about 1,000 pounds of tobacco, much of it raised by enslaved people, left the Tidewater of colonial Virginia bound for England. Yet for about 125 years the colony grew hardly a town of any size besides its capital. Why were towns so few?",
+   "answer": "Ships could reach each planter's own wharf",
+   "choices": [
+    "Ships could reach each planter's own wharf",
+    "London's laws forbade building towns",
+    "Pirates made port towns too easy a target",
+    "The marshy shores were too soft to build on"
+   ],
+   "context": "The Tidewater's broad tidal rivers, the James, the York, the Rappahannock and the Potomac, let ocean ships sail far inland, so planters loaded tobacco straight from their own riverside wharves and needed no port town. London in fact kept ordering towns built, and they grew mainly after the colony made tobacco pass through inspection warehouses from 1730. By 1700, enslaved Africans, bound for life, already outnumbered the indentured servants on the plantations."
+  },
+  "first_hash": "3a93392bcf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3a93392bcf",
+    "was": {
+     "question": "Hogsheads, wooden barrels each packed with about 1,000 pounds of tobacco, much of it raised by enslaved people, left the Tidewater of colonial Virginia bound for England. Yet for about 125 years the colony grew hardly a town of any size besides its capital. Why were towns so few?",
+     "answer": "Ships could reach each planter's own wharf",
+     "choices": [
+      "Ships could reach each planter's own wharf",
+      "London's laws forbade building towns",
+      "Pirates made port towns too easy a target",
+      "The marshy shores were too soft to build on"
+     ],
+     "context": "The Tidewater's broad tidal rivers, the James, the York, the Rappahannock and the Potomac, let ocean ships sail far inland, so planters loaded tobacco straight from their own riverside wharves and needed no port town. London in fact kept ordering towns built, and they grew mainly after the colony made tobacco pass through inspection warehouses from 1730. By 1700, enslaved Africans, bound for life, already outnumbered the indentured servants on the plantations."
+    },
+    "why": "The stem left out the water, so marshy ground or a law from London fitted as well. It now tells of the deep rivers, the plantations on their banks and London's orders to build towns; three of the choices were changed to match."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem leaves out the water. Say that four wide, deep rivers run far inland through the Tidewater from Chesapeake Bay, that the great plantations lay along their banks, and that a planter could buy his English goods from the same ship. As told, swampy ground or a law from London fits as well."
+  },
+  "check": {
+   "of": "fbe1acaf6850",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://virginiaplaces.org/transportation/colonialshipping.html"
+   ]
+  }
+ },
+ "f46781ae1a": {
+  "first": {
+   "question": "Delaware's border with Pennsylvania is not a straight surveyor's line but a curve, part of a circle drawn about twelve miles out from the cupola of an old courthouse. Inside the circle, the Delaware River belongs to Delaware right up to the New Jersey shore. In which Delaware town does the courthouse stand?",
+   "answer": "New Castle",
+   "choices": [
+    "New Castle",
+    "Wilmington",
+    "Dover",
+    "Lewes"
+   ],
+   "context": "The courthouse at New Castle, Delaware's colonial capital, marks the center of the Twelve-Mile Circle, one of the few circular borders in the country, which gives Delaware its rounded top on the map. Wilmington, the state's biggest city, lies inside the circle; the government moved to Dover in 1777, and Lewes, the First Town in the First State, stands far to the south on Delaware Bay."
+  },
+  "first_hash": "39df43af91",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "39df43af91",
+    "was": {
+     "question": "Delaware's border with Pennsylvania is not a straight surveyor's line but a curve, part of a circle drawn about twelve miles out from the cupola of an old courthouse. Inside the circle, the Delaware River belongs to Delaware right up to the New Jersey shore. In which Delaware town does the courthouse stand?",
+     "answer": "New Castle",
+     "choices": [
+      "New Castle",
+      "Wilmington",
+      "Dover",
+      "Lewes"
+     ],
+     "context": "The courthouse at New Castle, Delaware's colonial capital, marks the center of the Twelve-Mile Circle, one of the few circular borders in the country, which gives Delaware its rounded top on the map. Wilmington, the state's biggest city, lies inside the circle; the government moved to Dover in 1777, and Lewes, the First Town in the First State, stands far to the south on Delaware Bay."
+    },
+    "why": "Wilmington fitted as well as New Castle, and only a local fact decided. The stem now names New Castle and tells whose town it was and what the king's grant said; it asks why that rule gives a curve, which a reader can work out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Wilmington fits as well as New Castle, and only a local fact decides. Say that the town was the colony's first capital, on the river, and where William Penn first stepped ashore in 1682."
+  },
+  "check": {
+   "of": "ee335c3fcf14",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://avalon.law.yale.edu/17th_century/pa01.asp",
+    "https://en.wikipedia.org/wiki/Twelve-Mile_Circle"
+   ]
+  }
+ },
+ "93aa56829c": {
+  "first": {
+   "question": "On a midsummer day Boston gets nearly an hour more daylight than Charleston, far to the south. Planters round colonial Charleston grew indigo, a plant whose leaves give a blue dye, on plantations worked by enslaved people. Today, how does the time between spring's last frost and autumn's first in downtown Charleston compare with that at Boston's Logan Airport?",
+   "answer": "About three months longer",
+   "choices": [
+    "About three months longer",
+    "About one month longer",
+    "About the same length",
+    "About one month shorter"
+   ],
+   "context": "Downtown Charleston averages about 305 days between frosts and Boston's Logan Airport about 208, so its growing season runs about three months longer, although its summer days are shorter. That long season let the Southern Colonies grow tobacco and indigo for sale abroad, while New England's short season and long winters kept its farms small."
+  },
+  "first_hash": "4ced919437",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4ced919437",
+    "was": {
+     "question": "On a midsummer day Boston gets nearly an hour more daylight than Charleston, far to the south. Planters round colonial Charleston grew indigo, a plant whose leaves give a blue dye, on plantations worked by enslaved people. Today, how does the time between spring's last frost and autumn's first in downtown Charleston compare with that at Boston's Logan Airport?",
+     "answer": "About three months longer",
+     "choices": [
+      "About three months longer",
+      "About one month longer",
+      "About the same length",
+      "About one month shorter"
+     ],
+     "context": "Downtown Charleston averages about 305 days between frosts and Boston's Logan Airport about 208, so its growing season runs about three months longer, although its summer days are shorter. That long season let the Southern Colonies grow tobacco and indigo for sale abroad, while New England's short season and long winters kept its farms small."
+    },
+    "why": "One month and three months both fitted, and only an untaught number decided. The number now stands in the context; the stem tells what indigo needs, that Boston was a port and has the longer summer days, and asks what Charleston's farms had, so the long frost-free season is the one answer."
+   },
+   {
+    "round": "p2",
+    "from": "93aa56829c",
+    "was": {
+     "question": "Planters near Charleston, South Carolina, earned a great deal in colonial times from indigo, a plant whose leaves give a blue dye. Enslaved people raised it for them and made the dye, and ships carried it to England. Most kinds of indigo come from hot countries, and a cold snap can ruin a crop. Around Boston, in New England, most farms raised food for the families who lived on them and had no such crop to sell. Yet Boston was a busy port too, and its midsummer days are nearly an hour longer than Charleston's. What did the farms near Charleston have that those near Boston lacked?",
+     "answer": "A much longer season without frost",
+     "choices": [
+      "A much longer season without frost",
+      "Much longer days in midsummer",
+      "A harbor where big ships could load",
+      "Cooler weather all through the year"
+     ],
+     "context": "Today downtown Charleston averages about 305 days between the last frost of spring and the first of autumn, and Boston's Logan Airport about 208, so Charleston's growing season is about three months longer. That let the Southern Colonies grow tobacco and indigo to sell abroad. Even near Charleston the cold could strike: an early frost in 1741 killed a crop of indigo that Eliza Lucas, a planter's daughter, was trying to grow."
+    },
+    "why": "1741 is the letter's year"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "One month and three both fit, and only an untaught number decides. Give the dates: when the last and first frosts come at Boston and when at Charleston, so that the reader can work it out; or ask why the season is so much longer in Charleston. Say too that Charleston is in South Carolina and that indigo dies in frost and needs a long warm season."
+  },
+  "check": {
+   "of": "6dc41da65b5a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://courses.lumenlearning.com/wm-ushistory1/chapter/primary-source-eliza-lucas-letters-1740-1741/"
+   ]
+  }
+ }
+}

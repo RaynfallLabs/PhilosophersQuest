@@ -165,3 +165,23 @@ F45. HESIOD'S THEOGONY (Grokipedia): "a systematic account of the origins of the
 
 F46. HOW TO READ THE RIVER FRAGMENT (B12). SEP: a river "remains what it is by changing what it contains"; "It is that some things stay the same only by changing"; Heraclitus holds that flux is "a necessary condition of constancy, at least in some cases" (SEP also notes a second reading). In plain words: the river stays the same river while its waters are always changing. Used only in a context, in place of a gloss that read Plato's "everything is always changing" into the fragment.
    https://plato.stanford.edu/entries/heraclitus/
+
+## Added in the mending (p1, 2026-12-27)
+
+F47. QUOTATIONS. More of Heraclitus on the Word (Burnet): fr. 92 (DK B2) "So we must follow the common, yet though my Word is common, the many live as if they had a wisdom of their own."; fr. 91a (DK B113) "Thought is common to all." In plain words: the Logos is there for everyone, and everyone can think, yet most people live as if each had a private wisdom.
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos
+
+F48. Why fire. IEP: fire is "a symbol of change and process"; "Fire is constantly changing"; "Ultimately, fire may be more important as a symbol than as a stuff." In plain words: a fire is never the same from one moment to the next, and yet it can go on burning, which suits a world that is always changing and never ends (F14, F15).
+   https://iep.utm.edu/heraclit/
+
+F49. QUOTATION. SOLON of Athens, a line of his verse in Plutarch, *Solon* 31 (Perrin; also ch. 2): "But I grow old ever learning many things." Dryden's version: "Each day grew older, and learnt something new". The choice drops only the opening "But". A wrong choice for Heraclitus's "much learning" (Solon is proud of the very thing Heraclitus scorned); keyed by no unit.
+   https://classics.mit.edu/Plutarch/solon.html ; https://en.wikiquote.org/wiki/Solon ; https://lexundria.com/plut_sol/1.31.3/prr
+
+F50. HECATAEUS of Miletus (c. 550-c. 480 BC, Grokipedia) made "extensive travels, including to Egypt", and wrote the *Periodos Ges* (Circuit of the Earth), a description of the known world with a map. Miletus and Ephesus were neighbours (F2). Heraclitus names him among the men whom much learning had not taught understanding (F19). From the-first-questioners-of-ionia F9.
+   https://grokipedia.com/page/Hecataeus_of_Miletus
+
+F51. HERODOTUS 1.87 (Godley): Croesus, the beaten king of Lydia, tells Cyrus that no one is so foolish as to choose war over peace, for in peace sons bury their fathers, and in war fathers bury their sons. A wrong choice for "War is the father of all"; keyed by no unit.
+   https://en.wikisource.org/wiki/Herodotus_The_Persian_Wars_(Godley)/Book_I
+
+F52. QUOTATION. XENOPHANES, fragment 29 (Burnet), a line of verse: "All things are earth and water that come into being and grow." Two stuffs that grow, against Parmenides's one whole that never grew (F27). A wrong choice for the sphere line, in place of Heraclitus's "The way up and the way down is one and the same", which says "one and the same" and could be defended from "The All is one".
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion

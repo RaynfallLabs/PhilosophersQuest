@@ -1,0 +1,174 @@
+{
+ "4868e5f30f": {
+  "first": {
+   "question": "A black panther pads along a branch in the shadows of a forest, its coat as black as soot. What is a black panther?",
+   "answer": "A leopard or a jaguar with black fur",
+   "choices": [
+    "A leopard or a jaguar with black fur",
+    "A mountain lion with black fur",
+    "A big cat of a kind all its own",
+    "A cross between a leopard and a jaguar"
+   ],
+   "context": "A black panther is a leopard (in Africa or Asia) or a jaguar (in Central or South America) with extra black colouring in its fur, and its spots are still there, showing faintly in bright light. No truly black mountain lion has ever been confirmed."
+  },
+  "first_hash": "101d75594a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "101d75594a",
+    "was": {
+     "question": "A black panther pads along a branch in the shadows of a forest, its coat as black as soot. What is a black panther?",
+     "answer": "A leopard or a jaguar with black fur",
+     "choices": [
+      "A leopard or a jaguar with black fur",
+      "A mountain lion with black fur",
+      "A big cat of a kind all its own",
+      "A cross between a leopard and a jaguar"
+     ],
+     "context": "A black panther is a leopard (in Africa or Asia) or a jaguar (in Central or South America) with extra black colouring in its fur, and its spots are still there, showing faintly in bright light. No truly black mountain lion has ever been confirmed."
+    },
+    "why": "A black mountain lion or a separate kind fitted as well: the stem now gives the spots under the black and the golden, spotted litter-mates."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "In America 'panther' is also a name for the mountain lion, so give a fact that settles it: in slanting sunlight dark spots show through the black, and its litter-mates may be the ordinary spotted colour."
+  },
+  "check": {
+   "of": "fcfa61fd0be9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Black_panther",
+    "https://en.wikipedia.org/wiki/Cougar"
+   ]
+  }
+ },
+ "900d76ef31": {
+  "first": {
+   "question": "Now and then a big cat turns up in Zimbabwe or South Africa with a cheetah's long legs and small head, but its spots run together into blotches, with three wide dark stripes down its back. People call it the king cheetah. What is it?",
+   "answer": "A cheetah born with a rare coat",
+   "choices": [
+    "A cheetah born with a rare coat",
+    "A kind of cheetah all its own",
+    "A cross of a cheetah and a leopard",
+    "A cheetah whose coat changed with age"
+   ],
+   "context": "The king cheetah is an ordinary cheetah with a rare coat that runs in families: in 1981 two spotted cheetah mothers in South Africa each gave birth to one. It was once named a species of its own, and some people in Zimbabwe took it for a cross of a leopard and a hyena."
+  },
+  "first_hash": "e53acd61cc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e53acd61cc",
+    "was": {
+     "question": "Now and then a big cat turns up in Zimbabwe or South Africa with a cheetah's long legs and small head, but its spots run together into blotches, with three wide dark stripes down its back. People call it the king cheetah. What is it?",
+     "answer": "A cheetah born with a rare coat",
+     "choices": [
+      "A cheetah born with a rare coat",
+      "A kind of cheetah all its own",
+      "A cross of a cheetah and a leopard",
+      "A cheetah whose coat changed with age"
+     ],
+     "context": "The king cheetah is an ordinary cheetah with a rare coat that runs in families: in 1981 two spotted cheetah mothers in South Africa each gave birth to one. It was once named a species of its own, and some people in Zimbabwe took it for a cross of a leopard and a hyena."
+    },
+    "why": "A new kind or a leopard cross fitted as well: the stem now tells what people believed and gives the 1981 births, both parents cheetahs."
+   },
+   {
+    "round": "p2",
+    "from": "92c9e8c8fb",
+    "was": {
+     "question": "A big cat is seen now and then in southern Africa with the long legs and small head of a cheetah. But it has blotches in place of spots, and three dark stripes down its back. People named it the king cheetah. Some took it for a new kind of cat, and others for a cross between a cheetah and a leopard. Then, in 1981, two spotted cheetahs at a wildlife center mated with a male cheetah, and each of them had a king cheetah cub. What is a king cheetah?",
+     "answer": "A cheetah born with a rare coat",
+     "choices": [
+      "A cheetah born with a rare coat",
+      "A kind of cheetah all its own",
+      "A cross of a cheetah and a leopard",
+      "A cheetah whose coat changed with age"
+     ],
+     "context": "Two cheetahs with ordinary spots can have a king cub, so the king is a cheetah and nothing else. Its blotches and stripes run in families, and a cub is born with them only when both of its parents pass them on. A scientist had named the king cheetah a species of its own in 1927, and he took the idea back in 1939."
+    },
+    "why": "father's coat settles the question"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that people long took it for a new species or a leopard cross, until two ordinary spotted cheetahs at a breeding centre had such a cub in a litter with spotted ones."
+  },
+  "check": {
+   "of": "53fc392f37a9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/King_cheetah",
+    "https://www.nationalgeographic.com/science/article/tabby-cat-blotches-king-cheetah-stripes-spots-taqpep",
+    "https://pictures-of-cats.org/king-cheetah.html"
+   ]
+  }
+ },
+ "024ccf8ee0": {
+  "first": {
+   "question": "Camera traps on the southern Malay Peninsula, below a narrow neck of land in Thailand, took pictures of leopards for thirteen years, from 1996 to 2009. What did the pictures show?",
+   "answer": "Black leopards, and no spotted ones",
+   "choices": [
+    "Black leopards, and no spotted ones",
+    "Spotted leopards, and no black ones",
+    "About as many black as spotted",
+    "Black cubs that grew up spotted"
+   ],
+   "context": "South of Thailand's Isthmus of Kra, the narrow neck of land, the camera traps photographed only black leopards, while every picture of a spotted leopard came from sites farther north. Two spotted leopards have been photographed there since, so nearly every leopard on the southern peninsula is black. Why black fur took over there is not settled: it may hide a hunter better in dim, dense forest, or it may have spread by chance."
+  },
+  "first_hash": "4a83a44373",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4a83a44373",
+    "was": {
+     "question": "Camera traps on the southern Malay Peninsula, below a narrow neck of land in Thailand, took pictures of leopards for thirteen years, from 1996 to 2009. What did the pictures show?",
+     "answer": "Black leopards, and no spotted ones",
+     "choices": [
+      "Black leopards, and no spotted ones",
+      "Spotted leopards, and no black ones",
+      "About as many black as spotted",
+      "Black cubs that grew up spotted"
+     ],
+     "context": "South of Thailand's Isthmus of Kra, the narrow neck of land, the camera traps photographed only black leopards, while every picture of a spotted leopard came from sites farther north. Two spotted leopards have been photographed there since, so nearly every leopard on the southern peninsula is black. Why black fur took over there is not settled: it may hide a hunter better in dim, dense forest, or it may have spread by chance."
+    },
+    "why": "'What did the pictures show?' could be asking for anything: turned round, so that the stem tells what the cameras found and asks how black fur might help (hedged, as the reason is not settled)."
+   },
+   {
+    "round": "p2",
+    "from": "024ccf8ee0",
+    "was": {
+     "question": "Most leopards are golden with spots, and only about one in ten is black. On the southern Malay Peninsula, in Asia, it is different. Scientists set cameras in the forests there from 1996 to 2009, and every leopard in the pictures was black. These are thick rain forests, and little sunlight reaches the ground. A leopard hunts by creeping close to an animal before it springs. How might a black coat help a leopard hunt there?",
+     "answer": "It is hard to see in the gloom",
+     "choices": [
+      "It is hard to see in the gloom",
+      "It makes curious animals come near",
+      "It covers up the leopard's smell",
+      "It helps the leopard see at night"
+     ],
+     "context": "No one is sure why black leopards took over there. Some scientists think that in the dim forest black fur hides a leopard better than spots do, both from its prey and from the tigers that live there. Or black fur may have spread there by chance. Two spotted leopards have been photographed on the peninsula since then, so nearly all of its leopards are black, but not every one."
+    },
+    "why": "at least three are known"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that the question is about the colour of their coats, that leopards come both spotted and black, or that black ones are rare elsewhere. Tell all that, tell what the cameras found, and ask why black may have won there (dim, dense forest, or a small band cut off by the narrow neck of land)."
+  },
+  "check": {
+   "of": "d2ec7e5bcd05",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://kirim.kmutt.ac.th/converis/portal/detail/Publication/600338438?lang=en_GB",
+    "https://www.nwf.org/Magazines/National-Wildlife/2007/Malasian-Mystery",
+    "https://en.wikipedia.org/wiki/Black_panther"
+   ]
+  }
+ }
+}

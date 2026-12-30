@@ -1,0 +1,255 @@
+{
+ "21d5f6dc58": {
+  "first": {
+   "question": "Thomas Jefferson hung the portraits of three men in the parlor of Monticello, his home in Virginia, and called them \"the three greatest men that have ever lived,\" for laying the foundations of the sciences of nature and of right and wrong. One was John Locke, whose ideas on rights Jefferson wrote into the Declaration. Who were the other two?",
+   "answer": "Francis Bacon and Isaac Newton",
+   "choices": [
+    "Francis Bacon and Isaac Newton",
+    "Plato and Aristotle",
+    "Galileo Galilei and René Descartes",
+    "Thomas Hobbes and David Hume"
+   ],
+   "context": "Jefferson asked the painter John Trumbull in 1789 for copies of their portraits, saying the three had laid the foundation of the \"Physical & Moral sciences\", and he later called them \"my trinity\". Francis Bacon, whom Voltaire called the father of experimental philosophy, and Isaac Newton, who found the laws of motion and gravity, stood beside Locke, who wrote of rights and government; Jefferson named no other men with them."
+  },
+  "first_hash": "ed848c7d97",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ed848c7d97",
+    "was": {
+     "question": "Thomas Jefferson hung the portraits of three men in the parlor of Monticello, his home in Virginia, and called them \"the three greatest men that have ever lived,\" for laying the foundations of the sciences of nature and of right and wrong. One was John Locke, whose ideas on rights Jefferson wrote into the Declaration. Who were the other two?",
+     "answer": "Francis Bacon and Isaac Newton",
+     "choices": [
+      "Francis Bacon and Isaac Newton",
+      "Plato and Aristotle",
+      "Galileo Galilei and René Descartes",
+      "Thomas Hobbes and David Hume"
+     ],
+     "context": "Jefferson asked the painter John Trumbull in 1789 for copies of their portraits, saying the three had laid the foundation of the \"Physical & Moral sciences\", and he later called them \"my trinity\". Francis Bacon, whom Voltaire called the father of experimental philosophy, and Isaac Newton, who found the laws of motion and gravity, stood beside Locke, who wrote of rights and government; Jefferson named no other men with them."
+    },
+    "why": "Plato and Aristotle, or Galileo and Descartes, fitted Jefferson's words as well. The stem now says that all three were Englishmen and what each of the two did; the pairs that this rules out give way to Englishmen of the same age, mixed so that both names must be known."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that all three were Englishmen who lived within about a century of one another, and what the other two did: one taught that we learn nature's laws by gathering facts and testing them, the other found the laws of motion and gravity. As it stands Plato and Aristotle, or Galileo and Descartes, fit Jefferson's words just as well."
+  },
+  "check": {
+   "of": "1dee271d3600",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.loc.gov/exhibits/jefferson/18.html",
+    "https://www.monticello.org/house-gardens/parlor",
+    "https://grokipedia.com/page/William_Harvey"
+   ]
+  }
+ },
+ "0cbbc72949": {
+  "first": {
+   "question": "One English thinker wrote that \"the end of law is not to abolish or restrain, but to preserve and enlarge freedom\": the purpose of laws, he meant, is to protect people's freedom, not to take it away. Who wrote it?",
+   "answer": "John Locke",
+   "choices": [
+    "John Locke",
+    "Thomas Hobbes",
+    "Francis Bacon",
+    "Thomas Paine"
+   ],
+   "context": "John Locke wrote it in his Second Treatise of Government (1689), section 57, adding that \"where there is no law, there is no freedom\": good laws keep each person safe from \"restraint and violence from others\". Thomas Hobbes called laws \"artificial chains\", and Thomas Paine called government at its best \"a necessary evil\"."
+  },
+  "first_hash": "6fcacaf35e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6fcacaf35e",
+    "was": {
+     "question": "One English thinker wrote that \"the end of law is not to abolish or restrain, but to preserve and enlarge freedom\": the purpose of laws, he meant, is to protect people's freedom, not to take it away. Who wrote it?",
+     "answer": "John Locke",
+     "choices": [
+      "John Locke",
+      "Thomas Hobbes",
+      "Francis Bacon",
+      "Thomas Paine"
+     ],
+     "context": "John Locke wrote it in his Second Treatise of Government (1689), section 57, adding that \"where there is no law, there is no freedom\": good laws keep each person safe from \"restraint and violence from others\". Thomas Hobbes called laws \"artificial chains\", and Thomas Paine called government at its best \"a necessary evil\"."
+    },
+    "why": "Only the bare line was given, and Thomas Paine was English and wrote for freedom too. The stem now gives the age, the book and what else it said, and whom the line was answering."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Thomas Paine was English too and wrote for freedom, and only the bare line is given. Place the writer: the book is about government, printed in the late 1600s just after the English had driven out a king, and it says that people have rights that no ruler gave them."
+  },
+  "check": {
+   "of": "d60f1c009f4e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm",
+    "https://www.gutenberg.org/files/3207/3207-h/3207-h.htm"
+   ]
+  }
+ },
+ "5fb5ed7460": {
+  "first": {
+   "question": "John Locke spent his first working years as a scholar at Oxford. How was he drawn into the politics of his day, which led him to write his great book on government?",
+   "answer": "He became doctor and adviser to a great statesman",
+   "choices": [
+    "He became doctor and adviser to a great statesman",
+    "He taught mathematics to a young prince who later became king",
+    "He served for years as a secretary of his city's government",
+    "He rose through the law courts to become the king's highest judge"
+   ],
+   "context": "As a young Oxford scholar Locke had written only two short tracts on government, unpublished in his lifetime; then, having studied medicine, he moved in 1667 into the London house of Lord Ashley, later the Earl of Shaftesbury, a statesman who opposed the unchecked power of kings, as his doctor, became his adviser, and in his service, scholars think, wrote most of his Two Treatises of Government. Thomas Hobbes taught mathematics to the exiled Prince of Wales, the future Charles II, Niccolò Machiavelli served Florence as a secretary for fourteen years, and Francis Bacon rose to be Lord Chancellor."
+  },
+  "first_hash": "88ab201db8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "88ab201db8",
+    "was": {
+     "question": "John Locke spent his first working years as a scholar at Oxford. How was he drawn into the politics of his day, which led him to write his great book on government?",
+     "answer": "He became doctor and adviser to a great statesman",
+     "choices": [
+      "He became doctor and adviser to a great statesman",
+      "He taught mathematics to a young prince who later became king",
+      "He served for years as a secretary of his city's government",
+      "He rose through the law courts to become the king's highest judge"
+     ],
+     "context": "As a young Oxford scholar Locke had written only two short tracts on government, unpublished in his lifetime; then, having studied medicine, he moved in 1667 into the London house of Lord Ashley, later the Earl of Shaftesbury, a statesman who opposed the unchecked power of kings, as his doctor, became his adviser, and in his service, scholars think, wrote most of his Two Treatises of Government. Thomas Hobbes taught mathematics to the exiled Prince of Wales, the future Charles II, Niccolò Machiavelli served Florence as a secretary for fourteen years, and Francis Bacon rose to be Lord Chancellor."
+    },
+    "why": "All four choices would draw a scholar into politics, and no class teaches this one. Turned round: the stem tells that he was Ashley's doctor and adviser and what Ashley was fighting, and asks what it led him to write. New key; one sentence of the card changed to teach it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices would draw a scholar into politics, and no fifth grade class teaches this one. Say that he had studied medicine at Oxford, that in 1666 he met Lord Ashley, who was ill, and that Ashley later led the fight to keep the king's Catholic brother from the throne; then ask how that friendship led to his book."
+  },
+  "check": {
+   "of": "a3b9edc5083a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "See the note on 80663ce8cd: that stem comes close to telling this key.",
+   "sources": [
+    "https://plato.stanford.edu/entries/locke/",
+    "https://grokipedia.com/page/Exclusion_Crisis",
+    "https://grokipedia.com/page/Two_Treatises_of_Government"
+   ]
+  }
+ },
+ "e566938a6f": {
+  "first": {
+   "question": "Thomas Jefferson made his name as a writer two years before the Declaration, with A Summary View of the Rights of British America (1774), a pamphlet addressed to King George III. Which line did he write in it?",
+   "answer": "The God who gave us life gave us liberty at the same time.",
+   "choices": [
+    "The God who gave us life gave us liberty at the same time.",
+    "Give me liberty, or give me death.",
+    "These are the times that try men's souls.",
+    "Liberty cannot be preserved without a general knowledge among the people."
+   ],
+   "context": "In A Summary View Jefferson told the king that the colonists held their rights \"as derived from the laws of nature, and not as the gift of their chief magistrate\"; the pamphlet made his name as a bold writer, and two years later Adams and Franklin left the drafting of the Declaration to him. \"Give me liberty, or give me death\" is Patrick Henry's cry of 1775 as later reported, \"These are the times that try men's souls\" opens Thomas Paine's The American Crisis, and John Adams wrote the line on knowledge in 1765."
+  },
+  "first_hash": "e5f65be913",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e5f65be913",
+    "was": {
+     "question": "Thomas Jefferson made his name as a writer two years before the Declaration, with A Summary View of the Rights of British America (1774), a pamphlet addressed to King George III. Which line did he write in it?",
+     "answer": "The God who gave us life gave us liberty at the same time.",
+     "choices": [
+      "The God who gave us life gave us liberty at the same time.",
+      "Give me liberty, or give me death.",
+      "These are the times that try men's souls.",
+      "Liberty cannot be preserved without a general knowledge among the people."
+     ],
+     "context": "In A Summary View Jefferson told the king that the colonists held their rights \"as derived from the laws of nature, and not as the gift of their chief magistrate\"; the pamphlet made his name as a bold writer, and two years later Adams and Franklin left the drafting of the Declaration to him. \"Give me liberty, or give me death\" is Patrick Henry's cry of 1775 as later reported, \"These are the times that try men's souls\" opens Thomas Paine's The American Crisis, and John Adams wrote the line on knowledge in 1765."
+    },
+    "why": "Jefferson cared for schools, so Adams's line on knowledge fitted him too. The stem now says what the quarrel was and what the pamphlet argued."
+   },
+   {
+    "round": "q7",
+    "from": "e566938a6f",
+    "was": {
+     "question": "The American colonies were quarreling with Britain in 1774 over who had the right to rule them. Thomas Jefferson, a young lawyer in Virginia, wrote King George III a bold pamphlet. The rights of the colonists were not a present from any king, he argued. They came from nature, so no king could rightly take them back. Which line did he write in it?",
+     "answer": "The God who gave us life gave us liberty at the same time.",
+     "choices": [
+      "Give me liberty, or give me death.",
+      "The God who gave us life gave us liberty at the same time.",
+      "These are the times that try men's souls.",
+      "Liberty cannot be preserved without a general knowledge among the people."
+     ],
+     "context": "A person has liberty from the first day of life, Jefferson meant, and force may destroy it but can never make it a king's to give. The pamphlet, A Summary View of the Rights of British America, made his name as a writer. Patrick Henry is remembered for \"Give me liberty, or give me death,\" Thomas Paine opened The American Crisis with \"the times that try men's souls,\" and John Adams wrote the line on knowledge in 1765."
+    },
+    "why": "exact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Jefferson is known for wanting schools for the people, so the line on general knowledge fits him just as well. Say what the pamphlet argued: that Americans had their rights from nature and from God, not as a gift from a king or from Parliament."
+  },
+  "check": {
+   "of": "25d061ca143a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://avalon.law.yale.edu/18th_century/jeffsumm.asp"
+   ]
+  }
+ },
+ "80663ce8cd": {
+  "first": {
+   "question": "John Locke fled England for Holland in 1683 to escape arrest, and he lived there in exile for more than five years. Soon after he came home early in 1689, he published his book on government. What did that book say a people may do when their government destroys their rights?",
+   "answer": "Remove it and set up a new one in its place",
+   "choices": [
+    "Remove it and set up a new one in its place",
+    "Bear its wrongs, since a king is God's lieutenant on earth",
+    "Stand by whoever has the power to protect them",
+    "Persuade it to change, or else leave for another land"
+   ],
+   "context": "Locke's Two Treatises of Government, most of it written years before, argued that a government that destroys the people's rights breaks its trust, and the people may set up \"a new legislative\" (section 222); its preface praised the English, who had just replaced King James II, for saving their \"just and natural rights\". King James I had called kings God's \"Lieutenants upon earth\", Thomas Hobbes taught obedience to whoever has the power to protect, and in Plato's Crito the Laws of Athens tell Socrates that a citizen who dislikes them may leave with his goods, but one who stays must obey them or persuade them, never use force."
+  },
+  "first_hash": "a856545644",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a856545644",
+    "was": {
+     "question": "John Locke fled England for Holland in 1683 to escape arrest, and he lived there in exile for more than five years. Soon after he came home early in 1689, he published his book on government. What did that book say a people may do when their government destroys their rights?",
+     "answer": "Remove it and set up a new one in its place",
+     "choices": [
+      "Remove it and set up a new one in its place",
+      "Bear its wrongs, since a king is God's lieutenant on earth",
+      "Stand by whoever has the power to protect them",
+      "Persuade it to change, or else leave for another land"
+     ],
+     "context": "Locke's Two Treatises of Government, most of it written years before, argued that a government that destroys the people's rights breaks its trust, and the people may set up \"a new legislative\" (section 222); its preface praised the English, who had just replaced King James II, for saving their \"just and natural rights\". King James I had called kings God's \"Lieutenants upon earth\", Thomas Hobbes taught obedience to whoever has the power to protect, and in Plato's Crito the Laws of Athens tell Socrates that a citizen who dislikes them may leave with his goods, but one who stays must obey them or persuade them, never use force."
+    },
+    "why": "Without the story of James II, 'leave for another land' was just what the stem showed Locke doing. It now says why he fled, what happened to the king, and whose side the book took."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that while Locke was away the English had driven out King James II and put William and Mary in his place, and that his book defended what they did. Without that, 'leave for another land' is just what the stem shows Locke doing."
+  },
+  "check": {
+   "of": "bb7826b61ea8",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Who wrote against kings with unlimited power\" comes close to the new key of the sibling 5fb5ed7460 (\"Where a ruler's power must stop, and why\"). \"John Locke was an English thinker of the 1600s\" would keep that back.",
+   "sources": [
+    "https://plato.stanford.edu/entries/locke/",
+    "https://grokipedia.com/page/Glorious_Revolution",
+    "https://www.gutenberg.org/files/7370/7370-h/7370-h.htm"
+   ]
+  }
+ }
+}

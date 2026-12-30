@@ -352,3 +352,42 @@ Principle"): "we must admit that there are as many things as are required to mak
 The SEP gives him no part in the "entities ... multiplied" wording, which he did not write (F15: John Punch, 1639).
 Grokipedia has no page on him (checked).
    https://plato.stanford.edu/entries/walter-chatton/
+
+## Added in the mending (2026-12-27, round p1)
+
+F35. QUOTATIONS (Sic et Non, prologue, Lewis; beside F5). "Let us not presume to declare them liars or condemn them as mistaken";
+"an easy solution for many controversies may be found" when a reader sees "the same words being used with conflicting meanings
+by different authors"; the book "may lure the weaker readers to the greatest exercise of seeking the truth, and may render them
+sharper readers because of the investigation".
+   https://sourcebooks.fordham.edu/source/abelard-sicetnon-prologue.asp
+
+F36. Abelard's case against universal things. SEP: a universal cannot be "present as a whole in many at once", for then one thing
+would be both rational (in Socrates) and irrational (in an ass); nor can it be the whole collection, which "is not shared among
+its parts in the way a universal is said to be common to many"; the concrete individual "is more than enough to populate the
+world". IEP: "only particulars exist", "a world populated by discrete individuals"; some masters (not William's first theory)
+held that a species is the whole collection of its members, and Abelard argued against them too.
+   https://plato.stanford.edu/entries/abelard/ ; https://iep.utm.edu/abelard/
+
+F37. The titles of the schoolmen. Wikipedia: celebrated doctors of theology and law were given epithets to "express their
+characteristic excellence or dignity". Doctor Subtilis (Scotus), Doctor Mirabilis (Roger Bacon), Doctor Universalis (Albert),
+Doctor Angelicus (Aquinas).
+   https://en.wikipedia.org/wiki/Scholastic_accolades
+
+F38. The sword and the pen: A LEGEND. Catholic Encyclopedia: "It was to Louis that he made the boastful offer, 'Tu me defendas
+gladio; ego te defendam calamo'". The Logic Museum: Ockham "is supposed to have said to Louis" the words "Defend me with the sword
+and I will defend you with the pen". A Stanford page: "There is a legend that when Ockham arrived before Emperor Louis, he said to
+him", with "verbo", the word, for the pen. (A search result gives Trithemius, an abbot of about 1500, as its first teller; the
+article could not be opened, so he is not named.) SEP, Grokipedia and Wikipedia do not tell it. Always hedge it: "by an old story".
+The quarrel: Louis disputed with John XXII "whether he ought to have obtained the Pope's approval to become Emperor" (Wikipedia);
+John "asserted the papacy's right to scrutinize and approve imperial elections" (Grokipedia) and excommunicated him in 1324. At
+Munich Ockham "wrote exclusively on political matters" (SEP); his Eight Questions on the Power of the Pope (1340-41) argues that
+"popes lack divine warrant to annul secular elections" (Grokipedia).
+   https://www.newadvent.org/cathen/15636a.htm ; https://www.logicmuseum.com/wiki/William_of_Ockham ;
+   https://bartholomew.stanford.edu/authors/wmockhamtext.html ; https://en.wikipedia.org/wiki/William_of_Ockham ;
+   https://grokipedia.com/page/Louis_IV,_Holy_Roman_Emperor ; https://grokipedia.com/page/William_of_Ockham ;
+   https://plato.stanford.edu/entries/ockham/
+
+F39. Roger Bacon on light. Grokipedia: his optics "forms the fifth part of his Opus Majus"; he wrote of burning mirrors, "concave
+surfaces that converge parallel rays to a focal point", and of lenses that "enlarge images by spreading refracted rays"; the
+claims of ancient books "must be subjected to experimental verification". (A clue in the stem only: science keeps his optics.)
+   https://grokipedia.com/page/Roger_Bacon

@@ -1,0 +1,187 @@
+{
+ "100cbea4f5": {
+  "first": {
+   "question": "A coal fire gives off its heat as its fuel joins with oxygen from the air. Lord Kelvin, one of the leading physicists of the 1800s, showed in 1862 that the Sun cannot be shining by any burning of that kind. What was his reason?",
+   "answer": "It would have burned out in a few thousand years",
+   "choices": [
+    "It would have burned out in a few thousand years",
+    "It holds none of the oxygen that any burning needs",
+    "No fire could stay lit in the cold of empty space",
+    "Its ash would long since have smothered its fire"
+   ],
+   "context": "Kelvin worked out that even the most powerful chemical burning would give only about 3,000 years of the Sun's heat, far too short for Earth's long history. The Sun does hold oxygen, the third most common element in it after hydrogen and helium, and a fire with oxygen of its own burns in empty space, as a rocket engine's does. Kelvin turned instead to the Sun's slow shrinking, which still gave it only some tens of millions of years."
+  },
+  "first_hash": "20c57196fc",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "20c57196fc",
+    "was": {
+     "question": "A coal fire gives off its heat as its fuel joins with oxygen from the air. Lord Kelvin, one of the leading physicists of the 1800s, showed in 1862 that the Sun cannot be shining by any burning of that kind. What was his reason?",
+     "answer": "It would have burned out in a few thousand years",
+     "choices": [
+      "It would have burned out in a few thousand years",
+      "It holds none of the oxygen that any burning needs",
+      "No fire could stay lit in the cold of empty space",
+      "Its ash would long since have smothered its fire"
+     ],
+     "context": "Kelvin worked out that even the most powerful chemical burning would give only about 3,000 years of the Sun's heat, far too short for Earth's long history. The Sun does hold oxygen, the third most common element in it after hydrogen and helium, and a fire with oxygen of its own burns in empty space, as a rocket engine's does. Kelvin turned instead to the Sun's slow shrinking, which still gave it only some tens of millions of years."
+    },
+    "why": "The old stem said that burning needs oxygen from the air, which pointed straight at a wrong choice. The new one gives the Sun everything the fuel needs, as Kelvin's own sum did, and tells how he set the fuel's whole heat beside the heat spent each year."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says that burning needs oxygen from the air, which points straight at 'it holds none of the oxygen', and nothing rules that out. Say that Kelvin gave the Sun all the oxygen it could need, then set the heat that it pours out each year against the heat in a lump of coal as big as the Sun."
+  },
+  "check": {
+   "of": "915ab09f5a42",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://zapatopi.net/kelvin/papers/on_the_age_of_the_suns_heat.html",
+    "https://openstax.org/books/astronomy-2e/pages/16-1-sources-of-sunshine-thermal-and-gravitational-energy"
+   ]
+  }
+ },
+ "5b1c6e18c1": {
+  "first": {
+   "question": "Ray Davis caught neutrinos, tiny particles that stream out of the Sun's core, in a tank of chlorine-rich fluid deep in a gold mine. He counted only a third as many as models of the Sun predicted. Neutrinos come in three kinds, and chlorine catches only one. Canada's Sudbury Neutrino Observatory found in 2001 and 2002 that all three kinds together match the models' total, though only a third are of Davis's kind. Which explanation of his shortfall did that leave standing?",
+   "answer": "They change kind on their way from the core",
+   "choices": [
+    "They change kind on their way from the core",
+    "The Sun's core makes fewer than the models said",
+    "Most of them decay away on their way to Earth",
+    "Davis's tank had miscounted the one kind it caught"
+   ],
+   "context": "The Sudbury Neutrino Observatory, 2,100 meters down a nickel mine in Ontario, watched 1,000 metric tons of heavy water. Its first results in 2001, set beside the count of the Super-Kamiokande detector in Japan, and its own count of all three kinds in 2002 showed the models' full number arriving, but only about a third as electron neutrinos, the one kind chlorine catches: the rest had changed kind on the way, which means neutrinos have mass. Most physicists had suspected Davis's count or the models of the core, and both were cleared; Davis won a share of the 2002 Nobel Prize in Physics, and SNO's Arthur McDonald a share of the 2015 prize."
+  },
+  "first_hash": "e96d12ad1d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e96d12ad1d",
+    "was": {
+     "question": "Ray Davis caught neutrinos, tiny particles that stream out of the Sun's core, in a tank of chlorine-rich fluid deep in a gold mine. He counted only a third as many as models of the Sun predicted. Neutrinos come in three kinds, and chlorine catches only one. Canada's Sudbury Neutrino Observatory found in 2001 and 2002 that all three kinds together match the models' total, though only a third are of Davis's kind. Which explanation of his shortfall did that leave standing?",
+     "answer": "They change kind on their way from the core",
+     "choices": [
+      "They change kind on their way from the core",
+      "The Sun's core makes fewer than the models said",
+      "Most of them decay away on their way to Earth",
+      "Davis's tank had miscounted the one kind it caught"
+     ],
+     "context": "The Sudbury Neutrino Observatory, 2,100 meters down a nickel mine in Ontario, watched 1,000 metric tons of heavy water. Its first results in 2001, set beside the count of the Super-Kamiokande detector in Japan, and its own count of all three kinds in 2002 showed the models' full number arriving, but only about a third as electron neutrinos, the one kind chlorine catches: the rest had changed kind on the way, which means neutrinos have mass. Most physicists had suspected Davis's count or the models of the core, and both were cleared; Davis won a share of the 2002 Nobel Prize in Physics, and SNO's Arthur McDonald a share of the 2015 prize."
+    },
+    "why": "The stem never said that the core makes only the kind that chlorine catches, so the answer came only by striking out the rest. It now does."
+   },
+   {
+    "round": "m1",
+    "from": "d8756acb5e",
+    "was": {
+     "question": "Neutrinos are tiny particles that stream out of the Sun's core. They come in three kinds, but the fusion in the core makes only one, and it is the only one that chlorine can catch. In the 1960s Ray Davis set a tank of chlorine-rich fluid deep in an American gold mine to count them, and he found only a third as many as models of the Sun predicted. Then the Sudbury Neutrino Observatory, in Canada, found a way to count the three together. It reported in 2001 and 2002 that their total matches the number the models say the core sends out, though Davis's kind makes up only a third of it. Which explanation of his shortfall did that leave standing?",
+     "answer": "They change kind on their way from the core",
+     "choices": [
+      "They change kind on their way from the core",
+      "The Sun's core makes fewer than the models said",
+      "Most of them decay away on their way to Earth",
+      "Davis's tank had miscounted the one kind it caught"
+     ],
+     "context": "All of the neutrinos had set out as Davis's kind, called electron neutrinos, and two thirds arrived as the other kinds, which can happen only if neutrinos have mass. The Sudbury Neutrino Observatory, 2,100 meters down a nickel mine in Ontario, watched 1,000 metric tons of heavy water; its first results, in 2001, were set beside the count of the Super-Kamiokande detector in Japan, and its own count of all three kinds came in 2002. Most physicists had suspected Davis's count or the models of the core, and both were cleared. Davis won a share of the 2002 Nobel Prize in Physics, and Arthur McDonald, of the Sudbury team, a share of the 2015 prize."
+    },
+    "why": "easier to read"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the Sun's core makes only the kind that Davis's chlorine could catch. Without it I reach the answer only by striking out the other three choices, and it does not follow from what I was told."
+  },
+  "check": {
+   "of": "2fa47f708b73",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Solar_neutrino_problem",
+    "https://physicstoday.aip.org/news/direct-measurement-of-the-suns-total-neutrino-output-confirms-flavor-metamorphosis"
+   ]
+  }
+ },
+ "9a2569f429": {
+  "first": {
+   "question": "Richard Carrington was drawing sunspots in England just before noon on 1 September 1859 when two patches of brilliant white light flared up among them, then faded within five minutes. About 17 hours later auroras glowed as far south as Cuba, and telegraph lines across Europe and North America threw sparks. On one line operators unhooked their batteries and still sent messages for two hours. What drove the current?",
+   "answer": "Earth's changing magnetic field drove it along the wires",
+   "choices": [
+    "Earth's changing magnetic field drove it along the wires",
+    "Charged particles from the Sun fell straight onto the wires",
+    "Charge left by the batteries still filled the long wires",
+    "Lightning from thunderclouds along the line struck the wires"
+   ],
+   "context": "A cloud of magnetized gas thrown out by the Sun struck Earth and set its magnetic field swinging, and a changing magnetic field drives currents along long wires, enough to shock operators and set paper alight. Carrington suspected that the flare had caused the storm but would not claim it from one case, writing that 'one swallow does not make a summer'. Flares are now known to be sudden releases of magnetic energy stored around sunspots, and a storm in March 1989 blacked out the power grid of Quebec for up to nine hours."
+  },
+  "first_hash": "2001d9f6c6",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "2001d9f6c6",
+    "was": {
+     "question": "Richard Carrington was drawing sunspots in England just before noon on 1 September 1859 when two patches of brilliant white light flared up among them, then faded within five minutes. About 17 hours later auroras glowed as far south as Cuba, and telegraph lines across Europe and North America threw sparks. On one line operators unhooked their batteries and still sent messages for two hours. What drove the current?",
+     "answer": "Earth's changing magnetic field drove it along the wires",
+     "choices": [
+      "Earth's changing magnetic field drove it along the wires",
+      "Charged particles from the Sun fell straight onto the wires",
+      "Charge left by the batteries still filled the long wires",
+      "Lightning from thunderclouds along the line struck the wires"
+     ],
+     "context": "A cloud of magnetized gas thrown out by the Sun struck Earth and set its magnetic field swinging, and a changing magnetic field drives currents along long wires, enough to shock operators and set paper alight. Carrington suspected that the flare had caused the storm but would not claim it from one case, writing that 'one swallow does not make a summer'. Flares are now known to be sudden releases of magnetic energy stored around sunspots, and a storm in March 1989 blacked out the power grid of Quebec for up to nine hours."
+    },
+    "why": "Nothing in the stem spoke of magnetism, so particles falling on the wires was as natural a guess. The stem now tells how the compass needles swung in those hours and that the particles stop high in the air."
+   },
+   {
+    "round": "m1",
+    "from": "793d982635",
+    "was": {
+     "question": "Richard Carrington was drawing sunspots in England just before noon on September 1, 1859, when two patches of brilliant white light flared up among them, then faded within five minutes. About 17 hours later auroras glowed as far south as Cuba. The particles from the Sun that light an aurora are stopped high in the air, some fifty miles up or more. Yet at two observatories in London, compass needles that recorded their own movements swung so far that the tracks ran off the paper. Telegraph lines across Europe and North America threw sparks, and on one line operators unhooked their batteries and still sent messages for two hours. What drove the current?",
+     "answer": "Earth's changing magnetic field drove it along the wires",
+     "choices": [
+      "Earth's changing magnetic field drove it along the wires",
+      "Charged particles from the Sun fell straight onto the wires",
+      "Charge left by the batteries still filled the long wires",
+      "Lightning from thunderclouds along the line struck the wires"
+     ],
+     "context": "A cloud of magnetized gas thrown out by the Sun struck Earth and set its magnetic field swinging, as the compass needles showed. A changing magnetic field drives currents along long wires, and these were strong enough to shock operators and set paper alight. Carrington suspected that the flare had caused the storm but would not claim it from one case, writing that \"one swallow does not make a summer.\" Flares are now known to be sudden releases of magnetic energy stored around sunspots. A storm in March 1989 blacked out the power grid of Quebec for up to nine hours."
+    },
+    "why": "first mention of a current"
+   },
+   {
+    "round": "m1",
+    "from": "8a77814a4a",
+    "was": {
+     "question": "Richard Carrington was drawing sunspots in England just before noon on September 1, 1859, when two patches of brilliant white light flared up among them, then faded within five minutes. About 17 hours later auroras glowed as far south as Cuba. The particles from the Sun that light an aurora are stopped high in the air, some fifty miles up or more. Yet at two observatories in London, compass needles that recorded their own movements swung so far that the tracks ran off the paper. Telegraph lines across Europe and North America threw sparks, and on one line operators unhooked their batteries and still sent messages for two hours. What drove the current in those wires?",
+     "answer": "Earth's changing magnetic field drove it along the wires",
+     "choices": [
+      "Earth's changing magnetic field drove it along the wires",
+      "Charged particles from the Sun fell straight onto the wires",
+      "Charge left by the batteries still filled the long wires",
+      "Lightning from thunderclouds along the line struck the wires"
+     ],
+     "context": "A cloud of magnetized gas thrown out by the Sun struck Earth and set its magnetic field swinging, as the compass needles showed. A changing magnetic field drives currents along long wires, and these were strong enough to shock operators and set paper alight. Carrington suspected that the flare had caused the storm but would not claim it from one case, writing that \"one swallow does not make a summer.\" Flares are now known to be sudden releases of magnetic energy stored around sunspots. A storm in March 1989 blacked out the power grid of Quebec for up to nine hours."
+    },
+    "why": "needles do not record"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Nothing in the stem speaks of magnetism, so particles from the Sun falling on the wires is just as natural a guess. Say that compass needles swung wildly in those same hours, or that the Sun's particles stop high in the air, where the auroras glow."
+  },
+  "check": {
+   "of": "894cc909845d",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://nora.nerc.ac.uk/id/eprint/537008/"
+   ]
+  }
+ }
+}

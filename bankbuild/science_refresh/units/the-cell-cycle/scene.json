@@ -1,0 +1,152 @@
+{
+ "47795fa7a5": {
+  "retell": "Normal cells in a dish stop dividing once they form one full layer, even with food left; I am asked what cancer cells usually do in the same dish.",
+  "guessed": [],
+  "could_be": [
+   "they go on dividing and heap up on each other"
+  ],
+  "fits": {
+   "Go on dividing, but die as fast as they form": "no, because cancers grow",
+   "Go on dividing, and pile up over one another": "could be, they ignore the signal to stop",
+   "Stop at a single layer, but reach it sooner": "no, because cancer cells do not heed the stop",
+   "Stop at a single layer of much larger cells": "no, because cancer is about too many cells and not big ones"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "25b57da57f": {
+  "retell": "Flemming thought that nothing went on between divisions; Howard and Pelc fed bean roots radioactive phosphorus and saw which nuclei took it up, showing when DNA is copied.",
+  "guessed": [],
+  "could_be": [
+   "during interphase, in one stretch in the middle of it, before division starts",
+   "just before mitosis",
+   "right after a division"
+  ],
+  "fits": {
+   "During anaphase, as the threads are pulled apart": "no, because the copies are already made by then",
+   "During part of interphase, before mitosis begins": "could be; it is the S phase we are taught",
+   "During prophase, as the threads first thicken": "no, because the threads are already double",
+   "At a steady rate, all through the cycle": "no, because copying has its own phase"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "f190e8318c": {
+  "retell": "Animal cells pinch in two; a plant cell has a stiff wall round it; how does an onion root cell split?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it builds a new wall across its middle"
+  ],
+  "fits": {
+   "It pinches in, drawing its wall in with it": "no, because a stiff wall cannot be drawn in",
+   "It grows a new wall inward from its old one": "no, unless the wall grows from its edges; I have to know that a plate forms in the middle",
+   "It builds a new wall from the center outward": "could be: the cell plate starts at the center",
+   "It buds off a small new cell through its wall": "no, because that is how yeast does it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "2bffc9b2ad": {
+  "retell": "In mitosis the doubled chromosomes line up and the cell waits until each is held from both ends before it goes on. I am asked what the wait guards against.",
+  "guessed": [
+   "That the halves are pulled apart next, one to each new cell"
+  ],
+  "could_be": [
+   "New cells with too many or too few chromosomes",
+   "A broken chromosome"
+  ],
+  "fits": {
+   "A new cell getting both copies of a chromosome": "could be, and fits: a half held from one end only would go the wrong way",
+   "A break in the DNA being passed on": "no, because the wait is about being held, not about broken DNA",
+   "Two chromosomes trading pieces of their DNA": "no, because that belongs to meiosis; taught",
+   "A new cell being too small when it splits off": "no, because the wait has nothing to do with size"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "7d49bab2ec": {
+  "retell": "Yamanaka and Takahashi reset mouse cells with 24 genes, then dropped genes one at a time to find four that were each needed. How to show four suffice?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "put just those four into fresh fibroblasts and see whether they are reset"
+  ],
+  "fits": {
+   "Put in each of the four on its own, one at a time": "no, because each on its own does not test the four together",
+   "Put in the four alone, with none of the other 20": "could be; if the four alone do it, they are enough",
+   "Put in all 24 again, into many more cells": "no, because that brings back the other 20",
+   "Leave out all four at once, keeping the other 20": "no, because that tests whether they are needed, not whether they are enough"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "cfa6b4cf1a": {
+  "retell": "X-rayed normal yeast halts before dividing; RAD9-broken cells do not halt and die, but mend if a drug holds them. What is RAD9 for?",
+  "guessed": [
+   "nothing; each step is told"
+  ],
+  "could_be": [
+   "to halt division when DNA is broken, giving time to mend"
+  ],
+  "fits": {
+   "Making the cell wait until the damage is mended": "could be; without it they do not wait, and made to wait they mend",
+   "Shielding the cell's DNA from the X-rays": "no, because the damage was there in both kinds",
+   "Pushing the cell on to its next division": "no, because without it they went on dividing",
+   "Mending the breaks that X-rays make in the DNA": "no, because cells without it could still mend when held"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "21bd1636e4": {
+  "retell": "Gurdon asks if a gut cell still has the whole instructions. He kills an egg's nucleus with UV, puts in a gut-cell nucleus from a tadpole marked with one nucleolus instead of two, and a few eggs become tadpoles whose cells have one. Which doubt does the mark answer?",
+  "guessed": [
+   "That UV might fail and leave the egg's own nucleus alive; I can get it from 'to destroy its nucleus'"
+  ],
+  "could_be": [
+   "That the egg's own nucleus had survived the UV and made the tadpole",
+   "Not: that the donor was some odd cell and not true gut, since that would carry the mark as well"
+  ],
+  "fits": {
+   "That the light had harmed the rest of the egg": "no, because counting nucleoli says nothing about harm to the egg",
+   "That only a rare few gut nuclei could do it": "no, because the mark does not change how few succeeded",
+   "That a stray unspecialized cell gave the nucleus": "no, because a stray cell from the same marked tadpole would have one nucleolus too; takes a moment's thought but the stem says the tadpoles had the mutation",
+   "That the egg's own nucleus had built the tadpole": "yes: the egg's own would have shown two"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "e6f90117fc": {
+  "retell": "Chemotherapy goes all through the body and kills cells as they copy DNA or pull chromosomes apart. Patients lose hair and make fewer blood cells. Why those?",
+  "guessed": [],
+  "could_be": [
+   "Cells there divide often, so the drugs catch many of them dividing"
+  ],
+  "fits": {
+   "Their cells divide again and again": "yes: the drugs kill cells that copy DNA and part chromosomes",
+   "Their cells lie closest to the cancer": "no, because the drugs go everywhere, wherever the cancer is",
+   "Their cells no longer obey signals to stop": "no, because that is a cancer cell, and these parts are healthy",
+   "Their cells are the oldest in the body": "no, because parts that keep making hair and blood have new cells"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ }
+}

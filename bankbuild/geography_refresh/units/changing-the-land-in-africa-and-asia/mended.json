@@ -1,0 +1,125 @@
+{
+ "376ee58e51": {
+  "first": {
+   "question": "A great dam across the Yangtze, finished in 2006, turns the river's power into electricity and holds back its floods. Its reservoir drowned all or part of 13 cities, 140 towns and 1,350 villages, and more than a million people had to move. The lake reaches about 660 km upstream, into a hilly city where a monorail train runs through an apartment block. Which city is it?",
+   "answer": "Chongqing",
+   "choices": [
+    "Chongqing",
+    "Wuhan",
+    "Chengdu",
+    "Nanjing"
+   ],
+   "context": "Chongqing stands on steep hills where the Jialing River joins the Yangtze, and at Liziba station its monorail passes through the sixth to eighth floors of a 19-story building. Wuhan, where the Han River meets the Yangtze, lies downstream of the dam, out of the lake's reach."
+  },
+  "first_hash": "d3445b660b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d3445b660b",
+    "was": {
+     "question": "A great dam across the Yangtze, finished in 2006, turns the river's power into electricity and holds back its floods. Its reservoir drowned all or part of 13 cities, 140 towns and 1,350 villages, and more than a million people had to move. The lake reaches about 660 km upstream, into a hilly city where a monorail train runs through an apartment block. Which city is it?",
+     "answer": "Chongqing",
+     "choices": [
+      "Chongqing",
+      "Wuhan",
+      "Chengdu",
+      "Nanjing"
+     ],
+     "context": "Chongqing stands on steep hills where the Jialing River joins the Yangtze, and at Liziba station its monorail passes through the sixth to eighth floors of a 19-story building. Wuhan, where the Han River meets the Yangtze, lies downstream of the dam, out of the lake's reach."
+    },
+    "why": "Thin: the stem never said the Yangtze is in China. Placed the river, and said which way the lake backs up, which rules out the two cities below the dam."
+   },
+   {
+    "round": "p2",
+    "from": "376ee58e51",
+    "was": {
+     "question": "The Yangtze, China's longest river, flows east out of the hills and down to the sea. A great dam across it, finished in 2006, turns the river's power into electricity and holds back its floods. Its lake drowned all or part of 13 cities, 140 towns and 1,350 villages, and more than a million people had to move. The lake backs up about 660 km, away from the sea, to a big city of steep hills, where a monorail train runs through the middle of an apartment block. Which city is it?",
+     "answer": "Chongqing",
+     "choices": [
+      "Chongqing",
+      "Wuhan",
+      "Chengdu",
+      "Nanjing"
+     ],
+     "context": "Chongqing is nicknamed the Mountain City. It climbs the steep hills where the Jialing River joins the Yangtze, and at Liziba station its monorail passes through the sixth to eighth floors of a 19-story building. Wuhan and Nanjing also stand on the Yangtze, but below the dam, on the side toward the sea, so the lake does not reach them."
+    },
+    "why": "Chengdu was left unanswered"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says that the Yangtze is in China: 'A great dam across the Yangtze, China's longest river' is enough."
+  },
+  "check": {
+   "of": "37b16a08d0ab",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chengdu"
+   ]
+  }
+ },
+ "d704414d9b": {
+  "first": {
+   "question": "The Palm Jumeirah juts out from the coast of Dubai in the shape of a palm tree: a trunk, 17 fronds and a crescent breakwater about 11 km long, adding about 56 km to the city's coastline. Work began in 2001, its outline was checked by satellite as it grew, and the first residents arrived in 2007. What was the island built from?",
+   "answer": "Sand dredged from the sea floor",
+   "choices": [
+    "Sand dredged from the sea floor",
+    "Sand trucked in from the desert",
+    "Concrete poured over a steel frame",
+    "Coral cut from the reefs offshore"
+   ],
+   "context": "Dredgers brought about 94 million cubic meters of sand from the bed of the Persian Gulf (Arabian Gulf), some 6 nautical miles out, and sprayed it into shape in arcs, a method called rainbowing. More than 7 million metric tons of rock built the breakwater, and no concrete or steel went into the island itself."
+  },
+  "first_hash": "ff67997122",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ff67997122",
+    "was": {
+     "question": "The Palm Jumeirah juts out from the coast of Dubai in the shape of a palm tree: a trunk, 17 fronds and a crescent breakwater about 11 km long, adding about 56 km to the city's coastline. Work began in 2001, its outline was checked by satellite as it grew, and the first residents arrived in 2007. What was the island built from?",
+     "answer": "Sand dredged from the sea floor",
+     "choices": [
+      "Sand dredged from the sea floor",
+      "Sand trucked in from the desert",
+      "Concrete poured over a steel frame",
+      "Coral cut from the reefs offshore"
+     ],
+     "context": "Dredgers brought about 94 million cubic meters of sand from the bed of the Persian Gulf (Arabian Gulf), some 6 nautical miles out, and sprayed it into shape in arcs, a method called rainbowing. More than 7 million metric tons of rock built the breakwater, and no concrete or steel went into the island itself."
+    },
+    "why": "Gap: desert sand fitted as well as sea sand. Told what the island was built of and asked why the desert's sand would not do. KEY CHANGED."
+   },
+   {
+    "round": "p2",
+    "from": "d704414d9b",
+    "was": {
+     "question": "Dubai stands on the coast at the edge of a sandy desert, where the wind has rolled the grains against one another for ages. Yet when builders began the Palm Jumeirah in 2001, an island in the shape of a giant palm tree, they left the desert's sand where it lay. Ships sucked sand from the bottom of the sea, miles offshore, then carried it in and sprayed it into place. Why did the builders not use the desert's sand?",
+     "answer": "Its smooth, round grains would not hold together in water",
+     "choices": [
+      "Its smooth, round grains would not hold together in water",
+      "Its rough, sharp grains would have worn out the ships",
+      "Its salty grains would have harmed the fish in the sea",
+      "Its dunes lay too far inland to be brought to the coast"
+     ],
+     "context": "Grains that the wind has blown about for ages are worn round and smooth, and engineers say that they do not bind well. Ali Mansour, who worked on the island, said that desert sand turns to liquid once it is in the water. The sand from the sea floor was packed down by shaking it, and a breakwater of rock about 11 km long shields the island from the waves. No concrete or steel went into the island itself."
+    },
+    "why": "the report said it, not engineers"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that wind-blown desert grains are too smooth and fine to pack firm in water, or that ships worked offshore day and night, spraying the island into place; without either, sand trucked from the desert is the likelier guess."
+  },
+  "check": {
+   "of": "b4a52ee1914f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://coastalcare.org/?p=16376",
+    "https://www.iflscience.com/the-palm-jumeirah-is-the-worlds-largest-archipelago-of-artificial-islands-72992"
+   ]
+  }
+ }
+}

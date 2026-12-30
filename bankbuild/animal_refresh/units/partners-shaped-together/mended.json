@@ -1,0 +1,470 @@
+{
+ "f9832a6eed": {
+  "first": {
+   "question": "Darwin argued that his Madagascar orchid and its moth had been in a race for many generations, the orchid's spur and the moth's tongue each growing longer. By his reasoning, why would a spur a little longer than the moth's tongue help the orchid leave more seeds?",
+   "answer": "The moth must push in deep, so pollen sticks to it",
+   "choices": [
+    "The moth must push in deep, so pollen sticks to it",
+    "The moth gets less nectar, so it visits more flowers",
+    "The nectar lies deeper, where it cannot dry out",
+    "The moth's tongue tip brushes pollen down the spur"
+   ],
+   "context": "Darwin's thin bristles and needles, passed down into the spur, never freed the orchid's sticky pollen packets; a thicker rod, about 2.5 mm across like the base of a big moth's tongue, pushed down through the slit at the spur's mouth, came out with them stuck on. So a moth must press in as far as it can to drain the nectar at the bottom, and the packets stick near the base of its tongue, while a moth whose tongue outreached the spur could sip without touching them."
+  },
+  "first_hash": "410bf9e3be",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "410bf9e3be",
+    "was": {
+     "question": "Darwin argued that his Madagascar orchid and its moth had been in a race for many generations, the orchid's spur and the moth's tongue each growing longer. By his reasoning, why would a spur a little longer than the moth's tongue help the orchid leave more seeds?",
+     "answer": "The moth must push in deep, so pollen sticks to it",
+     "choices": [
+      "The moth must push in deep, so pollen sticks to it",
+      "The moth gets less nectar, so it visits more flowers",
+      "The nectar lies deeper, where it cannot dry out",
+      "The moth's tongue tip brushes pollen down the spur"
+     ],
+     "context": "Darwin's thin bristles and needles, passed down into the spur, never freed the orchid's sticky pollen packets; a thicker rod, about 2.5 mm across like the base of a big moth's tongue, pushed down through the slit at the spur's mouth, came out with them stuck on. So a moth must press in as far as it can to drain the nectar at the bottom, and the packets stick near the base of its tongue, while a moth whose tongue outreached the spur could sip without touching them."
+    },
+    "why": "The stem never said where the pollen sits, and a hungry moth that visits more flowers fitted too. It now places the pollen at the spur's mouth, and that choice has gone."
+   },
+   {
+    "round": "p2",
+    "from": "9a65de1183",
+    "was": {
+     "question": "Charles Darwin studied a white orchid of Madagascar whose nectar lies at the bottom of a spur, a hollow tube as long as a ruler. A moth with a very long tongue drinks there. The orchid's pollen sits at the top of the spur, just inside its narrow mouth, in two sticky packets. The orchid makes seeds only if a moth carries those packets to another flower. Darwin argued that the two had been in a race for many generations, the spur and the moth's tongue each growing longer. Why would an orchid whose spur was a little longer than the moth's tongue leave more seeds?",
+     "answer": "The moth has to press right up against the pollen",
+     "choices": [
+      "The moth has to press right up against the pollen",
+      "The moth cannot reach the nectar, so none is lost",
+      "The moth leaves some nectar behind for other insects",
+      "The moth's tongue picks up pollen from the tip of the spur"
+     ],
+     "context": "To drain the last of the nectar, a moth with a tongue a little too short must push in as far as it can, and the packets stick near the base of its tongue. A moth whose tongue was longer than the spur could sip from farther off and never touch them. Darwin tried it with tools. Thin needles pushed down the spur came out clean, but a rod as thick as the base of a big moth's tongue came out with the packets stuck to it."
+    },
+    "why": "it arches over the opening"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say where the pollen is: at the mouth of the spur, where it sticks only to a moth's head that is pressed right in. As told, a hungry moth that goes on to more flowers would carry more pollen and make more seeds."
+  },
+  "check": {
+   "of": "7852a13af820",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html"
+   ]
+  }
+ },
+ "3e2be66e53": {
+  "first": {
+   "question": "Male fig wasps hatch first inside a ripening fig. A male has no wings and lives only a short while. Besides mating with the females, what does he do?",
+   "answer": "Chews a hole out through the fig's wall",
+   "choices": [
+    "Chews a hole out through the fig's wall",
+    "Gathers pollen for the females to carry away",
+    "Guards the fig's opening against other wasps",
+    "Feeds the females juice he sucks from the fig"
+   ],
+   "context": "The males mate with the females while the females are still inside their galls, the swollen flowers where each one grew, and then the males chew one or more holes through the fig's wall. Nazia Suleman's team found no exit hole at all in 26 figs that held no males; only the winged females fly off, carrying pollen to a new fig."
+  },
+  "first_hash": "b68b8cfacf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b68b8cfacf",
+    "was": {
+     "question": "Male fig wasps hatch first inside a ripening fig. A male has no wings and lives only a short while. Besides mating with the females, what does he do?",
+     "answer": "Chews a hole out through the fig's wall",
+     "choices": [
+      "Chews a hole out through the fig's wall",
+      "Gathers pollen for the females to carry away",
+      "Guards the fig's opening against other wasps",
+      "Feeds the females juice he sucks from the fig"
+     ],
+     "context": "The males mate with the females while the females are still inside their galls, the swollen flowers where each one grew, and then the males chew one or more holes through the fig's wall. Nazia Suleman's team found no exit hole at all in 26 figs that held no males; only the winged females fly off, carrying pollen to a new fig."
+    },
+    "why": "The stem never said that the fig is shut or that the females must leave. That and the chewing are now told, and the question asks why a male that never leaves should do it (key changed). A choice that said males gather pollen has gone: they do help to loose it."
+   },
+   {
+    "round": "p2",
+    "from": "3977737023",
+    "was": {
+     "question": "Fig wasps hatch and grow up shut inside a fig, every one in its own swollen flower. The males come out first. A male has no wings, and he soon dies, inside the fig or just outside it. He mates with the females while they are still in their flowers. The females have wings, and each must find another fig to lay her eggs in, but they are not strong enough to break out by themselves. So the males work together to chew a hole through the wall of the fig. What does a male gain by this work?",
+     "answer": "His young get their start in other figs",
+     "choices": [
+      "His young get their start in other figs",
+      "He finds more mates in other figs",
+      "Fresh air lets him live much longer",
+      "The wall is the food that he grows on"
+     ],
+     "context": "The females he has mated with fly off through the hole and lay their eggs, so his young live on though he never leaves. The females carry pollen to the new fig as well. Nazia Suleman's team watched 600 figs of one kind. In the 26 figs that held no males, no hole was made at all, and the more males there were, the more often the hole was finished."
+    },
+    "why": "other fig wasps differ; some figs open again; he may die just outside"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the fig is sealed tight all round and that the winged females must get out to carry pollen to another fig. As it stands, gathering pollen for them or guarding the door fits just as well."
+  },
+  "check": {
+   "of": "82765b98d9d9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2021.685542/full",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3367739"
+   ]
+  }
+ },
+ "e2273ec716": {
+  "first": {
+   "question": "In many kinds of fig, a female fig wasp scoops pollen into pockets on her chest before she leaves her birth fig. Charlotte Jandér and Allen Herre opened ripening figs and took out the flowers that make pollen before such females came out, so they left with empty pockets. Then they let single wasps into young figs near the Panama Canal. What happened to the figs entered by wasps without pollen?",
+   "answer": "The trees dropped more of them, wasp grubs and all",
+   "choices": [
+    "The trees dropped more of them, wasp grubs and all",
+    "They ripened like the rest, wasp grubs and all",
+    "They ripened early, setting the wasp grubs free",
+    "They made seeds anyway, using the fig's own pollen"
+   ],
+   "context": "In the kinds whose wasps carry pollen in pockets, the trees dropped more of the figs that got no pollen, and the figs they kept raised fewer young wasps; where wasps carry pollen loosely on their bodies, there was no such penalty. Across species, pollen-free cheats were rarest where the trees punished them hardest."
+  },
+  "first_hash": "f4453865a3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f4453865a3",
+    "was": {
+     "question": "In many kinds of fig, a female fig wasp scoops pollen into pockets on her chest before she leaves her birth fig. Charlotte Jandér and Allen Herre opened ripening figs and took out the flowers that make pollen before such females came out, so they left with empty pockets. Then they let single wasps into young figs near the Panama Canal. What happened to the figs entered by wasps without pollen?",
+     "answer": "The trees dropped more of them, wasp grubs and all",
+     "choices": [
+      "The trees dropped more of them, wasp grubs and all",
+      "They ripened like the rest, wasp grubs and all",
+      "They ripened early, setting the wasp grubs free",
+      "They made seeds anyway, using the fig's own pollen"
+     ],
+     "context": "In the kinds whose wasps carry pollen in pockets, the trees dropped more of the figs that got no pollen, and the figs they kept raised fewer young wasps; where wasps carry pollen loosely on their bodies, there was no such penalty. Across species, pollen-free cheats were rarest where the trees punished them hardest."
+    },
+    "why": "The stem never said what each side gets, so figs that ripened just the same fitted. The bargain and the result are now told, and the question asks what the tree gains by it (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "e2273ec716",
+    "was": {
+     "question": "A fig tree and its wasps need each other. A female wasp crawls into a young fig and lays her eggs in some of the flowers inside, and the tree feeds her grubs. In many kinds of fig she also brings pollen, in pockets on her chest, and without it the fig can make no seeds. Charlotte Jandér and Allen Herre wanted to know whether a wasp could cheat. Near the Panama Canal they let some of these wasps, with their pockets empty, into young figs. The trees dropped more of those figs than of figs with pollen, before they could ripen, and the grubs inside died. How is a tree better off without such a fig?",
+     "answer": "It stops feeding grubs that bring it no seeds",
+     "choices": [
+      "It stops feeding grubs that bring it no seeds",
+      "It stops the grubs from spreading to its leaves",
+      "It stops making more seeds than it can feed",
+      "It stops other trees from getting its pollen"
+     ],
+     "context": "A fig without seeds is all cost to the tree and no gain. When the tree drops it, a wasp that cheats loses the young she left there, so cheating does not pay her either. Among the kinds that the two scientists studied, wasps without pollen were rarest where the trees punished them hardest. In other kinds of fig the pollen just sticks to the wasp's body, and there the trees hardly ever dropped a fig for lack of it."
+    },
+    "why": "its wasps can spread pollen; figs kept still raise cheats"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what each side gets: the wasp lays her eggs in the fig, and the tree gets seeds only if she brings pollen. Say too that the scientists wanted to know if a wasp that brings none gets away with it. As told, figs that ripen just the same fit the stem."
+  },
+  "check": {
+   "of": "97036fbb136f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.news.cornell.edu/stories/2010/01/figs-kill-wasp-larvae-when-wasps-do-not-pollinate-figs",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2871839"
+   ]
+  }
+ },
+ "fd95a8d72b": {
+  "first": {
+   "question": "A female yucca moth scrapes sticky pollen from a yucca flower with tentacles around her mouth and shapes it into a ball under her chin, up to a tenth of her own weight. She flies to another yucca flower and lays a few eggs inside its ovary. What does she do with her pollen ball there?",
+   "answer": "Presses some of it onto the flower's stigma",
+   "choices": [
+    "Presses some of it onto the flower's stigma",
+    "Eats some of it to fuel her next flight",
+    "Packs it beside her eggs as food for her young",
+    "Keeps all of it for the next flower she visits"
+   ],
+   "context": "Her pollinating is no accident: it makes the flower grow the seeds her caterpillars will feed on, and adult yucca moths do not eat at all. The caterpillars eat only some of the seeds, and a flower loaded with too many eggs tends to be dropped, starving them."
+  },
+  "first_hash": "d24487ef9f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d24487ef9f",
+    "was": {
+     "question": "A female yucca moth scrapes sticky pollen from a yucca flower with tentacles around her mouth and shapes it into a ball under her chin, up to a tenth of her own weight. She flies to another yucca flower and lays a few eggs inside its ovary. What does she do with her pollen ball there?",
+     "answer": "Presses some of it onto the flower's stigma",
+     "choices": [
+      "Presses some of it onto the flower's stigma",
+      "Eats some of it to fuel her next flight",
+      "Packs it beside her eggs as food for her young",
+      "Keeps all of it for the next flower she visits"
+     ],
+     "context": "Her pollinating is no accident: it makes the flower grow the seeds her caterpillars will feed on, and adult yucca moths do not eat at all. The caterpillars eat only some of the seeds, and a flower loaded with too many eggs tends to be dropped, starving them."
+    },
+    "why": "Packing the pollen beside the eggs, as bees do, fitted better than the key. The stem now says that the caterpillars eat only seeds, that seeds need pollen, and that the moth never eats."
+   },
+   {
+    "round": "p2",
+    "from": "dc639a121a",
+    "was": {
+     "question": "A yucca is an American plant with stiff, pointed leaves and pale flowers. A flower can make seeds only after pollen from another flower has reached the right part of it, and almost every kind of yucca depends on one insect to bring it, the yucca moth. A female moth gathers sticky pollen and shapes it into a ball under her chin. She flies to a flower on another yucca and lays a few eggs deep inside it. Her caterpillars will eat nothing but yucca seeds, and she herself never eats at all. What does she do with her ball of pollen while she is there?",
+     "answer": "Presses some of it onto the flower's stigma",
+     "choices": [
+      "Presses some of it onto the flower's stigma",
+      "Packs some of it round her eggs as food",
+      "Eats some of it to fuel her next flight",
+      "Seals her eggs inside the flower with it"
+     ],
+     "context": "The stigma is the part of a flower that catches pollen. Once it has some, the flower can grow the seeds that her caterpillars will need. So she does not pollinate by accident, as many insects do. The caterpillars eat only some of the seeds, and the plant keeps the rest. A flower loaded with too many eggs tends to be dropped, and then the caterpillars in it starve."
+    },
+    "why": "own pollen can work too; half stay on one plant"
+   },
+   {
+    "round": "p3",
+    "from": "e53aa7a46b",
+    "was": {
+     "question": "A yucca is an American plant with stiff, pointed leaves and pale flowers. A flower can make seeds only after pollen has reached the right part of it, and almost every kind of yucca depends on one insect to bring it, the yucca moth. A female moth gathers sticky pollen and shapes it into a ball under her chin. She flies to another flower, on the same yucca or a different one, and lays a few eggs deep inside it. Her caterpillars will eat nothing but yucca seeds, and she herself never eats at all. What does she do with her ball of pollen while she is there?",
+     "answer": "Presses some of it onto the flower's stigma",
+     "choices": [
+      "Presses some of it onto the flower's stigma",
+      "Packs some of it round her eggs as food",
+      "Eats some of it to fuel her next flight",
+      "Seals her eggs inside the flower with it"
+     ],
+     "context": "The stigma is the part of a flower that catches pollen. Once it has some, the flower can grow the seeds that her caterpillars will need. So she does not pollinate by accident, as many insects do. The caterpillars eat only some of the seeds, and the plant keeps the rest. A flower loaded with too many eggs tends to be dropped, and then the caterpillars in it starve."
+    },
+    "why": "as a caterpillar she ate"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that her caterpillars will eat yucca seeds and that a yucca flower sets no seed by itself. Without that, packing the pollen beside her eggs as food, as bees do, fits the stem better than the key does."
+  },
+  "check": {
+   "of": "e934d45f0545",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://uwm.edu/field-station/bug-of-the-week/yucca-moth/",
+    "https://en.wikipedia.org/wiki/Prodoxidae"
+   ]
+  }
+ },
+ "c03f67b47f": {
+  "first": {
+   "question": "James Bateman, an orchid grower, sent Charles Darwin flowers of a star orchid from Madagascar. Each had a spur about 29 cm long, with nectar only in its bottom 4 cm. 'Good Heavens what insect can suck it,' Darwin wrote to a friend. In his 1862 book on orchids, what did he predict must live in Madagascar?",
+   "answer": "A moth with a tongue nearly as long as the spur",
+   "choices": [
+    "A moth with a tongue nearly as long as the spur",
+    "A butterfly with a tongue nearly as long as the spur",
+    "A bee with a tongue nearly as long as the spur",
+    "A fly with a tongue nearly as long as the spur"
+   ],
+   "context": "Darwin predicted moths with tongues 25 to 28 cm long. Alfred Russel Wallace backed him in 1867 and named a hawk moth as the likely partner; in 1903 a Madagascar hawk moth with a tongue long enough to reach the nectar was named praedicta, 'predicted', and in the 1990s Lutz Wasserthal recorded it at the orchid by night with night-vision cameras."
+  },
+  "first_hash": "0fdf79a41a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0fdf79a41a",
+    "was": {
+     "question": "James Bateman, an orchid grower, sent Charles Darwin flowers of a star orchid from Madagascar. Each had a spur about 29 cm long, with nectar only in its bottom 4 cm. 'Good Heavens what insect can suck it,' Darwin wrote to a friend. In his 1862 book on orchids, what did he predict must live in Madagascar?",
+     "answer": "A moth with a tongue nearly as long as the spur",
+     "choices": [
+      "A moth with a tongue nearly as long as the spur",
+      "A butterfly with a tongue nearly as long as the spur",
+      "A bee with a tongue nearly as long as the spur",
+      "A fly with a tongue nearly as long as the spur"
+     ],
+     "context": "Darwin predicted moths with tongues 25 to 28 cm long. Alfred Russel Wallace backed him in 1867 and named a hawk moth as the likely partner; in 1903 a Madagascar hawk moth with a tongue long enough to reach the nectar was named praedicta, 'predicted', and in the 1990s Lutz Wasserthal recorded it at the orchid by night with night-vision cameras."
+    },
+    "why": "All four choices had the same tongue, so only the sort of insect was asked and nothing settled it. The prediction is now told, with what the orchid needs, and the question asks for Darwin's reason (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The length of the tongue is given in all four choices, so only the sort of insect is asked, and nothing told settles it. Say that the flower is white and gives off its sweet smell only after dark."
+  },
+  "check": {
+   "of": "e5ce9589eaba",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://wallacefund.myspecies.info/sites/wallacefund.myspecies.info/files/Beccaloni.2017.WallacesMoth%26DarwinsOrchid.pdf",
+    "https://darwin-online.org.uk/converted/published/1862_Orchids_F800/1862_Orchids_F800.html",
+    "https://www.pbs.org/wgbh/nova/id/pred-13.html",
+    "https://grokipedia.com/page/Xanthopan",
+    "https://www.botanic.cam.ac.uk/the-garden/plant-list/angraecum-sesquipedale"
+   ]
+  }
+ },
+ "38c1acc350": {
+  "first": {
+   "question": "Thirty-seven passionflowers of the high Andes hide their nectar in tubes so long that only the sword-billed hummingbird, with a bill 8 to 12 cm long, can pollinate them. Susanne Renner's team built a family tree of these passionflowers and their relatives, showing which kinds branched from which. What became of the sword-bill partnership along its branches?",
+   "answer": "Some lines later dropped it for bats or other birds",
+   "choices": [
+    "Some lines later dropped it for bats or other birds",
+    "Every line kept it, its tubes growing ever longer",
+    "It arose again and again, in one line after another",
+    "It arose late, in only the newest lines of all"
+   ],
+   "context": "The long tubes and the sword-bill partnership arose early, perhaps about 11 million years ago, but several lines later broke away: some turned to bats, with shorter, pale greenish flowers, and others to short-billed hummingbirds. The sword-billed hummingbird is the only bird whose bill is longer than the rest of its body, tail aside."
+  },
+  "first_hash": "44d9d0b594",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "44d9d0b594",
+    "was": {
+     "question": "Thirty-seven passionflowers of the high Andes hide their nectar in tubes so long that only the sword-billed hummingbird, with a bill 8 to 12 cm long, can pollinate them. Susanne Renner's team built a family tree of these passionflowers and their relatives, showing which kinds branched from which. What became of the sword-bill partnership along its branches?",
+     "answer": "Some lines later dropped it for bats or other birds",
+     "choices": [
+      "Some lines later dropped it for bats or other birds",
+      "Every line kept it, its tubes growing ever longer",
+      "It arose again and again, in one line after another",
+      "It arose late, in only the newest lines of all"
+     ],
+     "context": "The long tubes and the sword-bill partnership arose early, perhaps about 11 million years ago, but several lines later broke away: some turned to bats, with shorter, pale greenish flowers, and others to short-billed hummingbirds. The sword-billed hummingbird is the only bird whose bill is longer than the rest of its body, tail aside."
+    },
+    "why": "Nothing said that any relative has another visitor today. The stem now gives the short tubes and the pale night flowers of the later kinds, from which the change can be worked out."
+   },
+   {
+    "round": "p2",
+    "from": "b68cca4466",
+    "was": {
+     "question": "Thirty-seven kinds of passionflower in the high Andes hide their nectar in very long tubes. They cannot make seeds with their own pollen, and only one animal can reach the nectar and carry pollen from flower to flower: the sword-billed hummingbird, whose bill is 8 to 12 centimetres long. Susanne Renner's team built a family tree of these flowers and their relatives. It showed that the long tubes and the tie with the sword-bill came early. Yet some later kinds, which sprang from long-tubed ones, have short tubes. Some of those have pale green flowers that show up well at night. What had happened in those lines?",
+     "answer": "They had changed partners, to bats or to other birds",
+     "choices": [
+      "They had changed partners, to bats or to other birds",
+      "They had given up partners, and made seeds alone",
+      "They had kept their partner, but its bill had shrunk",
+      "They had not yet found a partner of any kind"
+     ],
+     "context": "In the last few million years several lines broke their tie with the sword-bill. Bats carry the pollen of some of them, the ones with pale flowers, and hummingbirds with short bills carry the pollen of the rest. Biologists used to think that so close a partnership could only grow closer. But a plant that depends on one bird can die out wherever that bird is lost. Renner's team thinks that the rising Andes may have cut some of the flowers off from theirs."
+    },
+    "why": "the team's own account"
+   },
+   {
+    "round": "p3",
+    "from": "b68cca4466",
+    "was": {
+     "question": "Thirty-seven kinds of passionflower in the high Andes hide their nectar in very long tubes. They cannot make seeds with their own pollen, and only one animal can reach the nectar and carry pollen from flower to flower: the sword-billed hummingbird, whose bill is 8 to 12 centimetres long. Susanne Renner's team built a family tree of these flowers and their relatives. It showed that the long tubes and the tie with the sword-bill came early. Yet some later kinds, which sprang from long-tubed ones, have short tubes. Some of those have pale green flowers that show up well at night. What had happened in those lines?",
+     "answer": "They had changed partners, to bats or to other birds",
+     "choices": [
+      "They had changed partners, to bats or to other birds",
+      "They had given up partners, and made seeds alone",
+      "They had kept their partner, but its bill had shrunk",
+      "They had not yet found a partner of any kind"
+     ],
+     "context": "In the last few million years several lines broke their tie with the sword-bill. Bats carry the pollen of some of them, the ones with pale flowers, and hummingbirds with short bills carry the pollen of the rest. Biologists used to think that so close a partnership could only grow closer. But a plant that depends on one bird can die out wherever that bird is lost. Renner's team thinks that the land was changing as the Andes rose, and that this set off the change of partners."
+    },
+    "why": "team ties Andes to barriers"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing says that any of the relatives has another visitor today. Say: 'The tree showed that the long tubes arose once, long ago. Yet some kinds that sprang from the long-tubed ones have short tubes today, or wide flowers that open at night.' Then a kid can work out what happened, and 'every line kept it' and 'again and again' are ruled out."
+  },
+  "check": {
+   "of": "3cba28868985",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://phys.org/news/2014-10-evolutionary-cul-de-sac.html",
+    "https://en.wikipedia.org/wiki/Sword-billed_hummingbird"
+   ]
+  }
+ },
+ "3512455151": {
+  "first": {
+   "question": "A southern cassowary swallows the big fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia, and drops the seeds whole in its dung hours later. Bruce Webber and Ian Woodrow found that many of the tree's seeds lost the power to sprout, and that passing through the bird seemed to cut that loss. What did they find was spoiling the seeds?",
+   "answer": "Fruit-fly maggots eating them",
+   "choices": [
+    "Fruit-fly maggots eating them",
+    "Beetle grubs boring into them",
+    "Mould from the rotting fruit",
+    "Poison in the ripe fruit's flesh"
+   ],
+   "context": "High levels of fruit-fly maggots lowered how many seeds could sprout, and passing through a cassowary apparently cut that damage, while the flesh of the ripe fruit held almost no poison. Without the bird about 4 in 100 seeds sprouted and after it 92 in 100, a gain the researchers could not copy by treating seeds to imitate the gut. The cassowary is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
+  },
+  "first_hash": "d05c276da3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d05c276da3",
+    "was": {
+     "question": "A southern cassowary swallows the big fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia, and drops the seeds whole in its dung hours later. Bruce Webber and Ian Woodrow found that many of the tree's seeds lost the power to sprout, and that passing through the bird seemed to cut that loss. What did they find was spoiling the seeds?",
+     "answer": "Fruit-fly maggots eating them",
+     "choices": [
+      "Fruit-fly maggots eating them",
+      "Beetle grubs boring into them",
+      "Mould from the rotting fruit",
+      "Poison in the ripe fruit's flesh"
+     ],
+     "context": "High levels of fruit-fly maggots lowered how many seeds could sprout, and passing through a cassowary apparently cut that damage, while the flesh of the ripe fruit held almost no poison. Without the bird about 4 in 100 seeds sprouted and after it 92 in 100, a gain the researchers could not copy by treating seeds to imitate the gut. The cassowary is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
+    },
+    "why": "Maggots, beetle grubs, mould and poison all fitted. The stem now tells what spoiled the seeds and asks how the bird helped, so the beetle grubs and mould have gone."
+   },
+   {
+    "round": "p2",
+    "from": "894bafd80f",
+    "was": {
+     "question": "The southern cassowary, a flightless bird as tall as a man, swallows the big, fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia. Hours later it drops the seeds in its dung, still whole. Bruce Webber and Ian Woodrow found that only about 4 in 100 of the seeds sprouted if they had not been through a cassowary, and 92 in 100 if they had. They also found that fruit-fly maggots got into the fruits, and that where there were many maggots, few of the seeds could sprout. The flesh of the ripe fruit held almost no poison. How did the trip through the bird seem to help the seeds?",
+     "answer": "It saved them from the maggots",
+     "choices": [
+      "It saved them from the maggots",
+      "It washed off the poison in the flesh",
+      "It cracked them so that water got in",
+      "It warmed them until they sprouted"
+     ],
+     "context": "The maggots eat the seeds, and passing through the bird seemed to cut the damage. That may not be all. The two scientists treated other seeds to imitate the bird's gut, and could not get the same result. The cassowary matters to the tree in another way too. It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
+    },
+    "why": "hand-cleaned seeds sprouted 25-35; 55%; compared lot by lot; maggots were only part; gut may act on shell; the report's own figures"
+   },
+   {
+    "round": "p3",
+    "from": "6bd0f72060",
+    "was": {
+     "question": "The southern cassowary, a flightless bird as tall as a man, swallows the big, fleshy fruits of Ryparosa, a rare rainforest tree of north-eastern Australia. Hours later it drops the seeds in its dung, still whole. Bruce Webber and Ian Woodrow planted some of the seeds in trays of the same soil. Only about 4 in 100 sprouted if they were still inside the whole fruit, but 92 in 100 did if they had been picked out of a cassowary's dung. They also found that fruit-fly maggots had got into more than half of the fruits, and that the lots of seeds with the most maggot damage sprouted least. The flesh of the ripe fruit held almost no poison. What was one way in which the trip through the bird seemed to help the seeds?",
+     "answer": "It saved them from the maggots",
+     "choices": [
+      "It saved them from the maggots",
+      "It washed off the poison in the flesh",
+      "It carried them to richer soil",
+      "It warmed them until they sprouted"
+     ],
+     "context": "The maggots eat the seeds, and passing through the bird seemed to cut the damage. But the maggots could not explain the whole difference. When the two scientists cleaned the flesh off other seeds by hand, about 30 in 100 sprouted. So losing the flesh helped too, and something more in the bird's gut must have helped as well. The cassowary matters to the tree in another way too. It is the only big fruit-eater in Australia's tropical rainforest, so it alone can carry such large fruits far."
+    },
+    "why": "'lots of seeds' misreads; wild pigs carry seeds too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Maggots, beetle grubs, mould and poison all fit, and no reader could choose. Say what was seen (small insects laying eggs in the ripe flesh, and the bird's gut stripping the flesh and all in it off the seed), then ask how the bird helps the tree, and drop the beetle grubs."
+  },
+  "check": {
+   "of": "1b43bd24769f",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://aff.org.au/wp-content/uploads/Webber_Ryparosa_final.pdf",
+    "https://aff.org.au/?p=1089"
+   ]
+  }
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "f961edb5f9": {
+  "retell": "Registered reports are accepted before the data. Scheel's team counted how often ordinary papers and registered reports found support for their first hypothesis. What did they find?",
+  "guessed": [
+   "that ordinary journals prefer positive results; not said here"
+  ],
+  "could_be": [
+   "ordinary papers nearly always (96%), registered reports under half (44%)",
+   "about the same"
+  ],
+  "fits": {
+   "Nearly all ordinary papers, and nearly as many registered reports": "no, because then the new format would have changed nothing; possible, but the stem sets up a difference",
+   "About half of each kind, with little gap between the two": "no, because the same",
+   "Under half of ordinary papers, but nearly all registered reports": "no, because it is turned round: a promise to publish anything lets in the failures",
+   "Nearly all ordinary papers, but under half of registered reports": "could be: ordinary journals pick the successes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "199196b084": {
+  "retell": "A star physicist published far too fast; a colleague saw that two of his graphs, from different experiments at different temperatures, had exactly the same random jitter. That cannot happen by chance.",
+  "guessed": [],
+  "could_be": [
+   "The data were made up or copied: they were not both real measurements",
+   "The same graph was put in twice by mistake",
+   "The jitter came from the instrument"
+  ],
+  "fits": {
+   "The two experiments had been run on the same day": "no, because random jitter differs even in two runs on one day",
+   "The two experiments had been run on one machine": "no, because the same machine still gives new random jitter each time",
+   "Both graphs came from a single set of data": "yes: only the same data can have the same random wiggles",
+   "His devices behaved alike at both temperatures": "no, because likeness of the devices would not make the random jitter the same"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "49019b1d01": {
+  "retell": "Studies that find nothing stay in drawers. Three researchers followed 221 experiments whose plans had been checked for soundness; about two thirds of those that found nothing were never written up. They asked the authors why.",
+  "guessed": [],
+  "could_be": [
+   "They thought no journal would print a study that found nothing",
+   "They had lost interest or were busy with other work",
+   "They thought something had gone wrong with the study"
+  ],
+  "fits": {
+   "They thought that no journal would print such a result": "yes: it explains why nothing was written",
+   "Several journals had already turned their papers down": "no, because nothing had been written or sent",
+   "They had tested too few people to be sure of anything": "no, because the program had checked that",
+   "They had come to think that their methods were unsound": "no, because the program had checked that beforehand"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "e6b88286c3": {
+  "retell": "Nosek led a repeat of 100 psychology studies with care. Of 97 that had been significant, 35 were so again. A real effect can be missed by bad luck. What do the numbers show?",
+  "guessed": [],
+  "could_be": [
+   "Many of the first findings do not hold up as strongly as reported, though a miss does not prove any one of them false"
+  ],
+  "fits": {
+   "That the repeats were done with too little care": "no, because they asked the authors, used the same materials and tested enough people",
+   "That a single study cannot settle a question": "yes: neither a first study nor one repeat can",
+   "That the 62 other findings were false": "no, because a real effect can be missed by bad luck",
+   "That no finding in psychology can be trusted": "no, because 35 held up"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "12c7ca2717": {
+  "retell": "A Dutch professor invents data and hands finished files to those who work with him. Reviewers miss it. Three people watch for months, gather oddities and report him in 2011, at a risk to careers that hung on him. I am asked who the three were.",
+  "guessed": [
+   "That 'their own careers hung on him' means they were junior people under him"
+  ],
+  "could_be": [
+   "Young researchers or students in his own department",
+   "Fellow authors who had used his files"
+  ],
+  "fits": {
+   "Young researchers he was supervising": "could be, because their careers hung on him and they could watch him for months",
+   "Journal editors who had called his schools": "no, because an editor's career would not hang on him",
+   "Rivals who had failed to repeat his work": "no, because a rival's career would not hang on him",
+   "Statisticians at another university": "no, because their careers would not hang on him"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "7345ad28b6": {
+  "retell": "A lab tests 100 ideas with 1 true one; the test passes the true one and 1 in 20 false ones; what share of the passes are false?",
+  "guessed": [
+   "nothing: 99 false ones give about 5 passes, beside 1 true"
+  ],
+  "could_be": [
+   "about five in six"
+  ],
+  "fits": {
+   "About one in every six": "no, because that is the share that is true",
+   "About one in every twenty": "no, because that is the share of false ideas that pass",
+   "About five in every six": "could be: about five false beside one true",
+   "About ninety-nine in every hundred": "no, because that is the share before the test"
+  },
+  "left_asking": "none; I can do the sum",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "4312af54e1": {
+  "retell": "Three researchers published an impossible result, that a song made people younger, using real data but bending the way they gathered and picked it, as others in their field did without meaning harm.",
+  "guessed": [
+   "that 'corrected the numbers to allow for it' means adjusting the ages by the father's age",
+   "that they did it on purpose as a warning; 'as the three well knew' tells me so"
+  ],
+  "could_be": [
+   "that the everyday loose habits of honest researchers can make a false thing look significant",
+   "that a significant result need not be true"
+  ],
+  "fits": {
+   "That many results in their field had been made up by their own authors": "no, because they made up nothing themselves and others acted in good faith",
+   "That no study, however carefully it is planned, can ever be trusted": "no, because their own study was handled loosely, so it says nothing of careful ones",
+   "That common ways of handling data can make a false result look real": "could be, and is the one: an impossible result came out significant by habits that many shared",
+   "That a song can make its listeners feel younger than they are": "no, because it was the birth dates that differed, and the three knew no song could do that"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none; but 'corrected the numbers to allow for it' is hard to follow: a student does not see what the father's age has to do with it, or that the correction is what made the result come out",
+  "batch": "s6_b01"
+ }
+}

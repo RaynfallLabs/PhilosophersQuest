@@ -183,3 +183,21 @@ F50. Achilles in Homer's Iliad chose an early death at Troy for undying glory ov
 
 F51. Epicurus urged "withdrawal from public life to evade the turmoil of fame and authority", "live unknown" (lathe biosas), and held that of the means to happiness "by far the most important is the acquisition of friendship" (Principal Doctrines, as Grokipedia quotes it). In plain words: the wise live quietly among friends, far from public life.
    https://grokipedia.com/page/Epicurus
+
+
+## Added in the mending (2026-12-27)
+
+F52. QUOTATIONS. Epictetus, Enchiridion (Carter). Section 1: things not in our control are "weak, slavish, restrained, belonging to others"; of what is truly your own, "no one will ever compel you or restrain you." Section 2: "if you desire any of the things which are not in your own control, you must necessarily be disappointed." Section 9: "Sickness is a hindrance to the body, but not to your ability to choose, unless that is your choice."
+   https://classics.mit.edu/Epictetus/epicench.html
+
+F53. What leads up to the harbour line (Seneca, Letter 71.1-3, Gummere): "You are continually referring special questions to me"; "no man can set in order the details unless he has already set before himself the chief purpose of his life"; "The artist may have his colours all prepared, but he cannot produce a likeness unless he has already made up his mind what he wishes to paint"; "The archer must know what he is seeking to hit"; "Our plans miscarry because they have no aim." Then the harbour line (F18). In 71.5 what virtue has touched is good "no matter how it shall be regarded by others": the honourable does not depend on praise.
+   https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_71
+
+F54. Seneca's wealth: a fortune "estimated at 300 million sesterces", "far exceeding the average senator's 5 million"; "one of antiquity's richest non-imperial figures". He withdrew from Nero's court in AD 62, before the letters (F8) (Grokipedia).
+   https://grokipedia.com/page/Seneca_the_Younger
+
+F55. The Stoics on duty and praise (Diogenes Laertius, Hicks): "the wise man will take part in politics, if nothing hinders him" (7.121); he is "free from vanity" and "is indifferent to good or evil report" (7.117).
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII
+
+F56. To each living thing its own nature (Diogenes Laertius 7.86, Hicks): nature governs plants "without impulse and sensation"; animals have impulse as well, by which they go after the food that suits them, and for them "Nature's rule is to follow the direction of impulse"; beings with reason have reason to guide impulse, so for them life according to reason "rightly becomes the natural life" (with F26).
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII

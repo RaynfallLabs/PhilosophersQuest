@@ -177,3 +177,46 @@ motion" (sec. 2.3); "the world can be both eternal and created", for it "is poss
 per aliud by its cause" (sec. 5.3). So for Avicenna "possible" does not mean "began to exist" (F18, F19).
 (Grokipedia's Avicenna page contradicts itself here, once giving him a temporal beginning; the SEP is followed.)
    https://plato.stanford.edu/entries/ibn-sina-metaphysics/
+
+## Added in the mending round (2026-12-27)
+
+F39. What al-Kindi was (F1). SEP: "the first self-identified philosopher in the Arabic tradition", "a member of the Arab
+tribe of Kinda"; On First Philosophy was dedicated to the caliph al-Mu'tasim (about 840).
+   https://plato.stanford.edu/entries/al-kindi/
+
+F40. What the Theology of Aristotle teaches (F3). SEP: "The pure One is the cause of all things and is not like any of them";
+"Arabic words that mean 'emanation' or 'flowing,' such as fayd, are prominent throughout the text." In plain words: all
+things flow out from one source, the One. Plotinus taught Plato's philosophy in Rome from AD 244 (F5), more than five hundred
+years after Aristotle died (322 BC, F20).
+   https://plato.stanford.edu/entries/theology-aristotle/
+
+F41. Epictetus (wrong choice for F3), "c. 50-c. 135 CE", "a Greek Stoic philosopher", taught in Rome and then at Nicopolis; his
+talks were written down in Greek by Arrian. He was a Stoic, not a follower of Plato, and lived a century before Plotinus.
+   https://grokipedia.com/page/Epictetus
+
+F42. The test of a city (F8-F12). SEP, al-Farabi's Philosophy of Society and Religion, quoting the Perfect State V.15.3: the
+city where "people aim through association at co-operating for the things by which felicity in its real and true sense can be
+attained" is the excellent city; societies have a natural end, "guiding their members towards their end: true felicity".
+Felicity is happiness, and al-Farabi's ultimate happiness is the soul's, after this life. In plain words: the best city
+understands what human life is for, and its people help one another to reach it.
+   https://plato.stanford.edu/entries/al-farabi-soc-rel/
+
+F43. Why the ruler is both (F11). SEP, same entry: "by far the majority of people depend on 'symbolic representation'" to reach
+felicity, and only a few can grasp things as they "really are"; the ruler's work is "offering guidance" and "teaching"; he is
+"an accomplished philosopher, prophet, supreme ruler, lawgiver, and imam". As a philosopher he knows the truth by proof;
+as a prophet he can turn it into images and symbols that persuade the many. Religion gives "a metaphorical account of what
+philosophy presents scientifically."
+   https://plato.stanford.edu/entries/al-farabi-soc-rel/
+
+F44. A thing's nature does not tell whether it exists (F18). SEP, Ibn Sina's Metaphysics: "in itself quiddity is only quiddity",
+and horseness in itself is only horseness; a possible thing "in itself ... does not exist and therefore always receives
+existence from something else"; "the world can be both eternal and created." In plain words: what a horse is does not settle
+whether there are any horses.
+   https://plato.stanford.edu/entries/ibn-sina-metaphysics/
+
+F45. A cure for grief (wrong choice for F16). Al-Kindi's On Dispelling Sadness is "a work in the genre of philosophical
+consolation" (SEP): advice for driving sorrow away. Not the aim of Avicenna's Book of Healing (F16).
+   https://plato.stanford.edu/entries/al-kindi/
+
+F46. QUOTATION (wrong choice in the line on the virtuous city). Machiavelli, The Prince, ch. V (Marriott, Project Gutenberg):
+"And he who becomes master of a city accustomed to freedom and does not destroy it, may expect to be destroyed by it."

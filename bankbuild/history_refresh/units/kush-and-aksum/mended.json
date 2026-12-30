@@ -1,0 +1,287 @@
+{
+ "22de735631": {
+  "first": {
+   "question": "A king from the south led his army down the Nile about 730 BC, and one after another the rulers of Egypt bowed to him. He had his victory carved on a stone. It tells how angry he was to find that a beaten king had let the horses in his stables starve. Who was the conqueror?",
+   "answer": "Piye",
+   "choices": [
+    "Narmer",
+    "Taharqa",
+    "Shabaka",
+    "Piye"
+   ],
+   "context": "Piye, king of Kush, said that the starving horses pained him more than anything else the beaten king had done. He became pharaoh, and his family ruled both Kush and Egypt for about 70 years more. Shabaka and Taharqa were later kings of that family, and Narmer had joined Egypt's two lands more than 2,000 years before."
+  },
+  "first_hash": "8f7d107d52",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "8f7d107d52",
+    "was": {
+     "question": "A king from the south led his army down the Nile about 730 BC, and one after another the rulers of Egypt bowed to him. He had his victory carved on a stone. It tells how angry he was to find that a beaten king had let the horses in his stables starve. Who was the conqueror?",
+     "answer": "Piye",
+     "choices": [
+      "Narmer",
+      "Taharqa",
+      "Shabaka",
+      "Piye"
+     ],
+     "context": "Piye, king of Kush, said that the starving horses pained him more than anything else the beaten king had done. He became pharaoh, and his family ruled both Kush and Egypt for about 70 years more. Shabaka and Taharqa were later kings of that family, and Narmer had joined Egypt's two lands more than 2,000 years before."
+    },
+    "why": "Shabaka and Taharqa were kings from the south who ruled Egypt too. The stem names his land, says that Egypt was divided and that he was the first of his line to conquer it. Narmer, ruled out by \"Kush\", gives way to Ezana."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Name his land and his place in the line: he was king of Kush, the land up the Nile south of Egypt, and the first of its kings to make all the rulers of Egypt bow. Shabaka and Taharqa were also kings from the south who ruled Egypt, and only the date tells them apart."
+  },
+  "check": {
+   "of": "bf729d30110b",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Piye's father Kashta had already spread Kush's power to Thebes, but mostly without war, so 'no king of Kush had conquered Egypt before' holds. Kashta is not among the choices. Keep him out of them.",
+   "sources": [
+    "https://grokipedia.com/page/Piye",
+    "https://en.wikipedia.org/wiki/Ezana"
+   ]
+  }
+ },
+ "404bbfb033": {
+  "first": {
+   "question": "Queen Amanirenas of Kush went to war with the Romans in Egypt about 25 BC, and her soldiers pulled down statues of the emperor Augustus. Archaeologists digging at Meroë in 1910 found a bronze head of him, hacked from its statue. Where had the people of Kush put it?",
+   "answer": "Under the steps of a temple",
+   "choices": [
+    "In the tomb of a queen",
+    "On the gate of the city",
+    "Under the steps of a temple",
+    "Beside the throne of a king"
+   ],
+   "context": "Everyone who went into the temple walked over the emperor's head. A Roman army struck back and destroyed the city of Napata, but Augustus then made peace and gave up the tribute he had asked of Kush. A Greek writer of the time, Strabo, said that the queen was blind in one eye."
+  },
+  "first_hash": "e80a4591e5",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "e80a4591e5",
+    "was": {
+     "question": "Queen Amanirenas of Kush went to war with the Romans in Egypt about 25 BC, and her soldiers pulled down statues of the emperor Augustus. Archaeologists digging at Meroë in 1910 found a bronze head of him, hacked from its statue. Where had the people of Kush put it?",
+     "answer": "Under the steps of a temple",
+     "choices": [
+      "In the tomb of a queen",
+      "On the gate of the city",
+      "Under the steps of a temple",
+      "Beside the throne of a king"
+     ],
+     "context": "Everyone who went into the temple walked over the emperor's head. A Roman army struck back and destroyed the city of Napata, but Augustus then made peace and gave up the tribute he had asked of Kush. A Greek writer of the time, Strabo, said that the queen was blind in one eye."
+    },
+    "why": "Nobody could reason to the place, and the point of it was missing. The place is in the stem now, with the painting that shows what feet meant there, and the question asks why."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Meroë was the royal city of Kush and that the people there wanted to insult Augustus every day. Better: give the place and ask why they buried the head under the temple steps."
+  },
+  "check": {
+   "of": "5e49c314eea1",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The painting is real, known from watercolors made at the dig: two figures on thrones, and bound foreign prisoners on the footstool beneath them. No source gives hiding or safekeeping as the reason.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mero%C3%AB_Head",
+    "https://grokipedia.com/page/Mero%C3%AB_Head"
+   ]
+  }
+ },
+ "32a7b5d200": {
+  "first": {
+   "question": "Stonecutters in the kingdom of Aksum made giant stones about 1,700 years ago, each cut from a single block and some more than 70 feet tall. Most scholars think that the tallest ones marked the tombs of kings. What did the stonecutters carve those to look like?",
+   "answer": "Buildings of many floors",
+   "choices": [
+    "Kings wearing tall crowns",
+    "Swords with their points up",
+    "Buildings of many floors",
+    "Palm trees with leafy tops"
+   ],
+   "context": "They cut false doors at the bottom and rows of false windows above, and the dead lay in rooms underground. The largest of these stones, called stelae, is about 108 feet long and lies broken where it fell. Some think that it fell while it was being raised, and others that it was pulled down later."
+  },
+  "first_hash": "1234e8020b",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "1234e8020b",
+    "was": {
+     "question": "Stonecutters in the kingdom of Aksum made giant stones about 1,700 years ago, each cut from a single block and some more than 70 feet tall. Most scholars think that the tallest ones marked the tombs of kings. What did the stonecutters carve those to look like?",
+     "answer": "Buildings of many floors",
+     "choices": [
+      "Kings wearing tall crowns",
+      "Swords with their points up",
+      "Buildings of many floors",
+      "Palm trees with leafy tops"
+     ],
+     "context": "They cut false doors at the bottom and rows of false windows above, and the dead lay in rooms underground. The largest of these stones, called stelae, is about 108 feet long and lies broken where it fell. Some think that it fell while it was being raised, and others that it was pulled down later."
+    },
+    "why": "Any tall shape fitted. The stem now says where Aksum was and that the stones stood on end, and gives a carved detail, the beam ends, that only a building has. The context says why a tomb should look like one."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say where Aksum was (northeast Africa), that the stones stood upright, and give a carved detail that points to the key, for example: 'At the foot of one is a stone door with a lock, though it opens on nothing.' As told, swords, crowned kings and palm trees all fit a tall stone on a king's tomb, and I could only have seen a picture or guessed."
+  },
+  "check": {
+   "of": "552fb547350b",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The beam ends and the locks on some of the doors are both in the Metropolitan Museum's essay (read as a search extract; the page refused a direct reading), and the beam ends in Grokipedia too.",
+   "sources": [
+    "https://grokipedia.com/page/Obelisk_of_Axum",
+    "https://www.metmuseum.org/essays/the-monumental-stelae-of-aksum-3rd-4th-century"
+   ]
+  }
+ },
+ "9b2f1bb25c": {
+  "first": {
+   "question": "Frumentius, a boy from Tyre, lived through an attack on his ship and was taken to the king of Aksum. He grew up to teach the king's son, Ezana. When Ezana became king, his first coins bore a moon and a disk, signs of Aksum's old gods. What did his later coins show in their place?",
+   "answer": "A cross, the sign of Christians",
+   "choices": [
+    "A wheel, the sign of Buddhists",
+    "A menorah, the sign of Jews",
+    "A cross, the sign of Christians",
+    "A fire altar, the sign of Persia's priests"
+   ],
+   "context": "Ezana became a Christian in the 300s, the first king of Aksum to do so, and Frumentius became the kingdom's first bishop. A Roman writer, Rufinus, told how Frumentius came to Aksum, and said he had heard it from Frumentius's own brother."
+  },
+  "first_hash": "9f4fa15cac",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "9f4fa15cac",
+    "was": {
+     "question": "Frumentius, a boy from Tyre, lived through an attack on his ship and was taken to the king of Aksum. He grew up to teach the king's son, Ezana. When Ezana became king, his first coins bore a moon and a disk, signs of Aksum's old gods. What did his later coins show in their place?",
+     "answer": "A cross, the sign of Christians",
+     "choices": [
+      "A wheel, the sign of Buddhists",
+      "A menorah, the sign of Jews",
+      "A cross, the sign of Christians",
+      "A fire altar, the sign of Persia's priests"
+     ],
+     "context": "Ezana became a Christian in the 300s, the first king of Aksum to do so, and Frumentius became the kingdom's first bishop. A Roman writer, Rufinus, told how Frumentius came to Aksum, and said he had heard it from Frumentius's own brother."
+    },
+    "why": "The stem did not say where or when, or that the king had changed his faith. It does now, and Constantine's turn to the same faith rules out the other three signs."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Aksum and the time ('Aksum, a kingdom in northeast Africa, about AD 330') and say that the coins changed because the king had taken up a new faith. As told, nothing says when or where this is, or that Frumentius had a faith to teach."
+  },
+  "check": {
+   "of": "181f738881c0",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The attack in a Red Sea port, the teaching of Ezana, his change of faith and the change on his coins are all sourced. Constantine's faith rules out the other three signs.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Frumentius",
+    "https://en.wikipedia.org/wiki/Ezana"
+   ]
+  }
+ },
+ "270c3b04cc": {
+  "first": {
+   "question": "The kings and queens of Kush began to raise pyramids over their tombs about 750 BC, more than 1,500 years after Egypt's Great Pyramid was built. Theirs were narrow and steep, and they stand in what is now Sudan. How does the number of Kush's pyramids compare with the number of Egypt's?",
+   "answer": "About twice as many",
+   "choices": [
+    "About a tenth as many",
+    "About half as many",
+    "About the same number",
+    "About twice as many"
+   ],
+   "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Most of Kush's are under 100 feet tall, far smaller than the famous ones at Giza. Each stood over the grave of a king, a queen or another important person."
+  },
+  "first_hash": "ac7fa64585",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "ac7fa64585",
+    "was": {
+     "question": "The kings and queens of Kush began to raise pyramids over their tombs about 750 BC, more than 1,500 years after Egypt's Great Pyramid was built. Theirs were narrow and steep, and they stand in what is now Sudan. How does the number of Kush's pyramids compare with the number of Egypt's?",
+     "answer": "About twice as many",
+     "choices": [
+      "About a tenth as many",
+      "About half as many",
+      "About the same number",
+      "About twice as many"
+     ],
+     "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Most of Kush's are under 100 feet tall, far smaller than the famous ones at Giza. Each stood over the grave of a king, a queen or another important person."
+    },
+    "why": "Nothing in the stem pointed to more or to fewer. It now says that they were small, that queens and rich families had them too, and that the building went on for about 1,000 years."
+   },
+   {
+    "round": "t4",
+    "from": "f3bbd4643b",
+    "was": {
+     "question": "The rulers of Kush, in what is now Sudan, began to raise pyramids over their tombs about 750 BC. Theirs were narrow and steep, and most were under 100 feet tall, so each took far less stone than the great ones of Egypt. Queens had pyramids as well as kings, and in time rich families did too. The building went on for about 1,000 years. How does the number of Kush's pyramids compare with Egypt's?",
+     "answer": "About twice as many",
+     "choices": [
+      "About a tenth as many",
+      "About half as many",
+      "About the same number",
+      "About twice as many"
+     ],
+     "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Because they were small, many could stand side by side in one burial ground. The Great Pyramid of Egypt was already about 1,800 years old when Kush began to build."
+    },
+    "why": "Egypt's side of the comparison was missing"
+   },
+   {
+    "round": "t6",
+    "from": "655dbad679",
+    "was": {
+     "question": "Egypt has a little over a hundred pyramids, but its kings had long given up building them when the rulers of Kush, the land to the south in what is now Sudan, began to raise their own about 750 BC. Theirs were narrow and steep, and most were under 100 feet tall, so each took far less stone than the great ones of Egypt. Queens had pyramids as well as kings, and in time rich families did too. The building went on for about 1,000 years. How does the number of Kush's pyramids compare with Egypt's?",
+     "answer": "About twice as many",
+     "choices": [
+      "About a tenth as many",
+      "About half as many",
+      "About the same number",
+      "About twice as many"
+     ],
+     "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Because they were small, many could stand side by side in one burial ground. The Great Pyramid of Egypt was already about 1,800 years old when Kush began to build."
+    },
+    "why": "for how long Egypt built its own was missing"
+   },
+   {
+    "round": "t9",
+    "from": "9221fa7284",
+    "was": {
+     "question": "Egypt has a little over a hundred pyramids, built over more than 1,000 years, but its kings had long given them up when the rulers of Kush, the land to the south in what is now Sudan, began to raise their own about 750 BC. Theirs were narrow and steep, and most were under 100 feet tall, so each took far less stone than the great ones of Egypt. Queens had pyramids as well as kings, and in time rich families did too. Kush went on building for about 1,000 years, almost as long as Egypt had. How does the number of Kush's pyramids compare with Egypt's?",
+     "answer": "About twice as many",
+     "choices": [
+      "About a tenth as many",
+      "About half as many",
+      "About the same number",
+      "About twice as many"
+     ],
+     "context": "Sudan has more than 200 of Kush's pyramids, and Egypt has about 118. Because they were small, many could stand side by side in one burial ground. The Great Pyramid of Egypt was already about 1,800 years old when Kush began to build."
+    },
+    "why": "the comparison could not be settled from the scene; the odd fact is now told, and the question asks how it could be"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The key is a count that no class teaches and nothing points to. Say that Kush went on building them for about a thousand years, small ones, for kings, queens and nobles, long after Egypt's kings had stopped; or ask why there are so many."
+  },
+  "check": {
+   "of": "2b52c5503fc8",
+   "round": "k22",
+   "verdict": "pass",
+   "why": "",
+   "note": "Facts hold: about 220 to 255 pyramids against about 118; 6 to 30 m tall; the Great Pyramid once 481 ft. Its side is 756 ft, so 'about 755 feet' would be nearer than 'about 750'. Polish: 'has about twice as many. This was Kush' jumps from present to past; 'That neighbor was Kush' reads better. No source read has Egypt send builders or Kush reuse stones from Egypt's tombs.",
+   "sources": [
+    "https://grokipedia.com/page/Nubian_pyramids",
+    "https://en.wikipedia.org/wiki/Nubian_pyramids",
+    "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "https://www.iflscience.com/which-country-has-the-most-pyramids-its-not-egypt-77332"
+   ]
+  }
+ }
+}

@@ -160,3 +160,23 @@ F40. DONG ZHONGSHU AND OMENS. Grokipedia: "Dong Zhongshu (c. 179–104 BCE) was 
 
 F41. THE ODES. The Classic of Poetry (Shijing), also called the Book of Songs or the Book of Odes, is "the oldest extant anthology of Chinese poetry": 305 works drawn from folk ballads, court odes and ritual hymns, mostly composed between the 11th and 7th centuries BC (Grokipedia). So the stem glosses "the Odes" as "the old book of songs".
    https://grokipedia.com/page/Classic_of_Poetry
+
+## Added in the mending (p1, 2026-12-27)
+
+F42. QUOTATION. Analects 15.1 (Legge), now checked word for word: "The Duke Ling of Wei asked Confucius about tactics. Confucius replied, 'I have heard all about sacrificial vessels, but I have not learned military matters.'" He left the next day (F22). In plain words: he knew the vessels of the old ceremonies, not war.
+   https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
+
+F43. QUOTATIONS. Not born wise. Analects 7.19 (Legge): "I am not one who was born in the possession of knowledge; I am one who is fond of antiquity, and earnest in seeking it there." In 9.6 his student Zigong tells an officer that Heaven has made him nearly a sage (confucius-teacher-of-lu/facts.md F7). The old songs and books he taught: F17, F41.
+   https://classics.mit.edu/Confucius/analects.2.2.html
+
+F44. QUOTATION. Laozi, Tao Teh King ch. 70 (Legge): "They who know me are few, and I am on that account (the more) to be prized." A proud line, wrong choice beside 7.1, in place of the same chapter's first sentence (F27g), which a fair reader could give to Confucius.
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F45. WHY LIN FANG ASKED. Zhu Xi's commentary on Analects 3.4 (written in the 1100s), Chinese, checked: 林放，魯人。見世之為禮者，專事繁文，而疑其本之不在是也，故以為問。 "Lin Fang was a man of Lu. He saw that those who held ceremonies in his day cared only for the elaborate details, and he doubted that the root lay there, so he asked." On "A great question indeed!": 孔子以時方逐末，而放獨有志於本，故大其問 (the age was chasing the branches, and Lin Fang alone cared for the root). The show: the head of the Ji family, a great officer of Lu, had the king's own dance of eight rows, sixty-four dancers, performed at his house, and Confucius was angry (F4).
+   https://zh.wikisource.org/zh-hans/四書大全_(四庫全書本)/論語集註大全卷03 ; https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
+
+F46. THE TROUBLE IN WEI. Duke Ling of Wei died in 493 BC. His son Kuaikui, at odds with the duke's wife Nanzi, had fled abroad to Jin, and Kuaikui's son Zhe took the throne as Duke Chu. Kuaikui came back with Jin's help in 493 BC to claim the throne, and his son's side besieged him; in 480 BC he drove his son out (Wikipedia). Zhu Xi on Analects 13.3, Chinese, checked: the "ruler of Wei" is Duke Chu; 是時出公不父其父而禰其祖，名實紊矣，故孔子以正名為先 ("at that time Duke Chu did not treat his father as his father ... names and facts were in confusion, and so Confucius put the setting right of names first"). A commentator's reading, and other readings exist (F25), so the context says so.
+   https://en.wikipedia.org/wiki/Duke_Chu_of_Wey ; https://zh.wikisource.org/zh-hans/四書大全_(四庫全書本)/論語集註大全卷13
+
+F47. THE BURNED STABLE, whose it was and what it meant. The old commentaries printed in the *Lunyu zhushu* say that the stable was that of Confucius's own house (Xing Bing) and that the story shows him 重人賤畜, "valuing people above animals" (Zheng Xuan). HORSES: they drew the war chariots of the Zhou age, and good horses were hard to get in China (Wikipedia). GROOMS: the *Zuo Tradition*, Duke Zhao year 7 (535 BC, in Confucius's lifetime), Chinese, checked: 人有十等 ... 馬有圉，牛有牧: it lists ten ranks of people from the king down to the lowest servant, and only after them adds "for horses there are grooms, for cattle there are herdsmen". So the grooms stood at the very bottom.
+   https://zh.wikisource.org/zh-hans/論語注疏_(四庫全書本)/卷10 ; https://en.wikipedia.org/wiki/Horses_in_East_Asian_warfare ; https://zh.wikisource.org/wiki/春秋左氏傳/昭公

@@ -1,0 +1,361 @@
+{
+ "312eebf66a": {
+  "first": {
+   "question": "David Tilman followed the plants in 207 grassland plots at Cedar Creek, Minnesota, for 11 years. The total plant mass of the plots with many species swung less from year to year than that of plots with few species. How did the single species in the rich plots compare?",
+   "answer": "They swung more than in plots with few species",
+   "choices": [
+    "They swung more than in plots with few species",
+    "They swung less than in plots with few species",
+    "They swung about as much as in plots with few species",
+    "They swung up and down in step with one another"
+   ],
+   "context": "When the weather harms some species, the competitors it spares grow into the room and light they leave, so each species swings up and down more, yet the plot's total holds steady. The more species a plot holds, the likelier some of them can thrive in any year's weather, which ecologists call the insurance effect. Species that all rose and fell in step would make the total swing with them."
+  },
+  "first_hash": "4721b8b5f3",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4721b8b5f3",
+    "was": {
+     "question": "David Tilman followed the plants in 207 grassland plots at Cedar Creek, Minnesota, for 11 years. The total plant mass of the plots with many species swung less from year to year than that of plots with few species. How did the single species in the rich plots compare?",
+     "answer": "They swung more than in plots with few species",
+     "choices": [
+      "They swung more than in plots with few species",
+      "They swung less than in plots with few species",
+      "They swung about as much as in plots with few species",
+      "They swung up and down in step with one another"
+     ],
+     "context": "When the weather harms some species, the competitors it spares grow into the room and light they leave, so each species swings up and down more, yet the plot's total holds steady. The more species a plot holds, the likelier some of them can thrive in any year's weather, which ecologists call the insurance effect. Species that all rose and fell in step would make the total swing with them."
+    },
+    "why": "The stem never said what the single species were compared with, and three of the four findings gave a steady total. Turned around: it tells the finding and asks how both could be so. NEW KEY, already taught by the card."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what the single species are compared with, and swinging less, or just as much, would also give a steady total. Give the finding and ask for the reason: 'Yet each single species in the rich plots swung MORE from year to year than the species in poor plots did. How could the whole plot stay steadier?' (when one did badly, another grew in its place)."
+  },
+  "check": {
+   "of": "6206dd5f725f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://experts.umn.edu/en/publications/biodiversity-population-versus-ecosystem-stability/",
+    "https://science.umd.edu/classroom/BSCI363/inouye/Lectures/diversitystability2/tsld005.htm",
+    "https://www.journals.uchicago.edu/doi/10.1086/673915"
+   ]
+  }
+ },
+ "1b9c44c18b": {
+  "first": {
+   "question": "The water mold Phytophthora infestans reached Ireland in 1845 and rotted potato fields across the island. Much of the crop was one variety, the Lumper, grown from pieces of its tubers, so every plant carried the same genes and the same weakness to late blight, the disease the mold causes. Where did breeders later find genes that let potatoes resist it?",
+   "answer": "In wild relatives of the potato",
+   "choices": [
+    "In wild relatives of the potato",
+    "In old potato varieties grown in Ireland",
+    "In seedlings raised from the Lumper's seeds",
+    "In potatoes sprayed for years against it"
+   ],
+   "context": "Early breeders took eleven resistance genes, R1 to R11, from Solanum demissum, a wild potato of Mexico; the mold has since overcome every one, so breeders now stack several, many from other wild Mexican species. The variety of genes in a crop's wild relatives is a store that one uniform crop lacks, and the Lumper and Ireland's few other varieties had no such resistance to give, by seed or by tuber. Spraying protects a plant but never changes the genes it passes on."
+  },
+  "first_hash": "6d91ab7055",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6d91ab7055",
+    "was": {
+     "question": "The water mold Phytophthora infestans reached Ireland in 1845 and rotted potato fields across the island. Much of the crop was one variety, the Lumper, grown from pieces of its tubers, so every plant carried the same genes and the same weakness to late blight, the disease the mold causes. Where did breeders later find genes that let potatoes resist it?",
+     "answer": "In wild relatives of the potato",
+     "choices": [
+      "In wild relatives of the potato",
+      "In old potato varieties grown in Ireland",
+      "In seedlings raised from the Lumper's seeds",
+      "In potatoes sprayed for years against it"
+     ],
+     "context": "Early breeders took eleven resistance genes, R1 to R11, from Solanum demissum, a wild potato of Mexico; the mold has since overcome every one, so breeders now stack several, many from other wild Mexican species. The variety of genes in a crop's wild relatives is a store that one uniform crop lacks, and the Lumper and Ireland's few other varieties had no such resistance to give, by seed or by tuber. Spraying protects a plant but never changes the genes it passes on."
+    },
+    "why": "'Old varieties grown in Ireland' stayed open, for the stem said only that much of the crop was Lumpers. That choice is now the Lumpers that escaped, which 'the same genes' rules out, and the stem says that none of those genes could stop the mold."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the other varieties grown in Europe fell to the blight too, all of them coming from the few potatoes first brought from South America. The stem says only that much of the crop was Lumpers, so old Irish varieties stay open."
+  },
+  "check": {
+   "of": "d71ba1610ca7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Redcliffe_Salaman",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9110483",
+    "https://par.nsf.gov/servlets/purl/10380396"
+   ]
+  }
+ },
+ "96dfed3c35": {
+  "first": {
+   "question": "Blast, a disease caused by a fungus, ravages a prized sticky rice grown in Yunnan, China. Zhu Youyong's team had farmers across whole townships plant single rows of the sticky rice between groups of four or six rows of a hybrid rice, in 1998 and 1999. Blast on the sticky rice fell by 94 percent. What helped cut it so sharply?",
+   "answer": "Most spores now met plants the fungus could not infect",
+   "choices": [
+    "Most spores now met plants the fungus could not infect",
+    "The farmers sprayed the mixed fields with more fungicide",
+    "The sticky rice caught resistance from the hybrid rice",
+    "The hybrid's roots gave off a poison that kills the fungus"
+   ],
+   "context": "The hybrid rice resists blast, so most spores from a sick sticky-rice plant now landed on rice they could not infect, and few reached another sticky-rice plant; ecologists call this the dilution effect. The sticky rice, standing 35 to 40 centimeters above the hybrid, also dried faster after the morning dew, and the fungus needs wet leaves; by the end of the two years the farmers no longer needed to spray fungicide at all. A plant's resistance genes come from its parents, and they never pass to a plant growing beside it."
+  },
+  "first_hash": "11d036fe0d",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "11d036fe0d",
+    "was": {
+     "question": "Blast, a disease caused by a fungus, ravages a prized sticky rice grown in Yunnan, China. Zhu Youyong's team had farmers across whole townships plant single rows of the sticky rice between groups of four or six rows of a hybrid rice, in 1998 and 1999. Blast on the sticky rice fell by 94 percent. What helped cut it so sharply?",
+     "answer": "Most spores now met plants the fungus could not infect",
+     "choices": [
+      "Most spores now met plants the fungus could not infect",
+      "The farmers sprayed the mixed fields with more fungicide",
+      "The sticky rice caught resistance from the hybrid rice",
+      "The hybrid's roots gave off a poison that kills the fungus"
+     ],
+     "context": "The hybrid rice resists blast, so most spores from a sick sticky-rice plant now landed on rice they could not infect, and few reached another sticky-rice plant; ecologists call this the dilution effect. The sticky rice, standing 35 to 40 centimeters above the hybrid, also dried faster after the morning dew, and the fungus needs wet leaves; by the end of the two years the farmers no longer needed to spray fungicide at all. A plant's resistance genes come from its parents, and they never pass to a plant growing beside it."
+    },
+    "why": "The stem never said what the hybrid is to the fungus, how blast travels, whether the farmers sprayed more, or what the 94 percent was set against. It now says all four. Two wrong choices (more fungicide, a root poison) are changed for ones that the stem rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Poison from the hybrid's roots and more spraying both fit, since the stem says neither what the hybrid is to the fungus nor what was kept the same, nor what the 94 percent is set against. Say that the blast which strikes the sticky rice hardly touches the hybrid, that it spreads by spores on the wind, that the farmers sprayed no more than before, and that the fall is against sticky rice planted alone."
+  },
+  "check": {
+   "of": "01a5cc0854b8",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ideas.repec.org/a/nat/nature/v406y2000i6797d10.1038_35021046.html",
+    "https://ricetoday.irri.org/?p=12582"
+   ],
+   "note": "The 94 percent and the design are confirmed. That most spores were lost on the hybrid is the usual reading of mixed plantings, and the context rightly says that it was not the only help."
+  }
+ },
+ "b34ac68cd6": {
+  "first": {
+   "question": "Lucas Garibaldi and dozens of colleagues watched crop flowers in 41 crop systems around the world. In each field they counted visits by wild insects and by honeybees from managed hives, and the share of flowers that went on to set fruit. How did the two kinds of visitor compare?",
+   "answer": "Wild insect visits raised fruit set about twice as much",
+   "choices": [
+    "Wild insect visits raised fruit set about twice as much",
+    "Honeybee visits raised fruit set about twice as much",
+    "Both kinds of visit raised fruit set about equally",
+    "Wild insects mattered only where honeybees were few"
+   ],
+   "context": "More visits by wild insects went with more fruit in all 41 systems, while more honeybee visits raised fruit set clearly in only 14 percent of them, and an equal rise in wild insect visits helped twice as much. Wild insects helped whether honeybees were many or few, so the authors concluded that hives add to the work of wild pollinators rather than replacing it."
+  },
+  "first_hash": "88f024cb05",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "88f024cb05",
+    "was": {
+     "question": "Lucas Garibaldi and dozens of colleagues watched crop flowers in 41 crop systems around the world. In each field they counted visits by wild insects and by honeybees from managed hives, and the share of flowers that went on to set fruit. How did the two kinds of visitor compare?",
+     "answer": "Wild insect visits raised fruit set about twice as much",
+     "choices": [
+      "Wild insect visits raised fruit set about twice as much",
+      "Honeybee visits raised fruit set about twice as much",
+      "Both kinds of visit raised fruit set about equally",
+      "Wild insects mattered only where honeybees were few"
+     ],
+     "context": "More visits by wild insects went with more fruit in all 41 systems, while more honeybee visits raised fruit set clearly in only 14 percent of them, and an equal rise in wild insect visits helped twice as much. Wild insects helped whether honeybees were many or few, so the authors concluded that hives add to the work of wild pollinators rather than replacing it."
+    },
+    "why": "Any of the four findings fitted. Turned around: the stem tells what people believed, the test and the finding, and asks what it means for a grower. NEW KEY, already taught by the card."
+   },
+   {
+    "round": "m1",
+    "from": "2396209b41",
+    "was": {
+     "question": "Many growers rent hives of honeybees to pollinate their crops, and it was widely thought that hives could stand in for wild insects such as bumblebees and hoverflies. Lucas Garibaldi and dozens of colleagues put that to the test in about 600 fields around the world. With more visits from honeybees, somewhat more of the flowers grew into fruit. With more visits from wild insects, the gain was about twice as large, even on crops such as almonds and blueberries, where growers already set out great numbers of hives. Neither kind spoiled the other's work. What does that mean for a grower whose wild insects disappear?",
+     "answer": "Extra hives would make up only part of the loss",
+     "choices": [
+      "Extra hives would make up only part of the loss",
+      "With enough hives he would lose no fruit at all",
+      "His honeybees would do better without rivals",
+      "His crop would set no fruit from then on"
+     ],
+     "context": "More visits by wild insects went with more fruit in every crop system the team studied, while more honeybee visits clearly raised it in only 14 percent of them. Because each kind helped on its own, the team concluded that hives add to the work of wild pollinators but cannot replace it. Oddly, honeybees did more than wild insects to put pollen on the flowers. The team suggests that much of it may have come from the same plant, while wild insects carried more of it from one plant to another."
+    },
+    "why": "shuts out \"with enough hives\""
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any of the four results fits and nothing points to the one. Tell the result (a visit by a wild insect raised fruit set twice as much, even where honeybees were many) and ask what it means for a farmer who brings in hives, or say how the two kinds of insect work a flower."
+  },
+  "check": {
+   "of": "602850aed7c2",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/23449997/"
+   ]
+  }
+ },
+ "495f0abb41": {
+  "first": {
+   "question": "Short experiments, most about two years long, had found that more than six or eight plant species in a grassland plot gave no further benefit. Peter Reich's team followed plots at Cedar Creek, Minnesota, sown with 1 to 16 prairie species, for more than a decade. What did they find?",
+   "answer": "Each added species raised soil fertility and plant growth",
+   "choices": [
+    "Each added species raised soil fertility and plant growth",
+    "Species beyond the first eight still added nothing",
+    "The richest plots grew less as their plants crowded in",
+    "The extra species helped only in years of drought"
+   ],
+   "context": "Over the years every added species, up to 16, brought a gradual rise in both the soil's fertility and the plants' growth, because different species gather water, nutrients and carbon in different ways and hold them in the ecosystem. The short experiments had ended before these gains built up, so species that seem spare for a year or two prove their worth over a decade, and losing them costs more than a short study can show."
+  },
+  "first_hash": "09dc14116d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "09dc14116d",
+    "was": {
+     "question": "Short experiments, most about two years long, had found that more than six or eight plant species in a grassland plot gave no further benefit. Peter Reich's team followed plots at Cedar Creek, Minnesota, sown with 1 to 16 prairie species, for more than a decade. What did they find?",
+     "answer": "Each added species raised soil fertility and plant growth",
+     "choices": [
+      "Each added species raised soil fertility and plant growth",
+      "Species beyond the first eight still added nothing",
+      "The richest plots grew less as their plants crowded in",
+      "The extra species helped only in years of drought"
+     ],
+     "context": "Over the years every added species, up to 16, brought a gradual rise in both the soil's fertility and the plants' growth, because different species gather water, nutrients and carbon in different ways and hold them in the ecosystem. The short experiments had ended before these gains built up, so species that seem spare for a year or two prove their worth over a decade, and losing them costs more than a short study can show."
+    },
+    "why": "The stem never said what benefit was measured or which way the long study came out. Turned around: it tells both findings and asks why the short studies missed the gain. NEW KEY; one sentence added to the card."
+   },
+   {
+    "round": "m1",
+    "from": "644efefdcf",
+    "was": {
+     "question": "Peter Reich's team sowed small plots at Cedar Creek, Minnesota, with 1 to 16 species of prairie plants and measured how much grew in each. For the first few years, the plots with sixteen species did hardly better than the plots with eight. After more than ten years they were well ahead, and their soil had grown richer too. Most earlier experiments had lasted only about two years, and they had found that species beyond the first six or eight added nothing. Why had they missed what Reich's team saw?",
+     "answer": "They ended before the gains had built up",
+     "choices": [
+      "They ended before the gains had built up",
+      "They had sown too few species in each plot",
+      "They had been run in years of poor rain",
+      "They had measured the plants carelessly"
+     ],
+     "context": "Over the years every added species, up to sixteen, brought a gradual rise in both the soil's fertility and the plants' growth, because different species gather water, nutrients and carbon in different ways and keep them in the plot. Gains like that pile up slowly. The short experiments were right about the first years, as Reich's own plots showed: a young plot's extra species do look like spares. So losing species can cost a prairie more, years later, than a short study would show."
+    },
+    "why": "Tilman began these plots; follows the stem's change"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "What the benefit was and why time counts: 'The benefit they measured was how much the plants of a plot grew. Some prairie plants add nitrogen to the soil, a little more each year.' Then ask what the longer study found that the short ones had missed; as told, 'only in drought' and 'still added nothing' fit too."
+  },
+  "check": {
+   "of": "8f74263c060d",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2012/05/120503142638.htm",
+    "https://www.researchgate.net/profile/Sarah_Hobbie/publication/224897521_Impacts_of_Biodiversity_Loss_Escalate_Through_Time_as_Redundancy_Fades/links/09e4150c1dfaeda94e000000.pdf"
+   ]
+  }
+ },
+ "c9fd4e2e35": {
+  "first": {
+   "question": "American farmers in 1970 planted many named hybrids of corn. That summer a race of a fungus, race T, spread through the Corn Belt and cut the country's corn harvest by about 15 percent. Why could one race of fungus harm so many of the hybrids?",
+   "answer": "Most shared one inherited trait that race T attacked",
+   "choices": [
+    "Most shared one inherited trait that race T attacked",
+    "Every hybrid had been grown from copies of one plant",
+    "Race T could attack every kind of corn equally well",
+    "Race T had been building up in the fields for decades"
+   ],
+   "context": "To make hybrid seed without pulling off the tassels by hand, seed companies had bred a trait called Texas male-sterile cytoplasm into about 85 to 90 percent of American hybrids, and race T's poison struck corn with that trait in particular; corn without it held up. Hybrid seed comes from crossing inbred parent lines, not from copies of one plant, yet hybrids that differ in many genes can still share one weakness. Race T had appeared only a year or two before, and the danger passed by 1972 as seed companies went back to normal cytoplasm."
+  },
+  "first_hash": "b4eaa9de8a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b4eaa9de8a",
+    "was": {
+     "question": "American farmers in 1970 planted many named hybrids of corn. That summer a race of a fungus, race T, spread through the Corn Belt and cut the country's corn harvest by about 15 percent. Why could one race of fungus harm so many of the hybrids?",
+     "answer": "Most shared one inherited trait that race T attacked",
+     "choices": [
+      "Most shared one inherited trait that race T attacked",
+      "Every hybrid had been grown from copies of one plant",
+      "Race T could attack every kind of corn equally well",
+      "Race T had been building up in the fields for decades"
+     ],
+     "context": "To make hybrid seed without pulling off the tassels by hand, seed companies had bred a trait called Texas male-sterile cytoplasm into about 85 to 90 percent of American hybrids, and race T's poison struck corn with that trait in particular; corn without it held up. Hybrid seed comes from crossing inbred parent lines, not from copies of one plant, yet hybrids that differ in many genes can still share one weakness. Race T had appeared only a year or two before, and the danger passed by 1972 as seed companies went back to normal cytoplasm."
+    },
+    "why": "Nothing in the stem ruled out a fungus that attacks all corn, or one long in the fields. It now says that race T was new, that some corn came through, and that the hybrids had different parents; the context tells how they came to share the trait."
+   },
+   {
+    "round": "m1",
+    "from": "69beb10dce",
+    "was": {
+     "question": "American farmers in 1970 were growing many named hybrids of corn, bred from many different parent plants. That summer race T, a new form of a fungus, spread through the Corn Belt. It had been seen in the country for only a year or two, yet it cut the nation's corn harvest by about 15 percent. Hybrid after hybrid sickened badly, while a few other kinds of corn came through the same summer with little harm. Why could one race of fungus harm so many of the hybrids?",
+     "answer": "Most shared one inherited trait that race T attacked",
+     "choices": [
+      "Most shared one inherited trait that race T attacked",
+      "Every hybrid had been grown from copies of one plant",
+      "Race T could attack every kind of corn equally well",
+      "Race T had been building up in the fields for decades"
+     ],
+     "context": "The seed companies had put it there. To make hybrid seed without pulling off the tassels by hand, they had bred a trait called Texas male-sterile cytoplasm into about 85 to 90 percent of American hybrids. Race T's poison struck corn with that trait in particular, and corn without it held up. Hybrids that differ in many genes, and in name, can still share one weakness. The danger passed by 1972 as seed companies went back to corn without the trait."
+    },
+    "why": "reader: how did the hybrids come to share a trait?"
+   },
+   {
+    "round": "m1",
+    "from": "2f29a19834",
+    "was": {
+     "question": "American farmers in 1970 were growing many named hybrids of corn, bred from many different parent plants. Making hybrid seed had once meant pulling the tassels, which shed the pollen, off row after row of corn by hand. By 1970 breeders had found a way around that work, and most hybrids were bred that way. That summer race T, a new form of a fungus, spread through the Corn Belt. It had been seen in the country for only a year or two, yet it cut the nation's corn harvest by about 15 percent. Hybrid after hybrid sickened badly, while a few other kinds of corn came through the same summer with little harm. Why could one race of fungus harm so many of the hybrids?",
+     "answer": "Most shared one inherited trait that race T attacked",
+     "choices": [
+      "Most shared one inherited trait that race T attacked",
+      "Every hybrid had been grown from copies of one plant",
+      "Race T could attack every kind of corn equally well",
+      "Race T had been building up in the fields for decades"
+     ],
+     "context": "The seed companies had put it there. To make hybrid seed without pulling off the tassels by hand, they had bred a trait called Texas male-sterile cytoplasm into about 85 to 90 percent of American hybrids. Race T's poison struck corn with that trait in particular, and corn without it held up. Hybrids that differ in many genes, and in name, can still share one weakness. The danger passed by 1972 as seed companies went back to corn without the trait."
+    },
+    "why": "reader: what was the way around?"
+   },
+   {
+    "round": "m1",
+    "from": "9bac9accf2",
+    "was": {
+     "question": "American farmers in 1970 were growing many named hybrids of corn, bred from many different parent plants. Making hybrid seed had once meant pulling the tassels, which shed the pollen, off row after row of corn by hand. By 1970 breeders had found a way around that work: for most hybrids they used a mother plant that shed no pollen. That summer race T, a new form of a fungus, spread through the Corn Belt. It had been seen in the country for only a year or two, yet it cut the nation's corn harvest by about 15 percent. Hybrid after hybrid sickened badly, while a few other kinds of corn came through the same summer with little harm. Why could one race of fungus harm so many of the hybrids?",
+     "answer": "Most shared one inherited trait that race T attacked",
+     "choices": [
+      "Most shared one inherited trait that race T attacked",
+      "Every hybrid had been grown from copies of one plant",
+      "Race T could attack every kind of corn equally well",
+      "Race T had been building up in the fields for decades"
+     ],
+     "context": "The seed companies had put it there. To make hybrid seed without pulling off the tassels by hand, they had bred a trait called Texas male-sterile cytoplasm into about 85 to 90 percent of American hybrids. Race T's poison struck corn with that trait in particular, and corn without it held up. Hybrids that differ in many genes, and in name, can still share one weakness. The danger passed by 1972 as seed companies went back to corn without the trait."
+    },
+    "why": "not one plant for all"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Race T could attack every kind of corn equally well' also fits. Say that corn bred in another way stood nearly unharmed in the same summer, and that seed companies had bred most of the hybrids by way of the same line of plants; then the shared weakness is the only cause left."
+  },
+  "check": {
+   "of": "cdef18a377b1",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Southern_corn_leaf_blight",
+    "https://grokipedia.com/page/Southern_corn_leaf_blight",
+    "https://plantpath.wisc.edu/wp-content/uploads/sites/320/2025/10/History-No.-2-Yellow-Leaf-Blight-of-Corn_csm-T-Text.txt"
+   ]
+  }
+ }
+}

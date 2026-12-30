@@ -1,0 +1,154 @@
+{
+ "9a3ca0f689": {
+  "retell": "Phlogiston theory said burning things and heated metals give something off; I am asked which observation it could least explain.",
+  "guessed": [],
+  "could_be": [
+   "a metal weighs more after it turns to calx",
+   "a candle dies in a closed jar"
+  ],
+  "fits": {
+   "A calx weighs more than its metal": "could be, a thing that has lost something ought not to be heavier",
+   "A metal bends, while its calx crumbles": "no, because losing something could well change how it bends",
+   "A flame in a closed jar soon goes out": "no, because the shut-in air could be said to fill up with phlogiston, and nothing here flatly contradicts the theory",
+   "Charcoal turns a calx back into metal": "no, because charcoal could be giving phlogiston back"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "07a9a87f01": {
+  "retell": "Methane burning is written as a balanced equation and I must count oxygen atoms on the right.",
+  "guessed": [],
+  "could_be": [
+   "4"
+  ],
+  "fits": {
+   "Four": "could be; two and two",
+   "Three": "no, because 2H2O holds two, not one",
+   "Six": "no, because the 2 goes only with the water",
+   "Two": "no, because that leaves out the water or the carbon dioxide"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "8b00a8eb63": {
+  "retell": "Boyle heated tin in sealed glass, opened it and found it heavier, and thought fire had got in through the glass; Lavoisier weighed the whole vessel before and after while still sealed. What did his balance show?",
+  "guessed": [
+   "That the test is whether anything comes in from outside; the stem lets me see it."
+  ],
+  "could_be": [
+   "no change in weight",
+   "heavier, if fire had passed in"
+  ],
+  "fits": {
+   "No change, the same weight as before": "could be; nothing got in or out",
+   "A gain, from the heavy crust that formed on the tin": "no, because the crust took its extra from the air inside the vessel",
+   "A gain, from fire that passed in through the glass": "no, because fire is not a stuff with weight",
+   "A loss, from tin that burned away into smoke": "no, because the vessel is sealed"
+  },
+  "left_asking": "none; the sealed weight answers Boyle",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "acff340d51": {
+  "retell": "Chemists compare what goes in and what comes out of any reaction. I am asked which thing is always the same before and after.",
+  "guessed": [
+   "Nothing; the choices will name the things"
+  ],
+  "could_be": [
+   "The total mass",
+   "The number of atoms of each kind"
+  ],
+  "fits": {
+   "The number of atoms of each element": "could be, and fits",
+   "The number of molecules": "no, because molecules may join or split",
+   "The way the atoms are joined together": "no, because that is just what changes",
+   "The space the substances take up": "no, because a firework makes much gas"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "ca7d8177c4": {
+  "retell": "Marble chips fizz in acid in an open flask on a balance, and the reading falls while they fizz. I am asked why.",
+  "guessed": [
+   "Nothing; the open flask and the fizz tell it"
+  ],
+  "could_be": [
+   "Carbon dioxide gas leaves the flask"
+  ],
+  "fits": {
+   "Some of the mass is turned into energy": "no, because that does not happen in a reaction of this kind",
+   "The gas from the fizzing has no weight at all": "no, because a gas has mass",
+   "Some of the marble's atoms are used up": "no, because atoms are never used up",
+   "A gas from the fizzing escapes into the air": "could be, and fits: the flask is open"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "b10e00657c": {
+  "retell": "In 4Fe + 3O2 -> 2Fe2O3, what does the big 3 count?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "three molecules of oxygen",
+   "three parts (moles) of O2 for every four of iron"
+  ],
+  "fits": {
+   "Three atoms of oxygen take part": "no, because there are six atoms",
+   "Three grams of oxygen take part": "no, because the numbers count particles, not grams",
+   "Each oxygen molecule holds three atoms": "no, because the small 2 says two atoms in each",
+   "Three molecules of oxygen take part": "could be; the big number counts molecules"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "84668a0673": {
+  "retell": "A log burns to a small heap of ash; where is the rest of the mass?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it went into the air as carbon dioxide and water vapor, and smoke"
+  ],
+  "fits": {
+   "Into the air, as invisible gases": "could be; burned wood turns to carbon dioxide and water vapor",
+   "Into the smoke, as tiny specks of soot": "no, because soot is a small share",
+   "Into nothing, burned up by the flames": "no, because matter does not vanish",
+   "Into the heat and light of the fire": "no, because the mass is not turned to heat and light"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "45dbf7260f": {
+  "retell": "Read an equation: hydrogen peroxide on the left, water and oxygen on the right; what happens?",
+  "guessed": [
+   "nothing; every formula is named"
+  ],
+  "could_be": [
+   "hydrogen peroxide breaks down into water and oxygen"
+  ],
+  "fits": {
+   "Hydrogen peroxide breaks into water and oxygen": "could be; one thing on the left, two on the right",
+   "Hydrogen peroxide is a mixture of water and oxygen": "no, because a formula names a compound, not a mixture",
+   "Hydrogen peroxide and water react to make oxygen": "no, because water is on the right of the arrow",
+   "Water and oxygen join to make hydrogen peroxide": "no, because that reads the arrow backward"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ }
+}

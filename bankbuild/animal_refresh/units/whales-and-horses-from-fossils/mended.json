@@ -1,0 +1,342 @@
+{
+ "be90e65010": {
+  "first": {
+   "question": "Richard Harlan named Basilosaurus, the 'king lizard', in 1834 from huge fossil bones found in Louisiana, taking it for a giant sea reptile. He brought its bones, with pieces of jaw and teeth, to Britain, where Richard Owen studied them and declared it a mammal. What did Owen see in its teeth?",
+   "answer": "Its back teeth had two roots each",
+   "choices": [
+    "Its back teeth had two roots each",
+    "Its back teeth had flat tops for grinding",
+    "Its front teeth were beaver-like chisels",
+    "It had a pair of tusks in its upper jaw"
+   ],
+   "context": "Owen's view in 1839 was that two-rooted back teeth were unknown in fishes and reptiles, so he judged the 'king lizard' a mammal; it was in fact an early whale, with cone-shaped front teeth and jagged back teeth for shearing, not grinding. He renamed it Zeuglodon, 'yoke teeth', for those double roots, but by the rules of naming the first name, Basilosaurus, still stands."
+  },
+  "first_hash": "5f792c296a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5f792c296a",
+    "was": {
+     "question": "Richard Harlan named Basilosaurus, the 'king lizard', in 1834 from huge fossil bones found in Louisiana, taking it for a giant sea reptile. He brought its bones, with pieces of jaw and teeth, to Britain, where Richard Owen studied them and declared it a mammal. What did Owen see in its teeth?",
+     "answer": "Its back teeth had two roots each",
+     "choices": [
+      "Its back teeth had two roots each",
+      "Its back teeth had flat tops for grinding",
+      "Its front teeth were beaver-like chisels",
+      "It had a pair of tusks in its upper jaw"
+     ],
+     "context": "Owen's view in 1839 was that two-rooted back teeth were unknown in fishes and reptiles, so he judged the 'king lizard' a mammal; it was in fact an early whale, with cone-shaped front teeth and jagged back teeth for shearing, not grinding. He renamed it Zeuglodon, 'yoke teeth', for those double roots, but by the rules of naming the first name, Basilosaurus, still stands."
+    },
+    "why": "Grinding teeth or tusks would mark a mammal too; the stem now says how a reptile's tooth stands in the jaw, as Owen knew it, and that these were fixed more like a person's. All four choices are now about roots and sockets."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Grinding teeth or tusks would be signs of a mammal too. Say how the two sorts differ: a reptile's tooth stands on a single peg, however big it is; and that this animal's teeth were pointed and made for seizing prey. Then ask what Owen saw below the gum."
+  },
+  "check": {
+   "of": "3eb2d1c8edb7",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basilosaurus",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/richard-harlan"
+   ]
+  }
+ },
+ "fed5e4e2e3": {
+  "first": {
+   "question": "Othniel Marsh named Eohippus, the 'dawn horse', in 1876. It lived about 50 million years ago, stood about 30 centimetres at the shoulder, about as tall as a fox, and browsed soft leaves and fruit in warm forests. How many toes did it have on its feet?",
+   "answer": "Four on each front foot, three behind",
+   "choices": [
+    "Four on each front foot, three behind",
+    "Three on each front foot, four behind",
+    "Three on every foot, front and back",
+    "Two on every foot, split like a deer's"
+   ],
+   "context": "Each toe ended in a small hoof on a padded foot, much like a dog's, suited to the soft ground of the forest. Later horses such as Mesohippus walked on three toes on every foot, and today's horses stand on one."
+  },
+  "first_hash": "0aff4153cb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0aff4153cb",
+    "was": {
+     "question": "Othniel Marsh named Eohippus, the 'dawn horse', in 1876. It lived about 50 million years ago, stood about 30 centimetres at the shoulder, about as tall as a fox, and browsed soft leaves and fruit in warm forests. How many toes did it have on its feet?",
+     "answer": "Four on each front foot, three behind",
+     "choices": [
+      "Four on each front foot, three behind",
+      "Three on each front foot, four behind",
+      "Three on every foot, front and back",
+      "Two on every foot, split like a deer's"
+     ],
+     "context": "Each toe ended in a small hoof on a padded foot, much like a dog's, suited to the soft ground of the forest. Later horses such as Mesohippus walked on three toes on every foot, and today's horses stand on one."
+    },
+    "why": "A bare count that nothing in the stem could settle; the count is now told beside a horse's single toe and the stem asks what it was good for (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare count: nothing in the stem tells four in front from four behind, or either from three all round. Say that a horse today stands on one toe on each foot, and give a living likeness (a tapir's feet, which have one toe more in front than behind), or ask instead how its feet differed from a horse's now and why that suited soft forest ground."
+  },
+  "check": {
+   "of": "20a1beaa9989",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Evolution_of_the_horse",
+    "https://en.wikipedia.org/wiki/Tapir"
+   ]
+  }
+ },
+ "edcb167615": {
+  "first": {
+   "question": "Forests shrank and grasslands spread across North America as the world grew cooler and drier, and by about 17 million years ago Merychippus was grazing them. Grass carries hard grains of silica, and dust and grit cling to it, grinding a grazer's teeth away. How did the cheek teeth of Merychippus differ from those of Eohippus?",
+   "answer": "Taller crowns, with more tooth below the gum",
+   "choices": [
+    "Taller crowns, with more tooth below the gum",
+    "New teeth growing in again and again",
+    "A thick cap of enamel on short crowns",
+    "Many more cheek teeth packed into each jaw"
+   ],
+   "context": "High-crowned teeth keep much of each tooth hidden in the jaw, and it is pushed up into use as the top wears away, so a grazer's teeth last through years of gritty meals. Eohippus had low-crowned teeth for soft leaves and fruit; Merychippus is the first known grazing horse."
+  },
+  "first_hash": "579451c5ea",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "579451c5ea",
+    "was": {
+     "question": "Forests shrank and grasslands spread across North America as the world grew cooler and drier, and by about 17 million years ago Merychippus was grazing them. Grass carries hard grains of silica, and dust and grit cling to it, grinding a grazer's teeth away. How did the cheek teeth of Merychippus differ from those of Eohippus?",
+     "answer": "Taller crowns, with more tooth below the gum",
+     "choices": [
+      "Taller crowns, with more tooth below the gum",
+      "New teeth growing in again and again",
+      "A thick cap of enamel on short crowns",
+      "Many more cheek teeth packed into each jaw"
+     ],
+     "context": "High-crowned teeth keep much of each tooth hidden in the jaw, and it is pushed up into use as the top wears away, so a grazer's teeth last through years of gritty meals. Eohippus had low-crowned teeth for soft leaves and fruit; Merychippus is the first known grazing horse."
+    },
+    "why": "The stem never said that both were horses or that they get one set of teeth, and thick enamel fitted; the tall teeth are now told and the stem asks how the hidden part works (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that both are horses, Merychippus a grazer and Eohippus a small leaf-eater of the forests more than 30 million years older, and that a horse gets only one set of grown-up cheek teeth to last its life. A thick cap of enamel would also stand up to grit; say why hardness alone would not do."
+  },
+  "check": {
+   "of": "a83e22d29df9",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.floridamuseum.ufl.edu/fossil-horses/gallery/merychippus/",
+    "https://en.wikipedia.org/wiki/Horse_teeth"
+   ]
+  }
+ },
+ "7dd58369a6": {
+  "first": {
+   "question": "Ash from a volcanic eruption in what is now Idaho drifted east about 12 million years ago and buried the animals at a waterhole in Nebraska: rhinos, camels, birds, turtles and several kinds of horses. What did the feet of the buried horses show?",
+   "answer": "Three-toed and one-toed kinds, side by side",
+   "choices": [
+    "Three-toed and one-toed kinds, side by side",
+    "Four-toed and three-toed kinds, side by side",
+    "Four-toed and one-toed kinds, side by side",
+    "Two-toed and one-toed kinds, side by side"
+   ],
+   "context": "Three-toed horses lay in the same ash as the one-toed Pliohippus, so different kinds of horse lived side by side; Michael Voorhies found the site in 1971. The horse family was once drawn as a single line from Eohippus to today's Equus; fossil beds like this one show a branching bush instead, and three-toed horses lived on in Africa and Asia until about a million years ago."
+  },
+  "first_hash": "579eb4b7c8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "579eb4b7c8",
+    "was": {
+     "question": "Ash from a volcanic eruption in what is now Idaho drifted east about 12 million years ago and buried the animals at a waterhole in Nebraska: rhinos, camels, birds, turtles and several kinds of horses. What did the feet of the buried horses show?",
+     "answer": "Three-toed and one-toed kinds, side by side",
+     "choices": [
+      "Three-toed and one-toed kinds, side by side",
+      "Four-toed and three-toed kinds, side by side",
+      "Four-toed and one-toed kinds, side by side",
+      "Two-toed and one-toed kinds, side by side"
+     ],
+     "context": "Three-toed horses lay in the same ash as the one-toed Pliohippus, so different kinds of horse lived side by side; Michael Voorhies found the site in 1971. The horse family was once drawn as a single line from Eohippus to today's Equus; fossil beds like this one show a branching bush instead, and three-toed horses lived on in Africa and Asia until about a million years ago."
+    },
+    "why": "\"What did the feet show?\" could ask for anything, and nobody was told why it mattered; the old single line and the find are now told and the stem asks what the find showed (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'What did the feet show?' could be asking about wounds, sickness or worn hoofs. Say that it is about toes: the first horses, over 50 million years ago, had four toes on the front foot, horses of today have one, and people once drew the change as a single neat line. Say when the four-toed kinds died out, or 'four-toed and three-toed' cannot be ruled out."
+  },
+  "check": {
+   "of": "48dc463ee568",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ashfall_Fossil_Beds",
+    "https://nebraskapublicmedia.org/en/series-media/non-series-video/paleo-sleuths-50001578/animals-of-ashfall/",
+    "https://en.wikipedia.org/wiki/Evolution_of_the_horse"
+   ]
+  }
+ },
+ "e8efeb6e6d": {
+  "first": {
+   "question": "Rodhocetus, a whale that lived in what is now Pakistan about 47 million years ago, still had four legs. A skeleton described by Philip Gingerich's team in 2001 kept its ankle bone, with a pulley-shaped joint at each end, a 'double pulley'. Which animals did that ankle show whales had come from?",
+   "answer": "Early even-toed hoofed mammals, kin of pigs and deer",
+   "choices": [
+    "Early even-toed hoofed mammals, kin of pigs and deer",
+    "Early odd-toed hoofed mammals, kin of horses and rhinos",
+    "Mesonychids, wolf-like hunters that had hooves",
+    "Early seals, ancestors of today's sea lions"
+   ],
+   "context": "A double-pulley ankle is the mark of the even-toed hoofed mammals, the group of pigs, deer, camels, cattle and hippos. For decades many scientists had traced whales to the mesonychids instead, extinct hoofed hunters whose triangular cheek teeth looked like a whale's; the ankle settled the matter the other way."
+  },
+  "first_hash": "88da1e46e0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "88da1e46e0",
+    "was": {
+     "question": "Rodhocetus, a whale that lived in what is now Pakistan about 47 million years ago, still had four legs. A skeleton described by Philip Gingerich's team in 2001 kept its ankle bone, with a pulley-shaped joint at each end, a 'double pulley'. Which animals did that ankle show whales had come from?",
+     "answer": "Early even-toed hoofed mammals, kin of pigs and deer",
+     "choices": [
+      "Early even-toed hoofed mammals, kin of pigs and deer",
+      "Early odd-toed hoofed mammals, kin of horses and rhinos",
+      "Mesonychids, wolf-like hunters that had hooves",
+      "Early seals, ancestors of today's sea lions"
+     ],
+     "context": "A double-pulley ankle is the mark of the even-toed hoofed mammals, the group of pigs, deer, camels, cattle and hippos. For decades many scientists had traced whales to the mesonychids instead, extinct hoofed hunters whose triangular cheek teeth looked like a whale's; the ankle settled the matter the other way."
+    },
+    "why": "The clue rests on whose ankles are like that, and the stem did not say; it now tells the old idea, what most mammals have, and that horses and mesonychids lack the second pulley."
+   },
+   {
+    "round": "p6",
+    "from": "481939617e",
+    "was": {
+     "question": "Many scientists used to think that whales came from the mesonychids, extinct hunters that looked a little like wolves with hooves. The back teeth of both were oddly three-cornered. Then Philip Gingerich's team described the leg bones of Rodhocetus in 2001. This was a whale that lived in what is now Pakistan about 47 million years ago and still had four legs. In most mammals, horses among them, the top of the ankle bone is a kind of pulley for the shin bone to roll on. The ankle bone of Rodhocetus was a pulley at both ends. No mesonychid is known to have had one like it. Among living land animals, just one group of hoofed mammals has such a bone. Which animals did this ankle show that whales came from?",
+     "answer": "Early even-toed hoofed mammals, kin of pigs and deer",
+     "choices": [
+      "Early even-toed hoofed mammals, kin of pigs and deer",
+      "Early odd-toed hoofed mammals, kin of horses and rhinos",
+      "Mesonychids, wolf-like hunters that had hooves",
+      "Early seals, swimming kin of bears and dogs"
+     ],
+     "context": "A double pulley is the mark of the even-toed hoofed mammals, the group of pigs, deer, camels, cattle and hippos. It keeps the foot from twisting sideways, which steadies an animal as it runs. The mesonychids' teeth had been a false clue. Whales and mesonychids most likely came by such teeth separately, as both took to eating meat."
+    },
+    "why": "today's whales have no such teeth"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The whole clue rests on whose ankles are like that, and the stem does not say. Say that many scientists had thought that whales came from wolf-like hunters with hooves, that a horse's ankle bone or a dog's has a pulley at one end only, and that only one group of animals has it at both."
+  },
+  "check": {
+   "of": "de629b24dabb",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://zenodo.org/records/13521216",
+    "https://en.wikipedia.org/wiki/Mesonychia",
+    "https://en.wikipedia.org/wiki/Rodhocetus"
+   ]
+  }
+ },
+ "25efd72fce": {
+  "first": {
+   "question": "Ambulocetus, the 'walking whale', hunted along the shores and river mouths of what is now Pakistan about 48 million years ago. It was about 3 metres long and still had four legs. From the build of its skeleton, how did it most likely swim?",
+   "answer": "By kicking with its hind feet, like an otter",
+   "choices": [
+    "By kicking with its hind feet, like an otter",
+    "By beating a tail fluke, like a dolphin",
+    "By paddling with all four legs, like a dog",
+    "By rowing with its front legs, like a sea lion"
+   ],
+   "context": "Its front legs stayed tucked in while its hind feet kicked by turns, with its body and tail bending to help, much as a river otter swims. It probably had no tail fluke yet; flukes came later in the whale story. Hans Thewissen, who described it, pictured it lurking in the shallows to ambush prey, as a crocodile does."
+  },
+  "first_hash": "84ada40384",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "84ada40384",
+    "was": {
+     "question": "Ambulocetus, the 'walking whale', hunted along the shores and river mouths of what is now Pakistan about 48 million years ago. It was about 3 metres long and still had four legs. From the build of its skeleton, how did it most likely swim?",
+     "answer": "By kicking with its hind feet, like an otter",
+     "choices": [
+      "By kicking with its hind feet, like an otter",
+      "By beating a tail fluke, like a dolphin",
+      "By paddling with all four legs, like a dog",
+      "By rowing with its front legs, like a sea lion"
+     ],
+     "context": "Its front legs stayed tucked in while its hind feet kicked by turns, with its body and tail bending to help, much as a river otter swims. It probably had no tail fluke yet; flukes came later in the whale story. Hans Thewissen, who described it, pictured it lurking in the shallows to ambush prey, as a crocodile does."
+    },
+    "why": "The stem asked it \"from the build of its skeleton\" and never told the build, and one study argues for a dog paddle, which was a wrong choice; how it swam is now told, hedged, and the stem asks what in the skeleton shows it (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says 'from the build of its skeleton' and then does not tell the build. Say: 'Its front legs were short; its hind feet were enormous, with long, spread toes; its back was supple, and its tail was long and thin, with no sign of a fluke.' As told, a dog's paddle fits a four-legged beast best."
+  },
+  "check": {
+   "of": "91557b36c451",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ambulocetus",
+    "https://www.nyit.edu/?p=4479"
+   ]
+  }
+ },
+ "94d289f397": {
+  "first": {
+   "question": "Wadi Al-Hitan, a valley in Egypt's Western Desert, lay under the sea almost 40 million years ago. Dorudon, an animal that grew to about 5 metres, is common in its rocks, and several skulls of its young carry deep bite marks. Manja Voss's team found bones of two young Dorudon inside another skeleton, where its stomach had been. Which animal had eaten them?",
+   "answer": "Basilosaurus, a far larger whale",
+   "choices": [
+    "Basilosaurus, a far larger whale",
+    "A giant shark of the same sea",
+    "A giant crocodile of the shore",
+    "A mosasaur, a great sea lizard"
+   ],
+   "context": "The Basilosaurus had bitten the young Dorudon, each 1.5 to 2 metres long, into pieces, and the bite marks on the skulls match its teeth. Its stomach held big fish too, and the find was the first direct proof that Basilosaurus isis ate other whales. Dorudon was a whale as well, and hundreds of whale skeletons lie in the valley, called the Valley of the Whales; mosasaurs had died out with the dinosaurs long before."
+  },
+  "first_hash": "ed6545106e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ed6545106e",
+    "was": {
+     "question": "Wadi Al-Hitan, a valley in Egypt's Western Desert, lay under the sea almost 40 million years ago. Dorudon, an animal that grew to about 5 metres, is common in its rocks, and several skulls of its young carry deep bite marks. Manja Voss's team found bones of two young Dorudon inside another skeleton, where its stomach had been. Which animal had eaten them?",
+     "answer": "Basilosaurus, a far larger whale",
+     "choices": [
+      "Basilosaurus, a far larger whale",
+      "A giant shark of the same sea",
+      "A giant crocodile of the shore",
+      "A mosasaur, a great sea lizard"
+     ],
+     "context": "The Basilosaurus had bitten the young Dorudon, each 1.5 to 2 metres long, into pieces, and the bite marks on the skulls match its teeth. Its stomach held big fish too, and the find was the first direct proof that Basilosaurus isis ate other whales. Dorudon was a whale as well, and hundreds of whale skeletons lie in the valley, called the Valley of the Whales; mosasaurs had died out with the dinosaurs long before."
+    },
+    "why": "The stem hid that Dorudon was a whale and how big the eater was, so a shark or a crocodile fitted; the meal is now told and the stem asks for the evidence (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem calls Dorudon only 'an animal', and a shark or a crocodile fits. Say that Dorudon was an early whale, and tell something of the eater's skeleton: some 15 metres or more long, an air-breather, with tiny hind legs too small to walk on."
+  },
+  "check": {
+   "of": "e636e754159f",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0209021",
+    "https://palaeo-electronica.org/content/pdfs/341.pdf"
+   ]
+  }
+ }
+}

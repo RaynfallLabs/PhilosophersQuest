@@ -1,0 +1,155 @@
+{
+ "2c516efaf4": {
+  "retell": "Black mice live on dark lava. On one flow the black comes from changes in one gene; on another far away that gene is unchanged. I am asked what this shows.",
+  "guessed": [
+   "That the second group's black must come from another gene"
+  ],
+  "could_be": [
+   "Black coats arose separately, by different genes",
+   "The black mice did not all come from one black ancestor"
+  ],
+  "fits": {
+   "Black coats on the second flow are not inherited": "no, because fur color is inherited, and another gene may be at work; a stubborn reader may pause here",
+   "Black coats come from the dark rock, not from genes": "no, because the first flow's mice have a gene change",
+   "Black coats arose separately on the two flows": "could be, and fits: different genes, different beginnings",
+   "Black coats spread from one flow to the other": "no, because then both would share the gene change"
+  },
+  "left_asking": "none; fur color is known to be inherited, so another gene must be at work",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "488005692e": {
+  "retell": "A rattlesnake has blotchy scales, venom and a habit of lying in ambush. I am asked to sort the three as structural, behavioral or physiological, in order.",
+  "guessed": [
+   "That venom counts as physiological because the body makes it and it works on the prey's body"
+  ],
+  "could_be": [
+   "Structural, physiological, behavioral"
+  ],
+  "fits": {
+   "Structural, behavioral, behavioral": "no, because venom is not a thing the snake does",
+   "Structural, structural, behavioral": "no, because venom works by its chemistry; the taught example of a physiological one",
+   "Structural, physiological, behavioral": "could be, and fits",
+   "Physiological, structural, behavioral": "no, because scale colors are part of the build"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "ea5d57ac1c": {
+  "retell": "Desert rodents lose little water because their kidneys make strong urine. I am asked which of three kinds of adaptation this is and why.",
+  "guessed": [
+   "That physiological means a process inside the body"
+  ],
+  "could_be": [
+   "Physiological, because it is a way the body works",
+   "Structural, if it is the kidney's build that is meant"
+  ],
+  "fits": {
+   "Structural, since the animal is born with it": "no, because being inborn does not make it structural",
+   "Physiological, since it is the way an organ works": "could be, and fits",
+   "Structural, since the kidneys are parts of the body": "no, because the stem tells what the kidneys do, not their shape",
+   "Behavioral, since it lets the animal drink less": "no, because making urine is not a thing the animal chooses to do"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "bc79ee331d": {
+  "retell": "Model snakes, some ringed like coral snakes and some plain, were set out where coral snakes live and where none do; bites were counted. What did they show of the rings?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "rings kept predators off only where coral snakes live",
+   "rings kept them off everywhere",
+   "rings gave no help"
+  ],
+  "fits": {
+   "They draw attacks where coral snakes live": "no, because looking like a venomous snake keeps hunters off",
+   "They protect wherever the kingsnakes live": "no, because hunters where no coral snake lives have no cause to fear rings",
+   "They protect only where coral snakes live": "could be; the look works only where the real danger is",
+   "They make no difference to the predators": "no, because then there would be no use in the look, and the two places would not matter"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "13b362f19d": {
+  "retell": "Drab guppies are moved from a stream with a fierce hunter to one with a weak hunter, and after fifteen generations the males are brighter. With the danger gone, something gave bright males the edge.",
+  "guessed": [],
+  "could_be": [
+   "Females choose brighter males as mates",
+   "Bright males are no longer eaten so much (that lifts the cost, but does not favor them)",
+   "The food in the new stream colored them"
+  ],
+  "fits": {
+   "Bright spots warned the killifish that guppies taste foul": "no, because a warning to a hunter would have helped more in the old stream, where males were drab",
+   "Bright spots won them more mates from choosy females": "yes: with little danger, the females' choice decides",
+   "Bright spots soaked up sunlight to keep the fish warm": "no, because small spots do not warm a fish in water",
+   "Bright spots startled the killifish into letting go": "no, because startling a hunter would have helped more in the old stream"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "f7352590b0": {
+  "retell": "Tasty butterflies in the Amazon copy the look of foul ones, and birds that have tried the foul ones leave both alone. The copies are rare. Suppose they became far commoner than the foul kind, with new young birds every year.",
+  "guessed": [],
+  "could_be": [
+   "Young birds would mostly meet tasty ones, would not learn to shun the pattern, and would eat the look-alikes (and foul ones too)"
+  ],
+  "fits": {
+   "Birds would go on shunning it, never forgetting a foul taste": "no, because most young birds would never have had the foul taste",
+   "Birds would shun the pattern more, seeing it so often": "no, because birds learn by taste and not by sight alone",
+   "The look-alikes would turn foul-tasting to keep birds off": "no, because creatures do not change because they need to",
+   "Birds would learn the pattern often means a meal": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "1d994af241": {
+  "retell": "Desert lizards keep near a good warmth by moving between sun and shade. A mouse of the same weight stays warm day and night, and needs many times the food. Why does the lizard need so little?",
+  "guessed": [],
+  "could_be": [
+   "It gets its warmth from the sun and does not have to burn food to make heat"
+  ],
+  "fits": {
+   "Its body runs on sunlight in place of food": "no, because both must eat to live",
+   "Its scales hold in the heat its body makes": "no, because it takes its heat from the sun and cools without it",
+   "It burns little food to keep its body warm": "yes: the sun does that work",
+   "It has a smaller body to feed than a mouse": "no, because they weigh the same"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "c3936808dd": {
+  "retell": "Antarctic fish live in water below the freezing point of most fish blood. Salts explain only part of their protection and a sugar-bearing protein much of the rest. Ice specks get in and stay unmelted, yet the blood stays liquid. I am asked how the protein does it.",
+  "guessed": [
+   "That the protein acts on the ice specks themselves, since they are there and do not grow"
+  ],
+  "could_be": [
+   "It sticks to the ice specks and stops them from growing",
+   "It coats the specks and shuts them off from the blood"
+  ],
+  "fits": {
+   "It keeps every bit of ice out of the body": "no, because specks of ice get in and are found there",
+   "It binds to tiny ice crystals and stops them growing": "could be, because the ice is there and does not spread",
+   "It makes the blood too salty for ice to last": "no, because salts are counted apart, and the ice does last",
+   "It makes heat that melts any ice inside the body": "no, because the specks are found unmelted"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "d809af89aa": {
+  "first": {
+   "question": "A moonflower vine opens its big white trumpets at dusk and fills the evening air with a sweet scent. Each blossom lasts a single night. Which animal comes in the dark to drink their nectar and carry their pollen?",
+   "answer": "A hawk moth",
+   "choices": [
+    "A hawk moth",
+    "A little brown bat",
+    "A luna moth",
+    "A cecropia moth"
+   ],
+   "context": "Hawk moths fly at night, follow the scent of pale flowers like the moonflower, and hover in front of each one to sip its nectar through a long tongue, picking up pollen as they go. A grown luna moth or cecropia moth has no working mouth and never feeds, and the little brown bat hunts insects, moths among them."
+  },
+  "first_hash": "23517856b9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "23517856b9",
+    "was": {
+     "question": "A moonflower vine opens its big white trumpets at dusk and fills the evening air with a sweet scent. Each blossom lasts a single night. Which animal comes in the dark to drink their nectar and carry their pollen?",
+     "answer": "A hawk moth",
+     "choices": [
+      "A hawk moth",
+      "A little brown bat",
+      "A luna moth",
+      "A cecropia moth"
+     ],
+     "context": "Hawk moths fly at night, follow the scent of pale flowers like the moonflower, and hover in front of each one to sip its nectar through a long tongue, picking up pollen as they go. A grown luna moth or cecropia moth has no working mouth and never feeds, and the little brown bat hunts insects, moths among them."
+    },
+    "why": "The stem fitted any night moth and the bat as well; it now tells how the visitor feeds, and the wrong choices are day flyers, so the dark settles it."
+   },
+   {
+    "round": "p2",
+    "from": "65b86f843b",
+    "was": {
+     "question": "A moonflower vine opens its big white flowers at dusk and fills the evening air with a sweet scent. By morning each flower has closed for good. The nectar lies at the bottom of a deep tube. Which visitor hovers in front of the flower in the dark and reaches the nectar with a very long tongue?",
+     "answer": "A hawk moth",
+     "choices": [
+      "A hawk moth",
+      "A honeybee",
+      "A monarch butterfly",
+      "A hummingbird"
+     ],
+     "context": "Hawk moths fly at night and follow the scent of pale flowers like the moonflower. As a moth drinks, pollen sticks to it, and it carries the pollen on to the next flower. Honeybees, monarchs and hummingbirds feed by day and rest at night."
+    },
+    "why": "It closes after daybreak"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem fits any night moth and the bat as well. Say that the nectar lies at the bottom of a tube as long as a finger, so that the visitor hovers and uncurls a very long tongue; and that some big moths have no working mouth and never feed."
+  },
+  "check": {
+   "of": "c607125fc70d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/moonflower/",
+    "https://plantsinmotion.bio.indiana.edu/plantmotion/flowers/moonflower/moon.html",
+    "https://askabiologist.asu.edu/questions/moon-flower"
+   ]
+  }
+ },
+ "8b171049c6": {
+  "first": {
+   "question": "The giant saguaro cactus of the Sonoran Desert opens big creamy-white flowers near the tops of its trunk and arms after dark. Which animal is their main pollinator in the night, carrying pollen from one saguaro to the next?",
+   "answer": "A long-nosed bat",
+   "choices": [
+    "A long-nosed bat",
+    "An elf owl",
+    "A free-tailed bat",
+    "A big-eared bat"
+   ],
+   "context": "Lesser long-nosed bats fly north from Mexico each spring as the cactus flowers open. A bat laps up the nectar with its long tongue and backs out of a flower with its head dusted in pollen. Free-tailed and big-eared bats catch moths and other insects instead, the elf owl that nests in the saguaro hunts insects too, and white-winged doves and honeybees visit the same flowers by day."
+  },
+  "first_hash": "0d153c3c82",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0d153c3c82",
+    "was": {
+     "question": "The giant saguaro cactus of the Sonoran Desert opens big creamy-white flowers near the tops of its trunk and arms after dark. Which animal is their main pollinator in the night, carrying pollen from one saguaro to the next?",
+     "answer": "A long-nosed bat",
+     "choices": [
+      "A long-nosed bat",
+      "An elf owl",
+      "A free-tailed bat",
+      "A big-eared bat"
+     ],
+     "context": "Lesser long-nosed bats fly north from Mexico each spring as the cactus flowers open. A bat laps up the nectar with its long tongue and backs out of a flower with its head dusted in pollen. Free-tailed and big-eared bats catch moths and other insects instead, the elf owl that nests in the saguaro hunts insects too, and white-winged doves and honeybees visit the same flowers by day."
+    },
+    "why": "Nothing told three night-flying bats apart; the stem now says what the visitor comes for and how it feeds."
+   },
+   {
+    "round": "p2",
+    "from": "8bf29367af",
+    "was": {
+     "question": "The giant saguaro cactus of the Sonoran Desert opens its big white flowers at night. Sweet nectar lies deep inside each one. Most kinds of bats eat insects, but one kind pushes its face into the flower to drink, then flies to the next cactus with pollen on its head. Which bat is it?",
+     "answer": "A long-nosed bat",
+     "choices": [
+      "A long-nosed bat",
+      "A free-tailed bat",
+      "A big-eared bat",
+      "A vampire bat"
+     ],
+     "context": "Lesser long-nosed bats fly north from Mexico each spring as the cactus flowers open, and they lap up the nectar with their long tongues. Free-tailed and big-eared bats catch moths and other insects, and vampire bats drink blood. By day, white-winged doves and honeybees visit the same flowers."
+    },
+    "why": "More than one bat drinks nectar"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the visitor comes for: sweet nectar deep down in the flower. As told, nothing but the bats' names tells three night-flying bats apart, and a grade 5 reader has not been told that most bats eat insects."
+  },
+  "check": {
+   "of": "ee3fbbceaa20",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nps.gov/articles/lesser-long-nose-bat.htm",
+    "https://fs.usda.gov/wildflowers/pollinators/pollinator-of-the-month/mexican-long-tongued-bat.shtml"
+   ]
+  }
+ },
+ "544cded4de": {
+  "first": {
+   "question": "The traveller's tree hides its big flowers and their nectar inside tough, tightly shut cases. In the rainforest where it grows wild, its main pollinator pulls the cases open with its hands, drinks the nectar and carries pollen away on its face. Which animal is it?",
+   "answer": "A ruffed lemur",
+   "choices": [
+    "A ruffed lemur",
+    "A slow loris",
+    "A spider monkey",
+    "A raccoon"
+   ],
+   "context": "The traveller's tree grows wild only in Madagascar, where the black-and-white ruffed lemur pulls its tough cases open, and pollen sticks to its muzzle and fur until it reaches the next tree. Slow lorises live in Asia, spider monkeys in Central and South America, and raccoons in North and Central America, so none of them meets the tree in its wild home."
+  },
+  "first_hash": "88e9e02681",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "88e9e02681",
+    "was": {
+     "question": "The traveller's tree hides its big flowers and their nectar inside tough, tightly shut cases. In the rainforest where it grows wild, its main pollinator pulls the cases open with its hands, drinks the nectar and carries pollen away on its face. Which animal is it?",
+     "answer": "A ruffed lemur",
+     "choices": [
+      "A ruffed lemur",
+      "A slow loris",
+      "A spider monkey",
+      "A raccoon"
+     ],
+     "context": "The traveller's tree grows wild only in Madagascar, where the black-and-white ruffed lemur pulls its tough cases open, and pollen sticks to its muzzle and fur until it reaches the next tree. Slow lorises live in Asia, spider monkeys in Central and South America, and raccoons in North and Central America, so none of them meets the tree in its wild home."
+    },
+    "why": "The place that settles it was never named; it is now, and the chimpanzee, a live choice for an island off Africa, replaces the raccoon."
+   },
+   {
+    "round": "p2",
+    "from": "976bd18761",
+    "was": {
+     "question": "The traveller's tree grows wild only in Madagascar, a big island off the coast of Africa. It hides its flowers and their nectar inside tough, tightly shut cases. One animal of the island's forests pulls the cases open with its hands, drinks the nectar and carries pollen away on its face. Which animal is it?",
+     "answer": "A ruffed lemur",
+     "choices": [
+      "A ruffed lemur",
+      "A chimpanzee",
+      "A spider monkey",
+      "A slow loris"
+     ],
+     "context": "The black-and-white ruffed lemur lives only in Madagascar, and it is the tree's main pollinator. Pollen sticks to its muzzle and fur until it reaches the next tree. Chimpanzees live on the African mainland, spider monkeys in Central and South America and slow lorises in Asia, so none of them meets the tree in its wild home."
+    },
+    "why": "It runs wild on Mauritius"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Name the place: the tree grows wild only in Madagascar. The stem speaks of 'the rainforest where it grows wild' and never says where, and a spider monkey or a slow loris fits every word."
+  },
+  "check": {
+   "of": "77a8bb7caef5",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ravenala_madagascariensis",
+    "https://www.indefenseofplants.com/blog/tag/lemurs"
+   ]
+  }
+ },
+ "5baaff83ad": {
+  "first": {
+   "question": "Elephants in a forest in Uganda eat the fruits of the Balanites tree, seeds and all, and later leave the seeds in their dung, away from the tree. Compared with seeds picked straight from the tree, how many of the seeds from the dung sprout?",
+   "answer": "Far more of them",
+   "choices": [
+    "Far more of them",
+    "Far fewer of them",
+    "About the same number",
+    "None of them at all"
+   ],
+   "context": "About half of the Balanites seeds that had passed through an elephant sprouted, against about 3 in 100 of the seeds picked from the tree. Elephants carry the seeds of many forest trees this way, some of them many kilometres from home."
+  },
+  "first_hash": "d1702bef83",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d1702bef83",
+    "was": {
+     "question": "Elephants in a forest in Uganda eat the fruits of the Balanites tree, seeds and all, and later leave the seeds in their dung, away from the tree. Compared with seeds picked straight from the tree, how many of the seeds from the dung sprout?",
+     "answer": "Far more of them",
+     "choices": [
+      "Far more of them",
+      "Far fewer of them",
+      "About the same number",
+      "None of them at all"
+     ],
+     "context": "About half of the Balanites seeds that had passed through an elephant sprouted, against about 3 in 100 of the seeds picked from the tree. Elephants carry the seeds of many forest trees this way, some of them many kilometres from home."
+    },
+    "why": "More, fewer and the same all fitted, and the answer raised the real question; the result is now told and the question asks its cause (key changed)."
+   },
+   {
+    "round": "p2",
+    "from": "aabbc68bbe",
+    "was": {
+     "question": "Scientists in a forest in Uganda tested how many seeds of the Balanites tree would sprout. Each seed has a thick, hard coat. Of seeds picked straight from the tree, only about 3 in 100 sprouted. Of seeds that elephants had eaten with the fruit and dropped in their dung, about half did. What do scientists think an elephant's stomach does to the seeds?",
+     "answer": "It wears their coats thin",
+     "choices": [
+      "It wears their coats thin",
+      "It gives them second coats",
+      "It dries them out like raisins",
+      "It grinds them into powder"
+     ],
+     "context": "A young plant has to break out through its seed's coat. Acid in the elephant's stomach seems to wear that coat down, which makes the job easier. The dung is damp and rich, too, and elephants carry the seeds of many forest trees this way, some of them many kilometres from home."
+    },
+    "why": "The fruit was gathered fallen"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "More, fewer and the same all fit, and the answer raises the real question. Tell that far more of the seeds from the dung sprouted, and ask why: the elephant's gut takes off the thick flesh and softens the hard shell, and the dung is wet and rich."
+  },
+  "check": {
+   "of": "981b7ebbe4a8",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.cambridge.org/core/journals/journal-of-tropical-ecology/article/balanites-wilsoniana-elephant-dependent-dispersal/9FC7686B0867CA40C217A94FE81B5BD1",
+    "https://resolve.cambridge.org/core/journals/journal-of-tropical-ecology/article/need-to-be-eaten-balanites-wilsoniana-with-and-without-elephant-seeddispersal/7BBAD30C775187C0417EFDA377D5A517"
+   ]
+  }
+ }
+}

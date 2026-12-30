@@ -2,7 +2,7 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "9cd7869b86": {
+  "10c88ff218": {
    "fail": [],
    "warn": [],
    "info": [],
@@ -30,17 +30,20 @@
     "no_toddler_recall: no_toddler_recall: correct answer is toddler-banned \"damascus\""
    ]
   },
-  "149d153e6a": {
+  "5df3765615": {
    "fail": [],
    "warn": [
-    "length_parity: length_parity: max/min ratio 2.50 > 1.30"
+    "length_parity: length_parity: max/min ratio 2.50 > 1.30",
+    "answer_collision: Answer collides with 1 other question(s); top match idx=1069 jaccard=1.00"
    ],
-   "info": [],
+   "info": [
+    "voice: long(76>70)"
+   ],
    "flag": [
     "tell:stem_echoes: answer text appears verbatim in the stem"
    ]
   },
-  "5c15c8f5c6": {
+  "d8fc1dc752": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.22 > 1.30"
@@ -67,7 +70,7 @@
    ],
    "flag": []
   },
-  "a97057e9f9": {
+  "8f676cd5d2": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.40 > 1.30"

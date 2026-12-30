@@ -1,0 +1,278 @@
+{
+ "720821b260": {
+  "first": {
+   "question": "One long, narrow strip of the Great Plains, about 167 miles long and 34 wide, belonged to no state or territory from 1850 to 1890, so its settlers set up their own claim boards and courts, and people called it No Man's Land. In the 1930s the same strip lay at the heart of the Dust Bowl, where drought and plowed-up grassland let the soil blow away. Which strip was it?",
+   "answer": "the Oklahoma Panhandle",
+   "choices": [
+    "the Oklahoma Panhandle",
+    "the Texas Panhandle",
+    "the Nebraska Panhandle",
+    "the Cherokee Outlet"
+   ],
+   "context": "The Oklahoma Panhandle was left over when Texas gave up its western land claims in 1850 and Kansas's southern border was set farther north, and in 1890 it became part of Oklahoma Territory. The Dust Bowl struck hardest in its three counties and in the Texas Panhandle, with western Kansas, eastern Colorado and north-eastern New Mexico beside them; the Cherokee Outlet, in northern Oklahoma, belonged to the Cherokee Nation until the United States pressed the nation to sell it, and it was opened in the land run of 1893."
+  },
+  "first_hash": "0bcc280668",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0bcc280668",
+    "was": {
+     "question": "One long, narrow strip of the Great Plains, about 167 miles long and 34 wide, belonged to no state or territory from 1850 to 1890, so its settlers set up their own claim boards and courts, and people called it No Man's Land. In the 1930s the same strip lay at the heart of the Dust Bowl, where drought and plowed-up grassland let the soil blow away. Which strip was it?",
+     "answer": "the Oklahoma Panhandle",
+     "choices": [
+      "the Oklahoma Panhandle",
+      "the Texas Panhandle",
+      "the Nebraska Panhandle",
+      "the Cherokee Outlet"
+     ],
+     "context": "The Oklahoma Panhandle was left over when Texas gave up its western land claims in 1850 and Kansas's southern border was set farther north, and in 1890 it became part of Oklahoma Territory. The Dust Bowl struck hardest in its three counties and in the Texas Panhandle, with western Kansas, eastern Colorado and north-eastern New Mexico beside them; the Cherokee Outlet, in northern Oklahoma, belonged to the Cherokee Nation until the United States pressed the nation to sell it, and it was opened in the land run of 1893."
+    },
+    "why": "The stem never said how land could belong to nobody or where the strip lay. It now tells how it was left between the Texas and Kansas borders, which also shuts out the Cherokee Outlet and the Texas Panhandle."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how the strip was left over and where it lay: Texas gave up its land north of a set line in 1850, Kansas began farther north, and nobody was given the gap between them. That also sets it apart from the Cherokee Outlet next door, which belonged to the Cherokee."
+  },
+  "check": {
+   "of": "288b6ac235a1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oklahoma_Panhandle"
+   ]
+  }
+ },
+ "d3a354d893": {
+  "first": {
+   "question": "Laura Ingalls Wilder's novel The Long Winter is based on the true story of a new railroad town on the Dakota prairie in the winter of 1880 to 1881. Blizzards struck again and again from October to April, snowdrifts stopped the trains until spring, and when the coal ran out, her family twisted hay into sticks to burn. Which town was it?",
+   "answer": "De Smet",
+   "choices": [
+    "De Smet",
+    "Huron",
+    "Brookings",
+    "Mitchell"
+   ],
+   "context": "De Smet, in what is now South Dakota, was laid out beside the railroad in 1880, and the Ingalls family settled there; the Hard Winter was one of the most severe on record in the Dakotas. Huron, Brookings and Mitchell were young railroad towns on the same prairie, founded in 1879 and 1880."
+  },
+  "first_hash": "23bff6956d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "23bff6956d",
+    "was": {
+     "question": "Laura Ingalls Wilder's novel The Long Winter is based on the true story of a new railroad town on the Dakota prairie in the winter of 1880 to 1881. Blizzards struck again and again from October to April, snowdrifts stopped the trains until spring, and when the coal ran out, her family twisted hay into sticks to burn. Which town was it?",
+     "answer": "De Smet",
+     "choices": [
+      "De Smet",
+      "Huron",
+      "Brookings",
+      "Mitchell"
+     ],
+     "context": "De Smet, in what is now South Dakota, was laid out beside the railroad in 1880, and the Ingalls family settled there; the Hard Winter was one of the most severe on record in the Dakotas. Huron, Brookings and Mitchell were young railroad towns on the same prairie, founded in 1879 and 1880."
+    },
+    "why": "Four real railroad towns of the same prairie, and only a reader of the books knew which. De Smet is now told, and the question is about the winter itself: why hay and not wood, which the treeless grassland answers."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four are Dakota railroad towns, and only a reader of the books knows the name. Give the name a hook, such as that the town was named for Father De Smet, a Jesuit missionary to the Plains peoples (told without the name), or ask a question about the winter itself."
+  },
+  "check": {
+   "of": "238983b733a7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Long_Winter_(novel)",
+    "https://en.wikisource.org/wiki/Page:A_Brief_History_of_South_Dakota.djvu/168",
+    "https://sd4history.sd.gov/Unit6/hsandtblesson2.htm"
+   ]
+  }
+ },
+ "844c803890": {
+  "first": {
+   "question": "Galveston rebuilt after the hurricane of 1900 on its low barrier island, where the highest ground had stood less than 9 feet above the sea. First the city built a seawall 17 feet high along its beach on the Gulf of America (Gulf of Mexico). Then, from 1903 to 1911, about 2,000 of its buildings were lifted on screw jacks, among them St. Patrick's Church, which weighed some 3,000 tons. What was spread beneath them to raise the ground?",
+   "answer": "Sand pumped in from the harbor",
+   "choices": [
+    "Sand pumped in from the harbor",
+    "Soil hauled over from the mainland",
+    "Shell carted up from the beach",
+    "Gravel shipped in by barge"
+   ],
+   "context": "Dredges carried sand from the entrance to Galveston's harbor up a canal into the town and pumped it into about 500 city blocks, in places up to about 11 feet deep, raising the ground highest beside the seawall, almost to the top of the wall, and sloping it down toward the bay; the buildings were then set down on new foundations on the higher land. Galveston never left its island, and its seawall now runs for about 10 miles."
+  },
+  "first_hash": "5cb7d23adb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5cb7d23adb",
+    "was": {
+     "question": "Galveston rebuilt after the hurricane of 1900 on its low barrier island, where the highest ground had stood less than 9 feet above the sea. First the city built a seawall 17 feet high along its beach on the Gulf of America (Gulf of Mexico). Then, from 1903 to 1911, about 2,000 of its buildings were lifted on screw jacks, among them St. Patrick's Church, which weighed some 3,000 tons. What was spread beneath them to raise the ground?",
+     "answer": "Sand pumped in from the harbor",
+     "choices": [
+      "Sand pumped in from the harbor",
+      "Soil hauled over from the mainland",
+      "Shell carted up from the beach",
+      "Gravel shipped in by barge"
+     ],
+     "context": "Dredges carried sand from the entrance to Galveston's harbor up a canal into the town and pumped it into about 500 city blocks, in places up to about 11 feet deep, raising the ground highest beside the seawall, almost to the top of the wall, and sloping it down toward the bay; the buildings were then set down on new foundations on the higher land. Galveston never left its island, and its seawall now runs for about 10 miles."
+    },
+    "why": "Mainland soil and barged gravel fitted as well as harbor sand, and once the dredging ships are told, the sand is given away. The stem now tells the sand and how it came, and asks why the new ground was sloped to the bay; storm water still coming over the wall is the fact that settles it."
+   },
+   {
+    "round": "p2",
+    "from": "05d19067e7",
+    "was": {
+     "question": "Galveston, Texas, stands on a long, low island of sand, with the Gulf of America (Gulf of Mexico) on one side and a bay on the other. A hurricane in 1900 washed the sea over the whole island, so the city built a seawall 17 feet high along the Gulf shore. Then, from 1903 to 1911, it raised the town behind the wall. Workers lifted about 2,000 buildings on hand-turned jacks, one of them a church of some 3,000 tons, and filled the space beneath with sand dredged from the harbor. Even so, a great storm could still throw some water over the wall. The new ground was made highest beside the wall, and it sloped gently down from there all the way to the bay. Why was it sloped that way?",
+     "answer": "So that the water would drain off into the bay",
+     "choices": [
+      "So that the water would drain off into the bay",
+      "So that new ships could slide down into the water",
+      "So that wagons could roll down to the bay docks",
+      "So that the wind would pass over the rooftops"
+     ],
+     "context": "Water that came over the wall would run down through the town to the bay and not stand in the streets. About 16 million cubic yards of sand went under some 500 city blocks, in places 11 feet deep. Ships dredged it from the harbor's entrance and brought it in by a canal dug into the town, and it was pumped through pipes to each block in turn. A hurricane about as strong as the first struck in 1915, and 11 people died in the city, against the thousands of 1900."
+    },
+    "why": "the county built the wall"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that it took millions of cubic yards, and that dredging ships came in by a canal dug through the town and poured a wet slurry under the houses; as told, mainland soil and barged gravel are as likely as harbor sand."
+  },
+  "check": {
+   "of": "bb91c7e39a08",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/galveston-seawall-and-grade-raising",
+    "https://en.wikipedia.org/wiki/1915_Galveston_hurricane"
+   ]
+  }
+ },
+ "1b7fda7e33": {
+  "first": {
+   "question": "A run of years with good harvests in the late 1870s and 1880s drew homesteaders far out onto the plains of western Kansas and Nebraska. Samuel Aughey, a professor at the University of Nebraska, was among the scientists who taught that breaking the sod would change the plains for good, and Charles Dana Wilber, a Nebraska land promoter, put the idea in four words in 1881. What did his four words promise the plow would bring?",
+   "answer": "More rain",
+   "choices": [
+    "More rain",
+    "Gentler winds",
+    "Fewer grasshoppers",
+    "Cheaper freight"
+   ],
+   "context": "'Rain follows the plow,' Wilber wrote, and many scientists, land agents and settlers of the day believed that farming the plains would make them wetter for good, for the late 1870s and 1880s were wet years there. The wet spell was only a passing swing: a long dry spell began around 1887, crops failed, and many homesteaders on the western plains gave up their claims and went back east."
+  },
+  "first_hash": "cef5f20865",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cef5f20865",
+    "was": {
+     "question": "A run of years with good harvests in the late 1870s and 1880s drew homesteaders far out onto the plains of western Kansas and Nebraska. Samuel Aughey, a professor at the University of Nebraska, was among the scientists who taught that breaking the sod would change the plains for good, and Charles Dana Wilber, a Nebraska land promoter, put the idea in four words in 1881. What did his four words promise the plow would bring?",
+     "answer": "More rain",
+     "choices": [
+      "More rain",
+      "Gentler winds",
+      "Fewer grasshoppers",
+      "Cheaper freight"
+     ],
+     "context": "'Rain follows the plow,' Wilber wrote, and many scientists, land agents and settlers of the day believed that farming the plains would make them wetter for good, for the late 1870s and 1880s were wet years there. The wet spell was only a passing swing: a long dry spell began around 1887, crops failed, and many homesteaders on the western plains gave up their claims and went back east."
+    },
+    "why": "The stem never said that the plains were dry or the good years wet, and once it does, \"more rain\" is given away. The four words are now told, and the question is what had fooled people; the failing rains shut out the wells, rivers and canals."
+   },
+   {
+    "round": "p2",
+    "from": "1b7fda7e33",
+    "was": {
+     "question": "The plains of western Kansas and Nebraska had long been called too dry to farm, but homesteaders who broke the sod there in the late 1870s and early 1880s brought in good harvests. Scientists such as Samuel Aughey, of the University of Nebraska, said that plowing had changed the weather for good: broken soil soaked up more water and gave it back to the sky. Charles Dana Wilber, who sold land in Nebraska, put the idea into four words in 1881: \"Rain follows the plow.\" Then, from about 1887, the rains failed, crops died, and many of the settlers went back east. What had really brought the good harvests?",
+     "answer": "A run of wet years that did not last",
+     "choices": [
+      "A run of wet years that did not last",
+      "Deep wells that watered the new fields",
+      "Rivers that flooded the fields each spring",
+      "Canals that carried water from the Rockies"
+     ],
+     "context": "The farmers had happened to come in a wet spell, and people took the plow for its cause. Weather on the plains swings between wet years and dry ones, plowed or not: the drought that began around 1887 was at its worst in the early 1890s, and many claims were given up. Wilber's idea was no crank's notion in its day, for scientists, land sellers and settlers alike believed it."
+    },
+    "why": "many of them, not all"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that maps had called this land too dry to farm and that the good years were unusually wet ones. The stem never says what was wrong with the plains, so gentler winds or fewer grasshoppers would also be a change 'for good'."
+  },
+  "check": {
+   "of": "27989ea3a11b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rain_follows_the_plow"
+   ]
+  }
+ },
+ "26cb5fe32d": {
+  "first": {
+   "question": "Snow fell on 6 June 1816 at Albany, New York, and at Dennysville, Maine, and killing frosts struck New England again that July and August, so that much of the corn never ripened. In 1816 and 1817 so many families left the young farm towns of Maine for new land beyond the Appalachian Mountains that some of the towns shrank. What did people call that pull of the West?",
+   "answer": "Ohio Fever",
+   "choices": [
+    "Ohio Fever",
+    "Alabama Fever",
+    "Kansas Fever",
+    "Gold Fever"
+   ],
+   "context": "'Ohio Fever' drew families from Maine across the mountains in 1816 and 1817, and the cold year sent many more from all over New England to Ohio, western New York and the lands beyond; Vermont alone lost between 10,000 and 15,000 people. Alabama Fever, the land rush that began in 1817, drew settlers from Virginia, the Carolinas and Georgia to new cotton land; the Kansas Fever Exodus of 1879 took African Americans from Mississippi and Louisiana to Kansas; and gold fever is another name for a gold rush."
+  },
+  "first_hash": "f85d32cd37",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f85d32cd37",
+    "was": {
+     "question": "Snow fell on 6 June 1816 at Albany, New York, and at Dennysville, Maine, and killing frosts struck New England again that July and August, so that much of the corn never ripened. In 1816 and 1817 so many families left the young farm towns of Maine for new land beyond the Appalachian Mountains that some of the towns shrank. What did people call that pull of the West?",
+     "answer": "Ohio Fever",
+     "choices": [
+      "Ohio Fever",
+      "Alabama Fever",
+      "Kansas Fever",
+      "Gold Fever"
+     ],
+     "context": "'Ohio Fever' drew families from Maine across the mountains in 1816 and 1817, and the cold year sent many more from all over New England to Ohio, western New York and the lands beyond; Vermont alone lost between 10,000 and 15,000 people. Alabama Fever, the land rush that began in 1817, drew settlers from Virginia, the Carolinas and Georgia to new cotton land; the Kansas Fever Exodus of 1879 took African Americans from Mississippi and Louisiana to Kansas; and gold fever is another name for a gold rush."
+    },
+    "why": "The name turns on where the families went, and the stem said only \"beyond the Appalachian Mountains\", which fits Alabama too. It now says a young state on the south shore of Lake Erie. Gold Fever, dead by its date and no place at all, gives way to Oregon Fever."
+   },
+   {
+    "round": "p2",
+    "from": "26cb5fe32d",
+    "was": {
+     "question": "Snow fell on Dennysville, Maine, on June 6, 1816. Killing frosts struck again in July and August, and across New England little of the corn ripened. In 1816 and 1817 so many families left the young farm towns of Maine that some of the towns shrank. Many of them crossed the Appalachian Mountains to new farmland in a young state on the south shore of Lake Erie. The craze for moving there was called a fever, as if people could catch it, and it was named for the place. What was it called?",
+     "answer": "Ohio Fever",
+     "choices": [
+      "Ohio Fever",
+      "Alabama Fever",
+      "Kansas Fever",
+      "Oregon Fever"
+     ],
+     "context": "Ohio had joined the Union in 1803, and land there was newly up for sale. The cold summer was not the only push, for the War of 1812 had brought hard times to Maine. Other parts of New England lost people too: Vermont's population fell by between 10,000 and 15,000 in those two years. Alabama Fever, which began about 1817, drew settlers from Virginia, the Carolinas and Georgia to new cotton land; Oregon Fever sent wagon trains west in the 1840s; and the Kansas Fever Exodus of 1879 took African Americans from Mississippi and Louisiana to Kansas."
+    },
+    "why": "an estimate told as count"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say which way they went: due west, to the new farm state north of the Ohio River that had joined the Union in 1803, or some such pointer. 'New land beyond the Appalachian Mountains' in 1817 fits Alabama as well, and a frozen farmer might want the warmer one."
+  },
+  "check": {
+   "of": "be4d4e4282e9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   ]
+  }
+ }
+}

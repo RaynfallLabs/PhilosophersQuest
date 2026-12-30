@@ -52,12 +52,15 @@
    "info": [],
    "flag": []
   },
-  "7364c5387c": {
+  "1b4cb7a5e6": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 2.50 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 297 > 200",
+    "voice: too_long(63>60)"
+   ],
    "flag": []
   },
   "78b8d0ab7c": {

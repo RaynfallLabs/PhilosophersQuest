@@ -175,3 +175,35 @@ F47. HAN FEIZI'S LIFE AND HIS ESSAYS (Shiji ch. 63, Chinese Wikisource, checked)
 
 F48. QUOTATION. Confucius, Analects 2.24 (Legge, Project Gutenberg #3330, checked): "The Master said, 'For a man to sacrifice to a spirit which does not belong to him is flattery. To see what is right and not to do it is want of courage.'" The choice prints the second sentence. Not keyed by any unit (searched). In plain words: whoever sees what is right and does not do it is a coward. Used in a8f510c51d's revision in place of Analects 4.10 (F41, recorded but not used), whose length set the key off as far shorter than every wrong line.
    https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
+
+## Added in the mending (round p1, 2026-12-27), each checked on the web now with WebFetch
+
+F49. MOZI ON THE CAUSE OF THE WARS (Mozi ch. 15, checked): 今諸侯獨知愛其國，不愛人之國，是以不憚舉其國以攻人之國；今家主獨知愛其家，而不愛人之家，是以不憚舉其家以篡人之家；今人獨知愛其身，不愛人之身，是以不憚舉其身以賊人之身。 ("Now the lords know only to love their own states and do not love others' states, so they do not scruple to raise their states to attack others'; the heads of families know only to love their own families and do not love others', so they do not scruple to raise them to seize others'; each man knows only to love himself, so he does not scruple to injure others"; my rendering.) SEP: ai means love or care, in Mohist texts "a dispassionate concern about the welfare of its object".
+   https://zh.wikisource.org/wiki/墨子/兼愛中 ; https://plato.stanford.edu/entries/mohism/
+
+F50. THE LADDER OF CRIMES (Mozi ch. 17, checked): after the orchard come 攘人犬豕雞豚者 (stealing dogs, pigs and chickens), 入人欄廏，取人馬牛者 (going into another's stable to take his horses and oxen), and 殺不辜人也，扡其衣裘，取戈劒者 (killing an innocent man, stripping off his clothes and taking his spear and sword), each worse than the last, for 苟虧人愈多，其不仁茲甚，罪益厚 ("the more he harms others, the greater his inhumanity and the heavier his crime"). Then attacking a state, which people praise (F15, F46). My renderings.
+   https://zh.wikisource.org/wiki/墨子/非攻上
+
+F51. MOZI ON THE SOUND OF MUSIC (Mozi ch. 32, checked): 非以大鍾、鳴鼓、琴瑟、竽笙之聲以爲不樂也 (he condemns music "not because he thinks the sound of the great bells, the drums, the zithers and the pipes unpleasant"); 民衣食之財將安可得乎 (will the goods for the people's clothing and food be got from it?). SEP: "Grand concerts and feasts are pleasant, but on balance they do not benefit the populace." My renderings.
+   https://zh.wikisource.org/wiki/墨子/非樂上 ; https://plato.stanford.edu/entries/mohism/
+
+F52. QUOTATION. Laozi, Tao Teh King ch. 2 (Legge): "Therefore the sage manages affairs without doing anything, and conveys his instructions without the use of speech." The choice drops "Therefore". Wrong choice beside Mozi's rule.
+   https://www.gutenberg.org/cache/epub/216/pg216-images.html
+
+F53. THE CRAFTSMAN'S PRESS (Han Feizi ch. 50, the sentence after F29's, checked): 自直之箭，自圜之木，百世無有一，然而世皆乘車射禽者何也？隱栝之道用也。 ("Of shafts straight of themselves and wood round of itself there is not one in a hundred generations; yet all the world rides in carriages and shoots birds. Why? Because the press-frame is used"; my rendering.) The passage goes on that a wise ruler likewise does not rely on people who are good of themselves, but on rewards, punishments and law.
+   https://zh.wikisource.org/wiki/韓非子/顯學
+
+F54. WHAT THE FIVE VERMIN HAVE IN COMMON (Han Feizi ch. 49, checked): 今修文學，習言談，則無耕之勞而有富之實，無戰之危而有貴之尊，則人孰不爲也？ ("Now those who cultivate learning and practise fine talk have real wealth without the toil of the plow and honor without the danger of battle: who would not do so?"); 不事力而衣食，則謂之能；不戰功而尊，則謂之賢 ("to be clothed and fed without working is called ability; to be honored with no merit in war is called worth"); of the men who dodge war service, 退汗馬之勞 (they escape the toil of war); of the sword-bearers, 犯五官之禁 (they break the prohibitions); of the merchants and craftsmen, 侔農夫之利 (they gain as much as the farmers); and a wise king keeps 商工游食之民 ("merchants, craftsmen and people who eat without working") few. My renderings. In plain words: they live well, though they neither grow the state's food nor fight its battles (F28).
+   https://zh.wikisource.org/wiki/韓非子/五蠹
+
+F55. HAN FEIZI AGAINST RULING BY LOVE (Han Feizi ch. 49, checked): 今儒、墨皆稱先王兼愛天下，則視民如父母 ("Now the Confucians and the Mohists all praise the former kings for caring for all the world alike, looking on the people as parents do"); and 夫垂泣不欲刑者，仁也；然而不可不刑者，法也 ("to shed tears and not wish to punish is humaneness; that one must punish all the same is law"). In plain words: love is not enough; a state needs laws. My renderings. Wrong choice beside Mencius's charge.
+   https://zh.wikisource.org/wiki/韓非子/五蠹
+
+F56. WHY THE HANDLES WORK (Han Feizi ch. 7, checked): 爲人臣者畏誅罰而利慶賞，故人主自用其刑德，則羣臣畏其威而歸其利矣 ("Those who are ministers fear punishment and count reward as gain; so if the ruler himself uses his punishment and favor, the ministers will fear his might and turn to the gain he offers"; my rendering); the chapter tells of a duke of Qi killed after his minister took over the giving of rewards (故簡公見弑). SEP: Han Fei warns the ruler to "beware of everybody; especially of your ministers", who serve their own interest.
+   https://zh.wikisource.org/wiki/韓非子/二柄 ; https://plato.stanford.edu/entries/chinese-legalism/
+
+F57. SHANG YANG'S TWO OCCUPATIONS. SEP: the Book of Lord Shang turns the people to "two essential occupations: agriculture and warfare". Wrong choice ("Farming and war") beside the two handles, which hold ministers.
+   https://plato.stanford.edu/entries/chinese-legalism/
+
+F58. MENCIUS HONORED PARENTS ABOVE ALL. Mencius 4A19 (Li Lau I, Legge): "Of services, which is the greatest? The service of parents is the greatest." He too, like every Confucian, honored the duty to a ruler (F20).
+   https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter07

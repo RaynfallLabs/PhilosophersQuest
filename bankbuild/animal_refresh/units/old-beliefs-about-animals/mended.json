@@ -1,0 +1,379 @@
+{
+ "35ead03e91": {
+  "first": {
+   "question": "Some years, Norway lemmings seem to swarm out of nowhere over the hills of Scandinavia, thousands where few were seen before. Jacob Ziegler, a geographer, offered an explanation in 1532, and later naturalists repeated it. How did he say the lemmings got there?",
+   "answer": "They fell from the sky in stormy weather",
+   "choices": [
+    "They fell from the sky in stormy weather",
+    "They sprang to life from rotting grass",
+    "They swam over the sea from distant lands",
+    "They woke after years asleep in the ground"
+   ],
+   "context": "Ziegler thought lemmings fell from the clouds in storms, and Ole Worm later agreed they could, though he said the wind carried them. In truth the swarms come from fast breeding: a female can breed when only two or three weeks old, and in a boom year lemmings breed even under the winter snow. A newer myth, that lemmings leap off cliffs together, was spread by Disney's 1958 film White Wilderness, whose cliff scene was staged."
+  },
+  "first_hash": "0fef8e353c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0fef8e353c",
+    "was": {
+     "question": "Some years, Norway lemmings seem to swarm out of nowhere over the hills of Scandinavia, thousands where few were seen before. Jacob Ziegler, a geographer, offered an explanation in 1532, and later naturalists repeated it. How did he say the lemmings got there?",
+     "answer": "They fell from the sky in stormy weather",
+     "choices": [
+      "They fell from the sky in stormy weather",
+      "They sprang to life from rotting grass",
+      "They swam over the sea from distant lands",
+      "They woke after years asleep in the ground"
+     ],
+     "context": "Ziegler thought lemmings fell from the clouds in storms, and Ole Worm later agreed they could, though he said the wind carried them. In truth the swarms come from fast breeding: a female can breed when only two or three weeks old, and in a boom year lemmings breed even under the winter snow. A newer myth, that lemmings leap off cliffs together, was spread by Disney's 1958 film White Wilderness, whose cliff scene was staged."
+    },
+    "why": "Nothing in the stem pointed to the sky over rot or a long sleep; the old belief is now told and the question asks what Worm's dissection showed (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what a lemming is, a mouse-sized animal, and give what led to the tale: people said that the swarms came with storms and that they were found where no track led. In 1532 many believed that small animals sprang from rot, so that choice is as good as the key."
+  },
+  "check": {
+   "of": "39a6c0538bad",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lemming",
+    "https://en.wikipedia.org/wiki/Ole_Worm",
+    "https://samlinger.snm.ku.dk/en/dry-and-wet-collections/zoology/mammal-collections/"
+   ]
+  }
+ },
+ "52f6d0d650": {
+  "first": {
+   "question": "Gerald of Wales wrote around 1188 that he had seen more than a thousand little barnacle geese hanging from driftwood on the Irish shore, still inside their shells. Nowhere on earth, he said, had anyone seen these geese mate or build a nest. Why had no one in Ireland ever seen a barnacle goose nest?",
+   "answer": "They nest in the far Arctic and visit only in winter",
+   "choices": [
+    "They nest in the far Arctic and visit only in winter",
+    "They lay their eggs in the nests of other birds",
+    "They nest deep in old rabbit burrows, out of sight",
+    "They nest on floating rafts of weed far out at sea"
+   ],
+   "context": "Barnacle geese nest in the high Arctic, in Greenland, Svalbard and northern Russia, and reach Ireland and Scotland only for the winter. The 'shells' on the driftwood were goose barnacles, crustaceans whose brown, feathery legs look a little like a gosling's down. Sailors with Willem Barentsz in 1596 found geese of the kind said to grow on trees sitting on their nests far to the north."
+  },
+  "first_hash": "9e5c59afa2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9e5c59afa2",
+    "was": {
+     "question": "Gerald of Wales wrote around 1188 that he had seen more than a thousand little barnacle geese hanging from driftwood on the Irish shore, still inside their shells. Nowhere on earth, he said, had anyone seen these geese mate or build a nest. Why had no one in Ireland ever seen a barnacle goose nest?",
+     "answer": "They nest in the far Arctic and visit only in winter",
+     "choices": [
+      "They nest in the far Arctic and visit only in winter",
+      "They lay their eggs in the nests of other birds",
+      "They nest deep in old rabbit burrows, out of sight",
+      "They nest on floating rafts of weed far out at sea"
+     ],
+     "context": "Barnacle geese nest in the high Arctic, in Greenland, Svalbard and northern Russia, and reach Ireland and Scotland only for the winter. The 'shells' on the driftwood were goose barnacles, crustaceans whose brown, feathery legs look a little like a gosling's down. Sailors with Willem Barentsz in 1596 found geese of the kind said to grow on trees sitting on their nests far to the north."
+    },
+    "why": "The stem never said that the geese were gone all summer, nor what hung on the wood; both are told, and the nesting place is now worked out from the season they come and go (key shortened to the place)."
+   },
+   {
+    "round": "p3",
+    "from": "52f6d0d650",
+    "was": {
+     "question": "Barnacle geese graze on the coasts of Ireland all winter. In April the flocks fly away over the sea, and in October, with the cold weather, they come back. Long ago the Irish had never seen them nest and did not know where they went. Gerald of Wales, a churchman, wrote around 1188 that he had seen more than a thousand of them growing on driftwood, each one in a shell. What he had really seen were goose barnacles, sea creatures with feathery legs. Where were the geese nesting?",
+     "answer": "Far to the north, in the Arctic",
+     "choices": [
+      "Far to the north, in the Arctic",
+      "Far to the south, in Africa",
+      "Far out at sea, on driftwood",
+      "Not far off, in Irish woods"
+     ],
+     "context": "The geese that winter in Ireland fly north to nest in Greenland. Others of their kind nest in Svalbard and northern Russia, and some now nest around the Baltic Sea. With no nest, egg or gosling ever seen in Ireland, the feathery legs of the barnacles looked to some people like the down of a gosling. Sailors with Willem Barentsz in 1596 found geese of the kind said to grow on trees sitting on their nests far to the north."
+    },
+    "why": "some now nest in Iceland; thousands nest in the Netherlands"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what was plain to everyone: 'Every spring the geese vanished from the Irish shore, and every autumn they were back.' Say too what he was looking at: 'The things in the shells were goose barnacles, sea creatures with a feathery fringe.' Without the first, burrows out of sight still fit."
+  },
+  "check": {
+   "of": "1184893a8525",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The corrections to the context are right, but the card still says that all the geese that winter in Ireland nest in Greenland; some of that flock now nests in south-east Iceland.",
+   "sources": [
+    "https://birdwatchireland.ie/?p=1994",
+    "https://projects.au.dk/fileadmin/projects/can.au.dk/Graagaes/EGMP/Greenland/GBGCounts_method_16032022.pdf",
+    "https://en.wikipedia.org/wiki/Barnacle_goose_myth"
+   ],
+   "fix": [
+    [
+     "card: because the geese that winter there nest in Greenland, in the far Arctic.",
+     "because the geese that winter there nest far to the north, mostly in Arctic Greenland.",
+     "same correction as the context"
+    ]
+   ]
+  }
+ },
+ "fcc7d112ef": {
+  "first": {
+   "question": "Goldfish are often said to forget everything within three seconds. Philip Gee's team at the University of Plymouth trained goldfish to push a lever that dropped food into their tank. Then they made the lever work for only one hour in every 24. What did the fish do?",
+   "answer": "Learned to press it near feeding time",
+   "choices": [
+    "Learned to press it near feeding time",
+    "Kept pressing it all day, as before",
+    "Gave up pressing it within a day or two",
+    "Relearned it from scratch every morning"
+   ],
+   "context": "The fish came to press the lever at about the right time of day, so they had learned the hour as well as the trick. Other studies find that a goldfish's memory lasts at least three months, and goldfish learn to expect food at the same time each day."
+  },
+  "first_hash": "f1fea9f7e6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f1fea9f7e6",
+    "was": {
+     "question": "Goldfish are often said to forget everything within three seconds. Philip Gee's team at the University of Plymouth trained goldfish to push a lever that dropped food into their tank. Then they made the lever work for only one hour in every 24. What did the fish do?",
+     "answer": "Learned to press it near feeding time",
+     "choices": [
+      "Learned to press it near feeding time",
+      "Kept pressing it all day, as before",
+      "Gave up pressing it within a day or two",
+      "Relearned it from scratch every morning"
+     ],
+     "context": "The fish came to press the lever at about the right time of day, so they had learned the hour as well as the trick. Other studies find that a goldfish's memory lasts at least three months, and goldfish learn to expect food at the same time each day."
+    },
+    "why": "'One hour in every 24' did not say the same hour, and giving up or pressing all day fitted too; what the fish did is now told in full and the question asks what it showed (key turned to match)."
+   },
+   {
+    "round": "p3",
+    "from": "6068c7fd4f",
+    "was": {
+     "question": "Goldfish are often said to forget everything within three seconds. Philip Gee's team at the University of Plymouth trained eight goldfish to press a lever for food. Step by step the team cut down the time when the lever worked, until it gave food for just one hour a day, always the same hour. After four weeks of this, the fish were pressing it mostly around that hour. Then the food was turned off. For some days the fish still pressed at the usual hour. What did this show?",
+     "answer": "They had learned when food was due",
+     "choices": [
+      "They had learned when food was due",
+      "They could smell food from far off",
+      "They pressed whenever they felt hungry",
+      "They had forgotten how the lever worked"
+     ],
+     "context": "No food was coming, so no smell could have called them, and hungry fish would have pressed at any hour. They had learned the time of day as well as the trick with the lever. Other studies find that a goldfish's memory lasts at least three months, and goldfish learn to expect food at the same time each day."
+    },
+    "why": "no source says 'mostly'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'One hour in every 24' does not say that it was the same hour each day, and all turns on that. Say so, and that they kept it up for some weeks."
+  },
+  "check": {
+   "of": "ada805201754",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1334363/",
+    "https://animals.howstuffworks.com/pets/how-much-can-a-goldfish-remember.htm",
+    "https://en.wikipedia.org/wiki/Goldfish"
+   ]
+  }
+ },
+ "9c5784b3d8": {
+  "first": {
+   "question": "Many naturalists once held that storks and swallows spent the winter asleep in the mud at the bottom of lakes and marshes, or turned into other creatures. A white stork shot near the village of Klütz, in northern Germany, in May 1822 showed where storks really go. What did it bring with it?",
+   "answer": "An African spear, right through its neck",
+   "choices": [
+    "An African spear, right through its neck",
+    "Seeds of African trees, still in its stomach",
+    "Red desert sand, caught deep in its feathers",
+    "A metal band put on its leg in Egypt"
+   ],
+   "context": "The stork had flown back from Africa with a spear about 75 centimetres long through its neck, and it still stands, stuffed, spear and all, in the University of Rostock's zoological collection. About 25 such 'arrow storks' have been found in Germany. Swallows got their proof in 1912, when a swallow ringed at its nest in Staffordshire, England, was caught in Natal, South Africa."
+  },
+  "first_hash": "5bbdc93583",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5bbdc93583",
+    "was": {
+     "question": "Many naturalists once held that storks and swallows spent the winter asleep in the mud at the bottom of lakes and marshes, or turned into other creatures. A white stork shot near the village of Klütz, in northern Germany, in May 1822 showed where storks really go. What did it bring with it?",
+     "answer": "An African spear, right through its neck",
+     "choices": [
+      "An African spear, right through its neck",
+      "Seeds of African trees, still in its stomach",
+      "Red desert sand, caught deep in its feathers",
+      "A metal band put on its leg in Egypt"
+     ],
+     "context": "The stork had flown back from Africa with a spear about 75 centimetres long through its neck, and it still stands, stuffed, spear and all, in the University of Rostock's zoological collection. About 25 such 'arrow storks' have been found in Germany. Swallows got their proof in 1912, when a swallow ringed at its nest in Staffordshire, England, was caught in Natal, South Africa."
+    },
+    "why": "Seeds, sand or a leg band would have shown the same; the stem now says that it was a weapon, met in the stork's winter home, and what storks eat, so a kid can work out which land it came from."
+   },
+   {
+    "round": "p3",
+    "from": "f90562e4be",
+    "was": {
+     "question": "White storks eat insects, frogs and other small animals. They nest in Germany in spring and summer, and they are gone before winter. Many naturalists once held that storks slept until spring in the mud at the bottom of lakes. Then, in May 1822, a landowner in northern Germany shot a white stork that already had a weapon stuck right through its neck. The bird had been wounded in its winter home and had flown back to Germany like that. What was stuck through its neck?",
+     "answer": "A wooden spear from Africa",
+     "choices": [
+      "A wooden spear from Africa",
+      "A bone harpoon from Greenland",
+      "An iron arrow from Siberia",
+      "A fish spear from a German lake"
+     ],
+     "context": "The spear was about 75 centimetres long, and it showed that the stork had spent the winter in Africa and not in the mud. The bird still stands, stuffed, spear and all, in the University of Rostock's zoological collection. About 25 such \"arrow storks\" had been found in Germany by 2003. Swallows got their proof in 1912, when a swallow ringed at its nest in Staffordshire, England, was caught in Natal, South Africa."
+    },
+    "why": "hundreds now stay all winter; no source says 'many'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A band from Egypt, seeds or sand would show the same. Say that nobody yet put bands on birds, and that the thing was lodged in its body and was plainly the work of people far away."
+  },
+  "check": {
+   "of": "43a5c91f0dcf",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The corrections are right (Grokipedia gives the lake mud for storks as well as swallows). The card says that the stork of 1822 was the proof for both birds; the context rightly says that swallows got theirs in 1912.",
+   "sources": [
+    "https://grokipedia.com/page/Pfeilstorch",
+    "https://en.wikipedia.org/wiki/Pfeilstorch",
+    "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19130329.2.108.7"
+   ],
+   "fix": [
+    [
+     "card: The proof against them came in May 1822.",
+     "For storks the proof came in May 1822.",
+     "swallows' proof came in 1912"
+    ]
+   ]
+  }
+ },
+ "13604f75bb": {
+  "first": {
+   "question": "A little brown bat gives birth to a single pup in a summer roost in an old barn, among hundreds of other mothers. The pup weighs about 2 grams and is born with its eyes shut, as a kitten is. A kitten's eyes open when it is one to two weeks old. When do the bat pup's eyes open?",
+   "answer": "Within a few hours",
+   "choices": [
+    "Within a few hours",
+    "After two or three days",
+    "After about two weeks",
+    "At about three weeks"
+   ],
+   "context": "A little brown bat pup is born with its eyes and ears closed, but both open within a few hours, and the young bat starts to fly at about three weeks. 'Blind as a bat' is an old saying, yet no bat is blind: little brown bats hunt mostly by echoes, but their small eyes see well in dim light."
+  },
+  "first_hash": "1c2d4117b0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1c2d4117b0",
+    "was": {
+     "question": "A little brown bat gives birth to a single pup in a summer roost in an old barn, among hundreds of other mothers. The pup weighs about 2 grams and is born with its eyes shut, as a kitten is. A kitten's eyes open when it is one to two weeks old. When do the bat pup's eyes open?",
+     "answer": "Within a few hours",
+     "choices": [
+      "Within a few hours",
+      "After two or three days",
+      "After about two weeks",
+      "At about three weeks"
+     ],
+     "context": "A little brown bat pup is born with its eyes and ears closed, but both open within a few hours, and the young bat starts to fly at about three weeks. 'Blind as a bat' is an old saying, yet no bat is blind: little brown bats hunt mostly by echoes, but their small eyes see well in dim light."
+    },
+    "why": "Nobody could reason to 'a few hours'; the early eyes are now told, with how far echoes reach, and the question asks what the eyes are good for (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem leads to hours over days or weeks; the kitten only misleads. Give the reason that goes with an early start (it must cling to its mother or the roost from its first day and flies at about three weeks), or ask something a reader can reason to, such as what it does while its mother hunts."
+  },
+  "check": {
+   "of": "6b0364bb2314",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.frontiersin.org/articles/10.3389/fphys.2013.00248/full",
+    "https://animaldiversity.org/accounts/Myotis_lucifugus/",
+    "https://www.usgs.gov/faqs/are-bats-blind"
+   ]
+  }
+ },
+ "0e4db424fa": {
+  "first": {
+   "question": "Antoine Magnan wrote in his 1934 book on insect flight that he and André Sainte-Laguë had worked out that such flight was impossible. From that grew the story that science had proved a bumblebee cannot fly. Where did their sums go wrong?",
+   "answer": "They treated its wings like an aeroplane's",
+   "choices": [
+    "They treated its wings like an aeroplane's",
+    "They left out its hidden second pair of wings",
+    "They used a honeybee's weight, not its own",
+    "They forgot it warms its flight muscles first"
+   ],
+   "context": "The sums gave the lift of an aeroplane wing shrunk to a bee's size, with air flowing steadily past a wing that does not flap. A bumblebee's wings beat about 200 times a second, and each stroke stirs a swirl of air over the wing's front edge that adds lift the steady-flow sums left out."
+  },
+  "first_hash": "1237c2f8f3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1237c2f8f3",
+    "was": {
+     "question": "Antoine Magnan wrote in his 1934 book on insect flight that he and André Sainte-Laguë had worked out that such flight was impossible. From that grew the story that science had proved a bumblebee cannot fly. Where did their sums go wrong?",
+     "answer": "They treated its wings like an aeroplane's",
+     "choices": [
+      "They treated its wings like an aeroplane's",
+      "They left out its hidden second pair of wings",
+      "They used a honeybee's weight, not its own",
+      "They forgot it warms its flight muscles first"
+     ],
+     "context": "The sums gave the lift of an aeroplane wing shrunk to a bee's size, with air flowing steadily past a wing that does not flap. A bumblebee's wings beat about 200 times a second, and each stroke stirs a swirl of air over the wing's front edge that adds lift the steady-flow sums left out."
+    },
+    "why": "The stem said nothing of how the sums were made or how a bee's wing works; both are told, and each choice is now a kind of wing that can be tried against them (key reworded, same fact)."
+   },
+   {
+    "round": "p3",
+    "from": "4a2efac75c",
+    "was": {
+     "question": "Antoine Magnan, a French zoologist, wrote in 1934 that by the sums an insect's flight seemed impossible. From that grew the story that science had proved that a bumblebee cannot fly. But a bee sweeps its wings to and fro some 200 times in every second, and every stroke stirs up a whirl of air that helps to hold the bee up. The sums left out all of that sweeping and whirling. What sort of wings did the sums give the insect?",
+     "answer": "Stiff wings, like an aeroplane's",
+     "choices": [
+      "Stiff wings, like an aeroplane's",
+      "Flapping wings, like a sparrow's",
+      "Spinning blades, like a propeller's",
+      "Folding wings, like a bat's"
+     ],
+     "context": "The sums gave the lift of an aeroplane's wing shrunk to the size of an insect's, with air flowing steadily past it. They came from Magnan's assistant, André Sainte-Laguë. Magnan knew very well that insects fly, and he said that too little was known about how their wings work. The whirl of air forms over the front edge of the wing on each stroke and adds the lift that the sums had missed."
+    },
+    "why": "filmed bumblebees: about 150; a reading, not his words"
+   },
+   {
+    "round": "p9",
+    "from": "4daf6c7322",
+    "was": {
+     "question": "Antoine Magnan, a French zoologist, wrote in 1934 that by the sums an insect's flight seemed impossible. From that grew the story that science had proved that a bumblebee cannot fly. But a bee sweeps its wings to and fro well over a hundred times in every second, and every stroke stirs up a whirl of air that helps to hold the bee up. The sums left out all of that sweeping and whirling. What sort of wings did the sums give the insect?",
+     "answer": "Stiff wings, like an aeroplane's",
+     "choices": [
+      "Stiff wings, like an aeroplane's",
+      "Flapping wings, like a sparrow's",
+      "Spinning blades, like a propeller's",
+      "Folding wings, like a bat's"
+     ],
+     "context": "As later scientists read them, the sums gave the lift of an aeroplane's wing shrunk to the size of an insect's, with air flowing steadily past it. They came from Magnan's assistant, André Sainte-Laguë. Magnan knew very well that insects fly, and he said that too little was known about how their wings work. The whirl of air forms over the front edge of the wing on each stroke and adds the lift that the sums had missed."
+    },
+    "why": "the tale's origin is uncertain"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Nothing is said of how the sums were made or how a bee's wing works. Say that a bee's wings sweep to and fro and twist some 200 times a second, stirring the air into little whirls, and that the sums were for insects in general and not for the bumblebee alone."
+  },
+  "check": {
+   "of": "96f3f9eb0462",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antoine_Magnan",
+    "https://en.wikipedia.org/wiki/Bumblebee"
+   ]
+  }
+ }
+}

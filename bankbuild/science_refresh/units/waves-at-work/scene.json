@@ -1,0 +1,158 @@
+{
+ "888453a2e9": {
+  "retell": "In 1935 two men showed that radio waves bounce off planes well enough to find them; soon at 100 miles. Submarine hunters must use sound instead. Why won't radar work underwater?",
+  "guessed": [
+   "nothing much; seawater soaking up radio waves is the thing tested"
+  ],
+  "could_be": [
+   "sea water absorbs radio waves within a short distance",
+   "radio waves bounce off the sea surface"
+  ],
+  "fits": {
+   "Radio waves need air to carry them along": "no, because radio crosses space, which has no air",
+   "Sea water soaks up radio waves within a short distance": "could be: salt water soaks up radio",
+   "Steel hulls let radio waves pass straight through them": "no, because metal bounces radio back, as with the bomber",
+   "Sound travels through water faster than radio waves do": "no, because radio is far faster than sound"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "cfa5eef6a8": {
+  "retell": "Students find melted spots 6 cm apart in chocolate in a microwave, so the wave is 12 cm; the label gives waves per second. They multiply the two. What do they get?",
+  "guessed": [
+   "that wavelength times frequency is wave speed, which is taught"
+  ],
+  "could_be": [
+   "the speed of light, about 300,000 km a second",
+   "the speed of the microwaves"
+  ],
+  "fits": {
+   "The time each wave takes to pass": "no, because that would be one over the frequency",
+   "The energy of each microwave": "no, because no energy figure is in either number",
+   "The power of the oven": "no, because power is in watts",
+   "The speed of the microwaves": "could be: length of a wave times waves a second is speed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "d68365ad52": {
+  "retell": "Headphones play a drone upside down so crests meet troughs; if the circuit's wave came half a wave late, what would be heard?",
+  "guessed": [
+   "nothing; half a wave late puts crest on crest"
+  ],
+  "could_be": [
+   "the drone about twice as strong"
+  ],
+  "fits": {
+   "The drone, cut to half its usual loudness": "no, because crest on crest adds up",
+   "The drone, louder than with the speaker off": "could be: two drones in step",
+   "The drone, shifted up to a higher pitch": "no, because adding waves does not change the pitch",
+   "The drone, canceled just as well as before": "no, because it is only canceled when crest meets trough"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "5ecc4d40af": {
+  "retell": "Trumpeters on a moving railway car hold a note; those beside the track hear it higher as the train nears and lower as it leaves. Why higher on the way in?",
+  "guessed": [],
+  "could_be": [
+   "The sound waves ahead of the train were crowded together, so more reached the ear each second",
+   "It was louder as it came nearer (the wrong idea)"
+  ],
+  "fits": {
+   "The note grew louder, and a louder note sounds higher": "no, because loudness and pitch are different things",
+   "The sound rode with the train, so it arrived faster": "no, because sound's speed goes by the air, not the train",
+   "Each wave set out nearer, so the waves arrived bunched": "yes: bunched waves reach the ear more often each second, which is a higher note",
+   "The rushing air pushed the trumpets' note higher": "no, because the players held one steady note"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "0d6ea71f96": {
+  "retell": "Young put a thin card edgewise in a thin sunbeam; light passing its two sides met in the shadow and made bright and dark bands, and blocking one side ended them. What happens where it is dark?",
+  "guessed": [],
+  "could_be": [
+   "Waves from the two sides arrive out of step, crest on trough, and cancel",
+   "The light is blocked there (ruled out by blocking one side)"
+  ],
+  "fits": {
+   "The card's edges soaked up the light headed for those spots": "no, because then blocking one side would not end the bands",
+   "Particles from the two sides collided and knocked each other away": "no, because the fair reading is waves, and light passes through light",
+   "Light from the two sides met crest on trough and canceled": "yes: waves out of step cancel",
+   "Light from the two sides met and turned to heat there": "no, because light meeting light does not turn to heat"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "1b2c1cc4a6": {
+  "retell": "Phone signals weaken and pick up hiss along a cable; repeaters send them on stronger. One cable carries a smooth wave, the other on/off pulses. Same start, same hiss. Why is the digital one clearer at the end?",
+  "guessed": [
+   "That a repeater has only to decide 'on or off' and can send a fresh clean pulse, while the analog one boosts the hiss too; this is the idea tested"
+  ],
+  "could_be": [
+   "Each digital repeater reads on or off and sends a clean new pulse, while the analog one makes the hiss stronger along with the voice"
+  ],
+  "fits": {
+   "Each repeater sends out fresh pulses, dropping the noise": "yes: it only has to tell on from off",
+   "The code holds more of the voice than the wave does": "no, because the calls set out equally clear",
+   "Each repeater sends pulses on faster than the wave": "no, speed has nothing to do with clearness",
+   "The pulses pick up no noise at all along the cable": "no, because the same hiss gets into both"
+  },
+  "left_asking": "none; an on or an off can still be told apart through the hiss, and the stem says that the pulses are only on or off",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "3be330aa93": {
+  "retell": "Light runs down a glass core wrapped in a second glass in which light goes faster, hitting the edge over and over. Light goes through a window, so I am asked why it does not leave the core.",
+  "guessed": [
+   "That the light meets the edge at a low slant, which 'runs along the core' only hints at"
+  ],
+  "could_be": [
+   "It strikes the edge at so shallow a slant that all of it is reflected back in",
+   "The outer glass acts as a mirror"
+  ],
+  "fits": {
+   "It meets the edge at too glancing an angle to cross": "could be, because it runs along the core and only grazes the edge",
+   "A thin mirror coating at the edge sends it back in": "no, because the two glasses touch with nothing between",
+   "Glass so pure lets no light out of the core": "no, because clear glass lets light through, as a window does",
+   "The core is too thin for light to slip out of it": "no, because a thin core would keep nothing in, though the stem says nothing about its width"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "285d6bcd30": {
+  "retell": "Ian Donald, a doctor for childbirth in Glasgow, wanted to know if sound echoes could tell a solid lump from a bag of fluid. In 1955 he took removed tumors and a cyst to a boiler factory whose machine found cracks in steel with sound pulses. A pulse sends back an echo each time it passes from one material to another. The cyst was a thin bag of nothing but fluid. I am asked what echoes came from it.",
+  "guessed": [
+   "That the pulse went in on one side and through to the other",
+   "That fluid is the same all through, so nothing inside sends an echo; the stem says 'nothing but fluid'"
+  ],
+  "could_be": [
+   "An echo from the near wall and one from the far wall, with nothing between",
+   "Only one echo, from the near wall",
+   "Hardly any echo at all"
+  ],
+  "fits": {
+   "One strong echo from its near wall only": "no, because the rest of the pulse goes on, and it meets a new material again at the far wall",
+   "Echoes from its near and far walls only": "could be: only at the walls does the pulse pass from one material into another",
+   "Echoes packed thickly from wall to wall": "no, because there is nothing but fluid between the walls to send an echo; that would be a solid lump",
+   "Echoes that faded steadily with depth": "no, because the fluid is one material all through, so no echo comes from inside it at any depth"
+  },
+  "left_asking": "none; the rule about echoes is given, and the fluid has nothing inside to send one back",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s7_b01"
+ }
+}

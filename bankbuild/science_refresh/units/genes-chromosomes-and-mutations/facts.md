@@ -123,3 +123,14 @@ F23. Sutton's grasshopper (Brachystola magna): its cells "contain 23 chromosomes
 
 F24. The peach genome is laid out in "the eight peach chromosomes (2n = 16)" (Wikipedia, Peach; the International Peach Genome Initiative's sequence), and "nectarines belong to the same species as peaches" (Wikipedia); "Nectarines represent a glabrous (smooth-skinned) genetic variant of the peach, sharing the same species", "arising from a recessive gene mutation inhibiting fuzz development" (Grokipedia, Peach). A chromosome count database lists Prunus persica at 2n = 16; a small polyploid series is known in the species, but the nectarine's origin is the single-gene change of F21, not a doubled set.
     https://en.wikipedia.org/wiki/Peach ; https://grokipedia.com/page/Peach ; https://ccdb.tau.ac.il/countsByMatchedName/Persica%20vulgaris%20Mill.
+
+## Added at the mend (2026-12-30)
+
+F25. A peach tree that bore nectarines: Charles Darwin (The Variation of Animals and Plants under Domestication, vol. I) tells of a clingstone peach at Radford, Devonshire, bought as the Chancellor and planted in 1815, which "in 1824, after having previously produced peaches alone, bore on one branch twelve nectarines"; the same branch bore 26 nectarines in 1825, and 36 nectarines together with 18 peaches in 1826. He gives other such cases, the first recorded by Peter Collinson in 1741, and says that most varieties of the peach and the nectarine "reproduce themselves truly by seed". His verdict: "we may confidently accept the common view that the nectarine is a variety of the peach".
+    https://gutenberg.org/cache/epub/2871/pg2871-images.html (read)
+
+F26. How sure the single origin is: Vendramin and colleagues tested 95 Prunus persica trees, 46 peaches and 49 nectarines, and all the nectarines carried the same stretch of extra DNA (a retrotransposon) inside the gene PpeMYB25, so they conclude that "a unique mutational event gave rise to the nectarine trait" (F21). A later study found an exception: the Maravilha Nectarine Mutant has a PpMYB25 gene that seems sound but is not read (its transcript "was absent"), "an alternative mechanism beyond genetic regulation" (Huang and colleagues, BMC Plant Biology, 2025; abstract only read). So nearly every nectarine, not every one, seems to go back to the one old mutation.
+    https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0090574 (read) ; https://doi.org/10.1186/s12870-025-06622-7 (abstract read through Europe PMC)
+
+F27. Sutton's own words were hedged: "some chromosomes at least are related to a number of different allelomorphs" (F8), and those carried by one chromosome "must be inherited together". So the key now says that a single chromosome carries many factors, and the context keeps his "some at least".
+    F8's sources

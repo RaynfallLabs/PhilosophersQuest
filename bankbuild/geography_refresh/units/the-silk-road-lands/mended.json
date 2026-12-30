@@ -1,0 +1,96 @@
+{
+ "c726779ecd": {
+  "first": {
+   "question": "The Karakoram Highway, which some call the Eighth Wonder of the World, winds about 1,300 km north from the plains of Pakistan up the valleys of the Indus and the Hunza, and hundreds of workers died building it. At its highest point it crosses into China through a pass about 4,700 m up, one of the highest paved border crossings on Earth. Which pass is it?",
+   "answer": "the Khunjerab Pass",
+   "choices": [
+    "the Khunjerab Pass",
+    "the Torugart Pass",
+    "the Irkeshtam Pass",
+    "the Kulma Pass"
+   ],
+   "context": "The Khunjerab Pass, about 4,693 m up in the Karakoram, is where the highway crosses into China's Xinjiang; the road was finished in 1979. The Torugart and the Irkeshtam lead from China into Kyrgyzstan, and the Kulma Pass, about 4,363 m up in the Pamirs, crosses from China into Tajikistan."
+  },
+  "first_hash": "3b6eefc20f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3b6eefc20f",
+    "was": {
+     "question": "The Karakoram Highway, which some call the Eighth Wonder of the World, winds about 1,300 km north from the plains of Pakistan up the valleys of the Indus and the Hunza, and hundreds of workers died building it. At its highest point it crosses into China through a pass about 4,700 m up, one of the highest paved border crossings on Earth. Which pass is it?",
+     "answer": "the Khunjerab Pass",
+     "choices": [
+      "the Khunjerab Pass",
+      "the Torugart Pass",
+      "the Irkeshtam Pass",
+      "the Kulma Pass"
+     ],
+     "context": "The Khunjerab Pass, about 4,693 m up in the Karakoram, is where the highway crosses into China's Xinjiang; the road was finished in 1979. The Torugart and the Irkeshtam lead from China into Kyrgyzstan, and the Kulma Pass, about 4,363 m up in the Pamirs, crosses from China into Tajikistan."
+    },
+    "why": "All four choices were strange passes into China, so only a bare name decided: the stem now names the Khunjerab Pass and asks which country the road enters there, settled by the Taklimakan at the road's far end. KEY CHANGED from the Khunjerab Pass to China."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four are passes into China that no grade 7 class teaches, so only the bare name decides and the reader can but guess. Give the Khunjerab Pass in the stem and ask which country the road enters there, or which range it crosses, or set it beside passes a student knows, such as the Khyber."
+  },
+  "check": {
+   "of": "203232aacaf7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karakoram_Highway",
+    "https://en.wikipedia.org/wiki/Taklamakan_Desert"
+   ]
+  }
+ },
+ "0d8aa8b788": {
+  "first": {
+   "question": "Samarkand, a great oasis city of the Silk Road in Central Asia, lives on the water of a river whose Persian name means 'spreader of gold', for the gold found in the sands of its upper course. The river rises at a glacier in the mountains of Tajikistan, waters the fields of the oases along its way, and then dies away in the desert sand. Which river is it?",
+   "answer": "the Zeravshan (Zarafshan)",
+   "choices": [
+    "the Zeravshan (Zarafshan)",
+    "the Amu Darya",
+    "the Surxondaryo (Surkhan Darya)",
+    "the Murgap (Murghab)"
+   ],
+   "context": "The Zeravshan (Zarafshan) runs about 877 km west from its glacier in Tajikistan and is lost in the desert a little short of the Amu Darya, which it once joined. The Amu Darya flows far to the south of Samarkand, along Afghanistan's border; the Surxondaryo (Surkhan Darya) runs south to join it, and the Murgap (Murghab) ends in a desert oasis of Turkmenistan."
+  },
+  "first_hash": "c78988f787",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c78988f787",
+    "was": {
+     "question": "Samarkand, a great oasis city of the Silk Road in Central Asia, lives on the water of a river whose Persian name means 'spreader of gold', for the gold found in the sands of its upper course. The river rises at a glacier in the mountains of Tajikistan, waters the fields of the oases along its way, and then dies away in the desert sand. Which river is it?",
+     "answer": "the Zeravshan (Zarafshan)",
+     "choices": [
+      "the Zeravshan (Zarafshan)",
+      "the Amu Darya",
+      "the Surxondaryo (Surkhan Darya)",
+      "the Murgap (Murghab)"
+     ],
+     "context": "The Zeravshan (Zarafshan) runs about 877 km west from its glacier in Tajikistan and is lost in the desert a little short of the Amu Darya, which it once joined. The Amu Darya flows far to the south of Samarkand, along Afghanistan's border; the Surxondaryo (Surkhan Darya) runs south to join it, and the Murgap (Murghab) ends in a desert oasis of Turkmenistan."
+    },
+    "why": "Only a river name that no 7th grader is taught decided, and the Amu Darya and the Murgap fitted: the stem now names the Zeravshan and tells its course from Samarkand to Bukhara, and asks why so little of it came to the lower city. KEY CHANGED from the Zeravshan (Zarafshan) to the farms upstream."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Only a river name that no seventh grader is taught decides, and the Amu Darya and the Murgap fit as told. Give a handle: that zar is Persian for gold, and that it once ran on toward the Amu Darya but no longer reaches it; or ask what becomes of the river at its end."
+  },
+  "check": {
+   "of": "b28a9bc12c41",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Only one study (Groll and others, 2015) dates the river's last meeting with the Amu Darya, to 1957. The stem gives no date for it and is true either way.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zarafshan_River",
+    "https://en.wikipedia.org/wiki/Amu-Bukhara_Canal",
+    "https://www.uni-marburg.de/de/fb19/disciplines/physisch/boden-und-hydrogeographie/boden-und-hydrogeographie-1/ausgewaehlte-publikationen/managing_central_asia_s_transboundary_ri.pdf"
+   ]
+  }
+ }
+}

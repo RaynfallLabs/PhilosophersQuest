@@ -1,0 +1,294 @@
+{
+ "0be87afd8b": {
+  "first": {
+   "question": "The guests at the dinner party in Plato's Symposium took turns making speeches in praise of Love. One guest ended his tale of the first human beings with these words: \"human nature was originally one and we were a whole, and the desire and pursuit of the whole is called love.\" Who was he?",
+   "answer": "Aristophanes",
+   "choices": [
+    "Aristophanes",
+    "Socrates",
+    "Agathon",
+    "Phaedrus"
+   ],
+   "context": "Aristophanes, the great comic playwright of Athens (about 446 to 386 BC), told that the first humans were round, with four arms, four legs and two faces, until Zeus split each of them in two, so that every person now longs for his other half. At the same dinner Phaedrus called Love the eldest of the gods, Agathon the youngest and fairest, and Socrates repeated Diotima's teaching that love seeks not a lost half but the good, forever."
+  },
+  "first_hash": "9081367e30",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9081367e30",
+    "was": {
+     "question": "The guests at the dinner party in Plato's Symposium took turns making speeches in praise of Love. One guest ended his tale of the first human beings with these words: \"human nature was originally one and we were a whole, and the desire and pursuit of the whole is called love.\" Who was he?",
+     "answer": "Aristophanes",
+     "choices": [
+      "Aristophanes",
+      "Socrates",
+      "Agathon",
+      "Phaedrus"
+     ],
+     "context": "Aristophanes, the great comic playwright of Athens (about 446 to 386 BC), told that the first humans were round, with four arms, four legs and two faces, until Zeus split each of them in two, so that every person now longs for his other half. At the same dinner Phaedrus called Love the eldest of the gods, Agathon the youngest and fairest, and Socrates repeated Diotima's teaching that love seeks not a lost half but the good, forever."
+    },
+    "why": "The line hung loose: how the first people came to be halves was not told, nor what sort of man the guest was. The stem now tells the tale and that he wrote comedies."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Tell the tale before the line: the first people were round, with four arms and four legs, until Zeus cut each in two, and ever since each half has gone looking for the other. A word on the guest (he wrote comedies for the stage) would tie the tale to the man."
+  },
+  "check": {
+   "of": "8d9f59323d0f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/symposium.html"
+   ]
+  }
+ },
+ "aefffda482": {
+  "first": {
+   "question": "The wise woman who taught Socrates said that love should climb as if on a ladder: from admiring one fine body, to admiring all fine bodies, then good souls, then good laws and ways of life, and then knowledge. What did she say a person sees at the very top?",
+   "answer": "Beauty itself, which never grows or fades",
+   "choices": [
+    "Beauty itself, which never grows or fades",
+    "Love, the youngest and fairest of the gods",
+    "The heavenly Love, nobler than love of the body",
+    "The harmony that holds all nature together"
+   ],
+   "context": "In Plato's Symposium, Diotima said the lover at last sees a beauty \"everlasting, not growing and decaying, or waxing and waning,\" and uses every lesser beauty only as a step. At the same dinner Agathon had praised Love as the youngest and fairest god, Pausanias a heavenly Love nobler than the common love of the body, and the doctor Eryximachus a harmony running through all nature."
+  },
+  "first_hash": "f8898409b8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f8898409b8",
+    "was": {
+     "question": "The wise woman who taught Socrates said that love should climb as if on a ladder: from admiring one fine body, to admiring all fine bodies, then good souls, then good laws and ways of life, and then knowledge. What did she say a person sees at the very top?",
+     "answer": "Beauty itself, which never grows or fades",
+     "choices": [
+      "Beauty itself, which never grows or fades",
+      "Love, the youngest and fairest of the gods",
+      "The heavenly Love, nobler than love of the body",
+      "The harmony that holds all nature together"
+     ],
+     "context": "In Plato's Symposium, Diotima said the lover at last sees a beauty \"everlasting, not growing and decaying, or waxing and waning,\" and uses every lesser beauty only as a step. At the same dinner Agathon had praised Love as the youngest and fairest god, Pausanias a heavenly Love nobler than the common love of the body, and the doctor Eryximachus a harmony running through all nature."
+    },
+    "why": "The word \"fine\" hid what the steps have in common, so heavenly Love and the harmony of nature fitted the top as well. The stem now says that every rung is something beautiful and that Love is no god; the two choices that fitted were changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the steps share: 'from the beauty of one body, to the beauty of all bodies, then of souls, of laws, of knowledge'; or say that at each step the lover sees that one and the same thing shines in all of them. Name her too: Diotima, in Plato's Symposium. Without it 'the heavenly Love' and 'the harmony of nature' also fit the top."
+  },
+  "check": {
+   "of": "abe04bd37505",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/symposium.html"
+   ]
+  }
+ },
+ "297089f16f": {
+  "first": {
+   "question": "Socrates gave his speech in Plato's Symposium as the teaching of a wise woman. Which words were hers?",
+   "answer": "All men will necessarily desire immortality together with good.",
+   "choices": [
+    "All men will necessarily desire immortality together with good.",
+    "Medicine may be regarded generally as the knowledge of the loves and desires of the body.",
+    "I say of Love that he is the fairest and best in himself.",
+    "As there are two goddesses there must be two Loves."
+   ],
+   "context": "Diotima taught that everyone wants the good to be his own forever, and so wants to live forever too: love longs to live on, through children or through great works such as poems and laws. The doctor Eryximachus spoke of medicine as the knowledge of the body's loves and desires, Agathon called Love the fairest and best of the gods, and Pausanias said there are two Loves, a common one and a heavenly one; Diotima answered that Love is no god at all, but a great spirit between gods and mortals."
+  },
+  "first_hash": "fa912ac744",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fa912ac744",
+    "was": {
+     "question": "Socrates gave his speech in Plato's Symposium as the teaching of a wise woman. Which words were hers?",
+     "answer": "All men will necessarily desire immortality together with good.",
+     "choices": [
+      "All men will necessarily desire immortality together with good.",
+      "Medicine may be regarded generally as the knowledge of the loves and desires of the body.",
+      "I say of Love that he is the fairest and best in himself.",
+      "As there are two goddesses there must be two Loves."
+     ],
+     "context": "Diotima taught that everyone wants the good to be his own forever, and so wants to live forever too: love longs to live on, through children or through great works such as poems and laws. The doctor Eryximachus spoke of medicine as the knowledge of the body's loves and desires, Agathon called Love the fairest and best of the gods, and Pausanias said there are two Loves, a common one and a heavenly one; Diotima answered that Love is no god at all, but a great spirit between gods and mortals."
+    },
+    "why": "The stem never said that the speeches were about love, nor what she taught. It now gives both, so three of the lines clash with it and one follows from it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that the speeches are about love, nor what she taught. Say that at a drinking party each guest praised love, and that Diotima taught Socrates that love is the wish to have the good for ever, and so people long to leave children, poems or laws behind them. All four lines are about love or fine things, and none is hers by anything the stem says."
+  },
+  "check": {
+   "of": "99f0376b7b4a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/symposium.html"
+   ]
+  }
+ },
+ "68be263d30": {
+  "first": {
+   "question": "In the tale of Er, the souls about to be born again chose their next lives one by one, in the order of the lots they drew. The soul of Odysseus, the hero of Homer's Odyssey, was among them. Which life did he choose?",
+   "answer": "The life of an ordinary man with no cares",
+   "choices": [
+    "The life of an ordinary man with no cares",
+    "The life of the mightiest tyrant on earth",
+    "The life of a lion",
+    "The life of an eagle"
+   ],
+   "context": "Odysseus drew the very last lot. Plato wrote that the memory of his old toils had cured him of ambition, so he searched a long time for \"the life of a private man who had no cares\" and said he would have chosen it even with the first lot. The soul with the first lot had seized \"the greatest tyranny\" without thinking, and Ajax chose a lion's life and Agamemnon an eagle's, both out of hatred for mankind; the myth teaches that a soul made wise, by philosophy or by hard experience, chooses well."
+  },
+  "first_hash": "5e403b3d27",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5e403b3d27",
+    "was": {
+     "question": "In the tale of Er, the souls about to be born again chose their next lives one by one, in the order of the lots they drew. The soul of Odysseus, the hero of Homer's Odyssey, was among them. Which life did he choose?",
+     "answer": "The life of an ordinary man with no cares",
+     "choices": [
+      "The life of an ordinary man with no cares",
+      "The life of the mightiest tyrant on earth",
+      "The life of a lion",
+      "The life of an eagle"
+     ],
+     "context": "Odysseus drew the very last lot. Plato wrote that the memory of his old toils had cured him of ambition, so he searched a long time for \"the life of a private man who had no cares\" and said he would have chosen it even with the first lot. The soul with the first lot had seized \"the greatest tyranny\" without thinking, and Ajax chose a lion's life and Agamemnon an eagle's, both out of hatred for mankind; the myth teaches that a soul made wise, by philosophy or by hard experience, chooses well."
+    },
+    "why": "Nothing in the stem told a lion's life from a plain man's. It now tells what Odysseus and the others chose, and asks why he chose as he did. KEY CHANGED; the card already teaches the reason."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Plato tells the tale at the end of the Republic, that the souls could choose a beast's life or a man's, and that Odysseus remembered his long war and wanderings and was cured of ambition. Without that an eagle, a lion or a king fits as well. Better still, ask why he chose the plain life."
+  },
+  "check": {
+   "of": "2100b45458d1",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.11.x.html"
+   ]
+  }
+ },
+ "2553300bdc": {
+  "first": {
+   "question": "On his last day, Socrates told his friends that \"the true philosophers ... are always occupied in the practice of dying.\" What did he mean?",
+   "answer": "They train the soul to break free of the body's pleasures",
+   "choices": [
+    "They train the soul to break free of the body's pleasures",
+    "They learn that death is nothing, since when it comes they are gone",
+    "They are ready to die for the one they love",
+    "They hold that dying bravely in battle is the finest end"
+   ],
+   "context": "In Plato's Phaedo, Socrates called death \"the separation of soul and body,\" so a philosopher who cares for wisdom and not for the pleasures of eating and drinking is already freeing his soul and need not fear death; yet he said a philosopher must not take his own life. Epicurus taught that death is nothing to us, Phaedrus in the Symposium that love makes people ready to die for each other, and the Spartan poet Tyrtaeus that a brave death in battle is the finest."
+  },
+  "first_hash": "064cc6d29a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "064cc6d29a",
+    "was": {
+     "question": "On his last day, Socrates told his friends that \"the true philosophers ... are always occupied in the practice of dying.\" What did he mean?",
+     "answer": "They train the soul to break free of the body's pleasures",
+     "choices": [
+      "They train the soul to break free of the body's pleasures",
+      "They learn that death is nothing, since when it comes they are gone",
+      "They are ready to die for the one they love",
+      "They hold that dying bravely in battle is the finest end"
+     ],
+     "context": "In Plato's Phaedo, Socrates called death \"the separation of soul and body,\" so a philosopher who cares for wisdom and not for the pleasures of eating and drinking is already freeing his soul and need not fear death; yet he said a philosopher must not take his own life. Epicurus taught that death is nothing to us, Phaedrus in the Symposium that love makes people ready to die for each other, and the Spartan poet Tyrtaeus that a brave death in battle is the finest."
+    },
+    "why": "The stem left out what he said death is, so soul and body came from nowhere in the key. It now gives the occasion, his meaning of death and his complaint about the body; Epicurus's choice now clashes with the stem."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem leaves out that he was about to drink the poison, and that he told his friends that death is only the soul's parting from the body. Without that, learning not to fear death because it is nothing fits as well, and the key's soul and body come from nowhere."
+  },
+  "check": {
+   "of": "1a86eec8b102",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/phaedo.html"
+   ]
+  }
+ },
+ "bfd8697194": {
+  "first": {
+   "question": "Socrates spent his last day in the prison at Athens, about 2,400 years ago, waiting to drink the poison hemlock his city had sentenced him to. In the dialogue Plato wrote about that day, what did Socrates talk over with his friends?",
+   "answer": "Whether the soul lives on after the body dies",
+   "choices": [
+    "Whether the soul lives on after the body dies",
+    "Whether it would be right to escape from prison",
+    "What true courage is, in battle and in life",
+    "How a perfectly just city ought to be ruled"
+   ],
+   "context": "In Plato's Phaedo, Socrates met death calmly, telling his friends he had \"good hope that there is yet something remaining for the dead,\" and gave them argument after argument that the soul is immortal. Whether to escape is the question of the Crito, set in the same prison shortly before; what courage is, the question of the Laches, which Socrates argued over with two generals; and the just city, the subject of the Republic."
+  },
+  "first_hash": "885ec5b26f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "885ec5b26f",
+    "was": {
+     "question": "Socrates spent his last day in the prison at Athens, about 2,400 years ago, waiting to drink the poison hemlock his city had sentenced him to. In the dialogue Plato wrote about that day, what did Socrates talk over with his friends?",
+     "answer": "Whether the soul lives on after the body dies",
+     "choices": [
+      "Whether the soul lives on after the body dies",
+      "Whether it would be right to escape from prison",
+      "What true courage is, in battle and in life",
+      "How a perfectly just city ought to be ruled"
+     ],
+     "context": "In Plato's Phaedo, Socrates met death calmly, telling his friends he had \"good hope that there is yet something remaining for the dead,\" and gave them argument after argument that the soul is immortal. Whether to escape is the question of the Crito, set in the same prison shortly before; what courage is, the question of the Laches, which Socrates argued over with two generals; and the just city, the subject of the Republic."
+    },
+    "why": "A reader who knew that Socrates talked in prison about escaping could pick that. The stem now says that he had refused to escape and what he told his friends, so one question follows; the escape choice gave way to the trial."
+   },
+   {
+    "round": "q7",
+    "from": "87e70aa37d",
+    "was": {
+     "question": "Socrates spent his last day in prison in Athens, about 2,400 years ago. A court had sentenced him to die, and at sunset he would have to drink poison. He had already refused to let his friends help him escape. Now they sat around him, laughing and crying by turns, but he was calm. He was going, he told them, to join good men who had died before him. Two of the friends were not so sure of that, and they argued it out with him for hours. What was the question, as Plato tells it?",
+     "answer": "Whether the soul lives on after the body dies",
+     "choices": [
+      "Whether the soul lives on after the body dies",
+      "Whether his judges had given him a fair trial",
+      "What true courage is, in battle and in life",
+      "How a perfectly just city ought to be ruled"
+     ],
+     "context": "Plato tells of that day in his dialogue the Phaedo. Socrates said that he had \"good hope that there is yet something remaining for the dead,\" and he gave one argument after another that the soul cannot die. His friend Cebes feared that it might vanish like smoke. Courage is what Socrates argues over with two generals in the Laches, and the just city is the subject of the Republic. Plato himself was ill and missed that last talk."
+    },
+    "why": "he was less sure than that"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Many readers know that Socrates talked in prison about escaping. Say that he had already refused his friends' offer to help him escape, and that he was calm and cheerful while they wept."
+  },
+  "check": {
+   "of": "c9cb15c2901f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/phaedo.html"
+   ]
+  }
+ }
+}

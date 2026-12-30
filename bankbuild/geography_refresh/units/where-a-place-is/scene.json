@@ -1,0 +1,160 @@
+{
+ "83159ae5ec": {
+  "retell": "A South American country with no coast still has a navy, on Lake Titicaca and on rivers. I am to name the country.",
+  "guessed": [
+   "Why a country with no coast keeps a navy (it lost its coast in a war); not asked"
+  ],
+  "could_be": [
+   "Bolivia"
+  ],
+  "fits": {
+   "Ecuador": "no, because it has a coast",
+   "Peru": "no, because it has a coast, though it shares the lake",
+   "Chile": "no, because it is nearly all coast",
+   "Bolivia": "could be, and it is the only one of the four with no coast"
+  },
+  "left_asking": "Why does it keep a navy with no coast? Interesting, but not the question.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "7b9404391e": {
+  "retell": "A hurt climber's phone sends its coordinates to the Swiss air-rescue center so that the helicopter can find the place on a map. I am asked what the coordinates tell the crew.",
+  "guessed": [
+   "What more is wanted than 'where it is', which the stem has already said"
+  ],
+  "could_be": [
+   "Its exact place: how far north and how far east",
+   "Its height above the sea",
+   "How far it is from the rescue center"
+  ],
+  "fits": {
+   "its absolute location": "could be, and coordinates are the exact place on the grid",
+   "its region": "no, because that would be far too rough",
+   "its distance from the nearest hut": "no, because coordinates do not name huts",
+   "its relative location": "no, because that says what it is near"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "64a4d879e6": {
+  "retell": "A landlocked country has ocean ships with Basel as home port, and barges go down the Rhine to the sea. It meets France and Germany at a point in the river. I am to name it.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Switzerland"
+  ],
+  "fits": {
+   "Austria": "no, because Basel is not there",
+   "Switzerland": "could be, and Basel is its city on the Rhine",
+   "Liechtenstein": "no, because it is tiny and does not touch France or Germany",
+   "Czechia": "no, because the Rhine does not touch it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "92de865cf5": {
+  "retell": "A tall limestone rock with wild monkeys stands at the way into the Mediterranean, across from Africa; which place?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Gibraltar"
+  ],
+  "fits": {
+   "Gibraltar": "could be: the Rock with the monkeys",
+   "Malta": "no, in the middle of the sea",
+   "Monaco": "no, on the French coast",
+   "Sicily": "no, a big island in the middle"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b08"
+ },
+ "5bf4e2fdc0": {
+  "retell": "A guidebook says that the ruined mission of Trinidad in Paraguay is about 30 km north of Encarnacion; I am asked what kind of thing the guide has given.",
+  "guessed": [
+   "that the question wants a geographer's term for a way of telling where a place is; 'what does the guide give' could ask for anything"
+  ],
+  "could_be": [
+   "its relative location",
+   "its absolute location",
+   "directions",
+   "a distance"
+  ],
+  "fits": {
+   "its region": "no, because no region is named",
+   "its latitude": "no, because no line is given",
+   "its relative location": "yes: where it lies as measured from another place",
+   "its absolute location": "no, because no coordinates or address are given"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
+ },
+ "76b62f98dc": {
+  "retell": "Swimmers cross the narrowest water between Britain and France, about 33 km. I am to name that narrow stretch.",
+  "guessed": [
+   "That the narrow part has its own name apart from the whole Channel"
+  ],
+  "could_be": [
+   "The Strait of Dover",
+   "The English Channel"
+  ],
+  "fits": {
+   "the Strait of Dover": "could be, and it is the narrowest water between England and France",
+   "the Menai Strait": "no, because it is in Wales",
+   "the Pentland Firth": "no, because it is off the north of Scotland",
+   "the Solent": "no, because it lies between England and the Isle of Wight"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b03"
+ },
+ "f860977ff8": {
+  "retell": "The Brenner Pass over the Alps joins Innsbruck on the north to Verona on the south; which two countries meet there.",
+  "guessed": [
+   "that Innsbruck is in Austria and Verona in Italy, which is the thing tested"
+  ],
+  "could_be": [
+   "Austria and Italy"
+  ],
+  "fits": {
+   "Germany and Austria": "no, because Verona to the south is in Italy",
+   "Germany and Italy": "no, because the two do not touch and Innsbruck is Austrian",
+   "Austria and Italy": "could be, Innsbruck is in Austria and Verona in Italy",
+   "Switzerland and Italy": "no, because the pass lies east of Switzerland"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "0411037404": {
+  "retell": "The Panama Canal's Pacific end lies a little farther east than its Atlantic end, though the Pacific is mostly west; how can that be.",
+  "guessed": [
+   "the shape of Panama on the map, which is the thing tested"
+  ],
+  "could_be": [
+   "Panama bends and runs roughly west to east there, so the canal crosses it from north(west) to south(east)"
+  ],
+  "fits": {
+   "Panama bends there, and the canal slants southeast": "could be, it puts the Pacific end to the east",
+   "The canal runs the whole length of Panama, west to east": "no, because it cuts across a narrow part only 80 km wide",
+   "Compasses point the wrong way so near the equator": "no, because places on a map do not depend on a compass",
+   "Ocean currents push the ships off toward the east": "no, because the ship is in a canal"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ }
+}

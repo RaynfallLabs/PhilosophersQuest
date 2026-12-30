@@ -1,0 +1,63 @@
+{
+ "cf2a160bb1": {
+  "first": {
+   "question": "Søren Sørensen ran the chemistry department of the Carlsberg Laboratory in Copenhagen, where he studied how acidity changes proteins. In 1909 he proposed a scale he called pH. What did his scale give chemists?",
+   "answer": "One short number for how acidic a sample is",
+   "choices": [
+    "One short number for how acidic a sample is",
+    "The first way to tell acids from bases",
+    "The first idea that acids give hydrogen ions",
+    "Numbers that rise as acids grow stronger"
+   ],
+   "context": "Chemists could already tell acids from bases with litmus, used since about 1300, and Svante Arrhenius had argued in 1884 that acids give water extra hydrogen ions. What they lacked was a simple, agreed way to write how many, amounts as tiny as 0.0000001 for pure water. Sørensen turned each into a short number: 7 for pure water, lower for acids and higher for bases."
+  },
+  "first_hash": "f056b136be",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "f056b136be",
+    "was": {
+     "question": "Søren Sørensen ran the chemistry department of the Carlsberg Laboratory in Copenhagen, where he studied how acidity changes proteins. In 1909 he proposed a scale he called pH. What did his scale give chemists?",
+     "answer": "One short number for how acidic a sample is",
+     "choices": [
+      "One short number for how acidic a sample is",
+      "The first way to tell acids from bases",
+      "The first idea that acids give hydrogen ions",
+      "Numbers that rise as acids grow stronger"
+     ],
+     "context": "Chemists could already tell acids from bases with litmus, used since about 1300, and Svante Arrhenius had argued in 1884 that acids give water extra hydrogen ions. What they lacked was a simple, agreed way to write how many, amounts as tiny as 0.0000001 for pure water. Sørensen turned each into a short number: 7 for pure water, lower for acids and higher for bases."
+    },
+    "why": "The stem now says what chemists could do before 1909 and what they lacked; the choice killed by that (the first idea of hydrogen ions) gives way to a live one that the watering-down clause closes."
+   },
+   {
+    "round": "m1",
+    "from": "febe14219e",
+    "was": {
+     "question": "Søren Sørensen ran the chemistry department of the Carlsberg Laboratory in Copenhagen, where he studied proteins, which acid can change. Chemists had long used litmus to tell acids from bases, and they knew that acids add hydrogen ions to water, and that watering an acid down leaves fewer of them in each drop. But they had no handy way to write the amount down: for pure water the figure was 0.0000001. In 1909 Sørensen proposed a scale he called pH. What did his scale give chemists?",
+     "answer": "One short number for how acidic a sample is",
+     "choices": [
+      "One short number for how acidic a sample is",
+      "One fixed number for each acid, however watered down",
+      "Numbers that rise as acids grow stronger",
+      "The first way to tell acids from bases"
+     ],
+     "context": "Pure water's 0.0000001 has its 1 in the seventh decimal place, and on Sørensen's scale it became simply 7. A liquid with more hydrogen ions than that is an acid, and its pH is lower than 7; a base has fewer, and its pH is higher. The number belongs to the liquid tested, not to the acid by name, so an acid's pH climbs toward 7 as water is added. The idea that acids give hydrogen ions was older: Svante Arrhenius had argued it in 1884."
+    },
+    "why": "shuts out numbers that rise"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say where things stood before him: 'Litmus had long told acids from bases, and chemists knew that acids give hydrogen ions, but to say how acidic a liquid was they had to write out awkward tiny fractions such as 0.0000001.' Without it, two of the wrong choices are wrong only by dates no 8th grader is taught."
+  },
+  "check": {
+   "of": "b1ea72d89403",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/PH"
+   ]
+  }
+ }
+}

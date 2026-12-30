@@ -1,0 +1,145 @@
+{
+ "c2fedcf73b": {
+  "retell": "The full moon rises at sunset and sets at sunrise; I am asked why the two are timed so.",
+  "guessed": [],
+  "could_be": [
+   "the Moon is on the opposite side of Earth from the Sun"
+  ],
+  "fits": {
+   "It is on Earth's far side from the Sun": "could be, so it rises as the Sun sets",
+   "It is at its closest point to Earth": "no, because distance does not set the time it rises",
+   "It goes all the way round Earth each day": "no, because it takes about a month, and Earth's turning makes it rise",
+   "It sits between Earth and the Sun": "no, because that is a new moon, which rises with the Sun"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "6fd6deac45": {
+  "retell": "A solar eclipse can only occur at new moon. Why only then?",
+  "guessed": [
+   "What a solar eclipse is: the Moon blocking the Sun. Taught."
+  ],
+  "could_be": [
+   "only at new moon is the Moon between the Sun and Earth"
+  ],
+  "fits": {
+   "Only then is Earth between the Sun and the Moon": "no, because that is full moon",
+   "Only then is the Moon between the Sun and Earth": "could be; that is new moon",
+   "Only then is the Moon on Earth's night side": "no, because that is full moon",
+   "Only then is the Moon inside Earth's shadow": "no, because that is a lunar eclipse"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "52479c8328": {
+  "retell": "The Moon covers the whole Sun in an eclipse though the Sun is 400 times wider. How?",
+  "guessed": [],
+  "could_be": [
+   "the Moon is about 400 times nearer, so the two look the same size"
+  ],
+  "fits": {
+   "The Sun lies that many times farther away": "could be",
+   "Earth's air makes the Moon look that many times bigger": "no, because air does not magnify so",
+   "The Moon moves out close to the Sun during the eclipse": "no, because it stays on its path round Earth",
+   "The Moon's shadow grows that many times wider on its way to Earth": "no, because the Moon's dark shadow narrows"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "2c7a93d38a": {
+  "retell": "We always see the same face of the Moon. Why never the far side?",
+  "guessed": [],
+  "could_be": [
+   "the Moon turns once on its axis in the time it takes to go round Earth"
+  ],
+  "fits": {
+   "It spins once a day, just as Earth does": "no, because then we would see all its sides",
+   "It does not spin at all as it goes round": "no, because if it did not spin we would see all round it in a month",
+   "Its far side is always in darkness": "no, because the far side has day at new moon",
+   "It spins once for each trip round Earth": "could be: one spin to each trip"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ },
+ "81cf31d9e0": {
+  "retell": "The Moon goes from crescent to full and back in four weeks. I am asked what makes its shape seem to change.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "As it goes round Earth we see more or less of its sunlit half"
+  ],
+  "fits": {
+   "The Sun lights a bigger or smaller part of it": "no, because the Sun always lights half",
+   "A bigger or smaller part of its sunlit half faces Earth": "could be, and fits",
+   "Earth's shadow covers a bigger or smaller part of it": "no, because that is an eclipse; the common mistake, fair to test",
+   "Other planets' shadows cover a bigger or smaller part of it": "no, because their shadows do not reach it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "268dd14f60": {
+  "retell": "In a lunar eclipse Earth's shadow falls on the Moon. I am asked at which phase it can happen.",
+  "guessed": [
+   "Nothing; Earth must be between the Sun and the Moon"
+  ],
+  "could_be": [
+   "Full moon"
+  ],
+  "fits": {
+   "Only at full moon": "could be, and fits: Earth stands between the Sun and the Moon",
+   "Only at new moon": "no, because then the Moon is between, which is a solar eclipse",
+   "At any phase of the month": "no, because the three must stand in a line",
+   "Only at first quarter": "no, because the Moon is then off to the side"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b11"
+ },
+ "b9838634e1": {
+  "retell": "From full moon to new moon takes two weeks; name the phases between, in order.",
+  "guessed": [],
+  "could_be": [
+   "Waning gibbous, last quarter, waning crescent"
+  ],
+  "fits": {
+   "Waning gibbous, third quarter, waning crescent": "yes: the lit part shrinks from full to a half to a sliver",
+   "Waning crescent, third quarter, waning gibbous": "no, because this order grows and then does not fit after full",
+   "Waxing gibbous, first quarter, waxing crescent": "no, because waxing comes before full",
+   "Waxing crescent, first quarter, waxing gibbous": "no, because waxing comes before full"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "b260626b6b": {
+  "retell": "In a total lunar eclipse no direct sunlight falls on the Moon, yet it glows red. What light reaches it?",
+  "guessed": [],
+  "could_be": [
+   "Sunlight bent and reddened by Earth's air",
+   "The Moon's own heat (wrong)"
+  ],
+  "fits": {
+   "Sunlight bounced off Earth's oceans": "no, because the sea would send back bluish light, and the shadowed side faces the Moon",
+   "Light given off by the Moon's rocks": "no, because the rocks do not glow",
+   "Sunlight bounced off the other planets": "no, because the planets are far too faint",
+   "Sunlight bent through Earth's air": "yes: the red part gets through the air and is bent into the shadow"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ }
+}

@@ -4,7 +4,7 @@
   {
    "tier": 5,
    "topic": "waves-at-work",
-   "question": "Students in a physics class take the turntable out of a microwave oven, lay a flat bar of chocolate inside and run the oven for a few seconds. Melted spots appear about 6 centimetres apart. Each gap is half a wavelength, so each wave is about 12 centimetres long. The label on the back gives the oven's frequency as 2,450 million waves a second. What do they find by multiplying those two numbers?",
+   "question": "Students in a physics class take the turntable out of a microwave oven, lay a flat bar of chocolate inside and run the oven for a few seconds. Melted spots appear about 6 centimeters apart. Each gap is half a wavelength, so each wave is about 12 centimeters long. The label on the back gives the oven's frequency as 2,450 million waves a second. What do they find by multiplying those two numbers?",
    "answer": "The speed of the microwaves",
    "choices": [
     "The speed of the microwaves",
@@ -12,7 +12,7 @@
     "The power of the oven",
     "The time each wave takes to pass"
    ],
-   "context": "Wave speed is frequency times wavelength: 2,450 million waves a second, each 0.12 metres long, make about 294 million metres a second, close to the 300 million metres a second at which light and every other electromagnetic wave crosses empty space. Real ovens heat unevenly, so the spots are not perfectly spaced and the result is only rough; measuring several gaps and averaging helps.",
+   "context": "Wave speed is frequency times wavelength: 2,450 million waves a second, each 0.12 meters long, make about 294 million meters a second, close to the 300 million meters a second at which light and every other electromagnetic wave crosses empty space. Real ovens heat unevenly, so the spots are not perfectly spaced and the result is only rough; measuring several gaps and averaging helps.",
    "facts": [
     "F1",
     "F2",
@@ -24,9 +24,9 @@
    "tier": 5,
    "topic": "waves-at-work",
    "question": "Thomas Young let a thin beam of sunlight in through a small hole in a window and held a slip of card, about a thirtieth of an inch wide, edgewise in it, as he described in 1803. In the card's shadow, where light passing its two sides overlapped, he saw bright and dark bands. When he blocked the light passing one side, the bands vanished. What was happening in each dark band?",
-   "answer": "Light from the two sides met crest on trough and cancelled",
+   "answer": "Light from the two sides met crest on trough and canceled",
    "choices": [
-    "Light from the two sides met crest on trough and cancelled",
+    "Light from the two sides met crest on trough and canceled",
     "Light from the two sides met and turned to heat there",
     "Particles from the two sides collided and knocked each other away",
     "The card's edges soaked up the light headed for those spots"
@@ -45,11 +45,11 @@
   {
    "tier": 5,
    "topic": "waves-at-work",
-   "question": "Noise-cancelling headphones carry a tiny microphone that hears the steady drone of a jet engine. A circuit turns the drone's wave upside down and plays it from the headphone's speaker, so each crest of the drone meets a trough and the drone almost vanishes. Suppose the circuit fell behind and its wave reached the ear exactly half a wave late. What would the listener hear?",
+   "question": "Noise-canceling headphones carry a tiny microphone that hears the steady drone of a jet engine. A circuit turns the drone's wave upside down and plays it from the headphone's speaker, so each crest of the drone meets a trough and the drone almost vanishes. Suppose the circuit fell behind and its wave reached the ear exactly half a wave late. What would the listener hear?",
    "answer": "The drone, louder than with the speaker off",
    "choices": [
     "The drone, louder than with the speaker off",
-    "The drone, cancelled just as well as before",
+    "The drone, canceled just as well as before",
     "The drone, cut to half its usual loudness",
     "The drone, shifted up to a higher pitch"
    ],
@@ -84,7 +84,7 @@
   {
    "tier": 5,
    "topic": "waves-at-work",
-   "question": "Ian Donald, a Glasgow professor of midwifery, took fibroid tumours and an ovarian cyst removed from patients to a boilermaker's works at Renfrew in 1955. There a machine found hidden cracks in steel by the echoes of ultrasound pulses, and he tried it on the specimens, with a large steak for comparison. A cyst is a thin-walled sac of fluid. What echoes did the cyst give?",
+   "question": "Ian Donald, a professor of midwifery in Glasgow, wanted to know whether echoes could tell a solid tumor from a sac of fluid. In 1955 he took solid tumors and one large cyst, all removed from patients, to a boiler factory at Renfrew, where a machine found hidden cracks in steel. The machine sent out short pulses of sound too high to hear. Wherever a pulse passed from one material into another, part of it bounced back as an echo and the rest went on. The cyst was a thin-walled sac with nothing but fluid inside. What echoes did the cyst give?",
    "answer": "Echoes from its near and far walls only",
    "choices": [
     "Echoes from its near and far walls only",
@@ -92,11 +92,13 @@
     "One strong echo from its near wall only",
     "Echoes packed thickly from wall to wall"
    ],
-   "context": "Fluid has no boundaries inside it, so the pulse sends back nothing until it reaches the cyst's far wall, leaving a clear gap on the screen; a solid tumour, in Donald's words, gave echoes that weakened steadily the deeper the sound went. Later his scanner showed that a woman thought to be dying of stomach cancer had a huge, harmless cyst instead, which surgeons removed. Donald, John MacVicar and Tom Brown published their scans in 1958, among them the first published ultrasound image of an unborn baby.",
+   "context": "Fluid has no boundaries inside it, so after the near wall nothing came back until the pulse reached the far one, and the screen showed a clear gap. A solid tumor, in Donald's words, gave echoes that weakened steadily the deeper the sound went, so the two could be told apart. Later his scanner showed that a woman thought to be dying of stomach cancer had a huge, harmless cyst instead, which surgeons removed. Donald, John MacVicar and Tom Brown published their scans in 1958, among them the first published ultrasound image of an unborn baby.",
    "facts": [
     "F14",
     "F15",
-    "F16"
+    "F16",
+    "F33",
+    "F34"
    ],
    "grade_note": "Ninth graders learn how ultrasound imaging uses reflection at boundaries between materials, and Donald's cyst is the founding case of reading an echo picture."
   },
@@ -111,7 +113,7 @@
     "Sound travels through water faster than radio waves do",
     "Radio waves need air to carry them along"
    ],
-   "context": "Sea water carries electric current, so it drains a radio wave's energy within a short way, about a quarter of a metre for some radio waves and less still for radar's microwaves, while sound crosses kilometres of sea. Radio waves are far faster than sound, need no air at all and reflect strongly off metal, which is how radar finds ships and surfaced submarines. Watson-Watt had first been asked whether radio could be made into a death ray, and Wilkins worked out that it would take impossible amounts of power.",
+   "context": "Sea water carries electric current, so it drains a radio wave's energy within a short way, about a quarter of a meter for some radio waves and less still for radar's microwaves, while sound crosses kilometers of sea. Radio waves are far faster than sound, need no air at all and reflect strongly off metal, which is how radar finds ships and surfaced submarines. Watson-Watt had first been asked whether radio could be made into a death ray, and Wilkins worked out that it would take impossible amounts of power.",
    "facts": [
     "F17",
     "F18",
@@ -124,18 +126,19 @@
   {
    "tier": 5,
    "topic": "waves-at-work",
-   "question": "Charles Kao, an engineer at a laboratory in Harlow, England, argued in 1966 that a fibre of very pure glass could carry light for kilometres. Light sent into such a fibre runs along its central core of glass, striking the core's edge again and again. Why does the light not leak out of the core there?",
+   "question": "Charles Kao, an engineer at a laboratory in Harlow, England, argued in 1966 that a fiber of very pure glass could carry light for kilometers. The fiber's core is wrapped in a second clear glass that lets light go a little faster. The two glasses touch, with nothing between them. Light sent in at one end runs along the core, striking its edge again and again. Light passes easily enough through a windowpane. Why does it not pass out of the core here, into the glass around it?",
    "answer": "It meets the edge at too glancing an angle to cross",
    "choices": [
     "It meets the edge at too glancing an angle to cross",
-    "A thin mirror coating round the core sends it back in",
+    "A thin mirror coating at the edge sends it back in",
     "The core is too thin for light to slip out of it",
     "Glass so pure lets no light out of the core"
    ],
-   "context": "The core is wrapped in glass in which light travels a little faster, and light meeting that boundary at a glancing angle cannot cross it, so all of it is reflected back in: total internal reflection, with no mirror needed. Purity does a different job. Kao traced the fibres' heavy losses to traces of iron and water in the glass, which soaked up the light along the way and could be removed; Corning made a fibre purer than his target in 1970, and Kao shared the 2009 Nobel Prize in Physics.",
+   "context": "Light that meets a boundary with a faster material at a glancing angle cannot cross it, so all of it is reflected back in: total internal reflection, with no mirror needed. Light that struck the edge more nearly head-on would pass out, as it does through a window. Purity does a different job. Kao traced the fibers' heavy losses to traces of iron and water in the glass, which soaked up the light along the way and could be removed; Corning made a fiber purer than his target in 1970, and Kao shared the 2009 Nobel Prize in Physics.",
    "facts": [
     "F20",
-    "F21"
+    "F21",
+    "F35"
    ],
    "grade_note": "Ninth-grade physical science teaches fibre optics as a use of light's behaviour at boundaries, and Kao's purer glass is the discovery that made fibre communication work."
   },
@@ -162,18 +165,19 @@
   {
    "tier": 5,
    "topic": "waves-at-work",
-   "question": "Repeaters stand along a long telephone cable, each one strengthening the fading signal before passing it on. An analog cable carries a call as a smooth wave shaped like the sound of the voice. A digital cable carries it as a code of on-and-off pulses, ones and zeros. Why does the digital call arrive clearer after many repeaters?",
+   "question": "A telephone signal fades as it runs down a long cable, and on the way it picks up noise, stray electrical hiss that blurs its shape. So repeaters stand along the cable, each taking in the weak signal and sending on a strong one. An analog cable carries a call as a smooth wave shaped like the sound of the voice. A digital cable carries it as a code of pulses, each one either on or off. Suppose two calls set out equally clear, one down each cable, and the same hiss gets into both. Why does the digital call arrive clearer after many repeaters?",
    "answer": "Each repeater sends out fresh pulses, dropping the noise",
    "choices": [
     "Each repeater sends out fresh pulses, dropping the noise",
-    "Each repeater boosts the pulses more than the noise",
-    "The pulses travel faster than the smooth wave does",
+    "The code holds more of the voice than the wave does",
+    "Each repeater sends pulses on faster than the wave",
     "The pulses pick up no noise at all along the cable"
    ],
-   "context": "A pulse is either on or off, so a repeater only has to decide which, and noise too small to change that answer is dropped as it sends out a clean new pulse; an analog repeater amplifies the noise along with the voice, so the noise piles up stage after stage. Digital signals do pick up noise, but shrug it off up to that limit, and extra check bits catch many errors beyond it. Storing works the same way: each copy of a copy of a cassette tape grows hissier, while a digital recording can be copied again and again without loss.",
+   "context": "A pulse is either on or off, so a repeater only has to decide which, and noise too small to change that answer is left behind as it sends out a clean new pulse. An analog repeater cannot tell the hiss from the voice, so it makes both stronger, and the noise piles up stage after stage. Digital signals do pick up noise, but shrug it off up to that limit, and extra check bits catch many errors beyond it. Storing works the same way: each copy of a copy of a cassette tape grows hissier, while a digital recording can be copied again and again without loss.",
    "facts": [
     "F26",
-    "F27"
+    "F27",
+    "F36"
    ],
    "grade_note": "Ninth-grade physical science (NGSS HS-PS4-2) asks students to explain why digital signals are more reliable to store and send than analog ones."
   }

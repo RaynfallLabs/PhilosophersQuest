@@ -209,3 +209,41 @@ F58. Diogenes Laertius 10.13 (Hicks): "Both Epicurus and Hermarchus deny the ver
 
 F59. What B9 means, in Grokipedia's words: sweet, bitter, hot, cold and colour "exist only by human convention (nomos)", arising "from interactions between atomic structures and our sense organs, rather than inhering in the objective world". In plain words: sweetness, heat and colour arise in our senses, not in the things. (The key is worded so that it does not copy the history bank's T5 stem on the same fragment.)
    https://grokipedia.com/page/Democritus
+
+## Added in the mending (p1, 2026-12-27)
+
+F60. EMPEDOCLES AND THE CROWDS. Fragment 112 goes on (Burnet): "honoured among all as is meet, crowned with fillets and flowery garlands"; when he enters the towns "is reverence done me; they go after me in countless throngs, asking of me what is the way to gain; some desiring oracles, while some" who are sick "beg to hear from me the word of healing." Diogenes Laertius 8.61 calls him "not merely a physician but a diviner as well"; 8.66: the historian Timaeus said that some of his poems show him boastful and selfish, and quoted the immortal-god line. His robe and wreath are F4.
+   https://sourcebooks.web.fordham.edu/ancient/empedocles-fragments.asp ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII
+
+F61. QUOTATION. Why he could call himself a god: fragments 146-147 (Burnet), on souls that are born again and again (F28): "But, at the last, they appear among mortal men as prophets, song-writers, physicians, and princes; and thence they rise up as gods". Empedocles was a prophet, a poet and a healer himself (F60).
+   https://sourcebooks.web.fordham.edu/ancient/empedocles-fragments.asp
+
+F62. What other thinkers called themselves (wrong choices for Empedocles's boast): Diogenes of Sinope, "I am a citizen of the world" (DL 6.63, Hicks; keyed by diogenes-the-dog); Pythagoras, "the first to use the term, and to call himself a philosopher or lover of wisdom ... for, said he, no man is wise, but God alone" (DL 1.12, Hicks; keyed by what-is-philosophy); Socrates the gadfly (F56).
+   https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=6:chapter=2 ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I
+
+F63. The painters in full, fragment 23 (Burnet): from a few pigments, mixed in different measures, they make "trees and men and women, beasts and birds and fishes that dwell in the waters" and gods.
+   https://sourcebooks.web.fordham.edu/ancient/empedocles-fragments.asp
+
+F64. Aristotle's case against leaving it to luck (*Physics* 2.8, 198b, Hardie and Gaye): teeth, "the front teeth sharp, fitted for tearing, the molars broad" for grinding, and all other natural things "either invariably or normally come about in a given way", and what happens "always or for the most part" is not by chance. In fragment 59 Empedocles says that the parts "joined together as each might chance".
+   https://classics.mit.edu/Aristotle/physics.2.ii.html ; https://sourcebooks.web.fordham.edu/ancient/empedocles-fragments.asp
+
+F65. What was new in Anaxagoras's Mind. Plutarch, *Pericles* 4 (Dryden): he was called Nous, "that is, mind, or intelligence", either for his grasp of nature or because he was the first philosopher who "did not refer the first ordering of the world to fortune or chance, nor to necessity or compulsion", but to a pure intelligence. Fragment 12 (Burnet): Nous has "all knowledge about everything and the greatest strength", and "Nous set in order all things that were to be".
+   https://classics.mit.edu/Plutarch/pericles.html ; https://en.wikisource.org/wiki/Fragments_of_Anaxagoras
+
+F66. The sky is made of stones. DL 2.12: Silenus reports that Anaxagoras declared the whole firmament to be made of stones, held up by the speed of its turning; DL 2.10 and Plutarch: people said that he had foretold the fall of a great stone from the sky at Aegospotami, on the Hellespont in Thrace, now in Turkey (about 467 BC; SEP: "the size of a wagon"). Wikipedia: "The heavenly bodies, he asserted, were masses of stone torn from the Earth and ignited by rapid rotation"; IEP (from Hippolytus): "The sun, the moon, and all the heavenly bodies are red-hot stones"; "the moon is made of earth". In plain words: the things in the sky are made of the same stuff as the ground.
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II ; https://plato.stanford.edu/entries/anaxagoras/ ; https://en.wikipedia.org/wiki/Anaxagoras ; https://iep.utm.edu/anaxagor/
+
+F67. QUOTATION. Why it offended: Plato, *Apology* 26d (Jowett), Socrates to his accuser: "Do you mean that I do not believe in the godhead of the sun or moon, which is the common creed of all men?" SEP: the sun was "traditionally considered to be a god".
+   https://classics.mit.edu/Plato/apology.html ; https://plato.stanford.edu/entries/anaxagoras/
+
+F68. Other claims about the sky (wrong choices for F34): in Aristophanes's comedy the *Clouds* (423 BC) a comic Socrates says that the clouds make the thunder "when they roll one over the other" and "There is no Zeus"; Anaximander said that the stars are wheels of fire wrapped in mist and seen through openings (aristotle-who-studied-everything F28); Xenophanes held that "it is not the same sun that rises next morning, but a new one altogether" (Burnet), and Heraclitus wrote "The sun is new every day" (F41).
+   https://classics.mit.edu/Aristophanes/clouds.html ; https://grokipedia.com/page/Anaximander ; https://en.wikisource.org/wiki/Early_Greek_Philosophy/Science_and_Religion
+
+F69. Atoms too small to see. SEP (Democritus): "at least in this cosmos they all seem to be too small to perceive"; Leucippus is one "of whom little is known". Why the cutting must stop (SEP, from Aristotle): if a thing could be divided "at every point", what would be left? Either bits that still have size, so that the cutting is not finished, or nothing at all, and things that have size cannot be put together out of nothing. The modern word "atom" comes from the Greek word that "literally means 'uncuttable'" (SEP, Ancient Atomism).
+   https://plato.stanford.edu/entries/democritus/ ; https://plato.stanford.edu/entries/atomism-ancient/
+
+F70. PLATO'S TRIANGLES. *Timaeus* 53c-56c (Jowett): fire, earth, air and water are built up out of triangles, and "We must imagine all these to be so small that no single particle of any of the four kinds is seen by us". In plain words: tiny triangles fit together to make every kind of stuff. A wrong choice for Democritus's atoms, in place of Thales's water; keyed by no unit.
+   https://classics.mit.edu/Plato/timaeus.html
+
+F71. The stars in crystal (a wrong choice). Of Anaximenes: the stars are "fixed like nails in the crystalline vault of the heavens" (Aetius, in Burnet, Early Greek Philosophy, section 29).
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/The_Milesian_School

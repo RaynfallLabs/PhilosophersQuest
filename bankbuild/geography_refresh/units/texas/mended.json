@@ -1,0 +1,147 @@
+{
+ "04247cc01d": {
+  "first": {
+   "question": "Jasper County, among the pine forests of East Texas, gets about 60 inches of rain in an average year. On the map of four natural regions that Texas schools use, one region gets less than 12 inches a year in most places, under a fifth of that. Which region is it?",
+   "answer": "the Mountains and Basins",
+   "choices": [
+    "the Mountains and Basins",
+    "the Great Plains",
+    "the North Central Plains",
+    "the Coastal Plains"
+   ],
+   "context": "Rain thins across Texas from east to west, to fewer than 10 inches a year in the desert at the state's far western tip. The Mountains and Basins, west of the Pecos River, get less than 12 inches in most places and are the only part of Texas with true mountain ranges; the Great Plains, to their north and east, get about 15 to 31 inches."
+  },
+  "first_hash": "691a4133fd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "691a4133fd",
+    "was": {
+     "question": "Jasper County, among the pine forests of East Texas, gets about 60 inches of rain in an average year. On the map of four natural regions that Texas schools use, one region gets less than 12 inches a year in most places, under a fifth of that. Which region is it?",
+     "answer": "the Mountains and Basins",
+     "choices": [
+      "the Mountains and Basins",
+      "the Great Plains",
+      "the North Central Plains",
+      "the Coastal Plains"
+     ],
+     "context": "Rain thins across Texas from east to west, to fewer than 10 inches a year in the desert at the state's far western tip. The Mountains and Basins, west of the Pecos River, get less than 12 inches in most places and are the only part of Texas with true mountain ranges; the Great Plains, to their north and east, get about 15 to 31 inches."
+    },
+    "why": "A pupil outside Texas has never seen this map, and the Great Plains are known as dry too: the stem now says where the region lies, that it is desert, and that the state's highest peak stands there."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Pupils outside Texas have never seen this map, and the Great Plains are known as dry too. Say that the dry region lies in the far west of the state, round El Paso and Big Bend, where desert lies between high ranges."
+  },
+  "check": {
+   "of": "65e91c3f2729",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geography_of_Texas",
+    "https://tpwd.texas.gov/education/hunter-education/online-course/wildlife-conservation/texas-ecoregions"
+   ]
+  }
+ },
+ "d22ae478fa": {
+  "first": {
+   "question": "Fort Worth calls itself the city 'where the West begins', and every day cowhands drive a herd of longhorn steers through its old Stockyards. On the map of four natural regions that Texas schools use, in which region does Fort Worth stand?",
+   "answer": "the North Central Plains",
+   "choices": [
+    "the North Central Plains",
+    "the Great Plains",
+    "the Coastal Plains",
+    "the Mountains and Basins"
+   ],
+   "context": "Fort Worth stands on the Grand Prairie, a strip of open grassland between two belts of woods called the Cross Timbers, in the North Central Plains, which reach west to the Caprock. The Great Plains begin above the Caprock, farther west, and the Coastal Plains lie to the east and south."
+  },
+  "first_hash": "b4d6df72eb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b4d6df72eb",
+    "was": {
+     "question": "Fort Worth calls itself the city 'where the West begins', and every day cowhands drive a herd of longhorn steers through its old Stockyards. On the map of four natural regions that Texas schools use, in which region does Fort Worth stand?",
+     "answer": "the North Central Plains",
+     "choices": [
+      "the North Central Plains",
+      "the Great Plains",
+      "the Coastal Plains",
+      "the Mountains and Basins"
+     ],
+     "context": "Fort Worth stands on the Grand Prairie, a strip of open grassland between two belts of woods called the Cross Timbers, in the North Central Plains, which reach west to the Caprock. The Great Plains begin above the Caprock, farther west, and the Coastal Plains lie to the east and south."
+    },
+    "why": "Only a Texas pupil knows which region the school map gives Fort Worth, and every clue pointed to the Great Plains: the question now tells the scene behind the cowhands and asks why the trail crews stopped just there (a new key; the region is told in the stem and the card)."
+   },
+   {
+    "round": "p2",
+    "from": "9c106479ba",
+    "was": {
+     "question": "After the Civil War, cowboys walked great herds of longhorn cattle from the ranches of South Texas to the railroads in Kansas. Their trail ran north through Fort Worth, a young settlement on the North Central Plains of Texas that no railroad had reached yet. About 75 miles farther on, it crossed the Red River and went on through Indian Territory, the land set aside for Native nations. Crew after crew stopped at Fort Worth, so many that it was nicknamed \"Cowtown\". Why did they stop there?",
+     "answer": "It was the last sizable town for a long way",
+     "choices": [
+      "It was the last sizable town for a long way",
+      "Trains there could take the cattle to market",
+      "The herds had to cross the Red River there",
+      "Meatpackers there bought most of the cattle"
+     ],
+     "context": "The crews rested at Fort Worth and bought food and gear, for no other town of its size stood on the trail for more than 100 miles ahead. The railroad came in 1876, and the big stockyards and meatpackers followed. Fort Worth still calls itself the city \"where the West begins\", and every day cowhands still drive a herd of longhorns through its old Stockyards."
+    },
+    "why": "82 miles, measured to the crossing; 'still' stood twice"
+   },
+   {
+    "round": "p3",
+    "from": "8cfc56e1a7",
+    "was": {
+     "question": "After the Civil War, cowboys walked great herds of longhorn cattle from the ranches of South Texas to the railroads in Kansas. Their trail ran north through Fort Worth, a young settlement on the North Central Plains of Texas that no railroad had reached yet. More than 80 miles farther on, it crossed the Red River and went on through Indian Territory, the land set aside for Native nations. Crew after crew stopped at Fort Worth, so many that it was nicknamed \"Cowtown.\" Why did they stop there?",
+     "answer": "It was the last sizable town for a long way",
+     "choices": [
+      "It was the last sizable town for a long way",
+      "Trains there could take the cattle to market",
+      "The herds had to cross the Red River there",
+      "Meatpackers there bought most of the cattle"
+     ],
+     "context": "The crews rested at Fort Worth and bought food and gear, for no other town of its size stood on the trail for more than 100 miles ahead. The railroad came in 1876, and the big stockyards and meatpackers followed. Fort Worth calls itself the city \"where the West begins,\" and every day cowhands still drive a herd of longhorns through its old Stockyards."
+    },
+    "why": "key says 'sizable town'; the need was untold"
+   },
+   {
+    "round": "p4",
+    "from": "f777bad88f",
+    "was": {
+     "question": "After the Civil War, cowboys walked great herds of longhorn cattle from the ranches of South Texas to the railroads in Kansas. Their trail ran north through Fort Worth, a young town on the North Central Plains of Texas that no railroad had reached yet. The walk took two months or more, and the crews had to find food and gear along the way. More than 80 miles farther on, it crossed the Red River and went on through Indian Territory, the land set aside for Native nations. Crew after crew stopped at Fort Worth, so many that it was nicknamed \"Cowtown.\" Why did they stop there?",
+     "answer": "It was the last sizable town for a long way",
+     "choices": [
+      "It was the last sizable town for a long way",
+      "Trains there could take the cattle to market",
+      "The herds had to cross the Red River there",
+      "Meatpackers there bought most of the cattle"
+     ],
+     "context": "The crews rested at Fort Worth and bought food and gear, for no other town of its size stood on the trail for more than 100 miles ahead. The railroad came in 1876, and the big stockyards and meatpackers followed. Fort Worth calls itself the city \"where the West begins,\" and every day cowhands still drive a herd of longhorns through its old Stockyards."
+    },
+    "why": "sources: about two months; \"it\" pointed at the walk"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Only a Texas pupil has seen this map, and cowhands, longhorns and 'where the West begins' all point to the Great Plains instead. Say where the city lies, in the north of Texas just west of Dallas, and what marks each region off from the next; or ask something a pupil elsewhere can reason out."
+  },
+  "check": {
+   "of": "4a77edd6fdd1",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"About two months\" stands on the Kansas Historical Society and Grokipedia; Wikipedia says up to two. The National Park Service and Legends of America say \"two to three months\", so the older wording was not without a source either. The key does not hang on it.",
+   "sources": [
+    "https://www.kansashistory.gov/kansapedia/chisholm-trail/17155",
+    "https://grokipedia.com/page/Chisholm_Trail",
+    "https://en.wikipedia.org/wiki/Chisholm_Trail",
+    "https://en.wikipedia.org/wiki/Cattle_drives_in_the_United_States",
+    "https://www.nps.gov/grko/learn/historyculture/traildrives.htm",
+    "https://www.legendsofamerica.com/we-chisholmtrail/"
+   ]
+  }
+ }
+}

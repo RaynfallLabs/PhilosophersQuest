@@ -1,0 +1,251 @@
+{
+ "d90261210a": {
+  "first": {
+   "question": "Trilobites, armoured sea creatures with jointed legs, lived in the seas from about 521 million years ago until about 252 million years ago, when the last of them died out. Which of these animals shared the seas with them?",
+   "answer": "Sea scorpions",
+   "choices": [
+    "Sea scorpions",
+    "True crabs",
+    "Sea turtles",
+    "Plesiosaurs"
+   ],
+   "context": "Sea scorpions, which were not true scorpions but cousins of the arachnids, lived from about 480 million years ago into the Permian, all within the trilobites' long reign; the biggest, Jaekelopterus, grew about 2.5 metres long, and fossil droppings holding bits of trilobite shell suggest some of them ate trilobites. True crabs, sea turtles and plesiosaurs all appeared only after the last trilobite was gone."
+  },
+  "first_hash": "a2a6075e76",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a2a6075e76",
+    "was": {
+     "question": "Trilobites, armoured sea creatures with jointed legs, lived in the seas from about 521 million years ago until about 252 million years ago, when the last of them died out. Which of these animals shared the seas with them?",
+     "answer": "Sea scorpions",
+     "choices": [
+      "Sea scorpions",
+      "True crabs",
+      "Sea turtles",
+      "Plesiosaurs"
+     ],
+     "context": "Sea scorpions, which were not true scorpions but cousins of the arachnids, lived from about 480 million years ago into the Permian, all within the trilobites' long reign; the biggest, Jaekelopterus, grew about 2.5 metres long, and fossil droppings holding bits of trilobite shell suggest some of them ate trilobites. True crabs, sea turtles and plesiosaurs all appeared only after the last trilobite was gone."
+    },
+    "why": "The dates were not placed against the dinosaurs, and no 7th grader is taught when crabs or sea turtles began; the gap to the first dinosaur is told and those two give way to a dinosaur-age reptile and a mammal."
+   },
+   {
+    "round": "p3",
+    "from": "583af54236",
+    "was": {
+     "question": "Trilobites were animals with jointed legs and hard armour that lived in the ocean. The first ones appeared about 521 million years ago, and the last ones died out about 252 million years ago. It was nearly 20 million years more before the first dinosaur lived. Which of these animals lived in the same oceans as the trilobites?",
+     "answer": "Sea scorpions",
+     "choices": [
+      "Sea scorpions",
+      "Plesiosaurs",
+      "Mosasaurs",
+      "Whales"
+     ],
+     "context": "Sea scorpions appeared about 480 million years ago and died out before the trilobites did, or at about the same time. They were not true scorpions but cousins of the arachnids, and the biggest, Jaekelopterus, grew about 2.5 metres long. Fossil droppings with bits of trilobite shell in them suggest that some sea scorpions ate trilobites. Plesiosaurs and mosasaurs were sea reptiles of the dinosaurs' time, and whales came more than 10 million years after the last of the non-bird dinosaurs."
+    },
+    "why": "older ones may be found"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place the dates: the last trilobite died before the first dinosaur lived. And change 'true crabs', or give a hint of when they came: a grade 7 reader is never taught when crabs began, and an armoured animal with jointed legs is just what the stem describes."
+  },
+  "check": {
+   "of": "979711167d79",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eurypterid",
+    "https://grokipedia.com/page/Trilobite"
+   ]
+  }
+ },
+ "5f080fe12e": {
+  "first": {
+   "question": "Dimetrodon, a four-legged hunter up to about 4.6 metres long, carried a tall sail of skin, held up by long spines, on its back. It caught fish and smaller four-legged animals, and its fossils come mostly from the southwestern United States. When did it live?",
+   "answer": "Long before the first dinosaurs",
+   "choices": [
+    "Long before the first dinosaurs",
+    "Alongside Stegosaurus and Allosaurus",
+    "Alongside T. rex and Triceratops",
+    "Soon after the dinosaurs died out"
+   ],
+   "context": "Dimetrodon lived about 295 to 272 million years ago and died out some 40 million years before the first dinosaurs appeared. It is often taken for a dinosaur, or shown beside them in popular pictures, but it was not one."
+  },
+  "first_hash": "f9503a9a75",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f9503a9a75",
+    "was": {
+     "question": "Dimetrodon, a four-legged hunter up to about 4.6 metres long, carried a tall sail of skin, held up by long spines, on its back. It caught fish and smaller four-legged animals, and its fossils come mostly from the southwestern United States. When did it live?",
+     "answer": "Long before the first dinosaurs",
+     "choices": [
+      "Long before the first dinosaurs",
+      "Alongside Stegosaurus and Allosaurus",
+      "Alongside T. rex and Triceratops",
+      "Soon after the dinosaurs died out"
+     ],
+     "context": "Dimetrodon lived about 295 to 272 million years ago and died out some 40 million years before the first dinosaurs appeared. It is often taken for a dinosaur, or shown beside them in popular pictures, but it was not one."
+    },
+    "why": "The stem gave no clue to its age and did not say that it was no dinosaur; both are told, with the age of the rock."
+   },
+   {
+    "round": "p3",
+    "from": "bb01ab9e2b",
+    "was": {
+     "question": "Dimetrodon often turns up in sets of toy dinosaurs, though it was no dinosaur. It was a four-legged hunter that grew up to about 4.6 metres from nose to tail. It carried a tall sail of skin on its back, and it caught fish and smaller four-legged animals. Its bones lie in rock about 272 to 295 million years old, mostly in the southwestern United States. In its day there was not yet a single bird or mammal on Earth. When did it live?",
+     "answer": "Long before the first dinosaurs",
+     "choices": [
+      "Long before the first dinosaurs",
+      "Alongside Stegosaurus and Allosaurus",
+      "Alongside T. rex and Triceratops",
+      "Soon after the dinosaurs died out"
+     ],
+     "context": "Dimetrodon died out some 40 million years before the first dinosaurs appeared, about 233 million years ago. Stegosaurus and Allosaurus lived about 150 million years ago, and T. rex and Triceratops only about 68 to 66 million years ago. Popular pictures that put Dimetrodon among them mix up animals from very different times."
+    },
+    "why": "older ones may be found"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what sort of animal it was: it is sold in boxes of toy dinosaurs but was none, being nearer kin to the mammals, and its bones lie in rocks far below the deepest dinosaur bones (or give the period)."
+  },
+  "check": {
+   "of": "f72d730c3051",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The correction to the context is right, but the card still says 'before the first of them appeared'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dimetrodon",
+    "https://grokipedia.com/page/Dimetrodon"
+   ],
+   "fix": [
+    [
+     "card: before the first of them appeared, about 233 million years ago.",
+     "before the first known ones, about 233 million years ago.",
+     "same correction as the context"
+    ]
+   ]
+  }
+ },
+ "b6a3c0b132": {
+  "first": {
+   "question": "Yaoming Hu's team studied a skeleton of Repenomamus, a mammal about the size of an opossum, from rock about 125 million years old in Liaoning, China. As they cleaned the fossil, they found a small patch of bones inside its rib cage, where its stomach had been. What had it eaten?",
+   "answer": "A young dinosaur",
+   "choices": [
+    "A young dinosaur",
+    "A young lizard",
+    "A young pterosaur",
+    "A young crocodile"
+   ],
+   "context": "The bones were the limbs, fingers and teeth of a young Psittacosaurus, a plant-eating dinosaur about 13 centimetres long and an early cousin of Triceratops. Mammals of the dinosaurs' age had long been pictured as small creatures, the hunted rather than the hunters; Repenomamus showed that some of them ate young dinosaurs. A fossil described in 2023 even shows one with its teeth in the ribs of a bigger Psittacosaurus."
+  },
+  "first_hash": "f156a59212",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f156a59212",
+    "was": {
+     "question": "Yaoming Hu's team studied a skeleton of Repenomamus, a mammal about the size of an opossum, from rock about 125 million years old in Liaoning, China. As they cleaned the fossil, they found a small patch of bones inside its rib cage, where its stomach had been. What had it eaten?",
+     "answer": "A young dinosaur",
+     "choices": [
+      "A young dinosaur",
+      "A young lizard",
+      "A young pterosaur",
+      "A young crocodile"
+     ],
+     "context": "The bones were the limbs, fingers and teeth of a young Psittacosaurus, a plant-eating dinosaur about 13 centimetres long and an early cousin of Triceratops. Mammals of the dinosaurs' age had long been pictured as small creatures, the hunted rather than the hunters; Repenomamus showed that some of them ate young dinosaurs. A fossil described in 2023 even shows one with its teeth in the ribs of a bigger Psittacosaurus."
+    },
+    "why": "Any small animal could have been the meal; the stem now tells what a full-grown one of that kind was like, which leads to the dinosaur."
+   },
+   {
+    "round": "p3",
+    "from": "5154063e68",
+    "was": {
+     "question": "Repenomamus was a mammal the size of an opossum. It lived about 125 million years ago in what is now Liaoning, in China. Yaoming Hu's team was cleaning one of its skeletons when they found a small patch of bones inside the ribs, where its stomach had been. They were the limbs, fingers and teeth of a young animal about 13 centimetres long. Full-grown animals of that kind had a beak, ate plants, walked on two legs and could be nearly 2 metres long. What had Repenomamus eaten?",
+     "answer": "A young dinosaur",
+     "choices": [
+      "A young dinosaur",
+      "A young lizard",
+      "A young pterosaur",
+      "A young crocodile"
+     ],
+     "context": "The bones belonged to a young Psittacosaurus, an early cousin of Triceratops. Its little teeth were already worn, so it had hatched and begun to feed. Nobody can be sure whether the mammal killed it or found it dead. Mammals of the dinosaurs' age had long been pictured as small creatures, the hunted rather than the hunters. A fossil described in 2023 shows a Repenomamus with its teeth in the ribs of a bigger Psittacosaurus."
+    },
+    "why": "its cousin was far bigger"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any small animal fits. Say what the bones showed (little worn teeth of a two-legged, beaked plant-eater) or what the find overturned: mammals of that time had been pictured as tiny creatures hiding from the great beasts around them."
+  },
+  "check": {
+   "of": "ab1a63b6a775",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The correction is right. The card can be read as saying that Psittacosaurus was a dinosaur only 13 centimeters long; that was the young one.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Repenomamus",
+    "https://www.scientificamerican.com/article/early-mammal-dined-on-din/"
+   ],
+   "fix": [
+    [
+     "card: The bones belonged to a young Psittacosaurus, a plant-eating dinosaur about 13 centimetres long, so",
+     "The bones belonged to a Psittacosaurus, a plant-eating dinosaur, so young that it was only about 13 centimeters long, so",
+     "only the young one was"
+    ]
+   ]
+  }
+ },
+ "f3fb205526": {
+  "first": {
+   "question": "A skull 71 centimetres long, ending in a tall, hooked beak, was dug from rock about 15 million years old near Comallo, in Patagonia, Argentina. Which animal was it?",
+   "answer": "A terror bird",
+   "choices": [
+    "A terror bird",
+    "A pterosaur",
+    "A horned dinosaur",
+    "A giant eagle"
+   ],
+   "context": "It was Kelenken, a terror bird whose head stood up to about 3 metres off the ground, and its skull is the largest of any bird known. Terror birds, flightless hunters with great hooked beaks, were among the top land hunters of South America for tens of millions of years after the non-bird dinosaurs were gone; the pterosaurs and horned dinosaurs had died out some 50 million years before Kelenken, and the largest eagle known had a skull only about 16 centimetres long."
+  },
+  "first_hash": "8d4f80ba0b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8d4f80ba0b",
+    "was": {
+     "question": "A skull 71 centimetres long, ending in a tall, hooked beak, was dug from rock about 15 million years old near Comallo, in Patagonia, Argentina. Which animal was it?",
+     "answer": "A terror bird",
+     "choices": [
+      "A terror bird",
+      "A pterosaur",
+      "A horned dinosaur",
+      "A giant eagle"
+     ],
+     "context": "It was Kelenken, a terror bird whose head stood up to about 3 metres off the ground, and its skull is the largest of any bird known. Terror birds, flightless hunters with great hooked beaks, were among the top land hunters of South America for tens of millions of years after the non-bird dinosaurs were gone; the pterosaurs and horned dinosaurs had died out some 50 million years before Kelenken, and the largest eagle known had a skull only about 16 centimetres long."
+    },
+    "why": "A hooked beak fitted a giant eagle; the runner's leg bone, the height and the small wings are told, and the horned dinosaur gives way to an ostrich."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The hooked beak fits a giant eagle. Say that a foot bone found with the skull was long and slim, like a fast runner's, or that its kind had wings too small to fly with, and about how tall it stood."
+  },
+  "check": {
+   "of": "53abb1a770d2",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kelenken",
+    "https://en.wikipedia.org/wiki/Phorusrhacidae",
+    "https://en.wikipedia.org/wiki/Common_ostrich"
+   ]
+  }
+ }
+}

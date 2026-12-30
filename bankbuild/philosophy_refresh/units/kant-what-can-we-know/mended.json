@@ -1,0 +1,370 @@
+{
+ "3479f0f6ae": {
+  "first": {
+   "question": "Immanuel Kant wrote in the Critique of Pure Reason that metaphysics might at last make progress if it tried a change like the one Nicolaus Copernicus had made in astronomy. Readers call it his Copernican revolution. What did Kant propose?",
+   "answer": "That objects must fit the mind's own ways of knowing them",
+   "choices": [
+    "That our senses take on the forms of things, as wax takes the print of a seal",
+    "That every belief be doubted, and knowledge rebuilt on what is certain",
+    "That objects must fit the mind's own ways of knowing them",
+    "That some ideas and truths are inborn in the mind, like veins in marble"
+   ],
+   "context": "In the preface to the second edition (1787) Kant wrote, 'Hitherto it has been assumed that all our knowledge must conform to objects', and proposed instead 'that objects must conform to our knowledge', as Copernicus, failing to explain the heavens while they all revolved round the spectator, 'made the spectator to revolve and the stars to remain at rest' (Kemp Smith's translation). Aristotle had likened the senses to wax taking the print of a signet-ring (On the Soul II.12), the knower shaped by what he knows; doubting everything to rebuild on certainty is René Descartes's method, and ideas lying in the mind like veins in marble are Gottfried Leibniz's answer to John Locke."
+  },
+  "first_hash": "ffae351ab5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ffae351ab5",
+    "was": {
+     "question": "Immanuel Kant wrote in the Critique of Pure Reason that metaphysics might at last make progress if it tried a change like the one Nicolaus Copernicus had made in astronomy. Readers call it his Copernican revolution. What did Kant propose?",
+     "answer": "That objects must fit the mind's own ways of knowing them",
+     "choices": [
+      "That our senses take on the forms of things, as wax takes the print of a seal",
+      "That every belief be doubted, and knowledge rebuilt on what is certain",
+      "That objects must fit the mind's own ways of knowing them",
+      "That some ideas and truths are inborn in the mind, like veins in marble"
+     ],
+     "context": "In the preface to the second edition (1787) Kant wrote, 'Hitherto it has been assumed that all our knowledge must conform to objects', and proposed instead 'that objects must conform to our knowledge', as Copernicus, failing to explain the heavens while they all revolved round the spectator, 'made the spectator to revolve and the stars to remain at rest' (Kemp Smith's translation). Aristotle had likened the senses to wax taking the print of a signet-ring (On the Soul II.12), the knower shaped by what he knows; doubting everything to rebuild on certainty is René Descartes's method, and ideas lying in the mind like veins in marble are Gottfried Leibniz's answer to John Locke."
+    },
+    "why": "What Copernicus changed, what people had assumed and what metaphysics asks were all left out, so any fresh start fitted. All three are told now. Key and choices kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the change was: Copernicus could not make sense of the sky while the stars circled the watcher, so he set the watcher turning and let the stars stand still. Add that until then people had supposed that our knowledge must fit its objects. Otherwise Descartes's fresh start from doubt fits 'a revolution' as well."
+  },
+  "check": {
+   "of": "56b4441c9a0a",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
+   ]
+  }
+ },
+ "15a003e1dd": {
+  "first": {
+   "question": "Near the end of the Critique of Pure Reason, Immanuel Kant wrote that all the interests of his reason, speculative as well as practical, come together in three questions. The first is about knowledge, and the second about duty. Which question did he put third?",
+   "answer": "What may I hope?",
+   "choices": [
+    "What is man?",
+    "What may I hope?",
+    "What, then, am I?",
+    "What then is time?"
+   ],
+   "context": "Kant set out the three questions at A805/B833 (Kemp Smith's translation), 'What can I know? What ought I to do? What may I hope?', the first merely speculative, the second purely practical, the third both at once. His Logic, published in 1800 and prepared at his request by Gottlob Benjamin Jäsche, adds a fourth, 'What is man?', to which the first three relate; René Descartes asked 'What, then, am I?' in his second Meditation (1641), and Augustine 'What then is time?' in his Confessions, adding that he knew, so long as no one asked him."
+  },
+  "first_hash": "9b1a4e9272",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9b1a4e9272",
+    "was": {
+     "question": "Near the end of the Critique of Pure Reason, Immanuel Kant wrote that all the interests of his reason, speculative as well as practical, come together in three questions. The first is about knowledge, and the second about duty. Which question did he put third?",
+     "answer": "What may I hope?",
+     "choices": [
+      "What is man?",
+      "What may I hope?",
+      "What, then, am I?",
+      "What then is time?"
+     ],
+     "context": "Kant set out the three questions at A805/B833 (Kemp Smith's translation), 'What can I know? What ought I to do? What may I hope?', the first merely speculative, the second purely practical, the third both at once. His Logic, published in 1800 and prepared at his request by Gottlob Benjamin Jäsche, adds a fourth, 'What is man?', to which the first three relate; René Descartes asked 'What, then, am I?' in his second Meditation (1641), and Augustine 'What then is time?' in his Confessions, adding that he knew, so long as no one asked him."
+    },
+    "why": "The first two questions were described and the third was not, so \"What is man?\" fitted. The stem now says what the third is about. Key and choices kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the third is about, as is done for the first two: it asks what a person who has done his duty can look forward to, in this life or after it. 'What is man?' is a question that Kant himself added elsewhere, so a reader who half knows him has two right-looking answers."
+  },
+  "check": {
+   "of": "616d47b85424",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://web.stanford.edu/class/history34q/readings/Kant/CritiqueMethod.html",
+    "https://korpora.org/kant/aa09/025.html",
+    "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
+   ]
+  }
+ },
+ "e47536451b": {
+  "first": {
+   "question": "Immanuel Kant brought out a second edition of the Critique of Pure Reason in 1787, with a new preface. Tertullian, Francis Bacon and John Locke, before him, each wrote a famous line about religion and reason, as Kant did in that preface. Which line is Kant's?",
+   "answer": "I have therefore found it necessary to deny knowledge, in order to make room for faith.",
+   "choices": [
+    "What indeed has Athens to do with Jerusalem? What concord is there between the Academy and the Church?",
+    "A little philosophy inclineth man's mind to atheism; but depth in philosophy bringeth men's minds about to religion.",
+    "I have therefore found it necessary to deny knowledge, in order to make room for faith.",
+    "Reason must be our last judge and guide in everything."
+   ],
+   "context": "Kant wrote it at B xxx (Kemp Smith's translation; 'I had to deny knowledge in order to make room for faith' in Guyer and Wood's): since reason can know only what appears in experience, it can neither prove nor disprove God, freedom and the soul's immortality, and that leaves room to believe in them. Tertullian, a Christian writer of Roman Carthage, asked his question in The Prescription Against Heretics, Bacon wrote of a little philosophy and depth in philosophy in his essay 'Of Atheism', and Locke made reason the last judge in his Essay Concerning Human Understanding."
+  },
+  "first_hash": "007f553010",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "007f553010",
+    "was": {
+     "question": "Immanuel Kant brought out a second edition of the Critique of Pure Reason in 1787, with a new preface. Tertullian, Francis Bacon and John Locke, before him, each wrote a famous line about religion and reason, as Kant did in that preface. Which line is Kant's?",
+     "answer": "I have therefore found it necessary to deny knowledge, in order to make room for faith.",
+     "choices": [
+      "What indeed has Athens to do with Jerusalem? What concord is there between the Academy and the Church?",
+      "A little philosophy inclineth man's mind to atheism; but depth in philosophy bringeth men's minds about to religion.",
+      "I have therefore found it necessary to deny knowledge, in order to make room for faith.",
+      "Reason must be our last judge and guide in everything."
+     ],
+     "context": "Kant wrote it at B xxx (Kemp Smith's translation; 'I had to deny knowledge in order to make room for faith' in Guyer and Wood's): since reason can know only what appears in experience, it can neither prove nor disprove God, freedom and the soul's immortality, and that leaves room to believe in them. Tertullian, a Christian writer of Roman Carthage, asked his question in The Prescription Against Heretics, Bacon wrote of a little philosophy and depth in philosophy in his essay 'Of Atheism', and Locke made reason the last judge in his Essay Concerning Human Understanding."
+    },
+    "why": "Only the title of the book was given, and \"Reason must be our last judge\" sounds like a Critique of Pure Reason. The stem now says what the book found, what the preface was for and what each of the other three cared about. Key and choices kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Kant was doing: the book argued that human reason cannot prove or disprove God, freedom or the immortal soul, and the preface told readers why that was no loss. With only the title, a Critique of Pure Reason, 'Reason must be our last judge and guide in everything' sounds just as much like him."
+  },
+  "check": {
+   "of": "4f3ba93bf511",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
+   ]
+  }
+ },
+ "6dd501c0dc": {
+  "first": {
+   "question": "In Norman Kemp Smith's English translation of the Critique of Pure Reason (1929), Immanuel Kant's German word Anschauung becomes 'intuition', and readers meet it on page after page, from the first sentence of the book's first part onward. What does the word mean in Kant's writing?",
+   "answer": "The mind's direct awareness of a single thing, given through the senses",
+   "choices": [
+    "A feeling that something is true, reached without any reasoning",
+    "The pure mind's grasp of a truth so clear that no doubt is left",
+    "The highest knowledge, which sees things through the essence of God",
+    "The mind's direct awareness of a single thing, given through the senses"
+   ],
+   "context": "Kant wrote that intuition is that through which knowledge 'is in immediate relation' to objects, and that objects 'are given to us by means of sensibility, and it alone yields us intuitions' (A19/B33, Kemp Smith's translation); Anschauung comes from anschauen, to look at. The everyday English sense is a gut feeling; for René Descartes intuition was the clear conception of a pure and attentive mind, and for Baruch Spinoza, in his Ethics (1677), the third and highest kind of knowledge."
+  },
+  "first_hash": "c5804bd3f0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c5804bd3f0",
+    "was": {
+     "question": "In Norman Kemp Smith's English translation of the Critique of Pure Reason (1929), Immanuel Kant's German word Anschauung becomes 'intuition', and readers meet it on page after page, from the first sentence of the book's first part onward. What does the word mean in Kant's writing?",
+     "answer": "The mind's direct awareness of a single thing, given through the senses",
+     "choices": [
+      "A feeling that something is true, reached without any reasoning",
+      "The pure mind's grasp of a truth so clear that no doubt is left",
+      "The highest knowledge, which sees things through the essence of God",
+      "The mind's direct awareness of a single thing, given through the senses"
+     ],
+     "context": "Kant wrote that intuition is that through which knowledge 'is in immediate relation' to objects, and that objects 'are given to us by means of sensibility, and it alone yields us intuitions' (A19/B33, Kemp Smith's translation); Anschauung comes from anschauen, to look at. The everyday English sense is a gut feeling; for René Descartes intuition was the clear conception of a pure and attentive mind, and for Baruch Spinoza, in his Ethics (1677), the third and highest kind of knowledge."
+    },
+    "why": "Nothing warned the reader that Kant's meaning is not the everyday one, and a bare meaning could only be guessed. The stem now tells the two partners, the German word and that it is no hunch, and Kant's own example puts the meaning to work. KEY CHANGED; one sentence added to the card."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The everyday meaning is among the choices and nothing warns the reader off it. Say that Kant asked how we come to know things, that he held knowing needs two partners, one that gives us an object and one that thinks about it, and that his 'intuition' is not a hunch. Then ask which partner it is."
+  },
+  "check": {
+   "of": "699daa08be7a",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://korpora.org/kant/aa09/033.html",
+    "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
+   ]
+  }
+ },
+ "ea2ce0c49e": {
+  "first": {
+   "question": "David Hume argued that no one ever sees, in one event, the necessary link that makes another follow it. Immanuel Kant made Hume's doubt about cause and effect a problem his own philosophy had to answer. What did Kant hold about the link between a cause and its effect?",
+   "answer": "It is a concept the understanding brings to experience, not one drawn from it",
+   "choices": [
+    "It rests on a first principle of common sense, self-evident and needing no proof",
+    "It is a concept the understanding brings to experience, not one drawn from it",
+    "It is an unvarying order of events, which observation finds throughout nature",
+    "It is an idea we get by watching things begin to exist through other things"
+   ],
+   "context": "Kant wrote that the concept of a cause 'would be altogether lost' if it were derived, as Hume derived it, from repeated association and custom (Critique of Pure Reason, B5, Kemp Smith's translation): cause and effect is one of the understanding's own concepts, so every event we can experience follows a rule; he said Hume's doubt had first interrupted his 'dogmatic slumber'. Thomas Reid answered Hume with first principles of common sense instead, John Stuart Mill later called the law of causation an 'invariability of succession' found by observation (A System of Logic, 1843), and John Locke traced the idea to watching things begin to exist through the working of other things."
+  },
+  "first_hash": "305908694f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "305908694f",
+    "was": {
+     "question": "David Hume argued that no one ever sees, in one event, the necessary link that makes another follow it. Immanuel Kant made Hume's doubt about cause and effect a problem his own philosophy had to answer. What did Kant hold about the link between a cause and its effect?",
+     "answer": "It is a concept the understanding brings to experience, not one drawn from it",
+     "choices": [
+      "It rests on a first principle of common sense, self-evident and needing no proof",
+      "It is a concept the understanding brings to experience, not one drawn from it",
+      "It is an unvarying order of events, which observation finds throughout nature",
+      "It is an idea we get by watching things begin to exist through other things"
+     ],
+     "context": "Kant wrote that the concept of a cause 'would be altogether lost' if it were derived, as Hume derived it, from repeated association and custom (Critique of Pure Reason, B5, Kemp Smith's translation): cause and effect is one of the understanding's own concepts, so every event we can experience follows a rule; he said Hume's doubt had first interrupted his 'dogmatic slumber'. Thomas Reid answered Hume with first principles of common sense instead, John Stuart Mill later called the law of causation an 'invariability of succession' found by observation (A System of Logic, 1843), and John Locke traced the idea to watching things begin to exist through the working of other things."
+    },
+    "why": "It did not place the two men, give Hume's own answer or say how Kant went about his, so common sense fitted as well. The stem now tells all of that, and the question asks where the \"must\" comes from. Same fact, reworded key in plain words; God and hidden powers replace two choices that the stem rules out."
+   },
+   {
+    "round": "q44",
+    "from": "52536b607c",
+    "was": {
+     "question": "David Hume, a Scottish philosopher of the 1700s, said that nobody ever sees one thing make another happen. We see a flame, and then we feel heat, and we see nothing that ties the two together. Only habit, he held, leads us to expect the one after the other. Immanuel Kant, a German professor, took this very seriously. He granted that experience can show us what is so, but never what has to be so. Yet we say that every event must have a cause, everywhere and always, and no habit can give us that \"must.\" Some of Hume's critics had simply fallen back on common sense, and Kant thought that no answer at all. He asked a new question instead. Do we only take in what comes to us, or do we give it some of its order ourselves? Where, in the end, did he say that the \"must\" comes from?",
+     "answer": "From the mind itself, which brings the idea of cause to all it meets",
+     "choices": [
+      "From God, who joins each effect to its cause and never once fails",
+      "From the mind itself, which brings the idea of cause to all it meets",
+      "From things themselves, whose hidden powers we slowly discover",
+      "From our senses, which catch the tie if we watch closely enough"
+     ],
+     "context": "Cause and effect, Kant held, is one of the understanding's own concepts, a rule by which the mind puts what it meets in order. So every event that we can experience has to follow it, though we cannot say the same of things as they are apart from us. If the concept came from habit, he wrote, it \"would be altogether lost.\" Hume's doubt, he said, had first interrupted his \"dogmatic slumber.\" Nicolas Malebranche had held that God is the only true cause, and John Locke had traced our idea of cause to what the senses notice."
+    },
+    "why": "'all' only in the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place both men (a Scot and a German of the 1700s) and say that Hume put our idea of cause down to habit. Add one line on Kant's turn: he asked whether the mind only takes in what it is given, or gives order to it. Say 'the understanding' in plain words as well: the mind's power to think."
+  },
+  "check": {
+   "of": "a33cefb6bbe7",
+   "round": "k17",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/52821/52821-h/52821-h.htm",
+    "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
+   ]
+  }
+ },
+ "672d834bc0": {
+  "first": {
+   "question": "Immanuel Kant published Perpetual Peace in 1795, the year Prussia made peace with revolutionary France. The short book is laid out like a treaty, with preliminary articles, definitive articles and even a secret article. What road did it propose to an end of war between nations?",
+   "answer": "A league of free states, all of them governed as republics",
+   "choices": [
+    "One monarch ruling all mankind, so no rival power is left to fight",
+    "A council of Europe's princes, whose rulings the rest enforce by arms",
+    "A balance of power, so that no state grows strong enough to rule the rest",
+    "A league of free states, all of them governed as republics"
+   ],
+   "context": "Kant's definitive articles read 'The civil constitution of each state shall be republican', since citizens who must consent to a war will weigh its costs, and 'The law of nations shall be founded on a federation of free states' (Campbell Smith's translation); his German word for such a league, Völkerbund, was later the German name of the League of Nations (1920), an idea traced back to his book. Kant called a universal monarchy a soulless despotism, though one ruler over all had been Dante's hope in his Monarchia (early 1300s); a council of princes enforcing its rulings by arms was William Penn's plan (1693), and the balance of power the policy invoked at the Treaty of Utrecht (1713)."
+  },
+  "first_hash": "a8eb0b5ae3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a8eb0b5ae3",
+    "was": {
+     "question": "Immanuel Kant published Perpetual Peace in 1795, the year Prussia made peace with revolutionary France. The short book is laid out like a treaty, with preliminary articles, definitive articles and even a secret article. What road did it propose to an end of war between nations?",
+     "answer": "A league of free states, all of them governed as republics",
+     "choices": [
+      "One monarch ruling all mankind, so no rival power is left to fight",
+      "A council of Europe's princes, whose rulings the rest enforce by arms",
+      "A balance of power, so that no state grows strong enough to rule the rest",
+      "A league of free states, all of them governed as republics"
+     ],
+     "context": "Kant's definitive articles read 'The civil constitution of each state shall be republican', since citizens who must consent to a war will weigh its costs, and 'The law of nations shall be founded on a federation of free states' (Campbell Smith's translation); his German word for such a league, Völkerbund, was later the German name of the League of Nations (1920), an idea traced back to his book. Kant called a universal monarchy a soulless despotism, though one ruler over all had been Dante's hope in his Monarchia (early 1300s); a council of princes enforcing its rulings by arms was William Penn's plan (1693), and the balance of power the policy invoked at the Treaty of Utrecht (1713)."
+    },
+    "why": "It never said what Kant thought kept wars going, so a council of princes suited a book shaped like a treaty. The stem now tells that a ruler loses nothing by war and his people are not asked. Key and choices kept."
+   },
+   {
+    "round": "q44",
+    "from": "26fc390a58",
+    "was": {
+     "question": "Immanuel Kant, a Prussian philosopher, was past seventy in 1795, when his country made peace with France. A treaty like that puts an end to one war, he wrote, but not to war itself. He saw why wars begin so easily. A ruler who owns his country can go to war \"as if it were a kind of pleasure party.\" He loses nothing by it, not his dinners, nor his hunting, nor his palaces. It is his people who fight and pay, and nobody asks them. In a short book called Perpetual Peace, Kant laid out a plan to end war for good. What did he propose?",
+     "answer": "A league of free states, all of them governed as republics",
+     "choices": [
+      "One monarch ruling all mankind, so no rival power is left to fight",
+      "A council of Europe's princes, whose rulings the rest enforce by arms",
+      "A balance of power, so that no state grows strong enough to rule the rest",
+      "A league of free states, all of them governed as republics"
+     ],
+     "context": "In a republic, as Kant used the word, a war needs the consent of the citizens. They \"must fight themselves\" and pay for it out of their own property, so they will think hard before they agree. The republics would then join in \"a federation of free states,\" in which each keeps its own laws. One monarch over all the earth he called a \"soulless despotism,\" though the poet Dante had hoped for one. The council of princes was William Penn's plan (1693), and a balance of power was what the treaty makers of 1713 had wanted. Kant's word for his league, Völkerbund, became the German name of the League of Nations in 1920."
+    },
+    "why": "he meant any peace treaty"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what Kant thought kept wars going: a king can declare war at no cost to himself, while the people who would pay and fight have no say, and ordinary peace treaties only stop one war. Without that, a council of princes fits a book shaped like a treaty just as well."
+  },
+  "check": {
+   "of": "6da860058825",
+   "round": "k17",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/50922/50922-h/50922-h.htm",
+    "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
+   ]
+  }
+ },
+ "df1a59c4dd": {
+  "first": {
+   "question": "Philosophers of the 1600s and 1700s argued hard over whether knowledge comes from the senses, from the mind itself, or from both. John Locke, Gottfried Leibniz, David Hume and Immanuel Kant each gave his own answer in a line still quoted today. Which line did Kant write?",
+   "answer": "Thoughts without content are empty, intuitions without concepts are blind.",
+   "choices": [
+    "No man's knowledge here can go beyond his experience.",
+    "Thoughts without content are empty, intuitions without concepts are blind.",
+    "All our ideas or more feeble perceptions are copies of our impressions or more lively ones.",
+    "Nothing is in the intellect that was not first in the senses, except the intellect itself."
+   ],
+   "context": "Kant wrote it in the Critique of Pure Reason (A51/B75, Kemp Smith's translation) and went on: 'The understanding can intuit nothing, the senses can think nothing. Only through their union can knowledge arise.' So he answered both sides: Locke in his Essay (1689) and Hume in his Enquiry (1748) traced all ideas to experience, and Leibniz, in his New Essays (finished 1704, printed 1765), added to the old saying that nothing is in the intellect that was not first in the senses the words 'except the intellect itself'."
+  },
+  "first_hash": "ae494c52cb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ae494c52cb",
+    "was": {
+     "question": "Philosophers of the 1600s and 1700s argued hard over whether knowledge comes from the senses, from the mind itself, or from both. John Locke, Gottfried Leibniz, David Hume and Immanuel Kant each gave his own answer in a line still quoted today. Which line did Kant write?",
+     "answer": "Thoughts without content are empty, intuitions without concepts are blind.",
+     "choices": [
+      "No man's knowledge here can go beyond his experience.",
+      "Thoughts without content are empty, intuitions without concepts are blind.",
+      "All our ideas or more feeble perceptions are copies of our impressions or more lively ones.",
+      "Nothing is in the intellect that was not first in the senses, except the intellect itself."
+     ],
+     "context": "Kant wrote it in the Critique of Pure Reason (A51/B75, Kemp Smith's translation) and went on: 'The understanding can intuit nothing, the senses can think nothing. Only through their union can knowledge arise.' So he answered both sides: Locke in his Essay (1689) and Hume in his Enquiry (1748) traced all ideas to experience, and Leibniz, in his New Essays (finished 1704, printed 1765), added to the old saying that nothing is in the intellect that was not first in the senses the words 'except the intellect itself'."
+    },
+    "why": "The stem said that each man had an answer but not which, and Leibniz's line also says \"both.\" Each man's view is told now, and the three hard words are explained. Key and choices kept."
+   },
+   {
+    "round": "q48",
+    "from": "fc28c3bdf7",
+    "was": {
+     "question": "Philosophers of the 1600s and 1700s argued over where our knowledge comes from. John Locke and David Hume said that all our ideas come to us through experience. Gottfried Leibniz granted that we need the senses, but he held that the mind has something of its own from the start. Then Immanuel Kant, a German professor, gave an answer of a new kind. Knowing takes two partners, he said. The senses put a thing before us, and the understanding thinks about it. Neither can do the other's work, and neither one alone gives us any knowledge. Each of the four wrote a line that is still quoted. (In these lines the intellect is the power to think, an impression is what we see or feel at the moment, and an intuition is not a hunch but the plain sight or feel of a thing.) Which line is Kant's?",
+     "answer": "Thoughts without content are empty, intuitions without concepts are blind.",
+     "choices": [
+      "No man's knowledge here can go beyond his experience.",
+      "Thoughts without content are empty, intuitions without concepts are blind.",
+      "All our ideas or more feeble perceptions are copies of our impressions or more lively ones.",
+      "Nothing is in the intellect that was not first in the senses, except the intellect itself."
+     ],
+     "context": "A concept is a general idea, such as \"tree.\" If the senses never gave us anything, our concepts would have nothing to be about, and they would be empty. If we had no concepts, we would stare at things and understand nothing, as good as blind. \"Only through their union can knowledge arise,\" Kant wrote in the Critique of Pure Reason. The line that ends with experience is Locke's, and the one about copies is Hume's. Leibniz took an old saying, that nothing is in the intellect that was not first in the senses, and added the last four words."
+    },
+    "why": "the brackets made one long closing sentence of it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says that each had an answer but not which was Kant's, and the Leibniz line also says 'both'. Say that Kant, a German professor of the 1700s, held that neither the senses nor the mind can give knowledge alone, that they must work together, and that by 'intuition' he meant what the senses bring in."
+  },
+  "check": {
+   "of": "023defa2f8dc",
+   "round": "k16",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/kant-what-can-we-know/facts.md"
+   ]
+  }
+ }
+}

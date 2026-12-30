@@ -1,0 +1,220 @@
+{
+ "f9e539c774": {
+  "first": {
+   "question": "A young cave tetra in Mexico starts to grow eyes, but they soon stop growing, shrink and sink under its skin. Yoshiyuki Yamamoto and William Jeffery took the lens from the eye of a young river tetra, the same species, and set it into one eye of a young cave tetra. What happened to that eye?",
+   "answer": "It grew large, with a pupil and an iris",
+   "choices": [
+    "It grew large, with a pupil and an iris",
+    "It shrank and sank under the skin anyway",
+    "Its new lens died, just as its own had",
+    "The lens grew, but the eye around it shrank"
+   ],
+   "context": "In a cave tetra the lens dies soon after the eye begins to form. With a river tetra's lens, an eye began to grow out from under the flap of skin within eight days, and after two months the fish had a large eye with a pupil, a cornea and an iris, though no one could tell whether it saw; a signal from the lens decides whether the eye grows."
+  },
+  "first_hash": "f53e6caf88",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f53e6caf88",
+    "was": {
+     "question": "A young cave tetra in Mexico starts to grow eyes, but they soon stop growing, shrink and sink under its skin. Yoshiyuki Yamamoto and William Jeffery took the lens from the eye of a young river tetra, the same species, and set it into one eye of a young cave tetra. What happened to that eye?",
+     "answer": "It grew large, with a pupil and an iris",
+     "choices": [
+      "It grew large, with a pupil and an iris",
+      "It shrank and sank under the skin anyway",
+      "Its new lens died, just as its own had",
+      "The lens grew, but the eye around it shrank"
+     ],
+     "context": "In a cave tetra the lens dies soon after the eye begins to form. With a river tetra's lens, an eye began to grow out from under the flap of skin within eight days, and after two months the fish had a large eye with a pupil, a cornea and an iris, though no one could tell whether it saw; a signal from the lens decides whether the eye grows."
+    },
+    "why": "The stem never said what the test was for and all four outcomes fitted. It now tells the lens's part, the untouched eye and the result, and asks what the result shows (key changed from the outcome to its meaning)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what was being tested, and all four outcomes fit. Say that in the cave fish the lens dies first and the rest of the eye then shrinks, and that the two men asked whether the rest of the eye was still sound and only lacked a signal from a living lens."
+  },
+  "check": {
+   "of": "ba29d75d6778",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://sciencedaily.com/releases/2000/07/000728082041.htm",
+    "https://science.umd.edu/labs/jeffery/Publications/PDF/Jeffery%20-%20Curr.Topics.Dev.Biol.2009.pdf"
+   ]
+  }
+ },
+ "9c0809678e": {
+  "first": {
+   "question": "Najash rionegrina, a snake that lived in what is now Patagonia more than 90 million years ago, still had a pair of hind legs. Its fossils show something about its hips that no snake living today has. What is it?",
+   "answer": "Hip bones joined to its backbone",
+   "choices": [
+    "Hip bones joined to its backbone",
+    "Hip bones floating loose in its muscles",
+    "Hip bones tucked inside its rib cage",
+    "Hip bones shaped to carry flippers"
+   ],
+   "context": "Najash's pelvis was joined to its spine, and its sturdy legs stood outside the rib cage; no living snake has hips fixed to the backbone. The leftover hip bones of pythons and boas float in the muscle, and the legged fossil snakes found in old sea-floor rocks had their leg bones inside the rib cage."
+  },
+  "first_hash": "fa7795ad94",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fa7795ad94",
+    "was": {
+     "question": "Najash rionegrina, a snake that lived in what is now Patagonia more than 90 million years ago, still had a pair of hind legs. Its fossils show something about its hips that no snake living today has. What is it?",
+     "answer": "Hip bones joined to its backbone",
+     "choices": [
+      "Hip bones joined to its backbone",
+      "Hip bones floating loose in its muscles",
+      "Hip bones tucked inside its rib cage",
+      "Hip bones shaped to carry flippers"
+     ],
+     "context": "Najash's pelvis was joined to its spine, and its sturdy legs stood outside the rib cage; no living snake has hips fixed to the backbone. The leftover hip bones of pythons and boas float in the muscle, and the legged fossil snakes found in old sea-floor rocks had their leg bones inside the rib cage."
+    },
+    "why": "The stem never said what living snakes have, or that this one lived on land: now it tells of the loose scraps and of legs that worked, so the joint can be reasoned out. The ribs and the muscles replace two choices that the new stem rules out. Pythons are not named, for a sibling keys them."
+   },
+   {
+    "round": "p2",
+    "from": "2f89765955",
+    "was": {
+     "question": "Snakes are descended from lizard-like animals that walked on four legs. A few kinds of snake alive today still have scraps of hip bone and two tiny thigh bones, but these lie loose in the muscles, so they can neither hold the snake up nor push it along. Najash rionegrina was a snake that lived on land in what is now Patagonia, in South America, more than 90 million years ago. It had sturdy hind legs. One of the scientists who described it judged that the legs still worked, though nobody knows for certain what it did with them. How did its hip bones differ from those of a snake alive today?",
+     "answer": "They were joined to its backbone",
+     "choices": [
+      "They were joined to its backbone",
+      "They were joined to its ribs",
+      "They were held by thicker muscles",
+      "They were shaped to carry flippers"
+     ],
+     "context": "A leg can push a body along only if its push reaches the backbone, as it does through the hips of a lizard or a person. Najash is the only snake known, living or fossil, whose hips are joined to its backbone, and its legs stood outside the rib cage. Other fossil snakes with hind legs, found in rocks laid down in the sea, had no such joint, and their leg bones lay inside the rib cage."
+    },
+    "why": "boas and pythons are many; \"only if\" is too sweeping; later work disputes the \"only\""
+   },
+   {
+    "round": "p3",
+    "from": "9c0809678e",
+    "was": {
+     "question": "Snakes are descended from lizard-like animals that walked on four legs. Some kinds of snake alive today still have scraps of hip bone and two tiny thigh bones, but these lie loose in the muscles, so they can neither hold the snake up nor push it along. Najash rionegrina was a snake that lived on land in what is now Patagonia, in South America, more than 90 million years ago. It had sturdy hind legs. One of the scientists who described it judged that the legs still worked, though nobody knows for certain what it did with them. How did its hip bones differ from those of a snake alive today?",
+     "answer": "They were joined to its backbone",
+     "choices": [
+      "They were joined to its backbone",
+      "They were joined to its ribs",
+      "They were held by thicker muscles",
+      "They were shaped to carry flippers"
+     ],
+     "context": "A leg pushes a body along best when its push reaches the backbone, as it does through the hips of a lizard or a person. The two scientists who described Najash knew of no other snake, living or fossil, whose hips were joined to its backbone, and its legs stood outside the rib cage. Other fossil snakes with hind legs, found in rocks laid down in the sea, had no such joint, and their leg bones lay inside the rib cage."
+    },
+    "why": "thicker muscles may be true"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that it lived on land and that some snakes today, such as pythons, still have scraps of hip bone but cannot stand or push on them; then ask how its hips differed. Now I must know what living snakes have before I can say what they lack."
+  },
+  "check": {
+   "of": "bc0400f3f562",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Najash",
+    "https://grokipedia.com/page/Najash"
+   ]
+  }
+ },
+ "261380a9f7": {
+  "first": {
+   "question": "An ostrich's wings stretch about 2 metres from tip to tip. Nina Schaller's team spent a long time watching hand-raised ostriches run. What do the wings do as the bird runs?",
+   "answer": "They help it brake and turn sharply",
+   "choices": [
+    "They help it brake and turn sharply",
+    "They beat hard to add speed on the straight",
+    "They stay folded tight against its body",
+    "They lift it into short, low glides"
+   ],
+   "context": "The ostriches used their wings as rudders and brakes whenever they stopped hard, swerved or zigzagged, and air-stream tests showed the wings can work the air well. The wings have other jobs as well: they cover the bare skin of the thighs to keep the bird warm, and a male shows them off in courtship."
+  },
+  "first_hash": "8e1ef40d66",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8e1ef40d66",
+    "was": {
+     "question": "An ostrich's wings stretch about 2 metres from tip to tip. Nina Schaller's team spent a long time watching hand-raised ostriches run. What do the wings do as the bird runs?",
+     "answer": "They help it brake and turn sharply",
+     "choices": [
+      "They help it brake and turn sharply",
+      "They beat hard to add speed on the straight",
+      "They stay folded tight against its body",
+      "They lift it into short, low glides"
+     ],
+     "context": "The ostriches used their wings as rudders and brakes whenever they stopped hard, swerved or zigzagged, and air-stream tests showed the wings can work the air well. The wings have other jobs as well: they cover the bare skin of the thighs to keep the bird warm, and a male shows them off in courtship."
+    },
+    "why": "Beating the wings for speed fitted as well as steering. The stem now says what the feathers and breast cannot do and that the bird zigzags at speed; \"stay folded\" went, since the stem rules it out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Beating the wings for speed fits the stem as well as steering does. Say that the ostrich cannot fly, that its feathers are loose and soft and its wing muscles too weak to push so heavy a bird, and that at its top speed it must swerve and stop to dodge a hunter."
+  },
+  "check": {
+   "of": "58288c333ca4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2010/06/100630213614.htm",
+    "https://en.wikipedia.org/wiki/Common_ostrich"
+   ]
+  }
+ },
+ "705436318f": {
+  "first": {
+   "question": "An olm, a pale salamander of the flooded caves of south-eastern Europe, spends nearly all its life in the dark waters under the rock. A young olm has normal eyes, but they waste away within months, and skin grows over them. What does an olm do when a light shines on it?",
+   "answer": "It moves away from the light",
+   "choices": [
+    "It moves away from the light",
+    "It takes no notice of the light",
+    "It swims up toward the light",
+    "It freezes until the light is gone"
+   ],
+   "context": "The olm's buried eyes still sense light, and so does its skin, so it shies away into the dark. Left in the light for long, its pale skin slowly darkens, and back in the dark it pales again."
+  },
+  "first_hash": "e0ca9d2c9c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e0ca9d2c9c",
+    "was": {
+     "question": "An olm, a pale salamander of the flooded caves of south-eastern Europe, spends nearly all its life in the dark waters under the rock. A young olm has normal eyes, but they waste away within months, and skin grows over them. What does an olm do when a light shines on it?",
+     "answer": "It moves away from the light",
+     "choices": [
+      "It moves away from the light",
+      "It takes no notice of the light",
+      "It swims up toward the light",
+      "It freezes until the light is gone"
+     ],
+     "context": "The olm's buried eyes still sense light, and so does its skin, so it shies away into the dark. Left in the light for long, its pale skin slowly darkens, and back in the dark it pales again."
+    },
+    "why": "By the old stem the olm was blind, so \"takes no notice\" fitted best. The stem now tells that it swims away from light and asks what senses it, with the slow darkening all over as the clue (key changed from the deed to its cause)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "By the stem the animal is blind, so 'it takes no notice' fits best. Say that its skin, and what is left of the eyes beneath it, can still sense light, and that light means the open water outside the cave, where fish and birds would eat it; or ask how it can still sense light."
+  },
+  "check": {
+   "of": "b04d58e2e41a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olm",
+    "https://amphibiaweb.org/species/4229",
+    "https://animaldiversity.org/accounts/Proteus_anguinus/",
+    "https://www.pubmed.gov/38329178/"
+   ]
+  }
+ }
+}

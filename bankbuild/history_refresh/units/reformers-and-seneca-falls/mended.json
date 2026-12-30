@@ -1,0 +1,284 @@
+{
+ "4716a397e8": {
+  "first": {
+   "question": "Charles Finney had been a lawyer before he became the best-known preacher of the Second Great Awakening, the wave of religious revivals that swept the country in the early 1800s. Anyone could choose to turn from sin, he told the crowds, and then had work to do in the world. Other ministers met him at New Lebanon, New York, in July 1827 to argue over how he ran his meetings. By Finney's account, Lyman Beecher of Boston spoke at length against one thing that Finney allowed. What was it?",
+   "answer": "Women prayed aloud in front of men",
+   "choices": [
+    "Rich and poor shared the same pews",
+    "Children stood up and preached",
+    "Women prayed aloud in front of men",
+    "Black and white people sat together"
+   ],
+   "context": "Beecher said that the Bible forbade it, as he had in a letter that January. Another minister answered that Saint Paul had only told women to cover their heads when they prayed, and Finney did not stop. Beecher had helped to found the American Temperance Society the year before, and people stirred by the revivals went on to fight strong drink and slavery."
+  },
+  "first_hash": "7e3d3b04d8",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7e3d3b04d8",
+    "was": {
+     "question": "Charles Finney had been a lawyer before he became the best-known preacher of the Second Great Awakening, the wave of religious revivals that swept the country in the early 1800s. Anyone could choose to turn from sin, he told the crowds, and then had work to do in the world. Other ministers met him at New Lebanon, New York, in July 1827 to argue over how he ran his meetings. By Finney's account, Lyman Beecher of Boston spoke at length against one thing that Finney allowed. What was it?",
+     "answer": "Women prayed aloud in front of men",
+     "choices": [
+      "Rich and poor shared the same pews",
+      "Children stood up and preached",
+      "Women prayed aloud in front of men",
+      "Black and white people sat together"
+     ],
+     "context": "Beecher said that the Bible forbade it, as he had in a letter that January. Another minister answered that Saint Paul had only told women to cover their heads when they prayed, and Finney did not stop. Beecher had helped to found the American Temperance Society the year before, and people stirred by the revivals went on to fight strong drink and slavery."
+    },
+    "why": "Several things would have shocked a minister in 1827, and nothing pointed to women. What Finney allowed and what Beecher said are in the stem now, and the question asks what came of it: women who spoke in public against slavery, and churchmen who said the same of them."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Black and white people sitting together, or children preaching, would have shocked ministers in 1827 too, and nothing here points to women. Say what most churches held then: that at a meeting of both, only the men should speak or lead."
+  },
+  "check": {
+   "of": "ee1bb7a9ec36",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The letter is dated June 28, 1837, and both quotations are in it. The sisters spoke first to women alone and then to mixed crowds. They ran no newspaper and no college, and no page read has them hiding runaways.",
+   "sources": [
+    "https://users.wfu.edu/zulick/340/pastoralletter.html",
+    "https://grokipedia.com/page/Grimk%C3%A9_sisters",
+    "https://www.teachushistory.org/node/198"
+   ]
+  }
+ },
+ "4ede2458c6": {
+  "first": {
+   "question": "Americans drank far more 200 years ago than they do now, and by custom a shipbuilder gave his men free liquor every working day. The temperance movement, which would ask people to sign a pledge to give up strong drink, was just getting started. Thacher Magoun of Medford, Massachusetts, stopped the free liquor in his yard in 1817. The words \"No Rum\" went up all over the place, and some of the men refused to work. What else did they lose along with the rum?",
+   "answer": "Their breaks during the day",
+   "choices": [
+    "Part of their weekly pay",
+    "Their breaks during the day",
+    "Their pay for rainy days",
+    "Their holiday on Saturdays"
+   ],
+   "context": "Work ran from sunrise to sunset, and the men rested when the liquor came around, at eleven and at four. They gave in, and a ship was built without a drop. The historian W. J. Rorabaugh worked out that Americans of fifteen and over drank about seven gallons of pure alcohol each in 1830, nearly three times as much as now. More than a million people had signed the pledge by the middle of the 1830s, and by 1845 Americans drank under two gallons each."
+  },
+  "first_hash": "3435b18131",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3435b18131",
+    "was": {
+     "question": "Americans drank far more 200 years ago than they do now, and by custom a shipbuilder gave his men free liquor every working day. The temperance movement, which would ask people to sign a pledge to give up strong drink, was just getting started. Thacher Magoun of Medford, Massachusetts, stopped the free liquor in his yard in 1817. The words \"No Rum\" went up all over the place, and some of the men refused to work. What else did they lose along with the rum?",
+     "answer": "Their breaks during the day",
+     "choices": [
+      "Part of their weekly pay",
+      "Their breaks during the day",
+      "Their pay for rainy days",
+      "Their holiday on Saturdays"
+     ],
+     "context": "Work ran from sunrise to sunset, and the men rested when the liquor came around, at eleven and at four. They gave in, and a ship was built without a drop. The historian W. J. Rorabaugh worked out that Americans of fifteen and over drank about seven gallons of pure alcohol each in 1830, nearly three times as much as now. More than a million people had signed the pledge by the middle of the 1830s, and by 1845 Americans drank under two gallons each."
+    },
+    "why": "The stem never said that the liquor came at set hours, so lost pay fitted as well as lost breaks. It now gives the hours and the length of the day, and the source's own point, that the working day grew longer though the hours did not change, and asks how."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how the custom worked: at set hours each day the men put down their tools and drank. Say too that he did not cut their pay, for 'part of their weekly pay' fits as well."
+  },
+  "check": {
+   "of": "88b92ba3e2b4",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The old labor history says it plainly: the two drinks were 'periods of rest', eleven in the forenoon and four in the afternoon, temperance men were angry, and 'all gave in'.",
+   "sources": [
+    "https://profleroy.blogspot.com/2016/09/shipbuilders-strike-in-1817-over.html"
+   ]
+  }
+ },
+ "94084aaf39": {
+  "first": {
+   "question": "Horace Mann gave up his law practice in 1837 to be the first secretary of the board of education in Massachusetts. He wanted schools paid for by taxes, where rich and poor children would learn together. In July 1839 a school of another kind opened in the town of Lexington, and it was the first of its kind that any state had paid for. Only three pupils came on the first day. Whom was it for?",
+   "answer": "Young people who hoped to teach",
+   "choices": [
+    "Children who worked in the mills",
+    "Children who could not hear",
+    "Grown people who could not read",
+    "Young people who hoped to teach"
+   ],
+   "context": "It was called a normal school, and the state soon paid for two more. Mann called education \"the great equalizer of the conditions of men.\" Boston's schoolmasters attacked him when he spoke against whipping pupils, and some churchmen attacked him because his schools taught no one church's beliefs. Massachusetts did not make parents send their children to school until 1852, after he had left the post."
+  },
+  "first_hash": "a5b8ac7228",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "a5b8ac7228",
+    "was": {
+     "question": "Horace Mann gave up his law practice in 1837 to be the first secretary of the board of education in Massachusetts. He wanted schools paid for by taxes, where rich and poor children would learn together. In July 1839 a school of another kind opened in the town of Lexington, and it was the first of its kind that any state had paid for. Only three pupils came on the first day. Whom was it for?",
+     "answer": "Young people who hoped to teach",
+     "choices": [
+      "Children who worked in the mills",
+      "Children who could not hear",
+      "Grown people who could not read",
+      "Young people who hoped to teach"
+     ],
+     "context": "It was called a normal school, and the state soon paid for two more. Mann called education \"the great equalizer of the conditions of men.\" Boston's schoolmasters attacked him when he spoke against whipping pupils, and some churchmen attacked him because his schools taught no one church's beliefs. Massachusetts did not make parents send their children to school until 1852, after he had left the post."
+    },
+    "why": "A school for the deaf or for grown people fitted as well, and the reader had to make the link to teachers alone. The stem now says that the free schools depended on this one, and two choices are replaced by live ones."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A school for the deaf or for mill children fits a school of another kind as well. Make the link, for example: hundreds of new classrooms would be no use, Mann said, while anyone at all could be hired to stand in front of them."
+  },
+  "check": {
+   "of": "1dfa9b900a5b",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The thought given to Mann is from his address at the Bridgewater normal school in 1846 (without such schools 'free schools themselves would be shorn of their strength'). It was seen in a search extract only, but it agrees with everything else read of him.",
+   "sources": [
+    "https://search.library.wisc.edu/digital/AFMLJNVST2GMHT85/text/AVIU5UBDYYIG3G8B",
+    "https://grokipedia.com/page/Horace_Mann",
+    "https://www.pbs.org/onlyateacher/horace.html"
+   ]
+  }
+ },
+ "84a7e4caeb": {
+  "first": {
+   "question": "Dorothea Dix went through the jails and poorhouses of Massachusetts and told its lawmakers in 1843 how the mentally ill were kept there. \"I tell what I have seen,\" she wrote. Later she asked Congress for millions of acres of public land, to pay for the care of the mentally ill in every state, and both houses voted for it in 1854. President Franklin Pierce said that he felt deep sympathy for the purpose of the bill, but he found no power for it in the Constitution, and he vetoed it. What did he warn would happen if the government in Washington paid?",
+   "answer": "The states would stop caring for their own",
+   "choices": [
+    "The states would quarrel over their shares",
+    "The states would stop caring for their own",
+    "The taxes on farmers would go up",
+    "Rich men would buy up the land for little"
+   ],
+   "context": "If Washington paid, Pierce wrote, \"the fountains of charity will be dried up at home,\" and the states would come to it as \"humble suppliants,\" which means beggars. Too few senators voted to pass the bill over his veto. Dix went on from state to state, and she helped to start or enlarge more than thirty hospitals."
+  },
+  "first_hash": "d5f3b686cc",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d5f3b686cc",
+    "was": {
+     "question": "Dorothea Dix went through the jails and poorhouses of Massachusetts and told its lawmakers in 1843 how the mentally ill were kept there. \"I tell what I have seen,\" she wrote. Later she asked Congress for millions of acres of public land, to pay for the care of the mentally ill in every state, and both houses voted for it in 1854. President Franklin Pierce said that he felt deep sympathy for the purpose of the bill, but he found no power for it in the Constitution, and he vetoed it. What did he warn would happen if the government in Washington paid?",
+     "answer": "The states would stop caring for their own",
+     "choices": [
+      "The states would quarrel over their shares",
+      "The states would stop caring for their own",
+      "The taxes on farmers would go up",
+      "Rich men would buy up the land for little"
+     ],
+     "context": "If Washington paid, Pierce wrote, \"the fountains of charity will be dried up at home,\" and the states would come to it as \"humble suppliants,\" which means beggars. Too few senators voted to pass the bill over his veto. Dix went on from state to state, and she helped to start or enlarge more than thirty hospitals."
+    },
+    "why": "The stem did not say who cared for such people until then, and \"their own\" in the key was not clear. It now says that each state looked after its own, and that Pierce thought the gift would harm charity; the choices are four things that states might do."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who had looked after such people until then: each state and town paid for its own poor and sick. Without that, a quarrel over shares or rich men buying up the land fits too."
+  },
+  "check": {
+   "of": "09ee99647ffe",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Pierce's veto of May 3, 1854 says that the bill 'would in the end be prejudicial rather than beneficial in the noble offices of charity' and that many states had already begun such 'munificent establishments'. None of the three wrong choices is in it.",
+   "sources": [
+    "https://www.presidency.ucsb.edu/documents/veto-message-445"
+   ]
+  }
+ },
+ "8db2a32bf3": {
+  "first": {
+   "question": "Thomas Gallaudet, a young minister in Hartford, Connecticut, had a neighbor whose daughter was deaf. The country had no lasting school for deaf children, so he sailed to Britain in 1815 to learn how to teach them. The Braidwood family ran the best-known schools for the deaf there. They would teach him only if he stayed for years as an assistant and swore to keep their method a secret, and he would not. He came home with a deaf teacher, and their school opened in Hartford in 1817. American Sign Language grew up there, partly from signs that the pupils brought from home. From which country did many of the other signs come?",
+   "answer": "France",
+   "choices": [
+    "Britain",
+    "Germany",
+    "France",
+    "Spain"
+   ],
+   "context": "The teacher was Laurent Clerc, from a school in Paris that used signs. He and Gallaudet taught each other on the 52 days at sea. People who use American Sign Language cannot easily follow the sign language of Britain, though both countries speak English."
+  },
+  "first_hash": "e7efee3ad6",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e7efee3ad6",
+    "was": {
+     "question": "Thomas Gallaudet, a young minister in Hartford, Connecticut, had a neighbor whose daughter was deaf. The country had no lasting school for deaf children, so he sailed to Britain in 1815 to learn how to teach them. The Braidwood family ran the best-known schools for the deaf there. They would teach him only if he stayed for years as an assistant and swore to keep their method a secret, and he would not. He came home with a deaf teacher, and their school opened in Hartford in 1817. American Sign Language grew up there, partly from signs that the pupils brought from home. From which country did many of the other signs come?",
+     "answer": "France",
+     "choices": [
+      "Britain",
+      "Germany",
+      "France",
+      "Spain"
+     ],
+     "context": "The teacher was Laurent Clerc, from a school in Paris that used signs. He and Gallaudet taught each other on the 52 days at sea. People who use American Sign Language cannot easily follow the sign language of Britain, though both countries speak English."
+    },
+    "why": "The stem left him in Britain, so Britain fitted best. It now says that he crossed the Channel to a school that taught by signs and brought its teacher home, and Britain is no longer a choice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "By the stem he sails to Britain and comes home with a deaf teacher, so Britain fits best. Say that he crossed to another country, whose school for the deaf taught by signs and let him in freely, and that the teacher came from there; and drop Britain from the choices."
+  },
+  "check": {
+   "of": "2bad69d92e68",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Sicard met Gallaudet in London and invited him to Paris. No page read takes him to Germany, Spain or Italy.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Hopkins_Gallaudet",
+    "https://grokipedia.com/page/American_Sign_Language"
+   ]
+  }
+ },
+ "a804f4f38b": {
+  "first": {
+   "question": "Elizabeth Cady Stanton wrote a Declaration of Sentiments for the women's rights convention at Seneca Falls, New York, in July 1848. She took the Declaration of Independence as her pattern. \"All men and women are created equal,\" hers says, and where Thomas Jefferson had listed the wrongs that King George did to the colonies, she listed the wrongs that man did to woman. He had taken from her \"all right in property,\" it says, \"even to\" one thing more. What was it?",
+   "answer": "The wages she earned",
+   "choices": [
+    "The clothes she wore",
+    "The wages she earned",
+    "The land she inherited",
+    "The house she kept"
+   ],
+   "context": "A husband owned his wife's pay by law, and New York did not change that until 1860. Charlotte Woodward, about nineteen, sewed gloves at home for money that \"could never be mine,\" and she signed the Declaration. Of the hundred people who signed it, she is the only one known to have lived to see women win the vote across the country in 1920."
+  },
+  "first_hash": "4715a952f7",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4715a952f7",
+    "was": {
+     "question": "Elizabeth Cady Stanton wrote a Declaration of Sentiments for the women's rights convention at Seneca Falls, New York, in July 1848. She took the Declaration of Independence as her pattern. \"All men and women are created equal,\" hers says, and where Thomas Jefferson had listed the wrongs that King George did to the colonies, she listed the wrongs that man did to woman. He had taken from her \"all right in property,\" it says, \"even to\" one thing more. What was it?",
+     "answer": "The wages she earned",
+     "choices": [
+      "The clothes she wore",
+      "The wages she earned",
+      "The land she inherited",
+      "The house she kept"
+     ],
+     "context": "A husband owned his wife's pay by law, and New York did not change that until 1860. Charlotte Woodward, about nineteen, sewed gloves at home for money that \"could never be mine,\" and she signed the Declaration. Of the hundred people who signed it, she is the only one known to have lived to see women win the vote across the country in 1920."
+    },
+    "why": "The stem never told the law, and the clothes that a wife wore ended the line as well as her wages did. The old rule and New York's new law are in the stem now, and each wrong choice is a thing that the new law let her keep."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the rule was: in most states, what a wife had became her husband's when they married. Then point past clothes, which he owned by the same law: some wives now worked in mills or took in sewing. Or drop 'The clothes she wore' from the choices."
+  },
+  "check": {
+   "of": "2fbccc05feec",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "New York's act of April 7, 1848 covers what a wife owned at marriage and what she got by gift or bequest from anyone but her husband. It does not name wages, so all three wrong choices are things that she could now keep.",
+   "sources": [
+    "https://www.womenshistory.org/resources/primary-source/act-effectual-protection-property-married-women",
+    "https://en.wikipedia.org/wiki/Married_Women%27s_Property_Acts_in_the_United_States"
+   ]
+  }
+ }
+}

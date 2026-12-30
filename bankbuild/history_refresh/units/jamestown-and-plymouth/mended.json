@@ -1,0 +1,96 @@
+{
+ "6479bcc8a8": {
+  "first": {
+   "question": "John White, governor of the English colony at Roanoke, sailed home for supplies in 1587. A war with Spain kept him away for three years. When he came back, the settlers were gone, his little granddaughter among them, and the word CROATOAN was cut into a post. What did White believe had happened when he read it?",
+   "answer": "They had moved to a nearby island",
+   "choices": [
+    "Spanish soldiers had captured them",
+    "They had moved to a nearby island",
+    "They had built a ship and sailed home",
+    "They had moved far up a river"
+   ],
+   "context": "Croatoan was an island where friendly people lived, and the settlers had agreed to carve the name of the place if they moved, with a cross if they were in danger. White found no cross, and the houses had been taken down. A storm kept him from going to the island, and no one has ever proved what became of the Lost Colony."
+  },
+  "first_hash": "d087ddb591",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "d087ddb591",
+    "was": {
+     "question": "John White, governor of the English colony at Roanoke, sailed home for supplies in 1587. A war with Spain kept him away for three years. When he came back, the settlers were gone, his little granddaughter among them, and the word CROATOAN was cut into a post. What did White believe had happened when he read it?",
+     "answer": "They had moved to a nearby island",
+     "choices": [
+      "Spanish soldiers had captured them",
+      "They had moved to a nearby island",
+      "They had built a ship and sailed home",
+      "They had moved far up a river"
+     ],
+     "context": "Croatoan was an island where friendly people lived, and the settlers had agreed to carve the name of the place if they moved, with a cross if they were in danger. White found no cross, and the houses had been taken down. A storm kept him from going to the island, and no one has ever proved what became of the Lost Colony."
+    },
+    "why": "One word on a post meant nothing to a reader who was not told of the sign they had agreed on or what Croatoan was. Both are now in the stem, and each wrong choice is a misreading that the missing cross rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that before he left they had agreed to carve the name of the place if they moved, with a cross if they were in danger, that he found no cross, and that Croatoan was where a friendly people lived. As told, a move up a river or capture by the Spanish, with whom England was at war, fits too."
+  },
+  "check": {
+   "of": "5cbcb6eba64d",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "White's own words bear out the token, the cross and his joy at 'their safe being at Croatoan'.",
+   "sources": [
+    "https://encyclopediavirginia.org/primary-documents/john-white-returns-to-roanoke-an-excerpt-from-the-fift-voyage-of-master-john-white-into-the-west-indies-and-parts-of-america-called-virginia-in-the-yeere-1590-1600/"
+   ]
+  }
+ },
+ "bf43ef06a1": {
+  "first": {
+   "question": "The Mayflower lay at anchor off Cape Cod. Before the passengers went ashore to live, forty-one of the men signed a short paper that is remembered as the Mayflower Compact. What did they promise to do?",
+   "answer": "Make fair laws together and obey them",
+   "choices": [
+    "Pay back the merchants who sent them",
+    "Make fair laws together and obey them",
+    "Live in peace with the people nearby",
+    "Share all their food until the spring"
+   ],
+   "context": "A compact is an agreement. Some passengers had said that no one would have the power to command them on shore, so the men agreed to govern themselves by \"just and equal laws,\" and Plymouth lived under that promise until 1691. They did owe money to merchants in London, and they made peace with their neighbors the next spring, but those were separate agreements."
+  },
+  "first_hash": "8dec9f9c67",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "8dec9f9c67",
+    "was": {
+     "question": "The Mayflower lay at anchor off Cape Cod. Before the passengers went ashore to live, forty-one of the men signed a short paper that is remembered as the Mayflower Compact. What did they promise to do?",
+     "answer": "Make fair laws together and obey them",
+     "choices": [
+      "Pay back the merchants who sent them",
+      "Make fair laws together and obey them",
+      "Live in peace with the people nearby",
+      "Share all their food until the spring"
+     ],
+     "context": "A compact is an agreement. Some passengers had said that no one would have the power to command them on shore, so the men agreed to govern themselves by \"just and equal laws,\" and Plymouth lived under that promise until 1691. They did owe money to merchants in London, and they made peace with their neighbors the next spring, but those were separate agreements."
+    },
+    "why": "The stem never said what trouble the paper was meant to stop, so any good promise fitted. The trouble has come forward from the context, and the wrong choices are now other ways to meet it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the trouble was: 'They had landed far from the place where they had leave to settle, and some of the passengers said that nobody there had the right to command them.' As told, sharing food in winter or paying back the merchants would be just as good a promise."
+  },
+  "check": {
+   "of": "1a8999ed1e4b",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Mayflower_Compact",
+    "https://en.wikipedia.org/wiki/Mayflower_Compact",
+    "https://avalon.law.yale.edu/17th_century/mayflower.asp"
+   ]
+  }
+ }
+}

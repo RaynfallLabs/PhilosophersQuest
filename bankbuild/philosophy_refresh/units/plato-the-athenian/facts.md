@@ -193,3 +193,23 @@ F51. QUOTATION. Cicero, On the Nature of the Gods 1.10 (Loeb 1933): "In discussi
 
 F52. Diogenes Laertius 3.37 (Hicks) hedges the wax tablets: "Some say that Philippus of Opus copied out the Laws, which were left upon waxen tablets." Told as "by an ancient report". Diogenes Laertius 3.18 (Hicks): "He made three voyages to Sicily, the first time to see the island and the craters of Etna" (wrong choice for why he sailed to Dionysius II).
    https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_III
+
+## Added in the mending (2026-12-27)
+
+F53. QUOTATION. Plato on why mathematics matters, Republic VII (Jowett), about 525b-527b: "we must endeavour to persuade those who are prescribe [sic, "prescribed"] to be the principal men of our State to go and learn arithmetic", and "they must carry on the study until they see the nature of numbers with the mind only"; arithmetic has a great effect, "compelling the soul to reason about abstract number, and rebelling against the introduction of visible or tangible objects into the argument"; and "the knowledge at which geometry aims is knowledge of the eternal, and not of aught perishing and transient." In plain words: mathematics trains the mind to reason about things no one can see or touch, so future rulers should learn it.
+   https://classics.mit.edu/Plato/republic.8.vii.html
+
+F54. STORY (Plutarch, Dion 5.6, Perrin): Dionysius I privately asked Pollis to kill Plato on the voyage if he could, "but if not, at all events to sell him into slavery", since Plato "would take no harm, but would be quite as happy, being a just man, even if he should become a slave." It turns against Plato what he had just argued, that the life of the just is blessed (F15, F50). Clough's translation has the same story ("if not, to be sure to sell him for a slave"). Plutarch adds that Aegina, at war with Athens, had decreed that any Athenian taken on the island should be sold.
+   https://cts.perseids.org/read/greekLit/tlg0007/tlg060/perseus-eng2/5.2-5.6 ; https://en.wikisource.org/wiki/Plutarch%27s_Lives_(Clough)/Life_of_Dion
+
+F55. QUOTATION. The Seventh Letter on why Plato answered Dion's call (Harward): "if ever anyone was to try to carry out in practice my ideas about laws and constitutions, now was the time"; he feared to seem to himself "wholly and solely a mere man of words" (F20). So his ideas had not yet been tried in any city. Plato by then had his own school: he founded the Academy about 387 BC (pilot three-teachers-of-athens F10), some twenty years before this voyage (367 BC).
+   https://classics.mit.edu/Plato/seventh_letter.html ; https://grokipedia.com/page/Platonic_Academy
+
+F56. QUOTATION. The tale of Cronos, Laws IV 713b-714a (Jowett), told by the Athenian: Cronos knew "that no human nature invested with supreme power is able to order human affairs and not overflow with insolence and wrong. Which reflection led him to appoint not men but demigods, who are of a higher and more divine race, to be the kings and rulers of our cities; he did as we do with flocks of sheep and other tame animals. For we do not appoint oxen to be the lords of oxen, or goats of goats; but we ourselves are a superior race, and rule over them." The spirits gave men "peace and reverence and order and justice never failing". The Athenian then says that cities ruled by "some mortal man and not God" have "no escape from evils and toils", and goes on to law as the thing to be obeyed, with the rulers as "servants or ministers of the law" (715c-d, F25).
+   https://classics.mit.edu/Plato/laws.4.iv.html
+
+F57. In Xenophon's Hiero (Dakyns) the tyrant Hiero complains that he is alone and can trust no one: of trust "the tyrant has the scantiest share"; "I have slaves instead of friends as my companions"; he lives "to dread a crowd, to dread solitude". (Wrong choice "He grows lonely, with no one to trust": a harm to the ruler himself, not Cronos's reason, which is the wrong he does.)
+   https://gutenberg.org/cache/epub/1175/pg1175.txt
+
+F58. QUOTATION. Seventh Letter 326a (Harward), between "one and all misgoverned" and the philosophers in power (F6): "And I was forced to say, when praising true philosophy that it is by this that men are enabled to see what justice in public and private life really is." So what the rulers of the other cities lacked, in the letter, was the sight of justice that philosophy gives.
+   https://classics.mit.edu/Plato/seventh_letter.html

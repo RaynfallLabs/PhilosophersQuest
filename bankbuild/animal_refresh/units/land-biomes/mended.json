@@ -1,0 +1,443 @@
+{
+ "81d9712c1a": {
+  "first": {
+   "question": "Black bears in the oak and beech forests of western Massachusetts mate in early summer, then spend the autumn feasting on acorns and beechnuts. Biologists followed the females through several winters. What did they find after autumns when the trees bore very few nuts?",
+   "answer": "None of the females had cubs",
+   "choices": [
+    "None of the females had cubs",
+    "Each female had a single cub",
+    "The cubs were born in spring",
+    "They had cubs just as usual"
+   ],
+   "context": "After the poor years, not one of the ten females followed had cubs, while after good years 26 of 28 did. A black bear's embryo does not settle in the womb until late in the year, so a mother that has not fattened on the forest's nuts may have no cubs that winter."
+  },
+  "first_hash": "58fc7c9b85",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "58fc7c9b85",
+    "was": {
+     "question": "Black bears in the oak and beech forests of western Massachusetts mate in early summer, then spend the autumn feasting on acorns and beechnuts. Biologists followed the females through several winters. What did they find after autumns when the trees bore very few nuts?",
+     "answer": "None of the females had cubs",
+     "choices": [
+      "None of the females had cubs",
+      "Each female had a single cub",
+      "The cubs were born in spring",
+      "They had cubs just as usual"
+     ],
+     "context": "After the poor years, not one of the ten females followed had cubs, while after good years 26 of 28 did. A black bear's embryo does not settle in the womb until late in the year, so a mother that has not fattened on the forest's nuts may have no cubs that winter."
+    },
+    "why": "He asked how cubs begun in summer could fail in autumn, and one cub fitted as well as none; the finding is now told and its reason asked. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how a bear's pregnancy works: the tiny embryos wait, not growing, until late autumn, and go on only if the mother is fat enough to feed cubs in the den through winter. Say that the biologists looked into the dens for cubs. The choice of a single cub each must also be ruled out or changed."
+  },
+  "check": {
+   "of": "b40e416a0d51",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Elowe and Dodge's own paper (1989) could not be opened, nor could the Forest Service page that the fact sheet quotes for \"26 of 28\" and \"10 of 10\". A later paper gives the same study's figure as 93 percent, which is 26 of 28. No second source was found for the ten females without cubs.",
+   "sources": [
+    "https://www.nps.gov/biso/learn/nature/bearbiology.htm",
+    "https://faculty.cnr.ncsu.edu/christophersdeperno/wp-content/uploads/sites/8/2021/08/PR162-Growth-and-reproduction-by-young-bears-JMAMM.pdf",
+    "https://grokipedia.com/page/American_black_bear"
+   ]
+  }
+ },
+ "1f5e7968ed": {
+  "first": {
+   "question": "A greater roadrunner hunts lizards and snakes in the deserts of the American Southwest, where a scorching day can give way to a cold night. Overnight it lets its body cool by several degrees. How does it warm up again in the morning?",
+   "answer": "It turns its back to the sun and lifts its feathers",
+   "choices": [
+    "It turns its back to the sun and lifts its feathers",
+    "It runs about until its working muscles warm it",
+    "It lies flat on a rock the sun has warmed",
+    "It tucks its bill under a wing until the air warms"
+   ],
+   "context": "Lifting the feathers on its back bares patches of black skin that soak up the sunlight. Robert Ohmart and Ralph Lasiewski found that roadrunners sunning this way kept the fuel they burned at resting levels even on mornings near 9 °C, and letting the body cool at night saves energy too."
+  },
+  "first_hash": "4b61838403",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4b61838403",
+    "was": {
+     "question": "A greater roadrunner hunts lizards and snakes in the deserts of the American Southwest, where a scorching day can give way to a cold night. Overnight it lets its body cool by several degrees. How does it warm up again in the morning?",
+     "answer": "It turns its back to the sun and lifts its feathers",
+     "choices": [
+      "It turns its back to the sun and lifts its feathers",
+      "It runs about until its working muscles warm it",
+      "It lies flat on a rock the sun has warmed",
+      "It tucks its bill under a wing until the air warms"
+     ],
+     "context": "Lifting the feathers on its back bares patches of black skin that soak up the sunlight. Robert Ohmart and Ralph Lasiewski found that roadrunners sunning this way kept the fuel they burned at resting levels even on mornings near 9 °C, and letting the body cool at night saves energy too."
+    },
+    "why": "Running about and lying on a warm rock both fitted; the odd thing it does is now told and the way it works is asked. KEY CHANGED (same fact)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Running about to warm up and lying on a warm rock both fit all that is said. Say that it warms itself without spending food on it, that the morning rocks are still cold, and that the skin of its back is black beneath the feathers."
+  },
+  "check": {
+   "of": "778e15020918",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/5546286",
+    "https://en.wikipedia.org/wiki/Greater_roadrunner",
+    "https://animaldiversity.org/accounts/Geococcyx_californianus/"
+   ]
+  }
+ },
+ "b1f37528c8": {
+  "first": {
+   "question": "A Gila monster, a big lizard of the deserts of the American Southwest, spends most of its life hidden underground. It may get a whole year's food from as few as three or four meals, storing the extra as fat in its thick tail. Where do most of those meals come from?",
+   "answer": "Nests, raided for eggs and newborn young",
+   "choices": [
+    "Nests, raided for eggs and newborn young",
+    "Sunny rocks, stalked for basking lizards",
+    "Cactus plants, stripped of fruit and flowers",
+    "Rain pools, searched for frogs and toads"
+   ],
+   "context": "A Gila monster most often raids the nests of birds, rabbits and rodents, eating eggs, nestlings and newborn young, and takes a lizard only now and then. Most of its time above ground falls in the spring, when the nests are full, and one meal can be about a third of its own weight."
+  },
+  "first_hash": "e1b57b13db",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e1b57b13db",
+    "was": {
+     "question": "A Gila monster, a big lizard of the deserts of the American Southwest, spends most of its life hidden underground. It may get a whole year's food from as few as three or four meals, storing the extra as fat in its thick tail. Where do most of those meals come from?",
+     "answer": "Nests, raided for eggs and newborn young",
+     "choices": [
+      "Nests, raided for eggs and newborn young",
+      "Sunny rocks, stalked for basking lizards",
+      "Cactus plants, stripped of fruit and flowers",
+      "Rain pools, searched for frogs and toads"
+     ],
+     "context": "A Gila monster most often raids the nests of birds, rabbits and rodents, eating eggs, nestlings and newborn young, and takes a lizard only now and then. Most of its time above ground falls in the spring, when the nests are full, and one meal can be about a third of its own weight."
+    },
+    "why": "Stalking lizards fitted a hunter that nobody had called slow; its speed, its way of finding food and its season now settle it, and the cactus choice, dead for a meat-eater, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Stalking basking lizards fits a big venomous hunter. Say that it is a meat-eater, slow and heavy, that cannot run down anything quick, and finds its food by tasting the air with its tongue."
+  },
+  "check": {
+   "of": "69703e5fac6a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://nationalzoo.si.edu/animals/gila-monster",
+    "https://grokipedia.com/page/Gila_monster"
+   ]
+  }
+ },
+ "86f8712ae3": {
+  "first": {
+   "question": "Snowy owls raise their young on the open Arctic tundra, where long, bitter winters and a growing season of under two months keep any tree from taking root. Where does a female snowy owl lay her eggs?",
+   "answer": "In a shallow scrape on a low mound",
+   "choices": [
+    "In a shallow scrape on a low mound",
+    "In a burrow left by an arctic fox",
+    "In an old stick nest on a cliff ledge",
+    "In a hollow she digs in a snowdrift"
+   ],
+   "context": "With no trees to nest in, a snowy owl nests only on the ground. The female picks a dry, windswept rise, such as a hummock, a gravel mound or the top of a boulder, and scrapes a shallow bowl in the turf or bare earth."
+  },
+  "first_hash": "e393cca151",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e393cca151",
+    "was": {
+     "question": "Snowy owls raise their young on the open Arctic tundra, where long, bitter winters and a growing season of under two months keep any tree from taking root. Where does a female snowy owl lay her eggs?",
+     "answer": "In a shallow scrape on a low mound",
+     "choices": [
+      "In a shallow scrape on a low mound",
+      "In a burrow left by an arctic fox",
+      "In an old stick nest on a cliff ledge",
+      "In a hollow she digs in a snowdrift"
+     ],
+     "context": "With no trees to nest in, a snowy owl nests only on the ground. The female picks a dry, windswept rise, such as a hummock, a gravel mound or the top of a boulder, and scrapes a shallow bowl in the turf or bare earth."
+    },
+    "why": "The stem never said what the nest site had to do, so a burrow fitted as well; now the snow-filled dips, the marsh and the foxes settle it, and two choices are new."
+   },
+   {
+    "round": "p3",
+    "from": "86f8712ae3",
+    "was": {
+     "question": "A snowy owl nests on the open Arctic tundra, where no trees can grow. The female usually starts to lay her eggs in May, when snow and ice still fill the dips in the ground. As they melt, many of the dips turn to marsh. Arctic foxes eat the eggs when they can get them, so a mother on her nest needs to see a fox while it is still far off. Where does she lay her eggs?",
+     "answer": "In a shallow scrape on a low mound",
+     "choices": [
+      "In a shallow scrape on a low mound",
+      "In an old burrow dug by a fox",
+      "In tall grass beside a stream",
+      "In a cave she digs in a snowdrift"
+     ],
+     "context": "The top of a mound is the first ground to come clear of the snow in spring, and it stays drier than the ground around it. From up there a mother owl can see a fox coming from a long way off. She scrapes a shallow bowl in the turf or bare earth, and as a rule she puts nothing soft in it. The wind on a mound can also help to keep the mosquitoes away."
+    },
+    "why": "some nests hold a few feathers"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One line on how she nests: 'She sits on her eggs in the open, with a clear view all round for foxes, on a spot the wind keeps free of snow.' As told, a fox's old burrow fits the treeless land just as well."
+  },
+  "check": {
+   "of": "6b91f73666c0",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://audubon.org/field-guide/bird/snowy-owl",
+    "https://sora.unm.edu/sites/default/files/journals/condor/v031n01/p0003-p0012.pdf",
+    "https://animaldiversity.org/accounts/nyctea_scandiaca"
+   ]
+  }
+ },
+ "72da0b68c5": {
+  "first": {
+   "question": "Wolverines, the biggest weasels that live on land, roam northern forests, tundra and high mountains. Jeff Copeland's team gathered records of 562 dens where female wolverines had given birth, across North America and northern Europe, and compared the places where the dens lay. What did every one of the dens have in common?",
+   "answer": "Snow still lay around it late into spring",
+   "choices": [
+    "Snow still lay around it late into spring",
+    "Spruce and fir forest grew all around it",
+    "It lay high on a mountain, above the trees",
+    "Herds of caribou or reindeer lived nearby"
+   ],
+   "context": "A mother wolverine gives birth in late winter, often in a den dug into deep snow. Wolverines den in places as different as forest thickets and boulder fields high in the mountains, but every one of the 562 dens lay where snow lasted from late April to mid-May. Later studies have found a few dens in lowland forest with little spring snow, so scientists still debate how strictly wolverines need it."
+  },
+  "first_hash": "a36e11dc6c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a36e11dc6c",
+    "was": {
+     "question": "Wolverines, the biggest weasels that live on land, roam northern forests, tundra and high mountains. Jeff Copeland's team gathered records of 562 dens where female wolverines had given birth, across North America and northern Europe, and compared the places where the dens lay. What did every one of the dens have in common?",
+     "answer": "Snow still lay around it late into spring",
+     "choices": [
+      "Snow still lay around it late into spring",
+      "Spruce and fir forest grew all around it",
+      "It lay high on a mountain, above the trees",
+      "Herds of caribou or reindeer lived nearby"
+     ],
+     "context": "A mother wolverine gives birth in late winter, often in a den dug into deep snow. Wolverines den in places as different as forest thickets and boulder fields high in the mountains, but every one of the 562 dens lay where snow lasted from late April to mid-May. Later studies have found a few dens in lowland forest with little spring snow, so scientists still debate how strictly wolverines need it."
+    },
+    "why": "Nothing said when or how she dens, so living near caribou fitted too; the season, the tunnels and the middle of May now lead to snow, and the caribou choice is gone."
+   },
+   {
+    "round": "p3",
+    "from": "72da0b68c5",
+    "was": {
+     "question": "A wolverine is a weasel about the size of a medium dog. It lives in northern forests, on the tundra and in high mountains. A mother gives birth toward the end of winter, and she needs dens that will keep her kits warm and hidden until about the middle of May. She usually gets to a den through tunnels that she digs herself, but not in the earth. Jeff Copeland's team compared the places of 562 dens in North America and northern Europe. What did the team find at all of them?",
+     "answer": "Snow that lasted late into spring",
+     "choices": [
+      "Snow that lasted late into spring",
+      "Thick forest that grew all around",
+      "A mountainside above the last trees",
+      "A slope that faced south, into the sun"
+     ],
+     "context": "The tunnels run through snow. Deep snow keeps out the cold and hides the kits from bigger hunters, and the den must not melt away before they can follow their mother. The team laid the places of the dens over satellite pictures of seven springs. Later studies have found a few dens in lowland forest with little spring snow, so scientists still debate how strictly wolverines need it."
+    },
+    "why": "how \"all\" of them was reached"
+   },
+   {
+    "round": "p9",
+    "from": "72da0b68c5",
+    "was": {
+     "question": "A wolverine is a weasel about the size of a medium dog. It lives in northern forests, on the tundra and in high mountains. A mother gives birth toward the end of winter, and she needs dens that will keep her kits warm and hidden until about the middle of May. She usually gets to a den through tunnels that she digs herself, but not in the earth. Jeff Copeland's team compared the places of 562 dens in North America and northern Europe. What did the team find at all of them?",
+     "answer": "Snow that lasted late into spring",
+     "choices": [
+      "Snow that lasted late into spring",
+      "Thick forest that grew all around",
+      "A mountainside above the last trees",
+      "A slope that faced south, into the sun"
+     ],
+     "context": "The tunnels run through snow. Deep snow keeps out the cold and hides the kits from bigger hunters, and the den must not melt away before they can follow their mother. The team laid the places of the dens over satellite pictures of seven springs. A few dens lay outside the snow that the pictures showed, but people had visited those, and they were snow dens too. Later studies have found a few dens in lowland forest with little spring snow, so scientists still debate how strictly wolverines need it."
+    },
+    "why": "Swedish study: far more than few"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say when and how she dens: the kits are born small and white in the hardest part of winter and stay in the den for about two months, and she digs long tunnels to keep them warm and hidden. That answers the 'why', which matters more than the fact, and sets the caribou aside."
+  },
+  "check": {
+   "of": "f83859ba1f85",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://research.fs.usda.gov/treesearch/34712",
+    "https://pubmed.ncbi.nlm.nih.gov/37566106/",
+    "https://canadianfieldnaturalist.ca/index.php/cfn/article/download/2083/2199/9741"
+   ]
+  }
+ },
+ "dd528fb275": {
+  "first": {
+   "question": "A moose of the northern forest lives through the winter on twigs and bark. In summer it wades into lakes and ponds, sometimes diving more than 5 metres down, to eat water plants. Daniel Botkin's team, on an island in Lake Superior, found the water plants rich in one thing the island's land plants hold very little of. What is it?",
+   "answer": "Sodium, a part of table salt",
+   "choices": [
+    "Sodium, a part of table salt",
+    "Potassium, for its nerves and muscles",
+    "Sugar, for quick bursts of energy",
+    "Fat, to store up for the winter"
+   ],
+   "context": "Land plants hold plenty of potassium but very little sodium, while pondweeds and other water plants are far richer in sodium, so a moose loads up on them in summer. The water plants give it more protein too, and moose also lick sodium from salty mineral licks."
+  },
+  "first_hash": "f48f269d0b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f48f269d0b",
+    "was": {
+     "question": "A moose of the northern forest lives through the winter on twigs and bark. In summer it wades into lakes and ponds, sometimes diving more than 5 metres down, to eat water plants. Daniel Botkin's team, on an island in Lake Superior, found the water plants rich in one thing the island's land plants hold very little of. What is it?",
+     "answer": "Sodium, a part of table salt",
+     "choices": [
+      "Sodium, a part of table salt",
+      "Potassium, for its nerves and muscles",
+      "Sugar, for quick bursts of energy",
+      "Fat, to store up for the winter"
+     ],
+     "context": "Land plants hold plenty of potassium but very little sodium, while pondweeds and other water plants are far richer in sodium, so a moose loads up on them in summer. The water plants give it more protein too, and moose also lick sodium from salty mineral licks."
+    },
+    "why": "Potassium fitted all that was told; the licked winter roads now point to salt and to nothing else, and the four choices are built alike."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Potassium fits as well, by all that I am told. Say what the moose does for want of this thing: it licks the bare ground at certain springs, and in winter the roads that people have salted (if that is not too plain, 'the roads after the winter trucks have been by'). Or say that the land plants have plenty of the other three."
+  },
+  "check": {
+   "of": "b037610226d4",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC427100",
+    "https://en.wikipedia.org/wiki/Moose",
+    "https://bioone.org/journals/journal-of-wildlife-management/volume-72/issue-5/2007-504/Behavioral-Adaptations-of-Moose-to-Roadside-Salt-Pools/10.2193/2007-504.short"
+   ]
+  }
+ },
+ "a6cb6cf330": {
+  "first": {
+   "question": "Winter snow can lie deep for months on the northern grasslands of North America, burying the grasses and sedges an American bison lives on. How does a bison feed when snow buries the grass?",
+   "answer": "It swings its head to sweep the snow aside",
+   "choices": [
+    "It swings its head to sweep the snow aside",
+    "It scrapes the snow off with its front hooves",
+    "It lives off the fat stored in its hump",
+    "It switches to the bark and twigs of trees"
+   ],
+   "context": "Big shoulder and neck muscles let a bison swing its huge head from side to side like a snowplough, clearing patches of grass. Its hump is those muscles on long spines, not a store of fat, and most other hoofed animals scrape snow away with their front hooves instead."
+  },
+  "first_hash": "c193c589cd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c193c589cd",
+    "was": {
+     "question": "Winter snow can lie deep for months on the northern grasslands of North America, burying the grasses and sedges an American bison lives on. How does a bison feed when snow buries the grass?",
+     "answer": "It swings its head to sweep the snow aside",
+     "choices": [
+      "It swings its head to sweep the snow aside",
+      "It scrapes the snow off with its front hooves",
+      "It lives off the fat stored in its hump",
+      "It switches to the bark and twigs of trees"
+     ],
+     "context": "Big shoulder and neck muscles let a bison swing its huge head from side to side like a snowplough, clearing patches of grass. Its hump is those muscles on long spines, not a store of fat, and most other hoofed animals scrape snow away with their front hooves instead."
+    },
+    "why": "Hooves and stored fat both fitted; the stem now tells what the hump is made of and that a bison seldom paws, and asks what the hump is for. KEY CHANGED (same fact)."
+   },
+   {
+    "round": "p3",
+    "from": "8605a5025d",
+    "was": {
+     "question": "An American bison lives mostly on grass, and on the northern grasslands of North America snow can bury the grass for months. Most hoofed animals scrape snow away with their front hooves, but a bison seldom does. Over its shoulders stands a tall hump. Many people take it for a store of fat, like a camel's. It is really muscle, fixed to long bones that rise from the backbone, and it helps to move the bison's thick neck. How does the hump help a bison to eat in winter?",
+     "answer": "It swings the head to sweep the snow aside",
+     "choices": [
+      "It swings the head to sweep the snow aside",
+      "It gives the front legs the power to dig",
+      "It feeds the bison until the snow has gone",
+      "It lifts the head to eat from the trees"
+     ],
+     "context": "A bison swings its huge head from side to side like a snowplough and clears a patch of grass, sometimes through snow nearly a metre deep. The big muscles of its shoulders and neck do the work, and the long bones of the hump hold them up. It is still hard work, so bison keep out of the deepest snow when they can. A camel's hump really is a store of fat."
+    },
+    "why": "most hoofed kinds meet no snow"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Scraping with the hooves, as horses and reindeer do, fits just as well. Describe the animal: a huge, low-hung, shaggy head, and a hump that is not fat but muscle fixed to long bones of the back."
+  },
+  "check": {
+   "of": "2385dc17018f",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nps.gov/articles/bison-bellows-12-31-15.htm",
+    "https://watchers.news/epicenter/yellowstone-bison-clear-snow-with-heads-three-feet/",
+    "https://www.worldwildlife.org/resources/explainers/how-bison-survive-winter-in-the-great-plains/"
+   ]
+  }
+ },
+ "64cf2f3f01": {
+  "first": {
+   "question": "Each year the rivers of the central Amazon rise about 10 metres and flood the rainforest of Brazil's Mamirauá Reserve for months. Biologists followed the jaguars there with GPS collars through the floods. Where did the jaguars spend the high water?",
+   "answer": "Up in the trees of the flooded forest",
+   "choices": [
+    "Up in the trees of the flooded forest",
+    "On dry land beyond the flooded forest",
+    "On the few patches of ground left dry",
+    "In caves in rocky hills nearby"
+   ],
+   "context": "The jaguars stayed in the flooded forest for up to four months, living in the trees, where they hunted, mated and raised their young, and swimming from tree to tree; two great rivers ring the reserve, so leaving for dry land was no choice. Their home ranges stayed about as large as in the dry season, though they moved less each day."
+  },
+  "first_hash": "a4284411ce",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a4284411ce",
+    "was": {
+     "question": "Each year the rivers of the central Amazon rise about 10 metres and flood the rainforest of Brazil's Mamirauá Reserve for months. Biologists followed the jaguars there with GPS collars through the floods. Where did the jaguars spend the high water?",
+     "answer": "Up in the trees of the flooded forest",
+     "choices": [
+      "Up in the trees of the flooded forest",
+      "On dry land beyond the flooded forest",
+      "On the few patches of ground left dry",
+      "In caves in rocky hills nearby"
+     ],
+     "context": "The jaguars stayed in the flooded forest for up to four months, living in the trees, where they hunted, mated and raised their young, and swimming from tree to tree; two great rivers ring the reserve, so leaving for dry land was no choice. Their home ranges stayed about as large as in the dry season, though they moved less each day."
+    },
+    "why": "Leaving for dry land was what anyone would expect; the surprise is now told, and the question is the one he was left with, what so big a cat eats up there. KEY CHANGED."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that no dry ground was left inside the reserve and that the collars showed that the cats never left it; people had thought that they moved to higher land. Or tell that they lived in the treetops and ask what they ate there."
+  },
+  "check": {
+   "of": "06017c5dbb66",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "No figures were found for the diet in the flood. The stem asks only what they could hunt without coming down, so it does not lean on any; Rabelo's team names these two as the reserve's jaguars' \"main arboreal prey\".",
+   "sources": [
+    "https://news.mongabay.com/2025/03/in-a-seasonally-flooded-amazon-forest-jaguars-take-to-the-trees/",
+    "https://ppbio.inpa.gov.br/sites/default/files/Rabelo_R_M_et_al_2019_artigo.pdf",
+    "https://cris.bgu.ac.il/en/publications/impact-of-seasonal-flooding-on-jaguar-panthera-onca-home-range-an/"
+   ]
+  }
+ }
+}

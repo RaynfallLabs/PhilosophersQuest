@@ -1,0 +1,169 @@
+{
+ "5ab2de73e5": {
+  "retell": "A thermal camera on a helicopter shows a lost man brightly in the dark; I am asked what it picks up.",
+  "guessed": [],
+  "could_be": [
+   "the infrared light his warm body gives off"
+  ],
+  "fits": {
+   "Ultraviolet light given off by his warm skin": "no, because only very hot things give off ultraviolet",
+   "Faint red light given off by his warm body": "no, because then the crew could see him glow",
+   "Infrared light given off by his warm body": "could be, all warm bodies give it off",
+   "Warm air rising from his body to the camera": "no, because the camera works from afar by light"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "599d4b10f3": {
+  "retell": "Ultraviolet lamps kill germs in water and a bright red lamp does not; I am asked why.",
+  "guessed": [],
+  "could_be": [
+   "each packet of ultraviolet light carries more energy, enough to break the germs' DNA"
+  ],
+  "fits": {
+   "Its rays heat the germs, and the heat is what kills them": "no, because the water stays cool and a bright red lamp would heat too",
+   "Its waves are longer, so they reach deeper into the water": "no, because ultraviolet waves are shorter",
+   "It travels through the water faster, thanks to its higher frequency": "no, because frequency does not make light faster",
+   "Each packet of it carries more energy, from its higher frequency": "could be, it can break what red light cannot"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "4932f8b3dc": {
+  "retell": "Röntgen found rays that go through cardboard and a book; an X-ray of his wife's hand showed bones and ring clearly and flesh faintly. Why did the bones show?",
+  "guessed": [
+   "That what shows on the plate is a shadow, where fewer rays arrive."
+  ],
+  "could_be": [
+   "bone is denser and stops more of the rays than flesh does, so it leaves a shadow"
+  ],
+  "fits": {
+   "Bone lets more of the rays through than flesh": "no, because bone is denser",
+   "Bone stops more of the rays than flesh does": "could be; the metal ring shows the same",
+   "Bone bounces the rays back toward the tube": "no, because the plate lies behind the hand and shows shadows",
+   "Bone gives off rays of its own in the beam": "no, because the rays come from the tube"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b01"
+ },
+ "533492b378": {
+  "retell": "In order of rising frequency from radio waves, which band is second?",
+  "guessed": [],
+  "could_be": [
+   "microwaves"
+  ],
+  "fits": {
+   "Ultraviolet": "no, because above visible light",
+   "Infrared": "no, because infrared is after microwaves",
+   "Microwaves": "could be: the taught order",
+   "X-rays": "no, because above ultraviolet"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "4f162ea465": {
+  "retell": "A phone rings with a call sent from a tower a few kilometers away without wires. What carries it?",
+  "guessed": [],
+  "could_be": [
+   "radio waves (microwaves)"
+  ],
+  "fits": {
+   "Radio waves, too long for eyes to see": "could be: radio waves",
+   "An electric current flowing through the air": "no, because air does not carry current that way",
+   "Sound waves, too high-pitched for ears to hear": "no, because sound would take many seconds and phones do not send it",
+   "Sound waves, too faint for ears to hear": "no, because sound would take many seconds and fade"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "67c2c8d37f": {
+  "retell": "Hertz made sparks, a loop across the room sparked too, and he bounced the waves off zinc, measured their length and worked out their speed; what did he find?",
+  "guessed": [
+   "that the question is about the speed, the last thing named"
+  ],
+  "could_be": [
+   "the waves go at the speed of light",
+   "the waves are a kind of light with a longer wavelength",
+   "the waves pass through walls"
+  ],
+  "fits": {
+   "They travel slower than light, faster than sound": "no, because radio waves are a kind of light",
+   "They travel as fast as light": "could be: radio waves and light are one family",
+   "They travel as fast as sound": "no, because they are not sound",
+   "They travel faster than light": "no, because nothing goes faster than light"
+  },
+  "left_asking": "none; 'how fast they travel' tells me what was found",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "7ecb29c583": {
+  "retell": "A full beaker of water and an empty one are run in a microwave oven for a minute; the water gets hot and the glass does not. I am asked what the microwaves do to the water.",
+  "guessed": [
+   "How a wave can heat a molecule"
+  ],
+  "could_be": [
+   "They make its molecules turn back and forth, and that motion is heat",
+   "They break the molecules apart",
+   "They pass heat in from the outside"
+  ],
+  "fits": {
+   "They fill it with electric charge": "no, because the water is not left charged",
+   "They break its molecules apart": "no, because the water is still water, only hot",
+   "They twist its molecules to and fro": "could be, and fits: moving molecules are heat",
+   "They make its atoms radioactive": "no, because microwaves cannot do that; taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "6abcba35bf": {
+  "retell": "Ritter, knowing of Herschel's unseen heat rays, spread sunlight into colors in the dark and laid out paper that darkens in light, along the colors and past them. Where did it darken fastest?",
+  "guessed": [
+   "That the dark at both ends of the colors was tested"
+  ],
+  "could_be": [
+   "In the dark just beyond the violet",
+   "In the violet itself",
+   "Beyond the red, where the heat rays are"
+  ],
+  "fits": {
+   "Just beyond the red end": "no, because Herschel had already found the heat rays there, and heat is not what darkens the salt",
+   "Just beyond the violet end": "yes: this is how ultraviolet was found",
+   "In the yellow, the brightest part": "no, because he found something hidden, not in the bright part",
+   "In the violet light itself": "no, because the strongest was in the dark beyond it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "f9aef6e714": {
+  "retell": "Herschel moves a blackened thermometer through the colors of sunlight; it climbs to red and is highest in the dark just past red. Two more to the side, out of line, hardly change.",
+  "guessed": [],
+  "could_be": [
+   "Rays from the Sun that the eye cannot see, bent less than red"
+  ],
+  "fits": {
+   "Its black paint, which warms even in the dark": "no, because the two to the side were blackened too",
+   "The room, growing warmer as he worked": "no, because the two to the side hardly changed",
+   "Rays in sunlight that eyes cannot see": "yes",
+   "The glass prism, warmed by the Sun": "no, because it would have warmed the two to the side as well"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "57e4bae1e9": {
+  "first": {
+   "question": "Aristotle studied hundreds of kinds of animals and sorted everything alive by the powers each kind has. In his Ethics he asked what work belongs to human beings alone, as playing the flute is the work of a flute-player. What did he answer?",
+   "answer": "Thinking and living by reason",
+   "choices": [
+    "Making things with their hands",
+    "Worshipping the gods at their altars",
+    "Thinking and living by reason",
+    "Winning a name that lives on after death"
+   ],
+   "context": "Aristotle found that plants share in feeding and growing and animals in sensing, so the work left to human beings alone is an active life of reason, and a good human life is that work done well. Anaxagoras said that having hands made people the cleverest animals, but Aristotle answered that people have hands because they are the cleverest; in Plato's Protagoras a myth tells how human beings alone of the animals worshipped gods; and in Plato's Symposium the wise Diotima says men will run every risk to leave behind a name that never dies."
+  },
+  "first_hash": "3b6dc92801",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3b6dc92801",
+    "was": {
+     "question": "Aristotle studied hundreds of kinds of animals and sorted everything alive by the powers each kind has. In his Ethics he asked what work belongs to human beings alone, as playing the flute is the work of a flute-player. What did he answer?",
+     "answer": "Thinking and living by reason",
+     "choices": [
+      "Making things with their hands",
+      "Worshipping the gods at their altars",
+      "Thinking and living by reason",
+      "Winning a name that lives on after death"
+     ],
+     "context": "Aristotle found that plants share in feeding and growing and animals in sensing, so the work left to human beings alone is an active life of reason, and a good human life is that work done well. Anaxagoras said that having hands made people the cleverest animals, but Aristotle answered that people have hands because they are the cleverest; in Plato's Protagoras a myth tells how human beings alone of the animals worshipped gods; and in Plato's Symposium the wise Diotima says men will run every risk to leave behind a name that never dies."
+    },
+    "why": "The steps that lead to the answer were missing, and crafts and worship belong to human beings alone too. The stem now rules out what plants and animals share, and each wrong choice is a power that animals have."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the steps that lead to the answer: plants feed and grow, animals also feel and move, so none of these powers is ours alone. As told, making things with the hands and worshipping the gods also belong to human beings alone."
+  },
+  "check": {
+   "of": "0fd4e1ec193f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"Remembering what happened before\" is false as an answer here, since some animals have memory. But Aristotle also wrote that \"no other creature except man can recall the past at will\" (History of Animals I.1), so a learned reader could quibble. \"Feeling hungry and looking for food\" would close that.",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+    "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+    "https://classics.mit.edu/Aristotle/history_anim.1.i.html"
+   ]
+  }
+ },
+ "94bc55e362": {
+  "first": {
+   "question": "Plato's dialogue Meno opens with a question the Greeks long argued over: does goodness come by teaching, by practice, by nature, or in some other way? How did Aristotle say a person becomes brave?",
+   "answer": "By doing brave acts, until bravery becomes a habit",
+   "choices": [
+    "By learning what is truly to be feared, for courage is knowledge",
+    "By being born brave, for what is inborn is always best",
+    "By a gift of the gods, for goodness cannot be taught",
+    "By doing brave acts, until bravery becomes a habit"
+   ],
+   "context": "In Book II of his Ethics Aristotle wrote that \"we become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts,\" as builders learn by building; even the Greek word for character, ethike, comes from ethos, habit. Socrates, in Plato's Protagoras, called courage the knowledge of what is and is not dangerous, the poet Pindar sang that the natural is ever best, and the Meno ends by calling goodness a gift of the gods."
+  },
+  "first_hash": "c43dfeaa5c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c43dfeaa5c",
+    "was": {
+     "question": "Plato's dialogue Meno opens with a question the Greeks long argued over: does goodness come by teaching, by practice, by nature, or in some other way? How did Aristotle say a person becomes brave?",
+     "answer": "By doing brave acts, until bravery becomes a habit",
+     "choices": [
+      "By learning what is truly to be feared, for courage is knowledge",
+      "By being born brave, for what is inborn is always best",
+      "By a gift of the gods, for goodness cannot be taught",
+      "By doing brave acts, until bravery becomes a habit"
+     ],
+     "context": "In Book II of his Ethics Aristotle wrote that \"we become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts,\" as builders learn by building; even the Greek word for character, ethike, comes from ethos, habit. Socrates, in Plato's Protagoras, called courage the knowledge of what is and is not dangerous, the poet Pindar sang that the natural is ever best, and the Meno ends by calling goodness a gift of the gods."
+    },
+    "why": "The stem listed four ways and the choices were the same four, with nothing to show which was Aristotle's. It now gives his comparison with the crafts."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem lists four ways and the choices are the same four, with nothing to show which was Aristotle's. Say that he was Plato's own pupil and that he compared goodness to a craft: men become builders by building and harpers by playing the harp. Then ask how, by the same rule, a man becomes brave."
+  },
+  "check": {
+   "of": "364e6fb5f80f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+    "https://classics.mit.edu/Plato/meno.html"
+   ]
+  }
+ },
+ "33812a7475": {
+  "first": {
+   "question": "Aristotle wrote about happiness in his Nicomachean Ethics, a book named for his son or for his father, both called Nicomachus. Which line did he write there?",
+   "answer": "One swallow does not make spring, nor does one fine day.",
+   "choices": [
+    "We call pleasure the alpha and omega of a happy life.",
+    "One swallow does not make spring, nor does one fine day.",
+    "Very little indeed is necessary for living a happy life.",
+    "No evil can happen to a good man, either in life or after death."
+   ],
+   "context": "Aristotle meant that one good day, like one swallow back in spring, does not make a happy life: happiness is judged over a whole lifetime. Epicurus called pleasure the alpha and omega of a happy life in his Letter to Menoeceus, Marcus Aurelius wrote in his Meditations that very little is needed to live happily, and Socrates told his jury that no evil can happen to a good man."
+  },
+  "first_hash": "2f66d5f4ff",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2f66d5f4ff",
+    "was": {
+     "question": "Aristotle wrote about happiness in his Nicomachean Ethics, a book named for his son or for his father, both called Nicomachus. Which line did he write there?",
+     "answer": "One swallow does not make spring, nor does one fine day.",
+     "choices": [
+      "We call pleasure the alpha and omega of a happy life.",
+      "One swallow does not make spring, nor does one fine day.",
+      "Very little indeed is necessary for living a happy life.",
+      "No evil can happen to a good man, either in life or after death."
+     ],
+     "context": "Aristotle meant that one good day, like one swallow back in spring, does not make a happy life: happiness is judged over a whole lifetime. Epicurus called pleasure the alpha and omega of a happy life in his Letter to Menoeceus, Marcus Aurelius wrote in his Meditations that very little is needed to live happily, and Socrates told his jury that no evil can happen to a good man."
+    },
+    "why": "The stem spent its words on who Nicomachus was and never said what Aristotle thought happiness is. It now does, and each of the other three lines clashes with it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem spends its words on who Nicomachus was and never says what Aristotle thought: that happiness is not a feeling of one good day but a whole life lived well. With that, the swallow makes sense and the line about pleasure falls. Without it, the other three all look better than the key. Or give the line and ask what he meant."
+  },
+  "check": {
+   "of": "8fe9f9e6def7",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://wist.info/aristotle/40482/",
+    "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
+   ]
+  }
+ },
+ "6d18a08129": {
+  "first": {
+   "question": "Aristotle named Pericles, who had led Athens in its golden age about a century earlier, as his example of a man with phronesis, one of the two kinds of wisdom he described. What did Aristotle say such a man can do?",
+   "answer": "See what is good for himself and for people in general",
+   "choices": [
+    "Know truths about the heavens that are wonderful and divine",
+    "See what is good for himself and for people in general",
+    "Persuade any crowd, in the courts or the assembly, by his speech",
+    "Behold the Good itself, the light that lights all things"
+   ],
+   "context": "Aristotle's word phronesis is usually translated 'practical wisdom': in Book VI of his Ethics he called it the power to act well about what is good or bad for people, and gave Pericles as his example. Knowing wonderful truths about the heavens is the other kind, philosophic wisdom, which he gave to Thales and Anaxagoras, wise but not practically wise; the power to persuade a crowd was what Gorgias, the teacher of speech-making, praised in Plato's Gorgias as the greatest good; and in Plato's Republic the wise rulers at last behold the Good itself."
+  },
+  "first_hash": "6dc490edd0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6dc490edd0",
+    "was": {
+     "question": "Aristotle named Pericles, who had led Athens in its golden age about a century earlier, as his example of a man with phronesis, one of the two kinds of wisdom he described. What did Aristotle say such a man can do?",
+     "answer": "See what is good for himself and for people in general",
+     "choices": [
+      "Know truths about the heavens that are wonderful and divine",
+      "See what is good for himself and for people in general",
+      "Persuade any crowd, in the courts or the assembly, by his speech",
+      "Behold the Good itself, the light that lights all things"
+     ],
+     "context": "Aristotle's word phronesis is usually translated 'practical wisdom': in Book VI of his Ethics he called it the power to act well about what is good or bad for people, and gave Pericles as his example. Knowing wonderful truths about the heavens is the other kind, philosophic wisdom, which he gave to Thales and Anaxagoras, wise but not practically wise; the power to persuade a crowd was what Gorgias, the teacher of speech-making, praised in Plato's Gorgias as the greatest good; and in Plato's Republic the wise rulers at last behold the Good itself."
+    },
+    "why": "The stem named two kinds of wisdom and described neither, and Pericles was famous for his speeches. It now sets the two kinds side by side and says that his speeches were not the reason. Key reworded to answer \"what can he see\"."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Set the two kinds side by side: one knows lofty truths that never change, the other is for living and for choosing well. Then say that Aristotle gave Pericles as an example of the second. Pericles was famous for his speeches, so 'Persuade any crowd' pulls hard now."
+  },
+  "check": {
+   "of": "25b766b65c99",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html"
+   ]
+  }
+ }
+}

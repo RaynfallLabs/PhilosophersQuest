@@ -87,3 +87,6 @@ Lepanto (F18, F55); the Armenians of Julfa, beside Isfahan (F27, F54); how the O
 
 ## Lead's correction after the re-check
 - F51 is wrong on one point: the peacocks set with gems stood over the throne's CANOPY (Lahori and Tavernier, who described it at the time), not behind the seat.
+
+## Added in the mending (2026-12-27)
+- F56. HOW LITTLE THE EMPEROR HAD LEFT, more on F4: by 1450 the empire "had shrunk to a few square kilometers outside the city of Constantinople itself", some small islands and the Peloponnese in Greece. Orban offered his skill there in 1452, and Constantine XI "could not afford Orban's high salary", nor had he the metal for so large a gun. WRONG CHOICES: the pages name no other ruler whom Orban went to first, neither the king of Hungary nor the king of France. https://en.wikipedia.org/wiki/Fall_of_Constantinople ; https://en.wikipedia.org/wiki/Orb%C3%A1n_(ironmaster)

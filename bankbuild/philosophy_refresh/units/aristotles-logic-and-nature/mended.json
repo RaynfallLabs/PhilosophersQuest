@@ -1,0 +1,298 @@
+{
+ "41dff581cf": {
+  "first": {
+   "question": "Aristotle came to Plato's Academy in Athens at about seventeen, some 2,400 years ago, and stayed twenty years. The students there seem to have practised a kind of contest with words, and his book the Topics, written during or soon after those years, was a guide for the players. What was the contest?",
+   "answer": "One asked questions; the other answered, trying not to be trapped",
+   "choices": [
+    "Each made a long, showy speech prepared for the crowd",
+    "One asked questions; the other answered, trying not to be trapped",
+    "Each recited the poems of Homer before judges for a prize",
+    "Each wrote tragedies for a festival, and judges chose the best"
+   ],
+   "context": "In the Academy's contest one student defended a claim while the other, allowed only questions that could be answered yes or no, tried to lead him into contradicting himself; the Topics, above all its eighth book, sets out rules for both sides. Showy prepared speeches were the trade of sophists such as Hippias, rhapsodes such as Plato's Ion recited Homer for prizes, and playwrights competed with tragedies at the festival of Dionysus."
+  },
+  "first_hash": "bc5871fd19",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bc5871fd19",
+    "was": {
+     "question": "Aristotle came to Plato's Academy in Athens at about seventeen, some 2,400 years ago, and stayed twenty years. The students there seem to have practised a kind of contest with words, and his book the Topics, written during or soon after those years, was a guide for the players. What was the contest?",
+     "answer": "One asked questions; the other answered, trying not to be trapped",
+     "choices": [
+      "Each made a long, showy speech prepared for the crowd",
+      "One asked questions; the other answered, trying not to be trapped",
+      "Each recited the poems of Homer before judges for a prize",
+      "Each wrote tragedies for a festival, and judges chose the best"
+     ],
+     "context": "In the Academy's contest one student defended a claim while the other, allowed only questions that could be answered yes or no, tried to lead him into contradicting himself; the Topics, above all its eighth book, sets out rules for both sides. Showy prepared speeches were the trade of sophists such as Hippias, rhapsodes such as Plato's Ion recited Homer for prizes, and playwrights competed with tragedies at the festival of Dionysus."
+    },
+    "why": "A showy speech fitted 'a contest with words' just as well: the stem now tells the two players, the claim, the rule against speeches and the advice to hide one's plan, and asks for the second player's part."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the Academy was a school of philosophy whose founder had learned from Socrates, and what the guidebook gave the players: ways to find the weak spot in a claim that another person is defending. 'A contest with words' also fits a prize for showy speeches."
+  },
+  "check": {
+   "of": "410f1acdaa4d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "\"With no speeches at all\" is drawn from the rule of question and yes-or-no answer; no source says it in those words. The \"seem to\" before it covers it.",
+   "sources": [
+    "https://plato.stanford.edu/entries/aristotle-logic/",
+    "https://classics.mit.edu/Aristotle/topics.8.viii.html"
+   ]
+  }
+ },
+ "d530f06c37": {
+  "first": {
+   "question": "Aristotle called one rule of thought \"the most certain of all principles,\" one that no one can truly disbelieve. Which line did he write to state it?",
+   "answer": "It is impossible for anything at the same time to be and not to be.",
+   "choices": [
+    "It is, and it is impossible for it not to be.",
+    "Concerning every subject, there are two arguments opposed to one another.",
+    "It is impossible for anything at the same time to be and not to be.",
+    "In all things there is a portion of everything except mind."
+   ],
+   "context": "Aristotle wrote it in Book IV of his Metaphysics: a thing cannot both be and not be at the same time and in the same way, and he aimed the rule at those who, as some thought Heraclitus did, held that it can. \"It is, and it is impossible for it not to be\" is Parmenides's way of truth, the two opposed arguments are Protagoras's, and the portion of everything in all things is Anaxagoras's."
+  },
+  "first_hash": "3957dc3c9f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3957dc3c9f",
+    "was": {
+     "question": "Aristotle called one rule of thought \"the most certain of all principles,\" one that no one can truly disbelieve. Which line did he write to state it?",
+     "answer": "It is impossible for anything at the same time to be and not to be.",
+     "choices": [
+      "It is, and it is impossible for it not to be.",
+      "Concerning every subject, there are two arguments opposed to one another.",
+      "It is impossible for anything at the same time to be and not to be.",
+      "In all things there is a portion of everything except mind."
+     ],
+     "context": "Aristotle wrote it in Book IV of his Metaphysics: a thing cannot both be and not be at the same time and in the same way, and he aimed the rule at those who, as some thought Heraclitus did, held that it can. \"It is, and it is impossible for it not to be\" is Parmenides's way of truth, the two opposed arguments are Protagoras's, and the portion of everything in all things is Anaxagoras's."
+    },
+    "why": "Parmenides's 'It is' looked the same to a 6th grader and nothing said what the rule is for: the stem now gives the people it was aimed at and Aristotle's own well, and Heraclitus's 'we are and are not', the view he fought, takes Parmenides's place."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'It is, and it is impossible for it not to be' looks almost the same to a sixth grader. Say what the rule is for: anyone who says a thing and in the same breath takes it back has said nothing, so all reasoning rests on it."
+  },
+  "check": {
+   "of": "b10a49907f11",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/metaphysics.4.iv.html",
+    "https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos"
+   ]
+  }
+ },
+ "022637f7a6": {
+  "first": {
+   "question": "Aristotle taught that a thing is fully understood only when all four of its causes are known. A statue cast in bronze, his own example for some of them, is still used to explain them all. What are the four causes of such a statue, by his account?",
+   "answer": "The bronze, its shape, the sculptor and its purpose",
+   "choices": [
+    "Earth, water, air and fire, joined together by Love",
+    "The heat, cold, dryness and wetness in its bronze",
+    "What it is, what it does, what is done to it, and where it is",
+    "The bronze, its shape, the sculptor and its purpose"
+   ],
+   "context": "In his Physics Aristotle named what a thing is made out of (the bronze), its form or shape, the source of the change (the sculptor and his art) and \"that for the sake of which\" it is made; his own example of that last cause was health, the reason a man goes walking. Earth, water, air and fire, joined by Love and parted by Strife, were Empedocles's roots of all things; hot, cold, dry and moist were the qualities Aristotle gave those elements; and what a thing is, what it does, what is done to it and where it is are four of his ten categories, the kinds of things that can be said about anything."
+  },
+  "first_hash": "4e5f881ff1",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4e5f881ff1",
+    "was": {
+     "question": "Aristotle taught that a thing is fully understood only when all four of its causes are known. A statue cast in bronze, his own example for some of them, is still used to explain them all. What are the four causes of such a statue, by his account?",
+     "answer": "The bronze, its shape, the sculptor and its purpose",
+     "choices": [
+      "Earth, water, air and fire, joined together by Love",
+      "The heat, cold, dryness and wetness in its bronze",
+      "What it is, what it does, what is done to it, and where it is",
+      "The bronze, its shape, the sculptor and its purpose"
+     ],
+     "context": "In his Physics Aristotle named what a thing is made out of (the bronze), its form or shape, the source of the change (the sculptor and his art) and \"that for the sake of which\" it is made; his own example of that last cause was health, the reason a man goes walking. Earth, water, air and fire, joined by Love and parted by Strife, were Empedocles's roots of all things; hot, cold, dry and moist were the qualities Aristotle gave those elements; and what a thing is, what it does, what is done to it and where it is are four of his ten categories, the kinds of things that can be said about anything."
+    },
+    "why": "'Cause' was used in a sense no 6th grader knows: the stem now says that it means any of four kinds of answer to 'why?', and the context shows how a shape or a purpose can be one."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what he meant by the word: not only what made a thing happen, but every true answer to the question of why the thing is there and why it is as it is."
+  },
+  "check": {
+   "of": "266f6bab83b9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "The quotation marks round \"Why is this thing here, and why is it as it is?\" could be taken for Aristotle's own words. They are the mender's, and fair to him.",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/physics.2.ii.html"
+   ]
+  }
+ },
+ "a264e500a6": {
+  "first": {
+   "question": "Aristotle wrote down one rule about nature again and again, in his books on the soul, on animals and on politics. Which line was it?",
+   "answer": "Nature does nothing in vain.",
+   "choices": [
+    "Nature loves to hide.",
+    "Nature does nothing in vain.",
+    "Nature's wealth at once has its bounds and is easy to procure.",
+    "If we follow Nature as our guide, we shall never go astray."
+   ],
+   "context": "Aristotle meant that every part of a living thing is there for some work, so a student of nature should ask what each part is for; he wrote it in On the Soul, in the Parts of Animals and in the Politics. \"Nature loves to hide\" is a saying of Heraclitus, the line on nature's wealth is Epicurus's, and the line on following Nature as a guide comes from On Duties, a book the Roman Cicero wrote for his son."
+  },
+  "first_hash": "2fbf6e86f3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2fbf6e86f3",
+    "was": {
+     "question": "Aristotle wrote down one rule about nature again and again, in his books on the soul, on animals and on politics. Which line was it?",
+     "answer": "Nature does nothing in vain.",
+     "choices": [
+      "Nature loves to hide.",
+      "Nature does nothing in vain.",
+      "Nature's wealth at once has its bounds and is easy to procure.",
+      "If we follow Nature as our guide, we shall never go astray."
+     ],
+     "context": "Aristotle meant that every part of a living thing is there for some work, so a student of nature should ask what each part is for; he wrote it in On the Soul, in the Parts of Animals and in the Politics. \"Nature loves to hide\" is a saying of Heraclitus, the line on nature's wealth is Epicurus's, and the line on following Nature as a guide comes from On Duties, a book the Roman Cicero wrote for his son."
+    },
+    "why": "Four lines about nature stood beside a bare name: the stem now shows him at work on animals and gives his own case of the fish's missing eyelids, which only one of the lines explains."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what he used the rule for: he cut up and studied animals, and asked of each part what it was for. With only 'a rule about nature', all four lines about nature fit."
+  },
+  "check": {
+   "of": "b187c5006f44",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/parts_animals.2.ii.html",
+    "https://plato.stanford.edu/entries/aristotle-biology/"
+   ]
+  }
+ },
+ "aba13024bb": {
+  "first": {
+   "question": "In the twelfth book of his Metaphysics, Aristotle asked what first sets the heavens turning. Which line did he write about it?",
+   "answer": "There is something which moves without being moved.",
+   "choices": [
+    "The soul is the first origin and moving power of all that is.",
+    "Mind ruled the rotation of the whole, so that it set it in rotation in the beginning.",
+    "But without toil he swayeth all things by the thought of his mind.",
+    "There is something which moves without being moved."
+   ],
+   "context": "Aristotle reasoned that the first mover must be eternal and itself unmoved, and that it moves the heavens not by pushing them but \"as being loved,\" as a goal draws those who long for it. Plato, in his Laws, made the self-moving soul the first source of all motion; Anaxagoras taught that Mind set the whole world spinning; and the poet Xenophanes sang of one god who, never moving, shakes all things by his thought."
+  },
+  "first_hash": "2f6bf6f535",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2f6bf6f535",
+    "was": {
+     "question": "In the twelfth book of his Metaphysics, Aristotle asked what first sets the heavens turning. Which line did he write about it?",
+     "answer": "There is something which moves without being moved.",
+     "choices": [
+      "The soul is the first origin and moving power of all that is.",
+      "Mind ruled the rotation of the whole, so that it set it in rotation in the beginning.",
+      "But without toil he swayeth all things by the thought of his mind.",
+      "There is something which moves without being moved."
+     ],
+     "context": "Aristotle reasoned that the first mover must be eternal and itself unmoved, and that it moves the heavens not by pushing them but \"as being loved,\" as a goal draws those who long for it. Plato, in his Laws, made the self-moving soul the first source of all motion; Anaxagoras taught that Mind set the whole world spinning; and the poet Xenophanes sang of one god who, never moving, shakes all things by his thought."
+    },
+    "why": "'Mind set it in rotation in the beginning' answered the old stem better than the key, and the key only raised 'how can a thing move others and not move?': the stem now tells his reasoning and his line, and asks how the unmoved mover moves the sky (NEW KEY)."
+   },
+   {
+    "round": "q5",
+    "from": "1e8f9e9b24",
+    "was": {
+     "question": "Aristotle, a Greek thinker who lived about 2,400 years ago, believed that the stars have always circled the earth, with no first day. Whatever is moved has a mover, he reasoned, but the line of movers cannot run back forever. So there must be a first one, \"something which moves without being moved.\" He called it God, living, eternal and \"most good.\" It never stirs, yet the whole sky turns because of it. How can that be, by Aristotle's account?",
+     "answer": "It is loved, and what is loved draws others toward it",
+     "choices": [
+      "It gave the sky one great push when the world began",
+      "It is loved, and what is loved draws others toward it",
+      "It spins in its place, and the stars are carried around",
+      "It breathes out, and its breath drives the stars along"
+     ],
+     "context": "The first mover, Aristotle wrote, \"produces motion as being loved.\" A thing that is wanted can draw others without stirring at all, as a bowl of milk draws a cat across a room. A push would not do, for whatever pushes must move, and a sky that has always turned never had a first push. His first mover is often called the unmoved mover, and in the 1200s Thomas Aquinas built one of his arguments that God exists on this reasoning."
+    },
+    "why": "how a sky could love anything was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give his reasoning: he held that whatever moves is moved by something else, and that this chain cannot run back for ever. As it stands, 'Mind ... set it in rotation in the beginning' answers the stem's question better than the key does."
+  },
+  "check": {
+   "of": "0e8598ae6cc0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+   ]
+  }
+ },
+ "52f10034cc": {
+  "first": {
+   "question": "In his book On the Heavens, Aristotle wrote about how heavy bodies fall. Which line did he write?",
+   "answer": "If one weight is twice another, it will take half as long over a given movement.",
+   "choices": [
+    "When they are travelling through the void and meet with no resistance, the atoms must move with equal speed.",
+    "If one weight is twice another, it will take half as long over a given movement.",
+    "The tendency of each towards its kindred element makes the body which is moved heavy.",
+    "The way up and the way down is one and the same."
+   ],
+   "context": "Aristotle taught that the heavier a body is, the faster it falls, which matches what anyone sees in air and water, where a stone sinks faster than a leaf; nearly two thousand years later Galileo's experiments with rolling weights showed the rule was wrong. Epicurus said that in empty space all atoms move at the same speed, Plato's Timaeus explains weight as each body's pull toward its own kind, and Heraclitus said that the way up and the way down are one and the same."
+  },
+  "first_hash": "f47c94c8ea",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f47c94c8ea",
+    "was": {
+     "question": "In his book On the Heavens, Aristotle wrote about how heavy bodies fall. Which line did he write?",
+     "answer": "If one weight is twice another, it will take half as long over a given movement.",
+     "choices": [
+      "When they are travelling through the void and meet with no resistance, the atoms must move with equal speed.",
+      "If one weight is twice another, it will take half as long over a given movement.",
+      "The tendency of each towards its kindred element makes the body which is moved heavy.",
+      "The way up and the way down is one and the same."
+     ],
+     "context": "Aristotle taught that the heavier a body is, the faster it falls, which matches what anyone sees in air and water, where a stone sinks faster than a leaf; nearly two thousand years later Galileo's experiments with rolling weights showed the rule was wrong. Epicurus said that in empty space all atoms move at the same speed, Plato's Timaeus explains weight as each body's pull toward its own kind, and Heraclitus said that the way up and the way down are one and the same."
+    },
+    "why": "A student who knew that Aristotle's heavy things seek their own place could pick Plato's line: the stem now says that the rule is about how fast heavy and light things fall, what he saw, and that Galileo proved it wrong."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A student who has learned that Aristotle thought heavy things seek their own place would pick the 'kindred element' line. Say that the line is about how fast bodies fall, and that Galileo later showed that it was wrong."
+  },
+  "check": {
+   "of": "de778704a988",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/heavens.1.i.html",
+    "https://grokipedia.com/page/Galileo_Galilei"
+   ]
+  }
+ }
+}

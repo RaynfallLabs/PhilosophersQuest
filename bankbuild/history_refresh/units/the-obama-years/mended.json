@@ -1,0 +1,351 @@
+{
+ "29f995af03": {
+  "first": {
+   "question": "Barack Obama was elected in November 2008, the first Black president. In March 2010 he signed the Affordable Care Act, a health law that no Republican in Congress had voted for. \"If you like your health care plan,\" he had told the nation's doctors in June 2009, \"you'll be able to keep your health care plan, period. No one will take it away, no matter what.\" In October 2013 the law's website, HealthCare.gov, opened and broke down, while insurers wrote to millions of people to cancel their plans. On November 4 he told his supporters what he had promised them. How did he put it now?",
+   "answer": "They could keep a plan if its terms had stayed the same",
+   "choices": [
+    "They could keep a plan if an employer was paying for it",
+    "They could keep a plan if it met all of the new rules",
+    "They could keep a plan if its terms had stayed the same",
+    "They could keep a plan until the day it came up for renewal"
+   ],
+   "context": "The law protected a plan only while it stayed much as it had been in March 2010. In June 2010 his own departments had reckoned that 40 to 67 percent of the plans people bought for themselves, or more, would lose that protection in any one year, because such plans seldom lasted long and a new one was not protected. Three days after the speech he told NBC that he was sorry people were \"finding themselves in this situation, based on assurances they got from me.\" When a law makes a plan pay for more things, the plan costs more."
+  },
+  "first_hash": "f037f71e5e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "f037f71e5e",
+    "was": {
+     "question": "Barack Obama was elected in November 2008, the first Black president. In March 2010 he signed the Affordable Care Act, a health law that no Republican in Congress had voted for. \"If you like your health care plan,\" he had told the nation's doctors in June 2009, \"you'll be able to keep your health care plan, period. No one will take it away, no matter what.\" In October 2013 the law's website, HealthCare.gov, opened and broke down, while insurers wrote to millions of people to cancel their plans. On November 4 he told his supporters what he had promised them. How did he put it now?",
+     "answer": "They could keep a plan if its terms had stayed the same",
+     "choices": [
+      "They could keep a plan if an employer was paying for it",
+      "They could keep a plan if it met all of the new rules",
+      "They could keep a plan if its terms had stayed the same",
+      "They could keep a plan until the day it came up for renewal"
+     ],
+     "context": "The law protected a plan only while it stayed much as it had been in March 2010. In June 2010 his own departments had reckoned that 40 to 67 percent of the plans people bought for themselves, or more, would lose that protection in any one year, because such plans seldom lasted long and a new one was not protected. Three days after the speech he told NBC that he was sorry people were \"finding themselves in this situation, based on assurances they got from me.\" When a law makes a plan pay for more things, the plan costs more."
+    },
+    "why": "The stem never said why the plans were canceled or that the law spared old plans on a condition, so 'if it met all of the new rules' fitted best. Both are told now, with his departments' own count of June 2010 as the clue; the website and the election are cut. Same key, reworded; two rivals that the old stem left open (employer, renewal) and the one about the rules are replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say why the insurers cancelled: the plans did not meet the new law's rules, and the law spared only old plans that had not been altered since it was signed. Without that, 'if it met all of the new rules' is the better answer."
+  },
+  "check": {
+   "of": "461b88754124",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The rule of June 2010 gives 40 to 67 percent a year and says that the true share would be higher, so 'every year 40 percent or more' holds. The speech of November 4 names no condition of price, age or health.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-2010-06-17/html/2010-14488.htm",
+    "https://www.presidency.ucsb.edu/documents/remarks-the-organizing-for-action-obamacare-summit",
+    "https://www.factcheck.org/2014/04/millions-lost-insurance/"
+   ]
+  }
+ },
+ "41977e5705": {
+  "first": {
+   "question": "Barack Obama named three members to the National Labor Relations Board (NLRB) on January 4, 2012, without a vote of the Senate. A president may do that only while the Senate is in recess, and his lawyers told him that it was. That winter the Senate had met every few days, often for less than a minute, and so was never away for long. In NLRB v. Noel Canning, in June 2014, all nine justices ruled against the president, and the Court said that the Senate \"is in session when it says it is,\" so long as its own rules leave it able to do business. Who first held such short meetings to stop a president from filling posts in this way?",
+   "answer": "Democrats, against George W. Bush",
+   "choices": [
+    "Republicans, against Bill Clinton",
+    "Democrats, against George W. Bush",
+    "Republicans, against Barack Obama",
+    "Democrats, against George H. W. Bush"
+   ],
+   "context": "Harry Reid, who led the Senate's Democrats, began it in November 2007, and one of those meetings lasted nine seconds. In 2011 Republicans in the House brought the short meetings back by not agreeing to a recess, for neither house may stop for more than three days without the other's leave. The Senate could do business at such meetings, and on December 23, 2011 it had passed a bill at one. The ruling put about 700 of the board's decisions in doubt. In January 2014 Obama had told his cabinet that he would not just wait for laws from Congress: \"I've got a pen and I've got a phone.\" The pen, he said, was \"to sign executive orders.\""
+  },
+  "first_hash": "1bf11787cf",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1bf11787cf",
+    "was": {
+     "question": "Barack Obama named three members to the National Labor Relations Board (NLRB) on January 4, 2012, without a vote of the Senate. A president may do that only while the Senate is in recess, and his lawyers told him that it was. That winter the Senate had met every few days, often for less than a minute, and so was never away for long. In NLRB v. Noel Canning, in June 2014, all nine justices ruled against the president, and the Court said that the Senate \"is in session when it says it is,\" so long as its own rules leave it able to do business. Who first held such short meetings to stop a president from filling posts in this way?",
+     "answer": "Democrats, against George W. Bush",
+     "choices": [
+      "Republicans, against Bill Clinton",
+      "Democrats, against George W. Bush",
+      "Republicans, against Barack Obama",
+      "Democrats, against George H. W. Bush"
+     ],
+     "context": "Harry Reid, who led the Senate's Democrats, began it in November 2007, and one of those meetings lasted nine seconds. In 2011 Republicans in the House brought the short meetings back by not agreeing to a recess, for neither house may stop for more than three days without the other's leave. The Senate could do business at such meetings, and on December 23, 2011 it had passed a bill at one. The ruling put about 700 of the board's decisions in doubt. In January 2014 Obama had told his cabinet that he would not just wait for laws from Congress: \"I've got a pen and I've got a phone.\" The pen, he said, was \"to sign executive orders.\""
+    },
+    "why": "The stem did not say who insisted on the short meetings of that winter, or why, or what a recess and the board are. All of it is told, and the year of the first such meetings, so that a reader who knows who was president in 2007 can work it out. 'Republicans, against Barack Obama', which the stem now rules out, gives way to 'Republicans, against George W. Bush'. The Court's sentence moves to the context with its condition."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who in Congress insisted on the short meetings that winter, and that it was done to keep Obama from filling posts. Then 'who did it first' has something to be first before, and the answer has its sting."
+  },
+  "check": {
+   "of": "1ddb63cac542",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Boehner's aim ('block President Barack Obama from making any recess appointments') and Reid's of November 16, 2007 ('to prevent recess appointments') are both on record. The year 2007 now rules out two of the four choices for anyone who knows the presidents; what is left is a fair step of reasoning.",
+   "sources": [
+    "https://www.wilsoncenter.org/publication/congress-takes-recess-pro-formas",
+    "https://www.everycrsreport.com/reports/R42329.html",
+    "https://www.law.cornell.edu/supremecourt/text/12-1281"
+   ]
+  }
+ },
+ "9d349577bf": {
+  "first": {
+   "question": "Tea Party groups sprang up in 2009 against Barack Obama's spending and his health law, and many asked the Internal Revenue Service (IRS), part of his administration, for tax-exempt status. The IRS searched out applications with \"Tea Party\" or \"Patriots\" in their names. In May 2013 Lois Lerner, who ran its office for tax-exempt groups, apologized for it at a lawyers' meeting, in answer to a question that she had asked a lawyer to put to her. An inspector general then reported on 296 applications that had been pulled for a closer look, those of the Tea Party and of others. How did most of them stand in December 2012?",
+   "answer": "They were still waiting for an answer",
+   "choices": [
+    "They had been approved after a delay",
+    "They had been turned down by the IRS",
+    "They were still waiting for an answer",
+    "They had been withdrawn by the groups"
+   ],
+   "context": "Of the 296, the IRS had denied none, and 160 had been open for 206 to 1,138 days, some of them through the elections of 2010 and 2012. The IRS had asked 27 groups for the names of their donors. The inspector general called the choice by name \"inappropriate\" and blamed \"ineffective management.\" The Justice Department closed its case in October 2015 without charges. Its letter told of \"substantial evidence of mismanagement, poor judgment, and institutional inertia\" and of \"no evidence that any IRS official acted based on political, discriminatory, corrupt, or other inappropriate motives that would support a criminal prosecution.\""
+  },
+  "first_hash": "353b25ef65",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "353b25ef65",
+    "was": {
+     "question": "Tea Party groups sprang up in 2009 against Barack Obama's spending and his health law, and many asked the Internal Revenue Service (IRS), part of his administration, for tax-exempt status. The IRS searched out applications with \"Tea Party\" or \"Patriots\" in their names. In May 2013 Lois Lerner, who ran its office for tax-exempt groups, apologized for it at a lawyers' meeting, in answer to a question that she had asked a lawyer to put to her. An inspector general then reported on 296 applications that had been pulled for a closer look, those of the Tea Party and of others. How did most of them stand in December 2012?",
+     "answer": "They were still waiting for an answer",
+     "choices": [
+      "They had been approved after a delay",
+      "They had been turned down by the IRS",
+      "They were still waiting for an answer",
+      "They had been withdrawn by the groups"
+     ],
+     "context": "Of the 296, the IRS had denied none, and 160 had been open for 206 to 1,138 days, some of them through the elections of 2010 and 2012. The IRS had asked 27 groups for the names of their donors. The inspector general called the choice by name \"inappropriate\" and blamed \"ineffective management.\" The Justice Department closed its case in October 2015 without charges. Its letter told of \"substantial evidence of mismanagement, poor judgment, and institutional inertia\" and of \"no evidence that any IRS official acted based on political, discriminatory, corrupt, or other inappropriate motives that would support a criminal prosecution.\""
+    },
+    "why": "All four fates of an application fitted, for the stem never said what the groups had asked for, how long an answer took or how long they had waited. The wait is told in full now, with what the status is and what the IRS may check, and the key is the sign that shows how they were picked. The planted question at the lawyers' meeting is cut."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any of the four could be so. Say when the groups had applied, how long an answer usually took, and what tax-exempt status would have given them; then ask what the inspector found about how long they had been kept. The planted question at the lawyers' meeting can go."
+  },
+  "check": {
+   "of": "582bc6f0425a",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "160 of the 296 were still open (54 percent), for 206 to 1,138 days; 'criticize how the country is being run' is on the list of June 2011, and none of the three wrong choices is. The stem says 'and others too', as it must.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/IRS_targeting_controversy",
+    "https://www.thetaxadviser.com/issues/2013/jul/taxtrends-july2013-story-02/ (search extract, for the goal of 121 days)"
+   ]
+  }
+ },
+ "2b42fc823f": {
+  "first": {
+   "question": "Barack Obama's Justice Department searched for the people who gave secrets to reporters. In 2010 it wanted the email of James Rosen of Fox News, a network that the White House had said it would treat like \"an opponent.\" A law shielded reporters who had no part in a crime, so an FBI agent swore to a judge that there was probable cause to believe that Rosen had broken the law, at the least as \"an aider, abettor and/or co-conspirator\" of the man who told him. He was never charged. After the Associated Press told of a foiled bomb plot in 2012, the department secretly took the news agency's phone records from April and May 2012, from more than 20 lines. Some lines were in the agency's own offices, and some were its reporters' own. One was a line that the reporters shared in a place where they went for news. Which place was it?",
+   "answer": "The Capitol",
+   "choices": [
+    "The Pentagon",
+    "The White House",
+    "The Capitol",
+    "The Supreme Court"
+   ],
+   "context": "It was the main number of the Associated Press in the press gallery of the House of Representatives. The House is part of Congress, whose work includes keeping watch on the president's departments. The Privacy Protection Act of 1980 lets officers search a reporter's work when there is probable cause that he took part in the crime. The attorney general, Eric Holder, had approved the request for Rosen's email himself. In July 2013 the department promised not to use that exception again merely to investigate someone else."
+  },
+  "first_hash": "74572ee60b",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "74572ee60b",
+    "was": {
+     "question": "Barack Obama's Justice Department searched for the people who gave secrets to reporters. In 2010 it wanted the email of James Rosen of Fox News, a network that the White House had said it would treat like \"an opponent.\" A law shielded reporters who had no part in a crime, so an FBI agent swore to a judge that there was probable cause to believe that Rosen had broken the law, at the least as \"an aider, abettor and/or co-conspirator\" of the man who told him. He was never charged. After the Associated Press told of a foiled bomb plot in 2012, the department secretly took the news agency's phone records from April and May 2012, from more than 20 lines. Some lines were in the agency's own offices, and some were its reporters' own. One was a line that the reporters shared in a place where they went for news. Which place was it?",
+     "answer": "The Capitol",
+     "choices": [
+      "The Pentagon",
+      "The White House",
+      "The Capitol",
+      "The Supreme Court"
+     ],
+     "context": "It was the main number of the Associated Press in the press gallery of the House of Representatives. The House is part of Congress, whose work includes keeping watch on the president's departments. The Privacy Protection Act of 1980 lets officers search a reporter's work when there is probable cause that he took part in the crime. The attorney general, Eric Holder, had approved the request for Rosen's email himself. In July 2013 the department promised not to use that exception again merely to investigate someone else."
+    },
+    "why": "Two cases were told and the key was a guess among four press rooms. One case is told now, Rosen's, with the general rule on searches that makes the agent's oath odd, and the question asks for its reason. The Associated Press's phone records and the line in the Capitol are in the context and the records are on the card."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Two long cases end in a guess among four press rooms, and the Pentagon fits a bomb plot best. Give a pointer: 'Members of another branch of the government were angry, for the president's men had no business in their building.' Better to ask what the department did to Rosen or to the agency."
+  },
+  "check": {
+   "of": "33fab8310d09",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The general rule (Zurcher v. Stanford Daily, 1978) and the law of 1980 with its exception for a suspect are both as told. Kim worked at the State Department on contract; 'worked for' is fair. 'Reporter' stands in the question and in the key only; 'before he could read Rosen's email' would take away that echo.",
+   "sources": [
+    "https://www.law.cornell.edu/uscode/text/42/2000aa",
+    "https://en.wikipedia.org/wiki/Zurcher_v._Stanford_Daily",
+    "https://fas.org/publication/kim-rosen-warrant/",
+    "https://en.wikipedia.org/wiki/Stephen_Jin-Woo_Kim",
+    "https://www.npr.org/2009/10/13/113744059/the-nation-the-white-house-vs-fox-news-its-war (search extract, for the words of October 2009)"
+   ]
+  }
+ },
+ "9d19a86acd": {
+  "first": {
+   "question": "The national debt stood at 10.6 trillion dollars on the day that Barack Obama took office in January 2009, and at 19.9 trillion on the day that he left it. In the summer of 2011 he and the new Republican majority in the House of Representatives argued for weeks over how much more the Treasury might borrow, and what spending should go in return. What happened in the first week of that August that had never before happened to the United States?",
+   "answer": "Its credit grade fell from the highest mark",
+   "choices": [
+    "It missed a payment that it owed on its bonds",
+    "It sold bonds in another country's money",
+    "Its credit grade fell from the highest mark",
+    "Its stock market was shut for a whole day"
+   ],
+   "context": "Standard and Poor's, one of the three big firms that grade borrowers, took away the nation's AAA on August 5, 2011. The bargain in Washington had become law on August 2, and no payment was missed. The plan agreed on, the firm said, fell short of what would steady the debt, and it blamed the quarrel in Washington too. The country had sold bonds in German and Swiss money when Jimmy Carter was president, and its stock market had been shut for days after September 11, 2001. Money that Washington borrows is taken from what others would have built with it."
+  },
+  "first_hash": "b229f6154a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b229f6154a",
+    "was": {
+     "question": "The national debt stood at 10.6 trillion dollars on the day that Barack Obama took office in January 2009, and at 19.9 trillion on the day that he left it. In the summer of 2011 he and the new Republican majority in the House of Representatives argued for weeks over how much more the Treasury might borrow, and what spending should go in return. What happened in the first week of that August that had never before happened to the United States?",
+     "answer": "Its credit grade fell from the highest mark",
+     "choices": [
+      "It missed a payment that it owed on its bonds",
+      "It sold bonds in another country's money",
+      "Its credit grade fell from the highest mark",
+      "Its stock market was shut for a whole day"
+     ],
+     "context": "Standard and Poor's, one of the three big firms that grade borrowers, took away the nation's AAA on August 5, 2011. The bargain in Washington had become law on August 2, and no payment was missed. The plan agreed on, the firm said, fell short of what would steady the debt, and it blamed the quarrel in Washington too. The country had sold bonds in German and Swiss money when Jimmy Carter was president, and its stock market had been shut for days after September 11, 2001. Money that Washington borrows is taken from what others would have built with it."
+    },
+    "why": "A missed payment fitted, for the stem never said how the quarrel ended, and the answer left the reader asking who grades a country and why the grade fell if the bills were paid. The fall of the grade is told now, with what a grade is, and the question asks for its cause."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A missed payment fits, since the stem never says how the quarrel ended. Say that they struck a bargain just in time and that every bill was paid, but that the firms that judge how safe a loan is had been watching."
+  },
+  "check": {
+   "of": "2a5607f3ea56",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Standard and Poor's: the plan 'falls short' of what would steady the debt; the law held no tax increase and up to 2.4 trillion dollars of cuts. No change needed.",
+   "sources": [
+    "https://www.housingwire.com/articles/full-text-sp-downgrades-us-debt-rating/"
+   ]
+  }
+ },
+ "802ef57be1": {
+  "first": {
+   "question": "The FBI, under Barack Obama, opened an inquiry named Crossfire Hurricane in July 2016, into whether people in Donald Trump's campaign were working with Russia. That October a secret court let it watch Carter Page, who had been an adviser to the campaign. Its central charge against him rested on reports by a former British spy, whose work was paid for, through a law firm, by Hillary Clinton's campaign and the Democratic Party. In December 2019 the Justice Department's inspector general listed seven significant errors and omissions in that first request. Which of these facts had been left out of it?",
+   "answer": "Page had told the CIA about Russian agents he had met",
+   "choices": [
+    "Page had offered to answer any questions the FBI had",
+    "The first tip had come from a friendly government",
+    "The spy's reports had been ordered by a paying client",
+    "Page had told the CIA about Russian agents he had met"
+   ],
+   "context": "The inspector general wrote only \"another U.S. government agency\"; it was the CIA, and it had told the FBI about Page in August 2016. The request had said that a client was paying for the spy's work, though it did not name Clinton's campaign. The inspector general counted seventeen such errors over four requests. He found no documentary or testimonial evidence that political bias led the FBI to seek the warrant, and he got no satisfactory explanation of the errors; the inquiry itself, he wrote, had been opened with enough cause. Page was never charged with a crime. On November 8, 2016, Donald Trump won the election."
+  },
+  "first_hash": "e846487dd6",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e846487dd6",
+    "was": {
+     "question": "The FBI, under Barack Obama, opened an inquiry named Crossfire Hurricane in July 2016, into whether people in Donald Trump's campaign were working with Russia. That October a secret court let it watch Carter Page, who had been an adviser to the campaign. Its central charge against him rested on reports by a former British spy, whose work was paid for, through a law firm, by Hillary Clinton's campaign and the Democratic Party. In December 2019 the Justice Department's inspector general listed seven significant errors and omissions in that first request. Which of these facts had been left out of it?",
+     "answer": "Page had told the CIA about Russian agents he had met",
+     "choices": [
+      "Page had offered to answer any questions the FBI had",
+      "The first tip had come from a friendly government",
+      "The spy's reports had been ordered by a paying client",
+      "Page had told the CIA about Russian agents he had met"
+     ],
+     "context": "The inspector general wrote only \"another U.S. government agency\"; it was the CIA, and it had told the FBI about Page in August 2016. The request had said that a client was paying for the spy's work, though it did not name Clinton's campaign. The inspector general counted seventeen such errors over four requests. He found no documentary or testimonial evidence that political bias led the FBI to seek the warrant, and he got no satisfactory explanation of the errors; the inquiry itself, he wrote, had been opened with enough cause. Page was never charged with a crime. On November 8, 2016, Donald Trump won the election."
+    },
+    "why": "The stem said who had paid for the reports but not what the court was told of it, so 'a paying client' fitted; and all four facts could have been left out, for all a reader could tell. The omission is told now, with the meetings that it bore on and why a secret court depends on the FBI, and the key is what the inspector general said such errors did."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Page was charged with, that his meetings with Russians were held against him, and what the request did tell the court of who paid for the reports. As it stands the stem leads the reader to 'ordered by a paying client', and his offer to answer questions sounds left out too."
+  },
+  "check": {
+   "of": "21fb481025b3",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The key is the inspector general's own finding: the applications made the evidence appear 'stronger than was actually the case.' The secret court hears only the government, the charge of working with Russia 'relied entirely' on Steele, and the memorandum of August 17, 2016 did carry the employee's view that Page had 'candidly described' his contact.",
+   "sources": [
+    "https://oig.justice.gov/node/1100",
+    "https://www.justsecurity.org/67691/the-crossfire-hurricane-reports-inconvenient-findings/",
+    "https://en.wikipedia.org/wiki/Carter_Page"
+   ]
+  }
+ },
+ "1af4a2d010": {
+  "first": {
+   "question": "\"With respect to the notion that I can just suspend deportations through executive order,\" Barack Obama said in March 2011, \"that's just not the case, because there are laws on the books that Congress has passed.\" In June 2012 his secretary of homeland security, Janet Napolitano, put off the deportation of people brought to the country as children, a program called Deferred Action for Childhood Arrivals (DACA). In November 2014 he announced a larger one for some four million parents, Deferred Action for Parents of Americans (DAPA). Texas and 25 other states sued, and in February 2015 Judge Andrew Hanen stopped DAPA before it began. What fault did he find in it?",
+   "answer": "The public had been given no chance to comment",
+   "choices": [
+    "The money for it had not been voted by Congress",
+    "The public had been given no chance to comment",
+    "The president had not signed the order himself",
+    "The parents would have become citizens by it"
+   ],
+   "context": "A law of 1946 makes an agency publish a new rule and hear the public before the rule binds anyone. The Supreme Court split four to four in June 2016, and so DAPA stayed blocked. At that meeting in 2011 Obama had also said that he could choose which cases to press first."
+  },
+  "first_hash": "0555944a5e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0555944a5e",
+    "was": {
+     "question": "\"With respect to the notion that I can just suspend deportations through executive order,\" Barack Obama said in March 2011, \"that's just not the case, because there are laws on the books that Congress has passed.\" In June 2012 his secretary of homeland security, Janet Napolitano, put off the deportation of people brought to the country as children, a program called Deferred Action for Childhood Arrivals (DACA). In November 2014 he announced a larger one for some four million parents, Deferred Action for Parents of Americans (DAPA). Texas and 25 other states sued, and in February 2015 Judge Andrew Hanen stopped DAPA before it began. What fault did he find in it?",
+     "answer": "The public had been given no chance to comment",
+     "choices": [
+      "The money for it had not been voted by Congress",
+      "The public had been given no chance to comment",
+      "The president had not signed the order himself",
+      "The parents would have become citizens by it"
+     ],
+     "context": "A law of 1946 makes an agency publish a new rule and hear the public before the rule binds anyone. The Supreme Court split four to four in June 2016, and so DAPA stayed blocked. At that meeting in 2011 Obama had also said that he could choose which cases to press first."
+    },
+    "why": "The opening quotation led to a clash with Congress, and nothing told of the law of 1946 that the ruling rested on. The law, the skipped step and the administration's answer are in the stem now, and the question asks for the evidence that beat that answer, which a reader can reason to. The old key is told in the stem; 'the president had not signed it himself', which was true, is gone."
+   },
+   {
+    "round": "p23",
+    "from": "b2579d755e",
+    "was": {
+     "question": "Barack Obama said in March 2011 that he could not \"just suspend deportations through executive order,\" because \"there are laws on the books that Congress has passed.\" In November 2014 he announced a program to put off the deportation of some four million parents who were in the country unlawfully. It was called Deferred Action for Parents of Americans (DAPA), and Texas and 25 other states sued. A law of 1946 makes a government department publish a new rule and hear the public's comments before it binds anyone, and that had not been done. The administration answered that this was no rule, only advice: its officers would still use their own judgment in each case. Judge Andrew Hanen was not persuaded. A program of 2012, for people brought to the country as children, worked the same way, and it had taken in more than 700,000 requests. He looked at its record, and in February 2015 stopped DAPA. What did that record show?",
+     "answer": "Nobody who met its terms had been refused",
+     "choices": [
+      "Most of those who asked had been refused",
+      "Its officers had often disagreed on like cases",
+      "Nobody who met its terms had been refused",
+      "The public had been heard before it began"
+     ],
+     "context": "Hanen had asked the government's lawyers about anybody who met the terms and was still refused, and they gave him no evidence of one. So the officers were not using their own judgment, he held; the program bound them as a rule does, and the public should have been heard first. He did not decide whether it broke the Constitution. He also quoted what Obama had told a crowd in Chicago that November: \"I just took action to change the law.\" The Supreme Court split four to four in June 2016, and so DAPA stayed blocked."
+    },
+    "why": "his finding was disputed (checker); (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The opening quotation leads the reader to a clash with Congress, and the key is about something else. Say that a law of 1946 makes a government office publish a new rule and hear the public before it takes effect. Say too that the program was set up by a memo from the department, for 'the president had not signed it himself' may well be true."
+  },
+  "check": {
+   "of": "5c493ce9242f",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "note": "Both changes are exact: Hanen wrote that counsel 'did not provide the number, if any, of requests that were denied even though the applicant met the DACA criteria', and the finding is now given as his.",
+   "sources": [
+    "https://www.ca5.uscourts.gov/opinions/pub/15/15-40238-CV0.pdf"
+   ]
+  }
+ }
+}

@@ -127,3 +127,8 @@ F32. Bile is made by liver cells ("synthesized and secreted continuously by hepa
 
 F33. Decomposers, chiefly bacteria and fungi, break dead leaves and other dead matter down "into simpler inorganic substances" (carbon dioxide, water and mineral nutrients) and release "inorganic compounds back into the soil or water" for plants. They hand plants no sugar; a legume makes its own sugar and pays its root bacteria with it (F9, F26).
     https://grokipedia.com/page/Decomposer
+
+## Added at the mending (2026-12-30)
+
+F34. Why the lynx peak comes later: lynx mate in late winter and bear their young mostly from May to July; "Adult females in stable populations produce one litter per year", and litters are bigger and more kittens live when hares are plentiful, so lynx numbers need time to climb. The lag still shows: snow-track counts in the Yukon indicate "that lynx numbers rise and fall with a 1-2-year lag at these two sites, tracking the hare cycle" (Krebs and others, Frontiers in Ecology and Evolution, 2023; read as a search excerpt). An older review (Mowat and others, 2000) says about one year.
+    https://grokipedia.com/page/Canada_lynx ; https://www.frontiersin.org/articles/10.3389/fevo.2023.1187222/full

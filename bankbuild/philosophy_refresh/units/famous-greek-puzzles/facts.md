@@ -172,3 +172,20 @@ F46. QUOTATION. Empedocles, fragment 12 (Burnet, printed with fragment 11): "For
 
 F47. Melissus of Samos (fl. about 440 BC), admiral of the Samian fleet and the "third and final major figure in the Eleatic school," after Parmenides and Zeno ("Tradition holds that Melissus was a disciple of Parmenides"; Grokipedia). He argued that nothing moves because there is no empty space: "Nor is there any void, for the void is nothing, and that which is nothing could not be. Nor does it move, for it has nowhere to go to, since it is full" (Arthur Fairbanks's translation, 1898, Hanover Historical Texts); Grokipedia gives fragment B7 as "Nor does it move. For it has no place where it could move to, since it is full." In plain words: there is no empty space for anything to move into. Keyed by no unit. (Wrong choice in the Dichotomy question, in place of the finish line that moves on, which was no one's real argument.)
    https://grokipedia.com/page/Melissus_of_Samos ; https://history.hanover.edu/texts/presoc/melissos.html
+
+## Added in the mending (2026-12-27), each checked on the web now
+
+F48. QUOTATION. Aristotle, *Physics* VII.1 (Hardie and Gaye), its opening words: "Everything that is in motion must be moved by something." (The page prints the first word in capitals.) In plain words: a thing that moves is moved by something, so motion is real and has a cause. Keyed by no unit. (Wrong choice in the reported-lines question, in place of Anaxagoras's hair.)
+   https://classics.mit.edu/Aristotle/physics.7.vii.html
+
+F49. QUOTATION. Plato, *Phaedrus* 245c (Jowett): "The soul through all her being is immortal, for that which is ever in motion is immortal; but that which moves another and is moved by another, in ceasing to move ceases also to live." In plain words: the soul is always moving, so it never dies. Keyed by no unit. (Wrong choice in the reported-lines question, in place of Empedocles's line; Plato's Socrates says it.)
+   https://classics.mit.edu/Plato/phaedrus.html
+
+F50. QUOTATION. What Zeno's book did. Plato, *Parmenides* 128c-d (Jowett), Zeno speaking: "My answer is addressed to the partisans of the many, whose attack I return with interest by retorting upon them that their hypothesis of the being of many, if carried out, appears to be still more ridiculous than the hypothesis of the being of one." In plain words: Parmenides said that all is one, people laughed, and Zeno followed their own belief (that there are many things) into results sillier still. SEP (Zeno of Elea) takes the ages Plato gives (Parmenides about sixty-five, Zeno nearly forty) to put Zeno's birth about 490 BC, so the visit is set about 450 BC, some 2,450 years ago; the meeting itself may be made up.
+   https://classics.mit.edu/Plato/parmenides.html ; https://plato.stanford.edu/entries/zeno-elea/
+
+F51. The heap as a run of small questions. SEP (Sorites Paradox, the edition archived in winter 2011): "Would you describe a single grain of wheat as a heap? No." "Would you describe two grains of wheat as a heap? No." "You must admit the presence of a heap sooner or later, so where do you draw the line?"; such arguments are "also known as little-by-little arguments"; the evidence "seems to point to Eubulides as the first to employ the sorites." This fits Diogenes Laertius, who calls Eubulides "the author of many dialectical arguments in an interrogatory form" (F4), and Grokipedia's "interrogatory style of argumentation." In plain words: one easy question after another, each a small step from the last, until the man who answers has agreed to something absurd.
+   https://plato.stanford.edu/archives/win2011/entries/sorites-paradox/ ; https://grokipedia.com/page/Eubulides
+
+F52. Aristotle wrote on logic (the syllogism), animals ("a system of animal classification rooted in systematic empirical observation"), ethics and politics; his *Physics* is "on change and nature" (Grokipedia). He lived about a hundred years after Zeno (384-322 BC against about 490-430 BC, F3, F5).
+   https://grokipedia.com/page/Aristotle

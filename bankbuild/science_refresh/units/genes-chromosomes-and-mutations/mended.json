@@ -1,0 +1,95 @@
+{
+ "e207675735": {
+  "first": {
+   "question": "Walter Sutton, a graduate student at Columbia University, watched the chromosomes of a large grasshopper under his microscope in 1902. Nearly all of them came in matched pairs, and as the grasshopper formed the cells that pass to its young, the two partners of each pair parted, one into each cell, just as Gregor Mendel's factors for a trait part. What did Sutton propose about the factors, later called genes?",
+   "answer": "Each chromosome carries many of them",
+   "choices": [
+    "Each chromosome carries many of them",
+    "Each chromosome is just one of them",
+    "Every chromosome carries all of them",
+    "Only the chromosomes of sex cells carry them"
+   ],
+   "context": "Sutton reasoned that an animal passes on far more traits than it has chromosomes, so one chromosome must carry many factors, and he set out the chromosome theory in 1903. Later work bore him out: each human chromosome carries hundreds to thousands of genes, each one a section of its long molecule of DNA, and Thomas Hunt Morgan's fruit flies showed from 1910 that genes really do ride on chromosomes."
+  },
+  "first_hash": "9960e29f5d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "9960e29f5d",
+    "was": {
+     "question": "Walter Sutton, a graduate student at Columbia University, watched the chromosomes of a large grasshopper under his microscope in 1902. Nearly all of them came in matched pairs, and as the grasshopper formed the cells that pass to its young, the two partners of each pair parted, one into each cell, just as Gregor Mendel's factors for a trait part. What did Sutton propose about the factors, later called genes?",
+     "answer": "Each chromosome carries many of them",
+     "choices": [
+      "Each chromosome carries many of them",
+      "Each chromosome is just one of them",
+      "Every chromosome carries all of them",
+      "Only the chromosomes of sex cells carry them"
+     ],
+     "context": "Sutton reasoned that an animal passes on far more traits than it has chromosomes, so one chromosome must carry many factors, and he set out the chromosome theory in 1903. Later work bore him out: each human chromosome carries hundreds to thousands of genes, each one a section of its long molecule of DNA, and Thomas Hunt Morgan's fruit flies showed from 1910 that genes really do ride on chromosomes."
+    },
+    "why": "The stem now gives the 23 chromosomes against far more traits, and says how Mendel's factors part, so the three wrong choices are closed; the sex-cells choice was barely live and gave way to a better one."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "What he saw fits one factor to each chromosome just as well. Say that the grasshopper has only a couple of dozen chromosomes but far more traits than that; then 'many on each' follows."
+  },
+  "check": {
+   "of": "8f6b36e571f9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Boveri%E2%80%93Sutton_chromosome_theory",
+    "https://embryology.med.unsw.edu.au/embryology/index.php/Russell1930_5"
+   ]
+  }
+ },
+ "3f34aecb7c": {
+  "first": {
+   "question": "A nectarine is a fruit with smooth, shiny skin, much like a peach without its fuzz, and it grows on a tree much like a peach tree. Its smooth skin is an inherited trait, passed down from parent trees to the trees grown from their seeds. Where did the nectarine come from?",
+   "answer": "Peaches, through a change in one gene",
+   "choices": [
+    "Peaches, through a change in one gene",
+    "Peaches, through a doubling of their chromosomes",
+    "Peaches, crossed long ago with plums",
+    "Peaches, crossed long ago with apricots"
+   ],
+   "context": "Nectarines and peaches are one species, and the smooth skin comes from a change in one gene that the fuzz needs; a study of that gene points to a single mutation, long ago, as the start of every nectarine. Nectarines have been grown in China for over 2,000 years. The belief that a nectarine is a peach crossed with a plum is a myth, and a nectarine tree carries a peach's own eight pairs of chromosomes, not a doubled set."
+  },
+  "first_hash": "d6b5c6e4e0",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d6b5c6e4e0",
+    "was": {
+     "question": "A nectarine is a fruit with smooth, shiny skin, much like a peach without its fuzz, and it grows on a tree much like a peach tree. Its smooth skin is an inherited trait, passed down from parent trees to the trees grown from their seeds. Where did the nectarine come from?",
+     "answer": "Peaches, through a change in one gene",
+     "choices": [
+      "Peaches, through a change in one gene",
+      "Peaches, through a doubling of their chromosomes",
+      "Peaches, crossed long ago with plums",
+      "Peaches, crossed long ago with apricots"
+     ],
+     "context": "Nectarines and peaches are one species, and the smooth skin comes from a change in one gene that the fuzz needs; a study of that gene points to a single mutation, long ago, as the start of every nectarine. Nectarines have been grown in China for over 2,000 years. The belief that a nectarine is a peach crossed with a plum is a myth, and a nectarine tree carries a peach's own eight pairs of chromosomes, not a doubled set."
+    },
+    "why": "The stem now asks how, not where from, and gives one species, 16 chromosomes, the branch at Radford and the seeds, which between them close the cross, the doubling and the weather."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the fact that rules out a cross: for example, that a peach tree standing alone has now and then grown a branch bearing nectarines, or that a nectarine holds nothing but peach genes. And ask 'How did the first nectarine come about?', since 'Where did it come from?' could be asking for a country."
+  },
+  "check": {
+   "of": "5bbfc54ef215",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://gutenberg.org/cache/epub/2871/pg2871.txt",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0090574",
+    "https://doi.org/10.1186/s12870-025-06622-7"
+   ]
+  }
+ }
+}

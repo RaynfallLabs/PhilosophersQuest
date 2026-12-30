@@ -5,19 +5,21 @@
    "tier": 2,
    "topic": "fossil-hunters-and-their-mistakes",
    "strand": "past",
-   "question": "Gideon Mantell had only a handful of big, strange fossil teeth from the rocks of southern England. In 1824 a museum worker in London compared them with the teeth of a modern animal's skeleton and saw the same shape, only about twenty times bigger. Which animal was it?",
+   "question": "Gideon Mantell had a handful of large fossil teeth from the rocks of southern England. They were a plant-eater's teeth, and he came to believe that they belonged to a giant reptile that nobody knew of. In 1824 a museum worker in London saw that they had the same shape as the teeth of a much smaller living animal, only about twenty times bigger. Which animal was it?",
    "answer": "An iguana",
    "choices": [
     "An iguana",
-    "A rhinoceros",
     "A crocodile",
-    "A barracuda"
+    "A rhinoceros",
+    "A gecko"
    ],
-   "context": "The teeth matched those of an iguana, a plant-eating lizard, so in 1825 Mantell named the animal Iguanodon, 'iguana tooth'. The first experts to see the teeth had guessed they came from a fish or a rhinoceros.",
+   "context": "An iguana is a lizard that eats plants, and its teeth are shaped like small leaves with notched edges. So in 1825 Mantell named his giant reptile Iguanodon, \"iguana tooth.\" It is now known to have been a dinosaur. The first experts to see the teeth had guessed that they came from a fish or a rhinoceros.",
    "facts": [
     "F3",
     "F1",
-    "F2"
+    "F2",
+    "F35",
+    "F36"
    ],
    "grade_note": "Grade 6 meets the first dinosaur finds as evidence that changed what scientists thought (NGSS nature of science, grades 6-8); Iguanodon, named from its teeth, is the classic first case."
   },
@@ -66,15 +68,15 @@
    "tier": 2,
    "topic": "fossil-hunters-and-their-mistakes",
    "strand": "kinds",
-   "question": "Othniel Marsh named Brontosaurus, the 'thunder lizard', in 1879. In 1903 another scientist judged it the same animal as Apatosaurus, which Marsh had named two years before Brontosaurus, so the name Brontosaurus was dropped. In 2015 a team compared dozens of long-necked dinosaur skeletons, feature by feature. What did they decide?",
-   "answer": "It was a kind all its own",
+   "question": "Othniel Marsh named one long-necked dinosaur Apatosaurus. Two years later, in 1879, he named another one Brontosaurus. In 1903 a scientist decided that the two were the same animal. An animal may keep only one name, the older one, so the name Brontosaurus was dropped. In 2015 a team compared dozens of skeletons. The two turned out to be as different from each other as other dinosaurs that count as separate kinds. What did the team say about the name Brontosaurus?",
+   "answer": "It should come back into use",
    "choices": [
-    "It was a kind all its own",
-    "It was a young Apatosaurus",
-    "It was Apatosaurus after all",
-    "It was really a Diplodocus"
+    "It should come back into use",
+    "It should replace Apatosaurus",
+    "It should stay dropped for good",
+    "It should go to some other dinosaur"
    ],
-   "context": "The 2015 study found that Brontosaurus differed from Apatosaurus in as many ways as other separate genera of dinosaurs differ from each other, so Brontosaurus became a genus, a kind of its own, again. Not every scientist agrees yet.",
+   "context": "The team found that Brontosaurus and Apatosaurus were two kinds of dinosaur after all, so each of them needed a name of its own. Brontosaurus means \"thunder lizard.\" Not every scientist agrees with the team yet.",
    "facts": [
     "F12",
     "F9"
@@ -105,19 +107,20 @@
    "tier": 2,
    "topic": "fossil-hunters-and-their-mistakes",
    "strand": "past",
-   "question": "Fossil hunters in Mongolia's Gobi Desert found a toothless, beaked dinosaur lying on a nest of eggs in 1923, and scientists named it Oviraptor, 'egg thief'. Decades later, skeletons of its close relatives turned up on nests of the same kind of eggs. What were they doing?",
-   "answer": "Sitting on top of their own eggs",
+   "question": "Fossil hunters in the Gobi Desert of Mongolia found a beaked dinosaur lying on a nest of eggs in 1923. Scientists took the eggs for a different dinosaur's, so they named the beaked one Oviraptor, \"egg thief.\" Seventy years later, the same kind of egg was found with a baby inside, and the baby was from Oviraptor's family. Grown ones of that family also turned up, crouched on nests with their arms around the eggs. What was the \"egg thief\" most likely doing on the nest?",
+   "answer": "Caring for eggs of its own",
    "choices": [
-    "Sitting on top of their own eggs",
-    "Stealing another dinosaur's eggs",
-    "Feeding on babies as they hatched",
-    "Sitting on eggs they had stolen"
+    "Caring for eggs of its own",
+    "Caring for another kind's eggs",
+    "Stealing its own kind's eggs",
+    "Stealing another kind's eggs"
    ],
-   "context": "Scientists had taken the eggs under the first skeleton for those of Protoceratops, a horned plant-eater. In 1993 an unhatched baby found inside one of these eggs turned out to be of Oviraptor's own family, and grown relatives such as Citipati were found crouched on top of their nests. So the first 'egg thief' was most likely a parent guarding its own nest.",
+   "context": "The baby showed whose eggs they were, and the crouching skeletons showed what a grown one did on a nest. So the first Oviraptor was most likely a parent, guarding its eggs or keeping them warm. Henry Fairfield Osborn, who gave it the name in 1924, warned even then that the name might give a wrong idea of the animal.",
    "facts": [
     "F21",
     "F19",
-    "F20"
+    "F20",
+    "F37"
    ],
    "grade_note": "Oviraptor's misleading name is the classic case for grade 6 of a conclusion overturned when new fossils turned up."
   },
@@ -125,18 +128,19 @@
    "tier": 2,
    "topic": "fossil-hunters-and-their-mistakes",
    "strand": "past",
-   "question": "Edward Drinker Cope fitted together the bones of Elasmosaurus, a plesiosaur dug up in Kansas, and in 1869 published a drawing of the whole animal. Other fossil hunters soon pointed out a big mistake in it. What was the mistake?",
-   "answer": "Its head was on the end of its tail",
+   "question": "Elasmosaurus was a giant reptile that lived in the sea. It had four flippers, a very long neck and a short tail. When its bones were dug up in Kansas, nobody had seen this kind before. Edward Drinker Cope fitted the bones together, and in 1869 he published a drawing. In the drawing the animal had a short neck and a very long tail. What one mistake explains both?",
+   "answer": "He put the head on the end of the tail",
    "choices": [
-    "Its head was on the end of its tail",
-    "Its neck was drawn far too long",
-    "Its tail was drawn far too short",
-    "It had four legs, like a lizard's"
+    "He put the head on the end of the tail",
+    "He left out most of the neck bones",
+    "He added another animal's tail bones",
+    "He put the flippers on back to front"
    ],
-   "context": "Cope took Elasmosaurus's long string of neck bones for a tail and set the skull on the end of its short real tail. In fact its neck, about 7 metres long, made up about two-thirds of the animal.",
+   "context": "Cope took the long string of neck bones for the tail, partly because the jaws had turned up at the other end of the skeleton. When the mistake was pointed out, he tried to get back every copy of the drawing. The real neck, about 23 feet (7 meters) long, made up about two-thirds of the animal.",
    "facts": [
     "F22",
-    "F23"
+    "F23",
+    "F38"
    ],
    "grade_note": "Cope's backwards Elasmosaurus is the famous fossil hunters' blunder in the 6-8 story of the American West's first great finds."
   },
@@ -144,19 +148,20 @@
    "tier": 2,
    "topic": "fossil-hunters-and-their-mistakes",
    "strand": "past",
-   "question": "Many ichthyosaur skeletons have the end of the backbone bent sharply downward, and scientists at first took the bend for damage done after death. Then fossils from Holzmaden, Germany, kept the dark outline of the whole body. What did the outline show at the end of the tail?",
-   "answer": "An upright half-moon fin, like a tuna's",
+   "question": "Ichthyosaurs were reptiles that swam in the seas in the time of the dinosaurs. Many of them had bodies shaped much like a dolphin's. In many skeletons the backbone bends sharply down near the end of the tail, and at first scientists thought that it had bent after death. Then fossils found in Germany showed the dark outline of the whole body. The bent bones ran down inside the bottom half of the tail fin, and the top half was only flesh. What was the tail fin like?",
+   "answer": "Tall and upright, like a tuna's",
    "choices": [
-    "An upright half-moon fin, like a tuna's",
-    "Flat, sideways flukes, like a whale's",
-    "A long, pointed tail, like a crocodile's",
-    "A long fringe of fin, like an eel's"
+    "Tall and upright, like a tuna's",
+    "Wide and flat, like a dolphin's",
+    "Round and flat, like a beaver's",
+    "Long and thin, like a stingray's"
    ],
-   "context": "The backbone bent down into the lower half of a tall, half-moon tail fin, and the upper half had no bones at all, so skeletons alone hid it. The same outlines showed a fin on the ichthyosaur's back. A whale's flukes lie flat and beat up and down; an ichthyosaur's tail fin stood upright, as a fish's does.",
+   "context": "A fin with a top half and a bottom half has to stand up. The outlines showed a tall fin in the shape of a half moon, and a skeleton alone could not show it, because soft flesh seldom lasts. A dolphin's tail flukes lie flat and beat up and down. The same outlines showed a fin on the ichthyosaur's back.",
    "facts": [
     "F25",
     "F26",
-    "F27"
+    "F27",
+    "F41"
    ],
    "grade_note": "Ichthyosaurs are the first sea reptiles grade 6 meets through the fossil hunters of Lyme Regis; the tail fin is the part their bones could not show."
   },
@@ -164,18 +169,20 @@
    "tier": 2,
    "topic": "fossil-hunters-and-their-mistakes",
    "strand": "past",
-   "question": "Two huge horns on a piece of skull were dug up in 1887, and Othniel Marsh gave them a name of their own that same year. Today they are counted as Triceratops. Which animal did Marsh think they came from?",
-   "answer": "A giant bison",
+   "question": "Othniel Marsh had already named many dinosaurs, some of them from Colorado. In 1887 two great horns on a piece of skull were dug up near Denver, Colorado. Today they are counted as the horns of a Triceratops. But Marsh believed that the rock they came from was no more than a few million years old, and he decided that the horns belonged to a giant bison. Why did he not think of a dinosaur?",
+   "answer": "Dinosaurs were gone long before then",
    "choices": [
-    "A giant bison",
-    "A giant antelope",
-    "A giant wild goat",
-    "A giant rhino"
+    "Dinosaurs were gone long before then",
+    "Dinosaurs had not appeared by then",
+    "Dinosaurs never lived near Denver",
+    "Dinosaurs were all smaller than that"
    ],
-   "context": "The horns were found near Denver, Colorado, and Marsh named them Bison alticornis, thinking the rocks were only a few million years old, from long after the dinosaurs. A fuller horned skull found in 1888 soon showed that such horns belonged to a dinosaur; Marsh named Triceratops in 1889, and the Denver horns are now counted as Triceratops too.",
+   "context": "Triceratops died out about 66 million years ago, so rock only a few million years old could not hold one. Marsh had the age of the rock badly wrong, and he did not yet know of any dinosaur with such horns. A fuller skull found in 1888 showed that horns like these belonged to a dinosaur, and in 1889 he named it Triceratops.",
    "facts": [
     "F28",
-    "F34"
+    "F34",
+    "F39",
+    "F40"
    ],
    "grade_note": "Marsh's bison is the fossil hunters' mistake behind a dinosaur every 6th grader knows, a short case of a first guess corrected by more evidence."
   },

@@ -24,19 +24,20 @@
    "tier": 5,
    "topic": "field-science",
    "strand": "past",
-   "question": "Each whale shark is speckled with pale spots in a pattern all its own, and divers photograph the patch just behind its gills so that the shark can be known again. To match each new photo against thousands of older ones, whale shark researchers adapted a computer program. What was the program first written to do?",
+   "question": "Each whale shark is speckled with pale spots in a pattern all its own, and divers photograph the patch just behind its gills so that the shark can be known again. To match each new photo against thousands of older ones, whale shark researchers borrowed a computer program from quite another field. It had been written for pictures full of bright dots on a dark ground, dots that keep the same places beside one another year after year. The program joins the dots into triangles, three at a time, and looks for the same triangles in another picture. What was it first written to do?",
    "answer": "Match patterns of stars in the sky",
    "choices": [
     "Match patterns of stars in the sky",
     "Match fingerprints from crime scenes",
-    "Recognise faces in photographs",
-    "Read barcodes on goods in shops"
+    "Recognize faces in photographs",
+    "Follow airplanes on a radar screen"
    ],
-   "context": "A whale shark's spots lie scattered like stars in a photograph of the sky, so the team adapted a method astronomers use to match patterns of stars. By 2017 the shared photo library, Wildbook for Whale Sharks, had told apart about 6,000 whale sharks, each by its own spots, with no tag to fit.",
+   "context": "Edward Groth, a physicist at Princeton University, worked out the method in 1986 to match pictures of stars, with the Hubble Space Telescope in mind. A triangle keeps its shape when a picture is turned round or made bigger, so the method also works for a shark photographed from nearer or farther off. By 2017 the shared photo library, Wildbook for Whale Sharks, had told apart about 6,000 whale sharks, each by its own spots, with no tag to fit.",
    "facts": [
     "F4",
     "F5",
-    "F26"
+    "F26",
+    "F32"
    ],
    "grade_note": "A 9th-grade lesson on field methods meets photo-identification, following known animals by their natural markings."
   },
@@ -44,19 +45,21 @@
    "tier": 5,
    "topic": "field-science",
    "strand": "past",
-   "question": "Biologists in Banff National Park, Alberta, gathered hair from grizzly bears and black bears in two ways. At lure traps, barbed wire round a pile of debris soaked in cattle blood and fish oil snagged hair from bears that stepped in to sniff. At rub trees, strips of barbed wire caught hair from bears that rubbed against the bark. DNA in each tuft named the bear and its sex. Which bears were least likely to leave hair at the lure traps?",
-   "answer": "Male grizzlies",
+   "question": "Biologists in Banff National Park, Alberta, compared two ways to count its bears by the DNA in their hair. First, from late May to August, they set lure traps: a strand of barbed wire at about the height of a person's knee, strung round a heap of old wood that reeked of cattle blood and fish oil. A bear that stepped in to sniff left some hair on the wire. Second, they nailed short strips of barbed wire to trees that bears rub against. The lure traps did well with black bears and with female grizzlies, but the chance that they would catch hair from any one male grizzly within two weeks was very low, though the rubbing trees showed that plenty of males lived there. A male grizzly usually roams over several times as much ground as a female. Other biologists had caught grizzlies alive in that valley in the 1990s to fit them with radio collars, and lure traps had just been set to the north and south of it. What did the team think might have kept males out of the lure traps?",
+   "answer": "They had learned to be wary of traps",
    "choices": [
-    "Male grizzlies",
-    "Female grizzlies",
-    "Male black bears",
-    "Female black bears"
+    "They had learned to be wary of traps",
+    "They were too big to step over the wire",
+    "They were afraid of meeting black bears",
+    "They were asleep when the traps were set"
    ],
-   "context": "The lure traps caught hair from female grizzlies and from black bears of both sexes at high rates, but from male grizzlies at very low rates, while the rub trees did well for grizzlies of both sexes and poorly for black bears. The team, which had set out to compare the two methods, suggests many males had met traps or been caught before and so kept out of the wire; counting bears both ways caught bears that either method alone would have missed.",
+   "context": "The team thought it plausible that many of the males had been caught before, or had met such traps on their travels, and so did not go in to look. It was a suggestion and not a proof. The team gave two other possible reasons. Males travel farther, so some may have been out of the valley, and they may keep away from the parts that are busy with people, where many of the traps stood. Counting the bears in both ways found bears that either way alone would have missed.",
    "facts": [
     "F6",
     "F7",
-    "F30"
+    "F30",
+    "F33",
+    "F34"
    ],
    "grade_note": "Collecting DNA from hair and droppings is a field method a 9th-grade biology course names; this study shows why one method can miss part of a population."
   },
@@ -64,15 +67,15 @@
    "tier": 5,
    "topic": "field-science",
    "strand": "past",
-   "question": "Mammoth teeth frozen in the Siberian ground still held DNA after more than a million years. Biologists now look for great crested newts, a protected species, by testing a jar of pond water for the DNA the newts shed from their skin and in their droppings. In an experiment, great crested newts and spadefoot toads were kept in test ponds, then taken out while the water went on being tested. For how long after could their DNA still be found?",
-   "answer": "Less than two weeks",
+   "question": "The great crested newt is protected in Britain, so people need to know which ponds it lives in. A newt leaves traces of its DNA in the water, from its skin and its droppings, and biologists can find them in a small sample of pond water. To learn how soon such traces fade, researchers kept newts and spadefoot toads in small test ponds and then took them out. For some days the water still held their DNA, but within two weeks no trace of it could be found. Now newt DNA turns up in water from a real pond. What does that tell the biologists?",
+   "answer": "Newts were there not very long ago",
    "choices": [
-    "Less than two weeks",
-    "Two to six months",
-    "One to two years",
-    "More than ten years"
+    "Newts were there not very long ago",
+    "Newts are there at this very moment",
+    "Newts have laid their eggs there this year",
+    "Newts lived there once, perhaps years ago"
    ],
-   "context": "Unlike DNA kept frozen, DNA in pond water breaks down fast: in this test it could no longer be found within two weeks of the animals' removal, so a pond that tests positive held its animals recently, not years ago. At ponds known to hold great crested newts, water samples found them on 139 of 140 visits, better than any mix of torchlight counts, bottle traps and egg searches.",
+   "context": "DNA that has been frozen in the ground can last more than a million years, but in pond water it breaks up fast. In a later test, faint traces of newt DNA lasted for about three weeks. So a pond that tests positive has very likely had newts in it lately, though they may have just left. The mud at the bottom can hold DNA for much longer than the water can. At ponds known to hold great crested newts, water samples found them on 139 of 140 visits.",
    "facts": [
     "F8",
     "F10",
@@ -87,21 +90,21 @@
    "tier": 5,
    "topic": "field-science",
    "strand": "past",
-   "question": "The Greenland shark of the Arctic deep grows only about a centimetre a year. To learn how long it lives, Julius Nielsen's team measured the radiocarbon in 28 females, from 81 centimetres to just over 5 metres long. Which part of each shark did they date?",
+   "question": "The Greenland shark of the cold northern seas grows by only about a centimeter a year, and Julius Nielsen's team wanted to know how long it lives. Many sharks are aged by counting the bands in their backbones, but this one's backbone is too soft to have any that can be counted. So the team turned to radiocarbon, a kind of carbon that every living thing takes in. The amount of it in a piece of an animal can show about how long ago that piece was made. To learn when a shark was born, they needed a part that had been made before its birth and never renewed since. Which part did they use?",
    "answer": "The core of its eye lens",
    "choices": [
     "The core of its eye lens",
-    "The layers in its teeth",
-    "The bands in its backbone",
-    "The tiny scales of its skin"
+    "The front teeth of its jaw",
+    "The scales of its skin",
+    "The oil stored in its liver"
    ],
-   "context": "Other sharks are often aged from growth bands in their backbones, but a Greenland shark's backbone is too soft to lay down bands that can be counted. The middle of an eye's lens forms before birth, and its cells are never shed or replaced, so its carbon dates from the shark's birth. Only the smallest sharks carried carbon from the nuclear bomb tests of the 1950s and early 1960s; the largest, 502 centimetres long, came out at about 392 years, give or take 120, and the team put the species' lifespan at 272 years or more.",
+   "context": "The middle of an eye's lens forms before birth, and its cells are never shed or replaced. A shark goes on losing teeth and scales and growing new ones all its life. The team tested 28 females, from 81 centimeters to just over 5 meters long. Only the smallest carried carbon from the nuclear bomb tests of the 1950s and early 1960s. The largest came out at about 392 years old, give or take 120, and the team put the life span at 272 years or more.",
    "facts": [
-    "F13",
     "F15",
     "F16",
     "F17",
-    "F28"
+    "F28",
+    "F35"
    ],
    "grade_note": "Ageing wild animals is part of the 9th-grade field-methods line, and the Greenland shark is the famous case of a new dating method."
   },
@@ -109,17 +112,19 @@
    "tier": 5,
    "topic": "field-science",
    "strand": "past",
-   "question": "Greenland sharks live in Arctic water near 2 degrees Celsius, yet they seem to prey on seals. Scientists fixed data-logging tags to six free-swimming Greenland sharks to record their speed and the beats of their tails. What did the tags show about the way a Greenland shark swims?",
-   "answer": "Slower for its size than any fish measured",
+   "question": "Greenland sharks live in Arctic water near 2 degrees Celsius. A shark like this is as cold as the water round it, and cold muscles work slowly. Scientists fixed tags to six of them and timed them. On an ordinary swim they covered only about 34 centimeters in a second, and no fish of their size had been found to go so slowly. Even their fastest bursts were far slower than a seal can swim. Yet the seal remains found in the stomachs of Greenland sharks are often fresh, which made the team think that the sharks take living seals. Up on the ice, polar bears hunt the same seals. How did the team think so slow a shark could catch a seal?",
+   "answer": "It creeps up on seals while they sleep",
    "choices": [
-    "Slower for its size than any fish measured",
-    "In quick bursts, as fast as a swimming seal",
-    "About as fast as other sharks of its size",
-    "Fast, on muscles kept warm like a tuna's"
+    "It creeps up on seals while they sleep",
+    "It follows a seal until the seal is worn out",
+    "It warms its muscles for one quick dash",
+    "It eats the seals that polar bears leave"
    ],
-   "context": "The sharks cruised at about a third of a metre a second, with one tail beat about every seven seconds, and their fastest bursts were far slower than a seal's. Cold water slows a fish's muscles, and the team suggests the sharks take seals that sleep in the water, where seals rest out of reach of polar bears.",
+   "context": "The team suggested that seals in the Arctic sleep in the water to keep clear of the polar bears on the ice, and that a slow shark can come close to a sleeping one without being noticed. This is an idea and not a proof. Nobody has shown how the sharks do it, and some of the seals may have been dead already. A cruising Greenland shark beats its tail only about once in seven seconds.",
    "facts": [
-    "F18"
+    "F18",
+    "F36",
+    "F37"
    ],
    "grade_note": "A 9th grader meets tags that record an animal's movements as the way to watch a creature no one can follow, here in the dark Arctic deep."
   },
@@ -127,18 +132,20 @@
    "tier": 5,
    "topic": "field-science",
    "strand": "past",
-   "question": "Alaska Native whalers have found old harpoon points of stone and of ivory lodged in the bodies of bowhead whales they landed, which set the biologist Craig George wondering how long bowheads live. The geochemist Jeffrey Bada then aged 48 bowheads from a slow chemical change in their bodies that works like a clock. How old was the oldest, a male?",
-   "answer": "About 210 years",
+   "question": "Alaska Native whalers hunt the bowhead, a huge whale of the Arctic. In 1992 the biologist Craig George pulled an old harpoon point made of stone out of a deep scar on a bowhead that they had landed. A year later a whaler found another two in a second large whale. By around 1900 whalers there had mostly given up stone points for metal ones. Biologists thought at the time that a bowhead lived some 50 to 70 years. What did the stone points tell George?",
+   "answer": "Some bowheads live for about a century or more",
    "choices": [
-    "About 70 years",
-    "About 110 years",
-    "About 210 years",
-    "About 400 years"
+    "Some bowheads live for about a century or more",
+    "Some bowheads carry wounds that never heal",
+    "Some bowheads swallow stones as they feed",
+    "Some bowheads are still hunted with stone"
    ],
-   "context": "Stone weapons had mostly gone out of use by about 1900, so whales carrying stone points had lived more than a century. Bada measured the change in an amino acid in the lenses of the whales' eyes: most adults came out at 20 to 60 years, but five males were far older, the oldest about 211, and since the method can be off by about 16 percent he may have been 177 to 245.",
+   "context": "The whales had most likely been struck before stone points went out of use, and they had lived on ever since. George then asked the chemist Jeffrey Bada to work out the ages of 48 bowheads from a slow chemical change in their bodies. Most of the adults came out at 20 to 60 years, but five males were far older. The oldest was about 211, and since the method can be off by about 16 percent he may have been 177 to 245. Whaling captains had long said that a bowhead lives two human lifetimes.",
    "facts": [
     "F19",
-    "F20"
+    "F20",
+    "F38",
+    "F39"
    ],
    "grade_note": "A 9th-grade course asks how evidence is checked, and here two independent clues, old weapons and a chemical clock, pointed to the same long lives."
   },
@@ -146,19 +153,20 @@
    "tier": 5,
    "topic": "field-science",
    "strand": "past",
-   "question": "Fisheries labs most often age a fish such as the Atlantic cod by counting the yearly rings in one small, hard part of its body, opaque for summer's growth and clear for winter's. In a young fish, each of the first yearly rings turns out to be built of fine bands, one laid down every day. Which part holds these rings?",
+   "question": "To learn the age of an Atlantic cod, fisheries labs most often look at one kind of small, hard part from its body. It grows for as long as the fish lives, adding a cloudy band and a clear band each year, so it can be read like the rings of a tree. A cod's scales have yearly rings too, but labs seldom use them, because their edges wear away. This part lies deep inside the head, and its work there is to help the fish keep its balance. Which part is it?",
    "answer": "The stones in its inner ears",
    "choices": [
     "The stones in its inner ears",
-    "The scales along its sides",
-    "The bones of its backbone",
-    "The rays that stiffen its fins"
+    "The plates of its gill covers",
+    "The teeth at the back of its throat",
+    "The ring of bones round its eyes"
    ],
-   "context": "Each ear stone, or otolith, is a little stone of calcium carbonate that helps the fish keep its balance and hear, and it grows all the fish's life, ring upon ring, like a tree's trunk. Scales are seldom used for fish such as cod because their edges wear away, and sharks and rays, whose ear stones are of a different mineral, are usually aged from bands in their backbones instead.",
+   "context": "Each ear stone, or otolith, is a little stone of calcium carbonate, the stuff of chalk. It helps the fish to hear as well as to balance, much as the inner ear does in people. In a young fish the first yearly rings are built of fine bands, one laid down every day. Sharks have no ear stones that a lab can read in this way, so labs usually age them from bands in their backbones.",
    "facts": [
     "F13",
     "F14",
-    "F29"
+    "F29",
+    "F40"
    ],
    "grade_note": "Ageing a fish from its ear stones is the standard fisheries method behind every cod count, and the daily bands are a striking piece of the evidence."
   },
@@ -184,17 +192,18 @@
    "tier": 5,
    "topic": "field-science",
    "strand": "past",
-   "question": "Raccoons on small islands off British Columbia feed boldly along the shore, for wolves, cougars and black bears were wiped out there last century. Biologists hid loudspeakers on the shore and, for four weeks at a time, played the calls of dogs, now the islands' only large hunters, or the calls of harbour seals and sea lions, which do not hunt raccoons. How did the raccoons respond to the dog calls?",
-   "answer": "They foraged far less, for the whole month",
+   "question": "Raccoons on some small islands off British Columbia feed boldly along the shore, where they catch crabs and fish. Wolves and cougars were wiped out there last century, and dogs are the only big hunters left that kill raccoons. Biologists hid loudspeakers by the shore, well away from the places where people and their dogs mostly went. For four weeks they played dogs barking. For another four weeks they played the calls of seals and sea lions, which sound rather like dogs but do raccoons no harm. Cameras on one island showed that the raccoons spent about two-thirds less time feeding in the weeks of dog calls than in the weeks of seal calls. All through the four weeks they never seemed to grow used to the barking. What did this show about raccoons?",
+   "answer": "Fear alone can keep them from their food",
    "choices": [
-    "They foraged far less, for the whole month",
-    "They foraged less at first, then got used to it",
-    "They foraged no less than with the seal calls",
-    "They left the shore and stayed away all month"
+    "Fear alone can keep them from their food",
+    "Any loud noise will drive them from the shore",
+    "They soon learn that a recording is harmless",
+    "They have forgotten that dogs are a danger"
    ],
-   "context": "Over the month of dog calls the raccoons spent less time on the shore and less time feeding while there, about 66 percent less foraging in all, with no sign of getting used to the calls. The seal and sea lion calls were the control, sounds from animals that pose no threat, and under the dog calls the crabs, fish and worms the raccoons eat grew far more plentiful.",
+   "context": "The dogs were only recordings, so the sound of a dog was enough. The seal calls were the control, which means a test that is the same in all but the one thing being studied. The raccoons fed far more under those calls, so it was not just the noise that put them off. After the weeks of barking there were nearly twice as many crabs on the shore as after the seal calls.",
    "facts": [
-    "F23"
+    "F23",
+    "F41"
    ],
    "grade_note": "A 9th-grade course teaches experiments in the field as well as the lab, with a control; this one tested wild raccoons on their own shore."
   }

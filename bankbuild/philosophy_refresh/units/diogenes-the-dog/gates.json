@@ -8,86 +8,93 @@
    "info": [],
    "flag": []
   },
-  "8bfa54d3b0": {
+  "ca58ec4da5": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(53>45)"
+    "voice: too_long(85>60)"
    ],
    "flag": []
   },
-  "baef1723fe": {
+  "82ecb22015": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(21<25)"
+    "voice: too_long(82>60)"
    ],
    "flag": []
   },
-  "091215525a": {
+  "ee3579bc6f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(19<25)"
+    "voice: too_long(76>60)"
    ],
    "flag": []
   },
-  "728c46ce26": {
+  "97a16a1ce6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(19<25)"
+    "voice: too_long(79>60)"
    ],
    "flag": []
   },
-  "ca91a09f64": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "7ab227d13e": {
+  "c31c0c7e4d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(50>45)"
+    "voice: too_long(84>60)"
    ],
    "flag": []
   },
-  "30476ea01e": {
+  "1761785c45": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(19<25)"
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: too_long(90>60)"
    ],
    "flag": []
   },
-  "6b0843ea93": {
+  "e3d00efddc": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(20<25)"
+    "voice: too_long(64>60)"
    ],
    "flag": []
   },
-  "408886d009": {
+  "eea3341d8d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(48>45)"
+    "voice: too_long(66>60)"
    ],
    "flag": []
   },
-  "648c8bf77e": {
+  "67254c419c": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(88>60)"
+   ],
    "flag": []
   },
-  "af29f37d36": {
+  "8660c3d051": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(68>60)"
+   ],
+   "flag": []
+  },
+  "e5f666272e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(78>60)"
+   ],
    "flag": []
   }
  },

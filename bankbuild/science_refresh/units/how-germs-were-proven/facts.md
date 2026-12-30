@@ -159,3 +159,11 @@ F38. Koch's way of inoculating a mouse: he soaked a wood splinter in an infected
 
 F39. Anthrax is caught three main ways: spores "entering through breaks in the skin", "inhalation" of spores and "ingestion" of spores; grazing animals such as cattle and sheep are infected mainly "through ingestion of spores" from the soil. Rayer and Davaine saw the rods "in the blood of infected sheep" (Grokipedia).
     https://grokipedia.com/page/Anthrax
+
+## Added in mending, round m1 (sources read 2026-12-30)
+
+F40. The people near the pump: Snow wrote that "nearly all the deaths had taken place within a short distance of the [Broad Street] pump", and that in "61 instances" he was told the dead "used to drink the pump-water", always or now and then. He had a list of "eighty-three deaths registered" for the first days (August 31 to September 2), and "only ten" were in houses nearer another pump, so 61 of the 73 near the pump (UCLA, quoting Snow 1855; the site's own later count of the answers differs a little, and "most" holds on either). Within a week of the outbreak "three quarters of the residents had fled the area", and Snow himself said that the flight had cut the deaths. He wrote that it was "impossible to decide whether the well still contained the cholera poison in an active state". The Reverend Henry Whitehead: the outbreak "had been steadily on the decline for several days before the pump-handle was removed" (UCLA).
+    https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak ; https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_d.html ; https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_e.html
+
+F41. Pasteur set out the swan-neck experiments in a lecture on 19 May 1861. When the neck was snapped off near the flask's body, the air reached the broth directly and it "quickly turned cloudy". He concluded that "airborne microscopic particles, rather than the air itself," brought the life into it (Wikipedia, Swan neck flask).
+    https://en.wikipedia.org/wiki/Swan_neck_flask

@@ -1,0 +1,64 @@
+{
+ "23b4fd5c55": {
+  "first": {
+   "question": "A famous opera house stands on a point of land in a great harbor, across the water from a huge steel arch bridge. Its white roofs rise like the billowing sails of ships, and it became a World Heritage Site in 2007. Which city is it in?",
+   "answer": "Sydney",
+   "choices": [
+    "Sydney",
+    "Canberra",
+    "Melbourne",
+    "Brisbane"
+   ],
+   "context": "The Sydney Opera House stands on Sydney Harbour, across the water from the Sydney Harbour Bridge, in the state of New South Wales, Australia. Canberra, Australia's capital, lies about 150 km inland from the coast, about 280 km south-west of Sydney."
+  },
+  "first_hash": "23b4fd5c55",
+  "steps": [
+   {
+    "round": "p2",
+    "from": "23b4fd5c55",
+    "was": {
+     "question": "A famous opera house stands on a point of land in a great harbor, across the water from a huge steel arch bridge. Its white roofs rise like the billowing sails of ships, and it became a World Heritage Site in 2007. Which city is it in?",
+     "answer": "Sydney",
+     "choices": [
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Brisbane"
+     ],
+     "context": "The Sydney Opera House stands on Sydney Harbour, across the water from the Sydney Harbour Bridge, in the state of New South Wales, Australia. Canberra, Australia's capital, lies about 150 km inland from the coast, about 280 km south-west of Sydney."
+    },
+    "why": "150 km is by road"
+   },
+   {
+    "round": "p3",
+    "from": "23b4fd5c55",
+    "was": {
+     "question": "A famous opera house stands on a point of land in a great harbor, across the water from a huge steel arch bridge. Its white roofs rise like the billowing sails of ships, and it became a World Heritage Site in 2007. Which city is it in?",
+     "answer": "Sydney",
+     "choices": [
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Brisbane"
+     ],
+     "context": "The Sydney Opera House stands on Sydney Harbour, across the water from the Sydney Harbour Bridge, in the state of New South Wales, Australia. Canberra, Australia's capital, lies more than 100 km inland from the coast, about 280 km southwest of Sydney."
+    },
+    "why": "280 km is by road"
+   }
+  ],
+  "first_reading": {
+   "verdict": "clear",
+   "needs": ""
+  },
+  "check": {
+   "of": "87a306ef27c4",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.airmilescalculator.com/distance/syd-to-cbr/",
+    "https://en.wikipedia.org/wiki/Canberra"
+   ]
+  }
+ }
+}

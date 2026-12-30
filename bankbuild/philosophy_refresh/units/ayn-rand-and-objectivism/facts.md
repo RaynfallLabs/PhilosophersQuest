@@ -196,3 +196,38 @@ assist our friends and companions"; "liberality consists in imparting to others 
 evident then that it is best to have property private, but to make the use of it common". In plain words:
 private property is good because it lets a man be generous to his friends. Keyed by no unit.
     https://www.gutenberg.org/cache/epub/6762/pg6762.txt
+
+## Added in the scene mending (2026-12-28; WebSearch and WebFetch only)
+
+F46. Life in the valley. Atlas Shrugged, Part Three, ch. 1, p. 714, Galt to Dagny: "we have no laws in this valley, no rules, no formal organization of any kind"; "there is one word which is forbidden in this valley: the word 'give.'" Grokipedia (John Galt): the people of the valley trade value for value.
+    https://en.wikiquote.org/wiki/Atlas_Shrugged ; https://grokipedia.com/page/John_Galt
+
+F47. Aleksandr Solzhenitsyn (a wrong choice for the Oath): born 1918 in Kislovodsk, Russia; eight years in the labor camps; still in the Soviet Union in 1957; deported in February 1974, from 1976 in Cavendish, Vermont (witnesses-against-tyranny F4).
+    https://grokipedia.com/page/Aleksandr_Solzhenitsyn
+
+F48. QUOTATIONS. The strike and the motor. Atlas Shrugged, Part Two, ch. 10, p. 671 (a former worker tells Dagny how a young engineer walked out of a factory meeting): "'I will put an end to this, once and for all,' he said"; asked how, "He turned and answered, 'I will stop the motor of the world.'" Part Three, ch. 1, p. 738, Galt: "This is the strike of the men of the mind, Miss Taggart. This is the mind on strike." Wikipedia: business leaders "quit and disappear, leaving their industries to failure"; Galt is "a philosopher and inventor" who has "secretly organized a strike by the world's creative leaders". Grokipedia: "Leading innovators begin vanishing"; "factory shutdowns and halted rail lines"; a composer, Richard Halley, is among those who vanish.
+    https://en.wikiquote.org/wiki/Atlas_Shrugged ; https://en.wikipedia.org/wiki/Atlas_Shrugged ; https://en.wikipedia.org/wiki/John_Galt ; https://grokipedia.com/page/Atlas_Shrugged
+
+F49. QUOTATIONS. The title The Virtue of Selfishness. The Introduction opens with a question that Rand was asked: why use the word "selfishness" for good qualities of character when it "antagonizes so many people"? Her answer: "For the reason that makes you afraid of it."
+    https://courses.aynrand.org/works/introduction-to-virtue-of-selfishness/
+
+F50. QUOTATIONS. Rand on helping others (Playboy interview, March 1964): "My views on charity are very simple. I do not consider it a major virtue and, above all, I do not consider it a moral duty. There is nothing wrong in helping other people, if and when they are worthy of the help and you can afford to help them."
+    http://aynrandlexicon.com/lexicon/charity.html ; https://courses.aynrand.org/lexicon/charity/
+
+F51. QUOTATION. Work. "The Objectivist Ethics", The Virtue of Selfishness, p. 25: "Productive work is the central purpose of a rational man's life".
+    http://aynrandlexicon.com/lexicon/productiveness.html
+
+F52. Aristotle and logic, and his break with Plato. SEP (Aristotle's Logic): his "logical works contain the earliest formal study of logic that we have". Grokipedia: at Plato's Academy for about two decades, he turned from his teacher's idealism to "a more observation-based realism" (aristotles-logic-and-nature F2, F5). The debt, as a transcript of the Mike Wallace interview (25 February 1959) gives it: "with the sole acknowledgement of a debt to Aristotle, who is the only philosopher that ever influenced me."
+    https://plato.stanford.edu/entries/aristotle-logic/ ; https://openculture.com/2013/06/the_outspoken_ayn_rand_interviewed_by_mike_wallace.html
+
+F53. QUOTATIONS. Rand was no pacifist. Galt's speech (For the New Intellectual, p. 183): "The only proper functions of a government are: the police, to protect you from criminals; the army, to protect you from foreign invaders; and the courts, to protect your property and contracts from breach or fraud by others". On why force and mind are opposites (same speech, p. 133): "to force him to act against his own judgment, is like forcing him to act against his own sight." On "the common good": it has been, she wrote, "the moral justification of most social systems, and of all tyrannies, in history" (the Lexicon prints dashes where the commas stand here).
+    http://aynrandlexicon.com/lexicon/government.html ; http://aynrandlexicon.com/lexicon/physical_force.html ; http://aynrandlexicon.com/lexicon/common_good.html
+
+F54. Why Roark was expelled, and Peter Keating. Wikipedia: Roark is expelled "because he has not adhered to the school's preference for historical convention in building design"; his "popular but vacuous fellow student and housemate Peter Keating", whom Roark sometimes helped with projects, "graduates with high honors". Quote Investigator: before he leaves, the Dean asks whether he seriously means to build that way when he is an architect, and Roark says yes; then comes the exchange in F12.
+    https://en.wikipedia.org/wiki/The_Fountainhead ; https://quoteinvestigator.com/2013/10/11/let-me/
+
+F55. Albert Camus (a wrong choice for the Oath): born 1913 at Mondovi in French Algeria; French novelist and thinker; won the 1957 Nobel Prize in Literature (albert-camus F1, F20).
+    https://grokipedia.com/page/Albert_Camus
+
+F56. The workers' rising (a wrong choice for Galt's plan). Marx and Engels, Manifesto of the Communist Party (1848), ch. II: the workers ("the proletariat") are to use their "political supremacy" to wrest all capital from the owners and to put the instruments of production in the hands of the State, that is, of the workers as the ruling class.
+    https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm

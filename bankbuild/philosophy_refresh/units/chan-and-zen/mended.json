@@ -1,0 +1,385 @@
+{
+ "cc83fdf538": {
+  "first": {
+   "question": "By tradition, the emperor Wu of Liang, who built more than a hundred Buddhist temples in southern China and ordained thousands of monks, asked a monk who had come to him how much merit all this had earned him. The monk answered, 'No merit.' Who was he?",
+   "answer": "Bodhidharma",
+   "choices": [
+    "Kumarajiva",
+    "Bodhidharma",
+    "Shenxiu",
+    "Huineng"
+   ],
+   "context": "By tradition it was Bodhidharma, the monk from India said to have brought Chan to China about 1,500 years ago: good works done to win a reward, he meant, earn no merit toward awakening. The story was first written down more than two hundred years later and is told as a legend; Kumarajiva served an earlier ruler at Chang'an as a translator, and Shenxiu was honoured by the Empress Wu in the 700s."
+  },
+  "first_hash": "11b59b3d36",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "11b59b3d36",
+    "was": {
+     "question": "By tradition, the emperor Wu of Liang, who built more than a hundred Buddhist temples in southern China and ordained thousands of monks, asked a monk who had come to him how much merit all this had earned him. The monk answered, 'No merit.' Who was he?",
+     "answer": "Bodhidharma",
+     "choices": [
+      "Kumarajiva",
+      "Bodhidharma",
+      "Shenxiu",
+      "Huineng"
+     ],
+     "context": "By tradition it was Bodhidharma, the monk from India said to have brought Chan to China about 1,500 years ago: good works done to win a reward, he meant, earn no merit toward awakening. The story was first written down more than two hundred years later and is told as a legend; Kumarajiva served an earlier ruler at Chang'an as a translator, and Shenxiu was honoured by the Empress Wu in the 700s."
+    },
+    "why": "Merit was not explained, no age was given and the monk was not placed. The stem now gives all three, under the hedge of an old story; two Chinese masters who could not be a monk from India give way to two great Buddhists of India."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what merit is (the credit that Buddhists hope to earn by good deeds, for a better life to come), give the age (the early 500s), and place the monk: a master said to have come from India, who taught that looking into one's own mind matters more than temples."
+  },
+  "check": {
+   "of": "3c4596d80095",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bodhidharma",
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md F5, F6, F21, F54, F55"
+   ]
+  }
+ },
+ "0eff2d3234": {
+  "first": {
+   "question": "In a story from the Platform Sutra, the master of a Chan monastery asked his monks for verses. The senior monk Shenxiu wrote on a wall: 'The body is the tree of perfect wisdom. The mind is the stand of a bright mirror. At all times diligently wipe it. Do not allow it to become dusty.' Huineng answered with a verse of his own. What did Huineng's verse say?",
+   "answer": "The mind is pure from the start, with nothing on it to clean away",
+   "choices": [
+    "The mind is pure from the start, with nothing on it to clean away",
+    "The mind is like muddy water, which clears only when it is kept still",
+    "A wavering mind must be made straight, as an arrow is made straight",
+    "Nothing nourishes the mind better than making one's desires few"
+   ],
+   "context": "Huineng's verse begins, 'Fundamentally perfect wisdom has no tree. Nor has the bright mirror any stand,' and since the Buddha-nature is forever clear and pure, it asks, 'Where is there any dust?' Xunzi likened the mind to muddy water that clears when kept still, the Buddha in the Dhammapada likened it to an arrow that must be made straight, and Mencius said nothing nourishes the mind better than few desires; historians think the contest itself is a story told later by those who honoured Huineng."
+  },
+  "first_hash": "50abbaf31e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "50abbaf31e",
+    "was": {
+     "question": "In a story from the Platform Sutra, the master of a Chan monastery asked his monks for verses. The senior monk Shenxiu wrote on a wall: 'The body is the tree of perfect wisdom. The mind is the stand of a bright mirror. At all times diligently wipe it. Do not allow it to become dusty.' Huineng answered with a verse of his own. What did Huineng's verse say?",
+     "answer": "The mind is pure from the start, with nothing on it to clean away",
+     "choices": [
+      "The mind is pure from the start, with nothing on it to clean away",
+      "The mind is like muddy water, which clears only when it is kept still",
+      "A wavering mind must be made straight, as an arrow is made straight",
+      "Nothing nourishes the mind better than making one's desires few"
+     ],
+     "context": "Huineng's verse begins, 'Fundamentally perfect wisdom has no tree. Nor has the bright mirror any stand,' and since the Buddha-nature is forever clear and pure, it asks, 'Where is there any dust?' Xunzi likened the mind to muddy water that clears when kept still, the Buddha in the Dhammapada likened it to an arrow that must be made straight, and Mencius said nothing nourishes the mind better than few desires; historians think the contest itself is a story told later by those who honoured Huineng."
+    },
+    "why": "The stake and the disagreement were missing, so \"leave the muddy water still\" was also a reply. The stem now tells the prize and that Huineng denied Shenxiu's verse line by line; the muddy-water choice now plainly gives the mind something to clear."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what was at stake and that he disagreed: the master would hand on his robe to whoever truly understood, and Huineng, who worked in the monastery's kitchen, thought that Shenxiu had not yet seen it. 'Leave the muddy water still' would also be a reply."
+  },
+  "check": {
+   "of": "255e75c85e95",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Platform_Sutra",
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md F13-F18, F42, F48, F49, F56"
+   ]
+  }
+ },
+ "675b6693a6": {
+  "first": {
+   "question": "In an essay written for a follower who was not a monk, later set first in his great book of essays, a Japanese Zen master wrote: 'To study the Buddha way is to study the self. To study the self is to forget the self.' Who wrote it?",
+   "answer": "Dōgen",
+   "choices": [
+    "Eisai",
+    "Hakuin",
+    "Dōgen",
+    "Ikkyū"
+   ],
+   "context": "Dōgen wrote it in 1233 in the Genjōkōan, which stands first in his Shōbōgenzō, the 'Treasury of the True Dharma Eye', written in Japanese when most Zen writings in Japan were in Chinese; the essay goes on to say that to forget the self is to be awakened by all things. Eisai brought the Rinzai school from China, Hakuin revived it in the 1700s, and Ikkyū was a Rinzai poet-monk of the 1400s."
+  },
+  "first_hash": "2648bd9a03",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2648bd9a03",
+    "was": {
+     "question": "In an essay written for a follower who was not a monk, later set first in his great book of essays, a Japanese Zen master wrote: 'To study the Buddha way is to study the self. To study the self is to forget the self.' Who wrote it?",
+     "answer": "Dōgen",
+     "choices": [
+      "Eisai",
+      "Hakuin",
+      "Dōgen",
+      "Ikkyū"
+     ],
+     "context": "Dōgen wrote it in 1233 in the Genjōkōan, which stands first in his Shōbōgenzō, the 'Treasury of the True Dharma Eye', written in Japanese when most Zen writings in Japan were in Chinese; the essay goes on to say that to forget the self is to be awakened by all things. Eisai brought the Rinzai school from China, Hakuin revived it in the 1700s, and Ikkyū was a Rinzai poet-monk of the 1400s."
+    },
+    "why": "All four are Japanese Zen masters and the stem gave only the line. It now gives the age, the lost parents, the voyage, the Sōtō school and the book in Japanese, each of which tells him from the other three."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices are Japanese Zen masters, and the stem gives nothing but the line. Tell who he was: a monk of the 1200s who sailed to China seeking a true teacher, came home, and taught that just sitting in meditation is itself awakening. Name his book, the Shobogenzo. Or name him and ask what he meant by forgetting the self."
+  },
+  "check": {
+   "of": "b0d10118a196",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/D%C5%8Dgen",
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md F4, F32, F33, F36-F38"
+   ]
+  }
+ },
+ "b750cceb15": {
+  "first": {
+   "question": "Chan books give a four-line verse as Bodhidharma's own summary of Chan. It begins, 'A special transmission outside the scriptures; not dependent on words and letters,' and ends with seeing into one's own nature and becoming a Buddha. What do historians say about where the verse comes from?",
+   "answer": "Teachers of his school wrote it centuries later and gave it his name",
+   "choices": [
+    "It is in the oldest record of him, a book on the temples of Luoyang",
+    "The Buddha first spoke it in India, handing his teaching to a disciple",
+    "His student Huike wrote it down as Bodhidharma spoke it",
+    "Teachers of his school wrote it centuries later and gave it his name"
+   ],
+   "context": "Historians date the verse to Chan teachers who lived centuries after Bodhidharma: it is their summary of what their school stood for, not his own words. The oldest record of him, Yang Xuanzhi's book on the temples of Luoyang (547), does not contain it, and the tale that the Buddha passed such a teaching to his disciple Mahakashyapa by silently holding up a flower was first written down in China in 1036."
+  },
+  "first_hash": "82871cb0bf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "82871cb0bf",
+    "was": {
+     "question": "Chan books give a four-line verse as Bodhidharma's own summary of Chan. It begins, 'A special transmission outside the scriptures; not dependent on words and letters,' and ends with seeing into one's own nature and becoming a Buddha. What do historians say about where the verse comes from?",
+     "answer": "Teachers of his school wrote it centuries later and gave it his name",
+     "choices": [
+      "It is in the oldest record of him, a book on the temples of Luoyang",
+      "The Buddha first spoke it in India, handing his teaching to a disciple",
+      "His student Huike wrote it down as Bodhidharma spoke it",
+      "Teachers of his school wrote it centuries later and gave it his name"
+     ],
+     "context": "Historians date the verse to Chan teachers who lived centuries after Bodhidharma: it is their summary of what their school stood for, not his own words. The oldest record of him, Yang Xuanzhi's book on the temples of Luoyang (547), does not contain it, and the tale that the Buddha passed such a teaching to his disciple Mahakashyapa by silently holding up a flower was first written down in China in 1036."
+    },
+    "why": "Chan and Bodhidharma were not placed, and a reader had no evidence to reason from. The stem now says that the oldest writings lack the verse; the choice that it is in the oldest record (now ruled out) gives way to a Daoist source."
+   },
+   {
+    "round": "q19",
+    "from": "4632f5de13",
+    "was": {
+     "question": "Chan, the school of Buddhism that Japan calls Zen, honors Bodhidharma, a monk of about 1,500 years ago, as its first master in China. Its books give a four-line verse as his own summary of the teaching. It begins, \"A special transmission outside the scriptures; not dependent on words and letters.\" Historians have looked for the verse in the oldest writings about him, made in the first hundred years and more after his time. None of them has it. Where do historians think it came from?",
+     "answer": "Teachers of his school wrote it centuries later and gave it his name",
+     "choices": [
+      "He had found it in an old book of the Daoists and made it his own",
+      "The Buddha had first spoken it in India, a thousand years before him",
+      "His student Huike took it down from his lips and passed it on",
+      "Teachers of his school wrote it centuries later and gave it his name"
+     ],
+     "context": "The verse says what later Chan teachers believed their school stood for, and they gave it to the master they honored as its first. If Bodhidharma or his student Huike had made it known, the oldest writings about him, from 547 on, should have it. The tale that the Buddha passed on such a teaching in India, by silently holding up a flower before his disciple Mahakashyapa, was itself first written down in China in 1036."
+    },
+    "why": "\"school\" stands only in the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what Chan is (the Chinese school of Buddhism that Japan calls Zen) and who Bodhidharma was (the monk from the west, about the year 500, whom it honours as its founder in China). Add that the verse is missing from the oldest writings about him, so that a reader can reason to the answer."
+  },
+  "check": {
+   "of": "4b79a934435d",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md (the four-line verse)"
+   ]
+  }
+ },
+ "5907cf14a2": {
+  "first": {
+   "question": "Prince Shōtoku governed Japan as regent about 1,400 years ago, while its rulers were remaking their government on the model of China's. The Nihon Shoki, an early chronicle of Japan, says that in the year 604 he wrote a Seventeen-Article Constitution for the officials of his court. Which line opens it?",
+   "answer": "Harmony should be valued and quarrels should be avoided.",
+   "choices": [
+    "The water can support the boat, or the water can capsize the boat.",
+    "Harmony should be valued and quarrels should be avoided.",
+    "The people are the most important element in a nation.",
+    "The grass must bend, when the wind blows across it."
+   ],
+   "context": "In a modern English version, the first article goes on: 'Everyone has his biases, and few men are far-sighted. Therefore some disobey their lords and fathers and keep up feuds with their neighbors.' The Nihon Shoki was written in 720, more than a century later, and some historians doubt that the prince wrote the constitution himself; the boat and the water is an old saying that Xunzi wrote down, the people as most important is Mencius's, and the grass that bends to the wind is Confucius's."
+  },
+  "first_hash": "b11e6a02c0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b11e6a02c0",
+    "was": {
+     "question": "Prince Shōtoku governed Japan as regent about 1,400 years ago, while its rulers were remaking their government on the model of China's. The Nihon Shoki, an early chronicle of Japan, says that in the year 604 he wrote a Seventeen-Article Constitution for the officials of his court. Which line opens it?",
+     "answer": "Harmony should be valued and quarrels should be avoided.",
+     "choices": [
+      "The water can support the boat, or the water can capsize the boat.",
+      "Harmony should be valued and quarrels should be avoided.",
+      "The people are the most important element in a nation.",
+      "The grass must bend, when the wind blows across it."
+     ],
+     "context": "In a modern English version, the first article goes on: 'Everyone has his biases, and few men are far-sighted. Therefore some disobey their lords and fathers and keep up feuds with their neighbors.' The Nihon Shoki was written in 720, more than a century later, and some historians doubt that the prince wrote the constitution himself; the boat and the water is an old saying that Xunzi wrote down, the people as most important is Mencius's, and the grass that bends to the wind is Confucius's."
+    },
+    "why": "Nothing told what the first article was meant to mend, so three Chinese sayings fitted a court that copied China. The stem now gives the clans and their war and says what the constitution was; one saying gives way to a line of Confucius that is also shaped as a rule."
+   },
+   {
+    "round": "q19",
+    "from": "373d27c214",
+    "was": {
+     "question": "Prince Shōtoku governed Japan as regent about 1,400 years ago, while its rulers were remaking their government on the model of China's. The great clans at court fought one another for power, and when he was a boy two of them had gone to war. The Nihon Shoki, an early chronicle, says that in 604 he wrote a Seventeen-Article Constitution, a list of rules for how his officials should behave. Its first article speaks to trouble of that kind. Which line opens it?",
+     "answer": "Harmony should be valued and quarrels should be avoided.",
+     "choices": [
+      "The water can support the boat, or the water can capsize the boat.",
+      "Harmony should be valued and quarrels should be avoided.",
+      "Go before the people with your example, and be laborious in their affairs.",
+      "The grass must bend, when the wind blows across it."
+     ],
+     "context": "In a modern English version the article goes on: \"Everyone has his biases, and few men are far-sighted. Therefore some disobey their lords and fathers and keep up feuds with their neighbors.\" The Nihon Shoki was finished in 720, more than a century later, and some historians doubt that the prince wrote the constitution himself. The other three lines are Chinese, and all are about those who rule and the people under them: the boat and the water is an old saying that Xunzi wrote down, and the example and the bending grass are Confucius's."
+    },
+    "why": "\"should\" stands only in the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Three of the four lines are Chinese sayings that suit a court copying China, and nothing in the stem rules them out. Say what the first article was meant to mend: the great families at court had been fighting one another, not long before in open war, and he wanted officials to talk things over and agree."
+  },
+  "check": {
+   "of": "d37b2d5dd1d7",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md (the Seventeen-Article Constitution)"
+   ]
+  }
+ },
+ "b1751b9a50": {
+  "first": {
+   "question": "Hakuin Ekaku, a Japanese Zen master of the 1700s who revived the Rinzai school, gave his beginners a koan to work on: 'Two hands clap and there is a sound, what is the sound of one hand?' What was such a koan meant to do?",
+   "answer": "Raise a great doubt that logic cannot settle, until one awakens",
+   "choices": [
+    "Reach, by question and answer, a definition that fits every case",
+    "Raise a great doubt that logic cannot settle, until one awakens",
+    "Train the mind a little each day, toward an awakening far off",
+    "Test whether the student was clever enough to find its hidden answer"
+   ],
+   "context": "Hakuin wrote, 'At the bottom of great doubt lies great awakening. If you doubt fully, you will awaken fully'; a koan, from the Chinese for a 'public case', is a story or question of the Chan masters that cannot be understood by logic, and it is not a riddle with one clever answer. Seeking a definition by question and answer was Socrates's way, and training the mind little by little toward a far-off awakening was the gradual way that Shenxiu's school was said to teach."
+  },
+  "first_hash": "03b167497e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "03b167497e",
+    "was": {
+     "question": "Hakuin Ekaku, a Japanese Zen master of the 1700s who revived the Rinzai school, gave his beginners a koan to work on: 'Two hands clap and there is a sound, what is the sound of one hand?' What was such a koan meant to do?",
+     "answer": "Raise a great doubt that logic cannot settle, until one awakens",
+     "choices": [
+      "Reach, by question and answer, a definition that fits every case",
+      "Raise a great doubt that logic cannot settle, until one awakens",
+      "Train the mind a little each day, toward an awakening far off",
+      "Test whether the student was clever enough to find its hidden answer"
+     ],
+     "context": "Hakuin wrote, 'At the bottom of great doubt lies great awakening. If you doubt fully, you will awaken fully'; a koan, from the Chinese for a 'public case', is a story or question of the Chan masters that cannot be understood by logic, and it is not a riddle with one clever answer. Seeking a definition by question and answer was Socrates's way, and training the mind little by little toward a far-off awakening was the gradual way that Shenxiu's school was said to teach."
+    },
+    "why": "What a koan is, and what the school looked for, were not told, so a riddle or a daily exercise fitted. The stem now says both; Socrates's definitions and the hidden answer give way to two mistakes that people do make about koans."
+   },
+   {
+    "round": "q19",
+    "from": "b2c1e12343",
+    "was": {
+     "question": "Hakuin Ekaku was a Zen Buddhist master in Japan in the 1700s. He gave each student a koan, a question or a short story about the old masters. The student held it in mind day after day, until he could show the master in private what he had seen in it. Hakuin's school looked for an awakening that breaks through all at once. To beginners he gave this koan: \"Two hands clap and there is a sound, what is the sound of one hand?\" What was it meant to do?",
+     "answer": "Raise a great doubt that logic cannot settle, until one awakens",
+     "choices": [
+      "Show that some questions are foolish and not worth asking",
+      "Raise a great doubt that logic cannot settle, until one awakens",
+      "Train the mind a little each day, toward an awakening far off",
+      "Sharpen the hearing, so that one catches sounds that others miss"
+     ],
+     "context": "One hand makes no sound, and no clever thinking gets around that; the student has to carry the question until his doubt breaks open. \"At the bottom of great doubt lies great awakening,\" Hakuin wrote. \"If you doubt fully, you will awaken fully.\" Many people take a koan for nonsense or for a riddle with a trick answer, and it is neither. Training the mind little by little was the way that Shenxiu's school in China was said to teach."
+    },
+    "why": "\"until\" stands only in the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a koan is a question or story that a Zen master gives a student to hold in mind day and night, and that Rinzai Zen looks for a sudden awakening. A beginner's exercise that works little by little, or a riddle with a hidden answer, can still be pictured."
+  },
+  "check": {
+   "of": "d0250c3ff019",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md (Hakuin)"
+   ]
+  }
+ },
+ "62509f0541": {
+  "first": {
+   "question": "Dōgen, born in Kyoto about 800 years ago, became a monk on Mount Hiei as a boy. By the old account of his life, a question troubled him there: if all beings have the Buddha-nature from the start, why must anyone practise to awaken? Finding no answer there, he later sailed to China in 1223 and trained under the master Rujing. What did he teach when he came home?",
+   "answer": "That sitting in meditation is itself awakening, not a road to it",
+   "choices": [
+    "That sitting in meditation is itself awakening, not a road to it",
+    "That in this late age no one's own effort can save him, only Amida's vow",
+    "That chanting the Lotus Sutra's title brings Buddhahood in this life",
+    "That all beings are Buddhas already, so they need no practice"
+   ],
+   "context": "Dōgen came home in 1227, taught shikantaza, 'just sitting', and founded the Sōtō school and the monastery of Eihei-ji: for him practice and awakening are one, and the sitting is not a means to some later prize. Hōnen and Nichiren, Japanese teachers of the same age, answered otherwise: Hōnen that in this late age people must trust Amida Buddha's vow, not their own effort, and Nichiren that chanting the Lotus Sutra's title brings Buddhahood in this life; the view that all beings are Buddhas already and need no practice is the one his question had doubted."
+  },
+  "first_hash": "800f661388",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "800f661388",
+    "was": {
+     "question": "Dōgen, born in Kyoto about 800 years ago, became a monk on Mount Hiei as a boy. By the old account of his life, a question troubled him there: if all beings have the Buddha-nature from the start, why must anyone practise to awaken? Finding no answer there, he later sailed to China in 1223 and trained under the master Rujing. What did he teach when he came home?",
+     "answer": "That sitting in meditation is itself awakening, not a road to it",
+     "choices": [
+      "That sitting in meditation is itself awakening, not a road to it",
+      "That in this late age no one's own effort can save him, only Amida's vow",
+      "That chanting the Lotus Sutra's title brings Buddhahood in this life",
+      "That all beings are Buddhas already, so they need no practice"
+     ],
+     "context": "Dōgen came home in 1227, taught shikantaza, 'just sitting', and founded the Sōtō school and the monastery of Eihei-ji: for him practice and awakening are one, and the sitting is not a means to some later prize. Hōnen and Nichiren, Japanese teachers of the same age, answered otherwise: Hōnen that in this late age people must trust Amida Buddha's vow, not their own effort, and Nichiren that chanting the Lotus Sutra's title brings Buddhahood in this life; the view that all beings are Buddhas already and need no practice is the one his question had doubted."
+    },
+    "why": "What practice meant was not said, and \"they need no practice\" answered his question as well. The stem now says that the practice is meditation, and that he wrote a guide to it and taught it to everyone; the Lotus chant gives way to the gradual view."
+   },
+   {
+    "round": "q20",
+    "from": "11177b88bb",
+    "was": {
+     "question": "Dōgen, born in Kyoto, Japan, about 800 years ago, became a monk as a boy. By an old account of his life, one question gave him no rest. Everyone, he was taught, has the Buddha-nature, the Buddha's own awakened nature, from the start. Why, then, must monks labor at meditation and other practices to awaken? He sailed to China in 1223 and trained there under the master Rujing. One of the first things he wrote when he came home was a guide to meditation, and he taught it to everyone, monks or not. What was his answer to the old question?",
+     "answer": "Sitting in meditation is itself awakening, not a road to it",
+     "choices": [
+      "Sitting in meditation is itself awakening, not a road to it",
+      "Meditation wins awakening only slowly, after many years of sitting",
+      "All beings are Buddhas already, so nobody needs to meditate",
+      "No one's own effort can help him now, only trust in Amida Buddha"
+     ],
+     "context": "Dōgen called it shikantaza, \"just sitting.\" A person does not sit in order to win awakening later, he taught; to practice is already to be awake, and so practice and awakening are one. He founded the Sōtō school and the monastery of Eihei-ji. That all beings are Buddhas already and need no practice was the very idea that his question had doubted. Hōnen, another Japanese teacher of that age, gave up on people's own effort and told them to trust in the vow of Amida Buddha."
+    },
+    "why": "nothing ruled out the slow road to awakening"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Rujing's monks sat in meditation early and late, and that Dōgen sat with them; the stem never says what 'practise' means. 'They need no practice' also answers his question, unless the reader hears that he sat as hard as any and taught others to."
+  },
+  "check": {
+   "of": "5f61fdbff5af",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://antaiji.org/en/classics/fukanzazengi/ (\"Have no designs on becoming a Buddha.\")",
+    "bankbuild/philosophy_refresh/units/chan-and-zen/facts.md (Dogen)"
+   ]
+  }
+ }
+}

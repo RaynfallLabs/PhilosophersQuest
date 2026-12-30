@@ -126,3 +126,8 @@ F26. Granite does use up a little acid, only very slowly: its feldspars weather 
 
 F27. The gullet does make a little base: in humans its submucosal glands secrete bicarbonate and mucin "in amounts sufficient to neutralize residual volumes of acid left in the esophagus after bolus clearance", and swallowed saliva brings bicarbonate too (read through the search summary). But it "lacks the mucus-bicarbonate barrier found in the stomach and duodenum": its gland mucins can lubricate but cannot form "a fixed viscoelastic protective mucus layer" (Orlando, Nature GIMO, via the search summary). Grokipedia (Heartburn): the gullet's lining "lacks the protective bicarbonate secretion and tight junctions of the gastric lining" (F20).
     https://pmc.ncbi.nlm.nih.gov/articles/PMC3129871 ; https://www.nature.com/gimo/contents/pt1/full/gimo15.html ; https://grokipedia.com/page/Heartburn
+
+## Added at the mend (2026-12-30)
+
+F28. pH measures how many hydrogen ions there are in each liter of a liquid, so it belongs to the liquid tested and not to the acid by name: "a difference of one in pH is equivalent to a tenfold difference in hydrogen ion concentration" (Wikipedia, PH). Adding water to an acid leaves fewer hydrogen ions in each drop, so its pH climbs toward 7; Wikipedia works the far end of this, a hydrochloric acid so watered down (5 x 10^-8 M) that its pH is about 6.89. So no acid has one fixed pH (reasoned from the definition and that example).
+    https://en.wikipedia.org/wiki/PH (read)

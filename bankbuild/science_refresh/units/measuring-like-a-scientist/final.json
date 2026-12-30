@@ -4,7 +4,7 @@
   {
    "tier": 2,
    "topic": "measuring-like-a-scientist",
-   "question": "The Mars Climate Orbiter, an American spacecraft, reached Mars in September 1999, flew far too low into the planet's air and was lost. Engineers at the company that built it had sent the mission's navigators figures for every small thruster firing. What did the review board find wrong with those figures?",
+   "question": "The Mars Climate Orbiter, an American spacecraft, flew far too low into the air of Mars in September 1999 and was lost. The engineers who built it had been sending the mission's navigators figures for the push of its small thruster firings. Nothing aboard had failed. Yet, firing after firing, the navigators' computers took the push to be about four and a half times weaker than it was. What was wrong with the figures?",
    "answer": "They were in English units, not metric",
    "choices": [
     "They were in English units, not metric",
@@ -12,12 +12,13 @@
     "They had two digits swapped by mistake",
     "They came from a faulty thruster sensor"
    ],
-   "context": "The builders' software gave each thruster's push in pound-force seconds, an English unit, while the navigators' software expected newton-seconds, the metric unit, so the craft's path was worked out wrong and it passed only about 57 kilometres above Mars. Mix-ups like this are why scientists everywhere share one system of units, the International System (SI), the modern metric system.",
+   "context": "The builders' software gave each push in pound-force seconds, an English unit, while the navigators' software expected newton-seconds, the metric unit, and one pound of force is about 4.45 newtons. So the craft's path was worked out wrong, and it passed only about 57 kilometers above Mars. The navigators had noticed in April that the figures looked odd, but the mix-up was found only after the craft was lost. Scientists everywhere share one system of units, the International System (SI), the modern metric system, to prevent mix-ups like this.",
    "facts": [
+    "F1",
+    "F5",
     "F6",
     "F7",
-    "F1",
-    "F5"
+    "F32"
    ],
    "grade_note": "TEKS 6.1E has 6th graders collect quantitative data in SI units, and the lost Mars orbiter is the well-known case of why everyone must share one system."
   },
@@ -45,15 +46,15 @@
   {
    "tier": 2,
    "topic": "measuring-like-a-scientist",
-   "question": "A lab worker draws 5 millilitres of blue dye into a syringe, ready to add to a test tube. What part of a litre is one millilitre?",
-   "answer": "A thousandth of a litre",
+   "question": "A lab worker draws 5 milliliters of blue dye into a syringe, ready to add to a test tube. What part of a liter is one milliliter?",
+   "answer": "A thousandth of a liter",
    "choices": [
-    "A thousandth of a litre",
-    "A millionth of a litre",
-    "A hundredth of a litre",
-    "A tenth of a litre"
+    "A thousandth of a liter",
+    "A millionth of a liter",
+    "A hundredth of a liter",
+    "A tenth of a liter"
    ],
-   "context": "The prefix milli- comes from the Latin word mille, a thousand, and means a thousandth: 1,000 millilitres fill a litre, just as 1,000 millimetres make a metre. Milli- sounds like million, but a millionth takes the prefix micro-, and a hundredth takes centi-.",
+   "context": "The prefix milli- comes from the Latin word mille, a thousand, and means a thousandth: 1,000 milliliters fill a liter, just as 1,000 millimeters make a meter. Milli- sounds like million, but a millionth takes the prefix micro-, and a hundredth takes centi-.",
    "facts": [
     "F11",
     "F3",
@@ -73,7 +74,7 @@
     "An inference",
     "A prediction"
    ],
-   "context": "Qualitative data are descriptions in words, such as colour, smell or texture, while quantitative data are measurements in numbers, such as the water's temperature in degrees Celsius; both count as evidence. Her note records what she saw and smelled, not a conclusion drawn from it (an inference) or a guess about what will happen (a prediction).",
+   "context": "Qualitative data are descriptions in words, such as color, smell or texture, while quantitative data are measurements in numbers, such as the water's temperature in degrees Celsius; both count as evidence. Her note records what she saw and smelled, not a conclusion drawn from it (an inference) or a guess about what will happen (a prediction).",
    "facts": [
     "F13",
     "F14",
@@ -84,7 +85,7 @@
   {
    "tier": 2,
    "topic": "measuring-like-a-scientist",
-   "question": "A student rolls a toy car down the same ramp five times and measures how far it travels across the floor. Four runs reach between 118 and 121 centimetres, but one stops at 64 centimetres. What should she do about that short run?",
+   "question": "A student rolls a toy car down the same ramp five times and measures how far it travels across the floor. Four runs reach between 118 and 121 centimeters, but one stops at 64 centimeters. What should she do about that short run?",
    "answer": "Look for a cause, then run that trial again",
    "choices": [
     "Look for a cause, then run that trial again",
@@ -154,7 +155,7 @@
     "The true evaporation, as seeping is a kind of evaporating",
     "The true evaporation, as the crack is too small to count"
    ],
-   "context": "The class works out evaporation from the water each dish has lost, and the water that seeps through the crack is lost too, so that dish seems to have lost more to evaporation than it really did. Seeping is not evaporating: the water leaves through the crack as a liquid, not into the air as vapour, and even a slow seep adds up over a week. A leaky container is a source of error, and a scientist says which way it throws a result off before setting that result aside.",
+   "context": "The class works out evaporation from the water each dish has lost, and the water that seeps through the crack is lost too, so that dish seems to have lost more to evaporation than it really did. Seeping is not evaporating: the water leaves through the crack as a liquid, not into the air as vapor, and even a slow seep adds up over a week. A leaky container is a source of error, and a scientist says which way it throws a result off before setting that result aside.",
    "facts": [
     "F26",
     "F27",

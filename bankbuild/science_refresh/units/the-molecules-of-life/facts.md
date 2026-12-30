@@ -142,3 +142,8 @@ F32. Nollet's set-up, corrected (fact-check): "He covered with pig bladder the m
 
 F33. Gordon Port's words, corrected (fact-check): in BBC Science Focus he says "Salt essentially draws the water out of their skin"; the line that no chemical reaction is involved is the writer's own narration, not his.
     https://www.sciencefocus.com/nature/why-does-salt-kill-slugs
+
+## Added in mending, round m1 (2026-12-30)
+
+F34. The step that the starch question rests on: glucose dissolves in a cell's water and so counts toward what is dissolved there, while starch "is insoluble in water, which makes it an ideal storage compound" (F3), so only stored glucose would draw water in by osmosis (F22). No new source; F3 and F22 brought together so that the stem may say that glucose dissolves and starch grains do not.
+    https://grokipedia.com/page/Starch ; see F3, F22

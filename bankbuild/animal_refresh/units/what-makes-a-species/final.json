@@ -25,20 +25,21 @@
    "tier": 4,
    "topic": "what-makes-a-species",
    "strand": "kinds",
-   "question": "A male lion and a tigress sometimes have cubs together in a zoo, though wild lions and tigers almost never meet. How big do these cubs, called ligers, usually grow?",
-   "answer": "Bigger than either parent",
+   "question": "Lions and tigers almost never meet in the wild, but in zoos they sometimes have cubs together. When the father is a lion and the mother a tigress, the cub is called a liger, and it usually ends up bigger than both its parents. When the father is a tiger and the mother a lioness, the cub is called a tigon, and it usually stays about as big as its parents. Yet ligers and tigons alike get about half of their genes from a lion and half from a tiger. What does the difference between them suggest to biologists?",
+   "answer": "It matters whether a gene came from father or mother",
    "choices": [
-    "Bigger than either parent",
-    "Between their two parents in size",
-    "Smaller than either parent",
-    "About as big as their lion father"
+    "It matters whether a gene came from father or mother",
+    "A gene from a lion is stronger than one from a tiger",
+    "A cub gets far more of its genes from its father",
+    "A cub grows to about the same size as its mother"
    ],
-   "context": "Ligers usually outgrow both parents: Guinness World Records named a liger called Hercules, at 418 kilograms (922 pounds), the largest living cat in 2013. The reverse cross, the tigon, with a tiger father and a lioness mother, grows no bigger than its parents; biologists think genes that act differently depending on which parent passed them on may help explain the difference.",
+   "context": "If a gene did the same work whoever passed it on, ligers and tigons ought to come out alike. Some genes in mammals are switched on only when they come from the father, and others only when they come from the mother. Biologists think that a lion father may pass on a strong push to grow, which a lioness would hold in check and a tigress does not. Nobody has yet traced those genes in lions and tigers, so this is the likely reason and not a proven one. Guinness World Records named a liger called Hercules, at 418 kilograms (922 pounds), the largest living cat in 2013.",
    "facts": [
     "F4",
     "F5",
     "F6",
-    "F32"
+    "F32",
+    "F33"
    ],
    "grade_note": "Grade 8 genetics (OpenSciEd 8.5) follows traits from two parents into their young; a liger outgrowing both parents breaks the expectation that a hybrid lands in between."
   },
@@ -46,20 +47,20 @@
    "tier": 4,
    "topic": "what-makes-a-species",
    "strand": "kinds",
-   "question": "The quagga of South Africa wore bold stripes on its head and neck that faded into plain brown over its back and rump. The last one died at a zoo in Amsterdam in 1883. A century later, dried muscle on a museum skin gave up the first DNA ever read from an extinct animal. What has DNA shown the quagga to be?",
+   "question": "The quagga, a wild grazer of South Africa, died out in 1883. It had bold stripes on its head and neck, but they faded into solid brown over its back and rump. Naturalists had named it as a species of its own, and a study of skulls in 1980 placed it close to the horse. There was another clue. One kind of zebra still lives from East Africa down to South Africa, and the farther south its herds live, the less marked their legs and hindquarters tend to be. When scientists compared DNA, the quagga turned out to be closer to most of those herds than the herds in Uganda are. What had the quagga been?",
    "answer": "A plains zebra with fewer stripes",
    "choices": [
     "A plains zebra with fewer stripes",
     "A species of zebra all its own",
     "A cross between a zebra and a horse",
-    "An African wild ass with stripes"
+    "A wild horse with a zebra's stripes"
    ],
-   "context": "DNA from eight quaggas showed that it was a southern plains zebra that had lost many of its stripes, split from the others only some 120,000 to 290,000 years ago, though naturalists first named it a species of its own. The 1984 study had already placed it nearer to the zebras than to horses.",
+   "context": "It was the southernmost form of the plains zebra, and it had lost many of its stripes. DNA from eight quaggas showed that it had split from the others only some 120,000 to 290,000 years ago. An earlier test, in 1984, was the first to read DNA from any extinct animal, and it had already set the quagga nearer to zebras than to horses. So the quagga is gone, but its species is still alive. A project in South Africa has been breeding plains zebras with few stripes since 1987, to get back an animal that looks like a quagga.",
    "facts": [
     "F9",
     "F10",
     "F11",
-    "F7"
+    "F34"
    ],
    "grade_note": "Grade 8 learns that DNA, like anatomy, shows how animals are related (NGSS MS-LS4-2); the quagga is a named 'species' that DNA showed to be a form of one already known."
   },
@@ -67,19 +68,20 @@
    "tier": 4,
    "topic": "what-makes-a-species",
    "strand": "kinds",
-   "question": "Kekaimalu, the first wholphin known to survive, was born at Sea Life Park in Hawaii in 1985 to a bottlenose dolphin, Punahele, who had shared a pool with a much bigger male of another kind. In size, colour and number of teeth Kekaimalu came out between her two parents. What was her father?",
-   "answer": "A false killer whale",
+   "question": "Kekaimalu was born at Sea Life Park in Hawaii in 1985, and nobody had planned it. Punahele, her mother, was a bottlenose dolphin. Her father, who shared the pool, was a false killer whale, a nearly black animal about five times as heavy as Punahele. People called Kekaimalu a wholphin. As a rule, two kinds of animal can have young together only if they are closely related. Kekaimalu grew up and had calves of her own. What is the likeliest reason that her parents could have a calf?",
+   "answer": "Both kinds belong to the dolphin family",
    "choices": [
-    "A false killer whale",
-    "A killer whale",
-    "A short-finned pilot whale",
-    "A beluga whale"
+    "Both kinds belong to the dolphin family",
+    "Any kind of whale can breed with a dolphin",
+    "Her father was himself half dolphin",
+    "Years in one pool had made the two alike"
    ],
-   "context": "Her father was a false killer whale, which despite its name is a large member of the oceanic dolphin family, as are the killer whale and the pilot whales. Kekaimalu's 66 teeth fell between a bottlenose dolphin's 88 and a false killer whale's 44.",
+   "context": "In spite of its name, the false killer whale is a large member of the oceanic dolphin family. It is called after its skull, which looks like a killer whale's. The two parents even had the same number of chromosomes, 44. Kekaimalu came out between them in size and in color, and in teeth as well: she had 66, where a bottlenose dolphin has 88 and a false killer whale 44. She was the first wholphin known to survive.",
    "facts": [
     "F12",
     "F13",
-    "F28"
+    "F28",
+    "F35"
    ],
    "grade_note": "Grade 8 genetics (OpenSciEd 8.5) follows traits from two parents into their young; the wholphin's in-between size and teeth show both parents, and her 'whale' father is a dolphin."
   },
@@ -87,20 +89,21 @@
    "tier": 4,
    "topic": "what-makes-a-species",
    "strand": "kinds",
-   "question": "The Caspian tiger once hunted in the reed beds and riverside forests from eastern Turkey to Central Asia, until it died out in the 20th century. Carlos Driscoll's team read DNA from the bones and tissue of 20 Caspian tigers kept in museums. Which living tiger turned out to carry almost the same DNA?",
-   "answer": "The Siberian tiger of the Russian Far East",
+   "question": "The Caspian tiger hunted in reed beds and riverside forests from eastern Turkey to Central Asia, until it died out in the 20th century. On a map, the nearest wild tigers left were those of India, beyond high mountains. Carlos Driscoll's team read a stretch of DNA from 20 Caspian tigers kept in museums. The best match was not India's tigers but the Siberian tiger, which lives thousands of kilometers away at the Pacific end of Russia. Most of the Caspian tigers differed from it by a single letter. The longer two kinds of tiger live apart, the more letters of their DNA come to differ. Why, most likely, were these two so alike?",
+   "answer": "Both came from one group of tigers not long ago",
    "choices": [
-    "The Siberian tiger of the Russian Far East",
-    "The Bengal tiger of India and Bangladesh",
-    "The Sumatran tiger of the island of Sumatra",
-    "The Malayan tiger of the Malay Peninsula"
+    "Both came from one group of tigers not long ago",
+    "Both came from the tigers of India not long ago",
+    "Both had grown alike in the same cold winters",
+    "Both had bred with the same kind of leopard"
    ],
-   "context": "In the stretch of DNA the team read, most of the Caspian tigers differed from every living Siberian tiger by a single letter: their ancestors had spread west from eastern China along the Silk Road less than 10,000 years ago, not up from India. Siberian and Bengal tigers both belong to one species, Panthera tigris, though experts still debate how many subspecies to divide it into, and Kazakhstan has begun bringing Siberian tigers to the Caspian tiger's old country.",
+   "context": "A single letter's difference means that the two had not been apart for long. Driscoll's team thinks that tigers from China spread west into Central Asia less than 10,000 years ago, along what later became the Silk Road, and that some then went on east across Siberia. A later study of whole genomes also pointed to northeast Asia as the place the Caspian tiger came from, though it found that some Bengal tigers had bred with it as well. Kazakhstan has begun bringing Siberian tigers to the Caspian tiger's old country.",
    "facts": [
     "F16",
     "F18",
     "F19",
-    "F29"
+    "F29",
+    "F36"
    ],
    "grade_note": "Grade 8 meets subspecies, with the Bengal and Siberian tiger as the map's example (G8.K3), and DNA as the evidence of kinship; a lost tiger's nearest kin lived thousands of kilometres away."
   },
@@ -108,19 +111,20 @@
    "tier": 4,
    "topic": "what-makes-a-species",
    "strand": "kinds",
-   "question": "Gilbert White, the parson-naturalist of Selborne, had specimens of three look-alike 'willow-wrens' before him in 1768, the birds now called the chiffchaff, the willow warbler and the wood warbler. He declared them three distinct species, each of which 'constantly and invariably' used its own notes. Besides its song, what did he see that set the smallest, the chiffchaff, apart?",
-   "answer": "Black legs, where the others had flesh-coloured ones",
+   "question": "Gilbert White was a country parson in the village of Selborne, England, and a keen watcher of birds. The little greenish birds called willow-wrens looked so alike that one name served for all of them. They are smaller than sparrows, and one sort kept to the tops of tall beech trees. Yet White wrote in 1768 that they were three species, and he was right. They are now called the chiffchaff, the willow warbler and the wood warbler. He could tell one from another without having to catch any. How?",
+   "answer": "Each kind had a song of its own",
    "choices": [
-    "Black legs, where the others had flesh-coloured ones",
-    "A bright yellow breast, where the others had dull ones",
-    "Long wingtips, where the others had short ones",
-    "White-tipped wings, where the others had plain ones"
+    "Each kind had a song of its own",
+    "Each kind had legs of its own color",
+    "Each kind had eggs of its own pattern",
+    "Each kind had a beak of its own shape"
    ],
-   "context": "White wrote that 'the least has black legs, and the other two flesh-coloured ones', and that the largest and yellowest of the three had wing feathers tipped with white. Birders still tell a silent chiffchaff from a willow warbler by its dark legs and shorter wingtips; in song the chiffchaff repeats its own name, while the willow warbler's soft notes run down the scale.",
+   "context": "White wrote that the three \"constantly and invariably use distinct notes.\" The chiffchaff repeats its own name, and the willow warbler's soft notes run down the scale. For all their likeness, those two very seldom cross. White also laid the three side by side and saw marks on the body as well. The smallest, the chiffchaff, had black legs, and the other two had legs the color of flesh.",
    "facts": [
     "F20",
     "F21",
-    "F30"
+    "F30",
+    "F37"
    ],
    "grade_note": "Grade 8 meets look-alike species told apart by song (G8.K3); White, who first split the three birds by their songs, also found the field mark birders still use for a silent one."
   },
@@ -128,20 +132,21 @@
    "tier": 4,
    "topic": "what-makes-a-species",
    "strand": "kinds",
-   "question": "Africa's forest elephants are smaller than its savanna elephants, with rounder ears and straight tusks that point down, yet scientists long counted the two as one species. Nadin Rohland's team compared the two elephants' DNA. By the team's estimate, how long ago did their two lines split?",
-   "answer": "About 2 to 7 million years ago",
+   "question": "The elephants of Africa's rainforests are smaller than those of its open savannas, with rounder ears and straighter tusks. Scientists long argued over them. Was the forest elephant a species of its own, or only a small form of the other? Nadin Rohland's team turned to their DNA. The team needed something to measure the difference by, so it also compared the Asian elephant with the woolly mammoth, and everyone agrees that those were two different animals. The gap between the two African elephants turned out to be at least as wide as that one. What did the team conclude?",
+   "answer": "Africa is home to two species of elephant",
    "choices": [
-    "About 2 to 7 million years ago",
-    "About 10,000 to 20,000 years ago",
-    "About 100,000 to 300,000 years ago",
-    "About 20 to 30 million years ago"
+    "Africa is home to two species of elephant",
+    "Africa is home to one species, in two sizes",
+    "The forest elephant is a kind of mammoth",
+    "The forest elephant is part Asian elephant"
    ],
-   "context": "The team put the split at least 1.9 million years ago, about as long ago as the Asian elephant's line split from the woolly mammoth's, and concluded that the two are distinct species. The IUCN Red List first assessed them separately in March 2021, listing the forest elephant as Critically Endangered and the savanna elephant as Endangered.",
+   "context": "A gap that wide takes a very long time to open. By the team's estimate the two lines split about 2 to 7 million years ago, about as long ago as the Asian elephant's line split from the mammoth's. The two still breed together in some places where forest meets savanna, but their lines have stayed mostly apart. The IUCN Red List first listed them separately in March 2021, the forest elephant as Critically Endangered and the savanna elephant as Endangered.",
    "facts": [
     "F23",
     "F24",
     "F25",
-    "F31"
+    "F31",
+    "F38"
    ],
    "grade_note": "Grade 8 meets look-alike species told apart by DNA (G8.K3); Africa's two elephants are the map's own example, and the mammoth comparison shows how deep the split runs."
   },
@@ -149,18 +154,19 @@
    "tier": 4,
    "topic": "what-makes-a-species",
    "strand": "kinds",
-   "question": "Coyotes spread from the Great Plains into eastern North America during the 1900s along two fronts, one north of the Great Lakes through Ontario and the other south through Ohio. Roland Kays's team measured skulls and read DNA from coyotes along both fronts. What set the northern coyotes apart?",
-   "answer": "Wolf genes, and bigger skulls",
+   "question": "A coyote is a small wild cousin of the wolf. Coyotes spread from the Great Plains into eastern North America during the 1900s. Many came north of the Great Lakes, through Ontario. Wolves still lived there, though people had killed a great many of them. The coyotes that came out on the far side, in the Northeast, were bigger than those of the plains and had wider skulls. Roland Kays's team read their DNA. What did it show had happened along the way?",
+   "answer": "Coyotes had mated with the wolves",
    "choices": [
-    "Wolf genes, and bigger skulls",
-    "Wolf genes, and smaller skulls",
-    "No wolf genes, and bigger skulls",
-    "No wolf genes, and smaller skulls"
+    "Coyotes had mated with the wolves",
+    "Coyotes had become a new species",
+    "Wolves had killed off small coyotes",
+    "Cold had killed off small coyotes"
    ],
-   "context": "Only the northern coyotes had met and mated with wolves, in Ontario; wolves had been wiped out in Ohio before the coyotes arrived. Their skulls were 4 to 9 percent wider, and Kays's team suggests the wolf genes helped these eastern coyotes hunt deer; eastern coyotes carry some dog genes too, about a tenth on average.",
+   "context": "Many of these coyotes carried wolf genes. Wolves had become so few, Kays thinks, that one with no mate of its own kind sometimes settled for a coyote. His team suggests that the wolf genes gave the newcomers their wider skulls and helped them to hunt deer. The team found no such genes in coyotes that had come south of the lakes, through Ohio, where the wolves were already gone, but a later study that read more of the DNA found some there too. On average, eastern coyotes today are still mostly coyote, with some wolf and about a tenth dog.",
    "facts": [
     "F26",
-    "F27"
+    "F27",
+    "F39"
    ],
    "grade_note": "Grade 8 meets why the line between species can blur, with wolves, coyotes and dogs as the map's own example (G8.K3); skulls and DNA show it happening in eastern coyotes."
   },
@@ -168,18 +174,19 @@
    "tier": 4,
    "topic": "what-makes-a-species",
    "strand": "kinds",
-   "question": "Hunters in Canada's western Arctic have shot a few odd bears since 2006, with a polar bear's creamy white fur but a grizzly's long claws and brown patches. Jodie Pongracz's team tested the DNA of eight such hybrid bears from the region. What did the tests show about where the eight came from?",
-   "answer": "All came from one female polar bear",
+   "question": "Hunters in Canada's western Arctic have shot several odd bears since 2006. The first was white like a polar bear but had a grizzly's long claws and brown patches. These were hybrids, part polar bear and part grizzly. Grizzlies had lately become more common on the Arctic islands, so people wondered whether the two kinds of bear were now mating all over the region. Jodie Pongracz's team read the DNA of eight hybrids. Four were the cubs of one polar bear mother by two grizzly males. The other four had one of those cubs as their mother, and the same two males as their fathers. What did this family tree show about matings between polar bears and grizzlies there?",
+   "answer": "They had happened only a few times",
    "choices": [
-    "All came from one female polar bear",
-    "All came from one female grizzly bear",
-    "Each had a different polar bear mother",
-    "Each had a different grizzly bear mother"
+    "They had happened only a few times",
+    "They had become common in the region",
+    "They never gave cubs that could breed",
+    "They took place only in captivity"
    ],
-   "context": "All eight traced back to a single female polar bear who mated with two grizzly males: four were her cubs, and four were cubs of one of her hybrid daughters by the same two grizzlies. The first one found, shot on Banks Island in 2006, had a polar bear mother and a grizzly father, and biologists expect more such bears if grizzlies keep moving north.",
+   "context": "What had looked like a sudden rush of hybrids came down to three parents: one polar bear mother and two grizzly males. A later check of DNA from more than 800 bears from Canada, Alaska and Greenland, most of them sampled before 2016, turned up no other hybrids. The family also shows that a hybrid can have cubs of her own. Biologists expect more such bears if grizzlies keep moving north as the Arctic warms.",
    "facts": [
     "F14",
-    "F15"
+    "F15",
+    "F40"
    ],
    "grade_note": "Grade 8 meets why the line between species can blur (G8.K3); DNA tracing eight wild hybrids to one polar bear shows how rare such crosses still are."
   }

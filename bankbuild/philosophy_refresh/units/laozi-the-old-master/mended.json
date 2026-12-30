@@ -1,0 +1,505 @@
+{
+ "09e616be70": {
+  "first": {
+   "question": "People starting a long, hard task still repeat a line from ancient China, usually put into English as \"A journey of a thousand miles begins with a single step.\" Which teacher's book does the line come from?",
+   "answer": "Laozi",
+   "choices": [
+    "Confucius",
+    "Laozi",
+    "Mencius",
+    "Mozi"
+   ],
+   "context": "It comes from chapter 64 of the Daodejing, the book Chinese tradition gives to Laozi; in the Chinese the journey is a thousand li, an old measure of 300 paces, and it begins beneath one's feet. The line is often credited to Confucius, but it is not in his Analects, and Mencius and Mozi, who lived after Confucius, left books of their own."
+  },
+  "first_hash": "debec6df25",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "debec6df25",
+    "was": {
+     "question": "People starting a long, hard task still repeat a line from ancient China, usually put into English as \"A journey of a thousand miles begins with a single step.\" Which teacher's book does the line come from?",
+     "answer": "Laozi",
+     "choices": [
+      "Confucius",
+      "Laozi",
+      "Mencius",
+      "Mozi"
+     ],
+     "context": "It comes from chapter 64 of the Daodejing, the book Chinese tradition gives to Laozi; in the Chinese the journey is a thousand li, an old measure of 300 paces, and it begins beneath one's feet. The line is often credited to Confucius, but it is not in his Analects, and Mencius and Mozi, who lived after Confucius, left books of their own."
+    },
+    "why": "A bare line and four Chinese names. The stem now draws the man (the border gate, the book he was made to write) and what his book praises, with the sprout that stands beside the journey in it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the book is: a short book of verses on the Way, the quiet course of nature, which says that great things grow out of small ones and that the soft outlasts the hard. By the bare line alone Confucius, the one Chinese teacher whom every 5th grader has heard of, could have said it as well."
+  },
+  "check": {
+   "of": "6b73ad0a5ff0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+    "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/translators-intro-4"
+   ]
+  }
+ },
+ "81eba7f3a2": {
+  "first": {
+   "question": "In his book, the Daodejing, Laozi wrote, \"Highest good is like water.\" What did he mean?",
+   "answer": "The best person helps all and is content with the lowest place.",
+   "choices": [
+    "The best person helps all and is content with the lowest place.",
+    "All the things in the world are made out of water.",
+    "Wise people delight in water, and good people delight in hills.",
+    "A person needs real worth inside, as a stream needs a spring."
+   ],
+   "context": "In chapter 8 (here in D. C. Lau's translation) Laozi says that water helps all things without fighting them and settles in the low places everyone else avoids, and so the best person is helpful and humble. That all things are made of water was the idea of Thales of Greece; Confucius said the wise delight in water and the good in hills; and Mencius said a person needs real worth, as a stream needs a spring."
+  },
+  "first_hash": "884cc26e79",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "884cc26e79",
+    "was": {
+     "question": "In his book, the Daodejing, Laozi wrote, \"Highest good is like water.\" What did he mean?",
+     "answer": "The best person helps all and is content with the lowest place.",
+     "choices": [
+      "The best person helps all and is content with the lowest place.",
+      "All the things in the world are made out of water.",
+      "Wise people delight in water, and good people delight in hills.",
+      "A person needs real worth inside, as a stream needs a spring."
+     ],
+     "context": "In chapter 8 (here in D. C. Lau's translation) Laozi says that water helps all things without fighting them and settles in the low places everyone else avoids, and so the best person is helpful and humble. That all things are made of water was the idea of Thales of Greece; Confucius said the wise delight in water and the good in hills; and Mencius said a person needs real worth, as a stream needs a spring."
+    },
+    "why": "Laozi was not placed and the line was cut before its reason. The stem now gives his age and points to what water does and where it settles; two dead choices (Thales, hills) give way to Gaozi and Sun Tzu on water, and the key names water as they do."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Laozi (a sage of ancient China, in a time when lords fought for rank and power) and say that he praised water for what it does and where it goes. The line is cut off just before his reason, so the reader must supply that water feeds all things and runs downhill."
+  },
+  "check": {
+   "of": "df41b958c379",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+    "https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-8-commentary/",
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter11"
+   ]
+  }
+ },
+ "c323526c21": {
+  "first": {
+   "question": "Laozi's book gives a rule for answering an injury, a wrong that someone has done. What does the rule say?",
+   "answer": "Repay the injury with kindness.",
+   "choices": [
+    "Repay the injury with kindness.",
+    "Repay the injury with justice.",
+    "Repay the injury with the same harm.",
+    "Repay a small injury with a heavy punishment."
+   ],
+   "context": "Chapter 63 of the Daodejing says to \"recompense injury with kindness\" (James Legge's translation). When someone asked Confucius about that saying, he answered, \"With what then will you recompense kindness? Recompense injury with justice, and recompense kindness with kindness\" (Analects 14.36). Repaying harm with the same harm, an eye for an eye, was the rule of Hammurabi's laws in Babylon, and heavy punishment for small wrongs was Shang Yang's rule in the state of Qin."
+  },
+  "first_hash": "0d5ff3c0f8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0d5ff3c0f8",
+    "was": {
+     "question": "Laozi's book gives a rule for answering an injury, a wrong that someone has done. What does the rule say?",
+     "answer": "Repay the injury with kindness.",
+     "choices": [
+      "Repay the injury with kindness.",
+      "Repay the injury with justice.",
+      "Repay the injury with the same harm.",
+      "Repay a small injury with a heavy punishment."
+     ],
+     "context": "Chapter 63 of the Daodejing says to \"recompense injury with kindness\" (James Legge's translation). When someone asked Confucius about that saying, he answered, \"With what then will you recompense kindness? Recompense injury with justice, and recompense kindness with kindness\" (Analects 14.36). Repaying harm with the same harm, an eye for an eye, was the rule of Hammurabi's laws in Babylon, and heavy punishment for small wrongs was Shang Yang's rule in the state of Qin."
+    },
+    "why": "Nothing said who Laozi was or what he cared for, and justice fitted as well. The stem now places him and gives Confucius's objection, which only kindness can answer to; the dead choice of heavy punishment gives way to silence."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who Laozi was said to be (an old teacher of China) and what his book praises: being soft like water, which gives way and yet wears down stone. 'Repay the injury with justice' is a wise man's rule as well; it could stay only if the stem says that another great teacher answered with it."
+  },
+  "check": {
+   "of": "0f2ba94ea367",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+    "https://www.gutenberg.org/cache/epub/3330/pg3330.txt"
+   ]
+  }
+ },
+ "42d6c5c9e4": {
+  "first": {
+   "question": "By Sima Qian's story, the young Confucius once came to Laozi to ask about the ceremonies of the ancient kings. Laozi answered with the teaching that runs through the Daodejing. What advice did he give the young man?",
+   "answer": "Put away his proud manner and his many desires",
+   "choices": [
+    "Put away his proud manner and his many desires",
+    "Learn the old ceremonies by heart and keep them",
+    "Stay close to home while his parents were alive",
+    "Think over what he learned, not only learn it"
+   ],
+   "context": "Laozi answered that the men who made those ceremonies were long dead, their bones turned to dust, and only their words were left; then he said, \"Put away your proud air and many desires\" (Legge's translation), for a truly good man looks plain, as a rich merchant may seem poor. It is the Daodejing's own teaching of humility and wanting little. Learning and keeping the old ceremonies was Confucius's own way, and staying near home while one's parents live and thinking over what one learns are two of his sayings in the Analects (4.19 and 2.15)."
+  },
+  "first_hash": "6e360f82f2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6e360f82f2",
+    "was": {
+     "question": "By Sima Qian's story, the young Confucius once came to Laozi to ask about the ceremonies of the ancient kings. Laozi answered with the teaching that runs through the Daodejing. What advice did he give the young man?",
+     "answer": "Put away his proud manner and his many desires",
+     "choices": [
+      "Put away his proud manner and his many desires",
+      "Learn the old ceremonies by heart and keep them",
+      "Stay close to home while his parents were alive",
+      "Think over what he learned, not only learn it"
+     ],
+     "context": "Laozi answered that the men who made those ceremonies were long dead, their bones turned to dust, and only their words were left; then he said, \"Put away your proud air and many desires\" (Legge's translation), for a truly good man looks plain, as a rich merchant may seem poor. It is the Daodejing's own teaching of humility and wanting little. Learning and keeping the old ceremonies was Confucius's own way, and staying near home while one's parents live and thinking over what one learns are two of his sayings in the Analects (4.19 and 2.15)."
+    },
+    "why": "The stem never said what Laozi thought of the ceremonies or what he taught, so the natural answer was to learn them. It now gives the first part of his speech, the dead kings and the merchant who looks poor, and leaves the advice; the dead choice about parents gives way to a live one."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Laozi was (the old sage said to have written the Daodejing) and what that book praises, such as being low and yielding like water. Say also that he thought little of the dead kings' rites, or 'learn the old ceremonies by heart' is the natural answer to what Confucius asked."
+  },
+  "check": {
+   "of": "406bb7212ea0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge/text/translators-intro-4"
+   ]
+  }
+ },
+ "4b449cbda0": {
+  "first": {
+   "question": "Chinese tradition places Laozi in the 500s BC, an age of war, when the strongest states of China were conquering their neighbours one after another. What kind of land did Laozi's book picture as the best?",
+   "answer": "A little land of few people, content to stay at home",
+   "choices": [
+    "A little land of few people, content to stay at home",
+    "A land of farmers and soldiers, made rich and strong for war",
+    "A land where no old person goes hungry or cold",
+    "A land where all care for others' families as for their own"
+   ],
+   "context": "Chapter 80 of the Daodejing pictures a little state with few people, who have boats and weapons but never use them, and who can hear the roosters and dogs of the neighbouring state yet never go there. A land of farmers and soldiers built for war was Shang Yang's plan for the state of Qin, a land where the old never go hungry or cold was Mencius's picture of kind rule, and care for every family alike was Mozi's teaching."
+  },
+  "first_hash": "1fa70ddf34",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1fa70ddf34",
+    "was": {
+     "question": "Chinese tradition places Laozi in the 500s BC, an age of war, when the strongest states of China were conquering their neighbours one after another. What kind of land did Laozi's book picture as the best?",
+     "answer": "A little land of few people, content to stay at home",
+     "choices": [
+      "A little land of few people, content to stay at home",
+      "A land of farmers and soldiers, made rich and strong for war",
+      "A land where no old person goes hungry or cold",
+      "A land where all care for others' families as for their own"
+     ],
+     "context": "Chapter 80 of the Daodejing pictures a little state with few people, who have boats and weapons but never use them, and who can hear the roosters and dogs of the neighbouring state yet never go there. A land of farmers and soldiers built for war was Shang Yang's plan for the state of Qin, a land where the old never go hungry or cold was Mencius's picture of kind rule, and care for every family alike was Mozi's teaching."
+    },
+    "why": "A kind land and a caring land fitted an age of war as well. The stem now says what the lords wanted and that the book calls wanting more the worst fault; the two kind lands give way to one great land and one that draws crowds, which both clash with that."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "In an age of war a kind land, a caring land and even a strong land all sound best, and Laozi is not placed. Say that his book, the Tao Te Ching, teaches that trouble comes from wanting more and from rulers who do too much, and that people do best when left to a simple life."
+  },
+  "check": {
+   "of": "b0c70999f886",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter01"
+   ]
+  }
+ },
+ "fa6534c006": {
+  "first": {
+   "question": "The Daodejing, the book given to Laozi, ranks four kinds of ruler, from the best down to the worst. What does it say of the very best?",
+   "answer": "The people hardly know he is there.",
+   "choices": [
+    "The people hardly know he is there.",
+    "The people love him and praise him.",
+    "The people are afraid of him.",
+    "The people turn to him as stars turn to the North Star."
+   ],
+   "context": "In D. C. Lau's translation of chapter 17, the best of all rulers \"is but a shadowy presence to his subjects\"; next comes the ruler they love and praise, then the one they fear, and last the one they take liberties with. A ruler who rules by goodness and draws the people as the North Star draws the stars is Confucius's picture (Analects 2.1)."
+  },
+  "first_hash": "5a8a1503ac",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5a8a1503ac",
+    "was": {
+     "question": "The Daodejing, the book given to Laozi, ranks four kinds of ruler, from the best down to the worst. What does it say of the very best?",
+     "answer": "The people hardly know he is there.",
+     "choices": [
+      "The people hardly know he is there.",
+      "The people love him and praise him.",
+      "The people are afraid of him.",
+      "The people turn to him as stars turn to the North Star."
+     ],
+     "context": "In D. C. Lau's translation of chapter 17, the best of all rulers \"is but a shadowy presence to his subjects\"; next comes the ruler they love and praise, then the one they fear, and last the one they take liberties with. A ruler who rules by goodness and draws the people as the North Star draws the stars is Confucius's picture (Analects 2.1)."
+    },
+    "why": "Without the book's teaching, a ruler who is loved is the sensible pick. The stem now says that things go best unforced and that the people think the best ruler's work came about by itself, so nobody praises him or turns to him; 'given to' is now 'said to be by'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the book teaches: this old Chinese book says that things go best when they are not forced, and that a wise man does his work without show. Without that, a ruler who is loved and praised is the sensible pick. Also change 'given to Laozi', which reads like a present; say 'said to be by Laozi'."
+  },
+  "check": {
+   "of": "abf985e6d300",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-17-commentary/",
+    "https://www.gutenberg.org/cache/epub/216/pg216.txt"
+   ]
+  }
+ },
+ "2cdbc94d39": {
+  "first": {
+   "question": "Laozi wrote, \"I have three precious things which I prize and hold fast.\" What were they?",
+   "answer": "Gentleness, thrift, and not pushing ahead of others",
+   "choices": [
+    "Gentleness, thrift, and not pushing ahead of others",
+    "Goodness, wisdom, and courage",
+    "The will of Heaven, great men, and the words of sages",
+    "Living parents, a clear conscience, and good students"
+   ],
+   "context": "In chapter 67 of the Daodejing (James Legge's translation) the three are gentleness, economy (that is, thrift) and \"shrinking from taking precedence of others\". Confucius named goodness, wisdom and courage as the way of the gentleman, and the ordinances of Heaven, great men and the words of sages as the three things a gentleman stands in awe of; Mencius named living parents, a clear conscience and fine students as his three delights. Chinese Buddhists later gave the name of Laozi's three treasures to their own Three Jewels: the Buddha, his teaching and his monks."
+  },
+  "first_hash": "b1248f696a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b1248f696a",
+    "was": {
+     "question": "Laozi wrote, \"I have three precious things which I prize and hold fast.\" What were they?",
+     "answer": "Gentleness, thrift, and not pushing ahead of others",
+     "choices": [
+      "Gentleness, thrift, and not pushing ahead of others",
+      "Goodness, wisdom, and courage",
+      "The will of Heaven, great men, and the words of sages",
+      "Living parents, a clear conscience, and good students"
+     ],
+     "context": "In chapter 67 of the Daodejing (James Legge's translation) the three are gentleness, economy (that is, thrift) and \"shrinking from taking precedence of others\". Confucius named goodness, wisdom and courage as the way of the gentleman, and the ordinances of Heaven, great men and the words of sages as the three things a gentleman stands in awe of; Mencius named living parents, a clear conscience and fine students as his three delights. Chinese Buddhists later gave the name of Laozi's three treasures to their own Three Jewels: the Buddha, his teaching and his monks."
+    },
+    "why": "A bare name with four lists of three. The stem now gives, from the same chapter, what the people of his age wanted instead, which clashes with courage and leaves one list that answers it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare name and four lists of three; 'goodness, wisdom, and courage' fits what is said just as well. Say who he was and what he taught: the Chinese sage of the Dao De Jing, who said that soft water wears down hard rock and that the wise do not push themselves forward (without using the words of the answer)."
+  },
+  "check": {
+   "of": "990888f799d2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/216/pg216.txt"
+   ]
+  }
+ },
+ "d408c1c874": {
+  "first": {
+   "question": "Sima Qian, the Grand Historian of China, told Laozi's story about 100 BC. He placed Laozi at the court of the Zhou kings about 2,500 years ago, as keeper of the royal archives, while the old kingdom fell into decline. In that troubled age, what did Laozi's studies aim at above all, by Sima Qian's account?",
+   "answer": "Staying hidden and unknown to the world",
+   "choices": [
+    "Staying hidden and unknown to the world",
+    "Finding a ruler who would put his teaching to use",
+    "Persuading kings to rule with kindness",
+    "Stopping the wars between the states of China"
+   ],
+   "context": "Sima Qian wrote that \"the chief aim of his studies\" was to keep himself concealed and unknown (Legge's translation); so, by Sima Qian's story, seeing Zhou decline, Laozi left through a border pass, wrote his book there when the gatekeeper Yin Xi begged him to, and was never heard of again. That is one reason so little is known of him, and most scholars now doubt that one man wrote the Daodejing, which they date to the 300s or 200s BC. Confucius spent years looking for a ruler who would use his teaching, Mencius urged kings to rule kindly, and Mozi worked to stop wars of conquest."
+  },
+  "first_hash": "4cf179e5d3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4cf179e5d3",
+    "was": {
+     "question": "Sima Qian, the Grand Historian of China, told Laozi's story about 100 BC. He placed Laozi at the court of the Zhou kings about 2,500 years ago, as keeper of the royal archives, while the old kingdom fell into decline. In that troubled age, what did Laozi's studies aim at above all, by Sima Qian's account?",
+     "answer": "Staying hidden and unknown to the world",
+     "choices": [
+      "Staying hidden and unknown to the world",
+      "Finding a ruler who would put his teaching to use",
+      "Persuading kings to rule with kindness",
+      "Stopping the wars between the states of China"
+     ],
+     "context": "Sima Qian wrote that \"the chief aim of his studies\" was to keep himself concealed and unknown (Legge's translation); so, by Sima Qian's story, seeing Zhou decline, Laozi left through a border pass, wrote his book there when the gatekeeper Yin Xi begged him to, and was never heard of again. That is one reason so little is known of him, and most scholars now doubt that one man wrote the Daodejing, which they date to the 300s or 200s BC. Confucius spent years looking for a ruler who would use his teaching, Mencius urged kings to rule kindly, and Mozi worked to stop wars of conquest."
+    },
+    "why": "A falling kingdom and a post at court pointed to peace or to good kings. The stem now says that he left for good and that nobody learned where he died, which clashes with all three other aims."
+   },
+   {
+    "round": "q2",
+    "from": "3d42425e01",
+    "was": {
+     "question": "Laozi, a wise man of ancient China, kept the old records for the kings of Zhou about 2,500 years ago. As the years went by he saw their kingdom falling into ruin. So he left his post and went away for good, and nobody ever learned where he died. The historian Sima Qian, who wrote his life some four hundred years later, says that all of Laozi's studies had one chief aim. What was it?",
+     "answer": "Staying hidden and unknown to the world",
+     "choices": [
+      "Finding a ruler who would put his teaching to use",
+      "Staying hidden and unknown to the world",
+      "Persuading kings to rule with kindness",
+      "Stopping the wars between the states of China"
+     ],
+     "context": "Sima Qian wrote that Laozi studied how to keep himself \"concealed and remain unknown\" (James Legge's translation). \"He who displays himself does not shine,\" says the book that carries Laozi's name. His hiding is one reason that so little is known of him. Confucius spent years looking for a ruler who would use his teaching, Mencius urged kings to rule kindly, and Mozi worked to stop wars of conquest."
+    },
+    "why": "why he would want it was missing; moved into the stem"
+   },
+   {
+    "round": "q6",
+    "from": "289813b5cb",
+    "was": {
+     "question": "Laozi, a wise man of ancient China, kept the old records for the kings of Zhou about 2,500 years ago. As the years went by he saw their kingdom falling into ruin. So he left his post and went away for good, and nobody ever learned where he died. The little book that carries his name says that a man who shows himself off does not shine. The historian Sima Qian, who wrote his life some four hundred years later, says that all of Laozi's studies had one chief aim. What was it?",
+     "answer": "Staying hidden and unknown to the world",
+     "choices": [
+      "Finding a ruler who would put his teaching to use",
+      "Staying hidden and unknown to the world",
+      "Persuading kings to rule with kindness",
+      "Stopping the wars between the states of China"
+     ],
+     "context": "Sima Qian wrote that Laozi studied how to keep himself \"concealed and remain unknown\" (James Legge's translation). His hiding is one reason that so little is known of him. Confucius spent years looking for a ruler who would use his teaching, Mencius urged kings to rule kindly, and Mozi worked to stop wars of conquest."
+    },
+    "why": "credit"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A troubled kingdom and a post at court point to peace, or to good kings, as much as to hiding. Say who Laozi was (the sage of the Dao, the Way) and that when he saw the kingdom failing he gave up his post and rode away; then ask what he wanted for himself."
+  },
+  "check": {
+   "of": "ba5e1ce13018",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "665 characters by a plain count, just over the 660 of this tier.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Laozi"
+   ]
+  }
+ },
+ "aacb4969f2": {
+  "first": {
+   "question": "Laozi's book, the Daodejing, holds only about 5,000 Chinese characters, yet many of its short lines are still quoted today. Which line comes from it?",
+   "answer": "One who knows does not speak; one who speaks does not know.",
+   "choices": [
+    "One who knows does not speak; one who speaks does not know.",
+    "What the superior man seeks, is in himself. What the mean man seeks, is in others.",
+    "Benevolence is man's mind, and righteousness is man's path.",
+    "Learning without thought is labour lost; thought without learning is perilous."
+   ],
+   "context": "Chapter 56 of the Daodejing says it (here in D. C. Lau's translation): whoever truly knows the Dao, the Way, knows it is too deep to be put into words. The lines about the superior man and about learning and thought are Confucius's, from the Analects (15.20 and 2.15), and the line about benevolence is Mencius's."
+  },
+  "first_hash": "d26c15cdca",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d26c15cdca",
+    "was": {
+     "question": "Laozi's book, the Daodejing, holds only about 5,000 Chinese characters, yet many of its short lines are still quoted today. Which line comes from it?",
+     "answer": "One who knows does not speak; one who speaks does not know.",
+     "choices": [
+      "One who knows does not speak; one who speaks does not know.",
+      "What the superior man seeks, is in himself. What the mean man seeks, is in others.",
+      "Benevolence is man's mind, and righteousness is man's path.",
+      "Learning without thought is labour lost; thought without learning is perilous."
+     ],
+     "context": "Chapter 56 of the Daodejing says it (here in D. C. Lau's translation): whoever truly knows the Dao, the Way, knows it is too deep to be put into words. The lines about the superior man and about learning and thought are Confucius's, from the Analects (15.20 and 2.15), and the line about benevolence is Mencius's."
+    },
+    "why": "A bare name with four short wise lines. The stem now says what Laozi taught about the nameless source and that words cannot tell it; two of Confucius's lines that trust words replace two on other subjects, so the choices are about one thing."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "A bare name with four short wise Chinese lines. Say what Laozi cared for: a Way too deep to be put into words, and quiet and yielding rather than learning, duty and talk. Then only one of the four sounds like him."
+  },
+  "check": {
+   "of": "90d421b2e495",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.centertao.org/essays/tao-te-ching/dc-lau/chapter-56-commentary/",
+    "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+    "https://www.gutenberg.org/cache/epub/3330/pg3330.txt"
+   ]
+  }
+ },
+ "273cd6c001": {
+  "first": {
+   "question": "Sayings from four old books of China are still quoted today. Which saying comes from Laozi's book, the Daodejing?",
+   "answer": "He who overcomes others is strong; he who overcomes himself is mighty.",
+   "choices": [
+    "When I walk along with two others, they may serve me as my teachers.",
+    "He who overcomes others is strong; he who overcomes himself is mighty.",
+    "There are no 'discourses' of the former kings, but officials are the teachers.",
+    "Some labour with their minds, and some labour with their strength."
+   ],
+   "context": "Chapter 33 of the Daodejing says it (James Legge's translation): mastering oneself takes more strength than beating others, and the same chapter adds that he who knows himself is intelligent. Confucius said that any two people walking with him could be his teachers (Analects 7.21), Han Feizi wanted officials to be a state's only teachers, and the book of Mencius quotes the old saying that some labour with their minds and some with their strength."
+  },
+  "first_hash": "411e217cdc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "411e217cdc",
+    "was": {
+     "question": "Sayings from four old books of China are still quoted today. Which saying comes from Laozi's book, the Daodejing?",
+     "answer": "He who overcomes others is strong; he who overcomes himself is mighty.",
+     "choices": [
+      "When I walk along with two others, they may serve me as my teachers.",
+      "He who overcomes others is strong; he who overcomes himself is mighty.",
+      "There are no 'discourses' of the former kings, but officials are the teachers.",
+      "Some labour with their minds, and some labour with their strength."
+     ],
+     "context": "Chapter 33 of the Daodejing says it (James Legge's translation): mastering oneself takes more strength than beating others, and the same chapter adds that he who knows himself is intelligent. Confucius said that any two people walking with him could be his teachers (Analects 7.21), Han Feizi wanted officials to be a state's only teachers, and the book of Mencius quotes the old saying that some labour with their minds and some with their strength."
+    },
+    "why": "Nothing said what the book teaches, and a line on might seemed to go against it. The stem now sets the lords' fights beside the fight he cared about; the dead line about officials gives way to one from Sun Tzu on war."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing is said of what the Daodejing teaches, and the keyed line praises strength, which misleads even a student who has learned about Laozi. Say what the book cares about (that the wise man does not struggle to win over other people, but looks to himself), or key a line that sounds like it, such as one about water."
+  },
+  "check": {
+   "of": "c751a123e8e3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+    "https://www.gutenberg.org/files/132/132-h/132-h.htm",
+    "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter05",
+    "https://www.gutenberg.org/cache/epub/3330/pg3330.txt"
+   ]
+  }
+ }
+}

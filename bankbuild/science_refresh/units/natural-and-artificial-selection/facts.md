@@ -106,3 +106,23 @@ F25. The blue rose: roses lack the gene for a blue pigment, so breeding never ga
 
 F26. Gorongosa caution (why the elephants question was dropped): the Science paper's 18.5% (n = 52) and 50.9% (n = 108) are tuskless shares of females sighted before and after the war, and the share among daughters born after the war is reported as about a third (PBS NOVA, National Geographic) or about half (NPR), so no question rests on it.
     https://www.npr.org/2021/10/22/1048336907/elephants-tuskless-ivory-poaching-africa ; https://www.pbs.org/wgbh/nova/article/elephant-poaching-tuskless-evolution-mozambique-africa
+
+## Added in the mending (2026-12-30)
+
+F27. Darwin's crosses of pigeons (Origin, chapter 1, 1859 text). He "crossed some uniformly white fantails with some uniformly black barbs, and they produced mottled brown and black birds"; he crossed these again, and "one grandchild of the pure white fantail and pure black barb was of as beautiful a blue colour, with the white rump, double black wing-bar, and barred and white-edged tail-feathers, as any wild rock-pigeon!" The rock pigeon is slaty blue with two black bars on the wing. When two birds of distinct breeds are crossed, "neither of which is blue", "the mongrel offspring are very apt suddenly to acquire these characters". He explained it by "reversion to ancestral characters, if all the domestic breeds have descended from the rock-pigeon". It was one reason among several: the crossed young of all the breeds "are perfectly fertile", and otherwise the breeds "must have descended from at least seven or eight aboriginal stocks", of which nothing was known in the wild.
+    https://talkorigins.org/faqs/origin/chapter1.html ; https://darwin-online.org.uk/Variorum/1859/1859-25-dns.html
+
+F28. Kettlewell's own paper on the Birmingham wood (Heredity, 1955). Released in 1953: 447 dark, 137 pale and 46 of an in-between form, all males; recaptured: 27.5%, 13.0% and 17.4%. "Birds, Erithacus rubecula and Prunella modularis [the robin and the hedge sparrow], were seen frequently to inspect the trees from the undergrowth and capture the resting moths"; the more conspicuous (there, the pale) were mainly taken. Biologists of the day held that dark moths of such kinds were the hardier: "the successful melanics are more viable than the normal forms", "the superior viability of the industrial melanics, was soon established by experiment (Ford, 1940)". He set out to test the other half of the explanation, that birds take the moths that show up. He admitted that he had crowded his moths and that many would have rested higher in the trees.
+    https://faculty.wallin.wwu.edu/envr325/kettlewell_1955.pdf (read in full as text, 2026-12-30)
+
+F29. In Dorset in 1955 birds were watched too: of 190 moths seen eaten, 86% were dark and 14% pale; in Birmingham that year about 75% of those eaten were pale. So birds were seen eating peppered moths in both woods.
+    https://en.wikipedia.org/wiki/Kettlewell%27s_experiment ; https://en.wikipedia.org/wiki/Peppered_moth_evolution
+
+F30. Where wild peppered moths rest: of 135 that Majerus examined, "over half were on tree branches" and about 37% on trunks. So critics SAID that wild ones seldom rest on trunks; it is not so flat a fact, and the question gives it as the critics' charge.
+    https://en.wikipedia.org/wiki/Peppered_moth_evolution
+
+F31. A later test agrees: Olivia Walton and Martin Stevens (University of Exeter, Communications Biology, 2018) found that to a bird's eye pale moths match lichen-covered bark better and dark moths match plain bark better, and that how well each was hidden explained which survived. Nothing found (searched 2026-12-30) overturns Majerus's result.
+    https://news-archive.exeter.ac.uk/2018/august/title_675775_en.html
+
+F32. Roses and delphinidin (Katsumoto and others, Plant and Cell Physiology, 2007): roses have no delphinidin-based pigments, "attributed to their deficiency of flavonoid 3',5'-hydroxylase", the enzyme whose gene pansies (violas) have. With the viola gene put in, "the resultant roses exclusively accumulated delphinidin in the petals, and the flowers had blue hues not achieved by hybridization breeding". Even so the rose is mauve, since the acid in a rose petal turns the pigment toward red. So the missing gene explains the missing PIGMENT; it is not the whole reason that no rose is sky blue, and the question asks about the pigment.
+    https://typeset.io/pdf/engineering-of-the-rose-flavonoid-biosynthetic-pathway-8c2ispj3d3.pdf (abstract, as quoted in search results) ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5903984 ; https://en.wikipedia.org/wiki/Blue_rose

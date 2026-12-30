@@ -1,0 +1,158 @@
+{
+ "5ee621aae3": {
+  "retell": "A huge flock of snow geese is on a lake. Counters count small patches and multiply up. Which patches should they choose?",
+  "guessed": [
+   "That geese are packed more tightly in some parts of the flock than others"
+  ],
+  "could_be": [
+   "patches picked at random or spread evenly over the whole flock",
+   "some thick and some thin patches",
+   "the densest patches",
+   "the patches nearest the shore",
+   "the middle"
+  ],
+  "fits": {
+   "The patches where the geese sit still": "no, because the still ones may be packed differently from the rest",
+   "One big patch in the middle of the flock": "no, because the middle may be more crowded than the edge",
+   "The patches nearest to the shore": "no, because one side is not like the whole",
+   "Several patches picked at random": "could be: a fair sample, the idea being tested"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b13"
+ },
+ "03a5fda208": {
+  "retell": "Snow geese, grown many from farm grain, reach the marsh before any green leaves; where they have fed is bare mud and little grows back. What do they do?",
+  "guessed": [
+   "that the grasses have roots and stems under the mud"
+  ],
+  "could_be": [
+   "they dig up and eat the roots",
+   "they trample it",
+   "their droppings kill it"
+  ],
+  "fits": {
+   "They graze every leaf down to the ground": "no, because there are no green leaves yet when they come",
+   "They bury the plants under droppings": "no, because the ground is bare where they fed, not buried",
+   "They trample the plants flat as they nest": "could be, unless the reader holds to the words \"where the geese have fed\"",
+   "They dig up the roots and eat them": "could be, and it fits: with no leaves to eat they eat what is under the mud, so nothing grows back"
+  },
+  "left_asking": "none: with the roots gone nothing can grow back",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ },
+ "fbd74f35c3": {
+  "retell": "Arctic owls feed chicks on lemmings, whose numbers boom and crash. In some winters many healthy owls, many of them hatched last summer, turn up far south. What had happened on the tundra in the summer?",
+  "guessed": [],
+  "could_be": [
+   "Lemmings boomed and the owls raised a great many chicks"
+  ],
+  "fits": {
+   "Snow lingered, and owls could not nest": "no, because many of the visitors had hatched that summer",
+   "Lemmings boomed, and owls had many young": "yes, plenty of food makes many healthy young",
+   "Wildfires burned, and owls lost their nests": "no, because many had hatched that summer",
+   "Lemmings crashed, and owls went hungry": "no, because the birds were healthy and many were young"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b05"
+ },
+ "a4a5a11a9f": {
+  "retell": "A small African seed-eater flies in millions and strips grain fields; name it.",
+  "guessed": [],
+  "could_be": [
+   "the red-billed quelea"
+  ],
+  "fits": {
+   "The red-billed oxpecker": "no, because oxpeckers eat ticks from cattle",
+   "The red-billed quelea": "yes: it is the grain bird that comes in millions",
+   "The barn swallow": "no, because swallows eat flying insects",
+   "The village weaver": "no, because its flocks are nothing like millions, though I have to know that"
+  },
+  "left_asking": "none; knowing the name is the thing tested",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b03"
+ },
+ "042db66cb7": {
+  "retell": "Desert locusts need damp sand for eggs and green leaves for young, both scarce in most years; what sets off a boom?",
+  "guessed": [],
+  "could_be": [
+   "heavy rain"
+  ],
+  "fits": {
+   "A long and very hot drought": "no, because they need damp sand and green leaves",
+   "A rare spell of heavy rain": "yes: rain gives both damp sand and green leaves",
+   "A year with few hungry birds": "no, because nothing is said of birds, and the lack is of damp and leaves",
+   "A mild winter with no frost": "no, because the lack is of damp and leaves and not of warmth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
+ },
+ "99fba7d826": {
+  "retell": "Lemming numbers climb most in winter, in snug spaces under the snow; what do they do there?",
+  "guessed": [],
+  "could_be": [
+   "they breed"
+  ],
+  "fits": {
+   "They eat until they double in size": "no, because bigger lemmings are not more lemmings",
+   "They sleep until spring to save strength": "no, because sleeping makes no more of them",
+   "They crowd into one nest to keep warm": "no, because keeping warm makes no more of them",
+   "They go on raising litters of young": "yes: only more young make a peak"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r6_b04"
+ },
+ "0ddf3984b8": {
+  "retell": "Spiny, venomous starfish eat reefs by the thousand; one sea snail can eat a grown one by tearing it with its rough tongue, and I am asked which snail.",
+  "guessed": [
+   "How big the snail is"
+  ],
+  "could_be": [
+   "The giant triton",
+   "A cone snail",
+   "A conch",
+   "A whelk",
+   "A helmet shell"
+  ],
+  "fits": {
+   "The abalone": "no, because it grazes on seaweed",
+   "The giant triton": "could be; a very big hunting snail known for eating starfish",
+   "The textile cone": "no, because it hunts with a venom dart, not by rasping",
+   "The queen conch": "no, because it grazes on algae and sea grass"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b17"
+ },
+ "296abf58f2": {
+  "retell": "Millions of flightless katydids march in a band; they are starved of protein and salt, and the best source is another cricket. What keeps each one going forward?",
+  "guessed": [
+   "that the ones behind will bite one that stops"
+  ],
+  "could_be": [
+   "fear of being eaten from behind",
+   "trying to catch and eat the one ahead",
+   "looking for better plants"
+  ],
+  "fits": {
+   "The pull of a warmer place for the winter": "no, because the stem speaks of hunger, not cold",
+   "The smell of water from a river far ahead": "no, because the stem says what they lack is protein and salt",
+   "A leader cricket at the front of the band": "no, because no leader is spoken of",
+   "Crickets behind it that try to eat it": "could be, and it fits: the best food around is another cricket"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "r4_b03"
+ }
+}

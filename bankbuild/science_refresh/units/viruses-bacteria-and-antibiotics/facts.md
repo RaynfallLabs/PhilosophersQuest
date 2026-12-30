@@ -149,3 +149,14 @@ F33. How shared genes are recognised: detection of horizontal gene transfer reli
 
 F34. Resistance is older than our drugs because microbes make antibiotics: "Antimicrobial resistance predates human antibiotic use"; "Soil actinomycetes, such as species of Streptomyces, produce antimicrobial compounds to suppress rival microbes"; the environmental resistome includes "ancient ARGs in permafrost dating back 30,000 years" (Grokipedia, Antimicrobial resistance). Fact-check wording (fc2f10c230): people used plant remedies in prehistory, so the stem says "long before anyone made an antibiotic drug" and the context "30,000 years before the first antibiotic drug", not "any medicine".
     https://grokipedia.com/page/Antimicrobial_resistance ; https://grokipedia.com/page/Antibiotic ; https://www.sciencenews.org/article/ancient-dental-plaque-tells-tales-neandertal-diet-and-disease
+
+## Added in mending, round m1 (sources read 2026-12-30)
+
+F35. What Fleming had done in animals, and had not: "Fleming himself had injected a mouse and a rabbit with the penicillin, but it seems that was to check that it wasn't toxic - the reason he didn't infect the animals first is a mystery" (Understanding Animal Research); testing penicillin's power against bacteria in mice was "the crucial step that Fleming had not taken" (Science History Institute). In dishes it had stopped "Gram-positive bacteria such as staphylococci and streptococci" (Grokipedia, Discovery of penicillin). What he injected was the crude mold broth filtrate, which he called penicillin (F19, F20).
+    https://www.understandinganimalresearch.org.uk/human-diseases/penicillin ; https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain/ ; https://grokipedia.com/page/Discovery_of_penicillin
+
+F36. Who tried to get penicillin pure and gave up: Fleming's assistants, Stuart Craddock and Frederick Ridley, "could not isolate penicillin" (Wikipedia); Harold Raistrick's team in 1932 "were unable to achieve further purification due to the substance's extreme instability" (Grokipedia). A few people were treated with the crude broth all the same: Craddock's own sinuses in January 1929, without effect; eye infections by Cecil Paine in November 1930; a case of conjunctivitis by Fleming in 1932 (Wikipedia, Alexander Fleming). So the stem says "almost no one".
+    https://en.wikipedia.org/wiki/History_of_penicillin ; https://en.wikipedia.org/wiki/Alexander_Fleming ; https://grokipedia.com/page/Discovery_of_penicillin
+
+F37. By 1929 no doctor's doubt about germs stood in the way: germ theory "had largely replaced miasma among scientists" by the 1880s (see how-germs-were-proven, F3), through the work of Louis Pasteur and Robert Koch (Grokipedia, Germ theory of disease). Used only for a wrong choice.
+    https://grokipedia.com/page/Germ_theory_of_disease

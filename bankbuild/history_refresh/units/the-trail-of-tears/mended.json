@@ -1,0 +1,284 @@
+{
+ "deb6a3b3cd": {
+  "first": {
+   "question": "Jeremiah Evarts, who helped run a missionary society, filled the newspapers with essays against moving the southeastern nations, and women joined together to petition Congress for the first time. Congress passed the Indian Removal Act all the same in May 1830. What did the act give President Andrew Jackson the power to do?",
+   "answer": "Offer the nations land in the West in trade for their own",
+   "choices": [
+    "Send the army to march the nations across the Mississippi",
+    "Offer the nations land in the West in trade for their own",
+    "Set a day by which the nations had to leave their land",
+    "Put the question of leaving to a vote in each nation"
+   ],
+   "context": "The act spoke of nations that might \"choose to exchange\" their lands, and it said that no treaty already made was to be broken. Jackson had told Congress that leaving \"should be voluntary,\" but he had also told the Native people of Georgia and Alabama to go west \"or submit to the laws of those States.\" His agents made nearly 70 treaties, some with men who had no right to sign, and the army came for the Cherokee in 1838."
+  },
+  "first_hash": "b7c89de72b",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b7c89de72b",
+    "was": {
+     "question": "Jeremiah Evarts, who helped run a missionary society, filled the newspapers with essays against moving the southeastern nations, and women joined together to petition Congress for the first time. Congress passed the Indian Removal Act all the same in May 1830. What did the act give President Andrew Jackson the power to do?",
+     "answer": "Offer the nations land in the West in trade for their own",
+     "choices": [
+      "Send the army to march the nations across the Mississippi",
+      "Offer the nations land in the West in trade for their own",
+      "Set a day by which the nations had to leave their land",
+      "Put the question of leaving to a vote in each nation"
+     ],
+     "context": "The act spoke of nations that might \"choose to exchange\" their lands, and it said that no treaty already made was to be broken. Jackson had told Congress that leaving \"should be voluntary,\" but he had also told the Native people of Georgia and Alabama to go west \"or submit to the laws of those States.\" His agents made nearly 70 treaties, some with men who had no right to sign, and the army came for the Cherokee in 1838."
+    },
+    "why": "The nations were not named, and nothing told the act from the march of 1838, so the army and a set day looked right. The stem now names them, says that the soldiers came eight years later and that the act ordered no one to leave; the army and the set day are replaced by two live mix-ups."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The nations are not named, and the act is not told apart from what came later, so the army looks right. Name the Cherokee and the Choctaw, and ask what the act itself, in its own words, let him do, 'years before any soldiers came.'"
+  },
+  "check": {
+   "of": "fe57032cb604",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The act names no soldiers, no vote, no farms and no state law; its 'districts' are whole tracts for whole nations. Jackson's 'should be voluntary' and 'must be subject to their laws' stand in one message, of December 8, 1829.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Indian_Removal_Act",
+    "https://www.presidency.ucsb.edu/documents/first-annual-message-3"
+   ]
+  }
+ },
+ "41f1af7864": {
+  "first": {
+   "question": "President Jackson's agent called the Cherokee to a council at New Echota in December 1835. About 400 came, out of some 16,000. Twenty men, none of them elected leaders of the nation, signed the Treaty of New Echota, which gave up all its land in the East. Chief John Ross took protests to Washington with about 15,000 names. What did the Senate do about the treaty in May 1836?",
+   "answer": "Approved it with not a vote to spare",
+   "choices": [
+    "Approved it with hardly a vote against it",
+    "Voted it down, but Jackson used it anyway",
+    "Put it off until all the Cherokee had voted",
+    "Approved it with not a vote to spare"
+   ],
+   "context": "The vote was 31 to 15, and a treaty needs two-thirds of the Senate, so one more no would have stopped it. The treaty gave the Cherokee two years to leave, for $5 million. Ross brought a new protest in 1838, with 15,665 names, and the Senate set it aside."
+  },
+  "first_hash": "9b3417965f",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "9b3417965f",
+    "was": {
+     "question": "President Jackson's agent called the Cherokee to a council at New Echota in December 1835. About 400 came, out of some 16,000. Twenty men, none of them elected leaders of the nation, signed the Treaty of New Echota, which gave up all its land in the East. Chief John Ross took protests to Washington with about 15,000 names. What did the Senate do about the treaty in May 1836?",
+     "answer": "Approved it with not a vote to spare",
+     "choices": [
+      "Approved it with hardly a vote against it",
+      "Voted it down, but Jackson used it anyway",
+      "Put it off until all the Cherokee had voted",
+      "Approved it with not a vote to spare"
+     ],
+     "context": "The vote was 31 to 15, and a treaty needs two-thirds of the Senate, so one more no would have stopped it. The treaty gave the Cherokee two years to leave, for $5 million. Ross brought a new protest in 1838, with 15,665 names, and the Senate set it aside."
+    },
+    "why": "The reader did not know that a treaty needs two-thirds of the Senate, so \"not a vote to spare\" meant nothing and \"hardly a vote against it\" fitted as well. The rule is in the stem now, with what Jackson wanted and the council's refusal; two choices are replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A treaty needs two thirds of the Senate, and well-known senators spoke against this one. Without that, 'hardly a vote against it' fits as well, and 'not a vote to spare' has no meaning."
+  },
+  "check": {
+   "of": "73c591a41851",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The council's refusal of October 1835 and the two-thirds rule are right; 31 of 46 is the least that would do.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Treaty_of_New_Echota",
+    "https://www.archives.gov/founding-docs/constitution-transcript"
+   ]
+  }
+ },
+ "e789eb79dc": {
+  "first": {
+   "question": "One Cherokee leader helped to kill Chief Doublehead in 1807, because Doublehead had taken bribes to sign away some of the nation's land. In December 1835 the same man put his mark on the Treaty of New Echota, which gave up all of it in the East. \"I have signed my death warrant,\" he is supposed to have said. Other Cherokee killed him for it in June 1839. Who was he?",
+   "answer": "Major Ridge",
+   "choices": [
+    "John Ross",
+    "Elias Boudinot",
+    "Major Ridge",
+    "Stand Watie"
+   ],
+   "context": "Major Ridge had fought removal for years. Cherokee law made it death to sell the nation's land without the nation's leave. By 1835 he believed that nothing could stop removal, and that only a treaty would save the nation. John Ross said that \"a few unauthorized individuals\" could not bind a whole people. Ridge's son John and his nephew Elias Boudinot, who had signed too, were killed the same day, and no one was ever tried for it."
+  },
+  "first_hash": "83473438f4",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "83473438f4",
+    "was": {
+     "question": "One Cherokee leader helped to kill Chief Doublehead in 1807, because Doublehead had taken bribes to sign away some of the nation's land. In December 1835 the same man put his mark on the Treaty of New Echota, which gave up all of it in the East. \"I have signed my death warrant,\" he is supposed to have said. Other Cherokee killed him for it in June 1839. Who was he?",
+     "answer": "Major Ridge",
+     "choices": [
+      "John Ross",
+      "Elias Boudinot",
+      "Major Ridge",
+      "Stand Watie"
+     ],
+     "context": "Major Ridge had fought removal for years. Cherokee law made it death to sell the nation's land without the nation's leave. By 1835 he believed that nothing could stop removal, and that only a treaty would save the nation. John Ross said that \"a few unauthorized individuals\" could not bind a whole people. Ridge's son John and his nephew Elias Boudinot, who had signed too, were killed the same day, and no one was ever tried for it."
+    },
+    "why": "Boudinot also signed and was killed the same day, and only his age ruled him out. The stem now gives the man's age in 1835 and says why he changed his mind."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Elias Boudinot also signed the treaty and was killed for it the same day in June 1839, and only his age rules him out. Say that the man was past sixty by then, or that he had fought as a young warrior long before 1807."
+  },
+  "check": {
+   "of": "cb1600255499",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Ridge was born about 1771, so 'past sixty' holds, and it shuts out Boudinot (born 1802), Watie (1806) and Ross (1790).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Major_Ridge",
+    "https://en.wikipedia.org/wiki/Elias_Boudinot_(Cherokee)"
+   ]
+  }
+ },
+ "cc663eb242": {
+  "first": {
+   "question": "Samuel Worcester, a missionary, lived among the Cherokee and refused to ask Georgia's permission to do it. A Georgia court gave him four years at hard labor. He appealed, and in Worcester v. Georgia, in March 1832, Chief Justice John Marshall ruled that Georgia's laws had no force in the Cherokee Nation. Georgia's judges would not obey. How did Worcester get out of prison in the end?",
+   "answer": "He called off his lawyers, and the governor let him go",
+   "choices": [
+    "President Jackson sent soldiers, who opened the gates",
+    "The Supreme Court sent marshals, who took him away",
+    "He called off his lawyers, and the governor let him go",
+    "He served his four years, and the jailers let him go"
+   ],
+   "context": "Worcester and Elizur Butler, a missionary doctor, told their lawyers in January 1833 to go no further, and Governor Wilson Lumpkin freed them within a week. President Jackson would not enforce the ruling, the two men explained, and it was better \"to suffer unjustly, than to seek redress at the hazard of civil war.\" The ruling stood, but Georgia went on taking Cherokee land."
+  },
+  "first_hash": "4d75459f09",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4d75459f09",
+    "was": {
+     "question": "Samuel Worcester, a missionary, lived among the Cherokee and refused to ask Georgia's permission to do it. A Georgia court gave him four years at hard labor. He appealed, and in Worcester v. Georgia, in March 1832, Chief Justice John Marshall ruled that Georgia's laws had no force in the Cherokee Nation. Georgia's judges would not obey. How did Worcester get out of prison in the end?",
+     "answer": "He called off his lawyers, and the governor let him go",
+     "choices": [
+      "President Jackson sent soldiers, who opened the gates",
+      "The Supreme Court sent marshals, who took him away",
+      "He called off his lawyers, and the governor let him go",
+      "He served his four years, and the jailers let him go"
+     ],
+     "context": "Worcester and Elizur Butler, a missionary doctor, told their lawyers in January 1833 to go no further, and Governor Wilson Lumpkin freed them within a week. President Jackson would not enforce the ruling, the two men explained, and it was better \"to suffer unjustly, than to seek redress at the hazard of civil war.\" The ruling stood, but Georgia went on taking Cherokee land."
+    },
+    "why": "He had won, so the real question was why he gave up. The stem now says what Georgia wanted, that it held him in spite of the ruling and that the Court had nobody to send, and it asks for the reason. The old key is in the stem; the new one is the president's refusal."
+   },
+   {
+    "round": "p6",
+    "from": "607c08922c",
+    "was": {
+     "question": "Samuel Worcester, a missionary, lived among the Cherokee and told their leaders what their rights were. Georgia wanted the Cherokee's land and wanted him gone, and its lawmakers forbade white men to live there without the state's leave. Worcester would not ask for it, and a Georgia court gave him four years at hard labor. In Worcester v. Georgia, in March 1832, Chief Justice John Marshall ruled that Georgia's laws had no force in the Cherokee Nation. Georgia kept him in prison all the same, and the Supreme Court had no soldiers to send. Worcester was still sure that he was right, but in January 1833 he had his lawyers drop the case, and the governor soon let him out. Why did he give up a case that he had won?",
+     "answer": "President Jackson would not make Georgia obey",
+     "choices": [
+      "President Jackson would not make Georgia obey",
+      "The Cherokee had agreed to move to the West",
+      "Georgia had promised to leave the Cherokee alone",
+      "He had no money left to pay his lawyers"
+     ],
+     "context": "\"It had become certain,\" Worcester and Elizur Butler, a doctor jailed with him, explained, that the president \"would not protect them,\" and it was better \"to suffer unjustly, than to seek redress at the hazard of civil war.\" A court can only say what the law is; it needs the president to make people obey. Governor Wilson Lumpkin freed the two men within a week. The ruling stood, but Georgia went on taking Cherokee land."
+    },
+    "why": "room; who could enforce the ruling, and why then (F46, F61)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that nobody would make Georgia obey, that Worcester would have had to go back to the Court for a further order, and that the governor wanted him to drop it first. Say too when he came out (January 1833), or serving the four years fits. Better: ask why he gave up a case that he had won."
+  },
+  "check": {
+   "of": "cfadd1451731",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "Only the room for who could send soldiers is new, and it is true. The governor, his mission board and the lawyers pressed him too, but none of that is a wrong choice.",
+   "sources": [
+    "https://www.georgiaencyclopedia.org/articles/government-politics/worcester-v-georgia-1832/",
+    "https://www.fjc.gov/history/administration/executive-enforcement-judicial-orders"
+   ]
+  }
+ },
+ "7c1749b3cd": {
+  "first": {
+   "question": "John Ross, the principal chief of the Cherokee, came home from Washington in the spring of 1835 and found Georgians living in his house by the Coosa River. An agent of the state had ordered his wife, Quatie, to leave. Georgia said that the place now belonged to a man named Stephen Carter. How had Carter come to own it?",
+   "answer": "He had won it in a state lottery",
+   "choices": [
+    "He had won it in a state lottery",
+    "He had bought it at a state auction",
+    "He had earned it as a state soldier",
+    "He had taken it for a debt Ross owed"
+   ],
+   "context": "Gold had been found on Cherokee land, and Georgia's legislature had declared the Cherokee government's laws void and cut the land into more than 50,000 lots. Officials drew citizens' names from one drum and lot numbers from another, and Carter won Ross's place in January 1833. Ross moved his family across the line into Tennessee."
+  },
+  "first_hash": "8a54f691b0",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "8a54f691b0",
+    "was": {
+     "question": "John Ross, the principal chief of the Cherokee, came home from Washington in the spring of 1835 and found Georgians living in his house by the Coosa River. An agent of the state had ordered his wife, Quatie, to leave. Georgia said that the place now belonged to a man named Stephen Carter. How had Carter come to own it?",
+     "answer": "He had won it in a state lottery",
+     "choices": [
+      "He had won it in a state lottery",
+      "He had bought it at a state auction",
+      "He had earned it as a state soldier",
+      "He had taken it for a debt Ross owed"
+     ],
+     "context": "Gold had been found on Cherokee land, and Georgia's legislature had declared the Cherokee government's laws void and cut the land into more than 50,000 lots. Officials drew citizens' names from one drum and lot numbers from another, and Carter won Ross's place in January 1833. Ross moved his family across the line into Tennessee."
+    },
+    "why": "The stem never said how Georgia came to be giving the land away, so an auction or a soldier's pay fitted as well. It now says that Georgia claimed the land without a treaty and gave it out for a small fee, and that widows and orphans could try too; the auction and the debt are replaced."
+   },
+   {
+    "round": "p8",
+    "from": "7c1749b3cd",
+    "was": {
+     "question": "Georgia wanted the Cherokee's land, all the more after gold was found there. The Cherokee had signed no treaty giving it up. Georgia claimed it all the same, cut it into more than 50,000 lots, and gave the lots to its own white citizens for a small fee. Almost any of them could try for one, widows and orphans too. John Ross, the principal chief of the Cherokee, came home from Washington in the spring of 1835 and found Georgians living in his house by the Coosa River. An agent of the state had ordered his wife, Quatie, to leave. The place now belonged, Georgia said, to a man named Stephen Carter. How had Carter come to own it?",
+     "answer": "He had won it in a state lottery",
+     "choices": [
+      "He had been the first to claim it",
+      "He had earned it as a soldier",
+      "He had won it in a state lottery",
+      "He had found gold on the land"
+     ],
+     "context": "Officials drew citizens' names from one drum and lot numbers from another, and Carter won Ross's place in January 1833, while the family was still living in it. A soldier might get an extra draw, but never the land itself. Georgia's legislature had already declared the Cherokee government's laws void. No other state gave out Native land by a public lottery. Ross moved his family across the line into Tennessee."
+    },
+    "why": "another state had one too (checker: fail)"
+   },
+   {
+    "round": "p17",
+    "from": "7c1749b3cd",
+    "was": {
+     "question": "Georgia wanted the Cherokee's land, all the more after gold was found there. The Cherokee had signed no treaty giving it up. Georgia claimed it all the same, cut it into more than 50,000 lots, and gave the lots to its own white citizens for a small fee. Almost any of them could try for one, widows and orphans too. John Ross, the principal chief of the Cherokee, came home from Washington in the spring of 1835 and found Georgians living in his house by the Coosa River. An agent of the state had ordered his wife, Quatie, to leave. The place now belonged, Georgia said, to a man named Stephen Carter. How had Carter come to own it?",
+     "answer": "He had won it in a state lottery",
+     "choices": [
+      "He had been the first to claim it",
+      "He had earned it as a soldier",
+      "He had won it in a state lottery",
+      "He had found gold on the land"
+     ],
+     "context": "Officials drew citizens' names from one drum and lot numbers from another, and Carter won Ross's place in January 1833, while the family was still living in it. A soldier might get an extra draw, but never the land itself. Georgia's legislature had already declared the Cherokee government's laws void. Georgia gave out land by lottery eight times between 1805 and 1833, and its lotteries were the largest in the country. Ross moved his family across the line into Tennessee."
+    },
+    "why": "the old choice fitted the stem"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Georgia had declared the Cherokee's land its own, cut it into lots and handed them out to its white citizens, though the Cherokee had signed nothing away. Without it a state auction, or pay for soldiers, fits as well."
+  },
+  "check": {
+   "of": "1020bad0a3cd",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "note": "New wrong choice (a debt) is false: Carter drew the lot on January 18, 1833.",
+   "sources": [
+    "https://southernspaces.org/2017/all-roads-led-rome-facing-history-cherokee-expulsion/"
+   ]
+  }
+ }
+}

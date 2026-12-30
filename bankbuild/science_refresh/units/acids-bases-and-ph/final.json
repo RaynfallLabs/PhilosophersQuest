@@ -70,7 +70,7 @@
     "Both are neutral, neither acid nor base",
     "Both are acids, but not which is stronger"
    ],
-   "context": "Red litmus turns blue in a base and blue litmus turns red in an acid, and that is all litmus says: one colour or the other, with no number. Soapy water sits near pH 9 or 10 and household ammonia near 11.5, far more basic, yet both strips turn the same blue. Telling them apart takes pH paper with many colours, or a pH meter.",
+   "context": "Red litmus turns blue in a base and blue litmus turns red in an acid, and that is all litmus says: one color or the other, with no number. Soapy water sits near pH 9 or 10 and household ammonia near 11.5, far more basic, yet both strips turn the same blue. Telling them apart takes pH paper with many colors, or a pH meter.",
    "facts": [
     "F13",
     "F14",
@@ -82,15 +82,15 @@
   {
    "tier": 4,
    "topic": "acids-bases-and-ph",
-   "question": "A student boils chopped red cabbage in water and strains off the purple juice, an indicator she has made herself. A few drops of it turn red in an acid and green in soapy water. What makes the juice change colour?",
+   "question": "A student boils chopped red cabbage in water and strains off the purple juice, an indicator she has made herself. A few drops of it turn red in an acid and green in soapy water. What makes the juice change color?",
    "answer": "Its pigment gains or loses hydrogen ions",
    "choices": [
     "Its pigment gains or loses hydrogen ions",
     "Its pigment gains or loses electrons",
-    "Its pigment mixes with the sample's own colour",
+    "Its pigment mixes with the sample's own color",
     "Its pigment clumps into specks that scatter light"
    ],
-   "context": "The purple comes from a pigment called anthocyanin. An acid loads its molecules with hydrogen ions and a base strips them away, and each change reshapes the molecule and gives it a new colour: red, purple, blue, green, and yellow in the strongest bases. No electrons are added or taken and nothing clumps, and since a clear acid and pale soapy water have little colour of their own, every colour is the pigment's own.",
+   "context": "The purple comes from a pigment called anthocyanin. An acid loads its molecules with hydrogen ions and a base strips them away, and each change reshapes the molecule and gives it a new color: red, purple, blue, green, and yellow in the strongest bases. No electrons are added or taken and nothing clumps, and since a clear acid and pale soapy water have little color of their own, every color is the pigment's own.",
    "facts": [
     "F15",
     "F16"
@@ -122,10 +122,10 @@
    "tier": 4,
    "topic": "acids-bases-and-ph",
    "question": "The same acid rain falls for years on two lakes. One lies in a basin of limestone, a rock made mostly of calcium carbonate. The other lies on granite, a hard rock of quartz and feldspar. Which lake stays closer to neutral?",
-   "answer": "The limestone lake, whose rock neutralises acid",
+   "answer": "The limestone lake, whose rock neutralizes acid",
    "choices": [
-    "The limestone lake, whose rock neutralises acid",
-    "The granite lake, whose rock neutralises acid",
+    "The limestone lake, whose rock neutralizes acid",
+    "The granite lake, whose rock neutralizes acid",
     "The granite lake, whose hard rock resists acid",
     "Both alike, since the very same rain falls on each"
    ],
@@ -142,22 +142,23 @@
   {
    "tier": 4,
    "topic": "acids-bases-and-ph",
-   "question": "Søren Sørensen ran the chemistry department of the Carlsberg Laboratory in Copenhagen, where he studied how acidity changes proteins. In 1909 he proposed a scale he called pH. What did his scale give chemists?",
+   "question": "Søren Sørensen ran the chemistry department of the Carlsberg Laboratory in Copenhagen, where he studied proteins, which acid can change. Chemists had long used litmus to tell acids from bases, and they knew that acids add hydrogen ions to water, and that watering an acid down leaves fewer of them in each drop. But they had no handy way to write the amount down: for pure water the figure was 0.0000001. In 1909 Sørensen proposed a scale he called pH, on which pure water comes out at 7 and lemon juice at about 2. What did his scale give chemists?",
    "answer": "One short number for how acidic a sample is",
    "choices": [
     "One short number for how acidic a sample is",
-    "The first way to tell acids from bases",
-    "The first idea that acids give hydrogen ions",
-    "Numbers that rise as acids grow stronger"
+    "One fixed number for each acid, however watered down",
+    "Numbers that rise as acids grow stronger",
+    "The first way to tell acids from bases"
    ],
-   "context": "Chemists could already tell acids from bases with litmus, used since about 1300, and Svante Arrhenius had argued in 1884 that acids give water extra hydrogen ions. What they lacked was a simple, agreed way to write how many, amounts as tiny as 0.0000001 for pure water. Sørensen turned each into a short number: 7 for pure water, lower for acids and higher for bases.",
+   "context": "Pure water's 0.0000001 has its 1 in the seventh decimal place, and on Sørensen's scale it became simply 7. A liquid with more hydrogen ions than that is an acid, and its pH is lower than 7; a base has fewer, and its pH is higher. The number belongs to the liquid tested, not to the acid by name, so an acid's pH climbs toward 7 as water is added. The idea that acids give hydrogen ions was older: Svante Arrhenius had argued it in 1884.",
    "facts": [
+    "F2",
+    "F3",
+    "F14",
     "F22",
     "F23",
     "F25",
-    "F14",
-    "F3",
-    "F2"
+    "F28"
    ],
    "grade_note": "8th grade learns the pH scale itself, and its maker, Sørensen in 1909, is the how-we-know story behind it (curriculum line G8.P4)."
   },

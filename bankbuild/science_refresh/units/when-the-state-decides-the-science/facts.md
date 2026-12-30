@@ -183,3 +183,17 @@ F42. Albert Priddy, superintendent of the colony, was "determined to test the la
 
 F43. "Bourgeois formalism" is Grokipedia's own narrative ("statistical processing, which he dismissed as bourgeois formalism"), not a documented quotation of Lysenko (fact-check, 2026-11-27); the card does not use it. It uses instead Wikipedia's unquoted line that Lysenko "claimed that mathematics had no place in biology" (F4).
     https://grokipedia.com/page/Trofim_Lysenko ; https://en.wikipedia.org/wiki/Trofim_Lysenko
+
+## Added at the mending (sources read 2026-12-30)
+
+F44. What Virginia's law of 1924 asked (Code of Virginia, chapter 46B): it reached inmates of the state's institutions "afflicted with hereditary forms of insanity that are recurrent, idiocy, imbecility, feeble-mindedness or epilepsy", and the board had to find that the inmate "by the laws of heredity is the probable potential parent of socially inadequate offspring likewise afflicted". So the state's case turned on whether the defect was inherited, and a third generation counted as evidence of that.
+    https://encyclopediavirginia.org/primary-documents/chapter-46b-of-the-code-of-virginia-%C2%A7-1095h-m-1924/
+
+F45. The family at the hearing: Carrie's mother, Emma Buck, had been judged feebleminded and committed to the same colony in April 1920; Carrie was 18 by June 1924; Vivian was born on March 28, 1924, and lived with the Dobbs family after Carrie was committed. The hearing was on November 18, 1924 (the same page's timeline says November 19), so Vivian was between seven and eight months old; "found to be feebleminded at the age of about seven months" (DNALC). Wikipedia calls Estabrook's look at her "a cursory examination". Two witnesses spoke of her: the social worker (her looks) and Estabrook (the infant test).
+    https://encyclopediavirginia.org/entries/buck-v-bell-1927/ ; https://en.wikipedia.org/wiki/Buck_v._Bell ; https://dnalc.cshl.edu/view/15837-Vivian-Dobbs.html
+
+F46. No test of a person's genes or chromosomes existed in 1924: the first diagnosis of a human chromosome fault, trisomy 21 in Down syndrome, was published by Jerome Lejeune and colleagues in January 1959, and the first chromosome tests on patients' blood followed in about 1960 (read in search extracts).
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC4952669 ; https://www.hsj.co.uk/home/from-blood-to-the-net-genetic-testing-comes-of-age/29775.article
+
+F47. The case in December 2026: Buck v. Bell "has never expressly" been overturned; Skinner v. Oklahoma (1942) is widely thought to have weakened it; in Chiles v. Salazar (March 31, 2026) Justice Gorsuch cited it as a warning about prevailing professional views. Nothing new on Vivian.
+    https://en.wikipedia.org/wiki/Buck_v._Bell

@@ -1,0 +1,391 @@
+{
+ "f6be6498c1": {
+  "first": {
+   "question": "Thomas Aquinas twice held the chair of a master, or professor, of theology at one of the great universities of the Middle Ages. Its masters taught by public disputation, in which a question was argued from both sides before the master gave his answer, and every article, or section, of Aquinas's Summa Theologiae follows the same steps. In which city was that university?",
+   "answer": "Paris",
+   "choices": [
+    "Bologna",
+    "Paris",
+    "Oxford",
+    "Cambridge"
+   ],
+   "context": "Aquinas was master of theology at Paris from 1256 to 1259 and again from about 1268 to 1272. Bologna was famed for law, Paris for theology, and Cambridge was begun in 1209 by scholars who left Oxford. Each article of the Summa sets out objections, a line 'On the contrary', his answer 'I answer that', and replies, just as a Paris disputation ran."
+  },
+  "first_hash": "6fe21591fe",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6fe21591fe",
+    "was": {
+     "question": "Thomas Aquinas twice held the chair of a master, or professor, of theology at one of the great universities of the Middle Ages. Its masters taught by public disputation, in which a question was argued from both sides before the master gave his answer, and every article, or section, of Aquinas's Summa Theologiae follows the same steps. In which city was that university?",
+     "answer": "Paris",
+     "choices": [
+      "Bologna",
+      "Paris",
+      "Oxford",
+      "Cambridge"
+     ],
+     "context": "Aquinas was master of theology at Paris from 1256 to 1259 and again from about 1268 to 1272. Bologna was famed for law, Paris for theology, and Cambridge was begun in 1209 by scholars who left Oxford. Each article of the Summa sets out objections, a line 'On the contrary', his answer 'I answer that', and replies, just as a Paris disputation ran."
+    },
+    "why": "Every clue fitted all four cities, and a bare place was keyed. The stem now places him at Paris in the 1200s and tells the odd shape of the Summa; the key is what in his life there gave it that shape."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Every clue (great university, masters, disputations) fits all four cities, so the reader can only know it or guess. Say when he lived (the 1200s) and what set the place apart, such as its being the chief school of theology in Christendom, or ask about the method: why did he put the arguments against himself first?"
+  },
+  "check": {
+   "of": "41fc4053e14b",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/aquinas/",
+    "bankbuild/philosophy_refresh/units/aquinas-and-the-schoolmen/facts.md F2, F3"
+   ]
+  }
+ },
+ "c91d656355": {
+  "first": {
+   "question": "Albert the Great was a Dominican friar and teacher of the 1200s, when the universities of Europe were young. Which line did he write?",
+   "answer": "It is the task of natural science not simply to accept what we are told but to inquire into the causes of natural things.",
+   "choices": [
+    "Since therefore grace does not destroy nature but perfects it, natural reason should minister to faith as the natural bent of the will ministers to charity.",
+    "For I do not intend to advocate new opinions, but to reweave the common and approved ones.",
+    "It is the task of natural science not simply to accept what we are told but to inquire into the causes of natural things.",
+    "I now wish to unfold the principles of experimental science, since without experience nothing can be sufficiently known."
+   ],
+   "context": "Albert wrote it in his Book of Minerals (II, ii, 1), and he studied plants, animals and stones himself; in 1941 the Church named him patron saint of natural scientists. The other lines are Thomas Aquinas's, from his Summa Theologiae, and those of two Franciscan masters of the same age: Bonaventure, and Roger Bacon, from his Opus Majus."
+  },
+  "first_hash": "7536c9680d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7536c9680d",
+    "was": {
+     "question": "Albert the Great was a Dominican friar and teacher of the 1200s, when the universities of Europe were young. Which line did he write?",
+     "answer": "It is the task of natural science not simply to accept what we are told but to inquire into the causes of natural things.",
+     "choices": [
+      "Since therefore grace does not destroy nature but perfects it, natural reason should minister to faith as the natural bent of the will ministers to charity.",
+      "For I do not intend to advocate new opinions, but to reweave the common and approved ones.",
+      "It is the task of natural science not simply to accept what we are told but to inquire into the causes of natural things.",
+      "I now wish to unfold the principles of experimental science, since without experience nothing can be sufficiently known."
+     ],
+     "context": "Albert wrote it in his Book of Minerals (II, ii, 1), and he studied plants, animals and stones himself; in 1941 the Church named him patron saint of natural scientists. The other lines are Thomas Aquinas's, from his Summa Theologiae, and those of two Franciscan masters of the same age: Bonaventure, and Roger Bacon, from his Opus Majus."
+    },
+    "why": "The stem said nothing of what Albert cared about, and Roger Bacon's line on experience suited him as well as the key. It now tells how he studied nature, and Augustine's line, which clashes with that, takes the place of Bacon's."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Albert cared about: he studied plants, animals and stones with his own eyes, when many were content with what old books said of them. Even so, the line on 'experimental science' would suit him as well as the key, so that choice needs changing, or the question should give his line and ask what he meant."
+  },
+  "check": {
+   "of": "9c7119727f21",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Albertus_Magnus",
+    "https://ccel.org/ccel/augustine/enchiridion.chapter3.html",
+    "bankbuild/philosophy_refresh/units/aquinas-and-the-schoolmen/facts.md F8, F31, F32"
+   ]
+  }
+ },
+ "11d22fe92e": {
+  "first": {
+   "question": "Thomas Aquinas named three things a war needs to be just. It must be waged on the authority of the ruler, and for a just cause. What was the third?",
+   "answer": "A right intention, to bring about good or avoid evil",
+   "choices": [
+    "A formal demand for amends, then a declaration of war",
+    "A serious prospect of success in the fighting",
+    "A right intention, to bring about good or avoid evil",
+    "Proof that every peaceful means has already failed"
+   ],
+   "context": "Aquinas set out the three in the Summa (II-II, question 40, article 1), and he quoted Augustine's warning against 'the cruel thirst for vengeance' and 'the lust of power'. Cicero had demanded a formal declaration, and later teaching, such as the modern Catholic Catechism, added a last resort and a hope of success."
+  },
+  "first_hash": "8c2d3cdc16",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8c2d3cdc16",
+    "was": {
+     "question": "Thomas Aquinas named three things a war needs to be just. It must be waged on the authority of the ruler, and for a just cause. What was the third?",
+     "answer": "A right intention, to bring about good or avoid evil",
+     "choices": [
+      "A formal demand for amends, then a declaration of war",
+      "A serious prospect of success in the fighting",
+      "A right intention, to bring about good or avoid evil",
+      "Proof that every peaceful means has already failed"
+     ],
+     "context": "Aquinas set out the three in the Summa (II-II, question 40, article 1), and he quoted Augustine's warning against 'the cruel thirst for vengeance' and 'the lust of power'. Cicero had demanded a formal declaration, and later teaching, such as the modern Catholic Catechism, added a last resort and a hope of success."
+    },
+    "why": "All four stand on today's lists of rules. The stem now tells the first two in plain words and gives Aquinas's own reason for a third: a war with both may still be fought out of vengeance or love of power."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The other three stand on today's lists of rules for a just war, and the stem does not say what Aquinas was after. Give his own reason: a lawful ruler with a just cause may still fight out of cruelty, greed or love of power, and then the war is wrong. Then ask what third thing he asked for. Place him too: a friar and teacher of the 1200s."
+  },
+  "check": {
+   "of": "8679b5c1618a",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3040.htm",
+    "bankbuild/philosophy_refresh/units/aquinas-and-the-schoolmen/facts.md F13, F23, F34"
+   ]
+  }
+ },
+ "e878b9f17b": {
+  "first": {
+   "question": "Thomas Aquinas taught that the first rule of the natural law is that 'good is to be done and pursued, and evil is to be avoided.' What did he say the natural law itself is?",
+   "answer": "Reason's share in the eternal law by which God rules all things",
+   "choices": [
+    "The rule that the stronger should have more than the weaker",
+    "Reason's share in the eternal law by which God rules all things",
+    "An agreement among people not to harm one another or be harmed",
+    "A law of reason that would still hold good even if there were no God"
+   ],
+   "context": "Aquinas called the natural law 'the rational creature's participation of the eternal law' (Summa I-II, question 91, article 2). Callicles in Plato's Gorgias said nature gives the stronger more, Epicurus called justice an agreement not to harm, and Hugo Grotius said natural law would hold even without God."
+  },
+  "first_hash": "9917504f11",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9917504f11",
+    "was": {
+     "question": "Thomas Aquinas taught that the first rule of the natural law is that 'good is to be done and pursued, and evil is to be avoided.' What did he say the natural law itself is?",
+     "answer": "Reason's share in the eternal law by which God rules all things",
+     "choices": [
+      "The rule that the stronger should have more than the weaker",
+      "Reason's share in the eternal law by which God rules all things",
+      "An agreement among people not to harm one another or be harmed",
+      "A law of reason that would still hold good even if there were no God"
+     ],
+     "context": "Aquinas called the natural law 'the rational creature's participation of the eternal law' (Summa I-II, question 91, article 2). Callicles in Plato's Gorgias said nature gives the stronger more, Epicurus called justice an agreement not to harm, and Hugo Grotius said natural law would hold even without God."
+    },
+    "why": "He and the term were not placed, and Grotius's law of reason fitted too. The stem now says what natural law means, that those without the Bible know it, and that all just law comes from God; the dead choice (the stronger should have more) gives way to a live one."
+   },
+   {
+    "round": "q15",
+    "from": "a51d796009",
+    "was": {
+     "question": "Thomas Aquinas was a friar who taught theology in the 1200s. He wrote about the natural law, by which he meant rules of right and wrong that everyone shares, such as \"good is to be done and pursued, and evil is to be avoided.\" Even people who had never been given the Bible knew these rules in their own minds, he said. Yet he also held that God plans and governs the whole world, and that every just law comes in the end from him. What, then, did Aquinas say the natural law is?",
+     "answer": "Reason's share in the eternal law by which God rules all things",
+     "choices": [
+      "A law that God gave in the Bible, which only believers can know",
+      "Reason's share in the eternal law by which God rules all things",
+      "An agreement among people not to harm one another or be harmed",
+      "A law of reason that would still hold good even if there were no God"
+     ],
+     "context": "Aquinas called the natural law \"the rational creature's participation of the eternal law\" (Summa I-II, question 91, article 2). The eternal law is God's plan for the whole world. Animals follow it without knowing it, he thought, but human beings can grasp part of it by thinking, and so they can tell good from evil. The commands in the Bible he called by another name, the divine law. Epicurus, a Greek, had called justice an agreement not to harm, and Hugo Grotius wrote in the 1600s that natural law would hold even if there were no God."
+    },
+    "why": "an echo of the key"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who he was, a friar and teacher of the 1200s who sought to join faith and reason, and that 'natural law' means the rules of right and wrong that anyone can find by thinking. Say that he held God to govern the whole world by a law of his own; otherwise the law of reason that needs no God fits too."
+  },
+  "check": {
+   "of": "d8edb97edf19",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.newadvent.org/summa/2094.htm",
+    "bankbuild/philosophy_refresh/units/aquinas-and-the-schoolmen/facts.md (Summa and Contra Gentiles quotations)"
+   ]
+  }
+ },
+ "0bdaad4fd6": {
+  "first": {
+   "question": "What did Thomas Aquinas hold about faith and reason?",
+   "answer": "Both come from God, so they can never truly contradict each other",
+   "choices": [
+    "Reason cannot strictly prove even that God exists; faith must hold it",
+    "Reason can prove even the Trinity and the Incarnation",
+    "Both come from God, so they can never truly contradict each other",
+    "God is known by the heart, which has reasons that reason does not know"
+   ],
+   "context": "In the Summa contra Gentiles (I, 7) Aquinas wrote that 'only the false is opposed to the true', since God made both reason and faith. Yet he held the Trinity beyond reason's proof, unlike Ramon Llull; William of Ockham denied that reason can prove even God's existence; Pascal said the heart knows God."
+  },
+  "first_hash": "8d5fc92cbc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8d5fc92cbc",
+    "was": {
+     "question": "What did Thomas Aquinas hold about faith and reason?",
+     "answer": "Both come from God, so they can never truly contradict each other",
+     "choices": [
+      "Reason cannot strictly prove even that God exists; faith must hold it",
+      "Reason can prove even the Trinity and the Incarnation",
+      "Both come from God, so they can never truly contradict each other",
+      "God is known by the heart, which has reasons that reason does not know"
+     ],
+     "context": "In the Summa contra Gentiles (I, 7) Aquinas wrote that 'only the false is opposed to the true', since God made both reason and faith. Yet he held the Trinity beyond reason's proof, unlike Ramon Llull; William of Ockham denied that reason can prove even God's existence; Pascal said the heart knows God."
+    },
+    "why": "There was no scene at all. The stem now gives the quarrel over Aristotle's books and what Aquinas did and granted, and the wrong choices are three other answers to the same fear, each ruled out by the stem."
+   },
+   {
+    "round": "q15",
+    "from": "0bdaad4fd6",
+    "was": {
+     "question": "Thomas Aquinas taught theology at Paris in the 1200s, when the books of Aristotle had newly come back to western Europe. Aristotle was a Greek who had lived long before Christ, and some churchmen feared that his reasoning would lead Christians away from their faith. Earlier in the century they had forbidden lectures on some of his books in the city. Aquinas was a friar, yet he used Aristotle's arguments in his own books about God. He granted that some beliefs, such as the Trinity, one God in three persons, could never be proved. What did he answer to the fear?",
+     "answer": "Faith and reason both come from God, so they can never truly contradict each other",
+     "choices": [
+      "Reason can prove every Christian belief, so faith has nothing to fear from it",
+      "Christians who have the Gospel have nothing to learn from the philosophers",
+      "Faith and reason both come from God, so they can never truly contradict each other",
+      "God is known by the heart and not by reason, so no argument can harm faith"
+     ],
+     "context": "Aquinas wrote that \"only the false is opposed to the true\" (Summa contra Gentiles I, 7). God made the human mind and God gave the faith, so when the two seem to clash, somebody has reasoned badly. Tertullian, a Christian of North Africa about the year 200, wanted no more searching once a man had the Gospel. Ramon Llull, who lived in Aquinas's own time, set out to prove even the Trinity by reason. Blaise Pascal, in the 1600s, wrote that it is the heart that feels God, and not reason."
+    },
+    "why": "attributed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "There is no scene at all: he is not placed, and any of the four could be a believer's answer. Add: Aquinas was a friar who taught at Paris in the 1200s, when the books of Aristotle, a pagan, had newly come back to Europe and some churchmen feared that their reasoning would destroy the faith. What did he answer them?"
+  },
+  "check": {
+   "of": "d01092095b9d",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/aquinas-and-the-schoolmen/facts.md (Summa and Contra Gentiles quotations)"
+   ]
+  }
+ },
+ "31c1b3895f": {
+  "first": {
+   "question": "Aristotle had argued that the world always existed, and in the 1200s the masters of the universities quarrelled over whether he was right. Thomas Aquinas followed Aristotle on so much. What did he conclude about the question?",
+   "answer": "Neither side can be proved; faith teaches that it began",
+   "choices": [
+    "Reason proves it began, since an endless past could never be crossed",
+    "Neither side can be proved; faith teaches that it began",
+    "Reason proves it always existed, as Aristotle's physics shows",
+    "God made it, yet it has always existed, with no first moment"
+   ],
+   "context": "Aquinas wrote that 'by no demonstration can it be proved, that the world did not always exist' (Summa I, question 46, article 2): the beginning is held by faith alone. Bonaventure thought reason proved a beginning, Averroes and the Latin Averroists followed Aristotle's eternal world, and Avicenna held that God made the world and yet it had always existed."
+  },
+  "first_hash": "f291bffd0d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f291bffd0d",
+    "was": {
+     "question": "Aristotle had argued that the world always existed, and in the 1200s the masters of the universities quarrelled over whether he was right. Thomas Aquinas followed Aristotle on so much. What did he conclude about the question?",
+     "answer": "Neither side can be proved; faith teaches that it began",
+     "choices": [
+      "Reason proves it began, since an endless past could never be crossed",
+      "Neither side can be proved; faith teaches that it began",
+      "Reason proves it always existed, as Aristotle's physics shows",
+      "God made it, yet it has always existed, with no first moment"
+     ],
+     "context": "Aquinas wrote that 'by no demonstration can it be proved, that the world did not always exist' (Summa I, question 46, article 2): the beginning is held by faith alone. Bonaventure thought reason proved a beginning, Averroes and the Latin Averroists followed Aristotle's eternal world, and Avicenna held that God made the world and yet it had always existed."
+    },
+    "why": "The stem never said what made it a quarrel, and three choices fitted. It now gives both sides, his belief in the Bible's beginning (which kills the eternal created world) and the clue that both sides shared one fault."
+   },
+   {
+    "round": "q15",
+    "from": "aa167a617c",
+    "was": {
+     "question": "Aristotle, who lived in Greece long before Christ, argued that the world had always existed. The Bible says that God made it in the beginning. In the 1200s the masters of the University of Paris quarreled over the two. Some followed Aristotle's arguments, and others said that they could prove him wrong by reason alone. Thomas Aquinas, a friar who admired Aristotle, believed what the Bible says. Yet he found the same fault in the arguments of both sides. What did he conclude?",
+     "answer": "Neither side can be proved; faith teaches that it began",
+     "choices": [
+      "Reason proves it began, since an endless past could never be crossed",
+      "Neither side can be proved; faith teaches that it began",
+      "Reason proves it always existed, as Aristotle's physics shows",
+      "God made it, yet it has always existed, with no first moment"
+     ],
+     "context": "The fault was that each side took its argument for a proof. \"By faith alone do we hold, and by no demonstration can it be proved, that the world did not always exist,\" Aquinas wrote (Summa I, question 46, article 2). A bad proof of a true belief does harm, he warned, for it gives unbelievers something to laugh at. Bonaventure, a Franciscan master at Paris, thought that reason could prove a beginning, and followers of Averroes took Aristotle's side. Avicenna, in Persia two centuries before, had held that God made the world and that it had always existed."
+    },
+    "why": "an echo of the key"
+   },
+   {
+    "round": "q17",
+    "from": "f2fc6c1b00",
+    "was": {
+     "question": "Aristotle, who lived in Greece long before Christ, argued that the world had always existed. The Bible says that God made it in the beginning. In the 1200s the masters of the University of Paris quarreled over the two. Some followed Aristotle's arguments, and others said that they could prove him wrong by reason alone. Thomas Aquinas, a friar who admired Aristotle, believed what the Bible says. Yet he found the same fault in both sets of arguments. What did he conclude?",
+     "answer": "Neither side can be proved; faith teaches that it began",
+     "choices": [
+      "Reason proves it began, since an endless past could never be crossed",
+      "Neither side can be proved; faith teaches that it began",
+      "Reason proves it always existed, as Aristotle's physics shows",
+      "God made it, yet it has always existed, with no first moment"
+     ],
+     "context": "The fault was that each side took its argument for a proof. \"By faith alone do we hold, and by no demonstration can it be proved, that the world did not always exist,\" Aquinas wrote (Summa I, question 46, article 2). A bad proof of a true belief does harm, he warned, for it gives unbelievers something to laugh at. Bonaventure, a Franciscan master at Paris, thought that reason could prove a beginning, and followers of Averroes took Aristotle's side. Avicenna, in Persia two centuries before, had held that God made the world and that it had always existed."
+    },
+    "why": "gives \"it\" in the choices its noun"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what made it a quarrel: the Bible says that God made the world in the beginning. Some masters taught Aristotle's view as proved, and others said that they could prove him wrong. Say that Aquinas was a friar who used Aristotle but kept reason and faith each to its own work. Now three of the four choices fit."
+  },
+  "check": {
+   "of": "7cda89466cf1",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/aquinas-and-the-schoolmen/facts.md"
+   ]
+  }
+ },
+ "0f9cc5df90": {
+  "first": {
+   "question": "Thomas Aquinas asked whether a man may kill an attacker in order to save his own life. Which line did he write in his answer?",
+   "answer": "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
+   "choices": [
+    "If our life be in danger from plots, or from open violence, or from the weapons of robbers or enemies, every means of securing our safety is honourable.",
+    "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
+    "A Covenant not to defend my selfe from force, by force, is alwayes voyd.",
+    "One may destroy a man who makes war upon him, or has discovered an enmity to his being, for the same reason that he may kill a wolf or a lion."
+   ],
+   "context": "Aquinas wrote it in the Summa (II-II, question 64, article 7): the defender means to save his life, and the attacker's death is beside his intention, though more force than needed makes the act unlawful. The idea is now called the principle of double effect. Cicero allowed every means of self-defence, Thomas Hobbes held that no promise can take away a man's right to defend himself, and John Locke that an attacker may be killed like a wolf or a lion."
+  },
+  "first_hash": "a7e4137676",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a7e4137676",
+    "was": {
+     "question": "Thomas Aquinas asked whether a man may kill an attacker in order to save his own life. Which line did he write in his answer?",
+     "answer": "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
+     "choices": [
+      "If our life be in danger from plots, or from open violence, or from the weapons of robbers or enemies, every means of securing our safety is honourable.",
+      "Nothing hinders one act from having two effects, only one of which is intended, while the other is beside the intention.",
+      "A Covenant not to defend my selfe from force, by force, is alwayes voyd.",
+      "One may destroy a man who makes war upon him, or has discovered an enmity to his being, for the same reason that he may kill a wolf or a lion."
+     ],
+     "context": "Aquinas wrote it in the Summa (II-II, question 64, article 7): the defender means to save his life, and the attacker's death is beside his intention, though more force than needed makes the act unlawful. The idea is now called the principle of double effect. Cicero allowed every means of self-defence, Thomas Hobbes held that no promise can take away a man's right to defend himself, and John Locke that an attacker may be killed like a wolf or a lion."
+    },
+    "why": "All four lines said yes and he was not placed. The stem now gives his difficulty (no private man may set out to kill, yet a man may guard his life), which only the key squares. Hobbes's line is given in modern spelling, so that the old spelling does not give it away."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four lines answer the question with a yes, and the stem never says who Aquinas was. Place him (a friar and teacher of the 1200s), and give his difficulty: a Christian may not set out to kill, yet a man may guard his life. Then ask how he squared the two, or say that he looked to what the man intends."
+  },
+  "check": {
+   "of": "11a909183964",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.newadvent.org/summa/3064.htm",
+    "https://standardebooks.org/ebooks/thomas-hobbes/leviathan/text/chapter-14"
+   ]
+  }
+ }
+}

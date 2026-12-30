@@ -1,0 +1,157 @@
+{
+ "6213c1af47": {
+  "first": {
+   "question": "The main mirror of the Hubble Space Telescope, 2.4 meters across, was polished smooth to within about a hundred-thousandth of a millimeter. Yet once Hubble was at work in space in 1990, its pictures came back blurred. What had gone wrong?",
+   "answer": "The tool that tested its shape had been built wrong",
+   "choices": [
+    "The tool that tested its shape had been built wrong",
+    "The mirror had bent in the shaking of the launch",
+    "The small second mirror had been set out of line",
+    "The mirror had sagged under its own weight in tests"
+   ],
+   "context": "One lens in the testing tool sat 1.3 millimeters out of place, so the polishers ground the mirror with great care into the wrong shape: its outer edge came out about 2 thousandths of a millimeter too flat. Every reading from the faulty tool was wrong in the same way, two older testers that had shown the flaw were brushed aside, and the review board faulted NASA for trusting a single instrument. Checks in orbit cleared the second mirror, and astronauts fitted correcting optics in 1993."
+  },
+  "first_hash": "ac7aa72bce",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "ac7aa72bce",
+    "was": {
+     "question": "The main mirror of the Hubble Space Telescope, 2.4 meters across, was polished smooth to within about a hundred-thousandth of a millimeter. Yet once Hubble was at work in space in 1990, its pictures came back blurred. What had gone wrong?",
+     "answer": "The tool that tested its shape had been built wrong",
+     "choices": [
+      "The tool that tested its shape had been built wrong",
+      "The mirror had bent in the shaking of the launch",
+      "The small second mirror had been set out of line",
+      "The mirror had sagged under its own weight in tests"
+     ],
+     "context": "One lens in the testing tool sat 1.3 millimeters out of place, so the polishers ground the mirror with great care into the wrong shape: its outer edge came out about 2 thousandths of a millimeter too flat. Every reading from the faulty tool was wrong in the same way, two older testers that had shown the flaw were brushed aside, and the review board faulted NASA for trusting a single instrument. Checks in orbit cleared the second mirror, and astronauts fitted correcting optics in 1993."
+    },
+    "why": "A mirror bent at launch, a crooked second mirror and a sagging mirror all fitted. The stem now says that the blur was traced to the main mirror's shape, made wrong at the factory though the plans were right and the trusted test had passed it. 'Sagged in tests' could have been a true rival and is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem lets the mirror bend at launch, sag on the ground, or the second mirror sit crooked. Say that the blur was traced to the main mirror, ground beautifully smooth but slightly too flat at its edge, and that every check at the factory had passed it; then ask what had misled the makers."
+  },
+  "check": {
+   "of": "6d558c05741e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://science.nasa.gov/mission/hubble/overview/hubbles-mirror-flaw",
+    "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+    "https://ntrs.nasa.gov/citations/19910003124"
+   ]
+  }
+ },
+ "ad9bf7ba98": {
+  "first": {
+   "question": "A biologist counts the bacteria in a flask of broth every 20 minutes. She plots her counts on a graph with evenly spaced times along the bottom and evenly spaced numbers up the side, and the points make a line that curves upward ever more steeply. What does that shape tell her about the bacteria?",
+   "answer": "The more there are, the more each step adds",
+   "choices": [
+    "The more there are, the more each step adds",
+    "The same number are added at every step",
+    "Each one splits sooner than its parent did",
+    "New bacteria keep drifting in from the air"
+   ],
+   "context": "Each bacterium splits in two about every 20 minutes, so the count doubles, say from 100 to 200 to 400, and the more bacteria there are, the more new ones each step adds; growing additions bend the line ever more steeply upward, the shape of exponential growth, while equal additions would make a straight line. Each bacterium goes on splitting at the same pace, and the new ones come from splitting, not from the air. When food runs low and wastes build up, the growth slows and the curve levels off."
+  },
+  "first_hash": "c6facdd9ae",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c6facdd9ae",
+    "was": {
+     "question": "A biologist counts the bacteria in a flask of broth every 20 minutes. She plots her counts on a graph with evenly spaced times along the bottom and evenly spaced numbers up the side, and the points make a line that curves upward ever more steeply. What does that shape tell her about the bacteria?",
+     "answer": "The more there are, the more each step adds",
+     "choices": [
+      "The more there are, the more each step adds",
+      "The same number are added at every step",
+      "Each one splits sooner than its parent did",
+      "New bacteria keep drifting in from the air"
+     ],
+     "context": "Each bacterium splits in two about every 20 minutes, so the count doubles, say from 100 to 200 to 400, and the more bacteria there are, the more new ones each step adds; growing additions bend the line ever more steeply upward, the shape of exponential growth, while equal additions would make a straight line. Each bacterium goes on splitting at the same pace, and the new ones come from splitting, not from the air. When food runs low and wastes build up, the growth slows and the curve levels off."
+    },
+    "why": "A line that climbs ever more steeply fits bacteria that split faster and faster, too. The counts are now given, and they double at a steady beat, which rules that out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the counts, so that the steady beat shows: 'Each count is twice the one before: 100, 200, 400, 800.' Or change the choice that has each one splitting sooner than its parent, since that too makes a line that climbs ever more steeply."
+  },
+  "check": {
+   "of": "5ce2c0d9b6d3",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Bacterial_growth",
+    "https://grokipedia.com/page/Exponential_growth"
+   ]
+  }
+ },
+ "cfc97d3ea6": {
+  "first": {
+   "question": "Richard Stone and Graham Quinn, eye researchers in Philadelphia, reported in 1999 that children who had slept with a light on before the age of two were more often nearsighted later. Karla Zadnik's team at Ohio State University checked the claim in 2000 with more than 1,200 children. What did her team find?",
+   "answer": "Nearsighted parents more often used night lights",
+   "choices": [
+    "Nearsighted parents more often used night lights",
+    "Night lights harmed young eyes, as first reported",
+    "Room lights harmed eyes, but night lights did not",
+    "Parents had misremembered which rooms were lit"
+   ],
+   "context": "Zadnik's team found nearsightedness about as common among children who had slept in the dark (20 percent) as among those with a night light (17 percent) or a full room light (22 percent). Nearsightedness runs strongly in families, and nearsighted parents more often used night lights, so the parents' own eyes tied the lights to the children's eyes: a hidden third factor the first study had not checked. A team led by Jane Gwiazda found the same."
+  },
+  "first_hash": "55dccca414",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "55dccca414",
+    "was": {
+     "question": "Richard Stone and Graham Quinn, eye researchers in Philadelphia, reported in 1999 that children who had slept with a light on before the age of two were more often nearsighted later. Karla Zadnik's team at Ohio State University checked the claim in 2000 with more than 1,200 children. What did her team find?",
+     "answer": "Nearsighted parents more often used night lights",
+     "choices": [
+      "Nearsighted parents more often used night lights",
+      "Night lights harmed young eyes, as first reported",
+      "Room lights harmed eyes, but night lights did not",
+      "Parents had misremembered which rooms were lit"
+     ],
+     "context": "Zadnik's team found nearsightedness about as common among children who had slept in the dark (20 percent) as among those with a night light (17 percent) or a full room light (22 percent). Nearsightedness runs strongly in families, and nearsighted parents more often used night lights, so the parents' own eyes tied the lights to the children's eyes: a hidden third factor the first study had not checked. A team led by Jane Gwiazda found the same."
+    },
+    "why": "All four findings fitted, and nothing hinted at the parents. The stem now tells what her team found about the light and that nearsightedness runs in families, and asks what about the parents could have made the link; three choices are now about the parents. Key unchanged."
+   },
+   {
+    "round": "m1",
+    "from": "cfc97d3ea6",
+    "was": {
+     "question": "Richard Stone and Graham Quinn, eye researchers in Philadelphia, reported in 1999 that children who had slept with a light on before the age of two were more often nearsighted later. It looked as if the light had harmed their eyes. But nearsightedness runs in families, and the two had not checked the parents' eyes. Karla Zadnik's team at Ohio State University did, when it studied more than 1,200 children, and it found that those who had slept in the dark were nearsighted about as often as the rest. What did her team learn about the parents that could explain the link in the first study?",
+     "answer": "Nearsighted parents more often used night lights",
+     "choices": [
+      "Nearsighted parents more often used night lights",
+      "Nearsighted parents more often kept bedrooms dark",
+      "Nearsighted parents more often had large families",
+      "Both kinds of parents used night lights equally often"
+     ],
+     "context": "Nearsighted parents tend to have nearsighted children, and in Zadnik's study, published in 2000, they also used night lights more often, perhaps because they saw poorly in the dark themselves. So lit bedrooms and nearsighted children would turn up together even if the light did no harm. The parents' eyes were a hidden third factor behind both, which scientists call a confounder. A team led by Jane Gwiazda, working separately, found the same. In Zadnik's count 20 percent of the children who had slept in the dark were nearsighted, against 17 percent with a night light and 22 percent with a full room light."
+    },
+    "why": "her guess, as she gave it"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices fit. Say that her team found no more nearsightedness among children who had slept with a light on than among the rest, and that nearsightedness runs in families; then ask what about the parents could have made the link seem real in the first study."
+  },
+  "check": {
+   "of": "02f6c3a1d7db",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://news.osu.edu/night-lights-dont-lead-to-nearsightedness-study-suggests/",
+    "https://www.nature.com/articles/35004663"
+   ]
+  }
+ }
+}

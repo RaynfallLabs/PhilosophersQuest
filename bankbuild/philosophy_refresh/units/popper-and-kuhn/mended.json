@@ -1,0 +1,231 @@
+{
+ "976ac64ff0": {
+  "first": {
+   "question": "Karl Popper took the law 'All swans are white' as his example in The Logic of Scientific Discovery, first published in German in Vienna late in 1934. What did he hold that observations of swans can do to such a law?",
+   "answer": "Prove it false with one case, but never prove it true",
+   "choices": [
+    "Prove it true, once a great many swans have been checked",
+    "Make it more probable with every white swan that is seen",
+    "Prove it false with one case, but never prove it true",
+    "Only build a habit of expecting each new swan to be white"
+   ],
+   "context": "In section 1 Popper wrote that 'no matter how many instances of white swans we may have observed, this does not justify the conclusion that all swans are white'. The single black swan that would refute the law, like those Dutch sailors saw in Australia in 1697, is the later textbook picture of his point, which Popper himself used in other writings. That each white swan makes the law more probable was the probabilists' view, which Popper rejected, and David Hume held that repetition breeds only a habit of expecting more of the same."
+  },
+  "first_hash": "04f70e48a6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "04f70e48a6",
+    "was": {
+     "question": "Karl Popper took the law 'All swans are white' as his example in The Logic of Scientific Discovery, first published in German in Vienna late in 1934. What did he hold that observations of swans can do to such a law?",
+     "answer": "Prove it false with one case, but never prove it true",
+     "choices": [
+      "Prove it true, once a great many swans have been checked",
+      "Make it more probable with every white swan that is seen",
+      "Prove it false with one case, but never prove it true",
+      "Only build a habit of expecting each new swan to be white"
+     ],
+     "context": "In section 1 Popper wrote that 'no matter how many instances of white swans we may have observed, this does not justify the conclusion that all swans are white'. The single black swan that would refute the law, like those Dutch sailors saw in Australia in 1697, is the later textbook picture of his point, which Popper himself used in other writings. That each white swan makes the law more probable was the probabilists' view, which Popper rejected, and David Hume held that repetition breeds only a habit of expecting more of the same."
+    },
+    "why": "Who Popper was, what a law of science is and whom he was answering were missing, and \"more probable\" is what most readers would say: the stem now tells all three. Key and choices reworded to match, same fact."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Popper was (a young Austrian philosopher who asked what sets science apart from other claims) and what he was arguing against: many thinkers then held that a law of science is built up, or made ever more likely, by piling up cases that agree with it."
+  },
+  "check": {
+   "of": "96c4d432e312",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/popper/",
+    "https://grokipedia.com/page/Karl_Popper"
+   ]
+  }
+ },
+ "da14f209e1": {
+  "first": {
+   "question": "Karl Popper, then teaching at the London School of Economics, came to Cambridge in October 1946 to read a paper to the Moral Sciences Club, the university's philosophy society, whose chairman was Ludwig Wittgenstein. The club's minutes record an unusually heated meeting, and the story of Wittgenstein and a fire poker that night is still told in rival versions. What did Popper argue against Wittgenstein?",
+   "answer": "That philosophy has real problems that are worth trying to solve",
+   "choices": [
+    "That philosophy's problems are only puzzles made by language",
+    "That philosophy should become the logic of the language of science",
+    "That philosophy has real problems that are worth trying to solve",
+    "That philosophy must ask again what it means for anything to be"
+   ],
+   "context": "Popper's paper was called 'Are There Philosophical Problems?', and he answered yes, against Wittgenstein's view that such problems arise when language 'goes on holiday'. The rest is Popper's own account, in his autobiography Unended Quest: he named the grounds of moral rules among the real problems, Wittgenstein waved the poker and demanded an example of a moral rule, and Popper offered one against threatening visiting lecturers with pokers; Peter Geach, who was there, called the story false, and some give the quip to Russell. Making philosophy the logic of science's language was Rudolf Carnap's aim, and the question of what it means to be was Martin Heidegger's."
+  },
+  "first_hash": "d6d58133eb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "d6d58133eb",
+    "was": {
+     "question": "Karl Popper, then teaching at the London School of Economics, came to Cambridge in October 1946 to read a paper to the Moral Sciences Club, the university's philosophy society, whose chairman was Ludwig Wittgenstein. The club's minutes record an unusually heated meeting, and the story of Wittgenstein and a fire poker that night is still told in rival versions. What did Popper argue against Wittgenstein?",
+     "answer": "That philosophy has real problems that are worth trying to solve",
+     "choices": [
+      "That philosophy's problems are only puzzles made by language",
+      "That philosophy should become the logic of the language of science",
+      "That philosophy has real problems that are worth trying to solve",
+      "That philosophy must ask again what it means for anything to be"
+     ],
+     "context": "Popper's paper was called 'Are There Philosophical Problems?', and he answered yes, against Wittgenstein's view that such problems arise when language 'goes on holiday'. The rest is Popper's own account, in his autobiography Unended Quest: he named the grounds of moral rules among the real problems, Wittgenstein waved the poker and demanded an example of a moral rule, and Popper offered one against threatening visiting lecturers with pokers; Peter Geach, who was there, called the story false, and some give the quip to Russell. Making philosophy the logic of science's language was Rudolf Carnap's aim, and the question of what it means to be was Martin Heidegger's."
+    },
+    "why": "The stem asked what was argued against Wittgenstein and never told his side: it now does, with what Popper cared about and how he thought people learn; three closer rivals replace the old ones, each at odds with something told. The poker moves to the context. Key reworded, same fact."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what Wittgenstein held: that the problems of philosophy are only knots we tie ourselves by misusing words, and vanish once the words are cleared up. The question asks what was argued against him and never tells his side, so a reader cannot know which of the first and last choices belongs to which man."
+  },
+  "check": {
+   "of": "1a9f5d731a5e",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wittgenstein%27s_Poker"
+   ]
+  }
+ },
+ "890355a943": {
+  "first": {
+   "question": "Thomas Kuhn was finishing a doctorate in physics at Harvard when James B. Conant, the university's president, drew him into teaching science to students who were not scientists, and so into its history. Reading Aristotle's Physics, Kuhn could not see how so great a thinker had known almost no mechanics. Then, as he later told it, the answer came all at once, at his desk, and the experience turned him from physics to the history of science. What did he see about Aristotle?",
+   "answer": "He had made good sense within a very different view of nature",
+   "choices": [
+    "He had bent nature to fit the rules of his own logic",
+    "He had offered bold guesses that later tests refuted",
+    "He had made a rough first start that later science built on",
+    "He had made good sense within a very different view of nature"
+   ],
+   "context": "Kuhn wrote that 'all at once Aristotle seemed a very good physicist indeed, but of a sort I'd never dreamed possible': statements that had seemed 'egregious mistakes' now looked like 'near misses within a powerful and generally successful tradition'. Francis Bacon had charged that Aristotle 'corrupted natural philosophy by his logic', bold guesses refuted by tests is Karl Popper's picture of science's past, and a first start that others built on is the steady-pile picture Kuhn's Structure of Scientific Revolutions (1962) rejected."
+  },
+  "first_hash": "69a5f0d5b5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "69a5f0d5b5",
+    "was": {
+     "question": "Thomas Kuhn was finishing a doctorate in physics at Harvard when James B. Conant, the university's president, drew him into teaching science to students who were not scientists, and so into its history. Reading Aristotle's Physics, Kuhn could not see how so great a thinker had known almost no mechanics. Then, as he later told it, the answer came all at once, at his desk, and the experience turned him from physics to the history of science. What did he see about Aristotle?",
+     "answer": "He had made good sense within a very different view of nature",
+     "choices": [
+      "He had bent nature to fit the rules of his own logic",
+      "He had offered bold guesses that later tests refuted",
+      "He had made a rough first start that later science built on",
+      "He had made good sense within a very different view of nature"
+     ],
+     "context": "Kuhn wrote that 'all at once Aristotle seemed a very good physicist indeed, but of a sort I'd never dreamed possible': statements that had seemed 'egregious mistakes' now looked like 'near misses within a powerful and generally successful tradition'. Francis Bacon had charged that Aristotle 'corrupted natural philosophy by his logic', bold guesses refuted by tests is Karl Popper's picture of science's past, and a first start that others built on is the steady-pile picture Kuhn's Structure of Scientific Revolutions (1962) rejected."
+    },
+    "why": "The answer said \"a very different view\" and the stem gave no hint of what it was: it now gives the year, says what the puzzle was in plain words, and tells what \"motion\" meant to Aristotle."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that mechanics is the science of how and why things move, that this was in the 1940s, and give a crumb of the puzzle: Aristotle's 'motion' took in any change, even an acorn growing into an oak. Then the answer satisfies."
+  },
+  "check": {
+   "of": "8b1ec212470e",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://intellectualmathematics.com/dl/HPS.pdf",
+    "https://iep.utm.edu/kuhn-ts/"
+   ]
+  }
+ },
+ "781e90f1c6": {
+  "first": {
+   "question": "Thomas Kuhn, Karl Popper, Henri Poincaré and Louis Pasteur each left a line still quoted about how science works. Which line did Kuhn write in The Structure of Scientific Revolutions?",
+   "answer": "Mopping-up operations are what engage most scientists throughout their careers.",
+   "choices": [
+    "Science must begin with myths, and with the criticism of myths.",
+    "Mopping-up operations are what engage most scientists throughout their careers.",
+    "In the fields of observation chance favors only the prepared mind.",
+    "An accumulation of facts is no more a science than a heap of stones is a house."
+   ],
+   "context": "Kuhn called most research 'normal science': puzzle-solving inside an accepted paradigm, filling in the work the paradigm leaves to be done. Popper wrote of myths and their criticism in Conjectures and Refutations (1963), Pasteur spoke of the prepared mind in a lecture at Lille in 1854, and Poincaré wrote of the heap of stones in Science and Hypothesis (1902)."
+  },
+  "first_hash": "8239492cc4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8239492cc4",
+    "was": {
+     "question": "Thomas Kuhn, Karl Popper, Henri Poincaré and Louis Pasteur each left a line still quoted about how science works. Which line did Kuhn write in The Structure of Scientific Revolutions?",
+     "answer": "Mopping-up operations are what engage most scientists throughout their careers.",
+     "choices": [
+      "Science must begin with myths, and with the criticism of myths.",
+      "Mopping-up operations are what engage most scientists throughout their careers.",
+      "In the fields of observation chance favors only the prepared mind.",
+      "An accumulation of facts is no more a science than a heap of stones is a house."
+     ],
+     "context": "Kuhn called most research 'normal science': puzzle-solving inside an accepted paradigm, filling in the work the paradigm leaves to be done. Popper wrote of myths and their criticism in Conjectures and Refutations (1963), Pasteur spoke of the prepared mind in a lecture at Lille in 1854, and Poincaré wrote of the heap of stones in Science and Hypothesis (1902)."
+    },
+    "why": "Four bare lines, and the title pointed away from the right one: the stem now says who Kuhn was, that upheavals are rare, and what work is left to do after one, so that the line has something to mop up."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Four bare lines, and the book's title points away from the right one. Say what Kuhn, a historian of science, argued: that great overturnings such as Copernicus's are rare, and that in the long years between them scientists work out the details of the theory they have. Then ask what he called that work."
+  },
+  "check": {
+   "of": "ec2a65074285",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikiquote.org/wiki/Thomas_Samuel_Kuhn",
+    "https://iep.utm.edu/kuhn-ts/"
+   ]
+  }
+ },
+ "a5b6ea9a6c": {
+  "first": {
+   "question": "Thomas Kuhn studied how the sciences of the past had actually given up a reigning paradigm, the shared model of theory and practice that guides a science for a time. When, according to his Structure of Scientific Revolutions (1962), is such a paradigm declared invalid?",
+   "answer": "Only when a rival is ready to take its place",
+   "choices": [
+    "Once a single careful test has shown it false",
+    "Once anomalies, results it cannot explain, turn up",
+    "When reason shows its first principles are uncertain",
+    "Only when a rival is ready to take its place"
+   ],
+   "context": "Kuhn wrote that a theory, once a paradigm, 'is declared invalid only if an alternate candidate is available to take its place', since 'to reject one paradigm without simultaneously substituting another is to reject science itself'. Scientists live with anomalies for years and patch their theory to fit them, and Kuhn found nothing in history like Popper's falsification by one test; doubting every first principle was René Descartes's way."
+  },
+  "first_hash": "63c5876c8b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "63c5876c8b",
+    "was": {
+     "question": "Thomas Kuhn studied how the sciences of the past had actually given up a reigning paradigm, the shared model of theory and practice that guides a science for a time. When, according to his Structure of Scientific Revolutions (1962), is such a paradigm declared invalid?",
+     "answer": "Only when a rival is ready to take its place",
+     "choices": [
+      "Once a single careful test has shown it false",
+      "Once anomalies, results it cannot explain, turn up",
+      "When reason shows its first principles are uncertain",
+      "Only when a rival is ready to take its place"
+     ],
+     "context": "Kuhn wrote that a theory, once a paradigm, 'is declared invalid only if an alternate candidate is available to take its place', since 'to reject one paradigm without simultaneously substituting another is to reject science itself'. Scientists live with anomalies for years and patch their theory to fit them, and Kuhn found nothing in history like Popper's falsification by one test; doubting every first principle was René Descartes's way."
+    },
+    "why": "A failed test and an odd result are what every student is taught, and the stem gave nothing against them: it now tells Mercury's case, says that even piled-up failures did not do it, and says why scientists keep a faulty model. Key reworded, same fact."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "'Once anomalies turn up' and 'once a test has shown it false' are what a ninth grader has been taught about science, and the stem gives nothing against them. Say what Kuhn found: that scientists had lived for years with results their model could not explain, setting them aside or patching the model. Then ask what it took to make them drop it."
+  },
+  "check": {
+   "of": "b033c7d300fa",
+   "round": "k13",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://iep.utm.edu/kuhn-ts/",
+    "https://en.wikipedia.org/wiki/Tests_of_general_relativity"
+   ]
+  }
+ }
+}

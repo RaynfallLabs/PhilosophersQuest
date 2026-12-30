@@ -1,0 +1,170 @@
+{
+ "6bc34f3742": {
+  "first": {
+   "question": "Only about 15 people stay through the winter at one research station high on the ice of East Antarctica, about 3,500 m above the sea. On 21 July 1983 its thermometer read -89.2°C, the lowest air temperature ever reliably measured on Earth. Which station is it?",
+   "answer": "Vostok Station",
+   "choices": [
+    "Vostok Station",
+    "Mirny Station",
+    "Concordia Station",
+    "Amundsen-Scott South Pole Station"
+   ],
+   "context": "Vostok Station, run by Russia, stands about 3,488 m up on the high plateau of East Antarctica, some 1,300 km from the South Pole, and the World Meteorological Organization still lists its -89.2°C as the world's lowest. Mirny is the Russian base on the coast that supplied it, Concordia's coldest reading is about -84.6°C, and the South Pole station's about -82.8°C."
+  },
+  "first_hash": "5d78ab7d96",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5d78ab7d96",
+    "was": {
+     "question": "Only about 15 people stay through the winter at one research station high on the ice of East Antarctica, about 3,500 m above the sea. On 21 July 1983 its thermometer read -89.2°C, the lowest air temperature ever reliably measured on Earth. Which station is it?",
+     "answer": "Vostok Station",
+     "choices": [
+      "Vostok Station",
+      "Mirny Station",
+      "Concordia Station",
+      "Amundsen-Scott South Pole Station"
+     ],
+     "context": "Vostok Station, run by Russia, stands about 3,488 m up on the high plateau of East Antarctica, some 1,300 km from the South Pole, and the World Meteorological Organization still lists its -89.2°C as the world's lowest. Mirny is the Russian base on the coast that supplied it, Concordia's coldest reading is about -84.6°C, and the South Pole station's about -82.8°C."
+    },
+    "why": "The station at the Pole and the French and Italian one fitted as well: the stem now says that it is Russian, how far it stands from the Pole, and that the first manned spacecraft had the same name."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say whose station it is, or at least that it stands about 1,300 km from the South Pole: as told, the station at the Pole and the French and Italian one, also high in East Antarctica, fit as well."
+  },
+  "check": {
+   "of": "3540d6a89980",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vostok_Station",
+    "https://en.wikipedia.org/wiki/Vostok_1"
+   ]
+  }
+ },
+ "acb1f5f13f": {
+  "first": {
+   "question": "At the South Pole every direction is north, so the scientists there give directions by 'grid north' instead. Their air-sampling observatory looks out on the Clean Air Sector, a stretch of snow kept free of walkers and vehicles so the wind blowing in stays clean, and its edges are set by grid directions. Which way does grid north point?",
+   "answer": "Along the prime meridian, toward Greenwich",
+   "choices": [
+    "Along the prime meridian, toward Greenwich",
+    "Along the date line, toward the Pacific",
+    "Along the meridian of Washington, D.C.",
+    "Along the line to the South Magnetic Pole"
+   ],
+   "context": "Every line of longitude meets at the pole, so by custom the people there take the prime meridian, the line of 0 degrees that runs through Greenwich in London, as grid north, and the opposite line, the one the date line follows across the Pacific, as grid south. Grid north follows neither the magnetic pole nor any country's own meridian."
+  },
+  "first_hash": "bb0f5dc72e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bb0f5dc72e",
+    "was": {
+     "question": "At the South Pole every direction is north, so the scientists there give directions by 'grid north' instead. Their air-sampling observatory looks out on the Clean Air Sector, a stretch of snow kept free of walkers and vehicles so the wind blowing in stays clean, and its edges are set by grid directions. Which way does grid north point?",
+     "answer": "Along the prime meridian, toward Greenwich",
+     "choices": [
+      "Along the prime meridian, toward Greenwich",
+      "Along the date line, toward the Pacific",
+      "Along the meridian of Washington, D.C.",
+      "Along the line to the South Magnetic Pole"
+     ],
+     "context": "Every line of longitude meets at the pole, so by custom the people there take the prime meridian, the line of 0 degrees that runs through Greenwich in London, as grid north, and the opposite line, the one the date line follows across the Pacific, as grid south. Grid north follows neither the magnetic pole nor any country's own meridian."
+    },
+    "why": "The stem never said that grid north follows a line of longitude or how the line was picked, so the date line, Washington or the magnetic pole could serve: it now does, and the Clean Air Sector, which did no work, moves to the context."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that the grid was laid along a line of longitude or how the line was picked, so the date line, the magnetic pole or Washington could serve. Say that the grid follows the line from which all longitude is counted, and ask what city it points toward."
+  },
+  "check": {
+   "of": "d461a4126803",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_Pole"
+   ]
+  }
+ },
+ "41ce14c452": {
+  "first": {
+   "question": "Near Longyearbyen, a town founded for coal mining and one of the northernmost towns on Earth, a tunnel runs more than 100 m into a mountain of frozen ground. Inside, the Global Seed Vault keeps spare copies of over a million samples of crop seeds from gene banks around the world, and the frozen mountain itself helps keep them cold. Where does the vault stand?",
+   "answer": "Svalbard",
+   "choices": [
+    "Svalbard",
+    "Greenland",
+    "Iceland",
+    "Baffin Island"
+   ],
+   "context": "The vault, opened in 2008, stands on Spitsbergen, the largest island of Svalbard, Norway's islands in the Arctic Ocean, where frozen ground lies under the whole archipelago. Greenland, Iceland and Baffin Island have towns in the cold north too, but the vault, holding seeds from almost every country on Earth, stands on Svalbard."
+  },
+  "first_hash": "f3962dd0e5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f3962dd0e5",
+    "was": {
+     "question": "Near Longyearbyen, a town founded for coal mining and one of the northernmost towns on Earth, a tunnel runs more than 100 m into a mountain of frozen ground. Inside, the Global Seed Vault keeps spare copies of over a million samples of crop seeds from gene banks around the world, and the frozen mountain itself helps keep them cold. Where does the vault stand?",
+     "answer": "Svalbard",
+     "choices": [
+      "Svalbard",
+      "Greenland",
+      "Iceland",
+      "Baffin Island"
+     ],
+     "context": "The vault, opened in 2008, stands on Spitsbergen, the largest island of Svalbard, Norway's islands in the Arctic Ocean, where frozen ground lies under the whole archipelago. Greenland, Iceland and Baffin Island have towns in the cold north too, but the vault, holding seeds from almost every country on Earth, stands on Svalbard."
+    },
+    "why": "Longyearbyen was never placed, and Greenland and Baffin Island have frozen ground and far northern towns too: the stem now says that the islands are Norway's and where they lie, and what the spare seeds are for."
+   },
+   {
+    "round": "p2",
+    "from": "6ced3360c3",
+    "was": {
+     "question": "Longyearbyen, a town founded for coal mining, is one of the northernmost towns on Earth. It stands on Norwegian islands in the Arctic Ocean, about midway between the mainland of Norway and the North Pole. Near the town a tunnel runs more than 100 m into a frozen mountain. There a vault keeps spare copies of over a million samples of crop seeds, sent by seed banks around the world in case war or disaster destroys their own, and the frozen ground helps keep them cold. Where does the vault stand?",
+     "answer": "Svalbard",
+     "choices": [
+      "Svalbard",
+      "Greenland",
+      "Iceland",
+      "Baffin Island"
+     ],
+     "context": "The Global Seed Vault, opened in 2008, stands on Spitsbergen, the largest island of Svalbard, where frozen ground lies under the whole group of islands. It holds seeds from almost every country on Earth. Greenland belongs to the Kingdom of Denmark, Iceland is a country of its own, and Baffin Island is part of Canada."
+    },
+    "why": "860 km against 1,310 km"
+   },
+   {
+    "round": "p3",
+    "from": "51f59e6090",
+    "was": {
+     "question": "Longyearbyen, a town founded for coal mining, is one of the northernmost towns on Earth. It stands on Norwegian islands in the Arctic Ocean, between the mainland of Norway and the North Pole. Near the town a tunnel runs more than 100 m into a frozen mountain. There a vault keeps spare copies of over a million samples of crop seeds, sent by seed banks around the world in case war or disaster destroys their own, and the frozen ground helps keep them cold. Where does the vault stand?",
+     "answer": "Svalbard",
+     "choices": [
+      "Svalbard",
+      "Greenland",
+      "Iceland",
+      "Baffin Island"
+     ],
+     "context": "The Global Seed Vault, opened in 2008, stands on Spitsbergen, the largest island of Svalbard, where frozen ground lies under the whole group of islands. It holds seeds from almost every country on Earth. Greenland belongs to the Kingdom of Denmark, Iceland is a country of its own, and Baffin Island is part of Canada."
+    },
+    "why": "the stem has told the town and the mountain"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Longyearbyen is never placed, and Greenland and Baffin Island have frozen ground and far northern towns too. Say that the town is Norwegian, or that it stands on islands about halfway between Norway and the North Pole."
+  },
+  "check": {
+   "of": "2e08babe6e98",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault"
+   ]
+  }
+ }
+}

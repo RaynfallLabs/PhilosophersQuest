@@ -1,0 +1,110 @@
+{
+ "d3aaefbf11": {
+  "first": {
+   "question": "A goldfish hovers among the weeds of a garden pond, its fins barely stirring. Its heart has just two chambers. What kind of blood fills a goldfish's heart?",
+   "answer": "Only blood that is low in oxygen",
+   "choices": [
+    "Only blood that is low in oxygen",
+    "Only blood that is rich in oxygen",
+    "Rich and poor blood, mixed together",
+    "Rich and poor blood, kept apart"
+   ],
+   "context": "Blood coming back from the body, its oxygen used, flows into the heart, which pumps it straight to the gills; there it picks up oxygen and flows on to the body without returning to the heart first. So a fish's heart only ever holds oxygen-poor blood, while a frog's three chambers and a bird's four handle both kinds."
+  },
+  "first_hash": "94e96bb5b6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "94e96bb5b6",
+    "was": {
+     "question": "A goldfish hovers among the weeds of a garden pond, its fins barely stirring. Its heart has just two chambers. What kind of blood fills a goldfish's heart?",
+     "answer": "Only blood that is low in oxygen",
+     "choices": [
+      "Only blood that is low in oxygen",
+      "Only blood that is rich in oxygen",
+      "Rich and poor blood, mixed together",
+      "Rich and poor blood, kept apart"
+     ],
+     "context": "Blood coming back from the body, its oxygen used, flows into the heart, which pumps it straight to the gills; there it picks up oxygen and flows on to the body without returning to the heart first. So a fish's heart only ever holds oxygen-poor blood, while a frog's three chambers and a bird's four handle both kinds."
+    },
+    "why": "'What kind of blood' could mean anything, and two chambers hinted at two kinds. The stem now gives the path of the blood and what each chamber does, and asks how much oxygen the blood holds. Key reworded, same fact; choices made parallel."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the path: a fish's blood goes round in one loop, from the heart to the gills, on to the body and back to the heart. 'Two chambers' alone hints at two kinds of blood, mixed or kept apart, and 'what kind of blood' could mean anything."
+  },
+  "check": {
+   "of": "8b4780d56da0",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fish_physiology",
+    "https://grokipedia.com/page/Circulatory_system"
+   ]
+  }
+ },
+ "6475d7434c": {
+  "first": {
+   "question": "A giraffe's brain sits about two metres above its heart, so its heart must pump at about twice a person's blood pressure to lift blood up the long neck. Biologists measured the bodies and hearts of 56 giraffes of every size and compared them with other mammals. For the weight of its body, how heavy is a giraffe's heart?",
+   "answer": "About as heavy as other mammals'",
+   "choices": [
+    "About as heavy as other mammals'",
+    "About twice as heavy as other mammals'",
+    "About four times as heavy as other mammals'",
+    "About half as heavy as other mammals'"
+   ],
+   "context": "A giraffe's heart weighs up to about 11 kilograms, yet that is only about half of one percent of its body weight, the same share as in other mammals. It does the extra work with extra-thick walls instead, while the thick, tight skin of the giraffe's lower legs keeps the high pressure from pooling blood there."
+  },
+  "first_hash": "5aea8465b9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5aea8465b9",
+    "was": {
+     "question": "A giraffe's brain sits about two metres above its heart, so its heart must pump at about twice a person's blood pressure to lift blood up the long neck. Biologists measured the bodies and hearts of 56 giraffes of every size and compared them with other mammals. For the weight of its body, how heavy is a giraffe's heart?",
+     "answer": "About as heavy as other mammals'",
+     "choices": [
+      "About as heavy as other mammals'",
+      "About twice as heavy as other mammals'",
+      "About four times as heavy as other mammals'",
+      "About half as heavy as other mammals'"
+     ],
+     "context": "A giraffe's heart weighs up to about 11 kilograms, yet that is only about half of one percent of its body weight, the same share as in other mammals. It does the extra work with extra-thick walls instead, while the thick, tight skin of the giraffe's lower legs keeps the high pressure from pooling blood there."
+    },
+    "why": "Everything told led to 'twice as heavy', and the answer raised the real question. The ordinary weight is now told, with the old belief, and the question asks how such a heart can push so hard. Key changed."
+   },
+   {
+    "round": "p3",
+    "from": "9509775814",
+    "was": {
+     "question": "A giraffe's brain sits about two metres above its heart. To lift blood that far, the heart must push about twice as hard as the hearts of other mammals of its weight. People long thought that a giraffe must have a giant heart to do it. But when biologists compared the hearts and bodies of 56 giraffes, they found that the heart is no heavier, for the size of the animal, than other mammals' hearts are. How is a giraffe's heart built to push so hard?",
+     "answer": "With thick walls round a small chamber",
+     "choices": [
+      "With thick walls round a small chamber",
+      "With thin walls round a large chamber",
+      "With an extra chamber just for the neck",
+      "With a long tip that reaches into the neck"
+     ],
+     "context": "The walls of a heart are muscle, so thick walls can squeeze hard, and a small chamber gives them less blood to squeeze at once. The longer a giraffe's neck is, the thicker its heart's walls are. The cost is that each beat sends out only a little blood for so big an animal. The whole heart weighs up to about 11 kilograms, about half of one percent of the giraffe's weight, the same share as in other mammals."
+    },
+    "why": "the study's reason: wall tension"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem leads only to 'twice as heavy', and the answer raises the real question. Say that the heart weighs no more for the body than other mammals' do, and ask how it still makes such pressure (thick walls round a small chamber); or say that people had long believed in a giant heart until these were weighed."
+  },
+  "check": {
+   "of": "78c22a2ebbd9",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://cob.silverchair.com/jeb/article/219/3/457/16781/The-thick-left-ventricular-wall-of-the-giraffe",
+    "https://repository.up.ac.za/items/755d5aa6-d343-46ae-b670-bc8cfbb0eae3/full"
+   ]
+  }
+ }
+}

@@ -24,7 +24,7 @@ Some of stage's checks are information only, a warning or a flag here:
   - the content gate's forcing_constraint (a minimum stem length) and the voice
     lint's word bands are information only: subject matter and clarity are the
     tier test (Brandon, 2026-11-25), and a word count is only ever a warning
-    (2026-12-23). The CHARACTER budget (stem plus four choices: T1 500, T2 620,
+    (2026-12-23). The CHARACTER budget (stem plus four choices: T1 600, T2 700,
     T3 770, T4 900, T5 1,100) still FAILS: it is what fits the screen;
   - history_named_anchor (every stem names a person, a date or a moment) is a
     warning: a 5th-grade question on the three branches of government or a
@@ -48,7 +48,9 @@ The refresh's own structure gates:
   - every question sits in its unit's tier, carries the unit id as topic and
     a strand (people, events, ideas, life or evidence);
   - no unit keys the same answer twice;
-  - unit titles are Title Case.
+  - unit titles are Title Case;
+  - every shipping question has been read by a blind scene reader as it now
+    stands, stem and choices, and has no gap (specs/SCENE.md; Brandon, 2026-12-25 and 12-27).
 Findings go to units/<id>/gates.json: {hash: {fail, warn, info, flag}}.
 """
 from __future__ import annotations
@@ -65,7 +67,7 @@ from bankbuild.history_refresh.common import (STRANDS, SUBJECT, TIER_GRADE, UNIT
 
 LINE_RE = re.compile(r'^\s+(FAIL|warn) ([0-9a-f]{10}) \(([^,]*), T(\d)\): (.*)$')
 INFO_ALWAYS = ('voice: short(', 'voice: long(', 'voice: too_long(',
-               'voice: closer_long(', 'voice: closer_too_long(',
+               'voice: closer_long(',
                'forcing_constraint:')
 INFO_LOW_TIERS = ('anti_rote:',)
 WARN_ALWAYS = ('history_named_anchor:', 'wonder_in_stem_check:')
@@ -143,7 +145,8 @@ def unit_problems(u: dict, lines: dict[str, dict], qs: list[dict]) -> list[str]:
     answers = [str(q.get('answer', '')).strip().lower() for q in qs]
     for a in sorted({a for a in answers if answers.count(a) > 1}):
         errs.append(f'two questions key the same answer: "{a}"')
-    return errs
+    from bankbuild.mending.gate import scene_problems
+    return errs + scene_problems(SUBJECT, u, qs)
 
 
 def run(kind_pref: tuple[str, ...] = ('final', 'draft'), write: set[str] | None = None) -> dict:

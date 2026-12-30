@@ -1,0 +1,153 @@
+{
+ "a9607c2000": {
+  "retell": "mRNA is built by pairing against a DNA strand, with U in place of T; I am to give the mRNA for T-A-C-G-G-A.",
+  "guessed": [
+   "the pairs A with T and G with C, which 9th grade teaches"
+  ],
+  "could_be": [
+   "A-U-G-C-C-U"
+  ],
+  "fits": {
+   "A-T-G-C-C-T": "no, because it uses T where RNA has U",
+   "T-A-C-G-G-A": "no, because that is a copy and not a pairing",
+   "A-U-G-C-C-U": "could be, each base pairs and U stands in for T",
+   "U-A-C-G-G-A": "no, because that is the same strand with U for T and not its partner"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "58306420c3": {
+  "retell": "Crick and Brenner added bases to a virus gene; one or two extra ruined the protein, three gave a working one with one more amino acid; I am asked what this says about reading a gene.",
+  "guessed": [],
+  "could_be": [
+   "it is read three bases at a time from a fixed start"
+  ],
+  "fits": {
+   "In words of three bases, from a fixed start": "could be, three extra put the reading back in step and add one word",
+   "One base at a time, each base its own word": "no, because then one extra base would add only one amino acid and ruin nothing",
+   "In words of three bases, each overlapping the next": "no, because then three extra bases would add three amino acids and not one",
+   "In words of two bases, each overlapping the next": "no, because then one extra base would not wreck all that follows"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "b94a80344c": {
+  "retell": "Ingram cut healthy and sickle-cell hemoglobin into pieces and the patterns of spots matched but for one. What did that one piece of the sickle-cell protein hold?",
+  "guessed": [
+   "That a protein is a chain of amino acids; taught."
+  ],
+  "could_be": [
+   "one different amino acid",
+   "an extra amino acid",
+   "a missing amino acid"
+  ],
+  "fits": {
+   "One amino acid in place of another": "could be; that is the sickle-cell change class teaches",
+   "One amino acid missing from the chain": "no, because class teaches a swap, though the stem does not shut this out",
+   "The same amino acids in a new order": "no, because class teaches a swap",
+   "One extra amino acid added to the chain": "no, because class teaches a swap"
+  },
+  "left_asking": "none; class teaches the sickle-cell swap",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "80ae5479a5": {
+  "retell": "Chargaff's figures show A close to T and G close to C in man and in a bacterium; which pairing explains that?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "A with T and G with C"
+  ],
+  "fits": {
+   "A with A, and G with G": "no, because then nothing would make A and T come out alike",
+   "A with T, and G with C": "could be: A matches T and G matches C in both",
+   "A with G, and T with C": "no, because A and G differ in man",
+   "A with C, and G with T": "no, because A and C differ in man"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "87d9da3a5f": {
+  "retell": "To learn whether DNA or protein carries the trait, Hershey and Chase tagged virus DNA with phosphorus and virus coats with sulfur, let them infect bacteria and shook off the coats; what result would have favored protein?",
+  "guessed": [
+   "that whatever gets inside the bacteria is what gives the orders"
+  ],
+  "could_be": [
+   "the sulfur turning up inside the bacteria and the phosphorus left outside",
+   "sulfur in the new viruses"
+  ],
+  "fits": {
+   "Sulfur inside the bacteria, and phosphorus outside": "could be: only the protein went in, so protein would carry the orders",
+   "Both tags inside the bacteria, in equal shares": "no, because that would not choose between the two",
+   "Phosphorus inside the bacteria, and sulfur outside": "no, because that points to DNA",
+   "Both tags outside, along with all the empty coats": "no, because then neither would have done it"
+  },
+  "left_asking": "none; the setup lets me reason out the result that did not come",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "7efa5c0301": {
+  "retell": "Cut DNA is set in a gel, a tangle of fibers with water, and current pulls it along. Longer pieces have more weight and more charge in step, so in plain water all go at one speed. Why do short ones go farthest in gel?",
+  "guessed": [],
+  "could_be": [
+   "Short pieces slip through the tangle more easily; long ones snag"
+  ],
+  "fits": {
+   "The gel's own charge holds long pieces back more": "no, because the gel has hardly any charge",
+   "Short pieces weigh less, so the pull moves them faster": "no, because charge falls in step and in water all go at one speed",
+   "Short pieces carry more charge for their length": "no, because charge goes in step with length",
+   "The gel's mesh holds long pieces back more": "yes: the tangle is what the gel adds to plain water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "e5c18afbd4": {
+  "retell": "Franklin and Gosling took Photo 51. Gosling passed it to Wilkins as she was leaving. Watson comes to King's in January 1953 and quarrels with Franklin. I am asked how he came to see the photograph that day.",
+  "guessed": [
+   "Nothing: Wilkins had it"
+  ],
+  "could_be": [
+   "Wilkins showed it to him, without asking Franklin"
+  ],
+  "fits": {
+   "He took a print from her desk while she was away": "no, because she was there that day and the photograph was with Wilkins",
+   "Franklin showed it to him and explained it": "no, because she was angry with him",
+   "Gosling showed it to him, with her leave": "no, because Gosling had passed it to Wilkins and she was angry with Watson",
+   "Wilkins showed it to him without telling her": "could be, because Wilkins had it and the two did not get on"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "6cfc228971": {
+  "retell": "Bacteria with heavy DNA copy it once using light nitrogen, and the DNA is sorted by density; I must say what would be seen if the old helix stayed whole and the copy was all new.",
+  "guessed": [
+   "that a denser DNA settles lower and makes its own band"
+  ],
+  "could_be": [
+   "two separate bands, one heavy and one light, with nothing between"
+  ],
+  "fits": {
+   "Two bands, heavy and light, in equal amounts": "could be: an old heavy helix and one new light one for each",
+   "Two bands, halfway and light, in equal amounts": "no, because halfway needs one old strand and one new",
+   "One band, halfway between heavy and light": "no, because that is what mixed helices would give",
+   "Two bands, heavy and light, with far more light": "no, because one round makes as much new as old"
+  },
+  "left_asking": "none; the setup lets me work it out",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ }
+}

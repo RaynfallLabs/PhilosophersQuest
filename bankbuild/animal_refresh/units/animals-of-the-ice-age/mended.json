@@ -1,0 +1,428 @@
+{
+ "71b61da2d6": {
+  "first": {
+   "question": "A fossil hunter holds up a huge cheek tooth left by one of the giant plant-eaters of the Ice Age. Rows of big, blunt cones stand across its top. Which animal grew it?",
+   "answer": "The American mastodon",
+   "choices": [
+    "The American mastodon",
+    "The woolly mammoth",
+    "The woolly rhinoceros",
+    "The giant ground sloth"
+   ],
+   "context": "A mastodon's cheek teeth carried big, rounded cones for crushing twigs and leaves, and the name mastodon means 'nipple tooth'. A woolly mammoth's teeth were flat on top and crossed by ridges, for grinding grass. The two were only distant cousins, whose families split more than 25 million years ago."
+  },
+  "first_hash": "77c875fed9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "77c875fed9",
+    "was": {
+     "question": "A fossil hunter holds up a huge cheek tooth left by one of the giant plant-eaters of the Ice Age. Rows of big, blunt cones stand across its top. Which animal grew it?",
+     "answer": "The American mastodon",
+     "choices": [
+      "The American mastodon",
+      "The woolly mammoth",
+      "The woolly rhinoceros",
+      "The giant ground sloth"
+     ],
+     "context": "A mastodon's cheek teeth carried big, rounded cones for crushing twigs and leaves, and the name mastodon means 'nipple tooth'. A woolly mammoth's teeth were flat on top and crossed by ridges, for grinding grass. The two were only distant cousins, whose families split more than 25 million years ago."
+    },
+    "why": "The mammoth was the first guess and nothing said why not: the stem now tells how its teeth differ and that this giant was elephant kin; the giant beaver takes the mammoth's place among the choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The mammoth is the first guess and nothing says why not. Say that a mammoth's tooth is flat with low ridges for grinding grass, while this one was made for crushing twigs and leaves."
+  },
+  "check": {
+   "of": "1271bc048943",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mastodon",
+    "https://grokipedia.com/page/Mastodon",
+    "https://www.nps.gov/articles/mammoth-or-mastodon.htm"
+   ]
+  }
+ },
+ "900a8bf6c1": {
+  "first": {
+   "question": "Glyptodon roamed Ice Age South America under a domed shell made of hundreds of bony plates joined together. It was about as big and heavy as a small car. Which animals alive today are its closest kin?",
+   "answer": "Armadillos",
+   "choices": [
+    "Armadillos",
+    "Tortoises",
+    "Pangolins",
+    "Crocodiles"
+   ],
+   "context": "Glyptodon was a mammal, and DNA from a giant glyptodont's fossil shows the glyptodonts were armadillos themselves, a giant branch of the armadillo family tree. Its dome was built of bony plates grown in its skin, as an armadillo's shell is; crocodiles grow bony plates in their skin too, but they and tortoises are reptiles."
+  },
+  "first_hash": "0ffb1f656d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0ffb1f656d",
+    "was": {
+     "question": "Glyptodon roamed Ice Age South America under a domed shell made of hundreds of bony plates joined together. It was about as big and heavy as a small car. Which animals alive today are its closest kin?",
+     "answer": "Armadillos",
+     "choices": [
+      "Armadillos",
+      "Tortoises",
+      "Pangolins",
+      "Crocodiles"
+     ],
+     "context": "Glyptodon was a mammal, and DNA from a giant glyptodont's fossil shows the glyptodonts were armadillos themselves, a giant branch of the armadillo family tree. Its dome was built of bony plates grown in its skin, as an armadillo's shell is; crocodiles grow bony plates in their skin too, but they and tortoises are reptiles."
+    },
+    "why": "The great dome pointed at a tortoise and the stem never said mammal: it now does, and says what the armor was made of; the two reptiles gave way to a porcupine and a hedgehog."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The one clue, a great domed shell, points at the tortoise, and the stem never says what sort of animal it was. Say: 'It was no reptile but a mammal, with fur and with milk for its young, and its armour was real bone that grew in the skin.' That rules out the tortoise and the crocodile, and the pangolin too, whose scales are the stuff of fingernails."
+  },
+  "check": {
+   "of": "2df315330cb5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glyptodon",
+    "https://grokipedia.com/page/Glyptodon",
+    "https://grokipedia.com/page/Pangolin"
+   ]
+  }
+ },
+ "9a9087a75a": {
+  "first": {
+   "question": "Lyuba, a woolly mammoth calf about a month old, lay frozen in Siberia for some 42,000 years. Her stomach still held her mother's milk, and her gut held dung from a grown mammoth, most likely her mother. What do scientists think the dung gave her?",
+   "answer": "Microbes that help digest plants",
+   "choices": [
+    "Microbes that help digest plants",
+    "Medicine that kills worms in the gut",
+    "A smell that hides her from wolves",
+    "Food that fills her when milk runs low"
+   ],
+   "context": "Elephant calves eat dung from grown elephants too, and scientists think it brings them the gut microbes a plant-eater needs to break down tough plants. Lyuba had died bogged down in deep mud by a river, and was found by a reindeer herder in 2007."
+  },
+  "first_hash": "7cc7f6aaa4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7cc7f6aaa4",
+    "was": {
+     "question": "Lyuba, a woolly mammoth calf about a month old, lay frozen in Siberia for some 42,000 years. Her stomach still held her mother's milk, and her gut held dung from a grown mammoth, most likely her mother. What do scientists think the dung gave her?",
+     "answer": "Microbes that help digest plants",
+     "choices": [
+      "Microbes that help digest plants",
+      "Medicine that kills worms in the gut",
+      "A smell that hides her from wolves",
+      "Food that fills her when milk runs low"
+     ],
+     "context": "Elephant calves eat dung from grown elephants too, and scientists think it brings them the gut microbes a plant-eater needs to break down tough plants. Lyuba had died bogged down in deep mud by a river, and was found by a reindeer herder in 2007."
+    },
+    "why": "Never said that calves today do the same, or what a calf's gut lacks: both are now told; a fat to keep warm takes the place of the dead smell choice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that elephant calves today eat their mothers' dung too, that a calf is born with an almost empty gut and lives on milk, and that it must soon turn to grass, which no animal can break down unaided."
+  },
+  "check": {
+   "of": "bebbcc707de5",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lyuba_(mammoth)",
+    "https://herd.org.za/?p=8960"
+   ]
+  }
+ },
+ "761b509176": {
+  "first": {
+   "question": "The Irish elk was a giant deer of Ice Age Europe and Asia, about 2 metres tall at the shoulder, with the widest antlers of any deer ever known. Which deer alive today is its closest relative?",
+   "answer": "The fallow deer",
+   "choices": [
+    "The fallow deer",
+    "The moose",
+    "The reindeer",
+    "The roe deer"
+   ],
+   "context": "DNA and bones show the Irish elk's nearest living kin is the fallow deer, a much smaller deer whose bucks also grow broad, flat antlers. The giant got its name from the many skeletons found in Irish bogs, but it lived from Ireland to Siberia and was no close relative of the moose, the reindeer or the roe deer."
+  },
+  "first_hash": "9e2c278e2f",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "9e2c278e2f",
+    "was": {
+     "question": "The Irish elk was a giant deer of Ice Age Europe and Asia, about 2 metres tall at the shoulder, with the widest antlers of any deer ever known. Which deer alive today is its closest relative?",
+     "answer": "The fallow deer",
+     "choices": [
+      "The fallow deer",
+      "The moose",
+      "The reindeer",
+      "The roe deer"
+     ],
+     "context": "DNA and bones show the Irish elk's nearest living kin is the fallow deer, a much smaller deer whose bucks also grow broad, flat antlers. The giant got its name from the many skeletons found in Irish bogs, but it lived from Ireland to Siberia and was no close relative of the moose, the reindeer or the roe deer."
+    },
+    "why": "Every clue led to the moose: that old mistake and the true kinship are now told, and the question asks what showed it. Key changed from the fallow deer to the DNA."
+   },
+   {
+    "round": "p2",
+    "from": "708a8e8768",
+    "was": {
+     "question": "The Irish elk was a giant deer of Ice Age Europe and Asia. It stood two meters tall at the shoulder and had the widest antlers of any deer ever known. Elk is a European name for the moose, and some people once took the giant's antlers for a moose's. Yet its nearest living kin turned out to be the fallow deer, which is only about half as tall. What showed scientists that?",
+     "answer": "DNA left in its old bones",
+     "choices": [
+      "DNA left in its old bones",
+      "The width of its antlers",
+      "The bogs where it was found",
+      "Cave pictures of its coat"
+     ],
+     "context": "Close kin have DNA that is very much alike, and the giant's DNA was closest to the fallow deer's. The shape of its bones agrees. Fallow bucks grow broad, flat antlers too, though far smaller ones. The name Irish comes from the many skeletons found in Irish bogs, but the giant lived from Ireland to Siberia."
+    },
+    "why": "an estimate; \"about\" was lost"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Every clue leads to the moose. Tell the surprise: people took it for kin of the moose or the red deer, until genes from its bones set it beside the small fallow deer of English parks; then ask what in its body had hinted at this (the broad, flat antlers), or what settled it."
+  },
+  "check": {
+   "of": "765ef69e8c0d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irish_elk"
+   ]
+  }
+ },
+ "fcaef4949c": {
+  "first": {
+   "question": "About nine in every ten mammal fossils from the La Brea Tar Pits belong to meat-eaters, though on any grassland the plant-eaters far outnumber the hunters. What made meat-eaters so common among them?",
+   "answer": "A trapped plant-eater lured them in",
+   "choices": [
+    "A trapped plant-eater lured them in",
+    "Plant-eaters learned to avoid the tar",
+    "Their bones lasted longer in the tar",
+    "Their paws sank where hooves did not"
+   ],
+   "context": "A plant-eater such as a bison stuck fast in the asphalt drew big cats, wolves and scavengers to feed on it, and they were caught too, sometimes many at once. So one trapped plant-eater could catch several meat-eaters."
+  },
+  "first_hash": "4c34037141",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4c34037141",
+    "was": {
+     "question": "About nine in every ten mammal fossils from the La Brea Tar Pits belong to meat-eaters, though on any grassland the plant-eaters far outnumber the hunters. What made meat-eaters so common among them?",
+     "answer": "A trapped plant-eater lured them in",
+     "choices": [
+      "A trapped plant-eater lured them in",
+      "Plant-eaters learned to avoid the tar",
+      "Their bones lasted longer in the tar",
+      "Their paws sank where hooves did not"
+     ],
+     "context": "A plant-eater such as a bison stuck fast in the asphalt drew big cats, wolves and scavengers to feed on it, and they were caught too, sometimes many at once. So one trapped plant-eater could catch several meat-eaters."
+    },
+    "why": "Never said what the pits were or how an animal died there: the hidden, sticky pools that held any animal and kept every bone are now told, which rules out each wrong choice."
+   },
+   {
+    "round": "p2",
+    "from": "f3f0c44442",
+    "was": {
+     "question": "In the Ice Age, sticky asphalt seeped up into pools at the La Brea Tar Pits, in what is now Los Angeles. Water, dust and leaves often hid it, and it held fast any animal that stepped in, big or small. It soaked into the bones of every kind and preserved them. On any grassland the plant-eaters far outnumber the hunters. Yet about nine in ten mammal fossils from the pits are meat-eaters. Why so many?",
+     "answer": "A trapped plant-eater lured them in",
+     "choices": [
+      "A trapped plant-eater lured them in",
+      "Plant-eaters learned to avoid the tar",
+      "Their bones lasted longer in the tar",
+      "Their paws sank where hooves did not"
+     ],
+     "context": "A bison stuck in the asphalt struggled, and wolves, big cats and scavengers came to feed on it. They stuck fast as well, sometimes many at once. So a single plant-eater could bring in a whole crowd of meat-eaters."
+    },
+    "why": "asphalt is firm when cool"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says what the pits were or how an animal died there. Say: 'The tar seeped up in shallow, sticky pools, often hidden under leaves and dust, and any animal that stepped in, large or small, was held fast.' That rules out paws against hooves and plant-eaters who knew better; add that the tar kept every sort of bone equally well."
+  },
+  "check": {
+   "of": "870c23347fbd",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ucmp.berkeley.edu/quaternary/labrea.php",
+    "https://hoopermuseum.earthsci.carleton.ca/PleistoceneWebsite/tarpits03.htm"
+   ]
+  }
+ },
+ "84ea83658c": {
+  "first": {
+   "question": "The giant beaver of Ice Age North America was about as big as a bear, some 100 kilograms, several times the weight of a beaver today. Chemical traces in its fossil bones show what it lived on. What was its main food?",
+   "answer": "Plants growing under water",
+   "choices": [
+    "Plants growing under water",
+    "Bark from trees it cut down",
+    "Fish it caught in the lakes",
+    "Grass growing along the shores"
+   ],
+   "context": "The giant beaver lived mainly on water plants growing below the surface, and ate no wood; its front teeth lacked the sharp chisel edge a beaver today uses to fell trees. That diet tied it closely to the wetlands where its food grew."
+  },
+  "first_hash": "233f2f0243",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "233f2f0243",
+    "was": {
+     "question": "The giant beaver of Ice Age North America was about as big as a bear, some 100 kilograms, several times the weight of a beaver today. Chemical traces in its fossil bones show what it lived on. What was its main food?",
+     "answer": "Plants growing under water",
+     "choices": [
+      "Plants growing under water",
+      "Bark from trees it cut down",
+      "Fish it caught in the lakes",
+      "Grass growing along the shores"
+     ],
+     "context": "The giant beaver lived mainly on water plants growing below the surface, and ate no wood; its front teeth lacked the sharp chisel edge a beaver today uses to fell trees. That diet tied it closely to the wetlands where its food grew."
+    },
+    "why": "Bark is what anyone expects of a beaver, and grass fitted too: the blunt teeth, the lakes and swamps and the little food from dry land are now told."
+   },
+   {
+    "round": "p2",
+    "from": "84ea83658c",
+    "was": {
+     "question": "A beaver today cuts down trees with front teeth as sharp as chisels and eats the bark. The giant beaver of Ice Age North America was a plant-eater too, and as big as a bear. But its long front teeth had no sharp edge for cutting wood. It lived around lakes and swamps, and chemical traces in its bones show that it ate very little that grew on dry land. What was its main food?",
+     "answer": "Plants growing under water",
+     "choices": [
+      "Plants growing under water",
+      "Grass growing on open plains",
+      "Bark from trees it cut down",
+      "Fish it caught in the lakes"
+     ],
+     "context": "What an animal eats leaves chemical traces in its bones and teeth. The giant beaver's match plants that grow below the surface, and they show no sign that it ate wood. No dam or lodge of its making has ever been confirmed. It weighed about 100 kilograms, several times as much as a beaver today."
+    },
+    "why": "estimates run 60 to 125"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Bark is what any reader expects of a beaver, and grass fits too. Say that its great front teeth were blunt and rounded, no good for felling trees, and that it died out when the shallow lakes and swamps where it lived dried up."
+  },
+  "check": {
+   "of": "40724f50526b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://news.westernu.ca/2019/05/a-giant-beaver-tale-of-extinction/"
+   ],
+   "fix": [
+    [
+     "card: It ate no wood, and its front teeth",
+     "It seems to have eaten no wood, and its front teeth",
+     "the study found no sign"
+    ]
+   ]
+  }
+ },
+ "8df3b7be09": {
+  "first": {
+   "question": "Ice Age animals were caught by the thousands in sticky asphalt seeping up from the ground at the La Brea Tar Pits in Los Angeles, and more than three million fossils have been dug from them. Which mammal turns up there more often than any other?",
+   "answer": "The dire wolf",
+   "choices": [
+    "The dire wolf",
+    "The saber-toothed cat",
+    "The American lion",
+    "The short-faced bear"
+   ],
+   "context": "More than 4,000 dire wolves have come out of the asphalt, more than any other mammal. Smilodon, the saber-toothed cat, comes next with more than 2,000, while the American lion (at least 80) and the short-faced bear (at least 30) are far rarer."
+  },
+  "first_hash": "42208fd313",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "42208fd313",
+    "was": {
+     "question": "Ice Age animals were caught by the thousands in sticky asphalt seeping up from the ground at the La Brea Tar Pits in Los Angeles, and more than three million fossils have been dug from them. Which mammal turns up there more often than any other?",
+     "answer": "The dire wolf",
+     "choices": [
+      "The dire wolf",
+      "The saber-toothed cat",
+      "The American lion",
+      "The short-faced bear"
+     ],
+     "context": "More than 4,000 dire wolves have come out of the asphalt, more than any other mammal. Smilodon, the saber-toothed cat, comes next with more than 2,000, while the American lion (at least 80) and the short-faced bear (at least 30) are far rarer."
+    },
+    "why": "The saber-toothed cat fitted every word, and a count cannot be reasoned to: the count is now told with how the wolves lay, and the question asks what it shows. Key changed from the dire wolf to its packs."
+   },
+   {
+    "round": "p2",
+    "from": "8c68b0e8e3",
+    "was": {
+     "question": "Pools of sticky asphalt trapped Ice Age animals at the La Brea Tar Pits, in what is now Los Angeles. The mammal found there most often is the dire wolf, a hunter built like a gray wolf but heavier. Diggers have found more than 4,000 of them. Many lay close together, as though they had been caught at the same time. What does this suggest about dire wolves?",
+     "answer": "They hunted in packs",
+     "choices": [
+      "They hunted in packs",
+      "They hunted in pairs",
+      "They hunted alone",
+      "They hunted at night"
+     ],
+     "context": "A pack goes everywhere together, so one sticky pool could catch many wolves at once. Some of their bones had been badly broken and had healed, and a wolf too hurt to hunt may have lived because others let it eat. Nobody ever watched a living dire wolf, so this is what the bones suggest. The saber-toothed cat comes second at La Brea, with more than 2,000 found."
+    },
+    "why": "bones there are mixed ages; packs do split up"
+   },
+   {
+    "round": "p3",
+    "from": "2b4906b7e5",
+    "was": {
+     "question": "Pools of sticky asphalt trapped Ice Age animals at the La Brea Tar Pits, in what is now Los Angeles. The mammal found there most often is the dire wolf, a hunter built like a gray wolf but heavier. Diggers have found more than 4,000 of them. There are so many that scientists think several were often caught at one time. What does this suggest about dire wolves?",
+     "answer": "They hunted in packs",
+     "choices": [
+      "They hunted in packs",
+      "They hunted in pairs",
+      "They hunted alone",
+      "They hunted at night"
+     ],
+     "context": "A pack feeds together, so one sticky pool could catch many wolves at once. Some of their bones had been badly broken and had healed, and a wolf too hurt to hunt may have lived because others let it eat. Nobody ever watched a living dire wolf, so this is what the bones suggest. The saber-toothed cat comes second at La Brea, with more than 2,000 found."
+    },
+    "why": "early people did see them"
+   },
+   {
+    "round": "p8",
+    "from": "2b4906b7e5",
+    "was": {
+     "question": "Pools of sticky asphalt trapped Ice Age animals at the La Brea Tar Pits, in what is now Los Angeles. The mammal found there most often is the dire wolf, a hunter built like a gray wolf but heavier. Diggers have found more than 4,000 of them. There are so many that scientists think several were often caught at one time. What does this suggest about dire wolves?",
+     "answer": "They hunted in packs",
+     "choices": [
+      "They hunted in packs",
+      "They hunted in pairs",
+      "They hunted alone",
+      "They hunted at night"
+     ],
+     "context": "A pack feeds together, so one sticky pool could catch many wolves at once. Some of their bones had been badly broken and had healed, and a wolf too hurt to hunt may have lived because others let it eat. No scientist ever watched a living dire wolf, so this is what the bones suggest. The saber-toothed cat comes second at La Brea, with more than 2,000 found."
+    },
+    "why": "museum gives 3,600 or 4,000"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The saber-toothed cat, the famous beast of La Brea, fits every word. Say that one stuck bison or horse drew many hunters to it and they were caught in turn, so that meat-eaters outnumber plant-eaters there, and that those that came in large packs were caught the most."
+  },
+  "check": {
+   "of": "a1ac778e387e",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://nhm.org/stories/dire-wolf-skull-wall-reinstall",
+    "https://en.wikipedia.org/wiki/Paleobiota_of_the_La_Brea_Tar_Pits",
+    "https://hoopermuseum.earthsci.carleton.ca/labrea/candir.htm"
+   ]
+  }
+ }
+}

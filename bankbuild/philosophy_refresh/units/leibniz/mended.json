@@ -1,0 +1,374 @@
+{
+ "a72c399642": {
+  "first": {
+   "question": "René Descartes, Baruch Spinoza, John Locke and Gottfried Wilhelm Leibniz each wrote a famous line about the mind and the world. Which line did Leibniz write?",
+   "answer": "The Monads have no windows, through which anything could come in or go out.",
+   "choices": [
+    "I am not only lodged in my body as a pilot in a vessel.",
+    "The Monads have no windows, through which anything could come in or go out.",
+    "The order and connection of ideas is the same as the order and connection of things.",
+    "No man's knowledge here can go beyond his experience."
+   ],
+   "context": "Leibniz wrote it in the Monadology (1714), section 7: the monads, the simple, soul-like substances he held the world is made of, are sealed off, so nothing outside can come in to change them, though each is still 'a perpetual living mirror of the universe' (section 56). The pilot is Descartes's, in his sixth Meditation (1641), the order of ideas is Spinoza's, in his Ethics, and the limit of experience is Locke's, in his Essay Concerning Human Understanding (1690)."
+  },
+  "first_hash": "fd67759ed8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fd67759ed8",
+    "was": {
+     "question": "René Descartes, Baruch Spinoza, John Locke and Gottfried Wilhelm Leibniz each wrote a famous line about the mind and the world. Which line did Leibniz write?",
+     "answer": "The Monads have no windows, through which anything could come in or go out.",
+     "choices": [
+      "I am not only lodged in my body as a pilot in a vessel.",
+      "The Monads have no windows, through which anything could come in or go out.",
+      "The order and connection of ideas is the same as the order and connection of things.",
+      "No man's knowledge here can go beyond his experience."
+     ],
+     "context": "Leibniz wrote it in the Monadology (1714), section 7: the monads, the simple, soul-like substances he held the world is made of, are sealed off, so nothing outside can come in to change them, though each is still 'a perpetual living mirror of the universe' (section 56). The pilot is Descartes's, in his sixth Meditation (1641), the order of ideas is Spinoza's, in his Ethics, and the limit of experience is Locke's, in his Essay Concerning Human Understanding (1690)."
+    },
+    "why": "A bare name with four lines: the stem now says who he was and what he held the world is made of; the three rival lines answer the same question and each clashes with it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says nothing of what Leibniz thought, and Spinoza's line sounds like the harmony of mind and world that Leibniz taught. Say who he was (a German thinker about 1700) and that he held the world to be made of countless tiny minds, each a world to itself; better, ask what he meant by 'no windows'."
+  },
+  "check": {
+   "of": "8a637316656f",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)",
+    "https://sourcebooks.web.fordham.edu/mod/newton-optics.asp"
+   ]
+  }
+ },
+ "760c6847d7": {
+  "first": {
+   "question": "Gottfried Wilhelm Leibniz asked how a person's soul and body stay in step, so that the arm rises when the soul wills it and the soul feels pain when the body is hurt. He answered with a comparison to clocks. What was his answer?",
+   "answer": "Each was made so well at the start that it keeps time with the other by itself",
+   "choices": [
+    "Each acts on the other, as one clock might move the hands of the other",
+    "God steps in at every moment to set them together, as a workman tends clocks",
+    "They are really one clock, seen once as thought and once as body",
+    "Each was made so well at the start that it keeps time with the other by itself"
+   ],
+   "context": "In his Second Explanation of his system (1696) Leibniz pictured two clocks that always agree and set out three ways they might keep together: influence, which he called the way of common philosophy; a workman's constant care, the 'system of occasional causes' of Nicolas Malebranche; and his own, clocks made 'with so much art and accuracy as to assure their future harmony.' He named it the pre-established harmony: soul and body each follow their own laws, yet agree. Spinoza instead held that mind and body are 'one and the same thing', seen under thought and under extension."
+  },
+  "first_hash": "80e90f55fa",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "80e90f55fa",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz asked how a person's soul and body stay in step, so that the arm rises when the soul wills it and the soul feels pain when the body is hurt. He answered with a comparison to clocks. What was his answer?",
+     "answer": "Each was made so well at the start that it keeps time with the other by itself",
+     "choices": [
+      "Each acts on the other, as one clock might move the hands of the other",
+      "God steps in at every moment to set them together, as a workman tends clocks",
+      "They are really one clock, seen once as thought and once as body",
+      "Each was made so well at the start that it keeps time with the other by itself"
+     ],
+     "context": "In his Second Explanation of his system (1696) Leibniz pictured two clocks that always agree and set out three ways they might keep together: influence, which he called the way of common philosophy; a workman's constant care, the 'system of occasional causes' of Nicolas Malebranche; and his own, clocks made 'with so much art and accuracy as to assure their future harmony.' He named it the pre-established harmony: soul and body each follow their own laws, yet agree. Spinoza instead held that mind and body are 'one and the same thing', seen under thought and under extension."
+    },
+    "why": "All four choices are clock pictures and nothing ruled any out: the stem now places him and gives his reasons (two things, nothing passes between them, no daily miracle)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "All four choices are clock pictures. Say that he asked how two clocks could always agree, that he could not see how a thought could push an arm, and that he thought it unworthy of a perfect maker to have to keep mending his work. Place him too: a German thinker of about 1700."
+  },
+  "check": {
+   "of": "7b1880252ca4",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://iep.utm.edu/leibniz-mind/"
+   ]
+  }
+ },
+ "c3c3e72046": {
+  "first": {
+   "question": "Gottfried Wilhelm Leibniz asked his readers to suppose a machine built so that it could think, feel and perceive, and then enlarged, keeping its proportions, until a person could walk inside it as into a mill. What did he say the walk would show?",
+   "answer": "No machine of parts pushing one another can explain a perception",
+   "choices": [
+    "What we sense is nothing in us but motions, for motion produces only motion",
+    "No machine of parts pushing one another can explain a perception",
+    "God may, for all we know, give matter rightly arranged the power to think",
+    "A man is a machine, and his mind comes from the way his body is built"
+   ],
+   "context": "In the Monadology (1714), section 17, Leibniz wrote that inside we would 'find only parts which work one upon another, and never anything by which to explain a perception,' so perception must be sought in a simple substance, not in a machine. Thomas Hobbes had called what we sense nothing but motions (Leviathan, 1651), John Locke allowed that God might give matter 'fitly disposed' a power to think (1690), and Julien de La Mettrie argued in Man a Machine (1747) that a person is a machine."
+  },
+  "first_hash": "6c963af821",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6c963af821",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz asked his readers to suppose a machine built so that it could think, feel and perceive, and then enlarged, keeping its proportions, until a person could walk inside it as into a mill. What did he say the walk would show?",
+     "answer": "No machine of parts pushing one another can explain a perception",
+     "choices": [
+      "What we sense is nothing in us but motions, for motion produces only motion",
+      "No machine of parts pushing one another can explain a perception",
+      "God may, for all we know, give matter rightly arranged the power to think",
+      "A man is a machine, and his mind comes from the way his body is built"
+     ],
+     "context": "In the Monadology (1714), section 17, Leibniz wrote that inside we would 'find only parts which work one upon another, and never anything by which to explain a perception,' so perception must be sought in a simple substance, not in a machine. Thomas Hobbes had called what we sense nothing but motions (Leviathan, 1651), John Locke allowed that God might give matter 'fitly disposed' a power to think (1690), and Julien de La Mettrie argued in Man a Machine (1747) that a person is a machine."
+    },
+    "why": "The stem never said which side he was on: it now names the view he was answering, says what a mill holds, and every choice is something the visitor might find, each ruled out by the scene."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say which side Leibniz was on: he was answering thinkers who said that the mind is only the body's machinery at work. As told, 'we would see nothing but motions' and 'a man is a machine' are fair things for the walk to show. A word on what is inside a mill (wheels and gears) would help too."
+  },
+  "check": {
+   "of": "dcd4f158a241",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)",
+    "https://iep.utm.edu/leibniz-mind/"
+   ]
+  }
+ },
+ "bb39544c48": {
+  "first": {
+   "question": "Gottfried Wilhelm Leibniz, Baruch Spinoza, Blaise Pascal and Voltaire each wrote a famous line about God and the world that exists. Which line did Leibniz write?",
+   "answer": "If there were not the best among all possible worlds, God would not have produced any.",
+   "choices": [
+    "Things could not have been brought into being by God in any manner or in any order different from that which has in fact obtained.",
+    "If this is the best of possible worlds, what then are the others?",
+    "If there were not the best among all possible worlds, God would not have produced any.",
+    "Nature has some perfections to show that she is the image of God, and some defects to show that she is only His image."
+   ],
+   "context": "Leibniz wrote it in the Theodicy (1710), Part 1, section 8: God's supreme wisdom, joined to a goodness no less infinite, 'cannot but have chosen the best,' and with no best to choose he would have had no reason to make any world at all. Spinoza held that nothing could have been otherwise (Ethics, Part 1, proposition 33), a 'blind necessity', Leibniz called it; the line on nature's defects is Pascal's (Pensées), and Candide asks his bitter question in Voltaire's Candide (1759)."
+  },
+  "first_hash": "3f8007f62b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3f8007f62b",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz, Baruch Spinoza, Blaise Pascal and Voltaire each wrote a famous line about God and the world that exists. Which line did Leibniz write?",
+     "answer": "If there were not the best among all possible worlds, God would not have produced any.",
+     "choices": [
+      "Things could not have been brought into being by God in any manner or in any order different from that which has in fact obtained.",
+      "If this is the best of possible worlds, what then are the others?",
+      "If there were not the best among all possible worlds, God would not have produced any.",
+      "Nature has some perfections to show that she is the image of God, and some defects to show that she is only His image."
+     ],
+     "context": "Leibniz wrote it in the Theodicy (1710), Part 1, section 8: God's supreme wisdom, joined to a goodness no less infinite, 'cannot but have chosen the best,' and with no best to choose he would have had no reason to make any world at all. Spinoza held that nothing could have been otherwise (Ethics, Part 1, proposition 33), a 'blind necessity', Leibniz called it; the line on nature's defects is Pascal's (Pensées), and Candide asks his bitter question in Voltaire's Candide (1759)."
+    },
+    "why": "A bare name with four lines on God and the world: the stem now gives his belief, the question he was answering, and what sets Spinoza and Voltaire apart from him."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who Leibniz was (a German thinker around 1700) and what he was defending: that a good and wise God, free to choose any world, must have had a good reason to choose this one, and that a later writer in the list made fun of him for it. Two of the four lines speak of the 'best of possible worlds' and a third says God could make no other."
+  },
+  "check": {
+   "of": "0e56c793fa84",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/files/17147/17147-h/17147-h.htm"
+   ]
+  }
+ },
+ "4d652c0c49": {
+  "first": {
+   "question": "Gottfried Wilhelm Leibniz was often a guest at the court of Berlin around 1700. There Sophie Charlotte, the first Queen in Prussia, talked over with him the writings of a scholar who held that reason can never explain why a good and all-powerful God allows evil, so believers must rest on faith alone. After the queen's death Leibniz gathered his replies into his Theodicy (1710). Whose doubts did it answer?",
+   "answer": "Pierre Bayle",
+   "choices": [
+    "Voltaire",
+    "David Hume",
+    "Pierre Bayle",
+    "Blaise Pascal"
+   ],
+   "context": "Pierre Bayle (1647-1706), a French Protestant who lived in exile in Rotterdam, argued in his Historical and Critical Dictionary (1697) that the problem of evil has no answer in reason and must be left to faith; he died four years before the Theodicy appeared. Voltaire's Candide (1759) and David Hume's Dialogues Concerning Natural Religion (1779) came out long after Leibniz's death in 1716, and Blaise Pascal had died in 1662."
+  },
+  "first_hash": "717ed236f5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "717ed236f5",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was often a guest at the court of Berlin around 1700. There Sophie Charlotte, the first Queen in Prussia, talked over with him the writings of a scholar who held that reason can never explain why a good and all-powerful God allows evil, so believers must rest on faith alone. After the queen's death Leibniz gathered his replies into his Theodicy (1710). Whose doubts did it answer?",
+     "answer": "Pierre Bayle",
+     "choices": [
+      "Voltaire",
+      "David Hume",
+      "Pierre Bayle",
+      "Blaise Pascal"
+     ],
+     "context": "Pierre Bayle (1647-1706), a French Protestant who lived in exile in Rotterdam, argued in his Historical and Critical Dictionary (1697) that the problem of evil has no answer in reason and must be left to faith; he died four years before the Theodicy appeared. Voltaire's Candide (1759) and David Hume's Dialogues Concerning Natural Religion (1779) came out long after Leibniz's death in 1716, and Blaise Pascal had died in 1662."
+    },
+    "why": "Pascal fitted everything but the dates: the stem now places the man (a living French Protestant who fled to Holland, a huge dictionary) and says what the Theodicy is about; Descartes replaces Hume as a live wrong choice."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place the scholar a little: a French Protestant who had fled to Holland and packed his doubts into a huge dictionary that all Europe was reading. As told, Pascal, who also set faith above reason, fits all but the dates, and the stem does not say that the scholar was a man of their own day."
+  },
+  "check": {
+   "of": "af3451d51271",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/bayle/",
+    "https://en.wikipedia.org/wiki/Pierre_Bayle"
+   ]
+  }
+ },
+ "109caaba9a": {
+  "first": {
+   "question": "Gottfried Wilhelm Leibniz printed only one full-length book of philosophy in his lifetime, the Theodicy, and his short Monadology appeared only after his death. How have scholars pieced together most of the rest of his thought?",
+   "answer": "From thousands of letters and papers he left at Hanover, many still unprinted",
+   "choices": [
+    "From notes his students took at his lectures, printed after his death",
+    "From thousands of letters and papers he left at Hanover, many still unprinted",
+    "From loose notes his family and friends sorted and printed after he died",
+    "From a friend's journals, which recorded his talk over some twenty years"
+   ],
+   "context": "A counsellor at Hanover for some forty years rather than a professor, Leibniz left about 15,000 letters, written to more than a thousand people, and more than 40,000 other papers, kept at Hanover and on UNESCO's Memory of the World register since 2007; the complete edition begun in 1923 is still under way. Hegel's lectures on history were printed from his own and his students' notes, Pascal's Pensées from notes his family and friends sorted, and James Boswell built his life of Samuel Johnson on his journals of Johnson's talk."
+  },
+  "first_hash": "bf11e5de4a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bf11e5de4a",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz printed only one full-length book of philosophy in his lifetime, the Theodicy, and his short Monadology appeared only after his death. How have scholars pieced together most of the rest of his thought?",
+     "answer": "From thousands of letters and papers he left at Hanover, many still unprinted",
+     "choices": [
+      "From notes his students took at his lectures, printed after his death",
+      "From thousands of letters and papers he left at Hanover, many still unprinted",
+      "From loose notes his family and friends sorted and printed after he died",
+      "From a friend's journals, which recorded his talk over some twenty years"
+     ],
+     "context": "A counsellor at Hanover for some forty years rather than a professor, Leibniz left about 15,000 letters, written to more than a thousand people, and more than 40,000 other papers, kept at Hanover and on UNESCO's Memory of the World register since 2007; the complete edition begun in 1923 is still under way. Hegel's lectures on history were printed from his own and his students' notes, Pascal's Pensées from notes his family and friends sorted, and James Boswell built his life of Samuel Johnson on his journals of Johnson's talk."
+    },
+    "why": "Friends' notes and a friend's journal fitted as well as his papers: turned round, the stem tells the odd fact (one book, 60 volumes and only halfway) and asks how it can be; each wrong choice clashes with the scene."
+   },
+   {
+    "round": "q25",
+    "from": "84773205ab",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was a German thinker who died in 1716. He was a counsellor to the dukes of Hanover, not a professor, and in all his life he printed only one full-length book of philosophy. Scholars in Germany set out in 1923 to print everything that he himself had written, each piece just as he left it. A hundred years later they had brought out more than 60 volumes, and they were only about halfway. How can a man who printed one long book fill so many volumes?",
+     "answer": "He left behind tens of thousands of letters and papers he had never published",
+     "choices": [
+      "His students wrote down his lectures, and the volumes hold their notes",
+      "The volumes also hold the books that other thinkers wrote about him",
+      "Each thing he wrote is printed over again in Latin, French and German",
+      "He left behind tens of thousands of letters and papers he had never published"
+     ],
+     "context": "Leibniz left about 15,000 letters, written to more than a thousand people, and more than 40,000 other papers, in seven languages. Even his short Monadology, now one of his best-known works, was printed only after his death. So scholars have had to piece his philosophy together out of letters, notes and drafts. Two world wars and the division of Germany slowed the great edition, and much of what he wrote is still waiting to be printed. G. W. F. Hegel's lectures on history, by contrast, were put together from his own notes and those of his students."
+    },
+    "why": "American spelling"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Friends' notes and a friend's journal fit just as well, and the word 'only after his death' leads to the friends. Say that he served the dukes of Hanover, taught no students, and spent his life writing to more than a thousand people all over Europe. Say too that he was a German of about 1700."
+  },
+  "check": {
+   "of": "a82559db0276",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Only the card: British spelling.",
+   "sources": [],
+   "fix": [
+    [
+     "card: as diplomat and counsellor",
+     "as diplomat and counselor",
+     "American spelling"
+    ]
+   ]
+  }
+ },
+ "992f62dad9": {
+  "first": {
+   "question": "Gottfried Wilhelm Leibniz was born at Leipzig two years before the end of the Thirty Years' War, which had begun as a fight between Catholic and Protestant states in Germany. He took a doctorate in law, turned down a professorship, and spent his life as a diplomat and counsellor to German princes; for years he wrote to churchmen such as the French bishop Bossuet, hoping to reunite the Catholic and Lutheran churches. What did he say two thinkers who disagree should do instead of quarrelling?",
+   "answer": "Write their claims in exact signs, then sit down and calculate",
+   "choices": [
+    "Write their claims in exact signs, then sit down and calculate",
+    "Set up a judge between them, and both agree to accept his sentence",
+    "Question each other until one side sees its own answers clash",
+    "Both hold back judgment, since every argument meets an equal one"
+   ],
+   "context": "Leibniz dreamed of a universal script of signs for thoughts, so that there would be 'no more need of disputation between two philosophers than between two calculators'; they would take pencils in hand, sit down at the abacus and say to each other, 'Let us calculate' (in Latin, calculemus). Hobbes wanted the two sides of a dispute to set up an arbitrator or judge (Leviathan, chapter 5), Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since 'to every argument an equal argument is opposed.'"
+  },
+  "first_hash": "5dfc604cde",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5dfc604cde",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was born at Leipzig two years before the end of the Thirty Years' War, which had begun as a fight between Catholic and Protestant states in Germany. He took a doctorate in law, turned down a professorship, and spent his life as a diplomat and counsellor to German princes; for years he wrote to churchmen such as the French bishop Bossuet, hoping to reunite the Catholic and Lutheran churches. What did he say two thinkers who disagree should do instead of quarrelling?",
+     "answer": "Write their claims in exact signs, then sit down and calculate",
+     "choices": [
+      "Write their claims in exact signs, then sit down and calculate",
+      "Set up a judge between them, and both agree to accept his sentence",
+      "Question each other until one side sees its own answers clash",
+      "Both hold back judgment, since every argument meets an equal one"
+     ],
+     "context": "Leibniz dreamed of a universal script of signs for thoughts, so that there would be 'no more need of disputation between two philosophers than between two calculators'; they would take pencils in hand, sit down at the abacus and say to each other, 'Let us calculate' (in Latin, calculemus). Hobbes wanted the two sides of a dispute to set up an arbitrator or judge (Leviathan, chapter 5), Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since 'to every argument an equal argument is opposed.'"
+    },
+    "why": "Law and diplomacy pointed to \"set up a judge\", and the mathematician was left out: the stem now gives him, and what he admired in mathematics; the law degree and the professorship are cut."
+   },
+   {
+    "round": "q25",
+    "from": "992f62dad9",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was born in Germany in 1646, in the last years of a long war that had begun between Catholics and Protestants. For years he worked to bring their churches together again. He was also a great mathematician, and he built a machine that could multiply and divide. In mathematics, he saw, a quarrel need not last. A mistake can be found and put right, and nobody has to take another man's word for it. He dreamed of a day when thinkers of every kind could end their quarrels just as surely. What, by his plan, would two philosophers do then if they disagreed?",
+     "answer": "Write their claims in exact signs, then sit down and calculate",
+     "choices": [
+      "Write their claims in exact signs, then sit down and calculate",
+      "Set up a judge between them, and both agree to accept his sentence",
+      "Question each other until one side sees its own answers clash",
+      "Both hold back judgment, since every argument meets an equal one"
+     ],
+     "context": "Leibniz dreamed of an alphabet of human thought, with a sign for every basic idea, so that a claim could be worked out as a sum is. Then, he wrote, there would be \"no more need of disputation between two philosophers than between two calculators.\" They would sit down at the abacus and say to each other, \"Let us calculate\" (in Latin, calculemus). Thomas Hobbes wanted the two sides of a dispute to set up a judge, Socrates questioned people until their answers clashed, and the Greek sceptics held back judgment, since \"to every argument an equal argument is opposed.\""
+    },
+    "why": "a calculator was a person; American spelling"
+   },
+   {
+    "round": "q27",
+    "from": "992f62dad9",
+    "was": {
+     "question": "Gottfried Wilhelm Leibniz was born in Germany in 1646, in the last years of a long war that had begun between Catholics and Protestants. For years he worked to bring their churches together again. He was also a great mathematician, and he built a machine that could multiply and divide. In mathematics, he saw, a quarrel need not last. A mistake can be found and put right, and nobody has to take another man's word for it. He dreamed of a day when thinkers of every kind could end their quarrels just as surely. What, by his plan, would two philosophers do then if they disagreed?",
+     "answer": "Write their claims in exact signs, then sit down and calculate",
+     "choices": [
+      "Write their claims in exact signs, then sit down and calculate",
+      "Set up a judge between them, and both agree to accept his sentence",
+      "Question each other until one side sees its own answers clash",
+      "Both hold back judgment, since every argument meets an equal one"
+     ],
+     "context": "Leibniz dreamed of an alphabet of human thought, with a sign for every basic idea, so that a claim could be worked out as a sum is. Then, he wrote, there would be \"no more need of disputation between two philosophers than between two calculators,\" by which he meant two people doing sums. They would sit down at the abacus and say to each other, \"Let us calculate\" (in Latin, calculemus). Thomas Hobbes wanted the two sides of a dispute to set up a judge, Socrates questioned people until their answers clashed, and the Greek skeptics held back judgment, since \"to every argument an equal argument is opposed.\""
+    },
+    "why": "\"they\" had lost its noun"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Everything told of him (law, diplomacy, two churches) points to 'set up a judge', and the one fact that leads to the key is left out: he was one of the inventors of the calculus, built a calculating machine, and dreamed of an alphabet of signs in which any thought could be written as exactly as a sum. Cut the professorship and Leipzig and give that."
+  },
+  "check": {
+   "of": "e43155b237ba",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "bankbuild/philosophy_refresh/units/leibniz/facts.md (wording only, no new fact)"
+   ]
+  }
+ }
+}

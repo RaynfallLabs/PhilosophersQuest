@@ -1,0 +1,188 @@
+{
+ "670a834aa2": {
+  "first": {
+   "question": "Aristotle looked back over the Greek thinkers who came before him and showed how each took up the questions of earlier ones and changed them. In what order did Socrates, Thales and Pythagoras live?",
+   "answer": "Thales, then Pythagoras, then Socrates",
+   "choices": [
+    "Thales, then Pythagoras, then Socrates",
+    "Pythagoras, then Thales, then Socrates",
+    "Socrates, then Thales, then Pythagoras",
+    "Pythagoras, then Socrates, then Thales"
+   ],
+   "context": "Thales lived in Miletus about 600 BC, Pythagoras was born on Samos about 570 BC, and Socrates was born in Athens about 470 BC. In his Metaphysics Aristotle called Thales the founder of this kind of philosophy, said the Pythagoreans were the first to take up mathematics, and said Socrates turned to right and wrong and left the study of nature aside."
+  },
+  "first_hash": "f821b1f498",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f821b1f498",
+    "was": {
+     "question": "Aristotle looked back over the Greek thinkers who came before him and showed how each took up the questions of earlier ones and changed them. In what order did Socrates, Thales and Pythagoras live?",
+     "answer": "Thales, then Pythagoras, then Socrates",
+     "choices": [
+      "Thales, then Pythagoras, then Socrates",
+      "Pythagoras, then Thales, then Socrates",
+      "Socrates, then Thales, then Pythagoras",
+      "Pythagoras, then Socrates, then Thales"
+     ],
+     "context": "Thales lived in Miletus about 600 BC, Pythagoras was born on Samos about 570 BC, and Socrates was born in Athens about 470 BC. In his Metaphysics Aristotle called Thales the founder of this kind of philosophy, said the Pythagoreans were the first to take up mathematics, and said Socrates turned to right and wrong and left the study of nature aside."
+    },
+    "why": "Nothing in the stem dated or placed any of the three. It now tells what each one asked, in order, so a student who has learned about them can tell who they are and in what order they came."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem dates any of the three, so a grade 5 reader can only guess. Tell what links them: Thales asked what all things are made of, the next said number, the last turned from the stars to how people should live. Then ask for the order, or ask what the last one changed."
+  },
+  "check": {
+   "of": "f16d33b0982d",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+   ]
+  }
+ },
+ "0f2294e832": {
+  "first": {
+   "question": "Mahavira, the great teacher of the Jains, is named in the Buddhist scriptures, which argue against his teaching and tell of debates between his followers and the Buddha's. How was Mahavira's life linked to the Buddha's?",
+   "answer": "He taught at the same time and in the same kingdoms.",
+   "choices": [
+    "He taught at the same time and in the same kingdoms.",
+    "He taught the young Buddha before the Buddha awoke.",
+    "He was the Buddha's monk who broke away to lead his own.",
+    "He began teaching about two hundred years after the Buddha."
+   ],
+   "context": "Mahavira and the Buddha both taught on the plain of the Ganges in northern India, in Magadha and the lands nearby, under the same kings, Bimbisara and Ajatashatru; the Buddhist scriptures call Mahavira Nigantha Nataputta. The Buddha's first teachers were Alara Kalama and Uddaka Ramaputta, and the monk who broke away from the Buddha was his cousin Devadatta."
+  },
+  "first_hash": "13bd52fbcd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "13bd52fbcd",
+    "was": {
+     "question": "Mahavira, the great teacher of the Jains, is named in the Buddhist scriptures, which argue against his teaching and tell of debates between his followers and the Buddha's. How was Mahavira's life linked to the Buddha's?",
+     "answer": "He taught at the same time and in the same kingdoms.",
+     "choices": [
+      "He taught at the same time and in the same kingdoms.",
+      "He taught the young Buddha before the Buddha awoke.",
+      "He was the Buddha's monk who broke away to lead his own.",
+      "He began teaching about two hundred years after the Buddha."
+     ],
+     "context": "Mahavira and the Buddha both taught on the plain of the Ganges in northern India, in Magadha and the lands nearby, under the same kings, Bimbisara and Ajatashatru; the Buddhist scriptures call Mahavira Nigantha Nataputta. The Buddha's first teachers were Alara Kalama and Uddaka Ramaputta, and the monk who broke away from the Buddha was his cousin Devadatta."
+    },
+    "why": "'How was his life linked' could ask for anything, and nothing ruled out a teacher or a monk who broke away. The stem now tells the story of the king who asked both men, and asks what it shows. Key reworded to fit both men."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that both were teachers in northern India and that the Jains hold Mahavira to be the last of a long line of their own teachers; that he owed nothing to the Buddha would settle the 'broke away' and 'taught the young Buddha' choices, which nothing in the stem rules out."
+  },
+  "check": {
+   "of": "b52a2b8e3258",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.accesstoinsight.org/tipitaka/dn/dn.02.0.than.html",
+    "https://en.wikipedia.org/wiki/Samaññaphala_Sutta"
+   ]
+  }
+ },
+ "f595ec42b3": {
+  "first": {
+   "question": "The Buddha and Mahavira were both raised as princes in northern India. Both found the teaching their followers still keep while living a way of life that others of their time lived too. What way of life was it?",
+   "answer": "Wandering and begging, with no home at all",
+   "choices": [
+    "Wandering and begging, with no home at all",
+    "Serving as priests at the great fire sacrifices",
+    "Studying the old hymns with a Brahmin teacher",
+    "Advising a king as ministers at his court"
+   ],
+   "context": "In their day many seekers of northern India, called shramanas, left home and goods to wander and beg, searching for freedom from suffering and from being born again and again; the Buddha and Mahavira both lived this way, and Buddhism and Jainism grew from that movement. The shramanas rejected the fire sacrifices led by the Brahmin priests, young students lived with a teacher to learn the old hymns of the Vedas by heart, and the brahman Vassakara served King Ajatasattu of Magadha as his chief minister."
+  },
+  "first_hash": "de2a3b59d6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "de2a3b59d6",
+    "was": {
+     "question": "The Buddha and Mahavira were both raised as princes in northern India. Both found the teaching their followers still keep while living a way of life that others of their time lived too. What way of life was it?",
+     "answer": "Wandering and begging, with no home at all",
+     "choices": [
+      "Wandering and begging, with no home at all",
+      "Serving as priests at the great fire sacrifices",
+      "Studying the old hymns with a Brahmin teacher",
+      "Advising a king as ministers at his court"
+     ],
+     "context": "In their day many seekers of northern India, called shramanas, left home and goods to wander and beg, searching for freedom from suffering and from being born again and again; the Buddha and Mahavira both lived this way, and Buddhism and Jainism grew from that movement. The shramanas rejected the fire sacrifices led by the Brahmin priests, young students lived with a teacher to learn the old hymns of the Vedas by heart, and the brahman Vassakara served King Ajatasattu of Magadha as his chief minister."
+    },
+    "why": "The stem did not say that the two princes had left their palaces, so ministers at a court fit, or who Mahavira was, or what a Brahmin is. All three are told now."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that both men walked away from their palaces to look for the truth, and that Mahavira is the great teacher of the Jains; as told, two princes could well have been ministers at a court."
+  },
+  "check": {
+   "of": "06a95dea5c58",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Mahavira"
+   ]
+  }
+ },
+ "17e04b8d43": {
+  "first": {
+   "question": "About ten years after Confucius died in China, a Greek was born who never heard of him, yet who would also spend his life talking with young men about how to be good. Who was he?",
+   "answer": "Socrates",
+   "choices": [
+    "Socrates",
+    "Pythagoras",
+    "Plato",
+    "Aristotle"
+   ],
+   "context": "Confucius died in 479 BC, and Socrates was born in Athens about 470 BC; neither ever heard of the other. Pythagoras was born about a century before Socrates, Plato was Socrates's student, and Aristotle was Plato's."
+  },
+  "first_hash": "04c8ffe6cd",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "04c8ffe6cd",
+    "was": {
+     "question": "About ten years after Confucius died in China, a Greek was born who never heard of him, yet who would also spend his life talking with young men about how to be good. Who was he?",
+     "answer": "Socrates",
+     "choices": [
+      "Socrates",
+      "Pythagoras",
+      "Plato",
+      "Aristotle"
+     ],
+     "context": "Confucius died in 479 BC, and Socrates was born in Athens about 470 BC; neither ever heard of the other. Pythagoras was born about a century before Socrates, Plato was Socrates's student, and Aristotle was Plato's."
+    },
+    "why": "The year of Confucius's death was not given, and nothing parted Socrates from Plato. The stem now gives the year, the city, and that he wrote no books, took no pay and asked his questions in the marketplace."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the year (Confucius died in 479 BC) and one thing that parts Socrates from Plato: this Greek wrote no books and kept no school, but asked questions in the streets of Athens. A fifth grader cannot count ten years from a date that is not given."
+  },
+  "check": {
+   "of": "45e4f16820d4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Confucius",
+    "https://grokipedia.com/page/Socrates"
+   ]
+  }
+ }
+}

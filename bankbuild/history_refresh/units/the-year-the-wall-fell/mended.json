@@ -1,0 +1,385 @@
+{
+ "083188051e": {
+  "first": {
+   "question": "Lech Walesa, an electrician, led the strike at the Gdańsk shipyard in August 1980, and out of it grew Solidarity, a free union of nearly ten million Poles. On the night of December 12, 1981, General Wojciech Jaruzelski sent tanks into the streets and had its leaders locked up. For the rest of his life he said that he had saved Poland from a Soviet invasion. The minutes of the Soviet leaders' meeting two days earlier show otherwise. \"We can't risk such a step,\" said Yuri Andropov, the head of the KGB. What danger did he name?",
+   "answer": "Economic sanctions by the West",
+   "choices": [
+    "War with Poland's own army",
+    "Economic sanctions by the West",
+    "Strikes in Soviet factories",
+    "Revolt in the Baltic republics"
+   ],
+   "context": "Andropov said that they would hold to this even if Poland fell to Solidarity. An official told the meeting that Jaruzelski was counting on a promise of armed help, and the leaders said that none had been made. Jaruzelski denied to the end that he had asked for it. His police shot nine miners dead at the Wujek mine that week. Solidarity lived on in secret, with hidden printing presses and with help from the pope, American unions and the CIA."
+  },
+  "first_hash": "29f3c5135d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "29f3c5135d",
+    "was": {
+     "question": "Lech Walesa, an electrician, led the strike at the Gdańsk shipyard in August 1980, and out of it grew Solidarity, a free union of nearly ten million Poles. On the night of December 12, 1981, General Wojciech Jaruzelski sent tanks into the streets and had its leaders locked up. For the rest of his life he said that he had saved Poland from a Soviet invasion. The minutes of the Soviet leaders' meeting two days earlier show otherwise. \"We can't risk such a step,\" said Yuri Andropov, the head of the KGB. What danger did he name?",
+     "answer": "Economic sanctions by the West",
+     "choices": [
+      "War with Poland's own army",
+      "Economic sanctions by the West",
+      "Strikes in Soviet factories",
+      "Revolt in the Baltic republics"
+     ],
+     "context": "Andropov said that they would hold to this even if Poland fell to Solidarity. An official told the meeting that Jaruzelski was counting on a promise of armed help, and the leaders said that none had been made. Jaruzelski denied to the end that he had asked for it. His police shot nine miners dead at the Wujek mine that week. Solidarity lived on in secret, with hidden printing presses and with help from the pope, American unions and the CIA."
+    },
+    "why": "The stem never said that Poland answered to Moscow or why trade could frighten the Soviets, so the Polish army, the Baltics and strikes at home all fitted. It now tells of Afghanistan and the lost grain and says that the danger lay in the West; the three wrong choices are other things that the West might have done."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Poland was a communist state in Moscow's bloc, and that the Soviets were buying Western grain and had already been punished in trade for invading Afghanistan in 1979. Otherwise the Polish army, the Baltics and strikes at home are all fair guesses."
+  },
+  "check": {
+   "of": "9c65a375bce9",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The minutes name 'economic and political sanctions' and 'very burdensome for us', and no war, missiles or weapons for Solidarity. NATO had agreed in 1979 to put new missiles in Germany, but not as an answer to Poland, so that choice stays false. Reagan had lifted the grain ban in April 1981; 'had punished' is still true. No change needed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Soviet_reaction_to_the_Polish_crisis_of_1980%E2%80%931981",
+    "https://bukovsky-archive.com/2016/07/09/10-december-1981-pb-%C2%A7-1/",
+    "https://www.presidency.ucsb.edu/documents/address-the-nation-the-soviet-invasion-afghanistan",
+    "https://en.wikipedia.org/wiki/United_States_grain_embargo_against_the_Soviet_Union",
+    "https://www.reaganlibrary.gov/research/speeches/122981m"
+   ]
+  }
+ },
+ "c979594a6a": {
+  "first": {
+   "question": "Margaret Thatcher, Britain's prime minister, said of a rising Soviet leader in 1984, \"I like Mr. Gorbachev. We can do business together.\" Mikhail Gorbachev took power the next year. He let people speak and print more freely, a policy called glasnost, and he tried to repair the Communist economy, which he called perestroika. By the end of 1991 the Soviet Union was gone. In an essay of 2006 he named one event that had perhaps brought it down \"even more than my launch of perestroika.\" Which event was it?",
+   "answer": "The explosion at Chernobyl",
+   "choices": [
+    "The opening of the Berlin Wall",
+    "The retreat from Afghanistan",
+    "The fall in the price of oil",
+    "The explosion at Chernobyl"
+   ],
+   "context": "A nuclear reactor at Chernobyl, in Ukraine, blew up on April 26, 1986. Moscow told the world nothing until the evening of April 28, after alarms had gone off at a power plant in Sweden, and children still marched in Kyiv's May Day parade. Gorbachev wrote that the disaster opened the way to much freer speech. In other years he laid the blame on the August coup and on Boris Yeltsin. The shops had been half empty long before it. Planners who had no market prices and no private owners to guide them could not know what people needed or what anything was worth. In December 1986 Gorbachev telephoned Andrei Sakharov and let him come home from nearly seven years of exile. Sakharov had helped to build the Soviet hydrogen bomb and then had spoken up for human rights."
+  },
+  "first_hash": "7050c89707",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7050c89707",
+    "was": {
+     "question": "Margaret Thatcher, Britain's prime minister, said of a rising Soviet leader in 1984, \"I like Mr. Gorbachev. We can do business together.\" Mikhail Gorbachev took power the next year. He let people speak and print more freely, a policy called glasnost, and he tried to repair the Communist economy, which he called perestroika. By the end of 1991 the Soviet Union was gone. In an essay of 2006 he named one event that had perhaps brought it down \"even more than my launch of perestroika.\" Which event was it?",
+     "answer": "The explosion at Chernobyl",
+     "choices": [
+      "The opening of the Berlin Wall",
+      "The retreat from Afghanistan",
+      "The fall in the price of oil",
+      "The explosion at Chernobyl"
+     ],
+     "context": "A nuclear reactor at Chernobyl, in Ukraine, blew up on April 26, 1986. Moscow told the world nothing until the evening of April 28, after alarms had gone off at a power plant in Sweden, and children still marched in Kyiv's May Day parade. Gorbachev wrote that the disaster opened the way to much freer speech. In other years he laid the blame on the August coup and on Boris Yeltsin. The shops had been half empty long before it. Planners who had no market prices and no private owners to guide them could not know what people needed or what anything was worth. In December 1986 Gorbachev telephoned Andrei Sakharov and let him come home from nearly seven years of exile. Sakharov had helped to build the Soviet hydrogen bomb and then had spoken up for human rights."
+    },
+    "why": "KEY CHANGED. Which event Gorbachev named was one man's opinion, and the Berlin Wall fitted it better; the answer only made one ask how an accident could bring down a country. The accident and the silence are now in the stem, and the key is the reason: it forced his hand on free speech. Thatcher's line did no work and is out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "It asks what one man thought, and the Berlin Wall fits better by everything that the stem says. Give a hint of the thing itself: it happened in April 1986, only a year after he took power, and his officials hid the truth of it for days, which showed people how much they were lied to."
+  },
+  "check": {
+   "of": "14def4ff5ea4",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "The key is Gorbachev's own sentence: 'It made absolutely clear how important it was to continue the policy of glasnost.' The three wrong choices were real policies of his, but the essay ties none of them to Chernobyl.",
+   "sources": [
+    "https://www.namibian.com.na/turning-point-at-chernobyl/",
+    "https://www.dianuke.org/from-the-archives-chernobyl-not-peristroika-caused-soviet-union-collapse-gorbachev/",
+    "https://en.wikipedia.org/wiki/Chernobyl_disaster"
+   ]
+  }
+ },
+ "e1c0280988": {
+  "first": {
+   "question": "Boris Yeltsin was touring America in September 1989 when he stopped, unplanned, at a grocery store in Texas that sold about 30,000 different goods. On the plane afterward he sat silent for a long time, and an aide believed that the last of his faith in communism broke there. Two years later he climbed on a tank in Moscow and defied the men of the August coup, who had shut Mikhail Gorbachev up in his house by the sea. What had he said in the store about all that choice?",
+   "answer": "Even the rulers in Moscow did not have it",
+   "choices": [
+    "Only the very rich could make use of it",
+    "Moscow kept such stores for foreigners",
+    "Russia would have it within ten years",
+    "Even the rulers in Moscow did not have it"
+   ],
+   "context": "\"Even the Politburo doesn't have this choice. Not even Mr. Gorbachev,\" he said. The Politburo was the small group that ruled the Soviet Union. For a moment he had thought that the store was a show put on for him. On the plane he said, \"What have they done to our poor people?\" At home the shelves were bare, because planners without true prices or private owners could not know what to make or where to send it. The coup of August 1991 failed in three days. On December 8, Yeltsin and the leaders of Ukraine and Belarus signed the end of the Soviet Union in a hunting lodge, and on December 25 the red flag came down from the Kremlin."
+  },
+  "first_hash": "863c420009",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "863c420009",
+    "was": {
+     "question": "Boris Yeltsin was touring America in September 1989 when he stopped, unplanned, at a grocery store in Texas that sold about 30,000 different goods. On the plane afterward he sat silent for a long time, and an aide believed that the last of his faith in communism broke there. Two years later he climbed on a tank in Moscow and defied the men of the August coup, who had shut Mikhail Gorbachev up in his house by the sea. What had he said in the store about all that choice?",
+     "answer": "Even the rulers in Moscow did not have it",
+     "choices": [
+      "Only the very rich could make use of it",
+      "Moscow kept such stores for foreigners",
+      "Russia would have it within ten years",
+      "Even the rulers in Moscow did not have it"
+     ],
+     "context": "\"Even the Politburo doesn't have this choice. Not even Mr. Gorbachev,\" he said. The Politburo was the small group that ruled the Soviet Union. For a moment he had thought that the store was a show put on for him. On the plane he said, \"What have they done to our poor people?\" At home the shelves were bare, because planners without true prices or private owners could not know what to make or where to send it. The coup of August 1991 failed in three days. On December 8, Yeltsin and the leaders of Ukraine and Belarus signed the end of the Soviet Union in a hunting lodge, and on December 25 the red flag came down from the Kremlin."
+    },
+    "why": "The stem never said who Yeltsin was, how the rulers lived or what the shops at home were like, so that stores kept for foreigners fitted too. All three are told now, the coup has moved to the context, and the stores for foreigners, which did exist, are gone from the choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says who Yeltsin was or what shops were like at home, so a remark about stores kept for foreigners fits too. Say that he had lately sat among the top rulers of the Soviet Union, who had shops of their own, while other people stood in line before bare shelves."
+  },
+  "check": {
+   "of": "d6d94bf6dc71",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "He was a candidate member, without a vote, so 'had sat in the meetings of the Politburo' is the right way to put it. The special rations are in his own platform of March 1989.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1989_visit_by_Boris_Yeltsin_to_the_United_States",
+    "https://en.wikipedia.org/wiki/Boris_Yeltsin",
+    "https://soviethistory.msu.edu/1991/eltsin-and-russian-sovereignty/eltsin-and-russian-sovereignty-texts/eltsins-election-platform/"
+   ]
+  }
+ },
+ "d090ea90f8": {
+  "first": {
+   "question": "Pope John Paul II, the first pope from Poland, went home for nine days in June 1979, to a country whose rulers were Communists. Before he came, the party sent its schoolteachers a secret memorandum. \"The Pope is our enemy,\" it said, and he was dangerous because he \"charms everyone, especially journalists.\" It warned them of his sense of humor and of his \"cheap gestures\" to the crowds, such as putting on a highlander's hat. On what, it said, was all this modeled?",
+   "answer": "American presidential campaigns",
+   "choices": [
+    "The concerts of Western rock stars",
+    "American television preachers",
+    "American presidential campaigns",
+    "The tours of Britain's royal family"
+   ],
+   "context": "The teachers were told to work harder at raising children without God, and that \"all means are allowed.\" At the Mass that opened his reign, in Rome in October 1978, he had told the crowd, \"Do not be afraid.\" In Warsaw on June 2, 1979, he prayed that the Spirit would \"renew the face of the earth, the face of this land.\" A cameraman admitted that state television was under orders not to show the huge crowds, but the people who had stood in them now knew how many they were. The next summer Polish workers founded Solidarity."
+  },
+  "first_hash": "54f579f140",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "54f579f140",
+    "was": {
+     "question": "Pope John Paul II, the first pope from Poland, went home for nine days in June 1979, to a country whose rulers were Communists. Before he came, the party sent its schoolteachers a secret memorandum. \"The Pope is our enemy,\" it said, and he was dangerous because he \"charms everyone, especially journalists.\" It warned them of his sense of humor and of his \"cheap gestures\" to the crowds, such as putting on a highlander's hat. On what, it said, was all this modeled?",
+     "answer": "American presidential campaigns",
+     "choices": [
+      "The concerts of Western rock stars",
+      "American television preachers",
+      "American presidential campaigns",
+      "The tours of Britain's royal family"
+     ],
+     "context": "The teachers were told to work harder at raising children without God, and that \"all means are allowed.\" At the Mass that opened his reign, in Rome in October 1978, he had told the crowd, \"Do not be afraid.\" In Warsaw on June 2, 1979, he prayed that the Spirit would \"renew the face of the earth, the face of this land.\" A cameraman admitted that state television was under orders not to show the huge crowds, but the people who had stood in them now knew how many they were. The next summer Polish workers founded Solidarity."
+    },
+    "why": "KEY CHANGED. The model of the pope's gestures was an odd line that no class teaches, and preachers or rock stars fitted it as well. The stem now says who ruled Poland, what the party wanted and what viewers saw, and asks what the pictures hid; the card already taught it."
+   },
+   {
+    "round": "p23",
+    "from": "72d30b8442",
+    "was": {
+     "question": "Communists ruled Poland, backed by the Soviet army, and they wanted its children raised without God. More than nine Poles in ten were Catholics all the same. John Paul II, the first pope from Poland, came home for nine days in June 1979, and nearly one Pole in three went out to see him. The Communist party had warned the schoolteachers in a secret memorandum, \"The Pope is our enemy.\" It let state television carry his Mass in Warsaw, so that the whole country could hear him, but a cameraman admitted that there were orders about the pictures. Viewers across the country saw mostly priests and old people. What did the party not want those viewers to find out?",
+     "answer": "How many people stood with the pope",
+     "choices": [
+      "What the pope was saying about God",
+      "That the pope had called for a strike",
+      "How many people stood with the pope",
+      "How poor the people in the crowd were"
+     ],
+     "context": "State television was under orders not to show the huge crowds, the cameraman told Time magazine, and an American diplomat who was there wrote that the cameras were aimed to make them look small. It did not work, because the people who had stood in those crowds knew. \"We stood up and saw how many of us there were,\" Poles said years later. Many had learned that they were not alone in rejecting the Communists, the historian Paweł Skibiński says. The next summer the shipyard workers of Gdańsk hung the pope's picture on their gates, went on strike and founded Solidarity, a free union of millions. The memorandum had complained that he \"charms everyone, especially journalists,\" and that his way with a crowd was copied from American presidential campaigns."
+    },
+    "why": "not the party's aim (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "American television preachers, and even rock concerts, fit charm and cheap gestures just as well, and no class teaches this memorandum. Say that the party meant the way men in another country ask for votes, or give the model and ask what the memorandum feared."
+  },
+  "check": {
+   "of": "14216bb2024f",
+   "round": "k10",
+   "verdict": "pass",
+   "why": "",
+   "note": "'And so' no longer gives the party an aim that it did not have. The orders to the cameramen check.",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,916846-1,00.html",
+    "https://americandiplomacy.web.unc.edu/2014/04/coming-home-different-popes-for-different-times/"
+   ]
+  }
+ },
+ "cd3603a907": {
+  "first": {
+   "question": "Václav Havel, a playwright whom the Communists had let out of prison in May 1989, led the Velvet Revolution, which broke the party's hold on Czechoslovakia that fall in a few weeks and without a war. In December his friends asked the old parliament, where Communists still held most of the seats, to make him president. The Communists demanded that the whole people choose instead, and Havel's friends refused. What were the Communists counting on?",
+   "answer": "The votes of farms and small towns",
+   "choices": [
+    "The votes of factory workers",
+    "The votes of soldiers and police",
+    "The votes of farms and small towns",
+    "Their own count of the votes"
+   ],
+   "context": "Havel's plays had been banned for years, and few people outside Prague knew him. In 1977 he had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975. The Communists thought that the countryside would choose their own man, Ladislav Adamec, and Havel's friends were afraid of the same. In a street poll in Prague itself on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990."
+  },
+  "first_hash": "0b0f4c7ecf",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "0b0f4c7ecf",
+    "was": {
+     "question": "Václav Havel, a playwright whom the Communists had let out of prison in May 1989, led the Velvet Revolution, which broke the party's hold on Czechoslovakia that fall in a few weeks and without a war. In December his friends asked the old parliament, where Communists still held most of the seats, to make him president. The Communists demanded that the whole people choose instead, and Havel's friends refused. What were the Communists counting on?",
+     "answer": "The votes of farms and small towns",
+     "choices": [
+      "The votes of factory workers",
+      "The votes of soldiers and police",
+      "The votes of farms and small towns",
+      "Their own count of the votes"
+     ],
+     "context": "Havel's plays had been banned for years, and few people outside Prague knew him. In 1977 he had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975. The Communists thought that the countryside would choose their own man, Ladislav Adamec, and Havel's friends were afraid of the same. In a street poll in Prague itself on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990."
+    },
+    "why": "The stem never said that few people outside Prague knew Havel, or why Communists with most of the seats would not just elect their own man. Both have moved forward. The false count, which fitted the old stem as well as the key did, is gone from the choices, and the stem says that the Communists no longer ran the government."
+   },
+   {
+    "round": "p22",
+    "from": "1a1e18846d",
+    "was": {
+     "question": "Václav Havel wrote plays. The Communists who ruled Czechoslovakia had kept them off its stages for twenty years and had sent him to prison, and outside Prague few people knew much about him. In November 1989 he led great crowds in Prague in the Velvet Revolution, and workers all over the country stopped work for two hours to back them. By the middle of December the Communists no longer controlled the government. A new president had to be chosen, and by law that was parliament's work. Communists still held most of its seats, but they dared not elect a man of their own there, for fear of new strikes. So they demanded that the whole people elect the president. Havel's friends had marched for free elections, yet they refused. What did the Communists hope, and Havel's friends fear?",
+     "answer": "That farms and small towns would vote against him",
+     "choices": [
+      "That farms and small towns would vote against him",
+      "That factory workers would vote against him",
+      "That soldiers would vote as their officers told them",
+      "That Moscow would have the last word on the winner"
+     ],
+     "context": "The Communists thought that the countryside would choose their own man, Ladislav Adamec. Havel's friends feared that the revolution had its strength in Prague and the big cities only, though it was hard for them to argue against a plan that sounded so democratic. Even in Prague, in a street poll on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990. In 1977 Havel had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975."
+    },
+    "why": "says that he stood (F76)"
+   },
+   {
+    "round": "p24",
+    "from": "d4b67239ea",
+    "was": {
+     "question": "Václav Havel wrote plays. The Communists who ruled Czechoslovakia had kept them off its stages for twenty years and had sent him to prison, and outside Prague few people knew much about him. In November 1989 he led great crowds in Prague in the Velvet Revolution, and workers all over the country stopped work for two hours to back them. By the middle of December the Communists no longer controlled the government. A new president had to be chosen, and Havel's friends had named him for it. By law the choice was parliament's. Communists still held most of its seats, but they dared not elect a man of their own there, for fear of new strikes. So they demanded that the whole people elect the president. Havel's friends had marched for free elections, yet they refused. What did the Communists hope, and Havel's friends fear?",
+     "answer": "That farms and small towns would vote against him",
+     "choices": [
+      "That farms and small towns would vote against him",
+      "That factory workers would vote against him",
+      "That soldiers would vote as their officers told them",
+      "That Moscow would have the last word on the winner"
+     ],
+     "context": "The Communists thought that the countryside would choose their own man, Ladislav Adamec. Havel's friends feared that the revolution had its strength in Prague and the big cities only, though it was hard for them to argue against a plan that sounded so democratic. Even in Prague, in a street poll on December 6, one person in a hundred had named Havel, and one had named Adamec. Then the new prime minister, Marián Čalfa, a Communist, met Havel in secret and pressed the deputies hard. On December 29 they elected him without one vote against, and the people chose a new parliament freely in June 1990. In 1977 Havel had helped to write Charter 77, which asked the government only to keep the promises of human rights that it had signed at Helsinki in 1975."
+    },
+    "why": "says who would have run (F31, F72, F77); no phrase twice"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who knew Havel: 'His plays had been banned for twenty years, and state television had called him a criminal, so that outside Prague many people hardly knew of him.' Workers and a false count fit as well until then. It should also say why a parliament full of Communists would elect him."
+  },
+  "check": {
+   "of": "b780f87f2eb5",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "note": "True: the Communists had a clear majority in parliament, feared demonstrations and strikes if they used it for their own man, and wanted a direct vote for 'their candidate Ladislav Adamec', who had resigned as prime minister on December 7, 1989. The new clause makes no wrong choice right.",
+   "sources": [
+    "https://www.moderni-dejiny.cz/clanek/volba-vaclava-havla-prezidentem-v-prosinci-1989/",
+    "https://havel.columbia.edu/december_7_1989_prime_minister.html"
+   ]
+  }
+ },
+ "c4d424f262": {
+  "first": {
+   "question": "Peter Robinson flew to West Berlin in the spring of 1987 to gather ideas for a speech that Ronald Reagan was to give beside the Berlin Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about the Wall, because of how the people of West Berlin felt about it. Robinson wrote the line all the same, and on June 12 the president said, \"Mr. Gorbachev, tear down this wall!\" How did the diplomat say that the people felt?",
+   "answer": "They had long since grown used to it",
+   "choices": [
+    "They feared that harsh words would bring war",
+    "They had long since grown used to it",
+    "They blamed America for letting it rise",
+    "They hoped that quiet talks would open it"
+   ],
+   "context": "That evening Robinson asked the guests at a dinner whether it was true. One man pointed and said that his sister lived twenty miles away, and that he had not seen her in more than two decades. The hostess, Ingeborg Elz, said that if Gorbachev was serious he could \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. The diplomat has disputed parts of Robinson's story."
+  },
+  "first_hash": "f3f912ddab",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "f3f912ddab",
+    "was": {
+     "question": "Peter Robinson flew to West Berlin in the spring of 1987 to gather ideas for a speech that Ronald Reagan was to give beside the Berlin Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about the Wall, because of how the people of West Berlin felt about it. Robinson wrote the line all the same, and on June 12 the president said, \"Mr. Gorbachev, tear down this wall!\" How did the diplomat say that the people felt?",
+     "answer": "They had long since grown used to it",
+     "choices": [
+      "They feared that harsh words would bring war",
+      "They had long since grown used to it",
+      "They blamed America for letting it rise",
+      "They hoped that quiet talks would open it"
+     ],
+     "context": "That evening Robinson asked the guests at a dinner whether it was true. One man pointed and said that his sister lived twenty miles away, and that he had not seen her in more than two decades. The hostess, Ingeborg Elz, said that if Gorbachev was serious he could \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. The diplomat has disputed parts of Robinson's story."
+    },
+    "why": "Fear of war and hope in quiet talks were just as good reasons to say nothing fiery. What Robinson heard at dinner has moved from the context into the stem, so that the man's answer shows what the diplomat had claimed. Key and choices kept."
+   },
+   {
+    "round": "p23",
+    "from": "e3ef02bd3f",
+    "was": {
+     "question": "East Germany's Communist rulers built the Berlin Wall in 1961 to stop their people from leaving. It ran all the way around West Berlin, a free city, and it split many families. In the spring of 1987 Peter Robinson came to West Berlin to gather ideas for a speech that President Ronald Reagan was to give beside the Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about it, because of how the people of West Berlin felt. At dinner that evening Robinson asked some of them whether the diplomat was right. He was wrong about one guest at least. The man pointed and said that his sister lived twenty miles away in that direction, and that he had not seen her in more than twenty years. So Robinson wrote a line for Reagan to say to the Soviet leader: \"Mr. Gorbachev, tear down this wall!\" How had the diplomat said that the people felt?",
+     "answer": "They had long since grown used to it",
+     "choices": [
+      "They feared that harsh words would bring war",
+      "They had long since grown used to it",
+      "They blamed America for letting it rise",
+      "They hoped that quiet talks would open it"
+     ],
+     "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
+    },
+    "why": "clearer (checker); exact (checker)"
+   },
+   {
+    "round": "p24",
+    "from": "21ce04e367",
+    "was": {
+     "question": "East Germany's Communist rulers built the Berlin Wall in 1961 to stop their people from leaving. It ran all the way around West Berlin, a free city, and it split many families. In the spring of 1987 Peter Robinson came to West Berlin to gather ideas for a speech that President Ronald Reagan was to give beside the Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about it, because of how the people of West Berlin felt. At dinner that evening Robinson asked some of them whether the diplomat was right. The diplomat was wrong about one guest at least. The man pointed and said that his sister lived twenty miles away in that direction, and that he had not seen her in more than twenty years. After that dinner Robinson wrote a line for Reagan to say to the Soviet leader: \"Mr. Gorbachev, tear down this wall!\" How had the diplomat said that the people felt?",
+     "answer": "They had long since grown used to it",
+     "choices": [
+      "They feared that harsh words would bring war",
+      "They had long since grown used to it",
+      "They blamed America for letting it rise",
+      "They hoped that quiet talks would open it"
+     ],
+     "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
+    },
+    "why": "ties the guest's words to habit, not to fear (F70)"
+   },
+   {
+    "round": "p26",
+    "from": "25b9a5aee9",
+    "was": {
+     "question": "East Germany's Communist rulers built the Berlin Wall in 1961 to stop their people from leaving. It ran all the way around West Berlin, a free city, and it split many families. In the spring of 1987 Peter Robinson came to West Berlin to gather ideas for a speech that President Ronald Reagan was to give beside the Wall. The chief American diplomat in the city, by Robinson's account, told him to put in nothing fiery about it, because of how the people of West Berlin felt. At dinner that evening Robinson asked some of them whether this was so. For one man at least, twenty-six years had not made the Wall any easier to bear. He pointed and said that his sister lived twenty miles away in that direction, and that he had not seen her in more than twenty years. After that dinner Robinson wrote a line for Reagan to say to the Soviet leader: \"Mr. Gorbachev, tear down this wall!\" How had the diplomat said that the people felt?",
+     "answer": "They had long since grown used to it",
+     "choices": [
+      "They feared that harsh words would bring war",
+      "They had long since grown used to it",
+      "They blamed America for letting it rise",
+      "They hoped that quiet talks would open it"
+     ],
+     "context": "\"Do you think I can get used to that?\" the man asked. Another guest spoke of the soldier in an East German guard tower: \"One of us is a zookeeper and the other is an animal, and I am never certain which is which.\" The hostess, Ingeborg Elz, said that if Gorbachev was serious about his reforms he could prove it and \"get rid of this wall.\" The State Department and the National Security Council sent back draft after draft without the line, and Reagan kept it. \"The boys at State are going to kill me,\" he said on June 12, on the way to the Wall, \"but it's the right thing to do.\" The diplomat has disputed parts of Robinson's story."
+    },
+    "why": "exact (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Fear of war and hope in quiet talks are just as good reasons to say nothing fiery. Tell what Robinson heard when he asked West Berliners himself, so that the diplomat's claim stands against something."
+  },
+  "check": {
+   "of": "92775f4bacf0",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "note": "One word added, and it is right: building began on August 13, 1961 and the dinner was in April 1987, so the Wall had stood about 25 years and 8 months. The key and the sister's story match Robinson's article. Optional polish: 'at least, almost' stumbles a little; 'Almost twenty-six years had not made the Wall any easier to bear for one man at least.' says the same.",
+   "sources": [
+    "https://www.archives.gov/publications/prologue/2007/summer/berlin.html",
+    "https://grokipedia.com/page/Berlin_Wall"
+   ]
+  }
+ }
+}

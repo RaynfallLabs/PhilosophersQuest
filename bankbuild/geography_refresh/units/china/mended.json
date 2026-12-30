@@ -1,0 +1,110 @@
+{
+ "9e0944b47d": {
+  "first": {
+   "question": "Between Baidicheng, in Chongqing, and Yichang, in Hubei, a great river squeezes between cliffs so sheer they look cut with an axe. For centuries teams of trackers on paths along the shore hauled boats upstream with ropes. The poet Li Bai, setting out downstream from Baidicheng, wrote of monkeys crying from both banks as his boat sped past. Which stretch of river is it?",
+   "answer": "the Three Gorges",
+   "choices": [
+    "the Three Gorges",
+    "Tiger Leaping Gorge",
+    "the Yarlung Tsangpo Grand Canyon",
+    "the Nu River gorges"
+   ],
+   "context": "The Three Gorges, the Qutang, the Wu and the Xiling, lie one after another on the Yangtze, and in places boats were still towed up them by hand until the 1970s. Tiger Leaping Gorge cuts through Yunnan on the Jinsha, the upper Yangtze, the Yarlung Tsangpo Grand Canyon lies in south-eastern Tibet, and the Nu River's gorges are in Yunnan."
+  },
+  "first_hash": "8e0b8ba798",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8e0b8ba798",
+    "was": {
+     "question": "Between Baidicheng, in Chongqing, and Yichang, in Hubei, a great river squeezes between cliffs so sheer they look cut with an axe. For centuries teams of trackers on paths along the shore hauled boats upstream with ropes. The poet Li Bai, setting out downstream from Baidicheng, wrote of monkeys crying from both banks as his boat sped past. Which stretch of river is it?",
+     "answer": "the Three Gorges",
+     "choices": [
+      "the Three Gorges",
+      "Tiger Leaping Gorge",
+      "the Yarlung Tsangpo Grand Canyon",
+      "the Nu River gorges"
+     ],
+     "context": "The Three Gorges, the Qutang, the Wu and the Xiling, lie one after another on the Yangtze, and in places boats were still towed up them by hand until the 1970s. Tiger Leaping Gorge cuts through Yunnan on the Jinsha, the upper Yangtze, the Yarlung Tsangpo Grand Canyon lies in south-eastern Tibet, and the Nu River's gorges are in Yunnan."
+    },
+    "why": "Neither China nor the Yangtze was named, only small local places: the stem now places the stretch and the poet, and two choices that named other rivers gave way to two on the Yangtze."
+   },
+   {
+    "round": "p2",
+    "from": "9e0944b47d",
+    "was": {
+     "question": "The Yangtze, China's longest river, breaks through a range of mountains in the middle of the country. There it runs through one deep gap after another, between cliffs so sheer that some say they look cut with an axe. For centuries teams of men on paths along the shore hauled boats upstream with ropes. The poet Li Bai, going downstream there in the 700s, wrote of monkeys crying from both banks as his boat sped past. What is this stretch of the river called?",
+     "answer": "the Three Gorges",
+     "choices": [
+      "the Three Gorges",
+      "Tiger Leaping Gorge",
+      "the First Bend",
+      "the Golden Sand River"
+     ],
+     "context": "The three, the Qutang, the Wu and the Xiling, lie one after another between Baidicheng, in Chongqing, and Yichang, in Hubei, and in places boats were still towed up them by hand until the 1970s. Tiger Leaping Gorge is a single gorge far upstream in Yunnan, too rough for ordinary boats. The First Bend, a sharp turn of the river, is in Yunnan too, and the Golden Sand River, or Jinsha, is a name for the whole upper Yangtze."
+    },
+    "why": "Jinsha ends at Yibin"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Neither China nor the Yangtze is named; Chongqing and Hubei do not tell a grade 7 reader where he is. Say 'in central China, the Yangtze squeezes between cliffs', and that Li Bai was a poet of the 700s."
+  },
+  "check": {
+   "of": "bbaf3d5fb44f",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jinsha_River"
+   ]
+  }
+ },
+ "ca8c2f5077": {
+  "first": {
+   "question": "Along Shanghai's waterfront called the Bund, 52 old buildings line a riverside walk about 1.5 km long. Most were built between 1890 and 1930 as banks, trading houses and consulates for Britain, France, the United States and other powers. Across the water rise the skyscrapers of Pudong, among them the 632 m Shanghai Tower. Which river flows between the two?",
+   "answer": "the Huangpu River",
+   "choices": [
+    "the Huangpu River",
+    "the Yangtze River",
+    "the Qiantang River",
+    "the Pearl River"
+   ],
+   "context": "The Huangpu flows north through Shanghai, dividing Puxi, the old west bank, from Pudong, whose name means 'east of the Huangpu', and it joins the Yangtze's wide estuary at the city's northern edge. The Qiantang reaches the sea at Hangzhou Bay, south of Shanghai, and the Pearl River flows through Guangzhou in the far south."
+  },
+  "first_hash": "79ca897c57",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "79ca897c57",
+    "was": {
+     "question": "Along Shanghai's waterfront called the Bund, 52 old buildings line a riverside walk about 1.5 km long. Most were built between 1890 and 1930 as banks, trading houses and consulates for Britain, France, the United States and other powers. Across the water rise the skyscrapers of Pudong, among them the 632 m Shanghai Tower. Which river flows between the two?",
+     "answer": "the Huangpu River",
+     "choices": [
+      "the Huangpu River",
+      "the Yangtze River",
+      "the Qiantang River",
+      "the Pearl River"
+     ],
+     "context": "The Huangpu flows north through Shanghai, dividing Puxi, the old west bank, from Pudong, whose name means 'east of the Huangpu', and it joins the Yangtze's wide estuary at the city's northern edge. The Qiantang reaches the sea at Hangzhou Bay, south of Shanghai, and the Pearl River flows through Guangzhou in the far south."
+    },
+    "why": "A student is taught that Shanghai stands at the Yangtze's mouth, so the Yangtze fitted: the stem now says that this is a smaller river that joins it, and gives the clue in Pudong's name; the Han takes the Yangtze's place."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The one thing a grade 7 class teaches is that Shanghai stands at the mouth of the Yangtze, so the Yangtze fits. Say that this is a smaller river, which joins the Yangtze just before the sea."
+  },
+  "check": {
+   "of": "99494f3d17d2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Huangpu_River",
+    "https://en.wikipedia.org/wiki/The_Bund",
+    "https://en.wikipedia.org/wiki/Pudong"
+   ]
+  }
+ }
+}

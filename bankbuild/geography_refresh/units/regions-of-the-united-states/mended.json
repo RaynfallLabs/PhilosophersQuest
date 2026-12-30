@@ -1,0 +1,47 @@
+{
+ "5116a692d8": {
+  "first": {
+   "question": "On the five-region map, one region is mostly warm and wet, with long, hot, humid summers and mild winters. At its southern tip spreads the Everglades, a vast marsh nicknamed the river of grass. Which region is it?",
+   "answer": "the Southeast",
+   "choices": [
+    "the Southeast",
+    "the Southwest",
+    "the Midwest",
+    "the Northeast"
+   ],
+   "context": "The Southeast, from Virginia and Kentucky down to Florida and Louisiana, has a warm, wet climate, and the Everglades fill the south of Florida. The Southwest is warm too, but much of it is dry desert."
+  },
+  "first_hash": "2b0fbd6e16",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2b0fbd6e16",
+    "was": {
+     "question": "On the five-region map, one region is mostly warm and wet, with long, hot, humid summers and mild winters. At its southern tip spreads the Everglades, a vast marsh nicknamed the river of grass. Which region is it?",
+     "answer": "the Southeast",
+     "choices": [
+      "the Southeast",
+      "the Southwest",
+      "the Midwest",
+      "the Northeast"
+     ],
+     "context": "The Southeast, from Virginia and Kentucky down to Florida and Louisiana, has a warm, wet climate, and the Everglades fill the south of Florida. The Southwest is warm too, but much of it is dry desert."
+    },
+    "why": "'The five-region map' was used as if known: the stem now says that it is a school map of the United States split into five regions."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'The five-region map' is used as if I knew it already: five regions of what? Say 'On the map that splits the United States into five regions'."
+  },
+  "check": {
+   "of": "74d13cf750f4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://education.nationalgeographic.org/resource/united-states-regions"
+   ]
+  }
+ }
+}

@@ -153,3 +153,32 @@ F42. QUOTATIONS. The Categories ch. 4 (Edghill), examples of the last categories
 
 F43. Correction (fact-check, 2026-12-07): the Stoic thesis that logic is a PART of philosophy came first (Zeno, Chrysippus, 200s BC); the later Peripatetics, Alexander of Aphrodisias among them, answered it by calling logic an instrument, and the title Organon takes their side "in a later dispute" (SEP, Aristotle's Logic; F8). So a context says the Stoics "held instead," never that they "answered."
    https://plato.stanford.edu/entries/aristotle-logic/ ; https://www.redalyc.org/pdf/3798/379835821010.pdf
+
+## Added in the mending (2026-12-27)
+
+F44. THE CONTEST'S HIDDEN PLAN. Topics VIII.1 (Pickard-Cambridge) sorts the questioner's extra premisses, among them "Those which are used to conceal the conclusion," and goes on to "Concealment of one's plan"; VIII.4: "The business of the questioner is so to develop the argument as to make the answerer utter" the most implausible things that follow from his claim, "while that of the answerer is to make it appear that it is not he who is responsible for the absurdity"; VIII.14: "conceal your procedure as darkly as you can." In plain words: the guide tells the player who attacks a claim to hide where he is heading. (Two players, yes-or-no questions, no speeches: F12. Plato had learned philosophy from Socrates: F3.)
+   https://classics.mit.edu/Aristotle/topics.8.viii.html
+
+F45. WHO THE RULE WAS AIMED AT, AND THE WELL. Metaphysics IV.3 (Ross): "all who are carrying out a demonstration reduce it to this as an ultimate belief"; it is "naturally the starting-point even for all the other axioms." IV.4, of the man who denies it: "For he says neither 'yes' nor 'no', but 'yes and no'"; "For why does a man walk to Megara and not stay at home, when he thinks he ought to be walking there? Why does he not walk early some morning into a well or over a precipice, if one happens to be in his way? Why do we observe him guarding against this, evidently because he does not think that falling in is alike good and not good?"; and of one who will say nothing definite, "such a man, as such, is from the start no better than a vegetable."
+   https://classics.mit.edu/Aristotle/metaphysics.4.iv.html
+
+F46. QUOTATION. Heraclitus, Burnet's fragment 81: "We step and do not step into the same rivers; we are and are not." (DK B49a; reported by a late writer.) A wrong choice for the rule of F14, which it seems to deny. (heraclitus-and-parmenides keys the river as Plato reports it.)
+   https://en.wikisource.org/wiki/Early_Greek_Philosophy/Herakleitos_of_Ephesos
+
+F47. WHAT "CAUSE" MEANS. Physics II.3 (Hardie and Gaye): "Knowledge is the object of our inquiry, and men do not think they know a thing till they have grasped the 'why' of it (which is to grasp its primary cause)." In plain words: a cause is an answer to the question "why?", and there are four kinds of answer (F19).
+   https://classics.mit.edu/Aristotle/physics.2.ii.html
+
+F48. WHY FISH HAVE NO EYELIDS. Parts of Animals II.13 (William Ogle): an animal of the air needs eyelids against things that strike the eye; in water such things are few, and "The risk of collision being thus small, nature, who makes nothing in vain, has given no eyelids to fishes."
+   https://classics.mit.edu/Aristotle/parts_animals.2.ii.html
+
+F49. THE CHAIN OF MOVERS. Metaphysics XII.8 (Ross): "that which is moved must be moved by something, and the first mover must be in itself unmovable"; XII.6: "it is impossible that movement should either have come into being or cease to be." Physics VIII.5 (Hardie and Gaye): "it is impossible that there should be an infinite series of movents, each of which is itself moved by something else"; so "there must be some first movent that is not itself moved by anything else." Grokipedia (Unmoved mover): "motion must be eternal, without beginning or end." So the first mover gave no first push at a beginning: the sky has always turned. It is "a living being, eternal, most good" and moves "as being loved" (F30).
+   https://classics.mit.edu/Aristotle/metaphysics.12.xii.html ; https://classics.mit.edu/Aristotle/physics.8.viii.html ; https://grokipedia.com/page/Unmoved_mover
+
+F50. GALILEO'S TEST. Galileo Galilei (1564-1642), Italian scientist, "rolled bronze balls down grooves cut in wooden ramps, timing their descent with a water clock," and "observed no significant difference in acceleration between heavier and lighter objects when air resistance was minimized" (Grokipedia). The balls dropped from the Leaning Tower are "likely legendary" (same page), so they are not told.
+   https://grokipedia.com/page/Galileo_Galilei
+
+F51. ARISTOTLE CUT OPEN ANIMALS (setting only). He "conducted extensive dissections on numerous animal species" (Grokipedia, Aristotle's biology; aristotle-who-studied-everything F7 and F53, whose unit keys the facts about his studies). SEP (Aristotle's Biology): "explanation by reference to goals and functions is the primary form of causal explanation in biology."
+   https://plato.stanford.edu/entries/aristotle-biology/ ; https://grokipedia.com/page/Aristotle's_biology
+
+F52. QUOTATION. The living sky. Aristotle, On the Heavens II.2 (Stocks): "the heaven is animate and possesses a principle of movement"; II.12: "we have been thinking of the stars as mere bodies" and "entirely inanimate; but should rather conceive them as enjoying life and action." So the sky can be moved as a living thing is, by what it loves (F30).
+   https://classics.mit.edu/Aristotle/heavens.2.ii.html

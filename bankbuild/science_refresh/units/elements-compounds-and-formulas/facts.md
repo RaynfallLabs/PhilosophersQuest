@@ -112,3 +112,12 @@ F25. Dalton's theory as taught: "Atoms of one element cannot be converted into a
 
 F26. Later chemists found that the atoms of one element can differ in mass: an isotope "differs in the number of neutrons in its nucleus, leading to variations in atomic mass". "80 of the first 82 elements in the periodic table possess at least one stable isotope" (Grokipedia), and only 26 elements have a single one (Wikipedia, Monoisotopic element), gold-197 among them; so most elements' atoms come in more than one weight, while gold's are all alike (F21).
     https://grokipedia.com/page/Isotope ; https://en.wikipedia.org/wiki/Monoisotopic_element
+
+## Added at the mending (2026-12-30)
+
+F27. What Proust measured, from his own paper ("Researches on Copper", Annales de chimie 32, 26-54, 1799, in translation). Copper "dissolved in sulfuric or nitric acids and precipitated by the carbonates of soda or potash" gave the same weight every time: 100 pounds of copper "invariably gives 180 pounds of green copper carbonate", made up of copper 100, oxygen 25, carbonic acid 46 and water 10. The natural mineral was malachite from Aragon, in Spain: 100 grains, heated, left 71 grains of black oxide, 69 after 2 parts of foreign earth were set aside, which "correspond to 99 of artificial carbonate". By those figures copper is about 55 parts in 100 of both. He wrote of "these ever-invariable proportions, these constant attributes, which characterize true compounds of art or of nature."
+    https://web.lemoyne.edu/GIUNTA/proust.html
+    CORRECTION to F18: the "about 5:1:4" of copper, carbon and oxygen is a textbook figure worked out from the plain formula CuCO3. It is not what Proust found: his green carbonate held water, and his own numbers come to about 8 parts copper to 1 of carbon and 5 of oxygen. Do not give 5:1:4 as his result.
+
+F28. The argument: Berthollet held (from about 1801) that substances could combine over a whole range of proportions, depending on the conditions; the two men's exchanges in print ran until about 1807, and Berzelius, in 1811-1812, joined Proust's law to Dalton's atoms and gave Proust the credit. Proust's copper paper of 1799 came before most of this, and many earlier chemists had taken fixed proportions for granted, so do not say that he compared the samples in order to answer Berthollet.
+    https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/proust-joseph-louis ; https://en.wikipedia.org/wiki/Joseph_Proust

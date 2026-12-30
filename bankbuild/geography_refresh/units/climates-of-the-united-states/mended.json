@@ -1,0 +1,64 @@
+{
+ "db76aff01b": {
+  "first": {
+   "question": "California's coast, from San Diego in the south to San Francisco in the north, is famous for its mild weather, kept cooler in summer and warmer in winter by the ocean beside it. Which pattern of rain does the coast have through the year?",
+   "answer": "dry summers and rainy winters",
+   "choices": [
+    "dry summers and rainy winters",
+    "rainy summers and dry winters",
+    "rainy summers and rainy winters",
+    "dry summers and dry winters"
+   ],
+   "context": "About three-quarters of the coast's rain falls from November to March, and July and August pass with almost none, so summer is its dry season. In summer, cool fog often drifts in from the sea instead of rain."
+  },
+  "first_hash": "1d522d5025",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1d522d5025",
+    "was": {
+     "question": "California's coast, from San Diego in the south to San Francisco in the north, is famous for its mild weather, kept cooler in summer and warmer in winter by the ocean beside it. Which pattern of rain does the coast have through the year?",
+     "answer": "dry summers and rainy winters",
+     "choices": [
+      "dry summers and rainy winters",
+      "rainy summers and dry winters",
+      "rainy summers and rainy winters",
+      "dry summers and dry winters"
+     ],
+     "context": "About three-quarters of the coast's rain falls from November to March, and July and August pass with almost none, so summer is its dry season. In summer, cool fog often drifts in from the sea instead of rain."
+    },
+    "why": "The stem spoke only of warmth, never of water: the hills, green in winter and golden brown by the end of summer, now let a kid work out when the rain falls, and the context says why the summer is dry."
+   },
+   {
+    "round": "p2",
+    "from": "db76aff01b",
+    "was": {
+     "question": "California's coast, from San Diego in the south to San Francisco in the north, is famous for mild weather, kept cooler in summer and warmer in winter by the ocean beside it. On many of its hills new grass comes up green in the winter, and by the end of summer it has turned golden brown. Which pattern of rain does the coast have through the year?",
+     "answer": "dry summers and rainy winters",
+     "choices": [
+      "dry summers and rainy winters",
+      "rainy summers and dry winters",
+      "rainy summers and rainy winters",
+      "dry summers and dry winters"
+     ],
+     "context": "About three-quarters of the coast's rain falls from November to March, and that is what turns the hills green. July and August pass with almost none, so the grass dries out. In summer a broad zone of high air pressure over the Pacific keeps most storms away, and cool fog often drifts in from the sea instead of rain."
+    },
+    "why": "state's share, not the coast's"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem speaks only of warmth and never of water, so nothing leads to the rain. Add what a visitor would see: the grass on the coast's hills is brown by August and turns green again around the new year."
+  },
+  "check": {
+   "of": "18d1f2be31ad",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Template:San_Francisco_weatherbox",
+    "https://en.wikipedia.org/wiki/Template:San_Diego_weatherbox"
+   ]
+  }
+ }
+}

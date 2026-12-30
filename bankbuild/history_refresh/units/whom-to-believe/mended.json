@@ -1,0 +1,361 @@
+{
+ "928fcb63fe": {
+  "first": {
+   "question": "The Bayeux Tapestry is a strip of linen about 230 feet long, sewn with pictures in colored wool. It tells how Duke William of Normandy won England in 1066, and it tells the winners' side. No record says who ordered it. But the names sewn beside the pictures include two men of no fame, Wadard and Vital. In 1086 the Domesday Book, a list of who held England's land, shows men with those names in Kent, both holding land from the same great landowner. Who was it?",
+   "answer": "Bishop Odo, William's half brother",
+   "choices": [
+    "Count Eustace, William's ally",
+    "Queen Edith, Harold's sister",
+    "Bishop Odo, William's half brother",
+    "Queen Matilda, William's wife"
+   ],
+   "context": "The clue points to Odo, bishop of Bayeux in Normandy. Most historians think that he ordered the Tapestry, and that Wadard and Vital were his own men. He is in it four times himself, once waving a club at Hastings to hearten the young soldiers. It shows Harold swearing an oath to William, which makes him look like an oath-breaker when he takes the crown. An old French legend gave the work to Queen Matilda. It helps to ask of any picture of the past who paid for it."
+  },
+  "first_hash": "3753f08af0",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3753f08af0",
+    "was": {
+     "question": "The Bayeux Tapestry is a strip of linen about 230 feet long, sewn with pictures in colored wool. It tells how Duke William of Normandy won England in 1066, and it tells the winners' side. No record says who ordered it. But the names sewn beside the pictures include two men of no fame, Wadard and Vital. In 1086 the Domesday Book, a list of who held England's land, shows men with those names in Kent, both holding land from the same great landowner. Who was it?",
+     "answer": "Bishop Odo, William's half brother",
+     "choices": [
+      "Count Eustace, William's ally",
+      "Queen Edith, Harold's sister",
+      "Bishop Odo, William's half brother",
+      "Queen Matilda, William's wife"
+     ],
+     "context": "The clue points to Odo, bishop of Bayeux in Normandy. Most historians think that he ordered the Tapestry, and that Wadard and Vital were his own men. He is in it four times himself, once waving a club at Hastings to hearten the young soldiers. It shows Harold swearing an oath to William, which makes him look like an oath-breaker when he takes the crown. An old French legend gave the work to Queen Matilda. It helps to ask of any picture of the past who paid for it."
+    },
+    "why": "The stem never said that the landowner probably ordered the work, and nothing but a guess chose him. It now asks that, and gives two more clues (he finished the cathedral, he is in the pictures four times); Count Robert, a live rival, takes Queen Edith's place."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give one more pointer to the man, such as that the pictures show him again and again in places where other tellers of the story leave him out, or that the tapestry was kept in his own cathedral. By the stem alone William's wife or his ally could hold the land."
+  },
+  "check": {
+   "of": "6289a3d4d89a",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Checked: Odo in the pictures four times, the cathedral his work, held there to the 1700s, Wadard and Vital tenants of his in Domesday. The bishop-and-cathedral clue is reasoning, not a tell.",
+   "sources": [
+    "https://grokipedia.com/page/Bayeux_Tapestry",
+    "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+    "https://en.wikipedia.org/wiki/Vital_of_Bayeux",
+    "https://en.wikipedia.org/wiki/Odo_of_Bayeux"
+   ]
+  }
+ },
+ "532c3ce336": {
+  "first": {
+   "question": "Popes had long pointed to a document called the Donation of Constantine. In it Constantine, a Roman emperor of the 300s, gave the pope the rule of Rome and all the West. Lorenzo Valla, an Italian scholar, showed in 1440 that it was a forgery. Valla worked for a king who was at war with the pope, so he had a reason to attack it, but his proof still stands. What gave the forgery away?",
+   "answer": "Its words came from a later time",
+   "choices": [
+    "Its ink came from a later time",
+    "Its seal came from a later time",
+    "Its handwriting came from a later time",
+    "Its words came from a later time"
+   ],
+   "context": "Valla knew how Romans of Constantine's day wrote, and this was not their Latin. The document spoke of satraps, a title Roman officials did not have, and it named Constantinople before there was a city of that name. It had probably been made in the 700s. Who gains is a reason to look harder. Valla's king gained from the proof, but a proof must be judged by itself. In 1447 another pope, Nicholas V, brought Valla to Rome and gave him work."
+  },
+  "first_hash": "8f8a2bf639",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "8f8a2bf639",
+    "was": {
+     "question": "Popes had long pointed to a document called the Donation of Constantine. In it Constantine, a Roman emperor of the 300s, gave the pope the rule of Rome and all the West. Lorenzo Valla, an Italian scholar, showed in 1440 that it was a forgery. Valla worked for a king who was at war with the pope, so he had a reason to attack it, but his proof still stands. What gave the forgery away?",
+     "answer": "Its words came from a later time",
+     "choices": [
+      "Its ink came from a later time",
+      "Its seal came from a later time",
+      "Its handwriting came from a later time",
+      "Its words came from a later time"
+     ],
+     "context": "Valla knew how Romans of Constantine's day wrote, and this was not their Latin. The document spoke of satraps, a title Roman officials did not have, and it named Constantinople before there was a city of that name. It had probably been made in the 700s. Who gains is a reason to look harder. Valla's king gained from the proof, but a proof must be judged by itself. In 1447 another pope, Nicholas V, brought Valla to Rome and gave him work."
+    },
+    "why": "Seal, ink and handwriting all fitted, and the reader asked which words they were. The stem now shows Valla's skill and one of the words, and keys what it proved; new choices, key changed from 'Its words came from a later time'."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Valla was a master of old Latin and had only the text to go by, or give one of the words that no Roman of the 300s would have used. A late seal or a late handwriting fits the stem as it is."
+  },
+  "check": {
+   "of": "84ac83d86e27",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Both quotations match Coleman's translation word for word ('together with all our satraps'; 'Whoever heard of satraps being mentioned in the councils of the Romans?'). Valla himself says that Constantine was baptized and a Christian, so that choice is false.",
+   "sources": [
+    "https://history.hanover.edu/texts/vallapart2.html"
+   ]
+  }
+ },
+ "7fc78d382f": {
+  "first": {
+   "question": "Griots are the singers who keep West Africa's past by heart and hand it down in their families. One of them, Mamadou Kouyaté, told the Epic of Sundiata to a historian, who printed it in 1960. He promised that \"royal griots do not know what lying is.\" Yet his tale has sorcerers in it, and one of its heroes is the founder of his own family. What else, besides the griots' songs, shows that Sundiata was a real king?",
+   "answer": "A history written in North Africa",
+   "choices": [
+    "A travel book by a man who met him",
+    "A tomb with his name cut in it",
+    "A history written in North Africa",
+    "A letter that he sent to Cairo"
+   ],
+   "context": "Ibn Khaldun, a historian born in Tunis, wrote in the later 1300s of a king of Mali called Mari Jata who beat the Susu people. His account has no sorcerers. The songs and the book agree on the king and his war, so most historians accept those. Ibn Battuta did visit Mali and write of it, but a hundred years after Sundiata. The founder of the griot's family is Balla Fasséké, Sundiata's own griot. His great deeds in the tale need more care, because the teller was proud of him."
+  },
+  "first_hash": "05c15af3cb",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "05c15af3cb",
+    "was": {
+     "question": "Griots are the singers who keep West Africa's past by heart and hand it down in their families. One of them, Mamadou Kouyaté, told the Epic of Sundiata to a historian, who printed it in 1960. He promised that \"royal griots do not know what lying is.\" Yet his tale has sorcerers in it, and one of its heroes is the founder of his own family. What else, besides the griots' songs, shows that Sundiata was a real king?",
+     "answer": "A history written in North Africa",
+     "choices": [
+      "A travel book by a man who met him",
+      "A tomb with his name cut in it",
+      "A history written in North Africa",
+      "A letter that he sent to Cairo"
+     ],
+     "context": "Ibn Khaldun, a historian born in Tunis, wrote in the later 1300s of a king of Mali called Mari Jata who beat the Susu people. His account has no sorcerers. The songs and the book agree on the king and his war, so most historians accept those. Ibn Battuta did visit Mali and write of it, but a hundred years after Sundiata. The founder of the griot's family is Balla Fasséké, Sundiata's own griot. His great deeds in the tale need more care, because the teller was proud of him."
+    },
+    "why": "The stem never said who Sundiata was or when he lived, and the traveler, the tomb and the letter all fitted. It now places him, says that nobody wrote of him in his lifetime and that Mali traded north across the desert; three live rivals from other lands replace the old ones."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says who Sundiata was or when he lived. Say: 'Sundiata founded the empire of Mali about 1235. No grave or writing of his has been found, and the famous travelers came a century later.' Without that, the traveler, the tomb and the letter all fit."
+  },
+  "check": {
+   "of": "13743a76fb7b",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "Ibn Khaldun is the earliest outside written source; no record of Sundiata's own time is known. The three wrong sources are all false for Sundiata.",
+   "sources": [
+    "https://grokipedia.com/page/Sundiata_Keita"
+   ]
+  }
+ },
+ "3c46a18da6": {
+  "first": {
+   "question": "Marco Polo told his travels to Rustichello of Pisa, a writer of King Arthur tales, when both were prisoners in Genoa in 1298. The book never mentions tea or the bound feet of Chinese women, and some people have doubted that Marco ever reached China. In 1941 a Chinese scholar found an order given by the Khan's government in 1290. Historians count it among the best evidence that Marco was there. What did they find in it?",
+   "answer": "The names of three men he sailed with",
+   "choices": [
+    "His own name in Chinese writing",
+    "The wages the Khan had paid him",
+    "A list of the gifts he had brought",
+    "The names of three men he sailed with"
+   ],
+   "context": "The order is about food for a voyage. It names three envoys of the ruler of Persia, and Marco's book gives the same three names in the same order. He said that he had sailed with them when they took a bride home to their ruler. The order says nothing of Marco, and no Chinese record is known for certain to name him. One story in his book is an empty boast: it says that the Polos helped the Khan to take the great city of Xiangyang, which fell before they came, to machines built by engineers from Persia. But a small, dull detail that a stranger could hardly have known can be strong evidence."
+  },
+  "first_hash": "3d80a33dda",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3d80a33dda",
+    "was": {
+     "question": "Marco Polo told his travels to Rustichello of Pisa, a writer of King Arthur tales, when both were prisoners in Genoa in 1298. The book never mentions tea or the bound feet of Chinese women, and some people have doubted that Marco ever reached China. In 1941 a Chinese scholar found an order given by the Khan's government in 1290. Historians count it among the best evidence that Marco was there. What did they find in it?",
+     "answer": "The names of three men he sailed with",
+     "choices": [
+      "His own name in Chinese writing",
+      "The wages the Khan had paid him",
+      "A list of the gifts he had brought",
+      "The names of three men he sailed with"
+     ],
+     "context": "The order is about food for a voyage. It names three envoys of the ruler of Persia, and Marco's book gives the same three names in the same order. He said that he had sailed with them when they took a bride home to their ruler. The order says nothing of Marco, and no Chinese record is known for certain to name him. One story in his book is an empty boast: it says that the Polos helped the Khan to take the great city of Xiangyang, which fell before they came, to machines built by engineers from Persia. But a small, dull detail that a stranger could hardly have known can be strong evidence."
+    },
+    "why": "The stem hid that Marco's book names the envoys, so his own name or his wages looked like better proof. The match is now told, and the question asks what the reader asked: why three other men's names prove anything about Marco. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Marco's book tells of sailing home with the Khan's envoys and names them, and that no Chinese paper is known to name Marco himself. As it stands, his own name or his wages would be better proof than the answer."
+  },
+  "check": {
+   "of": "aaffa6e12909",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "De Rachewiltz bears out the order of 1290, the same three names in the same order, Marco's lack of Chinese and the missing tea.",
+   "sources": [
+    "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/fe1bf9ee-966a-4edb-bce8-ee815c4f311a/content"
+   ]
+  }
+ },
+ "9b359b8959": {
+  "first": {
+   "question": "Africans built the stone city of Great Zimbabwe, and Gertrude Caton-Thompson, who dug there in 1929, proved it from what lay in the ground. But white settlers ruled the country, which they called Rhodesia. Its officials did not want people to hear that black Africans had built such a city. In 1970 the government made a rule about what official books could say. What was the rule?",
+   "answer": "To leave it in doubt who the builders were",
+   "choices": [
+    "To name the Phoenicians as the builders",
+    "To name the Arabs as the builders",
+    "To leave it in doubt who the builders were",
+    "To leave the ruins out of them altogether"
+   ],
+   "context": "Caton-Thompson had found African pottery and nothing to show foreign builders. No official book was to say for certain that Africans had built the city. The rule did not prove Caton-Thompson wrong. It only made a settled question look open, and that helped to defend white rule. Peter Garlake, the inspector of the country's old monuments, would not go along and left the country. When someone says that a matter is in doubt, ask to see the evidence for the doubt."
+  },
+  "first_hash": "18e08e1334",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "18e08e1334",
+    "was": {
+     "question": "Africans built the stone city of Great Zimbabwe, and Gertrude Caton-Thompson, who dug there in 1929, proved it from what lay in the ground. But white settlers ruled the country, which they called Rhodesia. Its officials did not want people to hear that black Africans had built such a city. In 1970 the government made a rule about what official books could say. What was the rule?",
+     "answer": "To leave it in doubt who the builders were",
+     "choices": [
+      "To name the Phoenicians as the builders",
+      "To name the Arabs as the builders",
+      "To leave it in doubt who the builders were",
+      "To leave the ruins out of them altogether"
+     ],
+     "context": "Caton-Thompson had found African pottery and nothing to show foreign builders. No official book was to say for certain that Africans had built the city. The rule did not prove Caton-Thompson wrong. It only made a settled question look open, and that helped to defend white rule. Peter Garlake, the inspector of the country's old monuments, would not go along and left the country. When someone says that a matter is in doubt, ask to see the evidence for the doubt."
+    },
+    "why": "All four rules would have served the officials. The rule and its motive are now told in the stem, and the question keys what the rule was meant to hide: who built the city. The wrong choices are the false builders once claimed. Key changed."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four rules would serve officials who did not want Africans named. Say that by then nearly every scholar agreed with Caton-Thompson, so that the government could not claim that other builders had been proved; or give the rule and ask what it was meant to hide."
+  },
+  "check": {
+   "of": "25d0c2e27b86",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "The order of 1970, the wall height (11 m), Caton-Thompson's finding and the three false builders are all borne out. The stem's motive (settlers said that Africans could build nothing great) points to the key by reasoning only.",
+   "sources": [
+    "https://www.ebsco.com/research-starters/history/history-censorship-zimbabwe",
+    "https://grokipedia.com/page/Great_Zimbabwe"
+   ]
+  }
+ },
+ "94cbffe5ca": {
+  "first": {
+   "question": "Ibn Battuta came home to Morocco after about twenty-five years of travel and told the court about the sultan of Delhi, in India. The courtiers whispered that he must be a liar. But a minister warned the historian Ibn Khaldun not to throw out a story just because he had never seen such a thing himself. Ibn Khaldun wrote down what Ibn Battuta had told them. What had the sultan done?",
+   "answer": "Shot coins into the crowd from catapults",
+   "choices": [
+    "Shot coins into the crowd from catapults",
+    "Paved the road to his palace with silver",
+    "Given a horse to every beggar in the city",
+    "Kept tame lions on both sides of his throne"
+   ],
+   "context": "Ibn Battuta's own book says that the catapults rode on elephants. The minister told of a boy brought up in a prison, who had seen no animal but rats and so took a sheep for a kind of rat. Not every page of Ibn Battuta's book tells what he saw. He told his story to a court writer, who filled out the pages on Damascus and Mecca from an older traveler's book and did not say so. A source can be right in one place and borrowed in another."
+  },
+  "first_hash": "57e7c4c9b1",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "57e7c4c9b1",
+    "was": {
+     "question": "Ibn Battuta came home to Morocco after about twenty-five years of travel and told the court about the sultan of Delhi, in India. The courtiers whispered that he must be a liar. But a minister warned the historian Ibn Khaldun not to throw out a story just because he had never seen such a thing himself. Ibn Khaldun wrote down what Ibn Battuta had told them. What had the sultan done?",
+     "answer": "Shot coins into the crowd from catapults",
+     "choices": [
+      "Shot coins into the crowd from catapults",
+      "Paved the road to his palace with silver",
+      "Given a horse to every beggar in the city",
+      "Kept tame lions on both sides of his throne"
+     ],
+     "context": "Ibn Battuta's own book says that the catapults rode on elephants. The minister told of a boy brought up in a prison, who had seen no animal but rats and so took a sheep for a kind of rat. Not every page of Ibn Battuta's book tells what he saw. He told his story to a court writer, who filled out the pages on Damascus and Mecca from an older traveler's book and did not say so. A source can be right in one place and borrowed in another."
+    },
+    "why": "All four royal wonders were equally wild, and nobody could reason to the coins. The coins are now told in the stem, with their occasion, and the question keys what the minister's story of the boy meant. Key changed."
+   },
+   {
+    "round": "p1",
+    "from": "0720c184a7",
+    "was": {
+     "question": "Ibn Battuta came home to Morocco after about twenty-five years of travel. He told the court that the sultan of Delhi, in India, had bags of coins shot into the crowd from catapults whenever he came home from a journey. Men at court said in whispers that Ibn Battuta must be lying, and Ibn Khaldun, a young historian, doubted him too. A minister answered with a story. A boy grew up in a prison with his father and saw no animals there but rats. When his father told him what a sheep was, the boy was sure that it was a kind of rat. What was the minister warning Ibn Khaldun not to do?",
+     "answer": "Call a thing false because he had never seen it",
+     "choices": [
+      "Repeat a story before he had checked it",
+      "Trust a man who had been away so long",
+      "Call a thing false because he had never seen it",
+      "Laugh at a man who was older than he was"
+     ],
+     "context": "Ibn Khaldun wrote both stories down in his great book on history. Ibn Battuta's own book says that the catapults rode on elephants. Not every page of that book tells what he saw himself, for the court writer who took down his story filled out the pages on Damascus and Mecca from an older traveler's book and did not say so. A source can be right in one place and borrowed in another."
+    },
+    "why": "he had written no history yet (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices are equally wild, and nothing points to one. Tell the scene (the sultan coming home to his city from a journey, crowds out to meet him, wanting to show how open-handed he was), or tell the coins and ask instead what the minister's advice to Ibn Khaldun teaches a historian."
+  },
+  "check": {
+   "of": "5465b7fa6e47",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_16.htm"
+   ]
+  }
+ },
+ "7d2e391354": {
+  "first": {
+   "question": "Diego de Landa, a Spanish friar, burned Maya books at Maní in 1562, 27 of them by the usual count. Only four Maya books, called the Maya codices, are known today. Yet Landa also asked a Maya helper to draw the sign for each letter of the alphabet, and he put the list in a book. The helper had drawn signs for syllables, not letters. In 1952 Yuri Knorozov, a scholar in Russia, saw this, and people began to read Maya writing again. The helper had also written out a whole sentence for Landa. What does it say?",
+   "answer": "I do not want to",
+   "choices": [
+    "The books are gone",
+    "God sees everything",
+    "I do not want to",
+    "This is our writing"
+   ],
+   "context": "When Landa asked for the letter B, he said \"be,\" so the helper drew the sign for the sound be. The sentence is ma in kati, and some scholars think that the helper was tired of the questions. Landa had burned the books because he thought them full of lies of the devil, and that same summer he had Maya people tortured to make them confess to praying to their old gods. His list was lost until the 1860s, and then scholars could make little use of it until Knorozov saw what the signs in the list were."
+  },
+  "first_hash": "12cb105a0e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "12cb105a0e",
+    "was": {
+     "question": "Diego de Landa, a Spanish friar, burned Maya books at Maní in 1562, 27 of them by the usual count. Only four Maya books, called the Maya codices, are known today. Yet Landa also asked a Maya helper to draw the sign for each letter of the alphabet, and he put the list in a book. The helper had drawn signs for syllables, not letters. In 1952 Yuri Knorozov, a scholar in Russia, saw this, and people began to read Maya writing again. The helper had also written out a whole sentence for Landa. What does it say?",
+     "answer": "I do not want to",
+     "choices": [
+      "The books are gone",
+      "God sees everything",
+      "I do not want to",
+      "This is our writing"
+     ],
+     "context": "When Landa asked for the letter B, he said \"be,\" so the helper drew the sign for the sound be. The sentence is ma in kati, and some scholars think that the helper was tired of the questions. Landa had burned the books because he thought them full of lies of the devil, and that same summer he had Maya people tortured to make them confess to praying to their old gods. His list was lost until the 1860s, and then scholars could make little use of it until Knorozov saw what the signs in the list were."
+    },
+    "why": "The helper's sentence was an odd quotation that nobody could reach, and 'The books are gone' fitted better. The question now asks what matters, why Landa's list was no alphabet, with the clue of 'be' in the stem; the sentence moves to the context. Key changed."
+   },
+   {
+    "round": "p1",
+    "from": "7d2e391354",
+    "was": {
+     "question": "Diego de Landa, a Spanish friar in Mexico, burned many books of the Maya people in 1562, because he thought them full of lies of the devil. In time no one was left who could read Maya writing. But Landa had also asked a Maya helper to draw the Maya sign for each letter of the Spanish alphabet, and he put the list in a book. For the letter B he said \"be,\" as Spaniards do. Scholars who tried to use the list as an alphabet got nowhere. In 1952 Yuri Knorozov, a scholar in Russia, saw what the list really was, and people began to read Maya writing again. What had the helper drawn?",
+     "answer": "Signs for the sounds that he heard",
+     "choices": [
+      "Signs that he made up to fool Landa",
+      "Signs from another people's writing",
+      "Signs for the names of the Maya gods",
+      "Signs for the sounds that he heard"
+     ],
+     "context": "Landa wanted letters, but these Maya signs stand for whole syllables. When he said \"be,\" the helper drew the sign for the sound be. The helper also wrote one whole sentence for him, ma in kati, \"I do not want to,\" and some scholars think that the man was tired of the questions. In that same summer of 1562 Landa had Maya people tortured to make them confess to praying to their old gods. Only four Maya books are known today."
+    },
+    "why": "letters stand for sounds too; the syllable is the point (reader)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "An odd quotation that no class teaches, and 'The books are gone' fits the stem better. Say that the friar kept pressing the helper, who grew tired of being told to write; or ask the thing that matters: why Landa's list did not work as an alphabet."
+  },
+  "check": {
+   "of": "c2e5d7781cd9",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Wikipedia's page on the list says that Landa had two Maya helpers; \"a Maya helper\" (old text) is not false.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/De_Landa_alphabet",
+    "https://en.wikipedia.org/wiki/Diego_de_Landa"
+   ]
+  }
+ }
+}

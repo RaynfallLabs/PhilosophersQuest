@@ -27,7 +27,7 @@
   {
    "tier": 5,
    "topic": "the-cell-cycle",
-   "question": "Partway through mitosis, a cell's chromosomes line up across its middle. Each chromosome is now two identical halves, and spindle fibres reaching from opposite ends of the cell take hold of one half each. The cell waits in this stage, metaphase, until every chromosome is held from both ends, and a single loose one can keep it waiting. What does the wait guard against?",
+   "question": "Partway through mitosis, a cell's chromosomes line up across its middle. Each chromosome is now two identical halves, and spindle fibers reaching from opposite ends of the cell take hold of one half each. The cell waits in this stage, metaphase, until every chromosome is held from both ends, and a single loose one can keep it waiting. What does the wait guard against?",
    "answer": "A new cell getting both copies of a chromosome",
    "choices": [
     "A new cell getting both copies of a chromosome",
@@ -35,7 +35,7 @@
     "Two chromosomes trading pieces of their DNA",
     "A break in the DNA being passed on"
    ],
-   "context": "Each chromosome was copied in interphase, and in anaphase its two copies are pulled to opposite ends of the cell, so only when every chromosome is held from both ends does each new cell get one copy of each. Moving on too soon can leave one new cell with an extra chromosome and the other one short, an error common in tumour cells. A cell's size and any broken DNA are weighed at other checks, before the DNA is copied or before mitosis begins, and trading pieces belongs to meiosis, not mitosis; in telophase a nucleus forms round each set.",
+   "context": "Each chromosome was copied in interphase, and in anaphase its two copies are pulled to opposite ends of the cell, so only when every chromosome is held from both ends does each new cell get one copy of each. Moving on too soon can leave one new cell with an extra chromosome and the other one short, an error common in tumor cells. A cell's size and any broken DNA are weighed at other checks, before the DNA is copied or before mitosis begins, and trading pieces belongs to meiosis, not mitosis; in telophase a nucleus forms round each set.",
    "facts": [
     "F2",
     "F6",
@@ -50,15 +50,15 @@
   {
    "tier": 5,
    "topic": "the-cell-cycle",
-   "question": "At the end of its division, an animal cell is pinched in two as a ring of protein fibres tightens round its waist like a drawstring. A cell in the growing tip of an onion root is enclosed in a cell wall. Once its nucleus has divided, how does that cell split in two?",
-   "answer": "It builds a new wall from the centre outward",
+   "question": "At the end of its division, an animal cell is pinched in two as a ring of protein fibers tightens round its waist like a drawstring. A cell in the growing tip of an onion root is enclosed in a cell wall. Once its nucleus has divided, how does that cell split in two?",
+   "answer": "It builds a new wall from the center outward",
    "choices": [
-    "It builds a new wall from the centre outward",
+    "It builds a new wall from the center outward",
     "It grows a new wall inward from its old one",
     "It pinches in, drawing its wall in with it",
     "It buds off a small new cell through its wall"
    ],
-   "context": "Small sacs from the Golgi apparatus gather in the middle of the cell and fuse into a cell plate, which spreads outward until it meets the old wall and becomes a new wall between the two daughter cells. The wall is too stiff to be pinched in, and the water pressure inside a plant cell pushes back as well, so the new wall starts at the centre, not at the old wall. This last step, cytokinesis, leaves two cells with identical nuclei.",
+   "context": "Small sacs from the Golgi apparatus gather in the middle of the cell and fuse into a cell plate, which spreads outward until it meets the old wall and becomes a new wall between the two daughter cells. The wall is too stiff to be pinched in, and the water pressure inside a plant cell pushes back as well, so the new wall starts at the center, not at the old wall. This last step, cytokinesis, leaves two cells with identical nuclei.",
    "facts": [
     "F11"
    ],
@@ -67,22 +67,23 @@
   {
    "tier": 5,
    "topic": "the-cell-cycle",
-   "question": "Many chemotherapy drugs, given to fight cancer, also harm healthy parts of the body. Patients often lose their hair while taking them, and their bone marrow makes fewer new blood cells. Why are the hair roots and the marrow hit?",
+   "question": "Many chemotherapy drugs, given to fight cancer, travel in the blood all through the body, wherever the cancer is. They kill a cell by ruining its DNA as the cell copies it, or by jamming the fibers that pull its chromosomes apart. They harm healthy parts of the body too. Patients often lose their hair while taking them, and their bone marrow makes fewer new blood cells. Why are the hair roots and the marrow hit so hard?",
    "answer": "Their cells divide again and again",
    "choices": [
     "Their cells divide again and again",
-    "Their cells soak up and store the drug",
-    "Their cells take in the most blood",
+    "Their cells lie closest to the cancer",
+    "Their cells are the oldest in the body",
     "Their cells no longer obey signals to stop"
    ],
-   "context": "Such drugs work by stopping cells from dividing, so they strike the healthy tissues that make new cells all the time as well as the cancer: the hair roots, the lining of the gut, renewed every few days, and the marrow, which must replace red blood cells that last only about four months. Mitosis gives the body the cells it needs to grow, mend wounds and replace worn ones, though most nerve cells and heart muscle cells never divide again once they mature. Ignoring the signals to stop is the mark of cancer cells, not of healthy marrow.",
+   "context": "A cell copies its DNA and parts its chromosomes when it is going to split in two, so these drugs strike hardest at tissues that make new cells all the time: the cancer, but also the hair roots, the lining of the gut, renewed every few days, and the marrow, which must replace red blood cells that last only about four months. Mitosis gives the body the cells it needs to grow, mend wounds and replace worn ones, though most nerve cells and heart muscle cells never divide again once they mature. Ignoring the signals to stop is the mark of cancer cells, not of healthy marrow.",
    "facts": [
     "F12",
     "F13",
     "F14",
     "F15",
     "F16",
-    "F31"
+    "F31",
+    "F36"
    ],
    "grade_note": "Ninth graders learn that the body needs mitosis to grow, repair and replace worn cells, and that many cancer treatments work by stopping cell division."
   },
@@ -109,19 +110,21 @@
   {
    "tier": 5,
    "topic": "the-cell-cycle",
-   "question": "John Gurdon aimed ultraviolet light at a frog's egg to destroy its nucleus, then put in its place the nucleus of a gut cell from a feeding tadpole; a few such eggs grew into swimming tadpoles. The gut cells came from tadpoles with a mutation that leaves one nucleolus in each nucleus, where normal frogs have two; the eggs came from normal frogs. The new tadpoles' cells had one. Critics doubted his 1962 result. Which doubt did the single nucleolus settle?",
+   "question": "John Gurdon, at Oxford, wanted to know whether a cell that has already turned into gut still holds the instructions for a whole animal. Many biologists thought that a cell loses some of those instructions for good as it specializes. He aimed ultraviolet light at a frog's egg to destroy its nucleus, then put in its place the nucleus of a gut cell from a feeding tadpole, and a few such eggs grew into swimming tadpoles. His gut cells carried a mark. They came from tadpoles with a mutation that leaves just one nucleolus, a dark spot that shows under a microscope, in each nucleus. Normal frogs have two, and the eggs came from normal frogs. The new tadpoles' cells had one. Critics raised several doubts about his 1962 result. Which one did the single nucleolus settle?",
    "answer": "That the egg's own nucleus had built the tadpole",
    "choices": [
     "That the egg's own nucleus had built the tadpole",
-    "That a stray unspecialised cell gave the nucleus",
+    "That a stray unspecialized cell gave the nucleus",
     "That only a rare few gut nuclei could do it",
     "That the light had harmed the rest of the egg"
    ],
-   "context": "Tadpoles carrying the donor's mark had been built by the gut cell's nucleus, not by any part of the egg's own that had lived through the light. The mark could not show that the gut cell had been fully specialised, for a stray unspecialised cell from the same tadpole would carry it too, so a team in Basel later did the experiment with the nucleus of a white blood cell making antibodies, and again got tadpoles. Gurdon shared the 2012 Nobel Prize with Shinya Yamanaka for showing that mature cells can be reprogrammed.",
+   "context": "Tadpoles carrying the donor's mark had been built by the gut cell's nucleus, not by any part of the egg's own that had lived through the light. So a gut cell's nucleus did still hold what a whole tadpole needs. The mark could not show that the gut cell had been fully specialized, for a stray unspecialized cell from the same tadpole would carry it too, so a team in Basel later did the experiment with the nucleus of a white blood cell making antibodies, and again got tadpoles. Gurdon shared the 2012 Nobel Prize with Shinya Yamanaka for showing that mature cells can be reprogrammed.",
    "facts": [
+    "F18",
     "F20",
     "F21",
-    "F23"
+    "F23",
+    "F37"
    ],
    "grade_note": "Ninth graders learn what a stem cell can become and what a control in an experiment rules out, and Gurdon's marked frogs are the classic case of both."
   },
@@ -170,7 +173,7 @@
   {
    "tier": 5,
    "topic": "the-cell-cycle",
-   "question": "Normal cells taken from an animal's tissue and grown in a dish of food spread and divide until they cover the bottom in a single layer, each touching its neighbours. There they stop, though food remains. Cells taken from a cancer are grown in the same way. What do they usually do?",
+   "question": "Normal cells taken from an animal's tissue and grown in a dish of food spread and divide until they cover the bottom in a single layer, each touching its neighbors. There they stop, though food remains. Cells taken from a cancer are grown in the same way. What do they usually do?",
    "answer": "Go on dividing, and pile up over one another",
    "choices": [
     "Go on dividing, and pile up over one another",
@@ -178,7 +181,7 @@
     "Stop at a single layer, but reach it sooner",
     "Stop at a single layer of much larger cells"
    ],
-   "context": "Normal cells stop dividing once they are crowded, but cancer cells usually lose this check and grow over one another, which is what a cancer is: cell division that no longer stops when it should. Cancer cells often divide quickly, and they can ignore the signals that tell a cell to die, but what marks them out is that they do not stop when there are enough of them. In the body the same failure piles extra cells into a tumour, a crowd of cells, not a layer of swollen ones.",
+   "context": "Normal cells stop dividing once they are crowded, but cancer cells usually lose this check and grow over one another, which is what a cancer is: cell division that no longer stops when it should. Cancer cells often divide quickly, and they can ignore the signals that tell a cell to die, but what marks them out is that they do not stop when there are enough of them. In the body the same failure piles extra cells into a tumor, a crowd of cells, not a layer of swollen ones.",
    "facts": [
     "F29",
     "F30",

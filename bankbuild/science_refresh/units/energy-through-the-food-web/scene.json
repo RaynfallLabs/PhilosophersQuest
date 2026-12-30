@@ -1,0 +1,156 @@
+{
+ "736100af8a": {
+  "retell": "Food chains seldom have more than four or five levels. What keeps them short?",
+  "guessed": [],
+  "could_be": [
+   "most energy is lost at each level, so little is left at the top"
+  ],
+  "fits": {
+   "Too little energy is left for another level": "could be",
+   "The atoms in food are used up along the way": "no, because atoms are not used up",
+   "Each level destroys most of the energy it eats": "no, because energy is not destroyed",
+   "The top predators hold most of the energy": "no, because they hold the least"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "44568db950": {
+  "retell": "Ecologists number the feeding steps of a forest and leave out the fungi and bacteria that rot things; I must say why.",
+  "guessed": [
+   "that decomposers feed on the dead remains of every step"
+  ],
+  "could_be": [
+   "they feed on dead matter from every step, so they fit no single one",
+   "they are too small to count",
+   "nothing eats them"
+  ],
+  "fits": {
+   "They hold too little energy to be counted": "no, because rotters in a forest are many and hold plenty",
+   "They feed on dead matter from every level": "could be: a step number needs one kind of food and they eat from all steps",
+   "They pass no energy on to other living things": "no, unless nothing eats a mushroom or a worm full of bacteria, and things do",
+   "They feed only on dead leaves and fallen wood": "no, because they rot dead animals too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "d99b4db3e0": {
+  "retell": "A camper eats berries, then a plant-eating rabbit; at which feeding level is he each time?",
+  "guessed": [
+   "whether the levels are counted from the plants as level one"
+  ],
+  "could_be": [
+   "primary consumer with the berries, secondary consumer with the rabbit",
+   "level two and then level three"
+  ],
+  "fits": {
+   "Primary consumer at both meals": "no, because the rabbit is itself a consumer",
+   "Secondary consumer at both meals": "no, because berries are a producer's",
+   "Primary consumer, then secondary consumer": "could be: plant first, then a plant eater",
+   "Secondary consumer, then tertiary consumer": "no, because berries put him only one step above plants"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "5ba2ee766f": {
+  "retell": "Rabbits eat grass and foxes eat rabbits; by the rule of thumb for energy passed up, what share of the grass's energy gets to the foxes?",
+  "guessed": [
+   "nothing; I must know the ten percent rule"
+  ],
+  "could_be": [
+   "about one percent"
+  ],
+  "fits": {
+   "About a fifth": "no, because a tenth of a tenth is not a fifth",
+   "About a thousandth": "no, because that would take three steps",
+   "About a tenth": "no, because that is only as far as the rabbits",
+   "About a hundredth": "could be: a tenth of a tenth"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "959a5dc5a2": {
+  "retell": "A rabbit absorbs energy from its food all its life; where does most of that end up?",
+  "guessed": [
+   "nothing; the wording rules out what it does not absorb"
+  ],
+  "could_be": [
+   "given off as heat as its body works",
+   "in the fox that eats it",
+   "in its own flesh"
+  ],
+  "fits": {
+   "Passed back to the grass through the soil": "no, because soil gets matter back and not energy",
+   "Used for living, then given off as heat": "could be: keeping alive uses most of it",
+   "Turned into matter as the rabbit grows": "no, because energy does not become matter and growth takes little",
+   "Stored in its body until a fox eats it": "no, because only a small part is stored"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "e8080abfe1": {
+  "retell": "Two like hunting birds share a marsh, one eating seed-eating mice and one eating insect-eating frogs; which can the marsh feed more of?",
+  "guessed": [
+   "that the plants feeding each chain give about the same energy"
+  ],
+  "could_be": [
+   "the mouse-eaters, one step nearer the plants"
+  ],
+  "fits": {
+   "The mouse-catchers, as mice eat plants": "could be: one step fewer loses less energy",
+   "The same number, as the birds are alike in size": "no, because size is alike but the food is not",
+   "The frog-catchers, as frogs eat animals": "no, because an extra step loses energy",
+   "The same number, as both kinds of bird eat meat": "no, because what counts is how many steps up the meat is"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "f5ada8e3b6": {
+  "retell": "Grass feeds grasshoppers, which feed songbirds, which feed hawks; would all the grasshoppers or all the songbirds weigh more?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "all the grasshoppers"
+  ],
+  "fits": {
+   "The songbirds, as each outweighs many grasshoppers": "no, because it is the total that counts",
+   "The grasshoppers, as there are so many more of them": "could be: about ten times as much a level down",
+   "About the same, as each bird eats its own weight": "no, because that would mean nothing is lost",
+   "The songbirds, as they take in the grasshoppers' energy": "no, because most of that energy is burned off"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "d700b0ef21": {
+  "retell": "One oak feeds 2,000 insects that feed fewer birds. By count the oak is the smallest level; which is widest when it is drawn by energy?",
+  "guessed": [],
+  "could_be": [
+   "The oak, the producer level",
+   "The insects (the tempting wrong one)"
+  ],
+  "fits": {
+   "The insects": "no, because insects hold less energy than the tree that feeds them, though there are more of them",
+   "The birds": "no, because they are at the top",
+   "The tree": "yes: the producer holds the most energy",
+   "All three alike": "no, because energy is lost at each step"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ }
+}

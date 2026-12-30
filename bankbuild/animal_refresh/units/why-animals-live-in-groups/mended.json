@@ -1,0 +1,373 @@
+{
+ "591bfd0dee": {
+  "first": {
+   "question": "Andrew King's team strapped GPS packs onto 46 sheep and onto a sheepdog, then tracked every animal second by second as the dog ran at the flock. The flock as a whole moved off, away from the dog. What did the tracks show each sheep doing as it went?",
+   "answer": "Pushing in toward the middle of the flock",
+   "choices": [
+    "Pushing in toward the middle of the flock",
+    "Running straight from the dog, ignoring the others",
+    "Keeping its usual distance from its neighbours",
+    "Following the sheep running just ahead of it"
+   ],
+   "context": "Each sheep kept pushing in toward the middle, so the fleeing flock folded in on itself, as W. D. Hamilton's 'selfish herd' predicted in 1971: each animal tries to put others between itself and danger, and a herd forms with no teamwork at all. Hamilton had pictured each animal heading for its nearest neighbour, but the sheep seemed to head for the centre of the whole flock. A sheepdog does not mean to eat the sheep, but their response was so steady that the team took it as a fair model of prey fleeing a hunter."
+  },
+  "first_hash": "6f54f722b2",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "6f54f722b2",
+    "was": {
+     "question": "Andrew King's team strapped GPS packs onto 46 sheep and onto a sheepdog, then tracked every animal second by second as the dog ran at the flock. The flock as a whole moved off, away from the dog. What did the tracks show each sheep doing as it went?",
+     "answer": "Pushing in toward the middle of the flock",
+     "choices": [
+      "Pushing in toward the middle of the flock",
+      "Running straight from the dog, ignoring the others",
+      "Keeping its usual distance from its neighbours",
+      "Following the sheep running just ahead of it"
+     ],
+     "context": "Each sheep kept pushing in toward the middle, so the fleeing flock folded in on itself, as W. D. Hamilton's 'selfish herd' predicted in 1971: each animal tries to put others between itself and danger, and a herd forms with no teamwork at all. Hamilton had pictured each animal heading for its nearest neighbour, but the sheep seemed to head for the centre of the whole flock. A sheepdog does not mean to eat the sheep, but their response was so steady that the team took it as a fair model of prey fleeing a hunter."
+    },
+    "why": "The stem never said what was being tested, and running straight from the dog fitted as well. It now gives Hamilton's idea, tells what the tracks showed, and asks what the middle is worth to a sheep. KEY CHANGED (from the move to its reason)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what they wanted to know: does a sheep simply run from the dog, or does it use the others as a shield? Then tell that each one pushed toward the middle and ask what it gains there. As told, following the one in front or running straight from the dog fits at least as well."
+  },
+  "check": {
+   "of": "a29fec75150c",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scientificamerican.com/article/lambs-on-the-lam-selfish-herd/",
+    "https://www.sciencedaily.com/releases/2012/07/120723134627.htm",
+    "https://www.discovermagazine.com/geometry-proves-sheep-are-selfish-jerks-4642"
+   ]
+  }
+ },
+ "ba81dec40c": {
+  "first": {
+   "question": "Ocean skaters are insects that live on the surface of the sea, and off the Galápagos Islands fish strike at them from below. William Foster and John Treherne counted the strikes on skater groups of many sizes, from lone insects to big crowds. How did the number of strikes on a whole group change as the group grew?",
+   "answer": "It hardly changed with the group's size",
+   "choices": [
+    "It hardly changed with the group's size",
+    "It rose as fast as the group grew",
+    "It rose, but more slowly than the group",
+    "It fell as the group grew larger"
+   ],
+   "context": "The fish struck a big group about as often as a lone skater, so each insect's own share of the danger shrank as its group grew: the dilution effect. Because the fish come from below, where the skaters cannot see them, more eyes could not explain the result, and Foster and Treherne could measure dilution on its own for the first time."
+  },
+  "first_hash": "8c7037ed6c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8c7037ed6c",
+    "was": {
+     "question": "Ocean skaters are insects that live on the surface of the sea, and off the Galápagos Islands fish strike at them from below. William Foster and John Treherne counted the strikes on skater groups of many sizes, from lone insects to big crowds. How did the number of strikes on a whole group change as the group grew?",
+     "answer": "It hardly changed with the group's size",
+     "choices": [
+      "It hardly changed with the group's size",
+      "It rose as fast as the group grew",
+      "It rose, but more slowly than the group",
+      "It fell as the group grew larger"
+     ],
+     "context": "The fish struck a big group about as often as a lone skater, so each insect's own share of the danger shrank as its group grew: the dilution effect. Because the fish come from below, where the skaters cannot see them, more eyes could not explain the result, and Foster and Treherne could measure dilution on its own for the first time."
+    },
+    "why": "All four patterns could be argued. The stem now tells the pattern (as many strikes on a crowd as on a lone insect, from fish they cannot see) and asks why each insect is safer; the wrong choices are the other textbook reasons, each shut out by what was counted. KEY CHANGED (from the pattern to what it means)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four patterns can be argued and nothing told about the fish settles it. Tell that a group drew about as many strikes whether it was small or large, and ask what that meant for each single skater (its own risk falls as the crowd grows)."
+  },
+  "check": {
+   "of": "03eb5b264554",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.biologists.com/jeb/article/220/24/4551/18773/Safety-in-numbers",
+    "https://www.nature.com/articles/293466a0"
+   ]
+  }
+ },
+ "96e47907b4": {
+  "first": {
+   "question": "Brian Bertram watched wild ostriches feeding in Kenya's Tsavo West park, some alone and some in groups of two to four. For each bird he timed how much of its feeding time it spent with its head up, looking around instead of pecking. How did a bird's head-up time depend on its group?",
+   "answer": "Each looked up less, the bigger its group",
+   "choices": [
+    "Each looked up less, the bigger its group",
+    "Each looked up more, the bigger its group",
+    "Each looked up about as much in any group",
+    "One bird in each group kept watch for all"
+   ],
+   "context": "An ostrich spent less of its time with its head up the bigger its group, mostly by lifting it less often, and the heads came up at moments a predator could not predict. Bertram concluded that feeding together made the group as a whole only a little harder to surprise, but made each bird's own risk far smaller. Many birds, mammals and fish look up less in bigger groups, though not every kind does."
+  },
+  "first_hash": "e685386dc9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e685386dc9",
+    "was": {
+     "question": "Brian Bertram watched wild ostriches feeding in Kenya's Tsavo West park, some alone and some in groups of two to four. For each bird he timed how much of its feeding time it spent with its head up, looking around instead of pecking. How did a bird's head-up time depend on its group?",
+     "answer": "Each looked up less, the bigger its group",
+     "choices": [
+      "Each looked up less, the bigger its group",
+      "Each looked up more, the bigger its group",
+      "Each looked up about as much in any group",
+      "One bird in each group kept watch for all"
+     ],
+     "context": "An ostrich spent less of its time with its head up the bigger its group, mostly by lifting it less often, and the heads came up at moments a predator could not predict. Bertram concluded that feeding together made the group as a whole only a little harder to surprise, but made each bird's own risk far smaller. Many birds, mammals and fish look up less in bigger groups, though not every kind does."
+    },
+    "why": "It never said what the birds look up for, and a single lookout for all still fitted. The stem now says why a head goes up and that every bird took its own looks, tells what Bertram found, and asks how it can work. KEY CHANGED (from the pattern to its reason)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the birds look up for: lions can creep up on an ostrich whose head is down in the grass, and any bird that sees one runs. And say that each bird raised its head in its own time, or 'one bird kept watch for all' still stands."
+  },
+  "check": {
+   "of": "30027191bae2",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ostrichrdi.blogfa.com/post/69",
+    "https://en.wikipedia.org/wiki/Vigilance_(behavioural_ecology)"
+   ]
+  }
+ },
+ "8ec6211833": {
+  "first": {
+   "question": "Starlings gather over Rome on winter evenings in flocks of hundreds or thousands that swerve as one. Andrea Cavagna's team filmed such flocks with matched cameras and rebuilt them bird by bird in three dimensions. Which birds does each starling respond to as the flock turns?",
+   "answer": "Its six or seven nearest, however far",
+   "choices": [
+    "Its six or seven nearest, however far",
+    "Every bird within about a metre of it",
+    "The one or two birds flying just ahead",
+    "Every bird it can see in the flock"
+   ],
+   "context": "Each starling responds to a fixed number of neighbours, about six or seven, rather than to every bird within a set distance. In the team's computer models this rule usually kept a flock whole when an attack spread it out or squeezed it together, while a rule based on distance left stragglers behind."
+  },
+  "first_hash": "b66a4c429c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b66a4c429c",
+    "was": {
+     "question": "Starlings gather over Rome on winter evenings in flocks of hundreds or thousands that swerve as one. Andrea Cavagna's team filmed such flocks with matched cameras and rebuilt them bird by bird in three dimensions. Which birds does each starling respond to as the flock turns?",
+     "answer": "Its six or seven nearest, however far",
+     "choices": [
+      "Its six or seven nearest, however far",
+      "Every bird within about a metre of it",
+      "The one or two birds flying just ahead",
+      "Every bird it can see in the flock"
+     ],
+     "context": "Each starling responds to a fixed number of neighbours, about six or seven, rather than to every bird within a set distance. In the team's computer models this rule usually kept a flock whole when an attack spread it out or squeezed it together, while a rule based on distance left stragglers behind."
+    },
+    "why": "Nothing told a count of birds from a distance, and no class teaches the number. The stem now tells the odd finding and the computer test that shows what it is good for, and asks why the other rule fails. KEY CHANGED (from the number to its use)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the finding that settles it: 'Some flocks flew packed tight and others spread thin, yet each held together equally well, and a bird took its cue from no more others in the one than in the other.' Nothing in the stem tells a count from a distance, and no class teaches the number."
+  },
+  "check": {
+   "of": "53ab32a361fc",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://arxiv.org/pdf/0709.1916",
+    "https://ar5iv.arxiv.org/html/1107.0604"
+   ]
+  }
+ },
+ "476699b166": {
+  "first": {
+   "question": "Craig Packer's team followed lionesses hunting on Tanzania's Serengeti and worked out how much food each one got in hunting groups of different sizes, in the lean dry season when prey was scarce. Which group sizes did best for each lioness?",
+   "answer": "Alone, or five or six together",
+   "choices": [
+    "Alone, or five or six together",
+    "Two, three or four together",
+    "The more together, the better",
+    "Every size did about as well"
+   ],
+   "context": "In the lean season a lioness did best hunting on her own or in a group of five or six, and worse in between; when prey was plentiful, group size made little difference. Yet lionesses in small prides usually hunt in as big a group as they can, so Packer's team argued that lions live together for other reasons too: mothers pool their cubs and guard them against strange males, and bigger prides win fights over ground. The paper's title sums it up: food is not enough."
+  },
+  "first_hash": "66de88c2ea",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "66de88c2ea",
+    "was": {
+     "question": "Craig Packer's team followed lionesses hunting on Tanzania's Serengeti and worked out how much food each one got in hunting groups of different sizes, in the lean dry season when prey was scarce. Which group sizes did best for each lioness?",
+     "answer": "Alone, or five or six together",
+     "choices": [
+      "Alone, or five or six together",
+      "Two, three or four together",
+      "The more together, the better",
+      "Every size did about as well"
+     ],
+     "context": "In the lean season a lioness did best hunting on her own or in a group of five or six, and worse in between; when prey was plentiful, group size made little difference. Yet lionesses in small prides usually hunt in as big a group as they can, so Packer's team argued that lions live together for other reasons too: mothers pool their cubs and guard them against strange males, and bigger prides win fights over ground. The paper's title sums it up: food is not enough."
+    },
+    "why": "The oddest of four answers, with no reason given. The stem now tells the odd finding and the two sorts of prey, and asks why the middle sizes do worst; each wrong choice would make one lioness or six do worst instead. KEY CHANGED (from the sizes to the reason)."
+   },
+   {
+    "round": "p21",
+    "from": "ba60ad9153",
+    "was": {
+     "question": "Craig Packer's team watched lionesses on Tanzania's Serengeti day and night, and worked out how much meat each one got in the dry season, when prey is scarce. A lioness that hunted by herself ate about as well as one in a group of five or six. Those that hunted in twos, threes and fours ate less than either. A warthog is small enough for a single lioness to catch. A grown African buffalo weighs several times as much as she does, and it can kill a lion. Why did lionesses do worst in groups of two to four?",
+     "answer": "Too many to share a warthog, too few to kill a buffalo",
+     "choices": [
+      "Too many to share a warthog, too few to kill a buffalo",
+      "Too many to creep up unseen on a warthog or a buffalo",
+      "Too few to keep hyenas away from a warthog or a buffalo",
+      "Too many mouths to feed, even on a whole buffalo"
+     ],
+     "context": "It takes about five lionesses to bring down a buffalo, and a warthog does not go far among three. When prey was plentiful, group size made little difference. Yet lionesses in small prides usually hunt in as big a group as they can, even when each eats less for it. So Packer's team argued that lions live together for more than food: mothers pool their cubs and guard them against strange males, and bigger prides win fights over ground. The numbers rest on only 39 stretches of watching, and Packer has said that he wished for ten times as many."
+    },
+    "why": "the reason is his reading; source says enough, not needed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the reasons that lead there: 'One lioness can catch a warthog and need not share it. It takes many to pull down a buffalo, which feeds them all. A few together must share the small prey and cannot bring down the large.' Nothing in the stem lets me choose between the four, and the answer only raises the real question."
+  },
+  "check": {
+   "of": "bc77b72fb09e",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://lioncenter.umn.edu/our-work/lion-research/evolution-group-living",
+    "https://reflectionsonpaperspast.com/?p=1627"
+   ]
+  }
+ },
+ "699063ff8e": {
+  "first": {
+   "question": "Because a big pack splits each moose more ways, a wolf in it would seem to get less meat than one hunting with a single partner. John Vucetich's team studied 27 years of wolf kills on Isle Royale, in Lake Superior, and argued that big packs do best for each wolf after all. Why, by their reckoning?",
+   "answer": "They lose less of each kill to ravens",
+   "choices": [
+    "They lose less of each kill to ravens",
+    "They can guard their kills from bears",
+    "They make more kills for each wolf",
+    "They waste less effort on failed chases"
+   ],
+   "context": "Ravens gather at every wolf kill, often within a minute of the moose's death, and carry off meat the whole time the wolves feed. By the team's reckoning a pair of wolves loses about 37 percent of a moose to them and a pack of six only about 17 percent; counted without the ravens, a wolf would do best hunting with just one partner."
+  },
+  "first_hash": "c882280544",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c882280544",
+    "was": {
+     "question": "Because a big pack splits each moose more ways, a wolf in it would seem to get less meat than one hunting with a single partner. John Vucetich's team studied 27 years of wolf kills on Isle Royale, in Lake Superior, and argued that big packs do best for each wolf after all. Why, by their reckoning?",
+     "answer": "They lose less of each kill to ravens",
+     "choices": [
+      "They lose less of each kill to ravens",
+      "They can guard their kills from bears",
+      "They make more kills for each wolf",
+      "They waste less effort on failed chases"
+     ],
+     "context": "Ravens gather at every wolf kill, often within a minute of the moose's death, and carry off meat the whole time the wolves feed. By the team's reckoning a pair of wolves loses about 37 percent of a moose to them and a pack of six only about 17 percent; counted without the ravens, a wolf would do best hunting with just one partner."
+    },
+    "why": "Ravens came from nowhere, and all four choices fitted. The stem now tells about the ravens and what they take, and asks why a pair loses more; it says that the moose and the ravens' daily take were the same, which shuts out the other three. KEY CHANGED (from the ravens to why a pair loses more to them)."
+   },
+   {
+    "round": "p21",
+    "from": "699063ff8e",
+    "was": {
+     "question": "Isle Royale lies in Lake Superior, and in winter its wolves live on moose. The bigger a pack, the more ways each moose is split, so biologists wondered why wolves do not simply hunt in pairs. John Vucetich's team saw that the old sums had left out the ravens. These big black birds gather at nearly every kill and carry off meat while the wolves rest. By the team's reckoning a pair of wolves loses about 37 percent of a moose to them, and a pack of six only about 17. In these sums each moose was the same size, and the ravens took the same weight of meat every day, from the pair and from the six alike. Why, then, did the pair lose the larger share?",
+     "answer": "Two wolves need more days to finish a moose",
+     "choices": [
+      "Two wolves need more days to finish a moose",
+      "Two wolves drive off fewer ravens than six",
+      "Two wolves draw a bigger crowd of ravens",
+      "Two wolves bring down smaller moose than six"
+     ],
+     "context": "Six wolves clear a moose sooner than two, so the ravens have fewer days to steal from it. With the ravens left out, a wolf seemed to do best with a single partner. With them counted, it did best in the largest packs on the island. The sums leave some things open: a later study in the Yukon found small packs finishing a moose almost as fast as large ones, and its authors think that ravens take still more from small packs than Vucetich's team allowed."
+    },
+    "why": "worked out, not watched; field work was earlier (1991-92)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how long the meat lasts and who else comes: two wolves need many days to finish a moose, and all that time other animals find the carcass; and say that the island has no bears and that big packs did not make more kills for each wolf. As told, all four choices fit, and ravens come from nowhere."
+  },
+  "check": {
+   "of": "ecf873d43884",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://wrrb.ca/sites/default/files/Vucetich%202004.pdf",
+    "https://agris.fao.org/search/fr/records/65dfc795f125065445a90d4e"
+   ]
+  }
+ },
+ "bf5d5b9e91": {
+  "first": {
+   "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
+   "answer": "In large colonies, but not small ones",
+   "choices": [
+    "In large colonies, but not small ones",
+    "In small colonies, but not large ones",
+    "In large and small colonies alike",
+    "In neither large nor small colonies"
+   ],
+   "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
+  },
+  "first_hash": "f340370cbf",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f340370cbf",
+    "was": {
+     "question": "Swallow bugs suck the blood of cliff swallow nestlings. In Nebraska, Charles and Mary Brown fumigated half the nests in colonies of different sizes to kill the bugs, and left the rest alone. In which colonies did the bugs leave the untreated nestlings lighter and less likely to survive?",
+     "answer": "In large colonies, but not small ones",
+     "choices": [
+      "In large colonies, but not small ones",
+      "In small colonies, but not large ones",
+      "In large and small colonies alike",
+      "In neither large nor small colonies"
+     ],
+     "context": "The number of bugs in a nest rose with the size of the colony, and in big colonies the bugs cost a nestling up to 3.4 grams and cut its chance of surviving by up to half. Comparing fumigated nests with untouched ones in the same colonies showed the bugs were the cause, and cliff swallows in big colonies more often build fresh nests than reuse old ones."
+    },
+    "why": "The stem did not say how the bugs spread, so equal harm everywhere fitted. It now tells how nests and bugs live and that nests in bigger colonies held more bugs; a dead choice is replaced. The 1980s are named, because the same team found the cost much smaller in 2015 to 2019. Key kept."
+   },
+   {
+    "round": "p25",
+    "from": "bf5d5b9e91",
+    "was": {
+     "question": "Cliff swallows build their mud nests packed together under a cliff or a bridge, in colonies of a few nests or of thousands. Swallow bugs hide in the nests and suck the blood of the chicks. They crawl from nest to nest, and they ride from colony to colony on the birds' feet. Charles and Mary Brown studied them in Nebraska in the 1980s. They found that the more nests a colony had, the more bugs there were in each nest. Then, in colonies of many sizes, they sprayed half of the nests to kill the bugs and left the other half alone. In which colonies did chicks in the unsprayed nests end up lighter than chicks in the sprayed ones?",
+     "answer": "In large colonies, but not small ones",
+     "choices": [
+      "In large colonies, but not small ones",
+      "In small colonies, but not large ones",
+      "In large and small colonies alike",
+      "In middle-sized colonies, but no others"
+     ],
+     "context": "In the large colonies the bugs cost a chick up to 3.4 grams and cut its chance of living by up to half. The sprayed nests stood in the same crowded colonies and their chicks did better, so the bugs were to blame and not the crowding alone. When Charles Brown's team ran the same test again in 2015 to 2019, the nests held about as many bugs as before, but the chicks suffered much less. The team thinks that the swallows have evolved to bear the bugs better."
+    },
+    "why": "the stem did not rule the old one out"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how the birds and the bugs live: the mud nests are packed wall to wall under a cliff or bridge, from a few nests to thousands, and the bugs crawl from nest to nest or ride in on visiting birds. Without it, 'large and small alike' fits, and so does the idea that a large colony shares the bugs out."
+  },
+  "check": {
+   "of": "f8a2f10602cc",
+   "round": "k11",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://digitalcommons.unl.edu/natrespapers/470",
+    "https://cliffswallow.org/_files/ugd/1f12c8_94088f1820064c7e82e539a3ad4ce8a6.pdf"
+   ]
+  }
+ }
+}

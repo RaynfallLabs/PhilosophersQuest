@@ -10,22 +10,25 @@
    ],
    "flag": []
   },
-  "1e0d8ebf1a": {
+  "c357038555": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "0fca6592b0": {
+  "49171f2d3d": {
    "fail": [],
    "warn": [],
    "info": [],
    "flag": []
   },
-  "f36a4738e8": {
+  "e1d63e6f2e": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: Total record cost 371 chars > tier 1 hard cap 294 (target 280 + 5%)",
+    "voice: long(58>45)"
+   ],
    "flag": []
   },
   "fe091a9a50": {
@@ -40,7 +43,7 @@
    "info": [],
    "flag": []
   },
-  "04cad2ea8a": {
+  "7b8d8ee26a": {
    "fail": [],
    "warn": [],
    "info": [],

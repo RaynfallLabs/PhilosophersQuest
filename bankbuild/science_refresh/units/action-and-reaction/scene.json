@@ -1,0 +1,153 @@
+{
+ "43801836f9": {
+  "retell": "A swimmer pushes water back with her arms and glides forward. What gives the forward push?",
+  "guessed": [
+   "that the question wants the outside force, not 'her arms'"
+  ],
+  "could_be": [
+   "the water pushing forward on her",
+   "her arms or muscles"
+  ],
+  "fits": {
+   "The water, closing in behind her body": "no, because water closing in behind does not drive her",
+   "The force she stores up with each stroke": "no, because force is not stored up",
+   "The water, pushing on her hands": "could be: she pushes water back and it pushes her forward",
+   "Her arms, pulling on the rest of her body": "no, because a push from inside the body cannot move the whole body by itself"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "ba9070b24f": {
+  "retell": "An apple falls, and it also pulls on Earth. Why is Earth not seen to move?",
+  "guessed": [],
+  "could_be": [
+   "Earth's mass is so great that the same pull hardly moves it"
+  ],
+  "fits": {
+   "Earth's spin holds it firmly in place": "no, because spinning does not hold a thing in place",
+   "Earth is so massive it barely moves": "could be: great mass, tiny movement",
+   "The two pulls cancel each other out": "no, because the pulls act on two different things",
+   "The apple's pull on Earth is far weaker": "no, because the two pulls are equal; tests the third law"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "d1a5b7cb10": {
+  "retell": "A bug hits a truck's windshield. How hard does the bug push on the truck?",
+  "guessed": [
+   "compared with the truck's push on it: not said"
+  ],
+  "could_be": [
+   "exactly as hard as the truck pushes on the bug"
+  ],
+  "fits": {
+   "Just as hard as the truck pushes on it": "could be: equal and opposite",
+   "A bit more weakly than the truck pushes on it": "no, because the pair is always equal",
+   "Far more weakly than the truck pushes on it": "no, because the pair is always equal; the trap being tested",
+   "Not at all, since the bug is far too light": "no, because a push always has its partner"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "c448817c14": {
+  "retell": "Bat pushes ball, ball pushes bat; I must say why the two forces do not cancel.",
+  "guessed": [
+   "that the forces are equal and opposite"
+  ],
+  "could_be": [
+   "they act on two different things"
+  ],
+  "fits": {
+   "Each one acts on a different object": "could be: one force is on the ball and the other on the bat",
+   "Forces pointing opposite ways never cancel": "no, because opposite forces on one thing do cancel",
+   "The bat pushes harder than the ball does": "no, because the two are equal",
+   "The ball pushes back a moment later": "no, because the two happen together"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b07"
+ },
+ "a18dd6a55c": {
+  "retell": "Forces come in pairs; a hammer pushes on a nail; what is the partner force?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the nail's push back on the hammer"
+  ],
+  "fits": {
+   "The nail's push up on the hammer": "could be: the same two things the other way round",
+   "Earth's pull down on the nail": "no, because Earth is a third thing",
+   "The board's push up on the nail": "no, because the board is a third thing",
+   "The hand's push down on the hammer": "no, because the hand is a third thing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b09"
+ },
+ "4e135f42ed": {
+  "retell": "Two skaters stand still on smooth ice holding a rope; the girl pulls and the boy just holds. I am asked what happens to both.",
+  "guessed": [
+   "That the rope pulls her as hard as it pulls him",
+   "That ice hardly holds them back"
+  ],
+  "could_be": [
+   "Both slide toward each other",
+   "Only the boy slides toward the girl"
+  ],
+  "fits": {
+   "Both of them slide toward each other": "could be, and fits: the pull acts on both",
+   "Only she slides, pulling herself to him": "no, because the rope pulls him too",
+   "Only he slides, since he is not pulling": "no, because the rope pulls back on her",
+   "Neither slides, since the two pulls balance": "no, because each pull acts on a different person"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b10"
+ },
+ "bb13d18c67": {
+  "retell": "A drifting spacecraft in empty space fires its rocket backward; what happens to it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it is pushed forward and speeds up"
+  ],
+  "fits": {
+   "It drifts backward, along with the gas": "no, because the push is opposite to the gas",
+   "It speeds up, pushed forward by the gas": "could be; it pushes the gas back and is pushed forward",
+   "It speeds up, but less than it would in air": "no, because air would only hold it back",
+   "It stays put, with no air to push against": "no, because it pushes on its own gas, not on air"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "6c052ec1b2": {
+  "retell": "A girl pushes a door, and it pushes back. When does the door's push start?",
+  "guessed": [],
+  "could_be": [
+   "at the same moment as her push"
+  ],
+  "fits": {
+   "Just after her push, in answer to it": "no, because the pair comes together; the trap being tested",
+   "Once the door starts to swing open": "no, because the push back does not wait on motion",
+   "Once she pushes as hard as she can": "no, because any push has its partner",
+   "The moment she starts to push on it": "could be: both at once"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b05"
+ }
+}

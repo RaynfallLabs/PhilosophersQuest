@@ -1,0 +1,389 @@
+{
+ "9541d95d21": {
+  "first": {
+   "question": "In an article about the great dictionary he was making, one writer said that the true character of a good dictionary is 'to change the common way of thinking.' Who wrote it?",
+   "answer": "Denis Diderot",
+   "choices": [
+    "Denis Diderot",
+    "Voltaire",
+    "Pierre Bayle",
+    "Samuel Johnson"
+   ],
+   "context": "Denis Diderot wrote it in the Encyclopédie's own article 'Encyclopedia' (volume 5, 1755), where he also said that everything must be examined 'without exception and without sparing anyone.' Pierre Bayle's Historical and Critical Dictionary (1697), which Diderot borrowed from, Samuel Johnson's English Dictionary (1755) and Voltaire's Philosophical Dictionary (1764) were the other great dictionaries of the age."
+  },
+  "first_hash": "85384e3f58",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "85384e3f58",
+    "was": {
+     "question": "In an article about the great dictionary he was making, one writer said that the true character of a good dictionary is 'to change the common way of thinking.' Who wrote it?",
+     "answer": "Denis Diderot",
+     "choices": [
+      "Denis Diderot",
+      "Voltaire",
+      "Pierre Bayle",
+      "Samuel Johnson"
+     ],
+     "context": "Denis Diderot wrote it in the Encyclopédie's own article 'Encyclopedia' (volume 5, 1755), where he also said that everything must be examined 'without exception and without sparing anyone.' Pierre Bayle's Historical and Critical Dictionary (1697), which Diderot borrowed from, Samuel Johnson's English Dictionary (1755) and Voltaire's Philosophical Dictionary (1764) were the other great dictionaries of the age."
+    },
+    "why": "All four choices had a famous dictionary and the stem gave no land, date or helpers; the stem now tells how the work was made and that \"dictionary\" means the encyclopedia, and two choices it would have killed (Bayle, Johnson) gave way to two Frenchmen who wrote for it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four men are tied to a great or famous dictionary, and the stem gives no land, no date and no helpers. Say that it was made in Paris from the 1750s, by scores of writers, in many volumes, with trades and machines beside philosophy, and that the crown banned it. And say that 'dictionary' here means an encyclopedia."
+  },
+  "check": {
+   "of": "311ed63cfcbe",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Encyclop%C3%A9die"
+   ]
+  }
+ },
+ "cbb0da0f0a": {
+  "first": {
+   "question": "Jean le Rond d'Alembert, a mathematician and co-editor of the Encyclopédie, wrote its opening essay, the Preliminary Discourse. There he sorted all human knowledge into three great branches by the power of the mind each comes from, a plan he said he owed chiefly to Francis Bacon. Which three powers?",
+   "answer": "Memory, reason and imagination",
+   "choices": [
+    "Reason, spirit and appetite",
+    "Memory, understanding and will",
+    "Memory, reason and imagination",
+    "Knowing, feeling and desiring"
+   ],
+   "context": "In the Preliminary Discourse (1751) d'Alembert made memory the root of history, reason the root of philosophy and imagination the root of the fine arts, and wrote that 'we owe chiefly to Chancellor Bacon' this tree of knowledge. Reason, spirit and appetite are the three parts of the soul in Plato's Republic, memory, understanding and will are Augustine's image of the Trinity in the mind, and knowing, feeling and desiring are the three powers to which Immanuel Kant reduced all the faculties of the soul in his Critique of Judgment (1790)."
+  },
+  "first_hash": "5e91359509",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5e91359509",
+    "was": {
+     "question": "Jean le Rond d'Alembert, a mathematician and co-editor of the Encyclopédie, wrote its opening essay, the Preliminary Discourse. There he sorted all human knowledge into three great branches by the power of the mind each comes from, a plan he said he owed chiefly to Francis Bacon. Which three powers?",
+     "answer": "Memory, reason and imagination",
+     "choices": [
+      "Reason, spirit and appetite",
+      "Memory, understanding and will",
+      "Memory, reason and imagination",
+      "Knowing, feeling and desiring"
+     ],
+     "context": "In the Preliminary Discourse (1751) d'Alembert made memory the root of history, reason the root of philosophy and imagination the root of the fine arts, and wrote that 'we owe chiefly to Chancellor Bacon' this tree of knowledge. Reason, spirit and appetite are the three parts of the soul in Plato's Republic, memory, understanding and will are Augustine's image of the Trinity in the mind, and knowing, feeling and desiring are the three powers to which Immanuel Kant reduced all the faculties of the soul in his Critique of Judgment (1790)."
+    },
+    "why": "The three branches were not named, so two of the threes fitted; the stem now names history, philosophy and the fine arts, and only one three can grow them."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Name the three branches: history, philosophy (which took in the sciences) and the fine arts. Then a reader can match each to its power. Also say that the Encyclopédie was the great French encyclopedia of the 1750s. As it stands, 'memory, understanding and will' fits just as well and the key can only be guessed."
+  },
+  "check": {
+   "of": "a1b740d4e108",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Encyclop%C3%A9die"
+   ]
+  }
+ },
+ "d259d91353": {
+  "first": {
+   "question": "Émilie du Châtelet, a mathematician who lived and worked with Voltaire at Cirey, was pregnant at 42 in 1749 and feared she would not survive the birth. Through her last months she worked long hours to finish one great task, and she died six days after her daughter was born. What had she finished?",
+   "answer": "A French translation of Newton's Principia",
+   "choices": [
+    "A French translation of Mandeville's Fable of the Bees",
+    "A textbook of physics written for her son",
+    "A French translation of Newton's Principia",
+    "An essay on the nature of fire for an Academy prize"
+   ],
+   "context": "Her translation of Newton's Principia, with her own commentary, was printed in 1759, ten years after her death, and it is still the standard French version of Newton's great book. She had translated Mandeville's Fable of the Bees in 1735, entered an essay on fire anonymously for the Academy of Sciences prize of 1737, and written her Foundations of Physics (1740) as a textbook for her son."
+  },
+  "first_hash": "41121c4373",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "41121c4373",
+    "was": {
+     "question": "Émilie du Châtelet, a mathematician who lived and worked with Voltaire at Cirey, was pregnant at 42 in 1749 and feared she would not survive the birth. Through her last months she worked long hours to finish one great task, and she died six days after her daughter was born. What had she finished?",
+     "answer": "A French translation of Newton's Principia",
+     "choices": [
+      "A French translation of Mandeville's Fable of the Bees",
+      "A textbook of physics written for her son",
+      "A French translation of Newton's Principia",
+      "An essay on the nature of fire for an Academy prize"
+     ],
+     "context": "Her translation of Newton's Principia, with her own commentary, was printed in 1759, ten years after her death, and it is still the standard French version of Newton's great book. She had translated Mandeville's Fable of the Bees in 1735, entered an essay on fire anonymously for the Academy of Sciences prize of 1737, and written her Foundations of Physics (1740) as a textbook for her son."
+    },
+    "why": "Her own physics textbook fitted the stem; the stem now says that the task was a famous English book full of mathematics put into French, and every choice is such a book."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A physics textbook for her son fits all that is told. Say that the task was to open another person's hard book to French readers, or that French readers still use her version, and why it mattered to her."
+  },
+  "check": {
+   "of": "cc74e6c84406",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet"
+   ]
+  }
+ },
+ "140eeefee2": {
+  "first": {
+   "question": "Émilie du Châtelet wrote, in a short book printed long after her death, that women are 'excluded by their state from every kind of glory.' Which line did she write in the same book?",
+   "answer": "The love of study is of all the passions the one that contributes most to our happiness.",
+   "choices": [
+    "Everything must be examined, everything stirred up, without exception and without sparing anyone.",
+    "The love of study is of all the passions the one that contributes most to our happiness.",
+    "All our direct knowledge comes down to what we receive through the senses.",
+    "The time will come when the sun shines on earth only on free men, who know no master but their reason."
+   ],
+   "context": "Du Châtelet wrote it in her Reflections on Happiness (written about 1748, printed 1796): study, she said, makes our happiness depend on ourselves alone, and it matters far more to a woman, for whom little else is left. The line on examining everything is Diderot's (the article 'Encyclopedia'), the line on the senses is d'Alembert's (the Preliminary Discourse), and the sun shining only on free men is from Condorcet's last book (1795)."
+  },
+  "first_hash": "51239c64e3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "51239c64e3",
+    "was": {
+     "question": "Émilie du Châtelet wrote, in a short book printed long after her death, that women are 'excluded by their state from every kind of glory.' Which line did she write in the same book?",
+     "answer": "The love of study is of all the passions the one that contributes most to our happiness.",
+     "choices": [
+      "Everything must be examined, everything stirred up, without exception and without sparing anyone.",
+      "The love of study is of all the passions the one that contributes most to our happiness.",
+      "All our direct knowledge comes down to what we receive through the senses.",
+      "The time will come when the sun shines on earth only on free men, who know no master but their reason."
+     ],
+     "context": "Du Châtelet wrote it in her Reflections on Happiness (written about 1748, printed 1796): study, she said, makes our happiness depend on ourselves alone, and it matters far more to a woman, for whom little else is left. The line on examining everything is Diderot's (the article 'Encyclopedia'), the line on the senses is d'Alembert's (the Preliminary Discourse), and the sun shining only on free men is from Condorcet's last book (1795)."
+    },
+    "why": "The stem said neither who she was nor what the book is about, so any bold line fitted; it now gives both and her reason, and all four choices are real lines on what makes people happy."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem says neither who she was nor what the book is about. Say that she was a French noblewoman of the 1700s who put Newton into French, that the book is about how to be happy, and that men could win glory in war or government while one road was left to women. Then the line on study is the one that answers."
+  },
+  "check": {
+   "of": "e11fa6c9a0b1",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://fr.wikisource.org/wiki/R%C3%A9flexions_sur_le_Bonheur",
+    "https://en.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet"
+   ]
+  }
+ },
+ "4c120a741d": {
+  "first": {
+   "question": "Condorcet, a mathematician who had studied under d'Alembert, was outlawed in 1793, during the Terror of the French Revolution. He hid for months in a house in Paris and wrote a book there; days after he left his hiding place he was arrested, and he died in prison. What did that last book argue?",
+   "answer": "Mankind can go on improving, with no limit set to its progress",
+   "choices": [
+    "Mankind can go on improving, with no limit set to its progress",
+    "Mankind's world is already right, its evils part of a greater good",
+    "Mankind's numbers will always outrun its food, so misery remains",
+    "Mankind is being educated by God, as a teacher educates a child"
+   ],
+   "context": "In his Sketch for a Historical Picture of the Progress of the Human Mind (1795), written in hiding, Condorcet argued that 'the perfectibility of man is truly indefinite', limited only by the life of the earth, and tied that progress to the advance of reason and the sciences. Alexander Pope's Essay on Man (1733-34) had held that 'Whatever is, is right', Gotthold Lessing's Education of the Human Race (1780) told history as God's schooling of mankind, from its childhood toward a coming of age in reason, and Thomas Malthus answered Condorcet in 1798 that population outruns food."
+  },
+  "first_hash": "dffdb5bf47",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dffdb5bf47",
+    "was": {
+     "question": "Condorcet, a mathematician who had studied under d'Alembert, was outlawed in 1793, during the Terror of the French Revolution. He hid for months in a house in Paris and wrote a book there; days after he left his hiding place he was arrested, and he died in prison. What did that last book argue?",
+     "answer": "Mankind can go on improving, with no limit set to its progress",
+     "choices": [
+      "Mankind can go on improving, with no limit set to its progress",
+      "Mankind's world is already right, its evils part of a greater good",
+      "Mankind's numbers will always outrun its food, so misery remains",
+      "Mankind is being educated by God, as a teacher educates a child"
+     ],
+     "context": "In his Sketch for a Historical Picture of the Progress of the Human Mind (1795), written in hiding, Condorcet argued that 'the perfectibility of man is truly indefinite', limited only by the life of the earth, and tied that progress to the advance of reason and the sciences. Alexander Pope's Essay on Man (1733-34) had held that 'Whatever is, is right', Gotthold Lessing's Education of the Human Race (1780) told history as God's schooling of mankind, from its childhood toward a coming of age in reason, and Thomas Malthus answered Condorcet in 1798 that population outruns food."
+    },
+    "why": "The stem did not say why he was hunted or what he stood for, so a gloomy sum fitted as well; it now tells both and that the book is hopeful, and Malthus (moved to the context) gave way to Kant, whose view is hopeful too."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say why he was outlawed (he had spoken out against the party in power) and what he had stood for: reason, schooling for all, an end to slavery. Without that a mathematician's gloomy sum about numbers and food fits just as well."
+  },
+  "check": {
+   "of": "96c99357564d",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marquis_de_Condorcet"
+   ]
+  }
+ },
+ "74907ad01a": {
+  "first": {
+   "question": "'Men will never be free until the last king is strangled with the entrails of the last priest' is often pinned on Denis Diderot, and a poem he wrote in 1772 does echo that image. But the image is older: an unlearned man once wished that the great and the nobles be 'hanged, and strangled with the guts of the priests.' Who first wrote that wish down?",
+   "answer": "Jean Meslier",
+   "choices": [
+    "Voltaire",
+    "Baron d'Holbach",
+    "Jean Meslier",
+    "Julien Offray de La Mettrie"
+   ],
+   "context": "Jean Meslier, parish priest of Étrépigny in the Ardennes, set down that wish, and called the words 'rough and coarse', in the secret Testament found in his house after his death in 1729; Diderot's poem Les Éleuthéromanes echoed it, and the short saying is not the poem's wording. Voltaire printed a toned-down extract of Meslier's Testament in 1762, Baron d'Holbach's Good Sense (1772) was long credited to Meslier, and La Mettrie, author of Man a Machine, died in 1751."
+  },
+  "first_hash": "2eb4234bc8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2eb4234bc8",
+    "was": {
+     "question": "'Men will never be free until the last king is strangled with the entrails of the last priest' is often pinned on Denis Diderot, and a poem he wrote in 1772 does echo that image. But the image is older: an unlearned man once wished that the great and the nobles be 'hanged, and strangled with the guts of the priests.' Who first wrote that wish down?",
+     "answer": "Jean Meslier",
+     "choices": [
+      "Voltaire",
+      "Baron d'Holbach",
+      "Jean Meslier",
+      "Julien Offray de La Mettrie"
+     ],
+     "context": "Jean Meslier, parish priest of Étrépigny in the Ardennes, set down that wish, and called the words 'rough and coarse', in the secret Testament found in his house after his death in 1729; Diderot's poem Les Éleuthéromanes echoed it, and the short saying is not the poem's wording. Voltaire printed a toned-down extract of Meslier's Testament in 1762, Baron d'Holbach's Good Sense (1772) was long credited to Meslier, and La Mettrie, author of Man a Machine, died in 1751."
+    },
+    "why": "The key was a name that no class teaches, and three other foes of the priests fitted; the stem now tells who Meslier was and asks how the sentence came to be Diderot's, and each wrong choice clashes with a fact in the stem."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "D'Holbach, La Mettrie and Voltaire were all foes of the priests in the same years, and 'older' gives no date. Say that the writer was himself a country priest who served his village for about forty years and left the book to be found when he died in 1729."
+  },
+  "check": {
+   "of": "4eee8cdc586e",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikiquote.org/wiki/Denis_Diderot"
+   ]
+  }
+ },
+ "42f16bf640": {
+  "first": {
+   "question": "'Either no member of the human race has any true rights, or all have the same; and he who votes against the right of another, whatever that other's religion, colour or sex, has from that moment given up his own.' One writer of the revolutionary age argued this in a plea for the equal rights of women. Who was the writer?",
+   "answer": "Nicolas de Condorcet",
+   "choices": [
+    "Olympe de Gouges",
+    "Nicolas de Condorcet",
+    "Mary Wollstonecraft",
+    "Judith Sargent Murray"
+   ],
+   "context": "Condorcet wrote it in 'On the Admission of Women to the Rights of Citizenship' (1790), and he had written against slavery as early as 1781. Olympe de Gouges published her Declaration of the Rights of Woman in 1791, Mary Wollstonecraft her Vindication of the Rights of Woman in 1792, and Judith Sargent Murray her essay 'On the Equality of the Sexes' in Massachusetts in 1790."
+  },
+  "first_hash": "830433bf2d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "830433bf2d",
+    "was": {
+     "question": "'Either no member of the human race has any true rights, or all have the same; and he who votes against the right of another, whatever that other's religion, colour or sex, has from that moment given up his own.' One writer of the revolutionary age argued this in a plea for the equal rights of women. Who was the writer?",
+     "answer": "Nicolas de Condorcet",
+     "choices": [
+      "Olympe de Gouges",
+      "Nicolas de Condorcet",
+      "Mary Wollstonecraft",
+      "Judith Sargent Murray"
+     ],
+     "context": "Condorcet wrote it in 'On the Admission of Women to the Rights of Citizenship' (1790), and he had written against slavery as early as 1781. Olympe de Gouges published her Declaration of the Rights of Woman in 1791, Mary Wollstonecraft her Vindication of the Rights of Woman in 1792, and Judith Sargent Murray her essay 'On the Equality of the Sexes' in Massachusetts in 1790."
+    },
+    "why": "All four choices had pleaded for women in the same years and nothing was told of the writer; the stem now gives the occasion and who the writer was, and two of the three women gave way to Frenchmen of the age."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four wrote for the rights of women in the same years, and the stem tells nothing of the writer. Say that the writer was a French mathematician and marquis who took the side of the Revolution, and published this in 1790 while the new assembly was giving the vote to men only."
+  },
+  "check": {
+   "of": "9ff0b928a6ac",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marquis_de_Condorcet",
+    "https://plato.stanford.edu/entries/histfem-condorcet/"
+   ]
+  }
+ },
+ "2ce3ea1a0d": {
+  "first": {
+   "question": "Denis Diderot's Letter on the Blind (1749) gave a dying blind mathematician, Nicholas Saunderson, the words 'if you wish me to believe in God, you will have to make me touch him.' That summer Diderot was arrested and held for three months in the fortress of Vincennes, outside Paris. What did he do afterward with his boldest books, such as Rameau's Nephew and D'Alembert's Dream?",
+   "answer": "He left them in manuscript, to be printed after his death",
+   "choices": [
+    "He printed them first in London, beyond the French censors",
+    "He left them in manuscript, to be printed after his death",
+    "He published them, then fled abroad when Paris condemned them",
+    "He had them printed in Amsterdam without his name"
+   ],
+   "context": "In a letter from his cell Diderot had promised that such writings would be his last, and afterward he cut back his open attacks on religion in print. Rameau's Nephew was first printed in 1805, in Goethe's German, and D'Alembert's Dream in 1830, long after his death in 1784; in his lifetime the Dream went out only in the handwritten copies of Grimm's newsletter for a handful of princely subscribers (1782). Voltaire's Letters on the English first came out in London (1733), Rousseau fled France when Paris condemned his Emile (1762), and Baron d'Holbach had his System of Nature printed in Amsterdam without his name (1770)."
+  },
+  "first_hash": "a1ca7e7b4e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a1ca7e7b4e",
+    "was": {
+     "question": "Denis Diderot's Letter on the Blind (1749) gave a dying blind mathematician, Nicholas Saunderson, the words 'if you wish me to believe in God, you will have to make me touch him.' That summer Diderot was arrested and held for three months in the fortress of Vincennes, outside Paris. What did he do afterward with his boldest books, such as Rameau's Nephew and D'Alembert's Dream?",
+     "answer": "He left them in manuscript, to be printed after his death",
+     "choices": [
+      "He printed them first in London, beyond the French censors",
+      "He left them in manuscript, to be printed after his death",
+      "He published them, then fled abroad when Paris condemned them",
+      "He had them printed in Amsterdam without his name"
+     ],
+     "context": "In a letter from his cell Diderot had promised that such writings would be his last, and afterward he cut back his open attacks on religion in print. Rameau's Nephew was first printed in 1805, in Goethe's German, and D'Alembert's Dream in 1830, long after his death in 1784; in his lifetime the Dream went out only in the handwritten copies of Grimm's newsletter for a handful of princely subscribers (1782). Voltaire's Letters on the English first came out in London (1733), Rousseau fled France when Paris condemned his Emile (1762), and Baron d'Holbach had his System of Nature printed in Amsterdam without his name (1770)."
+    },
+    "why": "Printing abroad or without a name fitted as well; the stem now says who he was, that the book put him in prison, what he promised, and that hardly anyone knew the later books existed. The key says the same fact without echoing the stem."
+   },
+   {
+    "round": "q26",
+    "from": "ed04eb7222",
+    "was": {
+     "question": "Denis Diderot, a French writer, brought out a small book in 1749 in which a dying blind man says, \"if you wish me to believe in God, you will have to make me touch him.\" A writer in France could be jailed for such words, and Diderot was. He spent three months locked in the fortress of Vincennes, near Paris, and from there he gave his word that he would bring out no more books of the kind. Yet he went on to write bolder ones still, such as Rameau's Nephew and D'Alembert's Dream. For the rest of his life hardly a reader in France knew that they existed. What had he done with them?",
+     "answer": "He kept them in handwriting and never had them printed",
+     "choices": [
+      "He printed them first in London, beyond the French censors",
+      "He kept them in handwriting and never had them printed",
+      "He published them, then fled abroad when Paris condemned them",
+      "He had them printed in Amsterdam without his name"
+     ],
+     "context": "Rameau's Nephew he seems not to have shown even to his friends. It was first printed in 1805, in a German translation by Goethe, more than twenty years after Diderot died. D'Alembert's Dream went out only in a newsletter copied by hand for a few princes abroad, and was printed in 1830. Other writers had taken other ways around the censors. Voltaire's Letters on the English first came out in London (1733), Baron d'Holbach had his System of Nature printed in Amsterdam without his name (1770), and Rousseau fled France when Paris condemned his Emile (1762)."
+    },
+    "why": "printing abroad could also explain it; the book bore the name of a dead man; exact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Printing in Amsterdam, in London or without a name was what many writers did, so all four choices fit. Say who Diderot was, that the arrest was for the Letter, and what he had to promise the police in order to get out (to publish nothing more of that kind). Then what he did with the bold books follows from the scene."
+  },
+  "check": {
+   "of": "ba74eeff3b75",
+   "round": "k9",
+   "verdict": "pass",
+   "why": "",
+   "note": "Only the card: British spelling.",
+   "sources": [
+    "https://plato.stanford.edu/entries/holbach/",
+    "https://ebooks.mpdl.mpg.de/ebooks/Record/EB000463404"
+   ],
+   "fix": [
+    [
+     "card: that other's faith, colour or sex",
+     "that other's faith, color or sex",
+     "American spelling"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "72720f09ef": {
+  "first": {
+   "question": "Jacob Brown had been sold away to Louisiana as a slave. He was free by November 1865, and he put a notice in a Black newspaper in Philadelphia to find a sister and two uncles. The Freedmen's Bureau, which Congress had set up that year, helped some people travel to lost kin, and thousands of people placed notices like his. Black ministers read them out in church. Besides his kin, whom did Brown name in his notice?",
+   "answer": "The men who had owned them",
+   "choices": [
+    "The dealers who had sold them",
+    "The men who had owned them",
+    "The ministers who had baptized them",
+    "The soldiers who had freed them"
+   ],
+   "context": "Brown named George Fisher of Hardy County, Virginia, and a man called McCoy, and such notices often gave owners' names, to help a reader know the family. People were still placing them in the 1900s, and one historian puts the share who found their kin at perhaps 2 in 100. The Bureau also gave out food, ran hospitals and helped to set up schools."
+  },
+  "first_hash": "01a5f0858e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "01a5f0858e",
+    "was": {
+     "question": "Jacob Brown had been sold away to Louisiana as a slave. He was free by November 1865, and he put a notice in a Black newspaper in Philadelphia to find a sister and two uncles. The Freedmen's Bureau, which Congress had set up that year, helped some people travel to lost kin, and thousands of people placed notices like his. Black ministers read them out in church. Besides his kin, whom did Brown name in his notice?",
+     "answer": "The men who had owned them",
+     "choices": [
+      "The dealers who had sold them",
+      "The men who had owned them",
+      "The ministers who had baptized them",
+      "The soldiers who had freed them"
+     ],
+     "context": "Brown named George Fisher of Hardy County, Virginia, and a man called McCoy, and such notices often gave owners' names, to help a reader know the family. People were still placing them in the 1900s, and one historian puts the share who found their kin at perhaps 2 in 100. The Bureau also gave out food, ran hospitals and helped to set up schools."
+    },
+    "why": "Dealers fitted as well as owners, and the answer only raised the why. That he named the owners is told now, with how slaves were known, and the question asks what good it did; the Bureau moved to the context."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "He 'had been sold away', so the dealers fit as well as the owners, and nothing points to either. Say that he had been apart from his kin for years, that slaves were often known by whose place they lived on, and that readers needed a way to tell which family was meant."
+  },
+  "check": {
+   "of": "2559f10f5275",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The notice bears it out: eight years, George Fisher, two uncles \"owned by McCoy\". He also asked after his sister Louisa's three children, so \"a sister and two uncles\" is a part of it; true as it stands.",
+   "sources": [
+    "https://www.informationwanted.org/items/show/109",
+    "https://en.wikipedia.org/wiki/Family_reunification_ads_after_emancipation"
+   ]
+  }
+ },
+ "f88636d164": {
+  "first": {
+   "question": "Mississippi's lawmakers passed a set of laws for freed people in November 1865, and other Southern states soon wrote their own. They were called the Black Codes. Mississippi's let freed people marry, own goods and go to court. It also said that each of them must have a home or a job by January, with a paper to prove it. A man found without work could be fined, and if he did not pay, the sheriff hired him out to anyone who would. What did the code forbid a freed family to do?",
+   "answer": "Rent a farm in the country",
+   "choices": [
+    "Teach their children to read",
+    "Rent a house in a town",
+    "Take a new family name",
+    "Rent a farm in the country"
+   ],
+   "context": "A family that could rent a farm could work for itself, and the planters wanted workers on their own land. The code also let courts bind the children of poor parents to work without pay, with a former owner first in line to have them. Congress answered with the Civil Rights Act of 1866, passed over President Andrew Johnson's veto, which gave Black citizens the same right as white ones to lease and own land."
+  },
+  "first_hash": "c607d774d5",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c607d774d5",
+    "was": {
+     "question": "Mississippi's lawmakers passed a set of laws for freed people in November 1865, and other Southern states soon wrote their own. They were called the Black Codes. Mississippi's let freed people marry, own goods and go to court. It also said that each of them must have a home or a job by January, with a paper to prove it. A man found without work could be fined, and if he did not pay, the sheriff hired him out to anyone who would. What did the code forbid a freed family to do?",
+     "answer": "Rent a farm in the country",
+     "choices": [
+      "Teach their children to read",
+      "Rent a house in a town",
+      "Take a new family name",
+      "Rent a farm in the country"
+     ],
+     "context": "A family that could rent a farm could work for itself, and the planters wanted workers on their own land. The code also let courts bind the children of poor parents to work without pay, with a former owner first in line to have them. Congress answered with the Civil Rights Act of 1866, passed over President Andrew Johnson's veto, which gave Black citizens the same right as white ones to lease and own land."
+    },
+    "why": "The stem did not say what the lawmakers were after, so a ban on reading or on town houses fitted as well. The planters' loss and the odd rule on renting are told now, and the question asks what the rule was for."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the lawmakers were after: 'The planters had lost their slaves and wanted hands for their cotton fields.' Without it, the ban on teaching children to read is the one I would jump at, since the slave laws had it."
+  },
+  "check": {
+   "of": "92642b291350",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The ban on renting outside the towns is in section 1, and its purpose is as keyed.",
+   "sources": [
+    "https://teachingamericanhistory.org/document/black-codes-of-mississippi/",
+    "https://grokipedia.com/page/Black_Codes_(United_States)"
+   ]
+  }
+ },
+ "53630d99d2": {
+  "first": {
+   "question": "President Andrew Johnson fought Congress over the rights of freed people, and Congress passed 15 laws over his vetoes, a record that still stands. Thaddeus Stevens of Pennsylvania led the fight in the House to remove him. The House voted on February 24, 1868, to impeach him, which means to charge him, and Stevens was so ill at the trial that two men carried him to the Senate in a chair. What had Johnson done three days before the vote?",
+   "answer": "Fired the secretary of war",
+   "choices": [
+    "Fired the secretary of war",
+    "Pardoned Jefferson Davis",
+    "Vetoed a civil rights bill",
+    "Called the army out of the South"
+   ],
+   "context": "Edwin Stanton, the secretary of war, sided with Stevens and the other Radical Republicans in Congress, and Congress had passed a law in 1867 to stop Johnson from dismissing such a man without the Senate's consent. Stanton shut himself up in his office and would not leave. The Senate voted 35 to 19 in May, one vote short of the two-thirds it needed, because Edmund Ross of Kansas and six other Republicans voted to acquit."
+  },
+  "first_hash": "b9326ae44b",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b9326ae44b",
+    "was": {
+     "question": "President Andrew Johnson fought Congress over the rights of freed people, and Congress passed 15 laws over his vetoes, a record that still stands. Thaddeus Stevens of Pennsylvania led the fight in the House to remove him. The House voted on February 24, 1868, to impeach him, which means to charge him, and Stevens was so ill at the trial that two men carried him to the Senate in a chair. What had Johnson done three days before the vote?",
+     "answer": "Fired the secretary of war",
+     "choices": [
+      "Fired the secretary of war",
+      "Pardoned Jefferson Davis",
+      "Vetoed a civil rights bill",
+      "Called the army out of the South"
+     ],
+     "context": "Edwin Stanton, the secretary of war, sided with Stevens and the other Radical Republicans in Congress, and Congress had passed a law in 1867 to stop Johnson from dismissing such a man without the Senate's consent. Stanton shut himself up in his office and would not leave. The Senate voted 35 to 19 in May, one vote short of the two-thirds it needed, because Edmund Ross of Kansas and six other Republicans voted to acquit."
+    },
+    "why": "The law that Johnson broke was missing, and any president might seem free to fire his own man. The law and the firing are told now, and the question asks why it mattered so much: Stanton ran the army that carried out Congress's plan in the South."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Congress had passed a law in 1867, over his veto, to stop him from doing the very thing that he now did, and that the House charged him with breaking it. Without the law, the answer sounds like something any president may do, and pardoning Davis sounds worse."
+  },
+  "check": {
+   "of": "bfdbefa2059d",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "February 21 to 24 is three days; the stem says what he was charged with and does not claim that he broke the law.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Impeachment_of_Andrew_Johnson",
+    "https://www.senate.gov/about/powers-procedures/impeachment/impeachment-johnson.htm"
+   ]
+  }
+ },
+ "19bd9302d4": {
+  "first": {
+   "question": "Black voters in South Carolina helped to send Robert Smalls, who had been a slave, to the state legislature in 1868. Congress passed the 15th Amendment early the next year: no state could deny a citizen the vote \"on account of race, color, or previous condition of servitude.\" Where did the law still keep most Black men from voting when Congress wrote those words?",
+   "answer": "In many Northern states",
+   "choices": [
+    "In most Southern states",
+    "In many Northern states",
+    "In the western territories",
+    "In the nation's capital"
+   ],
+   "context": "Congress had put ten Southern states under the army in 1867 and made them let Black men vote, and it had opened the vote in the territories and in Washington, D.C., but 11 of the 21 Northern states still shut them out. Smalls had won his own freedom in May 1862, when he put on a straw hat like the captain's and took a Confederate steamer past the guns of Charleston to the Union fleet. The amendment ruled out only those three reasons, because Congress had dropped a wider version that would have banned tests of schooling and property too."
+  },
+  "first_hash": "4db0d48841",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "4db0d48841",
+    "was": {
+     "question": "Black voters in South Carolina helped to send Robert Smalls, who had been a slave, to the state legislature in 1868. Congress passed the 15th Amendment early the next year: no state could deny a citizen the vote \"on account of race, color, or previous condition of servitude.\" Where did the law still keep most Black men from voting when Congress wrote those words?",
+     "answer": "In many Northern states",
+     "choices": [
+      "In most Southern states",
+      "In many Northern states",
+      "In the western territories",
+      "In the nation's capital"
+     ],
+     "context": "Congress had put ten Southern states under the army in 1867 and made them let Black men vote, and it had opened the vote in the territories and in Washington, D.C., but 11 of the 21 Northern states still shut them out. Smalls had won his own freedom in May 1862, when he put on a straw hat like the captain's and took a Confederate steamer past the guns of Charleston to the Union fleet. The amendment ruled out only those three reasons, because Congress had dropped a wider version that would have banned tests of schooling and property too."
+    },
+    "why": "The stem spoke of South Carolina alone, so the rest of the South was the likeliest answer. It now says what Congress made the ten beaten states do in 1867, and that every other state still chose for itself; \"states\" rules out the territories and the capital."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells of South Carolina alone, and 'most Black men' can be read as most of all Black men, who lived in the South. Say that in 1867 Congress had made the beaten Southern states let Black men vote, but had no such hold on the states that had stayed in the Union; and ask 'Where could a state still turn Black men away by law?'"
+  },
+  "check": {
+   "of": "15b5bfd8bbbd",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "11 of 21 Northern states, by PBS. Ten Southern states by the act of 1867, and Tennessee on its own, so \"most Southern states\" is false.",
+   "sources": [
+    "https://www.pbs.org/wgbh/americanexperience/features/grant-fifteenth",
+    "https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/fifteenth-amendment-framing-and-ratification",
+    "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/02/19/black-male-suffrage/"
+   ]
+  }
+ },
+ "d19d9279bf": {
+  "first": {
+   "question": "Black men were guarding the courthouse at Colfax, Louisiana, after both parties claimed to have won an election. Christopher Columbus Nash led a white band with a cannon against them on Easter Sunday 1873. The band set the courthouse on fire and killed scores of men, many of whom had given up. The Supreme Court ruled in 1876 that the 14th Amendment bound states and not private men, and the killers went free. Louisiana put up a sign there almost eighty years later. What did it say that the day had marked?",
+   "answer": "The end of carpetbag misrule",
+   "choices": [
+    "The return of honest elections",
+    "The end of army rule in the parish",
+    "A crime that no one paid for",
+    "The end of carpetbag misrule"
+   ],
+   "context": "\"Carpetbagger\" was the insult that white Southerners used for Northerners who came south after the war, and writers who took their side taught well into the 1900s that such men and Black voters had ruined the South. The sign called the day a riot and counted 150 Black dead, while other counts run from about 60 to more than 150. The state took it down in 2021, and a stone in the town now carries the names of 57 of the men."
+  },
+  "first_hash": "b81cdb12ca",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b81cdb12ca",
+    "was": {
+     "question": "Black men were guarding the courthouse at Colfax, Louisiana, after both parties claimed to have won an election. Christopher Columbus Nash led a white band with a cannon against them on Easter Sunday 1873. The band set the courthouse on fire and killed scores of men, many of whom had given up. The Supreme Court ruled in 1876 that the 14th Amendment bound states and not private men, and the killers went free. Louisiana put up a sign there almost eighty years later. What did it say that the day had marked?",
+     "answer": "The end of carpetbag misrule",
+     "choices": [
+      "The return of honest elections",
+      "The end of army rule in the parish",
+      "A crime that no one paid for",
+      "The end of carpetbag misrule"
+     ],
+     "context": "\"Carpetbagger\" was the insult that white Southerners used for Northerners who came south after the war, and writers who took their side taught well into the 1900s that such men and Black voters had ruined the South. The sign called the day a riot and counted 150 Black dead, while other counts run from about 60 to more than 150. The state took it down in 2021, and a stone in the town now carries the names of 57 of the men."
+    },
+    "why": "The key was the wording of a sign, and other lies of the same kind fitted. Its words are told now, with what a carpetbagger was and which party the Black men stood with, and the question asks what the sign meant."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The key is the wording of a sign, and 'the end of army rule' or 'the return of honest elections' would be the same sort of lie. Say that the Black men stood with the Republicans, that white Southerners hated the Northerners who had come south after the war and held office with Black votes, and that the sign took the killers' side."
+  },
+  "check": {
+   "of": "68dfd7cad23f",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "note": "The sign's words are exact. Not new, for the lead: the context tells of 2021 and of a stone set up in 2023, while the config says that nothing after 2016 is told.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Colfax_massacre"
+   ]
+  }
+ },
+ "389a8176ef": {
+  "first": {
+   "question": "Riders of the Ku Klux Klan whipped and murdered Black voters in South Carolina. President Ulysses S. Grant suspended the right to go before a judge, called habeas corpus, in nine counties there in October 1871, and soldiers arrested hundreds of men. Black men made up most of the juries that tried them, and dozens of Klansmen pleaded guilty. Attorney General Amos Akerman came to the state himself and ran the fight. What had he done in the Civil War?",
+   "answer": "Served as a Confederate officer",
+   "choices": [
+    "Led a regiment of Black soldiers",
+    "Sat in the Confederate Congress",
+    "Served as a Confederate officer",
+    "Spied for the Union army"
+   ],
+   "context": "Congress had given Grant the power that April in the Ku Klux Klan Act. Akerman was a Georgia lawyer who had owned eleven slaves and had spoken against leaving the Union; Grant asked him to resign that December, and prosecutors later dropped many of the cases that were left. The Klan was broken in South Carolina, but other armed bands took up its work."
+  },
+  "first_hash": "eea4525021",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "eea4525021",
+    "was": {
+     "question": "Riders of the Ku Klux Klan whipped and murdered Black voters in South Carolina. President Ulysses S. Grant suspended the right to go before a judge, called habeas corpus, in nine counties there in October 1871, and soldiers arrested hundreds of men. Black men made up most of the juries that tried them, and dozens of Klansmen pleaded guilty. Attorney General Amos Akerman came to the state himself and ran the fight. What had he done in the Civil War?",
+     "answer": "Served as a Confederate officer",
+     "choices": [
+      "Led a regiment of Black soldiers",
+      "Sat in the Confederate Congress",
+      "Served as a Confederate officer",
+      "Spied for the Union army"
+     ],
+     "context": "Congress had given Grant the power that April in the Ku Klux Klan Act. Akerman was a Georgia lawyer who had owned eleven slaves and had spoken against leaving the Union; Grant asked him to resign that December, and prosecutors later dropped many of the cases that were left. The Klan was broken in South Carolina, but other armed bands took up its work."
+    },
+    "why": "A leader of Black troops or a spy suited Akerman better by the stem, and a Confederate past only raised the why. The past is told now, and the question asks what he said about it."
+   },
+   {
+    "round": "p10",
+    "from": "389a8176ef",
+    "was": {
+     "question": "Riders of the Ku Klux Klan whipped and murdered Black people in South Carolina to keep them from voting. President Ulysses S. Grant's soldiers arrested hundreds of men in the fall of 1871, and Attorney General Amos Akerman came to the state himself to run the fight. Akerman was a lawyer from Georgia who had owned eleven slaves and had served as a Confederate officer. When the war was lost, he said, men like him felt it to be their duty \"to let Confederate ideas rule us no longer.\" Which idea, one that the Klan still fought for, did he say should go to the grave with slavery?",
+     "answer": "The rule of one race over another",
+     "choices": [
+      "The right of a state to leave the Union",
+      "The duty to put one's own state first",
+      "The rule of one race over another",
+      "The hope of a new war with the North"
+     ],
+     "context": "Akerman's words were \"the subjugation of one race by the other.\" He had spoken against leaving the Union before the war. Grant used a law of April 1871, the Ku Klux Klan Act, to suspend the right to go before a judge, called habeas corpus, in nine counties. Black men made up most of the juries at the trials, and dozens of Klansmen pleaded guilty. Grant asked Akerman to resign that December, and prosecutors later dropped many of the cases that were left. The Klan was broken in South Carolina, but other armed bands took up its work."
+    },
+    "why": "he gave that up too (checker: fail); the same"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say where he came from and that his past was a surprise: he had been a lawyer in Georgia before the war, and few expected such a man to hunt the Klan. And drop the Confederate Congress, which fits just as well as the officer. As told, a spy or a leader of Black troops suits him better."
+  },
+  "check": {
+   "of": "5bce4d39fd60",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "His words are read out in the NPR program just as the stem and the context give them. Both new wrong choices are false for him, and neither is something that the Klan was still fighting for.",
+   "sources": [
+    "https://www.northcountrypublicradio.org/news/npr/nx-s1-5701386/the-man-who-took-on-the-klan"
+   ]
+  }
+ }
+}

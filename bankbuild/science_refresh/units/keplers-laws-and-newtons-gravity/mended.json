@@ -1,0 +1,47 @@
+{
+ "ef8bb89411": {
+  "first": {
+   "question": "Henry Cavendish hung a rod nearly 2 meters long from a thin wire, with a small lead ball at each end, and set a lead ball of about 158 kilograms beside each small one. From how far the wire twisted he measured how hard each big ball pulled its small ball sideways. He set that beside the small ball's weight, which is Earth's pull on it. What did comparing the two pulls let him work out?",
+   "answer": "How many big balls' worth of mass Earth holds",
+   "choices": [
+    "How many big balls' worth of mass Earth holds",
+    "How many big balls would fill Earth's whole volume",
+    "How dense the rock of Earth's crust is",
+    "How much harder lead pulls than rock does"
+   ],
+   "context": "A body's pull grows with its mass alone, whatever it is made of, so once the distances were allowed for, the two pulls set Earth's mass beside the big ball's; Cavendish gave the result in 1798 as Earth's average density, about 5.5 times that of water (he printed 5.48), using Earth's known size. The rocks of the crust are only about 2.7 to 3 times as dense as water, so Earth's deep inside must be far denser, evidence for a heavy metal core, and no hollow Earth, such as Edmond Halley had suggested in 1692, could hold so much mass."
+  },
+  "first_hash": "19fc9bd318",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "19fc9bd318",
+    "was": {
+     "question": "Henry Cavendish hung a rod nearly 2 meters long from a thin wire, with a small lead ball at each end, and set a lead ball of about 158 kilograms beside each small one. From how far the wire twisted he measured how hard each big ball pulled its small ball sideways. He set that beside the small ball's weight, which is Earth's pull on it. What did comparing the two pulls let him work out?",
+     "answer": "How many big balls' worth of mass Earth holds",
+     "choices": [
+      "How many big balls' worth of mass Earth holds",
+      "How many big balls would fill Earth's whole volume",
+      "How dense the rock of Earth's crust is",
+      "How much harder lead pulls than rock does"
+     ],
+     "context": "A body's pull grows with its mass alone, whatever it is made of, so once the distances were allowed for, the two pulls set Earth's mass beside the big ball's; Cavendish gave the result in 1798 as Earth's average density, about 5.5 times that of water (he printed 5.48), using Earth's known size. The rocks of the crust are only about 2.7 to 3 times as dense as water, so Earth's deep inside must be far denser, evidence for a heavy metal core, and no hollow Earth, such as Edmond Halley had suggested in 1692, could hold so much mass."
+    },
+    "why": "The stem set the two pulls side by side without the distances, and the pulls alone do not give the mass. Both distances and the allowance for them are now told; the key and choices stand."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Add the distances, since pull depends on them and 9th grade teaches so: 'He knew how far the small ball was from the big ball's center and from Earth's center, and allowed for the difference.' The two pulls alone do not give the mass."
+  },
+  "check": {
+   "of": "f99fce75f4af",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cavendish_experiment"
+   ]
+  }
+ }
+}

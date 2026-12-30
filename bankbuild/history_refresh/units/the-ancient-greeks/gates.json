@@ -28,11 +28,11 @@
    ],
    "flag": []
   },
-  "2d71395877": {
+  "0e4e07e644": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(51>45)"
+    "voice: too_long(84>60)"
    ],
    "flag": []
   },
@@ -50,10 +50,12 @@
    "info": [],
    "flag": []
   },
-  "2c3e9b8dc6": {
+  "4bd307ab65": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(74>60)"
+   ],
    "flag": []
   },
   "5d3812b862": {

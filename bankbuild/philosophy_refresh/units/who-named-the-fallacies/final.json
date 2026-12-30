@@ -26,18 +26,21 @@
    "tier": 4,
    "topic": "who-named-the-fallacies",
    "strand": "ideas",
-   "question": "Aristotle's Sophistical Refutations, written in the 300s BC, sorts thirteen kinds of fallacy into two groups, one of six and one of seven. Equivocation falls in the group of six; begging the question and the complex question fall in the group of seven. What divides the two groups?",
+   "question": "Aristotle, a Greek philosopher of the 300s BC, wrote a book about arguments that look sound and are not. In it, the Sophistical Refutations, he sorted thirteen kinds of fallacy into two groups. In the first he put equivocation, as when a man argues that whatever runs has feet, that a river runs, and so that a river has feet. He also put there lines that can be read in two ways. In the second he put begging the question, which takes for granted the very thing that was to be proved, as when a man argues that he is honest because he always tells the truth. What divides the two groups?",
    "answer": "Whether the trick lies in the words or outside them",
    "choices": [
     "Whether the trick lies in the words or outside them",
     "Whether the speaker means to deceive or is fooled himself",
     "Whether the conclusion turns out to be true or false",
-    "Whether the trick attacks the speaker or his argument"
+    "Whether the trick needs one sentence or several"
    ],
-   "context": "Aristotle wrote that some refutations 'depend on the language used, while some are independent of language': the six in the words are equivocation, amphiboly, combination, division, accent and form of expression, and the seven outside them include begging the question, false cause and 'the making of more than one question into one'. His grouping says nothing of the speaker's honesty, and a fallacy can even end in a true conclusion.",
+   "context": "Some refutations, Aristotle wrote, \"depend on the language used, while some are independent of language.\" Neither example here is Aristotle's own. The argument about the river works only because \"runs\" has two meanings: say \"flows\" instead, and the trick is gone. To take for granted what was to be proved is a fault whatever words are used. The first group has six kinds and the second seven, false cause among them. Aristotle's grouping says nothing of the speaker's honesty, and a fallacy can even end in a true conclusion.",
    "facts": [
+    "F6",
+    "F7",
     "F8",
-    "F6"
+    "F14",
+    "F39"
    ],
    "grade_note": "An 8th grader who has met equivocation and begging the question in earlier grades can grasp Aristotle's first sorting of the fallacies: tricks of wording and tricks of reasoning."
   },
@@ -46,14 +49,14 @@
    "topic": "who-named-the-fallacies",
    "strand": "ideas",
    "question": "Logicians name one mistake the fallacy of composition: each brick in a house weighs only a few pounds, so the whole house must weigh only a few pounds. Yet if every brick in a wall is red, the wall really is red. What makes the difference?",
-   "answer": "Weights add up as bricks are joined; a colour does not",
+   "answer": "Weights add up as bricks are joined; a color does not",
    "choices": [
-    "Weights add up as bricks are joined; a colour does not",
-    "A colour can be seen, but a weight must be measured",
+    "Weights add up as bricks are joined; a color does not",
+    "A color can be seen, but a weight must be measured",
     "The bricks of a wall are all alike, but those of a house differ",
     "A wall is small enough to judge, but a house is not"
    ],
-   "context": "A house is heavy though no brick is, because the weights of its parts add up, as a person made of light cells is far from light; a colour such as red passes from every part to the whole without adding up, so some qualities carry over and others do not. The name comes from Aristotle's list, but his own \"combination\" and \"division\" were about how the words of a sentence are grouped (\"a man can walk while sitting\"); later logicians gave the names to mistakes about parts and wholes, division being the reverse step, from a whole down to its parts.",
+   "context": "A house is heavy though no brick is, because the weights of its parts add up, as a person made of light cells is far from light; a color such as red passes from every part to the whole without adding up, so some qualities carry over and others do not. The name comes from Aristotle's list, but his own \"combination\" and \"division\" were about how the words of a sentence are grouped (\"a man can walk while sitting\"); later logicians gave the names to mistakes about parts and wholes, division being the reverse step, from a whole down to its parts.",
    "facts": [
     "F12",
     "F37",
@@ -86,20 +89,23 @@
    "tier": 4,
    "topic": "who-named-the-fallacies",
    "strand": "how",
-   "question": "John Locke described four kinds of argument in his Essay Concerning Human Understanding (1690). Of one of them he wrote, 'This is already known under the name of argumentum ad hominem.' What did that name mean to Locke?",
+   "question": "John Locke, an English philosopher, wrote in his Essay Concerning Human Understanding (1690) that people use four kinds of argument to win a man over, or just to silence him. One kind, he said, was \"already known under the name of argumentum ad hominem.\" The last two words are Latin for \"to the man.\" Today the name means an attack on a man's character. Locke meant something else. Suppose that a man says a promise must always be kept, and he is told, \"Then you must keep the one that you made to me.\" An argument of this kind can show a man that he is in the wrong, Locke held, yet it does not prove that whoever uses it is right. What did the name mean to Locke?",
    "answer": "Pressing a man with what follows from his own principles",
    "choices": [
     "Pressing a man with what follows from his own principles",
-    "Attacking a man's character instead of his reasons",
-    "Demanding that a man accept one's proof or offer a better",
-    "Quoting men so admired that no one dares to question them"
+    "Daring a man to offer better proof than one's own",
+    "Naming great men with whom a man would not dare to differ",
+    "Giving a man real evidence about the matter in dispute"
    ],
-   "context": "Locke meant holding a man to the consequences of his own 'principles or concessions', which may win his agreement without proving the arguer right, and he did not call it a fallacy. Demanding a better proof was what he called argumentum ad ignorantiam, and leaning on admired men argumentum ad verecundiam, from verecundia, modesty, since doubting a great name seemed 'a breach of modesty'; he named those himself, but ad hominem was older, found in Galileo, and only later came to mean an attack on a man's character.",
+   "context": "Locke's words were \"to press a man with consequences drawn from his own principles or concessions.\" That can catch a man in a mistake, but his principles may have been wrong from the start, so it proves nothing for the other side. Daring a man to do better Locke named argumentum ad ignorantiam, and leaning on great names argumentum ad verecundiam, from the Latin for modesty; only the fourth kind, real evidence, \"brings true instruction with it.\" The case of the promise is a modern example. Locke did not call ad hominem a fallacy. The name was older than Locke, for Galileo had used it, and only later did it come to mean an attack on a man's character.",
    "facts": [
-    "F18",
+    "F2",
     "F16",
     "F17",
-    "F20"
+    "F18",
+    "F19",
+    "F20",
+    "F40"
    ],
    "grade_note": "8th graders know ad hominem as an attack on the person (taught at T2); Locke's 1690 sense shows how a fallacy's name changes its meaning over time."
   },
@@ -126,21 +132,23 @@
    "tier": 4,
    "topic": "who-named-the-fallacies",
    "strand": "lives",
-   "question": "Jeremy Bentham spent years, and much of his own money, on plans for a model prison, the Panopticon, which the government first backed and then dropped. The betrayal angered him for years and drew him into the fight to reform Parliament itself. What did his Book of Fallacies, printed from his papers in 1824, set out to do?",
+   "question": "Jeremy Bentham (1748-1832), an English philosopher, gave his life to the work of mending his country's laws. He spent years, and much of his own money, on a plan for a better prison, which the government first backed and then dropped. The trouble was wider than one prison, he came to believe: men in power were guarding their own advantage. So he joined the fight to reform Parliament itself. A fallacy is an argument that sounds good but misleads, and in his Book of Fallacies he gave the ones he had collected names, such as the \"Hobgoblin Argument\" and the \"Snail's-pace Argument.\" What did the book set out to do?",
    "answer": "Expose the excuses heard in Parliament for putting off change",
    "choices": [
     "Expose the excuses heard in Parliament for putting off change",
     "Teach members of Parliament the tricks that win debates",
-    "Correct the false beliefs that most people held about crime",
-    "Expose the errors in a famous lawyer's defence of English law"
+    "Prove that a good law is one that makes people happy",
+    "Show that the government had been wrong about his prison"
    ],
-   "context": "Bentham came to see the betrayal as the work of \"sinister interests,\" men in power guarding their own advantage against reform, and the book sorts the arguments used in Parliament to defeat or put off reform into fallacies of authority, danger, delay and confusion. He set it against William Gerard Hamilton's Parliamentary Logic, which taught the means of arguing a bad cause as frankly as a good one, and he told a fallacy, an argument that misleads, apart from a \"vulgar error,\" a false belief taken by itself. His attack on William Blackstone's defence of English law came nearly fifty years earlier, in A Fragment on Government (1776).",
+   "context": "The Snail's-pace Argument says, \"One thing at a time! Not too fast! Slow and sure!\" Bentham called it a way of making \"an excuse for leaving undone an indefinite multitude of things.\" The Hobgoblin Argument cries \"No Innovation!\" as if any change must end in anarchy. Bentham believed that such arguments would lose their force once they were exposed. A friend put the book together from his unfinished papers, and it was printed in 1824. It was meant as the opposite of William Gerard Hamilton's Parliamentary Logic, which taught the means of arguing a bad cause as frankly as a good one.",
    "facts": [
+    "F3",
     "F21",
     "F22",
     "F23",
+    "F24",
     "F38",
-    "F3"
+    "F41"
    ],
    "grade_note": "8th-grade history meets legislatures and reform; the Panopticon defeat drew Bentham into parliamentary reform, the cause his catalogue of Parliament's excuses served."
   },
@@ -148,7 +156,7 @@
    "tier": 4,
    "topic": "who-named-the-fallacies",
    "strand": "words",
-   "question": "'Is it the wisdom of gray hairs? No.—It is the wisdom of the cradle.' One writer aimed these words at the old plea for keeping laws as they are, 'the wisdom of our ancestors,' arguing that earlier ages had less experience to go on than his own. Who wrote them?",
+   "question": "People who wanted to keep England's old laws just as they were liked to praise \"the wisdom of our ancestors.\" One philosopher had an answer. Those ancestors lived when the world was younger, he said, and had less experience to go on than the people of his own day. Of their wisdom he asked, \"Is it the wisdom of gray hairs? No.—It is the wisdom of the cradle.\" He was past seventy when these words were printed in the 1820s. He had been trained as a lawyer in London, but he gave up the courts to work for better laws, and he judged every law by how much happiness it brought. Who was he?",
    "answer": "Jeremy Bentham",
    "choices": [
     "Jeremy Bentham",
@@ -156,11 +164,12 @@
     "Thomas Paine",
     "John Stuart Mill"
    ],
-   "context": "Bentham wrote it in The Book of Fallacies (1824), in the chapter titled 'The Wisdom of our Ancestors, or Chinese Argument': since 'the old or preceding generation could not have had so much experience as the succeeding', the so-called wisdom of ancestors is the wisdom of the world's childhood, and no reason in itself to keep a law. Edmund Burke had argued the other way, that a man does better to draw on 'the general bank and capital of nations and of ages', and Thomas Paine attacked 'governing beyond the grave' in words of his own.",
+   "context": "Bentham's line is in The Book of Fallacies (1824): since \"the old or preceding generation could not have had so much experience as the succeeding,\" the age of a law is no reason in itself to keep it. John Stuart Mill, who was raised in Bentham's circle and also judged laws by happiness, was only eighteen that year. Edmund Burke had argued the other way, that a man does better to draw on \"the general bank and capital of nations and of ages.\" Thomas Paine, who died in 1809, attacked \"governing beyond the grave\" in words of his own.",
    "facts": [
+    "F3",
     "F25",
-    "F24",
-    "F26"
+    "F26",
+    "F42"
    ],
    "grade_note": "8th graders meet the quarrel between tradition and reform around the founding; Bentham's line is a memorable answer to the appeal to ancestors."
   },
@@ -168,19 +177,20 @@
    "tier": 4,
    "topic": "who-named-the-fallacies",
    "strand": "ideas",
-   "question": "Arthur Schopenhauer, a German philosopher, set out thirty-eight tricks for winning a dispute, whether one is in the right or the wrong, in The Art of Being Right, a book printed only after his death. In it he wrote that 'it would be a very good thing if every trick could receive some short and obviously appropriate name.' Why did he want the tricks named?",
+   "question": "Arthur Schopenhauer, a German philosopher of the 1800s, thought that most people argue to win and not to find the truth. In The Art of Being Right, a book printed only after his death, he set out thirty-eight dishonest tricks that help a man come out on top, whether he is in the right or in the wrong. The use of such a list, he said, was that the tricks could then be recognized in a real debate, and beaten. He added, \"It would be a very good thing if every trick could receive some short and obviously appropriate name.\" Why did he want the tricks named?",
    "answer": "So that a man who used one could at once be called out for it",
    "choices": [
     "So that a man who used one could at once be called out for it",
-    "So that readers could learn them by heart and win any dispute",
-    "So that logicians could sort every trick into its proper kind",
-    "So that a teacher could drill his pupils in them one by one"
+    "So that a man who learned them could win any dispute he liked",
+    "So that a man who met one could be sure the other side was wrong",
+    "So that a man who knew the names need give no reasons of his own"
    ],
-   "context": "His sentence goes on: 'so that when a man used this or that particular trick, he could be at once reproached for it.' Schopenhauer wrote that such a study sets out dishonest tricks 'in order that in a real debate they may be at once recognised and defeated', and his English translator warned that much of the book is ironic; it was found among his papers and printed in 1864, four years after his death, and is no sincere advice to cheat.",
+   "context": "His sentence goes on: \"so that when a man used this or that particular trick, he could be at once reproached for it.\" With a name to hand, the other man can say in a word what has been done to him. It does not settle the dispute, for a man may use a trick even when he is in the right. Schopenhauer's English translator warned that much of the book is ironic, so it is no sincere advice to cheat. It was found among his papers and printed in 1864, four years after his death.",
    "facts": [
-    "F30",
     "F27",
-    "F28"
+    "F28",
+    "F29",
+    "F30"
    ],
    "grade_note": "Why a trick needs a name is the point of the whole unit, and an 8th grader can see that a named trick is easier to catch."
   },
@@ -188,7 +198,7 @@
    "tier": 4,
    "topic": "who-named-the-fallacies",
    "strand": "ideas",
-   "question": "Arthur Schopenhauer wrote in The Art of Being Right that if people were 'thoroughly honourable,' a debate would have no aim for them but the discovery of truth, whichever side it favoured. What did he blame for their caring more about winning?",
+   "question": "Arthur Schopenhauer, a German philosopher of the 1800s, wrote The Art of Being Right, a book about the tricks that people use to win arguments. He began with why they use them. A man says what he honestly thinks is true. Then he is shown his mistake, and he sees it himself. If people were \"thoroughly honorable,\" Schopenhauer wrote, the truth would be their only aim, and they would not care whose opinion it favored. But most men argue on, and try to make it look as if they had been right from the start. What did he blame for this?",
    "answer": "Vanity, which cannot bear to admit having been wrong",
    "choices": [
     "Vanity, which cannot bear to admit having been wrong",
@@ -196,12 +206,14 @@
     "Self-interest, which gains when things stay as they are",
     "Habits of mind, picked up from schooling and books"
    ],
-   "context": "Schopenhauer wrote: \"If human nature were not base, but thoroughly honourable,\" truth would be the only aim, but \"Our innate vanity, which is particularly sensitive in reference to our intellectual powers, will not suffer us to allow that our first position was wrong and our adversary's right.\" Money was Aristotle's charge against the sophists, self-interest Jeremy Bentham's against his opponents, and schooling and reading are among the sources of Francis Bacon's \"Idols of the Cave\".",
+   "context": "Schopenhauer wrote, \"Our innate vanity, which is particularly sensitive in reference to our intellectual powers, will not suffer us to allow that our first position was wrong and our adversary's right.\" So the interest in truth \"gives way to the interests of vanity,\" and \"what is true must seem false, and what is false must seem true.\" Money was Aristotle's charge against the sophists, the paid teachers of his day, and self-interest was Jeremy Bentham's against the men who blocked reform. Francis Bacon counted schooling and reading among the things that color how a man sees, but Schopenhauer's man has already seen his mistake.",
    "facts": [
-    "F29",
     "F7",
     "F21",
-    "F32"
+    "F27",
+    "F29",
+    "F32",
+    "F43"
    ],
    "grade_note": "Why people would rather win than learn is a question every 8th grader has seen in action; Schopenhauer's answer is plain and memorable."
   },
@@ -209,7 +221,7 @@
    "tier": 4,
    "topic": "who-named-the-fallacies",
    "strand": "ideas",
-   "question": "Antony Flew, an English philosopher, named the 'no true Scotsman' move in his book Thinking About Thinking (1975). In his story a proud Scot reads of a shocking crime in England and says that no Scot would do such a thing. When the newspaper later reports a like crime by a Scot, he answers that no true Scotsman would do such a thing. What has that answer done to his claim?",
+   "question": "Antony Flew, an English philosopher, named the \"no true Scotsman\" move in his book Thinking About Thinking (1975). In his story a proud Scot reads of a shocking crime in England and says that no Scot would do such a thing. When the newspaper later reports a like crime by a Scot, he answers that no true Scotsman would do such a thing. What has that answer done to his claim?",
    "answer": "Changed who counts as Scottish, so no case can prove it wrong",
    "choices": [
     "Changed who counts as Scottish, so no case can prove it wrong",
@@ -217,7 +229,7 @@
     "Turned it into a smaller claim about most Scots, which may be true",
     "Shown that one case alone can never disprove a claim about all Scots"
    ],
-   "context": "Flew's point was that the answer saves the claim only by quietly redefining a Scot as a man who would never do such a thing, so it no longer says anything a fact could test; the honest course is to withdraw the claim or to weaken it to 'few Scots would'. A fair definition is set before the counterexample and can be checked on its own, while the 'true Scotsman' is made up afterwards only to escape it, and one case is enough to disprove a claim about all Scots.",
+   "context": "Flew's point was that the answer saves the claim only by quietly redefining a Scot as a man who would never do such a thing, so it no longer says anything a fact could test; the honest course is to withdraw the claim or to weaken it to \"few Scots would.\" A fair definition is set before the counterexample and can be checked on its own, while the \"true Scotsman\" is made up afterwards only to escape it, and one case is enough to disprove a claim about all Scots.",
    "facts": [
     "F33",
     "F34"

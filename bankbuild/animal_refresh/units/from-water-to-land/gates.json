@@ -2,15 +2,18 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "8cae520cdf": {
+  "d8256ce51b": {
    "fail": [],
-   "warn": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.44 > 1.30"
+   ],
    "info": [
-    "voice: short(32<40)"
+    "length_budget: length_budget: stem 521 > 320",
+    "voice: too_long(99>85)"
    ],
    "flag": []
   },
-  "57ece59135": {
+  "eb5537f0ae": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.40 > 1.30"
@@ -20,10 +23,13 @@
    ],
    "flag": []
   },
-  "24fa6f22f1": {
+  "9d88f4bb3a": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 526 > 320",
+    "voice: too_long(101>85)"
+   ],
    "flag": []
   },
   "d5d0af5f3d": {
@@ -34,40 +40,55 @@
    ],
    "flag": []
   },
-  "6df716e99c": {
-   "fail": [],
-   "warn": [
-    "length_parity: length_parity: max/min ratio 1.67 > 1.30"
-   ],
-   "info": [],
-   "flag": []
-  },
-  "b97d3f42a0": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "e1cfea7846": {
+  "4674d05a42": {
    "fail": [],
    "warn": [],
    "info": [
-    "length_budget: length_budget: stem 339 > 320"
+    "length_budget: length_budget: stem 538 > 320",
+    "voice: too_long(95>85)"
    ],
    "flag": []
   },
-  "e82f86d04a": {
+  "9d067430f4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "length_budget: length_budget: stem 474 > 320",
+    "voice: too_long(90>85)"
+   ],
+   "flag": []
+  },
+  "56394f6529": {
+   "fail": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.43 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 606 > 320",
+    "voice: too_long(112>85)"
+   ],
+   "flag": []
+  },
+  "19c7cf7d15": {
    "fail": [],
    "warn": [
     "length_parity: length_parity: max/min ratio 1.56 > 1.30"
    ],
-   "info": [],
+   "info": [
+    "length_budget: length_budget: stem 485 > 320",
+    "voice: too_long(89>85)"
+   ],
    "flag": []
   },
-  "2cec665cea": {
+  "2708c15139": {
    "fail": [],
-   "warn": [],
-   "info": [],
+   "warn": [
+    "length_parity: length_parity: max/min ratio 1.36 > 1.30"
+   ],
+   "info": [
+    "length_budget: length_budget: stem 459 > 320",
+    "voice: too_long(91>85)"
+   ],
    "flag": []
   }
  },

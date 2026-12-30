@@ -10,30 +10,37 @@
    ],
    "flag": []
   },
-  "f51c6e0b0c": {
+  "61560db95a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(22<30)"
+    "voice: too_long(83>70)"
    ],
    "flag": []
   },
-  "2e8d8756c8": {
+  "9b27daf36d": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "length_budget: Total record cost 813 chars > tier 2 hard cap 808 (target 770 + 5%)",
+    "voice: too_long(108>70)"
+   ],
    "flag": []
   },
-  "8197aab2c0": {
+  "711c84f653": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(89>70)"
+   ],
    "flag": []
   },
-  "b01fa2b50b": {
+  "9f36161547": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(91>70)"
+   ],
    "flag": []
   },
   "2fe3a7e7dd": {
@@ -44,29 +51,35 @@
    ],
    "flag": []
   },
-  "60a38ccfda": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "4dd7eccf3d": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "046da19b7a": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "eaf77ba766": {
+  "d1e7b0920a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(22<30)"
+    "voice: too_long(85>70)"
+   ],
+   "flag": []
+  },
+  "df5a1bfcb2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(88>70)"
+   ],
+   "flag": []
+  },
+  "7fe5506cae": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(90>70)"
+   ],
+   "flag": []
+  },
+  "653231f9ba": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(76>70)"
    ],
    "flag": []
   }

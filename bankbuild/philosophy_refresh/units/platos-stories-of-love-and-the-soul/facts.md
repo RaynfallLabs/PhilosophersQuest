@@ -156,3 +156,23 @@ F39. QUOTATION. Eryximachus the doctor, *Symposium* 186c-d (Jowett, classics.mit
 
 F40. QUOTATIONS. The lake in the Phaedo's closing myth (Jowett, Project Gutenberg #1658, about 113a-d): the Acherusian lake is "the lake to the shores of which the souls of the many go when they are dead"; those who "appear to have lived neither well nor ill" are carried to it, "and there they dwell and are purified of their evil deeds" before they are absolved. Grokipedia (Phaedo) speaks of "the marshy Acheron where most souls are judged." In plain words: in another of Plato's myths, souls are cleansed of their wrongs at a lake below the earth. Used as a wrong choice for the river of Unmindfulness in the tale of Er (F23), in place of the Kassotis prophecy.
    https://www.gutenberg.org/cache/epub/1658/pg1658.txt ; https://grokipedia.com/page/Phaedo
+
+## Added in the mending (2026-12-27)
+
+F41. The ladder, more closely (*Symposium* 210a-211c, Jowett): the lover learns "that the beauty in every form is and the same" (the site drops the word "one": is one and the same), and goes up from one beauty to the next, "using these as steps only"; at the end he "knows what the essence of beauty is." That beauty is "absolute, separate, simple, and everlasting" and "is imparted to the ever-growing and perishing beauties of all other things" (211b). Before that Diotima has made Socrates "deny the divinity of Love" (202d): Love is a great spirit, not a god, and longs for the beauty he lacks (F17). In plain words: what the lover finds on every step is beauty.
+   https://classics.mit.edu/Plato/symposium.html
+
+F42. Children and great works (*Symposium* 208e-209e, Jowett): "Who, when he thinks of Homer and Hesiod and other great poets, would not rather have their children than ordinary human ones?"; and "There is Solon, too, who is the revered father of Athenian laws". In plain words: parents leave children behind them, and poets and lawgivers leave poems and laws.
+   https://classics.mit.edu/Plato/symposium.html
+
+F43. Odysseus was the "legendary king of Ithaca and the central hero of Homer's epic poem the Odyssey"; Troy fell "after a decade-long siege", and the Odyssey tells "his perilous ten-year voyage home to Ithaca" (Grokipedia). In the tale of Er the life he picked "was lying about and had been neglected by everybody else" (Republic 620c, Jowett).
+   https://grokipedia.com/page/Odysseus ; https://classics.mit.edu/Plato/republic.11.x.html
+
+F44. The last day, more closely (*Phaedo*, Jowett, Project Gutenberg #1658 and classics.mit.edu). 59a: "we were laughing and weeping by turns". 63a-c: his friends say that he is "too ready to leave us", and he answers that he is going to "other gods who are wise and good" and to "men departed, better than those whom I leave behind". 70a: Cebes says that "men are apt to be incredulous" about the soul, and fear that it goes out "like smoke or air", "vanishing away into nothingness". 61e: they talk "in the interval between this and the setting of the sun"; 116b: "Now the hour of sunset was near", and the jailer brings the cup of poison; 117c-d: the friends weep, and "Socrates alone retained his calmness." Simmias and Cebes are the two who doubt and argue.
+   https://www.gutenberg.org/cache/epub/1658/pg1658.txt ; http://classics.mit.edu/Plato/phaedo.html
+
+F45. Before the last day Crito had a plan to bribe the guards and get him away, and "Socrates refuses" (Grokipedia, Crito).
+   https://grokipedia.com/page/Crito
+
+F46. The body gets in the way of thinking (*Phaedo* 66b-c, Jowett): "the body is a source of endless trouble to us by reason of the mere requirement of food"; it is liable to diseases; it fills us with loves, lusts, fears and fancies, so that we never have so much as a thought. And 64c, death is "the separation of soul and body".
+   http://classics.mit.edu/Plato/phaedo.html ; https://www.gutenberg.org/cache/epub/1658/pg1658.txt

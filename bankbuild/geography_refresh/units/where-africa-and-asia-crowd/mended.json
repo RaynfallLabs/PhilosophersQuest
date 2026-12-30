@@ -1,0 +1,92 @@
+{
+ "69ac9ed916": {
+  "first": {
+   "question": "Fields of winter wheat, followed each summer by maize, stretch across one vast, flat lowland, most of it less than 50 m above the sea. River silt built it between the Taihang Mountains to the west and the Bohai Sea to the east. Hundreds of millions of people crowd it, one of the most densely populated regions on Earth. Which lowland is it?",
+   "answer": "the North China Plain",
+   "choices": [
+    "the North China Plain",
+    "the Northeast China Plain",
+    "the Middle-Lower Yangtze Plain",
+    "the Pearl River Delta"
+   ],
+   "context": "The North China Plain covers about 409,500 square km, with Beijing on its north-east edge and Tianjin near its coast. The Northeast China Plain, China's largest, is a colder land of black soil, the Yangtze's plains to the south are a land of rice and fish, and the Pearl River Delta, in the far south, is a land of factory cities."
+  },
+  "first_hash": "bba039fb5d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bba039fb5d",
+    "was": {
+     "question": "Fields of winter wheat, followed each summer by maize, stretch across one vast, flat lowland, most of it less than 50 m above the sea. River silt built it between the Taihang Mountains to the west and the Bohai Sea to the east. Hundreds of millions of people crowd it, one of the most densely populated regions on Earth. Which lowland is it?",
+     "answer": "the North China Plain",
+     "choices": [
+      "the North China Plain",
+      "the Northeast China Plain",
+      "the Middle-Lower Yangtze Plain",
+      "the Pearl River Delta"
+     ],
+     "context": "The North China Plain covers about 409,500 square km, with Beijing on its north-east edge and Tianjin near its coast. The Northeast China Plain, China's largest, is a colder land of black soil, the Yangtze's plains to the south are a land of rice and fish, and the Pearl River Delta, in the far south, is a land of factory cities."
+    },
+    "why": "The stem never named the country, and no 7th grader can place the Taihang Mountains: it now says that the lowland is in China, that the silt is the Huang He's and that Beijing stands on its edge."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The country is never named, and a 7th grader cannot place the Taihang Mountains or the Bohai Sea. Say that the lowland is in China and that the silt is the Yellow River's."
+  },
+  "check": {
+   "of": "2cf9ef47a963",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/North_China_Plain"
+   ]
+  }
+ },
+ "f370fda678": {
+  "first": {
+   "question": "Most of Iraq's people live on green, watered plains, where most of its farms and cities stand. Yet almost two-fifths of the country is rocky desert, a land where Bedouin herders have long roamed and few people live. Where in Iraq does that desert lie?",
+   "answer": "West of the Euphrates",
+   "choices": [
+    "West of the Euphrates",
+    "East of the Tigris",
+    "Between the rivers, south of Baghdad",
+    "In the mountains of the north-east"
+   ],
+   "context": "Iraq's desert, about 168,000 square km, lies west and south-west of the Euphrates and runs on into Syria, Jordan and Saudi Arabia as part of the Syrian Desert. The plain between the rivers south of Baghdad is farmland built of the rivers' silt, marshes spread east of the Tigris toward Iran, and the mountains of the north-east rise along the borders of Iran and Türkiye (Turkey)."
+  },
+  "first_hash": "0531c407cc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0531c407cc",
+    "was": {
+     "question": "Most of Iraq's people live on green, watered plains, where most of its farms and cities stand. Yet almost two-fifths of the country is rocky desert, a land where Bedouin herders have long roamed and few people live. Where in Iraq does that desert lie?",
+     "answer": "West of the Euphrates",
+     "choices": [
+      "West of the Euphrates",
+      "East of the Tigris",
+      "Between the rivers, south of Baghdad",
+      "In the mountains of the north-east"
+     ],
+     "context": "Iraq's desert, about 168,000 square km, lies west and south-west of the Euphrates and runs on into Syria, Jordan and Saudi Arabia as part of the Syrian Desert. The plain between the rivers south of Baghdad is farmland built of the rivers' silt, marshes spread east of the Tigris toward Iran, and the mountains of the north-east rise along the borders of Iran and Türkiye (Turkey)."
+    },
+    "why": "Nothing said where the green plains lie or what is on either side of them, so 'east of the Tigris' was as good: the stem now lays out the two rivers and says into which countries the desert runs on."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the green plains lie along the Tigris and the Euphrates, and that the desert runs on without a break into Syria, Jordan and Saudi Arabia. As told, 'east of the Tigris' is just as far from the plains, and nothing says what lies on either side."
+  },
+  "check": {
+   "of": "ad6daaefa586",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Geography_of_Iraq"
+   ]
+  }
+ }
+}

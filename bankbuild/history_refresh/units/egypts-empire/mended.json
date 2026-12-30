@@ -1,0 +1,281 @@
+{
+ "42ef740553": {
+  "first": {
+   "question": "Hatshepsut sent five ships down the Red Sea about 1470 BC to trade with a far country called Punt. They came home with gold, ivory and baboons. Carvings on her temple also show men taking another treasure to the ships in baskets. What was in the baskets?",
+   "answer": "Living trees",
+   "choices": [
+    "Rolls of silk",
+    "Lumps of amber",
+    "Black pepper",
+    "Living trees"
+   ],
+   "context": "They were myrrh trees, carried with their roots in the baskets, and thirty-one of them reached Egypt alive. Myrrh is a sweet-smelling gum that Egyptians burned for their gods. No one knows exactly where Punt was, but most scholars look for it in Africa, near the southern end of the Red Sea."
+  },
+  "first_hash": "f77cbe2044",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "f77cbe2044",
+    "was": {
+     "question": "Hatshepsut sent five ships down the Red Sea about 1470 BC to trade with a far country called Punt. They came home with gold, ivory and baboons. Carvings on her temple also show men taking another treasure to the ships in baskets. What was in the baskets?",
+     "answer": "Living trees",
+     "choices": [
+      "Rolls of silk",
+      "Lumps of amber",
+      "Black pepper",
+      "Living trees"
+     ],
+     "context": "They were myrrh trees, carried with their roots in the baskets, and thirty-one of them reached Egypt alive. Myrrh is a sweet-smelling gum that Egyptians burned for their gods. No one knows exactly where Punt was, but most scholars look for it in Africa, near the southern end of the Red Sea."
+    },
+    "why": "The stem did not say who Hatshepsut was or what Egypt wanted, and the answer only raised \"why trees?\". The trees are in the stem now, and the question asks what they were for."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that Hatshepsut ruled Egypt as pharaoh, which the stem never does, and what Egypt wanted: 'Egypt's temples burned sweet incense every day, and it had to be bought from far away. Hatshepsut wanted Egypt to grow its own.' As it stands pepper or amber could be in the baskets, and the answer only makes me ask why."
+  },
+  "check": {
+   "of": "590bdd2e703c",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The purpose is sourced: the trees were planted to give Egypt incense of its own.",
+   "sources": [
+    "https://grokipedia.com/page/Hatshepsut",
+    "https://en.wikipedia.org/wiki/Hatshepsut",
+    "https://en.wikipedia.org/wiki/Myrrh"
+   ]
+  }
+ },
+ "c29648625a": {
+  "first": {
+   "question": "Ramesses II of Egypt and the king of a rival empire swore to fight no more, about fifteen years after their armies had met at Kadesh. Egypt carved the words on temple walls. The rival's copy, on clay, was dug up in the ruins of his capital. It is the oldest peace treaty that survives from both sides. Who were the rivals?",
+   "answer": "The Hittites",
+   "choices": [
+    "The Assyrians",
+    "The Persians",
+    "The Babylonians",
+    "The Hittites"
+   ],
+   "context": "The Hittite capital lay in what is now Turkey. The two kings also promised to send help if anyone attacked the other, and to send back people who ran away. Ramesses later married a Hittite princess, and a copy of the treaty hangs in the United Nations building in New York."
+  },
+  "first_hash": "4756c76b15",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "4756c76b15",
+    "was": {
+     "question": "Ramesses II of Egypt and the king of a rival empire swore to fight no more, about fifteen years after their armies had met at Kadesh. Egypt carved the words on temple walls. The rival's copy, on clay, was dug up in the ruins of his capital. It is the oldest peace treaty that survives from both sides. Who were the rivals?",
+     "answer": "The Hittites",
+     "choices": [
+      "The Assyrians",
+      "The Persians",
+      "The Babylonians",
+      "The Hittites"
+     ],
+     "context": "The Hittite capital lay in what is now Turkey. The two kings also promised to send help if anyone attacked the other, and to send back people who ran away. Ramesses later married a Hittite princess, and a copy of the treaty hangs in the United Nations building in New York."
+    },
+    "why": "Babylonians and Assyrians wrote on clay too. The stem now gives the date, places Kadesh and puts the rival's capital in what is now Turkey."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Kadesh and the rival: Kadesh was in Syria, between the two empires, and the ruined capital lies in what is now Turkey. The Babylonians and the Assyrians wrote on clay too, and nothing in the stem but the bare name Kadesh sets the rivals apart."
+  },
+  "check": {
+   "of": "c5fb471ec22c",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "About 1259 BC is right and is about fifteen years after Kadesh. Neither Assyria, Babylon nor Persia had its capital in what is now Turkey, so there is one answer.",
+   "sources": [
+    "https://grokipedia.com/page/Egyptian%E2%80%93Hittite_peace_treaty"
+   ]
+  }
+ },
+ "cc85dc0957": {
+  "first": {
+   "question": "A boy of eight or nine became king of Egypt about 1332 BC under the name Tutankhaten. Within a few years he gave up that name and took the one he is known by today, Tutankhamun. What did the new name tell the people of Egypt?",
+   "answer": "That he had gone back to the old gods",
+   "choices": [
+    "That he was old enough to rule alone",
+    "That he had won his first war",
+    "That he had gone back to the old gods",
+    "That he was the true son of a king"
+   ],
+   "context": "Tutankhaten means \"living image of the Aten,\" the sun god that King Akhenaten had put above all others. Tutankhamun means \"living image of Amun,\" the great god whose name Akhenaten had cut off the walls. The boy's advisers probably made the choice for him, and the old temples were opened again."
+  },
+  "first_hash": "0a648064ce",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "0a648064ce",
+    "was": {
+     "question": "A boy of eight or nine became king of Egypt about 1332 BC under the name Tutankhaten. Within a few years he gave up that name and took the one he is known by today, Tutankhamun. What did the new name tell the people of Egypt?",
+     "answer": "That he had gone back to the old gods",
+     "choices": [
+      "That he was old enough to rule alone",
+      "That he had won his first war",
+      "That he had gone back to the old gods",
+      "That he was the true son of a king"
+     ],
+     "context": "Tutankhaten means \"living image of the Aten,\" the sun god that King Akhenaten had put above all others. Tutankhamun means \"living image of Amun,\" the great god whose name Akhenaten had cut off the walls. The boy's advisers probably made the choice for him, and the old temples were opened again."
+    },
+    "why": "The stem did not say that the old gods had been put aside or that each name held a god's name. Both are told now, so only the change of god explains the change of name."
+   },
+   {
+    "round": "t5",
+    "from": "f38a7534f3",
+    "was": {
+     "question": "An earlier king of Egypt had closed temples of the country's many gods and set the Aten, the disk of the sun, above them all. Then, about 1332 BC, a boy of eight or nine came to the throne as Tutankhaten, \"living image of the Aten.\" Within a few years he gave up that name for the one he is known by today, Tutankhamun. What did the new name tell the people of Egypt?",
+     "answer": "That he had gone back to the old gods",
+     "choices": [
+      "That he was old enough to rule alone",
+      "That the sun was now the only god",
+      "That he had gone back to the old gods",
+      "That he was the true son of a king"
+     ],
+     "context": "Tutankhamun means \"living image of Amun.\" Amun was a great old god, and the earlier king's men had cut his name off the walls. The boy's advisers probably made the choice for him, and the old temples were opened again."
+    },
+    "why": "the reader was never told who Amun was"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the king before him, Akhenaten, had closed the temples of Egypt's many gods and worshipped only the Aten, and that each name carries a god's name in it. As told, a boy taking a grown man's name 'within a few years' fits just as well."
+  },
+  "check": {
+   "of": "df455d2526ba",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new clause is right: Akhenaten's attack fell hardest on Amun, and his temples were closed.",
+   "sources": [
+    "https://grokipedia.com/page/Akhenaten"
+   ]
+  }
+ },
+ "5d999b0503": {
+  "first": {
+   "question": "Ramesses II covered temple walls in Egypt with the story of his battle at Kadesh, about 1274 BC. In it his soldiers run away, and he charges 2,500 chariots alone and wins. The other side wrote about the battle too, on clay tablets. What do their tablets say of him?",
+   "answer": "That he was beaten and had to leave",
+   "choices": [
+    "That he was captured and ransomed",
+    "That he hid in his camp till evening",
+    "That he was beaten and had to leave",
+    "That he begged their king for peace"
+   ],
+   "context": "The other side were the Hittites, whose tablets were dug up at their capital in what is now Turkey. They kept the city of Kadesh, but they had not destroyed his army, so most historians call the battle a draw. Ramesses, often called Ramesses the Great, was king for 66 years."
+  },
+  "first_hash": "517f3d82d8",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "517f3d82d8",
+    "was": {
+     "question": "Ramesses II covered temple walls in Egypt with the story of his battle at Kadesh, about 1274 BC. In it his soldiers run away, and he charges 2,500 chariots alone and wins. The other side wrote about the battle too, on clay tablets. What do their tablets say of him?",
+     "answer": "That he was beaten and had to leave",
+     "choices": [
+      "That he was captured and ransomed",
+      "That he hid in his camp till evening",
+      "That he was beaten and had to leave",
+      "That he begged their king for peace"
+     ],
+     "context": "The other side were the Hittites, whose tablets were dug up at their capital in what is now Turkey. They kept the city of Kadesh, but they had not destroyed his army, so most historians call the battle a draw. Ramesses, often called Ramesses the Great, was king for 66 years."
+    },
+    "why": "The enemy, the prize and the outcome were missing, and hiding or begging for peace fitted as well. Both claims stand in the stem now, and the question asks what settles them. Key changed to who kept the city."
+   },
+   {
+    "round": "t7",
+    "from": "5007d5c96c",
+    "was": {
+     "question": "Ramesses II of Egypt and the king of a northern empire both wanted Kadesh, a city in Syria, and their armies fought there about 1274 BC. Ramesses covered temple walls at home with his own story of it: his soldiers ran away, and he charged 2,500 chariots alone and won. The enemy's clay tablets, dug up in what is now Turkey, say that it was Ramesses who was beaten. Most historians do not believe that he won. What is the best reason to doubt him?",
+     "answer": "His enemy still held Kadesh afterward",
+     "choices": [
+      "Egypt had no chariots in his day",
+      "Kings never went into battle then",
+      "Carvings on walls are never true",
+      "His enemy still held Kadesh afterward"
+     ],
+     "context": "A king who had won would hardly have left the city to his enemy and marched home. But the enemy had not destroyed his army either, so most historians call the battle a draw. Ramesses had his story carved on temple after temple. Often called Ramesses the Great, he was king for 66 years."
+    },
+    "why": "the wrong choices were sweeping and silly"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Name the other side and the prize, and say what happened after: 'He was fighting the Hittites, from what is now Turkey, for the town of Kadesh in Syria. When the battle was over he marched home to Egypt, and the Hittites still held the town.' As it stands an enemy could as well say that he hid or begged for peace."
+  },
+  "check": {
+   "of": "3235f1c1111b",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "All three new wrong choices are ruled out by the stem's own words (he marched his army home and ruled some sixty years more).",
+   "sources": [
+    "https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/",
+    "https://www.pbs.org/empires/egypt/special/virtual_library/ramesses_hittite.html"
+   ]
+  }
+ },
+ "a17c8f0aad": {
+  "first": {
+   "question": "Ineni was a trusted official of King Thutmose I, about 1500 BC, and he left the story of his life in writing. He boasted there of one job that he had overseen \"alone, no one seeing, no one hearing.\" What was the job?",
+   "answer": "Digging the king's tomb in a cliff",
+   "choices": [
+    "Digging the king's tomb in a cliff",
+    "Burying the king's gold in the desert",
+    "Moving an old king out of his pyramid",
+    "Cutting a secret door in the palace"
+   ],
+   "context": "The words stand in Ineni's own tomb. Robbers had emptied the pyramids, which everyone could see, so the kings of the empire had their tombs cut deep into the rock of a lonely valley, now called the Valley of the Kings. Robbers found almost all of those too."
+  },
+  "first_hash": "03265ce520",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "03265ce520",
+    "was": {
+     "question": "Ineni was a trusted official of King Thutmose I, about 1500 BC, and he left the story of his life in writing. He boasted there of one job that he had overseen \"alone, no one seeing, no one hearing.\" What was the job?",
+     "answer": "Digging the king's tomb in a cliff",
+     "choices": [
+      "Digging the king's tomb in a cliff",
+      "Burying the king's gold in the desert",
+      "Moving an old king out of his pyramid",
+      "Cutting a secret door in the palace"
+     ],
+     "context": "The words stand in Ineni's own tomb. Robbers had emptied the pyramids, which everyone could see, so the kings of the empire had their tombs cut deep into the rock of a lonely valley, now called the Valley of the Kings. Robbers found almost all of those too."
+    },
+    "why": "The stem gave a secret job and no reason for the secret, so buried gold fitted too. The tomb is told in the stem now, and the question asks why it was hidden. Key changed to the tomb robbers."
+   },
+   {
+    "round": "t7",
+    "from": "24a5b5e059",
+    "was": {
+     "question": "Egypt's kings were buried with jewels, furniture and other fine things for the next life. The early kings lay under pyramids, which everyone could see. King Thutmose I chose another way about 1500 BC: a tomb cut into the rock of a lonely valley. Ineni, the official in charge, boasted that he had overseen the work \"alone, no one seeing, no one hearing.\" From whom was the tomb being hidden?",
+     "answer": "Thieves who robbed tombs",
+     "choices": [
+      "Soldiers of a foreign king",
+      "Thieves who robbed tombs",
+      "Priests of the older gods",
+      "Princes who wanted the throne"
+     ],
+     "context": "Robbers had emptied the pyramids long before, so a tomb that no one could find seemed safer. Ineni's boast stands in his own tomb. For hundreds of years more, kings were buried in that same valley, now called the Valley of the Kings, but robbers found almost all of those tombs too."
+    },
+    "why": "the earliest kings had no pyramids"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem gives a secret job and no reason for the secret, so burying the king's gold fits just as well. Add the reason: 'Robbers had broken into the pyramids of earlier kings, and Thutmose did not want the same to happen to him.'"
+  },
+  "check": {
+   "of": "60a9e347dea8",
+   "round": "k21",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Many of them had lain under pyramids' now fits the bank's Imhotep question, which gives the first kings flat-topped tombs. Nothing else is new.",
+   "sources": []
+  }
+ }
+}

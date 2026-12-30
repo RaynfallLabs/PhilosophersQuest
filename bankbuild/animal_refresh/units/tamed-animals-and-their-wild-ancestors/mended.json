@@ -1,0 +1,247 @@
+{
+ "ed062d4bff": {
+  "first": {
+   "question": "Dmitry Belyaev's team bred silver foxes on a farm in Siberia. In each generation the team chose as parents only the foxes calmest and friendliest toward people, and never chose for looks. After about ten generations, some pups were born with a change no one had chosen. What was it?",
+   "answer": "Ears floppier than a wild fox's",
+   "choices": [
+    "Ears floppier than a wild fox's",
+    "Snouts longer than a wild fox's",
+    "Coats darker than a wild fox's",
+    "Legs longer than a wild fox's"
+   ],
+   "context": "Floppy ears and coats patched with white turned up after nine or ten generations, then curled tails and shorter snouts, much like the marks of many tame animals, though only tameness had been chosen. Some scientists point out that the foxes came from fur farms where foxes had been bred for decades and white spots were already known, so how much the experiment itself caused is still argued."
+  },
+  "first_hash": "2bb22ad2b4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2bb22ad2b4",
+    "was": {
+     "question": "Dmitry Belyaev's team bred silver foxes on a farm in Siberia. In each generation the team chose as parents only the foxes calmest and friendliest toward people, and never chose for looks. After about ten generations, some pups were born with a change no one had chosen. What was it?",
+     "answer": "Ears floppier than a wild fox's",
+     "choices": [
+      "Ears floppier than a wild fox's",
+      "Snouts longer than a wild fox's",
+      "Coats darker than a wild fox's",
+      "Legs longer than a wild fox's"
+     ],
+     "context": "Floppy ears and coats patched with white turned up after nine or ten generations, then curled tails and shorter snouts, much like the marks of many tame animals, though only tameness had been chosen. Some scientists point out that the foxes came from fur farms where foxes had been bred for decades and white spots were already known, so how much the experiment itself caused is still argued."
+    },
+    "why": "Longer legs and darker coats were as good a guess. Added what a silver fox looks like and that the tame ones were growing like dogs, and made each wrong choice a step away from a dog."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the foxes had begun to act like dogs, wagging their tails and whining for attention, and that a silver fox's coat is almost black already. Then a kid can reason to the dog's floppy ears; now longer legs and darker coats are as good a guess."
+  },
+  "check": {
+   "of": "9df1b43f5b33",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Domesticated_silver_fox",
+    "https://pubmed.ncbi.nlm.nih.gov/31810775/",
+    "https://gizmodo.com/famous-foxes-bred-for-tameness-weren-t-actually-wild-in-1840266655"
+   ]
+  }
+ },
+ "54185e41b4": {
+  "first": {
+   "question": "Herders in the Andes keep two kinds of woolly animals, the llama and the alpaca, and two wild kin still roam the same mountains, the vicuña and the guanaco. Miranda Kadwell's team compared the DNA of all four in 2001. Which wild animal did each tame one come from?",
+   "answer": "The llama from the guanaco, the alpaca from the vicuña",
+   "choices": [
+    "The llama from the guanaco, the alpaca from the vicuña",
+    "The llama from the vicuña, the alpaca from the guanaco",
+    "Both the llama and the alpaca from the guanaco",
+    "Both the llama and the alpaca from the vicuña"
+   ],
+   "context": "The alpaca's DNA matched that of the small, fine-woolled vicuña, and the llama's that of the bigger, stronger guanaco, though herders have since crossed llamas with alpacas and mixed their DNA. Before the study, both tame animals were usually thought to come from the guanaco."
+  },
+  "first_hash": "c16242ab65",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c16242ab65",
+    "was": {
+     "question": "Herders in the Andes keep two kinds of woolly animals, the llama and the alpaca, and two wild kin still roam the same mountains, the vicuña and the guanaco. Miranda Kadwell's team compared the DNA of all four in 2001. Which wild animal did each tame one come from?",
+     "answer": "The llama from the guanaco, the alpaca from the vicuña",
+     "choices": [
+      "The llama from the guanaco, the alpaca from the vicuña",
+      "The llama from the vicuña, the alpaca from the guanaco",
+      "Both the llama and the alpaca from the guanaco",
+      "Both the llama and the alpaca from the vicuña"
+     ],
+     "context": "The alpaca's DNA matched that of the small, fine-woolled vicuña, and the llama's that of the bigger, stronger guanaco, though herders have since crossed llamas with alpacas and mixed their DNA. Before the study, both tame animals were usually thought to come from the guanaco."
+    },
+    "why": "Nothing paired the animals. Added how each one is built, what people had believed, and that the belief was half right; one wrong choice is now the old idea that alpacas came from llamas."
+   },
+   {
+    "round": "p3",
+    "from": "54185e41b4",
+    "was": {
+     "question": "Herders in the Andes keep two kinds of woolly animals. The llama is big and carries loads. The alpaca is smaller and is kept for its soft fleece. Two wild kin live in the same mountains. The guanaco is big and strong, while the vicuña is small and has some of the finest wool in the world. People long believed that the llama and the alpaca both came from the guanaco. Miranda Kadwell's team compared the DNA of all four in 2001 and found that this was right for only one of them. Where did the two tame animals come from?",
+     "answer": "The llama from the guanaco, the alpaca from the vicuña",
+     "choices": [
+      "The llama from the guanaco, the alpaca from the vicuña",
+      "The llama from the vicuña, the alpaca from the guanaco",
+      "The llama from the guanaco, the alpaca from the llama",
+      "Both the llama and the alpaca from the vicuña"
+     ],
+     "context": "The alpaca's DNA was closest to the vicuña's and the llama's to the guanaco's, as their size and their wool suggest. The answer had been hard to see because herders have often crossed llamas with alpacas and mixed their DNA. In 2020 another team read the whole genomes of these animals and came to the same result."
+    },
+    "why": "2021 study is less sure"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing pairs them, so all four choices fit. Say how they differ: 'The guanaco is tall, with coarse hair; the vicuña is much smaller, with the finest wool of all. The llama is big and carries loads; the alpaca is small and is kept for its soft fleece. Yet many experts had thought that both came from one wild animal.'"
+  },
+  "check": {
+   "of": "853ea68443dd",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "The correction is right (the 2021 paper: 'alpaca may have derived in some part from both species'). The card still states the alpaca's origin flatly; let it be the team's finding.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8032396",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1088918",
+    "https://pubmed.ncbi.nlm.nih.gov/32616020/"
+   ],
+   "fix": [
+    [
+     "card: The llama came from the guanaco, but the alpaca came from the vicuña.",
+     "The llama, the team found, came from the guanaco, but the alpaca came from the vicuña.",
+     "2021 study is less sure"
+    ]
+   ]
+  }
+ },
+ "0e2de99eb9": {
+  "first": {
+   "question": "Wildcats began to live beside people in the earliest villages of the Near East, and in time their descendants became the house cats of today. How did the first wildcats come to live with people, as Stephen O'Brien and his colleagues see it?",
+   "answer": "They came to hunt mice in the villagers' grain",
+   "choices": [
+    "They came to hunt mice in the villagers' grain",
+    "They came to lap up the villagers' spilled milk",
+    "They came to raid the villagers' hen coops",
+    "They came to sleep by the villagers' warm fires"
+   ],
+   "context": "When the first farmers stored grain, house mice moved into the stores and wildcats followed the mice, and the rubbish heaps at the edge of a village may have drawn them too; the wildcats bold enough to put up with people found easy food and stayed, and some villagers probably took kittens home and tamed them. Chickens reached the Near East only thousands of years later. Since no one bred the cats for any job, house cats have changed little from the wildcat."
+  },
+  "first_hash": "c69621b975",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c69621b975",
+    "was": {
+     "question": "Wildcats began to live beside people in the earliest villages of the Near East, and in time their descendants became the house cats of today. How did the first wildcats come to live with people, as Stephen O'Brien and his colleagues see it?",
+     "answer": "They came to hunt mice in the villagers' grain",
+     "choices": [
+      "They came to hunt mice in the villagers' grain",
+      "They came to lap up the villagers' spilled milk",
+      "They came to raid the villagers' hen coops",
+      "They came to sleep by the villagers' warm fires"
+     ],
+     "context": "When the first farmers stored grain, house mice moved into the stores and wildcats followed the mice, and the rubbish heaps at the edge of a village may have drawn them too; the wildcats bold enough to put up with people found easy food and stayed, and some villagers probably took kittens home and tamed them. Chickens reached the Near East only thousands of years later. Since no one bred the cats for any job, house cats have changed little from the wildcat."
+    },
+    "why": "The stem never said who O'Brien is, that the villagers were farmers with a harvest to store, or that nobody caught the cats. Added all three and what a wildcat eats, which rules out the other choices; the hens gave way to the grain."
+   },
+   {
+    "round": "p3",
+    "from": "704fa0cb4f",
+    "was": {
+     "question": "House cats come from wildcats that moved into some of the first farming villages, in the Near East, about 10,000 years ago. A wildcat is a small hunter that lives mainly on the animals it catches. The first farmers had begun to keep their harvest in stores. Stephen O'Brien and other scientists who have read the genes of cats think that nobody set out to tame them, and that the wildcats came by themselves. What do these scientists think drew the wildcats to the villages?",
+     "answer": "The mice in the farmers' stores",
+     "choices": [
+      "The mice in the farmers' stores",
+      "The grain in the farmers' stores",
+      "The milk that the farmers spilled",
+      "The warmth of the farmers' fires"
+     ],
+     "context": "House mice had moved into the grain stores, and the wildcats followed the mice. Rubbish heaps at the edge of a village probably drew them too. The wildcats bold enough to put up with people found easy food and stayed, and some villagers probably took kittens home and tamed them. Since no one bred the cats for any job, house cats have changed little from the wildcat."
+    },
+    "why": "2025 study: North Africa instead; keeps the scene, claims less; told as their view; later study disagrees"
+   },
+   {
+    "round": "p9",
+    "from": "0e2de99eb9",
+    "was": {
+     "question": "House cats come from wildcats. A wildcat is a small hunter that lives mainly on the animals it catches. About 10,000 years ago, people in the Near East had begun to farm and to keep their harvest in stores. Stephen O'Brien and other scientists who have read the genes of cats think that wildcats moved into the farmers' villages by themselves, and that nobody set out to tame them. What do these scientists think drew the wildcats to the villages?",
+     "answer": "The mice in the farmers' stores",
+     "choices": [
+      "The mice in the farmers' stores",
+      "The grain in the farmers' stores",
+      "The milk that the farmers spilled",
+      "The warmth of the farmers' fires"
+     ],
+     "context": "As O'Brien's team sees it, house mice had moved into the grain stores, and the wildcats followed the mice. Rubbish heaps at the edge of a village probably drew them too. The wildcats bold enough to put up with people found easy food and stayed, and some villagers probably took kittens home and tamed them. Since no one bred the cats for any job, house cats have changed little from the wildcat. In 2025 a study of ancient DNA traced today's house cats to North Africa instead, so where and when cats were tamed is still being worked out."
+    },
+    "why": "no ancient African cats tested"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say who Stephen O'Brien is (a scientist who traced house cats by their genes), and that the villagers were among the first farmers, who had a harvest to store. Say that nobody caught or trained the cats, so that the reader sees what is asked: what drew them in."
+  },
+  "check": {
+   "of": "8e20137a0cbd",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scientificamerican.com/article/the-taming-of-the-cat/",
+    "https://www.eurekalert.org/news-releases/1107158",
+    "https://www.npr.org/2025/11/28/nx-s1-5619829/domestic-cats-reached-europe-far-more-recently-than-previously-thought-study-finds"
+   ]
+  }
+ },
+ "04b646803a": {
+  "first": {
+   "question": "People have bred the domestic silk moth for its silk for thousands of years. On a silk farm a female moth gives off a scent, and a male at the far end of the tray picks it up. How do the two moths come together?",
+   "answer": "He walks to her, fanning his wings",
+   "choices": [
+    "He walks to her, fanning his wings",
+    "He flies to her in a zigzag path",
+    "Both fly up and meet in the air",
+    "He follows a silk thread she has spun"
+   ],
+   "context": "The domestic silk moth can no longer fly: its flight muscles have dwindled, so a male flaps his wings as he walks, zigzagging toward the female's scent. Its wild ancestor, a greyish-brown moth of East Asia, still flies, and its males fly to the females. Only the caterpillar spins silk."
+  },
+  "first_hash": "13d2d66047",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "13d2d66047",
+    "was": {
+     "question": "People have bred the domestic silk moth for its silk for thousands of years. On a silk farm a female moth gives off a scent, and a male at the far end of the tray picks it up. How do the two moths come together?",
+     "answer": "He walks to her, fanning his wings",
+     "choices": [
+      "He walks to her, fanning his wings",
+      "He flies to her in a zigzag path",
+      "Both fly up and meet in the air",
+      "He follows a silk thread she has spun"
+     ],
+     "context": "The domestic silk moth can no longer fly: its flight muscles have dwindled, so a male flaps his wings as he walks, zigzagging toward the female's scent. Its wild ancestor, a greyish-brown moth of East Asia, still flies, and its males fly to the females. Only the caterpillar spins silk."
+    },
+    "why": "The stem never said that these moths cannot fly, and flying up a scent is what a wild moth does. Told how the farm male and the wild male each reach a female, and asked why one walks (key changed, still the lost flight)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says that these moths can no longer fly, and flying in a zigzag up a scent is just what a wild moth does. Tell what thousands of years of breeding did to them (heavy bodies, small weak wings, never leaving the open tray), and then ask."
+  },
+  "check": {
+   "of": "ec86dbb5fb27",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7240457/",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12915254/",
+    "https://en.wikipedia.org/wiki/Bombyx_mori",
+    "https://en.wikipedia.org/wiki/Bombyx_mandarina"
+   ]
+  }
+ }
+}

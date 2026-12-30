@@ -1,0 +1,143 @@
+{
+ "b65131e034": {
+  "retell": "The smallest state, the Ocean State, is cut by Narragansett Bay and has old mansions at Newport.",
+  "guessed": [],
+  "could_be": [
+   "Rhode Island"
+  ],
+  "fits": {
+   "Connecticut": "no, because it is larger and has a different nickname",
+   "New Jersey": "no, because it is not the smallest",
+   "Rhode Island": "could be: the smallest state, with Newport",
+   "Delaware": "no, because it is the second smallest and has no Narragansett Bay"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b03"
+ },
+ "895a7c4b04": {
+  "retell": "The second-largest state, larger than France, has bluebonnets along its roads in spring.",
+  "guessed": [],
+  "could_be": [
+   "Texas"
+  ],
+  "fits": {
+   "Montana": "no, because it is the fourth largest",
+   "California": "no, because it is the third largest",
+   "New Mexico": "no, because it is the fifth largest",
+   "Texas": "could be: second only to Alaska"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b03"
+ },
+ "5526cbb06f": {
+  "retell": "Alaska touches no other state, and a family driving from Seattle must cross another land first. I am asked which land.",
+  "guessed": [
+   "Nothing"
+  ],
+  "could_be": [
+   "Canada"
+  ],
+  "fits": {
+   "Mexico": "no, because it is to the south",
+   "Greenland": "no, because it is an island far to the east",
+   "Canada": "could be, and it lies between Washington and Alaska",
+   "Russia": "no, because it is across the water to the west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b04"
+ },
+ "9b8670f1b7": {
+  "retell": "A US territory in the Caribbean has El Yunque rain forest and the El Morro fort. Which island?",
+  "guessed": [],
+  "could_be": [
+   "Puerto Rico"
+  ],
+  "fits": {
+   "Jamaica": "no, because it is its own country",
+   "Puerto Rico": "could be: the US territory",
+   "Cuba": "no, because it is its own country",
+   "Hispaniola": "no, because it holds Haiti and the Dominican Republic"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ },
+ "a6fba02fca": {
+  "retell": "Disneyland is in Anaheim in the state with the most people; name it.",
+  "guessed": [],
+  "could_be": [
+   "California"
+  ],
+  "fits": {
+   "California": "yes: the most people, and Disneyland",
+   "Florida": "no, because it has Disney World and fewer people",
+   "Texas": "no, because it is second in people",
+   "New York": "no, because it has fewer people"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
+ },
+ "5f47d96b8f": {
+  "retell": "The Atlantic runs along the coast from Maine to Florida; on a map with north up, which side of the 48 states is it on?",
+  "guessed": [
+   "'The country' is the United States; it is only shown by the states named"
+  ],
+  "could_be": [
+   "the east, the right-hand side"
+  ],
+  "fits": {
+   "South": "no, because that is the Gulf side",
+   "East": "could be: Maine to Florida is the east coast",
+   "West": "no, because that is the Pacific",
+   "North": "no, because that is Canada"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b13"
+ },
+ "bea92595bc": {
+  "retell": "Hawaii lies over 2,000 miles from the mainland; on a globe, which way is it from California?",
+  "guessed": [],
+  "could_be": [
+   "south-west",
+   "west"
+  ],
+  "fits": {
+   "Northeast": "no, because that is Canada",
+   "Southwest": "could be: out in the Pacific and nearer the equator",
+   "Southeast": "no, because that is Mexico",
+   "Northwest": "no, because that is toward Alaska"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b14"
+ },
+ "b594107e67": {
+  "retell": "Washington, D.C., is on the Potomac and in no state. Which two states touch it?",
+  "guessed": [],
+  "could_be": [
+   "Maryland and Virginia"
+  ],
+  "fits": {
+   "Delaware and Pennsylvania": "no, because neither reaches the Potomac",
+   "Maryland and Delaware": "no, because Delaware is not near the city",
+   "Virginia and Delaware": "no, because Delaware is not near the city",
+   "Maryland and Virginia": "could be: one on each side of the Potomac"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b05"
+ }
+}

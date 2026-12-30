@@ -8,32 +8,37 @@
    "info": [],
    "flag": []
   },
-  "ec58f584e4": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "a60012f041": {
+  "fae686d168": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(50>45)"
+    "voice: too_long(76>60)"
    ],
    "flag": []
   },
-  "b41f723b91": {
+  "425b036f32": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(52>45)"
+    "scenario_anchored_correct: scenario_anchored_correct: fallacy-question correct answer is generic (no scenario token)",
+    "voice: too_long(78>60)"
    ],
    "flag": []
   },
-  "b043ccb347": {
+  "813dadb9dd": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(80>60)"
+   ],
+   "flag": []
+  },
+  "db7a37ca7c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(68>60)"
+   ],
    "flag": []
   },
   "087c1c17de": {
@@ -53,10 +58,12 @@
    ],
    "flag": []
   },
-  "1b23e96b0a": {
+  "d702f3efc5": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(81>60)"
+   ],
    "flag": []
   },
   "d98397858a": {
@@ -65,10 +72,12 @@
    "info": [],
    "flag": []
   },
-  "e9474b48e5": {
+  "df7a3b6b22": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(85>60)"
+   ],
    "flag": []
   }
  },

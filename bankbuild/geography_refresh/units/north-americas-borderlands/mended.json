@@ -1,0 +1,93 @@
+{
+ "83d89d51cc": {
+  "first": {
+   "question": "Suppose you stand on the riverfront in downtown Detroit, where cars dive into a tunnel nearly a mile long that runs under the Detroit River to Canada. Across the water rises the skyline of Windsor, Ontario. In which direction are you looking?",
+   "answer": "South",
+   "choices": [
+    "South",
+    "North",
+    "East",
+    "West"
+   ],
+   "context": "Detroit lies north of Windsor, which sits on the Detroit River's south bank, so a traveler crossing here from the United States into Canada heads south. Windsor is the southernmost big city in Canada, though along most of the border Canada does lie to the north."
+  },
+  "first_hash": "b9486da760",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b9486da760",
+    "was": {
+     "question": "Suppose you stand on the riverfront in downtown Detroit, where cars dive into a tunnel nearly a mile long that runs under the Detroit River to Canada. Across the water rises the skyline of Windsor, Ontario. In which direction are you looking?",
+     "answer": "South",
+     "choices": [
+      "South",
+      "North",
+      "East",
+      "West"
+     ],
+     "context": "Detroit lies north of Windsor, which sits on the Detroit River's south bank, so a traveler crossing here from the United States into Canada heads south. Windsor is the southernmost big city in Canada, though along most of the border Canada does lie to the north."
+    },
+    "why": "Tells how the river runs past downtown and which bank each city is on, so that only south follows."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem leaves out the one fact that makes the answer follow, so north and east are both fair guesses. Say that the river runs south-west out of Lake St. Clair and bends almost due west past downtown, with Detroit on its right bank."
+  },
+  "check": {
+   "of": "807fcfb61099",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Detroit_River"
+   ]
+  }
+ },
+ "4f4682d3a9": {
+  "first": {
+   "question": "A thick black line runs across the floor of the Haskell Free Library and Opera House, built in the early 1900s so that neighbors on both sides of the border could share it. The line is the border itself: the opera's stage stands in Stanstead, Quebec, and the other side of the line lies in the village of Derby Line. In which state is Derby Line?",
+   "answer": "Vermont",
+   "choices": [
+    "Vermont",
+    "New Hampshire",
+    "Maine",
+    "New York"
+   ],
+   "context": "Derby Line is a village in Orleans County, Vermont, and Quebec's southern border touches four states: Vermont, New Hampshire, Maine and New York. The two villages share their drinking water, which is pumped from wells in Canada and stored in a reservoir in the United States."
+  },
+  "first_hash": "2c3c804129",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2c3c804129",
+    "was": {
+     "question": "A thick black line runs across the floor of the Haskell Free Library and Opera House, built in the early 1900s so that neighbors on both sides of the border could share it. The line is the border itself: the opera's stage stands in Stanstead, Quebec, and the other side of the line lies in the village of Derby Line. In which state is Derby Line?",
+     "answer": "Vermont",
+     "choices": [
+      "Vermont",
+      "New Hampshire",
+      "Maine",
+      "New York"
+     ],
+     "context": "Derby Line is a village in Orleans County, Vermont, and Quebec's southern border touches four states: Vermont, New Hampshire, Maine and New York. The two villages share their drinking water, which is pumped from wells in Canada and stored in a reservoir in the United States."
+    },
+    "why": "Places the state (New England, no seacoast, Lake Champlain to the Connecticut River), since all four choices border Quebec."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Place the two towns along the border: between Lake Champlain and the Connecticut River, or in the Green Mountain State, or by Lake Memphremagog in the state's Northeast Kingdom. All four choices border Quebec, and only the names of two villages that nobody is taught decide."
+  },
+  "check": {
+   "of": "073bbad939e4",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Derby_Line,_Vermont",
+    "https://en.wikipedia.org/wiki/Vermont"
+   ]
+  }
+ }
+}

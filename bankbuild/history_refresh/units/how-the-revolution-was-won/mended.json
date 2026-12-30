@@ -1,0 +1,177 @@
+{
+ "40b5da3bc9": {
+  "first": {
+   "question": "Congress owed the officers of George Washington's army a great deal of back pay in March 1783, a year and a half after the victory at Yorktown. Unsigned letters at their camp in Newburgh, New York, urged them to use the army to force Congress to pay. Washington surprised them at their meeting and spoke against it. One officer wrote that what came next was better than any speech, and that it brought tears to the men's eyes. What did Washington do?",
+   "answer": "He put on a pair of glasses",
+   "choices": [
+    "He laid down his own sword",
+    "He put on a pair of glasses",
+    "He sat down among the officers",
+    "He read out the names of the dead"
+   ],
+   "context": "Washington had begun to read them a letter and could not make it out. He had grown gray in their service, he said as he put the glasses on, and now found himself growing blind. The officers voted to trust Congress, which promised them five years' pay. In December Washington gave his command back to Congress and went home to his farm."
+  },
+  "first_hash": "b35ddbf37a",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b35ddbf37a",
+    "was": {
+     "question": "Congress owed the officers of George Washington's army a great deal of back pay in March 1783, a year and a half after the victory at Yorktown. Unsigned letters at their camp in Newburgh, New York, urged them to use the army to force Congress to pay. Washington surprised them at their meeting and spoke against it. One officer wrote that what came next was better than any speech, and that it brought tears to the men's eyes. What did Washington do?",
+     "answer": "He put on a pair of glasses",
+     "choices": [
+      "He laid down his own sword",
+      "He put on a pair of glasses",
+      "He sat down among the officers",
+      "He read out the names of the dead"
+     ],
+     "context": "Washington had begun to read them a letter and could not make it out. He had grown gray in their service, he said as he put the glasses on, and now found himself growing blind. The officers voted to trust Congress, which promised them five years' pay. In December Washington gave his command back to Congress and went home to his farm."
+    },
+    "why": "A pair of glasses alone makes no sense as an answer, and laying down his sword fitted better. The stem now tells the glasses, why the officers were angry and what his words brought home to them, and asks for the words."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The answer alone makes no sense; the point is in his words. Say that he stopped over a letter that he could not read and put on glasses that few had seen him wear, and ask what he told the officers (that he had grown nearly blind in their service). As told, laying down his sword fits better."
+  },
+  "check": {
+   "of": "83c4ceb725db",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://grokipedia.com/page/Newburgh_Conspiracy",
+    "https://hekint.org/2019/01/14/washington-and-his-spectacles/"
+   ]
+  }
+ },
+ "624440ac63": {
+  "first": {
+   "question": "The six nations of the Iroquois league split over the Revolution. Most Oneida helped the Americans, while Joseph Brant led many Mohawk to the king's side and raided farms and towns on the frontier. George Washington sent General John Sullivan with about 4,000 men against Britain's Iroquois allies in the summer of 1779. What did Washington's orders tell Sullivan to do if the Iroquois asked for peace?",
+   "answer": "Refuse it until he had destroyed their towns",
+   "choices": [
+    "Refuse it until they had moved to Canada",
+    "Grant it at once to any nation that changed sides",
+    "Refuse it until he had destroyed their towns",
+    "Grant it at once to any nation that gave up its guns"
+   ],
+   "context": "Loyalists and Seneca warriors had killed about 30 settlers at Cherry Valley, New York, the year before. Washington ordered \"the total destruction and devastation of their settlements,\" and no talk of peace before it was done. Sullivan's men burned about forty towns and 160,000 bushels of corn. More than 5,000 Iroquois fled to the British at Fort Niagara, and hundreds died that winter of hunger, cold and sickness. Cornplanter, a Seneca chief, told Washington in 1790 that his people called him the Town Destroyer."
+  },
+  "first_hash": "278c09e9ad",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "278c09e9ad",
+    "was": {
+     "question": "The six nations of the Iroquois league split over the Revolution. Most Oneida helped the Americans, while Joseph Brant led many Mohawk to the king's side and raided farms and towns on the frontier. George Washington sent General John Sullivan with about 4,000 men against Britain's Iroquois allies in the summer of 1779. What did Washington's orders tell Sullivan to do if the Iroquois asked for peace?",
+     "answer": "Refuse it until he had destroyed their towns",
+     "choices": [
+      "Refuse it until they had moved to Canada",
+      "Grant it at once to any nation that changed sides",
+      "Refuse it until he had destroyed their towns",
+      "Grant it at once to any nation that gave up its guns"
+     ],
+     "context": "Loyalists and Seneca warriors had killed about 30 settlers at Cherry Valley, New York, the year before. Washington ordered \"the total destruction and devastation of their settlements,\" and no talk of peace before it was done. Sullivan's men burned about forty towns and 160,000 bushels of corn. More than 5,000 Iroquois fled to the British at Fort Niagara, and hundreds died that winter of hunger, cold and sickness. Cornplanter, a Seneca chief, told Washington in 1790 that his people called him the Town Destroyer."
+    },
+    "why": "The stem never said what Sullivan was sent to do. It now gives Washington's order to destroy the towns and to hear no offer of peace, and asks what the reader was left asking: why refuse a peace that would stop the raids?"
+   },
+   {
+    "round": "p1",
+    "from": "624440ac63",
+    "was": {
+     "question": "The six nations of the Iroquois league split over the Revolution. Most Oneida helped the Americans, but most of the Mohawk and the Seneca took the king's side, and in 1778 they and Americans loyal to him raided farms and towns along the frontier. George Washington wanted the raids ended. In the summer of 1779 he sent General John Sullivan with about 4,000 men against Britain's Iroquois allies, with orders to destroy their towns and ruin the crops in their fields. If they asked for peace before that was done, Sullivan was not to listen. Why did Washington want no peace until then?",
+     "answer": "He thought that it would not last",
+     "choices": [
+      "He thought that it would anger the Oneida",
+      "He thought that it would not last",
+      "He thought that it would cost too much",
+      "He thought that Congress would not sign it"
+     ],
+     "context": "Washington ordered \"the total destruction and devastation of their settlements,\" and he wrote that America's safety would lie in leaving them too weak and too frightened to attack. A peace without this, he said, would be \"fallacious,\" meaning false, \"and temporary.\" Sullivan's men burned about forty towns and 160,000 bushels of corn. More than 5,000 Iroquois fled to the British at Fort Niagara, and hundreds died that winter of hunger, cold and sickness. The raids came back in 1780, larger than before, and in 1790 Cornplanter, a Seneca chief, told Washington that his people called him the Town Destroyer."
+    },
+    "why": "the old answer left the reader asking why it would not last"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says what Sullivan was sent to do. Say that Washington wanted the Iroquois country ruined, with its fields and stores, so that it could not feed raiders; then the order about peace can be worked out."
+  },
+  "check": {
+   "of": "0c9ab5848954",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The letter calls a peace without the destruction 'fallacious and temporary', which the key now puts in plain words.",
+   "sources": [
+    "https://founders.archives.gov/documents/Washington/03-20-02-0661",
+    "https://aigenom.org/document/washingtons-letter/",
+    "https://www.nps.gov/articles/000/the-clinton-sullivan-campaign-of-1779.htm"
+   ]
+  }
+ },
+ "112f80f2a0": {
+  "first": {
+   "question": "Nathanael Greene took over a beaten American army in the South in December 1780, and it was too weak to meet Lord Cornwallis in the open. He never won a clear victory in the big battles that he fought in the Carolinas. \"We fight, get beat, rise, and fight again,\" he wrote. Yet by the end of 1781 the British held little there but Charleston. His first move had gone against military custom. What did he do with his small army?",
+   "answer": "He split it into two parts",
+   "choices": [
+    "He split it into two parts",
+    "He burned its wagons and tents",
+    "He hid it in the swamps",
+    "He sent it home until spring"
+   ],
+   "context": "Greene sent Daniel Morgan west with one part, and at Cowpens in January 1781 Morgan wrecked a part of Cornwallis's army. Greene then led Cornwallis on across North Carolina. The British held the field at Guilford Courthouse, but it cost them about a quarter of their men, and Cornwallis left the Carolinas for Virginia, and for Yorktown. The swamps were the hiding place of Francis Marion's band."
+  },
+  "first_hash": "733808ef0e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "733808ef0e",
+    "was": {
+     "question": "Nathanael Greene took over a beaten American army in the South in December 1780, and it was too weak to meet Lord Cornwallis in the open. He never won a clear victory in the big battles that he fought in the Carolinas. \"We fight, get beat, rise, and fight again,\" he wrote. Yet by the end of 1781 the British held little there but Charleston. His first move had gone against military custom. What did he do with his small army?",
+     "answer": "He split it into two parts",
+     "choices": [
+      "He split it into two parts",
+      "He burned its wagons and tents",
+      "He hid it in the swamps",
+      "He sent it home until spring"
+     ],
+     "context": "Greene sent Daniel Morgan west with one part, and at Cowpens in January 1781 Morgan wrecked a part of Cornwallis's army. Greene then led Cornwallis on across North Carolina. The British held the field at Guilford Courthouse, but it cost them about a quarter of their men, and Cornwallis left the Carolinas for Virginia, and for Yorktown. The swamps were the hiding place of Francis Marion's band."
+    },
+    "why": "The custom was never told, hiding in the swamps fitted as well, and the answer only raised another why. The stem now tells the rule, the risk and the split, and keys what the split won him."
+   },
+   {
+    "round": "p1",
+    "from": "112f80f2a0",
+    "was": {
+     "question": "Nathanael Greene took over a beaten American army in North Carolina in December 1780. It was short of food and clothes, and too weak to fight Lord Cornwallis and his British army in the open. Generals were taught never to divide a small army when a larger one was near, for the enemy could crush the parts one at a time. Greene divided his. He sent Daniel Morgan west with one part and took the other east, until they were about 120 miles apart. If Cornwallis went after either one with all his men, the other could strike the British forts that he left behind. What did Greene's move force Cornwallis to do?",
+     "answer": "Split up his own army as well",
+     "choices": [
+      "Pull his whole army back to the coast",
+      "Split up his own army as well",
+      "Go after Greene with all his men",
+      "Ask London for a larger army"
+     ],
+     "context": "Greene wrote that the move made the most of his weaker force, for \"it compels my adversary to divide his.\" Cornwallis sent a part of his army after Morgan, and at Cowpens in January 1781 Morgan wrecked it. Cornwallis then chased Greene across North Carolina and won at Guilford Courthouse, but it cost him about a quarter of his men, and he left for Virginia, and for Yorktown. Greene never won a clear victory in the big battles that he fought in the Carolinas. \"We fight, get beat, rise, and fight again,\" he wrote, and by the end of 1781 the British held little there but Charleston."
+    },
+    "why": "Cornwallis did chase Greene later (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The custom is not told, and hiding in the swamps fits as well. The real question is what it won him: say that he split his small army in two before a stronger enemy, and ask what good that did (each half could find food, and Cornwallis had to split his own army to follow)."
+  },
+  "check": {
+   "of": "850071b56dff",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "note": "The new wrong choice is false: Cornwallis sent Tarleton after Morgan and marched in January 1781.",
+   "sources": [
+    "https://www.thenmusa.org/?p=22503",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/southern-campaigns-nathanael-greene",
+    "https://grokipedia.com/page/Nathanael_Greene"
+   ]
+  }
+ }
+}

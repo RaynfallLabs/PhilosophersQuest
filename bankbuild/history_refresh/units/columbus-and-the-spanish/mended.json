@@ -1,0 +1,49 @@
+{
+ "d0ae2cd78b": {
+  "first": {
+   "question": "Christopher Columbus was governor of the island of Hispaniola in 1495. His men had robbed and beaten the Taíno people there, and some of the Taíno had fought back. That February he and his soldiers rounded up about 1,500 Taíno. What did Columbus do with about 500 of them?",
+   "answer": "Shipped them to Spain to be sold as slaves",
+   "choices": [
+    "Sent them to the hills to dig for gold",
+    "Made them build a fort for his men",
+    "Shipped them to Spain to be sold as slaves",
+    "Held them until their chiefs paid in gold"
+   ],
+   "context": "Columbus had found little gold to send home, so he sent people. About 200 of them died on the voyage, by the account of a man who sailed with them. In 1500 King Ferdinand and Queen Isabella ordered that the people brought from Hispaniola be freed and sent home."
+  },
+  "first_hash": "421b948c36",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "421b948c36",
+    "was": {
+     "question": "Christopher Columbus was governor of the island of Hispaniola in 1495. His men had robbed and beaten the Taíno people there, and some of the Taíno had fought back. That February he and his soldiers rounded up about 1,500 Taíno. What did Columbus do with about 500 of them?",
+     "answer": "Shipped them to Spain to be sold as slaves",
+     "choices": [
+      "Sent them to the hills to dig for gold",
+      "Made them build a fort for his men",
+      "Shipped them to Spain to be sold as slaves",
+      "Held them until their chiefs paid in gold"
+     ],
+     "context": "Columbus had found little gold to send home, so he sent people. About 200 of them died on the voyage, by the account of a man who sailed with them. In 1500 King Ferdinand and Queen Isabella ordered that the people brought from Hispaniola be freed and sent home."
+    },
+    "why": "The stem never said what Columbus was after, so digging gold fitted. It now says that he had little gold, and that the people were brought to the port where ships stood ready for Spain; the context tells what became of the rest."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what he was after: he had promised the king and queen riches, he had found little gold, and ships were about to go home. Without that, digging for gold or being held until the chiefs paid in gold fits the stem as well."
+  },
+  "check": {
+   "of": "ae31dfba0580",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "Two choices now open with 'Shipped them to Spain', which draws the eye to that pair; the stem's four waiting ships do the same by fair reasoning, so it stands.",
+   "sources": [
+    "https://erenow.org/postclassical/the-race-to-the-new-world-christopher-columbus-john-cabot/18.php",
+    "https://en.wikipedia.org/wiki/Christopher_Columbus"
+   ]
+  }
+ }
+}

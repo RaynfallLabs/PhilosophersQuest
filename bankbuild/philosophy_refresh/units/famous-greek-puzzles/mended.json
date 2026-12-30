@@ -1,0 +1,313 @@
+{
+ "2dff2ec477": {
+  "first": {
+   "question": "By an ancient report, the Athenians kept the ship in which their hero Theseus came home from Crete down to about 300 BC, and philosophers made it a standing example in a long argument. What question did the ship raise for them?",
+   "answer": "Whether a thing stays the same thing when its parts are changed",
+   "choices": [
+    "Whether anything at all can truly move from one place to another",
+    "Whether a thing stays the same thing when its parts are changed",
+    "Whether the old tales of heroes such as Theseus are true",
+    "Whether a thing that keeps changing can ever be truly known"
+   ],
+   "context": "The report says the Athenians \"took away the old timbers from time to time, and put new and sound ones in their places,\" so that some philosophers declared \"that it remained the same, others that it was not the same vessel.\" Whether anything can truly move was a different Greek puzzle, about motion; Plato held that a changing thing cannot be truly known; and the writer who reports the ship wondered, at the start of the same book, how much of the tale of Theseus was fable."
+  },
+  "first_hash": "c412078747",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c412078747",
+    "was": {
+     "question": "By an ancient report, the Athenians kept the ship in which their hero Theseus came home from Crete down to about 300 BC, and philosophers made it a standing example in a long argument. What question did the ship raise for them?",
+     "answer": "Whether a thing stays the same thing when its parts are changed",
+     "choices": [
+      "Whether anything at all can truly move from one place to another",
+      "Whether a thing stays the same thing when its parts are changed",
+      "Whether the old tales of heroes such as Theseus are true",
+      "Whether a thing that keeps changing can ever be truly known"
+     ],
+     "context": "The report says the Athenians \"took away the old timbers from time to time, and put new and sound ones in their places,\" so that some philosophers declared \"that it remained the same, others that it was not the same vessel.\" Whether anything can truly move was a different Greek puzzle, about motion; Plato held that a changing thing cannot be truly known; and the writer who reports the ship wondered, at the start of the same book, how much of the tale of Theseus was fable."
+    },
+    "why": "The stem never said that the planks were replaced, which is the whole puzzle: told now. The two choices that also fitted (are the old tales true, can a changing thing be known) are gone."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how they kept it: as each old plank rotted they took it out and put in a sound new one, until people wondered about the ship. That one fact is the whole puzzle, and it is missing; without it, 'are the old tales of heroes true?' is just as good a question for a hero's ship to raise."
+  },
+  "check": {
+   "of": "fcb11263812e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+   ]
+  }
+ },
+ "d00951883f": {
+  "first": {
+   "question": "Plato wrote of a visit to Athens by the old philosopher Parmenides and his student, a tall man of nearly forty. The student said of a book he had written in his youth: \"these writings of mine were meant to protect the arguments of Parmenides against those who make fun of him.\" Who was he?",
+   "answer": "Zeno of Elea",
+   "choices": [
+    "Heraclitus of Ephesus",
+    "Protagoras of Abdera",
+    "Zeno of Elea",
+    "Gorgias of Leontini"
+   ],
+   "context": "Zeno came from Elea, a Greek city in southern Italy, and was Parmenides's student and, by one report, his adopted son; he wrote his paradoxes in the 400s BC to show that his teacher's critics fell into worse absurdities than they found in him. Plato's account of the visit may be partly made up, but it is the earliest report of Zeno's book; Heraclitus and Protagoras were never Parmenides's students, and Gorgias wrote a book against his teaching."
+  },
+  "first_hash": "fc2ee899cb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fc2ee899cb",
+    "was": {
+     "question": "Plato wrote of a visit to Athens by the old philosopher Parmenides and his student, a tall man of nearly forty. The student said of a book he had written in his youth: \"these writings of mine were meant to protect the arguments of Parmenides against those who make fun of him.\" Who was he?",
+     "answer": "Zeno of Elea",
+     "choices": [
+      "Heraclitus of Ephesus",
+      "Protagoras of Abdera",
+      "Zeno of Elea",
+      "Gorgias of Leontini"
+     ],
+     "context": "Zeno came from Elea, a Greek city in southern Italy, and was Parmenides's student and, by one report, his adopted son; he wrote his paradoxes in the 400s BC to show that his teacher's critics fell into worse absurdities than they found in him. Plato's account of the visit may be partly made up, but it is the earliest report of Zeno's book; Heraclitus and Protagoras were never Parmenides's students, and Gorgias wrote a book against his teaching."
+    },
+    "why": "What Parmenides taught, why people laughed and how the book answered them were missing: told now. Key and quotation kept."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the joke was: Parmenides taught that there is only one thing and that nothing ever moves or changes, and people laughed because they could see things move. His student's book answered with puzzles that made moving look just as absurd."
+  },
+  "check": {
+   "of": "4c68ad7fb936",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://classics.mit.edu/Plato/parmenides.html",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX"
+   ]
+  }
+ },
+ "580125486f": {
+  "first": {
+   "question": "One of Zeno's arguments, called \"the Achilles\" after the swift hero of Homer's Iliad, comes down to us in a later report: \"in a race the quickest runner can never overtake the slowest, since the pursuer must first reach the point whence the pursued started, so that the slower must always hold a lead.\" What did Zeno mean the argument to show?",
+   "answer": "That the motion we seem to see cannot be real",
+   "choices": [
+    "That slow and steady effort wins the race in the end",
+    "That all things are always moving and changing",
+    "That the road to goodness is long and steep, and hard at first",
+    "That the motion we seem to see cannot be real"
+   ],
+   "context": "Zeno did not think a tortoise really beats Achilles; he argued that anyone who believes in motion falls into absurdity. Slow and steady winning is the moral of Aesop's tortoise and hare, the long, steep road to goodness is the poet Hesiod's picture, and all things always moving and changing is Heraclitus's teaching."
+  },
+  "first_hash": "e6bd38abf3",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e6bd38abf3",
+    "was": {
+     "question": "One of Zeno's arguments, called \"the Achilles\" after the swift hero of Homer's Iliad, comes down to us in a later report: \"in a race the quickest runner can never overtake the slowest, since the pursuer must first reach the point whence the pursued started, so that the slower must always hold a lead.\" What did Zeno mean the argument to show?",
+     "answer": "That the motion we seem to see cannot be real",
+     "choices": [
+      "That slow and steady effort wins the race in the end",
+      "That all things are always moving and changing",
+      "That the road to goodness is long and steep, and hard at first",
+      "That the motion we seem to see cannot be real"
+     ],
+     "context": "Zeno did not think a tortoise really beats Achilles; he argued that anyone who believes in motion falls into absurdity. Slow and steady winning is the moral of Aesop's tortoise and hare, the long, steep road to goodness is the poet Hesiod's picture, and all things always moving and changing is Heraclitus's teaching."
+    },
+    "why": "Who Zeno was and what he was arguing for were missing. The stem now tells them (the old key), and asks how the argument works."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The quarrel: Zeno, a Greek of about 2,450 years ago, was defending his teacher Parmenides, who said that change is only a seeming, and whom people laughed at. Say that Zeno knew as well as anyone that fast runners pass slow ones."
+  },
+  "check": {
+   "of": "1f0cd65f8c67",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "In \"Zeno argued, and we think it through step by step, he can never even catch up\", \"he\" can be taken for Zeno, and \"we\" slips out of the third person. \"Yet if things do move, Zeno argued, then Achilles can never even catch up, when one thinks it through step by step\" is plainer.",
+   "sources": [
+    "https://plato.stanford.edu/entries/paradox-zeno/"
+   ]
+  }
+ },
+ "fd5c5e95a6": {
+  "first": {
+   "question": "Several arguments of Zeno of Elea survive only in the words of later writers who reported them. Which line reports one of them?",
+   "answer": "A moving body moves neither where it is nor where it is not.",
+   "choices": [
+    "A moving body moves neither where it is nor where it is not.",
+    "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
+    "How can hair come from what is not hair, or flesh from what is not flesh?",
+    "For it cannot be that aught can arise from what in no way is."
+   ],
+   "context": "Diogenes Laertius, writing centuries later, reported Zeno's argument in these words; it is the heart of his famous flying arrow, which at every instant fills a space exactly its own size, like a thing at rest. The river is Heraclitus's, the hair and flesh are Anaxagoras's, and the line that nothing can arise from what in no way is belongs to Empedocles."
+  },
+  "first_hash": "b86081c113",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b86081c113",
+    "was": {
+     "question": "Several arguments of Zeno of Elea survive only in the words of later writers who reported them. Which line reports one of them?",
+     "answer": "A moving body moves neither where it is nor where it is not.",
+     "choices": [
+      "A moving body moves neither where it is nor where it is not.",
+      "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
+      "How can hair come from what is not hair, or flesh from what is not flesh?",
+      "For it cannot be that aught can arise from what in no way is."
+     ],
+     "context": "Diogenes Laertius, writing centuries later, reported Zeno's argument in these words; it is the heart of his famous flying arrow, which at every instant fills a space exactly its own size, like a thing at rest. The river is Heraclitus's, the hair and flesh are Anaxagoras's, and the line that nothing can arise from what in no way is belongs to Empedocles."
+    },
+    "why": "The stem did not say who Zeno was or what he argued for, and two of the wrong lines were puzzles that he might have made. Now it says so, and all four lines are about motion, but only his denies it."
+   },
+   {
+    "round": "q8",
+    "from": "4594361140",
+    "was": {
+     "question": "Zeno was a Greek thinker who lived in southern Italy about 2,450 years ago. Things only seem to move, he argued. Nothing really does, not even an arrow on its way to the target. His own book is lost, but later writers reported some of his arguments. Other Greeks wrote about motion too. Which line is one of Zeno's arguments?",
+     "answer": "A moving body moves neither where it is nor where it is not.",
+     "choices": [
+      "A moving body moves neither where it is nor where it is not.",
+      "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
+      "Everything that is in motion must be moved by something.",
+      "The soul through all her being is immortal, for that which is ever in motion is immortal."
+     ],
+     "context": "Think of the arrow at one single instant. It fills a space just its own size, like a thing at rest, so it is not moving where it is. It cannot be moving in a place where it is not, either. So, Zeno argued, it never moves at all. A Greek writer named Diogenes Laertius set the line down hundreds of years later. In the other three lines things really do move: the river is from Heraclitus, the soul from a dialogue by Plato, and the rule that a moving thing is moved by something from Aristotle."
+    },
+    "why": "how he reasoned was missing"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say who Zeno was (a Greek of southern Italy about 2,450 years ago) and that his puzzles were meant to show that motion cannot be real, in defence of his teacher Parmenides. Without that the lines on being, on rivers and on hair are all fair guesses."
+  },
+  "check": {
+   "of": "5462a7a43eb7",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX",
+    "https://plato.stanford.edu/entries/paradox-zeno/"
+   ]
+  }
+ },
+ "5d397affa4": {
+  "first": {
+   "question": "Eubulides taught at Megara, near Athens, in the 300s BC. His school there loved argument so much that its members were nicknamed the Eristics, from a Greek word meaning eager for strife. Which puzzle is credited to Eubulides?",
+   "answer": "The heap: how many grains of sand make a heap?",
+   "choices": [
+    "The ship: is a ship with every plank replaced the same ship?",
+    "The heap: how many grains of sand make a heap?",
+    "The race: can swift Achilles ever catch a tortoise?",
+    "The ring: would a man who could turn invisible stay just?"
+   ],
+   "context": "Eubulides of Miletus (about 405 to 330 BC) is credited with several famous puzzles, the heap among them, which fit a school that joined Socrates's questioning to the arguments of Parmenides. The ship comes to us from a Greek writer of Roman times, the race is Zeno of Elea's, and the ring of Gyges is a story told in Plato's Republic."
+  },
+  "first_hash": "7295c28bea",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7295c28bea",
+    "was": {
+     "question": "Eubulides taught at Megara, near Athens, in the 300s BC. His school there loved argument so much that its members were nicknamed the Eristics, from a Greek word meaning eager for strife. Which puzzle is credited to Eubulides?",
+     "answer": "The heap: how many grains of sand make a heap?",
+     "choices": [
+      "The ship: is a ship with every plank replaced the same ship?",
+      "The heap: how many grains of sand make a heap?",
+      "The race: can swift Achilles ever catch a tortoise?",
+      "The ring: would a man who could turn invisible stay just?"
+     ],
+     "context": "Eubulides of Miletus (about 405 to 330 BC) is credited with several famous puzzles, the heap among them, which fit a school that joined Socrates's questioning to the arguments of Parmenides. The ship comes to us from a Greek writer of Roman times, the race is Zeno of Elea's, and the ring of Gyges is a story told in Plato's Republic."
+    },
+    "why": "A love of argument pointed to no one puzzle. The stem now tells how Eubulides argued, by small steps, and the heap is told in his way."
+   },
+   {
+    "round": "q10",
+    "from": "0c616cc0c9",
+    "was": {
+     "question": "Eubulides taught at Megara, near Athens, in the 300s BC. The men of his school loved to win an argument, and he was known for arguments made of nothing but questions. The first question sounded easy. The next went only one small step further, and so did the one after that. Each answer seemed safe, until the man who answered found that he had agreed to something absurd. Which of these puzzles is credited to Eubulides?",
+     "answer": "The heap: is one grain of sand a heap? Are two? Are three?",
+     "choices": [
+      "The ship: with all its planks replaced, is it the same ship?",
+      "The heap: is one grain of sand a heap? Are two? Are three?",
+      "The race: can swift Achilles ever catch a slow tortoise?",
+      "The ring: would a man who could turn invisible stay just?"
+     ],
+     "context": "One grain is no heap, and neither are two or three. The man who goes on saying no must end by saying that a million grains are no heap, which is absurd. Eubulides, who was born in Miletus, is credited with several such puzzles. His school fought so hard with words that its members were nicknamed the Eristics, from a Greek word for \"eager for strife.\" The ship comes to us from a Greek writer of Roman times, the race is Zeno of Elea's, and the ring of Gyges is a story in Plato's Republic."
+    },
+    "why": "exact"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The love of argument points to no one puzzle, and the race and the ship fit it as well. Say what sort he was known for: puzzles that turn on an everyday word with no sharp edge, so that one small step at a time leads to nonsense. Or tell the puzzle and ask what it shows."
+  },
+  "check": {
+   "of": "b6b94892eb27",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "note": "'In some of them' is right: the Liar and the Veiled Man do not go by small steps.",
+   "sources": [
+    "https://plato.stanford.edu/entries/sorites-paradox/",
+    "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_II"
+   ]
+  }
+ },
+ "7821d85a43": {
+  "first": {
+   "question": "Zeno's own book is lost, and fewer than two hundred of his words survive. His arguments against motion, the Achilles and the flying arrow among them, come down to us mainly through a later Greek philosopher who set them down in order to show where they went wrong. Who was he?",
+   "answer": "Aristotle",
+   "choices": [
+    "Plato",
+    "Democritus",
+    "Socrates",
+    "Aristotle"
+   ],
+   "context": "Aristotle reported Zeno's arguments in his Physics and answered them, for example that \"time is not composed of indivisible moments\". Plato told of Zeno's book but not these arguments, Democritus answered the Eleatics with his atoms though his own books are lost, and Socrates, by Plato's account, heard Zeno as a young man but wrote nothing at all."
+  },
+  "first_hash": "c1cbccd768",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c1cbccd768",
+    "was": {
+     "question": "Zeno's own book is lost, and fewer than two hundred of his words survive. His arguments against motion, the Achilles and the flying arrow among them, come down to us mainly through a later Greek philosopher who set them down in order to show where they went wrong. Who was he?",
+     "answer": "Aristotle",
+     "choices": [
+      "Plato",
+      "Democritus",
+      "Socrates",
+      "Aristotle"
+     ],
+     "context": "Aristotle reported Zeno's arguments in his Physics and answered them, for example that \"time is not composed of indivisible moments\". Plato told of Zeno's book but not these arguments, Democritus answered the Eleatics with his atoms though his own books are lost, and Socrates, by Plato's account, heard Zeno as a young man but wrote nothing at all."
+    },
+    "why": "Zeno was not placed, his puzzle was only named, and Plato fitted as well. The stem now tells the puzzle and says who the later man was: his age, his range and what his book was about."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Place Zeno (of Elea, a Greek city in Italy, 400s BC), say that he argued that nothing can really move, and give the Achilles in a few words. Add that the later man was writing a book on nature and motion, since Plato wrote of Zeno too."
+  },
+  "check": {
+   "of": "1543d176ee8d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://plato.stanford.edu/entries/zeno-elea/"
+   ]
+  }
+ }
+}

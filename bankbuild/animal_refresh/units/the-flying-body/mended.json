@@ -1,0 +1,300 @@
+{
+ "b826d0b4ff": {
+  "first": {
+   "question": "A house sparrow hops along a garden wall, its brown and grey feathers neatly smoothed. At the base of each of its contour feathers grows a tiny feather called a filoplume. What is a filoplume's job?",
+   "answer": "Sensing how the big feather next to it moves",
+   "choices": [
+    "Sensing how the big feather next to it moves",
+    "Trapping warm air in a layer on the skin",
+    "Hooking the next feather's barbs together",
+    "Spreading preen oil over the other feathers"
+   ],
+   "context": "A bird wears three main kinds of feathers: contour feathers that shape its body, flight feathers on its wings and tail, and fluffy down that traps warm air next to its skin. Nerve endings around a filoplume's root pick up every shift of the contour or flight feather beside it, so the bird can feel how its plumage lies. The barbs of a contour feather zip themselves together with tiny hooks of their own, and the bird spreads preen oil with its beak, from a gland at the base of its tail."
+  },
+  "first_hash": "28a0aef7c8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "28a0aef7c8",
+    "was": {
+     "question": "A house sparrow hops along a garden wall, its brown and grey feathers neatly smoothed. At the base of each of its contour feathers grows a tiny feather called a filoplume. What is a filoplume's job?",
+     "answer": "Sensing how the big feather next to it moves",
+     "choices": [
+      "Sensing how the big feather next to it moves",
+      "Trapping warm air in a layer on the skin",
+      "Hooking the next feather's barbs together",
+      "Spreading preen oil over the other feathers"
+     ],
+     "context": "A bird wears three main kinds of feathers: contour feathers that shape its body, flight feathers on its wings and tail, and fluffy down that traps warm air next to its skin. Nerve endings around a filoplume's root pick up every shift of the contour or flight feather beside it, so the bird can feel how its plumage lies. The barbs of a contour feather zip themselves together with tiny hooks of their own, and the bird spreads preen oil with its beak, from a gland at the base of its tail."
+    },
+    "why": "'A tiny feather at the base' sounded like down. The stem now says what a filoplume looks like, that nerve endings ring its root and that it moves with the big feather; the job is told as what scientists think."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what a filoplume is like: a stiff, nearly bare hair with a small tuft at its tip, its root wrapped in nerve endings, lying against the shaft of the big feather. Now 'a tiny feather at the base' sounds just like down, and trapping warm air fits."
+  },
+  "check": {
+   "of": "7a16f310f358",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feather",
+    "https://www.allaboutbirds.org/news/?p=42986",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261573",
+    "https://datadryad.org/dataset/doi:10.5061/dryad.ns1rn8ps9"
+   ]
+  }
+ },
+ "934fa2ba64": {
+  "first": {
+   "question": "A bird's wishbone, the furcula, is a slim V of bone across the front of its chest, joined to both shoulders. Farish Jenkins's team filmed European starlings flying in a wind tunnel with high-speed X-ray movie cameras, to watch the bones inside the birds as they flapped. What did the films show the wishbone doing?",
+   "answer": "Its two arms spread apart on each downstroke, then sprang back",
+   "choices": [
+    "Its two arms spread apart on each downstroke, then sprang back",
+    "It held stiff and still, a fixed brace between the shoulders",
+    "It twisted back and forth with each beat, but never bent",
+    "It moved as the bird breathed, but not as it flapped"
+   ],
+   "context": "The arms of the starlings' wishbones spread apart on every downstroke and sprang back on the upstroke, and the team called the bone a spring; they suggested its bending may also help pump air in and out of an air sac beside it. Later studies found pigeons and chukar partridges bend theirs in the opposite rhythm, and doubt that most birds store much energy in it."
+  },
+  "first_hash": "bb465cb49e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bb465cb49e",
+    "was": {
+     "question": "A bird's wishbone, the furcula, is a slim V of bone across the front of its chest, joined to both shoulders. Farish Jenkins's team filmed European starlings flying in a wind tunnel with high-speed X-ray movie cameras, to watch the bones inside the birds as they flapped. What did the films show the wishbone doing?",
+     "answer": "Its two arms spread apart on each downstroke, then sprang back",
+     "choices": [
+      "Its two arms spread apart on each downstroke, then sprang back",
+      "It held stiff and still, a fixed brace between the shoulders",
+      "It twisted back and forth with each beat, but never bent",
+      "It moved as the bird breathed, but not as it flapped"
+     ],
+     "context": "The arms of the starlings' wishbones spread apart on every downstroke and sprang back on the upstroke, and the team called the bone a spring; they suggested its bending may also help pump air in and out of an air sac beside it. Later studies found pigeons and chukar partridges bend theirs in the opposite rhythm, and doubt that most birds store much energy in it."
+    },
+    "why": "A fixed brace fitted as well as the answer, and the reader asked what good the spring does. The old belief and the finding are now told, and the question asks for the use the team suggested; new key and choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what was believed and what was in doubt: 'Many had taken it for a stiff strut that keeps the shoulders apart, but fresh wishbones are springy.' Now a fixed brace fits the stem as well as the answer does."
+  },
+  "check": {
+   "of": "942d682da709",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/17790043/",
+    "https://en.wikipedia.org/wiki/Furcula",
+    "https://sicb.org/?p=24406"
+   ]
+  }
+ },
+ "437a808a2a": {
+  "first": {
+   "question": "W. L. Bretz and Knut Schmidt-Nielsen set tiny heated probes, which sense the direction of moving air, at points all through the breathing system of ducks. Each breath a duck takes also fills a set of thin air sacs around its lungs. Which way did air pass through the main part of the lungs, where oxygen enters the blood?",
+   "answer": "One way, both as the duck breathed in and as it breathed out",
+   "choices": [
+    "One way, both as the duck breathed in and as it breathed out",
+    "In as the duck breathed in, then back out as it breathed out",
+    "Only as the duck breathed in, and not as it breathed out",
+    "Only as the duck breathed out, and not as it breathed in"
+   ],
+   "context": "A breath in sends fresh air past the lungs into air sacs at the back of the body, while the front sacs swell and draw air forward through the lungs; the breath out squeezes the fresh air from the back sacs forward through the lungs too, so air flows through their main part one way on both breaths, not in and back out as in a mammal's lungs. Along with oxygen-hungry blood and big lungs, this one-way flow helps bar-headed geese breathe the thin air over the Himalayas."
+  },
+  "first_hash": "a9513796ed",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a9513796ed",
+    "was": {
+     "question": "W. L. Bretz and Knut Schmidt-Nielsen set tiny heated probes, which sense the direction of moving air, at points all through the breathing system of ducks. Each breath a duck takes also fills a set of thin air sacs around its lungs. Which way did air pass through the main part of the lungs, where oxygen enters the blood?",
+     "answer": "One way, both as the duck breathed in and as it breathed out",
+     "choices": [
+      "One way, both as the duck breathed in and as it breathed out",
+      "In as the duck breathed in, then back out as it breathed out",
+      "Only as the duck breathed in, and not as it breathed out",
+      "Only as the duck breathed out, and not as it breathed in"
+     ],
+     "context": "A breath in sends fresh air past the lungs into air sacs at the back of the body, while the front sacs swell and draw air forward through the lungs; the breath out squeezes the fresh air from the back sacs forward through the lungs too, so air flows through their main part one way on both breaths, not in and back out as in a mammal's lungs. Along with oxygen-hungry blood and big lungs, this one-way flow helps bar-headed geese breathe the thin air over the Himalayas."
+    },
+    "why": "Our own in-and-out breathing fitted best, and the answer raised the question of how. The one-way flow is now told, with how our lungs and a duck's are built, and the question asks what keeps it going on the breath out; new key and choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how it is in us: air goes into our lungs and comes back out by the same path. And say that a duck's lung is a bundle of fine tubes open at both ends, with air sacs behind and in front of it that work like bellows. Then the one-way flow can be reasoned to and the answer makes sense."
+  },
+  "check": {
+   "of": "6d836b73717d",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bird_anatomy",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3763801"
+   ]
+  }
+ },
+ "71c9deaf3c": {
+  "first": {
+   "question": "Olavi Sotavalta, a Finnish insect scientist, found a tiny biting midge of the genus Forcipomyia beating its wings about a thousand times a second, the fastest wingbeat recorded for any insect in nature. How many nerve signals reach its flight muscles for each beat of its wings?",
+   "answer": "One for several beats",
+   "choices": [
+    "One for several beats",
+    "One for each beat",
+    "Several for each beat",
+    "None, once its flight has begun"
+   ],
+   "context": "A midge's flight muscles, like a housefly's or a bee's, are set off by being stretched: each set contracts when the opposite set stretches it, so one nerve signal keeps several wingbeats going, while slower signals keep coming all through flight to keep the muscles switched on. A hawkmoth, whose flight muscles need a signal for every stroke, beats its wings far more slowly. Sotavalta, who had perfect pitch, judged the midge's wingbeat from the pitch of its hum."
+  },
+  "first_hash": "e94350d0ec",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "e94350d0ec",
+    "was": {
+     "question": "Olavi Sotavalta, a Finnish insect scientist, found a tiny biting midge of the genus Forcipomyia beating its wings about a thousand times a second, the fastest wingbeat recorded for any insect in nature. How many nerve signals reach its flight muscles for each beat of its wings?",
+     "answer": "One for several beats",
+     "choices": [
+      "One for several beats",
+      "One for each beat",
+      "Several for each beat",
+      "None, once its flight has begun"
+     ],
+     "context": "A midge's flight muscles, like a housefly's or a bee's, are set off by being stretched: each set contracts when the opposite set stretches it, so one nerve signal keeps several wingbeats going, while slower signals keep coming all through flight to keep the muscles switched on. A hawkmoth, whose flight muscles need a signal for every stroke, beats its wings far more slowly. Sotavalta, who had perfect pitch, judged the midge's wingbeat from the pitch of its hum."
+    },
+    "why": "One for each beat fitted, and so did none. The stem now gives the limit on nerves, how a stretched set shortens by itself, and that it stops if the signals stop."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give the limit that forces the answer: 'No nerve can send a thousand signals a second for long. The midge's muscle, once stretched, pulls back by itself, though it soon stops if the nerve falls silent.' As told, one for each beat fits, and so does none at all once it is flying."
+  },
+  "check": {
+   "of": "e765b45676b4",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Insect_flight",
+    "https://authors.library.caltech.edu/records/557qz-vp598",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3207158",
+    "https://en.wikipedia.org/wiki/Forcipomyia"
+   ]
+  }
+ },
+ "9831ff8751": {
+  "first": {
+   "question": "The kiwi, a flightless bird of New Zealand about the size of a chicken, is one of the ratites, the group of flightless birds that includes the ostrich. Kieren Mitchell and Alan Cooper's team compared its DNA with that of other flightless birds, living and extinct, some read from old museum bones. Which bird proved to be the kiwi's closest relative?",
+   "answer": "The elephant bird of Madagascar",
+   "choices": [
+    "The elephant bird of Madagascar",
+    "The giant moa of New Zealand",
+    "The common ostrich of Africa",
+    "The greater rhea of South America"
+   ],
+   "context": "Ancient DNA showed that the kiwi's closest kin were the elephant birds of Madagascar, giants up to 3 metres tall, while the moa's nearest kin are the tinamous of Central and South America, which can fly. Mitchell and Cooper's team argued that the ancestors of these birds flew to their far-apart lands, so flight was lost many separate times."
+  },
+  "first_hash": "50bd81a338",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "50bd81a338",
+    "was": {
+     "question": "The kiwi, a flightless bird of New Zealand about the size of a chicken, is one of the ratites, the group of flightless birds that includes the ostrich. Kieren Mitchell and Alan Cooper's team compared its DNA with that of other flightless birds, living and extinct, some read from old museum bones. Which bird proved to be the kiwi's closest relative?",
+     "answer": "The elephant bird of Madagascar",
+     "choices": [
+      "The elephant bird of Madagascar",
+      "The giant moa of New Zealand",
+      "The common ostrich of Africa",
+      "The greater rhea of South America"
+     ],
+     "context": "Ancient DNA showed that the kiwi's closest kin were the elephant birds of Madagascar, giants up to 3 metres tall, while the moa's nearest kin are the tinamous of Central and South America, which can fly. Mitchell and Cooper's team argued that the ancestors of these birds flew to their far-apart lands, so flight was lost many separate times."
+    },
+    "why": "The moa next door fitted best, and nothing led to Madagascar. The surprise is now told, with the moa ruled out and the date of the split, and the question asks how the forebears got there; new key and choices."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the plain guess failed and what follows from it: 'Everyone had expected its neighbour, the moa, but the moa's nearest kin turned out to be small birds of South America that can fly. So the forebears of these birds must have flown to their islands.' As told, the moa fits best, and nothing points to one far land over another."
+  },
+  "check": {
+   "of": "c1fd11e94a42",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scientificamerican.com/article/tiny-kiwi-and-giant-elephant-bird-are-close-cousins/",
+    "https://ui.adsabs.harvard.edu/abs/2014Sci...344..898M",
+    "https://www.esc.cam.ac.uk/news/ancient-flight-may-explain-dispersal-giant-flightless-birds"
+   ]
+  }
+ },
+ "da6a036ba9": {
+  "first": {
+   "question": "A honeybee hovering at a flower beats its wings about 230 times a second, yet there is no muscle anywhere inside its wings. Each wing is a thin sheet of its hard outer skeleton, laced with veins. How do the big muscles that power its flight move the wings?",
+   "answer": "They flex the walls of its thorax, which lever the wings",
+   "choices": [
+    "They flex the walls of its thorax, which lever the wings",
+    "They pull straight down on the base of each wing",
+    "They tug on tendons that run out along each wing",
+    "They pump blood in and out through the wing veins"
+   ],
+   "context": "A bee's big flight muscles are fixed to the walls of its thorax, not to its wings: one set pulls the top of the thorax down and the wings flip up, the other arches it and they swing down, while a hinge at each wing's base turns the flexing into flapping. A dragonfly's flight muscles, by contrast, pull straight on the bases of its wings."
+  },
+  "first_hash": "57c03cafc6",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "57c03cafc6",
+    "was": {
+     "question": "A honeybee hovering at a flower beats its wings about 230 times a second, yet there is no muscle anywhere inside its wings. Each wing is a thin sheet of its hard outer skeleton, laced with veins. How do the big muscles that power its flight move the wings?",
+     "answer": "They flex the walls of its thorax, which lever the wings",
+     "choices": [
+      "They flex the walls of its thorax, which lever the wings",
+      "They pull straight down on the base of each wing",
+      "They tug on tendons that run out along each wing",
+      "They pump blood in and out through the wing veins"
+     ],
+     "context": "A bee's big flight muscles are fixed to the walls of its thorax, not to its wings: one set pulls the top of the thorax down and the wings flip up, the other arches it and they swing down, while a hinge at each wing's base turns the flexing into flapping. A dragonfly's flight muscles, by contrast, pull straight on the bases of its wings."
+    },
+    "why": "Pulling on the wing bases still fitted, as a dragonfly's muscles do. The stem now says where the big muscles lie, which way they run, and that none is fastened to a wing; the word thorax stands in every choice."
+   },
+   {
+    "round": "p19",
+    "from": "da6a036ba9",
+    "was": {
+     "question": "A honeybee hovering at a flower beats its wings about 230 times a second, yet there is no muscle anywhere inside its wings. Each wing is a thin sheet of its hard outer skeleton, laced with veins. The big muscles that power its flight lie in the thorax, the middle part of its body, which that same skeleton covers like a case. Some of them run from top to bottom and others from front to back, and not one of them is fastened to a wing. How do these muscles move the wings?",
+     "answer": "They bend the shell of the thorax, which levers the wings",
+     "choices": [
+      "They bend the shell of the thorax, which levers the wings",
+      "They pull straight down on the wings from inside the thorax",
+      "They tug on cords that run from the thorax into the wings",
+      "They pump blood from the thorax into the wing veins"
+     ],
+     "context": "One set of muscles pulls the top of the thorax down, and the wings flip up. The other set arches it, and they swing down. A hinge at the base of each wing turns this small bending into flapping. A bee does have a few small muscles at the wing bases, but they steer. In a dragonfly the big flight muscles pull straight on the bases of the wings."
+    },
+    "why": "They fold the wings too"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Pulling on the base of each wing still fits: no muscle inside the wing does not mean none fastened to it. Say where they are: 'The big flight muscles fill the middle of its body and run from wall to wall, and none of them is fastened to a wing.'"
+  },
+  "check": {
+   "of": "6ab8e34df817",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Insect_flight",
+    "https://en.wikipedia.org/wiki/Insect_wing"
+   ]
+  }
+ }
+}

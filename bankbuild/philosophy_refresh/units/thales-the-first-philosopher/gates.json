@@ -2,62 +2,69 @@
  "kind": "final",
  "unit": [],
  "questions": {
-  "c70d7e3e2d": {
+  "5454a25f96": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(24<25)"
+    "voice: too_long(81>60)"
    ],
    "flag": []
   },
-  "32332e554d": {
+  "fc07eb0601": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(65>60)"
+    "voice: too_long(94>60)"
    ],
    "flag": []
   },
-  "0b9836a661": {
-   "fail": [],
-   "warn": [],
-   "info": [],
-   "flag": []
-  },
-  "8e036027d4": {
+  "522c938895": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(53>45)"
+    "voice: too_long(75>60)"
    ],
    "flag": []
   },
-  "8442bf645b": {
+  "9b38be1131": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(48>45)"
+    "voice: too_long(75>60)"
    ],
    "flag": []
   },
-  "45bf51c066": {
+  "91ad890f1f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(24<25)"
+    "length_budget: Total record cost 711 chars > tier 1 hard cap 693 (target 660 + 5%)",
+    "voice: too_long(101>60)"
    ],
    "flag": []
   },
-  "ffe9d9c502": {
+  "a3cbb25d33": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(61>60)"
+   ],
    "flag": []
   },
-  "985e8c840b": {
+  "9a326e6a25": {
    "fail": [],
    "warn": [],
-   "info": [],
+   "info": [
+    "voice: too_long(85>60)"
+   ],
+   "flag": []
+  },
+  "3a5ab5dc02": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(85>60)"
+   ],
    "flag": []
   },
   "9ae06f641e": {
@@ -68,11 +75,11 @@
    ],
    "flag": []
   },
-  "08c6a8171c": {
+  "bd3aa5bde8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: short(24<25)"
+    "voice: too_long(76>60)"
    ],
    "flag": []
   }

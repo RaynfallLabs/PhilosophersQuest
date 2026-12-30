@@ -1,0 +1,47 @@
+{
+ "5ca6c8051d": {
+  "first": {
+   "question": "A boy rubs a rubber balloon briskly on his dry hair. Afterward the balloon and his hair pull toward each other, for one of them now carries a negative charge and the other a positive one. What has the rubbing done?",
+   "answer": "Moved electrons from his hair onto the balloon",
+   "choices": [
+    "Moved electrons from his hair onto the balloon",
+    "Moved electrons from the balloon onto his hair",
+    "Moved protons from the balloon onto his hair",
+    "Moved protons from his hair onto the balloon"
+   ],
+   "context": "Hair gives up electrons more easily than rubber, so the rubbing carries electrons from the hair onto the balloon: the balloon ends up with extra electrons and a negative charge, and the hair, short of electrons, is left positive. Protons stay fast in the nucleus of every atom. Rubbing makes no new charge; it only moves electrons from one thing to another."
+  },
+  "first_hash": "00a0735581",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "00a0735581",
+    "was": {
+     "question": "A boy rubs a rubber balloon briskly on his dry hair. Afterward the balloon and his hair pull toward each other, for one of them now carries a negative charge and the other a positive one. What has the rubbing done?",
+     "answer": "Moved electrons from his hair onto the balloon",
+     "choices": [
+      "Moved electrons from his hair onto the balloon",
+      "Moved electrons from the balloon onto his hair",
+      "Moved protons from the balloon onto his hair",
+      "Moved protons from his hair onto the balloon"
+     ],
+     "context": "Hair gives up electrons more easily than rubber, so the rubbing carries electrons from the hair onto the balloon: the balloon ends up with extra electrons and a negative charge, and the hair, short of electrons, is left positive. Protons stay fast in the nucleus of every atom. Rubbing makes no new charge; it only moves electrons from one thing to another."
+    },
+    "why": "The stem now says which thing is negative and which positive, and that the protons stayed put, so the direction follows by reasoning."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say which is which: 'for the balloon now carries a negative charge and his hair a positive one.' The stem keeps back the one fact that separates the two electron choices, so a reader who understands charging perfectly is still left to remember or guess the direction."
+  },
+  "check": {
+   "of": "772d4e92d601",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge"
+   ]
+  }
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "504cb92048": {
+  "first": {
+   "question": "A sea angel, a little animal as clear as glass, swims through cold seas by beating two wing-like flaps. It carries no shell. What kind of animal is it?",
+   "answer": "A swimming snail",
+   "choices": [
+    "A swimming snail",
+    "A tiny jellyfish",
+    "A see-through shrimp",
+    "A newly hatched fish"
+   ],
+   "context": "The sea angel is a snail that swims. It loses the small shell it had as a larva, and its two flaps grew from the muscular foot a garden snail crawls on. It hunts another swimming snail, the sea butterfly, which keeps its shell."
+  },
+  "first_hash": "88ff059edb",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "88ff059edb",
+    "was": {
+     "question": "A sea angel, a little animal as clear as glass, swims through cold seas by beating two wing-like flaps. It carries no shell. What kind of animal is it?",
+     "answer": "A swimming snail",
+     "choices": [
+      "A swimming snail",
+      "A tiny jellyfish",
+      "A see-through shrimp",
+      "A newly hatched fish"
+     ],
+     "context": "The sea angel is a snail that swims. It loses the small shell it had as a larva, and its two flaps grew from the muscular foot a garden snail crawls on. It hunts another swimming snail, the sea butterfly, which keeps its shell."
+    },
+    "why": "Clear as glass, flapping and with no shell all said jellyfish. The stem now gives two marks of a snail: the shell it hatches with, and flaps made from what a garden cousin creeps on. The stem no longer says 'swims', which stood in the key."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Clear as glass, flapping, no shell: all of it says jellyfish. Tell one snail mark (it hatches with a tiny coiled shell and drops it within days, or its two wings are what a garden snail has as its foot), or tell that it is a snail and ask what became of the shell or the foot."
+  },
+  "check": {
+   "of": "6e75297ab1ab",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Clione_limacina"
+   ]
+  }
+ },
+ "92957c2c35": {
+  "first": {
+   "question": "Light, white ovals called cuttlebones often wash up on beaches, and pet shops sell them for caged birds to peck. Each one comes from a cuttlefish. What is a cuttlebone?",
+   "answer": "Its shell, grown inside its body",
+   "choices": [
+    "Its shell, grown inside its body",
+    "Its backbone, like a fish's",
+    "A plate of gristle, like a shark's",
+    "An empty case its eggs grew in"
+   ],
+   "context": "A cuttlefish is a mollusc, not a fish, and the cuttlebone is its shell, which grows inside its body along its back. It is made of the same chalky mineral as a seashell, and it is left behind when a cuttlefish dies. A squid keeps only a thin, clear strip of shell inside, and an octopus has lost its shell."
+  },
+  "first_hash": "cbad0dd007",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cbad0dd007",
+    "was": {
+     "question": "Light, white ovals called cuttlebones often wash up on beaches, and pet shops sell them for caged birds to peck. Each one comes from a cuttlefish. What is a cuttlebone?",
+     "answer": "Its shell, grown inside its body",
+     "choices": [
+      "Its shell, grown inside its body",
+      "Its backbone, like a fish's",
+      "A plate of gristle, like a shark's",
+      "An empty case its eggs grew in"
+     ],
+     "context": "A cuttlefish is a mollusc, not a fish, and the cuttlebone is its shell, which grows inside its body along its back. It is made of the same chalky mineral as a seashell, and it is left behind when a cuttlefish dies. A squid keeps only a thin, clear strip of shell inside, and an octopus has lost its shell."
+    },
+    "why": "'Bone' and 'fish' in the names made a backbone fit, and a thing found on a beach could be an egg case. The stem now says that it is no fish and has no bones, where the cuttlebone lies, and that its cousins wear theirs outside. The dead backbone gave way to a tooth."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "With 'bone' and 'fish' in the names, a backbone fits, and so does an empty egg case found on a beach. Say that a cuttlefish is no fish but a soft-bodied hunter with eight arms and two tentacles, a cousin of the squid and, further off, of the snail, and that the cuttlebone lies inside its body and helps it float."
+  },
+  "check": {
+   "of": "3b76639370c2",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Cuttlebone"
+   ]
+  }
+ },
+ "e8986fa4c4": {
+  "first": {
+   "question": "A tiny parasite slips inside a pearl oyster and lodges against its soft body. Over many months a pearl slowly forms around it. What is the pearl made of?",
+   "answer": "The same stuff that lines its shell",
+   "choices": [
+    "The same stuff that lines its shell",
+    "Grains of sand stuck together",
+    "Hardened slime from its gills",
+    "Salt crystals from the seawater"
+   ],
+   "context": "The oyster walls the intruder off under layer after layer of nacre, or mother-of-pearl, the shiny lining of its own shell. The old idea that a pearl starts from a grain of sand is rarely true: most begin with a parasite or a small wound."
+  },
+  "first_hash": "a8c7511a73",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a8c7511a73",
+    "was": {
+     "question": "A tiny parasite slips inside a pearl oyster and lodges against its soft body. Over many months a pearl slowly forms around it. What is the pearl made of?",
+     "answer": "The same stuff that lines its shell",
+     "choices": [
+      "The same stuff that lines its shell",
+      "Grains of sand stuck together",
+      "Hardened slime from its gills",
+      "Salt crystals from the seawater"
+     ],
+     "context": "The oyster walls the intruder off under layer after layer of nacre, or mother-of-pearl, the shiny lining of its own shell. The old idea that a pearl starts from a grain of sand is rarely true: most begin with a parasite or a small wound."
+    },
+    "why": "The stem said only that a pearl 'forms'. It now says that the oyster makes it, how and why, with a hard, gleaming material that it has always built with, which leads to the shell and away from slime, salt and sand."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that the oyster makes the pearl itself: it cannot push the parasite out, so it walls it off, coating it in layer after layer. Then hardened slime and salt from the sea can be weighed against what an oyster already knows how to build."
+  },
+  "check": {
+   "of": "2505635954ea",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Pearl",
+    "https://www.nhm.ac.uk/discover/quick-questions/how-do-oysters-make-pearls.html"
+   ]
+  }
+ },
+ "c3b2469a11": {
+  "first": {
+   "question": "A squid snatches a shrimp with the eight arms and two long tentacles that ring its mouth. Most biologists think these grew, over millions of years, out of which part of its ancestors' bodies?",
+   "answer": "A muscular foot",
+   "choices": [
+    "A muscular foot",
+    "A pair of fins",
+    "A pair of legs",
+    "Stinging tentacles"
+   ],
+   "context": "Cephalopod, the name of the squid's group, means 'head-foot': most biologists now think the muscular foot its distant ancestors had became the arms and tentacles that ring a squid's mouth, on its head. Fins and legs played no part, and stinging tentacles belong to jellyfish and their kin."
+  },
+  "first_hash": "73ce036564",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "73ce036564",
+    "was": {
+     "question": "A squid snatches a shrimp with the eight arms and two long tentacles that ring its mouth. Most biologists think these grew, over millions of years, out of which part of its ancestors' bodies?",
+     "answer": "A muscular foot",
+     "choices": [
+      "A muscular foot",
+      "A pair of fins",
+      "A pair of legs",
+      "Stinging tentacles"
+     ],
+     "context": "Cephalopod, the name of the squid's group, means 'head-foot': most biologists now think the muscular foot its distant ancestors had became the arms and tentacles that ring a squid's mouth, on its head. Fins and legs played no part, and stinging tentacles belong to jellyfish and their kin."
+    },
+    "why": "The stem never said what the ancestors were like. It now tells of the creeping foot and asks what it became, so the key and the stem change places (the same fact)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says what a squid is or what its ancestors were like, so legs or an anemone's tentacles are live. Say that a squid is a mollusc, and that its early ancestors crept over the sea floor under a shell, much as a snail or limpet does."
+  },
+  "check": {
+   "of": "440f60906ca0",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Cephalopod",
+    "https://en.wikipedia.org/wiki/Evolution_of_cephalopods",
+    "https://research.si.edu/publication-details/?id=53406",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5041568"
+   ]
+  }
+ },
+ "fbacef9e0b": {
+  "first": {
+   "question": "A chambered nautilus's coiled shell is divided inside into about thirty chambers. Where in the shell does the living animal keep its soft body?",
+   "answer": "In the last chamber, at the open end",
+   "choices": [
+    "In the last chamber, at the open end",
+    "In the first chamber, at the centre",
+    "Coiled through all of the chambers",
+    "In the middle chambers, safe from bites"
+   ],
+   "context": "A nautilus lives in the last and biggest chamber, at the shell's open end. As it grows it builds a bigger chamber in front, moves forward into it and seals the old one off behind a wall, so its body never fills the chambers behind it. It is the only cephalopod alive today with a true shell on the outside."
+  },
+  "first_hash": "fee59420b4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fee59420b4",
+    "was": {
+     "question": "A chambered nautilus's coiled shell is divided inside into about thirty chambers. Where in the shell does the living animal keep its soft body?",
+     "answer": "In the last chamber, at the open end",
+     "choices": [
+      "In the last chamber, at the open end",
+      "In the first chamber, at the centre",
+      "Coiled through all of the chambers",
+      "In the middle chambers, safe from bites"
+     ],
+     "context": "A nautilus lives in the last and biggest chamber, at the shell's open end. As it grows it builds a bigger chamber in front, moves forward into it and seals the old one off behind a wall, so its body never fills the chambers behind it. It is the only cephalopod alive today with a true shell on the outside."
+    },
+    "why": "The stem never said what a nautilus is, how it eats or how its chambers are made, so a kid could take it for a snail coiled through its shell. All three are now told."
+   },
+   {
+    "round": "p2",
+    "from": "cdb1e2d50b",
+    "was": {
+     "question": "A chambered nautilus is a cousin of the squid that lives in a coiled shell up to about 20 centimetres across. It grabs crabs and shrimp with dozens of thin tentacles that it stretches out of the shell. As it grows it builds new chambers, each one bigger than the one before, until there are about thirty. A wall shuts each chamber off from the next, with only a thin tube running through. Where in the shell does the animal keep its soft body?",
+     "answer": "In the last chamber, at the open end",
+     "choices": [
+      "In the last chamber, at the open end",
+      "In the first chamber, at the centre",
+      "Coiled through all of the chambers",
+      "In the middle chambers, safe from bites"
+     ],
+     "context": "The last chamber is the biggest and the newest, and it is the only one with a way out to the sea. Whenever the nautilus outgrows its room, it moves forward into a new one and seals the old one off behind it. The chambers further back are the rooms it lived in when it was younger."
+    },
+    "why": "a few reach 25 centimetres; mostly a scavenger, hunting disputed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what a nautilus is and how its shell comes to have rooms: a sea animal, cousin to the squid, that catches food with its arms and walls off a new chamber behind it as it grows. I took it for a kind of snail, whose body does wind up through its shell."
+  },
+  "check": {
+   "of": "0735185ffa14",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.montereybayaquarium.org/animals/animals-a-to-z/chambered-nautilus",
+    "https://grokipedia.com/page/Chambered_nautilus",
+    "https://en.wikipedia.org/wiki/Nautilus"
+   ]
+  }
+ },
+ "67db32d6ca": {
+  "first": {
+   "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean, its frilly blue fingers spread like little wings. Most fish leave it alone, and a person who picks one up can be painfully stung. Where does its sting come from?",
+   "answer": "Stinging cells taken from its prey",
+   "choices": [
+    "Stinging cells taken from its prey",
+    "Stinging cells grown in its own skin",
+    "Sharp spines hidden in its fingers",
+    "Poison it soaks up from seaweed"
+   ],
+   "context": "The blue dragon eats the Portuguese man o' war, a drifting relative of the jellyfish whose tentacles carry stinging cells. The slug swallows the stingers without firing them and stores them in the tips of its fingers, keeping only the bigger of the man o' war's two main kinds, probably to give its own sting the most power. Stinging cells are made only by jellyfish and their kin, never by a slug."
+  },
+  "first_hash": "f3bebe3594",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "f3bebe3594",
+    "was": {
+     "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean, its frilly blue fingers spread like little wings. Most fish leave it alone, and a person who picks one up can be painfully stung. Where does its sting come from?",
+     "answer": "Stinging cells taken from its prey",
+     "choices": [
+      "Stinging cells taken from its prey",
+      "Stinging cells grown in its own skin",
+      "Sharp spines hidden in its fingers",
+      "Poison it soaks up from seaweed"
+     ],
+     "context": "The blue dragon eats the Portuguese man o' war, a drifting relative of the jellyfish whose tentacles carry stinging cells. The slug swallows the stingers without firing them and stores them in the tips of its fingers, keeping only the bigger of the man o' war's two main kinds, probably to give its own sting the most power. Stinging cells are made only by jellyfish and their kin, never by a slug."
+    },
+    "why": "The stem never said what the slug eats, so home-grown stinging cells fitted as well. It now tells its food and that no slug can grow a stinging cell, and asks how it comes by them (the same fact)."
+   },
+   {
+    "round": "p2",
+    "from": "d61ac1fccf",
+    "was": {
+     "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean. Its main food, the Portuguese man o' war, is a floating relative of the jellyfish. A person who picks up a blue dragon can be painfully stung, because the tips of its frilly blue fingers are packed with stinging cells. Yet only jellyfish and their relatives can grow stinging cells, and no slug is one of those. How does the blue dragon get them?",
+     "answer": "It takes them from its prey",
+     "choices": [
+      "It takes them from its prey",
+      "It hatches with a supply of them",
+      "It soaks them up from the seawater",
+      "It has tiny jellyfish living on its skin"
+     ],
+     "context": "The man o' war's long tentacles are armed with stinging cells. The slug swallows the stingers without setting them off, and they pass into the tips of its fingers, ready to use. It keeps only the bigger of the two main kinds, probably to give its own sting the most power. Most fish leave the slug alone."
+    },
+    "why": "one prey among several"
+   },
+   {
+    "round": "p3",
+    "from": "8fb84f226b",
+    "was": {
+     "question": "A blue dragon is a sea slug only a few centimetres long that drifts upside down on the warm open ocean. It feeds on the Portuguese man o' war, a floating relative of the jellyfish. A person who picks up a blue dragon can be painfully stung, because the tips of its frilly blue fingers are packed with stinging cells. Yet only jellyfish and their relatives can grow stinging cells, and no slug is one of those. How does the blue dragon get them?",
+     "answer": "It takes them from its prey",
+     "choices": [
+      "It takes them from its prey",
+      "It hatches with a supply of them",
+      "It soaks them up from the seawater",
+      "It has tiny jellyfish living on its skin"
+     ],
+     "context": "The man o' war's long tentacles are armed with stinging cells. The slug swallows the stingers without setting them off, and they pass into the tips of its fingers, ready to use. It keeps only the bigger of the two main kinds, probably to give its own sting the most power. Most fish leave the slug alone."
+    },
+    "why": "no one has counted that"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what it eats: the Portuguese man o' war and other floating stingers, tentacles and all. Then I can reason where the sting comes from; as told, stinging cells of its own fit just as well."
+  },
+  "check": {
+   "of": "95e1ef8089c1",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nhm.ac.uk/discover/nudibranchs-psychedelic-thieves-of-the-sea.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11912302/",
+    "https://en.wikipedia.org/wiki/Glaucus_atlanticus"
+   ]
+  }
+ },
+ "88e0dfd17d": {
+  "first": {
+   "question": "A blue mussel lives on a seaside rock where waves crash over it at every high tide, yet it does not wash away. What holds it fast to the rock?",
+   "answer": "Tough threads made by its foot",
+   "choices": [
+    "Tough threads made by its foot",
+    "Its shell, cemented to the stone",
+    "Its foot, clamped flat on the rock",
+    "Sticky slime spread under its shell"
+   ],
+   "context": "A mussel's foot makes dozens of tough threads, shaping each one in a groove like a mould, and fastens them to the rock and to its neighbours. A young oyster cements one of its shells to the rock instead, and a limpet holds on with its broad foot and sticky slime."
+  },
+  "first_hash": "cbe2092402",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "cbe2092402",
+    "was": {
+     "question": "A blue mussel lives on a seaside rock where waves crash over it at every high tide, yet it does not wash away. What holds it fast to the rock?",
+     "answer": "Tough threads made by its foot",
+     "choices": [
+      "Tough threads made by its foot",
+      "Its shell, cemented to the stone",
+      "Its foot, clamped flat on the rock",
+      "Sticky slime spread under its shell"
+     ],
+     "context": "A mussel's foot makes dozens of tough threads, shaping each one in a groove like a mould, and fastens them to the rock and to its neighbours. A young oyster cements one of its shells to the rock instead, and a limpet holds on with its broad foot and sticky slime."
+    },
+    "why": "A clamped foot and a cemented shell both fitted. The stem now says that the mussel hangs loosely, gives with the waves, and can let go and move, which only threads explain."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A clamped foot (a limpet's way) and a cemented shell (an oyster's) are live. Say that a mussel can let go and shift a little way over the rock, and that a gap shows between its shell and the stone."
+  },
+  "check": {
+   "of": "412cb0cba379",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.kqed.org/science/1981819/yep-mussels-grow-beards-with-their-feet",
+    "https://grokipedia.com/page/Mussel",
+    "https://news.mit.edu/2013/unraveling-the-secrets-of-mussels-stickiness-0723"
+   ]
+  }
+ }
+}

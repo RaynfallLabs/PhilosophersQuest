@@ -1,0 +1,188 @@
+{
+ "f20477459f": {
+  "retell": "A catalog lists 4.2 light-years for Proxima Centauri. What does that tell about the star?",
+  "guessed": [],
+  "could_be": [
+   "how far off it is",
+   "that its light takes 4.2 years to reach us"
+  ],
+  "fits": {
+   "How far away from Earth it lies": "could be",
+   "How long ago it first began to shine": "no, because a light-year is a distance",
+   "How long a rocket would take to reach it": "no, because a rocket is far slower than light",
+   "How fast it moves through space": "no, because a light-year is a distance"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "fc080cfa6a": {
+  "retell": "Slipher found most spiral nebulae's light shifted to the red and Andromeda's to the blue; what does red mean?",
+  "guessed": [
+   "what spiral nebulae are, though it does not change the answer"
+  ],
+  "could_be": [
+   "they are moving away from us",
+   "the universe is expanding"
+  ],
+  "fits": {
+   "They were moving toward Earth": "no, because that is the blue shift",
+   "They were cooler than Andromeda": "no, because it is a shift of the light, not a redder color from heat",
+   "They were spinning faster than Andromeda": "no, because spin would shift one side red and the other blue",
+   "They were moving away from Earth": "could be; red shift is moving away"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "19eca78b63": {
+  "retell": "Hubble sorted galaxies by shape; spirals make young stars, ellipticals hardly any. I am asked what the ellipticals lack or what stops them.",
+  "guessed": [
+   "That stars are made from cold gas, which is taught"
+  ],
+  "could_be": [
+   "They have little cold gas left to make stars from",
+   "Their gas is too hot to collapse"
+  ],
+  "fits": {
+   "Its gravity is too weak to gather gas": "no, because a galaxy full of stars has plenty of gravity",
+   "Its stars are packed too close for new ones": "no, because the space between stars is vast in any galaxy",
+   "It has little gas and dust left to use": "yes: stars are made from gas and dust, and without them no new ones come",
+   "Its dim old stars cannot warm gas into stars": "no, because stars form from cold gas and need no warming by old stars"
+  },
+  "left_asking": "Where did the gas go? 'Left to use' tells me that it was used up",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "86cdac8df3": {
+  "retell": "Nearly all galaxies are moving away from ours, so a girl thinks we are at the center, where the Big Bang happened. Why is that wrong?",
+  "guessed": [],
+  "could_be": [
+   "Space itself is stretching everywhere, so every galaxy sees the others receding, and there is no center",
+   "The Big Bang happened everywhere, not at one spot"
+  ],
+  "fits": {
+   "The Milky Way is itself racing away from the true center": "no, because there is no true center",
+   "Light from the true center has not reached Earth yet": "no, because there is no true center to send light",
+   "The Big Bang went off at a point beyond the farthest galaxies": "no, because it did not go off at one point in space",
+   "From any galaxy, the others would seem to move away": "yes: so what we see does not mark us out"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "3c8d7ef0ae": {
+  "retell": "Leavitt timed 25 pulsing stars (Cepheids) in one small galaxy, all about equally far away, and compared each star's cycle time with how bright it looks. Bigger ones pulse more slowly.",
+  "guessed": [
+   "That a bigger star gives more light; ordinary enough"
+  ],
+  "could_be": [
+   "The brighter the star, the longer its cycle"
+  ],
+  "fits": {
+   "The shorter its cycle, the brighter the star": "no, because bigger stars are slower and give more light",
+   "Every star kept the same length of cycle": "no, because the stem says bigger ones go more slowly",
+   "The longer its cycle, the brighter the star": "yes: bigger is slower, and at one distance bigger looks brighter",
+   "A star's cycle had no link to its brightness": "no, because size links the two"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "fe1c4420d5": {
+  "retell": "People thought the Sun was near the middle of the Milky Way. Shapley assumed the globular clusters swarm evenly round the galaxy's center, mapped 69, and found them crowded to one side, toward Sagittarius.",
+  "guessed": [],
+  "could_be": [
+   "The center of the galaxy lies far off toward Sagittarius, and the Sun is well out from it"
+  ],
+  "fits": {
+   "The Sun lies far from the galaxy's center": "yes: the hive's middle is off toward Sagittarius",
+   "The Sun lies close to the galaxy's center": "no, because then the clusters would be all around us",
+   "The clusters form a galaxy of their own": "no, because he took them as belonging to our galaxy",
+   "The clusters lie off to one side of the galaxy": "no, because he took them to swarm evenly round its center"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b01"
+ },
+ "1cfbf77cbc": {
+  "retell": "Penzias and Wilson's antenna has a hiss that is not their electronics, pigeons or joints. It is the same day and night, in every season, from everywhere in the sky and not only the Milky Way. What was it?",
+  "guessed": [],
+  "could_be": [
+   "Radiation left over from the hot early universe, the Big Bang"
+  ],
+  "fits": {
+   "The radio noise of New York City": "no, because it came equally from everywhere in the sky",
+   "The glow left over from the Big Bang": "yes: the only thing that would fill the whole sky evenly",
+   "The radio glow of the Milky Way": "no, because it was not only along that band",
+   "The radio glow of the Sun": "no, because it was as strong by night"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s4_b02"
+ },
+ "31faf590e5": {
+  "retell": "Two astronomers dispute whether spiral nebulae are clouds in our Milky Way or systems of stars far outside. Hubble finds one in Andromeda at 900,000 light-years, when even the large Milky Way was put at 300,000. I am asked what that showed.",
+  "guessed": [
+   "Nothing: the two numbers settle it"
+  ],
+  "could_be": [
+   "That the Andromeda spiral lies far outside the Milky Way and is a galaxy of its own"
+  ],
+  "fits": {
+   "Andromeda is a cloud of gas inside the Milky Way": "no, because it lies three times farther than the Milky Way is wide",
+   "Andromeda is a cluster of stars at the Milky Way's edge": "no, because 900,000 is far past the edge",
+   "Andromeda is a separate galaxy beyond the Milky Way": "could be, because of the distance and because it holds stars",
+   "Andromeda is a star system forming inside the Milky Way": "no, because it lies far outside"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "f70f461534": {
+  "retell": "A Cepheid's cycle tells its true brightness. Two with the same ten-day cycle look very different, one a hundred times fainter. I am asked what this tells the astronomer.",
+  "guessed": [
+   "That no dust stands in the way",
+   "That light fades with the square of the distance, if a number is wanted"
+  ],
+  "could_be": [
+   "The fainter one is farther away, about ten times as far"
+  ],
+  "fits": {
+   "The two lie the same distance away": "no, because equal lights at equal distance would look the same",
+   "The fainter one gives off much less light": "no, because equal cycles mean equal light",
+   "The fainter one lies much farther away": "could be, because the light is the same and it looks fainter",
+   "The fainter one is an older, fading star": "no, because its cycle says that it shines as strongly"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "26989df08d": {
+  "retell": "Hubble found how far off galaxies are, put that beside their speeds, and in 1929 reported what he found.",
+  "guessed": [],
+  "could_be": [
+   "The farther a galaxy is, the faster it is moving away",
+   "All galaxies move away at one speed"
+  ],
+  "fits": {
+   "Every galaxy moves away at the same speed": "no, because he set speed beside distance and found that they go together",
+   "The farther the galaxy, the faster it moves toward Earth": "no, because galaxies are moving away",
+   "The nearer the galaxy, the faster it moves away": "no, because it is the other way round",
+   "The farther the galaxy, the faster it moves away": "yes: the first sign that the universe is expanding"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ }
+}

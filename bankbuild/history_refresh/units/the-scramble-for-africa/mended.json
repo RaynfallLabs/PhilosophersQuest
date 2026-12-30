@@ -1,0 +1,335 @@
+{
+ "7a5e44a364": {
+  "first": {
+   "question": "King Leopold II of Belgium won the Congo for himself, not for his country, by promising the powers that all nations could trade there. He called it the Congo Free State. His prime minister in Belgium said that there would be \"no monopolies, no privileges.\" In February 1892 one of the king's officers in the Congo, Captain Le Marinel, warned merchants that he would report them to the courts if they bought rubber or ivory from the villagers. What crime did he say that they would be guilty of?",
+   "answer": "Receiving stolen goods",
+   "choices": [
+    "Trading without a license",
+    "Receiving stolen goods",
+    "Cheating the villagers",
+    "Dodging the king's tax"
+   ],
+   "context": "The king's state had claimed all the \"vacant\" land, and that took in the forests where the villagers gathered rubber, so it said that the rubber was already its own. This was no free trade but its opposite: a state monopoly, with other traders shut out and the villagers forced to work for little or no pay. The king's officers and the companies he favored took wives hostage, set quotas of rubber, and had people flogged or shot when they fell short. Officers asked their soldiers for a dead person's hand to show for each cartridge used."
+  },
+  "first_hash": "bd1d3f41d2",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "bd1d3f41d2",
+    "was": {
+     "question": "King Leopold II of Belgium won the Congo for himself, not for his country, by promising the powers that all nations could trade there. He called it the Congo Free State. His prime minister in Belgium said that there would be \"no monopolies, no privileges.\" In February 1892 one of the king's officers in the Congo, Captain Le Marinel, warned merchants that he would report them to the courts if they bought rubber or ivory from the villagers. What crime did he say that they would be guilty of?",
+     "answer": "Receiving stolen goods",
+     "choices": [
+      "Trading without a license",
+      "Receiving stolen goods",
+      "Cheating the villagers",
+      "Dodging the king's tax"
+     ],
+     "context": "The king's state had claimed all the \"vacant\" land, and that took in the forests where the villagers gathered rubber, so it said that the rubber was already its own. This was no free trade but its opposite: a state monopoly, with other traders shut out and the villagers forced to work for little or no pay. The king's officers and the companies he favored took wives hostage, set quotas of rubber, and had people flogged or shot when they fell short. Officers asked their soldiers for a dead person's hand to show for each cartridge used."
+    },
+    "why": "The stem never said that the state had claimed the forests, so a license or a tax fitted as well and \"stolen\" made no sense. The charge is told now, and the question asks the reason behind it (KEY CHANGED; the card's sentence already teaches it)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the king had lately decreed that all the wild rubber and ivory in the forests belonged to his state. Without it a license or a tax fits just as well, and the answer makes no sense."
+  },
+  "check": {
+   "of": "b07a1527ee1e",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "Le Marinel's words and the king's answer in Morel are exact: \"The merchants protested, and the King in reply defined his position. Everything in the country belonged to the 'State'; the land and the produce thereof.\" The key is the ground that the circular itself gives, \"the rights of the State over its domain\".",
+   "sources": [
+    "https://www.gutenberg.org/files/37712/37712-h/37712-h.htm",
+    "https://archive.org/stream/redrubberstoryof00more/redrubberstoryof00more_djvu.txt"
+   ]
+  }
+ },
+ "46a0126c7c": {
+  "first": {
+   "question": "Edmund Morel, a clerk for a Liverpool shipping firm, saw what the Congo's ships carried. They came to Antwerp full of rubber and ivory, and they went back with rifles and cartridges. He gave up his job to write against King Leopold's rule, and in a book of 1904 he named \"the fundamental cause of all the abominations of Congo State control.\" What was it?",
+   "answer": "The destruction of trade between Europeans and Africans",
+   "choices": [
+    "The bonus paid to officers for each ton of rubber",
+    "The sudden demand for rubber tires around the world",
+    "The arming of soldiers from one people against another",
+    "The destruction of trade between Europeans and Africans"
+   ],
+   "context": "Little was sent out to pay for the rubber, so Morel worked out that it was being taken by force. People who own their land and its fruits can sell them or refuse, he argued, and once the state had seized both, only force was left. The report of the British consul Roger Casement, published in 1904, bore him out, and the missionary Alice Seeley Harris's photographs of the maimed were shown at some 200 meetings in America. Mark Twain wrote a pamphlet in which the king grumbles that the camera is the only witness he could not bribe. In 1908 Belgium took the Congo away from its king."
+  },
+  "first_hash": "1b2f1b829d",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1b2f1b829d",
+    "was": {
+     "question": "Edmund Morel, a clerk for a Liverpool shipping firm, saw what the Congo's ships carried. They came to Antwerp full of rubber and ivory, and they went back with rifles and cartridges. He gave up his job to write against King Leopold's rule, and in a book of 1904 he named \"the fundamental cause of all the abominations of Congo State control.\" What was it?",
+     "answer": "The destruction of trade between Europeans and Africans",
+     "choices": [
+      "The bonus paid to officers for each ton of rubber",
+      "The sudden demand for rubber tires around the world",
+      "The arming of soldiers from one people against another",
+      "The destruction of trade between Europeans and Africans"
+     ],
+     "context": "Little was sent out to pay for the rubber, so Morel worked out that it was being taken by force. People who own their land and its fruits can sell them or refuse, he argued, and once the state had seized both, only force was left. The report of the British consul Roger Casement, published in 1904, bore him out, and the missionary Alice Seeley Harris's photographs of the maimed were shown at some 200 meetings in America. Mark Twain wrote a pamphlet in which the king grumbles that the camera is the only witness he could not bribe. In 1908 Belgium took the Congo away from its king."
+    },
+    "why": "The key was a line from a preface that nobody could reason to, and the rifles and the rubber each pointed to a wrong choice. The cargoes are told in full now, and the question asks what he worked out from them; his line on trade is explained in the context (KEY CHANGED)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the ships took out nothing to pay the Congolese with, that Leopold's state claimed the rubber as its own, and that soldiers forced the people to gather it. As told, the rifles point to the arming of soldiers and the rubber to the tire boom. Better question: what did Morel see from the cargoes that the Congolese were not getting?"
+  },
+  "check": {
+   "of": "a27d7a7f2fd3",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "Cargoes, trips to Belgium, the firm's accounts and the inference are Morel's own: \"Nothing was going in to pay for what was coming out\"; \"Forced labour of a terrible and continuous kind could alone explain such unheard of profits.\" The stem says that the rifles were for the king's army, so the rifle choice is dead.",
+   "sources": [
+    "https://www.brusselstimes.com/1602653/the-men-who-exposed-the-horrors-of-leopolds-congo",
+    "https://en.wikipedia.org/wiki/E._D._Morel"
+   ]
+  }
+ },
+ "71e243ad0d": {
+  "first": {
+   "question": "Menelik II of Ethiopia signed the Treaty of Wuchale with Italy in 1889. His copy, in Amharic, said that he could use Italy's help in dealing with other countries, and Italy's copy said that he had to. He gave up the treaty, bought rifles, and in 1896 at Adwa his army of about 100,000 beat some 17,000 men under Italian officers. How had he learned what Italy was claiming?",
+   "answer": "From Queen Victoria's answer to a letter",
+   "choices": [
+    "From Queen Victoria's answer to a letter",
+    "From a French trader who sold him rifles",
+    "From a new translator at his own court",
+    "From a deserter out of the Italian army"
+   ],
+   "context": "Menelik had written to her as one ruler to another. She answered that Britain must deal with him through Italy, which had told the powers, under the rules made at Berlin, that Ethiopia was now under its protection. Kaiser Wilhelm II of Germany answered him in the same way. After Adwa, Italy signed a new treaty that said Ethiopia was independent, and in 1914 only Ethiopia and Liberia were free of European rule. Menelik was a conqueror too: he took the lands of the Oromo, the Wolayta and Kaffa, and his armies took slaves."
+  },
+  "first_hash": "dba97444f2",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "dba97444f2",
+    "was": {
+     "question": "Menelik II of Ethiopia signed the Treaty of Wuchale with Italy in 1889. His copy, in Amharic, said that he could use Italy's help in dealing with other countries, and Italy's copy said that he had to. He gave up the treaty, bought rifles, and in 1896 at Adwa his army of about 100,000 beat some 17,000 men under Italian officers. How had he learned what Italy was claiming?",
+     "answer": "From Queen Victoria's answer to a letter",
+     "choices": [
+      "From Queen Victoria's answer to a letter",
+      "From a French trader who sold him rifles",
+      "From a new translator at his own court",
+      "From a deserter out of the Italian army"
+     ],
+     "context": "Menelik had written to her as one ruler to another. She answered that Britain must deal with him through Italy, which had told the powers, under the rules made at Berlin, that Ethiopia was now under its protection. Kaiser Wilhelm II of Germany answered him in the same way. After Adwa, Italy signed a new treaty that said Ethiopia was independent, and in 1914 only Ethiopia and Liberia were free of European rule. Menelik was a conqueror too: he took the lands of the Oromo, the Wolayta and Kaffa, and his armies took slaves."
+    },
+    "why": "The stem gave away what the letter said and then asked for its sender, though it never said that he had written to anyone. It now tells of the letter and asks what the answer told him (KEY CHANGED; the card's sentence already teaches it)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that he had written to the rulers of Europe himself, as his own copy let him do. Then ask what Queen Victoria's answer told him. As it stands, a new translator who read the two copies side by side fits best."
+  },
+  "check": {
+   "of": "517608d9a8a5",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "Menelik wrote late in 1889; the replies of early 1890 said that Britain could not deal with him directly because of Article 17, \"a revelation that came as a great shock to the Emperor\".",
+   "sources": [
+    "https://en.wikipedia.org/wiki/First_Italo-Ethiopian_War"
+   ]
+  }
+ },
+ "8521c3a85a": {
+  "first": {
+   "question": "The German general Lothar von Trotha beat the Herero people at Waterberg in August 1904 and drove them into the desert. On October 2 he gave an order: \"Any Herero found within the German frontier, with or without a gun, with or without cattle, will be shot. I spare neither women nor children.\" The next day Hendrik Witbooi rose against the Germans too, and most of the Nama people followed him. He had kept a treaty with the Germans since the 1890s. What had it bound him to do?",
+   "answer": "Send men to fight on Germany's side",
+   "choices": [
+    "Hand over all his people's guns",
+    "Give up his title of chief",
+    "Keep out of other peoples' wars",
+    "Send men to fight on Germany's side"
+   ],
+   "context": "At least a hundred Nama had fought beside the Germans that year. Then word spread of what was being done to the Herero, with a rumor that the Germans would disarm the Nama next. Von Trotha had told his soldiers to fire over the heads of women and children, so that they would run. The Kaiser withdrew the order in December, and the Germans then put the people who were left in camps to work, where about half died. Historians put the Herero dead at 34,000 to 110,000, often at 65,000 out of 80,000, and the Nama dead at about 10,000 out of 20,000."
+  },
+  "first_hash": "660352b92e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "660352b92e",
+    "was": {
+     "question": "The German general Lothar von Trotha beat the Herero people at Waterberg in August 1904 and drove them into the desert. On October 2 he gave an order: \"Any Herero found within the German frontier, with or without a gun, with or without cattle, will be shot. I spare neither women nor children.\" The next day Hendrik Witbooi rose against the Germans too, and most of the Nama people followed him. He had kept a treaty with the Germans since the 1890s. What had it bound him to do?",
+     "answer": "Send men to fight on Germany's side",
+     "choices": [
+      "Hand over all his people's guns",
+      "Give up his title of chief",
+      "Keep out of other peoples' wars",
+      "Send men to fight on Germany's side"
+     ],
+     "context": "At least a hundred Nama had fought beside the Germans that year. Then word spread of what was being done to the Herero, with a rumor that the Germans would disarm the Nama next. Von Trotha had told his soldiers to fire over the heads of women and children, so that they would run. The Kaiser withdrew the order in December, and the Germans then put the people who were left in camps to work, where about half died. Historians put the Herero dead at 34,000 to 110,000, often at 65,000 out of 80,000, and the Nama dead at about 10,000 out of 20,000."
+    },
+    "why": "The place was not named, and \"keep out of other peoples' wars\" fitted best. The stem now names the colony, says that the Nama had fought on the German side, and asks why he turned (KEY CHANGED; the card is changed to teach it)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Name the place (German South West Africa, now Namibia) and say that Witbooi was a Nama chief whom the Germans had beaten in 1894. Then show whose side he was on: 'Some of his own men had been at Waterberg and came home with the story.' Now 'keep out of other peoples' wars' fits the stem best."
+  },
+  "check": {
+   "of": "7b782dbae411",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "Dates and motive hold: Witbooi cancelled the treaty on October 3, 1904, after Nama who had fled the German force told him of Waterberg; Dierks has the soldiers \"fearing the same treatment as the Ovaherero\" and gives the quoted words on peace.",
+   "sources": [
+    "https://klausdierks.com/Chronology/61.htm",
+    "https://de.wikipedia.org/wiki/Hendrik_Witbooi",
+    "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide"
+   ]
+  }
+ },
+ "a68e5cea7d": {
+  "first": {
+   "question": "The Gold Coast, a British colony in West Africa, sent out its first eighty pounds of cocoa in 1891. By 1911 it sent out nearly 40,000 tons, more than any other country in the world. Who grew nearly all of it?",
+   "answer": "African farmers on land of their own",
+   "choices": [
+    "British planters on large estates",
+    "Freed slaves on mission land",
+    "African farmers on land of their own",
+    "Villagers working off a tax"
+   ],
+   "context": "Sir Hugh Clifford, who had governed the colony, wrote that cocoa was \"entirely a native enterprise, Europeans acting only as carriers, purchasers and shippers.\" Many farmers moved away from home and bought land from the chiefs of Akyem to plant more of it. In the Congo the king's state had said that the land and its rubber were its own, and it had to use force. In the Gold Coast the farmers owned the land and sold what they liked, and nobody had to force them."
+  },
+  "first_hash": "f522f9addf",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "f522f9addf",
+    "was": {
+     "question": "The Gold Coast, a British colony in West Africa, sent out its first eighty pounds of cocoa in 1891. By 1911 it sent out nearly 40,000 tons, more than any other country in the world. Who grew nearly all of it?",
+     "answer": "African farmers on land of their own",
+     "choices": [
+      "British planters on large estates",
+      "Freed slaves on mission land",
+      "African farmers on land of their own",
+      "Villagers working off a tax"
+     ],
+     "context": "Sir Hugh Clifford, who had governed the colony, wrote that cocoa was \"entirely a native enterprise, Europeans acting only as carriers, purchasers and shippers.\" Many farmers moved away from home and bought land from the chiefs of Akyem to plant more of it. In the Congo the king's state had said that the land and its rubber were its own, and it had to use force. In the Gold Coast the farmers owned the land and sold what they liked, and nobody had to force them."
+    },
+    "why": "\"British colony\" made the reader see British estates, and nothing spoke against it. The stem now says how few Europeans lived there and how the colony's own people kept their land; the choice about a tax, which nothing ruled out, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'British colony' makes me see British estates, and nothing in the stem speaks against it. One line would do: few British people settled there, and the land stayed in the hands of the chiefs and families of the country."
+  },
+  "check": {
+   "of": "6d919fd84880",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "The Lands Bill, the society of chiefs, lawyers and merchants, the men sent to London and Chamberlain's answer all hold, and so do small African farms on land bought from the Akyem chiefs.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gold_Coast_Aborigines%27_Rights_Protection_Society",
+    "https://en.wikipedia.org/wiki/Cocoa_production_in_Ghana",
+    "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/aborigines-rights-protection-society"
+   ]
+  }
+ },
+ "4ab466e75d": {
+  "first": {
+   "question": "Lord Roberts and Lord Kitchener had their soldiers burn about 30,000 farmhouses in the Boer War in South Africa, so that the Boer fighters could get no supplies there. The two generals put the Boer families in camps and Black Africans in camps of their own. The Englishwoman Emily Hobhouse saw the Boer camps and told London how fast the children were dying. About 26,000 Boer women and children were dead by 1902, and at least 14,000 Black Africans. What work did Kitchener's rules demand of the people in the Black camps?",
+   "answer": "Growing the army's food",
+   "choices": [
+    "Sewing the army's uniforms",
+    "Growing the army's food",
+    "Making the army's bullets",
+    "Weaving the army's blankets"
+   ],
+   "context": "They had to pay for their own food besides, and those who refused to work paid double, while the Boer families got their rations free. The camps' department, the historian Garth Benneyworth writes, was \"a labour reserve for the British Army.\" Hobhouse wrote that to keep the Boer camps going was \"murder to the children.\" A commission of women under Millicent Fawcett, sent by the government, confirmed her account, and fewer died there once civilians ran them. Four in five of the Black dead were children. Some historians count about 20,000 Black dead, and Benneyworth says that it was certainly more."
+  },
+  "first_hash": "e3c29b0b8f",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "e3c29b0b8f",
+    "was": {
+     "question": "Lord Roberts and Lord Kitchener had their soldiers burn about 30,000 farmhouses in the Boer War in South Africa, so that the Boer fighters could get no supplies there. The two generals put the Boer families in camps and Black Africans in camps of their own. The Englishwoman Emily Hobhouse saw the Boer camps and told London how fast the children were dying. About 26,000 Boer women and children were dead by 1902, and at least 14,000 Black Africans. What work did Kitchener's rules demand of the people in the Black camps?",
+     "answer": "Growing the army's food",
+     "choices": [
+      "Sewing the army's uniforms",
+      "Growing the army's food",
+      "Making the army's bullets",
+      "Weaving the army's blankets"
+     ],
+     "context": "They had to pay for their own food besides, and those who refused to work paid double, while the Boer families got their rations free. The camps' department, the historian Garth Benneyworth writes, was \"a labour reserve for the British Army.\" Hobhouse wrote that to keep the Boer camps going was \"murder to the children.\" A commission of women under Millicent Fawcett, sent by the government, confirmed her account, and fewer died there once civilians ran them. Four in five of the Black dead were children. Some historians count about 20,000 Black dead, and Benneyworth says that it was certainly more."
+    },
+    "why": "It was not said why Black Africans were in camps at all. The stem now says who the Boers were, why the farms were burned, and that these people had lived on or near them; Hobhouse moves to the context, and a dead choice (bullets) is replaced."
+   },
+   {
+    "round": "p23",
+    "from": "95cbb909a7",
+    "was": {
+     "question": "White farmers called Boers had two republics of their own in South Africa, and from 1899 to 1902 they fought to keep Britain from taking them. Toward the end they fought in small bands that got their supplies from the farms. So the British generals, Lord Roberts and then Lord Kitchener, had their soldiers burn about 30,000 farmhouses and empty the country around them. They put the Boer families in camps and fed them for free. They put the Black Africans who had lived on those farms or near them in other camps, where they had to work for the army and buy what they ate. About 26,000 Boer women and children were dead by 1902, and at least 14,000 Black Africans. What work did Kitchener's rules demand of the people in the Black camps?",
+     "answer": "Growing the army's food",
+     "choices": [
+      "Sewing the army's uniforms",
+      "Growing the army's food",
+      "Making the army's boots",
+      "Weaving the army's blankets"
+     ],
+     "context": "The camps' department, the historian Garth Benneyworth writes, was \"a labour reserve for the British Army,\" and those who refused to work paid double for their own food. The Englishwoman Emily Hobhouse saw the Boer camps, told London how fast the children were dying, and wrote that to keep those camps going was \"murder to the children.\" A commission of women under Millicent Fawcett, sent by the government, confirmed her account, and fewer died there once civilians ran them. Few people in Britain spoke up for those in the Black camps, where help came much more slowly and four in five of the dead were children. Some historians count about 20,000 Black dead, and Benneyworth says that it was certainly more."
+    },
+    "why": "rules out boots and blankets (F73); shorter"
+   },
+   {
+    "round": "p24",
+    "from": "16e58a1be1",
+    "was": {
+     "question": "White farmers called Boers had two republics of their own in South Africa, and from 1899 to 1902 they fought to keep Britain from taking them. Toward the end they fought in small bands that got their supplies from the farms. So the British generals, Lord Roberts and then Lord Kitchener, had their soldiers burn about 30,000 farmhouses and empty the country around them. They put the Boer families in camps and fed them for free. They put the Black Africans who had lived on those farms or near them in other camps. In the middle of 1901 the army began to move these people onto Boer farms that it had emptied, and there women, children and old men had to work for it and buy what they ate. About 26,000 Boer women and children were dead by 1902, and at least 14,000 Black Africans. What work did Kitchener's rules demand of them?",
+     "answer": "Growing the army's food",
+     "choices": [
+      "Sewing the army's uniforms",
+      "Growing the army's food",
+      "Making the army's boots",
+      "Weaving the army's blankets"
+     ],
+     "context": "The camps' department, the historian Garth Benneyworth writes, was \"a labour reserve for the British Army,\" and those who refused to work paid double for their own food. The Englishwoman Emily Hobhouse saw the Boer camps, told London how fast the children were dying, and wrote that to keep those camps going was \"murder to the children.\" A commission of women under Millicent Fawcett, sent by the government, confirmed her account, and fewer died there once civilians ran them. Few people in Britain spoke up for those in the Black camps, where help came much more slowly and four in five of the dead were children. Some historians count about 20,000 Black dead, and Benneyworth says that it was certainly more."
+    },
+    "why": "says what killed them, and whose work is asked (F74)"
+   },
+   {
+    "round": "p26",
+    "from": "0082cb1dd3",
+    "was": {
+     "question": "White farmers called Boers had two republics of their own in South Africa, and from 1899 to 1902 they fought to keep Britain from taking them. Toward the end they fought in small bands that got their supplies from the farms. So the British generals, Lord Roberts and then Lord Kitchener, had their soldiers burn about 30,000 farmhouses and empty the country around them. They put the Boer families in camps and fed them for free. They put the Black Africans who had lived on those farms or near them in other camps. In the middle of 1901 the army began to move these people onto Boer farms that it had emptied, and there women, children and old men had to work for it and buy what they ate. Sickness swept all the camps. About 26,000 Boer women and children were dead by 1902, and at least 14,000 Black Africans. What work did Kitchener's rules demand of the Black Africans on those farms?",
+     "answer": "Growing the army's food",
+     "choices": [
+      "Sewing the army's uniforms",
+      "Growing the army's food",
+      "Making the army's boots",
+      "Weaving the army's blankets"
+     ],
+     "context": "The camps' department, the historian Garth Benneyworth writes, was \"a labour reserve for the British Army,\" and those who refused to work paid double for their own food. The Englishwoman Emily Hobhouse saw the Boer camps, told London how fast the children were dying, and wrote that to keep those camps going was \"murder to the children.\" A commission of women under Millicent Fawcett, sent by the government, confirmed her account, and fewer died there once civilians ran them. Few people in Britain spoke up for those in the Black camps, where help came much more slowly and four in five of the dead were children. Some historians count about 20,000 Black dead, and Benneyworth says that it was certainly more."
+    },
+    "why": "one small camp was healthy (checker)"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One sentence on who they were: they had lived and worked on the burned farms, and the army wanted neither them nor their crops left for the Boers. That gives the reason for the camps and makes growing food follow."
+  },
+  "check": {
+   "of": "2b057fb09fd4",
+   "round": "k12",
+   "verdict": "pass",
+   "why": "",
+   "note": "One word changed, and the sentence is now true as written: epidemics of measles, typhoid and dysentery ran through the Boer camps and the Black camps, without a claim about every single camp (the small Port Elizabeth camp stayed healthy). The change makes no wrong choice right. The key holds: 'Kitchener's policy was that black refugees were to grow food for the army departments and pay for their food' (Benneyworth).",
+   "sources": [
+    "https://www.scielo.org.za/scielo.php?script=sci_arttext&pid=S0018-229X2019000200001",
+    "https://grokipedia.com/page/Second_Boer_War_concentration_camps",
+    "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps",
+    "https://www2.lib.uct.ac.za/mss/bccd/Histories/Port_Elizabeth/"
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "323f9cdb53": {
+  "first": {
+   "question": "By the common account, Soviet geologists drilling in the desert in 1971 broke into a cavern, the ground fell in, and the crew set the escaping gas alight, expecting the fire to die within weeks, yet it burned on for more than half a century. The crater, about 70 m across, is called the 'Door to Hell'. In which country is it?",
+   "answer": "Turkmenistan",
+   "choices": [
+    "Turkmenistan",
+    "Uzbekistan",
+    "Kazakhstan",
+    "Azerbaijan"
+   ],
+   "context": "The Darvaza crater lies near the village of Darvaza, about 260 km north of Ashgabat, the capital, though some local geologists say it fell in during the 1960s and was lit only in the 1980s. Turkmenistan's president called in 2022 for a way to put the fire out, and in 2025 officials said wells drilled nearby to catch the gas had cut its strength to a third. Azerbaijan, nicknamed the Land of Fire, has a burning hillside of its own, Yanar Dag."
+  },
+  "first_hash": "04fa0be50c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "04fa0be50c",
+    "was": {
+     "question": "By the common account, Soviet geologists drilling in the desert in 1971 broke into a cavern, the ground fell in, and the crew set the escaping gas alight, expecting the fire to die within weeks, yet it burned on for more than half a century. The crater, about 70 m across, is called the 'Door to Hell'. In which country is it?",
+     "answer": "Turkmenistan",
+     "choices": [
+      "Turkmenistan",
+      "Uzbekistan",
+      "Kazakhstan",
+      "Azerbaijan"
+     ],
+     "context": "The Darvaza crater lies near the village of Darvaza, about 260 km north of Ashgabat, the capital, though some local geologists say it fell in during the 1960s and was lit only in the 1980s. Turkmenistan's president called in 2022 for a way to put the fire out, and in 2025 officials said wells drilled nearby to catch the gas had cut its strength to a third. Azerbaijan, nicknamed the Land of Fire, has a burning hillside of its own, Yanar Dag."
+    },
+    "why": "Three of the four are once-Soviet lands with desert and gas. Now the country is placed by the Caspian and Iran; and the story of 1971 stays hedged, since a 2026 study dates the fire to 1987 or 1988."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Three of the four are once-Soviet lands with gas and desert. Place it: the Karakum Desert, which covers most of the country, east of the Caspian Sea and north of Iran, over one of the largest stores of natural gas on Earth."
+  },
+  "check": {
+   "of": "e3f028d010d9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+    "https://grokipedia.com/page/Darvaza_gas_crater",
+    "https://www.nature.com/nature-index/article/10.1029/2025gl120321",
+    "https://www.upv.es/noticias-upv/noticia-16009-la-historia-de-en.html"
+   ]
+  }
+ }
+}

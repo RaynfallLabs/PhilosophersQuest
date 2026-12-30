@@ -1,0 +1,63 @@
+{
+ "84e9360556": {
+  "first": {
+   "question": "Suriname, on the north-east coast of South America, is the smallest independent country on the continent, and rainforest covers most of its land. Its capital, Paramaribo, keeps an old center of wooden buildings that is a World Heritage Site. What is Suriname's official language?",
+   "answer": "Dutch",
+   "choices": [
+    "Dutch",
+    "English",
+    "French",
+    "Spanish"
+   ],
+   "context": "The Netherlands ruled Suriname until it became independent in 1975, so Dutch is its official language: it is the only independent country outside Europe where Dutch is the official and main language. Guyana, next door to the west, speaks English, and French Guiana, to the east, is a part of France, where French is spoken."
+  },
+  "first_hash": "7fbfe47502",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "7fbfe47502",
+    "was": {
+     "question": "Suriname, on the north-east coast of South America, is the smallest independent country on the continent, and rainforest covers most of its land. Its capital, Paramaribo, keeps an old center of wooden buildings that is a World Heritage Site. What is Suriname's official language?",
+     "answer": "Dutch",
+     "choices": [
+      "Dutch",
+      "English",
+      "French",
+      "Spanish"
+     ],
+     "context": "The Netherlands ruled Suriname until it became independent in 1975, so Dutch is its official language: it is the only independent country outside Europe where Dutch is the official and main language. Guyana, next door to the west, speaks English, and French Guiana, to the east, is a part of France, where French is spoken."
+    },
+    "why": "Nothing pointed to any of the four languages: the stem now says that one country of Europe ruled Suriname until 1975, and gives the trail to it through New York."
+   },
+   {
+    "round": "p2",
+    "from": "f86ba632b7",
+    "was": {
+     "question": "Suriname, on the northeast coast of South America, is the smallest independent country on the continent, and rainforest covers most of its land. One country of Europe ruled it for most of three centuries, until 1975. When that country made peace with England in 1667, it kept Suriname, which it had just taken from the English, and the English kept the colony that became New York, which they had taken from it. What is Suriname's official language?",
+     "answer": "Dutch",
+     "choices": [
+      "Dutch",
+      "English",
+      "French",
+      "Spanish"
+     ],
+     "context": "The Netherlands ruled Suriname until it became independent in 1975, so Dutch is its official language. New York had been Dutch too, and its chief town was called New Amsterdam. Suriname is the only independent country outside Europe where Dutch is the official and main language. Guyana, next door to the west, speaks English, and French Guiana, to the east, is a part of France, where French is spoken."
+    },
+    "why": "one clear thing per sentence"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that a European country ruled it until 1975, with a lead to which: 'In 1667 its new rulers got it from the English in a trade that left New York in English hands.' As told, nothing points to any of the four, and the answer raises the real question."
+  },
+  "check": {
+   "of": "d37069fcfd82",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Treaty_of_Breda_(1667)"
+   ]
+  }
+ }
+}

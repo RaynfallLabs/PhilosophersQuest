@@ -139,3 +139,11 @@ M6. "A common misconception is that atoms share the properties of the bulk mater
     https://edu.rsc.org/cpd/elements-and-compounds/3009350.article
 
 Revision notes: the new wrong choice in the lead-into-gold question (losing three electrons and three neutrons) is still lead by F6 and F9; the new wrong choice in the sodium-potassium question (the same number of neutrons) is wrong by F12 (sodium-23 has 12 neutrons, potassium-39 has 20). The Thomson question's wrong choices rest on F13, F14 and F29 (the rays were negative and subatomic; Crookes's rival view was charged atoms of the gas). The Bohr question's wrong choices rest on F5 (the cloud came later) and F30 (Bohr's electrons orbit, held by electric attraction).
+
+## Added at the mend (2026-12-30)
+
+F32. What was argued over before 1897, in Thomson's own words: the "almost unanimous opinion of German physicists" was that the rays were "due to some process in the aether", while the other view was that they were particles of matter charged with negative electricity. His tests used air, hydrogen and carbonic acid gas and electrodes of aluminium, iron, lead, tin, copper and other metals, and the ratio of mass to charge was the same for all of them, about 10^-7 against 10^-4 for the hydrogen ion in electrolysis. He wrote that the smallness of the ratio "may be due to the smallness of m or the largeness of e, or to a combination of these two", and took the particles for "matter in a new state", the stuff from which all the chemical elements are built. (So the 1897 ratio is a mass for each unit of charge, not a mass outright; F29.)
+    https://web.lemoyne.edu/~giunta/thomson1897.html (J. J. Thomson, "Cathode Rays", Philosophical Magazine 44: 293, 1897; read)
+
+F33. Rutherford set Marsden to see whether any alpha particles were reflected directly from a metal surface; Rutherford said later that he did not expect it, since many small scatterings could hardly add up to a backward bounce. The large bounces of 1909 were not described at the time as a test of Thomson's atom; the stem says only that an atom such as Thomson pictured could do no more than nudge an alpha particle (F16).
+    https://en.wikipedia.org/wiki/Rutherford_scattering_experiments ; https://cern-courier.web.cern.ch/?p=9452 (both through the search summary)

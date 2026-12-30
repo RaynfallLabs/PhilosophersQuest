@@ -1,0 +1,162 @@
+{
+ "fe2c65f8b2": {
+  "retell": "A fridge runs with the door open in a sealed, insulated room. Is the room warmer or cooler after hours?",
+  "guessed": [
+   "that the coils that give off heat are in the room; the fridge stands in it"
+  ],
+  "could_be": [
+   "warmer, by the heat from the motor's electricity"
+  ],
+  "fits": {
+   "Lower, since the open fridge keeps sending its cold into the room": "no, because the heat is put out again at the back",
+   "Higher, since the work of pumping the heat ends up as heat too": "could be: the motor's electricity ends as heat in the room",
+   "The same, since the fridge only moves heat and adds none": "no, because the motor adds heat",
+   "Lower, since the fridge destroys the heat it takes in": "no, because heat cannot be destroyed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "83f7acd7e3": {
+  "retell": "Carnot worked out the most work a perfect engine can get from heat. Two perfect engines take the same heat; one between 540 C steam and a river, the other between sea layers 20 degrees apart. Which does more work?",
+  "guessed": [
+   "what 'between' means: takes heat in from the hot side and gives the rest to the cold"
+  ],
+  "could_be": [
+   "the steam engine, since the gap in temperature is larger"
+  ],
+  "fits": {
+   "The steam engine, since its two sides differ more in temperature": "could be: a larger gap in temperature, a larger share turned to work",
+   "The sea engine, since its heat is spread through far more water": "no, because the amount of water does not set the share",
+   "Both the same, since both take in the same amount of heat": "no, because the share that becomes work differs",
+   "Both the same, since neither loses any work to friction": "no, because friction is out for both, but the gap in temperature is not the same"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b06"
+ },
+ "54257d39e5": {
+  "retell": "A car burns a tank of gas and ends where it began, no higher or faster; what was used up?",
+  "guessed": [
+   "whether 'use up' means the gasoline, the energy, or how useful the energy is",
+   "that energy itself is never used up, which I must bring"
+  ],
+  "could_be": [
+   "the gasoline",
+   "the energy's usefulness: it is now spread out as warmth",
+   "the chemical energy stored in the fuel",
+   "oxygen from the air"
+  ],
+  "fits": {
+   "Most of the energy, destroyed by the rubbing of the brake pads": "no, because energy is not destroyed",
+   "None of the energy, but nearly all of its ability to do work": "could be; the energy is all still there as spread-out warmth, of little use",
+   "Most of the energy, destroyed as the fuel was burned": "no, because energy is not destroyed",
+   "None of the energy, but all of the fuel's matter, burned to nothing": "no, because matter does not burn to nothing"
+  },
+  "left_asking": "none; the choices make it plain that the question is about energy",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "7211039090": {
+  "retell": "Rumford bored cannon with a blunt tool in a box of cold water; caloric believers said heat fluid was squeezed out. Which finding beat them?",
+  "guessed": [
+   "what he found is not told; the choices must say"
+  ],
+  "could_be": [
+   "heat kept coming as long as the horses turned",
+   "the water boiled with no fire",
+   "the metal shavings had lost nothing",
+   "the cannon weighed the same"
+  ],
+  "fits": {
+   "The heat kept coming for as long as the cannon turned": "could be; a fluid squeezed out must run out, and this did not",
+   "The chips came off the brass hotter than boiling water": "no, because squeezed-out fluid could make chips hot",
+   "The water came to the boil with no fire anywhere near it": "no, because squeezed-out fluid could heat the water too",
+   "The water around the cannon kept all air from reaching it": "no, because keeping air out only rules out burning"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "ad4e96afde": {
+  "retell": "A ship takes heat from the sea and turns all of it into work, leaving cold water behind; does that break a law?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "yes, the second: heat cannot all be turned into work with nowhere colder to send some"
+  ],
+  "fits": {
+   "Yes, the first, since it would create energy from nothing": "no, because the energy comes from the sea's heat",
+   "Yes, the first, since it would destroy the heat it took in": "no, because the heat becomes work and is not destroyed",
+   "No, since the heat in seawater is real energy it can use": "no, because real energy is not all free to be turned to work",
+   "Yes, the second, though it would create no energy": "could be; some heat must always go to a colder place"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "91d9bb8be2": {
+  "retell": "A wheel with hinged weights that swing out on the falling side and fold in on the rising side ought to turn forever, but the pulls of the two sides cancel. I am asked what makes up for the weights being farther out.",
+  "guessed": [
+   "That what is asked is how the rising side, with its weights close in, can pull as hard"
+  ],
+  "could_be": [
+   "At any moment more weights are on the rising side than on the falling side",
+   "Friction at the axle (does not fit 'even out')"
+  ],
+  "fits": {
+   "Gravity pulls more weakly on weights far from the axle": "no, because gravity is the same across a wheel",
+   "The far-out side carries fewer of the weights": "yes: fewer weights far out balance more weights close in",
+   "The axle sits off-center, nearer the far-out side": "no, because nothing in the stem moves the axle from the center",
+   "Friction at the axle holds back the far-out side": "no, because friction slows both sides and is not a turning pull of one of them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "960fbe9410": {
+  "retell": "People thought heat was a fluid held in matter, more in one stuff than another. Joule turned work into heat with water, mercury and iron and always got the same heat for the same work.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "that heat comes from the work itself and not out of a store in the stuff; work and heat are one thing, energy, changing form at a fixed rate"
+  ],
+  "fits": {
+   "That work and heat are two forms of one thing": "could be, and is the one: so much work always gave so much heat, whatever the stuff",
+   "That falling weights make new energy as they fall": "no, because the heat always matched the work done, so nothing was new",
+   "That friction destroys a share of the work done": "no, because the same work always gave the same heat",
+   "That rubbing squeezes out heat stored in matter": "no, because the stuffs should then have given different amounts"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "batch": "s6_b01"
+ },
+ "3c63c34396": {
+  "retell": "A smashed egg never jumps back together though all its matter and energy is still there and each molecule's bump could run backwards. What stops it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "chance: the scattered molecules would all have to move together in just the right way, which is so unlikely that it never happens"
+  ],
+  "fits": {
+   "Gravity holds the pieces down and keeps them from rising": "no, because there is energy enough to lift the egg",
+   "The laws of motion work only forward, never in reverse": "no, because balls and molecules look just as right backwards",
+   "Its pieces have far more ways to lie scattered than joined": "could be, and is the one",
+   "Putting it back together would take more energy than is left": "no, because the stem says that there is enough"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "batch": "s6_b01"
+ }
+}

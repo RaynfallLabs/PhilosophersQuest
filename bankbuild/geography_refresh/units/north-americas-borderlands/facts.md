@@ -56,3 +56,7 @@ Grokipedia pages that carried text addressed to the reader (not followed; their 
 - M8. Alaska's land border is all with British Columbia (the long straight line north to the Arctic Ocean borders Yukon; F3, F4).
 - M9. The border with Mexico follows the Rio Grande all the way to the Pacific (only from the Gulf to El Paso; F19).
 - M10. Derby Line lies in New Hampshire or New York, the other states beside Quebec (it is in Vermont; F16, F17).
+
+## Added in the mending (2026-12-28; pages read by WebFetch or WebSearch)
+- F32. How the Detroit River runs: it "begins with an east-to-west flow from Lake St. Clair, but curves and runs north to south" toward Lake Erie, and "the city of Detroit is directly north of the city of Windsor". Past downtown Detroit the bearing of the river, worked out from the coordinates of its banks, is a little south of due west (about 248 degrees), so the water runs "mostly west", and a boat going with it has Detroit on its right and Windsor on its left. Source: https://en.wikipedia.org/wiki/Detroit_River
+- F33. Vermont "is the only landlocked state in New England"; Lake Champlain parts much of it from New York on the west, and the Connecticut River is its eastern border with New Hampshire. New Hampshire (a short coast) and Maine both touch the sea; New York is not a New England state. So: "between Lake Champlain and the Connecticut River", "the one New England state with no seacoast". Source: https://en.wikipedia.org/wiki/Vermont

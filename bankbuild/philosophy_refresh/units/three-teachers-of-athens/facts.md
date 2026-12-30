@@ -147,3 +147,26 @@ F40. Socrates turned philosophy from the heavens to how to live. Cicero, Tuscula
 
 F41. Other "firsts" of Greek thinkers (wrong choices), all reported by later writers. Thales of Miletus (about 624-546 BC, so more than a century before Socrates) is "widely credited as the inaugural figure in Western philosophy" and is "famous for allegedly predicting the solar eclipse of May 28, 585 BCE" (Grokipedia); Diogenes Laertius 1.23: "the first to predict eclipses of the sun"; Aristotle, Metaphysics I.3: Thales, "the founder of this type of philosophy, says the principle is water". Pythagoras: "we are told that he was the first to call the heaven the universe and the earth spherical, though Theophrastus says it was Parmenides" (Diogenes Laertius 8.48). Protagoras of Abdera (c. 490-420 BC): "He was the first to exact a fee of a hundred minae" (Diogenes Laertius 9.52); Grokipedia: "the first professional teacher who charged fees for instruction". (Diogenes Laertius 1.12 and Cicero, Tusculan Disputations 5.8-9, also make Pythagoras the first to call himself a philosopher; not used, since the stem places Socrates after the first philosophers.)
    https://grokipedia.com/page/Thales_of_Miletus ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VIII ; https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_IX ; https://grokipedia.com/page/Protagoras ; http://classics.mit.edu/Aristotle/metaphysics.1.i.html
+
+## Added in the scene mend (2026-12-27)
+
+F42. Aristotle, Metaphysics I.1 (Ross), straight after the first line: "An indication of this is the delight we take in our senses; for even apart from their usefulness they are loved for themselves; and above all others the sense of sight. For not only with a view to action, but even when we are not going to do anything, we prefer seeing (one might say) to everything else." The book's subject: "all men suppose what is called Wisdom to deal with the first causes and the principles of things" (I.1); it seeks a science "that investigates the first principles and causes" (I.2). In plain words: people love to look even when they gain nothing by it, a sign that they want to know; the book searches for the deepest causes.
+   https://classics.mit.edu/Aristotle/metaphysics.1.i.html
+
+F43. Crito's plan (Plato, Crito 45a-c, Jowett): "There are persons who at no great cost are willing to save you and bring you out of prison"; "there are friends of mine in Thessaly, if you like to go to them, who will value and protect you". What escaping would mean (50a-b): the laws ask Socrates, "are you going by an act of yours to overturn us - the laws and the whole State, as far as in you lies?" The question he puts is "whether we shall do rightly either in escaping" or not.
+   https://classics.mit.edu/Plato/crito.html
+
+F44. Socrates tests men who thought themselves wise (Plato, Apology 21b-22e, Jowett): the politician was "thought wise by many, and wiser still by himself", but "I could not help thinking that he was not really wise"; the poets "believed themselves to be the wisest of men in other things in which they were not wise"; the artisans "thought that they also knew all sorts of high matters."
+   https://classics.mit.edu/Plato/apology.html
+
+F45. Socrates to the Athenians (Plato, Apology 29d-e, Jowett): they "care so much about laying up the greatest amount of money and honor and reputation, and so little about wisdom and truth and the greatest improvement of the soul." In plain words: they cared too much for money and fame.
+   https://classics.mit.edu/Plato/apology.html
+
+F46. The sun as a stone (wrong choice "What the sun and the moon are made of"): at the trial Meletus said of Socrates, "he says that the sun is stone, and the moon earth", and Socrates answered that Meletus must think he is "accusing Anaxagoras" (Apology 26d, Jowett). Of the study of things in the heavens and under the earth he says, "I have nothing to do with these studies" (19c). Cicero wrote the Tusculan Disputations about 45 BC, some 350 years after 399 BC.
+   https://classics.mit.edu/Plato/apology.html ; https://en.wikipedia.org/wiki/Tusculanae_Disputationes
+
+F47. Socrates denied being a teacher: "But I was never any one's teacher" (Apology 33a, Fowler). SEP: he "adamantly insisted he was not a teacher" and "refused all his life to take money for what he did". Those who talked with him found things out for themselves: "they never learned anything from me; the many fine discoveries to which they cling are of their own making" (Theaetetus 150d, Jowett).
+   https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0170:text=Apol.:section=33a ; https://plato.stanford.edu/entries/socrates/ ; https://classics.mit.edu/Plato/theatu.html
+
+F48. What the dialogue form does (SEP, Plato): "Plato never speaks to his audience directly"; "Readers of a Platonic dialogue are drawn into thinking for themselves about the issues raised". (Wrong choices: letters from Socrates, who wrote nothing, F2; lessons in Plato's own voice, which he never uses in the dialogues, F34; long poems about gods and heroes, Homer's, F35.)
+   https://plato.stanford.edu/entries/plato/

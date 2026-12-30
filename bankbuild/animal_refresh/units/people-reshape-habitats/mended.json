@@ -1,0 +1,418 @@
+{
+ "2b61d2f699": {
+  "first": {
+   "question": "Maria Voigt's team pooled surveys of orangutan sleeping nests from across Borneo, 1999 to 2015, and worked out that more than 100,000 orangutans had disappeared. Most of the lost orangutans had lived in forest still standing, logged or untouched, rather than on cleared land. What did the team think had removed most of them from that forest?",
+   "answer": "People killing them or taking their babies",
+   "choices": [
+    "People killing them or taking their babies",
+    "A sickness spread among them by mosquitoes",
+    "Clouded leopards hunting them in logged forest",
+    "Floods from rivers dammed to water the farms"
+   ],
+   "context": "The team named the killing of orangutans in conflicts over crops, hunting, and the capture of babies for the pet trade. Numbers fell fastest where forest was cleared for plantations and farms, and the team reckoned another 45,000 could vanish to habitat loss alone within 35 years. Oil palm gives several times more oil per hectare than soybeans or sunflowers, and millions of farming families in Indonesia and Malaysia live from it."
+  },
+  "first_hash": "dd8aed2158",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dd8aed2158",
+    "was": {
+     "question": "Maria Voigt's team pooled surveys of orangutan sleeping nests from across Borneo, 1999 to 2015, and worked out that more than 100,000 orangutans had disappeared. Most of the lost orangutans had lived in forest still standing, logged or untouched, rather than on cleared land. What did the team think had removed most of them from that forest?",
+     "answer": "People killing them or taking their babies",
+     "choices": [
+      "People killing them or taking their babies",
+      "A sickness spread among them by mosquitoes",
+      "Clouded leopards hunting them in logged forest",
+      "Floods from rivers dammed to water the farms"
+     ],
+     "context": "The team named the killing of orangutans in conflicts over crops, hunting, and the capture of babies for the pet trade. Numbers fell fastest where forest was cleared for plantations and farms, and the team reckoned another 45,000 could vanish to habitat loss alone within 35 years. Oil palm gives several times more oil per hectare than soybeans or sunflowers, and millions of farming families in Indonesia and Malaysia live from it."
+    },
+    "why": "A sickness would have emptied standing forest too; the stem now says that the team found none and that no big hunter threatens them, and the sickness and flood choices give way to ones that standing forest rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "A sickness would empty standing forest too. Say that the losses were heavy where villages, farms or logging roads lay close to the forest, or that villagers had told of it when they were asked; and that an orangutan bears a baby only every seven or eight years, so a few losses each year are enough."
+  },
+  "check": {
+   "of": "acf7b53e7642",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.mpg.de/11939623/orang-utans-decline",
+    "https://www.nationalgeographic.com/animals/article/orangutan-habitat-loss-hunting-killing-borneo-spd"
+   ],
+   "note": "The question is right, and the key is told as what the team thought. In the card the 45,000 are laid to oil palm; the team's figure is for the loss of forest of every kind.",
+   "fix": [
+    [
+     "card: Clearing for oil palm, which feeds",
+     "Forest loss alone, partly for oil palm, which feeds",
+     "45,000 covers all forest loss"
+    ]
+   ]
+  }
+ },
+ "5df2020ff7": {
+  "first": {
+   "question": "Where pronghorn and mule deer migrate across US Highway 191 in Wyoming, engineers built two wide overpasses and six underpasses, with tall fences along the road to lead the animals to them. Hall Sawyer's team counted nearly 60,000 crossings over three years. How did the two kinds of animal cross?",
+   "answer": "Pronghorn mostly over, mule deer mostly under",
+   "choices": [
+    "Pronghorn mostly over, mule deer mostly under",
+    "Mule deer mostly over, pronghorn mostly under",
+    "Both kinds mostly over, on the overpasses",
+    "Both kinds mostly under, through the underpasses"
+   ],
+   "context": "About 93 of every 100 pronghorn crossings went over the overpasses, while 79 of every 100 mule deer crossings went through the underpasses; pronghorn, animals of wide-open country, are wary of tunnels. Collisions between cars and wildlife on that stretch fell by about four-fifths, and collisions with pronghorn stopped altogether."
+  },
+  "first_hash": "fde10b477e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fde10b477e",
+    "was": {
+     "question": "Where pronghorn and mule deer migrate across US Highway 191 in Wyoming, engineers built two wide overpasses and six underpasses, with tall fences along the road to lead the animals to them. Hall Sawyer's team counted nearly 60,000 crossings over three years. How did the two kinds of animal cross?",
+     "answer": "Pronghorn mostly over, mule deer mostly under",
+     "choices": [
+      "Pronghorn mostly over, mule deer mostly under",
+      "Mule deer mostly over, pronghorn mostly under",
+      "Both kinds mostly over, on the overpasses",
+      "Both kinds mostly under, through the underpasses"
+     ],
+     "context": "About 93 of every 100 pronghorn crossings went over the overpasses, while 79 of every 100 mule deer crossings went through the underpasses; pronghorn, animals of wide-open country, are wary of tunnels. Collisions between cars and wildlife on that stretch fell by about four-fifths, and collisions with pronghorn stopped altogether."
+    },
+    "why": "All four choices fitted because nothing was said of how each kind lives; one sentence on each now lets a kid work it out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how each kind lives: 'Pronghorn live on the open plain, and trust their far sight and their speed to keep them safe. Mule deer are used to slipping through brush and narrow gullies.' Then the reader can work it out; now all four choices fit and only a guess is left."
+  },
+  "check": {
+   "of": "15ff2d3b2e3b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.eurekalert.org/news-releases/690386",
+    "https://phys.org/news/2016-05-overpasses-underpasses-migrating-animals-collisions.pdf",
+    "https://www.nps.gov/yell/learn/nature/pronghorn.htm",
+    "https://research.fs.usda.gov/feis/species-reviews/odhe"
+   ]
+  }
+ },
+ "a79e61c579": {
+  "first": {
+   "question": "Milkweed once grew in about half the corn and soybean fields of Iowa, and monarch butterflies laid many of their eggs on it there. John Pleasants and Karen Oberhauser estimated that the milkweed of the US Midwest fell by more than half between 1999 and 2010. What took most of that milkweed away?",
+   "answer": "A spray the crops were bred to survive",
+   "choices": [
+    "A spray the crops were bred to survive",
+    "Fields ploughed deeper every spring",
+    "A leaf-eating beetle from overseas",
+    "Dry summers that killed its roots"
+   ],
+   "context": "By 2007 nearly all US soybeans and more than half the corn were bred to survive glyphosate, a weedkiller, so farmers could spray whole fields to clear the weeds that compete with their crops, and the milkweed among the rows died with the other weeds. Milkweed in crop fields had carried up to four times as many monarch eggs as milkweed on prairies, though scientists still debate how much of the monarch's decline this loss explains."
+  },
+  "first_hash": "c08026cb66",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "c08026cb66",
+    "was": {
+     "question": "Milkweed once grew in about half the corn and soybean fields of Iowa, and monarch butterflies laid many of their eggs on it there. John Pleasants and Karen Oberhauser estimated that the milkweed of the US Midwest fell by more than half between 1999 and 2010. What took most of that milkweed away?",
+     "answer": "A spray the crops were bred to survive",
+     "choices": [
+      "A spray the crops were bred to survive",
+      "Fields ploughed deeper every spring",
+      "A leaf-eating beetle from overseas",
+      "Dry summers that killed its roots"
+     ],
+     "context": "By 2007 nearly all US soybeans and more than half the corn were bred to survive glyphosate, a weedkiller, so farmers could spray whole fields to clear the weeds that compete with their crops, and the milkweed among the rows died with the other weeds. Milkweed in crop fields had carried up to four times as many monarch eggs as milkweed on prairies, though scientists still debate how much of the monarch's decline this loss explains."
+    },
+    "why": "Nothing told what had changed on the farms, so drought, beetles and ploughs all fitted; the old sprays, the stronger one and why it could not be used are now told, and the question asks what changed that (same fact, key reworded)."
+   },
+   {
+    "round": "p3",
+    "from": "af668379de",
+    "was": {
+     "question": "Monarch butterflies lay their eggs on milkweed, because their caterpillars eat nothing else. To farmers milkweed is a weed, and in the 1990s it grew in about half of Iowa's corn and soybean fields. Many of the sprays that farmers used only set it back. A stronger one, glyphosate, harmed the corn and soybeans too, so farmers kept it off growing fields. Then, from 1996 on, more and more of them sprayed glyphosate right over their crops. By 2009 milkweed was gone from most of those fields. What had made it safe to spray glyphosate on growing crops?",
+     "answer": "Crops with a new gene could survive it",
+     "choices": [
+      "Crops with a new gene could survive it",
+      "A weaker kind of it spared the crops",
+      "Planes could now spread it from the air",
+      "Taller crops kept their leaves clear of it"
+     ],
+     "context": "Scientists had put a gene into soybeans, and soon into corn, that let the crops live through the spray while the weeds among them died. By 2007 nearly all US soybeans and more than half the corn were of this kind. The milkweed of the whole Midwest fell by an estimated 58 percent between 1999 and 2010. Milkweed in crop fields had carried up to four times as many monarch eggs as milkweed on prairies, though scientists still debate how much of the monarch's decline this loss explains."
+    },
+    "why": "they wiped it on weeds"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say where the loss was and what had changed: 'Farmers had always fought milkweed as a weed, but until the late 1990s it kept coming back. Then it all but vanished from inside the fields, while the milkweed on the roadsides beside them lived on.' That rules out drought and the beetle; also say that farmers were ploughing less, not more."
+  },
+  "check": {
+   "of": "7476167c591a",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://dr.lib.iastate.edu/handle/20.500.12876/4676",
+    "https://crops.extension.iastate.edu/post/milkweeds-monarchs-and-crop-production",
+    "https://extension.missouri.edu/media/wysiwyg/Extensiondata/CountyPages/Webster/Docs/G4920_Rope_Wick_Applicators.pdf"
+   ]
+  }
+ },
+ "ec73cf13a8": {
+  "first": {
+   "question": "Shrimp boats off the southern coasts of the United States drag cone-shaped trawl nets through the water, and sea turtles swept inside were once trapped among the shrimp. Since 1987, many US shrimp trawls have carried a grid of metal bars fitted across the neck of the net. What happens when a turtle reaches the grid?",
+   "answer": "It bumps the bars and swims out a hatch",
+   "choices": [
+    "It bumps the bars and swims out a hatch",
+    "It is held at the bars until the net comes up",
+    "It is steered into a side pocket of its own",
+    "It turns and swims back out the net's mouth"
+   ],
+   "context": "The bars stop anything as big as a turtle while shrimp slip through into the bag at the end, and the turtle leaves through a flap-covered opening in the top or bottom of the net. A turtle breathes air, so one held under water in a net for long drowns; today's grids let out about 97 of every 100 turtles."
+  },
+  "first_hash": "16fc653a9e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "16fc653a9e",
+    "was": {
+     "question": "Shrimp boats off the southern coasts of the United States drag cone-shaped trawl nets through the water, and sea turtles swept inside were once trapped among the shrimp. Since 1987, many US shrimp trawls have carried a grid of metal bars fitted across the neck of the net. What happens when a turtle reaches the grid?",
+     "answer": "It bumps the bars and swims out a hatch",
+     "choices": [
+      "It bumps the bars and swims out a hatch",
+      "It is held at the bars until the net comes up",
+      "It is steered into a side pocket of its own",
+      "It turns and swims back out the net's mouth"
+     ],
+     "context": "The bars stop anything as big as a turtle while shrimp slip through into the bag at the end, and the turtle leaves through a flap-covered opening in the top or bottom of the net. A turtle breathes air, so one held under water in a net for long drowns; today's grids let out about 97 of every 100 turtles."
+    },
+    "why": "The stem never said what the grid was for or that turtles drown in a long tow; it does now, and that rules out every choice that keeps the turtle in the net (key reworded, same fact)."
+   },
+   {
+    "round": "p3",
+    "from": "ec73cf13a8",
+    "was": {
+     "question": "Shrimp boats off the southern coasts of the United States drag cone-shaped nets under water, often for two or three hours at a time. Sea turtles were swept in with the shrimp, and because a turtle must come up for air, many of them drowned. Since 1987 many US shrimp nets have carried a grid of metal bars across their narrow part. Shrimp slip through the gaps and on to the end of the net, but a turtle is too big to follow. How does the grid save a turtle?",
+     "answer": "It stops the turtle beside a way out",
+     "choices": [
+      "It stops the turtle beside a way out",
+      "It holds the turtle until the net comes up",
+      "It turns the turtle into a side pocket",
+      "It lifts the turtle up inside the net"
+     ],
+     "context": "The turtle bumps against the bars and swims out through a flap-covered hatch in the top or bottom of the net, while the shrimp go on into the bag at the end. A turtle held under water in a net for hours would drown, wherever in the net it was. When they are fitted properly, today's grids let out about 97 of every 100 turtles."
+    },
+    "why": "some come up alive"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what the grid is for: turtles held under water in the net drowned, and the bars stand wide enough to let shrimp through but not a turtle. Say too that the net is towed faster than a tired turtle can swim out against, so that turning back is shut out."
+  },
+  "check": {
+   "of": "6445e84bfeef",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fisheries.noaa.gov/southeast/bycatch/turtle-excluder-devices",
+    "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/MFR/mfr742/mfr7423.pdf"
+   ]
+  }
+ },
+ "a8801ef3a2": {
+  "first": {
+   "question": "Each winter, millions of eastern monarch butterflies fly south and hang in dense clusters on oyamel firs in the mountains of central Mexico. Over recent decades, logging has thinned parts of these forests. What does a thinner forest mean for the monarchs?",
+   "answer": "More of them freeze in winter storms",
+   "choices": [
+    "More of them freeze in winter storms",
+    "They lose the fir sap they sip in winter",
+    "They have fewer firs to lay their eggs on",
+    "They move on to winter farther south"
+   ],
+   "context": "A thick canopy works as an umbrella that keeps rain and snow off the clusters and a blanket that holds in the night's warmth, and a monarch soaked by rain freezes at a warmer temperature than a dry one; after a storm in January 2002 brought heavy rain and then a hard freeze, wet butterflies died in their millions. The firs give shelter, not food: the monarchs live through the winter mostly on stored fat, and lay their eggs only on milkweed, far to the north in spring. Many families in these mountains have long made their living from the forest, and logging, much of it illegal, took about two-fifths of the reserve's fir forest over fifty years."
+  },
+  "first_hash": "904b0a94dc",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "904b0a94dc",
+    "was": {
+     "question": "Each winter, millions of eastern monarch butterflies fly south and hang in dense clusters on oyamel firs in the mountains of central Mexico. Over recent decades, logging has thinned parts of these forests. What does a thinner forest mean for the monarchs?",
+     "answer": "More of them freeze in winter storms",
+     "choices": [
+      "More of them freeze in winter storms",
+      "They lose the fir sap they sip in winter",
+      "They have fewer firs to lay their eggs on",
+      "They move on to winter farther south"
+     ],
+     "context": "A thick canopy works as an umbrella that keeps rain and snow off the clusters and a blanket that holds in the night's warmth, and a monarch soaked by rain freezes at a warmer temperature than a dry one; after a storm in January 2002 brought heavy rain and then a hard freeze, wet butterflies died in their millions. The firs give shelter, not food: the monarchs live through the winter mostly on stored fat, and lay their eggs only on milkweed, far to the north in spring. Many families in these mountains have long made their living from the forest, and logging, much of it illegal, took about two-fifths of the reserve's fir forest over fifty years."
+    },
+    "why": "Mexico sounded warm and nothing said what monarchs live on there; the height, the cold, the storms, the stored fat and the later egg-laying are told, and each rules out a wrong choice (key reworded, same fact)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say how high and cold the place is and what a thick forest does: 'Nearly two miles up, winter nights drop below freezing and storms bring sleet; the close-packed firs hold in the day's warmth and keep the rain off.' Say too that they come back to the same few forests each year and hardly feed there, or moving south and lost sap still fit."
+  },
+  "check": {
+   "of": "c38a9fddb8ec",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://monarchwatch.org/read/article_snow.html",
+    "https://archive.journeynorth.org/jnorth/tm/monarch/StormJanuary2002.html",
+    "https://news.mongabay.com/2025/12/saving-critical-winter-habitat-for-monarch-butterflies-may-depend-on-buy-in-from-their-human-neighbors/"
+   ]
+  }
+ },
+ "ddc362db78": {
+  "first": {
+   "question": "The pronghorn of the western plains runs faster than any other land mammal in the Americas, and many herds migrate long distances each spring and fall. Barbed-wire ranch fences now cross much of their range. How does a pronghorn usually get past a fence?",
+   "answer": "It crawls under the bottom wire",
+   "choices": [
+    "It crawls under the bottom wire",
+    "It leaps clean over the top wire",
+    "It squeezes between the middle wires",
+    "It jumps between the top two wires"
+   ],
+   "context": "Pronghorn are built for speed, not for jumping, and most duck under a fence rather than leap it, so a fence with a low bottom wire can stop a migrating herd. Ranchers need fences for their cattle, and Wyoming's wildlife agency asks for a smooth bottom wire at least 16 inches (about 40 centimetres) off the ground, which a pronghorn can crawl under, and a top wire low enough for deer and elk to jump."
+  },
+  "first_hash": "ba9c2928a5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ba9c2928a5",
+    "was": {
+     "question": "The pronghorn of the western plains runs faster than any other land mammal in the Americas, and many herds migrate long distances each spring and fall. Barbed-wire ranch fences now cross much of their range. How does a pronghorn usually get past a fence?",
+     "answer": "It crawls under the bottom wire",
+     "choices": [
+      "It crawls under the bottom wire",
+      "It leaps clean over the top wire",
+      "It squeezes between the middle wires",
+      "It jumps between the top two wires"
+     ],
+     "context": "Pronghorn are built for speed, not for jumping, and most duck under a fence rather than leap it, so a fence with a low bottom wire can stop a migrating herd. Ranchers need fences for their cattle, and Wyoming's wildlife agency asks for a smooth bottom wire at least 16 inches (about 40 centimetres) off the ground, which a pronghorn can crawl under, and a top wire low enough for deer and elk to jump."
+    },
+    "why": "Told only of its speed, a kid would say it leaps; the stem now says that its home gave it little to jump and what sort of fence stops a herd."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem tells only of speed, which leads to the leap. Say that the pronghorn became what it is on open grassland with nothing to jump over, so that it hardly ever jumps even a low fence, though deer beside it do; then the wires that are left can be weighed, if the stem adds which strand hangs highest off the ground."
+  },
+  "check": {
+   "of": "3117893ad6b4",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://blog.nature.org/2017/06/26/how-pronghorn-cross-fence-wildlife-connectivity/",
+    "https://wgfd.wyo.gov/wyoming-wildlife/wyoming-wildlife-magazine/access-wildlife"
+   ]
+  }
+ },
+ "840631632d": {
+  "first": {
+   "question": "Longline boats in the Southern Ocean pay out lines many kilometres long, hung with thousands of hooks baited with squid and fish. Wandering albatrosses follow the boats for scraps, and many of them die at the lines. How does a longline kill an albatross?",
+   "answer": "It snatches a bait and drowns as the line sinks",
+   "choices": [
+    "It snatches a bait and drowns as the line sinks",
+    "It dives deep for a hooked fish and tangles below",
+    "It is struck by the weights as they splash in",
+    "It chokes on a plastic float holding up the line"
+   ],
+   "context": "Most are caught as the baited hooks go out behind the boat: a bird that seizes a bait at the surface is hooked and pulled under as the line sinks. Albatrosses feed at the surface and dive only about a metre and a half on average, so weights that sink the baits fast, lines set at night and streamers that scare birds off the baits save many of them; streamers alone cut seabird deaths on Alaska's longlines by 80 percent or more."
+  },
+  "first_hash": "37cf2e7ec9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "37cf2e7ec9",
+    "was": {
+     "question": "Longline boats in the Southern Ocean pay out lines many kilometres long, hung with thousands of hooks baited with squid and fish. Wandering albatrosses follow the boats for scraps, and many of them die at the lines. How does a longline kill an albatross?",
+     "answer": "It snatches a bait and drowns as the line sinks",
+     "choices": [
+      "It snatches a bait and drowns as the line sinks",
+      "It dives deep for a hooked fish and tangles below",
+      "It is struck by the weights as they splash in",
+      "It chokes on a plastic float holding up the line"
+     ],
+     "context": "Most are caught as the baited hooks go out behind the boat: a bird that seizes a bait at the surface is hooked and pulled under as the line sinks. Albatrosses feed at the surface and dive only about a metre and a half on average, so weights that sink the baits fast, lines set at night and streamers that scare birds off the baits save many of them; streamers alone cut seabird deaths on Alaska's longlines by 80 percent or more."
+    },
+    "why": "The stem never said that an albatross hardly dives or that the line sinks; both are told, and they now make the puzzle that the answer solves (key reworded, same fact)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that an albatross feeds at the surface and hardly dives, which rules out the hooked fish far below, and that the line floats for a moment behind the boat before weights pull it down."
+  },
+  "check": {
+   "of": "f389a8e7a06e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.antarctica.gov.au/science/conservation-and-management-research/southern-ocean-fisheries/seabird-bycatch/",
+    "https://www.fisheries.noaa.gov/feature-story/6-ways-us-fisheries-reduce-albatross-bycatch",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2930863",
+    "https://en.wikipedia.org/wiki/Wandering_albatross"
+   ]
+  }
+ },
+ "2f70dbebda": {
+  "first": {
+   "question": "The vaquita, a porpoise about 1.5 metres long, lives only in the northern Gulf of California. Scientists estimated that about 570 were alive in 1997, and surveys in 2025 sighted only 7 to 10. What has cut their numbers so low?",
+   "answer": "Gill nets set for fish and shrimp",
+   "choices": [
+    "Gill nets set for fish and shrimp",
+    "Inbreeding among the last few families",
+    "Hunger as the fish of the gulf ran short",
+    "Orcas and sharks hunting in the gulf"
+   ],
+   "context": "Vaquitas tangle in gill nets, walls of netting set for shrimp and fish, above all the totoaba, a fish about the vaquita's size whose dried swim bladder sells for huge prices abroad, and like every porpoise they drown when they cannot reach the air. A 2022 study of vaquita genes found that the last few are not doomed by inbreeding, and its simulations suggest they could recover if the nets stop; calves were seen again in 2025."
+  },
+  "first_hash": "b26e5a7191",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "b26e5a7191",
+    "was": {
+     "question": "The vaquita, a porpoise about 1.5 metres long, lives only in the northern Gulf of California. Scientists estimated that about 570 were alive in 1997, and surveys in 2025 sighted only 7 to 10. What has cut their numbers so low?",
+     "answer": "Gill nets set for fish and shrimp",
+     "choices": [
+      "Gill nets set for fish and shrimp",
+      "Inbreeding among the last few families",
+      "Hunger as the fish of the gulf ran short",
+      "Orcas and sharks hunting in the gulf"
+     ],
+     "context": "Vaquitas tangle in gill nets, walls of netting set for shrimp and fish, above all the totoaba, a fish about the vaquita's size whose dried swim bladder sells for huge prices abroad, and like every porpoise they drown when they cannot reach the air. A 2022 study of vaquita genes found that the last few are not doomed by inbreeding, and its simulations suggest they could recover if the nets stop; calves were seen again in 2025."
+    },
+    "why": "Hunger, inbreeding and hunters in the sea all fitted; the stem now says that they were well fed, still have calves and share the water with fishing crews, and the orca choice, which it could not rule out, is replaced."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Orcas, hunger and inbreeding all fit what is told. Say that the few still alive are well fed and have healthy calves, that boats work the same waters for shrimp and a prized big fish, and that a porpoise must come up to breathe."
+  },
+  "check": {
+   "of": "36cc71053812",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.fisheries.noaa.gov/species/vaquita",
+    "https://seashepherd.org/2025/10/28/results-of-the-2025-vaquita-monitoring-effort/",
+    "https://iucn-csg.org/joint-visual-and-acoustic-survey-finds-vaquitas-surviving-and-reproducing-mostly-in-and-near-the-sanctuary/",
+    "https://newsroom.ucla.edu/releases/endangered-vaquita-porpoise-is-not-doomed"
+   ]
+  }
+ }
+}

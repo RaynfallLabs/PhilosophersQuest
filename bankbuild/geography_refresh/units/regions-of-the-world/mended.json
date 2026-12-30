@@ -1,0 +1,93 @@
+{
+ "17129dde0d": {
+  "first": {
+   "question": "Nearly every heavy truck on Pakistan's roads is painted by hand, covered in flowers and calligraphy, with chains and pendants dangling from its front bumper that jingle as it rolls along. On most maps of the world's regions, which region holds Pakistan?",
+   "answer": "South Asia",
+   "choices": [
+    "South Asia",
+    "Southwest Asia and North Africa",
+    "Russia and its neighbors",
+    "Southeast Asia"
+   ],
+   "context": "Pakistan belongs to South Asia, the lands between the Himalaya and the Indian Ocean, with India, Bangladesh, Nepal, Bhutan, Sri Lanka and the Maldives. Its truck art has spread across the region, and American soldiers nicknamed the painted trucks jingle trucks."
+  },
+  "first_hash": "a3c7243d6d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a3c7243d6d",
+    "was": {
+     "question": "Nearly every heavy truck on Pakistan's roads is painted by hand, covered in flowers and calligraphy, with chains and pendants dangling from its front bumper that jingle as it rolls along. On most maps of the world's regions, which region holds Pakistan?",
+     "answer": "South Asia",
+     "choices": [
+      "South Asia",
+      "Southwest Asia and North Africa",
+      "Russia and its neighbors",
+      "Southeast Asia"
+     ],
+     "context": "Pakistan belongs to South Asia, the lands between the Himalaya and the Indian Ocean, with India, Bangladesh, Nepal, Bhutan, Sri Lanka and the Maldives. Its truck art has spread across the region, and American soldiers nicknamed the painted trucks jingle trucks."
+    },
+    "why": "The trucks tell nothing of where Pakistan is, and it borders Iran: the stem now places it along the Indus between Iran and India, tells of the history it shares with India, and says what such maps go by."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The trucks tell nothing about where Pakistan is, and a reader who knows it as a Muslim country next to Iran has reason to choose Southwest Asia. Say that it lies along the Indus River and was one land with India under British rule until 1947."
+  },
+  "check": {
+   "of": "4f4f069d4b43",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Pakistan",
+    "https://blogs.worldbank.org/en/opendata/what-happens-when-regional-boundaries-change---and-why-it-matter"
+   ]
+  }
+ },
+ "4acfb2625c": {
+  "first": {
+   "question": "The Nile flows north through Egypt, past the minarets of Cairo, and pours into the Mediterranean Sea. On most maps of the world's regions, where is Egypt grouped?",
+   "answer": "with Southwest Asia and North Africa",
+   "choices": [
+    "with Southwest Asia and North Africa",
+    "with Africa south of the Sahara",
+    "with Europe",
+    "with South Asia"
+   ],
+   "context": "Egypt stands in the north-east corner of Africa, yet most maps group it with the lands from Morocco to Iraq in Southwest Asia and North Africa, a region spread over two continents. The Sahara divides it and its North African neighbors from Kenya, Nigeria and the rest of Africa south of the Sahara, and Europe lies to the north, across the Mediterranean."
+  },
+  "first_hash": "0df72f4155",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0df72f4155",
+    "was": {
+     "question": "The Nile flows north through Egypt, past the minarets of Cairo, and pours into the Mediterranean Sea. On most maps of the world's regions, where is Egypt grouped?",
+     "answer": "with Southwest Asia and North Africa",
+     "choices": [
+      "with Southwest Asia and North Africa",
+      "with Africa south of the Sahara",
+      "with Europe",
+      "with South Asia"
+     ],
+     "context": "Egypt stands in the north-east corner of Africa, yet most maps group it with the lands from Morocco to Iraq in Southwest Asia and North Africa, a region spread over two continents. The Sahara divides it and its North African neighbors from Kenya, Nigeria and the rest of Africa south of the Sahara, and Europe lies to the north, across the Mediterranean."
+    },
+    "why": "The stem never said what such maps go by, so a reader had to ask why an African country is put with Asia: it now says so, and gives the desert, the language and the faith that decide it."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what such maps go by: they group countries by shared language, religion and land, not only by continent, and Egypt is mostly desert, speaks Arabic and is mostly Muslim. The minarets alone leave the reader to supply that."
+  },
+  "check": {
+   "of": "d395f18f5eb6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Egypt"
+   ]
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "2de75651be": {
+  "first": {
+   "question": "A cone snail waits on a tropical reef for a small fish to come close. Then it reaches out a long tube from under its shell, fires a barbed harpoon into the fish, and draws the stunned fish back into its mouth. What is the harpoon?",
+   "answer": "One of its own hollow teeth",
+   "choices": [
+    "One of its own hollow teeth",
+    "A sharp splinter of its shell",
+    "A spine grown from its foot",
+    "A stinging cell stolen from prey"
+   ],
+   "context": "A snail feeds with a radula, a ribbon set with rows of tiny teeth. In a cone snail each tooth has become a hollow, barbed harpoon that carries venom into the fish; it is used once, and a fresh one waits in a pouch for the next strike."
+  },
+  "first_hash": "85e1437bf9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "85e1437bf9",
+    "was": {
+     "question": "A cone snail waits on a tropical reef for a small fish to come close. Then it reaches out a long tube from under its shell, fires a barbed harpoon into the fish, and draws the stunned fish back into its mouth. What is the harpoon?",
+     "answer": "One of its own hollow teeth",
+     "choices": [
+      "One of its own hollow teeth",
+      "A sharp splinter of its shell",
+      "A spine grown from its foot",
+      "A stinging cell stolen from prey"
+     ],
+     "context": "A snail feeds with a radula, a ribbon set with rows of tiny teeth. In a cone snail each tooth has become a hollow, barbed harpoon that carries venom into the fish; it is used once, and a fresh one waits in a pouch for the next strike."
+    },
+    "why": "The stem never said what a snail has to work with, so shell or spine fitted; it now gives the rough ribbon and where the harpoons grow, and asks which part of the snail it is. The stinging cell (dead) became a hair."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Tell what snails have to work with, and ask it plainly: 'Most snails scrape up their food with a ribbon of tiny hard points inside the mouth. A cone snail grows its harpoons in the same place.' And ask 'What part of the snail is the harpoon?' As told, a splinter of shell or a spine fits as well."
+  },
+  "check": {
+   "of": "a03e9243f2e5",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cone_snail",
+    "https://en.wikipedia.org/wiki/Radula",
+    "https://grokipedia.com/page/Cone_snail"
+   ]
+  }
+ },
+ "3808229191": {
+  "first": {
+   "question": "A slow loris has a dark patch on the inside of each upper arm, near the elbow: a gland that oozes an oily liquid. A researcher injected mice with this arm oil on its own, and with the oil mixed with the loris's saliva, to see whether either could kill. What did the tests show?",
+   "answer": "The mixture was deadly; the oil was not",
+   "choices": [
+    "The mixture was deadly; the oil was not",
+    "The oil was deadly; the mixture was not",
+    "Both were deadly, the mixture faster",
+    "Neither the oil nor the mixture was deadly"
+   ],
+   "context": "On its own the arm oil was not deadly; only with saliva added did it kill. The slow loris, the only primate known to have venom, raises its arms over its head when threatened and licks the glands, mixing the two parts of its venom in its mouth before it bites."
+  },
+  "first_hash": "ad62d3d9c0",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "ad62d3d9c0",
+    "was": {
+     "question": "A slow loris has a dark patch on the inside of each upper arm, near the elbow: a gland that oozes an oily liquid. A researcher injected mice with this arm oil on its own, and with the oil mixed with the loris's saliva, to see whether either could kill. What did the tests show?",
+     "answer": "The mixture was deadly; the oil was not",
+     "choices": [
+      "The mixture was deadly; the oil was not",
+      "The oil was deadly; the mixture was not",
+      "Both were deadly, the mixture faster",
+      "Neither the oil nor the mixture was deadly"
+     ],
+     "context": "On its own the arm oil was not deadly; only with saliva added did it kill. The slow loris, the only primate known to have venom, raises its arms over its head when threatened and licks the glands, mixing the two parts of its venom in its mouth before it bites."
+    },
+    "why": "All four results of the mouse test were equally likely, and the animal was never described; the result is now told and the stem asks what the arm-licking is for (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what a slow loris is (a small, big-eyed, slow-climbing relative of the monkeys in the forests of Asia) and what it does: when it is frightened it raises its arms over its head, licks the gland and then bites, and people bitten have fallen badly ill. Without that all four results are equally likely."
+  },
+  "check": {
+   "of": "84fd64081135",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.scielo.br/j/jvatitd/a/74YyrpCWT8YCnrqwy7sTrRB/?lang=en",
+    "https://en.wikipedia.org/wiki/Slow_loris"
+   ]
+  }
+ },
+ "724dd8ad1b": {
+  "first": {
+   "question": "A poison dart frog hops over the leaf litter of a rainforest in Panama, its bright colours warning hungry birds that its skin is full of poisons. Where does the frog get those poisons?",
+   "answer": "From the ants and mites it eats",
+   "choices": [
+    "From the ants and mites it eats",
+    "It makes them itself, in its skin",
+    "From water it soaks in through its skin",
+    "From poisonous plants it rubs against"
+   ],
+   "context": "A dart frog stores the poisons of the tiny ants and mites it eats in glands in its skin. John Daly's team raised green-and-black poison frogs on fruit flies and found none of the wild frogs' poisons in them, while frogs fed tiny creatures gathered from leaf litter did take up poisons. Ralph Saporito's team later found about 80 poisons in mites, 41 of them the same as a poison frog's, and a dart frog raised in a zoo on crickets is harmless."
+  },
+  "first_hash": "47cd62801e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "47cd62801e",
+    "was": {
+     "question": "A poison dart frog hops over the leaf litter of a rainforest in Panama, its bright colours warning hungry birds that its skin is full of poisons. Where does the frog get those poisons?",
+     "answer": "From the ants and mites it eats",
+     "choices": [
+      "From the ants and mites it eats",
+      "It makes them itself, in its skin",
+      "From water it soaks in through its skin",
+      "From poisonous plants it rubs against"
+     ],
+     "context": "A dart frog stores the poisons of the tiny ants and mites it eats in glands in its skin. John Daly's team raised green-and-black poison frogs on fruit flies and found none of the wild frogs' poisons in them, while frogs fed tiny creatures gathered from leaf litter did take up poisons. Ralph Saporito's team later found about 80 poisons in mites, 41 of them the same as a poison frog's, and a dart frog raised in a zoo on crickets is harmless."
+    },
+    "why": "Every choice fitted; the stem now tells Daly's two groups of frogs, alike in all but food. Plants and water changed for choices that the test rules out."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Every choice fits as told. Give the finding that leads to the food: the same kind of frog, raised in a zoo on fruit flies and crickets, has hardly any poison in its skin."
+  },
+  "check": {
+   "of": "89ff697abda3",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Dietary%20source%20for%20skin%20alkaloids%20of%20poison%20frogs%22&resultType=core&format=json",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=saporito%20oribatid%20mites%20major%20dietary%20source%20alkaloids%20poison%20frogs&resultType=core&format=json"
+   ]
+  }
+ },
+ "74eb555262": {
+  "first": {
+   "question": "Lincoln Brower's team raised monarch caterpillars on cabbage, and caged blue jays ate the butterflies they became with no trouble. Then the team offered the same jays monarchs whose caterpillars had fed on a milkweed that contains heart poisons. What happened?",
+   "answer": "The jays ate them, then threw them up",
+   "choices": [
+    "The jays ate them, then threw them up",
+    "The jays ate them and showed no harm",
+    "The jays ate them, then sickened and died",
+    "The jays tasted them and would not swallow"
+   ],
+   "context": "The caterpillar stores the milkweed's heart poisons, and they stay in the butterfly and make a bird vomit; since cabbage-raised monarchs were safe to eat, the poison comes from the plant, not the butterfly. In Brower's photographs, a jay sick once afterward refused monarchs on sight."
+  },
+  "first_hash": "1a733eb104",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "1a733eb104",
+    "was": {
+     "question": "Lincoln Brower's team raised monarch caterpillars on cabbage, and caged blue jays ate the butterflies they became with no trouble. Then the team offered the same jays monarchs whose caterpillars had fed on a milkweed that contains heart poisons. What happened?",
+     "answer": "The jays ate them, then threw them up",
+     "choices": [
+      "The jays ate them, then threw them up",
+      "The jays ate them and showed no harm",
+      "The jays ate them, then sickened and died",
+      "The jays tasted them and would not swallow"
+     ],
+     "context": "The caterpillar stores the milkweed's heart poisons, and they stay in the butterfly and make a bird vomit; since cabbage-raised monarchs were safe to eat, the poison comes from the plant, not the butterfly. In Brower's photographs, a jay sick once afterward refused monarchs on sight."
+    },
+    "why": "\"Heart poisons\" made death fit, and a bitter taste made refusal fit; the vomiting is now told with why the jay lived, and the stem asks what protects a nearly harmless monarch (key changed; the poison-from-food idea stays with the frog)."
+   },
+   {
+    "round": "p10",
+    "from": "e6ec00fac4",
+    "was": {
+     "question": "Monarch caterpillars eat milkweed, a plant that holds heart poisons. The poisons stay in the body when a caterpillar becomes a butterfly. Lincoln Brower gave a poisonous monarch to a caged blue jay that had never met one. The jay ate it and then threw up, which got rid of the poison before it could kill. After a meal like that, a jay learns to refuse monarchs without even tasting them. But some kinds of milkweed hold very little poison, and a jay could eat a monarch raised on one of those and hardly feel it. What helps to keep such a monarch safe from a jay that has once been sick?",
+     "answer": "It looks the same as a poisonous one",
+     "choices": [
+      "It looks the same as a poisonous one",
+      "It tastes as bitter as a poisonous one",
+      "It flies faster than a poisonous one",
+      "It is bigger than a poisonous one"
+     ],
+     "context": "The jay cannot tell the two apart, so it leaves both alone. Brower suggested that a nearly harmless monarch gains in this way from the bad name of its own kind. Scientists call this automimicry. He also showed where the poison comes from. When his team raised monarch caterpillars on cabbage, the jays ate the butterflies with no trouble at all."
+    },
+    "why": "the source says 'potentially lethal'"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Dying fits 'heart poisons', and refusing to swallow fits a bitter taste. Say how strong it is and why they would eat: 'The jays had learned that monarchs were good food and took them at once. The poison upsets the stomach long before there is enough of it to stop the heart.' Asking what the jays did at the next monarch would be a better question."
+  },
+  "check": {
+   "of": "e9e9a3c26e6b",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.sciencefriday.com/articles/the-case-of-the-barfing-blue-jay/",
+    "https://en.wikipedia.org/wiki/Automimicry"
+   ]
+  }
+ },
+ "a11d074520": {
+  "first": {
+   "question": "An Australian box jellyfish trails stinging tentacles up to 3 metres long, and a bad sting can stop a person's heart within minutes. Angel Yanagihara and Ralph Shohet put human red blood cells into proteins purified from its venom and looked at them under an electron microscope. What had the proteins done to the cells?",
+   "answer": "Punched tiny holes in their membranes",
+   "choices": [
+    "Punched tiny holes in their membranes",
+    "Stuck them together in sticky clumps",
+    "Shrunk them by drawing out their water",
+    "Hardened their membranes into stiff shells"
+   ],
+   "context": "The proteins build pores about 12 millionths of a millimetre wide through the cell membrane; in the proteins and in the whole venom alike, potassium poured out of the cells within five minutes. In mice given the venom, the heart failed as potassium flooded the blood, and the researchers think that is what lets a sting kill so fast."
+  },
+  "first_hash": "eb445f2c0c",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "eb445f2c0c",
+    "was": {
+     "question": "An Australian box jellyfish trails stinging tentacles up to 3 metres long, and a bad sting can stop a person's heart within minutes. Angel Yanagihara and Ralph Shohet put human red blood cells into proteins purified from its venom and looked at them under an electron microscope. What had the proteins done to the cells?",
+     "answer": "Punched tiny holes in their membranes",
+     "choices": [
+      "Punched tiny holes in their membranes",
+      "Stuck them together in sticky clumps",
+      "Shrunk them by drawing out their water",
+      "Hardened their membranes into stiff shells"
+     ],
+     "context": "The proteins build pores about 12 millionths of a millimetre wide through the cell membrane; in the proteins and in the whole venom alike, potassium poured out of the cells within five minutes. In mice given the venom, the heart failed as potassium flooded the blood, and the researchers think that is what lets a sting kill so fast."
+    },
+    "why": "Nothing told holes from clumps or shrinking; the stem now says what the test was for and gives the sign (potassium pouring out, then bursting)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Give a sign that leads to the answer: what the team saw first (salts leaking out of the cells within minutes, and the cells then swelling and bursting), and then ask what the microscope showed the proteins had done. Nothing now tells holes from clumps or shrinking."
+  },
+  "check": {
+   "of": "2cd8a3016503",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3520902/fullTextXML",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH:%22Mustafa%20MR%22%20AND%20TITLE:%22cardiotoxic%22&resultType=core&format=json"
+   ]
+  }
+ },
+ "3c56557f1b": {
+  "first": {
+   "question": "A reef stonefish lies still on the sea floor, looking like a lump of coral. Along its back stand 13 stout spines, each with a pair of venom glands near its base. When a person wading in the shallows steps on it, what forces the venom into the wound?",
+   "answer": "The person's weight, squeezing the glands",
+   "choices": [
+    "The person's weight, squeezing the glands",
+    "The fish's muscles, clenching round the glands",
+    "The person's blood, washing it off the spine",
+    "The spine snapping off and leaking it in"
+   ],
+   "context": "Each spine wears a sheath of skin. As the spine goes in, the sheath is shoved down onto the twin glands and squeezes them until a plug in each duct tears and the venom spurts into the wound, with no muscle work from the fish; a snake, by contrast, squeezes its venom glands with muscles. The stonefish's venom is for defence: it catches its own food with a lightning gulp."
+  },
+  "first_hash": "bb60f1fa00",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bb60f1fa00",
+    "was": {
+     "question": "A reef stonefish lies still on the sea floor, looking like a lump of coral. Along its back stand 13 stout spines, each with a pair of venom glands near its base. When a person wading in the shallows steps on it, what forces the venom into the wound?",
+     "answer": "The person's weight, squeezing the glands",
+     "choices": [
+      "The person's weight, squeezing the glands",
+      "The fish's muscles, clenching round the glands",
+      "The person's blood, washing it off the spine",
+      "The spine snapping off and leaking it in"
+     ],
+     "context": "Each spine wears a sheath of skin. As the spine goes in, the sheath is shoved down onto the twin glands and squeezes them until a plug in each duct tears and the venom spurts into the wound, with no muscle work from the fish; a snake, by contrast, squeezes its venom glands with muscles. The stonefish's venom is for defence: it catches its own food with a lightning gulp."
+    },
+    "why": "The fish's own muscles fitted as well; the stem now says that a dead one out of the water still stings, which rules out muscle, heart and sea. Two dead choices replaced."
+   },
+   {
+    "round": "p10",
+    "from": "33c8229a8a",
+    "was": {
+     "question": "A reef stonefish lies still on the sea floor in warm, shallow water, looking like a lump of coral. Along its back stand 13 stout spines. Each spine has a pair of venom glands and wears a loose sleeve of skin. When a cobra bites, muscles in its head squeeze the venom out of its glands. A stonefish is different. Even when it has been taken out of the water and has died, it can still hurt a person who treads on it. What forces the venom into the wound?",
+     "answer": "The person's weight, squeezing the glands",
+     "choices": [
+      "The person's weight, squeezing the glands",
+      "The fish's muscles, clenching the glands",
+      "The fish's heart, pumping hard in alarm",
+      "The sea water, pressing on the glands"
+     ],
+     "context": "As a spine goes into the foot, its sleeve of skin is shoved down onto the twin glands. It squeezes them until a plug in each duct tears and the venom spurts into the wound. The fish itself does not have to squeeze anything, so a dead one can still do harm. The stonefish's venom is for defence. It catches its own food with a lightning gulp."
+    },
+    "why": "fish vary, 12 to 14"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Muscles squeezing the glands, as a snake's do, fits what is told. Say that the fish does not strike or move, or that a dead stonefish stings just as badly."
+  },
+  "check": {
+   "of": "dd933b37a5bc",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://australian.museum/learn/animals/fishes/reef-stonefish-synanceia-verrucosa-bloch-schneider-1801/",
+    "https://en.wikipedia.org/wiki/Synanceia"
+   ]
+  }
+ }
+}

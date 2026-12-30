@@ -1,0 +1,49 @@
+{
+ "90f4b2bb9a": {
+  "first": {
+   "question": "European captains sailed to the west coast of Africa and bought people there from African kings and merchants. The captains chained the men and kept everyone crowded below deck for most of each day. The voyage across the ocean to the Americas often took about two months. What is that voyage called?",
+   "answer": "The Middle Passage",
+   "choices": [
+    "The Middle Passage",
+    "The Northwest Passage",
+    "The Great Migration",
+    "The Trail of Tears"
+   ],
+   "context": "It was the middle part of a three-part trade. Ships carried goods from Europe to Africa, people from Africa to the Americas, and crops such as sugar and tobacco back to Europe. Many of the people died on the way, and the captains sold the others as slaves when they landed."
+  },
+  "first_hash": "77945e2c57",
+  "steps": [
+   {
+    "round": "t1",
+    "from": "77945e2c57",
+    "was": {
+     "question": "European captains sailed to the west coast of Africa and bought people there from African kings and merchants. The captains chained the men and kept everyone crowded below deck for most of each day. The voyage across the ocean to the Americas often took about two months. What is that voyage called?",
+     "answer": "The Middle Passage",
+     "choices": [
+      "The Middle Passage",
+      "The Northwest Passage",
+      "The Great Migration",
+      "The Trail of Tears"
+     ],
+     "context": "It was the middle part of a three-part trade. Ships carried goods from Europe to Africa, people from Africa to the Americas, and crops such as sugar and tobacco back to Europe. Many of the people died on the way, and the captains sold the others as slaves when they landed."
+    },
+    "why": "The stem never said what the people were bought for. It now says when, and that the captains meant to sell them as slaves to planters in the Americas."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say what they were bought for: the captains meant to sell them as slaves in the Americas, to work on sugar and tobacco farms for no pay."
+  },
+  "check": {
+   "of": "2af0b5eb7226",
+   "round": "k20",
+   "verdict": "pass",
+   "why": "",
+   "note": "About 1.8 million died on the way by the Slave Voyages count, so 'nearly two million' is fair.",
+   "sources": [
+    "https://grokipedia.com/page/Middle_Passage",
+    "https://grokipedia.com/page/Atlantic_slave_trade"
+   ]
+  }
+ }
+}

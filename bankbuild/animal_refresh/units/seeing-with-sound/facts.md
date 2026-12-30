@@ -138,3 +138,27 @@ F27. Jurine's bats with their ears plugged (with wax, turpentine, pomatum or tin
 F28. The common vampire bat (Desmodus rotundus) has infrared-sensitive pit organs on its nose region that sense the heat of blood vessels in its prey; flying foxes have no such sense and find food by sight and smell (F6).
   - https://grokipedia.com/page/Common_vampire_bat ("specialized infrared-sensitive pit organs on the nasal region"; they detect "thermal radiation from blood vessels")
   - https://en.wikipedia.org/wiki/Pteropus
+
+## Added in the mend (p1, 2026-12-28)
+F29. Randall Brill and colleagues (Brill, Sevenich, Sullivan, Sustman and Witt, 1988) had a blindfolded bottlenose dolphin tell two targets apart by echolocation (an aluminium cylinder and a sand-filled ring) while wearing one of two rubber hoods on its lower jaw. With a gasless neoprene hood, which lets sound through, it did as well as with no hood (no significant difference); with a closed-cell neoprene hood, which blocks sound, it did significantly worse. So the lower jaw is the way in for the echoes. The clicks it sent out stayed mostly unchanged.
+  - https://www.slideserve.com/andrew/location (lecture slides on Brill et al. 1988: "Blindfolded dolphin discriminates between aluminum cylinder & sand-filled ring"; "Two hoods worn on lower jaw"; gasless neoprene "doesn't block sounds", closed-cell "blocks sounds"; "No hood vs. Gasless hood = no significant difference")
+  - search summary of https://apps.dtic.mil/sti/pdfs/ADA271816.pdf (Brill and Harder: a control hood "allowed returning acoustic signals to pass to the lower jaw"; with the other the dolphin's "ability to echolocate was significantly hindered", as "previously reported (Brill et al., 1988)")
+  - https://ecommons.luc.edu/luc_diss/2574 (Randall Louis Brill, dissertation, 1988: "The Acoustical Function of the Lower Jaw of the Bottlenose Dolphin")
+  - The original paper's text could not be opened; no percentages are given.
+
+F30. Bats can fly faster than moths, and yet moths that dodge often get away: Aaron Corcoran and William Conner filmed bats attacking moths in a large outdoor enclosure; although the bats were faster and more manoeuvrable, moths that dodged escaped 115 of 184 attacks, and nearly all that did not dodge were caught.
+  - https://sicb.org/?p=16182 (abstract, "How moths escape bats")
+
+F31. Roeder and Treat's 402 floodlit encounters: "for every 100 reacting moths that survived, there were only 60 surviving non-reactors."
+  - https://time.com/archive/6871191/science-sound-survival (TIME, 1961)
+
+F32. In Corcoran's 2009 tests the bats carried on with their attacks on clicking Bertholdia trigona, but caught them in flight in only about one attempt in five, and got no better through the last nights of the study; moths with the clicking organs removed were eaten readily, and the bats "kept coming back for more". The clicks may spoil the bat's judging of distance, or may sound like echoes from things that are not there.
+  - https://www.nationalgeographic.com/science/article/tiger-moths-jam-the-sonar-of-bats ("only managed to snag B.trigona on around one in five attempts"; "the bats carry on with their attack"; "the vast majority of moths were eaten")
+  - https://www.scientificamerican.com/article/sonar-jamming-tiger-moths-bats-echolocation-defense ("The predators persisted after their prey despite only reaching them about 20 percent of the time"; no success "even through the last nights of the study")
+
+F33. Oilbirds rest in caves by day (some spend the day in trees) and fly out at night to feed on fruit. Echolocating swiftlets are small birds (9 to 14 cm) that hunt flying insects by day and build their nests, mainly of their own hardened spit, on the walls of dark caves; not every swiftlet echolocates.
+  - https://grokipedia.com/page/Oilbird ("Foraging occurs exclusively at night"; "During the day, they rest in dense clusters within caves"; some "perched individually or in small groups within forest tree canopies")
+  - https://grokipedia.com/page/Swiftlet ("construction of nests primarily from salivary secretions"; "Foraging occurs diurnally"; "Echolocation is absent in some swiftlets")
+
+F34. Toucans (a wrong choice) feed mainly on fruit from the forest canopy and nest in holes in trees, not in caves.
+  - https://grokipedia.com/page/Toucan ("feed mainly on fruits from the forest canopy"; "nest in tree cavities")

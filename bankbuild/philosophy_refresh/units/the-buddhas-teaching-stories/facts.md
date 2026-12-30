@@ -146,3 +146,20 @@ F33. KISA GOTAMI'S ONLY CHILD. Burlingame (Buddhist Legends 8.13), the wise man'
 
 F34. The insult line with its cut marked: Thanissaro's SN 7.2 reads "...that I don't accept from you. It's all yours, brahman. It's all yours." The stem quotes "That I don't accept from you ... It's all yours.", the ellipsis marking the words left out ("It's all yours, brahman."), which would tell who heard it (F19).
    https://www.accesstoinsight.org/tipitaka/sn/sn07/sn07.002.than.html
+
+## Mending, round p1, 2026-12-27 (new facts, checked on the web that day)
+
+F35. QUOTATION. The Buddha is still walking when he says it. MN 86 (Thanissaro), the bandit's thought and words: "this contemplative, even while walking, says, 'I have stopped, Angulimala. You stop.'"; "While walking, contemplative, you say, 'I have stopped.' But when I have stopped you say I haven't." So "stopped" cannot be about his feet (F18).
+   https://www.accesstoinsight.org/tipitaka/mn/mn.086.than.html
+
+F36. THE SEED WAS GIVEN, AND GIVEN BACK. Burlingame (Buddhist Legends 8.13): at the first house "They brought grains of white mustard seed and gave to her"; she asked, "Friends, in the house wherein ye dwell hath son or daughter yet died?", heard the answer (F5), and gave the seed back: "Well then, take back your mustard seed". So it went from house to house until evening.
+   https://ancient-buddhist-texts.net/English-Texts/Buddhist-Legends/08-13.htm
+
+F37. THE MONKEY KING (Mahakapi Jataka, no. 407, Cowell ed., tr. Francis and Neil): "In the past when Brahmadatta was reigning in Benares, the Bodhisatta was born in a monkey's womb"; "Victorious king, I guard the herd, I am their lord and chief". With the king's archers round the tree, he stretched himself across the Ganges, tied to a bamboo shoot, and his troop escaped over him: "Go quickly with good luck, treading on my back along the bamboo shoot." The Buddha ends by naming who was who in the tale: "and the monkey-king myself." In plain words: long before he was born a prince he had been a king of monkeys, who made his own body a bridge.
+   https://ancient-buddhist-texts.net/English-Texts/Jataka/407.htm
+
+F38. THE QUARREL, read again (Ud 6.4, Thanissaro): "there were many contemplatives, brahmans, & wanderers of various sects living around Savatthi with differing views", who "kept on arguing, quarreling, & disputing"; the blind men insisted, "The elephant is like this, it's not like that," and "struck one another with their fists", which pleased the king, who could see. In plain words: each saw one side and took it for the whole (F13). The Buddha calls the quarreling teachers "blind & eyeless" (F13), so "all of them were right" is not his lesson.
+   https://www.accesstoinsight.org/tipitaka/kn/ud/ud.6.04.than.html
+
+F39. BORN AGAIN AND AGAIN. In Buddhism rebirth is "the teaching that the actions of a sentient being lead to a new existence after death", in an endless round, in one of "the realms of gods, demi-gods, humans, the animal realm, the ghost realm and hell realms" (Wikipedia, Rebirth (Buddhism)). In plain words: a being may be born again as a person, an animal or a god. Setting for the Jataka tales (F17).
+   https://en.wikipedia.org/wiki/Rebirth_(Buddhism)

@@ -1,0 +1,155 @@
+{
+ "4e6d5a9302": {
+  "first": {
+   "question": "On the island of Bohol, more than 1,200 rounded, grassy hills, most of them 30 to 50 m high, crowd the land like haystacks. In the dry season their grass turns brown, and people call them the Chocolate Hills. In which country do they stand?",
+   "answer": "the Philippines",
+   "choices": [
+    "the Philippines",
+    "Indonesia",
+    "Malaysia",
+    "the Solomon Islands"
+   ],
+   "context": "Bohol is one of the 7,641 islands of the Philippines, and the hills appear on the province's flag and seal. The country's largest island is Luzon, where Manila, the capital, stands on Manila Bay."
+  },
+  "first_hash": "a3a238da11",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "a3a238da11",
+    "was": {
+     "question": "On the island of Bohol, more than 1,200 rounded, grassy hills, most of them 30 to 50 m high, crowd the land like haystacks. In the dry season their grass turns brown, and people call them the Chocolate Hills. In which country do they stand?",
+     "answer": "the Philippines",
+     "choices": [
+      "the Philippines",
+      "Indonesia",
+      "Malaysia",
+      "the Solomon Islands"
+     ],
+     "context": "Bohol is one of the 7,641 islands of the Philippines, and the hills appear on the province's flag and seal. The country's largest island is Luzon, where Manila, the capital, stands on Manila Bay."
+    },
+    "why": "Only the local name Bohol decided among four tropical island lands: the stem now places the country between two seas and tells of its Spanish rule and its faith."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Place the island by things a 7th grader can use: for example that it lies between Luzon and Mindanao, or in a country of more than 7,000 islands that Spain ruled for over 300 years. As told, only the local name Bohol decides, and all four choices are tropical island lands."
+  },
+  "check": {
+   "of": "773948d521a9",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Philippines",
+    "https://en.wikipedia.org/wiki/Bohol",
+    "https://foi.gov.ph/agencies/denrnamria/question-on-the-high-tide-island-count-of-the-philippines"
+   ]
+  }
+ },
+ "6a24debd69": {
+  "first": {
+   "question": "Above the city of Legazpi, at the south-eastern end of the island of Luzon, a volcano rises about 2,460 m, its cone so even on every side that it is famous as the 'perfect cone'. Below it stands the bell tower of the Cagsawa church, left standing when the volcano buried the town in 1814. Which volcano is it?",
+   "answer": "Mayon Volcano",
+   "choices": [
+    "Mayon Volcano",
+    "Taal Volcano",
+    "Mount Pinatubo",
+    "Mount Apo"
+   ],
+   "context": "Mayon, in Albay province, is the most active volcano in the Philippines, and the Bicol people named it for Daragang Magayon, a heroine of legend whose name means 'beautiful lady'. Pinatubo stands in western-central Luzon, Taal is a small island volcano in a lake south of Manila, and Mount Apo is the country's highest peak, at 2,954 m."
+  },
+  "first_hash": "22e2a36e08",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "22e2a36e08",
+    "was": {
+     "question": "Above the city of Legazpi, at the south-eastern end of the island of Luzon, a volcano rises about 2,460 m, its cone so even on every side that it is famous as the 'perfect cone'. Below it stands the bell tower of the Cagsawa church, left standing when the volcano buried the town in 1814. Which volcano is it?",
+     "answer": "Mayon Volcano",
+     "choices": [
+      "Mayon Volcano",
+      "Taal Volcano",
+      "Mount Pinatubo",
+      "Mount Apo"
+     ],
+     "context": "Mayon, in Albay province, is the most active volcano in the Philippines, and the Bicol people named it for Daragang Magayon, a heroine of legend whose name means 'beautiful lady'. Pinatubo stands in western-central Luzon, Taal is a small island volcano in a lake south of Manila, and Mount Apo is the country's highest peak, at 2,954 m."
+    },
+    "why": "Luzon was never placed, and Pinatubo fitted for a student who knows only its great eruption: the stem now names the Philippines and says how often this volcano has erupted."
+   },
+   {
+    "round": "p2",
+    "from": "0f8874d9a7",
+    "was": {
+     "question": "The most active volcano in the Philippines rises about 2,460 m near the southeastern end of Luzon, the country's largest island. It has erupted more than 50 times in the last 500 years, and its slopes are so even on every side that it is famous as the \"perfect cone\". Below it stands the bell tower of a church at Cagsawa, a town that the volcano buried in 1814. Which volcano is it?",
+     "answer": "Mayon Volcano",
+     "choices": [
+      "Mayon Volcano",
+      "Taal Volcano",
+      "Mount Pinatubo",
+      "Mount Apo"
+     ],
+     "context": "Mayon stands above the city of Legazpi, and the Bicol people named it for Daragang Magayon, a heroine of legend whose name means \"beautiful lady\". Pinatubo, in western Luzon, had been quiet for about 500 years when it erupted in 1991; its top fell in, and a lake lies there now. Taal is a low volcano on an island in a lake south of Manila. Mount Apo, the country's highest peak at 2,954 m, stands on another island, Mindanao."
+    },
+    "why": "record begins in 1616"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that Luzon is the largest island of the Philippines; the stem never places it, and a reader who knows only the great eruption of Pinatubo has no more than the word 'perfect cone' to go by."
+  },
+  "check": {
+   "of": "172223595f2b",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mayon"
+   ]
+  }
+ },
+ "34ad353fa5": {
+  "first": {
+   "question": "Well over a thousand islands and islets of limestone, many of them steep pillars and cones, rise from the emerald water of one bay, where fishing families built floating villages. Its name means 'descending dragon', for a legend tells of dragons that spat out jewels which became the islands. Which bay is it?",
+   "answer": "Ha Long Bay",
+   "choices": [
+    "Ha Long Bay",
+    "Phang Nga Bay",
+    "Cam Ranh Bay",
+    "Manila Bay"
+   ],
+   "context": "Ha Long Bay lies off north-eastern Vietnam in the Gulf of Tonkin, and UNESCO listed it as a World Heritage Site in 1994; counts of its islands and islets run from about 1,600 to nearly 2,000. Thailand's Phang Nga Bay has limestone towers too, but only about 42 islands; Cam Ranh Bay, farther south in Vietnam, is a deep natural harbor, and Manila Bay opens off Luzon in the Philippines."
+  },
+  "first_hash": "3d078bbc50",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "3d078bbc50",
+    "was": {
+     "question": "Well over a thousand islands and islets of limestone, many of them steep pillars and cones, rise from the emerald water of one bay, where fishing families built floating villages. Its name means 'descending dragon', for a legend tells of dragons that spat out jewels which became the islands. Which bay is it?",
+     "answer": "Ha Long Bay",
+     "choices": [
+      "Ha Long Bay",
+      "Phang Nga Bay",
+      "Cam Ranh Bay",
+      "Manila Bay"
+     ],
+     "context": "Ha Long Bay lies off north-eastern Vietnam in the Gulf of Tonkin, and UNESCO listed it as a World Heritage Site in 1994; counts of its islands and islets run from about 1,600 to nearly 2,000. Thailand's Phang Nga Bay has limestone towers too, but only about 42 islands; Cam Ranh Bay, farther south in Vietnam, is a deep natural harbor, and Manila Bay opens off Luzon in the Philippines."
+    },
+    "why": "The country was never named, so Thailand's Phang Nga Bay fitted: the stem now says Vietnam, and a second bay of Vietnam takes the place of Manila Bay."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Name the country: 'in the north of Vietnam'. Phang Nga Bay in Thailand has the same limestone pillars, green water and a floating village, and only the meaning of a Vietnamese name parts them."
+  },
+  "check": {
+   "of": "b6b076d1e5ed",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ha_Long_Bay"
+   ]
+  }
+ }
+}

@@ -169,3 +169,26 @@ F45. Strabo's two groups of Peripatetics (correcting the draft context of ee12ce
 
 F46. Andronicus of Rhodes, as a wrong choice in the Bekker question: after Sulla brought Apellicon's library to Rome (86 BC), Andronicus "collated these copies, organized the works thematically, and produced the first systematic edition" (Grokipedia, Aristotle; F34). An ancient edition of scrolls, it has no pages: the page-and-column numbers scholars cite are Bekker's (F22). Aldus Manutius printed the first Greek Aristotle in Venice, 1495-98 (F24); Estienne's pages are Plato's (F21).
     https://grokipedia.com/page/Aristotle ; https://en.wikipedia.org/wiki/Aldus_Manutius
+
+## Added in the mending (2026-12-28)
+
+F47. The Clouds, for the stem of the Aristophanes question. Grokipedia (The Clouds): the play "premiered at the City Dionysia festival in Athens in 423 BCE"; "Socrates, suspended in a basket to ponder aerial matters"; Strepsiades goes to the Thinkery to learn the Unjust Argument, "a rhetorical technique purportedly capable of proving the weaker case stronger", so as to dodge his creditors. Euripides (c. 480-406 BC), as a wrong choice: "an Athenian playwright and one of the three principal tragedians of classical Greece" (Grokipedia, Euripides); he wrote tragedies, and The Clouds is a comedy.
+    https://grokipedia.com/page/The_Clouds ; https://grokipedia.com/page/Euripides
+
+F48. Thrasymachus takes Socrates's ignorance for a pretense: Republic I, 337a (Shorey, F40: "you would refuse and dissemble and do anything rather than answer any question that anyone asked you"); 337e (Jowett): Socrates will "refuse to answer himself, but take and pull to pieces the answer of some one else". The question under discussion is what justice is.
+    http://classics.mit.edu/Plato/republic.2.i.html ; https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D1%3Asection%3D337a
+
+F49. Why Socrates went about questioning (Apology 21a-22e, Jowett): Chaerephon asked the oracle at Delphi, and "the Pythian prophetess answered that there was no man wiser"; Socrates, who knew that he had no wisdom, looked for a man wiser than himself so as to test the oracle; the politician "knows nothing, and thinks that he knows" (F19); of the artisans, "this defect in them overshadowed their wisdom" (F19), and he judged himself better off as he was, with neither their knowledge nor their ignorance.
+    http://classics.mit.edu/Plato/apology.html
+
+F50. Stephanus numbers today: "a system of reference and organization used in modern editions and translations of Plato's works" (Wikipedia); it "provides cross-edition consistency" (Grokipedia). Plato had been in print in Greek since the Aldine edition of 1513 (F24), 65 years before Estienne's, so Estienne did not save the text from being lost.
+    https://en.wikipedia.org/wiki/Stephanus_pagination ; https://grokipedia.com/page/Stephanus_pagination
+
+F51. Reports and quotations of the Presocratics. "The works of the pre-Socratics have not survived extant to the present day"; they are known through quotations and reports in later writers (Wikipedia, Diels-Kranz numbering). Why a report is weaker evidence, shown by Heraclitus's river (SEP): B12 is accepted as his own; in it the rivers stay the same while their waters change; Plutarch's "It is not possible to step twice into the same river according to Heraclitus" (printed as B91) is a paraphrase by an author who often quoted from memory, and it changes the thought. So a B is a scholar's judgment and can be disputed. Plutarch (about AD 46 to 120, F30) wrote some 600 years after Heraclitus (about 500 BC, F25).
+    https://en.wikipedia.org/wiki/Diels%E2%80%93Kranz_numbering ; https://plato.stanford.edu/entries/heraclitus/
+
+F52. Cicero and Aristotle's style. Cicero (106-43 BC), whom Quintilian held the "supreme exemplar of Roman oratory", had "fluency" in Greek (Grokipedia, Cicero). The Academica came out in May 45 BC (Wikipedia), some 277 years after Aristotle died in 322 BC. The roughness of the surviving works is their own: "lecture notes, drafts first written and then reworked", "unfinished works in progress rather than ... finished and polished productions" (SEP), though a later editor may have put some of the treatises together (SEP).
+    https://grokipedia.com/page/Cicero ; https://en.wikipedia.org/wiki/Academica_(Cicero) ; https://plato.stanford.edu/entries/aristotle/
+
+F53. Scepsis lay in the Troad, in Asia Minor (now in Canakkale Province, Turkey), across the Aegean from Athens. Neleus was Theophrastus's heir and executor, who "supposedly took the writings of Aristotle and Theophrastus from Athens to Scepsis" (Wikipedia, Neleus of Scepsis; Strabo, F33).
+    https://en.wikipedia.org/wiki/Scepsis ; https://en.wikipedia.org/wiki/Neleus_of_Scepsis

@@ -1,0 +1,445 @@
+{
+ "8755d5c161": {
+  "first": {
+   "question": "The Hawaiian bobtail squid, its body only about 3 centimetres long, hunts in shallow water at night, glowing from a light organ on its underside that is packed with bacteria. As the sun comes up, it buries itself in the sand to rest. What does it do with its bacteria within about an hour of sunrise?",
+   "answer": "It squirts most of them out into the sea",
+   "choices": [
+    "It squirts most of them out into the sea",
+    "It keeps most of them, dimmed until dusk",
+    "It starves most of them till their glow fades",
+    "It moves most of them into its ink sac"
+   ],
+   "context": "By night the glow, matched to the light from the sky above, hides the squid's shadow from hunters below. Each dawn it vents 90 to 95 percent of its bacteria into the water, and the few left behind multiply through the day, so the organ glows fully again for the night's hunt. Its young hatch with no bacteria at all and take them up from the seawater within hours."
+  },
+  "first_hash": "fb07afdd10",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "fb07afdd10",
+    "was": {
+     "question": "The Hawaiian bobtail squid, its body only about 3 centimetres long, hunts in shallow water at night, glowing from a light organ on its underside that is packed with bacteria. As the sun comes up, it buries itself in the sand to rest. What does it do with its bacteria within about an hour of sunrise?",
+     "answer": "It squirts most of them out into the sea",
+     "choices": [
+      "It squirts most of them out into the sea",
+      "It keeps most of them, dimmed until dusk",
+      "It starves most of them till their glow fades",
+      "It moves most of them into its ink sac"
+     ],
+     "context": "By night the glow, matched to the light from the sky above, hides the squid's shadow from hunters below. Each dawn it vents 90 to 95 percent of its bacteria into the water, and the few left behind multiply through the day, so the organ glows fully again for the night's hunt. Its young hatch with no bacteria at all and take them up from the seawater within hours."
+    },
+    "why": "Keeping the bacteria dimmed was the sensible guess and the key only made one ask why. The dawn habit is now told and the question asks what it does for the young (key changed; new card sentence)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Keeping them dimmed until dusk is the sensible guess, so the best reasoner is marked wrong. Tell that it squirts out about nine in ten each dawn and ask why (feeding them all day is costly, and the few that stay fill the organ again by night); or give that fact first."
+  },
+  "check": {
+   "of": "db2700108310",
+   "round": "k5",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC106330",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC201518&resultType=core&format=json",
+    "https://en.wikipedia.org/wiki/Hawaiian_bobtail_squid"
+   ]
+  }
+ },
+ "cb08ac6fff": {
+  "first": {
+   "question": "Lemuel Cleveland kept dampwood termites in nearly pure oxygen for three days. It killed off the flagellates, tiny single-celled creatures that swarm in their hind guts, but left their gut bacteria, and the termites themselves, alive. Then he gave them their usual wood. What became of them?",
+   "answer": "They ate wood as before, but died within a month",
+   "choices": [
+    "They ate wood as before, but died within a month",
+    "They would not eat wood, and starved within a month",
+    "They ate wood as before, and lived on as usual",
+    "They ate even more wood, and lived on as usual"
+   ],
+   "context": "The termites went on eating wood just as before, yet none lived longer than three or four weeks: the wood went in but no longer fed them, because the flagellates, such as Trichonympha, do most of the work of breaking it down. Termites left with only some kinds showed which mattered: those that kept the big flagellate Leidyopsis lived on wood indefinitely, while those left with only Streblomastix died as fast as those with none."
+  },
+  "first_hash": "dcdfdba787",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "dcdfdba787",
+    "was": {
+     "question": "Lemuel Cleveland kept dampwood termites in nearly pure oxygen for three days. It killed off the flagellates, tiny single-celled creatures that swarm in their hind guts, but left their gut bacteria, and the termites themselves, alive. Then he gave them their usual wood. What became of them?",
+     "answer": "They ate wood as before, but died within a month",
+     "choices": [
+      "They ate wood as before, but died within a month",
+      "They would not eat wood, and starved within a month",
+      "They ate wood as before, and lived on as usual",
+      "They ate even more wood, and lived on as usual"
+     ],
+     "context": "The termites went on eating wood just as before, yet none lived longer than three or four weeks: the wood went in but no longer fed them, because the flagellates, such as Trichonympha, do most of the work of breaking it down. Termites left with only some kinds showed which mattered: those that kept the big flagellate Leidyopsis lived on wood indefinitely, while those left with only Streblomastix died as fast as those with none."
+    },
+    "why": "Refusing the wood, or living on with the bacteria's help, fitted as well. The result is now told and the question asks what it shows (key changed; the card already teaches it)."
+   },
+   {
+    "round": "p14",
+    "from": "77d23e77af",
+    "was": {
+     "question": "Dampwood termites live on wood. The last part of their gut swarms with bacteria and with flagellates, another kind of single-celled creature. Lemuel Cleveland kept some of the termites in nearly pure oxygen for three days. It killed every flagellate, but the bacteria lived on, and the termites themselves took no harm that he could see. Then he gave them wood again. They ate it just as before, yet within about four weeks they had all starved to death. What does this show about the flagellates?",
+     "answer": "They had been turning wood into food for the termites",
+     "choices": [
+      "They had been turning wood into food for the termites",
+      "They had been making the termites want to eat wood",
+      "They had been taking food away from the termites",
+      "They had been keeping the gut bacteria alive"
+     ],
+     "context": "These termites can chew wood and swallow it, but without flagellates such as Trichonympha they cannot get enough food out of it to live. The oxygen itself does not seem to have been to blame: termites that had a single day of it kept their big flagellates, and they lived on. Cleveland also tried which kinds of flagellate mattered. Termites that kept the big Leidyopsis went on living on wood, while those left with only Streblomastix died as fast as those with none."
+    },
+    "why": "oxygen kills some bacteria too; old choice is largely true"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Dying is within reach, but 'would not eat wood, and starved within a month' fits every word of the stem as well as the answer does. Say that they still chewed and swallowed wood as before, and ask what became of them and why; or drop that choice."
+  },
+  "check": {
+   "of": "613c7a37f2d0",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://archive.org/stream/biostor-6768/biostor-6768_djvu.txt",
+    "https://en.wikipedia.org/wiki/Lemuel_Roscoe_Cleveland"
+   ]
+  }
+ },
+ "b1328391e7": {
+  "first": {
+   "question": "A pea aphid sucks sap from the veins of pea and clover plants all its life. Millions of bacteria called Buchnera live inside 60 to 80 large cells in its body, and a mother passes them straight into the young growing within her. Aphids cleared of Buchnera by an antibiotic grow poorly and bear few or no young. What do the bacteria give the aphid?",
+   "answer": "Amino acids its food is short of",
+   "choices": [
+    "Amino acids its food is short of",
+    "Sugars its food is short of",
+    "Enzymes that break down plant fibre",
+    "Poisons that make it taste foul"
+   ],
+   "context": "Plant sap is rich in sugar but short of the essential amino acids an aphid cannot make for itself, and Buchnera makes them. The partnership is ancient: the bacteria's family tree matches the aphids' branch for branch, and Nancy Moran's team put its start at least 160 to 280 million years ago."
+  },
+  "first_hash": "4efec07476",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4efec07476",
+    "was": {
+     "question": "A pea aphid sucks sap from the veins of pea and clover plants all its life. Millions of bacteria called Buchnera live inside 60 to 80 large cells in its body, and a mother passes them straight into the young growing within her. Aphids cleared of Buchnera by an antibiotic grow poorly and bear few or no young. What do the bacteria give the aphid?",
+     "answer": "Amino acids its food is short of",
+     "choices": [
+      "Amino acids its food is short of",
+      "Sugars its food is short of",
+      "Enzymes that break down plant fibre",
+      "Poisons that make it taste foul"
+     ],
+     "context": "Plant sap is rich in sugar but short of the essential amino acids an aphid cannot make for itself, and Buchnera makes them. The partnership is ancient: the bacteria's family tree matches the aphids' branch for branch, and Nancy Moran's team put its start at least 160 to 280 million years ago."
+    },
+    "why": "The stem never said what sap holds; one sentence tells it, so sugar, water and fiber are ruled out by the scene. The poison choice, already dead, is replaced."
+   },
+   {
+    "round": "p14",
+    "from": "b1328391e7",
+    "was": {
+     "question": "A pea aphid is a tiny insect that lives on the sap of pea and clover plants, which it sucks straight from their veins. The sap is mostly water and sugar, with little in it that an animal can build its body from. Millions of bacteria called Buchnera live inside large cells in the aphid, and a mother passes them on to the young growing inside her. When scientists killed the bacteria with an antibiotic, the aphids grew poorly and had few young or none. What do the bacteria give the aphid?",
+     "answer": "Amino acids its food is short of",
+     "choices": [
+      "Amino acids its food is short of",
+      "Sugars its food is short of",
+      "Water its food is short of",
+      "Enzymes to digest plant fiber"
+     ],
+     "context": "Amino acids are the building blocks of protein. There are some that an aphid cannot make for itself, and sap holds too little of them, so Buchnera makes them for it. The partnership is ancient: the bacteria's family tree matches the aphids' branch for branch, and Nancy Moran's team put its start at least 160 to 280 million years ago. By now neither partner can do without the other."
+    },
+    "why": "later studies found some mismatches"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "One plain sentence on the food: the sap in a plant's veins is mostly water and sugar, with very little of what an animal builds its muscles and young from. Then sugar and fibre are ruled out by the scene and not by memory."
+  },
+  "check": {
+   "of": "972b8a789779",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "note": "The question holds, and its context rightly gives the age as the team's. The card tells it as plain fact (\"at least 160 million years old\"), though later work puts the start lower: a 2011 review gives 150 to 200 million years by the fossils or 80 to 150 million by the genes, and a 2024 paper says at least 150 million.",
+   "sources": [
+    "https://www.uv.es/symbiosis/pdfs/2011_Perez-Brocal_2011.pdf",
+    "https://link.springer.com/10.1186/s12915-024-01934-w",
+    "https://en.wikipedia.org/wiki/Buchnera_aphidicola"
+   ],
+   "fix": [
+    [
+     "card: The partnership is at least 160 million years old.",
+     "Nancy Moran's team judged the partnership at least 160 million years old.",
+     "later estimates are lower"
+    ]
+   ]
+  }
+ },
+ "b3996834e8": {
+  "first": {
+   "question": "A koala joey about six months old, ready to leave its mother's pouch, eats pap, a soft food that comes from its mother, before it starts on gum leaves. Biologists compared pap with the ordinary droppings of ten mother koalas and found it much wetter and less acid. Where in the mother's body did they conclude pap comes from?",
+   "answer": "Straight from her caecum",
+   "choices": [
+    "Straight from her caecum",
+    "Straight from her small intestine",
+    "Brought back up from her stomach",
+    "From the far end of her colon"
+   ],
+   "context": "The caecum is the long pouch of a koala's gut where bacteria ferment its eucalyptus leaves, and its contents had not yet been dried in the colon, so the team took pap to come straight from it. Pap also held 23 to 41 times as many live bacteria that break down the clumps tannins form with protein in gum leaves, a start for the joey's own gut."
+  },
+  "first_hash": "069bde40a4",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "069bde40a4",
+    "was": {
+     "question": "A koala joey about six months old, ready to leave its mother's pouch, eats pap, a soft food that comes from its mother, before it starts on gum leaves. Biologists compared pap with the ordinary droppings of ten mother koalas and found it much wetter and less acid. Where in the mother's body did they conclude pap comes from?",
+     "answer": "Straight from her caecum",
+     "choices": [
+      "Straight from her caecum",
+      "Straight from her small intestine",
+      "Brought back up from her stomach",
+      "From the far end of her colon"
+     ],
+     "context": "The caecum is the long pouch of a koala's gut where bacteria ferment its eucalyptus leaves, and its contents had not yet been dried in the colon, so the team took pap to come straight from it. Pap also held 23 to 41 times as many live bacteria that break down the clumps tannins form with protein in gum leaves, a start for the joey's own gut."
+    },
+    "why": "The parts of the gut were never explained, and wet and less acid fitted the small intestine too. The stem now says what each part does and what pap held (cecum spelled the American way)."
+   },
+   {
+    "round": "p14",
+    "from": "b3996834e8",
+    "was": {
+     "question": "A koala's food passes through several parts of its gut. First is the stomach, which is acid. Next is the small intestine, where sugar and other easy food is taken up. Then comes the cecum, a dead-end pouch about two meters long, where bacteria break down what is left of the tough gum leaves. Last is the colon, where water is drawn out and dry droppings are made. Before a young koala starts on leaves, at about six months old, it eats pap, a soft food that comes out of its mother. Biologists tested pap from koala mothers. It was much wetter and less acid than their ordinary droppings, and it held far more live bacteria of a kind that works on gum leaves. Where in the mother did they conclude that pap comes from?",
+     "answer": "Straight from her cecum",
+     "choices": [
+      "Straight from her cecum",
+      "Straight from her small intestine",
+      "Brought back up from her stomach",
+      "From the far end of her colon"
+     ],
+     "context": "Pap had not yet been dried in the colon, and it teemed with bacteria. It held 23 to 41 times as many of one kind as ordinary droppings did. Those bacteria break up the clumps that tannins, bitter stuff in the leaves, form with protein. A young koala needs such bacteria before it can change from milk to leaves, and pap gives its gut a start."
+    },
+    "why": "their conclusion, not a test"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what pap is for and what the parts are: gum leaves can be broken down only by tiny germs, most of which live in a big blind pouch off the gut, and the joey is born without them. As told, wet and less acid fits the small intestine as well, and the word caecum is used in a choice with no hint of what it is."
+  },
+  "check": {
+   "of": "2e350b63d8ac",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://connectsci.au/zo/article/41/6/611/43107/Microbiological-Studies-of-the-Intestinal"
+   ]
+  }
+ },
+ "d02c119fa3": {
+  "first": {
+   "question": "The eastern emerald elysia, a sea slug of salt marshes on the Atlantic coast of North America, pierces the threads of the alga Vaucheria litorea and sucks out what is inside, chloroplasts and all. What does the slug do with the alga's chloroplasts?",
+   "answer": "It keeps them making food in its cells for months",
+   "choices": [
+    "It keeps them making food in its cells for months",
+    "It digests them within days, like the rest of its meal",
+    "It passes them on in its eggs to its young",
+    "It casts them out as waste in its droppings"
+   ],
+   "context": "The chloroplasts settle in the cells lining the slug's branching gut, turn it leaf-green and go on making sugar from sunlight through most of its roughly ten-month life; slugs given only light and air live on for months. They are not inherited: the eggs carry none, so each young slug, brownish at first, must eat the alga itself."
+  },
+  "first_hash": "bbad270a89",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bbad270a89",
+    "was": {
+     "question": "The eastern emerald elysia, a sea slug of salt marshes on the Atlantic coast of North America, pierces the threads of the alga Vaucheria litorea and sucks out what is inside, chloroplasts and all. What does the slug do with the alga's chloroplasts?",
+     "answer": "It keeps them making food in its cells for months",
+     "choices": [
+      "It keeps them making food in its cells for months",
+      "It digests them within days, like the rest of its meal",
+      "It passes them on in its eggs to its young",
+      "It casts them out as waste in its droppings"
+     ],
+     "context": "The chloroplasts settle in the cells lining the slug's branching gut, turn it leaf-green and go on making sugar from sunlight through most of its roughly ten-month life; slugs given only light and air live on for months. They are not inherited: the eggs carry none, so each young slug, brownish at first, must eat the alga itself."
+    },
+    "why": "Digesting them, as any grazer does, fitted what was told. The stem now says what a chloroplast does and that the slug turns green and stays so; the key is the same fact without 'for months'."
+   },
+   {
+    "round": "p14",
+    "from": "69d871db4e",
+    "was": {
+     "question": "The eastern emerald elysia is a sea slug, a kind of snail without a shell, that lives in salt marshes on the Atlantic coast of North America. It feeds on an alga, a simple plantlike thing that grows in fine green threads, piercing each thread and sucking out what is inside. Along with the rest it swallows the alga's chloroplasts, the tiny green parts that make sugar out of sunlight. A young slug is brownish, but once it has fed on the alga it turns as green as a leaf. Kept in the light, a green slug can then live for months with nothing more to eat, and it stays green for most of that time. What does the slug do with the chloroplasts?",
+     "answer": "It keeps them working inside its own cells",
+     "choices": [
+      "It keeps them working inside its own cells",
+      "It breaks them down for food within a day or two",
+      "It passes them on in its eggs to all its young",
+      "It casts them out whole in its droppings"
+     ],
+     "context": "The chloroplasts settle in the cells that line the slug's branching gut and go on making sugar through most of its life, which lasts about ten months. The eggs carry none, so each young slug must eat the alga for itself. How much the slug lives on that sugar is still argued. Some slugs of related kinds have lived through weeks of hunger in the dark as well as in the light, and one kind digests its chloroplasts when it starves."
+    },
+    "why": "light is not an ingredient"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Digesting them, as any grazer does, fits what is told. Say what is odd: 'After its first meals the young slug turns as green as a leaf and stays so, and in a tank with a lamp it can go for months without eating again.' Also say in a word what a chloroplast is for."
+  },
+  "check": {
+   "of": "513989cb63e3",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Elysia_chlorotica",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008634"
+   ]
+  }
+ },
+ "39d778337e": {
+  "first": {
+   "question": "A shipworm is no worm but a clam. It drills through sunken wood with two small shells at its front end and swallows the shavings. Daniel Distel's team found the part of its gut where the wood is digested almost free of microbes, yet full of wood-digesting enzymes made by bacteria. Where do those bacteria live?",
+   "answer": "In special cells of its gills",
+   "choices": [
+    "In special cells of its gills",
+    "In special cells of its siphons",
+    "In special cells of its mantle",
+    "In the wood ahead of its shells"
+   ],
+   "context": "The bacteria live packed inside cells of the gills, in a part called the gland of Deshayes, and the enzymes they make travel to the gut, where they break down the wood; the gill bacteria also fix nitrogen, which wood is short of. A 2024 study reported some bacteria in a fold of the gut as well."
+  },
+  "first_hash": "4ef2e8e433",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "4ef2e8e433",
+    "was": {
+     "question": "A shipworm is no worm but a clam. It drills through sunken wood with two small shells at its front end and swallows the shavings. Daniel Distel's team found the part of its gut where the wood is digested almost free of microbes, yet full of wood-digesting enzymes made by bacteria. Where do those bacteria live?",
+     "answer": "In special cells of its gills",
+     "choices": [
+      "In special cells of its gills",
+      "In special cells of its siphons",
+      "In special cells of its mantle",
+      "In the wood ahead of its shells"
+     ],
+     "context": "The bacteria live packed inside cells of the gills, in a part called the gland of Deshayes, and the enzymes they make travel to the gut, where they break down the wood; the gill bacteria also fix nitrogen, which wood is short of. A 2024 study reported some bacteria in a fold of the gut as well."
+    },
+    "why": "Nothing pointed to one part of a clam over another. Where the bacteria live is now told and the question asks what the shipworm gains by it (key changed; the card has a new clause)."
+   },
+   {
+    "round": "p14",
+    "from": "39d778337e",
+    "was": {
+     "question": "A shipworm is no worm but a clam with a long, soft body. It drills into sunken wood with two small shells and swallows the shavings. Many animals that eat wood or leaves have crowds of microbes in the gut that help to break the meal down and live on part of it. Daniel Distel's team studied a shipworm whose helper bacteria live somewhere else, in its gills, the parts it breathes with. There they make enzymes, substances that cut wood up into sugar, and the enzymes travel to the gut. In the part of the gut where the wood is digested, the team found hardly any microbes. What did they think the shipworm gains from this?",
+     "answer": "It need not share the sugar with gut microbes",
+     "choices": [
+      "It need not share the sugar with gut microbes",
+      "It can digest wood without the help of enzymes",
+      "It can live without any help from bacteria",
+      "It can turn the wood into sugar in its gills"
+     ],
+     "context": "The team called this a way to take up the sugar with no competition from microbes in the gut. The gill bacteria help in another way too: they supply nitrogen, which every animal needs to build protein and which wood is short of. The gut is not quite as empty as it seemed, though. In 2024 another team reported clusters of bacteria in a fold of the shipworm's gut that had long been thought nearly free of them."
+    },
+    "why": "second team, perhaps another kind"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem points to one part of a clam over another. Tell where they live and ask the question that matters: what is odd about that (most animals that eat wood keep such bacteria in the gut), or what the clam gains when its gut is free of microbes. Or say what the part does (the clam breathes with it) and let the reader name it."
+  },
+  "check": {
+   "of": "01501c8e1ad4",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.umass.edu/news/article/researchers-led-umass-amherst-solve-2000-year-old-mystery-shipworm",
+    "https://docs.rwu.edu/fcas_fp/369"
+   ]
+  }
+ },
+ "50cf07515c": {
+  "first": {
+   "question": "Twelve wild koalas from a manna gum forest at Cape Otway, in Australia, were offered nothing but messmate, a gum tree they seldom feed on, through each night. Michaela Blyton's team gave half of them capsules of microbes from the droppings of wild koalas that eat messmate, and the rest capsules from manna gum eaters. What became of the gut microbes of the koalas given manna gum capsules?",
+   "answer": "They stayed much as they were",
+   "choices": [
+    "They stayed much as they were",
+    "They became like the messmate eaters'",
+    "They became a mix of the two kinds",
+    "They died away, leaving few behind"
+   ],
+   "context": "Even fed only messmate overnight, the koalas given manna gum capsules kept their old gut microbes, while those given microbes from messmate eaters came to resemble wild messmate eaters; the more a koala's microbes changed, the more messmate it ate. A new food alone did not bring the microbes for it. In 2013 the Cape Otway koalas stripped their manna gums and about 70 in 100 starved without turning to messmate."
+  },
+  "first_hash": "bfcfbe087d",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "bfcfbe087d",
+    "was": {
+     "question": "Twelve wild koalas from a manna gum forest at Cape Otway, in Australia, were offered nothing but messmate, a gum tree they seldom feed on, through each night. Michaela Blyton's team gave half of them capsules of microbes from the droppings of wild koalas that eat messmate, and the rest capsules from manna gum eaters. What became of the gut microbes of the koalas given manna gum capsules?",
+     "answer": "They stayed much as they were",
+     "choices": [
+      "They stayed much as they were",
+      "They became like the messmate eaters'",
+      "They became a mix of the two kinds",
+      "They died away, leaving few behind"
+     ],
+     "context": "Even fed only messmate overnight, the koalas given manna gum capsules kept their old gut microbes, while those given microbes from messmate eaters came to resemble wild messmate eaters; the more a koala's microbes changed, the more messmate it ate. A new food alone did not bring the microbes for it. In 2013 the Cape Otway koalas stripped their manna gums and about 70 in 100 starved without turning to messmate."
+    },
+    "why": "The stem never said why there were two groups or why microbes matter. Both results are now told and the question asks what the control group showed (key changed; the card has a new clause)."
+   },
+   {
+    "round": "p14",
+    "from": "50cf07515c",
+    "was": {
+     "question": "Most koalas at Cape Otway in Australia eat the leaves of one gum tree, the manna gum, but some eat those of another, the messmate. Microbes in the gut help to break the leaves down, and the two sorts of eaters carry different microbes. Michaela Blyton's team caught twelve koalas in the manna gum forest and gave them nothing but messmate leaves to eat at night. Six of them also swallowed capsules of microbes from messmate eaters, and their own gut microbes became more like a messmate eater's. The other six swallowed capsules of microbes from manna gum eaters, and their gut microbes stayed much as they were. What did those other six show?",
+     "answer": "The new leaves alone did not change the gut microbes",
+     "choices": [
+      "The new leaves alone did not change the gut microbes",
+      "The new leaves killed off the old gut microbes",
+      "The capsules could not carry microbes to the gut",
+      "The two sorts of eaters had the same gut microbes"
+     ],
+     "context": "Both groups were given messmate at night, so the leaves could not be what set the first six apart. A group that is treated the same in all but the one thing being tested is called a control. Over the whole test the two groups ate about as much messmate as each other, but the more a koala's microbes changed, the more messmate it ate. That matters at Cape Otway. In 2013 the koalas there stripped their manna gums, and about 70 in 100 starved without turning to messmate."
+    },
+    "why": "they still ate manna gum"
+   },
+   {
+    "round": "p20",
+    "from": "50cf07515c",
+    "was": {
+     "question": "Most koalas at Cape Otway in Australia eat the leaves of one gum tree, the manna gum, but some eat those of another, the messmate. Microbes in the gut help to break the leaves down, and the two sorts of eaters carry different microbes. Michaela Blyton's team caught twelve koalas in the manna gum forest and gave them nothing but messmate leaves to eat at night. Six of them also swallowed capsules of microbes from messmate eaters, and their own gut microbes became more like a messmate eater's. The other six swallowed capsules of microbes from manna gum eaters, and their gut microbes stayed much as they were. What did those other six show?",
+     "answer": "The new leaves alone did not change the gut microbes",
+     "choices": [
+      "The new leaves alone did not change the gut microbes",
+      "The new leaves killed off the old gut microbes",
+      "The capsules could not carry microbes to the gut",
+      "The two sorts of eaters had the same gut microbes"
+     ],
+     "context": "Both groups were given manna gum by day and messmate at night, so the leaves could not be what set the first six apart. A group that is treated the same in all but the one thing being tested is called a control. Over the whole test the two groups ate about as much messmate as each other, but the more a koala's microbes changed, the more messmate it ate. That matters at Cape Otway. In 2013 the koalas there stripped their manna gums, and about 70 in 100 starved without turning to messmate."
+    },
+    "why": "by day they had both"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say why microbes matter and why there were two groups: 'A koala needs the right gut microbes to digest each kind of gum leaf. The team wanted to know whether the capsules themselves made the change, or only the new food.' Better still, ask about the half who got the new microbes, which is where the wonder is."
+  },
+  "check": {
+   "of": "04a3a8bbe59a",
+   "round": "k8",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7803123",
+    "https://news.uq.edu.au/2019-08-21-poo-transplants-help-save-koalas"
+   ]
+  }
+ }
+}

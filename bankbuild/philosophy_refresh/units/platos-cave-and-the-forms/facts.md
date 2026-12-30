@@ -390,3 +390,23 @@ F47. A reading of the puppet-carriers: Grokipedia (Allegory of the cave): "sophi
 
 F48. Simonides on justice, as Polemarchus reports him in Republic I (Jowett, 331e-332c): "He said that the repayment of a debt is just, and in saying so he appears to me to be right"; Socrates: "he really meant to say that justice is the giving to each man what is proper to him, and this he termed a debt." Socrates then shows the definition does not hold. Simonides of Ceos (about 556-468 BC) "was an ancient Greek lyric poet from the island of Ceos" (Grokipedia). In plain words: justice is paying back to each man what is owed to him. (A non-relativist rival to the Form of Justice.)
    http://classics.mit.edu/Plato/republic.2.i.html ; https://grokipedia.com/page/Simonides_of_Ceos
+
+## Added in the mending (2026-12-27)
+
+F49. Republic 518d (Jowett, classics.mit.edu), just after the "blind eyes" passage (F13): the teacher's art is one of turning round, "not implanting the faculty of sight, for that exists already, but has been turned in the wrong direction". In plain words: a pupil's mind is like a good eye that is looking the wrong way.
+   http://classics.mit.edu/Plato/republic.8.vii.html
+
+F50. QUOTATION. Seneca, *Moral Letters* 7.8 (Gummere): "Welcome those whom you yourself can improve. The process is mutual; for men learn while they teach." The choice is "The process is mutual; for men learn while they teach." (A wrong choice for Plato's line on learning, in place of Heraclitus's "Much learning does not teach understanding", which a reader could defend.)
+   https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_7
+
+F51. The things we see fall short of the Forms. Republic V 479a (Jowett), Socrates asks whether of all the beautiful things there is one that will not be found ugly, "or of the just, which will not be found unjust"; Glaucon says there is none. Phaedo 74d-75d (Jowett): things that are equal "aim at this absolute equality, but fall short of it", and "we are not speaking only of equality absolute, but of beauty, goodness, justice, holiness." SEP: particulars are "imperfect or deficient" compared with the Forms. In plain words: every law or deed we can point to is fair in one way and unfair in another, so it falls short of justice itself.
+   https://en.wikisource.org/wiki/The_Republic_of_Plato/Book_5 ; http://classics.mit.edu/Plato/phaedo.html ; https://plato.stanford.edu/entries/plato-metaphysics/
+
+F52. Beauty itself makes beautiful things beautiful: Phaedo 100d (Jowett, Project Gutenberg #1658), "by beauty all beautiful things become beautiful". Republic 507b (Jowett), just before the line in F16: "there is a many beautiful and a many good", and "there is an absolute beauty and an absolute good". So "the many" are the many beautiful things, not the crowd.
+   https://www.gutenberg.org/cache/epub/1658/pg1658.txt ; http://classics.mit.edu/Plato/republic.7.vi.html
+
+F53. How Diogenes of Sinope lived and talked (Diogenes Laertius, Hicks): 6.22, he "used any place for any purpose, for breakfasting, sleeping, or conversing"; 6.38, "A wanderer who begs his daily bread"; 6.24, "He was great at pouring scorn on his contemporaries." In plain words: he owned almost nothing, begged for his bread and mocked the great men of his day.
+   https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VI
+
+F54. The slave-boy scene, more closely (Meno 80d-86b, Jowett). Meno, "a Thessalian aristocrat" (Grokipedia): "And how will you enquire, Socrates, into that which you do not know?" On whether the boy has been taught geometry: "And I am certain that no one ever did teach him." Socrates: "Do you observe, Meno, that I am not teaching the boy anything, but only asking him questions"; "Were not all these answers given out of his own head?"; "But still he had in him those notions of his-had he not?"; "But if he did not acquire the knowledge in this life, then he must have had and learned it at some other time?" In plain words: Socrates says that he taught nothing and that the answers were in the boy all along.
+   http://classics.mit.edu/Plato/meno.html ; https://grokipedia.com/page/Meno

@@ -1,0 +1,93 @@
+{
+ "7c39ff2586": {
+  "first": {
+   "question": "Great flocks of scarlet ibis, birds of a glowing orange-red, gather on the llanos, a vast plain of South America. What pattern of weather shapes the year there?",
+   "answer": "floods in the rainy season, then a dry season",
+   "choices": [
+    "floods in the rainy season, then a dry season",
+    "rain in every month, with no dry season at all",
+    "hot summers, then cool winters with some frost",
+    "almost no rain in any month of the year"
+   ],
+   "context": "The llanos are a tropical savanna, warm all year: from about April or May to November the rains swell the rivers until parts of the plain lie under water up to about a meter deep, and from December the waters shrink back and the grass dries out until the rains return. A rainforest gets rain in every month, a desert almost none, and the grasslands with frosty winters lie far from the tropics."
+  },
+  "first_hash": "5ac5379a21",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "5ac5379a21",
+    "was": {
+     "question": "Great flocks of scarlet ibis, birds of a glowing orange-red, gather on the llanos, a vast plain of South America. What pattern of weather shapes the year there?",
+     "answer": "floods in the rainy season, then a dry season",
+     "choices": [
+      "floods in the rainy season, then a dry season",
+      "rain in every month, with no dry season at all",
+      "hot summers, then cool winters with some frost",
+      "almost no rain in any month of the year"
+     ],
+     "context": "The llanos are a tropical savanna, warm all year: from about April or May to November the rains swell the rivers until parts of the plain lie under water up to about a meter deep, and from December the waters shrink back and the grass dries out until the rains return. A rainforest gets rain in every month, a desert almost none, and the grasslands with frosty winters lie far from the tropics."
+    },
+    "why": "The stem gave only birds. Now it says where the plain lies, that it is warm all year and grassy, and what the same ground looks like at two times of the year."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say where the llanos are and what they look like: a grassland in Venezuela and Colombia, a few hundred kilometers north of the equator, where the ibis wade in water that is gone some months later. Now the stem gives only birds, and frost or rain in every month fits it as well."
+  },
+  "check": {
+   "of": "def664fbb285",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Llanos"
+   ]
+  }
+ },
+ "8c694b67fc": {
+  "first": {
+   "question": "Lima, on Peru's Pacific coast, is one of the largest desert cities on Earth, and almost no rain falls there in most years. Yet for months a low gray sky hangs over the city and a fine, damp mist settles on its streets. What do people in Lima call this weather?",
+   "answer": "the garúa",
+   "choices": [
+    "the garúa",
+    "the friaje",
+    "the zonda",
+    "the pampero"
+   ],
+   "context": "The garúa, a gray sea mist and drizzle, hangs over Lima from about June to September, though the city gets only a few millimeters to a few centimeters of rain in a year. The friaje is a sudden cold snap with chilly winds in the western Amazon, the zonda a hot, dry wind off the Andes in western Argentina, and the pampero a burst of cold air that sweeps the pampas behind a line of storms."
+  },
+  "first_hash": "40e5cea5a8",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "40e5cea5a8",
+    "was": {
+     "question": "Lima, on Peru's Pacific coast, is one of the largest desert cities on Earth, and almost no rain falls there in most years. Yet for months a low gray sky hangs over the city and a fine, damp mist settles on its streets. What do people in Lima call this weather?",
+     "answer": "the garúa",
+     "choices": [
+      "the garúa",
+      "the friaje",
+      "the zonda",
+      "the pampero"
+     ],
+     "context": "The garúa, a gray sea mist and drizzle, hangs over Lima from about June to September, though the city gets only a few millimeters to a few centimeters of rain in a year. The friaje is a sudden cold snap with chilly winds in the western Amazon, the zonda a hot, dry wind off the Andes in western Argentina, and the pampero a burst of cold air that sweeps the pampas behind a line of storms."
+    },
+    "why": "The key was a local word that nobody is taught, beside three others just as strange. Now the mist's own work is asked for: hills that turn green with no rain and no river."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The key is a local Spanish word that no sixth grader is taught, set beside three others just as strange, and nothing points to it. Better to tell of the cold current offshore and ask why the mist comes but the rain does not."
+  },
+  "check": {
+   "of": "d5feac26163e",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lomas",
+    "https://science.nasa.gov/blogs/earth-matters/2017/01/31/in-coastal-peru-fog-begets-life"
+   ]
+  }
+ }
+}

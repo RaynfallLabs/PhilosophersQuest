@@ -23,18 +23,19 @@
   {
    "tier": 3,
    "topic": "natural-and-artificial-selection",
-   "question": "Charles Darwin kept every breed of pigeon he could buy and joined two London pigeon clubs. A fantail pigeon spreads thirty or even forty tail feathers, where other pigeons have twelve or fourteen, and many breeds look as different from one another as wild species do. Where did Darwin conclude that all the breeds had come from?",
-   "answer": "One wild species, for all the breeds",
+   "question": "Charles Darwin kept many breeds of pigeon, some as unlike one another as wild species are. Breeders assured him that each main breed had come from a wild species of its own. Darwin crossed pure white fantails with pure black barbs, then crossed their young with one another. One grandchild was as blue as the wild rock pigeon, with the same two black bars on each wing. Crosses between other breeds often gave such birds too. What did Darwin conclude?",
+   "answer": "All the breeds came from one wild bird, the rock pigeon",
    "choices": [
-    "One wild species, for all the breeds",
-    "A different wild species for each breed",
-    "Two wild species, crossed long ago",
-    "Several wild species, crossed together"
+    "All the breeds came from one wild bird, the rock pigeon",
+    "Each breed came from a wild bird of its own, as breeders said",
+    "Only the fantail and the barb came from the rock pigeon",
+    "The wild rock pigeon came from crosses between tame breeds"
    ],
-   "context": "Darwin concluded that every breed came from one wild bird, the rock pigeon, changed by breeders who chose which birds to mate, generation after generation; he called this \"man's power of accumulative selection.\" Most pigeon fanciers he met were sure that each main breed came from its own wild species. His book On the Origin of Species opens with such breeds, to show how far choosing can change a living thing.",
+   "context": "Darwin reasoned that the old coloring kept coming back because every breed had inherited it from the same wild ancestor. Breeders had changed that one bird by choosing which of its young to mate, generation after generation; he called this \"man's power of accumulative selection.\" He had other reasons too: young from crosses between the breeds could all have young of their own. On the Origin of Species opens with such breeds, to show how far choosing can change a living thing.",
    "facts": [
     "F7",
-    "F8"
+    "F8",
+    "F27"
    ],
    "grade_note": "Seventh-grade accounts of Darwin tell how breeders' artificial selection, his pigeons above all, led him to natural selection."
   },
@@ -138,56 +139,61 @@
   {
    "tier": 3,
    "topic": "natural-and-artificial-selection",
-   "question": "Bernard Kettlewell marked pale and dark peppered moths with a dot of paint under the wings and set them free in a wood near Birmingham, where soot had blackened the bark. When he trapped as many as he could, more of the dark ones came back. He then did the same in a clean wood in Dorset, its bark pale with lichen. What did adding the clean wood show?",
-   "answer": "Matching the bark, not darkness, kept moths alive",
+   "question": "The peppered moth has a pale form and a dark form. Bernard Kettlewell, a British biologist, set out to test the idea that birds ate whichever form stood out on the bark where it rested. In 1953 he marked moths of both forms and freed them in a wood near Birmingham, England, its bark black with soot. A larger share of the dark ones lived to be trapped again. Two years later, in a clean wood with pale bark, a larger share of the pale ones did. In both woods, birds were seen eating moths. Which idea did the clean wood rule out that the sooty one could not?",
+   "answer": "That dark moths do better in any wood",
    "choices": [
-    "Matching the bark, not darkness, kept moths alive",
-    "Soot on the bark poisons pale moths but not dark",
-    "Dark moths are hardier than pale ones in any wood",
-    "Dark moths stay near home, so more get trapped"
+    "That dark moths do better in any wood",
+    "That pale moths do better in any wood",
+    "That both forms do equally well in any wood",
+    "That birds leave both forms alone in any wood"
    ],
-   "context": "In Dorset he recaptured two to three times as many of the pale moths as the dark, the reverse of Birmingham, so the dark moths were not simply hardier or easier to trap, and in a wood with no soot, soot could not be the cause. In each wood, birds hunting by sight had eaten more of the moths that stood out against the bark, and Niko Tinbergen filmed them doing it. The dark form had been rare before factory soot blackened the woods, yet by 1895 it made up about 98 moths in 100 around Manchester.",
+   "context": "That idea was a fair one, for biologists of the day held that dark moths were the hardier kind. The sooty wood alone could not test it. When the result turned around in the clean wood, in Dorset, that left the match between moth and bark: birds hunting by sight had taken more of the moths that stood out. Niko Tinbergen filmed them doing it. The dark form had been rare before factory soot blackened the woods, yet by 1895 it made up about 98 moths in 100 around Manchester.",
    "facts": [
     "F17",
-    "F18"
+    "F18",
+    "F28",
+    "F29"
    ],
    "grade_note": "The peppered moth is the classic seventh-grade example of natural selection, and Kettlewell's two woods, each the other's comparison, are its first test."
   },
   {
    "tier": 3,
    "topic": "natural-and-artificial-selection",
-   "question": "Critics said Bernard Kettlewell had set his peppered moths on bare tree trunks, far more crowded than in the wild. Michael Majerus tested it again for six years in his garden near Cambridge, where the air had long been clean. Each night he let a dozen moths settle on branches, as wild ones mostly do, and at dawn he watched for birds. What did his results mean for Kettlewell's main finding?",
-   "answer": "It held up on the moths' natural resting sites",
+   "question": "Bernard Kettlewell reported in the 1950s that birds eat more of the peppered moths that stand out on the bark: pale ones in woods black with soot, dark ones in clean woods. Critics said that he had crowded his moths and set them on bare trunks, when most wild ones rest on branches. Michael Majerus tested it again for six years in his garden near Cambridge, England, where the air was clean. Each night he let a dozen settle on branches, and at dawn he watched. Birds took a larger share of the dark moths than of the pale. What did that show about Kettlewell's finding?",
+   "answer": "It held even for moths spread out on branches",
    "choices": [
-    "It held up on the moths' natural resting sites",
+    "It held even for moths spread out on branches",
     "It held only for moths crowded on bare trunks",
     "It held only in woods blackened by soot",
-    "It was wrong, for birds took more pale moths"
+    "It was backward, as pale moths should be taken there"
    ],
-   "context": "Nine kinds of bird, robins and blue tits among them, took the dark moths more often than the pale, and over those years the dark form near Cambridge fell from about 12 moths in 100 to 1. Majerus died in 2009, and four colleagues published his results in 2012 as the most direct evidence yet that camouflage and bird predation drive the change. A 2002 book's charge that Kettlewell had cheated was examined by scientists and found to be without merit.",
+   "context": "In clean air a dark moth stands out, so Kettlewell's finding says that birds should take more of the dark ones, and they did. Majerus saw nine kinds of bird at it, robins and blue tits among them, and over those years the dark form near Cambridge fell from about 12 moths in 100 to 1. He died in 2009, and four colleagues published his results in 2012 as the most direct evidence yet that camouflage and hunting birds drive the change. A 2002 book had hinted that Kettlewell cheated; scientists who examined the charge found it to be without merit.",
    "facts": [
     "F19",
     "F20",
-    "F21"
+    "F21",
+    "F30",
+    "F31"
    ],
    "grade_note": "Seventh-grade accounts of the peppered moth now add Majerus's re-test, which answered the critics of Kettlewell's method and confirmed his result."
   },
   {
    "tier": 3,
    "topic": "natural-and-artificial-selection",
-   "question": "Rose breeders crossed roses for generations and kept the bluest of the seedlings, hoping for a true blue rose. They raised lilac, lavender and purple roses, but never a blue one. Why did all their choosing fail?",
-   "answer": "No rose had a gene for making blue colour",
+   "question": "Rose breeders tried for generations to raise a blue rose. They crossed roses and kept the bluest of the seedlings each time, but they got no further than lilac, lavender, and purple. The blue of a pansy comes from a pigment called delphinidin, and a plant can make it only if it has a certain gene. Pansies have that gene. Roses, scientists later found, have none like it. Why could no amount of choosing bring that pigment out in a rose?",
+   "answer": "Choosing can keep a gene but never add a new one",
    "choices": [
-    "No rose had a gene for making blue colour",
-    "The gene for blue stayed hidden in every rose",
-    "Each new cross blended the blue away again",
-    "They had not chosen for enough generations"
+    "Choosing can keep a gene but never add a new one",
+    "Choosing buries a gene deeper with every cross",
+    "Choosing takes more years than the breeders gave it",
+    "Choosing changes leaves and stems but not petals"
    ],
-   "context": "Breeding can only choose among differences that already exist, and roses lack the gene needed to make delphinidin, the blue pigment that pansies make, so no rose had any blue to choose. A gene does not blend away in a cross, and a hidden one shows up again in later seedlings, but a gene that no rose has can never turn up. Two companies, Florigene and Suntory, later made a bluish rose by putting a pansy gene into a rose, which is genetic engineering, not selection, and even that rose is lavender-mauve.",
+   "context": "Breeders choose among differences that are already there. Their seedlings did differ in how lilac they were, so choosing could push roses that far, but none carried a gene for delphinidin to be kept. Two companies, Florigene and Suntory, later put a pansy's gene into a rose, and its petals made the pigment. That is genetic engineering, not selection. Even that rose is a lavender-mauve, for the acid in a rose's petals turns the pigment toward red.",
    "facts": [
     "F25",
     "F4",
-    "F8"
+    "F8",
+    "F32"
    ],
    "grade_note": "Seventh grade teaches that artificial selection can only choose among traits a population already has, and sets it beside genetic engineering as two ways people change living things (MS-LS4-5)."
   }

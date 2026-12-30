@@ -483,3 +483,59 @@ question of his access to Plato remains obscure (Mahdi 2016)", raising the possi
 "commenting on Galen's Compendium on Plato's Politics". So the context now says "in the later 1100s" and
 that how much of Plato's own text he had is unclear.
    https://plato.stanford.edu/entries/ibn-rushd/ ; https://grokipedia.com/page/Averroes
+
+## Added in the mending (2026-12-27; WebFetch only, read now)
+
+F40. QUOTATION. Hayy among Absal's people (Ockley, read again). s. 115: "they carried themselves civilly to
+him", but they "began to withdraw themselves from him, and their Minds had an Abhorrence for what he spake",
+and "they were angry with him inwardly in their Hearts"; "all his Hopes of amending them were defeated". s.
+117: the Law's benefit to common men was "that they might be in a comfortable way of Living, and that no Man
+might invade another's Property"; "it was to no purpose to speak to them plainly". s. 118: he "begg'd their Pardon
+for what he had said to them" and told them "that he was of the same Opinion with them"; they should "stick
+firmly to their Resolution of keeping within the Bounds of the Law". s. 119: he and Asal went back to their own
+island and served God there "till they died".
+    https://www.gutenberg.org/cache/epub/16831/pg16831-images.html
+
+F41. QUOTATION. The Decisive Treatise (Hourani), read again. Demonstration is "the most perfect kind of study
+using the most perfect kind of reasoning"; "not everyone has the natural ability to take in demonstrations".
+He answers those who say "This kind of study of intellectual reasoning is a heretical innovation". The slave
+woman: "when she told him that God was in the sky", the Prophet said "Free her; for she is a believer", since she
+was of "the class of people to whom assent comes only through the imagination", "who do not assent to a thing
+except in so far as they can imagine it". On telling an allegorical interpretation to someone unfit for it:
+"both he who expresses it and he to whom it is expressed are led into unbelief", for "the
+apparent meaning is rejected" in his mind "without the allegorical meaning being affirmed" there. His own examples of texts that
+some read in a figure and some as they stand: "the verse about God's directing Himself" (Quran 2:29) and the
+Tradition of His descent. IEP: teaching the masses such a reading "is to hurt the faith of the believers".
+    https://www.muslimphilosophy.com/ir/fasl.htm ; https://iep.utm.edu/ibn-rushd/
+
+F42. Quran 2:29 in English (M. Khattab, The Clear Quran): "Then He turned towards the heaven, forming it into seven
+heavens." This is the verse about God's "directing Himself" in F41. The stem says "turned toward the sky".
+    https://quran.com/2/29
+
+F43. QUOTATION. What al-Ghazali had argued, told without the fire and the cotton (which are his own unit's).
+Incoherence, 17th discussion (Marmura p. 166, in SEP): his examples are "the quenching of thirst and drinking,
+satiety and eating, burning and contact with fire ..."; "Their connection is due to the prior decree of God, who
+creates them side by side, not to its being necessary in itself, incapable of separation." In plain words: a man
+eats and is filled, but God makes the one follow the other.
+    https://plato.stanford.edu/entries/arabic-islamic-causation/
+
+F44. Averroes and his age (Grokipedia, Averroes): Aristotle was to him "the pinnacle of human reason" and "the First
+Teacher"; the Incoherence of the Philosophers is dated c. 1095 and his reply c. 1180, so about eighty-five years
+apart; philosophy's opponents were "orthodox scholars influenced by Ash'arite kalam", al-Ghazali above all.
+    https://grokipedia.com/page/Averroes
+
+F45. What the Republic pictures (Wikipedia, Republic): its city must be ruled by a philosopher, "a philosopher-king",
+and "both male and female guardians will receive the same education and perform the same roles". SEP: Averroes
+too held that women are suited to the same roles as men, that of ruler among them. Plato taught Aristotle, so
+the Republic is older than the Politics. The Laws (c. 350 BC), a work of Plato's old age, puts the law above
+the rulers (715d: "the law is above the rulers"; unit plato-the-athenian F24, F25). Al-Farabi (900s) and Cicero
+(106-43 BC) lived long after Aristotle.
+    https://en.wikipedia.org/wiki/Republic_(Plato) ; https://plato.stanford.edu/entries/ibn-rushd/ ;
+    https://classics.mit.edu/Plato/laws.4.iv.html
+
+F46. The four who might have written the tale. Hayy ibn Yaqzan was written in Arabic in al-Andalus about 1160
+(Grokipedia: a "12th-century Arabic philosophical novel"), and its hero finds the truth "without exposure to
+human society, prophets, or scriptures". Halevi's Kuzari was "originally written in Arabic", completed 1139-40
+(Wikipedia). All four men were physicians and philosophers of Muslim Spain who wrote in Arabic in the 1100s
+(F1, F2, F28, F29), so "a doctor and philosopher of Muslim Spain" gives none of them away.
+    https://grokipedia.com/page/Hayy_ibn_Yaqdhan ; https://en.wikipedia.org/wiki/Kuzari

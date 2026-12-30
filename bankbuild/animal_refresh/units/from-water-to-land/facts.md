@@ -155,3 +155,33 @@ F27. The coelacanth's lung: "growth is accelerated in the early stages of life t
 
 F28. Gars are "predatory ray-finned fishes" (Lepisosteidae), "ancient 'living fossils'"; the longnose gar lives in sluggish rivers, lakes and backwaters and has a long, beak-like snout lined with sharp teeth; gars can breathe air with a swim bladder rich in blood vessels. (A wrong choice for Eryops's class.)
   - https://grokipedia.com/page/Gar
+
+## Added in the mending (2026-12-28)
+F29. Before 1987, guesses about how a coelacanth moves "included crawling with the paired fins on the rocky ocean bottom, stalking like a large piscivorous grouper, or even fast swimming in open water". The films of six fish at 117-198 m showed a slow drift-hunter whose paired fins were not used along the bottom. Fricke and Hissmann (1992) suggested that the alternating order "could be a pre-adaptation and a shared derived character in sarcopterygian fishes that facilitated the fish-tetrapod transition" (an idea, told as such).
+  - https://www.nature.com/articles/329331a0 and https://doi.pangaea.de/10.1007/bf00004739 (both read through search summaries)
+
+F30. Lizards and salamanders, walking or running, mostly move diagonal pairs of legs together: "Diagonal sequence walks and runs (aka trots) are most frequently used by sprawling tetrapods such as salamanders and lizards."
+  - https://en.wikipedia.org/wiki/Gait
+
+F31. Jennifer Clack (NOVA): until about the mid-1980s it was assumed that "the five-digited hand was the archetype" and that the change ran straight from a fin like Eusthenopteron's to a five-digited limb. The man preparing the fossil "when he got to five he thought he'd finished. But he hadn't!"; three more came out, eight in all. Acanthostega was "a swimming creature" with "a deep tailfin", living in shallows and swamps, its limb more like a paddle. (Coates and Clack 1990 also challenged five digits as the first state.)
+  - https://www.pbs.org/wgbh/nova/link/clack3.html
+
+F32. Tulerpeton lived about 365 million years ago (Late Devonian), found at Andreyevka in Russia's Tula Region; six digits. So it and Ichthyostega are about as old as Acanthostega.
+  - https://en.wikipedia.org/wiki/Tulerpeton
+
+F33. Ichthyostega: "The hindlimbs were smaller than the forelimbs and unlikely to have borne full weight in an adult"; the foot in water "would have functioned like a fleshy paddle"; the front legs were powerful; the "broad, overlapping ribs would have inhibited side-to-side movements".
+  - https://en.wikipedia.org/wiki/Ichthyostega
+
+F34. Eryops grew slowly from aquatic larvae, without the sharp metamorphosis of many modern amphibians. Temnospondyl larvae had external gills (kept in soft-tissue fossils from Germany), and in Sclerocephalus, a relative, "the external gills disappear" as it grows; eryopids are among the groups whose water-living young became land-going adults. (The gills are known from relatives, not from Eryops itself, and the stem says so.)
+  - https://en.wikipedia.org/wiki/Eryops
+  - https://en.wikipedia.org/wiki/Temnospondyli
+
+F35. Young hellbenders hatch about an inch long with external gills and lose them at about 18 months to two years; adults breathe almost entirely through the skin.
+  - https://nwf.org/Educational-Resources/Wildlife-Guide/Amphibians/Hellbender ("about two years old")
+  - https://nature.org/en-us/get-involved/how-to-help/animals-we-protect/hellbender-salamander (about 18 months; seen as a search result)
+
+F36. The mudskipper paper (Aiello and others 2023): a spontaneous blink lasts 480-700 ms, 560 ms on average, about as long as a person's; the eye is lowered while the dermal cup rises to cover it. Fish have no eyelids that work like ours, and water keeps their eyes wet. Mudskippers "draw their eyes into their heads in what looks like a blink". Their front fins support the body on land.
+  - https://par.nsf.gov/servlets/purl/10411869 (the paper)
+  - https://www.cousteau.org/news/why-dont-fish-have-eyelids/ (seen as a search result)
+  - https://bhamla.com/project-blog/mudskipper-blink
+  - https://grokipedia.com/page/Mudskipper (the fins support the body)

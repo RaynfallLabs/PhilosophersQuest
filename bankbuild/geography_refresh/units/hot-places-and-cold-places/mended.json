@@ -1,0 +1,153 @@
+{
+ "69455b77d2": {
+  "first": {
+   "question": "Singapore, an island city and country at the southern end of the Malay Peninsula in Southeast Asia, is famous for the Supertrees of its Gardens by the Bay: tree-shaped towers up to 50 meters tall, covered in living plants. In which climate zone does Singapore lie?",
+   "answer": "the tropical zone",
+   "choices": [
+    "the tropical zone",
+    "the subtropical zone",
+    "the north temperate zone",
+    "the south temperate zone"
+   ],
+   "context": "Singapore lies only about 137 kilometers (85 miles) north of the equator, in the tropical zone, the belt around the equator that is warm in every month: its temperatures usually stay between 23 and 32 °C (73 and 90 °F), and rain falls all year. The subtropics lie just outside the tropics, and the two temperate zones stretch farther still from the equator."
+  },
+  "first_hash": "8129ead999",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "8129ead999",
+    "was": {
+     "question": "Singapore, an island city and country at the southern end of the Malay Peninsula in Southeast Asia, is famous for the Supertrees of its Gardens by the Bay: tree-shaped towers up to 50 meters tall, covered in living plants. In which climate zone does Singapore lie?",
+     "answer": "the tropical zone",
+     "choices": [
+      "the tropical zone",
+      "the subtropical zone",
+      "the north temperate zone",
+      "the south temperate zone"
+     ],
+     "context": "Singapore lies only about 137 kilometers (85 miles) north of the equator, in the tropical zone, the belt around the equator that is warm in every month: its temperatures usually stay between 23 and 32 °C (73 and 90 °F), and rain falls all year. The subtropics lie just outside the tropics, and the two temperate zones stretch farther still from the equator."
+    },
+    "why": "The stem said nothing of the climate or of how near the equator the city is, so 'subtropical' tempted: it now gives both, and says what a climate zone is."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The towers say nothing of climate, and 'subtropical' tempts. Give the fact that settles it: Singapore lies only about 137 km north of the equator, so every month is hot and wet and there is no winter."
+  },
+  "check": {
+   "of": "9d359bcecc8f",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Singapore"
+   ]
+  }
+ },
+ "ea62bf9c20": {
+  "first": {
+   "question": "The Bo-Kaap, a neighborhood of brightly painted houses and cobbled streets, climbs the slopes of Signal Hill above the center of Cape Town, a port on Africa's Atlantic coast. In which climate zone does Cape Town lie?",
+   "answer": "the south temperate zone",
+   "choices": [
+    "the south temperate zone",
+    "the north temperate zone",
+    "the tropical zone",
+    "the south polar zone"
+   ],
+   "context": "Not all of Africa is tropical: Cape Town lies well south of the tropics, in the south temperate zone, where summers are warm and winters mild. The north temperate zone is its mirror north of the equator, and it holds most of the United States and Europe."
+  },
+  "first_hash": "838b7d1236",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "838b7d1236",
+    "was": {
+     "question": "The Bo-Kaap, a neighborhood of brightly painted houses and cobbled streets, climbs the slopes of Signal Hill above the center of Cape Town, a port on Africa's Atlantic coast. In which climate zone does Cape Town lie?",
+     "answer": "the south temperate zone",
+     "choices": [
+      "the south temperate zone",
+      "the north temperate zone",
+      "the tropical zone",
+      "the south polar zone"
+     ],
+     "context": "Not all of Africa is tropical: Cape Town lies well south of the tropics, in the south temperate zone, where summers are warm and winters mild. The north temperate zone is its mirror north of the equator, and it holds most of the United States and Europe."
+    },
+    "why": "Africa's Atlantic coast runs through three of the four zones and the stem did not say how far south the city lies: it now gives its place, its distance from the equator beside Los Angeles, and its weather."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Africa's Atlantic coast runs through three of the four zones, and the stem does not say how far south the city is. Say that Cape Town stands near the southern end of Africa, well south of the Tropic of Capricorn, with mild, rainy winters and warm, dry summers."
+  },
+  "check": {
+   "of": "24c9b11ec935",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Cape_Town"
+   ]
+  }
+ },
+ "1546f6355a": {
+  "first": {
+   "question": "Each year billions of metric tons of icebergs break off one glacier and drift out of the Ilulissat Icefjord, a World Heritage site on the west coast of Greenland. In which climate zone does the icefjord lie?",
+   "answer": "the north polar zone",
+   "choices": [
+    "the north polar zone",
+    "the south polar zone",
+    "the north temperate zone",
+    "the south temperate zone"
+   ],
+   "context": "The Ilulissat Icefjord lies about 250 km north of the Arctic Circle, in the north polar zone, which stays cold all year. The south polar zone is its twin at the bottom of the world, and the temperate zones lie closer to the equator."
+  },
+  "first_hash": "955981b881",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "955981b881",
+    "was": {
+     "question": "Each year billions of metric tons of icebergs break off one glacier and drift out of the Ilulissat Icefjord, a World Heritage site on the west coast of Greenland. In which climate zone does the icefjord lie?",
+     "answer": "the north polar zone",
+     "choices": [
+      "the north polar zone",
+      "the south polar zone",
+      "the north temperate zone",
+      "the south temperate zone"
+     ],
+     "context": "The Ilulissat Icefjord lies about 250 km north of the Arctic Circle, in the north polar zone, which stays cold all year. The south polar zone is its twin at the bottom of the world, and the temperate zones lie closer to the equator."
+    },
+    "why": "The south of the same coast is in the temperate zone, so the stem did not settle it: the June sun that never sets and the December sun that never rises now do."
+   },
+   {
+    "round": "p2",
+    "from": "1546f6355a",
+    "was": {
+     "question": "Each year billions of metric tons of icebergs break off one glacier and drift out of the Ilulissat Icefjord, a World Heritage site on the west coast of Greenland. The icefjord lies so far up that coast that the sun never sets there all through June, and never rises all through December. In which climate zone does it lie?",
+     "answer": "the north polar zone",
+     "choices": [
+      "the north polar zone",
+      "the south polar zone",
+      "the north temperate zone",
+      "the south temperate zone"
+     ],
+     "context": "The sun can stay up all night in midsummer and down all day in midwinter in the two polar zones, and the Ilulissat Icefjord lies well inside the northern one, which stays cold all year. The south polar zone is its twin at the bottom of the world. The temperate zones lie closer to the equator, and the southern part of Greenland's west coast falls in the northern one."
+    },
+    "why": "'northern one' meant two zones"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say how far north it lies, such as about 250 km north of the Arctic Circle, or that the sun never sets there in midsummer. The south of that same coast is in the temperate zone, so 'the west coast of Greenland' does not settle it."
+  },
+  "check": {
+   "of": "282f192d5473",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.timeanddate.com/sun/greenland/ilulissat?month=12&year=2026"
+   ]
+  }
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "402ff440a7": {
+  "first": {
+   "question": "The National Convention gave France a new calendar in 1793. A week now had ten days, and only the tenth was a day of rest. Workers did not like it. Gilbert Romme, a mathematician, had led the men who made the calendar. Henri Grégoire, who sat in the Convention with him, wrote later that Romme had told him the purpose of the change. What was it?",
+   "answer": "To do away with Sunday",
+   "choices": [
+    "To get more days of work",
+    "To do away with Sunday",
+    "To honor the dead of the Bastille",
+    "To follow the farmers' seasons"
+   ],
+   "context": "Grégoire had an answer for him: Sunday was there before you, he said, and it will be there after you. He was a bishop, and he refused in November 1793 to give up his faith or his office, though men of the Revolution were closing churches across France. In public Romme praised the new calendar for counting by tens, as the new weights and measures did. Sunday came back in April 1802, and Napoleon ended the calendar on January 1, 1806."
+  },
+  "first_hash": "8afd53da91",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "8afd53da91",
+    "was": {
+     "question": "The National Convention gave France a new calendar in 1793. A week now had ten days, and only the tenth was a day of rest. Workers did not like it. Gilbert Romme, a mathematician, had led the men who made the calendar. Henri Grégoire, who sat in the Convention with him, wrote later that Romme had told him the purpose of the change. What was it?",
+     "answer": "To do away with Sunday",
+     "choices": [
+      "To get more days of work",
+      "To do away with Sunday",
+      "To honor the dead of the Bastille",
+      "To follow the farmers' seasons"
+     ],
+     "context": "Grégoire had an answer for him: Sunday was there before you, he said, and it will be there after you. He was a bishop, and he refused in November 1793 to give up his faith or his office, though men of the Revolution were closing churches across France. In public Romme praised the new calendar for counting by tens, as the new weights and measures did. Sunday came back in April 1802, and Napoleon ended the calendar on January 1, 1806."
+    },
+    "why": "The stem never said that the Revolution was fighting the Church, and fewer days of rest pointed to more work. Both the fight and Romme's public reason are told now, the unhappy workers are in the context, and all four choices belong to the Church, so a reader must see what a ten-day week does."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the Revolution's leaders were then at war with the Catholic Church, and that Grégoire was a bishop who stood by it. The stem gives fewer days of rest and unhappy workers, so 'to get more days of work' reads as the plain answer."
+  },
+  "check": {
+   "of": "8c0a2f2f01a2",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "Grégoire's memoirs: the calendar was \"inventé par Romme pour détruire le dimanche ... il me l'a avoué\". It is given as Grégoire's word, as it should be, and a ten-day week does nothing to lands, schools or bishops.",
+   "sources": [
+    "https://fr.wikisource.org/wiki/M%C3%A9moires_de_Gr%C3%A9goire,_ancien_%C3%A9v%C3%AAque_de_Blois/3",
+    "https://www.taylorfrancis.com/chapters/mono/10.4324/9780203795804-15/reign-te-rror-fall-1793-%E2%80%93summer-1794",
+    "https://en.wikipedia.org/wiki/French_Republican_calendar"
+   ]
+  }
+ },
+ "0e0ae7b867": {
+  "first": {
+   "question": "General Louis-Marie Turreau wrote that he meant to burn everything, and early in 1794 his columns killed villagers by the thousand in the Vendée, in the west of France. At Nantes Jean-Baptiste Carrier, the Convention's agent, had prisoners drowned by the hundred in the river Loire. They were crushing a revolt. The villagers had been angry ever since the government drove out priests who would not swear an oath to it. Then an order from the Convention reached them in March 1793, and they rose. What was the order?",
+   "answer": "To send young men to the army",
+   "choices": [
+    "To close every church",
+    "To send young men to the army",
+    "To sell grain at a fixed price",
+    "To arrest every suspect"
+   ],
+   "context": "The Convention wanted 300,000 more men for its wars, and each village had to choose its share of them, often by drawing lots; its orders about grain, suspects and churches came later. Most counts of the villagers whom Turreau's columns killed run from about 16,000 to 50,000, and most counts of those drowned at Nantes from about 1,800 to 4,900. Carrier was guillotined for it in December 1794."
+  },
+  "first_hash": "7cf8e61b68",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "7cf8e61b68",
+    "was": {
+     "question": "General Louis-Marie Turreau wrote that he meant to burn everything, and early in 1794 his columns killed villagers by the thousand in the Vendée, in the west of France. At Nantes Jean-Baptiste Carrier, the Convention's agent, had prisoners drowned by the hundred in the river Loire. They were crushing a revolt. The villagers had been angry ever since the government drove out priests who would not swear an oath to it. Then an order from the Convention reached them in March 1793, and they rose. What was the order?",
+     "answer": "To send young men to the army",
+     "choices": [
+      "To close every church",
+      "To send young men to the army",
+      "To sell grain at a fixed price",
+      "To arrest every suspect"
+     ],
+     "context": "The Convention wanted 300,000 more men for its wars, and each village had to choose its share of them, often by drawing lots; its orders about grain, suspects and churches came later. Most counts of the villagers whom Turreau's columns killed run from about 16,000 to 50,000, and most counts of those drowned at Nantes from about 1,800 to 4,900. Carrier was guillotined for it in December 1794."
+    },
+    "why": "The stem told only of anger over the priests, so closing the churches fitted best. It now says what the Convention was and that France was fighting four powers, and it gives the villagers' own words, 'now they want to take our bodies', which only the army order answers."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that this is the French Revolution, that the Convention was its ruling assembly, and that by 1793 France was at war with most of its neighbors. The stem gives only the anger over the priests, so 'To close every church' fits it best."
+  },
+  "check": {
+   "of": "66781cc4ce00",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "The villagers' words are Doulon's in Schama, Citizens, p. 694. The levy of 300,000 was voted in February 1793 and chosen by lot in each commune; the price limit on grain, the law of suspects and the closing of churches all came later. The four enemies are right for March 1793.",
+   "sources": [
+    "https://www.worldhistory.org/War_in_the_Vendee",
+    "https://en.wikipedia.org/wiki/War_in_the_Vend%C3%A9e"
+   ]
+  }
+ },
+ "403523a1ab": {
+  "first": {
+   "question": "Napoleon came back from exile in 1815 and marched into Belgium against two armies. On June 18 he faced the Duke of Wellington near the village of Waterloo. Marshal Blücher's Prussians, whom he had beaten two days before, were on the march to join Wellington, so every hour counted. Yet Napoleon did not attack until late in the morning. The Prussians struck his flank that afternoon, and by night his army was in flight. Why had he waited?",
+   "answer": "The ground was too wet for his guns",
+   "choices": [
+    "The ground was too wet for his guns",
+    "He had offered terms to Wellington",
+    "His gunners had run short of powder",
+    "He wanted Wellington to attack first"
+   ],
+   "context": "Heavy rain had fallen all night, and cannon could hardly be moved in the mud. The hours that he gave the ground to dry were hours that the Prussians used, though Blücher was 72 and his horse had fallen on top of him in the battle two days before. Napoleon gave up his throne four days after Waterloo."
+  },
+  "first_hash": "1ec2743a1f",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "1ec2743a1f",
+    "was": {
+     "question": "Napoleon came back from exile in 1815 and marched into Belgium against two armies. On June 18 he faced the Duke of Wellington near the village of Waterloo. Marshal Blücher's Prussians, whom he had beaten two days before, were on the march to join Wellington, so every hour counted. Yet Napoleon did not attack until late in the morning. The Prussians struck his flank that afternoon, and by night his army was in flight. Why had he waited?",
+     "answer": "The ground was too wet for his guns",
+     "choices": [
+      "The ground was too wet for his guns",
+      "He had offered terms to Wellington",
+      "His gunners had run short of powder",
+      "He wanted Wellington to attack first"
+     ],
+     "context": "Heavy rain had fallen all night, and cannon could hardly be moved in the mud. The hours that he gave the ground to dry were hours that the Prussians used, though Blücher was 72 and his horse had fallen on top of him in the battle two days before. Napoleon gave up his throne four days after Waterloo."
+    },
+    "why": "The stem had no word of rain, so the wet ground could only be guessed, and wet powder or a missing marshal fitted as well. The rain and the wait are told now, and the question asks for the reason behind them: why a man between two armies thought that he had the time."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem gives no weather at all. Say that it had poured all night, and ask why that made him wait, with choices about what mud does to cannon and cannonballs."
+  },
+  "check": {
+   "of": "dbd697a53025",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "note": "Jérôme's gossip from the inn at Genappe, \"at least two days to recover\", Grouchy's 33,000 and the sodden ground are all borne out. \"To beat both armies on the same field\" is ruled out by the stem's own second sentence.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+    "https://andrew-roberts.net/books/napoleon-wellington/extract"
+   ]
+  }
+ }
+}

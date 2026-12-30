@@ -1,0 +1,97 @@
+{
+ "fcecda1e81": {
+  "first": {
+   "question": "Clovis, king of the Franks, was losing a battle when he promised to be baptized if his wife's God gave him the victory. So wrote Bishop Gregory of Tours, some eighty years later. Clovis won and kept his word, and he joined the Church of Rome. The Goths and Vandals had Christian kings too, but that Church called their beliefs false. What did Clovis gain from his choice?",
+   "answer": "The support of the bishops in Gaul",
+   "choices": [
+    "The title of emperor from the pope",
+    "The right to choose the next pope",
+    "The support of the bishops in Gaul",
+    "An army sent from the city of Rome"
+   ],
+   "context": "Those other kings were Arians, Christians who did not hold that Jesus was fully God. Most of the people whom Clovis ruled in Gaul already followed the Church of Rome, and after his baptism their bishops became his allies. Gregory says that more than 3,000 of his warriors were baptized too."
+  },
+  "first_hash": "6f11afd631",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6f11afd631",
+    "was": {
+     "question": "Clovis, king of the Franks, was losing a battle when he promised to be baptized if his wife's God gave him the victory. So wrote Bishop Gregory of Tours, some eighty years later. Clovis won and kept his word, and he joined the Church of Rome. The Goths and Vandals had Christian kings too, but that Church called their beliefs false. What did Clovis gain from his choice?",
+     "answer": "The support of the bishops in Gaul",
+     "choices": [
+      "The title of emperor from the pope",
+      "The right to choose the next pope",
+      "The support of the bishops in Gaul",
+      "An army sent from the city of Rome"
+     ],
+     "context": "Those other kings were Arians, Christians who did not hold that Jesus was fully God. Most of the people whom Clovis ruled in Gaul already followed the Church of Rome, and after his baptism their bishops became his allies. Gregory says that more than 3,000 of his warriors were baptized too."
+    },
+    "why": "Gaul stood only in the answer, and nothing said whom Clovis ruled or what they believed. The stem now tells both; the friendship of the Goths and Vandals, which the stem rules out, replaces the choice of the next pope."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Gaul is not in the stem, only in the answer. Say that Clovis was conquering Gaul, the old Roman land that is now France, where most people belonged to the Church of Rome and looked to its bishops."
+  },
+  "check": {
+   "of": "d85162706415",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "Wikipedia's page on Clovis has one odd line that calls the Nicene Christians a minority in Gaul; the other pages read have a mostly Catholic Gallo-Roman people, as the stem says.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Clovis_I",
+    "https://ebsco.com/research-starters/religion-and-philosophy/baptism-clovis",
+    "https://fordham.edu/Halsall/source/gregory-clovisconv.asp"
+   ]
+  }
+ },
+ "14ba5f0183": {
+  "first": {
+   "question": "Charlemagne and his Franks fought the Saxons, a people beyond the Rhine, for more than thirty years. After the Saxons rose against him in 782 he had 4,500 Saxon prisoners put to death at Verden, by the Franks' own account. He also gave the Saxons a law, and it said that any Saxon who refused to do one thing must die. What was it?",
+   "answer": "To be baptized a Christian",
+   "choices": [
+    "To pay a tenth to the Church",
+    "To be baptized a Christian",
+    "To learn the Franks' language",
+    "To give a son as a hostage"
+   ],
+   "context": "The same law set death for eating meat in Lent out of contempt, and for burning the dead in the old Saxon way. It ordered them to pay the tenth as well, but not on pain of death. Alcuin, Charlemagne's own adviser, wrote that men can be forced to the font but not to the faith, and a milder law followed in 797."
+  },
+  "first_hash": "c0891acc2e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c0891acc2e",
+    "was": {
+     "question": "Charlemagne and his Franks fought the Saxons, a people beyond the Rhine, for more than thirty years. After the Saxons rose against him in 782 he had 4,500 Saxon prisoners put to death at Verden, by the Franks' own account. He also gave the Saxons a law, and it said that any Saxon who refused to do one thing must die. What was it?",
+     "answer": "To be baptized a Christian",
+     "choices": [
+      "To pay a tenth to the Church",
+      "To be baptized a Christian",
+      "To learn the Franks' language",
+      "To give a son as a hostage"
+     ],
+     "context": "The same law set death for eating meat in Lent out of contempt, and for burning the dead in the old Saxon way. It ordered them to pay the tenth as well, but not on pain of death. Alcuin, Charlemagne's own adviser, wrote that men can be forced to the font but not to the faith, and a milder law followed in 797."
+    },
+    "why": "The stem never said that the Saxons were pagans or that the war was about religion, so a hostage fitted a rising better. Both facts are now told, and the key drops 'a Christian', a word that the stem now uses."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The stem never says that the Saxons had gods of their own, or that Charlemagne was fighting to change that. As told, it is a war over a rising, and a hostage son fits. Add that the Saxons still worshipped their own gods and had burned churches."
+  },
+  "check": {
+   "of": "ec84dfa5a715",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Capitulatio_de_partibus_Saxoniae",
+    "https://en.wikipedia.org/wiki/Saxon_Wars"
+   ]
+  }
+ }
+}

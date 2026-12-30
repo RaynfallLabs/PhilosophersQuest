@@ -190,3 +190,14 @@ F48. QUOTATION. Socrates in Plato's *Republic* II (378d-e, Jowett, classics.mit.
 
 F49. Aristotle's animal studies (Grokipedia, Aristotle): he catalogued "approximately 500 species of birds, mammals, and fish" in the *History of Animals* ("over 500 species descriptions"). The fact-check found that "plants and animals of every kind" overstated it (his work on plants is lost); the stem now says "hundreds of kinds of animals."
    https://grokipedia.com/page/Aristotle
+
+## Added in the mending (2026-12-27)
+
+F50. Powers that animals share with us, by Aristotle's account. *On the Soul* II.3 (Smith): plants have "none but the first, the nutritive"; "whatever has a sense has the capacity for pleasure and pain"; "Certain kinds of animals possess in addition the power of locomotion", and human beings have "the power of thinking, i.e. mind" as well. *Metaphysics* I.1 (Ross): "By nature animals are born with the faculty of sensation, and from sensation memory is produced in some of them, though not in others"; "but the human race lives also by art and reasonings." In plain words: animals move about, feel pleasure and pain, and some remember, so none of these is the work of human beings alone. (Wrong choices for the human work, in place of crafts and worship, which also belong to people alone.)
+   https://classics.mit.edu/Aristotle/soul.2.ii.html ; https://classics.mit.edu/Aristotle/metaphysics.1.i.html
+
+F51. What happiness needs, and what it is not (Ross). NE X.6: "Happiness, therefore, does not lie in amusement." NE I.9: "there is required, as we said, not only complete virtue but also a complete life, since many changes occur in life"; Priam is his example of a fortunate man who fell into great misfortunes in old age. NE I.8: "In many actions we use friends and riches and political power as instruments." NE I.10: great events, "if they turn out ill they crush and maim happiness". In plain words: happiness is not having fun; it takes a good character, a whole life and some good luck.
+   https://classics.mit.edu/Aristotle/nicomachaen.10.x.html ; https://classics.mit.edu/Aristotle/nicomachaen.1.i.html
+
+F52. Thales, Anaxagoras and Pericles, more closely. NE VI.7 (Ross): "This is why we say Anaxagoras, Thales, and men like them have philosophic but not practical wisdom", "because it is not human goods that they seek." (Thales and Anaxagoras both studied the heavens: thales-the-first-philosopher and elements-and-atoms.) Aristotle's reason for Pericles is what he could see (F27), not his speeches (F28).
+   https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html

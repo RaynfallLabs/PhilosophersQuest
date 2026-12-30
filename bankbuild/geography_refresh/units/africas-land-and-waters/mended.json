@@ -1,0 +1,201 @@
+{
+ "2c04d3b0bb": {
+  "first": {
+   "question": "Ocean ships sailing up the Congo from the Atlantic can go no farther than the port of Matadi. Upstream of Matadi the river drops toward the coast down a staircase of some 32 rapids, falling about 270 m in 350 km from Kinshasa, and in places between the rapids its bed lies some 200 m down, deeper than any other river ever measured. What are these rapids called?",
+   "answer": "Livingstone Falls",
+   "choices": [
+    "Livingstone Falls",
+    "Boyoma Falls",
+    "Murchison Falls",
+    "Victoria Falls"
+   ],
+   "context": "Livingstone Falls runs from Malebo Pool, beside Kinshasa, down to Matadi, so a railway was built to carry goods round it; like many African rivers, the Congo tumbles over rapids not far from the sea. Boyoma Falls lies far upstream on the Congo near Kisangani, Murchison Falls is on the Nile in Uganda, and Victoria Falls is on the Zambezi."
+  },
+  "first_hash": "28f7a0c42a",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "28f7a0c42a",
+    "was": {
+     "question": "Ocean ships sailing up the Congo from the Atlantic can go no farther than the port of Matadi. Upstream of Matadi the river drops toward the coast down a staircase of some 32 rapids, falling about 270 m in 350 km from Kinshasa, and in places between the rapids its bed lies some 200 m down, deeper than any other river ever measured. What are these rapids called?",
+     "answer": "Livingstone Falls",
+     "choices": [
+      "Livingstone Falls",
+      "Boyoma Falls",
+      "Murchison Falls",
+      "Victoria Falls"
+     ],
+     "context": "Livingstone Falls runs from Malebo Pool, beside Kinshasa, down to Matadi, so a railway was built to carry goods round it; like many African rivers, the Congo tumbles over rapids not far from the sea. Boyoma Falls lies far upstream on the Congo near Kisangani, Murchison Falls is on the Nile in Uganda, and Victoria Falls is on the Zambezi."
+    },
+    "why": "Nothing in the stem pointed to the name, and Boyoma Falls is on the Congo too: the stem now tells who named the rapids and for whom."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Give the name a hook: 'Henry Stanley, who came down the river in 1877, named them for the missionary explorer he had once been sent to find in Africa.' Boyoma Falls are on the Congo too, and nothing in the stem rules them out."
+  },
+  "check": {
+   "of": "02d1b730ccf6",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Livingstone_Falls",
+    "https://en.wikipedia.org/wiki/Matadi"
+   ]
+  }
+ },
+ "c97bcb7e93": {
+  "first": {
+   "question": "One great river rises in hills only about 240 km from the Atlantic, yet it turns its back on the nearby ocean and flows north-east, deep into the interior. Only then does it swing round in a great arc to the south-east and reach the Atlantic at last, about 4,200 km from its source. Which river is it?",
+   "answer": "the Niger",
+   "choices": [
+    "the Niger",
+    "the Senegal",
+    "the Gambia",
+    "the Volta"
+   ],
+   "context": "The Niger rises in the Guinea Highlands, swings north-east into Mali to the edge of the Sahara, then bends south-east through Niger and Nigeria to its delta on the Gulf of Guinea; it is Africa's third-longest river. Its boomerang course puzzled European geographers for two centuries, and many linked it with the Nile. The Senegal and the Gambia flow west to the Atlantic, and the Volta flows south through Ghana."
+  },
+  "first_hash": "816590fe1e",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "816590fe1e",
+    "was": {
+     "question": "One great river rises in hills only about 240 km from the Atlantic, yet it turns its back on the nearby ocean and flows north-east, deep into the interior. Only then does it swing round in a great arc to the south-east and reach the Atlantic at last, about 4,200 km from its source. Which river is it?",
+     "answer": "the Niger",
+     "choices": [
+      "the Niger",
+      "the Senegal",
+      "the Gambia",
+      "the Volta"
+     ],
+     "context": "The Niger rises in the Guinea Highlands, swings north-east into Mali to the edge of the Sahara, then bends south-east through Niger and Nigeria to its delta on the Gulf of Guinea; it is Africa's third-longest river. Its boomerang course puzzled European geographers for two centuries, and many linked it with the Nile. The Senegal and the Gambia flow west to the Atlantic, and the Volta flows south through Ghana."
+    },
+    "why": "The stem never named the continent: it now says West Africa and the edge of the Sahara."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Name the continent: 'One great river of West Africa'. The stem speaks of 'the interior' without saying of what, so until the choices come the reader may as well picture South America."
+  },
+  "check": {
+   "of": "a0c35b9d3149",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://grokipedia.com/page/Niger_River"
+   ]
+  }
+ },
+ "e2256991dd": {
+  "first": {
+   "question": "Glaciers still lie on peaks more than 5,000 m high in a misty range on the border of Uganda and the Democratic Republic of the Congo, almost on the equator. Its streams run down to Lake Albert and on into the Nile, and European explorers linked it with the Mountains of the Moon, which the Greek scholar Ptolemy named as the source of the Nile. Which range is it?",
+   "answer": "the Rwenzori Mountains",
+   "choices": [
+    "the Rwenzori Mountains",
+    "the Virunga Mountains",
+    "the Simien Mountains",
+    "the Aberdare Range"
+   ],
+   "context": "The Rwenzori (also spelled Ruwenzori) rise to 5,109 m at Margherita Peak, and surveys since 1906 show their glaciers have shrunk to a small part of their old size; many scholars doubt they are Ptolemy's mountains. The Virunga are volcanoes where Rwanda, Uganda and the Congo meet, the Simien rise in northern Ethiopia, and the Aberdares form the rim of the Rift Valley north of Nairobi."
+  },
+  "first_hash": "50cd682b49",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "50cd682b49",
+    "was": {
+     "question": "Glaciers still lie on peaks more than 5,000 m high in a misty range on the border of Uganda and the Democratic Republic of the Congo, almost on the equator. Its streams run down to Lake Albert and on into the Nile, and European explorers linked it with the Mountains of the Moon, which the Greek scholar Ptolemy named as the source of the Nile. Which range is it?",
+     "answer": "the Rwenzori Mountains",
+     "choices": [
+      "the Rwenzori Mountains",
+      "the Virunga Mountains",
+      "the Simien Mountains",
+      "the Aberdare Range"
+     ],
+     "context": "The Rwenzori (also spelled Ruwenzori) rise to 5,109 m at Margherita Peak, and surveys since 1906 show their glaciers have shrunk to a small part of their old size; many scholars doubt they are Ptolemy's mountains. The Virunga are volcanoes where Rwanda, Uganda and the Congo meet, the Simien rise in northern Ethiopia, and the Aberdares form the rim of the Rift Valley north of Nairobi."
+    },
+    "why": "The Virunga are a misty range on the same border: the stem now says that these peaks are not volcanoes. The glaciers are now told of the highest peak only, as recent surveys find them."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The Virunga Mountains, known to students for the gorillas, are also a misty range on the border of Uganda and the DR Congo near the equator. Say that these peaks are not volcanoes, but a block of old rock pushed up beside the Rift Valley."
+  },
+  "check": {
+   "of": "b0beeca90d1c",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://eos.org/articles/a-new-3d-map-shows-precipitous-decline-of-ugandan-glaciers",
+    "https://en.wikipedia.org/wiki/Rwenzori_Mountains"
+   ]
+  }
+ },
+ "0ce22b1e62": {
+  "first": {
+   "question": "Each year a great river's flood spills over a flat basin, and from about September to December it spreads into a maze of lakes, channels and flooded grass some 20,000 to 30,000 square km across. In late November, at the village of Diafarabé, herders drive thousands of cattle across the water to the rich grazing. What is this floodplain called?",
+   "answer": "the Inner Niger Delta",
+   "choices": [
+    "the Inner Niger Delta",
+    "the Niger Delta",
+    "the Okavango Delta",
+    "the Sudd"
+   ],
+   "context": "The Inner Niger Delta lies in central Mali, just south of the Sahara, where Fulani herders graze the flooded grass, Bozo fishermen work its channels from canoes and farmers plant the land the water leaves. The Niger Delta is the same river's mouth on the Gulf of Guinea, the Okavango Delta lies in Botswana, and the Sudd is a vast swamp on the White Nile in South Sudan."
+  },
+  "first_hash": "0d33895174",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "0d33895174",
+    "was": {
+     "question": "Each year a great river's flood spills over a flat basin, and from about September to December it spreads into a maze of lakes, channels and flooded grass some 20,000 to 30,000 square km across. In late November, at the village of Diafarabé, herders drive thousands of cattle across the water to the rich grazing. What is this floodplain called?",
+     "answer": "the Inner Niger Delta",
+     "choices": [
+      "the Inner Niger Delta",
+      "the Niger Delta",
+      "the Okavango Delta",
+      "the Sudd"
+     ],
+     "context": "The Inner Niger Delta lies in central Mali, just south of the Sahara, where Fulani herders graze the flooded grass, Bozo fishermen work its channels from canoes and farmers plant the land the water leaves. The Niger Delta is the same river's mouth on the Gulf of Guinea, the Okavango Delta lies in Botswana, and the Sudd is a vast swamp on the White Nile in South Sudan."
+    },
+    "why": "Only a village's name said where this was, so the Sudd and the Okavango fitted: the stem now names Mali, West Africa and the Sahara, and says that Mali has no coast, which rules out the river's mouth."
+   },
+   {
+    "round": "p2",
+    "from": "540e8be7d7",
+    "was": {
+     "question": "Mali, in West Africa, has no coast, yet a great river makes a wide sheet of water there every year, just south of the Sahara. The river's flood spills over a flat basin, and from about September to December it spreads into a maze of lakes, channels and flooded grass some 20,000 to 30,000 square km across. By long custom, herders bring thousands of cattle over the water in late November to the rich grazing. What is this floodplain called?",
+     "answer": "the Inner Niger Delta",
+     "choices": [
+      "the Inner Niger Delta",
+      "the Niger Delta",
+      "the Okavango Delta",
+      "the Sudd"
+     ],
+     "context": "The Niger spreads out here in the middle of its course, hundreds of kilometers from any sea. Fulani herders graze the flooded grass, Bozo fishermen work the channels from canoes, and farmers plant the land that the water leaves. The Niger Delta is the same river's mouth, on the Gulf of Guinea. The Okavango Delta lies in Botswana, and the Sudd is a vast swamp on the White Nile in South Sudan."
+    },
+    "why": "date is one village's only"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that it is in Mali, on the southern edge of the Sahara in West Africa; as told, the Sudd, with its great river, flooded grass and cattle herders, and the Okavango fit as well."
+  },
+  "check": {
+   "of": "6b3b00f8a9e3",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ich.unesco.org/en/RL/cultural-space-of-the-yaaral-and-degal-00132",
+    "https://en.wikipedia.org/wiki/Inner_Niger_Delta"
+   ]
+  }
+ }
+}

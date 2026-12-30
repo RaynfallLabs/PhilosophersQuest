@@ -1,0 +1,153 @@
+{
+ "f6ebfe36e7": {
+  "retell": "A copper disc turns steadily between magnet poles with contacts at axle and rim leading to a current meter; I am asked how the needle behaves.",
+  "guessed": [],
+  "could_be": [
+   "it holds steady to one side, showing a steady current one way"
+  ],
+  "fits": {
+   "A current only while the disc speeds up": "no, because the disc keeps moving through the field at steady speed",
+   "One flick as it starts to turn, then nothing": "no, that is what a switched coil does, not a turning disc",
+   "Nothing, since the magnet itself never moves": "no, because the metal moves instead, the idea tested",
+   "A current, for as long as the disc spins": "could be, copper is always crossing the field"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b01"
+ },
+ "85f077699b": {
+  "retell": "Three bulbs on one battery all light, and taking out any one leaves the other two lit; I am asked how they are wired.",
+  "guessed": [],
+  "could_be": [
+   "in parallel, each on its own loop"
+  ],
+  "fits": {
+   "All three in series": "no, because one gone would put out all",
+   "All three in parallel": "could be, each has its own loop",
+   "Two in parallel, the third in series with them": "no, because taking the third out would darken the rest",
+   "Two in series, the third in parallel with them": "no, because taking one of the pair out would darken its partner"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "46b9eae5b9": {
+  "retell": "An electric car goes downhill; the driver lifts her foot and the motor now slows the car. What is the motor doing?",
+  "guessed": [],
+  "could_be": [
+   "working as a generator, turned by the wheels and charging the battery"
+  ],
+  "fits": {
+   "Working as a brake, rubbing on its own shaft": "no, because nothing in a motor rubs like that",
+   "Working as a generator, charging the battery": "could be; a motor turned from outside makes current",
+   "Working as a magnet, gripping the steel axle": "no, because a steady grip would not work so",
+   "Working as a motor, pushing back on battery power": "no, because it would waste the battery when the wheels can turn the motor themselves"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b02"
+ },
+ "d0744255b5": {
+  "retell": "A student measures the current going into a bulb and coming out of it, in one simple loop. How do the readings compare?",
+  "guessed": [],
+  "could_be": [
+   "the same, since charge is not used up",
+   "smaller after the bulb, wrongly"
+  ],
+  "fits": {
+   "Lower leaving, since the bulb uses up some current": "no, because current is not used up in one loop",
+   "Lower leaving, since some charge becomes light": "no, because charge does not turn into light; energy does",
+   "The same, since no charge is used up in the bulb": "could be",
+   "Higher leaving, since the bulb speeds the charge up": "no, because the flow is the same all round one loop"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b03"
+ },
+ "4acb975991": {
+  "retell": "Ohm said a wire's current depends on the voltage and its resistance; a reviewer mocked it and Fechner tested it; which result would have gone against Ohm?",
+  "guessed": [
+   "the rule itself, that current rises in step with the voltage and falls in step with the resistance; the stem says only that he 'tied' them"
+  ],
+  "could_be": [
+   "doubling the voltage without doubling the current, in the same wire",
+   "a longer wire carrying more current"
+  ],
+  "fits": {
+   "The same push, and more current, in a thicker wire": "no, because a thick wire has less resistance and Ohm would expect it",
+   "The same push, and more current, in a shorter wire": "no, because a short wire has less resistance and Ohm would expect it",
+   "Twice the push, and twice the current, in one wire": "no, because that is just what the rule says",
+   "The same push, and more current, in a longer wire": "could be: a longer wire resists more and ought to carry less"
+  },
+  "left_asking": "none; a longer wire resists more",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b08"
+ },
+ "54f93346d1": {
+  "retell": "Faraday has an upright magnet in mercury and a hanging wire that dips in beside it; he runs a current down the wire, through the mercury. I must say how the wire moved.",
+  "guessed": [
+   "That the wire hung loosely, free to swing"
+  ],
+  "could_be": [
+   "It circled round and round the magnet",
+   "It swung toward the magnet or away from it and stayed there",
+   "It grew hot"
+  ],
+  "fits": {
+   "It swung onto the magnet and clung to it": "no, because the push on a current is sideways to the magnet's field, not toward the magnet",
+   "It swung away from the magnet and hung there": "no, because the push is sideways and goes on, so it would not simply hang away",
+   "It twitched once, then hung still beside it": "no, because the current keeps flowing, so the push keeps up",
+   "It circled the magnet while the current ran": "yes: the sideways push carries it round and round"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b14"
+ },
+ "af0a377cef": {
+  "retell": "Faraday has two coils on one iron ring; one is joined to a battery and the other only to a current meter. When did the needle move?",
+  "guessed": [
+   "That he also disconnected the battery"
+  ],
+  "could_be": [
+   "Only at the moment when the battery was connected, and again when it was cut off",
+   "All the while the battery was on (what he may have hoped)",
+   "Never"
+  ],
+  "fits": {
+   "Never, since no wire joined the two coils": "no, because a changing magnetic field needs no wire between",
+   "All the while the battery's current flowed": "no, because a steady current makes a steady field, which drives nothing",
+   "Only as the battery was connected, not disconnected": "no, because switching off changes the field as well",
+   "Only as the battery was connected or disconnected": "yes: only a change drives a current"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b15"
+ },
+ "8a35d27174": {
+  "retell": "Two bulbs get the same voltage, and the 60-watt one is brighter because more current runs through its filament. I am asked what that says of the filament.",
+  "guessed": [
+   "Nothing: same push, more current, less resistance"
+  ],
+  "could_be": [
+   "It has less resistance",
+   "It is thicker or shorter"
+  ],
+  "fits": {
+   "It holds more charge than the dim bulb's": "no, because current is charge moving through, not charge held",
+   "It has less resistance than the dim bulb's": "could be, because the same voltage drives more current",
+   "It has more resistance than the dim bulb's": "no, because then less current would flow",
+   "It has the same resistance as the dim bulb's": "no, because then the currents would be equal"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ }
+}

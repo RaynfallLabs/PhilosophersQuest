@@ -1,0 +1,499 @@
+{
+ "7272c23804": {
+  "first": {
+   "question": "Jay Bhattacharya of Stanford, Martin Kulldorff of Harvard and Sunetra Gupta of Oxford, three professors who study health and disease, signed the Great Barrington Declaration on 4 October 2020, seven months into the COVID-19 pandemic. What did their declaration propose?",
+   "answer": "Shield the old and frail, and let the young and healthy live normally",
+   "choices": [
+    "Shield the old and frail, and let the young and healthy live normally",
+    "Let all ages live normally, so the virus would spread and burn out sooner",
+    "Keep schools shut, but open shops, offices and restaurants again",
+    "Test everyone every week, and isolate all who test positive"
+   ],
+   "context": "The authors called it 'Focused Protection': 'Those who are not vulnerable should immediately be allowed to resume life as normal', and 'Schools and universities should be open for in-person teaching', while nursing homes would use staff with acquired immunity and retired people would have groceries delivered. Critics answered in The Lancet that month that keeping large parts of the population apart for long was 'practically impossible', and that spread among the young would reach the whole population. The plan was never to let the virus run through every age alike."
+  },
+  "first_hash": "c1fc54ba4c",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c1fc54ba4c",
+    "was": {
+     "question": "Jay Bhattacharya of Stanford, Martin Kulldorff of Harvard and Sunetra Gupta of Oxford, three professors who study health and disease, signed the Great Barrington Declaration on 4 October 2020, seven months into the COVID-19 pandemic. What did their declaration propose?",
+     "answer": "Shield the old and frail, and let the young and healthy live normally",
+     "choices": [
+      "Shield the old and frail, and let the young and healthy live normally",
+      "Let all ages live normally, so the virus would spread and burn out sooner",
+      "Keep schools shut, but open shops, offices and restaurants again",
+      "Test everyone every week, and isolate all who test positive"
+     ],
+     "context": "The authors called it 'Focused Protection': 'Those who are not vulnerable should immediately be allowed to resume life as normal', and 'Schools and universities should be open for in-person teaching', while nursing homes would use staff with acquired immunity and retired people would have groceries delivered. Critics answered in The Lancet that month that keeping large parts of the population apart for long was 'practically impossible', and that spread among the young would reach the whole population. The plan was never to let the virus run through every age alike."
+    },
+    "why": "Nothing was told of what governments were doing or what the three objected to, so all four plans could be theirs. The stem now gives the closings, their two reasons and their aim, in their own words; the choices are reworked so that each is one a reader might weigh."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The state of things and their reason: 'By then most governments had closed schools and businesses for people of every age. The three wrote that this did lasting harm, and that the old were far likelier than the young to die of the disease.' As told, all four plans could be theirs."
+  },
+  "check": {
+   "of": "e75ad673bc4d",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://gbdeclaration.org/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7557300/"
+   ]
+  }
+ },
+ "7cb537d630": {
+  "first": {
+   "question": "Francis Collins, director of the National Institutes of Health (NIH), judged the Great Barrington Declaration dangerous, as did the scientists who warned in The Lancet that its plan would overwhelm health care. On 8 October 2020 he emailed Anthony Fauci about the declaration, and the email became public in December 2021 through a public-records request. What did the email call for?",
+   "answer": "A quick and devastating published take down of its premises",
+   "choices": [
+    "A quick and devastating published take down of its premises",
+    "A swift public debate between its authors and the agency's own experts",
+    "A formal complaint to the universities that employed its three authors",
+    "An urgent study of its plan by a panel of the agency's own scientists"
+   ],
+   "context": "The email called the declaration's authors 'three fringe epidemiologists', and Fauci answered the same night with an article from Wired that he said 'debunks' it. Collins, who later said he had been 'deeply worried' and believed the plan would cost lives, called the three 'very distinguished' in 2023 and said, 'I regret that I used some terminology that I probably shouldn't', while holding that the plan had been dangerous. The emails were released to the American Institute for Economic Research, which had hosted the declaration's signing."
+  },
+  "first_hash": "5aff379634",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "5aff379634",
+    "was": {
+     "question": "Francis Collins, director of the National Institutes of Health (NIH), judged the Great Barrington Declaration dangerous, as did the scientists who warned in The Lancet that its plan would overwhelm health care. On 8 October 2020 he emailed Anthony Fauci about the declaration, and the email became public in December 2021 through a public-records request. What did the email call for?",
+     "answer": "A quick and devastating published take down of its premises",
+     "choices": [
+      "A quick and devastating published take down of its premises",
+      "A swift public debate between its authors and the agency's own experts",
+      "A formal complaint to the universities that employed its three authors",
+      "An urgent study of its plan by a panel of the agency's own scientists"
+     ],
+     "context": "The email called the declaration's authors 'three fringe epidemiologists', and Fauci answered the same night with an article from Wired that he said 'debunks' it. Collins, who later said he had been 'deeply worried' and believed the plan would cost lives, called the three 'very distinguished' in 2023 and said, 'I regret that I used some terminology that I probably shouldn't', while holding that the plan had been dangerous. The emails were released to the American Institute for Economic Research, which had hosted the declaration's signing."
+    },
+    "why": "The key was the wording of one email that nobody is taught. The stem now quotes the wording, says who Fauci was and what he sent back, and asks what the words meant; \"published\" and \"devastating\" shut out a removal, an open study and a debate. Key reworded."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The key is the wording of one email that no class teaches, and a debate, a study or a complaint fits the stem as well. Tell what the declaration proposed, who Fauci was, and what the email said, and ask something that follows, such as what a scientist who disagrees with a plan owes to the people who wrote it."
+  },
+  "check": {
+   "of": "3d78136ed14e",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://storage.courtlistener.com/recap/gov.uscourts.lawd.189520/gov.uscourts.lawd.189520.45.3.pdf",
+    "https://thedailyeconomy.org/article/fauci-emails-and-some-alleged-science/"
+   ],
+   "note": "The quotations from Collins agree with the text sworn to in the court record. The accounts of Fauci's reply differ on what the piece \"debunks\" (\"this theory\" or \"[the GBD]\"), so it is right to quote the one word only."
+  }
+ },
+ "57d4be5fc2": {
+  "first": {
+   "question": "The National Assessment of Educational Progress (NAEP), a test given to samples of American pupils, showed in 2022 the largest falls in math scores at grades 4 and 8 since its math test began in 1990. Thomas Kane of Harvard and Sean Reardon of Stanford matched local test results to how long each school district had taught remotely in 2020-21. What did they report?",
+   "answer": "Districts remote for longer lost more; in-person ones lost too",
+   "choices": [
+    "Districts remote for longer lost more; in-person ones lost too",
+    "Only districts remote for long lost ground; in-person ones held",
+    "Districts remote for longer lost no more than in-person ones",
+    "Districts remote for longer lost less, as parents helped at home"
+   ],
+   "context": "Losses were greater where districts stayed online longer, though many districts back in person lost ground too, and the poorest quarter of schools lost about two-thirds of a year in math. The researchers warned that they could not fully separate remote schooling from other ways those districts differed, and Kane said remote learning was not the only thing driving the losses; a study he co-wrote in May 2022 had called remote instruction 'a primary driver' of the widening gaps between rich and poor schools. Officials who first closed schools in 2020 acted as a precaution, citing influenza models in which the young drive the spread and worry for teachers and families, while the new disease's risks to children were still unknown."
+  },
+  "first_hash": "cca042563e",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "cca042563e",
+    "was": {
+     "question": "The National Assessment of Educational Progress (NAEP), a test given to samples of American pupils, showed in 2022 the largest falls in math scores at grades 4 and 8 since its math test began in 1990. Thomas Kane of Harvard and Sean Reardon of Stanford matched local test results to how long each school district had taught remotely in 2020-21. What did they report?",
+     "answer": "Districts remote for longer lost more; in-person ones lost too",
+     "choices": [
+      "Districts remote for longer lost more; in-person ones lost too",
+      "Only districts remote for long lost ground; in-person ones held",
+      "Districts remote for longer lost no more than in-person ones",
+      "Districts remote for longer lost less, as parents helped at home"
+     ],
+     "context": "Losses were greater where districts stayed online longer, though many districts back in person lost ground too, and the poorest quarter of schools lost about two-thirds of a year in math. The researchers warned that they could not fully separate remote schooling from other ways those districts differed, and Kane said remote learning was not the only thing driving the losses; a study he co-wrote in May 2022 had called remote instruction 'a primary driver' of the widening gaps between rich and poor schools. Officials who first closed schools in 2020 acted as a precaution, citing influenza models in which the young drive the spread and worry for teachers and families, while the new disease's risks to children were still unknown."
+    },
+    "why": "Whether in-person districts held or fell could not be reasoned out. Both findings are now told and the question asks what they show together; each wrong choice is contradicted by one of them. The spring of 2020, when nearly all schools shut, is told so that the claim is only about the year that was measured. New key, which the card now teaches."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four findings fit the stem; it cannot be reasoned out whether in-person districts held or fell. Give the finding (the longer a district taught remotely in the pandemic, the more its scores fell, yet districts that stayed in person fell too) and ask what it shows: that remote teaching cannot be the whole cause."
+  },
+  "check": {
+   "of": "d4fcfa462829",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ed.stanford.edu/news/new-research-details-pandemic-s-variable-impact-us-school-districts?print=all",
+    "https://www.chalkbeat.org/2022/10/28/23429271/learning-loss-remote-learning-high-poverty-schools-harvard-stanford-research/",
+    "https://www.nber.org/papers/w30010"
+   ]
+  }
+ },
+ "9b419f6e6c": {
+  "first": {
+   "question": "Scientists writing in The Lancet in October 2020 said there was 'no evidence for lasting protective immunity' after infection with COVID-19. The COVID-19 Forecasting Team pooled 65 studies from 19 countries in The Lancet in 2023 to measure what protection, if any, a past infection gave over the months that followed. How did that protection stand 40 weeks on?",
+   "answer": "Still high against severe illness, but falling against catching it again",
+   "choices": [
+    "Still high against severe illness, but falling against catching it again",
+    "Falling against severe illness, as fast as against catching it again",
+    "Still high against severe illness, but gone against catching it again",
+    "Gone against severe illness, and gone against catching it again"
+   ],
+   "context": "At 40 weeks, protection against severe illness was still 90.2 percent for the earlier forms and 88.9 percent for omicron BA.1, while protection against catching BA.1 again had fallen to 36.1 percent; protection against catching it again waned for every form studied, and faster for BA.1 than for the earlier ones. Thucydides saw the same pattern in the plague of Athens in 430 BC: those who had recovered nursed the sick without fear, 'for the same man was never attacked twice—never at least fatally.' In 2020, with the disease less than a year old, too little time had passed to measure lasting protection; by 2023 there were years of data."
+  },
+  "first_hash": "3a97dc84db",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "3a97dc84db",
+    "was": {
+     "question": "Scientists writing in The Lancet in October 2020 said there was 'no evidence for lasting protective immunity' after infection with COVID-19. The COVID-19 Forecasting Team pooled 65 studies from 19 countries in The Lancet in 2023 to measure what protection, if any, a past infection gave over the months that followed. How did that protection stand 40 weeks on?",
+     "answer": "Still high against severe illness, but falling against catching it again",
+     "choices": [
+      "Still high against severe illness, but falling against catching it again",
+      "Falling against severe illness, as fast as against catching it again",
+      "Still high against severe illness, but gone against catching it again",
+      "Gone against severe illness, and gone against catching it again"
+     ],
+     "context": "At 40 weeks, protection against severe illness was still 90.2 percent for the earlier forms and 88.9 percent for omicron BA.1, while protection against catching BA.1 again had fallen to 36.1 percent; protection against catching it again waned for every form studied, and faster for BA.1 than for the earlier ones. Thucydides saw the same pattern in the plague of Athens in 430 BC: those who had recovered nursed the sick without fear, 'for the same man was never attacked twice—never at least fatally.' In 2020, with the disease less than a year old, too little time had passed to measure lasting protection; by 2023 there were years of data."
+    },
+    "why": "Falling and gone could not be told apart, and the stem did not say protection against what. It now sets out the two measures, settles the first, and gives the ancient line that the second came close to, from which the answer follows. Key shortened to the half that is asked."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the team measured two things, catching it again and falling gravely ill, and give a figure, such as how much less likely the once infected were to catch it again at 40 weeks. As told, 'gone' and 'falling' cannot be told apart. A better question gives both figures and asks why protection against grave illness outlasts protection against catching it."
+  },
+  "check": {
+   "of": "831f25c91895",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998097/",
+    "https://ideas.repec.org/a/nat/nature/v639y2025i8056d10.1038_s41586-024-08511-9.html",
+    "https://sourcebooks.web.fordham.edu/ancient/thuc-plague.asp"
+   ]
+  }
+ },
+ "67d6501a44": {
+  "first": {
+   "question": "Jay Bhattacharya, a Stanford professor of medicine and one of the three authors of the Great Barrington Declaration, was nominated in November 2024 to head a federal body. The US Senate confirmed him on 25 March 2025, and he took office on 1 April. Which body did he then lead?",
+   "answer": "The National Institutes of Health",
+   "choices": [
+    "The National Institutes of Health",
+    "The Food and Drug Administration",
+    "The National Science Foundation",
+    "The Department of Health and Human Services"
+   ],
+   "context": "He became the 18th director of the National Institutes of Health, the main US government agency for medical research, with a budget of about 47 billion dollars in 2024. In February 2026 Bhattacharya was also made acting head of the Centers for Disease Control and Prevention."
+  },
+  "first_hash": "48f6ac563c",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "48f6ac563c",
+    "was": {
+     "question": "Jay Bhattacharya, a Stanford professor of medicine and one of the three authors of the Great Barrington Declaration, was nominated in November 2024 to head a federal body. The US Senate confirmed him on 25 March 2025, and he took office on 1 April. Which body did he then lead?",
+     "answer": "The National Institutes of Health",
+     "choices": [
+      "The National Institutes of Health",
+      "The Food and Drug Administration",
+      "The National Science Foundation",
+      "The Department of Health and Human Services"
+     ],
+     "context": "He became the 18th director of the National Institutes of Health, the main US government agency for medical research, with a budget of about 47 billion dollars in 2024. In February 2026 Bhattacharya was also made acting head of the Centers for Disease Control and Prevention."
+    },
+    "why": "The Food and Drug Administration fitted every word. The stem now says what the declaration was and what the body does and does not do, which rules out the other three. The context brings the acting CDC post up to date (it ended in August 2026)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what the declaration was (an October 2020 call to end lockdowns and shield the old) and what the body does: it pays for most of the country's medical research. As it stands the Food and Drug Administration fits every word."
+  },
+  "check": {
+   "of": "a001ae2ef76a",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jay_Bhattacharya",
+    "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/",
+    "https://grokipedia.com/page/National_Institutes_of_Health"
+   ]
+  }
+ },
+ "998056a4f5": {
+  "first": {
+   "question": "Tom Jefferson and his colleagues pooled randomized trials for a Cochrane review in January 2023 and concluded that wearing masks in the community 'probably makes little or no difference' to flu-like or COVID-like illness. In March, Karla Soares-Weiser, Cochrane's editor-in-chief, called the reading 'masks don't work' inaccurate and misleading. What did she say the trials had really tested?",
+   "answer": "Whether urging people to wear masks slowed the spread",
+   "choices": [
+    "Whether urging people to wear masks slowed the spread",
+    "Whether a mask protects the one person who wears it",
+    "Whether a mask keeps its wearer from passing illness on",
+    "Whether masks slowed the spread as well as staying home did"
+   ],
+   "context": "The trials compared groups offered masks and urged to wear them with groups that were not, whoever in each group actually wore one: in the largest, 42.3 percent of the mask group wore one, against 13.3 percent of the others. Such a trial measures what urging masks achieves among real people, not what a mask does on a face that wears it; Soares-Weiser called the results 'inconclusive', and said the review could not answer whether wearing a mask itself lowers a person's risk of catching or spreading illness. The review's authors wrote that the low adherence 'hampers drawing firm conclusions', and that large, well-designed trials were still needed."
+  },
+  "first_hash": "a9796ecb6c",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "a9796ecb6c",
+    "was": {
+     "question": "Tom Jefferson and his colleagues pooled randomized trials for a Cochrane review in January 2023 and concluded that wearing masks in the community 'probably makes little or no difference' to flu-like or COVID-like illness. In March, Karla Soares-Weiser, Cochrane's editor-in-chief, called the reading 'masks don't work' inaccurate and misleading. What did she say the trials had really tested?",
+     "answer": "Whether urging people to wear masks slowed the spread",
+     "choices": [
+      "Whether urging people to wear masks slowed the spread",
+      "Whether a mask protects the one person who wears it",
+      "Whether a mask keeps its wearer from passing illness on",
+      "Whether masks slowed the spread as well as staying home did"
+     ],
+     "context": "The trials compared groups offered masks and urged to wear them with groups that were not, whoever in each group actually wore one: in the largest, 42.3 percent of the mask group wore one, against 13.3 percent of the others. Such a trial measures what urging masks achieves among real people, not what a mask does on a face that wears it; Soares-Weiser called the results 'inconclusive', and said the review could not answer whether wearing a mask itself lowers a person's risk of catching or spreading illness. The review's authors wrote that the low adherence 'hampers drawing firm conclusions', and that large, well-designed trials were still needed."
+    },
+    "why": "The stem never said what Cochrane is or what the trials did. It now tells how the groups were made and counted and how many wore masks, so a reader can work out what such a trial can and cannot test."
+   },
+   {
+    "round": "m1",
+    "from": "998056a4f5",
+    "was": {
+     "question": "Cochrane is a British nonprofit that sums up the results of medical trials. In January 2023 Tom Jefferson and his colleagues pooled trials of masks for a Cochrane review. In most of these trials one group of people was given masks and encouraged to wear them, and another group went on as usual. The scientists then compared how many fell ill in the whole of each group, those who wore masks and those who did not. In the largest trial 42 percent of the first group wore masks properly, and so did 13 percent of the second. The review concluded that wearing masks in the community \"probably makes little or no difference\" to sickness such as flu and COVID-19. Karla Soares-Weiser, Cochrane's editor-in-chief, said that to read this as \"masks don't work\" was inaccurate and misleading. What did she say the trials had really tested?",
+     "answer": "Whether urging people to wear masks slowed the spread",
+     "choices": [
+      "Whether urging people to wear masks slowed the spread",
+      "Whether a mask protects the one person who wears it",
+      "Whether a mask keeps its wearer from passing illness on",
+      "Whether masks slowed the spread as well as staying home did"
+     ],
+     "context": "A trial that counts everyone in a group, masked or not, measures what giving out masks and urging their use achieves among real people. It does not measure what a mask does on a face that wears it. Soares-Weiser called the results \"inconclusive\" and said that the review could not answer whether wearing a mask itself lowers a person's risk of catching or spreading illness. The review's authors wrote that the low use of masks in the trials \"hampers drawing firm conclusions,\" and that large, well-designed trials were still needed."
+    },
+    "why": "authors gave three reasons; 2024"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Nothing in the stem tells me what the trials did. Say that Cochrane is a group that sums up medical trials, that in most of these trials one group was asked or given masks to wear and the other was not, and that many who were asked did not keep them on."
+  },
+  "check": {
+   "of": "0e5aa7c192dd",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.cochrane.org/news/statement-physical-interventions-interrupt-or-reduce-spread-respiratory-viruses-review",
+    "https://pubmed.ncbi.nlm.nih.gov/36715243/"
+   ]
+  }
+ },
+ "96b2cbeed2": {
+  "first": {
+   "question": "Jonas Herby, Lars Jonung and Steve Hanke, three economists, pooled the studies that measured COVID-19 deaths under the lockdowns of spring 2020 in Europe and the United States. Their working paper of January 2022 put the cut in deaths at 0.2 percent; their revised version, which became a book in 2023, put it at 3.2 percent. What did those percentages compare?",
+   "answer": "Deaths under strict rules with deaths under lighter ones",
+   "choices": [
+    "Deaths under strict rules with deaths under lighter ones",
+    "Deaths under strict rules with deaths under no rules at all",
+    "Deaths counted in 2020 with deaths that models had forecast",
+    "Deaths from COVID-19 with deaths caused by the rules"
+   ],
+   "context": "The figures set stricter, legally required rules against lighter, more voluntary ones such as Sweden's, not against doing nothing, and the authors gave people's own voluntary caution 'a significant role' in the fall in deaths. Critics such as Seth Flaxman of Oxford objected that the review left out every study built on the science of how disease spreads, and Samir Bhatt of Imperial College that it counted even a single compulsory rule as a lockdown. The economist David Paton answered that leaving out modeling studies was 'not controversial'."
+  },
+  "first_hash": "ee493f5f4c",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "ee493f5f4c",
+    "was": {
+     "question": "Jonas Herby, Lars Jonung and Steve Hanke, three economists, pooled the studies that measured COVID-19 deaths under the lockdowns of spring 2020 in Europe and the United States. Their working paper of January 2022 put the cut in deaths at 0.2 percent; their revised version, which became a book in 2023, put it at 3.2 percent. What did those percentages compare?",
+     "answer": "Deaths under strict rules with deaths under lighter ones",
+     "choices": [
+      "Deaths under strict rules with deaths under lighter ones",
+      "Deaths under strict rules with deaths under no rules at all",
+      "Deaths counted in 2020 with deaths that models had forecast",
+      "Deaths from COVID-19 with deaths caused by the rules"
+     ],
+     "context": "The figures set stricter, legally required rules against lighter, more voluntary ones such as Sweden's, not against doing nothing, and the authors gave people's own voluntary caution 'a significant role' in the fall in deaths. Critics such as Seth Flaxman of Oxford objected that the review left out every study built on the science of how disease spreads, and Samir Bhatt of Imperial College that it counted even a single compulsory rule as a lockdown. The economist David Paton answered that leaving out modeling studies was 'not controversial'."
+    },
+    "why": "The stem never said what the cut was measured against, and it read most simply as against no rules at all. It now says, in the authors' own words, that virtually every country had some lockdown, and that studies resting on a forecast were left out."
+   },
+   {
+    "round": "m1",
+    "from": "3638304fab",
+    "was": {
+     "question": "Jonas Herby, Lars Jonung and Steve Hanke, three economists, pooled studies of the lockdowns of spring 2020 in Europe and the United States, to see how far they had cut deaths from COVID-19. The three left out every study that set the deaths beside a computer model's forecast. They could hardly measure against countries that had ordered nothing, for \"virtually all countries,\" they wrote, had put some kind of lockdown in place. Their working paper of January 2022 put the cut in deaths at 0.2 percent. A revised version, which became a book in 2023, put it at 3.2 percent. What did those percentages compare?",
+     "answer": "Deaths under strict rules with deaths under lighter ones",
+     "choices": [
+      "Deaths under strict rules with deaths under lighter ones",
+      "Deaths under strict rules with deaths under no rules at all",
+      "Deaths counted in 2020 with deaths that models had forecast",
+      "Deaths from COVID-19 with deaths caused by the rules"
+     ],
+     "context": "The figures set the average lockdown against the lightest, which the authors defined as a policy that rested on recommendations alone, much as Sweden's did. They stressed that the result \"does not imply that lockdowns do not work,\" only that the lightest had done nearly as well as the stricter ones, and they gave people's own voluntary caution \"a significant role\" in the fall in deaths. Critics such as Seth Flaxman of Oxford objected that the review left out every study built on the science of how disease spreads, and Samir Bhatt of Imperial College that it counted even a single compulsory rule as a lockdown. The economist David Paton answered that leaving out modeling studies was \"not controversial.\""
+    },
+    "why": "same words as the card"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "The stem never says what the cut was measured against, and 'the cut in deaths under the lockdowns' reads most simply as against no rules at all. Say that nearly every one of these places had at least some advice or rules, so that there was hardly a place with none to measure by."
+  },
+  "check": {
+   "of": "5c444910ce11",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://mpra.ub.uni-muenchen.de/113732/1/MPRA_paper_113732.pdf",
+    "https://iea.org.uk/wp-content/uploads/2023/06/Perspectives-_1_Did-lockdowns-work__June_web.pdf"
+   ]
+  }
+ },
+ "214a744ed4": {
+  "first": {
+   "question": "The FBI judged a laboratory accident the likelier origin of COVID-19, with moderate confidence, as its director said in February 2023; the US Department of Energy, in a view reported that month, agreed with low confidence. Four other US intelligence agencies and the National Intelligence Council leaned toward a jump from animals, also with low confidence, and the question is still open. What did the Central Intelligence Agency (CIA) conclude in January 2025?",
+   "answer": "A lab accident was likelier, held with low confidence",
+   "choices": [
+    "A lab accident was likelier, held with low confidence",
+    "A jump from animals was likelier, held with low confidence",
+    "A lab accident was likelier, held with moderate confidence",
+    "A jump from animals was likelier, held with moderate confidence"
+   ],
+   "context": "The CIA judged a research-related origin more likely but said, 'We have low confidence in this judgment', and that both a laboratory and a natural origin 'remain plausible'; it had looked again at existing intelligence, not new evidence, and had been unable to choose between the two in 2021 and in 2023. Twenty-seven public-health scientists had condemned 'conspiracy theories suggesting that COVID-19 does not have a natural origin' in The Lancet in February 2020, when about three in four new human diseases were known to come from animals. In a 2024 survey of 168 experts, the average estimate was 77 percent for a natural origin."
+  },
+  "first_hash": "4ea65d608c",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "4ea65d608c",
+    "was": {
+     "question": "The FBI judged a laboratory accident the likelier origin of COVID-19, with moderate confidence, as its director said in February 2023; the US Department of Energy, in a view reported that month, agreed with low confidence. Four other US intelligence agencies and the National Intelligence Council leaned toward a jump from animals, also with low confidence, and the question is still open. What did the Central Intelligence Agency (CIA) conclude in January 2025?",
+     "answer": "A lab accident was likelier, held with low confidence",
+     "choices": [
+      "A lab accident was likelier, held with low confidence",
+      "A jump from animals was likelier, held with low confidence",
+      "A lab accident was likelier, held with moderate confidence",
+      "A jump from animals was likelier, held with moderate confidence"
+     ],
+     "context": "The CIA judged a research-related origin more likely but said, 'We have low confidence in this judgment', and that both a laboratory and a natural origin 'remain plausible'; it had looked again at existing intelligence, not new evidence, and had been unable to choose between the two in 2021 and in 2023. Twenty-seven public-health scientists had condemned 'conspiracy theories suggesting that COVID-19 does not have a natural origin' in The Lancet in February 2020, when about three in four new human diseases were known to come from animals. In a 2024 survey of 168 experts, the average estimate was 77 percent for a natural origin."
+    },
+    "why": "All four choices fitted, and which way and how surely was one month's news. The stem now gives the CIA's finding, its low confidence and what it rested on, and asks what \"low confidence\" tells a reader. New key; the card teaches it. Each wrong choice is shut out by the stem: likelier, its own finding, nothing new."
+   },
+   {
+    "round": "m1",
+    "from": "214a744ed4",
+    "was": {
+     "question": "Nobody has yet settled where COVID-19 came from. The disease may have jumped to people from animals, or it may have come from an accident in a laboratory, and the intelligence agencies of the United States have leaned different ways. The Central Intelligence Agency (CIA) had taken neither side. In January 2025 it judged that an origin tied to research, such as a laboratory accident, was more likely than a natural one. It had no new reports to go on; it had looked again at those it already held. It added that both origins \"remain plausible,\" and it said, \"We have low confidence in this judgment.\" What do the words \"low confidence\" tell a reader?",
+     "answer": "That the evidence behind it was thin or unclear",
+     "choices": [
+      "That the evidence behind it was thin or unclear",
+      "That an accident in a laboratory was possible but unlikely",
+      "That the CIA doubted what the other agencies had found",
+      "That new evidence had come in and was not yet checked"
+     ],
+     "context": "An intelligence agency says two things in a finding like this: which answer it holds more likely, and how far the evidence can be trusted to bear it. \"Low confidence\" generally means that the reports are too few, too broken up or too doubtful for a firm conclusion. On the same question the FBI had judged a laboratory accident the likelier origin with moderate confidence and the US Department of Energy with low confidence, while four other agencies and the National Intelligence Council had leaned toward a jump from animals, also with low confidence. In a 2024 survey of 168 experts, the average estimate was 77 percent for a natural origin."
+    },
+    "why": "the date, as framing asks"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "All four choices fit the stem, and low or moderate is a detail of one month's news that no class teaches and nothing here points to. Give the CIA's finding and its low confidence in the stem and ask what 'low confidence' tells a reader, or let the choices differ only in kind (lab, animals, undecided) with a clue such as that it moved from having taken no side."
+  },
+  "check": {
+   "of": "18a0e0385ea1",
+   "round": "k4",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gpb.org/news/2023/02/28/wray-publicly-comments-on-the-fbis-position-on-covids-origins-adding-political-fire"
+   ]
+  }
+ },
+ "764087c125": {
+  "first": {
+   "question": "Anna Eva Hallin and her colleagues compared the reading tests of 97,073 Swedish pupils in grades 1 to 3, from before and during the pandemic, while Sweden's primary schools stayed open. In the Netherlands, where schools shut for eight weeks in 2020, Per Engzell's team had measured a loss of about a fifth of a school year. What did the Swedish team find?",
+   "answer": "Reading was no worse during the pandemic than before",
+   "choices": [
+    "Reading was no worse during the pandemic than before",
+    "Reading fell by about a fifth of a year, as in the Netherlands",
+    "Reading held up, except among pupils from poorer homes",
+    "Reading fell, but only among the youngest, in grade 1"
+   ],
+   "context": "Word reading and understanding were no lower than before, the share of weak readers did not grow, and pupils from poorer homes were not hit harder, so the authors concluded that open schools had served Sweden's young pupils well. In the Netherlands the loss had been up to 60 percent larger among pupils from less-educated homes. Open doors did not mean no disruption: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall Sweden's schools agency laid partly on the pandemic: sickness absence and short closures had disrupted teaching for two months or more in about one school in three."
+  },
+  "first_hash": "c7058f90bd",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c7058f90bd",
+    "was": {
+     "question": "Anna Eva Hallin and her colleagues compared the reading tests of 97,073 Swedish pupils in grades 1 to 3, from before and during the pandemic, while Sweden's primary schools stayed open. In the Netherlands, where schools shut for eight weeks in 2020, Per Engzell's team had measured a loss of about a fifth of a school year. What did the Swedish team find?",
+     "answer": "Reading was no worse during the pandemic than before",
+     "choices": [
+      "Reading was no worse during the pandemic than before",
+      "Reading fell by about a fifth of a year, as in the Netherlands",
+      "Reading held up, except among pupils from poorer homes",
+      "Reading fell, but only among the youngest, in grade 1"
+     ],
+     "context": "Word reading and understanding were no lower than before, the share of weak readers did not grow, and pupils from poorer homes were not hit harder, so the authors concluded that open schools had served Sweden's young pupils well. In the Netherlands the loss had been up to 60 percent larger among pupils from less-educated homes. Open doors did not mean no disruption: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall Sweden's schools agency laid partly on the pandemic: sickness absence and short closures had disrupted teaching for two months or more in about one school in three."
+    },
+    "why": "Any of the four could have been the finding. Both findings are now told, with how each was measured, and the question asks what they suggest together; each wrong choice is contradicted by one study or by the way pupils were compared. New key."
+   },
+   {
+    "round": "m1",
+    "from": "e1ec19fd6b",
+    "was": {
+     "question": "Sweden kept its primary schools open when the COVID-19 pandemic came in 2020. Anna Eva Hallin and her colleagues compared the reading tests of 97,073 pupils there, in grades 1 to 3, from before and during the pandemic, and found that reading was no worse than before. In the Netherlands schools shut for eight weeks that spring. Per Engzell's team compared the progress of primary pupils there with that of pupils in the three years before, and found them behind by about a fifth of a school year. What do the two studies suggest when they are set side by side?",
+     "answer": "Closed schools, not the pandemic alone, set pupils back",
+     "choices": [
+      "Closed schools, not the pandemic alone, set pupils back",
+      "Pupils fell behind whether their schools closed or not",
+      "Pupils learned as much at home as they did at school",
+      "Swedish schools taught reading better than Dutch ones"
+     ],
+     "context": "The virus reached both countries, but the loss showed where the schools had shut, and each team measured pupils against earlier pupils of the same country. Hallin's team concluded that open schools had served Sweden's young pupils well, those from poorer homes included; the Dutch loss had been up to 60 percent larger among pupils from less-educated homes. Two studies with different tests can suggest a cause but not prove it. Open doors did not mean no disruption, either: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall that Sweden's schools agency blamed partly on sickness and short closings, which had upset teaching for two months or more in about one school in three."
+    },
+    "why": "says what was tested"
+   },
+   {
+    "round": "m1",
+    "from": "2ba155a6c9",
+    "was": {
+     "question": "Sweden kept its primary schools open when the COVID-19 pandemic came in 2020. Anna Eva Hallin and her colleagues compared the reading tests of 97,073 pupils there, in grades 1 to 3, from before and during the pandemic, and found that reading was no worse than before. In the Netherlands schools shut for eight weeks that spring. Per Engzell's team compared the progress of primary pupils there in math, spelling and reading with that of pupils in the three years before, and found them behind by about a fifth of a school year. What do the two studies suggest when they are set side by side?",
+     "answer": "Closed schools, not the pandemic alone, set pupils back",
+     "choices": [
+      "Closed schools, not the pandemic alone, set pupils back",
+      "Pupils fell behind whether their schools closed or not",
+      "Pupils learned as much at home as they did at school",
+      "Swedish schools taught reading better than Dutch ones"
+     ],
+     "context": "The virus reached both countries, but the loss showed where the schools had shut, and each team measured pupils against earlier pupils of the same country. Hallin's team concluded that open schools had served Sweden's young pupils well, those from poorer homes included; the Dutch loss had been up to 60 percent larger among pupils from less-educated homes. Two studies with different tests can suggest a cause but not prove it. Open doors did not mean no disruption, either: Swedish 4th-graders read less well in an international study of 2021 than in 2016, a fall that Sweden's schools agency blamed partly on sickness and short closings, which had upset teaching for two months or more in about one school in three."
+    },
+    "why": "\"Per\" reads as \"according to\""
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the team also looked at each grade and at pupils whose parents had little schooling, and found them all alike; or ask what the two studies side by side suggest about closing schools. As told, 'except among pupils from poorer homes' and 'only in grade 1' fit the stem, and only the paper itself could rule them out."
+  },
+  "check": {
+   "of": "cb72dbe0c5eb",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8092566",
+    "https://ideas.repec.org/a/nas/journl/v118y2021pe2022376118.html"
+   ]
+  }
+ }
+}

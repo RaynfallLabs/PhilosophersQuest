@@ -1,0 +1,190 @@
+{
+ "3f8e1cd100": {
+  "first": {
+   "question": "Tigers once roamed the forests and grasslands of Asia, about 100,000 of them in the wild at the start of the 1900s. Since then poachers and the cutting of their forests have taken a heavy toll. About how many tigers lived in the wild in 2025?",
+   "answer": "Only a few thousand",
+   "choices": [
+    "Only a few hundred",
+    "Only a few thousand",
+    "About twenty thousand",
+    "About fifty thousand"
+   ],
+   "context": "A 2025 count found about 5,700 tigers in the wild. Their numbers have been rising since 2010, when only about 3,200 were left, as countries guard tigers and their forests, but tigers have lost more than nine-tenths of their old range, and poachers still kill them for their skins and bones."
+  },
+  "first_hash": "2ab7614bf9",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "2ab7614bf9",
+    "was": {
+     "question": "Tigers once roamed the forests and grasslands of Asia, about 100,000 of them in the wild at the start of the 1900s. Since then poachers and the cutting of their forests have taken a heavy toll. About how many tigers lived in the wild in 2025?",
+     "answer": "Only a few thousand",
+     "choices": [
+      "Only a few hundred",
+      "Only a few thousand",
+      "About twenty thousand",
+      "About fifty thousand"
+     ],
+     "context": "A 2025 count found about 5,700 tigers in the wild. Their numbers have been rising since 2010, when only about 3,200 were left, as countries guard tigers and their forests, but tigers have lost more than nine-tenths of their old range, and poachers still kill them for their skins and bones."
+    },
+    "why": "'A heavy toll' could mean any of the numbers; the numbers are now told and the question asks what turned them round (key changed)."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'A heavy toll' could mean a few hundred left, or twenty thousand. Say how heavy: more than nine in every ten were gone, and that guarding them has lately let the number rise a little."
+  },
+  "check": {
+   "of": "a075bed5f3cb",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "note": "'Better counting explains part of that rise' is right and honest. The IUCN and Panthera say it of the rise between the 2015 and 2022 assessments, and Panthera gives counting the larger share there; the Living Planet Report 2026 credits patrols, protected land and monitoring for 2010 to 2025.",
+   "sources": [
+    "https://www.natureworldnews.com/articles/73504/20261009/wild-tigers-rebounded-more-70-since-2010-even-monitored-wildlife-populations-fell-average-73.htm",
+    "https://www.npr.org/2022/07/23/1113186725/tigers-population-numbers-endangered-species",
+    "https://www.wwf.org.uk/node/50076"
+   ]
+  }
+ },
+ "1f73ae580c": {
+  "first": {
+   "question": "Passenger pigeons crossed North America in the 1800s in flocks of billions, so many that a single flock could take hours to pass overhead. What became of the passenger pigeon?",
+   "answer": "It has died out, every last one",
+   "choices": [
+    "It survives only in a few zoos",
+    "It has died out, every last one",
+    "It moved north into Canada",
+    "It became today's city pigeon"
+   ],
+   "context": "The passenger pigeon is extinct. Hunters killed millions for cheap meat while its forests were cut down, and the last one, a bird named Martha, died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
+  },
+  "first_hash": "738b0d51c5",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "738b0d51c5",
+    "was": {
+     "question": "Passenger pigeons crossed North America in the 1800s in flocks of billions, so many that a single flock could take hours to pass overhead. What became of the passenger pigeon?",
+     "answer": "It has died out, every last one",
+     "choices": [
+      "It survives only in a few zoos",
+      "It has died out, every last one",
+      "It moved north into Canada",
+      "It became today's city pigeon"
+     ],
+     "context": "The passenger pigeon is extinct. Hunters killed millions for cheap meat while its forests were cut down, and the last one, a bird named Martha, died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
+    },
+    "why": "The answer only raised 'how, and who did it?'; the stem now tells it, and the lone female shuts out the zoo choices."
+   },
+   {
+    "round": "p2",
+    "from": "ed458c87a2",
+    "was": {
+     "question": "Passenger pigeons flew over North America in the 1800s in flocks so big that one flock could take hours to pass. Hunters killed them by the million for cheap meat, and people cut down their forests. By the end of 1910 only a single bird was alive, a female in a zoo. What became of the passenger pigeon?",
+     "answer": "It has died out, every last one",
+     "choices": [
+      "It has died out, every last one",
+      "It survives only in a few zoos",
+      "Zoos bred it and set it free again",
+      "It became today's city pigeon"
+     ],
+     "context": "The passenger pigeon is extinct. The last one, named Martha, had no mate left, and she died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
+    },
+    "why": "Sources say last known bird"
+   },
+   {
+    "round": "p3",
+    "from": "1f73ae580c",
+    "was": {
+     "question": "Passenger pigeons flew over North America in the 1800s in flocks so big that one flock could take hours to pass. Hunters killed them by the million for cheap meat, and people cut down their forests. By the end of 1910 only a single bird was known to be alive, a female in a zoo. What became of the passenger pigeon?",
+     "answer": "It has died out, every last one",
+     "choices": [
+      "It has died out, every last one",
+      "It survives only in a few zoos",
+      "Zoos bred it and set it free again",
+      "It became today's city pigeon"
+     ],
+     "context": "The passenger pigeon is extinct. The last one, named Martha, had no mate left, and she died at the Cincinnati Zoo in 1914. The city pigeon is a different bird, the rock dove, brought over from Europe."
+    },
+    "why": "as the mended stem says"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "The answer is known, but it raises the question that matters. Say that hunters shot and netted them by the million and sent them to the cities by rail, and that people also felled the woods where they nested; or ask what brought so great a flock to its end."
+  },
+  "check": {
+   "of": "25bb9c8afdee",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Martha_(passenger_pigeon)",
+    "https://naturalhistory.si.edu/research/vertebrate-zoology/birds/collections-overview/martha-last-passenger-pigeon"
+   ]
+  }
+ },
+ "30c198b627": {
+  "first": {
+   "question": "The dodo, a big flightless bird, lived only on the island of Mauritius. Dutch sailors first wrote about it in 1598, and within about a century it was gone. Sailors hunted it, but scientists think something else harmed it even more. What was it?",
+   "answer": "Pigs and monkeys that came on the ships",
+   "choices": [
+    "A sickness caught from the sailors' hens",
+    "A volcano that erupted on the island",
+    "Pigs and monkeys that came on the ships",
+    "Storms that flooded its nesting grounds"
+   ],
+   "context": "Pigs and crab-eating macaque monkeys brought by the ships raided the dodo's nests on the ground and ate its food, and the clearing of its forests made things worse. The old picture of a fat, foolish dodo is wrong: it was well suited to its island until people changed it."
+  },
+  "first_hash": "18bcec960b",
+  "steps": [
+   {
+    "round": "p1",
+    "from": "18bcec960b",
+    "was": {
+     "question": "The dodo, a big flightless bird, lived only on the island of Mauritius. Dutch sailors first wrote about it in 1598, and within about a century it was gone. Sailors hunted it, but scientists think something else harmed it even more. What was it?",
+     "answer": "Pigs and monkeys that came on the ships",
+     "choices": [
+      "A sickness caught from the sailors' hens",
+      "A volcano that erupted on the island",
+      "Pigs and monkeys that came on the ships",
+      "Storms that flooded its nesting grounds"
+     ],
+     "context": "Pigs and crab-eating macaque monkeys brought by the ships raided the dodo's nests on the ground and ate its food, and the clearing of its forests made things worse. The old picture of a fat, foolish dodo is wrong: it was well suited to its island until people changed it."
+    },
+    "why": "The answer named the culprits but not the crime; the stem now gives the nest on the ground and the island without enemies."
+   },
+   {
+    "round": "p12",
+    "from": "30c198b627",
+    "was": {
+     "question": "The dodo, a big flightless bird, lived only on the island of Mauritius. It probably nested on the ground, and until people arrived it had no enemies there. Dutch sailors first wrote about it in 1598, and within about a century it was gone. Sailors hunted it, but scientists think something else harmed it even more. What was it?",
+     "answer": "Pigs and monkeys that came on the ships",
+     "choices": [
+      "Pigs and monkeys that came on the ships",
+      "A sickness caught from the sailors' hens",
+      "A volcano that erupted on the island",
+      "Storms that blew down its forests"
+     ],
+     "context": "Pigs and crab-eating macaque monkeys raided the dodo's nests and ate the food it needed. No such animals had lived on the island before. Clearing the forests made things worse. The old picture of a fat, foolish dodo is wrong: it was well suited to its island until people changed it."
+    },
+    "why": "the stem did not rule the sickness out"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Say that it laid its one egg on the bare ground and that before people came no egg-eating mammal had ever lived on Mauritius. Now the answer names the culprits but not the crime, and a hens' sickness fits too."
+  },
+  "check": {
+   "of": "7eb1eab8b169",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dodo",
+    "https://grokipedia.com/page/Dodo"
+   ]
+  }
+ }
+}

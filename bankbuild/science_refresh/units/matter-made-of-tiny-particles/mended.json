@@ -1,0 +1,64 @@
+{
+ "89338a1ed7": {
+  "first": {
+   "question": "A steel nail is hard, and it looks smooth and solid all the way through. What is the steel like, deep inside?",
+   "answer": "Particles far too small to see",
+   "choices": [
+    "Particles far too small to see",
+    "One solid piece with no parts",
+    "Particles with air in the gaps",
+    "Particles a magnifying glass can show"
+   ],
+   "context": "Even hard steel is made of particles, packed so close and so small that the nail looks like one smooth piece. Not even the strongest school microscope can show them, and no air fills the tiny gaps between them."
+  },
+  "first_hash": "19e2ab5a75",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "19e2ab5a75",
+    "was": {
+     "question": "A steel nail is hard, and it looks smooth and solid all the way through. What is the steel like, deep inside?",
+     "answer": "Particles far too small to see",
+     "choices": [
+      "Particles far too small to see",
+      "One solid piece with no parts",
+      "Particles with air in the gaps",
+      "Particles a magnifying glass can show"
+     ],
+     "context": "Even hard steel is made of particles, packed so close and so small that the nail looks like one smooth piece. Not even the strongest school microscope can show them, and no air fills the tiny gaps between them."
+    },
+    "why": "\"What is the steel like?\" could ask for its hardness, color or heat. The stem now asks what it is made of and says that steel is matter as water and air are. A magnifying glass is ruled out in the stem, so that choice is replaced by the cells-for-atoms mix-up that students of this grade make."
+   },
+   {
+    "round": "m1",
+    "from": "d1a1ee0e1a",
+    "was": {
+     "question": "A steel nail is hard. Even through a magnifying glass it looks like one solid piece. Yet steel is matter, just as water and air are. What is the steel made of, deep inside?",
+     "answer": "Particles far too small to see",
+     "choices": [
+      "Particles far too small to see",
+      "One solid piece with no parts",
+      "Particles with air in the gaps",
+      "Living cells far too small to see"
+     ],
+     "context": "Steel is built of particles, like all the matter around us. They are so small, and packed so close, that the nail looks like one solid piece, and not even the strongest school microscope can show them. No air fills the tiny gaps between them. A nail has no cells in it either, for only things that are alive, or once were, are made of cells."
+    },
+    "why": "shuts out the air in the gaps"
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "'What is the steel like, deep inside?' could ask for its hardness, its color, its heat or its grain. Ask what it is made of: 'If you could look closer and closer into the steel, far past what any magnifying glass shows, what would you find that it is made of?'"
+  },
+  "check": {
+   "of": "ea32fff00864",
+   "round": "k6",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Interstitial_site",
+    "https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch13/structure.php"
+   ]
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "20b3ce66d7": {
+  "first": {
+   "question": "A pickup truck with 20 times the mass of a cyclist and his bike creeps across a car park at half a meter per second, while the cyclist speeds along a flat road at 10 meters per second. Brakes giving the same steady force are put on both at the same moment. Which one takes more time to stop?",
+   "answer": "Neither, since the two carry equal momentum",
+   "choices": [
+    "Neither, since the two carry equal momentum",
+    "The truck, since its mass is far greater",
+    "The cyclist, since his speed is far greater",
+    "The cyclist, since his energy is far greater"
+   ],
+   "context": "Momentum is mass times velocity, so 20 times the mass at a twentieth of the speed is exactly the cyclist's momentum, and a steady force takes momentum away at a steady rate: the two stop together. The cyclist does carry 20 times the energy of motion, so he rolls 20 times as far while braking, but for no longer. At the same speed as the bike, the truck would carry 20 times the momentum and need 20 times as long to stop."
+  },
+  "first_hash": "b42a0d5908",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "b42a0d5908",
+    "was": {
+     "question": "A pickup truck with 20 times the mass of a cyclist and his bike creeps across a car park at half a meter per second, while the cyclist speeds along a flat road at 10 meters per second. Brakes giving the same steady force are put on both at the same moment. Which one takes more time to stop?",
+     "answer": "Neither, since the two carry equal momentum",
+     "choices": [
+      "Neither, since the two carry equal momentum",
+      "The truck, since its mass is far greater",
+      "The cyclist, since his speed is far greater",
+      "The cyclist, since his energy is far greater"
+     ],
+     "context": "Momentum is mass times velocity, so 20 times the mass at a twentieth of the speed is exactly the cyclist's momentum, and a steady force takes momentum away at a steady rate: the two stop together. The cyclist does carry 20 times the energy of motion, so he rolls 20 times as far while braking, but for no longer. At the same speed as the bike, the truck would carry 20 times the momentum and need 20 times as long to stop."
+    },
+    "why": "American word"
+   }
+  ],
+  "first_reading": {
+   "verdict": "clear",
+   "needs": ""
+  },
+  "check": {
+   "of": "2e8f060b6dac",
+   "round": "k7",
+   "verdict": "pass",
+   "why": "",
+   "sources": []
+  }
+ }
+}

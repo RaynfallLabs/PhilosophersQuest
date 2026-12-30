@@ -1,0 +1,220 @@
+{
+ "116e9a511a": {
+  "first": {
+   "question": "Biologists had just finished measuring the small lizards on two islands when two hurricanes struck in 2017. Returning weeks later, they found that the lizards still alive had bigger toe pads, on average, than the lizards there before the storms. What best explains the difference?",
+   "answer": "Lizards with bigger pads held on and lived",
+   "choices": [
+    "Lizards with bigger pads held on and lived",
+    "The biggest, strongest lizards were the ones that lived",
+    "Clinging in the wind stretched each lizard's pads",
+    "The lizards grew bigger pads to grip the branches"
+   ],
+   "context": "Most likely, the storms changed no lizard's feet: lizards that already had bigger toe pads could cling on better in the wind, and the survivors were smaller on average, so the biggest did not do best. The biologists called this the best explanation, though they could not rule out others, such as lizards blown in from another island. About a year and a half later, young lizards hatched since the storms had toe pads as big as the survivors'."
+  },
+  "first_hash": "6544f4dac6",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6544f4dac6",
+    "was": {
+     "question": "Biologists had just finished measuring the small lizards on two islands when two hurricanes struck in 2017. Returning weeks later, they found that the lizards still alive had bigger toe pads, on average, than the lizards there before the storms. What best explains the difference?",
+     "answer": "Lizards with bigger pads held on and lived",
+     "choices": [
+      "Lizards with bigger pads held on and lived",
+      "The biggest, strongest lizards were the ones that lived",
+      "Clinging in the wind stretched each lizard's pads",
+      "The lizards grew bigger pads to grip the branches"
+     ],
+     "context": "Most likely, the storms changed no lizard's feet: lizards that already had bigger toe pads could cling on better in the wind, and the survivors were smaller on average, so the biggest did not do best. The biologists called this the best explanation, though they could not rule out others, such as lizards blown in from another island. About a year and a half later, young lizards hatched since the storms had toe pads as big as the survivors'."
+    },
+    "why": "Big lizards have big pads, so the biggest might simply have lived: the stem now says that the survivors' bodies were smaller, and the young with big pads rule out stretching and growing to order."
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that the pads were bigger for the lizards' size, or that the survivors were no larger in body than the lizards before; otherwise 'The biggest, strongest lizards were the ones that lived' explains bigger pads just as well."
+  },
+  "check": {
+   "of": "03b207f12f96",
+   "round": "k1",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://source.washu.edu/2018/07/leggy-lizards-dont-survive-the-storm/",
+    "https://ui.adsabs.harvard.edu/abs/2020PNAS..11710429D",
+    "https://www.psu.edu/news/research/story/hurricanes-twist-evolution-island-lizards"
+   ]
+  }
+ },
+ "837468fd14": {
+  "first": {
+   "question": "Seed-eating birds of one species on a small island have beaks that range from thin to thick. A long drought leaves only big, hard seeds, and the thick-beaked birds do best. Then years of heavy rain cover the island in plants with small, soft seeds. Which birds now raise the most young?",
+   "answer": "The thin-beaked birds",
+   "choices": [
+    "The thin-beaked birds",
+    "The thick-beaked birds",
+    "The medium-beaked birds",
+    "Thick- and thin-beaked birds alike"
+   ],
+   "context": "A thick beak cracks big, hard seeds, but a thinner beak eats small seeds more efficiently, so after the rains the thin-beaked birds grew faster and had more young. Biologists saw this among finches on a Galápagos island: a drought in 1977 favored big beaks, and after heavy rains in 1982 and 1983 brought a flush of small seeds, the average beak shrank again within a few years. A variation that helps in one setting can hurt in another."
+  },
+  "first_hash": "ee011a045a",
+  "steps": [
+   {
+    "round": "m2",
+    "from": "ee011a045a",
+    "was": {
+     "question": "Seed-eating birds of one species on a small island have beaks that range from thin to thick. A long drought leaves only big, hard seeds, and the thick-beaked birds do best. Then years of heavy rain cover the island in plants with small, soft seeds. Which birds now raise the most young?",
+     "answer": "The thin-beaked birds",
+     "choices": [
+      "The thin-beaked birds",
+      "The thick-beaked birds",
+      "The medium-beaked birds",
+      "Thick- and thin-beaked birds alike"
+     ],
+     "context": "A thick beak cracks big, hard seeds, but a thinner beak eats small seeds more efficiently, so after the rains the thin-beaked birds grew faster and had more young. Biologists saw this among finches on a Galápagos island: a drought in 1977 favored big beaks, and after heavy rains in 1982 and 1983 brought a flush of small seeds, the average beak shrank again within a few years. A variation that helps in one setting can hurt in another."
+    },
+    "why": "Nothing said that a thick beak is worse with small seeds, so \"alike\" was good sense. The stem now gives the trade-off along the whole range of beaks and says that few big seeds are left."
+   }
+  ],
+  "first_reading": {
+   "verdict": "thin",
+   "needs": "Nothing says that a thick beak is worse with small seeds, so 'thick- and thin-beaked birds alike' is good sense: any beak can manage a soft seed. Say that a thick beak is slow and clumsy at picking up small seeds."
+  },
+  "check": {
+   "of": "987e3ec83e37",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/a-career-among-the-finches",
+    "https://carlzimmer.com/darwins-avian-muses-continue-to-evolve/",
+    "https://www.pbs.org/wgbh/evolution/library/01/6/l_016_01.html"
+   ]
+  }
+ },
+ "9453694199": {
+  "first": {
+   "question": "A science class tests a chemical called phenylthiocarbamide (PTC). Each student rests a paper strip soaked in it on the tongue. About three students in four taste something bitter, while the rest taste nothing at all. What causes the difference between them?",
+   "answer": "The genes each student inherited",
+   "choices": [
+    "The genes each student inherited",
+    "The part of the tongue the strip touched",
+    "How long each student held the strip",
+    "What each student ate for breakfast"
+   ],
+   "context": "Whether a person tastes PTC depends on a gene called TAS2R38, passed down from parents, and about one person in four tastes no bitterness at all. Taste buds all over the tongue can sense bitterness; the old map of separate taste zones is a myth."
+  },
+  "first_hash": "d5370b4b79",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "d5370b4b79",
+    "was": {
+     "question": "A science class tests a chemical called phenylthiocarbamide (PTC). Each student rests a paper strip soaked in it on the tongue. About three students in four taste something bitter, while the rest taste nothing at all. What causes the difference between them?",
+     "answer": "The genes each student inherited",
+     "choices": [
+      "The genes each student inherited",
+      "The part of the tongue the strip touched",
+      "How long each student held the strip",
+      "What each student ate for breakfast"
+     ],
+     "context": "Whether a person tastes PTC depends on a gene called TAS2R38, passed down from parents, and about one person in four tastes no bitterness at all. Taste buds all over the tongue can sense bitterness; the old map of separate taste zones is a myth."
+    },
+    "why": "The spot, the time and the food could each have been the cause: the stem now keeps all three the same, and a choice about practice is ruled out by a chemical that no one had met before."
+   },
+   {
+    "round": "m1",
+    "from": "50a116862a",
+    "was": {
+     "question": "Phenylthiocarbamide (PTC) is a chemical made in laboratories and not found in nature, so no one in a science class has tasted it before. The students all eat the same lunch. Then each one rests the same kind of paper strip, soaked in PTC, on the tip of the tongue for ten seconds. About three students in four taste something bitter, while the rest taste nothing at all. What causes the difference between them?",
+     "answer": "The genes each student inherited",
+     "choices": [
+      "The genes each student inherited",
+      "The part of the tongue each student used",
+      "The meal each student had just eaten",
+      "How often each student had tasted PTC"
+     ],
+     "context": "The test was the same for everyone, so the difference lay in the students themselves. Whether a person tastes PTC depends mostly on a gene called TAS2R38, passed down from parents: in a 1932 study of 103 families, when neither parent could taste it, none of their children could. Taste buds all over the tongue can sense bitterness; the old map of separate taste zones is a myth."
+    },
+    "why": "later studies found exceptions; true of this class, not all; \"students\" now stands just before"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say what was kept the same: every student lays an identical strip on the same part of the tongue for the same time, and a second try on another day gives each one the same result. As told, the time and the spot could be the cause."
+  },
+  "check": {
+   "of": "7cae97bbb88e",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Phenylthiocarbamide",
+    "https://geneticmyths.com/mythptc.html"
+   ]
+  }
+ },
+ "3ad5a7a78a": {
+  "first": {
+   "question": "The Gros Michel was once the main banana shipped to Europe and North America. In the 1950s Panama disease, caused by a fungus, swept through its plantations in Central America and wiped out huge stretches of them. Why could one disease destroy so many?",
+   "answer": "Every plant was a copy of the same plant",
+   "choices": [
+    "Every plant was a copy of the same plant",
+    "Insects spread the fungus from flower to flower",
+    "The fungus killed each plant in a few days",
+    "The disease was new and never seen before"
+   ],
+   "context": "Bananas are grown from shoots of older plants, not from seeds, so every Gros Michel was a copy with the same genes and the same weakness. The disease was not new, and it works slowly: the fungus lives in the soil, creeps in through the roots and takes months to kill a plant. Growers switched to the Cavendish, which resisted that fungus, but every Cavendish is a copy too, and a new strain of the fungus now threatens it."
+  },
+  "first_hash": "374bbe2a26",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "374bbe2a26",
+    "was": {
+     "question": "The Gros Michel was once the main banana shipped to Europe and North America. In the 1950s Panama disease, caused by a fungus, swept through its plantations in Central America and wiped out huge stretches of them. Why could one disease destroy so many?",
+     "answer": "Every plant was a copy of the same plant",
+     "choices": [
+      "Every plant was a copy of the same plant",
+      "Insects spread the fungus from flower to flower",
+      "The fungus killed each plant in a few days",
+      "The disease was new and never seen before"
+     ],
+     "context": "Bananas are grown from shoots of older plants, not from seeds, so every Gros Michel was a copy with the same genes and the same weakness. The disease was not new, and it works slowly: the fungus lives in the soil, creeps in through the roots and takes months to kill a plant. Growers switched to the Cavendish, which resisted that fungus, but every Cavendish is a copy too, and a new strain of the fungus now threatens it."
+    },
+    "why": "A new, a fast or a flying disease would each have explained the ruin: the stem now says how the plants were started, that the disease was old and slow, and that it came through the soil; wind takes the place of insects, and the key names the shared weakness."
+   },
+   {
+    "round": "m1",
+    "from": "089f3d8f1a",
+    "was": {
+     "question": "The Gros Michel was once the main banana shipped to Europe and North America. Growers started each new plant from a shoot cut away from an older one. Panama disease, caused by a fungus in the soil, gets in through a banana's roots and needs half a year or more to kill the plant. Growers in Central America had fought the disease for decades, yet in the 1950s it was still wiping out huge stretches of their plantations. Why could one disease destroy so many?",
+     "answer": "Every plant was a copy with the same weakness",
+     "choices": [
+      "Every plant was a copy with the same weakness",
+      "The disease was new, and no one knew of it",
+      "The wind blew the fungus from leaf to leaf",
+      "The fungus killed each plant within a few days"
+     ],
+     "context": "A banana grown from a shoot has the same genes as the older plant, so every Gros Michel was a copy, and what could kill one could kill them all. The disease was not new: it had reached Panama by about 1890. Growers switched to the Cavendish, which resisted that fungus, but every Cavendish is a copy too, and a new strain of the fungus now threatens it."
+    },
+    "why": "sources differ on how long"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Say that growers start each new banana plant from a piece of an old one, never from seed, and that the disease had been known for some sixty years and spread slowly through the soil. As told, a new disease, a fast one or one carried by insects would each explain the ruin as well."
+  },
+  "check": {
+   "of": "346c227c2f36",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6933004",
+    "https://en.wikipedia.org/wiki/Panama_disease"
+   ]
+  }
+ }
+}

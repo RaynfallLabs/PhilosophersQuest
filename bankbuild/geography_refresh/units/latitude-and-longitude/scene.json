@@ -1,0 +1,172 @@
+{
+ "ecae83942f": {
+  "retell": "The prime meridian leaves England at Peacehaven and crosses the sea southward to a seaside town. In which country?",
+  "guessed": [
+   "Nothing; I must know that the sea is the English Channel."
+  ],
+  "could_be": [
+   "France"
+  ],
+  "fits": {
+   "Portugal": "no, much too far south-west",
+   "France": "could be: straight across the Channel",
+   "the Netherlands": "no, that is to the east",
+   "Belgium": "no, that is to the east"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b01"
+ },
+ "3aa10cfe5c": {
+  "retell": "Someone in the outback calls the flying doctors and is cut off after giving only a latitude; I am asked where he or she might be.",
+  "guessed": [],
+  "could_be": [
+   "anywhere along one east-west line across Australia"
+  ],
+  "fits": {
+   "Anywhere at all south of the equator": "no, because a latitude narrows it to one line",
+   "Anywhere along that line, east or west": "could be: a line of latitude runs east and west",
+   "Anywhere along that line, north or south": "no, because that is a line of longitude",
+   "At the one spot that the line marks": "no, because it takes two lines to mark a spot"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s1_b02"
+ },
+ "a1f17884c9": {
+  "retell": "I fly due north for an hour from Salvador in Brazil. What do my latitude and longitude do?",
+  "guessed": [
+   "That Salvador is south of the equator, if the answer turns on whether the number goes up or down"
+  ],
+  "could_be": [
+   "the latitude changes and the longitude stays the same",
+   "the latitude number falls toward zero and the longitude stays the same"
+  ],
+  "fits": {
+   "The longitude changes; the latitude stays the same": "no, that is flying east or west",
+   "Both the latitude and the longitude change": "no, that is flying at a slant",
+   "The latitude changes; the longitude stays the same": "yes, due north runs along one line of longitude",
+   "Neither the latitude nor the longitude changes": "no, I have moved"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b02"
+ },
+ "8a0b8473cd": {
+  "retell": "One city is in southern France, one in New Zealand, on opposite sides of the equator. Which latitude bands are they in?",
+  "guessed": [
+   "what the bands are and where each one starts and ends"
+  ],
+  "could_be": [
+   "both in the middle latitudes (temperate zones), one north and one south",
+   "one in the tropics and one in the polar zone, if I did not know the globe"
+  ],
+  "fits": {
+   "Both in the high latitudes": "no, neither is near a pole",
+   "Carcassonne in the high, Queenstown in the middle": "no, southern France is warm and halfway up",
+   "Carcassonne in the middle, Queenstown in the high": "no, New Zealand is not near the pole",
+   "Both in the middle latitudes": "could be: both about halfway between the equator and a pole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b09"
+ },
+ "b113ad3d38": {
+  "retell": "Santiago is on the Pacific side of South America; I must say whether it or New York City is farther east, and what line on a map would show that.",
+  "guessed": [
+   "what 'which line' means: a line of longitude, or a particular one"
+  ],
+  "could_be": [
+   "Santiago, shown by a line of longitude (meridian)",
+   "New York City, shown by a line of longitude"
+  ],
+  "fits": {
+   "Santiago, by its line of latitude": "no, because latitude shows north and south",
+   "New York City, by its line of longitude": "no, because South America lies east of where people picture it; that is the idea tested",
+   "New York City, by its line of latitude": "no, because latitude shows north and south",
+   "Santiago, by its line of longitude": "yes: even its Pacific side is east of New York"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b11"
+ },
+ "551f999d3e": {
+  "retell": "Edinburgh lies on one line of latitude and the North Cape of Norway on another; I am asked where the two meet.",
+  "guessed": [],
+  "could_be": [
+   "nowhere: they are parallel",
+   "at a pole, for a reader who mixes them up with longitude"
+  ],
+  "fits": {
+   "On the far side of the Earth": "no, because lines of latitude are parallel",
+   "Where they cross the prime meridian": "no, because each crosses it at its own place",
+   "Nowhere: they never meet": "yes: parallels keep their distance",
+   "At the North Pole": "no, because that is where lines of longitude meet"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b12"
+ },
+ "8e9628db55": {
+  "retell": "People run a race three times round the South Pole; how many lines of longitude does a runner cross each lap?",
+  "guessed": [],
+  "could_be": [
+   "all of them"
+  ],
+  "fits": {
+   "None of them": "no, because the lines all run to the pole and the runner goes round it",
+   "Only a few of them": "no, because going all the way round cuts every line",
+   "About half of them": "no, because a full lap is more than half way round",
+   "All of them": "could be: every one meets at the pole"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s2_b15"
+ },
+ "990641a5e4": {
+  "retell": "Latitude goes from 0 at the equator to 90 at the poles; Quebec City is 5,200 km north of it and Ushuaia 6,100 km south. Which is higher, and why?",
+  "guessed": [
+   "That 'higher' means the bigger number, north or south; the stem's rule says so"
+  ],
+  "could_be": [
+   "Ushuaia, because it is farther from the equator"
+  ],
+  "fits": {
+   "Ushuaia's, as it lies south of the equator": "no, because the side does not matter, only how far",
+   "Quebec City's, as it lies north of the equator": "no, because the side does not matter, only how far",
+   "Ushuaia's, as it lies farther from the equator": "could be; 6,100 km against 5,200 km",
+   "Neither, as they lie on opposite sides of the equator": "no, because the count goes up toward each pole alike"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ },
+ "d91697e6cf": {
+  "retell": "Iceland lies in the Atlantic beyond Scotland toward Greenland, just below the Arctic Circle; the prime meridian runs through London. Where is it by the great lines?",
+  "guessed": [
+   "Which lines are meant: the equator, the prime meridian and the Arctic Circle"
+  ],
+  "could_be": [
+   "in the Northern and Western Hemispheres",
+   "north of the equator and west of the prime meridian"
+  ],
+  "fits": {
+   "North of the Arctic Circle, east of the prime meridian": "no, because the mainland is just south of the circle and Iceland is west",
+   "North of the Arctic Circle, west of the prime meridian": "no, because the mainland is just south of the circle",
+   "North of the equator, west of the prime meridian": "could be; beyond Scotland toward Greenland",
+   "North of the equator, east of the prime meridian": "no, because it is west of London"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b04"
+ }
+}
