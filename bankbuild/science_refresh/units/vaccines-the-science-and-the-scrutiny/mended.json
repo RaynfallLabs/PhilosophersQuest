@@ -33,42 +33,16 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that country people believed that anyone who had had cowpox never caught smallpox, and that Jesty did it to guard his family and left it at that; then ask what Jenner went on to do."
-  }
- },
- "a35799a8a0": {
-  "first": {
-   "question": "Cutter Laboratories of Berkeley, California, was licensed in 1955 to make Jonas Salk's new polio vaccine, which was meant to hold only killed virus. Some of Cutter's lots held live poliovirus, and in Paul Offit's 2005 account about 200 children were left with some paralysis and 10 died, though the lots had passed their safety tests. A congressional hearing looked into the cause in June 1955. Where did it lay most of the blame?",
-   "answer": "On too little checking by the federal laboratory",
-   "choices": [
-    "On too little checking by the federal laboratory",
-    "On Cutter's workers, for faking their tests",
-    "On Jonas Salk, for a method that could never work",
-    "On the clinics, for storing the vaccine badly"
-   ],
-   "context": "The hearing found the problem lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health: the required tests could not pick up a small amount of surviving virus, inspectors found nothing wrong with Cutter's methods, and the director of the National Institutes of Health had set aside Bernice Eddy's 1954 report of paralyzed test monkeys. Later that year the laboratory became the Division of Biologics Standards and federal scientists began testing each lot before release; the killed-virus vaccine, made under the new checks, is the only polio vaccine the United States has used since 2000."
   },
-  "first_hash": "6af818d6b0",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "6af818d6b0",
-    "was": {
-     "question": "Cutter Laboratories of Berkeley, California, was licensed in 1955 to make Jonas Salk's new polio vaccine, which was meant to hold only killed virus. Some of Cutter's lots held live poliovirus, and in Paul Offit's 2005 account about 200 children were left with some paralysis and 10 died, though the lots had passed their safety tests. A congressional hearing looked into the cause in June 1955. Where did it lay most of the blame?",
-     "answer": "On too little checking by the federal laboratory",
-     "choices": [
-      "On too little checking by the federal laboratory",
-      "On Cutter's workers, for faking their tests",
-      "On Jonas Salk, for a method that could never work",
-      "On the clinics, for storing the vaccine badly"
-     ],
-     "context": "The hearing found the problem lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health: the required tests could not pick up a small amount of surviving virus, inspectors found nothing wrong with Cutter's methods, and the director of the National Institutes of Health had set aside Bernice Eddy's 1954 report of paralyzed test monkeys. Later that year the laboratory became the Division of Biologics Standards and federal scientists began testing each lot before release; the killed-virus vaccine, made under the new checks, is the only polio vaccine the United States has used since 2000."
-    },
-    "why": "The laboratory first appeared in the choices, and faked tests or a bad method fitted as well. The stem now says who judged the lots and how, that inspectors cleared Cutter's work, that three other makers' vaccine by the same method did no such harm, and that the virus was live when it left the plant. The context drops lot-by-lot federal testing, which the government's own 1955 report does not bear out."
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Who was to check what: 'A federal laboratory had licensed the vaccine after reading the makers' papers. Cutter had followed the rules it was given, those rules did not make it report the lots that failed, and other makers' vaccine by the same method was safe.' As told, faked tests or a bad method fit as well, and the laboratory first appears in the choices."
+  "check": {
+   "of": "31f6bef692d2",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edward_Jenner",
+    "https://en.wikipedia.org/wiki/Benjamin_Jesty"
+   ]
   }
  },
  "90f4d03ca7": {
@@ -105,6 +79,18 @@
   "first_reading": {
    "verdict": "thin",
    "needs": "Say that parents were suing the makers, claiming that the shot had harmed their children, that a court made them prove the maker at fault, and that makers were quitting because of the cost; then the trade can be worked out."
+  },
+  "check": {
+   "of": "f1ac7d733fa8",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.law.cornell.edu/supct/html/09-152.ZO.html",
+    "https://en.wikipedia.org/wiki/National_Childhood_Vaccine_Injury_Act",
+    "https://www.cidrap.umn.edu/public-health/hhs-launches-new-major-vaccine-injury-initiative"
+   ],
+   "note": "The law still stands in December 2026. The health department called for reform of the program in October 2026, which changes nothing here."
   }
  },
  "fffc544bee": {
@@ -141,6 +127,17 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The concern and what was open to them: 'No vaccine against this germ yet worked in babies, and Black's team thought it wrong to give babies needle after needle that could do them no good.' Then the reader can work out the answer; as told, the usual shots, an older vaccine or the new one later all fit."
+  },
+  "check": {
+   "of": "3a41cc315aab",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.pbs.org/newshour/nation/rfk-jr-wants-all-new-vaccines-tested-against-a-placebo-doctors-say-that-isnt-good-science",
+    "https://www.cdc.gov/Mmwr/Preview/Mmwrhtml/rr4909a1.htm",
+    "https://www.npr.org/sections/shots-health-news/2025/05/01/nx-s1-5383172/rfk-jr-placebo-vaccine-testing-studies"
+   ]
   }
  },
  "719e438888": {
@@ -177,6 +174,101 @@
   "first_reading": {
    "verdict": "gap",
    "needs": "The stem tells me only that the share was small enough to need the work, and one in ten does that as well as one in a hundred, so I can only guess the number. Give the share in the stem and ask what explains it (VAERS mostly waits for a doctor or a patient to send in a report, and few take the trouble or see the link), or give the figures from which it can be worked out."
+  },
+  "check": {
+   "of": "8e0f0d516c88",
+   "round": "k2",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://digital.ahrq.gov/sites/default/files/docs/publication/r18hs017045-lazarus-final-report-2011.pdf",
+    "https://www.cdc.gov/vaccine-safety-systems/vaers/index.html",
+    "https://www.cidrap.umn.edu/public-health/hhs-launches-new-major-vaccine-injury-initiative",
+    "https://www.cidrap.umn.edu/public-health/fda-announces-aems-new-adverse-event-database-replace-vaers"
+   ],
+   "note": "The report itself was read: the quotations are exact. VAERS needs watching. In March 2026 the FDA announced a new system that CIDRAP said would replace it; the CDC's page of April 2026 and the health department in October 2026 still speak of VAERS as running (and of paying doctors for the time that a report takes), so the present tense holds for now."
+  }
+ },
+ "0ba28444af": {
+  "first": {
+   "question": "Cutter Laboratories of Berkeley, California, was licensed in 1955 to make Jonas Salk's new polio vaccine, which was meant to hold only killed virus. Some of Cutter's lots held live poliovirus, and in Paul Offit's 2005 account about 200 children were left with some paralysis and 10 died, though the lots had passed their safety tests. A congressional hearing looked into the cause in June 1955. Where did it lay most of the blame?",
+   "answer": "On too little checking by the federal laboratory",
+   "choices": [
+    "On too little checking by the federal laboratory",
+    "On Cutter's workers, for faking their tests",
+    "On Jonas Salk, for a method that could never work",
+    "On the clinics, for storing the vaccine badly"
+   ],
+   "context": "The hearing found the problem lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health: the required tests could not pick up a small amount of surviving virus, inspectors found nothing wrong with Cutter's methods, and the director of the National Institutes of Health had set aside Bernice Eddy's 1954 report of paralyzed test monkeys. Later that year the laboratory became the Division of Biologics Standards and federal scientists began testing each lot before release; the killed-virus vaccine, made under the new checks, is the only polio vaccine the United States has used since 2000."
+  },
+  "first_hash": "6af818d6b0",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "6af818d6b0",
+    "was": {
+     "question": "Cutter Laboratories of Berkeley, California, was licensed in 1955 to make Jonas Salk's new polio vaccine, which was meant to hold only killed virus. Some of Cutter's lots held live poliovirus, and in Paul Offit's 2005 account about 200 children were left with some paralysis and 10 died, though the lots had passed their safety tests. A congressional hearing looked into the cause in June 1955. Where did it lay most of the blame?",
+     "answer": "On too little checking by the federal laboratory",
+     "choices": [
+      "On too little checking by the federal laboratory",
+      "On Cutter's workers, for faking their tests",
+      "On Jonas Salk, for a method that could never work",
+      "On the clinics, for storing the vaccine badly"
+     ],
+     "context": "The hearing found the problem lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health: the required tests could not pick up a small amount of surviving virus, inspectors found nothing wrong with Cutter's methods, and the director of the National Institutes of Health had set aside Bernice Eddy's 1954 report of paralyzed test monkeys. Later that year the laboratory became the Division of Biologics Standards and federal scientists began testing each lot before release; the killed-virus vaccine, made under the new checks, is the only polio vaccine the United States has used since 2000."
+    },
+    "why": "The laboratory first appeared in the choices, and faked tests or a bad method fitted as well. The stem now says who judged the lots and how, that inspectors cleared Cutter's work, that three other makers' vaccine by the same method did no such harm, and that the virus was live when it left the plant. The context drops lot-by-lot federal testing, which the government's own 1955 report does not bear out."
+   },
+   {
+    "round": "m1",
+    "from": "a35799a8a0",
+    "was": {
+     "question": "Cutter Laboratories of Berkeley, California, was one of six companies licensed in April 1955 to make Jonas Salk's polio vaccine, which was meant to hold only killed virus. Some lots left Cutter's plant with live virus in them. In Paul Offit's 2005 account, about 200 children were left with some paralysis and 10 died. The bad lots had passed their safety tests, and inspectors sent by the Surgeon General found nothing wrong with the way Cutter worked. Three other companies used Salk's method, and the government counted no more polio among children given their vaccine than chance would explain. The government had a laboratory of its own to judge each lot before it was sold, and it had passed most lots by reading the makers' own records. A hearing in Congress that June looked into the cause. Where did it lay most of the blame?",
+     "answer": "On too little checking by the federal laboratory",
+     "choices": [
+      "On too little checking by the federal laboratory",
+      "On Cutter's workers, for faking their tests",
+      "On Jonas Salk, for a method that could never work",
+      "On the clinics, for storing the vaccine badly"
+     ],
+     "context": "The hearing found that the trouble lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health. The tests that it required could not pick up a small amount of surviving virus, and the institutes' director had set aside Bernice Eddy's 1954 report of paralyzed test monkeys. Later in 1955 the laboratory was raised to a division of its own, the Division of Biologics Standards, with more staff and a plan to send scientists into the plants while vaccine was being made. The killed-virus vaccine is the only polio vaccine that the United States has used since 2000."
+    },
+    "why": "their report, not a fact; the claim hangs on Shorter; Offit's and Wyeth's part told"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Who was to check what: 'A federal laboratory had licensed the vaccine after reading the makers' papers. Cutter had followed the rules it was given, those rules did not make it report the lots that failed, and other makers' vaccine by the same method was safe.' As told, faked tests or a bad method fit as well, and the laboratory first appears in the choices."
+  },
+  "check": {
+   "of": "397080f90b2b",
+   "round": "k2",
+   "verdict": "fail",
+   "why": "Framing and fairness, not the key. The stem clears Cutter by the inspectors' word (\"found nothing wrong with the way Cutter worked\") and takes its figures from Paul Offit's book, but nowhere says that the same book lays the disaster on Cutter itself: \"The lack of experience and expertise at Cutter Laboratories, undetected by the inspectors, caused the disaster\" (Fitzpatrick's review of Offit, JRSM 2006). A student would leave believing that the firm worked without fault. The mend moved the inspectors into the stem, so the balance is now needed. The hearing's finding also hangs on nobody: Wikipedia takes it from the historian Edward Shorter (The Health Century, 1987, pages 68 to 70), and the framing note wants the record attributed. And \"three other companies\" leaves out what the government's own report says of a fourth, Wyeth: evidence \"not conclusive\" but suggesting a few cases. The fixes put it right; the key and the choices can stand, and no wrong choice is made true (none says that Cutter was careless). No `teaches` sentence of the card is touched.",
+   "note": "I could not open Shorter's book or the hearing's record (House Committee on Interstate and Foreign Commerce, June 22-23, 1955). The key rests on Wikipedia's citation of Shorter and on one newspaper column that says the same.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cutter_Laboratories",
+    "https://brewminate.com/the-cutter-incident-how-our-first-polio-vaccine-led-to-a-growing-vaccine-crisis/",
+    "https://stacks.cdc.gov/view/cdc/72406/cdc_72406_DS1.pdf",
+    "https://archives.boulderweekly.com/opinion/the-cutter-incident-a-cautionary-tale-for-operation-warp-speed/"
+   ],
+   "fix": [
+    [
+     "inspectors sent by the Surgeon General found nothing wrong with the way Cutter worked",
+     "inspectors sent by the Surgeon General reported nothing wrong with the way Cutter worked",
+     "their report, not a fact"
+    ],
+    [
+     "The hearing found that the trouble lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health.",
+     "By the historian Edward Shorter's account, the hearing found that the trouble lay mainly in too little scrutiny by the federal Laboratory of Biologics Control, part of the National Institutes of Health.",
+     "the claim hangs on Shorter"
+    ],
+    [
+     "1954 report of paralyzed test monkeys.",
+     "1954 report of paralyzed test monkeys. Offit's book also faults Cutter itself: the firm lacked experience and skill, and the inspectors missed it. The government's count hinted at a few cases after the vaccine of another maker, Wyeth, too, but the evidence was not conclusive.",
+     "Offit's and Wyeth's part told"
+    ]
+   ]
   }
  }
 }
