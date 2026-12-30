@@ -140,3 +140,8 @@ F32. Yucca Mountain: the Obama administration "proposed eliminating funding for 
 
 F33. Cask shipments: DOE says more than 2,500 have crossed the US "without any radiological releases to the environment or harm to the public" (F26), meaning no radioactive material got out of a cask. So a choice saying used fuel escapes its casks whenever it is moved is wrong.
     https://www.energy.gov/ne/articles/5-fast-facts-about-spent-nuclear-fuel
+
+## Added in the scene mending (2026-12-30, m1_g05)
+
+F34. The figures of December 5, 2022, checked again: "300 MJ from the grid" to power the 192-beam laser, "2.05 MJ of laser light that reached the small cylindrical chamber", "about 3.15 megajoules of fusion energy" (Physics Today). The record since is still 8.6 MJ from 2.08 MJ of laser light, on April 7, 2025 (LLNL annual report for 2025; no higher shot found in a search on 2026-12-30).
+    https://physicstoday.aip.org/news/national-ignition-facility-surpasses-long-awaited-fusion-milestone ; https://annual.llnl.gov/sites/annual/files/2026-02/llnlannual25-3-national-ignition-facility.pdf

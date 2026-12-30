@@ -159,3 +159,8 @@ F35. Faraday's 1821 rotation was the first electromagnetic motor, not the first 
 
 F36. Fontaine showed reversibility rather than discovering it first: Wikipedia (Electric motor) gives "the reversibility of the electric machine, which was announced by Siemens in 1867 and observed by Pacinotti in 1869", and Gramme demonstrated it at the 1873 Vienna World's Fair by connecting two DC machines, one as generator and one as motor (F30: Fontaine's accidental connection there).
     https://en.wikipedia.org/wiki/Electric_motor ; https://en.wikipedia.org/wiki/Gramme_machine
+
+## Added in the scene mending (2026-12-30, m1_g05)
+
+F37. No new source was needed for 85687baade: F4 (every outlet of a house gets the full supply voltage), F8 (voltage is the push), F10 and F11 (at one voltage, the 60-watt bulb draws more current, so its resistance is lower) carry the whole stem and rule out each wrong choice.
+    https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy

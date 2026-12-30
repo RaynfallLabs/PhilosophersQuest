@@ -61,18 +61,19 @@
   {
    "tier": 5,
    "topic": "circuits-motors-and-generators",
-   "question": "Two old bulbs with glowing filaments, one marked 60 watts and the other 25 watts, sit in two lamps plugged into sockets in the same house. The 60-watt bulb shines brighter, because more current flows through its filament. What does that extra current show about its filament?",
+   "question": "Two old bulbs, one marked 60 watts and the other 25 watts, sit in two lamps in the same house. In each a thin wire called a filament glows when a current runs through it. Every socket in the house gives the same voltage, the push that drives the current. Yet when both lamps are switched on, the 60-watt bulb shines brighter, because more current flows through its filament. What does that extra current show about its filament?",
    "answer": "It has less resistance than the dim bulb's",
    "choices": [
     "It has less resistance than the dim bulb's",
     "It has more resistance than the dim bulb's",
-    "It gets more voltage than the dim bulb's",
+    "It has the same resistance as the dim bulb's",
     "It holds more charge than the dim bulb's"
    ],
-   "context": "Both bulbs get the same voltage from the house sockets, and with the same push more current flows only where there is less resistance: that is what resistance means. The brighter filament resists less, not more. A filament stores no charge; the charge flows through it, and what it gives off as light and heat is energy.",
+   "context": "Resistance is how hard a material holds back a current. The push is the same for both bulbs, so if their filaments resisted equally, the same current would flow in each. More flows in the 60-watt bulb, so its filament must hold the current back less, not more. A filament stores no charge; the charge flows through it, and what it gives off as light and heat is energy.",
    "facts": [
     "F4",
     "F7",
+    "F8",
     "F10",
     "F11"
    ],

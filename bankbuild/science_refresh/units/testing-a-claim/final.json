@@ -26,19 +26,22 @@
   {
    "tier": 4,
    "topic": "testing-a-claim",
-   "question": "Charles d'Eslon, a doctor who followed Mesmer's method, let Benjamin Franklin's commission test his patients. The commissioners persuaded one woman, sitting blindfolded, that d'Eslon was magnetizing her, though he was not in the room. Another woman was magnetized for half an hour from behind a paper screen, and no one said a word to her about it. Which of the two women fell into a fit during her trial?",
-   "answer": "Only the one who believed it",
+   "question": "Franz Mesmer, a German doctor in Paris, taught that a healer could send an unseen fluid through sick people and cure them. Many of his patients fell into fits, which he took as a sign that the cure was at work. In 1784 a royal commission led by Benjamin Franklin tested two patients of Charles d'Eslon, a follower of Mesmer. One woman was blindfolded and told that d'Eslon was treating her. He was nowhere near, and no one was treating her, yet in three minutes or so she was in a fit. The other was treated for half an hour through a paper screen. No one told her so, and nothing happened to her. What do the two trials together show?",
+   "answer": "The treatment did nothing; expecting it caused the fit",
    "choices": [
-    "Only the one who believed it",
-    "Only the one truly treated",
-    "Both of them, about equally",
-    "Neither of them at all"
+    "The treatment did nothing; expecting it caused the fit",
+    "The treatment worked only on people who knew of it",
+    "The treatment could not pass through a paper screen",
+    "The treatment could reach a patient from far away"
    ],
-   "context": "The blindfolded woman fell into a fit within about three minutes though nothing at all was done to her, while the woman behind the screen showed nothing in half an hour of real magnetizing. Belief alone brought on a real fit. An effect like this, caused by expecting a treatment rather than by the treatment itself, is now called a placebo effect.",
+   "context": "The first woman had a fit with no treatment at all, and the second had the treatment and no fit, so it was not the treatment that brought the fits on. On another try, when the second woman was told that d'Eslon stood behind a door, she too fell into a fit within minutes. The commissioners concluded that imagination alone could do all that Mesmer's followers claimed for the fluid. The fits were real, but they came from what the women expected, and an effect of that kind is now called a placebo effect.",
    "facts": [
+    "F1",
+    "F2",
     "F4",
     "F6",
-    "F11"
+    "F11",
+    "F37"
    ],
    "grade_note": "8th grade (G8.M3) teaches that a test must rule out the subject's own expectation; the placebo effect, belief alone producing a felt effect, is the plain-words idea behind blinding."
   },
@@ -64,57 +67,62 @@
   {
    "tier": 4,
    "topic": "testing-a-claim",
-   "question": "Wilhelm von Osten, a retired mathematics teacher in Berlin, believed that his horse, Clever Hans, could do sums, spell and tell the time, answering by tapping a hoof. Oskar Pfungst set out to learn how Hans did it, and he changed the tests one way after another to see which change made the horse fail. Which change was it?",
-   "answer": "A questioner who did not know the answer",
+   "question": "Wilhelm von Osten, a retired mathematics teacher in Berlin, showed a horse called Clever Hans who seemed to do sums, spell and tell the time, tapping out each answer with a hoof. Hans had given right answers to strangers too, even with von Osten away. One doubt was left. The horse might be working the answers out, or he might somehow be picking them up from whoever stood before him and asked. Late in 1904 Oskar Pfungst, an assistant to a Berlin psychologist, needed a test that only a horse who worked the answers out for himself could pass. What did he do?",
+   "answer": "He used askers who did not know the answer",
    "choices": [
-    "A questioner who did not know the answer",
-    "A questioner Hans had never met before",
-    "A question written down, not spoken aloud",
-    "A test with his owner out of the room"
+    "He used askers who did not know the answer",
+    "He used askers whom Hans had never met before",
+    "He used questions written down, not spoken aloud",
+    "He used harder sums than Hans had answered before"
    ],
-   "context": "Hans did as well for strangers, for written questions and with von Osten away, so no one was feeding him answers on purpose. He failed only when the questioner did not know the answer himself, or stood where Hans could not see him: the answers had been coming from the questioner all along.",
+   "context": "In one test von Osten whispered a number in the horse's ear, Pfungst whispered another, and Hans was asked to add them, so that neither man knew the sum. Hans got 3 right out of 31, against 29 out of 31 when the sum was known. A stranger, a written question or a harder sum would have settled nothing, for the asker would still have known the answer, and Hans could still have picked it up from him.",
    "facts": [
     "F13",
     "F15",
-    "F16"
+    "F16",
+    "F32",
+    "F33"
    ],
    "grade_note": "8th grade (G8.M3) teaches that scientists test an explanation by changing conditions and examining the results that do not fit; Pfungst's questioner who did not know the answer is the classic blind test."
   },
   {
    "tier": 4,
    "topic": "testing-a-claim",
-   "question": "Oskar Pfungst watched Clever Hans's questioners closely as the horse tapped out answers with a hoof. Each questioner waited, tense, as the taps went on. Pfungst found that something the questioner did at the right count told Hans to stop. What was it?",
-   "answer": "A tiny upward jerk of the head",
+   "question": "Clever Hans, a horse in Berlin, seemed to do sums by tapping a hoof. In 1904 Oskar Pfungst watched the people who put the sums to him. As a rule they leaned forward a little to watch the hoof, and Hans began to tap. When the taps reached the right number, their heads jerked up a tiny bit, and Hans stopped. Pfungst came to think that the horse was going by these two movements and not by the question at all. So he stood before Hans, asked him nothing, and made the two movements on purpose. The test bore his idea out. What did Hans do?",
+   "answer": "He tapped and stopped, as if he had been asked a sum",
    "choices": [
-    "A tiny upward jerk of the head",
-    "A small step back from the horse",
-    "A quick glance away toward the crowd",
-    "A slight lift of one hand"
+    "He tapped and stopped, as if he had been asked a sum",
+    "He stood still, since there was no sum to work out",
+    "He tapped on and on, with no number to stop at",
+    "He turned away and would not tap for him at all"
    ],
-   "context": "When the count reached the right number, the questioner's tension eased and his head rose a very little, about a millimeter by one account, and Hans stopped on that movement. Pfungst traced the signal to that small rise of the head, which the 1904 panel, looking for tricks, never noticed.",
+   "context": "A lean forward set the hoof tapping and a small lift of the head stopped it, question or no question. Pfungst found that he could call up any of the horse's answers in this way. The lift of the head was slight, about a millimeter by one account, and the panel that had looked for tricks earlier in 1904 never noticed it.",
    "facts": [
     "F14",
     "F17",
-    "F29"
+    "F29",
+    "F34"
    ],
    "grade_note": "8th grade (G8.M3) teaches that scientists examine results closely instead of ignoring what does not fit; the questioner's unnoticed head movement was the mechanism Pfungst found."
   },
   {
    "tier": 4,
    "topic": "testing-a-claim",
-   "question": "Oskar Pfungst learned exactly which tiny movement Clever Hans was reading, the sign that told the horse to stop tapping. Then Pfungst stood before Hans, as von Osten did, and asked the questions himself. What happened?",
-   "answer": "He gave Hans the cue without meaning to",
+   "question": "Clever Hans, a horse in Berlin, seemed to do sums by tapping a hoof. Oskar Pfungst found out that Hans was really watching whoever asked. At the right number that person's head rose a tiny bit, and this told the horse to stop; when he could not see it, he went wrong. Now Pfungst knew just what the sign was. Yet when he put sums to Hans himself, giving no sign on purpose and keeping his mind on the number, the horse still stopped in the right place. How could that be?",
+   "answer": "Pfungst's head moved without his meaning it to",
    "choices": [
-    "He gave Hans the cue without meaning to",
-    "He held still, so Hans could not answer",
-    "He held still, yet Hans answered anyway",
-    "He gave the cue, but Hans paid it no heed"
+    "Pfungst's head moved without his meaning it to",
+    "Pfungst's voice gave the right number away",
+    "Hans now counted the taps in his own head",
+    "Hans remembered the answers from earlier days"
    ],
-   "context": "Pfungst found himself giving the same tiny signs without meaning to, as von Osten and the strangers had, and Hans read them from him as well. A questioner cannot simply decide not to give a cue, so a fair test keeps the answer from the questioner, or keeps the questioner out of sight. The trap is now called the Clever Hans effect, and experiments are still built to avoid it.",
+   "context": "Pfungst found that his own head rose at the right moment as long as he kept his mind on the number, though he had not meant it to and knew the sign better than anyone. Honesty is no guard against this, for a person can give an answer away and never know it. The trap is now called the Clever Hans effect, and scientists who test animals often keep the tester out of the animal's sight to avoid it.",
    "facts": [
     "F15",
+    "F16",
     "F18",
-    "F19"
+    "F19",
+    "F35"
    ],
    "grade_note": "8th grade (G8.M3) teaches that scientific knowledge is limited by human capacity; an honest tester's unnoticed cues are such a limit, and keeping the tester blind is the fix."
   },
@@ -142,21 +150,24 @@
   {
    "tier": 4,
    "topic": "testing-a-claim",
-   "question": "Before Emily Rosa's trials began, the authors of her study decided that a practitioner would pass by naming the right hand at least 8 times in 10, though guessing gives about 5. Why did they set the pass mark so far above 5?",
+   "question": "Emily Rosa was a nine-year-old schoolgirl when she began to test healers who said that they could feel a person's \"energy field\" with their hands, without touching. Each healer put both hands through a screen and could not see Emily. She tossed a coin to choose one of the two hands, held her own hand just over it, and asked which hand it was. A healer had ten tries. One who truly felt the field, the authors of her study said, should be right every time, while plain guessing is right about 5 times in 10. They settled before the tests that 8 right would be a pass. Why did they set the mark so far above 5?",
    "answer": "Guessing alone often reaches 6 or 7 of 10",
    "choices": [
     "Guessing alone often reaches 6 or 7 of 10",
     "Guessing alone can never reach 8 of 10",
     "A pass must be more right than wrong",
-    "A real sense should be right about 8 times in 10"
+    "A true sense is right about 8 times in 10"
    ],
-   "context": "By pure guessing, 6 or more right out of 10 comes up more than a third of the time, but 8 or more only about once in 18, so the mark sat where luck seldom reaches. The authors wrote that a true ability should find her hand every time, and they fixed the mark before testing began, so that it could not be moved once the scores were in. Many scientists now post such plans publicly before they gather any data.",
+   "context": "By pure guessing, 6 or more right out of 10 comes up more than a third of the time, but 8 or more only about once in 18. So the mark sat where luck can reach but seldom does. A mark of 6 would already have meant more right than wrong, and it would have passed a great many lucky guessers. The authors fixed the mark before the tests so that no one could move it once the scores were in, and many scientists now post such plans in public before they gather any data.",
    "facts": [
+    "F21",
+    "F22",
     "F23",
     "F24",
     "F26",
     "F27",
-    "F30"
+    "F30",
+    "F36"
    ],
    "grade_note": "8th grade (G8.M3) teaches that science judges explanations by evidence; deciding before a test what result counts as success keeps that judgement honest."
   },
