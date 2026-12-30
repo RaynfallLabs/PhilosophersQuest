@@ -1,0 +1,470 @@
+{
+ "unit": "the-house-always-wins",
+ "questions": {
+  "aabd45baa1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The wheel: 38 pockets, 18 red, 18 black, 2 green; red or black pays 1 to 1 and loses on green",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roulette",
+     "note": "'even-money bets lose their full amount in standard American roulette if zero appears'"
+    },
+    {
+     "claim": "Key: red and black cancel, green loses both, and no spin puts money in; an evening is long enough for a green",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roulette",
+     "note": "Worked in Python: the chance of at least one green is 99.6 percent in 100 spins and over 99.99 percent in 200"
+    },
+    {
+     "claim": "Wrong choices: the same; up and down; grows slowly",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roulette",
+     "note": "All false: the two bets net to 0 on red or black and to -$20 on green"
+    },
+    {
+     "claim": "Context: 'Every game in a casino is built in some such way to pay back a little less than it takes in'",
+     "result": "error",
+     "source": "https://plazahotelcasino.com/?p=43824",
+     "note": "'Every' is false, and in the stem's own city: the Plaza in Las Vegas says of its full-pay Joker Poker machines, there since 2015, 'At maximum bet and perfect strategy, it returns 100.65%'. Wikipedia: 'Some payback percentages on full-pay games are often close to or over 100%' (https://en.wikipedia.org/wiki/Video_poker). Such games are rare. Fix, one word: 'Nearly every game in a casino is built in some such way to pay back a little less than it takes in, so the longer people play, the surer the loss.' The stem, key and choices stand."
+    },
+    {
+     "claim": "Context: a careful player treats the money as the price of an evening's fun and sets the sum first",
+     "result": "ok",
+     "source": "https://www.multco.us/info/10-tips-safer-gambling",
+     "note": "From the writer's sheet, not opened here; common advice for safer play, not a claim of fact"
+    }
+   ]
+  },
+  "e479b21235": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Monte Carlo, August 18, 1913: black 26 times in a row; players bet larger and larger sums on red and lost millions of francs",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gambler's_fallacy",
+     "note": "Also https://en.wikipedia.org/wiki/Gambler%27s_fallacy and IFLScience. All are later retellings, and Grokipedia says 'reportedly' of the millions; no newspaper of 1913 was found, and nothing was found that disputes it"
+    },
+    {
+     "claim": "As many red pockets as black, and the same pay for either",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roulette",
+     "note": "18 and 18 on the European wheel too"
+    },
+    {
+     "claim": "Key: on a fair wheel the chance of red is the same at every spin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gambler's_fallacy",
+     "note": "The stem says 'If the wheel was a fair one', so a leaning wheel is ruled out"
+    },
+    {
+     "claim": "Wrong choices: higher; lower; higher but less so",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gambler's_fallacy",
+     "note": "All false for independent spins"
+    },
+    {
+     "claim": "Context: the two come out nearly even over a year because many other spins drown the run",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gambler's_fallacy",
+     "note": "The law of large numbers, rightly put"
+    },
+    {
+     "claim": "Context: a slot machine is never 'due', and never 'cold' after a prize",
+     "result": "ok",
+     "source": "https://doa.wi.gov/Gaming/taking_the_mystery_out_of_the_machine_brochure.pdf",
+     "note": "'There is no such thing as a \"hot\" or \"cold\" slot machine'; the odds are the same after a jackpot"
+    }
+   ]
+  },
+  "adf3839795": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Powerball: most states sell it (45), a ticket costs $2, and an unwon jackpot is carried over",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Powerball",
+     "note": "Still $2 in 2026 (https://www.powerball.com/faqs). Mega Millions went to $5 in April 2025, but not Powerball"
+    },
+    {
+     "claim": "Sales had been falling, and in October 2015 the rules were changed so that the jackpot would grow huge more often",
+     "result": "ok",
+     "source": "https://dallasnews.com/news/2016/02/23/powerball-dropped-revamp-to-improve-odds-instead-adopted-redesign-to-pump-up-jackpots",
+     "note": "Grokipedia: designed to 'generate substantially larger average jackpots through extended rollovers'"
+    },
+    {
+     "claim": "No larger part of the ticket went to the top prize",
+     "result": "ok",
+     "source": "https://cdcgaming.com/changes-coming-for-powerball-after-slumping-sales/",
+     "note": "Its share of the prize money went down, from 68 to 64 percent (search report)"
+    },
+    {
+     "claim": "Key: the chance was made smaller, 1 in 175,223,510 to 1 in 292,201,338",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Powerball",
+     "note": "Both worked out in Python from 5 of 59 and 1 of 35, then 5 of 69 and 1 of 26"
+    },
+    {
+     "claim": "Wrong choices: bigger (twice); smaller so that less would be paid in prizes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Powerball",
+     "note": "The chance fell, and half the sales still went to prizes"
+    },
+    {
+     "claim": "January 2016: about $1.6 billion, the largest in the world until then, with long lines of buyers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Powerball",
+     "note": "$1.586 billion, 'the world's largest lottery jackpot at the time'; long lines: Grokipedia"
+    },
+    {
+     "claim": "Context: unwon about twenty times in a row; some small prizes made easier to win",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Powerball",
+     "note": "20 (Grokipedia: 19). The chance of any prize went from about 1 in 32 to 1 in 25"
+    }
+   ]
+  },
+  "d7de57028c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Selbee had kept a shop in a small Michigan town",
+     "result": "ok",
+     "source": "https://highline.huffingtonpost.com/articles/en/lotto-winners/",
+     "note": "The Corner Store in Evart (1,903 people), from 1984 to 2000"
+    },
+    {
+     "claim": "Winfall: $1 a ticket; past $5 million with no winner, the money went to tickets with three, four or five right numbers",
+     "result": "ok",
+     "source": "https://lasvegassun.com/news/2002/dec/12/lottery-announces-new-game/",
+     "note": "Search report of a newspaper's account of the lottery's announcement, 2002; CBS (60 Minutes), opened, says the same"
+    },
+    {
+     "claim": "In such a week a $1 ticket paid back more than $1 on average, and in other weeks far less",
+     "result": "ok",
+     "source": "https://highline.huffingtonpost.com/articles/en/lotto-winners/",
+     "note": "Worked in Python: $50 at 1 in 54 and $1,000 at about 1 in 1,500 come to about $1.59 a ticket, against about $0.16 at the usual $5 and $100"
+    },
+    {
+     "claim": "He bought $2,200 of tickets, got back $2,150, and then bought more",
+     "result": "ok",
+     "source": "https://highline.huffingtonpost.com/articles/en/lotto-winners/",
+     "note": "Then $3,400 and $8,000. CBS begins the story at the second play and gives it as $3,600"
+    },
+    {
+     "claim": "The state was glad to sell as many as they wanted",
+     "result": "ok",
+     "source": "https://highline.huffingtonpost.com/articles/en/lotto-winners/",
+     "note": "'the Michigan Lottery welcomed large betting groups'"
+    },
+    {
+     "claim": "Key: with more tickets the result comes closer to the average",
+     "result": "ok",
+     "source": "https://highline.huffingtonpost.com/articles/en/lotto-winners/",
+     "note": "'Jerry's mistake had been risking too little money'. True of what each dollar brings back, which is how the stem puts the average; the gap in whole dollars does not shrink. If the words are touched for another reason, 'what each one paid back would be closer to the average' is exact"
+    },
+    {
+     "claim": "Wrong choices: each ticket pays more; a loss makes a win likelier; a good chance at the top prize",
+     "result": "ok",
+     "source": "https://highline.huffingtonpost.com/articles/en/lotto-winners/",
+     "note": "All false; the top prize was about 1 in 14 million a ticket"
+    },
+    {
+     "claim": "Context: about $26 million taken in over nine years, nearly $8 million of it gain before taxes, with friends and family",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/jerry-and-marge-selbee-how-a-retired-couple-won-millions-using-a-lottery-loophole-60-minutes",
+     "note": "'grossed more than $26 million from nine years'; 'nearly $8 million in profit before taxes'"
+    }
+   ]
+  },
+  "9bbab6f64d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Macmillan ran the government's money in 1956 and offered a 1 pound bond that paid prizes in place of interest, so that more people would save",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1956/apr/17/premium-bonds",
+     "note": "He was Chancellor of the Exchequer (https://en.wikipedia.org/wiki/Premium_Bonds); April 17, 1956"
+    },
+    {
+     "claim": "Quotation: 'This is not gambling, for the subscriber cannot lose.'",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1956/apr/17/premium-bonds",
+     "note": "Word for word"
+    },
+    {
+     "claim": "A machine picks the numbers every month, a few prizes are very large, and most owners win nothing that month",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Premium_Bonds",
+     "note": "ERNIE; top prize 1,000,000 pounds; about 1 in 21,000 a month for each bond in 2026"
+    },
+    {
+     "claim": "Anyone may have his pound back",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1956/apr/17/premium-bonds",
+     "note": "'A holder will get back his £1 on giving due notice.'"
+    },
+    {
+     "claim": "Key: the interest is what is put at stake",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Premium_Bonds",
+     "note": "The prizes are paid out of the interest"
+    },
+    {
+     "claim": "Wrong choices: nothing (twice); the pound itself",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Premium_Bonds",
+     "note": "The pound is safe; the interest given up is a real cost"
+    },
+    {
+     "claim": "Context: these are Premium Bonds, and the British still buy them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Premium_Bonds",
+     "note": "Over 24 million holders"
+    }
+   ]
+  },
+  "97d07252e9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Enemy ships off the river in 1747; a city without cannon; Quaker lawmakers who would vote no money",
+     "result": "ok",
+     "source": "https://founders.archives.gov/documents/Franklin/01-03-02-0091",
+     "note": "Read in a search report, since the page came up empty here: French and Spanish privateers busier off the Delaware capes in 1747. Franklin: 'our Quaker Assembly', 'no provision for defense' (https://www.kellscraft.com/FranklinAutobio/FranklinAutobiographyCh12.html)"
+    },
+    {
+     "claim": "10,000 tickets at 2 pounds each, and 17,000 pounds back as prizes",
+     "result": "ok",
+     "source": "https://founders.archives.gov/documents/Franklin/01-03-02-0097",
+     "note": "Read in a search report: £20,000 in all, £3,000 for the defenses, £17,000 in 2,844 prizes. These are the figures of the scheme"
+    },
+    {
+     "claim": "The tickets sold fast, and the city soon had its cannon",
+     "result": "ok",
+     "source": "https://www.kellscraft.com/FranklinAutobio/FranklinAutobiographyCh12.html",
+     "note": "'It filled expeditiously, and the battery was soon erected.' Some cannon were bought in Boston and England, and eighteen were borrowed from New York; the stem's words still hold"
+    },
+    {
+     "claim": "Key: the buyers together got back less than they paid",
+     "result": "ok",
+     "source": "https://founders.archives.gov/documents/Franklin/01-03-02-0097",
+     "note": "20,000 against 17,000"
+    },
+    {
+     "claim": "Wrong choices: lawmakers would repay; the buyers had their money back; nobody was made to buy",
+     "result": "ok",
+     "source": "https://founders.archives.gov/documents/Franklin/01-03-02-0097",
+     "note": "The last clause is true, but it does not make the cannon free"
+    },
+    {
+     "claim": "Quotation: Jefferson, a tax 'laid on the willing only'",
+     "result": "ok",
+     "source": "https://founders.archives.gov/documents/Jefferson/98-01-02-5845",
+     "note": "'Thoughts on Lotteries', 1826; wording from search reports of this page and of a printed text"
+    },
+    {
+     "claim": "Lotteries for churches, roads and colleges, Harvard and Yale among them",
+     "result": "ok",
+     "source": "https://www.history.com/articles/13-colonies-funding-lottery",
+     "note": "Yale 1747, Harvard 1765; more than 200 lotteries from 1744 to 1776"
+    },
+    {
+     "claim": "The lottery of Congress in 1776 brought in far less than hoped",
+     "result": "ok",
+     "source": "https://philadelphiaencyclopedia.org/essays/lotteries/",
+     "note": "$1.5 million wanted; about $100,000 by May 1778"
+    }
+   ]
+  },
+  "8c87f0a24e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Casanova won every day in the last part of the carnival by doubling after each loss",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2959/pg2959-images.html",
+     "note": "'playing the martingale, and doubling my stakes continuously, I won every day during the remainder of the carnival'"
+    },
+    {
+     "claim": "Later the same plan lost him all his gold, then what a friend's diamonds brought",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2959/pg2959-images.html",
+     "note": "'with such bad luck that I was soon left without a sequin'; 'at her request ... I sold all her diamonds, losing what I got for them'"
+    },
+    {
+     "claim": "Even money, and a game close to a fair one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Faro_(banking_game)",
+     "note": "'In a fair game the house's edge was low'; he was known as a player of faro"
+    },
+    {
+     "claim": "Key: after a run of losses the plan calls for more than he has",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Martingale_(betting_system)",
+     "note": "The known flaw of the plan; his 'without a sequin' fits it"
+    },
+    {
+     "claim": "Wrong choices: due for losses; one win no longer makes up; each card likelier to lose",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Martingale_(betting_system)",
+     "note": "All false: a win brings back all the losses and the first bet besides"
+    },
+    {
+     "claim": "Context: from $5, ten losses cost more than $5,000, and the next bet is more than $5,000",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Martingale_(betting_system)",
+     "note": "Python: $5,115 and $5,120"
+    },
+    {
+     "claim": "Context: chasing a loss is among the signs that doctors use",
+     "result": "ok",
+     "source": "https://www.psychiatry.org/patients-families/gambling-disorder/what-is-gambling-disorder",
+     "note": "'After losing money gambling, often returning to get even'"
+    }
+   ]
+  },
+  "6862900bd5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Universal's machines settled win or loss first, then chose which losing picture to show, often one near a great prize",
+     "result": "ok",
+     "source": "https://www.onlinecasinoground.nl/wp-content/uploads/2019/02/Slot-Machines-Pursuing-Responsible-Gaming-Practices-for-Virtual-Reels-and-Near-Misses.pdf",
+     "note": "'it would select from a table to determine what loss would be displayed and would frequently show high-paying symbols on the payline in non-winning combinations'"
+    },
+    {
+     "claim": "Nevada's officials ruled against it, and Universal had to change all of its machines; 1989",
+     "result": "ok",
+     "source": "https://www.onlinecasinoground.nl/wp-content/uploads/2019/02/Slot-Machines-Pursuing-Responsible-Gaming-Practices-for-Virtual-Reels-and-Near-Misses.pdf",
+     "note": "Hearings in 1988 and 1989; 'required to retrofit all of their machines' (11,000: https://www.gamblingandthelaw.com/column/regulating-players/). 1989 for the ruling: search report of a later paper, https://www.springermedicine.com/slot-machine-structural-characteristics-creating-near-misses-usi/21783820"
+    },
+    {
+     "claim": "Key: most likely longer play, and no change in how often they won",
+     "result": "ok",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5663799/",
+     "note": "A review of 51 studies (2017): near misses 'motivate continued play'. A study of 2019 found no such effect (https://pubmed.ncbi.nlm.nih.gov/31522339/); one of 2024 found that players wanted to go on and played faster. Nobody measured it on Universal's own machines, so 'most likely' in the stem has to stay"
+    },
+    {
+     "claim": "Wrong choices: how often they won; both; neither",
+     "result": "ok",
+     "source": "https://www.onlinecasinoground.nl/wp-content/uploads/2019/02/Slot-Machines-Pursuing-Responsible-Gaming-Practices-for-Virtual-Reels-and-Near-Misses.pdf",
+     "note": "The win was settled before the picture. 'Neither' is what the study of 2019 would say, but most tests are against it, and the stem asks what is most likely"
+    },
+    {
+     "claim": "Context: several tests found longer play and not every test did",
+     "result": "ok",
+     "source": "https://www.onlinecasinoground.nl/wp-content/uploads/2019/02/Slot-Machines-Pursuing-Responsible-Gaming-Practices-for-Virtual-Reels-and-Near-Misses.pdf",
+     "note": "For: 1967, 2001, 2003. Against: 1986, 2006"
+    }
+   ]
+  },
+  "4cc9b5f155": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Wagner bet $1,000 in January 2022 on the top scorer of a basketball game and won $50,000 from DraftKings, which praised the bet in public",
+     "result": "ok",
+     "source": "https://defector.com/the-government-is-letting-sports-books-screw-you",
+     "note": "Evan Fournier, Celtics and Knicks; DraftKings' tweet of January 7. 50 to 1, so few expected it (search report of CBC, https://amp.cbc.ca/lite/story/1.6662775)"
+    },
+    {
+     "claim": "A week later it would take no more than $3.63 from him",
+     "result": "ok",
+     "source": "https://defector.com/the-government-is-letting-sports-books-screw-you",
+     "note": "'A week after his big win, Wagner told the paper he was only allowed to place a bet of $3.63'. CBC reports a limit of $100 on the day after"
+    },
+    {
+     "claim": "The law lets a company limit a player; many lower it for winners and raise it for losers",
+     "result": "ok",
+     "source": "https://www.covers.com/industry/massachusetts-limiting-sports-betting-prediction-markets-exchanges-sharps-box-september-2025",
+     "note": "Every state allows it (Defector). Massachusetts staff, 2025: players who beat the closing line are likelier to be lowered, and the others likelier to be raised"
+    },
+    {
+     "claim": "A sign at the wheel gives the largest bet for everyone",
+     "result": "ok",
+     "source": "https://regulations.justia.com/states/louisiana/title-42/part-iii/chapter-31/section-iii-3107",
+     "note": "From the writer's sheet, not opened here; posted table limits are the common rule"
+    },
+    {
+     "claim": "Key: a man can know a sport, but nobody can know an honest wheel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roulette",
+     "note": "The house edge is the same whoever bets, while some bettors do beat the closing line"
+    },
+    {
+     "claim": "Wrong choices: who pays for a win; a winner is due to lose; the casino steers the ball",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roulette",
+     "note": "All false; the stem says 'honest'"
+    },
+    {
+     "claim": "Context: raised players far more likely to get special gifts and favors, 2025",
+     "result": "ok",
+     "source": "https://www.covers.com/industry/massachusetts-limiting-sports-betting-prediction-markets-exchanges-sharps-box-september-2025",
+     "note": "'individuals whose limits have been raised are far more likely to be classified as VIPs'; what VIPs get: https://www.wbur.org/news/2025/10/17/massachusetts-sports-bets-draftkings-fanduel-loyalty-rules"
+    },
+    {
+     "claim": "Quotation: 'People who are doing this for profit are not the players we want.'",
+     "result": "ok",
+     "source": "https://www.legalsportsreport.com/60240/draftkings-ceo-players-betting-for-profit/",
+     "note": "Jason Robins, to an investors' meeting, November 30, 2021"
+    },
+    {
+     "claim": "Context: the company 'earns from those who judge worse'",
+     "result": "ok",
+     "source": "https://defector.com/the-government-is-letting-sports-books-screw-you",
+     "note": "True as far as it goes; it also builds a cut for itself into every bet, so that an average player loses too. Not an error"
+    }
+   ]
+  },
+  "0870b388e3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Three researchers, about 35,000 winners of a Florida game, 1993 to 2002; under $10,000 against $50,000 to $150,000",
+     "result": "ok",
+     "source": "https://www.gwern.net/doc/sociology/2011-hankins.pdf",
+     "note": "The published paper itself: 34,987 winners of Fantasy 5"
+    },
+    {
+     "claim": "First two years: half the share of the small winners",
+     "result": "ok",
+     "source": "https://www.gwern.net/doc/sociology/2011-hankins.pdf",
+     "note": "'50% less likely', with the year allowed for. The bare counts of Table 1 give about a third (1.0 against 3.1 percent), so 'half' is the paper's own figure and the careful one"
+    },
+    {
+     "claim": "Next three years: the larger share; by the end of the fifth year about the same",
+     "result": "ok",
+     "source": "https://www.gwern.net/doc/sociology/2011-hankins.pdf",
+     "note": "4.3 against 2.9 percent, then 5.3 against 6.0 percent for all five years (worked from Table 1); 'no more or less likely'"
+    },
+    {
+     "claim": "A typical big prize was more than such a person usually owes, house and car apart",
+     "result": "ok",
+     "source": "https://www.gwern.net/doc/sociology/2011-hankins.pdf",
+     "note": "The median prize was $65,000, and the most troubled players owed $49,000 without security"
+    },
+    {
+     "claim": "Key: it put the trouble off; the money was spent and the debts stayed",
+     "result": "ok",
+     "source": "https://www.gwern.net/doc/sociology/2011-hankins.pdf",
+     "note": "'such transfers only postpone bankruptcy rather than prevent it'; 'suggesting that the recipients consumed their winnings'"
+    },
+    {
+     "claim": "Wrong choices: ended it; made it worse; changed nothing",
+     "result": "ok",
+     "source": "https://www.gwern.net/doc/sociology/2011-hankins.pdf",
+     "note": "The five-year shares are the same, and the first two years were better"
+    },
+    {
+     "claim": "Context: those who went bankrupt owed about as much as the small winners did",
+     "result": "ok",
+     "source": "https://www.gwern.net/doc/sociology/2011-hankins.pdf",
+     "note": "$51,993 against $58,438, not a real difference"
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error, in a context line (the brothers): 'Every game in a casino' should be 'Nearly every game in a casino'. No stem, key or choice needs a change for truth. Thinnest sources: Monte Carlo 1913, known only from later retellings; the $3.63 limit, one article that cites the Washington Post; the Franklin and Jefferson papers, read in search reports because the pages came up empty. The near miss: studies disagree, so 'most likely' in the stem and 'not every test has found it' in the context must both stay."
+}
