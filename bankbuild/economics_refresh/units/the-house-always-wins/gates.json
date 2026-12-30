@@ -1,6 +1,13 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "9014e3e41b: no scene reader has read this stem",
+  "9a96c763d9: no scene reader has read this stem",
+  "8c87f0a24e: no scene reader has tried these choices: ['After so many wins, the plan had used up all its luck']",
+  "e652653f08: no scene reader has read this stem",
+  "16529809ec: no scene reader has read this stem",
+  "602c9c3014: no scene reader has read this stem"
+ ],
  "questions": {
   "aabd45baa1": {
    "fail": [],
@@ -10,20 +17,20 @@
    ],
    "flag": []
   },
-  "e479b21235": {
+  "9014e3e41b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)",
-    "voice: closer_long(21)"
+    "voice: too_long(116>85)",
+    "voice: closer_long(24)"
    ],
    "flag": []
   },
-  "adf3839795": {
+  "9a96c763d9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(128>85)"
    ],
    "flag": []
   },
@@ -59,30 +66,32 @@
    ],
    "flag": []
   },
-  "6862900bd5": {
+  "e652653f08": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(112>85)"
+    "voice: too_long(109>85)"
    ],
    "flag": []
   },
-  "4cc9b5f155": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(136>85)"
-   ],
-   "flag": []
-  },
-  "0870b388e3": {
+  "16529809ec": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(134>85)"
    ],
    "flag": []
+  },
+  "602c9c3014": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(112>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): tim"
+   ]
   }
  },
- "n_fail": 0
+ "n_fail": 6
 }

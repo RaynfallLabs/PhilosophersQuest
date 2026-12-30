@@ -1,6 +1,14 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "5581f5a2f4: no scene reader has read this stem",
+  "c490c5f4aa: no scene reader has read this stem",
+  "97e6381cd2: no scene reader has read this stem",
+  "12ff4c259e: no scene reader has read this stem",
+  "dbc95b131b: no scene reader has tried these choices: ['One that lets the makers in each trade agree on who may join them', 'One that lets anyone open a workshop with no test to pass first', 'One that keeps out foreign goods, so that makers here are free to grow']",
+  "0bcadda685: no scene reader has read this stem",
+  "233718cccf: no scene reader has read this stem"
+ ],
  "questions": {
   "669f4508e6": {
    "fail": [],
@@ -18,15 +26,15 @@
    ],
    "flag": []
   },
-  "bf519d92d8": {
+  "5581f5a2f4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(98>85)"
+    "voice: too_long(104>85)"
    ],
    "flag": []
   },
-  "8f289425bf": {
+  "c490c5f4aa": {
    "fail": [],
    "warn": [],
    "info": [
@@ -42,19 +50,19 @@
    ],
    "flag": []
   },
-  "543beefdcf": {
+  "97e6381cd2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)"
+    "voice: too_long(121>85)"
    ],
    "flag": []
   },
-  "5d64a1dd1d": {
+  "12ff4c259e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(103>85)"
+    "voice: too_long(102>85)"
    ],
    "flag": []
   },
@@ -66,22 +74,22 @@
    ],
    "flag": []
   },
-  "8514300a34": {
+  "0bcadda685": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(99>85)"
+    "voice: too_long(100>85)"
    ],
    "flag": []
   },
-  "e9d107eecd": {
+  "233718cccf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(103>85)"
+    "voice: too_long(130>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }

@@ -1,12 +1,20 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "1d99272040: no scene reader has read this stem",
+  "33d84a3330: no scene reader has tried these choices: ['They lost a little time at each change, but worked hard in between', 'They lost time at the jobs they disliked, but not at the others']",
+  "7f4d362e54: no scene reader has read this stem",
+  "aa919138db: no scene reader has tried these choices: ['Building stone, since rain cannot spoil it']",
+  "5dee2aa9ef: no scene reader has read this stem",
+  "3068bee128: no scene reader has read this stem",
+  "f544db47e4: no scene reader has tried these choices: ['To see that people do no wrong to one another', 'To see that useful things are built that would never pay their builder', 'To see that people go into the work where they do most good', 'To see that the country is safe from other nations']"
+ ],
  "questions": {
-  "7b0328f632": {
+  "1d99272040": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(140>85)"
+    "voice: too_long(139>85)"
    ],
    "flag": []
   },
@@ -26,11 +34,11 @@
    ],
    "flag": []
   },
-  "965b37fa8b": {
+  "7f4d362e54": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
@@ -42,21 +50,23 @@
    ],
    "flag": []
   },
-  "40ca239a77": {
+  "5dee2aa9ef": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(108>85)"
+    "voice: too_long(109>85)"
    ],
    "flag": []
   },
-  "a22289a4a2": {
+  "3068bee128": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(108>85)"
+    "voice: too_long(122>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): good"
+   ]
   },
   "f544db47e4": {
    "fail": [],
@@ -83,5 +93,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }
