@@ -112,5 +112,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s4_b01"
+ },
+ "3be330aa93": {
+  "retell": "Light runs down a glass core wrapped in a second glass in which light goes faster, hitting the edge over and over. Light goes through a window, so I am asked why it does not leave the core.",
+  "guessed": [
+   "That the light meets the edge at a low slant, which 'runs along the core' only hints at"
+  ],
+  "could_be": [
+   "It strikes the edge at so shallow a slant that all of it is reflected back in",
+   "The outer glass acts as a mirror"
+  ],
+  "fits": {
+   "It meets the edge at too glancing an angle to cross": "could be, because it runs along the core and only grazes the edge",
+   "A thin mirror coating at the edge sends it back in": "no, because the two glasses touch with nothing between",
+   "Glass so pure lets no light out of the core": "no, because clear glass lets light through, as a window does",
+   "The core is too thin for light to slip out of it": "no, because a thin core would keep nothing in, though the stem says nothing about its width"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

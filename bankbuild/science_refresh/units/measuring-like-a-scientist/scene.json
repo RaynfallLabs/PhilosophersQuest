@@ -114,5 +114,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "86c0a62d87": {
+  "retell": "A spacecraft is lost at Mars. The builders sent figures for small thruster pushes, and the navigators' computers read each as about four and a half times too weak. Nothing aboard had failed. I am asked what was wrong with the figures.",
+  "guessed": [
+   "That a pound of force is about 4.45 newtons, or at least that a steady factor means a mix-up of units"
+  ],
+  "could_be": [
+   "They were in pounds when the computers took them for metric units",
+   "Someone had typed a wrong number or left out a step"
+  ],
+  "fits": {
+   "They came from a faulty thruster sensor": "no, because nothing aboard had failed",
+   "They were in English units, not metric": "could be, because the error was the same factor each time",
+   "They had two digits swapped by mistake": "no, because a swap would not give the same factor firing after firing",
+   "They were rounded off far too roughly": "no, because rounding would not make every push four and a half times weaker"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

@@ -131,5 +131,46 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s4_b02"
+ },
+ "6681288316": {
+  "retell": "A geologist finds rows of gravel ridges shaped like stream ripples but up to 15 meters high, on the floor of a vanished lake that an ice dam had held, just below gaps in hills the lake had covered. I am asked what he said they proved.",
+  "guessed": [
+   "That the ice dam broke, which the stem only hints at with 'once held in'",
+   "That 'below gaps' means on the side the water ran toward"
+  ],
+  "could_be": [
+   "The lake drained all at once, in a huge fast rush of water through the gaps",
+   "Great currents once ran across the lake floor",
+   "Big waves on the lake heaped them up"
+  ],
+  "fits": {
+   "Glacier ice had shoved the gravel into ridges": "no, because the ridges have the form of stream ripples and lie below gaps, not at the edge of the ice; the ice was the dam",
+   "The lake had emptied in a fast, deep rush": "could be, and it explains ripples of that size just below the gaps",
+   "Waves had heaped the gravel as the lake shrank": "no, because waves would leave their gravel along the shores, not just below gaps on the floor",
+   "A river had wandered over the lake bed for ages": "no, because an ordinary stream leaves ripples of a few centimeters, not 15 meters"
+  },
+  "left_asking": "What let the lake go all at once? The dam of glacier ice, told in the stem, answers it well enough.",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "afe1a6a351": {
+  "retell": "Most doctors blamed ulcers on worry and acid. Marshall and Warren treat 100 patients with the bacterium and an ulcer, stop treatment, and see that ulcers return in 21 of 100 without the bacteria and 84 of 100 with them. I am asked what that shows about the bacteria.",
+  "guessed": [
+   "That the ulcers in both groups had healed first, which 'came back' tells"
+  ],
+  "could_be": [
+   "That they play a main part in causing these ulcers and bringing them back"
+  ],
+  "fits": {
+   "They were helping to cause the ulcers": "could be, because ulcers came back four times as often where they stayed",
+   "They were harmless guests in the stomach": "no, because then both groups would have done alike",
+   "They were helping the sores to heal": "no, because those without them did better",
+   "They could not live long in stomach acid": "no, because they were found living in the stomach"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

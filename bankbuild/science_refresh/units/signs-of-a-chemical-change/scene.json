@@ -116,5 +116,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s4_b01"
+ },
+ "37ba904cc9": {
+  "retell": "Two powders are stirred together, turn to slush, give off ammonia that was not there, and get freezing cold. Many chemical changes give off heat. I am asked if this cold one can be chemical.",
+  "guessed": [
+   "Nothing: a new substance formed, so yes, and it must have taken in heat"
+  ],
+  "could_be": [
+   "Yes: a new substance formed, and the change took in heat from around it"
+  ],
+  "fits": {
+   "Yes, some reactions give off cold": "no, because the stem says there is no such stuff as cold",
+   "No, reactions only ever give off heat": "no, because a new gas formed while the flask grew cold",
+   "Yes, some reactions take in heat": "could be, because a new substance formed and the flask lost heat",
+   "No, the powders must only have melted": "no, because melting would not make ammonia"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

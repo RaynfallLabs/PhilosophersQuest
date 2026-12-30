@@ -248,68 +248,6 @@
    ]
   }
  },
- "d468a02f9a": {
-  "first": {
-   "question": "Chemie Grünenthal began selling thalidomide as a sleeping pill in West Germany in 1957, at first with no prescription needed, and its advertising called the drug non-toxic. On what evidence did the company rest that claim?",
-   "answer": "Rats and mice had survived huge doses",
-   "choices": [
-    "Rats and mice had survived huge doses",
-    "Monkeys given it for months stayed well",
-    "Pregnant animals given it had healthy young",
-    "Many pregnant women had taken it safely"
-   ],
-   "context": "Grünenthal's rodent tests found no dose that would kill, and tests on rodents alone were usual at the time. No pregnant animals were tested and the drug was never tried in pregnant women, though doctors gave it for morning sickness, and rats and mice later proved far less sensitive than rabbits and some monkeys to its harm to unborn young. Late in 1961 Widukind Lenz and William McBride linked it to babies born with shortened or missing limbs, and Grünenthal withdrew it."
-  },
-  "first_hash": "2eda5c3829",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "2eda5c3829",
-    "was": {
-     "question": "Chemie Grünenthal began selling thalidomide as a sleeping pill in West Germany in 1957, at first with no prescription needed, and its advertising called the drug non-toxic. On what evidence did the company rest that claim?",
-     "answer": "Rats and mice had survived huge doses",
-     "choices": [
-      "Rats and mice had survived huge doses",
-      "Monkeys given it for months stayed well",
-      "Pregnant animals given it had healthy young",
-      "Many pregnant women had taken it safely"
-     ],
-     "context": "Grünenthal's rodent tests found no dose that would kill, and tests on rodents alone were usual at the time. No pregnant animals were tested and the drug was never tried in pregnant women, though doctors gave it for morning sickness, and rats and mice later proved far less sensitive than rabbits and some monkeys to its harm to unborn young. Late in 1961 Widukind Lenz and William McBride linked it to babies born with shortened or missing limbs, and Grünenthal withdrew it."
-    },
-    "why": "Any of the four could have been the evidence. The stem now tells the evidence and who was given the pill, and asks what had not been tested; each wrong choice is a test the stem says was made. New key, from the old context."
-   },
-   {
-    "round": "m1",
-    "from": "f311126870",
-    "was": {
-     "question": "Chemie Grünenthal, a West German company, began selling the sleeping pill thalidomide in 1957. Its advertisements called the drug non-toxic, which means not poisonous. The company had given huge doses to mice, rats and some other animals, and they had lived. In people the pill did bring sleep. Soon doctors were also giving it to women in early pregnancy, to calm morning sickness. The company had left out a test that mattered greatly to those women. Which one?",
-     "answer": "A test on pregnant animals",
-     "choices": [
-      "A test on pregnant animals",
-      "A test with very large doses",
-      "A test on several kinds of animals",
-      "A test of whether it brings sleep"
-     ],
-     "context": "By most accounts no pregnant animal was given the drug before it went on sale, and what is safe for a grown body may still harm one that is only forming. Late in 1961 Widukind Lenz in Germany and William McBride in Australia tied thalidomide to babies born with shortened or missing limbs, and Grünenthal withdrew it. Even a test on pregnant rats or mice might have missed the danger, for they later proved far less sensitive to it than rabbits."
-    },
-    "why": "accounts differ; card hedges too"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "Any of the four could have been the evidence. Say that thalidomide was later found to have crippled thousands of babies whose mothers had taken it, and that the company had not tested it on pregnant animals; or ask what the rat and mouse tests could not show."
-  },
-  "check": {
-   "of": "7ad410088a6a",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/12677202/",
-    "https://www.drze.de/en/research-publications/in-focus/animal-experiments-in-research/modules/contergan"
-   ]
-  }
- },
  "5f960bda07": {
   "first": {
    "question": "Penicillin had become the standard cure for syphilis by the late 1940s. The US Public Health Service study in Macon County, Alabama, still followed hundreds of men who had the disease. What did the study's doctors do about the new cure?",
@@ -429,6 +367,84 @@
    "why": "",
    "sources": [
     "https://biotech.law.lsu.edu/cphl/history/reports/tuskegee/report3.pdf"
+   ]
+  }
+ },
+ "60659c1c5b": {
+  "first": {
+   "question": "Chemie Grünenthal began selling thalidomide as a sleeping pill in West Germany in 1957, at first with no prescription needed, and its advertising called the drug non-toxic. On what evidence did the company rest that claim?",
+   "answer": "Rats and mice had survived huge doses",
+   "choices": [
+    "Rats and mice had survived huge doses",
+    "Monkeys given it for months stayed well",
+    "Pregnant animals given it had healthy young",
+    "Many pregnant women had taken it safely"
+   ],
+   "context": "Grünenthal's rodent tests found no dose that would kill, and tests on rodents alone were usual at the time. No pregnant animals were tested and the drug was never tried in pregnant women, though doctors gave it for morning sickness, and rats and mice later proved far less sensitive than rabbits and some monkeys to its harm to unborn young. Late in 1961 Widukind Lenz and William McBride linked it to babies born with shortened or missing limbs, and Grünenthal withdrew it."
+  },
+  "first_hash": "2eda5c3829",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "2eda5c3829",
+    "was": {
+     "question": "Chemie Grünenthal began selling thalidomide as a sleeping pill in West Germany in 1957, at first with no prescription needed, and its advertising called the drug non-toxic. On what evidence did the company rest that claim?",
+     "answer": "Rats and mice had survived huge doses",
+     "choices": [
+      "Rats and mice had survived huge doses",
+      "Monkeys given it for months stayed well",
+      "Pregnant animals given it had healthy young",
+      "Many pregnant women had taken it safely"
+     ],
+     "context": "Grünenthal's rodent tests found no dose that would kill, and tests on rodents alone were usual at the time. No pregnant animals were tested and the drug was never tried in pregnant women, though doctors gave it for morning sickness, and rats and mice later proved far less sensitive than rabbits and some monkeys to its harm to unborn young. Late in 1961 Widukind Lenz and William McBride linked it to babies born with shortened or missing limbs, and Grünenthal withdrew it."
+    },
+    "why": "Any of the four could have been the evidence. The stem now tells the evidence and who was given the pill, and asks what had not been tested; each wrong choice is a test the stem says was made. New key, from the old context."
+   },
+   {
+    "round": "m1",
+    "from": "f311126870",
+    "was": {
+     "question": "Chemie Grünenthal, a West German company, began selling the sleeping pill thalidomide in 1957. Its advertisements called the drug non-toxic, which means not poisonous. The company had given huge doses to mice, rats and some other animals, and they had lived. In people the pill did bring sleep. Soon doctors were also giving it to women in early pregnancy, to calm morning sickness. The company had left out a test that mattered greatly to those women. Which one?",
+     "answer": "A test on pregnant animals",
+     "choices": [
+      "A test on pregnant animals",
+      "A test with very large doses",
+      "A test on several kinds of animals",
+      "A test of whether it brings sleep"
+     ],
+     "context": "By most accounts no pregnant animal was given the drug before it went on sale, and what is safe for a grown body may still harm one that is only forming. Late in 1961 Widukind Lenz in Germany and William McBride in Australia tied thalidomide to babies born with shortened or missing limbs, and Grünenthal withdrew it. Even a test on pregnant rats or mice might have missed the danger, for they later proved far less sensitive to it than rabbits."
+    },
+    "why": "accounts differ; card hedges too"
+   },
+   {
+    "round": "m1",
+    "from": "d468a02f9a",
+    "was": {
+     "question": "Chemie Grünenthal, a West German company, began selling the sleeping pill thalidomide in 1957. Its advertisements called the drug non-toxic, which means not poisonous. The company had given huge doses to mice, rats and some other animals, and they had lived. In people the pill did bring sleep. Soon doctors were also giving it to women in early pregnancy, to calm morning sickness. By most accounts the company had left out one test that mattered greatly to those women. Which one?",
+     "answer": "A test on pregnant animals",
+     "choices": [
+      "A test on pregnant animals",
+      "A test with very large doses",
+      "A test on several kinds of animals",
+      "A test of whether it brings sleep"
+     ],
+     "context": "By most accounts no pregnant animal was given the drug before it went on sale, and what is safe for a grown body may still harm one that is only forming. Late in 1961 Widukind Lenz in Germany and William McBride in Australia tied thalidomide to babies born with shortened or missing limbs, and Grünenthal withdrew it. Even a test on pregnant rats or mice might have missed the danger, for they later proved far less sensitive to it than rabbits."
+    },
+    "why": "reader: the stem never said that anyone was harmed"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "Any of the four could have been the evidence. Say that thalidomide was later found to have crippled thousands of babies whose mothers had taken it, and that the company had not tested it on pregnant animals; or ask what the rat and mouse tests could not show."
+  },
+  "check": {
+   "of": "7ad410088a6a",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/12677202/",
+    "https://www.drze.de/en/research-publications/in-focus/animal-experiments-in-research/modules/contergan"
    ]
   }
  }

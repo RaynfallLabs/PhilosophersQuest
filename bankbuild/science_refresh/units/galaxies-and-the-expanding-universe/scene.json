@@ -145,5 +145,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s4_b02"
+ },
+ "31faf590e5": {
+  "retell": "Two astronomers dispute whether spiral nebulae are clouds in our Milky Way or systems of stars far outside. Hubble finds one in Andromeda at 900,000 light-years, when even the large Milky Way was put at 300,000. I am asked what that showed.",
+  "guessed": [
+   "Nothing: the two numbers settle it"
+  ],
+  "could_be": [
+   "That the Andromeda spiral lies far outside the Milky Way and is a galaxy of its own"
+  ],
+  "fits": {
+   "Andromeda is a cloud of gas inside the Milky Way": "no, because it lies three times farther than the Milky Way is wide",
+   "Andromeda is a cluster of stars at the Milky Way's edge": "no, because 900,000 is far past the edge",
+   "Andromeda is a separate galaxy beyond the Milky Way": "could be, because of the distance and because it holds stars",
+   "Andromeda is a star system forming inside the Milky Way": "no, because it lies far outside"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "f70f461534": {
+  "retell": "A Cepheid's cycle tells its true brightness. Two with the same ten-day cycle look very different, one a hundred times fainter. I am asked what this tells the astronomer.",
+  "guessed": [
+   "That no dust stands in the way",
+   "That light fades with the square of the distance, if a number is wanted"
+  ],
+  "could_be": [
+   "The fainter one is farther away, about ten times as far"
+  ],
+  "fits": {
+   "The two lie the same distance away": "no, because equal lights at equal distance would look the same",
+   "The fainter one gives off much less light": "no, because equal cycles mean equal light",
+   "The fainter one lies much farther away": "could be, because the light is the same and it looks fainter",
+   "The fainter one is an older, fading star": "no, because its cycle says that it shines as strongly"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

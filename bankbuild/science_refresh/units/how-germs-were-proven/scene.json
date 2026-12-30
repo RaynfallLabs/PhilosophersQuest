@@ -77,5 +77,45 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b12"
+ },
+ "7c187f47b7": {
+  "retell": "Semmelweis has doctors wash off corpse matter with chlorinated lime, and deaths fall sharply. He has years of counts too, but his chief is not convinced and wants more than counts. I am asked what Semmelweis could not show him.",
+  "guessed": [
+   "That germs were not yet known as the cause, which is taught"
+  ],
+  "could_be": [
+   "What in the matter from corpses made the mothers ill, or how it did so",
+   "The germ itself under a microscope",
+   "That nothing else had changed at the same time"
+  ],
+  "fits": {
+   "What the matter was, and how it did harm": "could be, because he only believed in 'some matter' and had counts and no cause",
+   "How his clinic's deaths ran in the years before": "no, because he had years of counts",
+   "That some matter clung to hands washed with soap": "no, because the smell stayed on them",
+   "That fewer mothers died where midwives worked": "no, because he had the counts from that clinic too"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "0939ed1ee7": {
+  "retell": "Pouchet says life arises by itself if fresh air gets in, so sealed broth proves nothing. Pasteur boils broth in a flask with an open, bent neck, and it stays clear for months until he snaps the neck. I am asked why the bent neck answers Pouchet.",
+  "guessed": [
+   "That dust settles in the bend"
+  ],
+  "could_be": [
+   "It let in fresh air but caught the dust and the microbes on it"
+  ],
+  "fits": {
+   "Air could reach the broth, but dust stuck in the bend": "could be, because the tip is open and the broth stayed clear until the neck was gone",
+   "Air could reach the broth, but its life force stuck in the bend": "no, because Pouchet asked only for the oxygen in air, and this would not answer him",
+   "Air and dust could reach the broth, but only slowly": "no, because dust would have clouded the broth within months",
+   "No air could reach the broth, and so no dust could": "no, because the neck was open at the tip"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

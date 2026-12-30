@@ -91,68 +91,6 @@
    ]
   }
  },
- "b771ba3b07": {
-  "first": {
-   "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn played 20 students either the Beatles song 'When I'm Sixty-Four' or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: going by their birth dates, the Beatles listeners were nearly a year and a half younger. What did the three set out to show?",
-   "answer": "That common ways of handling data can make a false result look real",
-   "choices": [
-    "That common ways of handling data can make a false result look real",
-    "That many results in their field had been made up by their own authors",
-    "That no single study, however careful, can be trusted on its own",
-    "That a song can make its listeners feel younger than they are"
-   ],
-   "context": "The data were real, but the three handled them in ways common in their field: they added students until the result crossed the line, chose afterwards which measure to adjust for, and left out one of the groups they had tested. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking, and the three answered it with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data."
-  },
-  "first_hash": "c37744e042",
-  "steps": [
-   {
-    "round": "m1",
-    "from": "c37744e042",
-    "was": {
-     "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn played 20 students either the Beatles song 'When I'm Sixty-Four' or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: going by their birth dates, the Beatles listeners were nearly a year and a half younger. What did the three set out to show?",
-     "answer": "That common ways of handling data can make a false result look real",
-     "choices": [
-      "That common ways of handling data can make a false result look real",
-      "That many results in their field had been made up by their own authors",
-      "That no single study, however careful, can be trusted on its own",
-      "That a song can make its listeners feel younger than they are"
-     ],
-     "context": "The data were real, but the three handled them in ways common in their field: they added students until the result crossed the line, chose afterwards which measure to adjust for, and left out one of the groups they had tested. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking, and the three answered it with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data."
-    },
-    "why": "The stem never said how so silly a result came out of true numbers, so 'made up' and 'no study can be trusted' fitted too. The three tricks, and that nothing was made up, are now told, and the choice about single studies is made plainer."
-   },
-   {
-    "round": "m1",
-    "from": "b3224491bf",
-    "was": {
-     "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn had 20 students listen to either the Beatles song \"When I'm Sixty-Four\" or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: the Beatles listeners were nearly a year and a half younger. No song can change a birth date, as the three well knew, and yet they had made up nothing. They had gone on adding students until the result came out significant. They had asked many other questions too, and only afterwards picked one, the father's age, to adjust the numbers by. They had also left a third group of listeners out of the paper. Researchers in their field often did such things in good faith. What did the three set out to show?",
-     "answer": "That common ways of handling data can make a false result look real",
-     "choices": [
-      "That common ways of handling data can make a false result look real",
-      "That many results in their field had been made up by their own authors",
-      "That a song can make its listeners feel younger than they are",
-      "That no study, however carefully it is planned, can ever be trusted"
-     ],
-     "context": "Each choice looked harmless, but each was one more chance for luck to cross the line. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent that a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking. The three did not accuse their colleagues of cheating. They answered the problem with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data."
-    },
-    "why": "the paper itself tells it; they told it themselves"
-   }
-  ],
-  "first_reading": {
-   "verdict": "gap",
-   "needs": "How the trick was done: 'A song cannot change a birth date, and they knew it. Every number was real, but they had measured many other things, tried many ways of comparing them, and written up only the one that worked.' As told, 'no single study can be trusted' and 'authors made results up' fit too."
-  },
-  "check": {
-   "of": "563a64826ef2",
-   "round": "k3",
-   "verdict": "pass",
-   "why": "",
-   "sources": [
-    "https://journals.sagepub.com/doi/abs/10.1177/0956797611417632",
-    "https://www.psychologicalscience.org/news/were-only-human/scientific-freedom-and-the-fountain-of-youth.html"
-   ]
-  }
- },
  "12c7ca2717": {
   "first": {
    "question": "Peer reviewers, experts who read a paper before a journal prints it, passed dozens of Diederik Stapel's papers in leading journals. Stapel, a Dutch social psychologist, had made up their data, which he said came from contacts at schools. Who first reported him, in 2011?",
@@ -212,6 +150,84 @@
    "sources": [
     "https://gwern.net/doc/statistics/bias/2012-levelt.pdf",
     "https://www.nature.com/articles/479015a"
+   ]
+  }
+ },
+ "4312af54e1": {
+  "first": {
+   "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn played 20 students either the Beatles song 'When I'm Sixty-Four' or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: going by their birth dates, the Beatles listeners were nearly a year and a half younger. What did the three set out to show?",
+   "answer": "That common ways of handling data can make a false result look real",
+   "choices": [
+    "That common ways of handling data can make a false result look real",
+    "That many results in their field had been made up by their own authors",
+    "That no single study, however careful, can be trusted on its own",
+    "That a song can make its listeners feel younger than they are"
+   ],
+   "context": "The data were real, but the three handled them in ways common in their field: they added students until the result crossed the line, chose afterwards which measure to adjust for, and left out one of the groups they had tested. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking, and the three answered it with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data."
+  },
+  "first_hash": "c37744e042",
+  "steps": [
+   {
+    "round": "m1",
+    "from": "c37744e042",
+    "was": {
+     "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn played 20 students either the Beatles song 'When I'm Sixty-Four' or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: going by their birth dates, the Beatles listeners were nearly a year and a half younger. What did the three set out to show?",
+     "answer": "That common ways of handling data can make a false result look real",
+     "choices": [
+      "That common ways of handling data can make a false result look real",
+      "That many results in their field had been made up by their own authors",
+      "That no single study, however careful, can be trusted on its own",
+      "That a song can make its listeners feel younger than they are"
+     ],
+     "context": "The data were real, but the three handled them in ways common in their field: they added students until the result crossed the line, chose afterwards which measure to adjust for, and left out one of the groups they had tested. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking, and the three answered it with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data."
+    },
+    "why": "The stem never said how so silly a result came out of true numbers, so 'made up' and 'no study can be trusted' fitted too. The three tricks, and that nothing was made up, are now told, and the choice about single studies is made plainer."
+   },
+   {
+    "round": "m1",
+    "from": "b3224491bf",
+    "was": {
+     "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn had 20 students listen to either the Beatles song \"When I'm Sixty-Four\" or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: the Beatles listeners were nearly a year and a half younger. No song can change a birth date, as the three well knew, and yet they had made up nothing. They had gone on adding students until the result came out significant. They had asked many other questions too, and only afterwards picked one, the father's age, to adjust the numbers by. They had also left a third group of listeners out of the paper. Researchers in their field often did such things in good faith. What did the three set out to show?",
+     "answer": "That common ways of handling data can make a false result look real",
+     "choices": [
+      "That common ways of handling data can make a false result look real",
+      "That many results in their field had been made up by their own authors",
+      "That a song can make its listeners feel younger than they are",
+      "That no study, however carefully it is planned, can ever be trusted"
+     ],
+     "context": "Each choice looked harmless, but each was one more chance for luck to cross the line. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent that a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking. The three did not accuse their colleagues of cheating. They answered the problem with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data."
+    },
+    "why": "the paper itself tells it; they told it themselves"
+   },
+   {
+    "round": "m1",
+    "from": "b771ba3b07",
+    "was": {
+     "question": "Joseph Simmons, Leif Nelson and Uri Simonsohn had 20 students listen to either the Beatles song \"When I'm Sixty-Four\" or another tune, then asked for their birth dates. In a 2011 paper they reported a significant result, one unlikely to arise by chance alone: the Beatles listeners were nearly a year and a half younger. No song can change a birth date, as the three well knew, and yet they had made up nothing. They had gone on adding students until the result came out significant. They had asked many other questions too, and only afterwards picked one, the father's age, to adjust the numbers by. They had also left a third group of listeners out of their report of the result. Researchers in their field often did such things in good faith. What did the three set out to show?",
+     "answer": "That common ways of handling data can make a false result look real",
+     "choices": [
+      "That common ways of handling data can make a false result look real",
+      "That many results in their field had been made up by their own authors",
+      "That a song can make its listeners feel younger than they are",
+      "That no study, however carefully it is planned, can ever be trusted"
+     ],
+     "context": "Later in the same paper the three laid all of this bare. Each choice looked harmless, but each was one more chance for luck to cross the line. Their simulations showed that four such choices together let a false result pass about 61 percent of the time, not the 5 percent that a single fair test allows. Trying analysis after analysis on one set of data until one crosses the line is now called p-hacking. The three did not accuse their colleagues of cheating. They answered the problem with six rules for authors and four for reviewers, such as deciding before a study begins when to stop collecting data."
+    },
+    "why": "says what adjusting means"
+   }
+  ],
+  "first_reading": {
+   "verdict": "gap",
+   "needs": "How the trick was done: 'A song cannot change a birth date, and they knew it. Every number was real, but they had measured many other things, tried many ways of comparing them, and written up only the one that worked.' As told, 'no single study can be trusted' and 'authors made results up' fit too."
+  },
+  "check": {
+   "of": "563a64826ef2",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://journals.sagepub.com/doi/abs/10.1177/0956797611417632",
+    "https://www.psychologicalscience.org/news/were-only-human/scientific-freedom-and-the-fountain-of-youth.html"
    ]
   }
  }

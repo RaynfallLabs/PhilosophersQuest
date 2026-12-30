@@ -149,5 +149,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b14"
+ },
+ "071a8c5b2b": {
+  "retell": "A silver cup in a museum case slowly blackens. Oxygen in clean air does nothing to silver, but the sulfur gas from an egg blackens it fast, and the film contains silver. I am asked what the film is.",
+  "guessed": [
+   "That museum air holds a trace of sulfur gas"
+  ],
+  "could_be": [
+   "Silver sulfide, a compound of silver and sulfur"
+  ],
+  "fits": {
+   "Silver darkened by age, still pure silver": "no, because the film is only partly silver, and minutes beside an egg are enough",
+   "Sulfur from the air, lying on top of the silver": "no, because the film is made partly of silver",
+   "Silver joined with sulfur from the air": "could be, because the sulfur gas makes it and silver is in it",
+   "Silver joined with oxygen from the air": "no, because clean air with its oxygen leaves silver bright"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

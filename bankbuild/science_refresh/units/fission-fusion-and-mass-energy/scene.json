@@ -138,5 +138,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "2e34d46b6c": {
+  "retell": "Lasers heat a pellet of heavy hydrogen. 300 megajoules come from the grid, 2 go in as laser light, and 3 came out from fusion on December 5, 2022, when they announced ignition. I am asked what ignition meant.",
+  "guessed": [
+   "That the measure is against the laser light and not against the grid; the numbers show it"
+  ],
+  "could_be": [
+   "The fusion gave out more energy than the laser light had put in"
+  ],
+  "fits": {
+   "The laboratory made more energy than it drew from the grid": "no, because it drew 300 and got 3",
+   "The fusion energy was sent out as electricity to homes": "no, because a split-second shot of 3 megajoules against 300 is not a power plant",
+   "The pellet went on fusing by itself for hours afterwards": "no, because each shot is over in a split second",
+   "The pellet gave out more energy than the lasers put in": "could be, because 3 is more than 2"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

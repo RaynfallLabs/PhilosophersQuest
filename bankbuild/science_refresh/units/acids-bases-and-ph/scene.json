@@ -131,5 +131,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "cf2a160bb1": {
+  "retell": "A chemist at a brewery's laboratory needs to know how acid things are. Litmus only told acid from base, and the amount of hydrogen ions was an awkward tiny decimal, so in 1909 he made a scale with short numbers. I am asked what that gave chemists.",
+  "guessed": [
+   "What the figure 0.0000001 counts (hydrogen ions in some amount of water; the unit is not said)"
+  ],
+  "could_be": [
+   "A short, simple number for how acidic a thing is",
+   "A way to compare the strength of one acid solution with another"
+  ],
+  "fits": {
+   "Numbers that rise as acids grow stronger": "no, because lemon juice is 2 and pure water is 7",
+   "One short number for how acidic a sample is": "could be, and it is just what the awkward decimal lacked",
+   "One fixed number for each acid, however watered down": "no, because watering an acid down leaves fewer hydrogen ions in each drop",
+   "The first way to tell acids from bases": "no, because litmus had long done that"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

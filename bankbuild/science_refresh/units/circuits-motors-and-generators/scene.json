@@ -129,5 +129,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b15"
+ },
+ "8a35d27174": {
+  "retell": "Two bulbs get the same voltage, and the 60-watt one is brighter because more current runs through its filament. I am asked what that says of the filament.",
+  "guessed": [
+   "Nothing: same push, more current, less resistance"
+  ],
+  "could_be": [
+   "It has less resistance",
+   "It is thicker or shorter"
+  ],
+  "fits": {
+   "It holds more charge than the dim bulb's": "no, because current is charge moving through, not charge held",
+   "It has less resistance than the dim bulb's": "could be, because the same voltage drives more current",
+   "It has more resistance than the dim bulb's": "no, because then less current would flow",
+   "It has the same resistance as the dim bulb's": "no, because then the currents would be equal"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }

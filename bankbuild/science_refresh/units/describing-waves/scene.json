@@ -111,5 +111,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b07"
+ },
+ "f2fcf0a558": {
+  "retell": "A bell is struck under water as powder flashes. Nine seconds later it is heard 13.5 kilometers off through the water, where air would take 39 seconds. I am asked to compare the speeds.",
+  "guessed": [
+   "That the flash is seen at once, so the nine seconds are all the sound's"
+  ],
+  "could_be": [
+   "Sound went more than four times as fast in water"
+  ],
+  "fits": {
+   "About forty times as fast": "no, because 39 seconds is not forty times nine",
+   "About four times as fast": "could be, because 39 over a little more than 9 is about four",
+   "About a quarter as fast": "no, because the sound in water came sooner",
+   "About the same speed": "no, because 9 and 39 seconds are far apart"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
+ },
+ "2fd93dc5f3": {
+  "retell": "Aristotle said that high sounds travel faster than low. Gassendi timed guns of different pitch, and the Academy timed cannon to compare loud and faint. A far-off band sounds in step. I am asked what they found.",
+  "guessed": [
+   "Nothing: the band gives it away"
+  ],
+  "could_be": [
+   "All sounds, high or low, loud or faint, go at the same speed in air"
+  ],
+  "fits": {
+   "Higher and louder sounds both travel faster": "no, because then a far band would sound out of step",
+   "Neither pitch nor loudness changes the speed": "could be, because flutes, tubas, drums and clarinets all arrive together",
+   "Pitch changes the speed, but loudness does not": "no, because flutes and tubas keep together",
+   "Loudness changes the speed, but pitch does not": "no, because drums and clarinets keep together"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s5_b01"
  }
 }
