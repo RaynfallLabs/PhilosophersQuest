@@ -113,5 +113,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "2cf96b1e28": {
+  "retell": "Venus and Mars both have carbon dioxide air, but the gas warms Venus greatly and Mars hardly; why?",
+  "guessed": [
+   "nothing; the amount of air is the thing asked"
+  ],
+  "could_be": [
+   "Venus has far more air, Mars hardly any",
+   "Venus is nearer the Sun, so there is more heat to trap"
+  ],
+  "fits": {
+   "Venus's air holds vastly more of the gas": "could be; Mars's air is known to be very thin",
+   "Venus spins so slowly that its long days bake it": "no, because the question is about what the gas does, not the length of day",
+   "Venus's clouds let most of the sunlight through": "no, because its clouds are known to throw most sunlight back",
+   "Mars's carbon dioxide is too cold to trap heat": "no, because the gas takes in heat rays cold or warm, and Mars's thin air is taught"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "f0e58319d1": {
+  "retell": "The ozone layer over a town thins for some months; what must people guard against more?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "ultraviolet light: sunburn"
+  ],
+  "fits": {
+   "Shortness of breath from air low in oxygen": "no, because ozone is not the oxygen we breathe",
+   "Sunburn from the Sun's ultraviolet light": "could be; ozone stops ultraviolet",
+   "Heatstroke from hotter air near the ground": "no, because ozone's thinning is not what warms the ground",
+   "Harm from the Sun's charged particles": "no, because the magnetic field stops those"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

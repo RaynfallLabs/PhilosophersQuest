@@ -86,5 +86,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b07"
+ },
+ "fd3a7fa255": {
+  "retell": "A 2 kg rock goes to the Moon with a pan balance and a spring scale; how do both read there?",
+  "guessed": [
+   "that the metal masses go along too, which the stem nearly says"
+  ],
+  "could_be": [
+   "the balance still says 2 kg, the scale says far less"
+  ],
+  "fits": {
+   "The balance reads the same; the scale reads less": "could be; both pans are pulled less alike, the spring is pressed less",
+   "Both read less than they did on Earth": "no, because the metal masses are pulled less too",
+   "Both read the same as they did on Earth": "no, because the Moon pulls less on the spring",
+   "The scale reads the same; the balance reads less": "no, because it is the wrong way round"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

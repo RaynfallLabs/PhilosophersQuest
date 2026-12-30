@@ -77,5 +77,69 @@
   "verdict": "gap",
   "needs": "'It would take more energy than it has' stands. Say that the energy of the fall is all still there, as warmth in the floor and the broken pieces, and that the laws of motion would allow the film to run backwards.",
   "batch": "s3_b06"
+ },
+ "54257d39e5": {
+  "retell": "A car burns a tank of gas and ends where it began, no higher or faster; what was used up?",
+  "guessed": [
+   "whether 'use up' means the gasoline, the energy, or how useful the energy is",
+   "that energy itself is never used up, which I must bring"
+  ],
+  "could_be": [
+   "the gasoline",
+   "the energy's usefulness: it is now spread out as warmth",
+   "the chemical energy stored in the fuel",
+   "oxygen from the air"
+  ],
+  "fits": {
+   "Most of the energy, destroyed by the rubbing of the brake pads": "no, because energy is not destroyed",
+   "None of the energy, but nearly all of its ability to do work": "could be; the energy is all still there as spread-out warmth, of little use",
+   "Most of the energy, destroyed as the fuel was burned": "no, because energy is not destroyed",
+   "None of the energy, but all of the fuel's matter, burned to nothing": "no, because matter does not burn to nothing"
+  },
+  "left_asking": "none; the choices make it plain that the question is about energy",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "7211039090": {
+  "retell": "Rumford bored cannon with a blunt tool in a box of cold water; caloric believers said heat fluid was squeezed out. Which finding beat them?",
+  "guessed": [
+   "what he found is not told; the choices must say"
+  ],
+  "could_be": [
+   "heat kept coming as long as the horses turned",
+   "the water boiled with no fire",
+   "the metal shavings had lost nothing",
+   "the cannon weighed the same"
+  ],
+  "fits": {
+   "The heat kept coming for as long as the cannon turned": "could be; a fluid squeezed out must run out, and this did not",
+   "The chips came off the brass hotter than boiling water": "no, because squeezed-out fluid could make chips hot",
+   "The water came to the boil with no fire anywhere near it": "no, because squeezed-out fluid could heat the water too",
+   "The water around the cannon kept all air from reaching it": "no, because keeping air out only rules out burning"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "ad4e96afde": {
+  "retell": "A ship takes heat from the sea and turns all of it into work, leaving cold water behind; does that break a law?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "yes, the second: heat cannot all be turned into work with nowhere colder to send some"
+  ],
+  "fits": {
+   "Yes, the first, since it would create energy from nothing": "no, because the energy comes from the sea's heat",
+   "Yes, the first, since it would destroy the heat it took in": "no, because the heat becomes work and is not destroyed",
+   "No, since the heat in seawater is real energy it can use": "no, because real energy is not all free to be turned to work",
+   "Yes, the second, though it would create no energy": "could be; some heat must always go to a colder place"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

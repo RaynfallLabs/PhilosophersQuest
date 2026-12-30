@@ -148,5 +148,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "96fad211dc": {
+  "retell": "A brass ball slips through a ring until the ball is heated; what changed inside it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "its particles move harder and keep a little farther apart"
+  ],
+  "fits": {
+   "Each of its particles has grown a little larger": "no, because particles do not grow",
+   "Particles from the flame have joined its own": "no, because nothing from the flame goes in",
+   "Its particles sit a little farther apart": "could be; hot particles move harder and spread",
+   "A fluid of heat has filled the gaps between them": "no, because heat is not a fluid"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

@@ -74,5 +74,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b07"
+ },
+ "536aaa08fd": {
+  "retell": "Three nails: airless water, dry air, and water with air; only the last rusts. What does the first rule out?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "that water alone can rust iron"
+  ],
+  "fits": {
+   "That oxygen without water can rust iron": "no, because that is the second tube",
+   "That iron needs salt in the water to rust": "no, because no tube had salt added",
+   "That water without oxygen can rust iron": "could be; airless water left the nail bright",
+   "That water and oxygen together rust iron": "no, because that is just what the third tube shows"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

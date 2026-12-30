@@ -118,5 +118,45 @@
   "verdict": "thin",
   "needs": "What was in dispute: 'Most doctors blamed stress and stomach acid, and ulcers healed with acid drugs nearly always came back. Marshall and Warren suspected the bacteria.' And choices that differ in kind: 'far fewer' against 'slightly fewer' is a guess at a degree.",
   "batch": "s3_b10"
+ },
+ "5c64214887": {
+  "retell": "Two chemists claimed fusion heat at room temperature in 1989; labs everywhere tried it. What did most get?",
+  "guessed": [
+   "that the test was done at ordinary temperature, which the contrast with 15 million degrees tells me"
+  ],
+  "could_be": [
+   "no extra heat and no signs of fusion",
+   "some heat, from ordinary chemistry"
+  ],
+  "fits": {
+   "Clear signs of fusion but no extra heat": "could be, but only if fusion were real there, and the claim is known to have failed",
+   "No extra heat and no sign of fusion": "could be; the famous claim that could not be repeated",
+   "Extra heat but no sign of fusion": "could be, but the class story of cold fusion is that it was not repeated at all",
+   "Extra heat and clear signs of fusion": "no, because then we would have fusion power from a jar"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "e48759f65f": {
+  "retell": "Marshall thought a stomach bacterium causes ulcers, doctors disagreed, piglets would not catch it; how did he test it on a healthy stomach?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "he drank the bacteria himself",
+   "he gave them to volunteers"
+  ],
+  "fits": {
+   "He drank a broth of the bacteria himself": "could be; the famous story, and he was a healthy man at hand",
+   "He fed a broth of the bacteria to lab mice": "could be, unless I know the story",
+   "He gave a broth of the bacteria to volunteers": "could be, unless I know the story; giving people a germ is hardly allowed",
+   "He fed a broth of the bacteria to a monkey": "could be, unless I know the story"
+  },
+  "left_asking": "Did he fall ill? A natural next question, but it does not outweigh this one",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

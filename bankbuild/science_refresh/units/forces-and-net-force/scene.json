@@ -89,5 +89,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "307ddce173": {
+  "retell": "A skydiver at a steady fall opens her canopy, and now the air's push up beats gravity.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "she keeps falling but slows down",
+   "she is lifted upward, if I fall for the common mistake"
+  ],
+  "fits": {
+   "She keeps falling, but more slowly": "could be; she is still moving down while she loses speed",
+   "She rises upward for a short while": "no, because an upward net push first only slows a falling body",
+   "She keeps falling at the same speed": "no, because the forces no longer balance",
+   "She hangs still in the air for a while": "no, because she would need to lose all her speed, and at that point the push would be gone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "4ac9d27ab1": {
+  "retell": "A sled at rest is pulled right; up and down forces balance, pull is larger than friction.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it starts moving right and keeps speeding up"
+  ],
+  "fits": {
+   "It stays still, since the forces balance": "no, because the sideways arrows are not equal",
+   "It starts moving right and speeds up": "could be; there is a net force to the right all the time",
+   "It moves right at one steady speed": "no, because steady speed needs balanced forces",
+   "It moves right, then slows to a stop": "no, because the pull goes on and stays larger than friction"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

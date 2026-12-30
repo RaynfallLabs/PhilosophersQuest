@@ -54,5 +54,63 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b08"
+ },
+ "020c21c540": {
+  "retell": "A desert cactus lives months without rain and swells after rain; where is the water kept?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "in its thick stem",
+   "in its roots"
+  ],
+  "fits": {
+   "In its leaves": "no, because a cactus has spines for leaves",
+   "In its stem": "could be; the fat green stem swells",
+   "In its spines": "no, because spines are thin and dry",
+   "In its roots": "no, because it is the part above ground that swells; the roots only take water in"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "7bdcbe11d7": {
+  "retell": "Water birds have webbed feet for paddling; where does a duckling get its own?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it inherits them from its parents"
+  ],
+  "fits": {
+   "Swimming stretches its toes into webs": "no, because use does not grow webs",
+   "It inherits them from its parents": "could be; feet are inherited",
+   "It grows them because it wants to swim": "no, because wanting grows nothing",
+   "Cold pond water makes its toes grow webs": "no, because cold does not make webs"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "a0fd1358f8": {
+  "retell": "An animal has blubber and dense fur; where do these suit it?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "a very cold place, such as icy sea and shore"
+  ],
+  "fits": {
+   "Icy polar seas": "could be; blubber is the coat of seals and polar bears",
+   "Snowy mountain peaks": "could be, unless the stem says the animal swims in the cold; a snowy peak is cold enough for fat and fur",
+   "Hot sandy deserts": "no, because it would be far too hot",
+   "Steamy rainforests": "no, because it would be far too hot"
+  },
+  "left_asking": "Why not a snowy mountain, which is just as cold?",
+  "verdict": "gap",
+  "needs": "Thick fat and dense fur would suit a snowy peak too; nothing in the stem rules it out. Say that the animal spends its days swimming and hunting in the water and resting on the ice, or change that choice to a place that is not cold.",
+  "batch": "s3_b13"
  }
 }

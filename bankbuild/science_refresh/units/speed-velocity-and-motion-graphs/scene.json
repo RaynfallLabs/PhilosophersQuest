@@ -94,5 +94,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b08"
+ },
+ "7fe0e6a0f8": {
+  "retell": "A bus on a straight street slows from 40 to 10 km/h; is that acceleration?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "yes, its velocity is changing"
+  ],
+  "fits": {
+   "Yes, since its speed is changing": "could be; any change of speed is acceleration",
+   "No, since it is slowing down": "no, because slowing is a change of speed too",
+   "Yes, since it is still moving forward": "no, because moving alone is not accelerating",
+   "No, since it is not turning": "no, because turning is only one way to accelerate"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "1c976468fe": {
+  "retell": "Two riders leave together; both lines are straight and Mia's is steeper; what is shown?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "Mia rides faster than Ben, each at a steady speed"
+  ],
+  "fits": {
+   "Mia rides faster than Ben": "could be; steeper means more distance in the same time",
+   "Mia rides more slowly than Ben": "no, because that turns the graph round",
+   "Mia speeds up while Ben holds steady": "no, because both lines are straight",
+   "Mia rides up a steeper hill": "no, because the line is a graph, not a road"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

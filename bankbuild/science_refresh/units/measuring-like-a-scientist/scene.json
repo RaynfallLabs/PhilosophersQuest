@@ -93,5 +93,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "0a2b7efe80": {
+  "retell": "Five timings of a car on a ramp differ a little; she averages. Why trust the average more than one run?",
+  "guessed": [
+   "that the small differences are chance errors in timing"
+  ],
+  "could_be": [
+   "small errors, some too high and some too low, partly cancel"
+  ],
+  "fits": {
+   "It picks out the run she timed most carefully": "no, because an average picks no single run",
+   "It shows just how far apart her five times are": "no, because that is the spread, not the average",
+   "It lets too-long and too-short times partly cancel": "could be; small errors both ways partly cancel",
+   "It gives the car's true time, with no error left at all": "no, because some error always stays"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "5b7bf36840": {
+  "retell": "Someone draws 5 mL of dye; what fraction of a liter is 1 mL?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "one thousandth"
+  ],
+  "fits": {
+   "A millionth of a liter": "no, because milli- is not a millionth",
+   "A thousandth of a liter": "could be; milli- means a thousandth",
+   "A tenth of a liter": "no, because that is a deciliter",
+   "A hundredth of a liter": "no, because that is a centiliter"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

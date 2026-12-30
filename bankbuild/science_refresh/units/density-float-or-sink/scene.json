@@ -72,5 +72,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "b105276d7f": {
+  "retell": "A steel block sinks but a steel ship floats, even loaded; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "its hollow shape makes ship and air together less dense than water",
+   "it pushes aside its own weight of water"
+  ],
+  "fits": {
+   "Its flat bottom rests on the water's surface skin": "no, because a skin of water could not hold a ship",
+   "Its engines push it upward as well as forward": "no, because a ship floats with its engines off",
+   "Its air-filled hull makes it less dense than water": "could be; steel and air together are light for their size",
+   "Its steel is a special kind, less dense than water": "no, because all steel is denser than water"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "a550ab5aac": {
+  "retell": "An iron bolt floats on liquid mercury; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "iron is less dense than mercury"
+  ],
+  "fits": {
+   "The bolt is too small and light to sink": "no, because size does not settle it; a small bolt sinks in water",
+   "Mercury is denser than iron": "could be; a thing floats on what is denser",
+   "Mercury pulls on it like a magnet": "no, because mercury is no magnet",
+   "Mercury's surface skin holds it up": "no, because a bolt is too heavy for a skin to hold"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

@@ -93,5 +93,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "70dcf29042": {
+  "retell": "Damp air rises, cools, and its vapor turns back into drops that make clouds; name that step.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "condensation"
+  ],
+  "fits": {
+   "Condensation": "could be; vapor turning to liquid is just this",
+   "Precipitation": "no, because nothing falls yet",
+   "Evaporation": "no, because that is liquid turning to vapor",
+   "Transpiration": "no, because that is water leaving plants"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "7aa3fc7f73": {
+  "retell": "Sun warms the sea and water goes off as an unseen gas; name the change.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "evaporation"
+  ],
+  "fits": {
+   "Evaporation": "could be; liquid to gas at the surface in warm sun",
+   "Condensation": "no, because that is gas to liquid",
+   "Boiling": "no, because the sea is nowhere near boiling",
+   "Transpiration": "no, because that is from plants"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

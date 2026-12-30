@@ -92,5 +92,63 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "b10e00657c": {
+  "retell": "In 4Fe + 3O2 -> 2Fe2O3, what does the big 3 count?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "three molecules of oxygen",
+   "three parts (moles) of O2 for every four of iron"
+  ],
+  "fits": {
+   "Three atoms of oxygen take part": "no, because there are six atoms",
+   "Three grams of oxygen take part": "no, because the numbers count particles, not grams",
+   "Each oxygen molecule holds three atoms": "no, because the small 2 says two atoms in each",
+   "Three molecules of oxygen take part": "could be; the big number counts molecules"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "84668a0673": {
+  "retell": "A log burns to a small heap of ash; where is the rest of the mass?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it went into the air as carbon dioxide and water vapor, and smoke"
+  ],
+  "fits": {
+   "Into the air, as invisible gases": "could be; burned wood turns to carbon dioxide and water vapor",
+   "Into the smoke, as tiny specks of soot": "no, because soot is a small share",
+   "Into nothing, burned up by the flames": "no, because matter does not vanish",
+   "Into the heat and light of the fire": "no, because the mass is not turned to heat and light"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "45dbf7260f": {
+  "retell": "Read an equation: hydrogen peroxide on the left, water and oxygen on the right; what happens?",
+  "guessed": [
+   "nothing; every formula is named"
+  ],
+  "could_be": [
+   "hydrogen peroxide breaks down into water and oxygen"
+  ],
+  "fits": {
+   "Hydrogen peroxide breaks into water and oxygen": "could be; one thing on the left, two on the right",
+   "Hydrogen peroxide is a mixture of water and oxygen": "no, because a formula names a compound, not a mixture",
+   "Hydrogen peroxide and water react to make oxygen": "no, because water is on the right of the arrow",
+   "Water and oxygen join to make hydrogen peroxide": "no, because that reads the arrow backward"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

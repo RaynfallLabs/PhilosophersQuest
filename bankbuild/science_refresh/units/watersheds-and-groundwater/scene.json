@@ -85,5 +85,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "166642dbf9": {
+  "retell": "Four soaked layers lie under a farm; clay holds the most water but in tiny spaces. Which layer gives a well the most?",
+  "guessed": [
+   "what the other three layers are; the choices must say"
+  ],
+  "could_be": [
+   "a layer with big joined spaces, such as gravel or sand"
+  ],
+  "fits": {
+   "The gravel": "could be; big spaces, all joined",
+   "The clay": "no, because its tiny spaces hold water fast",
+   "The silt": "no, because its spaces are small too",
+   "The granite": "no, because solid granite has hardly any space"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "16587e4256": {
+  "retell": "A farm is nearer Lake Ontario but its creeks end in Chesapeake Bay; whose watershed?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the Chesapeake Bay's"
+  ],
+  "fits": {
+   "The bay's, as its creeks drain there": "could be; a watershed goes by where the water runs",
+   "Neither, as it is far from both": "no, because its creeks do end in the bay",
+   "The lake's, as the lake lies much nearer": "no, because nearness does not count",
+   "Both, as it lies between the two": "no, because all of its creeks run one way"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

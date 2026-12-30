@@ -133,5 +133,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "f0333edb0c": {
+  "retell": "Cut DNA is pulled through a gel by current; long pieces have more charge yet short ones go farthest. Why?",
+  "guessed": [
+   "that a gel is a fine mesh"
+  ],
+  "could_be": [
+   "short pieces slip through the gel's tiny gaps more easily"
+  ],
+  "fits": {
+   "The gel's own charge holds long pieces back more": "could be, unless told that the gel carries no charge",
+   "Short pieces weigh less, so the pull moves them faster": "could be, unless the stem says that charge grows in step with weight, so that the pull for each bit of weight is the same",
+   "The gel's mesh holds long pieces back more": "could be; a mesh stops the long more, as biology class teaches, though the stem does not say a gel is a mesh",
+   "Short pieces carry more charge for their length": "could be, unless the stem says that charge grows in step with length"
+  },
+  "left_asking": "Why does it not matter that the short pieces are lighter?",
+  "verdict": "gap",
+  "needs": "The stem leaves 'Short pieces weigh less' and 'Short pieces carry more charge for their length' standing. Say that charge grows in step with length and weight, so that in plain water long and short pieces would travel at the same speed; then only the gel can part them.",
+  "batch": "s3_b12"
  }
 }

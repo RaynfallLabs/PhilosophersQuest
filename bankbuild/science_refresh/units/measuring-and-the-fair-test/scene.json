@@ -90,5 +90,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "f88f29cfb2": {
+  "retell": "A student must weigh sand that has to stay in a cup; how does she get the sand alone?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "weigh the empty cup and take its mass away from the total"
+  ],
+  "fits": {
+   "Add on the mass of the empty cup": "no, because that counts the cup twice",
+   "Read the balance just as it stands": "no, because that counts the cup",
+   "Set the balance to zero before the cup goes on": "no, because the cup would still be weighed",
+   "Take away the mass of the empty cup": "could be; total less cup leaves the sand"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "1e97ce729f": {
+  "retell": "Water's surface dips in a graduated cylinder; where to read?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "at the bottom of the curve, at eye level"
+  ],
+  "fits": {
+   "The top of the curve, seen from above": "no, because water is read at the bottom, and level with the eye",
+   "The top of the curve, seen at eye level": "no, because the edge climbs the glass",
+   "The bottom of the curve, seen at eye level": "could be; the rule taught in class",
+   "The bottom of the curve, seen from above": "no, because looking from above misreads the line"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

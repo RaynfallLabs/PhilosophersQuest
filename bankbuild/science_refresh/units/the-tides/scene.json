@@ -106,5 +106,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b08"
+ },
+ "2ac5a6af96": {
+  "retell": "High tide comes 50 minutes later each day; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the Moon moves on in its orbit, so Earth must turn a bit more to catch up"
+  ],
+  "fits": {
+   "The sea rises a little more slowly each day": "no, because it is not the height or speed that slips but the time",
+   "Earth moves on along its path around the Sun": "no, because that shifts the time by about 4 minutes, and the tide follows the Moon",
+   "The Moon moves on along its path around Earth": "could be; Earth has to turn farther to meet the Moon again",
+   "The wind holds the tide back a little more each day": "no, because the wind is not so regular"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

@@ -114,5 +114,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b08"
+ },
+ "91ced26233": {
+  "retell": "Zircon starts with no lead; now three lead-207 for each uranium-235, half-life 700 million years. Age?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "about 1.4 billion years, two half-lives"
+  ],
+  "fits": {
+   "About 700 million years": "no, because after one half-life there would be one lead for each uranium",
+   "About 2.8 billion years": "no, because after four half-lives there would be fifteen",
+   "About 2.1 billion years": "no, because after three half-lives there would be seven",
+   "About 1.4 billion years": "could be; a quarter is left, so two half-lives"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

@@ -78,5 +78,63 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "f864aa8288": {
+  "retell": "Seen from above, northern hurricanes spin counter-clockwise; I am asked which way the southern storms spin.",
+  "guessed": [
+   "nothing; the view from above is given for both"
+  ],
+  "could_be": [
+   "clockwise",
+   "counter-clockwise too, if I do not know the Coriolis rule"
+  ],
+  "fits": {
+   "Either way, with each one's turn set by chance": "no, because the turning comes from Earth's spin, which is steady, not chance",
+   "Clockwise, the mirror of the storms in the north": "could be; the mirror hemisphere turns the air the other way",
+   "Counter-clockwise, the same as the storms in the north": "no, because the spin bends moving air the opposite way south of the equator",
+   "Counter-clockwise, but more slowly than in the north": "no, because the direction, not only the speed, is reversed"
+  },
+  "left_asking": "none; why the spin reverses is the next lesson, not a hole in this one",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "280cc72789": {
+  "retell": "One hurricane weakens over cool 20-degree sea, another weakens over land; what is shared?",
+  "guessed": [
+   "that 20 degrees is too cool for a hurricane, which is taught"
+  ],
+  "could_be": [
+   "both have lost the warm sea water that feeds them"
+  ],
+  "fits": {
+   "Each has lost its supply of warm, moist air": "could be; cool sea and dry land both cut off the warm wet air",
+   "Each gets too little sunlight to keep going": "no, because sunlight is not what feeds a hurricane day by day",
+   "Each has met cold air that freezes its clouds": "no, because neither the sea at 20 degrees nor the shore freezes clouds",
+   "Each has moved where Earth's spin is weaker": "no, because the spin's effect grows toward the north"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "6a62b4c4cb": {
+  "retell": "The equator's sea is warm enough, but hurricanes almost never form within 5 degrees; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the turning effect of Earth's spin is too weak there to set a storm spinning"
+  ],
+  "fits": {
+   "Earth's spin barely twists the air there": "could be; the spin's turning effect is nearly nothing there",
+   "The air there is too dry to build clouds": "no, because the air over warm equator seas is wet",
+   "The air there sinks instead of rising": "no, because air rises at the equator",
+   "The winds there blow too hard for storms": "no, because the equator is known for its calms"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

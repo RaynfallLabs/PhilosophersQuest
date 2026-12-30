@@ -112,5 +112,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "c37e4df042": {
+  "retell": "Northern winter is 89 days, summer 94, and Earth is nearest the Sun in January; why is winter shorter?",
+  "guessed": [
+   "nothing; the clue is given"
+  ],
+  "could_be": [
+   "Earth moves faster along its orbit when nearer the Sun"
+  ],
+  "fits": {
+   "Earth's tilt shortens the season tipped away from the Sun": "no, because the tilt makes the cold, not the length",
+   "Earth moves faster along its path when nearer the Sun": "could be; nearer means faster, and January is in the winter",
+   "Earth spins faster on its axis when nearer the Sun": "no, because the day's length does not change so",
+   "The winter season takes in February, the calendar's shortest month": "no, because the Sun's path, not the calendar, marks the solstice and equinox"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

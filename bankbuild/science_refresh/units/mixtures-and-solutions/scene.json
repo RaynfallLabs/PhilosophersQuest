@@ -130,5 +130,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "a1da6d2355": {
+  "retell": "Sand and a little salt are stirred in water and filtered; what stays on the paper?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the sand"
+  ],
+  "fits": {
+   "Only the salt": "no, because salt dissolves and goes through",
+   "Only the sand": "could be; sand grains are too big for the paper",
+   "Neither the sand nor the salt": "no, because sand cannot pass",
+   "Both the sand and the salt": "no, because the little salt has dissolved"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

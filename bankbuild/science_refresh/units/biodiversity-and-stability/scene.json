@@ -105,5 +105,48 @@
   "verdict": "gap",
   "needs": "What the benefit was and why time counts: 'The benefit they measured was how much the plants of a plot grew. Some prairie plants add nitrogen to the soil, a little more each year.' Then ask what the longer study found that the short ones had missed; as told, 'only in drought' and 'still added nothing' fit too.",
   "batch": "s3_b10"
+ },
+ "4721b8b5f3": {
+  "retell": "Tilman watched 207 plots for 11 years; rich plots' total mass was steadier than poor plots'. Then I am asked about single species in the rich plots.",
+  "guessed": [
+   "what they are compared WITH: the whole plot's total, or the same species in poor plots",
+   "that the thing compared is still the swing from year to year"
+  ],
+  "could_be": [
+   "each swung more from year to year than in poor plots",
+   "each was steadier too",
+   "each had less mass, being crowded",
+   "each swung more than the plot's total"
+  ],
+  "fits": {
+   "They swung more than in plots with few species": "could be, unless told otherwise; if one rises as another falls the total can still be steady",
+   "They swung less than in plots with few species": "could be, unless the stem gives the finding; steadier species would also make a steadier total",
+   "They swung about as much as in plots with few species": "could be, unless the stem gives the finding; adding up many separate swings steadies a total even if each swings the same",
+   "They swung up and down in step with one another": "no, because then the total would swing hard as well"
+  },
+  "left_asking": "If each species swung more, how could the whole plot be steadier?",
+  "verdict": "gap",
+  "needs": "The stem never says what the single species are compared with, and swinging less, or just as much, would also give a steady total. Give the finding and ask for the reason: 'Yet each single species in the rich plots swung MORE from year to year than the species in poor plots did. How could the whole plot stay steadier?' (when one did badly, another grew in its place).",
+  "batch": "s3_b12"
+ },
+ "b4eaa9de8a": {
+  "retell": "Many named corn hybrids were planted in 1970 and one fungus race hurt a great many of them; why?",
+  "guessed": [
+   "that the hybrids were alike under their names"
+  ],
+  "could_be": [
+   "they shared the same inherited weakness from a common parent line",
+   "the weather favored the fungus"
+  ],
+  "fits": {
+   "Race T had been building up in the fields for decades": "could be, unless told otherwise; it might have grown strong by then",
+   "Race T could attack every kind of corn equally well": "could be, unless the stem says that other corn stood unharmed; 'so many' fits this too",
+   "Most shared one inherited trait that race T attacked": "could be; one weakness under many names",
+   "Every hybrid had been grown from copies of one plant": "no, because hybrids with many names do not come from one plant, though the stem does not say"
+  },
+  "left_asking": "How had so many different hybrids come to share that one trait?",
+  "verdict": "gap",
+  "needs": "'Race T could attack every kind of corn equally well' also fits. Say that corn bred in another way stood nearly unharmed in the same summer, and that seed companies had bred most of the hybrids by way of the same line of plants; then the shared weakness is the only cause left.",
+  "batch": "s3_b12"
  }
 }

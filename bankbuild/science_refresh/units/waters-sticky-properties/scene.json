@@ -110,5 +110,44 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b07"
+ },
+ "8e8da8f387": {
+  "retell": "On the space station a loose blob of water pulls itself into a ball; what force or property does that?",
+  "guessed": [
+   "that things drift because they are in free fall, which hardly matters"
+  ],
+  "could_be": [
+   "surface tension: the water's particles pull on one another",
+   "no gravity to flatten it"
+  ],
+  "fits": {
+   "Static electricity on its surface, drawing it in all round": "no, because nothing in the stem charged the water",
+   "Its molecules, pulling it into the shape with least surface": "could be; this is surface tension, which is taught",
+   "The air in the cabin, pressing in on it all over at once": "no, because even pressing would not choose a ball",
+   "Its own gravity, pulling it inward evenly from every side": "no, because so small a blob has almost no gravity of its own"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "bf60c6fa56": {
+  "retell": "A steel clip rests on water though it is denser; a drop of soap makes it sink. What did the soap do?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "weakened the water's surface tension"
+  ],
+  "fits": {
+   "Made the water less dense, too thin to hold up the steel": "no, because water is already far less dense than steel; density never held it up",
+   "Made the water so slippery that the clip slides through it": "no, because slipperiness does not hold a clip up or let it down",
+   "Weakened the pull of the surface molecules on each other": "could be; the skin of the water held it",
+   "Coated the clip in a film heavy enough to drag it down": "no, because one drop beside the clip adds no such weight"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

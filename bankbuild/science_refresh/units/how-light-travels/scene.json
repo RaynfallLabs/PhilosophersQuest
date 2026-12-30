@@ -110,5 +110,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "78234912bf": {
+  "retell": "Light bends passing through a magnifying glass; name the bending.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "refraction"
+  ],
+  "fits": {
+   "Refraction": "could be; that is its name",
+   "Magnification": "no, because that is the bigger look, not the bending",
+   "Absorption": "no, because that is light being soaked up",
+   "Reflection": "no, because that is light bouncing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "57d64c4a1f": {
+  "retell": "A straw in water looks broken at the surface; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "light bends as it goes from water to air"
+  ],
+  "fits": {
+   "Light bends as it goes from water into air": "could be; light from the wet part comes by a bent path",
+   "Light bounces back off the top of the water": "no, because bounced light would not shift the straw",
+   "The water's weight presses the straw into a bend": "no, because water does not bend a straw",
+   "The water soaks up the light from the straw": "no, because the wet part is still seen"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

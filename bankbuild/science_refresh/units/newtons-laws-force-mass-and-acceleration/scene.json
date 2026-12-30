@@ -87,5 +87,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b07"
+ },
+ "9c223d0d70": {
+  "retell": "On the airless Moon Scott is about to drop a hammer and a feather; pull and mass are both so many times larger for the hammer. Compare their accelerations.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the same"
+  ],
+  "fits": {
+   "A little more than the feather's": "no, because pull and mass grew by just the same number of times",
+   "The same as the feather's": "could be; the same pull for each bit of mass",
+   "Many times the feather's": "no, because it forgets the hammer's larger mass",
+   "Far less than the feather's": "no, because it forgets the hammer's larger pull"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "3b6251df27": {
+  "retell": "A tackler of twice the mass hits a ball carrier; they push on each other far harder than the ground does. Compare accelerations.",
+  "guessed": [
+   "nothing; the ground is set aside"
+  ],
+  "could_be": [
+   "the carrier's is twice as large, the opposite way"
+  ],
+  "fits": {
+   "It is twice the tackler's": "could be; the same push on half the mass",
+   "It is four times the tackler's": "no, because the mass is only half, not a quarter",
+   "It is half the tackler's": "no, because that turns the rule round",
+   "It is just the same as the tackler's": "no, because the masses differ"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

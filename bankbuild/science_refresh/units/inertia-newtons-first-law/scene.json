@@ -93,5 +93,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "3c6d266115": {
+  "retell": "A car stops hard and an unbelted passenger goes forward; why?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "his body keeps moving as it was until something stops it"
+  ],
+  "fits": {
+   "His body goes on moving as the car stops": "could be; nothing has stopped him yet",
+   "The seat behind him pushes him forward": "no, because the seat is slowing with the car",
+   "A force stored up from the drive carries him on": "no, because motion is not a stored force",
+   "The braking car throws him forward": "no, because the car pulls back on him if it does anything"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "9cf1d1b552": {
+  "retell": "Galileo's ball climbs back to its height on any slope; if the second ramp is flat and smooth, what then?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it would roll on for ever at the same speed"
+  ],
+  "fits": {
+   "It would slow down with no slope to push it": "no, because with nothing to slow it there is no slowing",
+   "It would roll on forever at the same speed": "could be; it never gets back its height, so it never stops",
+   "It would stop as soon as it reached the flat": "no, because nothing stops it",
+   "It would keep speeding up along the flat": "no, because nothing pulls it along the flat"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

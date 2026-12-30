@@ -93,5 +93,62 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "37a07aec3b": {
+  "retell": "A girl has a buzzer in an unbroken copper loop but no sound; something is missing.",
+  "guessed": [
+   "nothing; the loop is only wire and buzzer"
+  ],
+  "could_be": [
+   "a battery or other source of electricity"
+  ],
+  "fits": {
+   "A switch": "no, because a loop with no gaps is already closed",
+   "A bulb": "no, because a bulb gives no electricity",
+   "A thicker wire": "no, because plain copper wire carries current well enough",
+   "A battery": "could be; nothing in the loop pushes a current"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "0afa8e86b9": {
+  "retell": "A boy turns on a flashlight; what happened in the switch?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "metal parts touched and closed the loop"
+  ],
+  "fits": {
+   "Metal touched metal and opened the circuit": "no, because an open circuit would not light",
+   "Plastic touched plastic and opened the circuit": "no, because plastic does not carry current",
+   "Plastic touched plastic and closed the circuit": "no, because plastic does not carry current",
+   "Metal touched metal and closed the circuit": "could be; metal closes the loop"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "f79a2059d8": {
+  "retell": "A lit bulb's return wire falls off the battery; what does the bulb do?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "it goes out at once"
+  ],
+  "fits": {
+   "It stays lit, since the gap comes after it": "no, because a gap anywhere stops the current",
+   "It goes out at once": "could be; the loop is broken",
+   "It dims to half its glow": "no, because the current stops altogether",
+   "It glows on until the wire runs empty": "no, because the wire holds no store"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

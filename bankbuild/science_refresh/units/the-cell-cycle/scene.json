@@ -111,5 +111,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "7d49bab2ec": {
+  "retell": "Yamanaka and Takahashi reset mouse cells with 24 genes, then dropped genes one at a time to find four that were each needed. How to show four suffice?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "put just those four into fresh fibroblasts and see whether they are reset"
+  ],
+  "fits": {
+   "Put in each of the four on its own, one at a time": "no, because each on its own does not test the four together",
+   "Put in the four alone, with none of the other 20": "could be; if the four alone do it, they are enough",
+   "Put in all 24 again, into many more cells": "no, because that brings back the other 20",
+   "Leave out all four at once, keeping the other 20": "no, because that tests whether they are needed, not whether they are enough"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "cfa6b4cf1a": {
+  "retell": "X-rayed normal yeast halts before dividing; RAD9-broken cells do not halt and die, but mend if a drug holds them. What is RAD9 for?",
+  "guessed": [
+   "nothing; each step is told"
+  ],
+  "could_be": [
+   "to halt division when DNA is broken, giving time to mend"
+  ],
+  "fits": {
+   "Making the cell wait until the damage is mended": "could be; without it they do not wait, and made to wait they mend",
+   "Shielding the cell's DNA from the X-rays": "no, because the damage was there in both kinds",
+   "Pushing the cell on to its next division": "no, because without it they went on dividing",
+   "Mending the breaks that X-rays make in the DNA": "no, because cells without it could still mend when held"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

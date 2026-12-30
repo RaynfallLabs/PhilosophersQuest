@@ -144,5 +144,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b10"
+ },
+ "ff8beed272": {
+  "retell": "One pea has two tall alleles, one has a tall and a short; tall is dominant; compare the plants.",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "both are tall",
+   "they look alike but can pass on different alleles"
+  ],
+  "fits": {
+   "Same phenotype, different genotype": "could be; both tall, with different alleles",
+   "Same genotype and same phenotype": "no, because the alleles differ",
+   "Same genotype, different phenotype": "no, because the alleles differ and both are tall",
+   "Different genotype and phenotype": "no, because one tall allele is enough to be tall"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

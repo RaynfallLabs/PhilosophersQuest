@@ -81,5 +81,48 @@
   "verdict": "thin",
   "needs": "Say what she set side by side: 'she compared the length of each star's cycle with how bright it looked. What did she find?' As it stands 'What did she find?' could be asking for anything, and nothing in the stem leans toward longer rather than shorter; a hint such as 'a bigger star takes longer to swell and shrink' would let me reason it out.",
   "batch": "s3_b07"
+ },
+ "5a99546b97": {
+  "retell": "Two Cepheids pulse with the same ten-day beat, but one looks a hundred times fainter; what follows?",
+  "guessed": [
+   "what a Cepheid is (a star) - never said",
+   "that Cepheids with the same period have the same true brightness - never said",
+   "that no dust lies in the way"
+  ],
+  "could_be": [
+   "the fainter one is ten times as far away",
+   "the fainter one is smaller or cooler",
+   "dust dims one of them"
+  ],
+  "fits": {
+   "The fainter one is an older, fading star": "no, because fading with age is not shown by a steady beat, though the stem does not say so",
+   "The fainter one gives off much less light": "could be, unless the stem says that Cepheids with the same beat give off the same light",
+   "The fainter one lies much farther away": "could be, if equal beats mean equal true brightness, which the stem never says",
+   "The two lie the same distance away": "no, because it leaves the great difference in brightness unexplained"
+  },
+  "left_asking": "How does she know that the fainter one is not simply a dimmer star?",
+  "verdict": "gap",
+  "needs": "Say that a Cepheid is a star whose light swells and fades, and that Henrietta Leavitt had found that Cepheids with the same period truly give off the same light. Without that, 'The fainter one gives off much less light' fits the stem.",
+  "batch": "s3_b12"
+ },
+ "fc080cfa6a": {
+  "retell": "Slipher found most spiral nebulae's light shifted to the red and Andromeda's to the blue; what does red mean?",
+  "guessed": [
+   "what spiral nebulae are, though it does not change the answer"
+  ],
+  "could_be": [
+   "they are moving away from us",
+   "the universe is expanding"
+  ],
+  "fits": {
+   "They were moving toward Earth": "no, because that is the blue shift",
+   "They were cooler than Andromeda": "no, because it is a shift of the light, not a redder color from heat",
+   "They were spinning faster than Andromeda": "no, because spin would shift one side red and the other blue",
+   "They were moving away from Earth": "could be; red shift is moving away"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

@@ -137,5 +137,25 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "b8377c4aaa": {
+  "retell": "Pasteur saw yeast without air use far more sugar per gram grown; cells store sugar's energy in ATP. Why so much sugar?",
+  "guessed": [
+   "that with oxygen sugar is broken down all the way, which is taught by grade 9"
+  ],
+  "could_be": [
+   "without oxygen each sugar yields only a little ATP",
+   "much of the sugar's energy stays in the alcohol"
+  ],
+  "fits": {
+   "Its enzymes are used up faster without oxygen": "no, because enzymes are not used up in that way",
+   "Each ATP it makes does less work without oxygen": "no, because ATP is the same molecule either way",
+   "Each sugar yields far less ATP without oxygen": "could be; fermenting gets only a little energy from each sugar",
+   "It splits sugar to free the oxygen it lacks": "no, because sugar is split for energy, not to get oxygen"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

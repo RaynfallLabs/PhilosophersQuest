@@ -54,5 +54,63 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b08"
+ },
+ "6875a74ce8": {
+  "retell": "Lind chose who got what and gave seawater to the sickest; a doctor could match groups by hand, but today chance deals the patients out. I am asked what chance adds to matching.",
+  "guessed": [
+   "nothing; the matching is on how sick they are, which can be seen"
+  ],
+  "could_be": [
+   "it evens out the differences nobody knows of or can measure",
+   "it keeps the doctor's own wishes out of the choice"
+  ],
+  "fits": {
+   "It makes the patients a fair sample of all the sick": "no, because who gets into the trial is not what is dealt out by chance",
+   "It evens out, on average, differences no one checked": "could be; matching only evens out what the doctor can see and measure",
+   "It keeps each patient from knowing his own treatment": "no, because that is blinding, and chance does not do it",
+   "It makes the two groups alike in every way": "no, because twelve patients or a thousand can still differ by luck"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "015ebc0087": {
+  "retell": "Lind kept twelve like cases in one berth on one diet and gave each pair its own remedy; the fruit pair mended fastest. What do the other five pairs rule out?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "that time, rest, the berth or the shared diet did the healing"
+  ],
+  "fits": {
+   "That those two had been the mildest cases to begin with": "no, because the other pairs say nothing about how sick the two were; he chose like cases for that",
+   "That luck alone had made those two mend faster": "no, because two men are few and luck is not ruled out",
+   "That rest and the ship's food alone had healed the two": "could be; the others had the same rest and food and did not mend so",
+   "That the oranges alone would have healed the two as fast": "no, because no pair had oranges alone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
+ },
+ "a33113802c": {
+  "retell": "Beecher said a third were eased by dummy pills; later readers of the same trials found no proof. Which other group would show the pill's own work?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "patients given no pill or treatment at all"
+  ],
+  "fits": {
+   "Healthy people given the dummy pill, followed the same way": "no, because they had no illness to get over",
+   "Patients given no pill at all, followed the same way": "could be; they show how many mend with nothing at all",
+   "Patients given the real drug, followed the same way": "no, because that shows what the drug does beyond the dummy",
+   "Patients told openly that their pill was a dummy": "no, because they still get a dummy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b13"
  }
 }

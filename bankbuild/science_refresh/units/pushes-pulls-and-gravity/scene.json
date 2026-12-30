@@ -121,5 +121,43 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b09"
+ },
+ "99e9b060ac": {
+  "retell": "One car, one ramp, two floors: bare wood and shaggy carpet; where does it roll farther?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "farther on the wood, for the carpet has more friction"
+  ],
+  "fits": {
+   "Shorter on the carpet, which makes more friction": "could be; shaggy carpet drags on the wheels",
+   "Longer on the carpet, which grips the wheels better": "no, because grip that slows the wheels shortens the roll",
+   "The same on both, since the ramp is the same": "no, because the floors differ",
+   "Shorter on the wood, which makes more friction": "no, because bare wood is the smoother"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
+ },
+ "8467cd7599": {
+  "retell": "A puck slides north; one tap should turn it to the west. Which side is hit?",
+  "guessed": [
+   "nothing"
+  ],
+  "could_be": [
+   "the east side"
+  ],
+  "fits": {
+   "Its west side": "no, because that pushes it east",
+   "Its north side": "no, because that pushes it south",
+   "Its south side": "no, because that only speeds it north",
+   "Its east side": "could be; a push from the east sends it west"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }

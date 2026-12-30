@@ -108,5 +108,24 @@
   "verdict": "clear",
   "needs": "",
   "batch": "s3_b11"
+ },
+ "1e2aed737c": {
+  "retell": "A player's leg swings back and then the knee straightens to kick; what do the front and back thigh muscles do in the straightening?",
+  "guessed": [
+   "that muscles can only pull, which is what is tested"
+  ],
+  "could_be": [
+   "the quadriceps shortens and pulls while the hamstrings relax"
+  ],
+  "fits": {
+   "The quadriceps shortens and the hamstrings relax": "could be; the front muscle pulls the shin forward",
+   "The hamstrings shorten and the quadriceps relaxes": "no, because the hamstrings bend the knee",
+   "Both shorten at once and lock the knee straight": "no, because both pulling would stop the kick",
+   "Both relax and let the swing carry the leg": "no, because a hard kick needs a muscle to pull"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "batch": "s3_b12"
  }
 }
