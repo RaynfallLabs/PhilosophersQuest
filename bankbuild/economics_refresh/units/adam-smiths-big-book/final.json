@@ -26,15 +26,15 @@
    "tier": 3,
    "topic": "adam-smiths-big-book",
    "strand": "economists",
-   "question": "Adam Smith, a Scottish writer, noticed in 1776 how much time is lost when one man does many kinds of work. A weaver in the country who also had a small farm lost some of it on the walk from his loom to his field and back. But a man also lost time when both his jobs were under one roof. When he began the new one he was \"seldom very keen and hearty,\" Smith wrote, and for a while he only trifled with it. Country workers then had to change jobs and tools every half hour, day after day, for as long as they lived. What did Smith think that this did to them?",
-   "answer": "They grew slow at everything, however great the hurry",
+   "question": "Adam Smith, a Scottish writer, noticed in 1776 how much time is lost when one man does many kinds of work. A man who turned from one job to another was \"seldom very keen and hearty\" at first, Smith wrote. For a while he only trifled with the new job, which means that he did not take it seriously. Then he settled down to it. Workers in the country had to change their jobs and their tools every half hour, almost every day of their lives. That did them a harm, Smith thought, and it stayed with them even on a day when they had one job to do and were in a great hurry. What was the harm?",
+   "answer": "They had grown so used to idling that they could not work hard",
    "choices": [
-    "They lost a little time at each change, but worked hard in between",
-    "They grew so used to changing that they lost no time by it",
-    "They grew slow at everything, however great the hurry",
-    "They lost time at the jobs they disliked, but not at the others"
+    "They had grown so fond of change that one job soon bored them",
+    "They had grown so used to idling that they could not work hard",
+    "They had worked so hard at each change that they were worn out",
+    "They had lost so much time that no one would hire them"
    ],
-   "context": "A little idling at every change becomes a habit, Smith thought, until a man cannot work hard \"even on the most pressing occasions.\" He blamed the changing and not the men. It was his second reason why splitting up work gets more done: a man who keeps to one job has no changes to lose time on.",
+   "context": "A little idling at every change becomes a habit, Smith thought, until a man cannot work hard \"even on the most pressing occasions.\" He blamed the changing and not the men. It was his second reason why splitting up work gets more done: a man who keeps to one job has no changes to lose time on, and no such habit to fall into.",
    "facts": [
     "F1",
     "F5",
@@ -219,10 +219,6 @@
    "old_hash": "7b0328f632",
    "why": "Judge low: the third reason gave away the question of the boy and the string ('one small thing' was its key). Smith's own words say that common workmen invented many of the machines (F8). Key, choices and context unchanged."
   },
-  "33d84a3330": {
-   "old_hash": "33d84a3330",
-   "why": "Tell (judge medium): the key was the only harm among four effects. Two right (fact-check uncertain): Smith says elsewhere that varied work keeps the mind more alive, so 'stayed fresher' is gone. Three choices now speak of lost time. Stem, key and context unchanged."
-  },
   "7f4d362e54": {
    "old_hash": "965b37fa8b",
    "why": "Scene GAP (judge high): nothing shut out the market town or the man with a cart, and the answer was common sense. What the farmer did is now told, and the question keys the rule itself, that the division of labor is limited by the size of the market (F11). Fact-check error in the context: 'nobody there could live by one trade' is now 'by making nails', since Smith has smiths and carpenters there, far apart (F13)."
@@ -242,6 +238,10 @@
   "f544db47e4": {
    "old_hash": "f544db47e4",
    "why": "Tell (judge medium): the key was the only choice that did not sound like a government's work. All four are now worded alike, so that 'no human wisdom or knowledge could ever be sufficient' has to do the sorting. Stem and context unchanged."
+  },
+  "d2cf30a46b": {
+   "old_hash": "33d84a3330",
+   "why": "Tell (judge medium): the key was the only harm among four effects. Two right (fact-check uncertain): Smith says elsewhere that varied work keeps the mind more alive, so 'stayed fresher' is gone. Three choices now speak of lost time. Stem, key and context unchanged. | repaired: The scene reader's gap: the stem said that a man trifled only for a while, so losing a little time at each change and working hard in between fitted as well as the key. The stem now says that the harm stayed when there was no changing to do, and asks what it was; that choice is gone, and no wrong choice says anything that Smith says elsewhere."
   }
  },
  "added": {},

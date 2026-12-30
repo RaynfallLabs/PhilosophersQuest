@@ -19,46 +19,6 @@
   "verdict": "clear",
   "needs": "none"
  },
- "e479b21235": {
-  "retell": "In 1913 the ball at Monte Carlo landed in black 26 times in a row. The players thought a red had to come soon, bet more and more on it and lost a fortune. The question is whether 20 blacks in a row make a red any likelier on the next spin of a fair wheel.",
-  "guessed": [
-   "Whether this wheel had a green pocket too; the stem says only that red and black had the same number",
-   "That 'the chance of a red after the 20th black' means on the very next spin"
-  ],
-  "could_be": [
-   "The same as on any other spin, about one in two",
-   "A little under one in two, if there is a green pocket",
-   "Exactly one in two, if there is not"
-  ],
-  "fits": {
-   "The same as at the start, run or no run": "fits: a fair wheel does not remember",
-   "Lower than at the start, since the wheel was running black": "no, because the stem says that the wheel was fair",
-   "Higher than at the start, but less so than the players thought": "no, because the wheel does not know what came before; that is the idea being tested",
-   "Higher than at the start, to make up for the blacks": "no, for the same reason; this is the players' mistake"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "none"
- },
- "adf3839795": {
-  "retell": "Powerball's top prize grows when nobody wins it. Sales were falling, so in October 2015 the managers changed the rules so that the prize would grow huge more often, without raising the ticket price or the share that goes to the prize. The only way left is that fewer people win, so the prize rolls over more often.",
-  "guessed": [
-   "That the change was in how many numbers there are to pick from; the stem does not say what the new rules were, but that is what it asks"
-  ],
-  "could_be": [
-   "Made it smaller",
-   "Left it the same and just had more buyers (but the stem says that the managers changed the rules)"
-  ],
-  "fits": {
-   "Made it smaller, so that less would be paid out in prizes": "no, because the stem gives the purpose: a huge prize more often, not smaller payments",
-   "Made it bigger, so that more winners would draw in more buyers": "no, because more winners would keep the prize small",
-   "Made it smaller, so that the prize would go unwon and grow": "fits: an unwon prize stays and grows",
-   "Made it bigger, so that a ticket would be better worth its price": "no, because easier wins would empty the prize more often"
-  },
-  "left_asking": "How did they make it smaller (more numbers to pick from)? A small matter; the answer satisfies without it",
-  "verdict": "clear",
-  "needs": "none"
- },
  "d7de57028c": {
   "retell": "Jerry Selbee reads the rules of a Michigan lottery and works out that in a week when the big prize is shared out, a $1 ticket pays back more than $1 on average. He tries it with $2,200, gets $2,150 back, a loss of $50, and next time buys more tickets. He trusts his sum: the small loss was luck, and the more tickets he has the closer he comes to the average.",
   "guessed": [
@@ -120,85 +80,119 @@
   "needs": "none"
  },
  "8c87f0a24e": {
-  "retell": "Casanova doubles his bet after every loss so that one win brings it all back. It works day after day at carnival, then a later run of losses eats all his gold and his friend's diamonds. Doubling makes the bets grow so fast that a long enough losing run takes everything before the win comes.",
+  "retell": "Casanova bets on cards at nearly even odds. When he loses he doubles the bet, so a single win gets everything back plus a bit. It worked daily for one stretch of carnival. Later he tried it again and lost all his gold, then the money from a friend's diamonds. I am asked how a plan that worked so often could fail.",
   "guessed": [
-   "That he lost by a long run of losses, not by cheating or a changed game; the stem says only that the game was close to fair"
+   "That doubled bets grow very fast, so a few losses in a row take more gold than he has.",
+   "That nobody was cheating (the stem says the game was close to fair)."
   ],
   "could_be": [
-   "A long run of losses made the bets grow past what he had",
-   "The other players cheated him the second time",
-   "His luck changed"
+   "a run of losses came that was long enough to use up all his money before the win came",
+   "he hit a limit on the bet"
   ],
   "fits": {
-   "After he began to lose, each new card was likelier to lose too": "no, because the game was close to fair and a card does not remember",
-   "After so many wins, the plan was due for many losses": "no, because luck does not come due; the idea being tested",
-   "After a run of losses, one win no longer made up for them": "no, because the stem says that one win brings back all that he had lost",
-   "After a run of losses, the plan called for more than he had": "fits: doubling runs away, and he ran out of gold"
+   "After he began to lose, each new card was likelier to lose too": "no, because the game stayed close to fair, so a card is no likelier to lose after a loss",
+   "After so many wins, the plan had used up all its luck": "no, because luck is not a store that runs out; an idea being tested",
+   "After a run of losses, one win no longer made up for them": "no, because the stem says that one win at the doubled bet brings back everything and a little more",
+   "After a run of losses, the plan called for more than he had": "yes, this fits: he lost all of his gold and then the diamond money, so he had nothing left to double with"
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": ""
  },
- "6862900bd5": {
-  "retell": "Universal's slot machines decide win or lose first, then on a loss show a picture that often looks like a near win. Nevada's officials stop it. The pictures do not change who wins; they make a player feel that he nearly won, so he keeps on playing and the casino takes in more.",
+ "9014e3e41b": {
+  "retell": "People at a casino in 1913 bet on whether a roulette ball lands in red or black. Black comes up over and over, so they pile money on red because they feel it is due. Black goes on for 26 spins and they lose a fortune. I am asked the real chance of red after 20 blacks, if the wheel is honest.",
   "guessed": [
-   "That the player goes on playing because he thinks that he came close",
-   "Whether the pictures changed how often the machine paid (I take it that they did not, since win or lose was settled first)",
-   "'What had it changed for the casinos' is a loose question: money, players, trouble with the law?"
+   "That roulette is a spun wheel with a ball that drops in a numbered, coloured pocket.",
+   "Whether there are pockets that are neither red nor black; the stem says only that red and black are equal in number, so 'one half' and 'a little under one half' both seem possible."
   ],
   "could_be": [
-   "Players stayed and put in more money",
-   "More people came to play",
-   "The casinos kept more money"
+   "the same as on any other spin, about one half",
+   "a little under one half, if some pockets are neither colour"
   ],
   "fits": {
-   "How often people won, but not how long they played": "no, because win or lose was settled before the picture",
-   "Both how long people played and how often they won": "no, because win or lose was settled before the picture",
-   "How long people played, but not how often they won": "fits: a near win keeps him in his seat",
-   "Neither one, since the computer had already settled each game": "could be, if the player paid no mind to the pictures; but the stem says that the picture was all he saw and that officials thought it wrong, so it is a fair wrong answer"
+   "Lower than at the start, since the wheel was running black": "no, because the stem says to take the wheel as a fair one, so it cannot be 'running' black",
+   "The same as at the start, run or no run": "yes, this fits: a fair wheel does not know what it did before",
+   "Higher than at the start, but less so than the players thought": "no, because on a fair wheel the past spins change nothing",
+   "Higher than at the start, to make up for the blacks": "no, because the wheel owes nobody a red; this is the idea being tested"
   },
-  "left_asking": "Why did the officials call it wrong? The answer lets me work it out: the player was led to think that he had come close",
+  "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": ""
  },
- "4cc9b5f155": {
-  "retell": "Beau Wagner wins $50,000 on a long-shot basketball bet, is paid and praised, and a week later is held to bets of a few dollars. A roulette winner is welcome back. At the wheel a win is only luck; at sports a winner may know more than the company does, and so may go on winning.",
+ "9a96c763d9": {
+  "retell": "Powerball's top prize grows whenever nobody wins it. Sales were falling, crowds came for giant prizes, so in October 2015 the managers changed the rules so giant prizes came more often. The ticket price and the share going to the prize did not change. I am asked what this did to one player's chance at the top prize.",
   "guessed": [
-   "That the company takes his win as a sign that he knows something, though it was only one bet",
-   "That the company sets the odds by its own guess of who will win"
+   "That the way to make the prize huge more often, with no extra money per ticket, is to have it go unwon for longer. The stem gives me the pieces and leaves that step to me."
   ],
   "could_be": [
-   "He may win by knowledge and so keep winning; at the wheel nobody can",
-   "He may have had a tip from inside the game",
-   "The sports win was a bigger loss to the company"
+   "made it smaller, so that the prize went unwon longer and grew"
   ],
   "fits": {
-   "A man can know a sport well, but nobody can know the wheel": "fits: knowledge can win again, luck cannot be learned",
-   "A winner at the wheel is due to lose, but not one at sports": "could be: the wheel has green pockets and the casino comes out ahead, so a man who comes back is indeed likely to lose his winnings; 'due to lose' can be read that way, and then it is true and is a reason. The words would have to say that his luck was used up",
-   "Losers pay for a win at the wheel, but not for one at sports": "no, because the losers pay in both; the stem hints at it when it says that the company welcomes losers",
-   "A casino can steer the ball, but nobody can steer a game": "no, because the wheel is called honest"
+   "Made it smaller, so that the prize would go unwon and grow": "yes, this fits: no more money per ticket, yet a bigger prize, so it must go unwon longer",
+   "Made it bigger, so that more winners would draw in more buyers": "no, because more winners would empty the prize more often, and they wanted it huge",
+   "Made it bigger, so that a ticket would be better worth its price": "no, because an easier win keeps the prize small",
+   "Made it smaller, so that less would be paid out in prizes": "no, because the stem gives the aim, a huge top prize more often, and not a saving on prizes"
   },
-  "left_asking": "If a winner at the wheel is likely to lose it back when he returns, is that not also a reason why the casino does not worry?",
-  "verdict": "thin",
-  "needs": "Reword the wrong choice so that it can be only the mistake about luck, such as 'A winner at the wheel has used up his luck, but not one at sports'. As it stands, 'due to lose' can mean 'likely to lose', which is true at a wheel that favors the casino."
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
  },
- "0870b388e3": {
-  "retell": "Researchers compare small and big Florida lottery winners. For two years far fewer of the big winners go bankrupt, then for three years more of them do, and after five years it is even. So the big prize only put bankruptcy off.",
+ "e652653f08": {
+  "retell": "A slot machine's computer decides first that you lost, then picks which losing picture you see. It often picks one that looks like you almost won the big prize. Nevada's officials ruled this wrong and the company had to change its machines. I am asked what the choice of pictures had changed.",
   "guessed": [
-   "That the small winners stand for what would have happened without a big prize",
-   "What the big winners did with the money, which the stem never tells"
+   "That the picture does not alter whether he wins (the stem does say this is settled first).",
+   "That a near win makes a player want to go on. The question 'what had it changed' does not say changed for whom."
   ],
   "could_be": [
-   "It put off his bankruptcy for a few years but did not prevent it"
+   "how long players kept playing, and so how much they put in",
+   "how close to winning the player believed he was"
   ],
   "fits": {
-   "It made the trouble worse, since he learned to spend more": "could be, by the middle years alone, when more big winners went bankrupt; only 'about the same' at the end rules it out, and the stem does not say that this counts all five years together",
-   "It ended the trouble, since it was enough to pay what he owed": "no, because as many of them went bankrupt in the end",
-   "It changed nothing, since he owed more than he had won": "no, because the stem says that the prize was more than he usually owed, and the first two years did change",
-   "It put the trouble off, since he spent it and his debts stayed": "fits by the dates; but that he spent the money and kept the debts is told nowhere in the stem"
+   "How long people played, but not how often they won": "yes, this fits: the win was settled before the picture was chosen, so only the playing could change",
+   "How often people won, but not how long they played": "no, because the computer settled the win first",
+   "Neither one, since the computer had already settled each game": "no, because the picture could still work on the player's mind, and the officials would hardly have minded otherwise",
+   "Both how long people played and how often they won": "no, because the computer settled the win first"
   },
-  "left_asking": "If the prize was more than he owed, why did he not pay his debts with it? The stem sets up this very question, and the answer says only that he spent the money",
-  "verdict": "thin",
-  "needs": "Say that the last count takes in all five years together: 'Counted over the whole five years, as many of the big winners had gone bankrupt as of the small ones.' And give the fact that the answer leans on, that the big winners who went bankrupt had about as much debt and as little property as the small winners who did (if the source bears it out). Without it, 'he spent it and his debts stayed' is a guess."
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "16529809ec": {
+  "retell": "A man wins $50,000 from a phone sports-betting company on a long shot. It pays, then limits him to tiny bets. The law allows the company to do that. A casino's roulette wheel has one limit for everybody and lets a big winner come back. I am asked why a sports winner is the greater worry.",
+  "guessed": [
+   "That a sports bettor can know more than the company and a roulette player cannot."
+  ],
+  "could_be": [
+   "a sports winner may win by knowing something, and so go on winning, while a wheel winner was only lucky"
+  ],
+  "fits": {
+   "He is paid by the company, and a winner at the wheel by the losers": "no, because the losers' money is behind both; the stem does not say who pays at the wheel, but nothing in it makes the two differ",
+   "He may judge a game better than the company, and win again": "yes, this fits: he picked a man whom few expected, so he may know something, and he can do it again",
+   "He still has his luck, and a winner at the wheel has used his up": "no, because luck is not used up",
+   "He won more on one game than a wheel would ever have paid": "no, because the stem has a man at the wheel win the same $50,000"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "602c9c3014": {
+  "retell": "Nora takes $60 to a slot machine for a whole evening at $1 a play and puts every prize back in. The machine pays back $90 of each $100 put in, over a long time. She figures she loses a tenth of $60 and goes home with $54. I am asked if she is right.",
+  "guessed": [
+   "How many plays fit in an evening. I had to suppose several hundred, so that far more than $60 goes through the machine.",
+   "That the tenth is taken from each dollar played, including the ones she won and put back."
+  ],
+  "could_be": [
+   "no, because the machine takes its tenth again each time she plays her money through, so she will most likely lose much more than $6",
+   "no, because the 90 in 100 is only true over a long time and one evening may go either way"
+  ],
+  "fits": {
+   "No, since it keeps a tenth again each time she plays the same dollar": "yes, this fits: she puts every prize back in, so the same dollar is taxed again and again",
+   "Yes, since the state checks that nine tenths of her money comes back": "no, because the sign speaks of all the money put in, and she puts in far more than $60 in the end",
+   "No, since she must put in a full $100 to get $90 back": "no, because the rate is the same for any sum",
+   "Yes, since good luck and bad nearly even out over a whole evening": "no, because over a long evening the machine's tenth is what does not even out"
+  },
+  "left_asking": "How much would she most likely go home with, then? A smaller question; the answer holds without it.",
+  "verdict": "clear",
+  "needs": ""
  }
 }

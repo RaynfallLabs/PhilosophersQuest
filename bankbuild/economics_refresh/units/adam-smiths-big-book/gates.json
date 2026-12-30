@@ -1,13 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "1d99272040: no scene reader has read this stem",
-  "33d84a3330: no scene reader has tried these choices: ['They lost a little time at each change, but worked hard in between', 'They lost time at the jobs they disliked, but not at the others']",
-  "7f4d362e54: no scene reader has read this stem",
-  "aa919138db: no scene reader has tried these choices: ['Building stone, since rain cannot spoil it']",
-  "5dee2aa9ef: no scene reader has read this stem",
-  "3068bee128: no scene reader has read this stem",
-  "f544db47e4: no scene reader has tried these choices: ['To see that people do no wrong to one another', 'To see that useful things are built that would never pay their builder', 'To see that people go into the work where they do most good', 'To see that the country is safe from other nations']"
+  "d2cf30a46b: no scene reader has read this stem"
  ],
  "questions": {
   "1d99272040": {
@@ -18,11 +12,13 @@
    ],
    "flag": []
   },
-  "33d84a3330": {
-   "fail": [],
+  "d2cf30a46b": {
+   "fail": [
+    "singular they in question"
+   ],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(119>85)"
    ],
    "flag": []
   },
@@ -93,5 +89,5 @@
    "flag": []
   }
  },
- "n_fail": 7
+ "n_fail": 2
 }
