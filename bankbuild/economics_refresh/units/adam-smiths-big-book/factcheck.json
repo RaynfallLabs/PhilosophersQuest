@@ -1,0 +1,434 @@
+{
+ "unit": "adam-smiths-big-book",
+ "questions": {
+  "7b0328f632": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Smith, 1776, gives three reasons: the hand's skill, time saved between jobs, machines invented by workers",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'three different circumstances; first to the increase of dexterity ... secondly, to the saving of the time which is commonly lost in passing from one species of work to another; and lastly, to the invention of a great number of machines'. First printed March 9, 1776, and the same three reasons: https://grokipedia.com/page/The_Wealth_of_Nations"
+    },
+    {
+     "claim": "Boys under twenty who had never done any work but making nails could each make more than 2,300 in a day",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'several boys under twenty years of age who had never exercised any other trade but that of making nails, and who, when they exerted themselves, could make, each of them, upwards of two thousand three hundred nails in a day'. 'I have seen', he says, so 'Smith had seen' is right."
+    },
+    {
+     "claim": "A smith used to nails, but with other work as well, could seldom make over 1,000 in a day, hard as he tried",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'can seldom with his utmost diligence make more than eight hundred or a thousand nails in a day'"
+    },
+    {
+     "claim": "Each kept up his own fire and shaped every part of the nail with a hammer",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'The same person blows the bellows, stirs or mends the fire as there is occasion, heats the iron, and forges every part of the nail'"
+    },
+    {
+     "claim": "Key: skill of hand alone; time saved and a machine are not in this case",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "Smith gives the nails as his proof of the first reason only, the dexterity of the workman, before he comes to lost time and machines"
+    },
+    {
+     "claim": "Context: a smith who had never made nails could hardly make 200 or 300, Smith was told, 'and those too very bad ones'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'will scarce, I am assured, be able to make above two or three hundred nails in a day, and those too very bad ones.' The quoted words are exact."
+    }
+   ]
+  },
+  "33d84a3330": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The country weaver with a small farm loses time between loom and field; under one roof the loss is less but still there",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'A country weaver, who cultivates a small farm, must lose a good deal of time in passing from his loom to the field'"
+    },
+    {
+     "claim": "Quotation: 'seldom very keen and hearty', and for a while he only trifled",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'When he first begins the new work he is seldom very keen and hearty; his mind, as they say, does not go to it, and for some time he rather trifles than applies to good purpose.'"
+    },
+    {
+     "claim": "Country workers changed work and tools every half hour, day after day, all their lives",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'obliged to change his work and his tools every half hour, and to apply his hand in twenty different ways almost every day of his life'"
+    },
+    {
+     "claim": "Key: they grew slow at everything, however great the hurry",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'renders him almost always slothful and lazy, and incapable of any vigorous application even on the most pressing occasions'"
+    },
+    {
+     "claim": "Wrong choices: lost no time by it; as good at each job as men who did only that",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "Both false by the next sentence: 'Independent, therefore, of his deficiency in point of dexterity, this cause alone must always reduce considerably the quantity of work which he is capable of performing.'"
+    },
+    {
+     "claim": "Wrong choice: 'They stayed fresher than men who did one thing all day'",
+     "result": "uncertain",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+     "note": "Elsewhere in the same book Smith says something close to this about their MINDS. Of the ploughman: 'His understanding, however, being accustomed to consider a greater variety of objects, is generally much superior to that of the other, whose whole attention from morning till night is commonly occupied in performing one or two very simple operations' (I.10). And the man who spends his life on a few simple operations 'generally becomes as stupid and ignorant as it is possible for a human creature to become', while where work is varied 'Invention is kept alive' (V.1: https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book05/ch01c-2.htm). 'Fresher' can be read as fresh in mind, so a reader who knows the book could defend it. Fix: 'They worked more eagerly than men who did one thing all day', which 'slothful and lazy' makes plainly false."
+    },
+    {
+     "claim": "Context: the quotation 'even on the most pressing occasions'; he blamed the changing and not the men; it was his second reason",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "The habit is 'naturally, or rather necessarily acquired' by a man obliged to change his work"
+    }
+   ]
+  },
+  "3f44903215": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The first steam engines needed a boy all the time, to open or shut a valve as the piston went up or down",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'In the first fire-engines, a boy was constantly employed to open and shut alternately the communication between the boiler and the cylinder, according as the piston either ascended or descended.' A fire-engine is an early steam engine."
+    },
+    {
+     "claim": "A boy who wanted to play tied a string from the valve's handle to another part of the engine; the builders had not thought of it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'One of those boys, who loved to play with his companions, observed that, by tying a string from the handle of the valve ... to another part of the machine, the valve would open and shut without his assistance'. Smith calls it 'One of the greatest improvements that has been made upon this machine, since it was first invented', so the builders had not had it. The stem gives it as Smith's story, not as fact."
+    },
+    {
+     "claim": "Key: his whole mind was on one small thing, as Smith saw it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "The story is told as a case of the rule in the context's quotation, which is exact: 'when the whole attention of their minds is directed towards that single object'"
+    },
+    {
+     "claim": "Wrong choices: knew more than the builders; too young to know it could not be done; more idle hours",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "None is in Smith; 'constantly employed' rules out the idle hours"
+    },
+    {
+     "claim": "Context: many machines were thought of by common workers, each with one simple job",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'A great part of the machines made use of in those manufactures in which labour is most subdivided, were originally the inventions of common workmen, who, being each of them employed in some very simple operation'"
+    },
+    {
+     "claim": "Context: the story of the string is mostly a legend, as later writers found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine",
+     "note": "Cannan's footnote on the Econlib page: 'This pretty story is largely, at any rate mythical.' Wikipedia calls the tale of Humphrey Potter 'a common legend'."
+    }
+   ]
+  },
+  "965b37fa8b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "A porter can live by his work only in a great town; even an ordinary market town hardly keeps one busy",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+     "note": "'A porter, for example, can find employment and subsistence in no other place. A village is by much too narrow a sphere for him; even an ordinary market town is scarce large enough to afford him constant occupation.'"
+    },
+    {
+     "claim": "Smith turned next to the Highlands: a wild country of lone houses and tiny villages, far apart",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+     "note": "The very next sentence: 'the lone houses and very small villages which are scattered about in so desert a country as the Highlands of Scotland'"
+    },
+    {
+     "claim": "Key: the farmer was his own butcher, baker and brewer",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+     "note": "'every farmer must be butcher, baker and brewer for his own family'"
+    },
+    {
+     "claim": "Wrong choice: the farmer sold his cattle and bought the rest in a market town",
+     "result": "ok",
+     "source": "https://www.rossandcromartyheritage.org/home/pan-ross/pan-ross-work/pan-ross-agriculture/early-agriculture/",
+     "note": "Highland farmers really did sell cattle at fairs, and in bad years meal was brought in to parts of the west, so 'according to Smith' must stay in the stem: by his account they baked and brewed at home. Seen in search results, not opened."
+    },
+    {
+     "claim": "Context: a nailer could make 300,000 in a year and could not have sold 1,000, one day's work, in the far Highlands",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+     "note": "'at the rate of a thousand nails a day, and three hundred working days in the year, will make three hundred thousand nails in the year. But in such a situation it would be impossible to dispose of one thousand, that is, of one day's work in the year.' 300 x 1,000 = 300,000, worked in Python."
+    },
+    {
+     "claim": "Context: 'So nobody there could live by one trade'",
+     "result": "error",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+     "note": "Too strong, and against Smith's next lines. He says it of a trade as narrow as the nailer's. There were smiths, carpenters and masons in the Highlands, only few and far apart: 'we can scarce expect to find even a smith, a carpenter, or a mason, within less than twenty miles of another of the same trade', and families lived 'at eight or ten miles distance from the nearest of them'. Fix: 'So nobody there could live by making nails. Even a smith or a carpenter might be ten miles off, and every family did many kinds of work for itself.'"
+    },
+    {
+     "claim": "Context: the more buyers a man can reach, the more he can keep to one thing",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/DivisionofLabor.html",
+     "note": "Smith's chapter title: 'That the Division of Labor is Limited by the Extent of the Market'"
+    }
+   ]
+  },
+  "aa919138db": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Wagon: two men, eight horses, about six weeks there and back, about four tons; ship: six or eight men, 200 tons, about the same time",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+     "note": "'A broad-wheeled waggon, attended by two men, and drawn by eight horses, in about six weeks time carries and brings back between London and Edinburgh near four ton weight of goods ... a ship navigated by six or eight men ... frequently carries and brings back two hundred ton weight'. The ship sailed to Leith, Edinburgh's port."
+    },
+    {
+     "claim": "The men and horses had to be fed, and the price of the goods had to pay for it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+     "note": "'there must be charged the maintenance of a hundred men for three weeks, and both the maintenance, and, what is nearly equal to the maintenance, the wear and tear of four hundred horses as well as of fifty great waggons'"
+    },
+    {
+     "claim": "Key: silk, since a little of it is worth a great deal",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+     "note": "It fits Smith's rule: only goods 'whose price was very considerable in proportion to their weight'. Silk is the unit's example, not his. No price of silk for the 1770s was found."
+    },
+    {
+     "claim": "Wrong choice: 'Iron, since it does not spoil on a long trip'",
+     "result": "error",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=14",
+     "note": "Smith himself says that iron can pay for a long trip by land. In I.11 he writes: 'The coarse, and still more the precious metals, when separated from the ore, are so valuable that they can generally bear the expence of a very long land, and of the most distant sea carriage', and he names 'the iron of Spain in that of Chili and Peru'. Silk is still the best answer to 'most expect', but a wrong choice that the man in the question says would go by land is not truly wrong. Fix: put a good that is heavy and cheap in its place: 'Stone, since it does not spoil on a long trip'."
+    },
+    {
+     "claim": "Wrong choice: coal, since every house needs it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=14",
+     "note": "Smith on coal mines: 'The productions of such distant coal-mines can never be brought into competition with one another', which he sets against metals, whose market is the whole world"
+    },
+    {
+     "claim": "Wrong choice: grain, since people buy so much of it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=23",
+     "note": "Smith on corn: it 'could with difficulty have been carried abroad in its own shape', where fine cloth holds a great price in a small bulk"
+    },
+    {
+     "claim": "Context: the quotation, and work was first split into many trades beside the sea",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+     "note": "Quotation exact. 'it is upon the sea-coast, and along the banks of navigable rivers, that industry of every kind naturally begins to subdivide and improve itself'"
+    }
+   ]
+  },
+  "40ca239a77": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'People of the same trade seldom meet together, even for merriment and diversion, but the conversation ends in a conspiracy against the public, or in some contrivance to raise prices.'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+     "note": "Word for word, Book I, chapter 10"
+    },
+    {
+     "claim": "No law could stop such meetings and leave people free, but the law should do nothing to make them easier",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+     "note": "'It is impossible indeed to prevent such meetings, by any law which either could be executed, or would be consistent with liberty and justice. But ... it ought to do nothing to facilitate such assemblies; much less to render them necessary.'"
+    },
+    {
+     "claim": "Key: a law that puts each baker's name and address on a town list",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+     "note": "'A regulation which obliges all those of the same trade in a particular town to enter their names and places of abode in a public register, facilitates such assemblies.' Smith speaks of any trade; the stem gives the bakers as a case and not as his."
+    },
+    {
+     "claim": "Wrong choice: each baker stamps his own mark on his bread",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+     "note": "Smith speaks well of marks: 'The sterling mark upon plate, and the stamps upon linen and woollen cloth, give the purchaser much greater security than any statute of apprenticeship.' He says nothing of their joining sellers together."
+    },
+    {
+     "claim": "Wrong choices: each baker may charge what he likes; bakers from other towns may sell there",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+     "note": "Both weaken an agreement: 'In a free trade an effectual combination cannot be established but by the unanimous consent of every single trader, and it cannot last longer than every single trader continues of the same mind.'"
+    },
+    {
+     "claim": "Context: the quotation 'who might never otherwise be known to one another'; worse still a fund that makes the members meet",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+     "note": "Quotation exact. A rule that lets a trade tax itself for its poor, sick, widows and orphans, 'by giving them a common interest to manage, renders such assemblies necessary'"
+    }
+   ]
+  },
+  "a22289a4a2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Smith's three cases: materials short, workshops stop; food short, people starve; gold and silver short",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=26",
+     "note": "'If the materials of manufacture are wanted, industry must stop. If provisions are wanted, the people must starve. But if money is wanted, barter will supply its place'. The country is one 'which has wherewithal to purchase them', so 'plenty of goods to sell' is fair. Wool and iron are the unit's examples."
+    },
+    {
+     "claim": "Gold and silver were the money of his day",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=17",
+     "note": "True enough for the grade, since bank notes were promises to pay gold and silver. But in Smith's own Scotland most buying was done with notes: 'Silver very seldom appears except in the change of a twenty shillings bank note', and coin was under half a million of two millions. An easy gain if the stem is touched: 'which money was made of in his day'."
+    },
+    {
+     "claim": "Many rulers feared to run short of them and made laws to keep them from leaving",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=26",
+     "note": "Spain and Portugal 'have either prohibited their exportation under the severest penalties, or subjected it to a considerable duty'; old Scottish acts forbade it; 'The like policy anciently took place both in France and England.'"
+    },
+    {
+     "claim": "Key: people would barter, or promise to pay later, and get by",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=26",
+     "note": "'barter will supply its place, though with a good deal of inconveniency. Buying and selling upon credit ... will supply it with less inconveniency.'"
+    },
+    {
+     "claim": "Wrong choices: the workshops would stop; nobody would notice; short until it found a gold mine",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=26",
+     "note": "Workshops stop for lack of materials, not of money; barter brings 'a good deal of inconveniency'; and 'a country that has wherewithal to buy gold and silver will never be in want of those metals'. Smith adds that well-regulated paper money would bring no inconveniency at all, but nothing in the stem speaks of paper, and the choice's reason (gold is no use as food or cloth) is not his."
+    },
+    {
+     "claim": "Context: the quotation; the country with no vineyards buys its wine; wealth is what people make and what it will buy",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=26",
+     "note": "Quotation exact. A country with no mines draws its gold from abroad 'in the same manner as one that has no vineyards of its own must draw its wines'. Wealth is not money 'but in what money purchases, and is valuable only for purchasing'. Also https://grokipedia.com/page/The_Wealth_of_Nations"
+    }
+   ]
+  },
+  "f544db47e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Smith gave the government three duties, important but plain and easy for anyone to understand",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=34",
+     "note": "'the sovereign has only three duties to attend to; three duties of great importance, indeed, but plain and intelligible to common understandings'"
+    },
+    {
+     "claim": "Quotation: 'no human wisdom or knowledge could ever be sufficient'; rulers should be set free from this fourth thing",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=34",
+     "note": "Quotation exact. 'The sovereign is completely discharged from a duty'"
+    },
+    {
+     "claim": "Key: to guide people into the work where they are most useful",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=34",
+     "note": "'the duty of superintending the industry of private people, and of directing it towards the employments most suitable to the interest of the society'"
+    },
+    {
+     "claim": "Wrong choices are the three duties: defense, justice, public works that never pay their builder",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=34",
+     "note": "First, 'protecting the society from violence and invasion of other independent societies'; second, protecting 'every member of the society from the injustice or oppression of every other member of it'; third, public works whose 'profit could never repay the expence to any individual'. The same three: https://grokipedia.com/page/The_Wealth_of_Nations"
+    },
+    {
+     "claim": "Context: roads and bridges are such public works",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=35",
+     "note": "'public works which facilitate the commerce of any country, such as good roads, bridges, navigable canals, harbours'"
+    },
+    {
+     "claim": "Context: the quotation 'much better than any statesman', and the danger of the man who thinks himself fit to use the power",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN13.html",
+     "note": "Quotation exact: 'every individual, it is evident, can, in his local situation, judge much better than any statesman or lawgiver can do for him'. The power 'would nowhere be so dangerous as in the hands of a man who had folly and presumption enough to fancy himself fit to exercise it'."
+    }
+   ]
+  },
+  "c034de503e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "As small children the philosopher and the porter were probably much alike, and even their parents saw no great difference",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=5",
+     "note": "'for the first six or eight years of their existence, they were perhaps, very much alike, and neither their parents nor playfellows could perceive any remarkable difference'"
+    },
+    {
+     "claim": "Put to different work they grew less alike, until the philosopher was too vain to admit any likeness",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=5",
+     "note": "The difference 'widens by degrees, till at last the vanity of the philosopher is willing to acknowledge scarce any resemblance'"
+    },
+    {
+     "claim": "Key: with no trade, grown men would be much alike, having all done the same work",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=5",
+     "note": "'But without the disposition to truck, barter, and exchange, every man must have procured to himself every necessary ... All must have had the same duties to perform, and the same work to do, and there could have been no such difference of employment as could alone give occasion to any great difference of talents.'"
+    },
+    {
+     "claim": "Wrong choices: all mastered every trade; the clever pulled ahead; each found work to suit him",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=5",
+     "note": "The second and third are false by the same sentence. Mastery of every trade is against Smith's first reason, that skill comes from keeping to one: https://www.econlib.org/library/Smith/smWN.html?chapter_num=4"
+    },
+    {
+     "claim": "Context: the quotation 'the same work to do'; the strong dog and the fast one; men can buy what others do well",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=5",
+     "note": "Quotation exact. 'The strength of the mastiff is not in the least supported either by the swiftness of the greyhound'; 'Among men, on the contrary, the most dissimilar geniuses are of use to one another'. Smith's view of the philosopher and the porter also at https://www.econlib.org/library/Enc/DivisionofLabor.html"
+    }
+   ]
+  },
+  "a8e589144a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The day laborer's rough woolen coat; shepherd, spinner, dyer, weaver and several more worked on the wool",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'The shepherd, the sorter of the wool, the wool-comber or carder, the dyer, the scribbler, the spinner, the weaver, the fuller, the dresser, with many others'"
+    },
+    {
+     "claim": "Sailors had fetched the dyes from far-off lands",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'the different drugs made use of by the dyer, which often come from the remotest corners of the world'"
+    },
+    {
+     "claim": "Then the tools: the shepherd's iron shears, and further on a brickmaker",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'What a variety of labour too is necessary in order to produce the tools of the meanest of those workmen!' then 'the shears with which the shepherd clips the wool'. Smith does not say that they were iron, but he starts them from 'smelting the ore'."
+    },
+    {
+     "claim": "Key: his bricks went into the furnace where the iron was melted",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "Smith does not say what the bricks were for, but the list leaves one reading: 'the builder of the furnace for smelting the ore ... the brick-maker, the brick-layer, the workmen who attend the furnace'. Blast furnaces are lined with fire-resisting brick, and in them the ore 'turns molten' (https://en.wikipedia.org/wiki/Blast_furnace, on furnaces in general). The survey record of Bonawe in Scotland, a charcoal furnace of 1753, notes a tunnel 'lined with firebrick' (https://canmore.org.uk/site/23523, seen in search results only)."
+    },
+    {
+     "claim": "Wrong choices: bought a coat; traded bricks for iron and wool; wove cloth in winter",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "None is in Smith, who puts the brickmaker among those who 'must all of them join their different arts in order to produce' the shears"
+    },
+    {
+     "claim": "Context: miner, woodcutter, charcoal burner and brickmaker behind the shears; ship, mill and loom had a longer list",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'The miner ... the feller of the timber, the burner of the charcoal'; 'To say nothing of such complicated machines as the ship of the sailor, the mill of the fuller, or even the loom of the weaver'"
+    },
+    {
+     "claim": "Context: the quotation 'many thousands', and the poorest man's few plain things",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4",
+     "note": "'without the assistance and co-operation of many thousands, the very meanest person in a civilized country could not be provided, even according to what we very falsely imagine, the easy and simple manner in which he is commonly accommodated'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every quotation in the ten drafts was checked against Econlib's Cannan edition and is exact. Cannan prints the text of 1789; his notes record no change from the first edition of 1776 in the nail, boy or coat passages, so '1776' stands there, and the notes to the other chapters were not searched for changes. All ten keys stand. Two errors, both small to mend: the context of the Highland question ('nobody there could live by one trade'; Smith has smiths, carpenters and masons there, far apart) and the iron choice of the wagon question (Smith says in I.11 that coarse metals can bear a very long land carriage). One uncertain: 'stayed fresher' in the half-hour question, since Smith elsewhere says that varied work keeps a man's mind more alive than one simple task does. For the card: do not say that Smith saw only good in one-job work; in Book V he says that it dulls the mind."
+}
