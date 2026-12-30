@@ -1,52 +1,72 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "94ef03ea34: no scene reader has read this stem",
+  "f6754ab889: no scene reader has read this stem",
+  "0a477c7881: no scene reader has read this stem",
+  "66a7e730cc: no scene reader has read this stem",
+  "6557387eda: no scene reader has read this stem",
+  "4036b11046: no scene reader has read this stem",
+  "add306b6de: no scene reader has tried these choices: ['Masters who paid little for land could afford to pay more', 'So few stayed on as workers that masters had to pay them well']",
+  "f9c80e0f75: no scene reader has tried these choices: ['Ventures that would have paid, but that men no longer dared to try', 'Ventures that were going to fail in any case', 'Little, since the same men would try with more care']",
+  "19d47c485c: no scene reader has read this stem"
+ ],
  "questions": {
-  "20833e4727": {
+  "94ef03ea34": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(119>85)"
+    "voice: too_long(143>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): keep, own"
+   ]
+  },
+  "f6754ab889": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(147>85)"
    ],
    "flag": []
   },
-  "278913296d": {
+  "0a477c7881": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(118>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): work"
+   ]
   },
-  "c7879cfc31": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(135>85)"
+  "66a7e730cc": {
+   "fail": [
+    "the stem leaks the answer: ('always', 'paid')"
    ],
-   "flag": []
-  },
-  "9c007c9659": {
-   "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>85)"
+    "voice: too_long(116>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): alway, paid"
+   ]
   },
-  "defd66966f": {
+  "6557387eda": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)"
+    "voice: too_long(136>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): machin"
+   ]
   },
-  "0e32310c78": {
+  "4036b11046": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(107>85)"
+    "voice: too_long(130>85)"
    ],
    "flag": []
   },
@@ -74,14 +94,14 @@
    ],
    "flag": []
   },
-  "9ac37ab69a": {
+  "19d47c485c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(116>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }

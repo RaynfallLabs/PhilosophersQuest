@@ -1,26 +1,17 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "f639e354fc: no scene reader has read this stem",
+  "b5ce11a53a: no scene reader has read this stem",
+  "4b35ae2434: no scene reader has read this stem",
+  "1c997665f9: no scene reader has read this stem",
+  "36dcf37d4c: no scene reader has read this stem",
+  "0bdecbef4b: no scene reader has read this stem",
+  "46682caddf: no scene reader has read this stem",
+  "16effc8862: no scene reader has read this stem"
+ ],
  "questions": {
-  "d6275ba7b9": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(116>85)"
-   ],
-   "flag": []
-  },
-  "1f7e1becf5": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(136>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): alaska"
-   ]
-  },
-  "320b619234": {
+  "f639e354fc": {
    "fail": [],
    "warn": [],
    "info": [
@@ -28,15 +19,31 @@
    ],
    "flag": []
   },
-  "3086231c41": {
+  "b5ce11a53a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(116>85)"
+    "voice: too_long(137>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): peopl"
+    "root_echo: only the key shares with the stem the word root(s): mone"
    ]
+  },
+  "4b35ae2434": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(102>85)"
+   ],
+   "flag": []
+  },
+  "1c997665f9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(126>85)"
+   ],
+   "flag": []
   },
   "b6d244fce5": {
    "fail": [],
@@ -48,19 +55,21 @@
     "root_echo: only the key shares with the stem the word root(s): cit"
    ]
   },
-  "7f078b9d91": {
+  "36dcf37d4c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(100>85)"
+    "voice: too_long(112>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): team"
+   ]
   },
-  "520a4fcbb8": {
+  "0bdecbef4b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(97>85)"
+    "voice: too_long(94>85)"
    ],
    "flag": []
   },
@@ -72,26 +81,26 @@
    ],
    "flag": []
   },
-  "ddf341bb7b": {
+  "46682caddf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(105>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): went"
-   ]
+   "flag": []
   },
-  "d90153300e": {
-   "fail": [],
+  "16effc8862": {
+   "fail": [
+    "the stem leaks the answer: ('new', 'cars')"
+   ],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): car"
    ]
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }
