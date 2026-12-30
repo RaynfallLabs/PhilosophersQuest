@@ -158,20 +158,13 @@
    "needs": "The town is never placed, so a reader may put it in Greenland, where the East Greenland Current also carries ice south. Say that Twillingate is on the north coast of the island of Newfoundland, in Canada, and that the ice comes to it down the Canadian side of the sea."
   },
   "check": {
-   "of": "414b0b446b81",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The new words put the town on one island. It stands on two, North and South Twillingate Island, joined by a bridge on the main street: 'The actual town of Twillingate is located on both islands' (Wikipedia), 'a community made up of two islands joined by a bridge' (Memorial University). The question, the key and the choices are right, and the card ('off Newfoundland's northeast coast') is right as it stands.",
+   "of": "296573466e5a",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Twillingate_Islands",
-    "https://mun.ca/medicine/administrative-departments/distributed-medical-education/our-communities/central/twillingate/"
-   ],
-   "fix": [
-    [
-     "a fishing town on a small island off the northeast coast",
-     "a fishing town on two small islands off the northeast coast",
-     "the town spans both islands"
-    ]
+    "https://en.wikipedia.org/wiki/Twillingate",
+    "https://thecanadianencyclopedia.ca/en/article/twillingate"
    ]
   }
  }

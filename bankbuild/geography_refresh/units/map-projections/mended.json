@@ -159,20 +159,13 @@
    "needs": "The stem says nothing of how the map is made, and a line along the whole top edge fits what it says. Say that Mercator drew the meridians as straight lines that never meet, and that the farther a place is from the equator the more his map stretches it, without end, toward the pole."
   },
   "check": {
-   "of": "8dba891352b0",
-   "round": "k2",
+   "of": "1d433ad03458",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://en.wikipedia.org/wiki/Mercator_1569_world_map"
-   ],
-   "note": "Mercator's map was printed on eighteen separate sheets, so the small polar map is not in 'the same sheet' as the rest; it fills a corner at the lower left (sheet 13). The new 'would be' lines are right, and so are the 40 and 4,000 times.",
-   "fix": [
-    [
-     "set into the same sheet.",
-     "set into a corner of the big one.",
-     "the map filled eighteen sheets"
-    ]
+    "https://en.wikipedia.org/wiki/Mercator_1569_world_map",
+    "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/northwest-passage/mercator.htm"
    ]
   }
  },
@@ -244,12 +237,13 @@
    "needs": "Say what the map is for: 'The Gall-Peters map shows every land at its true size beside the others, and pays for it in shape.' As told, the name is used as if I knew it, and 'shrunk' or 'squashed' cannot be ruled out."
   },
   "check": {
-   "of": "1c287ca388f2",
-   "round": "k2",
+   "of": "e39cbb3d6e18",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
-    "https://www.kpbs.org/news/2017/03/21/boston-students-get-a-glimpse-of-a-whole-new"
+    "https://en.wikipedia.org/wiki/Gall%E2%80%93Peters_projection",
+    "https://grokipedia.com/page/Gall–Peters_projection"
    ]
   }
  }

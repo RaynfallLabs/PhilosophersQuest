@@ -191,22 +191,13 @@
    "needs": "Say that the river mouth and the coast by the city are shallow with silt, while the biggest container ships need water about 15 m deep; then small islands in deep water follow. As told, the bridge could as well cross Hangzhou Bay or the mouth of the Yangtze."
   },
   "check": {
-   "of": "2fb1add96bfb",
-   "round": "k2",
+   "of": "e9f7d1ad7ecf",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The source says 'at least 15 m', and the biggest ships of today draw 16 m and more.",
    "sources": [
     "https://enr.com/articles/29764-shanghai-container-port-heads-to-sea-to-handle-deep-draft-ships",
-    "https://en.wikipedia.org/wiki/Yangshan_Port",
-    "https://transportgeography.org/contents/chapter5/maritime-transportation/draft-containership-capacity/"
-   ],
-   "fix": [
-    [
-     "The biggest container ships need about 15 m.",
-     "The biggest container ships need 15 m or more.",
-     "source says at least 15"
-    ]
+    "https://en.wikipedia.org/wiki/Yangshan_Port"
    ]
   }
  }

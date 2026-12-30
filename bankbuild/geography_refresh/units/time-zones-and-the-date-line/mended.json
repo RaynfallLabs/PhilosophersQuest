@@ -190,22 +190,13 @@
    "needs": "Say how people and food get there: every flight comes by way of McMurdo Station on the coast, which is itself supplied from the city of Christchurch. The stem says only that the United States runs the place, which points to US Eastern time, and the answer leaves the reader asking why."
   },
   "check": {
-   "of": "5288ed89b91f",
-   "round": "k2",
+   "of": "cf46ce86fc4a",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "'McMurdo is supplied from Christchurch' is too sweeping: its heavy cargo comes each summer by ship from Port Hueneme, California (in some years by way of a New Zealand port), and its fuel by tanker. It is the planes that come from Christchurch. The key stands. The card says 'fly in', which is right.",
    "sources": [
     "https://en.wikipedia.org/wiki/Amundsen%E2%80%93Scott_South_Pole_Station",
-    "https://www.msc.usff.navy.mil/Press-Room/News-Stories/Article/4155190/msc-chartered-ship-mv-ocean-giant-arrives-in-port-hueneme-for-operation-deep-fr/",
-    "https://www.dvidshub.net/news/printable/555866"
-   ],
-   "fix": [
-    [
-     "and McMurdo is supplied from Christchurch, on New Zealand's South Island.",
-     "and the planes that serve McMurdo come from Christchurch, on New Zealand's South Island.",
-     "heavy cargo comes by ship"
-    ]
+    "https://en.wikipedia.org/wiki/McMurdo_Station"
    ]
   }
  }

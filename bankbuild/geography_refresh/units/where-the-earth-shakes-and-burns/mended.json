@@ -328,7 +328,7 @@
    ]
   }
  },
- "e93461d925": {
+ "9d25f6c616": {
   "first": {
    "question": "Iceland's chieftains gathered each year, from about 930, in a rift valley where the long gorge of Almannagjá marks the edge of the North American plate. There the lawspeaker recited the laws aloud from the Law Rock, and Iceland's assembly met in the valley for more than eight centuries. Where did it meet?",
    "answer": "Thingvellir",
@@ -373,6 +373,22 @@
      "context": "Most of the settlers lived in the south, the west and the north of Iceland, and Thingvellir could be reached from all three; only the people of the far east had a very long road. The land was also free to use, for its owner is said to have been found guilty of murder and to have lost it. The valley's name (Þingvellir in Icelandic) means \"assembly fields.\" It is a rift valley, and the long gorge of Almannagjá on its side marks the edge of the North American plate. The Althing met there until 1798, and since 1845 it has met in Reykjavík, about 40 km away."
     },
     "why": "nothing said where most people were; as above"
+   },
+   {
+    "round": "p4",
+    "from": "e93461d925",
+    "was": {
+     "question": "Iceland's chieftains and many of its free men came together every year, from about 930 on, for a great assembly called the Althing. The country had no king and no towns then, and most of its farms lay in the south, the west and the north of the island. Laws were spoken aloud and quarrels were settled in the open air, and everyone camped until it was over. Only from the far east, where fewer people farmed, was the ride a very long one, up to 17 days. One man is said to have gone all over the island to find the right place to meet. The choice fell on Thingvellir, an inland valley in the southwest with grass and water. What else made it a good place for the Althing?",
+     "answer": "It was easy to reach from where most people lived",
+     "choices": [
+      "It was easy to reach from where most people lived",
+      "It was close to a harbor for the chieftains' ships",
+      "It was close to a town with a bed for everyone",
+      "It was close to the hall of the island's king"
+     ],
+     "context": "Most of the settlers lived in the south, the west and the north of Iceland, and Thingvellir could be reached from all three; only the people of the far east had a very long road. The land was also free to use, for its owner is said to have been found guilty of murder and to have lost it. The valley's name (Þingvellir in Icelandic) means \"assembly fields.\" It is a rift valley, and the long gorge of Almannagjá on its side marks the edge of the North American plate. The Althing met there until 1798, and since 1845 it has met in Reykjavík, about 40 km away."
+    },
+    "why": "no source for \"only\""
    }
   ],
   "first_reading": {
@@ -380,12 +396,27 @@
    "needs": "The stem has already said where they met, so the question wants only a local name, and Haukadalur is a valley too. Name the assembly (the Althing), say that the valley lies about 45 km east of Reykjavík, and that its name comes from the old word for an assembly."
   },
   "check": {
-   "of": "4945305f1154",
-   "round": "k1",
+   "of": "47913307f2d4",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The farms are right: about 1100 Bishop Gizur's count gave the East Quarter 7 hundreds of farmers, against 10, 9 and 12 in the south, west and north. The sources call the 17 days from the far east the longest ride; none says that only the east had a very long one.",
    "sources": [
-    "https://en.wikipedia.org/wiki/%C3%9Eingvellir"
+    "https://en.wikipedia.org/wiki/%C3%9Eingvellir",
+    "https://en.wikisource.org/wiki/%C3%8Dslendingab%C3%B3k",
+    "https://timarit.is/page/6589930"
+   ],
+   "fix": [
+    [
+     "Only from the far east, where fewer people farmed, was the ride a very long one, up to 17 days.",
+     "The longest ride was from the far east, where fewer people farmed, and it could take 17 days.",
+     "no source for \"only\""
+    ],
+    [
+     "only the people of the far east had a very long road.",
+     "the people of the far east had the longest road.",
+     "no source for \"only\""
+    ]
    ]
   }
  }

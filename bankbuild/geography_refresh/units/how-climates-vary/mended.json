@@ -201,7 +201,7 @@
    ]
   }
  },
- "01bbb8a17f": {
+ "251c2978c2": {
   "first": {
    "question": "Sailors of Paita, on Peru's north coast, named a warm current that came around Christmas El Niño, for the Christ Child. In the strong El Niño of 1997-98, heavy rain fell on one of the driest deserts on Earth, flooded rivers spread across it, and a lake filled a hollow in its sand that was for a time the second-largest lake in its country. Which desert was it?",
    "answer": "the Sechura Desert",
@@ -246,6 +246,22 @@
      "context": "The Sechura Desert lines the coast of northwestern Peru. A cold sea keeps it dry in most years, and El Niño, when that sea turns warm, brings it floods. The Atacama, which is even better known for its dryness, lies far to the south, mostly in northern Chile. The Sonoran Desert is in Mexico and the United States, and the Patagonian Desert is in Argentina."
     },
     "why": "the old words fit the Atacama"
+   },
+   {
+    "round": "p4",
+    "from": "01bbb8a17f",
+    "was": {
+     "question": "Sailors of Paita, a port in the far northwest of Peru, gave the name El Niño, for the Christ Child, to a warm current that came around Christmas. In some years the sea off that coast grows much warmer than usual, and heavy rain falls on land that is nearly always dry. In 1997 and 1998 it fell on a desert that begins not far south of Paita. This desert lies wholly in Peru, well to the north of the more famous one on the coast of Chile. Rivers flooded and ran together in a hollow in the sand, and the lake that they made was briefly the second largest in Peru. Which desert was it?",
+     "answer": "the Sechura Desert",
+     "choices": [
+      "the Atacama Desert",
+      "the Sechura Desert",
+      "the Sonoran Desert",
+      "the Patagonian Desert"
+     ],
+     "context": "The Sechura Desert lines the coast of northwestern Peru. A cold sea keeps it dry in most years, and El Niño, when that sea turns warm, brings it floods. The Atacama, which is even better known for its dryness, lies far to the south, mostly in northern Chile. The Sonoran Desert is in Mexico and the United States, and the Patagonian Desert is in Argentina."
+    },
+    "why": "some maps reach into Chile"
    }
   ],
   "first_reading": {
@@ -253,13 +269,22 @@
    "needs": "'Its country' is never named, so a reader takes the Atacama, the driest desert he has been taught and on the same coast. Say that this desert lies in the north of Peru, just behind Paita, and that the lake was for a time the second largest in Peru."
   },
   "check": {
-   "of": "93fab9c6f3b3",
-   "round": "k1",
-   "verdict": "pass",
-   "why": "",
+   "of": "fccabbb1f48b",
+   "round": "k3",
+   "verdict": "fail",
+   "why": "\"This desert lies wholly in Peru\" is too sweeping. By the usual narrow meaning it does, but the ecoregion called the Sechura Desert takes in northern Chile too (EBSCO, One Earth), and Grokipedia says only \"largely\". Without \"wholly\" the sentence is true, and it still shuts out the Atacama.",
    "sources": [
+    "https://grokipedia.com/page/Sechura_Desert",
     "https://en.wikipedia.org/wiki/Sechura_Desert",
-    "https://en.wikipedia.org/wiki/Paita"
+    "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/sechura-desert",
+    "https://www.oneearth.org/ecoregions/sechura-desert"
+   ],
+   "fix": [
+    [
+     "This desert lies wholly in Peru, well to the north",
+     "This desert lies in Peru, well to the north",
+     "some maps reach into Chile"
+    ]
    ]
   }
  }

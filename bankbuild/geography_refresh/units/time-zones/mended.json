@@ -200,7 +200,7 @@
    ]
   }
  },
- "64470289a3": {
+ "3638a83d4b": {
   "first": {
    "question": "At the Wagah border, on the old Grand Trunk Road between Lahore and Amritsar, Pakistani and Indian guards lower their flags at sunset in a show of stamping boots and high kicks while crowds cheer on both sides. What must a traveler do to his watch when he crosses there from Pakistan into India?",
    "answer": "Set it ahead half an hour",
@@ -245,6 +245,22 @@
      "context": "India's clocks follow the Sun over a line near Mirzapur, about midway between the country's two ends. Noon by the Sun comes there five and a half hours before it comes to Greenwich. A whole hour would have suited one end of the country better and the other end worse. Pakistan's clocks are five hours ahead of Greenwich, and Bangladesh's are six."
     },
     "why": "nothing tied the hour to the Sun's travel"
+   },
+   {
+    "round": "p4",
+    "from": "64470289a3",
+    "was": {
+     "question": "At the Wagah border, guards of Pakistan on one side and of India on the other lower their flags at sunset with stamping boots and high kicks. The clocks on the Indian side run ahead of those on the Pakistani side, but by only half an hour. India keeps one time for the whole country, and winter and summer it is ahead of Greenwich, in London, by five and a half hours. Most countries keep a whole number of hours from Greenwich, one hour for each of the 24 strips that the globe is cut into from pole to pole. India lies across two of those strips, and day breaks almost two hours sooner in its far east than in its far west. India's time was set in 1906, when Britain ruled there, long before Pakistan became a country in 1947. Why does it fall on a half hour?",
+     "answer": "It goes by the Sun over the middle of India",
+     "choices": [
+      "It goes by the Sun over the middle of India",
+      "It was made to match the clocks of London",
+      "It was chosen to differ from Pakistan's time",
+      "It is moved ahead half an hour for summer"
+     ],
+     "context": "India's clocks follow the Sun over a line near Mirzapur, about midway between the country's two ends. Noon by the Sun comes there five and a half hours before it comes to Greenwich. A whole hour would have suited one end of the country better and the other end worse. Pakistan's clocks are five hours ahead of Greenwich, and Bangladesh's are six."
+    },
+    "why": "room; London's own clocks change in summer"
    }
   ],
   "first_reading": {
@@ -252,13 +268,22 @@
    "needs": "Give the clocks: Pakistan sets its time five hours ahead of Greenwich and India sets one time for the whole country at five and a half. Without the two figures the reader can only guess between no change, half an hour and an hour."
   },
   "check": {
-   "of": "f9e449afec37",
-   "round": "k1",
+   "of": "65a4d4c89ce7",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
+   "note": "The strips are right: India runs from about 68 to 97 degrees east, and the strips for five and six hours together run from 67.5 to 97.5. One old slip: London puts its clocks ahead in summer, so in summer India is only four and a half hours ahead of the clocks at Greenwich. It is ahead of Greenwich Mean Time by five and a half hours all year.",
    "sources": [
     "https://en.wikipedia.org/wiki/Indian_Standard_Time",
-    "https://grokipedia.com/page/Indian_Standard_Time"
+    "https://grokipedia.com/page/Indian_Standard_Time",
+    "https://en.wikipedia.org/wiki/Time_zone"
+   ],
+   "fix": [
+    [
+     "winter and summer it is ahead of Greenwich, in London, by five and a half hours.",
+     "winter and summer it runs ahead of Greenwich Mean Time, the standard time of London's old observatory, by five and a half hours.",
+     "London's own clocks change in summer"
+    ]
    ]
   }
  }

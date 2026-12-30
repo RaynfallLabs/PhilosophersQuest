@@ -174,22 +174,12 @@
    "needs": "Say what a wind rose is (a star whose points show north, south and the directions between) and that these sailors had begun to steer by the magnetic compass. Without that the lines from 'wind roses' could be taken for winds or currents."
   },
   "check": {
-   "of": "987b37ff5d10",
-   "round": "k2",
+   "of": "1b8b9b542744",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The 1400s are right: roses first join the web of lines about the end of the 1300s (a Cresques workshop chart, or one of 1404). But no source counts the charts that had them. The Minnesota library sets three of the century side by side, two with a rose and one without, and Campbell says that roses grew more numerous only from the 1500s. 'Some' is safe, 'many' is not shown.",
    "sources": [
-    "https://www.maphistory.info/PortolanChartInnovations.html",
-    "https://apps.lib.umn.edu/bell/map/PORTO/CHAR/direc.html",
     "https://en.wikipedia.org/wiki/Portolan_chart"
-   ],
-   "fix": [
-    [
-     "On many charts, wind roses were drawn out on the open sea.",
-     "On some charts, wind roses were drawn out on the open sea.",
-     "no source shows 'many'"
-    ]
    ]
   }
  },
@@ -261,13 +251,14 @@
    "needs": "Name the continent: 'the southernmost point of Africa'. Cape Horn too is a ship-wrecking southern tip where two oceans are parted, and only 'Portuguese' speaks against it."
   },
   "check": {
-   "of": "6c6a33ca838b",
-   "round": "k2",
+   "of": "103e5b69af77",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
    "sources": [
     "https://en.wikipedia.org/wiki/Cape_Agulhas",
-    "https://en.wikipedia.org/wiki/Portuguese_maritime_exploration"
+    "https://science.nasa.gov/earth/earth-observatory/the-treacherous-and-productive-seas-of-southern-africa-89535/",
+    "https://icce-ojs-tamu.tdl.org/icce/article/download/2384/2059/10402"
    ]
   }
  }

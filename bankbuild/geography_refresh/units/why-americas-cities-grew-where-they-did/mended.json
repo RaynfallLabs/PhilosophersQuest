@@ -259,6 +259,22 @@
      "context": "Water that had sunk into the ground rose again in the valley as springs, and it kept the meadows green in the middle of the desert. Native Americans were drawing water there at least 5,000 years ago. The springs supplied the railroad and the new town from 1905, until so much was pumped that they stopped flowing in 1962. Lake Mead began to fill only in 1935, though today the valley takes most of its water from it."
     },
     "why": "where the springs got their water"
+   },
+   {
+    "round": "p4",
+    "from": "0bd39e8185",
+    "was": {
+     "question": "Las Vegas lies in the Mojave Desert, where only about four inches of rain fall in a year. Yet traders from New Mexico who crossed the desert in 1829 found green grass growing in the valley there, and the place was named Las Vegas, Spanish for \"the meadows.\" In 1905 a railroad founded a town on the spot, because its steam engines had to stop for water and the valley had plenty. The Colorado River ran more than 20 miles away, and nobody had yet built a dam or a canal to bring its water in. Where did the valley's water come from?",
+     "answer": "Springs rising in the valley",
+     "choices": [
+      "Springs rising in the valley",
+      "Summer rain pooling in the valley",
+      "Lake Mead, behind Hoover Dam",
+      "Floods spilling from the Colorado"
+     ],
+     "context": "Rain and melting snow sank into the ground in the mountains nearby and rose again in the valley as springs, and it kept the meadows green in the middle of the desert. Native Americans were drawing water there at least 5,000 years ago. The springs supplied the railroad and the new town from 1905, until so much was pumped that they stopped flowing in 1962. Lake Mead began to fill only in 1935, though today the valley takes most of its water from it."
+    },
+    "why": "\"it\" had lost its noun"
    }
   ],
   "first_reading": {
@@ -266,15 +282,22 @@
    "needs": "Nothing in the stem hints at water in the ground, and a canal from the Colorado fits as well. Add the clue: 'Spanish-speaking traders had named the spot Las Vegas, the meadows, for the green grass that grew there in the middle of the desert.'"
   },
   "check": {
-   "of": "24ffeef6a069",
-   "round": "k1",
+   "of": "8eab249bcdad",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "Measured in a straight line, the old river lay about 22 to 25 miles from the railroad town, so 'more than 20 miles' stands.",
+   "note": "The recharge from the mountains is right (Spring, Sheep and Las Vegas ranges, rain and snow). In the context \"it kept\" no longer has a single thing to point at.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Las_Vegas_Springs",
-    "https://en.wikipedia.org/wiki/History_of_Las_Vegas",
-    "https://grokipedia.com/page/Las_Vegas"
+    "https://eos.org/features/is-green-las-vegas-gone-forever",
+    "https://pubs.usgs.gov/of/1984/0130/report.pdf",
+    "https://en.wikipedia.org/wiki/Las_Vegas_Springs"
+   ],
+   "fix": [
+    [
+     "rose again in the valley as springs, and it kept the meadows green",
+     "rose again in the valley as springs, and the water kept the meadows green",
+     "\"it\" had lost its noun"
+    ]
    ]
   }
  }

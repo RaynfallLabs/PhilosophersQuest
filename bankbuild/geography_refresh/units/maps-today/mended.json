@@ -185,7 +185,7 @@
    ]
   }
  },
- "670101bea0": {
+ "135d34e805": {
   "first": {
    "question": "Hurricane Charley was forecast in August 2004 to come ashore near Tampa, on Florida's Gulf coast. In its last hours at sea it turned toward land sooner than expected and struck farther south, near Punta Gorda, as a Category 4 storm, catching many people there unprepared. The National Hurricane Center draws each storm's forecast on its maps as a cone. What does the cone show?",
    "answer": "Where the storm's center may travel",
@@ -230,6 +230,22 @@
      "context": "The cone maps where the storm's center may travel: each of its circles is drawn wide enough to hold about two-thirds of past forecast errors, so it widens day by day, and the center stays inside it roughly 60 to 70 percent of the time. Charley's late turn lay well within the forecast's margin of error, and a hurricane warning had covered its landfall nearly a day before. The cone says nothing of the storm's size: wind, rain and storm surge can reach well beyond it."
     },
     "why": "winds and damage fitted as well"
+   },
+   {
+    "round": "p4",
+    "from": "670101bea0",
+    "was": {
+     "question": "Hurricane Charley was forecast in August 2004 to come ashore near Tampa, on Florida's Gulf coast. In its last hours at sea it turned toward land sooner than expected and struck farther south, near Punta Gorda, as a Category 4 storm, catching many people there unprepared. On the government's hurricane maps, the forecast for each storm is drawn as a cone. It starts narrow at the storm and widens with each day ahead, for the forecast grows less sure. Punta Gorda was inside Charley's cone all along, but many people had watched only the line down its middle, which ran to Tampa. A town outside a cone may still be lashed by the storm's wind and rain. What does the cone show?",
+     "answer": "Where the storm's center may travel",
+     "choices": [
+      "Where the storm's center may travel",
+      "Where the storm's strong winds may reach",
+      "Where the storm's damage may fall",
+      "Where the storm's heaviest rain may fall"
+     ],
+     "context": "The cone maps where the storm's center may travel: each of its circles is drawn wide enough to hold about two-thirds of past forecast errors, so it widens day by day, and the center stays inside it roughly 60 to 70 percent of the time. Charley's late turn lay well within the forecast's margin of error, and a hurricane warning had covered its landfall nearly a day before. The cone says nothing of the storm's size: wind, rain and storm surge can reach well beyond it."
+    },
+    "why": "source: almost four days"
    }
   ],
   "first_reading": {
@@ -237,14 +253,22 @@
    "needs": null
   },
   "check": {
-   "of": "00e0766374d6",
-   "round": "k1",
+   "of": "54c0559c3aa0",
+   "round": "k3",
    "verdict": "pass",
    "why": "",
-   "note": "The context holds for the cone in official use in 2026 (circles, two-thirds of past errors). In 2026 the National Hurricane Center also tried out a second cone, drawn with ellipses that are meant to hold the center about 90 percent of the time. If that one becomes the official cone, the sentence about circles and two-thirds, and the card's, will need new figures. The key stands with either. (The Center's own pages refused the fetch; read as search extracts.)",
+   "note": "The National Weather Service says that Punta Gorda had been in the cone \"for almost 4 days\" at landfall, so \"for days\" is safer than \"all along\".",
    "sources": [
-    "https://www.nhc.noaa.gov/experimental/cone/",
-    "https://www.wusf.org/weather/2026-03-25/see-the-changes-in-store-for-the-2026-hurricane-season"
+    "https://www.weather.gov/media/publications/assessments/Charley06.pdf",
+    "https://noaa.gov/node/5476",
+    "https://www.wlrn.org/2024-08-13/into-the-eye-a-look-back-at-hurricane-charley-20-years-later"
+   ],
+   "fix": [
+    [
+     "Punta Gorda was inside Charley's cone all along, but many people had watched only the line",
+     "Punta Gorda had been inside Charley's cone for days, but many people had watched only the line",
+     "source: almost four days"
+    ]
    ]
   }
  }

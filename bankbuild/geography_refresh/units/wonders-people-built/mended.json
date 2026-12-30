@@ -51,27 +51,13 @@
    "needs": ""
   },
   "check": {
-   "of": "606a16230942",
-   "round": "k2",
-   "verdict": "fail",
-   "why": "The new words put the coast right, but the other distance in the same sentence has the same slip: 280 km (Wikipedia says 285) is the length of the road. From the middle of Canberra to the middle of Sydney it is 248 km in a straight line, by the coordinates and by two distance tables. As it stands, one sentence measures the coast in a straight line and Sydney by road. The card has the same 280. The question, the key and the choices are right.",
-   "note": "The card's sentence is not one that `teaches` quotes.",
+   "of": "87a306ef27c4",
+   "round": "k3",
+   "verdict": "pass",
+   "why": "",
    "sources": [
-    "https://distancefrom.co/distance/canberra-to-sydney/",
-    "https://distancecalculator.himmera.com/distance-sydney-canberra-83985.html",
+    "https://www.airmilescalculator.com/distance/syd-to-cbr/",
     "https://en.wikipedia.org/wiki/Canberra"
-   ],
-   "fix": [
-    [
-     "about 280 km southwest of Sydney.",
-     "about 250 km southwest of Sydney.",
-     "280 km is by road"
-    ],
-    [
-     "card: about 280 kilometers to the southwest",
-     "about 250 kilometers to the southwest",
-     "280 km is by road"
-    ]
    ]
   }
  }
