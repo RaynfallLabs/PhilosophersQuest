@@ -19,7 +19,7 @@
     "voice: too_long(143>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): keep, own"
+    "root_echo: only the key shares with the stem the word root(s): own"
    ]
   },
   "f6754ab889": {
@@ -36,21 +36,15 @@
    "info": [
     "voice: too_long(118>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): work"
-   ]
+   "flag": []
   },
   "66a7e730cc": {
-   "fail": [
-    "the stem leaks the answer: ('always', 'paid')"
-   ],
+   "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(116>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): alway, paid"
-   ]
+   "flag": []
   },
   "6557387eda": {
    "fail": [],
@@ -58,9 +52,7 @@
    "info": [
     "voice: too_long(136>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): machin"
-   ]
+   "flag": []
   },
   "4036b11046": {
    "fail": [],
@@ -103,5 +95,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 9
 }

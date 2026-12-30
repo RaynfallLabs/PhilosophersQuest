@@ -25,9 +25,7 @@
    "info": [
     "voice: too_long(137>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): mone"
-   ]
+   "flag": []
   },
   "4b35ae2434": {
    "fail": [],
@@ -90,17 +88,13 @@
    "flag": []
   },
   "16effc8862": {
-   "fail": [
-    "the stem leaks the answer: ('new', 'cars')"
-   ],
+   "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(131>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): car"
-   ]
+   "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 8
 }
