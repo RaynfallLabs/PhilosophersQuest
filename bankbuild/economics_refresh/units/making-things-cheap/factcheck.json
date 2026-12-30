@@ -1,0 +1,434 @@
+{
+ "unit": "making-things-cheap",
+ "questions": {
+  "0971c644bb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About six-tenths of a barrel became kerosene; others dumped the rest; Standard sold it as grease, wax and tar",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_D._Rockefeller",
+     "note": "Rivals dumped 'the other 40% in rivers and massive sludge piles'; Rockefeller sold lubricants, petroleum jelly, paraffin wax and other by-products"
+    },
+    {
+     "claim": "Kerosene about 26 cents a gallon in 1870 and about 8 in 1885",
+     "result": "ok",
+     "source": "https://cei.org/studies/u-s-antitrusts-greatest-misses/",
+     "note": "Armentano: 'from 26 cents to 8 cents per gallon'. ARI has 8.13 cents for 1885"
+    },
+    {
+     "claim": "About nine-tenths of American refining",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "'approximately 90 percent market share in oil refining from 1879 to 1899'; Grokipedia: over 90 percent by the late 1870s"
+    },
+    {
+     "claim": "Cheaper crude oil was one reason",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/OLPRUKA",
+     "note": "$3.86 a barrel in 1870, $0.88 in 1885. Worked out: 7 cents a gallon of crude, or about 12 cents on each gallon of kerosene if six-tenths of a barrel becomes kerosene, so crude was the largest cause of the 18-cent fall. 'One reason' is true. (The fact sheet's F4 understates it.)"
+    },
+    {
+     "claim": "Key: the by-products helped to pay for each barrel",
+     "result": "ok",
+     "source": "https://fee.org/articles/john-d-rockefeller-and-the-oil-industry/",
+     "note": "300 by-products from a barrel; ARI: Standard 'made a profit from each one'"
+    },
+    {
+     "claim": "Wrong choices: less kerosene to sell; more buyers; took the place of kerosene",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_D._Rockefeller",
+     "note": "The by-products came from what was left after the kerosene, and none of them lights a lamp"
+    },
+    {
+     "claim": "Context: own barrels for less; fewer and larger refineries; under half a cent a gallon to refine in 1885 against almost 3 cents in 1870",
+     "result": "ok",
+     "source": "https://cei.org/studies/u-s-antitrusts-greatest-misses/",
+     "note": "'from almost 3 cents in 1870 to 0.452 cents in 1885'. Barrels $2.50 to 96 cents (FEE). ARI: 24 Cleveland refineries turned into six. Grokipedia gives a different series (2.5 to 1.5 cents from 1880 to 1885); Armentano's figure is the one usually cited"
+    }
+   ]
+  },
+  "b930473455": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Payne's firm bought in December 1871; the largest rival in Cleveland",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "Clark, Payne & Company, $400,000, December 1871"
+    },
+    {
+     "claim": "Average refiner losing money on each barrel, by a newspaper",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "Titusville Herald, 1871: 'the loss to the refiner, on the average, is seventy-five cents per barrel'"
+    },
+    {
+     "claim": "Payne read the books and was thunderstruck at the profit",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "'thunderstruck' by how much Standard was earning. Wikipedia: he showed rivals his books so that they could see 'what they were up against'"
+    },
+    {
+     "claim": "Key: he was spending less on a gallon than the others",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "Follows from one price for all and a large profit in a losing year; the lower freight counts as spending less"
+    },
+    {
+     "claim": "Wrong choices: a higher price; a loss made up by numbers; old savings",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "The books showed a profit in that year, at the trade's price"
+    },
+    {
+     "claim": "Context: secret lower freight; an owner told that he would be crushed; 21 of 26 by 1873",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/60692/pg60692-images.html",
+     "note": "Tarbell, on Mr. Hanna, who did not want to sell: 'If you refuse to sell, it will end in your being crushed.' Wikipedia: 'secret transportation rebates'. ARI: 21 of 26 by the end of March 1872; Wikipedia and Grokipedia say 22 of 26. '21 or 22' would match all"
+    }
+   ]
+  },
+  "9a0ace1b95": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Whale oil the best and costly; people went to bed soon after sunset",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "About $3 a gallon; a chemist in 1864 on people 'accustomed to go to bed soon after the sunset'"
+    },
+    {
+     "claim": "About a cent for an hour of light in the 1870s",
+     "result": "ok",
+     "source": "https://fee.org/articles/john-d-rockefeller-and-the-oil-industry/",
+     "note": "'for one cent per hour'"
+    },
+    {
+     "claim": "In the stores about 23 cents in 1870 and about 8 in 1890",
+     "result": "ok",
+     "source": "http://mastersinvest.com/newblog/2021/7/5/learning-from-john-d-rockefeller-6gnld",
+     "note": "Chernow: 'from 23.5 cents to 7.5 cents per gallon' at retail in the 20 years to 1890. Question 1 of the unit has 26 cents for 1870, which is a wholesale series from other books; a careful reader may see a store price below a wholesale one. No repair is needed, but the two never meet in one question"
+    },
+    {
+     "claim": "The company earned about a cent on a gallon in 1885",
+     "result": "ok",
+     "source": "https://www.stephenhicks.org/wp-content/uploads/2012/01/forbes-rockefeller.pdf",
+     "note": "'rising from .53 cents per gallon in 1882 to one cent per gallon in 1885' (search extract; the PDF would not open as text)"
+    },
+    {
+     "claim": "Rockefeller became the richest man in America",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_D._Rockefeller",
+     "note": "'the richest person in the United States'"
+    },
+    {
+     "claim": "A family saved no more than a few dollars a year",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": "The writer's own estimate: 40 gallons a year at 15 cents is $6. Fair for the grade"
+    },
+    {
+     "claim": "Key and wrong choices: 15 cents a gallon to the families, 1 cent to him",
+     "result": "ok",
+     "source": "https://www.stephenhicks.org/wp-content/uploads/2012/01/forbes-rockefeller.pdf",
+     "note": "23 - 8 = 15 against about 1; cheaper crude is part of the 15, and the question asks only who gained, not who caused it"
+    }
+   ]
+  },
+  "cc46a2ff6a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Steel rails about $107 a ton in 1870 and less than $18 in 1898",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_14.djvu/866",
+     "note": "$106.79 and $17.62, Pennsylvania averages"
+    },
+    {
+     "claim": "Railroads carried a ton for less than half of what they had charged",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/A0303JUSA259NNBR",
+     "note": "2.423 cents a ton-mile in 1870, 0.958 in 1890 (six railroads)"
+    },
+    {
+     "claim": "Cheap, lasting rails were one reason",
+     "result": "ok",
+     "source": "https://americanheritage.com/age-steel",
+     "note": "'far more durable than the wrought iron ones'; 'cost only one-third what the iron rails had'"
+    },
+    {
+     "claim": "England let the wheat in free of any tax",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_depression_of_British_agriculture",
+     "note": "Corn Laws repealed in 1846 and not brought back in these years"
+    },
+    {
+     "claim": "Key: Walter had to take less for his wheat",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_depression_of_British_agriculture",
+     "note": "56s a quarter in 1867-1871, 27s 3d in 1894-1898; 'Cheap imports of vast amounts of American prairie wheat were able to flood the market'"
+    },
+    {
+     "claim": "Wrong choices: sold more; felt no change; could ask more",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_depression_of_British_agriculture",
+     "note": "Price and wheat land both fell"
+    },
+    {
+     "claim": "Context: price about half; about half as much land by 1900; steamships a cause too; bread cheaper",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_depression_of_British_agriculture",
+     "note": "'By 1900 wheat-growing land was only a little over 50% of the total of 1872'; the urban working class 'enjoying cheap imported food'. The figures are for Britain"
+    }
+   ]
+  },
+  "1153ab6840": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Refiners in Cleveland let gasoline run into the river at night",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/americanexperience/features/rockefellers-john/",
+     "note": "'many refiners surreptitiously dumped into the Cuyahoga River at night'"
+    },
+    {
+     "claim": "Rockefeller burned his as fuel",
+     "result": "ok",
+     "source": "https://fee.org/articles/john-d-rockefeller-and-the-oil-industry/",
+     "note": "'used the gasoline for fuel'; also Wikipedia and PBS; ARI: oil products as fuel saved 'money on coal'"
+    },
+    {
+     "claim": "Key: the coal that it could have saved him",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "Amos is made up; the saving on coal is the real one of the trade"
+    },
+    {
+     "claim": "Wrong choices: the crude oil; future drivers; nothing",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "The crude is paid for either way; there are no cars yet"
+    },
+    {
+     "claim": "Context: fifty other things, a profit from each",
+     "result": "ok",
+     "source": "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+     "note": "'we did fifty — yes, fifty — other things beside, and made a profit from each one'"
+    }
+   ]
+  },
+  "6d7a4b0c85": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "40 drops, five-gallon cans for export, 'Have you ever tried 38?', 39 the rule",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2013/01/great_moments_i_6.html",
+     "note": "'when 38 drops were applied, a small percentage of the cans leaked. None leaked with 39, though' (from Chernow, Titan, pp. 180-81)"
+    },
+    {
+     "claim": "$2,500 in the first year and far more later",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2013/01/great_moments_i_6.html",
+     "note": "'saved $2,500 the first year'; since then 'many hundreds of thousands of dollars'"
+    },
+    {
+     "claim": "Key: the oil lost from a few cans was worth more than a drop saved on all",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2013/01/great_moments_i_6.html",
+     "note": "No source gives the count of leaks, but the sum is safe: five gallons at 8 cents is 40 cents, and a drop is worth a small part of a cent, so even one leaking can in a few hundred costs more than the drops saved"
+    },
+    {
+     "claim": "Wrong choices: the second drop worth less; buyers pay less; others copy it",
+     "result": "ok",
+     "source": "https://www.econlib.org/archives/2013/01/great_moments_i_6.html",
+     "note": "The same metal at the same price; nothing of buyers or copying in the source, and copying would apply to 39 as well"
+    }
+   ]
+  },
+  "daa8f6069f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Jones ran the mill near Pittsburgh; the scrap heap for machines that still ran; one that had cost half a million",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "Bridge, ch. VIII: 'the famous scrap-heap for outgrown, not outworn, machinery'; he 'never hesitated to throw away a tool that had cost half a million if a better one became available'. Edgar Thomson works, to 1889"
+    },
+    {
+     "claim": "Key: the daily cost of running the old machines",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "Plain reasoning on the case; Mr. Reese is made up"
+    },
+    {
+     "claim": "Wrong choices: the price paid; past earnings; Carnegie's loss",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "All past, or another man's money"
+    },
+    {
+     "claim": "Context: Henry Oliver's letter of 1897; he mined ore for the company",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "To Frick, July 27, 1897: 'the Carnegie Company never heretofore hesitated to invest millions of dollars to save 25c to 50c. per ton in the manufacture of pig iron'. Carnegie's company held half, later five-sixths, of his mining firm"
+    }
+   ]
+  },
+  "8308a77ba8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Carnegie sold in 1901; U.S. Steel made about two-thirds of American steel",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/U.S._Steel",
+     "note": "'roughly two-thirds of the steel in the United States'; 67 percent in 1902"
+    },
+    {
+     "claim": "Gary's dinners from 1907; he asked for steady prices",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/law/united-states-v-united-states-steel-corporation",
+     "note": "'a series of well-publicized meetings, known as the Gary dinners', 1907 to 1911, for cooperation rather than competition"
+    },
+    {
+     "claim": "Rails at about $28 year after year",
+     "result": "ok",
+     "source": "https://chestofbooks.com/finance/economics/Source-Book-In-Economics/Cost-Of-Production-In-The-Steel-Industry.html",
+     "note": "'The price of Bessemer steel rails has been fixed for over 10 years at about $28 a ton'"
+    },
+    {
+     "claim": "'by its own books it cost the giant about $21 to make'",
+     "result": "error",
+     "source": "https://chestofbooks.com/finance/economics/Source-Book-In-Economics/Cost-Of-Production-In-The-Steel-Industry.html",
+     "note": "WRONG whose books. The $21.27 is the government's average, from the Bureau of Corporations' report of January 1912, over the books of several companies that made about two-thirds of the country's iron and steel in 1902 to 1906. U.S. Steel is named as only 'one of these companies'. FIX: 'though the big steel companies' own books showed that it cost about $21 to make'. (That book cost still held profits passed between firms of one owner; without them the Bureau made it $18.80. The point of the question is only stronger.)"
+    },
+    {
+     "claim": "Never broken up by a court; the smaller companies at about half by 1911",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/U.S._Steel",
+     "note": "'By 1911, U.S. Steel's market share had dropped to 50 percent'; the suit of 1911 failed, Supreme Court 1920"
+    },
+    {
+     "claim": "Key: they could grow with no fear of being undersold",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/losing-to-win-us-steels-pricing-investment-decisions-and-market-share-19011938/18E07F2CE77A2D605DB400C9072CB638",
+     "note": "'Gary's desire for price stability, his fear of antitrust litigation, and shortcomings in the firm's organizational capability' held the firm back (abstract)"
+    },
+    {
+     "claim": "Wrong choices: more than the giant for the same steel; more steel bought each year; lower cost",
+     "result": "ok",
+     "source": "https://chestofbooks.com/finance/economics/Source-Book-In-Economics/Cost-Of-Production-In-The-Steel-Industry.html",
+     "note": "One price for all; a steady price promises no buyers and changes no cost"
+    },
+    {
+     "claim": "Context: Schwab ran the giant, fell out with Gary, built Bethlehem into the second largest",
+     "result": "ok",
+     "source": "https://fee.org/articles/charles-schwab-and-the-steel-industry/",
+     "note": "'the second-largest steelmaker in America before World War I'"
+    }
+   ]
+  },
+  "b51cd3b4f8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Duquesne mill of 1889, one heating, against two or three elsewhere",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "'only once through the furnace, instead of twice or thrice, as in other works'; the rail mill began about March 1889"
+    },
+    {
+     "claim": "Carnegie's letter to railroads all over the country that such rails were not sound",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "'printed and mailed to the purchasing agents of the railroads throughout the country'; 'defective through lack of homogeneity'. Also https://explorepahistory.com/hmarker.php?markerId=1-A-23B"
+    },
+    {
+     "claim": "Other troubles; sold in October 1890 for a million dollars",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "Contentions with labor and second-rate rails in the yards; $1,000,000 in bonds, accepted October 30, 1890"
+    },
+    {
+     "claim": "'known to spend a fortune to save a quarter of a dollar on a ton of steel'",
+     "result": "error",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "WRONG metal: Oliver's words are 'to save 25c to 50c. per ton in the manufacture of pig iron'. FIX, one word: 'on a ton of iron'"
+    },
+    {
+     "claim": "Key: it brought the new way into its other mills",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "'was adopted in all their other works, and is now general throughout the country'"
+    },
+    {
+     "claim": "Wrong choices: dropped it; shut the mill; kept it secret",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "The mill ran on and 'did pay for themselves within a year'. Its rail train was soon changed to make billets, so it stopped making rails, but it was not shut and the reason given is not in the source; the choice stands as false"
+    },
+    {
+     "claim": "Context: officials did not believe the warning; 'a thorn in our flesh'; paid for itself in a year",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+     "note": "'this was not believed by the Carnegie officials'; 'They were a thorn in our flesh and they reduced the price of rails.'"
+    }
+   ]
+  },
+  "1ca7066640": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Hill built west across Dakota in the 1880s; farmers there grew mostly wheat",
+     "result": "ok",
+     "source": "https://news.prairiepublic.org/show/dakota-datebook-archive/2022-05-25/purebred-bulls-from-james-j-hill",
+     "note": "He warned them that one crop was 'like trying to play the fiddle on one string'"
+    },
+    {
+     "claim": "'he had been given none there' (and in the context 'A railroad with no land to sell')",
+     "result": "error",
+     "source": "https://www.law.cornell.edu/supremecourt/text/137/528",
+     "note": "WRONG. Hill's company, the St. Paul, Minneapolis & Manitoba, held a federal grant made by Congress in 1857 to the Territory of Minnesota, which then reached into Dakota. It sued settlers for land in Richland County, and in St. Paul, M. & M. Ry. Co. v. Phelps (137 U.S. 528) the Supreme Court held that the grant did include land in Dakota. It had much more land in Minnesota. What is true: his line to the Pacific had no federal grant of its own, and he earned by hauling (Strom, https://www.minneapolisfed.org/article/2007/claire-strom-on-james-j-hills-legacy-and-influence-on-the-northern-great-plains ). FIX, stem: 'Many western railroads earned more by selling land that the government had given them than by hauling. Hill's railroad lived mostly by what it hauled.' Then the wrong choice 'A higher price for his land' becomes partly true and must go; in its place: 'A share of the money when they were sold, since the bulls had been his', which 'they belonged to the farmers' shuts out. FIX, context: 'A railroad that lives by hauling needs neighbors with something to ship'."
+    },
+    {
+     "claim": "He gave away nearly 250 bulls, some bought in Scotland",
+     "result": "uncertain",
+     "source": "https://news.prairiepublic.org/show/dakota-datebook-archive/2022-05-25/purebred-bulls-from-james-j-hill",
+     "note": "Scotland is confirmed. The number rests on Strom, Minnesota History 54:6 (1995), p. 244, which would not open as text; two searches found no second source. A marker at North Oaks has 150 in 1883-84, and a letter of 1885 plans 100 more, which agrees with about 250. FIX if wanted: 'more than two hundred'."
+    },
+    {
+     "claim": "Free of charge; feed it well; let neighbors' cows come",
+     "result": "ok",
+     "source": "https://news.prairiepublic.org/show/dakota-datebook-archive/2022-05-25/purebred-bulls-from-james-j-hill",
+     "note": "'free of charge' for four years; he had to 'carefully attend' to its health and feeding; Strom on neighbors' farms: Minneapolis Fed page"
+    },
+    {
+     "claim": "Key: more loads to haul",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/article/2007/claire-strom-on-james-j-hills-legacy-and-influence-on-the-northern-great-plains",
+     "note": "'it would have provided a huge amount of money for his railroads'"
+    },
+    {
+     "claim": "Wrong choices: more pay for each load; nothing",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/article/2007/claire-strom-on-james-j-hills-legacy-and-influence-on-the-northern-great-plains",
+     "note": "Neither is in any source. The land choice is dealt with above"
+    },
+    {
+     "claim": "Context: 'But the plan failed'",
+     "result": "uncertain",
+     "source": "https://news.prairiepublic.org/show/dakota-datebook-archive/2022-05-25/purebred-bulls-from-james-j-hill",
+     "note": "Most of the bulls were sold, butchered and eaten in a bad crop year and Hill ended the gifts in 1890, but the same page says that they 'greatly increased the quality and value' of North Dakota's beef cattle. FIX: 'But most of the bulls did not last. After a poor harvest they were sold or eaten, and in 1890 he gave it up...'"
+    },
+    {
+     "claim": "Quotations: 'those who are unable to help themselves'; 'the ingratitude shown by the farmers generally'",
+     "result": "ok",
+     "source": "https://news.prairiepublic.org/show/dakota-datebook-archive/2022-05-25/purebred-bulls-from-james-j-hill",
+     "note": "Both are given there, the first from a letter of 1885"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three repairs: whose books gave the $21 (Gary), iron and not steel (Duquesne), and Hill's land in Dakota, which needs a new clause, a new wrong choice and a new first line of the context. The Forbes chapter and Strom's article would not open as text; their figures were checked in search extracts or noted as uncertain."
+}
