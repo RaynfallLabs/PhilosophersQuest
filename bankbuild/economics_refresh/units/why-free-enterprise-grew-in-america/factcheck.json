@@ -1,0 +1,440 @@
+{
+ "unit": "why-free-enterprise-grew-in-america",
+ "questions": {
+  "20833e4727": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Van Rensselaer's tenants cleared forest after the Revolution on leases without end, for a yearly rent mostly in wheat",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/feudal-lords-yankee-soil",
+     "note": "'the lease was good as long as the tenant and his descendants paid the rent'. Grokipedia (Anti-Rent_War): 'perpetual and inheritable', rents of 10 to 14 bushels of wheat per 100 acres."
+    },
+    {
+     "claim": "'whenever he sold, a quarter of the whole price went to Van Rensselaer'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Anti-Rent_War",
+     "note": "The quarter is in American Heritage, Grokipedia and Wikipedia's Rensselaerswyck page (25% of the sale price). But Wikipedia's Anti-Rent War page says that his tenants owed 'one fourth of the sale price or one additional year's rent', so 'whenever' may be too flat for every lease on the estate. FIX, one word or two: 'But under many of his leases, whenever a tenant sold, a quarter of the whole price went to Van Rensselaer', and 'Take a tenant with such a lease, who means to sell.'"
+    },
+    {
+     "claim": "The farm and what the tenant built were his to use and to sell",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/feudal-lords-yankee-soil",
+     "note": "He could sell the lease with its improvements ('25 per cent of the sale price for a now-developed property'). Water, wood and minerals stayed the landlord's; the stem does not say otherwise."
+    },
+    {
+     "claim": "Key and sums: $750 without the barn, $1,125 with it, $375 for $400 spent; an owner is $100 ahead",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": "0.75*1000=750; 0.75*1500=1125; 1125-750=375; 1500-1000-400=100"
+    },
+    {
+     "claim": "Wrong choices: three quarters of an owner's gain; as much as an owner; the barn belongs to the landlord",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/feudal-lords-yankee-soil",
+     "note": "The first two are false by the sum (he loses $25). The third is false: only a share of the price was owed."
+    },
+    {
+     "claim": "Context: New York's highest court ended the quarter sale in 1852",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/feudal-lords-yankee-soil",
+     "note": "'the state's highest tribunal unanimously upheld in 1852 a lower court ruling outlawing the quarter sale'; De Peyster v. Michael, 6 N.Y. 467: https://www.quimbee.com/cases/de-peyster-v-michael . The constitution of 1846 had already forbidden it in new leases."
+    }
+   ]
+  },
+  "278913296d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "For most of the 1800s a patent cost far more in Britain; about $30 in America from 1793",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/an-economic-history-of-patent-institutions/",
+     "note": "England alone £100-£120; with Scotland and Ireland up to £350. American fee $30 from 1793 to 1861, then $35."
+    },
+    {
+     "claim": "'within the reach of every mechanic' and 'a venture for a capitalist', London, 1880",
+     "result": "ok",
+     "source": "https://www.sambuz.com/doc/the-responsiveness-of-inventing-evidence-from-a-patent-ppt-presentation-354757",
+     "note": "Kuegler's slides quote it: 'A patent in the US is within the reach of every mechanic; in England it is a venture for a capitalist.' Frank W. Grierson read the paper 'On the National Value of Cheap Patents' to the Society of Engineers: https://edisondigital.rutgers.edu/document/SM085016a (search extract)."
+    },
+    {
+     "claim": "The speaker was 'an engineer'",
+     "result": "uncertain",
+     "source": "https://edisondigital.rutgers.edu/document/SM085016a",
+     "note": "Two searches found no page that gives Grierson's trade, only that he addressed the Society of Engineers. FIX: 'a speaker told the Society of Engineers in London in 1880'."
+    },
+    {
+     "claim": "Men who liked the high fee said that it kept out inventions of little worth",
+     "result": "ok",
+     "source": "https://www.lse.ac.uk/asset-library/SWP-043.pdf",
+     "note": "'Relatively high fees were maintained to prevent the patenting of low-value inventions' (search extract). The witness of 1829 on 'trifling patents' was not reopened."
+    },
+    {
+     "claim": "1884: first payment cut from £25 to £4; later payments still due from the fourth year",
+     "result": "ok",
+     "source": "https://www.sambuz.com/doc/the-responsiveness-of-inventing-evidence-from-a-patent-ppt-presentation-354757",
+     "note": "'lowered by 84% from 25 to 4 on January 1 1884'; 'Renewal fees for patents from 1882 onward stay the same'. The act is of 1883, in force from January 1, 1884; 'In 1884 a new law cut' is fair."
+    },
+    {
+     "claim": "Key: many more patents, and many more kept up; both more than doubled",
+     "result": "ok",
+     "source": "https://www.sambuz.com/doc/the-responsiveness-of-inventing-evidence-from-a-patent-ppt-presentation-354757",
+     "note": "'The number of high-quality patents increases by over 100%'; patents up 141 percent in the longer run (NBER paper, search extract); grants 3,962 in 1883 and 9,983 in 1884 (eh.net table). Quality here is measured by renewal; the share renewed fell slightly, the number did not."
+    },
+    {
+     "claim": "Context: 'The high fee had kept out good ideas along with poor ones, above all the ideas of men with little money'",
+     "result": "ok",
+     "source": "https://conference.nber.org/conf_papers/f88909/f88909.pdf",
+     "note": "Kuegler (2016): poorer inventors answered the cut more strongly. An earlier study, Nicholas (2011), https://econpapers.repec.org/RePEc:eee:respol:v:40:y:2011:i:2:p:325-339 , agrees that patents rose 2.5-fold but holds that the cut drew work already done into the patent system and did not raise innovation. The sentence stands if it speaks of patents: 'had kept out patents on good ideas along with poor ones' is safer."
+    },
+    {
+     "claim": "The three wrong choices",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/an-economic-history-of-patent-institutions/",
+     "note": "Both counts rose, so each is false in one half or both."
+    }
+   ]
+  },
+  "c7879cfc31": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Lincoln the only president with a patent; 1849; bellows to lift a boat over shallow water",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Abraham_Lincoln%27s_patent",
+     "note": "'He is the only United States president to be a patentee'; No. 6,469, May 22, 1849; 'Buoying Vessels Over Shoals'"
+    },
+    {
+     "claim": "Fourteen years; written description, drawings and a model required",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_5/24th_Congress/1st_Session/Chapter_357",
+     "note": "Act of July 4, 1836: 'for a term not exceeding fourteen years'; 'furnish a model of his invention, in all cases which admit of a representation by model'"
+    },
+    {
+     "claim": "Model rooms open to the public; anyone could buy a copy of the papers",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_5/24th_Congress/1st_Session/Chapter_357",
+     "note": "Section 20: 'kept open during suitable hours for public inspection'; section 4: 'any person making application therefor, may have certified copies', ten cents a page"
+    },
+    {
+     "claim": "Quotation 'added the fuel of interest to the fire of genius', said later",
+     "result": "ok",
+     "source": "https://abrahamlincolnonline.org/lincoln/speeches/discoveries.htm",
+     "note": "Lecture on Discoveries and Inventions (1858-59): 'and thereby added the fuel of interest to the fire of genius'"
+    },
+    {
+     "claim": "Key: others could learn from it and in time use it",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/an-economic-history-of-patent-institutions/",
+     "note": "'the disclosure of information was the sole price for the patent property right'"
+    },
+    {
+     "claim": "Wrong choices: best of its kind; officials decide on sale; government makes it free",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_5/24th_Congress/1st_Session/Chapter_357",
+     "note": "The act tests whether a thing is new and useful, not whether it is best; it gives no leave to sell and no free use to the government; the right held is 'full and exclusive'"
+    },
+    {
+     "claim": "Context: the Constitution allows such rights only 'for limited times'",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/an-economic-history-of-patent-institutions/",
+     "note": "Article I, section 8: 'for limited Times'"
+    }
+   ]
+  },
+  "9c007c9659": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Crops failed, coin ran short; act of October 1785; a debtor may tender property, neighbors value it, the debt is cleared, a lender who sues must take it",
+     "result": "ok",
+     "source": "https://www.houseofrussell.com/american-legal-history/assignments/execution-sales-act.html",
+     "note": "'the failure of crops, and from the exportation of specie'; three freeholders of the county value it; a lender who refuses the tender and sues must take the property at its full appraised value"
+    },
+    {
+     "claim": "More such laws followed",
+     "result": "ok",
+     "source": "https://www.houseofrussell.com/american-legal-history/assignments/david-ramsay-history-of.html",
+     "note": "'no less than six acts interferring between debtor and creditor' in five years"
+    },
+    {
+     "claim": "Ramsay wrote that the laws had often added to the ruin of the debtors",
+     "result": "ok",
+     "source": "https://www.houseofrussell.com/american-legal-history/assignments/david-ramsay-history-of.html",
+     "note": "'in many instances ensured and aggravated the final ruin of the unfortunate debtors for whose temporary relief they were brought forward'"
+    },
+    {
+     "claim": "Key as the answer to 'How could they do that?': few men would let the debtors buy now and pay later",
+     "result": "error",
+     "source": "https://www.houseofrussell.com/american-legal-history/assignments/david-ramsay-history-of.html",
+     "note": "WRONG: the stem hangs the key on Ramsay's sentence about the debtors' ruin, and Ramsay gives another cause for it in his very next sentences: 'The procrastination of payment abated exertions to meet it with promptitude. In the mean time interest was accumulating, and the expenses of suits multiplied by the number of instalments. At no time before nor since, were the fortunes of attornies so rapidly or so easily made.' He never says there that lenders stopped trusting debtors. TRUE: he says separately that the laws 'destroyed public credit and confidence between man and man', and a South Carolina judge said in 1819 that the pine-barren acts and instalment laws impaired contracts, 'thereby destroying credit' (Alexander v. Gibson, https://cetient.com/case/8359717/alexander-v-gibson ). FIX: drop the Ramsay sentence from the stem and ask about a man whom the laws were not even for: 'More such laws followed. Say that a planter named Thomas owed nothing and had always paid on time. He needed seed now and could pay only after the harvest. How could these laws hurt him?' Key: 'Few men would let him buy now and pay later'. Keep Ramsay's 'confidence between man and man' in the context, where it is exact, and do not say that this is how the debtors were ruined. (The wrong choices then need 'him' for 'them' and one more look.)"
+    },
+    {
+     "claim": "Wrong choice: the state taxed them to repay the lenders",
+     "result": "ok",
+     "source": "https://www.houseofrussell.com/american-legal-history/assignments/execution-sales-act.html",
+     "note": "Nothing of the kind in the act"
+    },
+    {
+     "claim": "Wrong choice: no coin left to buy seed or tools",
+     "result": "ok",
+     "source": "https://www.houseofrussell.com/american-legal-history/assignments/execution-sales-act.html",
+     "note": "The want of coin came before the act and is given as its reason; the act spared a debtor's coin"
+    },
+    {
+     "claim": "Wrong choice: they had to give up the land they lived by",
+     "result": "ok",
+     "source": "https://www.houseofrussell.com/american-legal-history/assignments/execution-sales-act.html",
+     "note": "The debtor chose what to tender"
+    },
+    {
+     "claim": "Context: quotation 'destroyed public credit and confidence between man and man'; contract clause of 1787",
+     "result": "ok",
+     "source": "https://www.houseofrussell.com/american-legal-history/assignments/david-ramsay-history-of.html",
+     "note": "Exact words. The Constitution forbids a state any 'Law impairing the Obligation of Contracts'"
+    }
+   ]
+  },
+  "defd66966f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Terry agreed in 1807 to make 4,000 wooden clock works in three years, at a low price",
+     "result": "ok",
+     "source": "https://connecticuthistory.org/?p=21579",
+     "note": "'In 1807, Terry agreed to produce 4,000 tall case clock movements', three years. Wikipedia has 1806. ASME: 'a contract to produce four thousand clocks at low prices, which most people doubted was possible'"
+    },
+    {
+     "claim": "A skilled man made six to ten a year by hand",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eli_Terry",
+     "note": "'a skilled craftsman could produce six to ten clocks per year' (Diana Muir)"
+    },
+    {
+     "claim": "First year spent on machines, driven by water",
+     "result": "ok",
+     "source": "https://newenglandhistoricalsociety.com/eli-terry-connecticut-clock-maker/",
+     "note": "'Terry spent the first year planning and building the machinery'; 1,000 in the second year, 3,000 in the third. Water power: Wikipedia"
+    },
+    {
+     "claim": "Peddlers carried Connecticut clocks from state to state",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/12694/pg12694-images.html",
+     "note": "Jerome on peddlers of clocks in the Southern states; connecticuthistory.org: 'part of the stock-in-trade of Yankee peddlers'"
+    },
+    {
+     "claim": "New York charged duties on its neighbors' goods in the 1780s; none between states under the Constitution",
+     "result": "ok",
+     "source": "https://taxfoundation.org/blog/constitution-day-tax-policy-constitutional-convention/",
+     "note": "Fisher Ames: 'The king of New York levied imposts upon New Jersey and Connecticut'"
+    },
+    {
+     "claim": "Key and wrong choices",
+     "result": "ok",
+     "source": "https://newenglandhistoricalsociety.com/eli-terry-connecticut-clock-maker/",
+     "note": "The cost of the machines came before any clock. A far sale does not cheapen the making; the open border let rivals in as well; Terry's price was a low one fixed by contract"
+    },
+    {
+     "claim": "Context: the largest free trade area for nearly 150 years; high licenses on peddlers; a clockmaker who put clocks together in the South",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/interstate-trade-barriers",
+     "note": "'for nearly a century and a half the United States had the most extensive free trade area in the world'. Jerome: licenses 'raised so high by their Legislatures that it amounted to almost a prohibition'; Richmond in 1835, then Hamburg, S.C."
+    }
+   ]
+  },
+  "0e32310c78": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Britain taxed glass; officers could enter at any time to measure and mark",
+     "result": "ok",
+     "source": "https://electricscotland.com/hiStory/industrial/industry18.htm",
+     "note": "'Officers could demand access to the workshops at any time to gauge the materials' and mark the pots"
+    },
+    {
+     "claim": "No American tax on home-made goods from 1818 to the Civil War",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/reports/IN12482.html",
+     "note": "'Congress repealed those excise taxes in 1817'; the next excises came in 1862"
+    },
+    {
+     "claim": "Peel in 1840 told Parliament what he had heard: glass remelted was taxed again",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1840/jun/15/glass-duties-bill",
+     "note": "'He was told, that every time that glass was remelted, it was subject to a duty'"
+    },
+    {
+     "claim": "Key: the man trying to make a better glass",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1840/jun/15/glass-duties-bill",
+     "note": "'This prevented experiments being made for scientific purposes'; he asked for rules that would 'permit experiments for the purpose of making improvements in glass'"
+    },
+    {
+     "claim": "Wrong choices: the biggest maker, the seller abroad, the plainest glass",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1840/jun/15/glass-duties-bill",
+     "note": "None melts the same glass again for want of a good result"
+    },
+    {
+     "claim": "Context: 'while the French and the Swiss went ahead'",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1840/jun/15/glass-duties-bill",
+     "note": "Peel's words are that it kept the makers 'from their competing with France, Switzerland, and other countries'. Closer: 'and kept British makers from competing with the French and the Swiss'. The Chancellor answered that a late law already gave 'facilities for trying experiments in optical improvements', which the context need not say"
+    },
+    {
+     "claim": "Context: Peel's own government ended the tax in 1845",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Glass_tax",
+     "note": "'the glass tax was abolished by Sir Robert Peel's government', 1845"
+    }
+   ]
+  },
+  "add306b6de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Franklin, 1751: labor no cheaper in Pennsylvania than 30 years before, though thousands had come",
+     "result": "ok",
+     "source": "https://latinamericanstudies.org/united-states/Franklin-population.htm",
+     "note": "'Hence Labour is no cheaper now, in Pennsylvania, than it was 30 Years ago, tho' so many Thousand labouring People have been imported.'"
+    },
+    {
+     "claim": "Land so cheap that a laborer could soon save enough for a farm",
+     "result": "ok",
+     "source": "https://latinamericanstudies.org/united-states/Franklin-population.htm",
+     "note": "'can in a short Time save Money enough to purchase a Piece of new Land sufficient for a Plantation'"
+    },
+    {
+     "claim": "A man with a trade could open his own shop in a new settlement, with no guild whose leave he needed",
+     "result": "ok",
+     "source": "https://press-pubs.uchicago.edu/founders/print_documents/v1ch15s27.html",
+     "note": "The essay of 1751 has the new settlers; the freedom from leave is from his pamphlet of 1784: 'no Restraints preventing Strangers from exercising any Art they understand, nor any Permission necessary'. The stem says it in its own voice, not as Franklin's of 1751, so it stands"
+    },
+    {
+     "claim": "Key: the newcomers soon stopped working for others",
+     "result": "ok",
+     "source": "https://latinamericanstudies.org/united-states/Franklin-population.htm",
+     "note": "'no Man continues long a Labourer for others, but gets a Plantation of his own'"
+    },
+    {
+     "claim": "Wrong choices: masters could afford more; new trades; an agreement",
+     "result": "ok",
+     "source": "https://latinamericanstudies.org/united-states/Franklin-population.htm",
+     "note": "Franklin gives none of them"
+    },
+    {
+     "claim": "Context: quotation 'No man continues long a laborer for others'",
+     "result": "ok",
+     "source": "https://latinamericanstudies.org/united-states/Franklin-population.htm",
+     "note": "His words, with modern spelling and a capital"
+    }
+   ]
+  },
+  "f9c80e0f75": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Tocqueville toured in 1831; the gentle treatment of bankrupts surprised him; no loss of honor",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/816/pg816.txt",
+     "note": "Vol. 2, book 3, ch. 18: 'the strange indulgence which is shown to bankrupts in the United States'; 'their honor does not suffer by such an accident'"
+    },
+    {
+     "claim": "Quotation 'like a vast lottery'; a small number lose, the country gains",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/816/pg816.txt",
+     "note": "'Commercial business is there like a vast lottery, by which a small number of men continually lose, but the State is always a gainer' (Reeve's translation)"
+    },
+    {
+     "claim": "Key and wrong choices, by his picture",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/816/pg816.txt",
+     "note": "He argues that such a people ought to honor boldness, and have 'no right in any case to brand with disgrace those who practise it'. The picture leaves no way to tell losers beforehand, so the other three fail"
+    },
+    {
+     "claim": "Context: Heinz's first food company failed in 1875; a new one within three months, with him as manager",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/good-provider?page=3",
+     "note": "Bankrupt in December 1875; brother John and cousin Frederick started F. & J. Heinz early in 1876 and made him its manager"
+    }
+   ]
+  },
+  "3e5bdb9168": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Four parties held the patents by 1856; Howe's was the eye-pointed needle with a shuttle",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/32677/pg32677-images.html",
+     "note": "Howe, Wheeler & Wilson, I. M. Singer & Co., Grover & Baker. Smithsonian: Howe's claim was 'the combination of the eye-pointed needle with a shuttle to form a lockstitch'"
+    },
+    {
+     "claim": "No practical machine could be made without parts belonging to several; each took the others to court",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/32677/pg32677-images.html",
+     "note": "'individual companies also were suing each other on various grounds'. The 'utterly impossible' line of 1859 is in Mossoff's paper, which would not open as text"
+    },
+    {
+     "claim": "Key: Singer still could not make and sell his own machines",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/32677/pg32677-images.html",
+     "note": "Follows from what a patent is; in fact Singer paid Howe for leave from 1854, before the pool"
+    },
+    {
+     "claim": "Wrong choices: stop the others; charge a fee; sell his patents",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/32677/pg32677-images.html",
+     "note": "An owner of a good patent may do all three; Howe did charge a fee for each machine"
+    },
+    {
+     "claim": "Context: October 1856, one pool, a set fee, they went on competing",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/32677/pg32677-images.html",
+     "note": "Fee $15 a machine; 'there was no pooling of interests' beyond the patents; Albany Agreement of October 24, 1856 (Wikipedia, Sewing_Machine_Combination). A license needed the consent of all four, so 'let makers use them' is a fair short form of 'let makers whom they licensed use them'"
+    }
+   ]
+  },
+  "9ac37ab69a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Baltimore in the 1830s, caulking ships, a dollar and a half a day, every cent to Hugh Auld each Saturday night",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/23/23-h/23-h.htm",
+     "note": "Narrative, ch. X: 'upon each returning Saturday night, I was compelled to deliver every cent of that money to Master Hugh'. His owner in law was Hugh's brother Thomas; Douglass himself calls Hugh his master"
+    },
+    {
+     "claim": "Six cents out of six dollars, to encourage him; the opposite effect",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/23/23-h/23-h.htm",
+     "note": "'when I made him six dollars, sometimes give me six cents, to encourage me. It had the opposite effect.'"
+    },
+    {
+     "claim": "'He wrote that he felt worse for being given any part of his wages at all, because it was proof of something'",
+     "result": "error",
+     "source": "https://gutenberg.org/files/23/23-h/23-h.htm",
+     "note": "WRONG link between two true things. Douglass's reason for feeling worse is another: 'I always felt worse for having received any thing; for I feared that the giving me a few cents would ease his conscience, and make him feel himself to be a pretty honorable sort of robber.' The proof is a separate sentence, before it. FIX: 'Douglass did not write that the gift was too small. He wrote that he always felt worse for having been given anything. And that Auld gave him any part of his wages at all was, to his mind, proof of something. What did he take it to prove?' The context, which gives his fear for Auld's conscience, is right as it stands."
+    },
+    {
+     "claim": "Key: that Auld believed all of it belonged to Douglass",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/23/23-h/23-h.htm",
+     "note": "'The fact that he gave me any part of my wages was proof, to my mind, that he believed me entitled to the whole of them.'"
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/23/23-h/23-h.htm",
+     "note": "Douglass says none of them; he took the coins for 'a sort of admission of my right to the whole'"
+    },
+    {
+     "claim": "Context: he feared that the pennies would ease Auld's conscience",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/23/23-h/23-h.htm",
+     "note": "'I feared that the giving me a few cents would ease his conscience'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two repairs are needed (South Carolina's debtor laws; Douglass's six cents) and two small wordings (whenever, in the barn; 'an engineer', in the fee). Kuegler's and Mossoff's papers would not open as text; her figures were checked in her own slides and in search extracts, his against Cooper's Smithsonian history."
+}
