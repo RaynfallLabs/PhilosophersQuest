@@ -1,0 +1,458 @@
+{
+ "unit": "how-shopping-changed",
+ "questions": {
+  "6c26f8afa6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sears and Montgomery Ward, both of Chicago, sold by mail in the early 1900s and sent goods by rail; stoves were in the catalog",
+     "result": "ok",
+     "source": "https://encyclopedia.com/history/united-states-and-canada/us-history/mail-order-house",
+     "note": "Time (1952) gives a Sears stove at $11.96."
+    },
+    {
+     "claim": "Often for far less than the store in his own town asked",
+     "result": "ok",
+     "source": "https://www.history.com/articles/history-of-sears",
+     "note": "Local stores 'typically high-priced'. Time 1952 (content.time.com, 816072-2): Sears cream separators $39.50 against $125 for rival brands. No source gives a stove's price in a town store, so keep the word 'often'."
+    },
+    {
+     "claim": "Storekeepers and small-town papers urged people to keep money at home; town will grow; the storekeeper pays taxes and gives to charity and the mail-order firm does not",
+     "result": "ok",
+     "source": "https://library.transylvaniacounty.org/?p=31813",
+     "note": "Sylvan Valley News 1906, 1907 and a letter of February 28, 1908. The stem paraphrases and uses no quotation marks."
+    },
+    {
+     "claim": "Key: if every town buys only from its own people, a wheat town loses its buyers and has less to spend",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/FreeTrade.html",
+     "note": "Follows from the stem; the wheat town is openly made up."
+    },
+    {
+     "claim": "Wrong choices: more to spend, or as much as before",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/FreeTrade.html",
+     "note": "Each forgets that the town's income came from outside buyers; truly wrong."
+    },
+    {
+     "claim": "Context: some storekeepers burned heaps of catalogs in the village square",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,816072-3,00.html",
+     "note": "'made public bonfires of them in village squares'"
+    }
+   ]
+  },
+  "693dbdcbae": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Many Black sharecroppers bought on credit at a country store, often the only one open to them and often the landlord's, at high prices",
+     "result": "ok",
+     "source": "https://www.voanews.com/usa/all-about-america/how-sears-catalog-fought-white-supremacists",
+     "note": "Louis Hyman, Cornell."
+    },
+    {
+     "claim": "Black customers waited until all the white customers had been served",
+     "result": "ok",
+     "source": "https://www.wfae.org/2018-10-16/how-the-sears-catalog-was-revolutionary-in-the-jim-crow-era",
+     "note": ""
+    },
+    {
+     "claim": "'Then the Sears catalog began to come in the mail', after a scene set in the 1910s",
+     "result": "error",
+     "source": "https://encyclopedia.com/history/united-states-and-canada/us-history/mail-order-house",
+     "note": "Wrong order of time. Sears's general catalog dates from 1893, and rural free delivery from 1896 (permanent in 1902: https://www.thehenryford.org/explore/blog/rural-america-shops-by-mail/). By the 1910s it had been coming for years. The 1910s must stay, because Sears gave credit only from 1911. Fix: 'By then the Sears catalog came in the mail as well.'"
+    },
+    {
+     "claim": "Sears sold some goods on credit in the 1910s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sears",
+     "note": "Credit from 1911; Encyclopedia.com gives the same year. No source found shows how many sharecroppers got it, and the stem does not say."
+    },
+    {
+     "claim": "Key: the storekeeper can now lose the family's trade, so he has a reason to treat it better",
+     "result": "ok",
+     "source": "https://www.wfae.org/2018-10-16/how-the-sears-catalog-was-revolutionary-in-the-jim-crow-era",
+     "note": "Reasoning from the case. Store owners did fear the loss: they burned catalogs. No source says that they in fact treated people better, and the key claims only a reason."
+    },
+    {
+     "claim": "Wrong choices: nothing changed; the store must match Sears; the family learns white customers' prices",
+     "result": "ok",
+     "source": "https://www.voanews.com/usa/all-about-america/how-sears-catalog-fought-white-supremacists",
+     "note": "No rule bound the store to Sears's prices; the catalog showed Sears's prices only."
+    },
+    {
+     "claim": "Context: Sears printed directions for handing an order to the mailman, past a store that was often the post office",
+     "result": "ok",
+     "source": "https://www.wfae.org/2018-10-16/how-the-sears-catalog-was-revolutionary-in-the-jim-crow-era",
+     "note": ""
+    }
+   ]
+  },
+  "dcb0e27f89": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Before 1916 a clerk behind a counter filled the shopper's list",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Piggly_Wiggly",
+     "note": ""
+    },
+    {
+     "claim": "Clerks sat idle when business was slow and were paid all the same",
+     "result": "ok",
+     "source": "https://www.supermarketnews.com/people/sn-hall-fame-2013-clarence-saunders",
+     "note": "Mental Floss: clerks 'were essentially paid to socialize with one another'."
+    },
+    {
+     "claim": "Clarence Saunders opened Piggly Wiggly in Memphis in 1916; shoppers picked for themselves and paid a cashier",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Piggly_Wiggly",
+     "note": "September 1916. The stem says 'a new kind of store', not 'the first', which is safe."
+    },
+    {
+     "claim": "Fewer clerks and lower prices than other grocers for the same goods",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/article/85551/market-disrupted-how-piggly-wiggly-revolutionized-grocery-shopping",
+     "note": "'lower prices and more, cleaner, higher-quality goods than competitors'; margin about 14 percent against about a third."
+    },
+    {
+     "claim": "Rivals made fun of the idea",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/article/85551/market-disrupted-how-piggly-wiggly-revolutionized-grocery-shopping",
+     "note": ""
+    },
+    {
+     "claim": "More than 1,200 stores within seven years",
+     "result": "ok",
+     "source": "https://tennesseeencyclopedia.net/entries/piggly-wiggly/",
+     "note": "Twelve hundred by 1922; Grokipedia says that the chain had passed 1,200 by 1922."
+    },
+    {
+     "claim": "Key: a flat-box desk is the same bargain; stale bread, delivered supper and the second pair of shoes are not",
+     "result": "ok",
+     "source": "https://patents.google.com/patent/US1242872A/en",
+     "note": "Plain cases. Only the desk pays the buyer for doing the seller's work."
+    },
+    {
+     "claim": "Context: shoppers bought more, which made up for thefts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Piggly_Wiggly",
+     "note": "'more than offset by profits from increased impulse purchasing'"
+    }
+   ]
+  },
+  "e9bdfef112": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Nearly 16,000 A&P grocery stores in 1929; bought direct in large volume; prices 10 to 15 percent below the independent store's",
+     "result": "ok",
+     "source": "https://competitionpolicyinternational.com/file/view/6584",
+     "note": "Levinson, pp. 3-4; article read in full."
+    },
+    {
+     "claim": "1940s case to protect small stores; the lawyers argued that a maker sets prices to get a total profit, so a cut for the A&P is paid by other stores' shoppers",
+     "result": "ok",
+     "source": "https://competitionpolicyinternational.com/file/view/6584",
+     "note": "Levinson p. 6."
+    },
+    {
+     "claim": "The judge found the A&P guilty",
+     "result": "ok",
+     "source": "https://competitionpolicyinternational.com/file/view/6584",
+     "note": "Lindley, September 21, 1946; upheld 1949."
+    },
+    {
+     "claim": "'What had the lawyers taken for granted': that a can sold to the A&P costs its maker as much to sell as any other",
+     "result": "error",
+     "source": "https://hallapproved.com/il/cases/federal/district/1946/2311543",
+     "note": "The court's opinion (67 F. Supp. 626, read in an unofficial copy) shows that the lawyers did not take this for granted; it was fought over. 'The Government insists that defendants have continuously attempted to secure discounts not justified by quantity purchases', and the A&P answered that large buyers merit lower prices. The assumption belongs to the ARGUMENT in the stem, not to what the lawyers believed. Fix the last sentence: 'What does that argument take for granted that is not true?' The key and the choices can stand."
+    },
+    {
+     "claim": "It really was cheaper to sell to the A&P",
+     "result": "ok",
+     "source": "https://competitionpolicyinternational.com/file/view/6584",
+     "note": "Makers testified so: large, steady orders and a single invoice. True in general; for some contracts (Illinois Meat Company and Armour) the judge could find no saving, so do not say that every discount matched a saving."
+    },
+    {
+     "claim": "Wrong choices are true statements, so they are not the false assumption",
+     "result": "ok",
+     "source": "https://competitionpolicyinternational.com/file/view/6584",
+     "note": "The A&P did get cans for less; the other two are plain sense."
+    },
+    {
+     "claim": "Context: 'Makers told the court so, and the judge paid it no heed'",
+     "result": "uncertain",
+     "source": "https://hallapproved.com/il/cases/federal/district/1946/2311543",
+     "note": "Levinson says that the testimony 'was disregarded by the judge'. The opinion does report one seller's reason (Walker's Austex: salesmen called on other customers' stores, but only on the A&P's warehouses) and rules against the A&P anyway. Safer: 'Makers told the court so, and the judge found against the A&P all the same.'"
+    },
+    {
+     "claim": "Context: world's largest store chain in 1962; did not keep up; bankrupt in 2010",
+     "result": "ok",
+     "source": "https://competitionpolicyinternational.com/file/view/6584",
+     "note": "'the world's largest retailer as late as 1962'; filed December 2010."
+    }
+   ]
+  },
+  "9775432c01": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sylvan Goldman, Oklahoma City, 1937, a cart on wheels holding two baskets; shoppers stopped when the basket grew heavy",
+     "result": "ok",
+     "source": "https://www.history.com/articles/shopping-cart-inventor-sylvan-goldman-supermarkets",
+     "note": "June 4, 1937. Two wire baskets: https://en.wikipedia.org/wiki/Shopping_cart"
+    },
+    {
+     "claim": "A girl at the door offered carts; hardly anyone took one; the man's and the women's answers",
+     "result": "ok",
+     "source": "https://thesocietypages.org/socimages/wp-json/wp/v2/posts/18013",
+     "note": "Goldman's own interview of 1977. The stem paraphrases him fairly."
+    },
+    {
+     "claim": "He hired people to push carts about as if shopping",
+     "result": "ok",
+     "source": "https://www.405magazine.com/looking-back-sylvan-goldman-inventor-of-the-shopping-cart/",
+     "note": "'men and women of various ages'"
+    },
+    {
+     "claim": "Within weeks the carts were in use in all his stores",
+     "result": "ok",
+     "source": "https://www.history.com/articles/shopping-cart-inventor-sylvan-goldman-supermarkets",
+     "note": ""
+    },
+    {
+     "claim": "Key: young men, to win over the men; old men, women and clerks would not",
+     "result": "ok",
+     "source": "https://www.history.com/articles/shopping-cart-inventor-sylvan-goldman-supermarkets",
+     "note": "Reasoned from the man's own words. History.com quotes the scholar Andrew Warnes: 'including, it seems, manly bachelors'. The stem asks whom he most NEEDED, not whom alone he hired, so his hiring women and older people too does not break it."
+    },
+    {
+     "claim": "Context: 'manly bachelors' among others; the carts made him very rich",
+     "result": "ok",
+     "source": "https://www.history.com/articles/shopping-cart-inventor-sylvan-goldman-supermarkets",
+     "note": "Multimillionaire: https://en.wikipedia.org/wiki/Sylvan_Goldman"
+    }
+   ]
+  },
+  "b8134d3898": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Before the bar code, counting shelves and stockrooms was the way to learn what had sold",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/history/use-bar-codes-proliferates",
+     "note": "'And that was all it knew' is flat: some later registers kept several totals. Fair at this grade, and it does not touch the key."
+    },
+    {
+     "claim": "2004: Hurricane Frances nearing Florida; Walmart looked up sales before Hurricane Charley a few weeks earlier; flashlights; strawberry Pop-Tarts at about seven times the usual rate; trucks sent",
+     "result": "ok",
+     "source": "https://foodforgreathealth.blogspot.com/2004/11/what-wal-mart-knows-about-customers.html",
+     "note": "Copy of the New York Times article of November 14, 2004."
+    },
+    {
+     "claim": "Key: the list shows what people really buy",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/a-history-of-the-bar-code/",
+     "note": "'detailed product movement data'"
+    },
+    {
+     "claim": "Wrong choices: why, who needs it most, a thing not yet on sale",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/a-history-of-the-bar-code/",
+     "note": "None is in a record of sales. Walmart did use the list to guess what would sell next, but only among goods already on sale, and the choice says 'which nobody has yet put on sale'."
+    },
+    {
+     "claim": "Context: first thing sold by today's store bar code was a pack of gum, Troy, Ohio, June 1974",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/history/use-bar-codes-proliferates",
+     "note": "June 26, 1974, Marsh supermarket. 'That stores use today' rightly leaves out earlier codes."
+    }
+   ]
+  },
+  "1c560add05": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "First Walmart 1962, Rogers, Arkansas, about 6,000 people",
+     "result": "ok",
+     "source": "https://encyclopediaofarkansas.net/entries/rogers-benton-county-837/",
+     "note": "July 2, 1962; census of 1960: 5,700."
+    },
+    {
+     "claim": "Big chains held that a store needed about 50,000 people in and around it",
+     "result": "ok",
+     "source": "https://fortune.com/1989/01/30/will-walmart-take-over-the-world/",
+     "note": "Also https://fs.blog/the-ink-spot-strategy/ (Walton on Kmart)."
+    },
+    {
+     "claim": "Other chains mostly stayed away from such towns for years",
+     "result": "ok",
+     "source": "https://fs.blog/the-ink-spot-strategy/",
+     "note": "'everybody else was ignoring'. Not a clean sweep: Gibson's went to towns of 10,000 to 12,000, and David Glass of Walmart recalled hard competition in some towns. 'The big chains' and 'mostly' cover this; keep both."
+    },
+    {
+     "claim": "Key: enough buyers for one such store, but not for two",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sam_Walton",
+     "note": "A store large enough to dominate the town and its area discouraged others from entering."
+    },
+    {
+     "claim": "Wrong choices: loyalty, workers, cheap land",
+     "result": "ok",
+     "source": "https://fortune.com/1989/01/30/will-walmart-take-over-the-world/",
+     "note": "Shoppers came for low prices; land was as cheap for a rival; no source gives a shortage of workers."
+    },
+    {
+     "claim": "Context: Walton's rule, many sales at a small profit",
+     "result": "ok",
+     "source": "https://www.rightattitudes.com/2015/11/10/cost-price-competitive-advantage/",
+     "note": "The 80-cent item, from his own book."
+    }
+   ]
+  },
+  "67e2863f36": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Kenneth Stone, Iowa State University, 34 Iowa towns with a Walmart, and towns of like size without one; prices and population allowed for",
+     "result": "ok",
+     "source": "https://webarchive.library.unt.edu/eot2008/20090116154342id_/http://www.econ.iastate.edu/faculty/stone/1995_IA_WM_Study.pdf",
+     "note": "Study of 1995, read in full. He also allowed for the state's economy: each figure is measured against the state average."
+    },
+    {
+     "claim": "Key: after five years restaurants in Walmart towns sold more, clothing stores in the other towns sold less",
+     "result": "ok",
+     "source": "https://webarchive.library.unt.edu/eot2008/20090116154342id_/http://www.econ.iastate.edu/faculty/stone/1995_IA_WM_Study.pdf",
+     "note": "Restaurants up 3.2 percent; clothing stores in towns without a Walmart down 13.1 percent."
+    },
+    {
+     "claim": "Wrong choices (the other three pairings)",
+     "result": "ok",
+     "source": "https://webarchive.library.unt.edu/eot2008/20090116154342id_/http://www.econ.iastate.edu/faculty/stone/1995_IA_WM_Study.pdf",
+     "note": "All contradicted by the same two figures."
+    },
+    {
+     "claim": "Context: clothing stores about 13 percent down without a Walmart, about 18 percent with one",
+     "result": "ok",
+     "source": "https://webarchive.library.unt.edu/eot2008/20090116154342id_/http://www.econ.iastate.edu/faculty/stone/1995_IA_WM_Study.pdf",
+     "note": "13.1 and 17.9 percent."
+    },
+    {
+     "claim": "Context: the diners 'had come from towns like the ones without a Walmart', given as the whole reason those clothing stores lost trade",
+     "result": "uncertain",
+     "source": "https://phys.org/news/2012-05-isu-economists-iowa-years-wal-mart.pdf",
+     "note": "Stone offers this as likely ('apparently'), and says that those shoppers went to 'Wal-Mart towns and larger cities'. In his later study with Georgeanne Artz (2012) he says that such towns were losing sales BEFORE Walmart came, mainly to new malls in the cities, that they then steadied, and that clothing shops in Walmart towns later gained somewhat. The key stands for the 1995 study. Fix: date it in the stem ('In a study of 1995, Kenneth Stone ... followed'), and in the context write 'Some had come from towns like the ones without a Walmart, whose shoppers were driving to the big cities too.'"
+    }
+   ]
+  },
+  "4be02e04f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Bezos opened an internet bookstore in 1995",
+     "result": "ok",
+     "source": "https://press.aboutamazon.com/1995/10/worlds-largest-bookseller-opens-on-the-web",
+     "note": ""
+    },
+    {
+     "claim": "He listed 20 kinds of goods and chose books because there were more different ones",
+     "result": "ok",
+     "source": "https://goodereader.com/blog/?p=180202",
+     "note": "'more items in the book category than in any other category'. The list of 20 was seen only in a search extract of his 1997 interview (Big Think and Business Insider pages would not open)."
+    },
+    {
+     "claim": "The largest bookstores had room for about 150,000; the site listed more than a million",
+     "result": "ok",
+     "source": "https://goodereader.com/blog/?p=180202",
+     "note": "Bezos's own figure. Barnes & Noble's 'World's Largest Bookstore' is also given 150,000 titles; other counts run to 175,000."
+    },
+    {
+     "claim": "He kept few books and bought each from a publisher or wholesaler after the order",
+     "result": "ok",
+     "source": "https://fortune.com/1996/12/09/amazon-bookstore-next-big-thing/",
+     "note": "'little inventory'. The press release says UPS or Airborne Express, so 'sent it' is a little truer than 'mailed it'."
+    },
+    {
+     "claim": "Key: the shelf space could have held a book that sells",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/OpportunityCost.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: publisher's price, mailing, profit on copies nobody asks for",
+     "result": "ok",
+     "source": "https://fortune.com/1996/12/09/amazon-bookstore-next-big-thing/",
+     "note": "Both sellers pay the publisher; mailing falls on the website's side; the last is no cost to either."
+    },
+    {
+     "claim": "Context: readers gained at least seven times as much from variety as from lower prices, year 2000",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:inm:ormnsc:v:49:y:2003:i:11:p:1580-1596",
+     "note": "Seven to ten times; published 2003 about the year 2000."
+    }
+   ]
+  },
+  "22fde31e27": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Blockbuster had thousands of stores in 2000",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/0000813828/000095013001500372/d10k.txt",
+     "note": "About 7,700 on December 31, 2000."
+    },
+    {
+     "claim": "'A customer who brought one back late paid a fee for each extra day' (in 2000)",
+     "result": "error",
+     "source": "https://archives.starbulletin.com/2001/06/06/news/story10.html",
+     "note": "That was the rule only until February 2000. From then on a late film was treated as rented again for another 2-day or 5-day period. Same in https://www.foxnews.com/story/blockbuster-customers-to-be-reimbursed-for-late-fees and https://chiefmarketer.com/blockbuster-settlement-awards-coupons-to-38-million . The fact sheet's '$1 a day' (F49, CNBC) is wrong for most of that year. Fix: 'A customer who brought one back late was charged as if he had rented it again.'"
+    },
+    {
+     "claim": "Late fees about $800 million in 2000, about a sixth of all it took in",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/1085734/000119312505063510/d10k.htm",
+     "note": "Revenue for 2000 was $4,960.1 million; 800 / 4,960.1 = 16.1 percent. CNBC gives the $800 million. An Associated Press story of 2004 says 19 percent, so keep 'about'."
+    },
+    {
+     "claim": "Netflix: monthly payment, no due dates, no late fees; small and losing money",
+     "result": "ok",
+     "source": "https://about.netflix.com/en/news/netflix-com-transforms-dvd-business-eliminating-late-fees-and-due-dates-from",
+     "note": "Losses of $57 million in 2000, by Hastings's account (search extract)."
+    },
+    {
+     "claim": "Offered to Blockbuster for $50 million in 2000 and refused; a million customers within three years",
+     "result": "ok",
+     "source": "https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html",
+     "note": "Both founders tell it; Blockbuster's head denied that the talks were serious."
+    },
+    {
+     "claim": "Key: it would have had to do without money that it was counting on",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/1085734/000119312505063510/d10k.htm",
+     "note": "For 2005 the company put the loss at $400 million to $450 million in revenue."
+    },
+    {
+     "claim": "Wrong choices: pay back old fees, close its stores, get leave from film makers",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/1085734/000119312505063510/d10k.htm",
+     "note": "It dropped the fees in January 2005 with its stores open; no source speaks of leave from the studios or of paying back past fees as a condition."
+    },
+    {
+     "claim": "Context: most late fees dropped in 2005; bankrupt in 2010",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+     "note": "January 2005; September 23, 2010. Heavy debt was a cause too; the context does not say that late fees alone sank it."
+    },
+    {
+     "claim": "Context: Sears stopped its big catalog in 1993, two years before Amazon opened",
+     "result": "ok",
+     "source": "https://encyclopedia.com/history/united-states-and-canada/us-history/mail-order-house",
+     "note": "Announced January 25, 1993; Amazon opened in 1995."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Stone's 1995 study and Levinson's article were read in full. The court's opinion in the A&P case was read through WebFetch in an unofficial copy; Justia, OpenJurist and the law reviews would not open. Pages that would not open: UPI 1993, Smithsonian on the cart, Snopes, Big Think. Fact sheet: F49's '$1 a day' is out of date for 2000, and F42 to F43 should carry the 2012 follow-up by Artz and Stone."
+}
