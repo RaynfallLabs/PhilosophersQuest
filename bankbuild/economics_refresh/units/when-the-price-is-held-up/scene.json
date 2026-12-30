@@ -198,5 +198,26 @@
   "left_asking": "Why were the newer workers' hours cut and not those of the experienced ones? A small next question; an hour of work now cost the employer more, and that much is in the stem.",
   "verdict": "clear",
   "needs": ""
+ },
+ "75b6825799": {
+  "retell": "Thailand's government wanted its rice farmers to earn more, so from October 2011 it bought all their rice at about one and a half times the market price. The offer was for Thai farmers only. Buyers abroad would not pay that much, so the rice piled up. Smugglers were sneaking in rice from Cambodia and Myanmar, though Thailand had plenty. I am asked what they wanted to do with it.",
+  "guessed": [
+   "That rice in Cambodia and Myanmar cost about the ordinary market price, less than the Thai government paid.",
+   "That someone could pass foreign rice off as Thai rice."
+  ],
+  "could_be": [
+   "Sell it to the Thai government as if Thai farmers had grown it, for the high price.",
+   "Sell it cheaply to Thai people, if rice in the shops had become dear."
+  ],
+  "fits": {
+   "Sell it to the government as rice from Thailand": "could be, and it fits best: the government paid far over the market price, but only for Thai rice",
+   "Sell it to shops that had run short of rice": "no, because Thailand grows far more than its people can eat, and storehouses were full; the shops are not said to have run short",
+   "Sell it to the government as rice from Cambodia": "no, because the offer was for Thai farmers alone",
+   "Sell it to buyers abroad as rice from Thailand": "no, because few buyers abroad would pay the price of Thai rice"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "Not needed for the scene, but a small fix: 'at about half again the market price' can be misread as half the market price, and the high price is what the answer turns on. 'At about one and a half times the market price' cannot be misread.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

@@ -1,0 +1,87 @@
+{
+ "unit": "when-the-price-is-held-up",
+ "questions": {
+  "e94597ffb2": {
+   "verdict": "pass",
+   "why": "Fixed: the context now has the auditors' 510 million pounds (December 1981 through September 1983), and the stem says that the heap grew faster than it could be given away, so the choice about poor families is shut. The key is the Dairy Division Director's own reason.",
+   "sources": [
+    "https://www.gao.gov/assets/150/141261.pdf",
+    "https://gao.justia.com/department-of-agriculture/1984/3/improved-administration-of-special-surplus-dairy-product-distribution-program-needed-rced-84-58"
+   ]
+  },
+  "0c662fbc22": {
+   "verdict": "pass",
+   "why": "Fixed: the half-true choice about bad years is gone. 'Sell fewer pounds at home' is a live slip and false, since each grower would sell his whole crop there. The key is the government's own reason for the reserve (a glut brings the growers' price down).",
+   "sources": [
+    "https://www.justice.gov/osg/media/442936/dl",
+    "https://en.wikipedia.org/wiki/Horne_v._Department_of_Agriculture"
+   ]
+  },
+  "b04994dca5": {
+   "verdict": "pass",
+   "why": "Fixed: the key no longer repeats the stem. The Department of Agriculture's own study holds that goods with sugar in them, brought in from abroad, cut what candy makers here bought, and candy packed for sale in shops had no limit. No page names the growers who had supplied the Holland plant, but the stem says that most of the sugar used in America is grown there, and the key claims only a lost buyer.",
+   "sources": [
+    "https://www.ers.usda.gov/publications/39240",
+    "https://ers.usda.gov/amber-waves/2003/september/new-releases",
+    "https://www.deseret.com/2002/4/11/19648526/life-savers-plant-is-dying",
+    "https://abcnews.com/Business/story?id=87274"
+   ]
+  },
+  "ebf5dd8288": {
+   "verdict": "pass",
+   "why": "Fixed: the price cuts and how the free bread broke the rule are now told, and both stand in the Court's opinion, as do the nine cents, the eighteen cents, the conviction and the fine. The grocer's share and the milk company are live and false.",
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/291/502",
+    "https://en.wikipedia.org/wiki/Nebbia_v._New_York"
+   ]
+  },
+  "8fb29198ce": {
+   "verdict": "pass",
+   "why": "Fixed: the minimum wage is named and explained in the stem and called a price floor on work in the context. The sums hold (16 against 18 dollars before, 24 against 18 after), and 'an hour of her work still costs less' is a true remark that is the wrong reason, so she is not hired.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/MinimumWages.html",
+    "https://grokipedia.com/page/Minimum_wage"
+   ]
+  },
+  "fa5e767a7b": {
+   "verdict": "pass",
+   "why": "Fixed: the last request was for lower pay for a time (15 cents while workers learned the machines), made by the company and the union together and refused on January 19, 1939. That the union feared machines is in Wikipedia. About 10,000 lost the work for good, about 600 were left at the largest company in 1941, and many of those earned double or triple.",
+   "sources": [
+    "https://www.uiw.edu/sanantonio/gower.html",
+    "https://en.wikipedia.org/wiki/1938_San_Antonio_pecan_shellers_strike"
+   ]
+  },
+  "aaf6f97f33": {
+   "verdict": "pass",
+   "why": "Fixed: the odd result is told and its cause is asked, and the study has it so (hourly pay up, no change in the chance of keeping a job, fewer hours, no change in weekly pay for the less experienced). Two wrong choices fall to clauses of the stem, but those clauses are the scene that the reader needs, and the third (prices) is a real slip between dollars and what they buy.",
+   "sources": [
+    "https://ideas.repec.org/p/nbr/nberwo/25182.html",
+    "https://www.aeaweb.org/articles?id=10.1257/pol.20180578"
+   ]
+  },
+  "75b6825799": {
+   "verdict": "pass",
+   "why": "Fixed: the trader is a trader, and the 18 million tons is dated July 2013. The key says who pays, and each wrong choice is a slip about the scheme. The mend closes the scene reader's point that 'half again the market price' can be read as half of it, and the answer turns on the high price.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "at about half again the market price",
+     "new": "at about one and a half times the market price"
+    }
+   ],
+   "sources": [
+    "https://gulfnews.com/business/smuggling-rice-to-thailand-high-support-price-for-farmers-makes-it-a-thriving-trade-1.1211472",
+    "https://www.voanews.com/a/thailands-controversial-rice-policy-helps-neighbors-exports/1712069.html",
+    "https://carnegieendowment.org/research/2012/05/thailands-rice-policy-gets-sticky"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "at about half again the market price",
+     "new": "at about one and a half times the market price"
+    }
+   ],
+   "was": "b80d4bc648"
+  }
+ }
+}

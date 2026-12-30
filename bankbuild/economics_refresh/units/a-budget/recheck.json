@@ -1,0 +1,85 @@
+{
+ "unit": "a-budget",
+ "questions": {
+  "f3c9bb874b": {
+   "verdict": "pass",
+   "why": "Fixed: three choices now pay a debt, and only the purse pays it with new money. Whatever became of the other half, he owes half a million less and owns no less. The other three leave net worth where it was.",
+   "sources": [
+    "https://grokipedia.com/page/Net_worth",
+    "https://www.espn.com/boxing/news/2003/0805/1590981.html",
+    "https://www.cbsnews.com/news/tyson-files-for-bankruptcy"
+   ]
+  },
+  "6c564b6d71": {
+   "verdict": "pass",
+   "why": "Fixed: the context names the envelope method. Nothing else changed, and the story holds.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Envelope_system",
+    "https://www.mymoneyblog.com/gene-hackman-dustin-hoffman-mental-accounting.html"
+   ]
+  },
+  "bd71786756": {
+   "verdict": "pass",
+   "why": "Fixed: the choice about leaving is gone, and both new wrong choices are likely first guesses and false. The first plan asked those who held back for at most five points more, so about 8.5 percent on average for those who then joined the second, and they reached 13.6 after the fourth raise. The key is the authors' own reason ('never see their paycheck go down').",
+   "sources": [
+    "https://www.chicagobooth.edu/review/save-more-tomorrow",
+    "https://www.professionalpensions.com/analysis/2472941/-save-tomorrow-programmes",
+    "https://thedecisionlab.com/intervention/how-automatic-saving-plans-save-users-twice-as-much-over-five-years"
+   ]
+  },
+  "464aaf2456": {
+   "verdict": "pass",
+   "why": "Fixed: 'someone once paid' is what the page says, and the pins are pins. The key and the wrong choices are as they were.",
+   "sources": [
+    "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396",
+    "https://www.today.com/today/amp/tdna1201"
+   ]
+  },
+  "0fd0088d54": {
+   "verdict": "pass",
+   "why": "Fixed: the pattern is told and the surprise is asked. The lines for the last four troubles are the live mistake. The mend sets the key in the present, as the stem is: it is the July budget that he is making now.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "that he could not yet name",
+     "new": "that nobody can name yet"
+    }
+   ],
+   "sources": [
+    "http://www.stern.nyu.edu/experience-stern/faculty-research/adam-alter-exceptional-expense",
+    "https://www.eurekalert.org/news-releases/681430"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "that he could not yet name",
+     "new": "that nobody can name yet"
+    }
+   ],
+   "was": "0fd0088d54"
+  },
+  "f08e8c41f9": {
+   "verdict": "pass",
+   "why": "The old tell is gone and the sum holds (pay for all the months, plus 600, less 600, less the interest). But the last sentence is still thin: 'how much has he had to spend' can be read as what he was forced to spend, or as all that went out, and then 'the same as his pay' is right as well, since he paid the interest out of his pay too. Asked of the things that he buys, only the key is true.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "How much has he had to spend, set against what he was paid?",
+     "new": "How much has he been able to spend on the things that he buys, set against what he was paid?"
+    }
+   ],
+   "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+    "https://en.wikipedia.org/wiki/Credit_limit"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "How much has he had to spend, set against what he was paid?",
+     "new": "How much has he been able to spend on the things that he buys, set against what he was paid?"
+    }
+   ],
+   "was": "c5983446d7"
+  }
+ }
+}

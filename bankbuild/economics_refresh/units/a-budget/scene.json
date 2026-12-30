@@ -166,12 +166,13 @@
   "fits": {
    "A few dollars more on each line that he has": "no, because his lines come to all of his pay already, and a few dollars on the bus would not mend a tooth",
    "A line each for gifts, teeth, locks and the cat": "no, because the same thing has not come twice",
-   "A line for some cost that he could not yet name": "could be, and it fits best: something has come up every month, though never the same thing, and he can take the money from fun",
+   "A line for some cost that nobody can name yet": "could be, and it fits best: something has come up every month, though never the same thing, and he can take the money from fun",
    "Nothing new, since nobody can plan for bad luck": "no, because something has come up every month, so he can expect that something will"
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": ""
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  },
  "c5983446d7": {
   "retell": "Ray takes home $2,400 a month and gets a credit card that lets him owe up to $600. In March he spends $3,000, his pay and the whole $600. After that he buys nothing with the card and pays back the $600 bit by bit, plus interest, which is the price of a loan. I am asked, over all those months together, how much he had to spend compared with what he was paid.",
@@ -193,5 +194,27 @@
   "left_asking": "Did he not spend the interest too? All of his pay went out, so in one sense he spent just what he was paid.",
   "verdict": "thin",
   "needs": "The closing question trips the reader. 'How much has he had to spend' can be read as how much he was forced to spend, or how much went out in all, and then 'the same as his pay' fits. Ask it of the things he could buy: 'Count March and all of those months together. How much has he been able to spend on things for himself, set against what he was paid?'"
+ },
+ "f08e8c41f9": {
+  "retell": "Ray takes home $2,400 a month and gets a credit card that lets him owe up to $600. In March he spends $3,000, his pay and the whole $600. After that he buys nothing with the card and pays back the $600 bit by bit, plus interest, which is the price of a loan. I am asked, over all those months together, how much he had to spend compared with what he was paid.",
+  "guessed": [
+   "What 'how much has he had to spend' means. It could be read as how much he was forced to spend. I took it as how much he had left for buying things.",
+   "That the interest does not count as something he spent. If it does, he spent just what he was paid."
+  ],
+  "could_be": [
+   "Less than he was paid, by the amount of the interest.",
+   "The same as he was paid, if the interest is counted as spending or forgotten.",
+   "$600 more than he was paid, by someone who forgets the paying back."
+  ],
+  "fits": {
+   "Less than his pay, by the $600 that he paid back": "no, because he had the $600 to spend in March, so the loan and the paying back cancel",
+   "More than his pay, by the $600 less the interest": "no, because he had to give the $600 back, and more",
+   "The same as his pay, since he only spent some of it early": "could be, unless it is plain that paying interest does not count as spending: read as 'how much has he spent in all', every dollar of his pay went out, so it is the same as his pay",
+   "Less than his pay, by the interest that he paid": "could be, and I would pick it: the $600 came and went, and only the interest is gone for good"
+  },
+  "left_asking": "Did he not spend the interest too? All of his pay went out, so in one sense he spent just what he was paid.",
+  "verdict": "thin",
+  "needs": "The closing question trips the reader. 'How much has he had to spend' can be read as how much he was forced to spend, or how much went out in all, and then 'the same as his pay' fits. Ask it of the things he could buy: 'Count March and all of those months together. How much has he been able to spend on things for himself, set against what he was paid?'",
+  "mended": "read before a small mend by the re-checker"
  }
 }
