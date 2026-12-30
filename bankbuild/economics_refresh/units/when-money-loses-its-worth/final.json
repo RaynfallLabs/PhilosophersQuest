@@ -5,7 +5,7 @@
    "tier": 3,
    "topic": "when-money-loses-its-worth",
    "strand": "money",
-   "question": "Spain had been getting gold and silver from America for about fifty years by 1556. The king's mints made it into coins, each as heavy and as good as the old ones. A churchman and scholar named Martín de Azpilcueta wrote that year that in France, where there was less money than in Spain, bread, wine, cloth and a day's work all cost much less. In Spain, too, they had cost much less before the treasure came. Suppose that French merchants sell cloth in Spain year after year and bring the silver home. French farms harvest as much grain as ever, for as many people. What happens to the price of bread in France?",
+   "question": "Spain had been getting gold and silver from America for about fifty years by 1556. The king's mints made the silver into coins, each as heavy and as good as the old ones. A churchman and scholar named Martín de Azpilcueta wrote that year that in France, where there was less money than in Spain, bread, wine, cloth and a day's work all cost much less. In Spain, too, they had cost much less before the treasure came. Suppose that French merchants sell cloth in Spain year after year and bring the silver home. French farms harvest as much grain as ever, for as many people. What happens to the price of bread in France?",
    "answer": "It climbs, as there is more silver to spend on it",
    "choices": [
     "It stays low, as the harvests are as big as ever",
@@ -190,7 +190,7 @@
    "tier": 3,
    "topic": "when-money-loses-its-worth",
    "strand": "money",
-   "question": "It cost about $8 to have a dozen shirts washed in San Francisco in 1849. Gold had been found in the hills of California, and tens of thousands of people had come to dig it. A man could pay with gold almost anywhere in the world, and nearly everyone in the town had some to spend. There were people there who washed for a living. Yet large bundles of dirty shirts and linen went off by ship to Hawaii, and even to China, and came back clean months later. The owners found that it came out cheaper, even with the voyage. What did this show about gold?",
+   "question": "It cost about $8 to have a dozen shirts washed in San Francisco in 1849, and a bed, a meal and a day's work cost a great deal there too. Gold had been found in the hills of California, and tens of thousands of people had come to dig it. A man could pay with gold almost anywhere in the world, and nearly everyone in the town had some to spend. There were people there who washed for a living. Yet large bundles of dirty shirts and linen went off by ship to Hawaii, and even to China, and came back clean months later. The owners found that it came out cheaper, even with the voyage. What did this show about gold?",
    "answer": "It bought far less in San Francisco than it did across the sea",
    "choices": [
     "It bought the same in every port, since it went by weight",
@@ -210,10 +210,6 @@
   }
  ],
  "revised": {
-  "de8e820209": {
-   "old_hash": "d00be01529",
-   "why": "Fact error (Azpilcueta wrote 'less money' in France, not 'much less gold and silver') and the last one standing (judge high): the stem contradicted all three wrong choices. His facts now stand in the stem, and the question asks what the silver does when it travels."
-  },
   "b471fac15c": {
    "old_hash": "4fc95d0464",
    "why": "Fact-check uncertain: a law of June 1795 may have raised such payments, and large notes of 1790 were canceled in 1793. The payment moves to the spring of 1795, and Luc's notes are for 50 livres, which stayed good. Key and choices unchanged."
@@ -234,13 +230,17 @@
    "old_hash": "dba626ecc5",
    "why": "Fact error in the context: Franklin did not say 'hardest'. Judge low: 'costlier things' could be read as 'at higher prices', now 'finer things'. The stem is unchanged."
   },
-  "d1d68b608f": {
-   "old_hash": "693ae83538",
-   "why": "Another explanation fitted, and the stem ruled two choices out (judge medium twice): eggs were costly there because hens were few as well, and no page shows that they grew plentiful. The idea is kept (gold buys less where the flood is) with a case that does not hang on goods brought by sea: shirts sent to Hawaii and China to be washed. The egg moves to the context."
-  },
   "33cf1ac441": {
    "old_hash": "8fde76aea0",
    "why": "Gap (scene, judge high): the stem let the reader think that the notes were as many as ever. It now gives the count of notes in October and asks about May to October, where the index bears the key out; the bond is explained. The government did go on printing that summer (its own Treasury report), so the stem says so. | repaired: The blind reader found that the stem set fewer notes against a losing war and never said which won. It now tells what prices did and asks why; each wrong choice is ruled out by the stem."
+  },
+  "ddf3279c3f": {
+   "old_hash": "d00be01529",
+   "why": "Fact error (Azpilcueta wrote 'less money' in France, not 'much less gold and silver') and the last one standing (judge high): the stem contradicted all three wrong choices. His facts now stand in the stem, and the question asks what the silver does when it travels."
+  },
+  "ff8668402e": {
+   "old_hash": "693ae83538",
+   "why": "Another explanation fitted, and the stem ruled two choices out (judge medium twice): eggs were costly there because hens were few as well, and no page shows that they grew plentiful. The idea is kept (gold buys less where the flood is) with a case that does not hang on goods brought by sea: shirts sent to Hawaii and China to be washed. The egg moves to the context."
   }
  },
  "added": {},

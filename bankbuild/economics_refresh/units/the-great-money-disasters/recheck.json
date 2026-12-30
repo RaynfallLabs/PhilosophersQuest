@@ -1,0 +1,85 @@
+{
+ "unit": "the-great-money-disasters",
+ "questions": {
+  "09f04db1a9": {
+   "verdict": "pass",
+   "why": "Fixed: both ways of paying are told, and the key is why a tax does not do what the press does. 'Money from a tax is real' is a live mistake. The spending cuts, the debt, the tax raised from 16 to 19 percent and Venezuela's 130,060 percent for 2018 hold.",
+   "sources": [
+    "https://www.banrep.gov.co/en/node/44190",
+    "https://orf.at/stories/3124955/"
+   ]
+  },
+  "96d435628c": {
+   "verdict": "pass",
+   "why": "Fixed: the puzzle is said plainly and the hurry is shown. Pay twice a week changed at once into marks, presses that never stopped, output down 30 percent and the fall from 500 to between 30 and 40 million dollars hold. 'Spending a note does not make another' is the good trap.",
+   "sources": [
+    "https://www.021.rs/story/BBC/285499/Raspad-Jugoslavije-inflacija-i-dinar-Kada-su-stanovnici-Srbije-bili-milioneri.html",
+    "https://serbiandigest.libraries.rutgers.edu/120/hopes-and-fears",
+    "https://en.wikipedia.org/wiki/Hyperinflation_in_FR_Yugoslavia"
+   ]
+  },
+  "c36e94e0a6": {
+   "verdict": "pass",
+   "why": "Fixed: the odd request is told and its use asked, and the raises are 'given'. Pay before 2 p.m. or a sum adjusted the next day, cloth for wages, wives at the gate in the morning and a doubling in about 15 hours hold.",
+   "sources": [
+    "https://www.24horas.cl/internacional/noticias-bbc/el-pais-en-el-que-los-precios-se-duplicaban-cada-15-horas",
+    "https://444.hu/2026/08/01/ugy-szuletett-hogy-elotte-papirpenzzel-gyujtottak-a-cigit-szulinap-van-80-eves-a-magyar-forint?appview=1"
+   ]
+  },
+  "4aaaf7bb10": {
+   "verdict": "pass",
+   "why": "Fixed: the higher taxes and the wrecked industry are told, the key is true as worded, and the context allows for the one fixed advance. The milpengo had fewer zeros and a new name as well, which answers two wrong choices by thought. Taxes at 6.3 percent of spending in June, half of industry destroyed, the gold back on August 6, six zeros in October 1993 and five in August 2018 hold.",
+   "sources": [
+    "https://www.scielo.br/j/rep/a/QdfxHSPbrRXfgnqvxLtWZvn/?lang=pt",
+    "https://www.24horas.cl/internacional/noticias-bbc/el-pais-en-el-que-los-precios-se-duplicaban-cada-15-horas",
+    "https://infostart.hu/gazdasag/2016/07/30/hiperinflacio-hozta-a-forintot",
+    "https://en.wikipedia.org/wiki/Hyperinflation_in_Serbia_and_Montenegro"
+   ]
+  },
+  "f4ccd6bfbe": {
+   "verdict": "pass",
+   "why": "Fixed: the climb in prices is in the stem, and the key is that the money was sinking. 1,042.9 percent in the year to April 2006, 60 trillion for soldiers and policemen, no more loans, and foreign money wanted for ink and paper hold. That the makers refused Zimbabwe dollars is a fair reading of a bank that could not buy without foreign money. The gold choice is false (the dollar left gold in 1971), but no word tells the reader so. In the stem it would spend a live mistake, so the mend puts it in the context. (Lead: no source says that the makers refused Zimbabwe dollars, only that the bank had to find foreign money to pay them, so the stem now says that.)",
+   "mend": [
+    {
+     "where": "question",
+     "old": "They wanted the money of some other country, such as American dollars. They would not take Zimbabwe dollars, though the bank could offer any number that they asked for. Why not?",
+     "new": "To pay them it had to find the money of some other country, such as American dollars, and for a while it could not. It could print any number of Zimbabwe dollars. Why would those not do?"
+    },
+    {
+     "where": "answer",
+     "old": "Whatever they were paid would",
+     "new": "Whatever the makers were paid would"
+    },
+    {
+     "where": "choices",
+     "old": "The notes that they were paid with",
+     "new": "The notes that the makers were paid with"
+    }
+   ],
+   "sources": [
+    "https://mg.co.za/article/2006-05-12-zim-inflation-crosses-1nbsp000-threshold",
+    "https://www.voanews.com/a/a-13-2006-05-03-voa75/312707.html",
+    "https://www.thenewhumanitarian.org/node/226375",
+    "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "They wanted the money of some other country, such as American dollars. They would not take Zimbabwe dollars, though the bank could offer any number that they asked for. Why not?",
+     "new": "To pay them it had to find the money of some other country, such as American dollars, and for a while it could not. It could print any number of Zimbabwe dollars. Why would those not do?"
+    },
+    {
+     "where": "answer",
+     "old": "Whatever they were paid would",
+     "new": "Whatever the makers were paid would"
+    },
+    {
+     "where": "choices",
+     "old": "The notes that they were paid with",
+     "new": "The notes that the makers were paid with"
+    }
+   ],
+   "was": "2af000a75f"
+  }
+ }
+}

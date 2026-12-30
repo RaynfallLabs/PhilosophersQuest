@@ -1,0 +1,106 @@
+{
+ "unit": "when-money-loses-its-worth",
+ "questions": {
+  "b471fac15c": {
+   "verdict": "pass",
+   "why": "Fixed: the spring of 1795 comes before the scale of June, and 50-livre notes stayed good. By April 1795 the notes stood at 8 percent of face, so 'many times as much' holds. A paid promise and a full box still have to be seen through.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assignat",
+    "https://www.gutenberg.org/cache/epub/6949/pg6949.txt"
+   ]
+  },
+  "51490d8fb5": {
+   "verdict": "pass",
+   "why": "Fixed: 24 livres. 920 in paper on August 1, 1795, and article 68 (3,000 myriagrams of wheat, about 66,100 pounds) hold. The good harvest works the other way, so one answer stands.",
+   "sources": [
+    "https://www.elysee.fr/la-presidence/la-constitution-du-5-fructidor-an-iii-22-aout-1795",
+    "https://www.gutenberg.org/cache/epub/6949/pg6949.txt",
+    "https://en.wikipedia.org/wiki/Louis_d%27or"
+   ]
+  },
+  "f427326531": {
+   "verdict": "pass",
+   "why": "Fixed: the notes are taken for the land, wheat goes up too, and the context stands in the spring of 1795 (8 percent of face, so about twelve sacks to one). Twelve years, the small part down, the debtors who pressed for more paper and White's 10,000 francs for about 35 hold.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/6949/pg6949.txt",
+    "https://fr.wikipedia.org/wiki/Biens_nationaux",
+    "https://en.wikipedia.org/wiki/Assignat"
+   ]
+  },
+  "d093bfd430": {
+   "verdict": "pass",
+   "why": "Fixed: the gold promise is told, and the question is who carries the next fall, which goes against the first guess (the lender, as with Griswold). $11,250, gold and silver coin, the offer of March 1864, 61.34 and 38.83 cents, 1870 and 1871 hold.",
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/75/603",
+    "https://datahub.io/core/greenback-gold-price",
+    "https://en.wikipedia.org/wiki/Hepburn_v._Griswold"
+   ]
+  },
+  "dba626ecc5": {
+   "verdict": "pass",
+   "why": "Fixed: 'greatly affect salary men, widows, and orphans' is Franklin's wording, and 'finer things' can no longer be read as 'at higher prices'.",
+   "sources": [
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2657/Franklin_1438-08.html"
+   ]
+  },
+  "33cf1ac441": {
+   "verdict": "pass",
+   "why": "The gap is closed: the stem tells what prices did and asks why. The index (4,470 in April, 4,575 in May, 4,001 in October, 9,211 in April 1865), the bond, two new for three old and about a third fewer notes in October hold. The stem closes each rival cause, as the whole-scene ruling asks; the player must still see that fewer notes, and not goods or victories, stopped the climb.",
+   "sources": [
+    "https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdEh128-130.html",
+    "https://eh.net/encyclopedia/money-and-finance-in-the-confederate-states-of-america/",
+    "https://docsouth.unc.edu/imls/1186conf/treasury.html"
+   ]
+  },
+  "ddf3279c3f": {
+   "verdict": "pass",
+   "why": "Both old faults are fixed: Azpilcueta's 'less money' is right, and the wrong choices are live. One slip remains. 'Made it into coins, each as heavy and as good as the old ones' covers the gold too, and in 1537 Charles V put the lighter 22-carat escudo in place of the ducat of 23 3/4 carats. It is true of the silver real, which kept the standard of 1497 until 1642, and silver is all that the question needs. (The change of 1537 was read in a search report of Notre Dame's coin pages, not on the page itself.)",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The king's mints made it into coins",
+     "new": "The king's mints made the silver into coins"
+    }
+   ],
+   "sources": [
+    "https://eh.net/book_reviews/american-treasure-and-the-price-revolution-in-spain-1501-1650/",
+    "https://en.wikipedia.org/wiki/Spanish_real",
+    "https://en.wikipedia.org/wiki/Spanish_escudo",
+    "https://grokipedia.com/page/Price_revolution",
+    "https://coins.nd.edu/ColCoin/ColCoinIntros/Sp-Gold.intro.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The king's mints made it into coins",
+     "new": "The king's mints made the silver into coins"
+    }
+   ],
+   "was": "de8e820209"
+  },
+  "ff8668402e": {
+   "verdict": "pass",
+   "why": "The hens are gone and the case is sourced: washing at $8 a dozen, 250 dozen back from Canton, shirts washed in China and Hawaii. The key speaks of gold in general and rests on one service, which is what left the scene reader thin (too few washers?). The mend shows that it was not the washing alone: board at $16 to $40 a week, about a dollar and a half for breakfast, $100 a month for a common room, ten dollars and more for a day's work.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "in San Francisco in 1849. Gold had been found",
+     "new": "in San Francisco in 1849, and a bed, a meal and a day's work cost a great deal there too. Gold had been found"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/71574/pg71574-images.html",
+    "https://www.gutenberg.org/cache/epub/78178/pg78178-images.html",
+    "https://en.wikisource.org/wiki/Days_of_'49/Appendix"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "in San Francisco in 1849. Gold had been found",
+     "new": "in San Francisco in 1849, and a bed, a meal and a day's work cost a great deal there too. Gold had been found"
+    }
+   ],
+   "was": "d1d68b608f"
+  }
+ }
+}

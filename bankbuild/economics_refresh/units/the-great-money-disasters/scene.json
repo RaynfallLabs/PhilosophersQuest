@@ -175,7 +175,8 @@
   },
   "left_asking": "none",
   "verdict": "thin",
-  "needs": "One wrong choice ('Other countries' notes had gold behind them') is false only by a fact that the stem never gives, and many people believe it. Add: 'American dollars were only paper too, with no gold behind them.'"
+  "needs": "One wrong choice ('Other countries' notes had gold behind them') is false only by a fact that the stem never gives, and many people believe it. Add: 'American dollars were only paper too, with no gold behind them.'",
+  "mended": "read before a small mend by the re-checker"
  },
  "4aaaf7bb10": {
   "retell": "In 1946 Hungary pays nearly all its bills with printed notes, and even the milpengő, worth a million pengős, sinks. Industry is half wrecked and goods are few. In the summer the government raises taxes a great deal, and on August 1 brings in a new paper money, the forint, which lasts to this day. Why did it last when the milpengő had not?",
@@ -197,5 +198,28 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "f4ccd6bfbe": {
+  "retell": "Zimbabwe's government gives soldiers and police a raise that it cannot pay for, so its bank will print 60 trillion dollars. Prices are already ten times last year's. At home the law makes people use the money. The bank needs ink and paper from foreign makers, and they want American dollars. They will not take Zimbabwe dollars, whatever number is offered. Why not?",
+  "guessed": [
+   "That the makers had nothing to buy in Zimbabwe and would have to change the money or spend it at home.",
+   "That the law of Zimbabwe did not reach them."
+  ],
+  "could_be": [
+   "The dollars would lose their worth before they could be spent",
+   "Nobody outside Zimbabwe would take them, so the makers could buy nothing with them at home",
+   "No law made the makers take them, as it did the people at home",
+   "Printing more only made each one worth less"
+  ],
+  "fits": {
+   "Other countries' notes had gold behind them": "could be, unless the stem says that American dollars were only paper as well. A good many people think that there is gold behind a dollar, and nothing here tells me that there is not",
+   "The notes that the makers were paid with might be false": "no, because they would come from the bank itself",
+   "Whatever the makers were paid would soon buy far less": "yes: prices were already ten times what they had been a year before, and 60 trillion more were on the way",
+   "One American dollar was worth a great many of them": "no, because the bank would have given any number"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "One wrong choice ('Other countries' notes had gold behind them') is false only by a fact that the stem never gives, and many people believe it. Add: 'American dollars were only paper too, with no gold behind them.'",
+  "mended": "read before a small mend by the re-checker"
  }
 }
