@@ -1,0 +1,362 @@
+{
+ "unit": "fast-cash-and-deep-debt",
+ "questions": {
+  "5bb53f4374": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "$15 on $100 for two weeks is 391 percent a year",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/what-know-about-payday-and-car-title-loans",
+     "note": "The FTC gives the same figure. Python: 15 x 365 / 14 = 391.07; 26 x 15 = 390."
+    },
+    {
+     "claim": "Key and wrong choices: a card's rate is by the year; no late fee and no principal in the 391",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/what-know-about-payday-and-car-title-loans",
+     "note": "The FTC sets card rates of just under 21 percent a year beside it."
+    },
+    {
+     "claim": "'The law makes every lender ... state its price as a yearly rate'",
+     "result": "error",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1026.3",
+     "note": "Too flat. The Truth in Lending rules leave out loans for a business, most large loans not secured by a home, and federal student loans, among others; and the plan of four payments with no charge in this unit's own question on Maya falls outside them as well (they reach one who 'regularly extends' credit with a finance charge or in more than four payments: https://www.law.cornell.edu/cfr/text/12/1026.2). Fix: 'The law makes a payday lender, and a bank with a credit card, state its price as a yearly rate too.'"
+    },
+    {
+     "claim": "Context: a survey reported in 2009; about 95 in 100 knew the fee in dollars, about 17 the yearly rate",
+     "result": "uncertain",
+     "source": "https://www.responsiblelending.org/node/6906",
+     "note": "94.5 percent is right. The 17 are those who knew only that the rate was over 200 percent (49 percent of the 34.5 percent who gave a figure), as reckoned by an advocacy group. Fix: 'and only about 17 knew that the yearly rate was over 200 percent.'"
+    }
+   ]
+  },
+  "e395496512": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Payday loan due all at once on the next payday, with a fee; $60 on $400",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-en-1567/",
+     "note": "$10 to $30 per $100; $60 on $400 is $15 per $100."
+    },
+    {
+     "claim": "Key: the $400 lump would still have left him short",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/publications/page-one-economics/2019/04/10/fast-cash-and-payday-loans",
+     "note": "From the stem's own figures: all of the $1,000 is spoken for, so $400 out of it leaves him $400 short. The St. Louis Fed: most borrowers cannot make the one payment (about $430) and must renew or borrow again."
+    },
+    {
+     "claim": "Wrong choices: the fee was the trouble; the truck was mended; a far smaller loan",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-en-1567/",
+     "note": "$400 of the $460 stays without the fee; the truck ran and he was short all the same."
+    },
+    {
+     "claim": "Context: 2014, more than four loans in five renewed or followed by another within two weeks",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed/",
+     "note": "March 25, 2014; a loan taken within 14 days of paying off the last counts."
+    },
+    {
+     "claim": "Context: Colorado, 2010, at least six months, 4 percent of pay against 38",
+     "result": "ok",
+     "source": "https://www.pewtrusts.org/en/research-and-analysis/issue-briefs/2014/12/trial-error-and-success-in-colorados-payday-lending-reforms",
+     "note": "Pew by search extract (the page refuses the fetch tool): 'an average of 4 percent of their biweekly income, rather than the 38 percent'; the six months from the state's attorney general."
+    }
+   ]
+  },
+  "1e54d7860c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Large print $300, $90, $390; small print renews by default, takes only the fee; decline by an emailed link",
+     "result": "ok",
+     "source": "https://hallapproved.com/us/cases/ca9/2018/4569301",
+     "note": "The note: 'If renewal is accepted you will pay the finance charge . . . only', at least three business days before the due date to decline."
+    },
+    {
+     "claim": "Key: after four paydays he still owed all $300",
+     "result": "ok",
+     "source": "https://hallapproved.com/us/cases/ca9/2018/4569301",
+     "note": "'After the fourth renewal' the company began to take the charge 'plus $50'; so nothing came off before the fifth payday."
+    },
+    {
+     "claim": "Wrong choices: half, none, all but $30",
+     "result": "ok",
+     "source": "https://hallapproved.com/us/cases/ca9/2018/4569301",
+     "note": "None of the first $360 went to the loan."
+    },
+    {
+     "claim": "Context: $50 from the fifth payday, $975 in all",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/19-508",
+     "note": "Python: 4 x $90, then 30 percent of what is left plus $50, six times = $975.00, the Court's figure."
+    },
+    {
+     "claim": "Context: more than five million loans from 2008 to 2012; many customers misled",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/19-508",
+     "note": "'more than 5 million payday loans'; 'they misled many customers'"
+    },
+    {
+     "claim": "Race car driver; guilty in 2017; more than sixteen years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Scott_Tucker_(businessman)",
+     "note": "October 13, 2017; 16 years and 8 months. No pardon or shorter sentence found."
+    }
+   ]
+  },
+  "79e3db9eff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the bank would lend as if there were no plans; few lenders reported in 2022",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/blog/by-now-pay-later-and-credit-reporting/",
+     "note": "June 15, 2022: few such lenders furnished information, so others may misjudge how much a borrower owes. The stem carries its year, as it must: some have begun to report since."
+    },
+    {
+     "claim": "Four payments, the first at once, one every two weeks, no interest",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-buy-now-pay-later-bnpl-loan-en-2119/",
+     "note": "'four interest-free biweekly payments'; the first may be due at checkout."
+    },
+    {
+     "claim": "Wrong choices: higher rate, lower rate, turned down",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-research-reveals-heavy-buy-now-pay-later-use-among-borrowers-with-high-credit-balances-and-multiple-pay-in-four-loans/",
+     "note": "Each needs the bank to see the plans; it sees neither the debt nor the payments made on time, and does not ask."
+    },
+    {
+     "claim": "Context: 63 in 100 had more than one at a time in 2022, and 33 used more than one lender",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-research-reveals-heavy-buy-now-pay-later-use-among-borrowers-with-high-credit-balances-and-multiple-pay-in-four-loans/",
+     "note": "Both as told, by the Consumer Financial Protection Bureau."
+    }
+   ]
+  },
+  "44e05bf158": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Georgia: title loans fall under the pawn law; the lender keeps all that the sale brings; the borrower owes nothing more",
+     "result": "ok",
+     "source": "https://www.propublica.org/article/how-title-loans-work",
+     "note": "'the lender keeps all proceeds'; 'non-recourse'. The pawn statute (44-14-403) forfeits an unredeemed pledge after a grace period (10 days, 30 for a car). Bills of 2025 and 2026 to change this were not found to have passed."
+    },
+    {
+     "claim": "$200 on $1,000 for a month is a lawful fee there",
+     "result": "ok",
+     "source": "https://www.propublica.org/article/how-title-loans-work",
+     "note": "Up to 187.5 percent a year; 25 percent in each of the first months."
+    },
+    {
+     "claim": "Key: her pay matters least to him",
+     "result": "ok",
+     "source": "https://www.propublica.org/article/how-title-loans-work",
+     "note": "With the stem's figures he does better if she fails. Georgia asks for no look at whether she can repay (Nevada does)."
+    },
+    {
+     "claim": "Wrong choices: owner on the title; pledged elsewhere; how the car runs",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/what-know-about-payday-and-car-title-loans",
+     "note": "Each touches his hold on the car or what it would bring; lenders ask for a clear title."
+    },
+    {
+     "claim": "Context: some states make the lender hand back the surplus",
+     "result": "ok",
+     "source": "https://www.propublica.org/article/how-title-loans-work",
+     "note": "Nevada and Illinois."
+    },
+    {
+     "claim": "Context: 2016, one in five lost the car; the way to work",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/newsroom/cfpb-finds-one-five-auto-title-loan-borrowers-have-vehicle-seized-failing-repay-debt/",
+     "note": "May 18, 2016, for single-payment title loans, as hers is."
+    }
+   ]
+  },
+  "e8ab2ac2ea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 42,000 accounts shut off, little expected back; another 92,000 behind with the power on; December 2023",
+     "result": "ok",
+     "source": "https://sanantonioreport.org/cps-energy-delinquent-accounts-write-off/",
+     "note": "'likely not recoverable'; the 92,000 'at risk of disconnection'."
+    },
+    {
+     "claim": "Key: its best hope of the $500",
+     "result": "ok",
+     "source": "https://sanantonioreport.org/cps-energy-delinquent-accounts-write-off/",
+     "note": "The company's own figures: the money of those shut off is written off, that of those on plans is counted on."
+    },
+    {
+     "claim": "Wrong choices: loses its right; loses nothing as he owes it; loses nothing as he would soon pay",
+     "result": "ok",
+     "source": "https://sanantonioreport.org/cps-energy-delinquent-accounts-write-off/",
+     "note": "A debt that is written off is still pursued by an outside agency, so the right stands. Some customers elsewhere do pay to be put back on; this one 'cannot pay it all by Friday', which shuts that out."
+    },
+    {
+     "claim": "Context: about $83 million counted on from those who had agreed to pay in parts",
+     "result": "ok",
+     "source": "https://sanantonioreport.org/cps-energy-delinquent-accounts-write-off/",
+     "note": "$83.1 million of $175.5 million."
+    },
+    {
+     "claim": "Context: worth asking for time before borrowing",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/what-know-about-payday-and-car-title-loans",
+     "note": "The FTC lists it first among the other ways."
+    }
+   ]
+  },
+  "6f6efc7f93": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: one debt gone sooner, more interest in all",
+     "result": "ok",
+     "source": "https://insight.kellogg.northwestern.edu/article/to_beat_debt_consider_starting_small",
+     "note": "Worked in Python, month by month: smallest first clears the $400 in month 3 and costs $1,223; costliest first clears its first debt in month 15 and costs $990; the difference is $233, all as the context says."
+    },
+    {
+     "claim": "Wrong choices: the other three pairings",
+     "result": "ok",
+     "source": "https://insight.kellogg.northwestern.edu/article/to_beat_debt_consider_starting_small",
+     "note": "The same sum rules out each."
+    },
+    {
+     "claim": "Context: two researchers, nearly 6,000 people, 2012",
+     "result": "ok",
+     "source": "https://insight.kellogg.northwestern.edu/article/to_beat_debt_consider_starting_small",
+     "note": "Gal and McShane, clients of a debt settlement firm; the share of accounts closed foretold success better than the share of dollars paid."
+    }
+   ]
+  },
+  "742a6d12c7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the bank may take the car and ask for nothing more",
+     "result": "ok",
+     "source": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+     "note": "'a bankruptcy discharge does not extinguish a lien on property'. What the sale does not bring is wiped out unless he signed a new promise (Nolo and Upsolve extracts); the stem says that the judge ended his duty on both debts."
+    },
+    {
+     "claim": "Wrong choices: nothing; sue and leave the car; take it and sue",
+     "result": "ok",
+     "source": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+     "note": "The lien stands and the promise is gone."
+    },
+    {
+     "claim": "Context: he who wants to keep the car has to go on paying for it",
+     "result": "ok",
+     "source": "https://www.nolo.com/legal-encyclopedia/car-chapter-7-bankruptcy-29608.html",
+     "note": "By a new promise, or by paying what the car is worth at once. True as a simple rule."
+    },
+    {
+     "claim": "Context: what a father owes for his children still stands",
+     "result": "ok",
+     "source": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+     "note": "'alimony and child support'"
+    }
+   ]
+  },
+  "df24a149ee": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Georgia ended payday lending in May 2004, for soldiers, the old and the poor",
+     "result": "ok",
+     "source": "https://law.onecle.com/georgia/title-16/16-17-1.html",
+     "note": "The findings name 'military personnel, the elderly, the economically disadvantaged'. The law says that such loans were 'currently illegal' already and gives heavy penalties; 'put an end to' tells what it did."
+    },
+    {
+     "claim": "Morgan and Strain: Georgia beside states where the loans were allowed; more checks came back",
+     "result": "ok",
+     "source": "https://www.newyorkfed.org/research/staff_reports/sr309.html",
+     "note": "Revised February 2008: 'Compared with households in states where payday lending is permitted', Georgia's bounced more checks. Critics said that the Atlanta count took in checks from other states too; the stem rightly gives it as their finding."
+    },
+    {
+     "claim": "Key: the loans had kept some from running short",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:wly:jmoncb:v:44:y:2012:i:2-3:p:519-531",
+     "note": "It is what the authors argue, and what this finding suggests."
+    },
+    {
+     "claim": "Wrong choice: 'They had made it harder for borrowers to keep money in the bank'",
+     "result": "uncertain",
+     "source": "https://www.nclc.org/wp-content/uploads/2022/10/IB_After_Payday_Loans.pdf",
+     "note": "The checks do not suggest it, but it is close to what another study found in this very state. Campbell, Martinez-Jerez and Tufano (Journal of Banking and Finance, 2012): after the 2004 law fewer accounts in Georgia were closed by banks for being overdrawn (down over 9 percent near the border and over 30 percent farther in), so the loans had cost people their accounts. A reader who knows that would call this choice true. Fix: 'They had made a borrower's checks likelier to come back unpaid', which the finding contradicts outright."
+    },
+    {
+     "claim": "Wrong choices: cost more than checks that came back; no difference",
+     "result": "ok",
+     "source": "https://reason.com/?p=124459",
+     "note": "$15 against $54 on $100 by the lenders' group; the number of checks changed."
+    },
+    {
+     "claim": "Context: $54 by the count of a payday lenders' group",
+     "result": "ok",
+     "source": "https://reason.com/?p=124459",
+     "note": "Community Financial Services Association, told in March 2008."
+    },
+    {
+     "claim": "Context: 2012, more states, the same result",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:wly:jmoncb:v:44:y:2012:i:2-3:p:519-531",
+     "note": "Morgan, Strain and Seblani: returned checks and overdraft fee income rise after bans."
+    }
+   ]
+  },
+  "046d3dea93": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "$4,768, $1,669, Northland for the company that had bought the debt; the letter silent on the six years",
+     "result": "ok",
+     "source": "https://hallapproved.com/us/cases/ca6/2015/2769425",
+     "note": "$4,768.43 and $1,668.96; the owner was LVNV Funding."
+    },
+    {
+     "claim": "Six years in Michigan, counted from the last payment",
+     "result": "ok",
+     "source": "https://www.supermoney.com/statute-of-limitations-on-debt-in-michigan",
+     "note": "Search extract; with the courts' rule that a part payment starts the time again, it comes to the same thing."
+    },
+    {
+     "claim": "Key: the $100 would have let the company sue after all",
+     "result": "ok",
+     "source": "https://hallapproved.com/us/cases/ca6/2015/2769425",
+     "note": "'The general rule in Michigan is that partial payment restarts the statute-of-limitations clock'; the court's own example is a payment made after the time had run out (extract of the opinion)."
+    },
+    {
+     "claim": "'so the company could no longer win the money in court'",
+     "result": "uncertain",
+     "source": "https://consumer.ftc.gov/articles/debt-collection-faqs",
+     "note": "Not quite. The time limit is a defense that she must raise: the FTC tells one who is sued over an old debt to tell the judge that the time is up, and California's courts say that a defense must be put in the answer (https://selfhelp.courts.ca.gov/list-debt-defenses). A company can still win by default if she does not answer (Upsolve, search extract). The law does forbid a collector to bring such a suit. For a money tool this matters, since a reader may think that such a suit can be ignored. Fix: 'Her six years had run out, so if the company sued, she had only to tell the judge, and it would lose.'"
+    },
+    {
+     "claim": "Wrong choices: kept out of court; $1,569; nothing but the sum",
+     "result": "ok",
+     "source": "https://hallapproved.com/us/cases/ca6/2015/2769425",
+     "note": "Going on paying gives no shelter; the offer was for one payment of $1,668.96; the payment changes the time as well as the sum."
+    },
+    {
+     "claim": "Context: her suit was let go on in 2015",
+     "result": "ok",
+     "source": "https://hallapproved.com/us/cases/ca6/2015/2769425",
+     "note": "January 13, 2015: reversed and sent back; the court did not say that she had won, and nor does the context."
+    },
+    {
+     "claim": "Context: no calls before eight or after nine, no threat of jail, no word to her boss",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/debt-collection-faqs",
+     "note": "As a general rule; a call at another hour is allowed if she agrees to it."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All sums were worked again in Python and agree. Pew's page and Justia's refuse the fetch tool; those points were read in search extracts or on another page. Georgia's pawn law was checked against the bills of 2025 and 2026: none found passed that changes the case of Denise."
+}
