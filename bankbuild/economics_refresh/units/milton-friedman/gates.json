@@ -1,0 +1,99 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "0a1d83ada3": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(155>85)"
+   ],
+   "flag": []
+  },
+  "ba758672eb": {
+   "fail": [
+    "the stem leaks the answer: ('loss', 'money')"
+   ],
+   "warn": [],
+   "info": [
+    "voice: too_long(175>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): los, mone, stopp"
+   ]
+  },
+  "b84da54931": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(165>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): fast, pric"
+   ]
+  },
+  "8c4a400e27": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(113>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): food"
+   ]
+  },
+  "d938ca4949": {
+   "fail": [
+    "the stem leaks the answer: ('private', 'schools')"
+   ],
+   "warn": [],
+   "info": [
+    "voice: too_long(149>85)"
+   ],
+   "flag": []
+  },
+  "1f3a1392fc": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(156>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): mean, tak"
+   ]
+  },
+  "0013cdb9ad": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(143>85)"
+   ],
+   "flag": []
+  },
+  "155eb8a6c1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(130>85)"
+   ],
+   "flag": []
+  },
+  "4942bc3424": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(149>85)"
+   ],
+   "flag": []
+  },
+  "a3bfe59c9f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(132>85)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 2
+}
