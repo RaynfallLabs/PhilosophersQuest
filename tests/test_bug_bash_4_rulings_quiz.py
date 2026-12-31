@@ -165,7 +165,6 @@ def test_brokkrs_anvil_maths_quiz_is_untimed():
 
 
 # ---------------------------------------------------------------- call 6
-_NIXON = 'the-nixon-shock-august-15-1971-and-the-birth-of-pure-fiat'
 _DOMAIN = re.compile(r'\b[\w-]+\.(com|org|net|io)\b', re.I)
 
 
@@ -178,32 +177,20 @@ def _econ():
     return qs, blurbs
 
 
-def test_nixon_shock_ladder_keys_no_web_address():
-    """The T4 rung's answer was "wtfhappenedin1971.com": not for a kids'
-    game. It now asks what the famous 1971 chart shows."""
-    qs, blurbs = _econ()
-    rungs = [q for q in qs if q.get('topic') == _NIXON]
-    # 11 after the voice pass; the 2026-11 repair pass dropped three rote rungs and a twin.
-    assert len(rungs) == 7
-    for q in rungs:
-        assert not any(_DOMAIN.search(c) for c in q['choices']), q['choices']
-        assert 'wtf' not in (q['question'] + q['context']).lower()
-    chart = [q for q in rungs if 'what they are paid for it' in q['question']]
-    assert len(chart) == 1 and chart[0]['tier'] == 4
-    assert 'Nixon' in chart[0]['question'] and '1971' in chart[0]['question']
-    assert chart[0]['answer'] in chart[0]['choices']
-    assert 'wtf' not in blurbs[_NIXON]['context_blurb'].lower()
+def test_no_economics_choice_is_a_web_address():
+    """The old bank's Nixon-shock ladder once keyed "wtfhappenedin1971.com": not
+    for a kids' game. That ladder was retired with its bank (2026-12-31), so the
+    ruling is now held for every economics question and not for one ladder."""
+    qs, _ = _econ()
+    bad = [(q['topic'], q['choices']) for q in qs if any(_DOMAIN.search(c) for c in q['choices'])]
+    assert not bad, bad[:3]
 
 
-def test_nixon_shock_card_teaches_the_chart_rung_and_sends_nobody_to_the_site():
-    """Bug bash 4 asserted the opposite of this: that the Nixon-shock blurb must
-    NOT contain the chart rung's answer. Brandon's ruling of 2026-10-18 reversed
-    the no-leak rule, so an economics card now TEACHES every rung of its ladder,
-    this one included, and the old assertion is retired. What still holds is that
-    the bank does not point a kid at wtfhappenedin1971.com."""
+def test_economics_sends_nobody_to_the_1971_site():
+    """No stem, choice, context or card names the site, and the game does not
+    treat it as a domain that its text may show."""
     qs, blurbs = _econ()
-    blurb = blurbs[_NIXON]['context_blurb'].lower()
-    chart = next(q for q in qs if q.get('topic') == _NIXON
-                 and 'what they are paid for it' in q['question'])
-    assert chart['answer'].lower() in blurb, 'the card should teach the chart rung'
+    texts = [' '.join([q['question'], *q['choices'], q['context']]) for q in qs]
+    texts += [b['context_blurb'] for b in blurbs.values()]
+    assert not [t[:80] for t in texts if 'wtf' in t.lower()]
     assert 'wtfhappenedin1971.com' not in __import__('fantasy_ui')._CONTENT_DOMAINS
