@@ -1,0 +1,422 @@
+{
+ "unit": "cheats-and-ponzi-schemes",
+ "questions": {
+  "c0f2a7e6a4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the early gains were paid out of later people's money",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_Ponzi",
+     "note": ""
+    },
+    {
+     "claim": "Half as much again in 45 days, when a bank paid about 5 percent a year; coupons bought cheaply in Italy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_Ponzi",
+     "note": ""
+    },
+    {
+     "claim": "Barron: about 160 million coupons needed, about 27,000 in circulation",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_Ponzi",
+     "note": ""
+    },
+    {
+     "claim": "A coupon was good for about six cents in stamps. EBSCO and Ponzi's own words (American Heritage) say six; Grokipedia says five. 'About six' may stand, and the sum is tiny either way ($1,620 at six cents)",
+     "result": "ok",
+     "source": "https://ebsco.com/research-starters/politics-and-government/ponzi-cheats-thousands-investment-scheme",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'his own savings': he tried to borrow from banks and began with a few hundred dollars (American Heritage: borrowed; Grokipedia: partly his savings, about $870), against millions paid in",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/bubble-bubble-no-toil-no-trouble?issue=52960",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'a smaller trade' and 'bank interest': all the coupons there were came to under $2,000, and 5 percent a year cannot pay 50 percent in 45 days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Charles_Ponzi",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'When his books were opened that August, he turned out to own about $61 worth of coupons'",
+     "result": "uncertain",
+     "source": "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/",
+     "note": "The $61 is sound (Grokipedia; Smithsonian and Treasury Today, read in a search extract, trace it to Donald Dunn's book), but they give it to a FINAL audit of the company, and no source read dates it to August. Fix: 'A final audit of his company found only about $61 worth of coupons.'"
+    }
+   ]
+  },
+  "d9a609b4bb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "$1,500 a seat, eight passengers, fifteen players in all (8 + 4 + 2 + 1), pilot leaves with $12,000 (8 x 1,500), plane splits in two, everyone moves up a step",
+     "result": "ok",
+     "source": "https://mlmlegal.com/legal-cases/Solon_v_Meuer.php",
+     "note": ""
+    },
+    {
+     "claim": "New York and other American cities in the 1980s; police raided the meetings",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Airplane_game",
+     "note": ""
+    },
+    {
+     "claim": "Three moves up (crew, co-pilot, pilot) make a passenger a pilot",
+     "result": "ok",
+     "source": "https://mlmlegal.com/legal-cases/Solon_v_Meuer.php",
+     "note": ""
+    },
+    {
+     "claim": "Key: each payout uses up eight payments, so at most about one payer in eight is ever paid, however long the game runs (worked out)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Airplane_game",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 'most paid', 'about half' and 'got back $1,500' all fail on 8 payments to 1 payout",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Airplane_game",
+     "note": ""
+    },
+    {
+     "claim": "Context: each round needs twice as many new people (8, 16, 32 ...)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Airplane_game",
+     "note": ""
+    }
+   ]
+  },
+  "fc0280a6ce": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "18,000 shares bought January 5, 2000 at $1.375 to $2.00; about 60,000 shares traded that day; 1,074,900 the next day; all sold at $3.8125 to $4.00",
+     "result": "ok",
+     "source": "https://www.sec.gov/litigation/admin/33-7891",
+     "note": ""
+    },
+    {
+     "claim": "Hundreds of messages (200 to 300 in a round, and a second round next morning), under made-up author names, as the agency's order says",
+     "result": "ok",
+     "source": "https://www.sec.gov/litigation/admin/33-7891",
+     "note": ""
+    },
+    {
+     "claim": "He was 15 (born September 29, 1984), in Cedar Grove, New Jersey",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jonathan_Lebed",
+     "note": ""
+    },
+    {
+     "claim": "$285,000 ($272,826 + $12,174) in September 2000, without admitting or denying. Wikipedia's '2001' is wrong; the order and the press release are of September 20, 2000",
+     "result": "ok",
+     "source": "https://www.sec.gov/litigation/admin/33-7891",
+     "note": ""
+    },
+    {
+     "claim": "Key and wrong choices: thinly traded small shares are the ones a few buyers can move; the price typically falls when the praise stops",
+     "result": "ok",
+     "source": "https://www.sec.gov/answers/pumpdump.htm",
+     "note": ""
+    }
+   ]
+  },
+  "dfcb1936ff": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Rampart, a Boston firm, asked Markopolos to work out Madoff's method so as to do the same",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harry_Markopolos",
+     "note": ""
+    },
+    {
+     "claim": "3 losing months in 87; the S&P 500 lost in 28 (32 percent; his 2001 paper counts 26, 30 percent): 'nearly a third'",
+     "result": "ok",
+     "source": "https://content.time.com/time/quotes/0,26174,1877181,00.html",
+     "note": ""
+    },
+    {
+     "claim": "The shares earned more: Madoff reported 82 percent of the index's return",
+     "result": "ok",
+     "source": "https://content.time.com/time/quotes/0,26174,1877181,00.html",
+     "note": ""
+    },
+    {
+     "claim": "About five minutes",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg48673/html/CHRG-111hhrg48673.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: the gains could not have come from those shares. Markopolos: returns from that index must 'at least resemble' it, and Madoff's moved with it only 6 percent",
+     "result": "ok",
+     "source": "https://content.time.com/time/quotes/0,26174,1877181,00.html",
+     "note": ""
+    },
+    {
+     "claim": "Large companies' shares plus bought protection (puts); lawful",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madoff_investment_scandal",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: 'The protection must have cost more than the gains'",
+     "result": "uncertain",
+     "source": "https://www.sec.gov/files/news/studies/2009/oig-509/exhibit-0290.pdf",
+     "note": "Too near to a second red flag that Markopolos himself raised. In his 2005 letter (read in search extracts of the SEC's exhibits 0285 and 0290) he says that to lose so little Madoff would need puts at the market price, that these are 'very, very expensive' (8 percent a year or more), and that after paying for them the plan is 'under-water' unless his stock picks earn about 20 percent a year. A reader who knows that could defend this choice. Fix: another mistake, such as 'The protection had failed, since there were 3 losses' (false: it was only against a far fall)."
+    },
+    {
+     "claim": "Context: he wrote to the government in 2000, 2001, 2005, 2007 and 2008; Madoff confessed in December 2008; old clients were paid with new clients' money",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg48673/html/CHRG-111hhrg48673.htm",
+     "note": ""
+    }
+   ]
+  },
+  "e1b60d61cb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Advisers must, with some exceptions, keep clients' money and shares with a qualified custodian, which sends the client a statement at least quarterly, to be compared with the adviser's",
+     "result": "ok",
+     "source": "https://www.SEC.Gov/investor/alerts/bulletincustody",
+     "note": ""
+    },
+    {
+     "claim": "Key: the separate list would show up shares that were never bought",
+     "result": "ok",
+     "source": "https://www.SEC.Gov/investor/alerts/bulletincustody",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a custodian does not choose shares, and does not stop a price or a company from falling",
+     "result": "ok",
+     "source": "https://www.SEC.Gov/investor/alerts/bulletincustody",
+     "note": ""
+    },
+    {
+     "claim": "Context: Madoff's own firm held the money, claimed to process the trades and mailed the statements",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madoff_investment_scandal",
+     "note": ""
+    }
+   ]
+  },
+  "13e21f5a10": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The Investment Advisers Act of 1940, section 208: a registered adviser may say that he is registered if it is true, and may not say or imply that the government has approved him or passed on his abilities",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/80b-8",
+     "note": ""
+    },
+    {
+     "claim": "Key: registration does not vouch for him; an adviser's own brochure commonly says that it implies no level of skill or training",
+     "result": "ok",
+     "source": "https://www.wilmerhale.com/-/media/files/wilmerhale_shared_content/files/editorial/publication/2000_09_amendments.pdf",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: no government office approves the man, each share he buys, or him after praise from clients",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/15/80b-8",
+     "note": ""
+    },
+    {
+     "claim": "The list is free to all and shows complaints and punishments",
+     "result": "ok",
+     "source": "https://www.finra.org/investors/investing/working-with-investment-professional/about-brokercheck",
+     "note": ""
+    },
+    {
+     "claim": "Madoff's registration as an adviser took effect September 12, 2006, about two years before he confessed",
+     "result": "ok",
+     "source": "https://www.propublica.org/article/why-the-sec-missed-madoffs-con-1216",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'nobody has weighed his honesty or his skill'",
+     "result": "uncertain",
+     "source": "https://www.nasaa.org/industry-resources/investment-advisers/ia-faqs/",
+     "note": "Too flat. Most states that license the people who give this advice make them pass an exam (Series 65 or its equal) and approve each application. True and safe: 'To be on the list, a man reports on himself, and being on it is no promise that he is honest or skilled.'"
+    }
+   ]
+  },
+  "173fd636e3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Madoff said in court that he had not truly traded since the early 1990s; December 2008; about 4,800 client accounts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madoff_investment_scandal",
+     "note": ""
+    },
+    {
+     "claim": "He turned people away at first, 'to create the aura of exclusivity', and rejected those who asked 'penetrating questions'. (Barry Ritholtz, 2009, calls the refusals partly a myth; the stem says 'many ... at first', and the context 'one account', so it stands.)",
+     "result": "ok",
+     "source": "https://www.investmentnews.com/regulation-legal-compliance/what-we-can-learn-from-madoff/19590",
+     "note": ""
+    },
+    {
+     "claim": "Key: those let in asked few questions",
+     "result": "ok",
+     "source": "https://rpc.cfainstitute.org/blogs/enterprising-investor/2017/three-lessons-from-the-bernie-madoff-scandal",
+     "note": ""
+    },
+    {
+     "claim": "He asked no management fee, and was paid by commissions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madoff_investment_scandal",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'a higher fee' and 'a larger part of the gains': there was no fee, and there were no gains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Madoff_investment_scandal",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: 'With fewer clients, he had less that he must pay back'",
+     "result": "uncertain",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2000/03/jarvis.htm",
+     "note": "Read alone it is true: each client turned away was a debt that he did not take on. The unit's own Albania question (e1d50b5260) keys just that: 'Every new saver left them owing more than they took in.' The stem's 'he had to have new money' argues against it but does not make it false. Fix: a choice that is plainly false, such as 'He could choose the people who knew the most about shares' (he turned away those who asked hard questions)."
+    }
+   ]
+  },
+  "97b74f768a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ward ran Grant & Ward in the early 1880s; Ulysses S. Grant was a partner and put in his own money (sources differ on the sum and on the year he joined, which the stem leaves out)",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/the-failure-of-grant-ward-a-cautionary-tale.htm",
+     "note": ""
+    },
+    {
+     "claim": "Lenders were told of government contracts; 'there had never been any contracts'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/McClure%27s_Magazine/Volume_10/Number_6/A_Romance_of_Wall_Street",
+     "note": ""
+    },
+    {
+     "claim": "Ward's testimony: he set the profit aside out of the principal, and prompt payment led the lender to leave the principal with him",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/McClure%27s_Magazine/Volume_10/Number_6/A_Romance_of_Wall_Street",
+     "note": ""
+    },
+    {
+     "claim": "Key and wrong choices: the payments proved neither the contracts, nor that all could be repaid, nor that Grant had looked into the firm",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/McClure%27s_Magazine/Volume_10/Number_6/A_Romance_of_Wall_Street",
+     "note": ""
+    },
+    {
+     "claim": "Grant signed papers without reading them (his own deposition)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/McClure%27s_Magazine/Volume_10/Number_6/A_Romance_of_Wall_Street",
+     "note": ""
+    },
+    {
+     "claim": "Failed in May 1884; the Grants had $210",
+     "result": "ok",
+     "source": "https://www.nps.gov/articles/000/the-failure-of-grant-ward-a-cautionary-tale.htm",
+     "note": ""
+    }
+   ]
+  },
+  "4435a28e35": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "MacGregor, a Scottish soldier, back in London in 1821 as ruler of Poyais; the 1822 guidebook and its capital; jungle and some old foundations found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gregor_MacGregor",
+     "note": ""
+    },
+    {
+     "claim": "Bonds sold in October 1822; land sold; about 250 settlers in two ships (September 1822, January 1823)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gregor_MacGregor",
+     "note": ""
+    },
+    {
+     "claim": "The sailings 'served to reassure potential investors'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gregor_MacGregor",
+     "note": ""
+    },
+    {
+     "claim": "Key and wrong choices: the settlers knew only what he had told them, so their number proves nothing about the place",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gregor_MacGregor",
+     "note": ""
+    },
+    {
+     "claim": "More than half died (at least 180 of about 250; Grokipedia: over 150); the survivors reached London October 12, 1823",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gregor_MacGregor",
+     "note": ""
+    },
+    {
+     "claim": "Six survivors swore that MacGregor was not to blame; a French court found him not guilty in 1826, over a later Poyais plan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gregor_MacGregor",
+     "note": ""
+    }
+   ]
+  },
+  "e1d50b5260": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Xhafferi and Populli, new in 1996 (IMF; Wikipedia dates Xhafferi to 1995), nearly 2 million savers in a few months, in a country of 3.5 million",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2000/03/jarvis.htm",
+     "note": ""
+    },
+    {
+     "claim": "Populli over 30 percent a month in September; Xhafferi three times the money after three months in November",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2000/03/jarvis.htm",
+     "note": ""
+    },
+    {
+     "claim": "People sold houses and livestock; most knew little of such things",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2000/03/jarvis.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: such a scheme owes more than it has 'from the day it opens for business'",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2000/03/jarvis.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the money did not lose its worth by being gathered; each saver was promised his own multiple; the two did not seek businesses",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2000/03/jarvis.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'They earned nothing with the money'",
+     "result": "uncertain",
+     "source": "https://www.imf.org/external/pubs/ft/staffp/2000/00-01/pdf/jarvis.pdf",
+     "note": "Too flat. The longer paper by the same IMF writer (search extract) says that the two companies' assets 'were all held in bank deposits', which pay some interest. A second study (extract) says that they had no investments at all. Fix: 'They put it into no business', which still shuts out the last wrong choice."
+    },
+    {
+     "claim": "Context: Sude could not pay on November 19, 1996, and new deposits dried up; the others soon stopped paying; some 2,000 killed",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2000/03/jarvis.htm",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Facts and keys are sound: five questions carry one soft spot each, and no key is wrong. LEAD'S RULING NOT YET APPLIED: question fc0280a6ce still names Jonathan Lebed in the stem and the context; lead_notes.md says to leave his name out ('a boy of 15 in New Jersey'). The facts there are right either way. Read only in search extracts, since the pages refused to open or could not be read: the Smithsonian's Ponzi article, the SEC's custody bulletin and pump-and-dump page, the SEC's exhibits of Markopolos's letter, the longer IMF paper on Albania, ProPublica on Madoff's registration, the state regulators' (NASAA) page on the exam, and the law firm's sample adviser brochure."
+}
