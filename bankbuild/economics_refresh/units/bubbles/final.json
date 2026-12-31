@@ -166,15 +166,15 @@
    "tier": 4,
    "topic": "bubbles",
    "strand": "money",
-   "question": "Charlotte, Emily and Anne Brontë were sisters in an English village, and none of them was a famous writer yet. An aunt had left each of them about 300 pounds, and Emily had put their money into shares, or small pieces, of a railway that ran out of York. Its trains had been running for years, and it paid its owners well. The shares had first cost 50 pounds each, and at one time they sold for 120, as people all over Britain rushed to own railways. Late in 1845 the shares of many railways fell in a panic. The sisters had lost nothing yet. In January 1846 Charlotte wrote to a friend that she had been \"most anxious for us to sell our shares ere it be too late.\" Emily would not sell. What did Charlotte think of their railway?",
-   "answer": "It was a good line, but the price of its shares could not last",
+   "question": "Charlotte, Emily and Anne Brontë were sisters in an English village, and none of them was a famous writer yet. An aunt had left each of them about 300 pounds, and Emily had put their money into shares, or small pieces, of a railway that ran out of York. The shares had first cost 50 pounds each, and at one time they sold for 120, as people all over Britain rushed to own railways. Late in 1845 the shares of many railways fell in a panic. The sisters had lost nothing yet. In January 1846 Charlotte wrote to a friend that theirs was \"a very good line\", but that she had been \"most anxious for us to sell our shares ere it be too late.\" Say that a neighbor tells her, \"There is no hurry. The trains are full, and the line pays its owners well every year.\" What would she most likely answer?",
+   "answer": "The line may pay as well as ever, and its shares still sell for far less",
    "choices": [
-    "It was a poor line, and the price of its shares could not last",
-    "It was a good line, and its shares would soon climb again",
-    "It was a good line, but the price of its shares could not last",
-    "It was a poor line, but its shares would soon climb again"
+    "The line can pay its owners only while the price of its shares goes up",
+    "The line may pay as well as ever, and its shares still sell for far less",
+    "The line will turn into a bad one when the panic reaches its shares",
+    "The line has paid so much already that it must have little left to pay"
    ],
-   "context": "It was \"a very good line\", she wrote, but she could not think \"that even the very best lines will continue for many years at their present premiums.\" A premium is what a share sells for above its first price. By 1849 the shares were down to 20 pounds. Trains still run on much of that railway today.",
+   "context": "She could not think, she wrote, \"that even the very best lines will continue for many years at their present premiums.\" A premium is what a share sells for above its first price. She could not persuade her sisters. By 1849 the shares were down to 20 pounds. Trains still run on much of that railway today.",
    "facts": [
     "F35",
     "F36",
@@ -258,10 +258,6 @@
    "old_hash": "8ff9952da9",
    "why": "Judge (low): the context said that the price 'fell further' and never told of the first fall. Context only; stem, choices and key stand."
   },
-  "521e3be4b7": {
-   "old_hash": "5dfa431fad",
-   "why": "Judge (medium): the key only joined two quotations that stood side by side in the stem. 'A very good line' has moved to the context, the stem shows by sourced facts that the railway was sound, and the student must part the railway from its price, two and two."
-  },
   "7a65719856": {
    "old_hash": "329e846739",
    "why": "Scene reader's gap and judge (high): the key was a study's finding that nobody could reason to, and 'it stayed where it was' fitted as well. The finding is now told, and the question asks what both jumps show; each wrong choice explains one jump and not the other."
@@ -269,6 +265,10 @@
   "b6f272cecf": {
    "old_hash": "b6f272cecf",
    "why": "Judge (medium): two wrong choices were dead. They are now a shortage of toys taken for the trouble, and the belief that only a retired kind is kept from climbing. Stem and key stand."
+  },
+  "3738202363": {
+   "old_hash": "5dfa431fad",
+   "why": "Judge (medium): the key only joined two quotations that stood side by side in the stem. 'A very good line' has moved to the context, the stem shows by sourced facts that the railway was sound, and the student must part the railway from its price, two and two. | repaired: The scene reader's gap: nothing in the stem said what Charlotte thought of the line, so 'a poor line' fitted as well. The stem gives her words about the line again, and a neighbor who takes a good railway for a safe share; the wrong answers are three ways of tying the line's health to the price of its shares."
   }
  },
  "added": {},
