@@ -1,0 +1,470 @@
+{
+ "unit": "bitcoin-and-sound-money",
+ "questions": {
+  "7d5a5322b7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with a higher limit each coin the owners hold would buy less",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "New coins go to the miners as their reward; more units of the same money, each buys less. The owners keep every coin."
+    },
+    {
+     "claim": "September 1790: 800 million more in notes and a solemn declaration that no more than 1,200 million would ever be in use",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/6949/6949-h/6949-h.htm",
+     "note": "White: bill of September 29, 1790, 508 to 423; 'in no case should the entire amount put in circulation exceed twelve hundred millions'."
+    },
+    {
+     "claim": "June 1791: 600 million more",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/6949/6949-h/6949-h.htm",
+     "note": "June 19, 1791, 'a new issue was made of six hundred millions more', less than nine months after the 'solemn pledges'."
+    },
+    {
+     "claim": "Program holds a limit of 21 million; users choose what they run and cannot be forced",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "'only 21 million bitcoins will ever be created'; developers 'can't force a change in the Bitcoin protocol'; 'controlled by all Bitcoin users around the world'."
+    },
+    {
+     "claim": "The program has been changed in other things",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bitcoin_scalability_problem",
+     "note": "SegWit, adopted in 2017."
+    },
+    {
+     "claim": "Wrong: better off (new coins theirs); some of their coins would go to miners; no worse off",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "All false: new coins are the miners' reward, nobody's coins are moved, and coins that buy less leave the holder worse off."
+    },
+    {
+     "claim": "Context: the French lawmakers had the notes to spend and holders of old notes paid",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/6949/6949-h/6949-h.htm",
+     "note": "White tells of the losses of wage earners, small savers and people on fixed incomes. Debtors who bought church lands gained as well, which the context does not deny."
+    }
+   ]
+  },
+  "2e03452a13": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the miners would have been paid in new coins that few people would have wanted",
+     "result": "ok",
+     "source": "https://journalducoin.com/analyses/labandon-de-segwit2x-levenement-qui-a-mis-fin-a-la-guerre-civile-de-bitcoin/",
+     "note": "Two lists would have meant 'two different coins with a shared history' (Bitcoin Magazine). Promises of the new coin sold on Bitfinex at about $1,000, 10 to 25 percent of a bitcoin. 'Few' is fair beside bitcoin; 'far fewer people' would be safer still, since the coin was not worthless."
+    },
+    {
+     "claim": "May 2017: 58 companies; miners with more than four-fifths of the power",
+     "result": "ok",
+     "source": "https://bravenewcoin.com/insights/segwit2x-the-new-york-agreement",
+     "note": "58 companies in 22 countries, 83.28 percent of the hashing power; Grokipedia: 'about 83% of hash rate', May 23, 2017."
+    },
+    {
+     "claim": "The change was to let the list take more payments at a time, set for that November",
+     "result": "ok",
+     "source": "https://en.bitcoin.it/wiki/SegWit2x",
+     "note": "'intended to double the block size limit'; due about November 16, 2017."
+    },
+    {
+     "claim": "Most users who kept the list stayed with the old program",
+     "result": "ok",
+     "source": "https://thenextweb.com/news/segwit2x-biggest-attack-bitcoin-far",
+     "note": "'~96 percent of all nodes are Core nodes' (an opponent's article); the Bitcoin Wiki: it 'failed to gain any consensus among the community'."
+    },
+    {
+     "claim": "Called off about a week before the day by six men; 'built sufficient consensus'",
+     "result": "ok",
+     "source": "https://techcrunch.com/2017/11/08/segwit2x-backers-cancel-plans-for-bitcoin-hard-fork/",
+     "note": "November 8, 2017, 'roughly 8 days' before. 'we have not built sufficient consensus for a clean blocksize upgrade at this time.' Belshe, Casares, Wu, Garzik, Smith, Voorhees."
+    },
+    {
+     "claim": "Wrong: bitcoins, since most of the power was theirs; same worth; people would have had to take them",
+     "result": "ok",
+     "source": "https://bitcoinmagazine.com/technical/miners-are-signaling-support-new-york-agreement-heres-what-means",
+     "note": "'some will stick to smaller blocks': computers running the old program would have refused the larger pages. The market price of the promised coin shows it was not worth the same."
+    }
+   ]
+  },
+  "cb00c79949": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: prices halve when goods double and the money and its speed stay the same",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "Same money, same speed, twice the goods: each unit buys twice as much. Bitcoin.org says that the limit on coins 'will never be a limitation', since they divide."
+    },
+    {
+     "claim": "21 million coins, each split into 100 million parts",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "'There are 100,000,000 satoshis in 1 bitcoin.' 'Never be more than 21 million' is the program's rule, as question 1 explains."
+    },
+    {
+     "claim": "About 8 billion people",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/World_population",
+     "note": "Reached on November 15, 2022, by the United Nations' count."
+    },
+    {
+     "claim": "Gold for a pound of bread in 2022 was a cube a little over a millimeter wide",
+     "result": "ok",
+     "source": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2022",
+     "note": "Worked in Python: $1,800 an ounce (2022 average) and white bread at $1.56 to $1.87 a pound (BLS series APU0000702111) give 1.67 cubic millimeters or less, a cube of 1.1 to 1.2 mm."
+    },
+    {
+     "claim": "People have prized gold for more than five thousand years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gold",
+     "note": "Worked gold at Varna, about 4600 to 4200 BC."
+    },
+    {
+     "claim": "Wrong: too little money so barter; splitting makes more money; prices climb",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "All false in the stem's case: prices can move, parts of a coin are not new coins, and more goods against the same money push prices down."
+    },
+    {
+     "claim": "Context: a New York dealer drilled into his gold bars and found tungsten",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/us-news/counterfeit-gold-bars-discovered-new-york-city-flna1B5988405",
+     "note": "Ibrahim Fadl, 2012, four 10-ounce bars."
+    },
+    {
+     "claim": "Context: the words that move a bitcoin can cross a border in a man's head",
+     "result": "ok",
+     "source": "https://bitcoinmagazine.com/culture/bitcoin-financial-freedom-in-afghanistan",
+     "note": "The words are enough to move the coins. In the case there Laleh Farzan carried them on paper, not in her memory; the context names no case, so it stands."
+    }
+   ]
+  },
+  "eb0573584c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: less, since few people would be holding pesos to lose by it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Hyperinflation.html",
+     "note": "The government 'gains at the expense of those who hold money while its value is declining'; people hold less of it 'to avoid the inflation tax'."
+    },
+    {
+     "claim": "Prices nearly doubled in 2022",
+     "result": "ok",
+     "source": "https://www.batimes.com.ar/news/economy/argentina-ended-2022-with-948-inflation-highest-rate-in-32-years.phtml",
+     "note": "94.8 percent."
+    },
+    {
+     "claim": "Spent more than it took in; in 2022 the central bank made new pesos to cover part of the gap",
+     "result": "ok",
+     "source": "https://www.imf.org/-/media/files/publications/cr/2022/english/1argea2022002.pdf.md",
+     "note": "IMF, June 2022: central bank financing of the deficit was 122 billion pesos by the end of March, under a cap of 765 billion for the year, with a deficit beside it."
+    },
+    {
+     "claim": "No more than $200 a month in dollars, to protect the bank's own dollars",
+     "result": "ok",
+     "source": "https://www.bcra.gob.ar/en/news/adjustments-to-safeguard-foreign-exchange-stability/",
+     "note": "Set in October 2019 and still in force in 2022 (Buenos Aires Times, July 2022; Reuters, May 2022)."
+    },
+    {
+     "claim": "May 2022: banks told not to offer bitcoins, as risky",
+     "result": "ok",
+     "source": "https://www.theblock.co/linked/145399/argentinas-central-bank-blocks-financial-institutions-from-offering-crypto",
+     "note": "May 5, 2022: it 'seeks to mitigate the risks associated with operations with these assets'."
+    },
+    {
+     "claim": "Many bought bitcoins from other firms; 'because I lose less'",
+     "result": "ok",
+     "source": "https://www.ibtimes.com/bitcoin-lures-inflation-weary-argentines-despite-crypto-crash-3525680",
+     "note": "Reuters, May 2022. Victor Levrero put savings into dollar-tied coins and bitcoin: 'Basically, it's because I lose less.' The remark covers both; the context says he 'bought some', which is true."
+    },
+    {
+     "claim": "Wrong: as much as ever; pesos sent abroad; pesos scarce",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Hyperinflation.html",
+     "note": "All false: notes can be made without end but buy only what holders lose; the sellers spend the pesos at home; faster spending makes pesos worth less, not more."
+    },
+    {
+     "claim": "Context: bitcoin lost nearly two-thirds of its dollar price in 2022",
+     "result": "ok",
+     "source": "https://statmuse.com/money/ask/bitcoin-price-in-year-2022",
+     "note": "$46,312 to $16,547.50, down 64.3 percent."
+    }
+   ]
+  },
+  "d60bab3c81": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a government can keep its people from using another money",
+     "result": "ok",
+     "source": "https://fee.org/resources/denationalization-of-money/",
+     "note": "Hayek: one money in a territory 'is usually true only because governments have prevented the use of other kinds'; a private bank faces 'the threat of the speedy loss of their whole business if they failed to meet expectations'."
+    },
+    {
+     "claim": "Told an interviewer in MAY 1984",
+     "result": "uncertain",
+     "source": "https://www.libertarianism.org/videos/interview-f-hayek",
+     "note": "The month is not sourced. The Cato Institute printed the interview in its Policy Report for May/June 1984 and says there that Hayek was 'recently interviewed' at the University of Freiburg, so the talk came before the issue. 'May 1' comes from a blog that seems to have taken the date of printing. Fix: 'told an interviewer in 1984'."
+    },
+    {
+     "claim": "Quotations: 'before we take the thing out of the hands of government', 'by some sly roundabout way'",
+     "result": "ok",
+     "source": "https://thedailyeconomy.org/article/hayek-and-bitcoin/",
+     "note": "Both match, and the ICAEW and Bitcoin.com give the same words. He says it cannot be taken 'violently'."
+    },
+    {
+     "claim": "Context quotation: 'something that they can't stop'",
+     "result": "ok",
+     "source": "https://thedailyeconomy.org/article/hayek-and-bitcoin/",
+     "note": "So printed there; Bitcoin.com prints 'something they can't stop'. A transcriber's difference, no change needed."
+    },
+    {
+     "claim": "His plan: banks issue moneys under their own names, people choose, no gold required",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Denationalization_of_Money",
+     "note": "Published 1976, enlarged 1978. The FEE text (section VIII) says that competition would bind more than any duty to redeem in gold."
+    },
+    {
+     "claim": "Wrong: makes money for almost nothing; no gold; trusted above any bank",
+     "result": "ok",
+     "source": "https://fee.org/resources/denationalization-of-money/",
+     "note": "The first two hold for the private bank as well, so they cannot be the difference; Hayek nowhere rests it on trust."
+    },
+    {
+     "claim": "Context: died in 1992, more than sixteen years before Bitcoin began",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Friedrich_Hayek",
+     "note": "March 23, 1992 to January 2009. Born in Vienna, 1899."
+    },
+    {
+     "claim": "Context: his banks would change the amount to keep prices steady; Bitcoin's schedule never changes",
+     "result": "ok",
+     "source": "https://thedailyeconomy.org/article/hayek-and-bitcoin/",
+     "note": "Hayek held that people would prefer a money of stable purchasing power."
+    }
+   ]
+  },
+  "f7eb6eaff7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: every owner relied on the good sense of those who could get the list changed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ethereum_Classic",
+     "note": "About 85 percent of the hashrate followed the changed program of July 20, 2016, though the fund's program had run as written."
+    },
+    {
+     "claim": "60 million coins sold in 2014; 12 million to the foundation and to those who had worked on it",
+     "result": "ok",
+     "source": "https://www.theblock.co/article/5383/the-ethereum-ico-where-did-all-the-tokens-go",
+     "note": "60 sold; 3 to the foundation, 6 to 85 contributors, 3 under a plan by which its workers could buy at the sale's price. 'Went to' covers the last."
+    },
+    {
+     "claim": "Quotation: 'without any possibility of downtime, censorship, fraud or third party interference'",
+     "result": "ok",
+     "source": "https://theconversation.com/without-smarter-governance-blockchains-will-fall-victim-to-more-attacks-61353",
+     "note": "Ethereum 'is billed as' this, with a link to ethereum.org."
+    },
+    {
+     "claim": "The DAO did what it was written to do; June 2016, a hole, about $50 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_DAO",
+     "note": "June 17, 2016, 3.6 million ether, about $50 million; 'unethical but valid' under the rules as coded."
+    },
+    {
+     "claim": "Buterin and other leaders put out a changed program, and it moved the coins back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_DAO",
+     "note": "The coins went to a recovery address from which their owners could draw them. A fair simplification."
+    },
+    {
+     "claim": "Wrong: the program; the courts; the fund",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_DAO",
+     "note": "The program was set aside, no court took part, and an owner outside the fund did not rely on it."
+    },
+    {
+     "claim": "Context: Ethereum Classic; 'Who is going to be the police, the judge and the jury?'",
+     "result": "ok",
+     "source": "https://bitcoinmagazine.com/culture/rejecting-today-s-hard-fork-the-ethereum-classic-project-continues-on-the-original-chain-here-s-why-1469038808",
+     "note": "Said by arvicco, coordinator of Ethereum Classic."
+    }
+   ]
+  },
+  "96745c6468": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the price was not made by people buying and selling",
+     "result": "ok",
+     "source": "https://irs.gov/compliance/criminal-investigation/co-founder-of-multibillion-dollar-cryptocurrency-pyramid-scheme-onecoin-pleads-guilty",
+     "note": "'the value of the cryptocurrency was simply set by OneCoin itself'."
+    },
+    {
+     "claim": "Bulgarian; OneCoin from 2014; to take the place of Bitcoin; more than three million people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/OneCoin",
+     "note": "Born in Ruse, Bulgaria (later a German citizen); the 'Bitcoin killer'. The Justice Department says 'over three million people'."
+    },
+    {
+     "claim": "Price from half a euro to nearly 30 and never down",
+     "result": "ok",
+     "source": "https://irs.gov/compliance/criminal-investigation/co-founder-of-multibillion-dollar-cryptocurrency-pyramid-scheme-onecoin-pleads-guilty",
+     "note": "'€0.50 to approximately €29.95 per coin'; it 'never decreased in value', which covers October 2016."
+    },
+    {
+     "claim": "Could sell only in the company's own market, with a daily limit",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/OneCoin",
+     "note": "It 'had daily selling limits based on which package the seller had invested in'; the only way to change the coins for other money."
+    },
+    {
+     "claim": "October 1, 2016: every member's coins doubled at one stroke",
+     "result": "ok",
+     "source": "https://cointelegraph.com/news/keep-money-in-the-game-onecoin-moves-on-to-new-fantasy-blockchain",
+     "note": "A witness: it 'had mysteriously doubled the coin of every member'; the company's press release of that day says the same."
+    },
+    {
+     "claim": "Wrong: twice as rich; twice as many sold; a smaller share each",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/OneCoin",
+     "note": "They could not sell at the shown price; no open buying made it; doubling everyone's coins leaves each share as it was."
+    },
+    {
+     "claim": "Context: more than $4 billion taken in; flew from Sofia to Athens in October 2017",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/OneCoin",
+     "note": "$4 billion between late 2014 and late 2016; October 25, 2017."
+    }
+   ]
+  },
+  "f2c143228e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: each new Luna cut the price of all, so the next man was given more",
+     "result": "ok",
+     "source": "https://decrypt.co/100402/how-terras-ust-and-luna-imploded-crypto-crash?amp=1",
+     "note": "Minting more Luna diluted its price, so each later swap needed more."
+    },
+    {
+     "claim": "No dollars were kept behind it; what stood behind it was a promise",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Terra_(blockchain)",
+     "note": "True of the design (Grokipedia: 'no collateral beyond Luna'), but it leaves out that a foundation tied to its makers held 80,394 bitcoins, worth about $2.4 billion, on May 7, 2022 to defend the price, and spent nearly all of them that week. A reader of a unit on Bitcoin may well know it. Fix: 'No dollars were kept behind it, though its makers had set aside some bitcoins, far too few to pay everyone. What was meant to hold its price was a promise that ...'."
+    },
+    {
+     "claim": "About 18 billion TerraUSD; a Luna at about $80 early in May 2022",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Terra_(blockchain)",
+     "note": "Both as stated."
+    },
+    {
+     "claim": "343 million Lunas on May 8; about 6.5 trillion five days later when the program was halted",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Terra_(blockchain)",
+     "note": "Decrypt: 343 million on May 8, 32.3 billion on May 12. About 6.5 trillion at the halt of May 13 (a shorter halt came on May 12)."
+    },
+    {
+     "claim": "Wrong: raised the price; each man brought more; split into parts",
+     "result": "ok",
+     "source": "https://decrypt.co/100402/how-terras-ust-and-luna-imploded-crypto-crash?amp=1",
+     "note": "The price fell to a fraction of a cent, and the new Lunas were minted, not cut from old ones. 18 billion TerraUSD at $80 would have needed only 225 million Lunas."
+    },
+    {
+     "claim": "Context: TerraUSD fell to about 13 cents; about $45 billion gone within a week",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Terra_(blockchain)",
+     "note": "$45 billion: as stated. Decrypt gives 13 cents, Wikipedia about 10, others 5 to 22. 'To less than 15 cents' would hold in more sources; not an error."
+    }
+   ]
+  },
+  "ee268e5517": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the lunches cost her customers less and pay for less of her rent",
+     "result": "ok",
+     "source": "https://statmuse.com/money/ask/bitcoin-price-in-year-2022",
+     "note": "Worked in Python: $4 at $46,312 is worth $1.43 at $16,547.50, to those who pay it and to her."
+    },
+    {
+     "claim": "Dollars since 2001; Bukele's law in force in September 2021",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bitcoin_in_El_Salvador",
+     "note": "January 1, 2001; passed June 9, in force September 7, 2021. The law was changed in 2025; the stem keeps to 2021 and 2022 and does not say that it still stands."
+    },
+    {
+     "claim": "Shops could put prices in either money",
+     "result": "ok",
+     "source": "https://freopp.org/whitepapers/el-salvadors-bitcoin-law-full-english-text/",
+     "note": "Article 3: 'Prices may be expressed in bitcoin.'"
+    },
+    {
+     "claim": "About $46,000 on January 1, 2022 and $16,500 at the year's end",
+     "result": "ok",
+     "source": "https://statmuse.com/money/ask/bitcoin-price-in-year-2022",
+     "note": "$46,312 and $16,547.50."
+    },
+    {
+     "claim": "Wrong: the three other pairs",
+     "result": "ok",
+     "source": "https://statmuse.com/money/ask/bitcoin-price-in-year-2022",
+     "note": "Customers buy the coins with dollars, so the fall helps them and hurts her by the same amount."
+    },
+    {
+     "claim": "Context: 1,800 households early in 2022; about one in five went on after the $30; most firms changed bitcoins into dollars",
+     "result": "ok",
+     "source": "https://bfi.uchicago.edu/insight/research-summary/are-cryptocurrencies-currencies-bitcoin-as-legal-tender-in-el-salvador/",
+     "note": "Survey of February 2022. 'only 20% continued to use the app after spending their $30 sign-up bonus'; '88% of those businesses that report sales in bitcoin' change them into dollars."
+    }
+   ]
+  },
+  "9e85db8c7b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the set pace made the swings larger, both ways",
+     "result": "ok",
+     "source": "https://thedailyeconomy.org/article/hayek-and-bitcoin/",
+     "note": "After Lawrence White: with gold, a higher worth brings more gold out 'until purchasing power returns to trend'; Bitcoin's fixed schedule allows no such answer."
+    },
+    {
+     "claim": "About 4 coins added for every 100 in 2017 and again in 2018",
+     "result": "ok",
+     "source": "https://mempool.space/api/v1/mining/blocks/timestamp/1483228800",
+     "note": "Pages 446,032, 501,960 and 556,458 on January 1 of 2017, 2018 and 2019, opened again; worked in Python: 4.35 and 4.06 percent more coins."
+    },
+    {
+     "claim": "About $1,000 in January 2017, nearly $20,000 in December",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_bitcoin",
+     "note": "$1,139.90 on January 4; $19,783.06 on December 17."
+    },
+    {
+     "claim": "About $3,200 a year after the peak",
+     "result": "ok",
+     "source": "https://statmuse.com/money/ask/bitcoin-low-for-2018-date",
+     "note": "Lows of $3,122 to $3,191 on December 15, 2018, by different counts (search extracts)."
+    },
+    {
+     "claim": "Wrong: smaller; no effect; only the rise",
+     "result": "ok",
+     "source": "https://thedailyeconomy.org/article/hayek-and-bitcoin/",
+     "note": "No flood of coins was ever possible, yet the price swung; a supply that cannot shrink its pace deepens the fall as well."
+    },
+    {
+     "claim": "Context: down nearly two-thirds in 2022",
+     "result": "ok",
+     "source": "https://statmuse.com/money/ask/bitcoin-price-in-year-2022",
+     "note": "64.3 percent."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No false key and no wrong choice that is also true. Two points are uncertain: the month of Hayek's interview (question 5) and the reserve of bitcoins behind TerraUSD (question 8). Cato's and Libertarianism.org's own pages of the 1984 interview refused my fetches, so I read their search extracts and three pages that quote it."
+}
