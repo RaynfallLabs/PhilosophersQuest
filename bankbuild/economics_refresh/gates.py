@@ -165,7 +165,8 @@ def scene_problems(uid: str, qs: list[dict]) -> list[str]:
 
 
 def title_problems(title: str) -> list[str]:
-    ws = re.findall(r"[A-Za-z][\w'-]*", title or '')
+    # The "s" of "1970s" is not a word of its own.
+    ws = re.findall(r"(?<!\d)[A-Za-z][\w'-]*", title or '')
     if not ws:
         return ['no title']
     # A word that already carries a capital inside it (pH, mRNA) is written
