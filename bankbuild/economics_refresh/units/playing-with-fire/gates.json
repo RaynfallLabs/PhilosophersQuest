@@ -2,7 +2,7 @@
  "kind": "draft",
  "unit": [],
  "questions": {
-  "5c239cd44c": {
+  "24564d304f": {
    "fail": [],
    "warn": [],
    "info": [
@@ -10,53 +10,19 @@
    ],
    "flag": []
   },
-  "c3c2dc31f5": {
+  "ec94401db2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(159>85)"
+    "voice: too_long(156>85)"
    ],
    "flag": []
   },
-  "03351128c0": {
+  "7995b3874f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(164>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): pric"
-   ]
-  },
-  "efce7b9ad0": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(163>85)"
-   ],
-   "flag": []
-  },
-  "1d9f8e2373": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(165>85)"
-   ],
-   "flag": []
-  },
-  "0943bcab24": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(157>85)"
-   ],
-   "flag": []
-  },
-  "035982e85f": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(145>85)"
+    "voice: too_long(167>85)"
    ],
    "flag": []
   },
@@ -68,25 +34,54 @@
    ],
    "flag": []
   },
-  "6c1b9b04ed": {
+  "af42791595": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(171>85)"
+    "voice: too_long(165>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): littl"
-   ]
+   "flag": []
   },
-  "4aff4cc166": {
+  "f8a8bf6690": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(158>85)"
+   ],
+   "flag": []
+  },
+  "7f610ea380": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(159>85)",
+    "voice: closer_long(22)"
+   ],
+   "flag": []
+  },
+  "705ea1c8d8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(139>85)"
+   ],
+   "flag": []
+  },
+  "4267a70a32": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(170>85)"
+   ],
+   "flag": []
+  },
+  "1377a714a8": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(125>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): pric"
-   ]
+   "flag": []
   }
  },
  "n_fail": 0
