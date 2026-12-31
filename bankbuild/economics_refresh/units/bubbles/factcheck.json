@@ -1,0 +1,518 @@
+{
+ "unit": "bubbles",
+ "questions": {
+  "41ee834729": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: most of the money lost had never been paid (no money was due until the bulbs were handed over in May or June; losses in February were 'only notional')",
+     "result": "ok",
+     "source": "https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413",
+     "note": ""
+    },
+    {
+     "claim": "Traders met in the back rooms of taverns in Haarlem in the winter of 1636 to 1637, with the bulbs in the ground",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tulip_mania",
+     "note": ""
+    },
+    {
+     "claim": "One rare bulb could cost as much as a fine house (about 5,000 guilders, 'a well-appointed house')",
+     "result": "ok",
+     "source": "https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413",
+     "note": ""
+    },
+    {
+     "claim": "The courts treated such a deal as a bet, and would not make anyone keep it",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Tulip_mania",
+     "note": "The second half holds: most deals were never honored, the high court of Holland declined to rule and sent the matter back to the towns, and no court is known to have upheld a tulip deal (also https://maseconomics.com/tulip-mania-what-really-happened-1637/). But 'treated as a bet' is the reason that MACKAY gives (judges held them gambling debts), the very book whose tale this stem corrects; Goldgar writes only that the court told people to settle it among themselves. Grokipedia repeats the gambling reason without a firm source. Fix: cut the reason: 'No court would make anyone keep such a deal.' The question works the same."
+    },
+    {
+     "claim": "Prices broke in February 1637 when buyers stopped coming, and fell to a small part (Grokipedia: down 90 percent or more in weeks)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tulip_mania",
+     "note": ""
+    },
+    {
+     "claim": "Goldgar found no one who could be shown to have gone bankrupt over tulips",
+     "result": "ok",
+     "source": "https://www.history.com/articles/tulip-mania-financial-crash-holland",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: sellers had not been paid, so had not gained it; buyers never got the bulbs; no court ordered money given back (nearly none had been paid)",
+     "result": "ok",
+     "source": "https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413",
+     "note": ""
+    },
+    {
+     "claim": "Context: many buyers refused to pay; the legend came from satirical songs and pamphlets that later writers copied",
+     "result": "ok",
+     "source": "https://reviews.history.ac.uk/review/666",
+     "note": ""
+    }
+   ]
+  },
+  "e292729c34": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: each livre bought less (prices up more than 50 percent in the major cities, and wages lagged far behind)",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/people/history/french-history-biographies/john-law",
+     "note": ""
+    },
+    {
+     "claim": "Law, a Scot, killed Edward Wilson in a duel (1694)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Law_(economist)",
+     "note": ""
+    },
+    {
+     "claim": "Law ran both the royal bank and the company, which absorbed the bank in February 1720; the bank lent on shares ('stock loans')",
+     "result": "ok",
+     "source": "https://www.winton.com/news/the-mississippi-bubble",
+     "note": ""
+    },
+    {
+     "claim": "A share rose from 500 livres (January 1719) to 10,000 (December 1719) and sold for 2,000 by September 1720",
+     "result": "ok",
+     "source": "https://www.mshistorynow.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720",
+     "note": ""
+    },
+    {
+     "claim": "Law pegged the share at 9,000 livres, paid in the bank's notes, from March 1720",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Law_(economist)",
+     "note": ""
+    },
+    {
+     "claim": "The bank more than doubled its notes in about five weeks: up 1,470 million livres, about 125 percent, from March 26 to May 1 (36 days)",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/people/history/french-history-biographies/john-law",
+     "note": "Hamilton counts the SUM of the notes in livres, not the number of pieces of paper. 'the amount of its notes' would be exact."
+    },
+    {
+     "claim": "France had no more bread or cloth than before",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/John_Law_(economist)",
+     "note": "A condition put in to shut out another cause, and no source gives it. 'Than before' has no date, and the common account says that French industry grew by 60 percent in two years under Law (Wikipedia; its own source is not clear). Fix with a line that needs no source: 'The new notes did not bake one more loaf or weave one more yard of cloth.'"
+    },
+    {
+     "claim": "Wrong choices: notes were money for everything, not only shares; the shares were sold, not pledged, so nothing was owed; the price fell from 10,000 and was 2,000 by September",
+     "result": "ok",
+     "source": "https://www.mshistorynow.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720",
+     "note": ""
+    },
+    {
+     "claim": "Context: Law had fled from France before the end of 1720 (December)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_Law_(economist)",
+     "note": ""
+    }
+   ]
+  },
+  "3e78c7d5f4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the bank believed the shares overvalued and bought them to sell again ('ride the bubble'), so fewer new buyers would hurt it most",
+     "result": "ok",
+     "source": "https://www.jvoth.com/papers/riding-the-south-sea-bubble.html",
+     "note": ""
+    },
+    {
+     "claim": "The bank lent on South Sea shares before the boom",
+     "result": "ok",
+     "source": "https://people.bu.edu/chamley/565-24/VothTemin-co.pdf",
+     "note": ""
+    },
+    {
+     "claim": "From April on it would lend nothing on such shares",
+     "result": "uncertain",
+     "source": "https://econ-papers.upf.edu/papers/861.pdf",
+     "note": "Temin and Voth: no lending at all against South Sea stock 'between April and September 1720'. In October the bank lent on it again, near the market price. As written, 'From April on' has no end. Fix: 'From April to September it lent nothing on such shares.'"
+    },
+    {
+     "claim": "The price: about 140 pounds in January, about 800 in early June (Wikipedia: 128 in January, about 550 at the end of May, up to 890 in early June)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Sea_Company",
+     "note": ""
+    },
+    {
+     "claim": "It bought shares for itself in 1720 (February, March and May) and held many over the summer (14 percent of its assets on June 24; the transfer books were shut June 22 to August 22)",
+     "result": "ok",
+     "source": "https://people.bu.edu/chamley/565-24/VothTemin-co.pdf",
+     "note": ""
+    },
+    {
+     "claim": "The company had the right to trade with Spain's lands in America, but the trade earned little (war with Spain had stopped it in 1718)",
+     "result": "ok",
+     "source": "https://www.ebsco.com/research-starters/history/collapse-south-sea-bubble",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: news of the trade meant little to a bank that already thought the price too high; a doubled price would have helped a seller",
+     "result": "ok",
+     "source": "https://econ-papers.upf.edu/papers/861.pdf",
+     "note": ""
+    },
+    {
+     "claim": "Context: it sold a great many shares early in September (September 1 and 12), ahead of the worst of the fall, and made a large profit (19,355 or over 28,000 pounds, by two counts)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/South_Sea_Company",
+     "note": ""
+    }
+   ]
+  },
+  "39123860c9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: how long others would go on paying more (Lord Radnor's tale: he was asked about 'the continuance of the rising' of the stock)",
+     "result": "ok",
+     "source": "https://wist.info/?p=45097",
+     "note": ""
+    },
+    {
+     "claim": "The words 'that he could not calculate the madness of the people' (Spence's Anecdotes, printed 1820); 'The story goes' is right",
+     "result": "ok",
+     "source": "https://wist.info/?p=45097",
+     "note": ""
+    },
+    {
+     "claim": "Newton had worked out the paths of the planets",
+     "result": "error",
+     "source": "https://earthobservatory.nasa.gov/Features/OrbitsHistory/page2.php",
+     "note": "Kepler worked out the paths (ellipses, 1609). Newton showed WHY the planets keep to them: gravity. Children are often taught this wrong. Fix: 'Isaac Newton, who had shown what holds the planets in their paths, ...'"
+    },
+    {
+     "claim": "What it took in was known: a set sum from the government every year, and little from trade",
+     "result": "error",
+     "source": "https://history144.com/articles/south-sea-bubble-1708-1720",
+     "note": "Not all that it took in. In 1720 the company also took in millions by selling new shares (2,250,000 pounds of stock at 300 on April 14, about 1,500,000 at 400 late in April, 5,000,000 at 1,000 in June), and nobody knew how much more it would sell. Fix: speak of what it EARNED: 'What it earned was known: the government paid it interest on the debt that it had taken over, and its trade earned little.' This still shuts out the choice on what a share was really worth."
+    },
+    {
+     "claim": "The price more than doubled in the first months of 1720 (128 in January, 330 in March)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Sea_Company",
+     "note": ""
+    },
+    {
+     "claim": "Newton sold most of his shares in April and May and bought again in mid-June at about double his selling price, with nearly all that he had",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-issue-124-winter-2018/0695841001519735985/p23",
+     "note": ""
+    },
+    {
+     "claim": "He lost more than he had gained (a gain of about 20,000 pounds; worth just over 30,000 before the bubble and about 20,000 in mid-1721)",
+     "result": "ok",
+     "source": "https://physicstoday.aip.org/features/isaac-newton-and-the-perils-of-the-financial-south-sea",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the tale is about the rise going on, not the worth of a share, other men's gains or next year's trade",
+     "result": "ok",
+     "source": "https://wist.info/?p=45097",
+     "note": ""
+    },
+    {
+     "claim": "Context: Newton to Fatio, September 14, 1724: 'I lost very much by the South Sea company'; he was still worth about 30,000 pounds at his death",
+     "result": "ok",
+     "source": "https://physicstoday.aip.org/features/isaac-newton-and-the-perils-of-the-financial-south-sea",
+     "note": ""
+    }
+   ]
+  },
+  "d48ceb5620": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the loss fell on whoever held the shares when the price fell",
+     "result": "ok",
+     "source": "https://physicstoday.aip.org/features/isaac-newton-and-the-perils-of-the-financial-south-sea",
+     "note": ""
+    },
+    {
+     "claim": "Guy, a London bookseller, sold from April to June 1720 at about 420 pounds on average, more than four times what he had paid",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-issue-124-winter-2018/0695841001519735985/p23",
+     "note": ""
+    },
+    {
+     "claim": "The price reached about 1,000 pounds in the summer and about 150 at the end of September",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/South_Sea_Company",
+     "note": ""
+    },
+    {
+     "claim": "The company's trade had earned little and was no part of the sales",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Sea_Company",
+     "note": ""
+    },
+    {
+     "claim": "Guy built the hospital for 'incurables' sent away from St Thomas' Hospital, and it stands today",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Guy's_Hospital",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: his own buyers had sold on (the stem's 'Suppose'); the company paid none of it; no new wealth was made by the rise",
+     "result": "ok",
+     "source": "https://fhmagazine.org/financial-history-issue-124-winter-2018/0695841001519735985/p23",
+     "note": ""
+    },
+    {
+     "claim": "Context: The company was hardly richer in June than in January",
+     "result": "error",
+     "source": "https://history144.com/articles/south-sea-bubble-1708-1720",
+     "note": "False. Between April and June 1720 the company took in cash by selling new shares: 60 pounds down on each of 22,500 shares (about 1.35 million pounds), a tenth down on 15,000 shares at 400 (about 0.6 million), and in mid-June a tenth down on 50,000 shares at 1,000 (about 5 million). What had not grown was what its trade EARNED. Fix: 'The company's trade earned next to nothing, so one owner's gain had to come from another buyer's money.'"
+    },
+    {
+     "claim": "Context: Guy lent most of the money to the government (179,566 pounds of 4 percent annuities and 8,000 of 5 percent) and began the hospital in 1721",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Guy",
+     "note": ""
+    }
+   ]
+  },
+  "9fe14b965b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Mackay says that nobody blamed 'the credulity and avarice of the people' and 'the degrading lust of gain'",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-ch-2-the-south-sea-bubble/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'The buyers' trust in what the company told them'",
+     "result": "error",
+     "source": "https://www.econlib.org/book-chapters/chapter-ch-2-the-south-sea-bubble/",
+     "note": "This is right too. The list that Mackay says was 'never mentioned' begins with the people's CREDULITY, and the question's own context explains that word as 'their readiness to believe'. Trusting the company's tales is just that. Fix: put in its place a thing that the country did blame, such as 'The directors' lies about the company's trade'."
+    },
+    {
+     "claim": "In the autumn the price crashed, and thousands were ruined",
+     "result": "error",
+     "source": "https://discovery.ucl.ac.uk/id/eprint/12397/1/12397.pdf",
+     "note": "A legend told as fact. Julian Hoppit ('The Myths of the South Sea Bubble', 2002) found that bankruptcies rose, but that the rise was 'hardly a meteoric one', and a 2021 article (https://eprints.soton.ac.uk/452245/1/0013838X.2021.pdf) says that he showed the country was not ruined; 'thousands of families' reduced to beggary was a letter writer's forecast that Mackay copied. (Question 1 of this unit corrects the same kind of tale.) Fix: 'In the autumn the price crashed, and many people lost great sums.' The word 'ruined' then stands only inside Mackay's quotation."
+    },
+    {
+     "claim": "Wrong choices 'ignorance of how a company works' (not in Mackay's list) and 'the ministers' hunger' (loudly blamed: Parliament tried them)",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-ch-2-the-south-sea-bubble/",
+     "note": ""
+    },
+    {
+     "claim": "The company spread extravagant rumors of its trade and gave shares to ministers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Sea_Company",
+     "note": ""
+    },
+    {
+     "claim": "People of every class bought, and nobody made them",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-ch-2-the-south-sea-bubble/",
+     "note": ""
+    },
+    {
+     "claim": "Parliament took on average 82 percent of the directors' wealth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/South_Sea_Company",
+     "note": ""
+    },
+    {
+     "claim": "Lord Molesworth would have them tied in sacks and thrown into the Thames",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-ch-2-the-south-sea-bubble/",
+     "note": ""
+    },
+    {
+     "claim": "Quotations: 'a simple, honest, hard-working people', 'ruined by a gang of robbers', 'never mentioned', 'the credulity and avarice of the people' (Mackay, 1841)",
+     "result": "ok",
+     "source": "https://www.econlib.org/book-chapters/chapter-ch-2-the-south-sea-bubble/",
+     "note": ""
+    }
+   ]
+  },
+  "8ff9952da9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the calls pushed the price down, as holders 'were forced to liquidate stock to meet the calls'",
+     "result": "ok",
+     "source": "https://www.winton.com/news/railway-mania",
+     "note": ""
+    },
+    {
+     "claim": "Campbell: calls for further payment put downward pressure on prices",
+     "result": "ok",
+     "source": "https://resolve.cambridge.org/core/journals/financial-history-review/article/deriving-the-railway-mania/2EA377886FE48B4BF2DD620D4F845991",
+     "note": ""
+    },
+    {
+     "claim": "Shares could be had for a deposit of about a tenth, with the rest owed in calls",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Railway_Mania",
+     "note": ""
+    },
+    {
+     "claim": "Parliament let hundreds go ahead (263 Acts in 1846 alone); 6,220 miles from the Acts of 1844 to 1846 were built, so many were real lines",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Railway_Mania",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the price did not rise or stand still in 1847; some schemes were frauds, but it was the need for cash, not the finding of a fraud, that the calls brought",
+     "result": "ok",
+     "source": "https://www.winton.com/news/railway-mania",
+     "note": ""
+    },
+    {
+     "claim": "Context: the share index fell from 167.9 in the summer of 1845 to 60.5 at the end of 1849, or 64 percent",
+     "result": "ok",
+     "source": "https://www-users.cse.umn.edu/%7Eodlyzko/doc/mania06.pdf",
+     "note": ""
+    },
+    {
+     "claim": "Context: thousands of miles of new track (5,996 miles were open at the end of 1849, against about 2,000 at the end of the 1830s)",
+     "result": "ok",
+     "source": "https://archive.spectator.co.uk/article/3rd-august-1850/16/the-report-of-her-majestys-commissioners-of-railwa",
+     "note": ""
+    }
+   ]
+  },
+  "5dfa431fad": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Charlotte calls the line a very good one, yet cannot think that even the very best lines will keep their present premiums",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/1827/pg1827-images.html",
+     "note": ""
+    },
+    {
+     "claim": "An aunt left each about 300 pounds, and Emily managed the money and put it in George Hudson's railways",
+     "result": "ok",
+     "source": "https://www.annebronte.org/2020/09/27/2164/",
+     "note": ""
+    },
+    {
+     "claim": "The railway was the York and North Midland, which ran from York; shares first cost 50 pounds, rose to 120 and were down to 20 in 1849",
+     "result": "ok",
+     "source": "https://www.annebronte.org/2020/09/27/2164/",
+     "note": ""
+    },
+    {
+     "claim": "January 30, 1846: 'most anxious for us to sell our shares ere it be too late'; the small capital 'undiminished'; the sisters not persuaded, and Emily left to manage",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/1827/pg1827-images.html",
+     "note": ""
+    },
+    {
+     "claim": "The railway panic of late 1845",
+     "result": "ok",
+     "source": "https://data.fitzmuseum.cam.ac.uk/id/object/110009971",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: each ties the worth of the line to the price of its shares, which her letter denies",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/1827/pg1827-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: trains still run on much of it (York to Burton Salmon, York to Scarborough, and others)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/York_and_North_Midland_Railway",
+     "note": ""
+    }
+   ]
+  },
+  "329e846739": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the shares of companies that dropped '.com' jumped ('It was as if the dotcom name was toxic', Rau)",
+     "result": "ok",
+     "source": "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605",
+     "note": ""
+    },
+    {
+     "claim": "Zap Power Systems became ZAPWORLD.COM in May 1999 and ZAP again in June 2001; a California maker of electric bicycles",
+     "result": "ok",
+     "source": "https://sec.gov/Archives/edgar/data/1024628/000107261302000646/form10ksb_11160.txt",
+     "note": ""
+    },
+    {
+     "claim": "Companies that added '.com' gained about 74 percent in the 10 days around the news, whatever their part in the internet",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2371-2388.html",
+     "note": ""
+    },
+    {
+     "claim": "The business was the same before and after ('it was the same company it was before')",
+     "result": "ok",
+     "source": "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: earnings did not change; the price neither stood still nor sank",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:eee:corfin:v:11:y:2005:i:1-2:p:319-335",
+     "note": ""
+    },
+    {
+     "claim": "Context: 48 companies, up 10 percent on the day and 29 percent within a month",
+     "result": "ok",
+     "source": "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605",
+     "note": ""
+    }
+   ]
+  },
+  "b6f272cecf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with most owners meaning to sell and children gone, few would be left to buy ('driven entirely by speculators'; 'kids had lost interest')",
+     "result": "ok",
+     "source": "http://www.strategy-business.com/article/00313",
+     "note": ""
+    },
+    {
+     "claim": "Chris Robinson, a former General Hospital actor, bought about 20,000 between 1994 and 1999 to pay for his children's college",
+     "result": "ok",
+     "source": "https://thehustle.co/the-great-beanie-baby-bubble-of-99",
+     "note": ""
+    },
+    {
+     "claim": "They cost about $5; retired kinds had sold for hundreds of dollars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beanie_Babies",
+     "note": ""
+    },
+    {
+     "claim": "In 1999 the maker said that every kind would be retired on December 31",
+     "result": "ok",
+     "source": "https://www.mentalfloss.com/fun/toys/how-playground-rumors-and-artificial-scarcity-created-beanie-baby-mania",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: retired toys became cheap, not too dear; the maker had no share in resales; some $5 toys had gained a great deal",
+     "result": "ok",
+     "source": "https://thehustle.co/the-great-beanie-baby-bubble-of-99",
+     "note": ""
+    },
+    {
+     "claim": "Context: prices fell by more than 90 percent; the family spent about $100,000 and 'never sold them'",
+     "result": "ok",
+     "source": "https://finance.yahoo.com/news/a-family-spent--100-000-on-beanie-babies-to-put-their-kids-through-college-155053345.html",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Texts that would not open here: the full papers of Temin and Voth, Odlyzko (railways), Hoppit and Velde are PDFs that WebFetch could not read, so those checks rest on search extracts of the papers and on their abstracts. Two questions share one slip: the company's EARNINGS were small and known, but in April to June 1720 it also took in millions from new shares (questions 4 and 5); mend both in the same words. Any card for this unit should say that Mackay's tale of ruin is too strong for 1720 as well as for the tulips, and should leave out gambling as the courts' reason in 1637."
+}
