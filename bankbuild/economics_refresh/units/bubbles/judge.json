@@ -1,0 +1,137 @@
+{
+ "unit": "bubbles",
+ "questions": {
+  "41ee834729": {
+   "verdict": "ok",
+   "blind_pick": "Most of the money lost had never been paid. Right. Reason: a promise for next summer, broken in February, costs nobody his savings. It corrects the legend and is worth knowing.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two choices fall to the stem: 'still had their bulbs' to 'nobody could hand one over', and 'the courts made the sellers give the money back' to 'treated such a deal as a bet'.",
+     "fix": "Change the courts choice to a mistake that nothing in the stem spends: 'The price had climbed back before the bulbs were dug up'. Check first that prices did not recover by June."
+    }
+   ]
+  },
+  "e292729c34": {
+   "verdict": "revise",
+   "blind_pick": "Each livre bought less. Right. Reason: twice the notes and no more bread. That is 6th and 7th grade work, and the stem prints both halves of it.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "THE CORE says that new money or easy borrowing FEEDS a bubble, and no question keys it. Here the stem tells it in passing and the key is that more notes buy less, which T3 `when-money-loses-its-worth` asks already. In the railway question easy borrowing is keyed only as it turns.",
+     "fix": "Key the feeding, with Law named as the maker of the money. New stem: 'John Law, a Scot who had once killed a man in a duel, ran both the royal bank of France and the country's great trading company. The bank's notes were the country's money, and he had charge of printing them. In 1719 his bank printed a great many and lent them to people who wanted shares, which are pieces of the company. A buyer could pay for his share with the notes that he had borrowed. In about a year the price of a share climbed from 500 livres, as French money was called, to 10,000, and people came from all over France to buy. Suppose that the bank had printed no new notes that year, and that people had wanted the shares just as much. What would most likely have become of the price?' KEY: 'It would have climbed far less, with so little money to pay for shares'. WRONG: 'It would have climbed as far, since people wanted shares as much'; 'It would have climbed as far, since the company was just the same'; 'It would have climbed further, since each note was worth more'. (955 characters with the choices.) The 9,000 livres, the prices and the flight from France go to the context. Source 'people came from all over France' (Mackay has it) or cut it."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Three choices are dead by a clause: 'only on more shares' by 'the country's money', '10,000 if they had waited' by 'By September... only 2,000', 'pay the notes back' by 'brought in a share'. The key is the last one standing.",
+     "fix": "Settled by the rewrite above."
+    }
+   ]
+  },
+  "3e78c7d5f4": {
+   "verdict": "ok",
+   "blind_pick": "Fewer new people were coming to buy. Right. Reason: a man who buys what he thinks too costly needs a buyer after him. The news about ships is a fine trap. The strongest question of the unit.",
+   "issues": []
+  },
+  "39123860c9": {
+   "verdict": "ok",
+   "blind_pick": "How long others would go on paying more. Right. Reason: 'the madness of the people' is about the people, not the company. 'What a share was really worth' is the real first guess, and the stem shuts it out fairly.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Why others had made more money than he had' is weak: he had made a large gain, and nobody asked him that.",
+     "fix": "'Whether the government would go on paying the company', which a reader who thinks that a price follows earnings would take."
+    }
+   ]
+  },
+  "d48ceb5620": {
+   "verdict": "ok",
+   "blind_pick": "Whoever held the shares when the price fell. Right. Reason: each seller hands the high price on. The July sale makes the first guess (Guy's own buyers) wrong in a way that teaches.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says that 'the company was hardly richer in June than in January'. No fact in facts.md says so.",
+     "fix": "Have the fact-checker look, or say 'The company's trade had earned little, so one owner's gain had to come from another.'"
+    }
+   ]
+  },
+  "9fe14b965b": {
+   "verdict": "revise",
+   "blind_pick": "The buyers' own hunger to get rich. Right, but I hung for a moment on their trust in the company, and the context shows why.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'The buyers' trust in what the company told them' is ALSO what Mackay said was never mentioned. His words, quoted in this question's own context, are 'nobody blamed the credulity and avarice of the people', and the context explains credulity as 'their readiness to believe'. A player who picks trust is marked wrong and then shown that he was right. 'Ignorance of how a company works' leans the same way.",
+     "fix": "Take both out and close the gap that the scene reader found (the stem never says what the buyers had in mind). New stem: 'The South Sea Company of London told tall tales of its trade in 1720, and it gave shares to the king's ministers to win their help. People of every rank, rich and poor, ran to buy shares, which are pieces of the company, and hoped to sell them soon for more. Nobody made them do it. In the autumn the price crashed, and thousands were ruined. Parliament took most of what the company's directors owned, and one lord said that they should be tied up in sacks and thrown into the Thames. Charles Mackay told the story in a book of 1841. The directors had done wrong, he thought. But the country had talked as if \"a simple, honest, hard-working people\" had been \"ruined by a gang of robbers\", and one cause of the ruin was \"never mentioned\". What was it?' KEY: 'The buyers' own hunger to get rich in a hurry'. WRONG: 'The buyers' poverty, which had left them no other hope'; 'The directors' false tales about the company's trade'; 'The ministers' hunger for the company's gifts'. (947 characters with the choices.) Poverty falls to 'of every rank, rich and poor'; the other two are the robbers whom everyone did talk of. 'Hoped to sell them soon for more' needs its line in Mackay."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is still open: nothing in the stem shows greed rather than ignorance.",
+     "fix": "Settled by 'hoped to sell them soon for more' above."
+    }
+   ]
+  },
+  "8ff9952da9": {
+   "verdict": "ok",
+   "blind_pick": "Down, as owners sold shares to pay the calls. Right. Reason: a small payment down is a debt, and a debt that is called makes people sell. Two choices say 'down', so the reason must be known.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem goes from 1845 to 1847 and does not say that the shares had already dropped from their top late in 1845 (this unit's Brontë question does). The context's 'fell further' then puzzles.",
+     "fix": "'Prices slipped from their top late in 1845. By 1847 the digging had begun all over the country...'"
+    }
+   ]
+  },
+  "5dfa431fad": {
+   "verdict": "revise",
+   "blind_pick": "A railway can be good and its shares still cost too much. Right, by reading: the stem quotes 'a very good line' and then 'most anxious for us to sell'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key only joins the two quotations that stand side by side in the stem, and each wrong choice contradicts one of them. It tests reading. The idea (a fall in the shares does not show that the thing is bad) is handed over by the first quotation. It also stands close to Cisco in T4 `stocks-and-bonds`.",
+     "fix": "Keep back 'a very good line' and make the reader part the railway from its price, two and two. New stem: 'Charlotte, Emily and Anne Brontë were sisters in an English village, and none of them was a famous writer yet. An aunt had left each of them about 300 pounds, and Emily had put their money into shares, or small pieces, of a railway that ran out of York. Its trains were running, and it paid its owners well. The shares had first cost 50 pounds each, and at one time they sold for 120, as people all over Britain rushed to own railways. Late in 1845 the shares of many railways fell in a panic. The sisters had lost nothing yet. In January 1846 Charlotte wrote to a friend that she had been \"most anxious for us to sell our shares ere it be too late.\" Emily would not sell. What did Charlotte think of their railway?' KEY: 'It was a good line, but the price of its shares could not last'. WRONG: 'It was a poor line, and the price of its shares could not last'; 'It was a good line, and its shares would soon climb again'; 'It was a poor line, but its shares would soon climb again'. (953 characters with the choices.) 'It paid its owners well' and the running trains need a source (the York and North Midland's dividends of 1845); without one, use only what F38's page gives. The context then opens with her words: 'It was \"a very good line\", she wrote'."
+    }
+   ]
+  },
+  "329e846739": {
+   "verdict": "revise",
+   "blind_pick": "It jumped, as '.com' was now a name to run from. Right, but as a guess: 'it stayed where it was' fits the stem as well, and I chose the jump only because a quiz would.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The key is the finding of a study that nobody could reason to. The stem stresses that nothing but the name had changed, and a crash might well have taught buyers to look past it, so 'it stayed where it was' is as good an answer from the stem. The spec says: tell the fact and ask what it shows.",
+     "fix": "New stem: 'A California company that made electric bicycles changed its name from Zap Power Systems to Zapworld.com in 1999, when people were paying very high prices for shares, or pieces, of internet companies. Dozens of other companies put \".com\" in their names. A study found that the price of their shares jumped by about three-quarters in ten days, even where a company did hardly any business on the internet. In 2000 the prices of internet shares crashed. In 2001 the bicycle company became plain Zap, and dozens of others took \".com\" out of their names too. What they made and what they earned were the same as the week before. Yet the price of their shares jumped as well, on average by more than a quarter within a month. What do the two jumps show?' KEY: 'Buyers were going by a name, and not by what a company did'. WRONG: 'Buyers had learned to look at what a company really earned'; 'Each change of name had made the companies worth more'; 'Companies earned more once they had left the internet'. (970 characters with the choices.) Mistakes: the crash made people wise; a higher price is a higher worth; there must be a business reason (the one spent choice). The two figures are in F40 and F41 (29 percent after a month)."
+    }
+   ]
+  },
+  "b6f272cecf": {
+   "verdict": "revise",
+   "blind_pick": "When all came to sell, few would be left to buy. Right. Reason: most buyers have the same plan. It is the idea, but two of the wrong choices gave me no trouble.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only one wrong choice is live. 'A toy that cost so little could never gain much' falls to 'hundreds of dollars for some of these', and 'the maker would take most of the money' comes from nothing in the stem and from no belief that people hold.",
+     "fix": "Keep the stem, the key and 'too rare for most people to afford'. In place of the other two: 'There would not be toys enough for every family to buy' (takes it for a shortage of toys; one man had 20,000) and 'Some would lose patience and sell before the price had climbed' (thinks that waiting is all a plan needs)."
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "Third key about the next buyer (with Hoare's Bank and Newton). The core has two halves of it and Newton's turns on timing, so the three can stand.",
+     "fix": "Add no fourth."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 of 10 picked right blind. The stories are the best of the three units and the legend of the tulips is put right. One core item is not keyed: that new money or easy borrowing FEEDS a bubble. Swap the John Law question for it, as written there. The scene reader's gap (the '.com' names) and thin finding (Mackay) are both still open. The Mackay question has two right answers by its own context and must be mended first. Three keys lean on the next buyer (Hoare's, Newton, the Beanie Babies), which is as many as the unit can bear. No fact-check was in the folder when this was judged: the points for it to look at are the company 'hardly richer in June', whether tulip prices stayed down until the digging, and what the York and North Midland paid its owners."
+}

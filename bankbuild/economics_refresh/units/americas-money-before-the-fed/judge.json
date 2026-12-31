@@ -1,0 +1,167 @@
+{
+ "unit": "americas-money-before-the-fed",
+ "questions": {
+  "595adeb791": {
+   "verdict": "revise",
+   "blind_pick": "Merchants doubted that the Illinois bank would pay. Right, by striking out the other three. Nothing in the stem says that anything was wrong with that bank.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. 'Both banks were hundreds of miles away' does not shut out distance (300 miles and 900 would fit), and the reason for the doubt is never told, so the key is only what is left over and the real question ('what had the bank done?') is not asked. It is hole 5 of the spec: the key is the fact that was left out.",
+     "fix": "Tell what the bank had done and ask what the price measured. New stem: 'A shopkeeper in Philadelphia in 1842 could not know every kind of paper money that people brought him. The notes came from banks, and hundreds of banks printed their own. A note was a promise to pay the sum printed on it, in gold or silver, at the counter of the bank that had printed it. So he bought a little printed guide, which was printed anew all the time. It told him how to spot a false note, and what a good one was worth in his city. That winter the State Bank of Illinois had stopped paying coin for its notes, and nobody knew whether it would ever pay again. Its notes still passed from hand to hand, and a $1 note of that bank was taken for about 50 cents. What did the 50 cents show?' KEY: 'How much people still hoped to be paid for the note'. WRONG: 'How much the State of Illinois said the note was worth'; 'How much it cost to carry the note to Illinois and back'; 'How much the bank had agreed to pay for the note'. (905 characters with the choices.) The source is there: the fact-checker cites the New-York Tribune of April 13, 1842, on State Bank paper at fifty cents (https://finhist.com/bank-runs/episodes/7570542190510.html) and dates the stop to February 1842. Settle the month before 'That winter' goes in. The Tennessee note goes; Nathan's question has distance."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Came out new every week' is not sourced for a Philadelphia guide (the fact-checker: weekly or monthly, and the city's own guide twice a month in 1845).",
+     "fix": "'which was printed anew all the time', as above."
+    }
+   ]
+  },
+  "73381c5b0f": {
+   "verdict": "ok",
+   "blind_pick": "$10, he can have the coin in a few minutes. Right. Reason: the note is a claim on that one counter, which is the idea. '$9.40, a note gains nothing by being carried' is a real first guess.",
+   "issues": []
+  },
+  "b876e359ed": {
+   "verdict": "revise",
+   "blind_pick": "They had to print fewer notes. Right. Reason: notes that come home must be paid in coin. I had to know for myself why a banker wants to print more.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is still open. The stem never says how a country bank lived by its notes, so a reader cannot see why printing fewer would hurt it.",
+     "fix": "New stem: 'Small country banks all over New England printed notes of their own in the 1820s. Each note was a promise to pay gold or silver for it at that bank's own counter. A bank earned interest by lending its notes out, and some printed far more of them than they had coin to pay for. Many of the notes ended up in Boston. It was a long trip to take them back, so shops there counted them for a few cents on the dollar less than they said. Then the Suffolk, a private bank in Boston, began to gather up the country notes and send them back to the banks that had printed them, to be paid in coin. It also offered to count a bank's notes at their full worth if the bank joined its plan, and people came to trust such notes far from home. Yet many country bankers fought the plan at first. What did they dislike about it?' KEY: 'They now had to print fewer notes than they wished'. WRONG: 'People now asked for Boston's notes and refused theirs'; 'Each note now lost a few cents of its worth on the way home'; 'Their notes now stayed in Boston for longer than before'. (1028 characters with the choices.) The new sentence rests on F12 and F15; 'some' is as far as the source goes."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'People now saved up their notes' and 'their neighbors now asked to borrow coin' answer to nothing in the stem, so no words make them false and no reader is drawn to them. With 'Boston shops wanted fewer' struck out by the stem, little is left but the key.",
+     "fix": "The wrong choices above each come from misreading the plan: takes sending back for dislike; takes the discount for a toll on every trip; turns the plan round."
+    }
+   ]
+  },
+  "270b4d7a07": {
+   "verdict": "revise",
+   "blind_pick": "What stood behind the notes could lose its worth. Right. Reason: Southern bonds in a Southern war.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The premise is false. The fact-checker found that the law of 1851 foresaw a fall: a bank whose bonds lost worth had to hand over more or call in notes. So the makers had not 'overlooked' it, and the key is wrong as an answer to that question.",
+     "fix": "Do not ask what the makers overlooked. Key what the scope wants, that the LAW made the banks weak. New stem: 'Illinois passed a law in 1851 that was meant to make paper money safe. Banks printed their own notes then, and each note was a promise to pay gold for it. Under the law, a bank first had to buy bonds and hand them to an officer of the state. A bond is a promise to pay back borrowed money, with interest, and these were the promises of whole states. The bank could then print notes up to the worth of its bonds. If it failed to pay gold for a note, the officer would sell the bonds and pay the people who held its notes. Many banks bought the bonds of Missouri, Tennessee and Virginia, which paid more interest than others. In the fall of 1860 there were more than 100 such banks. Then war broke out in the South, and by the end of 1861 most of the banks had failed. What had the law done to the notes?' KEY: 'Made them only as good as the promises of a few states'. WRONG: 'Let the banks print them with nothing behind them'; 'Let the states take back what stood behind them'; 'Made them worth less than the bonds behind them'. (999 characters with the choices.) The context tells the rest: 'The law said that a bank whose bonds lost worth must hand over more, but nearly all of them sank at once, and most banks could not.' If the lead prefers the fact-checker's ending ('Why had the bonds failed to keep the notes safe?'), its key says little more than the stem does."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The stem and the context tell of Missouri as a state that left the Union and was at war with it. It stayed in, though the war was fought there, and its bonds were the largest part of what stood behind many of the notes. '101 such banks' is one count of three.",
+     "fix": "Stem as above ('more than 100', 'war broke out in the South'). Context: 'Few people wanted the promise of a state that had left the Union, or of one like Missouri, where the war was being fought, so the price of these bonds sank.'"
+    }
+   ]
+  },
+  "d9dc2917b4": {
+   "verdict": "revise",
+   "blind_pick": "Its loans where the crops were good would still be paid. Right, at sight: it is the only choice that has to do with loans that are not paid.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The three wrong choices are weak. Offices in OTHER states cannot know a Nebraska farmer better, the bank did not fall to news about crops, and more notes do not mend a lost loan. Any reader gets it by common sense. It is also the reason keyed on Van Ketwich's fund in T4 `stocks-and-bonds` (the loans will not all fail at once), so the choices must do more work here.",
+     "fix": "Keep the stem and the key, and offer what people do believe of big banks. WRONG: 'The government would not have let so large a bank close' (too big to fail, taken for a law of nature); 'Its savers in other states would have had to pay the farmers' debts' (thinks that savers owe what borrowers do not pay); 'So large a bank could have made the farmers pay all the same' (the one spent choice: 'they cannot pay him')."
+    },
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'The law for national banks was read to forbid it' hides who read it so, and the banker of the case has a STATE bank.",
+     "fix": "'The officials in charge of national banks read the law to forbid it, and most state banks had one office too', if F21 and F25 bear it out."
+    }
+   ]
+  },
+  "fb2c970f49": {
+   "verdict": "ok",
+   "blind_pick": "Up, and he still owes $1,000. Right. Reason: more dollars for the same wheat, and a debt is a fixed number. Both halves can be missed, which makes the two-by-two work.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Frank has no silver at all, and he is for it too' tells the reader that the outcome suits Frank, which weakens two choices.",
+     "fix": "It is part of the story and can stay."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Near T3 `when-money-loses-its-worth` (land bought on time in France). The scope asks for it, and the two halves are asked together only here.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "65f4455b1d": {
+   "verdict": "revise",
+   "blind_pick": "Gold. Right, from the stem alone: he wants silver dollars, and the government gives only gold. I never had to read the reasons.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Each choice has its own material, so the material settles it and the 'why' does no work. 'He wanted the government's Mint to make dollars out of silver again' leaves only gold. The idea, that scarce dollars make prices fall, is never tested.",
+     "fix": "Make it two and two, so that the reason decides. KEY: 'Gold, since dollars tied to gold alone were too few'. WRONG: 'Gold, since dollars tied to gold alone bought less each year' (mixes up falling prices with a falling dollar); 'Silver, since dollars made of silver were too few'; 'Silver, since dollars made of silver bought less each year'."
+    },
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "The key gives Bryan's complaint in the bank's own voice, as the plain cause of the farmers' trouble. This unit's falling-prices question says that prices fell from plenty and that this was no disaster. Asked alone, this one teaches that gold money was the fault.",
+     "fix": "Three words in the closing line: 'What was the cross made of, as he saw it, and why?'"
+    }
+   ]
+  },
+  "8e50bb48e8": {
+   "verdict": "ok",
+   "blind_pick": "Bridget. Right, after stopping at the bank first. Reason: the bank hands on the same weak dollars. The bank is the best wrong choice in the unit, and the stem shuts it out fairly.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "A saver earns interest, and the stem is silent on it; a careful reader may think that the interest made up for the loss.",
+     "fix": "'The bank pays Bridget every dollar of her $370, with a little interest.' Then the wrong choice 'Nobody, since every dollar that was owed has been paid' still stands."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Near Peter's bond in T4 `stocks-and-bonds` and Marie in T3. The new thing, that a saver is the lender behind the bank, is enough.",
+     "fix": "Leave it for the audit, as the lead has noted."
+    }
+   ]
+  },
+  "4b7079531b": {
+   "verdict": "revise",
+   "blind_pick": "They fell. Right. Reason: goods grew more than twice as fast as money.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "Half of a core item is missing. The scope wants 'falling prices from plenty are no disaster', and that stands only in the context. What is keyed (more goods than new money, so prices fall) is a 7th grader's step, and the stem's 'more than twice as fast' does most of it.",
+     "fix": "Tell that prices fell and ask whether it was bad news. New stem: 'Settlers plowed up the prairie in the 1870s, new railroads carried their crops away, and mills put in better machines. The amount of money in the United States grew as well. By the count of two economists, Milton Friedman and Anna Schwartz, there was about 30 percent more of it in 1879 than in 1869. By the figures that they used, what the country made in a year had grown more than twice as fast as the money had. In those ten years prices in stores fell by more than a quarter. Suppose that a man who looks only at the prices says, \"The country must be growing poor.\" Is he right?' KEY: 'No, since prices fell because there was more for each dollar to buy'. WRONG: 'No, since prices fell because people had more dollars to spend'; 'Yes, since prices fall when there are fewer dollars to spend'; 'Yes, since stores that take in less for each thing must be losing'. (837 characters with the choices.) The first 'Yes' falls to '30 percent more'; the second is the mistake that most people make. The context keeps its wages and its last line."
+    }
+   ]
+  },
+  "9949819d52": {
+   "verdict": "ok",
+   "blind_pick": "That his own company was in trouble. Right. Reason: he who calls for help looks as if he needs it, and there were lines at sound companies too. A better thing to key than the locked door.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Had plenty of money to give away' is weak: nobody would fear being thought rich in a panic.",
+     "fix": "'That he wished the others to pay for his own mistakes', or leave it."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says 'Near dawn'. The paper was signed between 4:15 and 4:45 in November, two hours before sunrise (fact-checker).",
+     "fix": "'After four in the morning Morgan led one president, Edward King, to the table'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "10 of 10 picked right blind. Every core item is touched, but two are hit off center: falling prices from plenty are said to be no disaster only in a context, and the wage earners who opposed free silver stand only in Bridget's context (enough, if the card says why). The scene reader's gap (the two notes) and thin finding (the Suffolk) are both still open. The Illinois law is told wrongly and needs the fact-checker's repair before anything else. Read together, Bryan's question and the falling-prices question pull against each other unless Bryan's reason is marked as his own. The Illinois bonds and the Nebraska farmers both came to 'all the eggs in one basket'; the new Illinois key (the law made the notes only as good as some states' promises) keeps them apart. Santa Claus, the Wizard of Oz and the money brokers sit well in the contexts."
+}
