@@ -37,7 +37,8 @@
   },
   "left_asking": "none; 'partly private and partly public' covers why it still was not enough",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "93e44e09f2": {
   "retell": "The Fed earns interest on bonds and pays interest to banks. In 2023 it paid out $114 billion more than it took in. A normal bank would have closed or found money. Nobody gave the Fed any, yet it paid every bill. If the loss were ten times as big, could it run out?",
@@ -119,7 +120,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "0b10f27c30": {
   "retell": "A Fed note says it is a promise to pay in lawful money. It used to be gold. Milam wanted gold or silver for his $50, was offered other notes, refused, and lost in court. What was true of the note?",
@@ -179,7 +181,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "f7ad28e49a": {
   "retell": "Fed chairman Martin cut rates twice in 1954 when business was slow, borrowing took off, and in 1955 he raised them three times. He compared the Fed to a chaperone who takes away the punch bowl when the party warms up. The punch is cheap loans. What does the comparison leave out?",
@@ -200,5 +203,48 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": "none"
+ },
+ "f1182abd21": {
+  "retell": "The Fed earns interest on bonds and pays interest to banks. In 2023 it paid out $114 billion more than it took in. A normal bank would have closed or found money. Nobody gave the Fed any, yet it paid every bill. If the loss were ten times as big, could it run out?",
+  "guessed": [
+   "That the Fed can make the dollars it pays with: the stem never says so, it only hints with 'nobody made up what it was missing'"
+  ],
+  "could_be": [
+   "No, because it makes the dollars it pays with",
+   "No, because the Treasury or taxpayers would stand behind it",
+   "No, because it could sell its bonds",
+   "Yes, if the loss got larger than its bonds"
+  ],
+  "fits": {
+   "No, since it pays with dollars that it makes itself": "fits, if I know that a central bank makes the dollars it pays with; the stem does not say so",
+   "Yes, once it had sold the last of its bonds": "could be, unless I know that; the stem does not say how it paid its bills in 2023, and selling bonds would be one way",
+   "No, since the Treasury must pay for whatever it loses": "no, since nobody made up what it was missing",
+   "Yes, once the banks had taken out the money they keep with it": "could be only if the banks could take their money out of it as from an ordinary bank; the stem does not say"
+  },
+  "left_asking": "How does it pay with dollars that it makes, and why does an ordinary bank not do the same?",
+  "verdict": "thin",
+  "needs": "The stem never says how the Federal Reserve paid its bills in 2023, so 'yes, once it had sold the last of its bonds' is not ruled out: a reader may think that it sold bonds or ran down a store of money. Say how it pays, without drawing the conclusion: 'It pays a bank by writing a larger sum in the account that the bank keeps with it.'",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "631e3aecfd": {
+  "retell": "Six men, a senator and bankers among them, met in secret and wrote a plan for a central bank. It was legal, but people distrusted Wall Street bankers. One said discovery would have wasted their work. If a paper printed the plan but not the names, would the work have been wasted?",
+  "guessed": [
+   "That 'discovery' means finding out who they were, not what they wrote"
+  ],
+  "could_be": [
+   "No, since what had to stay hidden was who wrote it",
+   "Yes, since the plan was out",
+   "No, the plan had to be shown to Congress anyway"
+  ],
+  "fits": {
+   "Yes, since the plan had to stay secret until Congress voted on it": "could be at first sight, since 'discovery' does not say of what; but Congress has to read a plan before it votes",
+   "No, since it was the writers and not the plan that had to be hidden": "fits: they hid their names, and it was the bankers whom people did not trust",
+   "Yes, since other bankers would have wanted a hand in writing it": "no, nothing is said of other bankers wanting a hand in it",
+   "No, since a plan that Congress had asked for could not be wasted": "no, he said himself that it could be wasted"
+  },
+  "left_asking": "How do I know that 'discovery' meant the men and not the plan? He never says of what.",
+  "verdict": "thin",
+  "needs": "'Discovery' is quoted without saying of what, so a reader can take it to mean the plan and answer 'yes, it had to stay secret until Congress voted'. Say what was to become of the plan itself, if the record bears it out: that Aldrich meant to lay it before the public as his commission's work as soon as it was ready. Then only the names are left to hide, and the reader still has to see that.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

@@ -1,0 +1,166 @@
+{
+ "unit": "the-federal-reserve",
+ "questions": {
+  "a00d838814": {
+   "verdict": "pass",
+   "why": "August 2005 is right (raised to 3.50 percent on August 9), banks did lend to one another overnight then, and the clause on night after night closes the gap.",
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+    "https://www.federalreserve.gov/econres/notes/feds-notes/bankers-banks-and-their-role-in-the-federal-funds-market-20260130.html"
+   ]
+  },
+  "08654a7af9": {
+   "verdict": "pass",
+   "why": "The length and purpose of the terms, and a law that names aims and no rate, now let the key be reasoned out.",
+   "sources": [
+    "https://www.federalreserve.gov/faqs/about_12591.htm",
+    "https://www.federalreserve.gov/faqs/about_14986.htm"
+   ]
+  },
+  "0b10f27c30": {
+   "verdict": "pass",
+   "why": "The old right to gold is told, the two new wrong choices are beliefs people hold, and the ruling shuts out the rest.",
+   "sources": [
+    "https://hallapproved.com/us/cases/ca9/1974/330708",
+    "https://www.law.cornell.edu/uscode/text/12/411"
+   ]
+  },
+  "f7ad28e49a": {
+   "verdict": "pass",
+   "why": "All four choices now say whose doing the party was. Three rises from April to September 1955 and the words of October 19 are right.",
+   "sources": [
+    "https://fraser.stlouisfed.org/title/statements-speeches-william-mcchesney-martin-jr-448/address-new-york-group-investment-bankers-association-america-7800/fulltext",
+    "https://fraser.stlouisfed.org/title/annual-report-board-governors-federal-reserve-system-117/1955-2412/fulltext",
+    "https://www.richmondfed.org/publications/research/econ_focus/2016/q3-4/federal_reserve"
+   ]
+  },
+  "d867549f9a": {
+   "verdict": "pass",
+   "why": "The stem now says what Lewis had to show. One slip in the context: the $107.8 billion was the net income of the twelve Reserve Banks alone; the Board's costs are charged to them, and it makes no profit.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "that the twelve banks and the board made in 2021",
+     "new": "that the twelve banks made in 2021"
+    }
+   ],
+   "sources": [
+    "https://law.resource.org/pub/us/case/reporter/F2/680/680.F2d.1239.80-5905.html",
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20220114a.htm"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "that the twelve banks and the board made in 2021",
+     "new": "that the twelve banks made in 2021"
+    }
+   ],
+   "was": "d867549f9a"
+  },
+  "f1182abd21": {
+   "verdict": "pass",
+   "why": "Scene reader (thin): the stem never says how it pays, so \"once it had sold the last of its bonds\" stays open. Interest is paid by a credit to each bank's account at the Federal Reserve; one clause says so and leaves the conclusion to the player.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "on the money that they keep with it. In a good year",
+     "new": "on the money that they keep with it, by adding the sum to their accounts there. In a good year"
+    }
+   ],
+   "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20240112a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/reserve-maintenance-manual-maintenance-of-reserve-balance-requirements.htm",
+    "https://www.stlouisfed.org/on-the-economy/2023/nov/fed-remittances-treasury-explaining-deferred-asset"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "on the money that they keep with it. In a good year",
+     "new": "on the money that they keep with it, by adding the sum to their accounts there. In a good year"
+    }
+   ],
+   "was": "93e44e09f2"
+  },
+  "18209b10de": {
+   "verdict": "pass",
+   "why": "Question and key are sound. The context is wrong that the New Zealander \"has nothing else to point to\": his agreement listed excuses in writing (a jump in import prices, new sales taxes, a natural disaster). He only had no order about jobs.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "The New Zealander has nothing else to point to.",
+     "new": "The New Zealander has no second order to point to."
+    }
+   ],
+   "sources": [
+    "https://www.newyorkfed.org/medialibrary/media/research/epr/97v03n3/9708part4.pdf",
+    "https://www.govinfo.gov/content/pkg/CHRG-112jhrg73996/html/CHRG-112jhrg73996.htm"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "The New Zealander has nothing else to point to.",
+     "new": "The New Zealander has no second order to point to."
+    }
+   ],
+   "was": "18209b10de"
+  },
+  "631e3aecfd": {
+   "verdict": "pass",
+   "why": "Scene reader (thin): \"Discovery\" does not say of what, so \"the plan had to stay secret until Congress voted\" stays open. Vanderlip wrote that Aldrich was to \"present the bill we had drafted to the Senate\"; told in the stem, it shows that the plan itself was meant to be seen. The other mend only makes room (1,200 characters).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "they wrote a plan for a central bank, for Congress to pass.",
+     "new": "they wrote a plan for a central bank, for Aldrich to lay openly before the Senate."
+    },
+    {
+     "where": "question",
+     "old": "This broke no law. In fact Congress had set up a commission, with Aldrich at its head, to find",
+     "new": "This broke no law: Congress had set up a commission under Aldrich to find"
+    }
+   ],
+   "sources": [
+    "https://www.saturdayeveningpost.com/2021/08/our-best-reporting-from-farm-boy-to-financier-stories-of-railroad-moguls/",
+    "https://www.federalreservehistory.org/essays/jekyll-island-conference",
+    "https://www.federalreservehistory.org/essays/federal-reserve-act-signed"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "they wrote a plan for a central bank, for Congress to pass.",
+     "new": "they wrote a plan for a central bank, for Aldrich to lay openly before the Senate."
+    },
+    {
+     "where": "question",
+     "old": "This broke no law. In fact Congress had set up a commission, with Aldrich at its head, to find",
+     "new": "This broke no law: Congress had set up a commission under Aldrich to find"
+    }
+   ],
+   "was": "1fa165db2c"
+  },
+  "a7f2e666dc": {
+   "verdict": "pass",
+   "why": "A bank for banks is now the key, and the two errors of fact are gone. Small: in the context \"it has not required any set reserve\" reads as the law of 1913, and it was the Federal Reserve that set the figure at zero.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "Since March 2020 it has not required any set reserve, though banks still keep a great deal of money with it.",
+     "new": "Since March 2020 the Federal Reserve has not required any set reserve, though banks still keep a great deal of money with it."
+    }
+   ],
+   "sources": [
+    "https://www.econlib.org/library/Enc/FederalReserveSystem.html",
+    "https://en.wikisource.org/wiki/Federal_Reserve_Act",
+    "https://www.federalreserve.gov/monetarypolicy/reservereq.htm"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "Since March 2020 it has not required any set reserve, though banks still keep a great deal of money with it.",
+     "new": "Since March 2020 the Federal Reserve has not required any set reserve, though banks still keep a great deal of money with it."
+    }
+   ],
+   "was": "a7f2e666dc"
+  }
+ }
+}

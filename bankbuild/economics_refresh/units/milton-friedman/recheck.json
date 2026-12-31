@@ -1,0 +1,75 @@
+{
+ "unit": "milton-friedman",
+ "questions": {
+  "08999e9684": {
+   "verdict": "pass",
+   "why": "The new choice (bad loans) is an excuse that 1932 neither bears out nor takes away; the speech is now placed at a gathering for the birthday (November 8, 2002, Chicago). Nothing left.",
+   "sources": [
+    "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm"
+   ]
+  },
+  "78e9adbb7d": {
+   "verdict": "pass",
+   "why": "Context only: \"any approved school they chose\" matches Friedman's own account of the veterans' law.",
+   "sources": [
+    "https://www.edchoice.org/about/legacy/articles/the-role-of-government-in-education/",
+    "http://www.schoolchoices.org/roo/fried1.htm"
+   ]
+  },
+  "48fa643975": {
+   "verdict": "pass",
+   "why": "It now says what was gained. The study bears out the key (distance, number nearby) and the line on money at stake (Title I).",
+   "sources": [
+    "https://www.educationnext.org/does-competition-improve-public-schools/"
+   ]
+  },
+  "3ff4b385ca": {
+   "verdict": "pass",
+   "why": "Nixon asked for \"a comprehensive plan for eliminating conscription\", as the stem now says; the gloss carries the insult and does not print the key.",
+   "sources": [
+    "https://www.presidency.ucsb.edu/documents/statement-announcing-appointment-the-presidents-commission-all-volunteer-armed-force",
+    "https://en.wikiquote.org/wiki/Milton_Friedman",
+    "https://www.presidency.ucsb.edu/documents/special-message-the-congress-draft-reform"
+   ]
+  },
+  "08f6ddad32": {
+   "verdict": "pass",
+   "why": "The hidden cost is now told in Friedman's own terms, and the dates are right (notice December 20, 1957; sworn in March 24, 1958).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Military_career_of_Elvis_Presley",
+    "https://clickamericana.com/eras/1950s/elvis-swaps-mansion-for-army-living-1958",
+    "https://www.adamsmith.org/blog/conscription"
+   ]
+  },
+  "b62119f3db": {
+   "verdict": "pass",
+   "why": "The wish is no longer told, only what he stands to lose, so the honest answer is a live rival and the Friedmans' saying decides.",
+   "sources": [
+    "https://barrypopik.com/blog/nothing_is_so_permanent_as_a_temporary_government_program",
+    "https://eh.net/encyclopedia/rural-electrification-administration/"
+   ]
+  },
+  "65b6b47325": {
+   "verdict": "pass",
+   "why": "The reason why voters would like new money is now told, and it is Hazlitt's own. Small: after the new sentence \"which makes it\" points at nothing plain.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "the central bank, which makes it, to judge",
+     "new": "the central bank, which makes new money, to judge"
+    }
+   ],
+   "sources": [
+    "https://fee.org/articles/where-the-monetarists-go-wrong/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "the central bank, which makes it, to judge",
+     "new": "the central bank, which makes new money, to judge"
+    }
+   ],
+   "was": "55d784c03d"
+  }
+ }
+}
