@@ -2,15 +2,13 @@
  "kind": "draft",
  "unit": [],
  "questions": {
-  "9116239bab": {
+  "595adeb791": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>85)"
+    "voice: too_long(131>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): les"
-   ]
+   "flag": []
   },
   "73381c5b0f": {
    "fail": [],
@@ -26,15 +24,13 @@
    "info": [
     "voice: too_long(139>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): long"
-   ]
+   "flag": []
   },
-  "37a591a66c": {
+  "270b4d7a07": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(150>85)"
+    "voice: too_long(163>85)"
    ],
    "flag": []
   },
@@ -54,15 +50,14 @@
    ],
    "flag": []
   },
-  "859573cbd0": {
+  "65f4455b1d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(135>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): gold",
-    "tell:stem_echoes: answer text appears verbatim in the stem"
+    "root_echo: only the key shares with the stem the word root(s): gold"
    ]
   },
   "8e50bb48e8": {
@@ -72,7 +67,7 @@
     "voice: too_long(116>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): bridget, sav"
+    "root_echo: only the key shares with the stem the word root(s): bridget"
    ]
   },
   "4b7079531b": {
@@ -83,11 +78,11 @@
    ],
    "flag": []
   },
-  "f2637758cf": {
+  "9949819d52": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(140>85)"
+    "voice: too_long(135>85)"
    ],
    "flag": []
   }
