@@ -75,7 +75,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": ""
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  },
  "4b35ae2434": {
   "retell": "A Spanish province builds an airport with over 150 million euros of taxpayers' money, and for years no airline comes. Building it gave some people work. The stem says that others had less work because of it, and asks who they were.",
@@ -187,5 +188,25 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "e0dab3683e": {
+  "retell": "In 2009 the government paid people to trade in old cars that still ran for new ones, and dealers had to ruin about 677,000 old engines. Suppose the same payment with the old cars sold on instead. I am asked how many working cars the country would then have.",
+  "guessed": [
+   "That just as many new cars would be sold either way; the stem says so well enough.",
+   "The question asks 'how many' and there is no total given, so I took it to mean how many more or fewer."
+  ],
+  "could_be": [
+   "about 677,000 more than it did have"
+  ],
+  "fits": {
+   "Fewer, since not so many people would have needed a new car": "no, because the stem says that the payment brought the buyers in, and it is the same",
+   "More, since just as many new ones would have been sold": "yes, this fits: the same new cars, and the old ones still running",
+   "More, since the makers would have had to build new ones faster": "no, because the number of new ones is the same",
+   "As many, since each buyer would still have had one car": "no, because the old car would go on to somebody else"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

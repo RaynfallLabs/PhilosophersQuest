@@ -1,0 +1,106 @@
+{
+ "unit": "why-free-enterprise-grew-in-america",
+ "questions": {
+  "94ef03ea34": {
+   "verdict": "pass",
+   "why": "The sum is done in the stem, and what is asked is what follows. The quarter sale, the endless lease and 1852 confirmed; 'many of these leases' is safe.",
+   "sources": [
+    "https://www.americanheritage.com/feudal-lords-yankee-soil"
+   ]
+  },
+  "f6754ab889": {
+   "verdict": "pass",
+   "why": "The count is told and its meaning asked. Kuegler: patents up 141 percent, those renewed after four years up by over 100 percent, later fees unchanged. The speaker's trade is no longer claimed.",
+   "sources": [
+    "https://api.sambuz.com/doc/the-responsiveness-of-inventing-evidence-from-a-patent-ppt-presentation-354757",
+    "https://edisondigital.rutgers.edu/document/SM085016a"
+   ]
+  },
+  "0a477c7881": {
+   "verdict": "pass",
+   "why": "The act of 1836 gave the sole right to make, use and sell for up to fourteen years, and anyone could buy copies, so the three wrong choices are false and the key is true. The stem no longer prints it.",
+   "sources": [
+    "https://www.govinfo.gov/link/statute/5/119",
+    "https://www.scientificamerican.com/article/legislation-upon-the-patent-laws/"
+   ]
+  },
+  "6557387eda": {
+   "verdict": "pass",
+   "why": "The two partners are told, and that every clock had to find a buyer. The contract, the first year given to machines and six to ten clocks by hand confirmed; the water power choice is a real mix-up.",
+   "sources": [
+    "https://newenglandhistoricalsociety.com/eli-terry-connecticut-clock-maker/",
+    "https://en.wikipedia.org/wiki/Eli_Terry"
+   ]
+  },
+  "add306b6de": {
+   "verdict": "pass",
+   "why": "The key now reaches the wage, beside the rival that masters could afford more. Franklin's reason and his 'no cheaper now than 30 years ago' confirmed.",
+   "sources": [
+    "https://latinamericanstudies.org/united-states/Franklin-population.htm"
+   ]
+  },
+  "f9c80e0f75": {
+   "verdict": "pass",
+   "why": "Evenly worded, no 'only' or 'nothing', and still one answer: in a lottery nobody can tell the losers beforehand. Heinz's dates confirmed.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/816/pg816.txt",
+    "https://www.americanheritage.com/good-provider?page=3"
+   ]
+  },
+  "19d47c485c": {
+   "verdict": "pass",
+   "why": "The false link is gone: feeling worse and the proof are now two thoughts, as Douglass wrote them.",
+   "sources": [
+    "https://gutenberg.org/files/23/23-h/23-h.htm"
+   ]
+  },
+  "66a7e730cc": {
+   "verdict": "pass",
+   "why": "Question sound: Thomas closes the old error, and the act's terms (the debtor's choice, appraisers of the county, a lender bound to take it) are right. But the context calls the act of 1785 'the first of them'. South Carolina had already held up suits for old debts, owed to British lenders, by an act of March 26, 1784 (Hamilton's Defence of 1795, read in a search extract), and Ramsay counts six such acts in about five years.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "The Constitution, written two years after the first of them, forbids",
+     "new": "The Constitution, written in 1787, forbids"
+    }
+   ],
+   "sources": [
+    "https://www.houseofrussell.com/american-legal-history/assignments/execution-sales-act.html",
+    "https://www.houseofrussell.com/american-legal-history/assignments/david-ramsay-history-of.html",
+    "https://founders.archives.gov/documents/Hamilton/01-19-02-0003",
+    "https://founders.archives.gov/documents/Hamilton/01-19-02-0039"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "The Constitution, written two years after the first of them, forbids",
+     "new": "The Constitution, written in 1787, forbids"
+    }
+   ],
+   "was": "66a7e730cc"
+  },
+  "2f1ad4fdab": {
+   "verdict": "pass",
+   "why": "The gap is closed and Peel's words are right. But 'fell on all glassmakers alike' is false: bottle, flint and window glass paid different duties. All that the question needs is that everyone paid once.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The tax on the first melting fell on all glassmakers alike.",
+     "new": "Every British glassmaker had to pay the tax on the first melting."
+    }
+   ],
+   "sources": [
+    "https://api.parliament.uk/historic-hansard/commons/1840/jun/15/glass-duties-bill",
+    "https://api.parliament.uk/historic-hansard/commons/1838/mar/23/duties-on-glass"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The tax on the first melting fell on all glassmakers alike.",
+     "new": "Every British glassmaker had to pay the tax on the first melting."
+    }
+   ],
+   "was": "4036b11046"
+  }
+ }
+}

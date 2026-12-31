@@ -1,0 +1,80 @@
+{
+ "unit": "adam-smiths-big-book",
+ "questions": {
+  "1d99272040": {
+   "verdict": "pass",
+   "why": "The third reason is now Smith's own ('the inventions of common workmen') and no longer keys the boy and the string. Nail figures, the hammer and the one fire are as he wrote them.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4"
+   ]
+  },
+  "7f4d362e54": {
+   "verdict": "pass",
+   "why": "The gap is closed: what the farmer did is told and the rule is keyed. Porter, village, market town, ten miles and the nailer's 300,000 match the text, and the context now speaks of nails alone.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6"
+   ]
+  },
+  "aa919138db": {
+   "verdict": "pass",
+   "why": "Stone in place of iron is right: a quarry's market 'can seldom extend more than a few miles'. Silk is the one good dear for its weight.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=6",
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=14"
+   ]
+  },
+  "5dee2aa9ef": {
+   "verdict": "pass",
+   "why": "The law is told and its harm asked; the key is Smith's 'direction where to find every other man of it'. None of the other three harms is one that he saw in the list.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13"
+   ]
+  },
+  "3068bee128": {
+   "verdict": "pass",
+   "why": "The stem now says that Smith thought the lack of gold easier to make up for ('more expedients for supplying their place'). Barter and credit are his two; law and mines are not.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=26"
+   ]
+  },
+  "f544db47e4": {
+   "verdict": "pass",
+   "why": "All four are now worded alike, and the quotation does the sorting. The three duties and the fourth are his.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=34"
+   ]
+  },
+  "53f06c53f1": {
+   "verdict": "pass",
+   "why": "Key and choices sound: 'incapable of any vigorous application even on the most pressing occasions'. But 'on a day when they had one job to do' is not in Smith; he says only 'the most pressing occasions'. The choice it shut out is gone, so it is not needed. The first mend is wording only: gates.json fails the sentence as a singular 'they' (a false hit on 'country ... every ... their'), and the new words pass.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Workers in the country had to change their jobs and their tools every half hour, almost every day of their lives.",
+     "new": "Workers in the country had to change jobs and tools every half hour, almost every day of a lifetime."
+    },
+    {
+     "where": "question",
+     "old": "even on a day when they had one job to do and were in a great hurry",
+     "new": "even when the work could not wait"
+    }
+   ],
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=4"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Workers in the country had to change their jobs and their tools every half hour, almost every day of their lives.",
+     "new": "Workers in the country had to change jobs and tools every half hour, almost every day of a lifetime."
+    },
+    {
+     "where": "question",
+     "old": "even on a day when they had one job to do and were in a great hurry",
+     "new": "even when the work could not wait"
+    }
+   ],
+   "was": "d2cf30a46b"
+  }
+ }
+}

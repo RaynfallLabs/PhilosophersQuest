@@ -1,0 +1,105 @@
+{
+ "unit": "no-free-lunch",
+ "questions": {
+  "f639e354fc": {
+   "verdict": "pass",
+   "why": "The unsourced profit is gone; the stem only supposes that Lacoume made money, and that closes the gift. Fifty places, 15 cents, the menu and the dollar dinner confirmed.",
+   "sources": [
+    "https://64parishes.org/no-such-thing-as-a-free-lunch-anymore",
+    "https://en.wikipedia.org/wiki/Free_lunch"
+   ]
+  },
+  "4b35ae2434": {
+   "verdict": "pass",
+   "why": "'No regular airline flights' is right (Ryanair, September 15, 2015). Hotel keepers and builders elsewhere lost nothing that they would have had without the airport.",
+   "sources": [
+    "https://www.thelocal.es/20150915/welcome-to-castelln-first-passengers-touch-down-at-spains-ghost-airport",
+    "https://theworld.org/stories/2013/08/14/spains-phantom-airports"
+   ]
+  },
+  "1c997665f9": {
+   "verdict": "pass",
+   "why": "Quotation and the $171 million confirmed. The same argument in the wrong city is a real rival, and the stem's 'Oklahoma City' settles it.",
+   "sources": [
+    "https://www.johnlocke.org/?p=88457",
+    "https://www.heraldnet.com/?p=273811"
+   ]
+  },
+  "b6d244fce5": {
+   "verdict": "pass",
+   "why": "'A panel of three' is right: two retired judges and a labor lawyer. $700 million against $280 million; the board refused.",
+   "sources": [
+    "https://www.stlpr.org/post/arbitrators-pick-rams-plan-edward-jones-dome-revamp",
+    "https://en.wikipedia.org/wiki/The_Dome_at_America%27s_Center"
+   ]
+  },
+  "36dcf37d4c": {
+   "verdict": "pass",
+   "why": "All four are true of the stadium, and only the key is about keeping a thing that is no longer used. The thirty years of payments is a strong rival, shut out by 'paid nothing for it'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olympic_Stadium_(Montreal)"
+   ]
+  },
+  "0bdecbef4b": {
+   "verdict": "pass",
+   "why": "'Very few machines' matches the teller, and the quotation is exact. The four choices are now one shape and read plainly.",
+   "sources": [
+    "https://quoteinvestigator.com/2011/10/10/spoons-shovels/"
+   ]
+  },
+  "46682caddf": {
+   "verdict": "pass",
+   "why": "The finding is told and its cause asked. 'More than 6 percent during 1941-1943' is Higgs's, and the stem gives it as his count. The army choice explains a total and not an average.",
+   "sources": [
+    "https://www.independent.org/article/2003/01/01/the-myth-of-u-s-prosperity-during-world-war-ii-2/",
+    "https://fee.org/articles/the-myth-of-us-prosperity-during-world-war-ii/"
+   ]
+  },
+  "b5ce11a53a": {
+   "verdict": "pass",
+   "why": "Stem, key and choices sound: each wrong cost is the same under both rules. The context's 'the bridge cost it no other road' is too flat, since the state's own share of the price ($185 million) could have gone to other roads all along; it is true of the federal money.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "so the bridge cost it no other road",
+     "new": "so taking the money cost it no other road"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gravina_Island_Bridge",
+    "https://www.nbcnews.com/id/wbna20908207"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "so the bridge cost it no other road",
+     "new": "so taking the money cost it no other road"
+    }
+   ],
+   "was": "b5ce11a53a"
+  },
+  "e0dab3683e": {
+   "verdict": "pass",
+   "why": "One comparison now, and the key follows from it. A small mend: 'It was the government's money that brought the buyers in' is too flat, since a 2013 study found that about 45 percent of the money went to people who would have bought a new car anyway. The new words say only which part of the law was the draw.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "It was the government's money that brought the buyers in. Suppose that it had paid them just the same",
+     "new": "The law drew buyers in with its money, and not with the wrecking. Suppose that the government had paid them just the same"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Car_Allowance_Rebate_System",
+    "https://www.ibtimes.com/clunker-trade-ins-boost-july-us-auto-sales-304555"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "It was the government's money that brought the buyers in. Suppose that it had paid them just the same",
+     "new": "The law drew buyers in with its money, and not with the wrecking. Suppose that the government had paid them just the same"
+    }
+   ],
+   "was": "16effc8862"
+  }
+ }
+}
