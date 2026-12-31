@@ -1,0 +1,204 @@
+{
+ "5643f126b4": {
+  "retell": "Chaum made computer money. You pay your bank dollars, it gives you signed secret numbers that count as coins, and you keep them on your own computer. The shop can tell the signature is real, and the bank cannot tell who you are, but the shop still has to ask the bank for a yes before it hands over the goods. The question is what the bank checks.",
+  "guessed": [
+   "That a long number on a computer can be copied, so the same coin could be sent to two shops. The stem says it is only a number but leaves the copying to me.",
+   "That the bank kept a list of the coins already handed in."
+  ],
+  "could_be": [
+   "Whether that same coin had been spent before",
+   "Whether the coin was a real one (but the shop can check that itself)",
+   "Whether the buyer had money in the bank (but he paid beforehand)"
+  ],
+  "fits": {
+   "Whether the coin was still worth what he had paid for it": "no, because a coin was paid for in dollars and nothing says that its worth moves",
+   "Whether the signature on the coin was really the bank's": "no, because the shop's computer can check the signature by itself",
+   "Whether the customer had enough money left to pay for it": "no, because he paid the bank before he got the coins",
+   "Whether that coin had already been spent somewhere else": "could be, and it is my pick: a coin that is only a number could be sent twice"
+  },
+  "left_asking": "none; that a number can be copied is the idea being asked, and 'only a long number' points at it",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "c1bb363853": {
+  "retell": "Somebody hiding behind a false name planned a computer money with no bank, just when banks were failing. His complaint was that ordinary money makes you trust people. But now people would have to trust him and his program. What did he do so that they need not?",
+  "guessed": [
+   "That the instructions of a program can be handed out for others to read, and that this is not the usual thing."
+  ],
+  "could_be": [
+   "He let everybody read the program and check it",
+   "He put a fixed limit on the number of coins",
+   "He gave up control and left",
+   "He asked experts to test it"
+  ],
+  "fits": {
+   "He put the whole program where anyone could read it": "could be, and it is my pick: nobody has to take his word",
+   "He promised in writing to pay back anyone who lost by it": "no, because that is only one more promise to trust",
+   "He gave his true name to a few experts on the mailing list": "no, because nobody knows who he is, and the others would have to trust the experts",
+   "He had a well-known bank look over the program for him": "no, because trusting a bank is just what he complained of"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "ac0cffa1e3": {
+  "retell": "Satoshi started Bitcoin in January 2009 and put that day's newspaper headline at the top of the public payment list. It pokes at the banks, but it also proves something to later joiners.",
+  "guessed": [
+   "What the good reason to wonder was: I worked out that a man who began in secret earlier could have piled up new coins for himself. The stem gives the parts (people who keep the list are paid in new coins) but never joins them."
+  ],
+  "could_be": [
+   "That the list was not begun before that day",
+   "That he lived in Britain or read that paper",
+   "That he was against bailouts (but that is the other reading)"
+  ],
+  "fits": {
+   "That he was living in London at that time": "no, because a headline can be read far from London",
+   "That the newspaper had taken his side": "no, because printing the headline says nothing of what the paper thought",
+   "That his coins could be traded for British pounds": "no, because the line has nothing to do with trading",
+   "That no coins had been earned before that day": "could be, and it is my pick: the line could not have been written before that morning"
+  },
+  "left_asking": "Why would the people who joined later care whether coins had been earned before that day?",
+  "verdict": "thin",
+  "needs": "Say what they had reason to wonder about, without giving the answer: \"While he was the only one keeping the list, every new coin went to him, and nobody else was there to see when he had begun.\""
+ },
+ "02dfa8a58a": {
+  "retell": "Bitcoin's list is kept by computers all over the world whose owners earn new coins. Half the work was in China, and in 2021 China had them switched off and banned trading. What happened to Bitcoin elsewhere?",
+  "guessed": [
+   "Whether the other half of the computers could carry on alone, though 'all over the world' and 'no company runs it' point that way."
+  ],
+  "could_be": [
+   "It went on, with computers in other countries doing the work",
+   "It slowed for a while and then recovered",
+   "Its price fell",
+   "Other governments banned it too"
+  ],
+  "fits": {
+   "It ran on, but the coins that China had earned were wiped out": "no, because no company or country runs it, so nobody could wipe out coins",
+   "It ran slowly for some weeks, and then as well as before": "could be, and it is my pick: half the work was gone, and the other half was elsewhere",
+   "It stopped, until China let some of the computers run again": "no, because half of the work was being done outside China",
+   "It split into two moneys, one for China and one for the rest": "no, because China forbade all trade in it, so it wanted no Bitcoin of its own"
+  },
+  "left_asking": "Half of the computers were gone, so why was it only slow, and how did it get back to full speed?",
+  "verdict": "thin",
+  "needs": "A sentence on how the thing mends itself, such as: \"The program makes the work easier when fewer computers are doing it, and anyone in any country may join in.\" Then the slow weeks and the recovery can both be worked out."
+ },
+ "fec98f9e1c": {
+  "retell": "A programmer who had earned coins offered 10,000 of them for two pizzas. A student bought the pizzas with dollars on his card and got the coins. Nobody was known to have bought a thing with bitcoins before.",
+  "guessed": [
+   "Nothing much. The pizza shop never touched the coins, and the stem says so."
+  ],
+  "could_be": [
+   "That somebody would give real goods for bitcoins",
+   "That coins could be sent from one person to another (but that had been done)",
+   "That a coin had a dollar price (but some had been sold)"
+  ],
+  "fits": {
+   "That the coins could be sent from one state to another": "no, because people on the forum had already sent coins to one another",
+   "That a shop would take the coins as it takes dollars": "no, because the shop was paid in dollars",
+   "That someone would give up a real meal to get the coins": "could be, and it is my pick",
+   "That the coins would make their owners rich one day": "no, because one trade of two pizzas shows nothing about getting rich"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "1d9e0acaea": {
+  "retell": "Satoshi left Bitcoin in 2011. In 2014 a thief got into his old mail and wrote letters as him. The program is open and each person picks his own version. What could the thief do to other people's coins?",
+  "guessed": [
+   "That Satoshi had no special power over the program or over other people's coins. It follows from each person choosing his own version.",
+   "That there were no secret numbers of other people in the mailbox."
+  ],
+  "could_be": [
+   "Nothing at all, for Satoshi himself had no power over them",
+   "Trick people with letters into sending him coins or using a bad version"
+  ],
+  "fits": {
+   "Nothing, since Satoshi himself could do nothing": "could be, and it is my pick, because everyone chooses his own version of the program",
+   "Freeze them, as a bank freezes an account": "no, because no bank or company runs it, though I had to work that out from the free choice of program",
+   "Move them, as the maker of a program can": "could be, unless the stem says that a coin moves only by its own owner's secret number. The stem never says who can move a coin",
+   "Nothing, since he had not found Satoshi's password": "could be, unless the stem says that no password of Satoshi's gave power over other people's coins. It does not say what the thief found or did not find"
+  },
+  "left_asking": "How do I know that Satoshi himself could do nothing? What does it take to move somebody's coins?",
+  "verdict": "gap",
+  "needs": "The stem never says who can move a coin, so 'Move them, as the maker of a program can' is not ruled out, and 'he had not found Satoshi's password' sounds just as good. Add: \"A coin moves only for the person who holds its secret number, and each owner keeps his own.\" It would help as well to change the password choice, since the stem does not say what the thief found."
+ },
+ "03be86955a": {
+  "retell": "If you lose the secret number of a bitcoin, it is stuck for good and nobody makes another. Satoshi called a lost coin a donation to everybody. How is that a gift?",
+  "guessed": [
+   "That fewer coins make each one worth more, which is the idea being asked."
+  ],
+  "could_be": [
+   "The coins that are left are each worth a little more",
+   "The lost coins get shared out (but the stem says they lie still)"
+  ],
+  "fits": {
+   "Others learn from it to take better care of theirs": "no, because a lesson is not a gift to everyone, though it is not foolish",
+   "Each coin that is left will buy a little more": "could be, and it is my pick: fewer coins, so each buys more",
+   "The price falls, so newcomers can buy more easily": "no, because fewer coins would not make the price fall",
+   "Others may earn new coins in place of the lost ones": "no, because the stem says that no new one is made in its place"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "863c164a92": {
+  "retell": "Finney earned some coins in the first days when nobody paid for them, stopped because his computer was noisy, and came back in late 2010 to find they had a price. The coins had not changed and there were more of them.",
+  "guessed": [
+   "Why people had started to want them. The stem does not say."
+  ],
+  "could_be": [
+   "People had come to want them and would pay for them",
+   "The electricity it took to make them",
+   "Shops had begun to take them"
+  ],
+  "fits": {
+   "The wish of others to have some": "could be, and it is my pick",
+   "The electricity that had gone into making them": "no, because the electricity had been used when nobody would pay a cent",
+   "The clever work that had gone into the program": "no, because the program was just as clever when the coins had no price",
+   "The small number of them that there were": "no, because there were many more of them by then"
+  },
+  "left_asking": "Why had other people come to want them, when nobody would pay a cent the year before?",
+  "verdict": "thin",
+  "needs": "A sentence on what had changed among people while Finney was away, such as: \"While he was away more people had heard of Bitcoin, and some had begun to trade the coins and to buy things with them.\""
+ },
+ "a18ae83486": {
+  "retell": "A magazine pointed at the wrong Mr. Nakamoto. Messages in the maker's name prove little. Two years later another man says he is Satoshi. How could he best prove it?",
+  "guessed": [
+   "That everybody knows which coins on the list are the first ones."
+  ],
+  "could_be": [
+   "Move one of the very first coins",
+   "Sign something with the secret number of an early coin",
+   "Show the first drafts of the program"
+  ],
+  "fits": {
+   "By moving one of the oldest coins of all": "could be, and it is my pick: only the holder of the secret number could do it",
+   "By showing a birth record with the name Satoshi": "no, because Dorian had that name and was not known to be the man",
+   "By explaining how the program and the list work": "no, because anyone can study the program and the list",
+   "By writing about his coins from the maker's old account": "no, because nobody could be sure who wrote the last message from the old account"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "98df68dc5c": {
+  "retell": "The first man to price bitcoins added up a month's electricity and divided by the number of coins his computer had earned, and used that for his price. What does the sum tell him about a coin?",
+  "guessed": [
+   "Nothing. The stem lays out the sum."
+  ],
+  "could_be": [
+   "What it had cost him to get one",
+   "The lowest price at which he would not lose money",
+   "Not what anyone would pay for it"
+  ],
+  "fits": {
+   "What he must get for it so as not to lose by making it": "could be, and it is my pick",
+   "What everybody else would have to ask for one like it": "could be, unless the stem says that power and computers cost other people more or less than they cost him. It says 'such a computer', as if one cost fitted everybody",
+   "What it would sell for once more people had heard of it": "no, because a cost today says nothing about what people will want later",
+   "What it was worth to the people who came to buy it": "no, because he asked no buyer before he set the price"
+  },
+  "left_asking": "Would the sum not be the same for everybody who ran such a computer?",
+  "verdict": "thin",
+  "needs": "'Such a computer' sounds as if one cost fitted everybody, so 'What everybody else would have to ask' could be true too. Add: \"Electricity cost more in some places than in others, and some computers earned more coins than his.\""
+ }
+}
