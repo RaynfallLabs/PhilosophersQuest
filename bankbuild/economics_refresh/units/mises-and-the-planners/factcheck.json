@@ -1,0 +1,386 @@
+{
+ "unit": "mises-and-the-planners",
+ "questions": {
+  "6fbf2a15b6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mises's essay came out in German in 1920 (from a lecture of 1919), about three years after the Russian Revolution of 1917",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economic_Calculation_in_the_Socialist_Commonwealth ; https://grokipedia.com/page/Economic_calculation_problem",
+     "note": ""
+    },
+    {
+     "claim": "Many in Germany and Austria wanted the state to own the factories: a commission on socialization (November 1918), Neurath's plans for Saxony and Bavaria (1919); Mises says that recent events 'helped socialist parties to obtain power in Russia, Hungary, Germany and Austria'",
+     "result": "ok",
+     "source": "https://plato.stanford.edu/archives/Win2023/entries/neurath/political-economy.html ; https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Mises asks the reader to picture the building of a new railroad, and says that in a money economy the question is answered by reckoning in money",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Coupons for goods for use, which people may trade with one another, so that these goods can have a rate of exchange (1 cigar for 5 cigarettes)",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Key: goods used to make things belong to the community and never become an object of exchange, so no price can form",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: use to shoppers, what the steelworkers were given, and a high cost are none of them the reason Mises gives, and none stops a thing from having a price",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'Where there is no free market, there is no pricing mechanism'",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    }
+   ]
+  },
+  "daeb28bc0d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation, Mises, Socialism: 'Even angels, if they were endowed only with human reason, could not form a socialistic community.'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/msS.html?chapter_num=38",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'intellectual, not moral, incapacity', and the key: the trouble is reckoning worth, 'not because men are morally too base'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/msS.html?chapter_num=38",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: better people, more schooling (still 'only human reason') and waiting for good will are each shut out by the passage itself",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/msS.html?chapter_num=38",
+     "note": ""
+    },
+    {
+     "claim": "Mises rested his case on the missing prices of the things used to make things",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    }
+   ]
+  },
+  "de9f6933a7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mises in 1920 sets the use of a water-course to make electricity against the extension of a coal mine, and says that vague valuations will not do there",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Key: without prices the engineers cannot say which costs less in all; power, hours of work and wear are engineering sums",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth ; https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'cannot tell whether or not the bridge should be built at all' (Human Action, 1949, chapter XI; the sentence runs on, and the cut does not change it)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA11.html",
+     "note": ""
+    }
+   ]
+  },
+  "16b6abebfe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Engels, in Anti-Duhring: society 'can simply calculate how many hours of labour are invested' (the translation in Mises's essay; 'contained' in another) in each product, with no need of 'value'",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth ; https://www.marxists.org/archive/marx/works/1877/anti-duhring/ch26.htm",
+     "note": ""
+    },
+    {
+     "claim": "Mises's case: P takes 2 units of a material and 8 hours, Q takes 1 unit and 9 hours, a unit takes 1 hour; in hours the two are equal",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Key and sums: 2 x 1 + 8 = 10 and 1 x 1 + 9 = 10, so the count calls neither cheaper (worked in Python)",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: fewer hours at the bench leaves out the mine; less copper is not what the count counts; owning the copper does not take away the hour of work in it",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    }
+   ]
+  },
+  "642cdf7320": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Mises granted that in a closed household the whole of production can be looked over from beginning to end, and that a farmer 'in economic isolation' can weigh his choices without reckoning in money",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Key: this 'is no longer possible' in the far more involved economy of a nation",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'the bewildering mass of intermediate products'",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a state that owns everything has nobody over it either; the farmer's mistake would hurt his children; one oak cannot serve all three uses (plain sense). The farmer and the oak are plainly made up and are not laid to Mises",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    }
+   ]
+  },
+  "07e80a0210": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Prices set by order in the communist countries 'did not reflect costs or relative scarcities', and trade among them was based on world market prices",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Comprehensive_Program_for_Socialist_Economic_Integration",
+     "note": ""
+    },
+    {
+     "claim": "Peter Wiles (1919-1997) was a British economist; 'Changing Economic Thought in Poland', Oxford Economic Papers, 1957, pp. 202-203: capitalist world prices 'are used in all intra-bloc trade'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Peter_Wiles ; https://colectivoburbuja.org/?p=20846",
+     "note": "The passage was read in a page that copies it at length; the article itself is behind a paywall."
+    },
+    {
+     "claim": "'For a good such as coal or wheat they took the world price'",
+     "result": "uncertain",
+     "source": "https://colectivoburbuja.org/?p=20846",
+     "note": "Wiles names no coal or wheat; the two examples are the writer's. What turned up points to prices that started from the world price and then moved: search extracts of an IMF Staff Paper of 1960 (citing Mendershausen) give Soviet wheat in 1957 at about 245 rubles a ton to the Netherlands and about 375 to Albania, and a CIA report has the bloc's coal price set about 1956 from the international price of 1953-54 less 10 to 15 percent (neither page would open). FIX: drop the two goods: 'For most goods they started from the world price, which is what buyers in many lands pay for a thing when it is shipped and sold from one to another.' The key does not turn on it."
+    },
+    {
+     "claim": "Key: 'there has been great difficulty in pricing it since there is no world market'",
+     "result": "ok",
+     "source": "https://colectivoburbuja.org/?p=20846",
+     "note": "That no ship could carry it is the writer's plain reason for Wiles's 'no world market', and it is true. Neighbors in western Europe did sell one another current by wire in the 1950s, so never say that electricity was not sold abroad at all; the key and the context do not."
+    },
+    {
+     "claim": "Wrong choices: electricity is metered; coal too is got in different ways and wanted most in winter, and had a world price. Wiles gives none of the three as the reason",
+     "result": "ok",
+     "source": "https://colectivoburbuja.org/?p=20846",
+     "note": ""
+    },
+    {
+     "claim": "Quotations: 'We'll cross that bridge when we come to it' and 'already under their feet'",
+     "result": "ok",
+     "source": "https://colectivoburbuja.org/?p=20846",
+     "note": ""
+    }
+   ]
+  },
+  "f0b2ca8e01": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The joke, word for word: 'I welcome the day when the whole world will become communist' ... 'Except for Switzerland' ... 'Well, we need someplace to get the prices from!'",
+     "result": "ok",
+     "source": "https://modernagejournal.com/its-time-to-get-rid-of-capitalism/248783/",
+     "note": ""
+    },
+    {
+     "claim": "'The joke rests on a fact, for Soviet planners did use the prices of countries where people bought and sold freely'",
+     "result": "uncertain",
+     "source": "https://modernagejournal.com/its-time-to-get-rid-of-capitalism/248783/ ; https://colectivoburbuja.org/?p=20846 ; https://en.wikipedia.org/wiki/Comprehensive_Program_for_Socialist_Economic_Integration",
+     "note": "Told this flatly it rests on Callahan's one sentence and on Mises. What is documented is TRADE: the Soviet Union and its neighbors traded at prices based on world market prices. For prices inside the country, the page the fact sheet uses for Wiles says that it finds no evidence that they were taken from the West, and a CIA paper of the 1980s (search extract) finds no systematic link between home and foreign trade prices; a study by Treml (search extract) says only that the price reforms of 1967 and after tried, with mixed results, to bring Soviet prices nearer to the world's. FIX: 'The joke rests on a fact: when the Soviet Union traded with its communist neighbors, they took their prices from countries where people bought and sold freely.' The key does not change."
+    },
+    {
+     "claim": "Key: a figure set by an office lacks the bids of rival buyers with their own uses for the steel",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Soviet wholesale prices did hold a small profit on top of cost, were law, and stood unchanged for years, so an office can give all three",
+     "result": "ok",
+     "source": "https://colectivoburbuja.org/?p=20846 ; https://www.jec.senate.gov/reports/97th%20Congress/Allocation%20of%20Resources%20in%20the%20Soviet%20Union%20and%20China%201982%20Part%208%20(1187).pdf",
+     "note": "The markup on cost is in the first page; the long wait between price reforms (1967 to 1982) was read in a search extract of the second."
+    },
+    {
+     "claim": "Quotation, Mises, Human Action (1949): 'to calculate, to keep books, and to prepare their much talked about plans' (he says it of Soviet Russia and Nazi Germany together)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA26.html",
+     "note": ""
+    }
+   ]
+  },
+  "b33346bee8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Lange, a Polish economist and socialist, answered Mises in 'On the Economic Theory of Socialism', Review of Economic Studies, 1936 (second part 1937)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oskar_R._Lange ; https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/lange-oskar",
+     "note": ""
+    },
+    {
+     "claim": "The board names prices, raises them where goods run short and lowers them where they pile up",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/bios/Lange.html",
+     "note": ""
+    },
+    {
+     "claim": "The statue in the great hall 'of the Ministry of Socialization or of the Central Planning Board of the socialist state'",
+     "result": "ok",
+     "source": "https://econwpa.ub.uni-muenchen.de/econ-wp/test/papers/9912/9912166.html ; https://www.stephenhicks.org/2024/08/26/mises-as-socialist-hero/",
+     "note": ""
+    },
+    {
+     "claim": "Key and quotation: it was chiefly his challenge that made many socialists 'became aware of the very existence of such a problem'",
+     "result": "ok",
+     "source": "https://www.stephenhicks.org/2024/08/26/mises-as-socialist-hero/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Lange held that a board could set prices, called for gratitude and not mockery, and worked out the board himself",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/bios/Lange.html",
+     "note": ""
+    },
+    {
+     "claim": "The devil's advocate argued against making a person a saint",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Devil%27s_advocate",
+     "note": ""
+    },
+    {
+     "claim": "'In 1955 he became chairman of communist Poland's State Economic Council'",
+     "result": "error",
+     "source": "https://ageconsearch.umn.edu/record/349691/files/Gadomski.pdf ; https://eli.gov.pl/eli/MP/1956/1169/ogl/pol/pdf ; https://www.econlib.org/library/Enc/bios/Lange.html",
+     "note": "The year is wrong, though Econlib gives it. The council did not exist in 1955: a government resolution of December 1956 set it up, it began in January 1957, and Lange was its chairman from 1957 (Gadomski; Kowalik, Organon 1966, '1957 a 1963'; a bulletin of March 1957 names him; all read in search extracts, since the pages would not open). It also gave advice and did not run the plan. FIX: 'In 1957 he became chairman of the Economic Council that advised communist Poland's government, and in that same year Peter Wiles, a British economist, wrote that capitalist prices were used in all the trade among the communist countries.'"
+    },
+    {
+     "claim": "In those years capitalist world prices were used in Poland's trade with its communist neighbors",
+     "result": "ok",
+     "source": "https://colectivoburbuja.org/?p=20846",
+     "note": ""
+    }
+   ]
+  },
+  "68b5534e9b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In 1982, to get more gloves made from moleskins, the Soviet government raised what it paid from 20 to 50 kopecks a pelt",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Socialism.html",
+     "note": ""
+    },
+    {
+     "claim": "The distribution centers filled, industry could not use them all, and many rotted in warehouses",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Socialism.html",
+     "note": ""
+    },
+    {
+     "claim": "The Ministry of Light Industry asked the State Committee on Prices twice to lower the price, and 'the question has not been decided'; too busy, with 'another 24 million prices' (Smelev and Popov, two Soviet economists)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Socialism.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: what was missing was the need to respond; officials learn that doing something brings more trouble than doing nothing",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Socialism.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the higher price brought the flood, so a lower one would not add to it; the ministry had said which way the price should go; new clerks add no goods to price",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Socialism.html",
+     "note": ""
+    },
+    {
+     "claim": "Quotation, Heilbroner: 'A capitalist firm responds to changing prices because failure to do so will cause it to lose money'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Socialism.html",
+     "note": ""
+    },
+    {
+     "claim": "Quotation, Mises, 1949: 'to play market as children play war, railroad, or school' (said of the 'neosocialists'; his footnote names Dickinson and Lange)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA26.html",
+     "note": ""
+    }
+   ]
+  },
+  "34b54f10bd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Heilbroner: an outspoken socialist for nearly his whole career; The Worldly Philosophers sold nearly four million copies; Harvard, class of 1940",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robert_Heilbroner",
+     "note": ""
+    },
+    {
+     "claim": "He heard of Mises at Harvard in the 1930s, and his professors and fellow students scoffed",
+     "result": "ok",
+     "source": "https://reason.com/2005/01/21/the-man-who-told-the-truth/",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'It turns out, of course, that Mises was right' (The New Yorker, September 10, 1990, where he sets Mises beside Lange)",
+     "result": "ok",
+     "source": "https://reason.com/1990/12/01/in-the-pink ; https://reason.com/2005/01/21/the-man-who-told-the-truth/",
+     "note": ""
+    },
+    {
+     "claim": "Some sixty years of plans (from October 1928 to 1991); the Dnieper dam gave power from October 1932; Sputnik 1, October 4, 1957, was the first artificial satellite",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Five-year_plans_of_the_Soviet_Union ; https://en.wikipedia.org/wiki/Dnieper_Hydroelectric_Station ; https://en.wikipedia.org/wiki/Sputnik_1",
+     "note": ""
+    },
+    {
+     "claim": "Key and quotations: 'hundreds and thousands of factories in operation', and no way to tell 'whether work and material have not been wasted'",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Russia's earlier poverty would help the student's side; Mises wrote of steel and labor, not only food and clothes; he set no number of years",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "'Heilbroner wrote in 1992 that the farther to the right he looked, the better writers had foreseen how it would end'",
+     "result": "error",
+     "source": "https://www.stephenhicks.org/?p=53366 ; https://www.economiaysociedad.cl/blog-chiles-road-to-freedom ; https://dissentmagazine.org/article/the-world-after-communism-an-exchange/",
+     "note": "The words are his, but the year is 1990. The line stands in 'The World After Communism', Dissent, Fall 1990: one page cites the line itself to that issue, and Hicks cites the sentences just before it to pp. 429-430. Only Boaz's piece of 2005, and pages that copy it, say 1992. (Dissent's own page shows the article and its date, but the text is behind a paywall.) FIX: 'Heilbroner wrote that same year that the farther to the right he looked, the better writers had foreseen how it would end.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold. The two errors are years in contexts (Lange's council, 1957 and not 1955; Heilbroner's line on the right, 1990 and not 1992). The two uncertain items are clauses in stems (coal and wheat in the electricity question; how far 'Soviet planners did use' foreign prices in the Switzerland question): both have a narrower wording that the sources bear out. Mises.org refused every fetch (403), so Mises was checked at FEE and Econlib."
+}

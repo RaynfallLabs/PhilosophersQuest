@@ -1,12 +1,20 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "f28e4c0c54: no scene reader has read this stem",
+  "23b043ca86: no scene reader has read this stem",
+  "c955236ae0: no scene reader has read this stem",
+  "dabb3c529f: no scene reader has read this stem",
+  "140b44e677: no scene reader has read this stem",
+  "8bee429640: no scene reader has read this stem",
+  "37c925a806: no scene reader has read this stem"
+ ],
  "questions": {
-  "68e86dd98e": {
+  "f28e4c0c54": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(136>85)"
+    "voice: too_long(138>85)"
    ],
    "flag": []
   },
@@ -30,21 +38,19 @@
     "root_echo: only the key shares with the stem the word root(s): peopl"
    ]
   },
-  "8d3b04e269": {
+  "23b043ca86": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(112>85)"
+    "voice: too_long(100>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): stud"
-   ]
+   "flag": []
   },
-  "0df8ec5b1e": {
+  "c955236ae0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(135>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
@@ -56,40 +62,38 @@
    ],
    "flag": []
   },
-  "7325f3a630": {
+  "dabb3c529f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(127>85)"
+    "voice: too_long(139>85)"
    ],
    "flag": []
   },
-  "bee534df89": {
+  "140b44e677": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(134>85)"
+    "voice: too_long(135>85)"
    ],
    "flag": []
   },
-  "c987dc8fc6": {
+  "8bee429640": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(108>85)"
+    "voice: too_long(144>85)"
    ],
    "flag": []
   },
-  "7e96c39cee": {
+  "37c925a806": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(107>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): tim"
-   ]
+   "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }
