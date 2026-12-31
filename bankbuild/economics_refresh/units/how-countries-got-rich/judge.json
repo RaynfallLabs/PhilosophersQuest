@@ -1,0 +1,156 @@
+{
+ "unit": "how-countries-got-rich",
+ "questions": {
+  "0d8bd2b5fb": {
+   "verdict": "revise",
+   "blind_pick": "Plenty of oil, still poor (right), by logic alone. Put 'swans' and 'white' for 'oil' and 'rich' and the answer is the same.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "A riddle in logic. A student who has never met the idea gets it from Ruben's one sentence, and the whole story of Hong Kong does no work. What made the colony rich is told in the stem and asked nowhere.",
+     "fix": "Keep the scene and ask what the bare rock and the crowd get wrong together. The visitor's mistake is the one that nearly everybody makes. (FEE's 'Hong Kong: Nothing but Common Sense', which I opened, has 'For every immigrant who came with means, many others came with nothing' and the capital that some brought. It also gives the help from outside since 1945: about $18 million from Britain and $50 million from America, mostly food, so say nowhere that the colony had no help.) CONTEXT: 'The crowd that looked like so many mouths was so many pairs of hands. Refugees set up new trades, and the number of factories went from about 2,500 in 1954 to 7,300 by the end of 1962. The harbor had been there through all the poor years. What let people gain by their work was low taxes, open trade, and courts that a stranger could trust.' FOR THE LEAD: T2 `when-something-runs-short` keys that the skills of its people are most of a rich country's wealth (Japan). This is another turn, the newcomer as a maker and not a mouth, but it stands near. Whole rewrite (1060 characters with its choices). STEM: Hong Kong was a British colony on a rocky strip of coast and islands beside China. It had always had a fine harbor, and it had little else: no oil, no coal, and so little fresh water that in June 1963 the taps ran for only four hours in every four days. It bought most of its food abroad. In 1949 and 1950 people fleeing the communists in China poured in, one for every two who already lived there. Some brought money or machines, and many more came with nothing. The colony kept taxes low, let nearly all goods in without a tariff, and had courts that worked by British law. In 1960 its people had on average about a quarter of the income of people in Britain. By 1996 they had a third more. Suppose that a visitor of 1950 looks at the crowds and says, \"There is nothing here to live on, so each newcomer makes the rest poorer.\" What has he left out? KEY: 'A newcomer can make and sell more than he uses up'. WRONG: 'A harbor brings in riches, whoever lives beside it' / 'A government can tax a crowd to buy what is missing' / 'A mother country will feed a colony that cannot feed itself'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Nothing under its soil': Hong Kong had an iron mine until 1976 (factcheck.json).",
+     "fix": "Gone in the rewrite. If the old stem is kept: 'hardly anything under its soil'."
+    }
+   ]
+  },
+  "8c7ebf4dc4": {
+   "verdict": "revise",
+   "blind_pick": "Put it to work, and the tax on what they earned (right). 'With interest' drew me to the loan and to the bank, as it should. A real man's own words, and they need thinking out.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'The top rate never went above 15 percent' is wrong. The rate on the highest slice of a salary was twice that; what was capped was the whole bill (factcheck.json, still open).",
+     "fix": "'The tax never took more than 15 percent of what a man earned in Cowperthwaite's time, yet the government took in about ten times as much in 1970 as in 1950.' The stem is right as it stands."
+    }
+   ]
+  },
+  "b7963718af": {
+   "verdict": "revise",
+   "blind_pick": "No need to rush (right). The best paradox of the unit; the uneasy owner beside China is what makes it work.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Hong Kong had no mine or oil field' is false of 1967, when its iron mine was open (factcheck.json, still open).",
+     "fix": "'... and Hong Kong had no oil and hardly any ore to draw it instead.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Bound in honor' is not a thing that an owner of money would say, and 'not be let back in' falls to 'bring in as much money as he liked'.",
+     "fix": "For the first: 'Owners who are free to leave are paid something extra to stay' (he looks for a bribe behind it)."
+    }
+   ]
+  },
+  "2489251593": {
+   "verdict": "revise",
+   "blind_pick": "Only by making or selling something (right), because it was the only choice about making things. Then I asked: was that not true of the old marks too?",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's question is open: the old money had to be earned as well, so why did it not fill the shelves? The key gives a reason that was as true in May as in July. The two things that did change, far less money and free prices, are told and not used.",
+     "fix": "The armies did one half and Erhard the other. Take one half away and ask what is left: the reader must know what each was for. Where the goods had been stays with history, as the lead ruled. (Econlib, which I opened: 'With money a multiple of its previous level but prices only a fraction higher, there were bound to be shortages.') CONTEXT: 'Free prices bring goods to the shops, since it pays to sell them. Several times as much money for the same goods sends those prices up. Germany got the full shops without the soaring prices because both things were done on one Sunday. By October workers missed about four hours a week, against nine and a half in May, for their pay would now buy something.' Whole rewrite (1093 characters with its choices). STEM: Food and nearly everything else was scarce in western Germany in 1948, three years after Hitler's defeat. There were several times as many marks about as before his war, but prices were still held near the old ones by law. The armies that governed the country had kept his fixed prices and his ration cards, and the shelves were often bare. On Sunday, June 20, they took in the old marks and gave out a new money, the Deutsche Mark, and far less of it. Ludwig Erhard, the German in charge of the economy, set many prices free at once, and ended the rationing of many goods. By one account an American colonel asked him how he dared to relax the rations when food was so short. \"I have not relaxed rationing,\" Erhard answered. \"I have abolished it.\" Suppose that Erhard had set every price free, and that the armies had left all the old marks as they were. What would shoppers have found some months later? KEY: 'Goods in the shops, at many times the old prices'. WRONG: 'Goods in the shops, at close to the old prices' / 'Bare shelves, and prices many times the old ones' / 'Bare shelves, and prices close to the old ones'."
+    }
+   ]
+  },
+  "458e525d12": {
+   "verdict": "ok",
+   "blind_pick": "Britain got more and grew more slowly (right). It sets the claim against a second country, and long hours is a true rival: it is another cause, and it takes a moment to see that it does not test hers.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Faster than that of any other country in Europe' already gives half of the key, and the key is the only choice that looks at another country.",
+     "fix": "None needed. If it is touched: 'grew fast' in the stem, and the rank in the context."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Some communist governments claimed faster growth in their own figures (factcheck.json).",
+     "fix": "'any other country in Western Europe'."
+    }
+   ]
+  },
+  "69495ee810": {
+   "verdict": "revise",
+   "blind_pick": "The West had done it already (right), by striking out: two of the wrong beliefs would have held him back, and I knew the story.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's finding is open: nothing in the stem shuts out 'Western countries would pay for him to try them', and nothing says that he was wrong, or how things really stood. The writer names this the weakest of the ten and handed it in.",
+     "fix": "Tell the good joke in the stem, and ask what his hard rule did for the factories. (Laar's lecture at Heritage says that they were left 'to die or to begin working efficiently' and that many chose the second. The page refuses WebFetch and I saw it in a search report only: the reviser should confirm it, and that the Soviet state had made up losses.) CONTEXT: 'A factory whose losses somebody else pays has no need to stop making them. Laar cut off the payments, and the works that lived had found out what buyers wanted. By 2005 Estonia stood fourth in the world on a well-known list of the freest economies. \"We just walked on the water,\" he said, \"because we did not know that it was impossible.\"' T3 `profit-and-loss` keys what propped-up firms in Japan did to their healthy rivals; this keys what the propping does to the firm itself. Whole rewrite (1107 characters with its choices). STEM: Mart Laar, who had taught history, became prime minister of Estonia in 1992, when he was 32. His small country had just won its freedom from the Soviet Union, where the state owned the factories and made up their losses, and it was poor. He had read only one book on economics, Milton Friedman's Free to Choose, and he took its ideas for things that the West had long since done. Estonia's own economists told him that they were as impossible as walking on water. His government taxed all incomes at one rate, ended nearly all tariffs, sold off what the state owned, and stopped all payments and cheap loans to the factories. They could die or learn to work well, as he told it later, and a lot of them learned. Suppose that he had gone more gently, and had paid each factory's losses until it could stand by itself. What would most likely have become of those that learned? KEY: 'They would have changed little, since losses cost them nothing'. WRONG: 'They would have learned sooner, with money for new machines' / 'They would have done as well, since they had it in them' / 'They would have made more goods, since they kept more men'."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "What Estonia did (one low tax, no tariffs, the state's firms sold) is core. Both of its questions tell it and neither asks what it did for the country. This one keys what a man had believed about a book.",
+     "fix": "The rewrite above."
+    }
+   ]
+  },
+  "0143d00b00": {
+   "verdict": "revise",
+   "blind_pick": "The same on the club's, raised on others (right), from the rules in the stem. The answer is a surprise all the same: joining a free-trade club raised tariffs.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: the sugar price is put down to 'the tax on goods from outside'. The paper gives another cause first: Europe had been paying its makers to sell sugar cheaply outside the union, and on joining that ended (factcheck.json, still open).",
+     "fix": "'Cheap sugar from Ukraine would now be taxed, and the union would no longer pay its own makers to sell to Estonia cheaply. Families saw it coming and filled their cupboards ...'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Nothing at all' and 'must charge what is on the list' settle both halves for a careful reader.",
+     "fix": "None needed: each wrong pair is what most people would say of most countries."
+    }
+   ]
+  },
+  "68fd26ca91": {
+   "verdict": "ok",
+   "blind_pick": "Sold for far less, and the next man can live from it (right). 'Soon lost it as well' is a true rival. The owner fails and the farm does not: worth a question of its own.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: land 'lost half of its worth or more' is true only when the rise in other prices is allowed for (factcheck.json).",
+     "fix": "'... lost half of its worth or more, once the rise in other prices is allowed for.'"
+    }
+   ]
+  },
+  "6f2a963c59": {
+   "verdict": "ok",
+   "blind_pick": "The oven (right). The flour costs more, so the first guess is wrong, and 'both alike' is nearly right. The best question of the unit.",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "low",
+     "what": "What the building was wanted for is not told. The purpose of a policy gets a clause.",
+     "fix": "If the page of F19 bears it out: 'He wanted the old square for a historic center.'"
+    }
+   ]
+  },
+  "111f8a8a97": {
+   "verdict": "ok",
+   "blind_pick": "Barrels a day (right): the price alone had done it. Price and amount are told apart with real figures, and the poor are not scorned nor the man judged.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Oil is nearly all that Venezuela sells abroad' is told as if fixed, and the share moves (factcheck.json).",
+     "fix": "'Oil was nearly all that Venezuela sold abroad in those years.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Picked right blind: 10 of 10. By an idea of the unit: 2, 3, 5, 8, 9, 10; by logic: 1; from the stem's rules: 7; by striking out: 6; as the only choice of its kind: 4. The scene reader's two thin stems (4, 6) and all of the checker's points are still open. THE CORE: Hong Kong's low taxes (2) and law that a stranger can trust (3) are asked, but 'land and ore do not decide it' was a riddle in logic (1), Erhard's was keyed on a reason that does not explain it (4), and what Estonia's reforms did was not asked (6); my three rewrites mend these. Help from abroad (5) and Venezuela (9, 10) are asked. Its loss of three quarters of its output stands only in the context of 9. That will do, since the two questions show how it came about. ONE SHAPE OFTEN: as drafted, 1, 5 and 10 each have a made-up speaker with a claim and ask what would test it. With 1 rewritten there are two, and there should be no third. The four pairs stand in 7 and in the rewrite of 4; no third there either. NEIGHBORS: 9 stands near Van Rensselaer's tenant and his barn (T4 `why-free-enterprise-grew-in-america`); time at stake is its own turn. FRAMING: sound. Chavez and Maduro are named for what each did, nobody is lazy or clever by blood, and what the oil money was spent on is told fairly."
+}
