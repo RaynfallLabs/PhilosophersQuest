@@ -129,29 +129,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "0f675e0479": {
-  "retell": "Prices in the United States jump 9.1 percent in a year. The country is making slightly more than before the pandemic, not less, and pay per hour is up by about a tenth. Some other thing is up by about two-fifths and is big enough to push nearly every price up. I am asked to name it.",
-  "guessed": [
-   "Since when the something had grown by two-fifths. The stem gives three different stretches of time (June 2021 to June 2022 for prices, late 2019 to early 2022 for output, 'since the pandemic began' for pay) and none for the one thing I am asked about.",
-   "How people could hold two-fifths more dollars when an hour's pay had gone up only by a tenth. I had to suppose that the money came from somewhere other than work.",
-   "Who made the new dollars, and how they reached people. The stem gives no hint."
-  ],
-  "could_be": [
-   "The amount of money in the country",
-   "What the government spent, or what it owed",
-   "The price of oil or gas",
-   "What people had saved, or what they were spending"
-  ],
-  "fits": {
-   "The number of workers who had jobs and were paid": "no, because two-fifths more workers in so short a time is absurd, and they would have turned out far more than a twentieth more goods",
-   "The number of barrels of oil that the country pumped": "no, because more oil would make oil cheaper, not push up nearly every price",
-   "The number of people who lived in the country": "no, because no country grows by two-fifths in a couple of years, and that is ordinary sense",
-   "The number of dollars that people and businesses held": "yes. Many more dollars chasing only slightly more goods would push up nearly every price."
-  },
-  "left_asking": "Where did all those new dollars come from? Pay was up by only a tenth, so who made two-fifths more dollars, and how did people come to hold them?",
-  "verdict": "thin",
-  "needs": "Say since when: 'Since the pandemic began, something else had grown by about two-fifths.' Then give one sentence on where it came from that does not name it, for example that the government had sent checks to most households and the Federal Reserve had paid for much of that spending. If that gives the answer away, name the dollars in the stem and ask where they came from, which is the question the answer leaves behind."
- },
  "9ac3fa1e1a": {
   "retell": "Gasoline goes up by more than half and drivers still buy nearly as much. Everything else goes up too and some people blame gasoline. Then I am told to suppose that there are the same goods and the same dollars, all spent, and asked what dear gasoline would do to the other prices as a whole.",
   "guessed": [
@@ -190,6 +167,30 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": "none",
+  "mended": "read before a small fix of wording"
+ },
+ "576599b87a": {
+  "retell": "Prices in the United States jump 9.1 percent in a year. The country is making slightly more than before the pandemic, not less, and pay per hour is up by about a tenth. Some other thing is up by about two-fifths and is big enough to push nearly every price up. I am asked to name it.",
+  "guessed": [
+   "Since when the something had grown by two-fifths. The stem gives three different stretches of time (June 2021 to June 2022 for prices, late 2019 to early 2022 for output, 'since the pandemic began' for pay) and none for the one thing I am asked about.",
+   "How people could hold two-fifths more dollars when an hour's pay had gone up only by a tenth. I had to suppose that the money came from somewhere other than work.",
+   "Who made the new dollars, and how they reached people. The stem gives no hint."
+  ],
+  "could_be": [
+   "The amount of money in the country",
+   "What the government spent, or what it owed",
+   "The price of oil or gas",
+   "What people had saved, or what they were spending"
+  ],
+  "fits": {
+   "The number of workers who had jobs and were paid": "no, because two-fifths more workers in so short a time is absurd, and they would have turned out far more than a twentieth more goods",
+   "The number of barrels of oil that the country pumped": "no, because more oil would make oil cheaper, not push up nearly every price",
+   "The number of people who lived in the country": "no, because no country grows by two-fifths in a couple of years, and that is ordinary sense",
+   "The number of dollars that people and businesses held": "yes. Many more dollars chasing only slightly more goods would push up nearly every price."
+  },
+  "left_asking": "Where did all those new dollars come from? Pay was up by only a tenth, so who made two-fifths more dollars, and how did people come to hold them?",
+  "verdict": "thin",
+  "needs": "Say since when: 'Since the pandemic began, something else had grown by about two-fifths.' Then give one sentence on where it came from that does not name it, for example that the government had sent checks to most households and the Federal Reserve had paid for much of that spending. If that gives the answer away, name the dollars in the stem and ask where they came from, which is the question the answer leaves behind.",
   "mended": "read before a small fix of wording"
  }
 }
