@@ -1,23 +1,4 @@
 {
- "24564d304f": {
-  "retell": "Irene puts in $10,000 and borrows $10,000 from her broker to buy $20,000 of shares. Bad news drops them to $12,000 overnight and the broker sells them, as the paper lets it. I am asked who bears the $8,000 loss.",
-  "guessed": [
-   "Nothing; the loan has to be paid back, so it falls on her."
-  ],
-  "could_be": [
-   "Irene, all of it: the broker takes back $10,000 and she is left with $2,000.",
-   "Half and half (the trap)."
-  ],
-  "fits": {
-   "Irene and the broker, since each put up half of the money": "no, because the broker's half is a loan, and she has to pay it back",
-   "The broker alone, since it chose to sell at the low price": "no, because the paper that she signed lets it sell, and the loan must still be paid",
-   "Irene alone, even if the price comes back later": "could be; the shares are sold, so if the price comes back it does her no good",
-   "Irene alone, but only until the price comes back": "no, because she does not own the shares any more"
-  },
-  "left_asking": "none; the shares are sold, so I see why it does not matter if the price comes back",
-  "verdict": "clear",
-  "needs": ""
- },
  "ec94401db2": {
   "retell": "A man in Amsterdam pays a small sum for the right to buy a share at 600 on a set day. He need not use it. The price falls to 300. I am asked how the option is an anchor to him.",
   "guessed": [
@@ -58,108 +39,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "b719208554": {
-  "retell": "Leeson hid losses at Barings and bet more to win them back. He sold options both ways on Japan's share index at about 19,000: some let buyers buy there, others let them sell there. The bank kept what was paid and had to pay whatever the buyers gained. Then the Kobe earthquake came. I am asked what he had been counting on when he sold both kinds.",
-  "guessed": [
-   "What an index is (one number for all the leading shares together); the word is used as if I knew it.",
-   "That the index moving far either way costs the bank."
-  ],
-  "could_be": [
-   "That the index would stay near 19,000 so nobody would gain much and the bank would keep the money.",
-   "That the gains on one kind would cover the losses on the other.",
-   "That his bank would not find out."
-  ],
-  "fits": {
-   "That share prices would hardly move": "could be; if the index stays near 19,000 neither kind of buyer gains much, and the bank keeps what they paid",
-   "That share prices would fall": "no, because then those with the right to sell at 19,000 would gain, and the bank would pay",
-   "That share prices would jump a long way, up or down": "no, because either way one kind of buyer gains a lot, and the bank would pay",
-   "That share prices would climb": "no, because then those with the right to buy at 19,000 would gain, and the bank would pay"
-  },
-  "left_asking": "none; the answer satisfies once I know what the index is",
-  "verdict": "thin",
-  "needs": "Say what an index is in half a sentence: one number that stands for the price of all those shares together. The whole scene (19,000, 'that level', the right to buy or sell at it) hangs on that word, and it is used as if I knew it."
- },
- "af42791595": {
-  "retell": "Hank settles in April on $4 for his fall corn through the futures market, with Vince on the other side. His neighbor Glen refuses and will take whatever the fall price is. The price falls to $3. I am asked who is worse off than if it had stayed at $4.",
-  "guessed": [
-   "How Vince's side works: that he pays Hank the difference, or must take corn at $4 that is worth $3. The stem says only that he takes the other side.",
-   "Whether other people are to be counted, or only these three."
-  ],
-  "could_be": [
-   "Vince and Glen, but not Hank.",
-   "Glen only.",
-   "Vince only."
-  ],
-  "fits": {
-   "Glen alone": "could be, if a reader does not see that Vince pays for Hank's safety; the stem says only that he takes 'the other side' and never what he has to do",
-   "Hank and Vince": "no, because Hank ends up with $4 whatever happens",
-   "Glen and Vince": "could be; Glen gets $3 for his corn, and somebody has to make good Hank's $4, which must be Vince",
-   "Vince alone": "no, because Glen sells for $3 what would have brought him $4"
-  },
-  "left_asking": "What did Vince have to do, that he lost by it? Did he pay Hank the difference, or have to take the corn at $4?",
-  "verdict": "thin",
-  "needs": "Say what the other side of the bargain is: if corn sells for less than $4 in the fall Vince has to make up the difference to Hank, and if it sells for more he keeps the difference. As it is, a reader who does not know what a futures trader owes will say 'Glen alone'."
- },
- "f8a8bf6690": {
-  "retell": "Cuban was paid in Yahoo shares at $95. He bought the right to sell at $85 and paid for it by selling others the right to buy from him at $205. The price crashed and he was safe. I am asked how he would have done if the price had gone to $300 and stayed.",
-  "guessed": [
-   "That the people holding the right to buy at $205 would use it; plain."
-  ],
-  "could_be": [
-   "He gets $205 a share, more than double, but misses everything above it.",
-   "He is richer than he was, but not by as much as if he had made no bargain."
-  ],
-  "fits": {
-   "With $95 a share, since the two options canceled out": "no, because $95 was the price on the day of the sale and is in neither option",
-   "With $85 a share, since he had agreed to sell at that price": "no, because he had the right to sell at $85 and not the duty, and nobody would use it at $300",
-   "With $205 a share, since others would have used their options": "could be; whoever bought the right to buy at $205 would surely use it when the price is $300",
-   "With $300 a share, since he was insured only against a fall": "no, because he had sold other people the right to buy his shares at $205"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "7f610ea380": {
-  "retell": "Chanos sold Enron's shares short because he saw that it was not really earning. A year later it went bankrupt with hidden debts. Suppose no one could bet on a fall. I am asked who could have done nothing in the market about what he thought of Enron's shares except stay away.",
-  "guessed": [
-   "That somebody who owned the shares already could still sell them; I had to think of the owners, whom the stem does not name.",
-   "'it earned less on its money than the money most likely cost it' is hard; I guessed it borrowed at a higher rate than it earned."
-  ],
-  "could_be": [
-   "Someone who thought the price too high and owned none.",
-   "Chanos himself.",
-   "Everyone who thought ill of it (not true for owners)."
-  ],
-  "fits": {
-   "A man with no shares who thought them worth less than their price": "could be; he cannot sell what he has not got, and he may not borrow it to sell",
-   "An owner who thought them worth more than their price": "no, because he can keep what he has or buy more",
-   "An owner who thought them worth less than their price": "no, because he can sell his shares",
-   "A man with no shares who thought them worth more than their price": "no, because he can buy some"
-  },
-  "left_asking": "none; the owner who can simply sell is left for me to think of, and that is the point of the question. The line that Enron 'earned less on its money than the money most likely cost it' is hard to follow, but nothing hangs on it.",
-  "verdict": "clear",
-  "needs": ""
- },
- "705ea1c8d8": {
-  "retell": "Day traders mostly lose. One account says it is sensible: you try, find out and stop. In Taiwan, economists found that people who had lost so far did about three quarters of all the trading and many had a long record of losses. I am asked how well the account fits.",
-  "guessed": [
-   "Whether many of the losers did stop at once; the stem does not say, though the account might fit some of them."
-  ],
-  "could_be": [
-   "Badly: people who had their answer went on.",
-   "It fits those who stopped early but not the many who went on.",
-   "Well, if they were still learning (the long record goes against it)."
-  ],
-  "fits": {
-   "Well, since the losers were still finding out": "no, because many of them had a long record of losses, so they had found out long ago",
-   "Badly, since many losers had their answer and went on": "could be; the account says that a man stops when he has his answer, and they did not",
-   "Badly, since the losers were slowly learning to gain": "no, because the stem says nothing about losers getting better",
-   "Well, since the winners had their answer and stopped": "no, because the stem says nothing about winners stopping, and a winner would have no reason to stop"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "4267a70a32": {
   "retell": "LTCM bet that small gaps between two like bonds would close, and borrowed $25 for each $1 of its own. Russia's default made the gaps widen and its own money was almost gone. Others took over, waited, and got all of their money back and a bit more. Suppose it had used only its own money. I am asked how it would have stood that September.",
   "guessed": [
@@ -181,26 +60,149 @@
   "verdict": "clear",
   "needs": ""
  },
- "1377a714a8": {
-  "retell": "Reddit people told each other to buy GameStop. Big funds had bet against it and lost billions as it rose. It went $17 to $347 and then to $53 eight days later. New buyers came in on the way up. Wes says Wall Street lost the billions and Reddit people got them. I am asked which one more thing would tell him most about whether he is right.",
+ "c4f39ea40d": {
+  "retell": "Irene puts in $10,000 and borrows $10,000 from her broker to buy $20,000 of shares. The broker holds the shares as a pledge and may sell them without asking if they fall too far. Overnight they drop to $12,000. She wants to wait for a recovery, the broker sells that morning, and I must say why it will not wait.",
   "guessed": [
-   "That the losing funds bought back at high prices from someone, and that someone got the money.",
-   "Whether other Wall Street firms owned shares and sold them high."
+   "That if the shares go below $10,000 they no longer cover the loan, and the broker might not get the rest out of Irene",
+   "That the broker gains nothing extra if the price comes back, since it is only owed the loan and the interest"
   ],
   "could_be": [
-   "Who sold shares at the high prices, and who bought them.",
-   "How many Reddit people sold before the price fell.",
-   "At what price the Reddit people bought.",
-   "Whether other big funds owned the shares and sold."
+   "If the price falls a bit further the shares will no longer cover the $10,000 it lent, and it could lose its own money",
+   "If the price comes back the gain is Irene's, and if it falls the loss may be the broker's",
+   "It has other uses for the money"
   ],
   "fits": {
-   "Who was selling shares while the price was high": "could be; whoever sold at the high price is the one who went home with the money",
-   "How many people on Reddit had bought shares": "no, because buying does not show whether they sold in time or were left holding shares at $53",
-   "What price the funds had bet on in the first place": "no, because that shows how much the funds lost and not who got it",
-   "How much more the funds had lost by the end": "no, because it is more about the losers and nothing about who got the money"
+   "The shares would still pay off the loan, and soon they might not": "yes: $12,000 still covers the $10,000 lent, and another fall like that one would not",
+   "It earns nothing on the loan until the price comes back": "no, because the stem says that she pays interest on the loan, whatever the price does",
+   "It would have to make good to Irene whatever more the shares lose": "no, because the stem says she gets only what is left after the loan, so the loss is hers",
+   "It has lost half of the $8,000 already, and it wants to lose no more": "no, because the shares are hers and the broker is owed its whole loan, so it has lost nothing yet"
   },
-  "left_asking": "How does a fund that bet on a fall come to pay its money to somebody who sells shares?",
+  "left_asking": "If the shares fell below $10,000, would Irene not still owe the rest? The stem half answers it: she has to pay the loan back, and her savings were not enough for more shares, so the broker might not get it",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "5d4ba8d9d7": {
+  "retell": "Leeson, a trader for Barings, was hiding losses and betting to win them back. He sold buyers the right to buy a Japanese index at about 19,000 and also the right to sell it at about 19,000. The bank kept what buyers paid but had to pay whatever they gained. He sold more the day before the Kobe earthquake. I am asked what he was counting on by selling both kinds together.",
+  "guessed": [
+   "That a buyer of the right to buy gains when the index rises, and of the right to sell when it falls, so either move costs the bank",
+   "Why anybody would buy both kinds from him, but I do not need that"
+  ],
+  "could_be": [
+   "That the index would stay close to 19,000 until the set day, so that he would owe little and keep what the buyers paid",
+   "That gains on one kind would make up for losses on the other"
+  ],
+  "fits": {
+   "That share prices would hardly move": "yes: then neither sort of buyer gains much and the bank keeps what they paid",
+   "That share prices would fall": "no, because the buyers of the right to sell would gain and the bank would have to pay them",
+   "That share prices would jump a long way, up or down": "no, because either sort of jump makes one set of buyers gain a great deal at the bank's cost",
+   "That share prices would climb": "no, because the buyers of the right to buy would gain and the bank would have to pay them"
+  },
+  "left_asking": "What did the earthquake do to share prices and to the bank? It is the end of the story and not the point of the question",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "82097aae66": {
+  "retell": "In April Hank settles on $4 a bushel for his fall corn, with Vince the trader on the other side. In the fall one pays the other the difference between $4 and the real price. Glen refuses and will sell at whatever the harvest price is. Corn falls to $3. I must say who is worse off than if it had stayed at $4.",
+  "guessed": [
+   "Which way the payment goes when the price falls: it has to be Vince paying Hank, because Hank ends up with $4 whatever happens",
+   "That Hank sells his real corn for $3 and gets the other dollar from Vince"
+  ],
+  "could_be": [
+   "Glen and Vince: Glen sells for $3, and Vince has to pay Hank a dollar a bushel",
+   "Glen alone, if I forget Vince",
+   "Not Hank: he gets his $4 either way"
+  ],
+  "fits": {
+   "Vince alone": "no, because Glen also gets a dollar less for each bushel",
+   "Glen alone": "no, because Vince has to pay Hank the dollar that corn lost; the stem makes me work that out from Hank ending up with $4, which is fair",
+   "Hank and Vince": "no, because Hank ends up with $4 whatever corn sells for",
+   "Glen and Vince": "yes: Glen sells for $3, and Vince pays Hank a dollar on every bushel"
+  },
+  "left_asking": "none; the stem lets me work out who pays whom from Hank ending up with $4 whatever happens",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "3d5c884417": {
+  "retell": "Nolan was paid in shares now worth $50 each. To guard against a deep fall he buys the right to sell at $45, and pays for it by selling others the right to buy his shares at $60. The price goes to $80 and stays there. I must say how he comes out.",
+  "guessed": [
+   "That the options he sold cover all of his shares",
+   "That the people who hold the right to buy at $60 will use it when the price is $80",
+   "That his own right to sell at $45 is then worth nothing"
+  ],
+  "could_be": [
+   "He has to let his shares go at $60: he gains $10 on each and misses the other $20",
+   "He keeps his shares but must pay the difference, which comes to the same thing"
+  ],
+  "fits": {
+   "With $80 a share, since he is insured only against a fall": "no, because he sold others the right to buy his shares at $60",
+   "With $50 a share, since the two options cancel out": "no, because the one he bought is worth nothing at $80 and the one he sold is used against him",
+   "With $45 a share, since he has agreed to sell at that price": "no, because $45 was his right to sell and not a duty, and nobody would use it at $80",
+   "With $60 a share, since others will use their options": "yes: the others will buy at $60 what is worth $80"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "a4962416fb": {
+  "retell": "Chanos borrowed shares and sold them, hoping to buy them back cheaper. He read Enron's report, saw that it earned too little, and bet against it. A year later Enron went bankrupt. If betting on a fall had been forbidden, I must say who could have done nothing in the market about his opinion of Enron except stay away.",
+  "guessed": [
+   "That 'what he thought' could be a good or a bad opinion, and that only a bad one leaves a person stuck",
+   "That a person who already owns shares can sell them, and one who likes them can buy"
+  ],
+  "could_be": [
+   "Anyone who thought the shares were priced too high and did not own any",
+   "Chanos himself, and other short sellers like him"
+  ],
+  "fits": {
+   "A man with no shares who thought them worth more than their price": "no, because he could buy some",
+   "An owner who thought them worth more than their price": "no, because he could keep them or buy more",
+   "A man with no shares who thought them worth less than their price": "yes: he has nothing to sell and may not bet on a fall",
+   "An owner who thought them worth less than their price": "no, because he could sell his"
+  },
+  "left_asking": "So what? What happens to the price of a share when the people who think it too high, and own none, are shut out?",
   "verdict": "thin",
-  "needs": "Say how the funds lost the money: they had borrowed shares and sold them, and had to buy them back at the high price from whoever would sell. The stem says only that they 'had bet that the price would fall' and that every climb 'cost them money', so I had to supply for myself that the sellers are the ones who were paid."
+  "needs": "Two things. First, 'each dollar most likely cost it more than that' is used as if I knew how a dollar can cost a company something; say it plainly, for example 'and it most likely had to pay more than that to the people whose money it was using'. Second, the closing question ('Who could then have done nothing in the market about what he thought of Enron's shares, except to stay away from them?') has to be read twice, and its answer only sorts people into boxes. The stem already says that a price comes from what people are ready to buy and to sell, so the better question is next door: whose opinion would then have been missing from the price, or which way would the price have been likely to go wrong?"
+ },
+ "d7407c8003": {
+  "retell": "Day traders buy and sell within one day and most lose. One explanation says that the first losses are the price of learning whether you are any good, and that a man stops once he knows. Economists found that in Taiwan people who had lost so far did three quarters of the trading, and many had long records of losses. I must say how well the explanation fits.",
+  "guessed": [
+   "That a long record of losses is enough for a man to have his answer",
+   "How long 'a long record' is"
+  ],
+  "could_be": [
+   "Badly: people who had their answer long ago went on trading",
+   "Partly: it may fit beginners who try and quit, but not those with long records of losses"
+  ],
+  "fits": {
+   "Well, since the losers were still waiting for an answer": "no, because the stem says that many had a long record of losses, which ought to be answer enough",
+   "Badly, since many losers had their answer and went on": "yes: the explanation says a man stops when he has his answer, and they did not",
+   "Well, since beginners can be expected to lose at first": "no, because the losers were not mostly beginners; many had lost for a long time",
+   "Badly, since most of those who tried it lost money": "no, because the explanation allows for losing at first; what it cannot allow is going on after it"
+  },
+  "left_asking": "Why did they go on, then? It is the natural next question, but this one stands by itself as a test of an explanation against what was found",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "b98493a67a": {
+  "retell": "Reddit users urged each other to buy GameStop shares. Big funds had bet on a fall and had to buy shares back, losing billions as the price shot from $17 to $347. New buyers came in on the way up, and eight days later it was about $53. Wes says that the Reddit people got the billions the funds lost. I must say what one further fact would best tell him whether he is right.",
+  "guessed": [
+   "Whether the crowd of new buyers was also from Reddit",
+   "That the money the funds lost went to whoever sold shares at the high prices",
+   "That other people and other big funds also owned GameStop shares and could have sold them"
+  ],
+  "could_be": [
+   "Who sold the shares at the high prices, that is, who the funds and the late buyers bought them from",
+   "At what prices the people on Reddit bought and sold, and how many still held when it fell",
+   "How much the people on Reddit gained or lost all together"
+  ],
+  "fits": {
+   "How many people on Reddit had bought shares": "no, because the number of buyers does not say whether they came out ahead",
+   "What the shares held on Reddit were worth at the highest price": "no, because what shares were worth at the top is not money in hand unless they were sold then",
+   "Who was selling shares while the price was high": "yes: the funds' money went to whoever sold to them at the high prices, and that may or may not be the people on Reddit",
+   "How much more the funds had lost by the end": "no, because the size of the loss does not say who got it"
+  },
+  "left_asking": "Who was it, then? I would like to be told, but the question is fairly about what Wes would have to find out",
+  "verdict": "clear",
+  "needs": ""
  }
 }
