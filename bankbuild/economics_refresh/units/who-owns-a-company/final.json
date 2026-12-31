@@ -27,13 +27,13 @@
    "tier": 4,
    "topic": "who-owns-a-company",
    "strand": "markets",
-   "question": "C. N. Stroud and Earl Freeman were equal partners in a grocery store in North Carolina. Their agreement did not say that either one needed the other's leave to buy goods for it. By law, any one partner may be made to pay the whole of what a partnership owes. The National Biscuit Company sold bread to the store. Stroud told the company's agent that he would not be responsible for any more of it. In February 1956 Freeman ordered more bread for the store all the same. The company delivered it, and nobody paid the bill of $171.04. Then the two men ended their partnership, and the company went to court. Stroud's side pointed to his warning. How much of the bill did the judges say that Stroud must pay?",
-   "answer": "All of it, since one of two partners cannot forbid the other to buy",
+   "question": "C. N. Stroud and Earl Freeman were equal partners in a grocery store in North Carolina. By law, a partner may buy ordinary goods for the business unless most of the partners decide against it. And any one partner may be made to pay the whole of what the partnership owes. The National Biscuit Company sold bread to the store. Stroud told the company's agent that he would not be responsible for any more of it. In February 1956 Freeman ordered more bread for the store all the same. The company delivered it, and nobody paid the bill of $171.04. Then the two men ended their partnership, and the company went to court. Stroud's side pointed to his warning. How much of the bill did the judges say that Stroud must pay?",
+   "answer": "All of it, since one of two partners is not most of them",
    "choices": [
     "None of it, since the company had known that he would not pay",
     "None of it, since he was bound only by what he himself had ordered",
     "Half of it, since his warning had freed him from his partner's half",
-    "All of it, since one of two partners cannot forbid the other to buy"
+    "All of it, since one of two partners is not most of them"
    ],
    "context": "Ordinary buying for a firm goes by a majority of its partners, and one of two is not a majority, the judges said, so Stroud could not forbid Freeman to buy bread. His warning changed nothing, and neither did his offer to pay half of the bill. When the two men parted, Stroud had also agreed to settle the store's debts, so he could not send the bill on to Freeman.",
    "facts": [
@@ -233,10 +233,6 @@
    "old_hash": "d2aea13808",
    "why": "Fact-check error and judge (medium): 'all of his savings' is too flat, since some states keep a small sum in a bank account out of a creditor's reach. The key now says 'his own savings as well', and the context names the exception. The bicycles are sold, so 'the goods in the shop' is now 'what is left in the shop'. The stem stands."
   },
-  "d6d7ddfad3": {
-   "old_hash": "712c133a28",
-   "why": "Scene reader's gap and judge (high): the stem never said that one partner can be made to pay the whole of a firm's debt, so 'half' was shut out by nothing. The law is now told, and the question turns on what his warning did. New choices; his offer of half, from the opinion, is in the context."
-  },
   "7354cfd96c": {
    "old_hash": "5189ba064b",
    "why": "Judge (medium): the law and the three purses are told, and the key only set them side by side, while the other choices fell to the stem. The scene stays whole and the question now asks what would have made him safer; the wrong choices are real mistakes about whose debt it is. New choices, new context."
@@ -260,6 +256,10 @@
   "a491f364a3": {
    "old_hash": "d8be7299d3",
    "why": "Scene reader's gap and judge (high): nothing tied a sale of the team to its leaving town. One line now does. Fact-check error in the context: the whole board elects the president, not its leaders. Choices stand."
+  },
+  "177c5d45ba": {
+   "old_hash": "712c133a28",
+   "why": "Scene reader's gap and judge (high): the stem never said that one partner can be made to pay the whole of a firm's debt, so 'half' was shut out by nothing. The law is now told, and the question turns on what his warning did. New choices; his offer of half, from the opinion, is in the context. | repaired: The scene reader's gap: the stem never said what a warning to the seller is worth, so 'none of it, since the company had known' fitted as well. The stem now gives the judges' rule (a partner may buy ordinary goods unless most of the partners decide against it), and the reader must see that one of two is not most."
   }
  },
  "added": {},
