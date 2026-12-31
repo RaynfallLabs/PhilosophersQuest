@@ -1,0 +1,362 @@
+{
+ "unit": "ricardo-and-comparative-advantage",
+ "questions": {
+  "f7464e9157": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ricardo, 1817: England 100 men for a year for the cloth and 120 for the wine; Portugal 90 and 80; Portugal sends wine, England cloth",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "Key: 90 men in the vineyards make 90/80 = 1.125 of the wine that paid for the cloth, so home-made cloth costs Portugal an eighth more wine",
+     "result": "ok",
+     "source": "worked in Python; https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 90 against 100 compares the wrong things; the wine does not stay at home, since its makers have left the vines; the same number at work makes less",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "Context: England's own wine would take 120 men, and the cloth that pays for Portugal's takes 100",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=8",
+     "note": ""
+    }
+   ]
+  },
+  "198ec50107": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ricardo's four numbers",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "Key: cloth 1 + 120/100 = 2.2 and wine 1 + 90/80 = 2.125, where there were 2 of each",
+     "result": "ok",
+     "source": "worked in Python; the same totals at https://en.wikipedia.org/wiki/Comparative_advantage",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: each has at least one good not rising, and both rise",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Comparative_advantage",
+     "note": ""
+    },
+    {
+     "claim": "Context: 120 men in place of 90 for the second lot of cloth, 90 in place of 80 for the second lot of wine",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Comparative_advantage",
+     "note": ""
+    }
+   ]
+  },
+  "f041c07ff3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ricardo's footnote: two men make shoes and hats; the better one leads by one-fifth in hats and one-third in shoes",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "Absolute and comparative advantage as defined in the stem",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Topics/Details/comparativeadvantage.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: a hat costs the first man 1.11 of the shoes that it costs the second, so the second has the comparative advantage in hats; Ricardo too gives him the hats",
+     "result": "ok",
+     "source": "worked in Python; https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: he is slower at both, but not without a comparative advantage; in shoes the first man has it; nobody can have it in both of two goods",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Topics/Details/comparativeadvantage.html",
+     "note": ""
+    }
+   ]
+  },
+  "e3f7c6a60a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "As things stand, an hour at letters saves $40 of Paul's pay and costs $500",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Key: with idle hours her typing costs her no operating, so it saves $40",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: typing twice as fast saves $80 against $500; Paul at $30 saves $60 against $500; doubled fees raise the cost to $1,000",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "The idea: Mises's surgeon who hires a man he beats at cleaning too; the typist and Michael Jordan",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA8.html",
+     "note": ""
+    }
+   ]
+  },
+  "c08f270a34": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in 180 minutes weeding saves Mr. Cole 144 minutes (140 in whole rows)",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: henhouses save 60 minutes, fences 72 (60 in whole fences), and no job saves nothing",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'everyone always has a comparative advantage at something'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Topics/Details/comparativeadvantage.html",
+     "note": ""
+    }
+   ]
+  },
+  "fb9d36fa57": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "MacDougall, a British (Scottish) economist, compared British and American output per worker and exports in 1937",
+     "result": "ok",
+     "source": "https://dergipark.org.tr/en/download/article-file/1175413",
+     "note": "I read the table itself, in the Turkish translation of his own summary; he is called Scottish at https://en.wikipedia.org/wiki/Donald_MacDougall ."
+    },
+    {
+     "claim": "American factory pay (by the week) about twice the British",
+     "result": "ok",
+     "source": "https://dergipark.org.tr/en/download/article-file/1175413",
+     "note": ""
+    },
+    {
+     "claim": "Cotton goods: American output per worker about 1.5 times the British; British exports 9 times the American",
+     "result": "ok",
+     "source": "https://dergipark.org.tr/en/download/article-file/1175413",
+     "note": ""
+    },
+    {
+     "claim": "Radios (and radio tubes): American output per worker more than twice the British; American exports 8 times the British",
+     "result": "ok",
+     "source": "https://dergipark.org.tr/en/download/article-file/1175413",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the same table shows each of them false",
+     "result": "ok",
+     "source": "https://dergipark.org.tr/en/download/article-file/1175413",
+     "note": ""
+    },
+    {
+     "claim": "Pay per thing made went 'a long way' to decide the price; 20 of the 25 goods fit, 5 did not",
+     "result": "ok",
+     "source": "https://dergipark.org.tr/en/download/article-file/1175413",
+     "note": "The five exceptions were electric lamps, tires, soap, biscuits and matches. The stem's 'a long way' leaves room for them; keep it."
+    },
+    {
+     "claim": "Grokipedia's page gives other ratios (1.5 in output with an export ratio 'above 3.0')",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Comparative_advantage",
+     "note": "Its figure does not agree with MacDougall's own table, which wins."
+    }
+   ]
+  },
+  "423bc130db": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Grace goes from 60 minutes to 75 and Lena from 120 to 150",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: each is false by the same sums",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "The gain from splitting work is mutual, though one is better at both",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA8.html",
+     "note": ""
+    }
+   ]
+  },
+  "1eec8e4bb5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'he gave it in 1969'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/International_Economic_Association",
+     "note": "He gave it in 1968. The words are from his presidential address, 'The Way of an Economist', to the Third World Congress of the International Economic Association at Montreal, September 2 to 7, 1968 (he was its president from 1965 to 1968); the volume of the proceedings, which he edited, was PRINTED in 1969 (https://econpapers.repec.org/RePEc:pal:inteas:978-1-349-00767-7 ; dates from a library record seen in search, https://libcat.library.tamu.edu/Record/in00003446076/Description). FIX: 'About thirty years went by before he had an answer, and it was printed in 1969.' Mend F16 and the card too."
+    },
+    {
+     "claim": "Quotation: 'name me one proposition in all of the social sciences which is both true and non-trivial'",
+     "result": "ok",
+     "source": "https://www.econlib.org/two-economic-ideas-that-are-true-and-nontrivial/",
+     "note": "It is Ulam's line as Samuelson told it."
+    },
+    {
+     "claim": "He always failed the test; the answer came 'some thirty years later'",
+     "result": "ok",
+     "source": "https://www.econlib.org/two-economic-ideas-that-are-true-and-nontrivial/",
+     "note": ""
+    },
+    {
+     "claim": "True: 'need not be argued before a mathematician'; not trivial: 'thousands of important and intelligent men' could not grasp it or believe it after it was explained",
+     "result": "ok",
+     "source": "https://www.wto.org/english/res_e/reser_e/cadv_e.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: trade is 'mutually profitable even when one country is absolutely more - or less - productive in terms of every commodity'",
+     "result": "ok",
+     "source": "https://www.econlib.org/two-economic-ideas-that-are-true-and-nontrivial/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the first is true but obvious; a surplus of sales is not needed for a gain; low pay does not win every sale (radios, 1937)",
+     "result": "ok",
+     "source": "https://dergipark.org.tr/en/download/article-file/1175413",
+     "note": ""
+    }
+   ]
+  },
+  "75f6fd00a5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Ruth 'one of the premier left-handed pitchers in the game'; 24-13 in 1917",
+     "result": "ok",
+     "source": "https://sabr.org/bioproj/person/babe-ruth/",
+     "note": ""
+    },
+    {
+     "claim": "A starting pitcher worked about every fourth day; from May 6, 1918 Ruth played first base and the outfield as well",
+     "result": "ok",
+     "source": "https://sabr.org/bioproj/person/babe-ruth/",
+     "note": ""
+    },
+    {
+     "claim": "He pitched in fewer games in 1918 (20, after 38 starts in 1917)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1918_Boston_Red_Sox_season",
+     "note": ""
+    },
+    {
+     "claim": "Three others about as hard to score on: Bush 2.11, Mays 2.21, Jones 2.25, against Ruth's 2.22",
+     "result": "ok",
+     "source": "https://www.baseball-reference.com/teams/BOS/1918.shtml",
+     "note": ""
+    },
+    {
+     "claim": "11 home runs, tied for the most in the league; the rest of the team hit 4",
+     "result": "ok",
+     "source": "https://www.baseball-reference.com/teams/BOS/1918.shtml",
+     "note": ""
+    },
+    {
+     "claim": "Key, in the turned-around case: his lead over the others would be greatest at pitching",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Topics/Details/comparativeadvantage.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the case takes away his lead at the bat; more days at bat add little when three others hit almost as well; no rule makes one pitcher worth more than one batter",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Topics/Details/comparativeadvantage.html",
+     "note": ""
+    }
+   ]
+  },
+  "ef7abacc97": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'By Ricardo's account ... It would have stayed the same, SINCE THERE WOULD BE NO MORE GRAIN TO SELL'",
+     "result": "error",
+     "source": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=31",
+     "note": "The price staying the same is his; the reason is not. His reason is that a gift of the rent 'would not diminish the quantity of labour necessary to raise raw produce on the least productive land in cultivation' (ch. 2), and in ch. 30 he denies that supply and demand settle a price: 'It is the cost of production which must ultimately regulate the price of commodities, and not, as has been often said, the proportion between supply and demand.' So 'by Ricardo's account' puts another school's reason in his mouth. FIX, either way: (a) keep the key, end the stem 'What would have happened to the price of grain?' with no 'By Ricardo's account', and let the context say that Ricardo gave the same answer (the better fit with the bank's stance); or (b) keep the stem and key his own reason: 'It would have stayed the same, since grain would take as much work to grow as before'."
+    },
+    {
+     "claim": "Quotation: 'Corn is not high because a rent is paid, but a rent is paid because corn is high'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=3",
+     "note": ""
+    },
+    {
+     "claim": "Quotation in the context: it would 'only enable some farmers to live like gentlemen'; 'no reduction would take place in the price of corn'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=3",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'he asked Parliament to let it in'",
+     "result": "uncertain",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1821/mar/07/motion-for-a-committee-on-agricultural",
+     "note": "On March 7, 1821 he spoke for 'the policy of a free trade' in grain, but asked not to be 'understood as advocating an unlimited free trade in corn', and he wanted 'a permanent duty upon importation'. FIX: 'he asked Parliament to let more of it in'."
+    },
+    {
+     "claim": "Married a Quaker, Priscilla Wilkinson, at 21; his father disowned him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/David_Ricardo",
+     "note": ""
+    },
+    {
+     "claim": "A fortune at the Stock Exchange; most of his wealth then in land, so that the Corn Laws served his own purse",
+     "result": "ok",
+     "source": "https://cafehayek.com/2022/09/quotation-of-the-day-4030.html",
+     "note": ""
+    },
+    {
+     "claim": "He had tenants on his land (Commons, May 7, 1822)",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1822/may/07/agricultural-distress-report",
+     "note": ""
+    },
+    {
+     "claim": "The Corn Law of 1815 kept foreign grain out until the home price reached 80 shillings a quarter; corn was the British word for grain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Corn_Laws",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Ricardo denies that forgone rent lowers the price, by any road; farmers who keep more do not grow less",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=3",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All sums were worked again in Python. MacDougall's 9 and 8 were read in his own table."
+}
