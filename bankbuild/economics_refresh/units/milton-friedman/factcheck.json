@@ -1,0 +1,452 @@
+{
+ "unit": "milton-friedman",
+ "questions": {
+  "0a1d83ada3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'Inflation is always and everywhere a monetary phenomenon'; he meant that money grows faster than goods",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Milton_Friedman",
+     "note": "The Counter-Revolution in Monetary Theory (1970); Wikipedia gives the short form from 1963. Grokipedia has it too."
+    },
+    {
+     "claim": "American prices climbed about 63 percent from 1973 to 1979",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": "Index 44.4 to 72.6, up 63.5 percent (worked in Python)."
+    },
+    {
+     "claim": "German prices climbed about 31 percent over the same years",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FPCPITOTLZGDEU.txt",
+     "note": "The six yearly rates from 1974 to 1979 multiply out to 31.0 percent."
+    },
+    {
+     "claim": "Oil had come to cost about four times as much",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+     "note": "$2.90 to $11.65 a barrel, 4.0 times."
+    },
+    {
+     "claim": "Friedman on television in 1980: Germany's oil from abroad, America's half, and less inflation in Germany",
+     "result": "ok",
+     "source": "https://opentools.ai/youtube-summary/free-to-choose-1980-vol-09-how-to-cure-inflation-full-video",
+     "note": "His words were that Germany 'must import every drop of oil and gas that it uses.' The stem's 'nearly all' is the truer figure (West Germany pumped a few percent of its own), but 'he said' puts it in his mouth. Optional: 'Germany had to buy its oil abroad, he said.' Optional too: 'West Germany', since there were two then and the context says West Germany."
+    },
+    {
+     "claim": "Key: a country with stronger unions and a slower climb",
+     "result": "ok",
+     "source": "https://opentools.ai/youtube-summary/free-to-choose-1980-vol-09-how-to-cure-inflation-full-video",
+     "note": "The same test as the oil one. In the film he answered the unions another way (higher wages are 'mostly a result of inflation rather than a cause of it'), and the stem says only 'Suppose', so it does not misreport him."
+    },
+    {
+     "claim": "Wrong choices: stronger and faster, weaker and slower, none and hardly any",
+     "result": "ok",
+     "source": "https://opentools.ai/youtube-summary/free-to-choose-1980-vol-09-how-to-cure-inflation-full-video",
+     "note": "Each would fit the view of those who blamed the unions."
+    },
+    {
+     "claim": "Context: about a third of West German workers and a quarter of American workers were in unions in 1975",
+     "result": "ok",
+     "source": "https://statista.com/statistics/1357189/labor-unions-density-g7-oecd",
+     "note": "OECD: 34.6 and 25.3 percent. Other counts put the American share a little lower (about 22 to 24), so 'about' is needed and is there."
+    },
+    {
+     "claim": "Quotation: 'they've always been greedy'; inflation is made in Washington",
+     "result": "ok",
+     "source": "https://fee.org/articles/breaking-down-milton-friedmans-comments-from-a-recent-elon-musk-repost/",
+     "note": "Word for word in the film's captions as well. 'Made in one place and one place only: here in Washington.'"
+    }
+   ]
+  },
+  "08999e9684": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: 'Bernanke spoke on Friedman's ninetieth birthday'",
+     "result": "error",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm",
+     "note": "He spoke on November 8, 2002, at a conference in Chicago to honor Friedman. The birthday was July 31, 2002 (born July 31, 1912: https://en.wikipedia.org/wiki/Milton_Friedman). Only the speech's title says 'On Milton Friedman's Ninetieth Birthday.' Fix: 'and Bernanke spoke at a gathering held to honor Friedman's ninetieth birthday.'"
+    },
+    {
+     "claim": "Money fell by about a third from 1929 to 1933; banks failed by the thousand",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Milton_Friedman",
+     "note": "'A one-third decline in the money stock between August 1929 and March 1933.'"
+    },
+    {
+     "claim": "Prices fell by a quarter",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": "17.2 to 12.9, down 25.0 percent."
+    },
+    {
+     "claim": "April 1932: Congress pressed, the bank bought bonds for about three months, most officials saw no need for it",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm",
+     "note": "'Considerable pressure'; large purchases between April and June; 'most did not consider the policy to be appropriate.'"
+    },
+    {
+     "claim": "The loss of money slowed; factories turned out more by August; Congress left in July and the program stopped; business sank again by the end of the year",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm",
+     "note": "'Appreciably slowed the decline'; 'production in August'; Congress adjourned July 16 and the System 'essentially ended the program'; 'relapsed dramatically.'"
+    },
+    {
+     "claim": "Friedman and Schwartz's book of 1963; Bernanke by then one of the Federal Reserve's heads",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm",
+     "note": "He was a governor in 2002 and chairman later."
+    },
+    {
+     "claim": "Quotations: 'You're right, we did it'; 'We're very sorry'; 'But thanks to you, we won't do it again'",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm",
+     "note": "Word for word, addressed 'to Milton and Anna'. One more line follows ('Best wishes for your next ninety years'), so 'he went on' is a shade truer than 'he ended'."
+    },
+    {
+     "claim": "Key: it takes away the excuse that nothing could have helped; the other three excuses are untouched by 1932",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021108/default.htm",
+     "note": "This is the use that Friedman and Schwartz, and Bernanke after them, make of the episode."
+    }
+   ]
+  },
+  "3e1fe3170f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Many economists of the 1960s believed in the trade",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Phillips_curve",
+     "note": "Policymakers read it as a stable set of options."
+    },
+    {
+     "claim": "Prices climbed 1 percent in 1961, 5.5 in 1969 and 11 in 1979",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FPCPITOTLZGUSA.txt",
+     "note": "1.07, 5.46 and 11.25."
+    },
+    {
+     "claim": "Out of work: 6.7 percent in 1961, 3.5 in 1969, 5.8 in 1979",
+     "result": "ok",
+     "source": "https://www.bls.gov/cps/cpsaat01.htm",
+     "note": "Yearly averages, exact."
+    },
+    {
+     "claim": "Friedman's warning of December 1967",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:aea:jecper:v:32:y:2018:i:1:p:81-96",
+     "note": "Address to the American Economic Association in Washington, December 29, 1967, printed in March 1968. Grokipedia dates it 1968, by the printing."
+    },
+    {
+     "claim": "It works only by surprise, and ends when workers ask for pay to match",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Phillips_curve",
+     "note": "Workers take a rise in pay for a real one, firms expand, and then pay demands catch up."
+    },
+    {
+     "claim": "By 1979 people had come to count on it",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/MICH.txt",
+     "note": "The University of Michigan's survey: people expected prices to climb 7.8 percent in January 1979 and about 10 percent by the end of the year."
+    },
+    {
+     "claim": "Key: a faster climb, unannounced; wrong choices: slower, promised first, the same speed",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Phillips_curve",
+     "note": "Holding joblessness down takes 'ever-accelerating inflation to continually surprise agents.' None of the three gives a surprise upward."
+    },
+    {
+     "claim": "Quotation: 'There is always a temporary trade-off between inflation and unemployment'; 'There is no permanent trade-off'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Milton_Friedman",
+     "note": "One sentence in the original, joined by a semicolon ('; there is no permanent trade-off'). Split in two it keeps every word."
+    }
+   ]
+  },
+  "78e9adbb7d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Friedman, 1955: the public should help to pay for schooling, since others gain as well as the child",
+     "result": "ok",
+     "source": "http://www.schoolchoices.org/roo/fried1.htm",
+     "note": "'The gain from the education of a child accrues not only to the child or to his parents but to other members of the society.'"
+    },
+    {
+     "claim": "Quotation: the two steps 'could readily be separated,' in 1955",
+     "result": "ok",
+     "source": "http://www.schoolchoices.org/roo/fried1.htm",
+     "note": "The writer's source (EdChoice) credits the 1962 printing. This copy carries the copyright of Rutgers, 1955, and has the same sentence: 'Yet the two steps could readily be separated.'"
+    },
+    {
+     "claim": "Key: a card that pays at the grocers in town",
+     "result": "ok",
+     "source": "http://www.schoolchoices.org/roo/fried1.htm",
+     "note": "'Vouchers redeemable for a specified maximum sum per child per year', spent with whoever runs the school."
+    },
+    {
+     "claim": "Wrong choices: city kitchens, a city grocery, an order to the grocers",
+     "result": "ok",
+     "source": "http://www.schoolchoices.org/roo/fried1.htm",
+     "note": "In the first two the city pays and runs; in the third it neither pays nor leaves the stores alone."
+    },
+    {
+     "claim": "Context: any school that met the government's standards; the veterans' law as his example",
+     "result": "ok",
+     "source": "https://www.edchoice.org/about/legacy/articles/the-role-of-government-in-education/",
+     "note": "A veteran could spend the sum at any institution of his choice 'provided it met certain minimum standards.' Optional: 'to any approved school they chose' in place of 'wherever they liked'."
+    }
+   ]
+  },
+  "b4ebbeac2e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Friedman, 1955: parents could in general change public schools only by moving house",
+     "result": "ok",
+     "source": "http://www.schoolchoices.org/roo/fried1.htm",
+     "note": "'In general, they can now take this step only by simultaneously changing their place of residence.'"
+    },
+    {
+     "claim": "Florida's law of 2001 for families with low pay; first pupils in the fall of 2002; a year of asking with none gone",
+     "result": "ok",
+     "source": "https://www.educationnext.org/does-competition-improve-public-schools/",
+     "note": "Signed in 2001, opened to students in 2002-03; in 2001-02 pupils 'were applying for private school scholarships for the following year.' Florida had two older programs, so the stem's 'under it' is needed and is there."
+    },
+    {
+     "claim": "David Figlio and Cassandra Hart studied that year's scores",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w16056",
+     "note": "Printed in the American Economic Journal: Applied Economics, 2014."
+    },
+    {
+     "claim": "Key: schools with many private schools close by gained the most",
+     "result": "ok",
+     "source": "https://www.educationnext.org/does-competition-improve-public-schools/",
+     "note": "They measured both distance to the nearest and the number within five miles. A later study by the same two and Karbownik (NBER 26758, 2020) found the same as the program grew."
+    },
+    {
+     "claim": "Wrong choices: only far away; few families with low pay; the best scores already",
+     "result": "ok",
+     "source": "https://www.educationnext.org/does-competition-improve-public-schools/",
+     "note": "Far away is the opposite of what was found. No page opened reports larger gains for either of the other two, and the later study found the largest gains among poorer pupils."
+    },
+    {
+     "claim": "Context: gains modest; before anyone left; largest where the most money was at stake",
+     "result": "ok",
+     "source": "https://www.educationnext.org/does-competition-improve-public-schools/",
+     "note": "'Relatively small'; the largest gains were in schools that would keep their federal money for poor pupils only if they kept the pupils."
+    }
+   ]
+  },
+  "149164c467": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: Nixon asked the group 'to say whether an army of paid volunteers could do the work without a draft'",
+     "result": "error",
+     "source": "https://www.presidency.ucsb.edu/documents/statement-announcing-appointment-the-presidents-commission-all-volunteer-armed-force",
+     "note": "On March 27, 1969 he directed it to 'develop a comprehensive plan for eliminating conscription and moving toward an all-volunteer armed force.' He asked how, not whether. Fix: 'In 1969 President Nixon asked a small group to plan how the country could end the draft and fill its army with paid volunteers.' The context's 'All the members of the group agreed that the draft should end' may then read 'The whole group told the president that the draft could and should end.'"
+    },
+    {
+     "claim": "Friedman was a member",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Milton_Friedman",
+     "note": ""
+    },
+    {
+     "claim": "A man who refused could be sent to prison",
+     "result": "ok",
+     "source": "https://wikipedia.com/wiki/Vietnam_War_draft_evaders",
+     "note": "Up to five years; about 3,250 were jailed."
+    },
+    {
+     "claim": "Westmoreland was head of the army in 1969",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Westmoreland",
+     "note": "Chief of Staff of the Army from July 1968 to June 30, 1972."
+    },
+    {
+     "claim": "The exchange, all quotations",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/Milton_Friedman",
+     "note": "Two Lucky People (1998), p. 380; also https://townhall.com/columnists/jeffjacoby/2011/01/31/the_case_for_mercenaries_in_somalia-n905960. It rests on Friedman's memory alone, and the stem says so ('As he told it later')."
+    },
+    {
+     "claim": "Key: pay for a job does not mean that pay is the only reason; wrong choices",
+     "result": "ok",
+     "source": "https://quotewise.io/q/4znei5/",
+     "note": "He turned the word on himself, the general, doctors, lawyers and butchers to show that it does not fit. He said nothing of too much pay, or of equal pay."
+    },
+    {
+     "claim": "Context: 'from a mercenary butcher'; no more about mercenaries; unanimous; volunteers since 1973",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/special-message-the-congress-draft-reform",
+     "note": "'The Commission members concluded unanimously.' The volunteer force began on July 1, 1973 (army.mil article 267984)."
+    }
+   ]
+  },
+  "51780596bb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'The next spring the army drafted him, which means that it ordered him to serve for two years'",
+     "result": "error",
+     "source": "https://history.com/this-day-in-history/December-20/elvis-presley-is-drafted",
+     "note": "Small. The order came on December 20, 1957; he was given time to finish a film and was sworn in on March 24, 1958. With 'drafted' explained as 'ordered', spring is the wrong date. Fix: 'That December he was drafted, which means that the government ordered him to serve in the army for two years, as the law then allowed. He went in the next spring.'"
+    },
+    {
+     "claim": "An income of nearly a million dollars in 1957, and $78 a month in the army; a Texas newspaper printed both",
+     "result": "ok",
+     "source": "https://clickamericana.com/eras/1950s/elvis-swaps-mansion-for-army-living-1958",
+     "note": "San Antonio Express, March 27, 1958: 'whose 1957 income was nearly one million dollars, now makes $78 a month.' The newspaper is the only source found for the million; no biography or tax record was opened."
+    },
+    {
+     "claim": "In Germany he drove a jeep and scouted",
+     "result": "ok",
+     "source": "https://www.elvis.com.au/presley/elvisandtheusarmy.shtml",
+     "note": "'He served as jeep driver and recon. scout.' He had turned down an offer to entertain the troops (Wikipedia), which does not touch the key."
+    },
+    {
+     "claim": "Nobody else could make his records and films",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Military_career_of_Elvis_Presley",
+     "note": "True as worded. His company kept selling songs already recorded, so he went on earning in these years: nothing should say that he lost the whole million, and nothing in the stem or context does."
+    },
+    {
+     "claim": "Friedman held that the draft hides a large part of an army's cost",
+     "result": "ok",
+     "source": "https://www.adamsmith.org/blog/conscription",
+     "note": "Friedman: the real cost of such a soldier is not his pay and keep; 'it is the amount for which he would be willing to serve.' 'He is paying the difference.' A better source than the army.mil page on the fact sheet."
+    },
+    {
+     "claim": "Key: the army had not had to offer what he could earn elsewhere; wrong choices",
+     "result": "ok",
+     "source": "https://www.adamsmith.org/blog/conscription",
+     "note": "Food and training are the 'keep' that Friedman sets aside; a driver's worth and news of his income would not put the cost in the accounts."
+    },
+    {
+     "claim": "Context: Nixon to Congress in 1970, 'a large hidden tax', the difference between army pay and pay at home",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/special-message-the-congress-draft-reform",
+     "note": "April 23, 1970."
+    }
+   ]
+  },
+  "155eb8a6c1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotations from Milton and Rose Friedman, 1984: 'Each recession has produced ...'; 'But nothing is so permanent as a temporary government program'",
+     "result": "ok",
+     "source": "https://barrypopik.com/blog/nothing_is_so_permanent_as_a_temporary_government_program",
+     "note": "Tyranny of the Status Quo, p. 115, word for word. The saying is older (Senator Bennett, 1964), and the stem does not say that they coined it. Wikiquote's date of 1980 for the book is wrong."
+    },
+    {
+     "claim": "Key: a reason to go on in either case; each wrong choice gives at least one reason to close",
+     "result": "ok",
+     "source": "https://barrypopik.com/blog/nothing_is_so_permanent_as_a_temporary_government_program",
+     "note": "Follows from 'wants to go on with it.' The city and its office are made up and not told as fact."
+    },
+    {
+     "claim": "Context: such programs are running well only as the slump ends, and by then people press to keep them",
+     "result": "ok",
+     "source": "https://barrypopik.com/blog/nothing_is_so_permanent_as_a_temporary_government_program",
+     "note": "'Typically moved into high gear only after the economy was on the road to recovery.'"
+    },
+    {
+     "claim": "Context: the office of 1935 for electric power on farms; nearly all had it in the 1950s; loans for telephones",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/rural-electrification-administration/",
+     "note": "May 11, 1935; 'By the mid-1950s nearly all American farms had electrical service'; telephones from 1949; taken over by another office in 1994. The context does not say that it was meant to be temporary, and should not."
+    }
+   ]
+  },
+  "4942bc3424": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "In the early 1960s some aid shrank by a dollar for each dollar earned",
+     "result": "ok",
+     "source": "https://www.irp.wisc.edu/publications/dps/pdfs/dp35276.pdf",
+     "note": "Aid to families with children had an implied rate of 100 percent before the changes of 1967, less some deductions (read in the search tool's report). 'Some of the help' and 'could' cover it."
+    },
+    {
+     "claim": "Friedman's example of 1968: a family of four, $1,500 with no income, 50 cents on the dollar, nothing left at $3,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Negative_income_tax",
+     "note": "Exact."
+    },
+    {
+     "claim": "Key: with $3,000 at the bottom, families that earn well over $3,000 are paid",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/modern-intellectual-history/article/getting-tough-or-rolling-back-the-state-why-neoliberals-disagreed-on-a-guaranteed-minimum-income/5356D2183A877A7016E299B1F995351F",
+     "note": "At 50 percent the line is twice the bottom. Python: $1,500 at $3,000 of pay, $500 at $5,000, nothing at $6,000."
+    },
+    {
+     "claim": "Wrong choices: loses it all at once; no better off for a job; paid the same as before",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Negative_income_tax",
+     "note": "The slope stays at 50 cents, so the first two fail; a family earning $1,000 goes from $1,000 to $2,500, so the third fails."
+    },
+    {
+     "claim": "Context: he wanted it in place of other aid, and spoke against Nixon's plan of 1969 since it would be added to other aid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Negative_income_tax",
+     "note": "He backed it first and testified against it later; that it would be 'combined with existing programs' was his main objection. 'He came to speak against it' is right."
+    }
+   ]
+  },
+  "273a41297a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Friedman, 1962: a law telling the central bank to let money grow 3 to 5 percent a year",
+     "result": "ok",
+     "source": "https://fee.org/articles/where-the-monetarists-go-wrong/",
+     "note": "'A legislated rule instructing the monetary authority to achieve a specified rate of growth in the stock of money'; 'some number between 3 and 5.'"
+    },
+    {
+     "claim": "The rate was meant to keep money in step with goods",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/bios/Friedman.html",
+     "note": "Money to grow at the rate of real output."
+    },
+    {
+     "claim": "Hazlitt: a newspaper writer, follower of Mises, admirer of Friedman",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Henry_Hazlitt",
+     "note": "Wrote on economics for the New York Times from 1934 to 1946, and called Mises the greatest influence on him. On Friedman (FEE, 1976): his 'lucidity, persuasiveness and penetration have put us all in his debt.'"
+    },
+    {
+     "claim": "Quotations: 'out of the hands of the government'; 'limited by nature'",
+     "result": "ok",
+     "source": "https://fee.org/articles/the-search-for-an-ideal-money/",
+     "note": "The second is here (November 1975); the first is in the article of August 1976. Both word for word."
+    },
+    {
+     "claim": "Key: Congress would keep raising the figure to please the voters",
+     "result": "ok",
+     "source": "https://fee.org/articles/where-the-monetarists-go-wrong/",
+     "note": "He names 'politicians seeking election or reelection', who would push it up at 'the first feeble sign of unemployment.'"
+    },
+    {
+     "claim": "Wrong choices: too low; too little to lend in a slump; officials who knew better",
+     "result": "ok",
+     "source": "https://fee.org/articles/where-the-monetarists-go-wrong/",
+     "note": "He makes none of these complaints. He expected lawmakers to begin high, at 6 percent or more."
+    },
+    {
+     "claim": "Context quotations: 'The prescribed rate would become a political football'; 'the highest bidder', 1976",
+     "result": "ok",
+     "source": "https://fee.org/articles/where-the-monetarists-go-wrong/",
+     "note": "Word for word."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The three errors are small and none touches a key: the date of Bernanke's speech (context), what Nixon asked the commission to do (stem), and when Presley was drafted (stem). The two stem repairs change the hashes, so those questions need a new scene reading. The history bank has no question on the end of the draft, Westmoreland, Friedman or Presley, so there is no overlap there. Not read whole: the 1967 address and Two Lucky People (their words rest on pages that quote them). The Wisconsin paper on aid before 1967 was read only in the search tool's report."
+}
