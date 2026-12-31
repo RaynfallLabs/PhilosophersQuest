@@ -1,0 +1,74 @@
+{
+ "unit": "bees-lighthouses-and-smoke",
+ "questions": {
+  "95de9c9605": {
+   "verdict": "pass",
+   "why": "The house fires are named and the bill is now the mills' share. Pigou's footnote has the hundred homes in each town, the 7½ pence and 'over £290,000 a year' for fuel and washing material.",
+   "mend": [],
+   "sources": [
+    "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=22"
+   ]
+  },
+  "f3943360a1": {
+   "verdict": "pass",
+   "why": "Coase's reason is told and used, so 'who was there first' leads to the right man by the wrong road. The twenty years were argued and lost on July 1, 1879, and the quotation is his. £40 and £200 are plainly a 'suppose'.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sturges_v_Bridgman",
+    "https://grokipedia.com/page/The_Problem_of_Social_Cost"
+   ]
+  },
+  "f5bd62feb2": {
+   "verdict": "pass",
+   "why": "A step past the 5th grade key. The Bauers pay the same $10 either way, so only the number of chimneys has changed. 160,000 chimneys, the vote of 28 to 1, 10 to 30 percent more, the exception for stokers and seven days against thirty all hold.",
+   "mend": [],
+   "sources": [
+    "https://time.com/archive/6762905/missouri-fresh-air",
+    "https://environmentalhistory.org/?p=5005",
+    "https://www.stltoday.com/exclusive/250/article_1209c20d-5e99-4111-9b72-35afea120511.html"
+   ]
+  },
+  "7e5023392d": {
+   "verdict": "pass",
+   "why": "The key can no longer be copied from the stem. 'In orange orchards, the beekeepers pay the farmers', and in Florida they did 'until recently', which the context keeps to. Many Florida kinds pollinate themselves, so the grower has little to pay for.",
+   "mend": [],
+   "sources": [
+    "https://www.econlib.org/library/Columns/y2008/Mungerbees.html",
+    "https://citrusindustry.net/2021/03/22/protecting-honey-bees-in-citrus-groves/",
+    "https://conversableeconomist.blogspot.com/2014/07/do-markets-work-for-bees.html"
+   ]
+  },
+  "fc298b539c": {
+   "verdict": "pass",
+   "why": "The stem says who gave out the permits, and the new wrong choice fails on 'once'. 21 permits at $151 is $3,171; $4.6 billion and about $2 billion are the agency's own two reckonings (its report was seen in the search extract).",
+   "mend": [],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/FR-1995-04-24/html/95-10060.htm",
+    "https://theworld.org/stories/2013/08/14/savvy-sixth-graders-young-citizens-purchase-epa-pollution-credits",
+    "https://www.epa.gov/sites/default/files/2015-08/documents/1999report.pdf"
+   ]
+  },
+  "f71d8de104": {
+   "verdict": "pass",
+   "why": "The port is told and the question asks what it hung on. Coase himself names foreign ships that do not call at British ports as the ones that pay nothing. 34 of 46, the Crown's patent, the customs officers and £445,000 hold. The mend is to the context only: 'had looked only at the open sea' gives the economists a reason that no source gives; what Coase wrote is that none, to his knowledge, had made a full study.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "The economists had looked only at the open sea.",
+     "new": "As far as Coase knew, no economist before him had made a full study of how lighthouses were run and paid for."
+    }
+   ],
+   "sources": [
+    "https://nowcomment.com/documents/65597"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "The economists had looked only at the open sea.",
+     "new": "As far as Coase knew, no economist before him had made a full study of how lighthouses were run and paid for."
+    }
+   ],
+   "was": "f71d8de104"
+  }
+ }
+}

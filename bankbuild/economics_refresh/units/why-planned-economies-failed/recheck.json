@@ -1,0 +1,125 @@
+{
+ "unit": "why-planned-economies-failed",
+ "questions": {
+  "7ad177c810": {
+   "verdict": "pass",
+   "why": "Context only. 'Small' is gone, and the 538 changes of 1959 and the 753 tractors of 1940 stand as the source gives them.",
+   "mend": [],
+   "sources": [
+    "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s1.htm",
+    "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s2.htm"
+   ]
+  },
+  "9f05d49a7a": {
+   "verdict": "pass",
+   "why": "The stem no longer prints the key, and Kharkov only 'wanted' the cotton. Need, coming first and rubles are honest guesses, and each fails on what the mill did last time and on what a ruble could not get. The swap still rests on one source.",
+   "mend": [],
+   "sources": [
+    "https://grokipedia.com/page/tolkach",
+    "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s2.htm"
+   ]
+  },
+  "4bbe584fe7": {
+   "verdict": "pass",
+   "why": "The false 'more in the shops' is gone. Rubles up 12.9 percent, the official price count up 2, consumer goods made up 7, and 'relatively bare store shelves' are all in the government's report for 1989. Only one of the four pairs fits.",
+   "mend": [],
+   "sources": [
+    "https://richardjwood.blogspot.com/1994/11/goskomstat-report-for-1989-economy-out.html"
+   ]
+  },
+  "79a82d74e6": {
+   "verdict": "pass",
+   "why": "The stem now says that it was against the law. The decree of May 6, 1963 set a fine of 10 to 50 rubles for buying bread to feed animals, and prison for doing it again, so 'fined, and jailed if he went on' is right. The 16 kopecks, the thirty years and the signs hold.",
+   "mend": [],
+   "sources": [
+    "https://www.fontanka.ru/2007/05/06/66744067/",
+    "https://www.themoscowtimes.com/1994/04/08/from-the-humble-loaf-dough-a213584",
+    "https://fee.org/articles/feeding-bread-to-pigs/"
+   ]
+  },
+  "aea8309057": {
+   "verdict": "pass",
+   "why": "The false clause on prices is gone and Bulganin's words are right. The scene reader's thin spot is fair: if the state had simply sent each factory its steel, a large pile could mean that steel was easy to get. The mend says who chose. Hungary ended the central allocation of materials in 1968, with quotas left on some, and Kornai said in his lecture that the rationing of inputs by quota had 'almost entirely ceased', so 'most of their own materials' is safe. (The lecture and the World Bank paper were seen in search extracts; the country study was opened. Kornai's table is a PDF that would not open as text: 1.02 and 6.10 rest on the two earlier readers.)",
+   "mend": [
+    {
+     "where": "question",
+     "old": "the state owned most of the factories.",
+     "new": "the state owned most of the factories, but it let them choose and buy most of their own materials."
+    }
+   ],
+   "sources": [
+    "https://aei.pitt.edu/98949/1/GLS12.pdf",
+    "https://countrystudies.us/hungary/40.htm",
+    "https://documents1.worldbank.org/curated/en/248611468750272751/pdf/multi0page.pdf",
+    "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s1.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "the state owned most of the factories.",
+     "new": "the state owned most of the factories, but it let them choose and buy most of their own materials."
+    }
+   ],
+   "was": "0fb572b034"
+  },
+  "4ba54eb432": {
+   "verdict": "pass",
+   "why": "The key is no longer a summary of the stem, and Izvestia's button is out. The scene reader's thin spot is fair: nothing says that a larger plan does not bring a larger bonus, and that is one of the choices. The bonus was reckoned on the manager's own pay (40 to 60 percent of his salary by one account, less by another, so no figure is given), and the mend says so without printing the key.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "A manager got a large bonus in a year when",
+     "new": "A manager got a large bonus, reckoned as a share of his own pay, in a year when"
+    }
+   ],
+   "sources": [
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ratchet-effect",
+    "https://cmr-mig.berkeley.edu/1962/11/5-1-a-look-at-the-soviet-factory-manager",
+    "https://macroresilience.substack.com/p/more-complex-control-cannot-overcome"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "A manager got a large bonus in a year when",
+     "new": "A manager got a large bonus, reckoned as a share of his own pay, in a year when"
+    }
+   ],
+   "was": "b4775d9ef3"
+  },
+  "89ddf8984b": {
+   "verdict": "pass",
+   "why": "The gap is closed and Time's story, the farm managers and the diplomat are told as Time has them. Two thin spots are left. (1) 'Can soon make another' could be defended: a steelworks that made up the loss would leave the plan a ton ahead. 'Will be sent another' is plainly wrong, since that ton is taken from someone else. (2) Nothing told why the ton might do less good at the factory. Soviet managers hoarded materials against shortage (a CIA paper on industrial shortages, seen in the search extract), and the mend says so of factories in general. Time does not say what the farms did with the steel, so the stem must not either.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The plan promised each farm its supplies, and they often did not come.",
+     "new": "The plan promised farms and factories their supplies. These often did not come, so many factories hoarded what steel they could get."
+    },
+    {
+     "where": "choices",
+     "old": "can soon make another",
+     "new": "will be sent another"
+    }
+   ],
+   "sources": [
+    "https://time.com/archive/6855904/business-living-conveniently-on-the-left/",
+    "https://time.com/archive/6700741/the-soviets-sinking-deeper-into-a-quagmire/",
+    "https://cia.gov/readingroom/document/cia-rdp90t00114r000700920001-0",
+    "https://gosplan2.ru/en/history/kornai"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The plan promised each farm its supplies, and they often did not come.",
+     "new": "The plan promised farms and factories their supplies. These often did not come, so many factories hoarded what steel they could get."
+    },
+    {
+     "where": "choices",
+     "old": "can soon make another",
+     "new": "will be sent another"
+    }
+   ],
+   "was": "7207ac1082"
+  }
+ }
+}
