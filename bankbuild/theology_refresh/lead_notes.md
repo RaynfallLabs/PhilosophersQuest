@@ -11,7 +11,26 @@ arthurian/robin hood. So somewhere between 33 and 50% bible." The count: 159 sto
 more lessons on what they mean and where they live on: 52 of 125 lessons, 41.6 in 100.
 
 ## The pilot
-Five units, one a grade, are written first. Nothing else is written until he has read them.
-Written and checked 2026-12-31; his page is THEOLOGY_REFRESH_REVIEW_STOP_FOR_BRANDON_2026_12_31.md in the main folder.
-Open until he answers: whether the brother's anger (David, question 4) is too small a detail; the saints'
-three lessons; the seven other old legends; the Bible stories left out.
+Five units, one a grade, written and checked 2026-12-31. He read the page and two whole lessons in chat, and
+answered "Build the rest" (2026-12-31). His silence on the four small questions is taken as yes to what was
+recommended: the angry brother (David, question 4) stays, and marks the OUTER EDGE of what is not a minute
+detail; the saints keep three lessons; the seven other old legends stay; the Bible stories left out stay out
+(Enoch, Abigail, Joash, Elisha's oil jar, the centurion's servant, Ananias and Sapphira, Paul's towns one by one).
+
+## The full build (from 2026-12-31): how to read an outline
+- The outlines in units.json were written by the lead from memory. **Where the text of the story says otherwise, the
+  text wins**: write the difference in facts.md, and ask what the text tells.
+- THE CORE has more in it than ten questions can hold. Ask every item that would be missed in a two-minute telling;
+  where two items are one turn of the story, one question may carry both; what is left over goes into a context
+  or the card. Say in facts.md which items have no question, and why.
+- A clause in brackets in the outline is the likely answer, for the writer and the checkers. It is never copied into a stem.
+- **One moment, one lesson.** When two lessons touch the same moment (the hammer's short handle; the binding of the wolf;
+  who weeps for Baldr), the lesson whose scope names it asks it. A higher grade that comes back to it asks what it MEANS
+  or sets it beside another, and tells the scene again in the stem.
+- **What other banks key** (never key it here; it may stand in a stem): history: the wolf that fed Romulus; Pilate's and
+  Constantine's and Judah Maccabee's names; Cyrus freeing the exiles; the ten tribes breaking away; the menorah; Paul as
+  the writer of the oldest letters; what Nicaea quarreled over; Homer's blindness; the wooden walls; the horned helmets;
+  Tyndale's burned Bibles; Francis's friars owning nothing. Philosophy: 'know thyself'; Solon and Croesus; Camus's
+  Sisyphus; Kierkegaard's Abraham; Augustine and Aquinas; Confucius's Golden Rule. Trivia: Mjolnir, Thor, Loki, Pegasus
+  and the Sphinx as bare names; the pale horse's rider; Tolkien's characters; Caxton. Cooking: matzah and the Exodus.
+  Grammar: dramatic irony in Oedipus. Economics: the widow's coins as shares; Croesus's coins.
