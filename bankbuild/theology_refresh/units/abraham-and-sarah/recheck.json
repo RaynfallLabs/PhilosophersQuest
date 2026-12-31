@@ -1,0 +1,80 @@
+{
+ "unit": "abraham-and-sarah",
+ "questions": {
+  "940e0af467": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 12:1-5 and Hebrews 11:8. The two dead choices are gone.",
+   "sources": [
+    "https://biblehub.com/web/genesis/12.htm",
+    "https://biblehub.com/web/hebrews/11.htm"
+   ]
+  },
+  "dc921923e3": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 15:2-5 and 17:5.",
+   "sources": [
+    "https://biblehub.com/web/genesis/15.htm",
+    "https://biblehub.com/web/genesis/17.htm"
+   ]
+  },
+  "828bf620ca": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 18:1-8. The rivals are as warm as the key now.",
+   "sources": [
+    "https://biblehub.com/web/genesis/18.htm",
+    "https://biblehub.com/web/hebrews/13.htm",
+    "https://www.sefaria.org/api/texts/Bava_Metzia.87a?context=0&commentary=0"
+   ]
+  },
+  "1ce2a64512": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 18:9-15; her age is in 17:17.",
+   "sources": [
+    "https://biblehub.com/web/genesis/18.htm",
+    "https://biblehub.com/web/genesis/17.htm",
+    "https://biblehub.com/web/genesis/21.htm"
+   ]
+  },
+  "9c6c91b43e": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 17:15-19, 18:12 and 21:6. Their age is told, and \"first\" is gone.",
+   "sources": [
+    "https://biblehub.com/web/genesis/17.htm",
+    "https://biblehub.com/web/genesis/18.htm",
+    "https://biblehub.com/web/genesis/21.htm"
+   ]
+  },
+  "3cf8cbe1ef": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 21:9-14. God's part is told in the stem.",
+   "sources": [
+    "https://biblehub.com/web/genesis/21.htm",
+    "https://biblehub.com/web/genesis/17.htm"
+   ]
+  },
+  "139ba116ea": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 16:2-7. The scene reader calls it thin because Sarah's reason is not told. The mend gives it (16:2) in the words that all four choices of 02329ecb94 share, so it does not tell that key (that the child would count as Sarah's own).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Sarah had no child. In those days",
+     "new": "Sarah had no child, and she did this in the hope that Hagar would have one. In those days"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/16.htm",
+    "https://biblehub.com/commentaries/genesis/16-2.htm",
+    "https://grokipedia.com/page/Hagar"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Sarah had no child. In those days",
+     "new": "Sarah had no child, and she did this in the hope that Hagar would have one. In those days"
+    }
+   ],
+   "was": "0fb7fd1318"
+  }
+ }
+}

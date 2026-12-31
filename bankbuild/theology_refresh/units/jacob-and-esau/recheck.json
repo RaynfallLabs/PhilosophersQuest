@@ -1,0 +1,88 @@
+{
+ "unit": "jacob-and-esau",
+ "questions": {
+  "411d6a0605": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 25:29-34. The order is right now, and the text blames Esau alone here.",
+   "sources": [
+    "https://biblehub.com/web/genesis/25.htm",
+    "https://biblehub.com/commentaries/genesis/25-34.htm"
+   ]
+  },
+  "90f3c2a295": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 27:5-45, 35:27 and 49:31. 'As far as the Bible tells' covers Jubilees 31:6.",
+   "sources": [
+    "https://biblehub.com/web/genesis/27.htm",
+    "https://biblehub.com/web/genesis/31.htm",
+    "https://biblehub.com/web/genesis/35.htm",
+    "https://biblehub.com/web/genesis/49.htm",
+    "https://www.pseudepigrapha.com/jubilees/31.htm"
+   ]
+  },
+  "4fd46e61bf": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 28:10-19. 'Far from any house' is gone.",
+   "sources": [
+    "https://biblehub.com/web/genesis/28.htm"
+   ]
+  },
+  "73ca794425": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 28:13-22.",
+   "sources": [
+    "https://biblehub.com/web/genesis/28.htm",
+    "https://biblehub.com/web/genesis/27.htm"
+   ]
+  },
+  "bd04ed1a06": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 29:16-30. The veil and the dark are gone, and the question asks only what reason Laban gave.",
+   "sources": [
+    "https://biblehub.com/web/genesis/29.htm",
+    "https://biblehub.com/commentaries/genesis/29-26.htm"
+   ]
+  },
+  "51b93b2eb2": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 32:22-31 and Hosea 12:4. Esau and his men are out of the stem.",
+   "sources": [
+    "https://biblehub.com/web/genesis/32.htm",
+    "https://biblehub.com/web/hosea/12.htm"
+   ]
+  },
+  "c6709c87c8": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 32:6-20 and 33:1-11.",
+   "sources": [
+    "https://biblehub.com/web/genesis/32.htm",
+    "https://biblehub.com/web/genesis/33.htm",
+    "https://biblehub.com/web/genesis/31.htm"
+   ]
+  },
+  "aca25a84cf": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 27:11-23. But Jacob does fear a curse if his father feels him (27:12), and the skins do keep him from being found out, so 'a goatskin would keep it off' is half true. The mend makes that choice plainly the magic one; no commentator read has any such charm.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "and a goatskin would keep it off",
+     "new": "and a goatskin was a charm against it"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/27.htm",
+    "https://biblehub.com/web/genesis/25.htm",
+    "https://biblehub.com/commentaries/genesis/27-16.htm"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "and a goatskin would keep it off",
+     "new": "and a goatskin was a charm against it"
+    }
+   ],
+   "was": "aca25a84cf"
+  }
+ }
+}

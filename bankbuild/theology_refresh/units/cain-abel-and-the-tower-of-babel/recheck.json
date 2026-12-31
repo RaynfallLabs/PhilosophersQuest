@@ -1,0 +1,120 @@
+{
+ "unit": "cain-abel-and-the-tower-of-babel",
+ "questions": {
+  "54e23dae9f": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 4:8-9. The clause that restated the key is gone.",
+   "sources": [
+    "https://biblehub.com/web/genesis/4.htm",
+    "https://lexundria.com/j_aj/1.52-1.68/wst"
+   ]
+  },
+  "8f338dde8a": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 4:10-12. The two dead choices are gone.",
+   "sources": [
+    "https://biblehub.com/web/genesis/4.htm"
+   ]
+  },
+  "b86d072bc7": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 4:11-16. The stem now has the driving out (4:14).",
+   "sources": [
+    "https://biblehub.com/web/genesis/4.htm"
+   ]
+  },
+  "b7cc096aef": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 4:13-15. The exile is told. No tradition found has a new name, an angel or a hiding place.",
+   "sources": [
+    "https://biblehub.com/web/genesis/4.htm",
+    "https://en.wikipedia.org/wiki/Curse_and_mark_of_Cain"
+   ]
+  },
+  "9abc55dfbf": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 11:1-4, a name and not to be scattered. The flood is out of the stem.",
+   "sources": [
+    "https://biblehub.com/web/genesis/11.htm",
+    "https://biblehub.com/commentaries/genesis/11-4.htm",
+    "https://grokipedia.com/page/Tower_of_Babel"
+   ]
+  },
+  "4deeeccd9e": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 11:5-7. The wind is only in later tellings, and the stem says 'In the Bible'.",
+   "sources": [
+    "https://biblehub.com/web/genesis/11.htm",
+    "https://biblehub.com/genesis/11-6.htm",
+    "https://www.pseudepigrapha.com/jubilees/10.htm"
+   ]
+  },
+  "f06bd1d999": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 11:1-9. Its stem does not tell the key of 4deeeccd9e, but its answer hints at it, and the other way around.",
+   "sources": [
+    "https://biblehub.com/web/genesis/11.htm",
+    "https://grokipedia.com/page/Tower_of_Babel"
+   ]
+  },
+  "873a47fe34": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 4:5-7. The scene reader calls it thin because the anger has no cause, and God then asks for it and nobody answers. The mend says that the giving had gone badly for Cain, and leaves out God's 'why are you angry'. It does not say what went wrong, so all four choices of fd87193198 stay open.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "had each brought God a gift, and afterward Cain was very angry.",
+     "new": "had each brought God a gift. Things had not gone as Cain had hoped, and he was very angry."
+    },
+    {
+     "where": "question",
+     "old": "God asked him why he was angry, and why his face had fallen. If he did well",
+     "new": "God saw how his face had fallen, and warned him. If he did well"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/4.htm",
+    "https://biblehub.com/genesis/4-7.htm",
+    "https://biblehub.com/commentaries/genesis/4-5.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "had each brought God a gift, and afterward Cain was very angry.",
+     "new": "had each brought God a gift. Things had not gone as Cain had hoped, and he was very angry."
+    },
+    {
+     "where": "question",
+     "old": "God asked him why he was angry, and why his face had fallen. If he did well",
+     "new": "God saw how his face had fallen, and warned him. If he did well"
+    }
+   ],
+   "was": "8c9cd65f49"
+  },
+  "28c6f5ed5a": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 11:8. The scene reader calls it thin because the scattering comes from nowhere. The mend gives the builders' own wish (11:4), and does not say what God did (the key of 4deeeccd9e).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "They began to build a city there, with a tower",
+     "new": "They wanted to stay together, so they began to build a city there, with a tower"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/11.htm",
+    "https://biblehub.com/commentaries/genesis/11-4.htm",
+    "https://www.pseudepigrapha.com/jubilees/10.htm",
+    "https://grokipedia.com/page/Tower_of_Babel"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "They began to build a city there, with a tower",
+     "new": "They wanted to stay together, so they began to build a city there, with a tower"
+    }
+   ],
+   "was": "ba314e2071"
+  }
+ }
+}
