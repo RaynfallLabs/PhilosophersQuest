@@ -1,12 +1,22 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "71571b80b3: no scene reader has read this stem",
+  "b18aada67a: no scene reader has read this stem",
+  "80da19f0c3: no scene reader has read this stem",
+  "eb6242fed1: no scene reader has read this stem",
+  "5433c5a590: no scene reader has tried these choices: ['He sent one cow off alone, so that Apollo would follow its prints', 'He made them walk backward, so the prints pointed the wrong way', 'He mixed them in with another herd, so the prints were lost', 'He called up a strong wind, so the sand blew over the prints']",
+  "a80d8e25f4: no scene reader has read this stem",
+  "d0c8624054: no scene reader has read this stem",
+  "343520b7ec: no scene reader has read this stem",
+  "4e37f37eea: no scene reader has read this stem"
+ ],
  "questions": {
-  "75aee06f2c": {
+  "71571b80b3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(75>60)"
+    "voice: too_long(77>60)"
    ],
    "flag": []
   },
@@ -18,27 +28,27 @@
    ],
    "flag": []
   },
-  "fa64fd9fc1": {
+  "b18aada67a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(81>60)"
+    "voice: too_long(70>60)"
    ],
    "flag": []
   },
-  "1aca0a703c": {
+  "80da19f0c3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(71>60)"
+    "voice: too_long(85>60)"
    ],
    "flag": []
   },
-  "fb89c518a4": {
+  "eb6242fed1": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(75>60)"
+    "voice: too_long(64>60)"
    ],
    "flag": []
   },
@@ -50,38 +60,38 @@
    ],
    "flag": []
   },
-  "f8d1c6dde7": {
+  "a80d8e25f4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(77>60)"
+    "voice: too_long(91>60)"
    ],
    "flag": []
   },
-  "748c45e281": {
+  "d0c8624054": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(70>60)"
+    "voice: too_long(69>60)"
    ],
    "flag": []
   },
-  "911f94f7df": {
+  "343520b7ec": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(72>60)"
+    "voice: too_long(78>60)"
    ],
    "flag": []
   },
-  "0687b08e86": {
+  "4e37f37eea": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(77>60)"
+    "voice: too_long(64>60)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

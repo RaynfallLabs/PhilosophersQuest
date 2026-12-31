@@ -243,6 +243,23 @@ The judge sent back 42 of the first 50 drafts, and the blind reader could not fo
   thoughtful reader might really say. Then something in the stem or the tale settles it.
 - **Every stem opening alike.** Say whose story it is once, lightly, and vary where the clause stands.
 
+## Lessons of the first twelve lessons of the full build (2026-12-31)
+The judge still sent back three drafts in four, and nearly all for two faults that pull against each other. Test every
+question for BOTH before you hand in.
+- **The stem builds the key, so nobody needs the story** (the commonest). Herod "had not been born a king" and hears of one
+  "born King": of course he fears for his throne. A prayer about the men who are killing him: of course he asks God to
+  forgive them. The remedy is always the same: TELL that half in the stem, and ask the next great thing. (He asked God to
+  forgive them, and gave a reason: what reason? Herod asked the priests where the promised king was to be born: where?)
+- **The key comes from nowhere** (the blind reader's commonest). Why did people hate Hades? "No prayer ever moved him", but
+  the stem never showed anyone praying to him. Why take off his sandals? The stem never said that people bared their feet to
+  show respect. Why did it matter that the one who came back was a foreigner? The stem never said how the two peoples
+  felt. Under each key, write the ONE clause of the stem that points toward it without saying it. Where there is
+  none, put in the custom, the motive or the nature of the person that the deed hangs on.
+- **Three rivals from the scene.** Each wrong choice must be a thing that THIS person, in THIS scene, might have done or
+  meant. If a kid can cross out two of them from the stem alone, change those two.
+- **One question must not answer another.** Both can come up in the same game: the stem of one may not tell the key of
+  another in the unit.
+
 ## Lessons of the six shipped banks
 - **Do not say more than the source.** A flat word where the text says less ("every", "only", "never"); a
   motive that the text does not give; a later version told as the first.

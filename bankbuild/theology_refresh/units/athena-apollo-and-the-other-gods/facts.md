@@ -129,3 +129,19 @@ the key), Q7 ("one day old" was wrong: it was the day of his birth), Q10 (the st
 
 Kinds: turn 5 (Q1, Q3, Q4, Q7, Q9), the winning gift 1 (Q2), what she wanted 1 (Q5), how the trick worked 1 (Q6), what came of it 1 (Q8),
 how she came to be 1 (Q10). No bare name is keyed. No twin is used.
+
+## Added at the revision
+Read again or for the first time on 2026-12-31, for the revised questions.
+- F47. "Zeus, king of the gods, made Metis his wife first." Theogony 886. https://www.theoi.com/Text/HesiodTheogony.html
+- F48. Athena stands for "the disciplined, strategic side of war", Ares for "violence, bloodlust, and slaughter"; she "was believed to only support those fighting for a just cause". She was also a goddess of peace, so no wrong choice makes her a peacemaker. https://en.wikipedia.org/wiki/Athena . Ares is unrestrained aggression, she "disciplined warfare and wisdom". https://grokipedia.com/page/Ares
+- F49. As Athena Polias she guarded cities: "protectress of the citadel", with her temples on the high fortified ground (the acropolis) of cities across Greece. https://en.wikipedia.org/wiki/Athena ; "invoked to safeguard urban centers", https://grokipedia.com/page/Athena . The women of Troy prayed to her as "Lady Athene, that dost guard our city", promised her twelve heifers, and she "denied the prayer". Iliad 6.297-311. https://www.theoi.com/Text/HomerIliad6.html . (So she did not help any city that asked, and gifts were brought to her.)
+- F50. Ares and Athena fight at Troy: he comes at her with his spear, and she knocks him down with a great stone. Iliad 21.391-414. https://www.theoi.com/Text/HomerIliad21.html . "Ares has no fixed allegiance"; no source has him help only the strongest or ask for gold, and none has Athena foretell how a war would end. https://en.wikipedia.org/wiki/Ares
+- F51. Athena on Ares, just before the wound: a "renegade" who "made as though he would fight against the Trojans but give aid to the Argives" (the Greeks), and now fights for Troy. Iliad 5.829-834; Zeus calls him "renegade" too. https://www.theoi.com/Text/HomerIliad5.html
+- F52. (Corrects F19 and F20.) Artemis asks for arrows and a bow, and in the same breath says that the Cyclopes will make them for her. Zeus: "Take, child, all that thou askest." She asks for no lyre, loom, wool, ship or island. Callimachus, Hymn 3.1-40. https://www.theoi.com/Text/CallimachusHymns1.html
+- F53. The Hymn has Hermes drive the cows "along the shore of the loud-roaring sea", turning from side to side, and their tracks were lost later on hard ground; so no wrong choice speaks of the sea's edge, of a winding track or of rock. Nothing of a wind, a decoy or another herd. Hymn 4.68-86, 201-226, 340-355. https://www.theoi.com/Text/HomericHymns2.html ; the other versions (boots, brushwood): https://www.theoi.com/Olympios/HermesMyths.html
+- F54. Apollo "laughed for joy", and said of the sound: "the like of which I vow that no man nor god dwelling on Olympus ever yet has known". Hymn 4.420-446. Same page.
+- F55. The offices of Hermes: herald, guide of the dead, god of travelers, thieves, herds, games and lucky gains, and Zeus's cupbearer. He is nowhere judge of the gods' quarrels, their spy, or driver of the sun. https://www.theoi.com/Olympios/Hermes.html
+- F56. Hera "cast him from Olympus at birth". https://grokipedia.com/page/Hephaestus
+- F57. Aphrodite came out of the sea "fully formed" (https://grokipedia.com/page/Aphrodite ), already grown (https://ebsco.com/research-starters/social-sciences-and-humanities/aphrodite-deity ). The versions of her birth are the foam, Zeus and Dione, a Syrian egg, and Sky and Day; none has a rose, marble or the head of Zeus. (Roses are said to grow where she lands.) https://www.theoi.com/Olympios/AphroditeMyths.html
+
+In the retelling, for the changed question: Q3 "Ares only wanted a fight, but Athena fought with her head and for a good cause, and so the cities prayed to her."

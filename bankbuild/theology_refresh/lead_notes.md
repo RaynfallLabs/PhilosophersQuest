@@ -40,3 +40,7 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
   carry the point (the retelling test). Ask the contrast itself: what each of them wanted from a war, and why cities asked
   her for help and not him. The scene in which Ares, wounded, complains to Zeus is already another question of the unit:
   keep the two apart (that one asks what Zeus thought of him).
+
+## For the pick (which of the ten to leave out)
+- `saint-nicholas-saint-george-and-saint-christopher`: leave out the patron-of-travelers question (the heavy-child stem
+  gives its key away) and one of the two on Martin's cloak (the dream's stem gives the first one's key away).

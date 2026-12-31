@@ -1,20 +1,20 @@
 {
- "kind": "draft",
+ "kind": "final",
  "unit": [],
  "questions": {
-  "d19de14695": {
+  "2b20eb24a3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(97>60)"
+    "voice: too_long(94>60)"
    ],
    "flag": []
   },
-  "d2df0dc3e9": {
+  "605f3e2174": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(82>60)"
+    "voice: too_long(76>60)"
    ],
    "flag": []
   },
@@ -26,19 +26,21 @@
    ],
    "flag": []
   },
-  "2aefe22470": {
+  "e0bc581738": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(88>60)"
+    "voice: too_long(92>60)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): christian"
+   ]
   },
-  "1b967360a3": {
+  "a713632565": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(73>60)"
+    "voice: too_long(78>60)"
    ],
    "flag": []
   },
@@ -50,15 +52,23 @@
    ],
    "flag": []
   },
-  "417b4b985c": {
+  "569bf7c5bb": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(87>60)"
+    "voice: too_long(89>60)"
    ],
    "flag": []
   },
-  "00df4da53a": {
+  "b5f5c51b36": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(72>60)"
+   ],
+   "flag": []
+  },
+  "4e1dc5662f": {
    "fail": [],
    "warn": [],
    "info": [
@@ -66,19 +76,11 @@
    ],
    "flag": []
   },
-  "ac6e12bf56": {
+  "97bc7b67d8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(76>60)"
-   ],
-   "flag": []
-  },
-  "9d356b9eda": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(73>60)"
+    "voice: too_long(91>60)"
    ],
    "flag": []
   }
