@@ -1,0 +1,124 @@
+{
+ "unit": "hayek-and-what-nobody-knows",
+ "questions": {
+  "e24151d895": {
+   "verdict": "ok",
+   "blind_pick": "How can each of them make use of what only the others know? (right). The bits change overnight and are never written down, so one office cannot gather them. 'Gathered up in one office' is just what I would have said first.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Only the key says 'use', and the stem prints the title 'The Use of Knowledge in Society'.",
+     "fix": "Give the word to the best rival as well: 'How can all that they know be gathered up and put to use by one office?'"
+    }
+   ]
+  },
+  "f2bd89a211": {
+   "verdict": "ok",
+   "blind_pick": "Each gets goods across the sea and uses up less in doing it (right), from 'half the coal' and 'half her hold empty'. The honor paid to study makes the last choice a good trap.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The reader must see for himself that the half-empty steamer burns nearly the same coal in any case.",
+     "fix": "'... that an old steamer will sail tonight, full or not, with half her hold empty'."
+    }
+   ]
+  },
+  "7e15dcc0c7": {
+   "verdict": "ok",
+   "blind_pick": "Fresh arrangements that people on the spot kept making (right). Something went wrong every day and the bread was there next morning, so somebody saw to it. Good and bad luck evening out is the mistake that a clever student makes, and 'even there' closes it fairly.",
+   "issues": []
+  },
+  "f8f8671610": {
+   "verdict": "revise",
+   "blind_pick": "One where each day was just like the day before (right), from today's flood and Friday's machine. Speed and good will were both tempting. A fine turn on Hayek's argument.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is open. The stem gives two troubles, that the facts are scattered among millions and that they change by the day, and the key mends only the second. A stubborn reader asks how the office would get hold of them even then.",
+     "fix": "Add his sentence: 'An office might gather such facts once, but by the time that the last of them came in, the first would no longer be true.' And say what the equations are: 'thousands of sums that must all come out right together'."
+    }
+   ]
+  },
+  "5d87992e4c": {
+   "verdict": "revise",
+   "blind_pick": "Not at all, as in both cases others bid more for what he uses (right), since the rise is as great and lasts as long either way. 'If a mine has shut, he should save more' is the live mistake.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "The scene reader's finding is open. Two choices say 'Not at all', so the reason decides, and the key's reason sounds true only of the new use: the stem never says that buyers bid against one another when a mine shuts. 'One factory is too small for its savings to count' is a plain fact by itself, so it can be defended.",
+     "fix": "Add to the stem: 'If it is the mine, the other makers are bidding against one another for the tin that is left; if it is the new use, they are bidding against the newcomer.' And change the rival to a reason that is false here: 'Not at all, as the price will come down once the others have saved too' (thinks that a rise is a passing thing; 'each would last for years')."
+    }
+   ]
+  },
+  "ffcb1210db": {
+   "verdict": "ok",
+   "blind_pick": "The copper is saved by those who can best do without it (right), from the roofer's slate and the trumpet maker who likes nothing half so well. 'What people need the most' is a strong trap, and the trumpets close it.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says that for trumpets 'nothing else would do', and the stem says less.",
+     "fix": "'where nothing else would do as well'."
+    }
+   ]
+  },
+  "83df8b6ddb": {
+   "verdict": "revise",
+   "blind_pick": "Who all of the users are, and in what places they use cork (right), because the merchants sell it on. But I did not see why the growers could not wire every town and let the users find themselves, and 'how much cork there is left' seemed a thing that they might not know either.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The stem hands the growers a wire to every town on earth, money for any number of messages and users who are all glad to help. With those they could ask everybody at once, or ask each merchant whom he sold to. So the key is not a thing that they 'could not find out'. And nothing says that they have counted the cork that is left.",
+     "fix": "Tell what the growers cannot do, and ask how the price does it. 'Suppose that a disease kills many of the world's cork oaks. The growers sell to merchants, who sell to other merchants, and a load may change hands five times before it ends as a stopper, a floor or a float. The growers could not name the people who use it. Nobody gives an order, and nobody sends word. Yet a bottler on the far side of the world, who has never heard of the disease, soon begins to use less cork. Friedrich Hayek, an economist from Vienna, called this a marvel in 1945 ... What has told the bottler to save it?' KEY 'The man he buys from asks more, having paid more himself'. Wrong: 'The people who buy his bottles have asked for less cork' (looks for the news at the wrong end); 'The merchants have shared out the cork in equal parts' (takes a price for a ration; 'nobody gives an order'); 'He has seen that other bottlers are using less' (copies, and does not say what moved the first of them). If the old key is kept, the stem must say why they cannot find the users and that they have counted the trees left."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Cork oaks are known for living through fires (factcheck.json).",
+     "fix": "'a disease kills many of', as the checker says."
+    }
+   ]
+  },
+  "c4d6f2f6c5": {
+   "verdict": "ok",
+   "blind_pick": "To families, that gas was plentiful, and to drillers, that few wanted it (right), by thinking what a low price says to each. The truth of those years, scarce and wanted, stands there as a trap. A model two-by-two for this grade: purpose fairly told, doer named.",
+   "issues": []
+  },
+  "a66d07f14d": {
+   "verdict": "revise",
+   "blind_pick": "Those who follow an economist's advice are not able to check it (right), but I was torn. 'SOON put right' set me looking for the opposite, and 'shown to be wrong many years afterward' is the opposite.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The stem gives only the physics half, 'soon put right by his fellow experts', so 'may be shown to be wrong many years afterward' answers it at least as well: soon there, late here. The stem never says who listens to an economist, and that is what the key rests on.",
+     "fix": "Tell who listens and ask why it is a danger: 'An economist, he went on, is listened to mostly by laymen: politicians, newspapermen, officials and the public. Why did he think that the prize was dangerous there?' KEY 'They cannot tell when he goes beyond what he knows'. Wrong: 'They want his answer sooner than he can work it out'; 'They believe him only while prices do as he said'; 'They expect him to agree with every other man who has won it' (the two of 1974 did not). To make room, cut what each man said about prices to a clause."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'An economist who wins will be copied by many who are younger' is close to the first reason that Hayek did give at that dinner, that prizes swell the swings of fashion (factcheck.json). A reader who knows the speech could defend it.",
+     "fix": "It goes with the rewrite above; do not bring back any choice about copying or fashion."
+    }
+   ]
+  },
+  "03eb229873": {
+   "verdict": "ok",
+   "blind_pick": "One who sees that promises are kept and lets people choose their trades (right): he provides the ground and leaves the growing alone. 'Picks out the trades that will matter most and helps them grow' and 'does away with the laws' are both good traps, one on each side.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'A craftsman knows what a jar will look like before he begins ... Hayek said' gives him words that are not in the lecture (an error in factcheck.json, and in the stem).",
+     "fix": "Take the checker's sentence: 'Nobody can know enough about a whole nation to shape it as a craftsman shapes his work, Hayek said, and those who try may do more harm than good.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Picked right blind: 10 of 10, and seven of them by the idea and not by the words. The best of the three units, and one that a 9th grader would remember. Every core item is asked: the missed question, the tin, the man on the spot, the totals, the telegraph, the marvel, the message that an office sends. Hayek in the First World War was looked for and rightly left out. All four of the scene reader's findings (two gaps, two thin) are still open, since no stem has changed since he read them, and they are the four questions sent back here. Tin, copper and cork are three scenes of one kind (a material runs short, its price climbs, its users save). They hold together only while each keys something else: the cause need not be known; the saving falls where it hurts least; and, for cork, how the news gets there. Do not mend the cork question by keying how easily each user can do without, for that is the copper question's key. T3 `prices-are-messengers` keys that a price would get strangers to save helium. The cork question must stay a grade deeper, on HOW it reaches them. No key repeats another bank's."
+}

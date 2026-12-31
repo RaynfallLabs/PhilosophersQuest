@@ -1,0 +1,130 @@
+{
+ "unit": "mises-and-the-planners",
+ "questions": {
+  "6fbf2a15b6": {
+   "verdict": "ok",
+   "blind_pick": "It would go from one state office to another and never be sold (right). The coupons show that bread has a price because people trade it, so steel that nobody trades has none. That is the idea of the unit. 'Paid for already' held me for a moment.",
+   "issues": []
+  },
+  "daeb28bc0d": {
+   "verdict": "ok",
+   "blind_pick": "Good will does not show the planners what is most worth making (right), from 'no prices' and 'something else'. 'Better people than any who have ever lived' is the live trap for whoever hears praise in the word angels.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem says that steel and coal have no prices, and not what that takes away from the planners. The scene reader had to supply it.",
+     "fix": "Add half a sentence: '... are never bought or sold, so they have no prices, and nobody can add up what a bridge or a plow has used.'"
+    }
+   ]
+  },
+  "de9f6933a7": {
+   "verdict": "revise",
+   "blind_pick": "Which of the two will cost less in all? (right), because the stem had just said that nothing has a PRICE, and because the other three are plainly an engineer's daily work (hours, wear, water).",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Odd one out, and an echo. Three choices are facts about machines and weather and one is about money, and 'none of it has a price' hands over 'cost'. A kid who has not met the idea takes the one money question. The scope's point, that engineers can say what CAN be built and not what is WORTH building, is only in the context.",
+     "fix": "Make all four sound like ways to find the better plan, and take the word cost out of the key: 'Which of the two will use up fewer tons of steel and cement?' (thinks that tons are the cost); 'Which of the two will take fewer hours of work to build?' (thinks that hours are the cost); 'Which of the two will give more power for each man who runs it?' (thinks that output is worth); KEY 'Which of the two is better worth all that it will use up?'"
+    }
+   ]
+  },
+  "16b6abebfe": {
+   "verdict": "revise",
+   "blind_pick": "Neither, since both take ten hours of work in all (right), by adding 2 and 8, then 1 and 9. I needed no economics, only care not to forget the mine.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "The question is a sum (config: no arithmetic; math does the sums), and it stops where the idea starts. The core asks why counting in hours does not cure the trouble. That answer, that the count calls the two equal though the first eats twice as much of a metal that is short, is told only in the context.",
+     "fix": "Tell the sum and ask what is wrong with it. '... It takes an hour of work to get a pound of copper from the mine, so by Engels's count the two ways cost the same, ten hours each. The kettles are just as good. The country has one small copper mine, and its wires and water pipes are made of copper too. Why would the planners be wrong to let each workshop choose whichever way it likes?' KEY 'The first uses up twice as much of a metal that is wanted elsewhere'. Wrong: 'The first takes more work, once the miner's hours are added in' and 'The second takes more work, since the smith is at it an hour longer' (each counts one man alone; both come to ten); 'The two kettles would not be worth the same to a cook' (thinks that worth follows what went in; 'just as good')."
+    }
+   ]
+  },
+  "642cdf7320": {
+   "verdict": "ok",
+   "blind_pick": "Weigh in his own mind all the uses that the wood could be put to (right). The three uses are named and near at hand, and the care and the love are the same on both sides. 'Nobody over him' was the best rival.",
+   "issues": []
+  },
+  "07e80a0210": {
+   "verdict": "revise",
+   "blind_pick": "No ship could carry it abroad, so there was no such price to copy (right). The stem says that a world price is what is paid when a thing is SHIPPED and sold from land to land, and the key says ship and such price. I only had to know that current comes by wire.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Worked out from the stem's own words: it defines the world price by shipping, and the key denies the shipping. The other three choices are true of coal as well, so they fall at once. What Wiles saw in it (the planners could price only what free buyers had priced already) stays in the context.",
+     "fix": "Put the key in the stem and ask what it shows: '... But electricity went by wire, there was no world price for it, and there, Wiles wrote, they had had \"great difficulty.\" What did their trouble over electricity show?' KEY 'How every price would be for them if no free market were left to copy'. Wrong: 'That electricity has no worth that anyone could put in money' (free countries sold it by the meter); 'That a price must begin with what a thing cost to make' (their own prices 'did not show what a thing had cost'); 'That electricity was harder to make than coal was to dig' (takes hard to price for hard to make). The key then rests on another turn than the Switzerland joke, which asks what a written figure lacks."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Coal and wheat as goods for which they 'took the world price' are the writer's own and are doubtful: the point is in factcheck.json.",
+     "fix": "Take the checker's wording: 'For most goods they started from the world price ...'"
+    }
+   ]
+  },
+  "f0b2ca8e01": {
+   "verdict": "ok",
+   "blind_pick": "The bids of rival buyers (right): an office can write in the law, the profit and the promise, and it cannot write in people who want the steel for different things. A good question, and the joke works.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Soviet planners did use the prices of countries where people bought and sold freely' is told wider than the sources bear (factcheck.json).",
+     "fix": "Take the checker's narrower clause about trade with the Soviet Union's communist neighbors. The key does not change."
+    }
+   ]
+  },
+  "b33346bee8": {
+   "verdict": "ok",
+   "blind_pick": "He had made them see a problem that many had not known was there (right), partly by striking out: Lange goes on to let a board name the prices, so neither 'only a market' nor 'worked out for them' can stand. 'Only a market can set a price' is this bank's own lesson, so a player who follows the lean goes wrong here. That is a strength.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two wrong choices are closed by clauses ('Let a planning board name the prices', 'good reason to be grateful').",
+     "fix": "Change 'He had been proved wrong ...' to a misreading of what Lange granted: 'He had shown them which goods a board could price and which it could not' (Lange's board prices everything, and Mises left it nothing to price)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The year and the council in the context are wrong (factcheck.json: 1957, a council that gave advice).",
+     "fix": "Take the checker's sentence."
+    }
+   ]
+  },
+  "68b5534e9b": {
+   "verdict": "revise",
+   "blind_pick": "Nobody in the office lost anything when a skin rotted (right), by striking out the other three. The office had the power, had been told twice which way, and is given all its clerks. Nothing in the stem says what became of the officials.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's finding is open. The key is a fact about the office that the stem never gives, and the answer raises the real question: was nobody blamed or docked when a storehouse went bad? A reader can reach it only by elimination.",
+     "fix": "Give the sourced fact (F28) and ask what follows from it: 'An official learns, wrote Robert Heilbroner, who told the story, that doing something is more likely to get him into trouble than doing nothing. Suppose that a private dealer had bought the skins, and that he was just as busy as the office. What would have made him cut his price that week?' KEY 'Each skin that rotted would have been his own money lost'. Do not write that the officials drew the same pay unless a source is found for it."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. 'Could tell which way' falls to 'twice asked ... to pay less', 'new clerks, new prices' to 'all the clerks it could use', and 'a lower price brings more skins' to the first two sentences.",
+     "fix": "With the new closing, offer what a reader who has missed the idea would still say: 'He would have had fewer prices to think about' (blames the work load; 'just as busy'); 'He would have heard sooner that skins were rotting' (blames want of news; the office had been told twice); 'He would have had nobody above him to ask' (blames want of power; the office had it)."
+    }
+   ]
+  },
+  "34b54f10bd": {
+   "verdict": "ok",
+   "blind_pick": "It shows what the planners made, and not what people went without for it (right). The list counts the seen. 'How poor Russia had been' is a good trap, since it sounds like an answer and helps the other side.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The year 1992 in the context is wrong (factcheck.json: 1990).",
+     "fix": "Take the checker's sentence."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Picked right blind: 10 of 10; four of them (the dam, the kettles, the electricity, the skins) by the stem's words, a sum or elimination and not by the idea. Every core item has a question, but the one on hours of labor stops at the sum and never asks WHY hours will not do. The stories asked for (Lange, Heilbroner, the timing) are here and well used. The electricity question and the joke about Switzerland both rest on borrowed prices; they stay apart only if the first asks what the trouble showed and the second what a written figure lacks. The mole skins are the one question about the reward and not about the reckoning (the angels question says that the trouble is not one of will). The lead gave the story to this unit and it answers Lange's 'play market', so it may stay, but its stem must then carry the fact that it keys. gates.json's two root_echo flags are cleared: 'another' in the railroad question is a common word, and 'rot' stands in a wrong choice of the skins question as well. No key repeats another bank's or another unit's."
+}
