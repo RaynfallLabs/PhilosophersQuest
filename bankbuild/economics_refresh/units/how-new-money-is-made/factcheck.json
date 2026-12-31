@@ -1,0 +1,380 @@
+{
+ "unit": "how-new-money-is-made",
+ "questions": {
+  "24389d1573": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Richard Werner, 200,000 euros, a small bank at Wildenberg in Bavaria, August 2013",
+     "result": "ok",
+     "source": "https://patcusack.substack.com/p/10-who-really-owns-97-of-the-money",
+     "note": "August 7, 2013, at the Raiffeisenbank Wildenberg."
+    },
+    {
+     "claim": "The bank knew why he had come and let him watch its books",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/eee/finana/v36y2014icp1-19.html",
+     "note": "A bank that cooperated, with its records watched as the loan was made. His article thanks the bank for its help."
+    },
+    {
+     "claim": "Key: nothing from the savers, nothing from the bank's own money",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/eee/finana/v36y2014icp1-19.html",
+     "note": "His finding: 'banks individually create money out of nothing'. A critic of his (Cusack, above) reads the case another way, yet agrees that the account and the loan both rose by 200,000 euros and that no other account of the bank was drawn on."
+    },
+    {
+     "claim": "Wrong: all from the savers; all from the bank's own money; part from each",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/eee/finana/v36y2014icp1-19.html",
+     "note": "The two older accounts that he set out to test, and a mix of them."
+    },
+    {
+     "claim": "Context: the Bank of England says that most money in its country is made by banks as they lend",
+     "result": "ok",
+     "source": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+     "note": "'Most of the money in the economy is created by banks when they provide loans.'"
+    }
+   ]
+  },
+  "5a879011aa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: money paid back on a loan is gone, so the town's accounts hold less",
+     "result": "ok",
+     "source": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+     "note": "Fairlea is made up; the stem's own bookkeeping leads to the key."
+    },
+    {
+     "claim": "Wrong: the bank has it; the savers have it back; more than before",
+     "result": "ok",
+     "source": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+     "note": "The debt falls with the account, and no other account rises."
+    },
+    {
+     "claim": "Quotation, the Bank of England: 'deleted' and 'no longer exists'",
+     "result": "ok",
+     "source": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+     "note": "'the electronic money your bank created is 'deleted' - it no longer exists.'"
+    }
+   ]
+  },
+  "8e9322389c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The Federal Reserve pays for a bond by adding to the account of the seller's bank, and that bank adds to the seller's account",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2017/08/a-closer-look-at-the-feds-balance-sheet-accounting/",
+     "note": ""
+    },
+    {
+     "claim": "Key: $10 million more in all the accounts together, compared with a sale to the insurance company",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2017/08/a-closer-look-at-the-feds-balance-sheet-accounting/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: more in the fund's account; more for the government to pay back; less in the insurance company's account",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/how-does-the-federal-reserve-buying-and-selling-of-securities-relate-to-the-borrowing-decisions-of-the-federal-government.htm",
+     "note": "The fund gets $10 million either way, the bond is the same debt, and the insurance company keeps its money."
+    },
+    {
+     "claim": "Context: 'The Federal Reserve pays with dollars that were in nobody's account before, and no other buyer can do that'",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/Modern_Money_Mechanics/Bank_Deposits%E2%80%94How_They_Expand_or_Contract",
+     "note": "The last clause is false. An ordinary bank that buys a bond from a customer pays in the same way, 'by crediting the customers' transaction accounts', and that makes new money just as a loan does (the Federal Reserve Bank of Chicago's own booklet). It also goes against question 1 of this unit, where a bank makes money by writing it into an account. Fix: end the sentence at 'before', or write 'and an insurance company cannot do that'."
+    }
+   ]
+  },
+  "4f92a123de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "End of 2014: about $11.7 trillion, of which about $1.25 trillion in bills and coins",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "$11,721.2 and $1,253.4 billion (https://fred.stlouisfed.org/data/CURRSL.txt). The larger figure also counts small savers' money market funds, so 'in cash and in the bank accounts of people and firms' is a little loose. Optional: 'in cash, bank accounts and the like'."
+    },
+    {
+     "claim": "The plants turn out billions of bills in a year; one is in Texas; new bills reach the public through the banks",
+     "result": "ok",
+     "source": "https://www.uscurrency.gov/content/journey-circulation",
+     "note": "7.8 billion were ordered for the 2014 budget year (https://www.federalreserve.gov/paymentsystems/2014_currency_print_orders.htm)."
+    },
+    {
+     "claim": "Key: nothing, since an account goes down for the bills drawn from it",
+     "result": "ok",
+     "source": "https://www.uscurrency.gov/content/journey-circulation",
+     "note": "Follows from the stem's own figures."
+    },
+    {
+     "claim": "Wrong: full value; part, since many replace worn bills; nothing, since prices keep pace",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/paymentsystems/2014_currency_print_orders.htm",
+     "note": "That about nine in ten replace worn bills is true, but the rest add nothing to what people have either."
+    },
+    {
+     "claim": "Context: new dollars are made when a bank lends or when the Federal Reserve buys a bond",
+     "result": "ok",
+     "source": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+     "note": ""
+    }
+   ]
+  },
+  "ea2862798e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Cantillon, an Irish banker who grew rich in Paris, wrote the book about 1730",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Richard_Cantillon",
+     "note": "Printed in 1755."
+    },
+    {
+     "claim": "The owners of the mine and their men spend more on meat, wine and cloth, and those prices rise first",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=25",
+     "note": "He writes of mines of gold and silver; 'found in the hills' is only a setting."
+    },
+    {
+     "claim": "Key: the count (landowners, while their leases run) is hurt first",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=25",
+     "note": "The first to suffer are 'the Landowners, during the term of their Leases'."
+    },
+    {
+     "claim": "Wrong: the farmer; the weaver; the wine merchant",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=25",
+     "note": "The farmers gain by the higher prices, and the mine's people buy the cloth and the wine."
+    },
+    {
+     "claim": "Context: next come servants and those on fixed wages, many of whom must leave to find a living",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=25",
+     "note": "'seek a living elsewhere'"
+    },
+    {
+     "claim": "Context: this is called the Cantillon effect",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Richard_Cantillon",
+     "note": ""
+    }
+   ]
+  },
+  "32899bcee8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Somalia had no working government from 1991 to 2012; notes were ordered from printers abroad and brought in",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/kap/pubcho/v165y2015i1p45-58.html",
+     "note": "January 1991 to August 2012."
+    },
+    {
+     "claim": "Warlords and businessmen did it; the new notes looked fresher; the market took both alike",
+     "result": "ok",
+     "source": "https://www.moneyness.ca/2013/03/orphaned-currency-odd-case-of-somali.html",
+     "note": "'created by warlords and businessmen'; 'crisp and clean'; people 'considered them to be fungible'."
+    },
+    {
+     "claim": "The largest note, 1,000 shillings, fell from about 30 cents in 1991 to about 3 cents in 2008",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/kap/pubcho/v165y2015i1p45-58.html",
+     "note": ""
+    },
+    {
+     "claim": "It sank no further after 2008",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Somali_shilling",
+     "note": "35,000 shillings to the dollar in July 2008, 33,300 in February 2010, 27,000 in October 2011."
+    },
+    {
+     "claim": "Key: a new note cost about as much to make as it would bring",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/kap/pubcho/v165y2015i1p45-58.html",
+     "note": "Its worth settled at the cost of making another note."
+    },
+    {
+     "claim": "Wrong: as many notes as goods; the men were rich enough; people used to bigger piles",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/kap/pubcho/v165y2015i1p45-58.html",
+     "note": ""
+    }
+   ]
+  },
+  "8282d93b66": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "September 2012: $40 billion a month of bonds made of home loans",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120913a.htm",
+     "note": ""
+    },
+    {
+     "claim": "November 2012: the lowest interest on a home loan since the count began in 1971",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/MORTGAGE30US.txt",
+     "note": "3.31 percent on November 21, 2012; the series begins on April 2, 1971."
+    },
+    {
+     "claim": "Key: put it off, since houses climb before her pay",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/SPCS20RNSA.txt",
+     "note": "The case bears it out: see the next line."
+    },
+    {
+     "claim": "To September 2013: houses in twenty big cities about 13 percent, pay about 2, food about 1",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/SPCS20RNSA.txt",
+     "note": "13.3, 2.1 (https://fred.stlouisfed.org/data/CES0500000003.txt) and 1.4 percent (https://fred.stlouisfed.org/data/CPIUFDNS.txt), worked in Python."
+    },
+    {
+     "claim": "Wrong: nearer, by lower interest; nearer, by her pay rising first; no change",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CES0500000003.txt",
+     "note": "She pays no interest until she has the loan, and pay rose far less than houses did."
+    }
+   ]
+  },
+  "0ccf523daa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Holdings from about $0.9 trillion in August 2008 to $4.4 trillion in August 2014, in three rounds",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/WALCL.txt",
+     "note": "$910.0 and $4,413.7 billion. Rounds: https://en.wikipedia.org/wiki/Quantitative_easing"
+    },
+    {
+     "claim": "Prices up about 9 percent over those six years",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "8.6 percent (Python)."
+    },
+    {
+     "claim": "Banks kept $2.7 trillion more than the rules asked, against about $2 billion six years before",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/EXCSRESNS.txt",
+     "note": "$2,700.0 and $1.9 billion."
+    },
+    {
+     "claim": "Interest paid on it since October 2008",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081006a.htm",
+     "note": "From October 9, 2008."
+    },
+    {
+     "claim": "Key: banks making many more loans",
+     "result": "ok",
+     "source": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+     "note": "Each loan puts new money into an account."
+    },
+    {
+     "claim": "Wrong: families paying back more; much more interest to the banks; many more goods",
+     "result": "ok",
+     "source": "https://www.bankofengland.co.uk/explainers/how-is-money-created",
+     "note": "Each pushes prices the other way."
+    }
+   ]
+  },
+  "a3abf1dda1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "He forged a contract from the Bank of Portugal, and the London firm that printed its real notes printed for him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alves_dos_Reis",
+     "note": "Waterlow and Sons. English pages say 'Alves dos Reis'; one source met in the search says that his name was Alves Reis (not opened). Leave it."
+    },
+    {
+     "claim": "The number: 'in 1925 a London firm ... printed 200,000 more for him'",
+     "result": "error",
+     "source": "https://lawcarenigeria.com/?p=46536",
+     "note": "Too few. The judgment of the House of Lords (1932) counts 580,000: 200,000 delivered in February and March 1925 and 380,000 from August to November. Spink's account gives the same two orders (https://insider.spink.com/?p=2694). Wikipedia tells only of the first. Fix: 'in 1925 a London firm that printed the bank's real notes printed 580,000 more for him.'"
+    },
+    {
+     "claim": "They came from the same plates as the real ones",
+     "result": "ok",
+     "source": "https://lawcarenigeria.com/?p=46536",
+     "note": "The judges say from the same plates, or from plates made from the same die. Optional: 'from the same design and the same press as the real ones'."
+    },
+    {
+     "claim": "Even the bank's own men could see no difference",
+     "result": "ok",
+     "source": "https://www.amusingplanet.com/2023/08/the-portuguese-bank-note-scandal-of-1925.html",
+     "note": "They 'could find no difference from the real thing'."
+    },
+    {
+     "claim": "A mansion in Lisbon, three farms, a fleet of taxis; he lent out many of the notes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alves_dos_Reis",
+     "note": ""
+    },
+    {
+     "claim": "Caught in December 1925, when the bank found two notes with the same number",
+     "result": "ok",
+     "source": "https://lawcarenigeria.com/?p=46536",
+     "note": "Four such pairs turned up on the night of December 5 to 6."
+    },
+    {
+     "claim": "Key: everyone who had Portuguese money",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cantillon_effect",
+     "note": "Asked of the case in which he is never caught. In fact the bank took the notes back, and the printers later paid it GBP 610,392; the stem's 'Suppose' keeps that out."
+    },
+    {
+     "claim": "Wrong: nobody; the man who sold him the mansion; the Bank of Portugal",
+     "result": "ok",
+     "source": "https://lawcarenigeria.com/?p=46536",
+     "note": "The seller could pass the notes on; had they never been found out, the bank would have given nothing for them."
+    }
+   ]
+  },
+  "8cbe37f01a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Bernanke, one of the heads of the Federal Reserve, spoke in November 2002 on falling prices, with Japan as the case",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/",
+     "note": "A governor since August 2002 (https://en.wikipedia.org/wiki/Ben_Bernanke)."
+    },
+    {
+     "claim": "Quotation: 'before the alchemist had produced and marketed a single ounce'",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/",
+     "note": "Word for word; the sentence goes on 'of yellow metal'."
+    },
+    {
+     "claim": "Quotations: 'at essentially no cost' and 'or even by credibly threatening to do so'",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Dollars are worth something only because their number is limited",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/",
+     "note": "'only to the extent that they are strictly limited in supply'"
+    },
+    {
+     "claim": "Key: push prices up merely by promising more dollars",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/",
+     "note": "To 'reduce the value of a dollar in terms of goods and services' is, he says, 'equivalent to raising the prices in dollars'."
+    },
+    {
+     "claim": "Wrong: prices down; only after the new dollars were spent",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/boarddocs/speeches/2002/20021121/",
+     "note": "Both halves go against his words."
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 2 error, 0 uncertain. No key is false. The errors: 'no other buyer can do that' (8e9322389c, context), since an ordinary bank also pays for a bond with new money; and 200,000 forged-order notes where 580,000 were printed (a3abf1dda1, stem). Werner's own article could not be opened (refused or unreadable); its published abstract and a critic's account of it were read."
+}
