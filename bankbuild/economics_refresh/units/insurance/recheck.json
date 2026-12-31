@@ -1,0 +1,114 @@
+{
+ "unit": "insurance",
+ "questions": {
+  "b8dab5675f": {
+   "verdict": "pass",
+   "why": "Old gap closed: about 900 ministers. Their number in the fund itself was not found, but Webster wrote to the ministers of 909 parishes, so 'about' is fair. The 30 a year, 630 and 615 are as the source gives them. Python: ten men see no death in 71 years of 100.",
+   "mend": [],
+   "sources": [
+    "https://electricscotland.com/history/men/webster_alexander.htm",
+    "https://nrscotland.gov.uk/learning-and-events/research-guides/webster-s-account-of-the-population-of-scotland-in-1755"
+   ]
+  },
+  "4befbefe2d": {
+   "verdict": "pass",
+   "why": "Old problems fixed: the question states its own condition, and the context says 'most of the premiums'. Python: $1,000 a year comes to $58,000 at 4 percent and $122,000 at 8 after thirty years, far below $250,000.",
+   "mend": [],
+   "sources": [
+    "https://www.econlib.org/library/Enc/Insurance.html"
+   ]
+  },
+  "b87fb99bb6": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the new choice also looks ahead, but to the bills of the old crash, which are the first company's to pay. One defensible answer.",
+   "mend": [],
+   "sources": [
+    "https://insurify.com/car-insurance/cheap-car-insurance/driving-record/after-accident"
+   ]
+  },
+  "ddb6eb73d9": {
+   "verdict": "pass",
+   "why": "The errors are fixed: 1764, hundreds, the man who deserted them as the doer, the bets given to one history (Francis, 1853), and Pitt between his two terms. He had promised them passage and grants of land, in Nova Scotia. The act's test (an interest, and no more than its value) leaves only the tailor.",
+   "mend": [],
+   "sources": [
+    "https://www.carolana.com/SC/Towns/Londonborough_Township_SC.html",
+    "https://www.edeana.com/post/crowd-funding-in-1764-london",
+    "https://gutenberg.org/files/50380/old/50380-h/50380-h.htm",
+    "https://www.legislation.gov.uk/apgb/Geo3/14/48"
+   ]
+  },
+  "f2e63d1cc7": {
+   "verdict": "pass",
+   "why": "Old gap closed by a plain supposition: the merchant can choose the ship. The belief about fewer guns stands behind the central government's drafts, and the nine-tenths of January 1550 is right. No purpose is claimed for it.",
+   "mend": [],
+   "sources": [
+    "https://bmgn-lchr.nl/article/view/6350/6364"
+   ]
+  },
+  "020425d64b": {
+   "verdict": "pass",
+   "why": "Old problem fixed: young members are told of a new lodge in general, as Fetter has it, and 'lodge' is explained. Fetter's words are exact, and he says that young men were averse to joining and that the payments had to rise.",
+   "mend": [],
+   "sources": [
+    "https://chestofbooks.com/finance/economics/Economics2-Modern-Economic-Problems/Principles-Of-Insurance-Part-4.html",
+    "https://en.wikipedia.org/wiki/Ancient_Order_of_United_Workmen"
+   ]
+  },
+  "35d6fa9490": {
+   "verdict": "pass",
+   "why": "Old problems fixed: it asks of Mrs. Ito, whose savings are given. The mend answers the scene reader's 'thin': the one house in twenty is never used in the question, so it moves to the context, where the sum needs it. Her $8,000 stays, since it helps to rule out a loss too big for her. The rate is right (5.57 claims per 100 insured homes a year, 2020 to 2024).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "costs $1,000 a year. About one house in twenty has a loss of some kind in a year. Mrs. Ito has",
+     "new": "costs $1,000 a year. Mrs. Ito has"
+    },
+    {
+     "where": "context",
+     "old": "With one loss in twenty years, she would pay",
+     "new": "About one house in twenty has a loss of some kind in a year. With one loss in twenty years, she would pay"
+    }
+   ],
+   "sources": [
+    "https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance",
+    "https://www.aeaweb.org/articles?id=10.1257/app.2.4.177"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "costs $1,000 a year. About one house in twenty has a loss of some kind in a year. Mrs. Ito has",
+     "new": "costs $1,000 a year. Mrs. Ito has"
+    },
+    {
+     "where": "context",
+     "old": "With one loss in twenty years, she would pay",
+     "new": "About one house in twenty has a loss of some kind in a year. With one loss in twenty years, she would pay"
+    }
+   ],
+   "was": "fbaf82cea4"
+  },
+  "e55e54bb44": {
+   "verdict": "pass",
+   "why": "Rebuilt well on the true ending, but 'He held both sides to the words of the policy' is too flat. The trial judge upheld the words that shut out water, and he struck down another clause, on wind and water acting together, as ambiguous. The mend says only what he did uphold. The key and the sums ($1,661 and $1,228, both for wind) stand.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He held both sides to the words of the policy.",
+     "new": "He ruled that the policy's words about water were binding."
+    }
+   ],
+   "sources": [
+    "https://caselaw.findlaw.com/court/us-5th-circuit/1015907.html",
+    "https://www.insurancejournal.com/news/national/2007/09/04/83166.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He held both sides to the words of the policy.",
+     "new": "He ruled that the policy's words about water were binding."
+    }
+   ],
+   "was": "47cc6729a4"
+  }
+ }
+}

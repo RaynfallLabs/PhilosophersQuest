@@ -119,7 +119,7 @@
    "topic": "insurance",
    "strand": "ownmoney",
    "side": "used",
-   "question": "Mrs. Ito's insurance company offers her two policies on her house. They cover the same kinds of loss, and both would pay to build the house again. The only difference is the deductible, which is the part of each loss that she must bear before the company pays anything. The policy with a deductible of $500 costs $1,300 a year. The one with a deductible of $1,500 costs $1,000 a year. About one house in twenty has a loss of some kind in a year. Mrs. Ito has $8,000 in savings. What would the extra $300 a year buy for her?",
+   "question": "Mrs. Ito's insurance company offers her two policies on her house. They cover the same kinds of loss, and both would pay to build the house again. The only difference is the deductible, which is the part of each loss that she must bear before the company pays anything. The policy with a deductible of $500 costs $1,300 a year. The one with a deductible of $1,500 costs $1,000 a year. Mrs. Ito has $8,000 in savings. What would the extra $300 a year buy for her?",
    "answer": "Up to $1,000 more from the company when she has a loss",
    "choices": [
     "Up to $1,000 more from the company when she has a loss",
@@ -127,7 +127,7 @@
     "Safety from a loss too big for her to pay for",
     "$500 from the company each time that she has a loss"
    ],
-   "context": "With one loss in twenty years, she would pay $6,000 more in premiums to be spared $1,000. Both policies guard against the fire that would ruin her. She could bear the first $1,500 out of her savings and keep the $300 a year, though a family with nothing saved might not be able to. In one study of home insurance, published in 2010, most customers took a low deductible, though it cost them far more than it was likely to bring.",
+   "context": "About one house in twenty has a loss of some kind in a year. With one loss in twenty years, she would pay $6,000 more in premiums to be spared $1,000. Both policies guard against the fire that would ruin her. She could bear the first $1,500 out of her savings and keep the $300 a year, though a family with nothing saved might not be able to. In one study of home insurance, published in 2010, most customers took a low deductible, though it cost them far more than it was likely to bring.",
    "facts": [
     "F22",
     "F23",
@@ -142,7 +142,7 @@
    "topic": "insurance",
    "strand": "ownmoney",
    "side": "used",
-   "question": "Paul and Julie Leonard had an insurance policy on their house in Pascagoula, Mississippi, when Hurricane Katrina struck in 2005. The wind broke shingles on their roof. It also pushed the sea into the town, and the water stood five feet deep on their ground floor and did far more harm than the wind had. Their policy paid for damage by wind. But it did not pay for damage by \"flood, surface water, waves,\" and it added, \"whether or not driven by wind.\" The Leonards and the company could not agree on what it owed them, so a judge decided. He held both sides to the words of the policy. What did the company have to pay for?",
+   "question": "Paul and Julie Leonard had an insurance policy on their house in Pascagoula, Mississippi, when Hurricane Katrina struck in 2005. The wind broke shingles on their roof. It also pushed the sea into the town, and the water stood five feet deep on their ground floor and did far more harm than the wind had. Their policy paid for damage by wind. But it did not pay for damage by \"flood, surface water, waves,\" and it added, \"whether or not driven by wind.\" The Leonards and the company could not agree on what it owed them, so a judge decided. He ruled that the policy's words about water were binding. What did the company have to pay for?",
    "answer": "A small part of the harm, which the wind had done without the water",
    "choices": [
     "All of the harm, since it was the wind that drove the water in",
@@ -249,14 +249,6 @@
    "old_hash": "b87fb99bb6",
    "why": "Judge (medium): the last one standing. 'The lower price that it gives to drivers with no crash' only said the $400 over again. The new choice is also about a payment to come, but from the old crash, which is the first company's to pay. Stem and key stand."
   },
-  "fbaf82cea4": {
-   "old_hash": "8fa789d3ce",
-   "why": "Fact-check (uncertain) and judge (high): asked of 'most people', the choice on a loss too big to pay was true of families with nothing saved. The question is now about Mrs. Ito, whose savings the stem gives. 'Most people take the lower deductible' rested on one study and stands in the context as that study's finding."
-  },
-  "47cc6729a4": {
-   "old_hash": "03929ca4ba",
-   "why": "Judge (medium): the key gave back the stem's own clause, and the other three were each named in the quoted words. The question now keys the true ending: the storm's harm was split, and the company paid for the wind's small part alone."
-  },
   "ddb6eb73d9": {
    "old_hash": "77054886b5",
    "why": "Fact-check error and judge (high): the emigrants were deserted in 1764 and not in 1765, their number is told as hundreds, and the bets, which rest on one book of 1853, are told as what one history says. The man who deserted them is named as the doer. Context: Pitt was out of office in 1803. 'Permission' for the old word 'leave'."
@@ -268,6 +260,14 @@
   "020425d64b": {
    "old_hash": "88cc9bd99d",
    "why": "Fact-check (uncertain) and judge (medium): that the first members were mostly young is said of new societies in general and not of Upchurch's own, so the stem now says it so. 'Lodge' is explained. Choices stand."
+  },
+  "35d6fa9490": {
+   "old_hash": "8fa789d3ce",
+   "why": "Fact-check (uncertain) and judge (high): asked of 'most people', the choice on a loss too big to pay was true of families with nothing saved. The question is now about Mrs. Ito, whose savings the stem gives. 'Most people take the lower deductible' rested on one study and stands in the context as that study's finding."
+  },
+  "e55e54bb44": {
+   "old_hash": "03929ca4ba",
+   "why": "Judge (medium): the key gave back the stem's own clause, and the other three were each named in the quoted words. The question now keys the true ending: the storm's harm was split, and the company paid for the wind's small part alone."
   }
  },
  "added": {},

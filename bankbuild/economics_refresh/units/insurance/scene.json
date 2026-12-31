@@ -187,5 +187,46 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "35d6fa9490": {
+  "retell": "Mrs. Ito can pay $1,300 a year and bear the first $500 of a loss, or $1,000 a year and bear the first $1,500. One house in twenty has a loss in a year. She has $8,000 saved. What does the extra $300 get her?",
+  "guessed": [
+   "That a loss would be over $1,500, so that the full $1,000 counts",
+   "Why her savings are told: so that I see she could bear $1,500 herself"
+  ],
+  "could_be": [
+   "At most $1,000 more from the company, in a year when she has a loss",
+   "A small gain in a rare year: worth about $50 a year on average",
+   "Less worry"
+  ],
+  "fits": {
+   "Safety from a loss too big for her to pay for": "no, because both policies pay to build the house again",
+   "Up to $1,000 more from the company when she has a loss": "yes: she bears $500 and not $1,500",
+   "Payment for small losses, such as a $300 window": "no, because $300 is under the $500 that she must bear",
+   "$500 from the company each time that she has a loss": "no, because $500 is the part that she pays"
+  },
+  "left_asking": "Is that worth $300 a year, when only one house in twenty has a loss in a year and she has $8,000 to bear one with? This matters more than what was asked, and the stem gives the two facts for it and never uses them.",
+  "verdict": "thin",
+  "needs": "Ask the question that the facts are there for: over twenty years, how would the $300 a year compare with what it would most likely bring back? ($6,000 paid, for one loss and at most $1,000 more.) Or, if the question stays, take out the one house in twenty and the $8,000, which set the reader looking for something that is never asked.",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "e55e54bb44": {
+  "retell": "Katrina's wind broke shingles on the Leonards' roof and also pushed the sea into the house. Their policy covers wind but not flood, 'whether or not driven by wind'. A judge held to the words. What must the company pay?",
+  "guessed": [
+   "Nothing. The water is out even though wind drove it."
+  ],
+  "could_be": [
+   "Only the damage that the wind did by itself, the roof"
+  ],
+  "fits": {
+   "None of the harm, since the water had done the greater part of it": "no, because the policy pays for wind, and wind broke the shingles",
+   "All of the harm, since it was the wind that drove the water in": "no, because it says 'whether or not driven by wind'",
+   "Half of the harm, since the wind and the water had each had a share": "no, because the policy has no such rule",
+   "A small part of the harm, which the wind had done without the water": "yes: the shingles"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

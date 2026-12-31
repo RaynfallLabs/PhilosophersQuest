@@ -122,7 +122,7 @@
    "topic": "a-house-and-a-car",
    "strand": "ownmoney",
    "side": "used",
-   "question": "Elena buys a house in 2018 with a loan at 4.6 percent interest a year. The rate is fixed, which means that the bank cannot change it for the whole thirty years. Her papers also say that she may pay off the loan early, on any day she likes, with no fee. In the next five years her pay and the price of her house hold steady. But the rate that banks ask on new house loans moves a great deal. It falls below 3 percent at the end of 2020, and it climbs above 7 percent in 2023. Whenever she wants one, Elena can get a new loan on the same terms from any bank in town, at the rate of that day. What can the fall and the climb do to her monthly payment?",
+   "question": "Elena buys a house in 2018 with a loan at 4.6 percent interest a year. The rate is fixed, which means that the bank cannot change it for the whole thirty years. Her papers also say that she may pay off the loan early, on any day she likes, with no fee. In the next five years her pay and the price of her house hold steady. But the rate that banks ask on new house loans moves a great deal. By the end of 2020 it has fallen below 3 percent, and by October 2023 it has climbed above 7 percent. Whenever she wants one, Elena can get a new loan on the same terms from any bank in town, at the rate of that day. What can the fall and the climb do to her monthly payment?",
    "answer": "The fall can lower it, and the climb cannot raise it",
    "choices": [
     "The fall cannot lower it, and the climb cannot raise it",
@@ -246,10 +246,6 @@
    "old_hash": "64d5c132c4",
    "why": "Scene reader (gap), fact-check (uncertain) and judge (high): 'paid $37,500 for it' could mean the house, and then he owes just four-fifths, which is the key. The choice now says that it is the insurance. Stem and key stand."
   },
-  "611cd96399": {
-   "old_hash": "2f245d1af1",
-   "why": "Judge (medium): 'the bank cannot change it' struck out both choices with 'raise', so it was a choice of two. Two real mistakes stand in their place (a new loan moves with the market; she is bound to her lender), and the stem says that a new loan has the same terms."
-  },
   "448fb67b8e": {
    "old_hash": "076ba88446",
    "why": "Scene reader (thin) and judge (high): the key compares two sums and the stem gave one, and nothing said what becomes of the part paid off when a house is sold. Both are now told. Those lines would have shut out two of the old wrong choices, so all three gave way to beliefs that a reader of every word may still hold. The key says the same thing without the stem's word 'fees'."
@@ -265,6 +261,10 @@
   "a4c3267728": {
    "old_hash": "2dc6b4807c",
    "why": "Judge (medium): a plain subtraction. The $4,000 now stands in the stem, and the question asks how an insured driver who paid on time came to owe it, which is the item of the core. Each wrong choice is a real belief about interest or insurance that the figures of the stem rule out."
+  },
+  "710abb34f9": {
+   "old_hash": "2f245d1af1",
+   "why": "Judge (medium): 'the bank cannot change it' struck out both choices with 'raise', so it was a choice of two. Two real mistakes stand in their place (a new loan moves with the market; she is bound to her lender), and the stem says that a new loan has the same terms."
   }
  },
  "added": {},

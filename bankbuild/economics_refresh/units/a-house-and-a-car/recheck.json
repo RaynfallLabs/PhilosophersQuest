@@ -1,0 +1,87 @@
+{
+ "unit": "a-house-and-a-car",
+ "questions": {
+  "32c284b1fd": {
+   "verdict": "pass",
+   "why": "Old problem fixed: Minnesota's sheriff sells to the highest bidder, so a sale capped at the debt is plainly false. The surplus goes to the borrower, and Tyler is told rightly.",
+   "mend": [],
+   "sources": [
+    "https://www.revisor.mn.gov/statutes/cite/580.06",
+    "https://www.law.cornell.edu/supremecourt/text/22-166"
+   ]
+  },
+  "5aefe782da": {
+   "verdict": "pass",
+   "why": "Old problem fixed: with $2,000 earned on each, only the fall in price is left. Python: $361 a month for the sedan, $250 for the truck.",
+   "mend": [],
+   "sources": [
+    "https://www.federalreserve.gov/pubs/leasing/resource/different/future.htm",
+    "https://consumer.ftc.gov/articles/financing-or-leasing-car"
+   ]
+  },
+  "64d5c132c4": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the $37,500 is now plainly the cost of the insurance, about 31 years of it, and no longer the key in other words. Python: four-fifths is reached after payment 130.",
+   "mend": [],
+   "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/"
+   ]
+  },
+  "448fb67b8e": {
+   "verdict": "pass",
+   "why": "Both gaps closed: how little is paid off, and who gets what at a sale. Python: $5,684 paid off in two years against $24,000. Each wrong choice is false by the stem or by how a loan works.",
+   "mend": [],
+   "sources": [
+    "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/"
+   ]
+  },
+  "4d3b969647": {
+   "verdict": "pass",
+   "why": "The error is fixed: a loan of January 2006 does jump early in 2008. The seven in ten stands in the context, and the key gives the reason. The Boston Fed (71 percent of the 2004 loans retired in two years) and Bernanke in 2007 (little or no equity, so no new loan) bear it out.",
+   "mend": [],
+   "sources": [
+    "https://www.bostonfed.org/news-and-events/speeches/subprime-mortgage-problems-research-opportunities-and-policy-considerations.aspx",
+    "https://www.federalreserve.gov/newsevents/testimony/bernanke20070920a.htm"
+   ]
+  },
+  "9bc8ebfd94": {
+   "verdict": "pass",
+   "why": "Old problem fixed: two choices now name the second loan, and the reason decides. She keeps the car ten years either way, so its fall in worth is the same. Python: $23,436 against $25,356 in all; $12,605 owed after three years.",
+   "mend": [],
+   "sources": [
+    "https://consumer.ftc.gov/articles/financing-or-leasing-car"
+   ]
+  },
+  "a4c3267728": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the $4,000 is told and its cause is asked. The figures of the stem rule out each wrong choice. Python: $27,826 to $28,089 owed after 14 payments at 8 to 10 percent.",
+   "mend": [],
+   "sources": [
+    "https://www.insurance.wa.gov/gap-insurance"
+   ]
+  },
+  "710abb34f9": {
+   "verdict": "pass",
+   "why": "Choices fixed, but the dates of the two crossings are not exact. The average rate first fell below 3 percent in July 2020 (2.98), not at the end of the year, and it first climbed above 7 in October 2022 (7.08), not in 2023. The mend says where the rate had got to by each date: 2.67 at the end of December 2020, and 7.49 to 7.79 in October 2023.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "It falls below 3 percent at the end of 2020, and it climbs above 7 percent in 2023.",
+     "new": "By the end of 2020 it has fallen below 3 percent, and by October 2023 it has climbed above 7 percent."
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/data/MORTGAGE30US",
+    "https://libertystreeteconomics.newyorkfed.org/2023/05/the-great-pandemic-mortgage-refinance-boom"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "It falls below 3 percent at the end of 2020, and it climbs above 7 percent in 2023.",
+     "new": "By the end of 2020 it has fallen below 3 percent, and by October 2023 it has climbed above 7 percent."
+    }
+   ],
+   "was": "611cd96399"
+  }
+ }
+}

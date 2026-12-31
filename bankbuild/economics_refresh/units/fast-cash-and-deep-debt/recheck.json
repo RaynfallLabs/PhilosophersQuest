@@ -1,0 +1,88 @@
+{
+ "unit": "fast-cash-and-deep-debt",
+ "questions": {
+  "ac7d71bea2": {
+   "verdict": "pass",
+   "why": "Old problems fixed: the rule is told of a payday lender and a card's bank only, and Devin's real mistake is what the question turns on. Python: 21 percent a year on $100 for 14 days is $0.81; $15 for two weeks is 391 percent. The survey's 17 in 100 is told as it was found (49 percent of 34.5 percent, over 200 percent).",
+   "mend": [],
+   "sources": [
+    "https://www.responsiblelending.org/node/6906",
+    "https://consumer.ftc.gov/articles/what-know-about-payday-and-car-title-loans"
+   ]
+  },
+  "9a6936b1f9": {
+   "verdict": "pass",
+   "why": "Old problems fixed: four paydays only, the doer named in the context, the word 'only' gone. The note's terms and the Court's words bear it out; Python: $360 with nothing off the loan, then $975 in all. No pardon or shorter sentence found.",
+   "mend": [],
+   "sources": [
+    "https://hallapproved.com/us/cases/ca9/2018/4569301",
+    "https://www.law.cornell.edu/supremecourt/text/19-508"
+   ]
+  },
+  "4b71088918": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the bank's choice is told, and each wrong choice is a real belief about a debt with no interest. The 63 and 33 in 100, and that such lenders do not usually report, are as the Bureau gives them for those years.",
+   "mend": [],
+   "sources": [
+    "https://www.consumerfinance.gov/archive/newsroom/cfpb-research-reveals-heavy-buy-now-pay-later-use-among-borrowers-with-high-credit-balances-and-multiple-pay-in-four-loans/"
+   ]
+  },
+  "018a4f994c": {
+   "verdict": "pass",
+   "why": "Old gap closed: he will not borrow, and the stem says why. The 42,000 accounts disconnected and likely not recoverable, the 92,000 at risk and the $83.1 million are as the paper gives them.",
+   "mend": [],
+   "sources": [
+    "https://sanantonioreport.org/cps-energy-delinquent-accounts-write-off/"
+   ]
+  },
+  "6f6efc7f93": {
+   "verdict": "pass",
+   "why": "The two dead choices are gone. Worked again in Python: smallest first, one debt gone in month 3, all in month 20, $1,223 of interest; costliest first, months 15 and 19, $990. So 'the same interest' and 'all three sooner' are both false.",
+   "mend": [],
+   "sources": [
+    "https://insight.kellogg.northwestern.edu/article/to_beat_debt_consider_starting_small"
+   ]
+  },
+  "0a0d53b133": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the stem tells what came of the two debts, and the student finds the pledge behind the difference. A discharge does not end a lien; a signed promise, an earlier bill or a smaller sum gives none.",
+   "mend": [],
+   "sources": [
+    "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+   ]
+  },
+  "8725eef26c": {
+   "verdict": "pass",
+   "why": "Old problems fixed; the finding and the 2012 result stand. For the lead: Melzer and Morgan (2015) add a second cause of the returned checks, that banks covered fewer overdrafts once the loans were banned. It does not make another choice right, and the question asks only what the finding suggests, so no change is needed.",
+   "mend": [],
+   "sources": [
+    "https://www.newyorkfed.org/research/staff_reports/sr309.html",
+    "https://econpapers.repec.org/RePEc:eee:jfinin:v:24:y:2015:i:1:p:25-44",
+    "https://reason.com/2008/03/01/bad-bounce/"
+   ]
+  },
+  "22e0cfdfbe": {
+   "verdict": "pass",
+   "why": "Old problem fixed: she must tell the judge. The mend closes the scene reader's 'thin': the stem did not say that a payment counts even after the six years are over. The court says that a part payment on a debt past its time restarts the clock in Michigan.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "counted from the borrower's latest payment.",
+     "new": "counted from the borrower's latest payment, whenever it comes."
+    }
+   ],
+   "sources": [
+    "https://hallapproved.com/us/cases/ca6/2015/2769425",
+    "https://consumer.ftc.gov/articles/debt-collection-faqs"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "counted from the borrower's latest payment.",
+     "new": "counted from the borrower's latest payment, whenever it comes."
+    }
+   ],
+   "was": "1241f3f33d"
+  }
+ }
+}

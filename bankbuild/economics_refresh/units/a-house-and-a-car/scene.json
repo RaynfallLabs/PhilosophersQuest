@@ -188,5 +188,25 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "710abb34f9": {
+  "retell": "Elena has a 4.6 percent loan with a rate that the bank cannot change, and she may pay it off at any time without a fee. Rates fall below 3 and then climb above 7. She can always get a new loan at the day's rate.",
+  "guessed": [
+   "That she would use a new loan to pay off the old one",
+   "That the bank gives her the loan with no other costs"
+  ],
+  "could_be": [
+   "The fall can lower it, if she takes a new loan; the climb cannot raise it"
+  ],
+  "fits": {
+   "The fall can lower it, but the next climb will raise it again": "no, because the new loan has a fixed rate too",
+   "The fall can lower it, but only if her own bank agrees to it": "no, because any bank in town will do",
+   "The fall cannot lower it, and the climb cannot raise it": "no, because she can take a new loan and pay off the old one",
+   "The fall can lower it, and the climb cannot raise it": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

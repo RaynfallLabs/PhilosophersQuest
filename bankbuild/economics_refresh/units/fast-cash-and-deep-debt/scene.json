@@ -188,5 +188,25 @@
   "left_asking": "Her time to be sued was already over. How can a payment made after that bring it back?",
   "verdict": "thin",
   "needs": "Say that a payment counts whenever it is made: 'the six years are counted afresh from each payment that the borrower makes, however late it comes.' As it stands a reader can say that her six years were over and done with, so that $100 changed only the sum that she owed."
+ },
+ "22e0cfdfbe": {
+  "retell": "Esther owes an old debt that is too old to sue over, but the letter with the offer does not tell her. In Michigan the six years are counted from her latest payment. Suppose that she sent $100.",
+  "guessed": [
+   "That a payment made after the six years have run out starts them again just as one made before would. The stem says 'counted from the borrower's latest payment', so I took it so."
+  ],
+  "could_be": [
+   "It would start the six years again, so the company could sue her for the rest",
+   "It would take $100 off the debt"
+  ],
+  "fits": {
+   "It would have changed nothing but the sum that she owed": "no, because the six years are counted from the latest payment, and this would be the latest. (I had to take it that a payment counts even after the time has run out)",
+   "It would have cut the $1,669 that she had to find to $1,569": "no, because nothing says that the offer could be paid in parts",
+   "It would have kept the company out of court while she went on paying": "no, because nothing says that paying keeps the company from suing",
+   "It would have given the company a case that it could win": "yes: the six years begin again"
+  },
+  "left_asking": "Her time to be sued was already over. How can a payment made after that bring it back?",
+  "verdict": "thin",
+  "needs": "Say that a payment counts whenever it is made: 'the six years are counted afresh from each payment that the borrower makes, however late it comes.' As it stands a reader can say that her six years were over and done with, so that $100 changed only the sum that she owed.",
+  "mended": "read before a small mend by the re-checker"
  }
 }
