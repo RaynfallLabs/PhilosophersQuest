@@ -1,8 +1,18 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "320352a8ed: no scene reader has read this stem",
+  "a69ecb8878: no scene reader has read this stem",
+  "f915057bd7: no scene reader has tried these choices: ['No, since borrowed cash cannot make up for the lost hotel', 'Yes, since the crowd went home without learning of the hotel']",
+  "8d4598f70c: no scene reader has tried these choices: ['Made it worse, since it said that their paper was worth nothing']",
+  "20dcf8ff63: no scene reader has read this stem",
+  "6b4009aa25: no scene reader has read this stem",
+  "64adf67338: no scene reader has tried these choices: ['He has nothing of his own left in the business to lose', \"The government's fund will pay back the loan if the tower fails\", 'His savers will have to bear the loss if the tower fails', 'The builder will have to pay back the loan even if the tower fails']",
+  "0a667ce5b3: no scene reader has read this stem",
+  "048db944ae: no scene reader has read this stem"
+ ],
  "questions": {
-  "8adbdb614e": {
+  "320352a8ed": {
    "fail": [],
    "warn": [],
    "info": [
@@ -18,11 +28,11 @@
    ],
    "flag": []
   },
-  "04d584f940": {
+  "a69ecb8878": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(150>85)"
+    "voice: too_long(157>85)"
    ],
    "flag": []
   },
@@ -42,19 +52,19 @@
    ],
    "flag": []
   },
-  "d9ae9128a4": {
+  "20dcf8ff63": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
-  "8b0c182c7e": {
+  "6b4009aa25": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(120>85)"
+    "voice: too_long(139>85)"
    ],
    "flag": []
   },
@@ -64,24 +74,26 @@
    "info": [
     "voice: too_long(164>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): busines, noth"
+   ]
   },
-  "17224595b6": {
+  "0a667ce5b3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(117>85)"
+    "voice: too_long(148>85)"
    ],
    "flag": []
   },
-  "580e41944a": {
+  "048db944ae": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)"
+    "voice: too_long(127>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

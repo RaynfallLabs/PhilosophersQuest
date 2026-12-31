@@ -1,0 +1,93 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "5643f126b4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(119>85)"
+   ],
+   "flag": []
+  },
+  "bd03e12d5e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(151>85)"
+   ],
+   "flag": []
+  },
+  "ac0cffa1e3": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(144>85)"
+   ],
+   "flag": []
+  },
+  "02dfa8a58a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(118>85)"
+   ],
+   "flag": []
+  },
+  "fec98f9e1c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(133>85)"
+   ],
+   "flag": []
+  },
+  "1d9e0acaea": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(118>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): satoshi"
+   ]
+  },
+  "c0ed4b3cfb": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): satoshi"
+   ]
+  },
+  "863c164a92": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(126>85)"
+   ],
+   "flag": []
+  },
+  "d5165a01d3": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(151>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): mov"
+   ]
+  },
+  "98df68dc5c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(116>85)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}

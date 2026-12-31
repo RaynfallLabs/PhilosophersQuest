@@ -1,0 +1,211 @@
+{
+ "unit": "the-man-called-satoshi",
+ "questions": [
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "David Chaum, an American computer scientist, worked out a kind of electronic money that a few banks offered in the 1990s. A customer paid his bank in dollars for electronic coins and kept them on his own computer. Each coin was only a long number, with the bank's signature on it in secret code. A shop's computer could check the signature by itself, and nobody but the bank could make one. Chaum had also seen to it that the bank could not tell whose coin it was. Even so, before the shop handed over the goods, its computer had to send the coin to the bank and wait for a yes. What did the bank have to look up?",
+   "answer": "Whether that coin had already been spent somewhere else",
+   "choices": [
+    "Whether the customer had enough money left to pay for it",
+    "Whether that coin had already been spent somewhere else",
+    "Whether the coin was still worth what he had paid for it",
+    "Whether the signature on the coin was really the bank's"
+   ],
+   "context": "A photograph that is sent to a friend stays on the sender's computer too, and so does a coin that is only a number. Its owner could pay the same coin to two shops, which is called double spending, so a bank had to keep a list of the coins already used. Satoshi Nakamoto's paper of 2008, the plan for Bitcoin, showed how to keep such a list with no bank at all.",
+   "facts": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "grade_note": "Grade 8: why electronic money had always needed a bank in the middle; most students think only of forgery or of an empty account."
+  },
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "Satoshi Nakamoto is a false name, and nobody knows who used it. He sent a nine-page paper to a mailing list of experts in secret codes on October 31, 2008. Great banks were failing that autumn, and governments had set aside hundreds of billions of dollars to save others. The paper was a plan for Bitcoin, a money that would exist only on computers. A few months later he wrote about the money that people already had. \"The root problem with conventional currency is all the trust that's required to make it work,\" he said. People had to trust a central bank not to make so much money that each bill bought less, and that trust had often been broken. They had to trust banks to hold their savings, and the banks lent out nearly all of them. Other people who saw these faults had other cures. Which cure was his?",
+   "answer": "A money that has no bank or office in charge of it",
+   "choices": [
+    "A bank that belongs to the people whose money it holds",
+    "A law that makes each bank keep more cash on hand",
+    "A money that has no bank or office in charge of it",
+    "A paper bill that can be traded in for gold at a bank"
+   ],
+   "context": "Each of the other cures still leaves a bank that people have to trust. His paper asked for payments that rest on \"cryptographic proof instead of trust\", which means on sums in secret code that any computer can check. He gave the plan and the program away for nothing.",
+   "facts": [
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "grade_note": "Grade 8 (banking, money): what the maker of Bitcoin thought was wrong with money, in his own words, beside the cures that others offer."
+  },
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "Satoshi Nakamoto, a man whose real name nobody knows, started Bitcoin in January 2009. It is money that exists only on computers. Every payment goes onto one public list, and people whose computers keep the list going are paid in new coins. At the very top of the list he set a line that still stands there: \"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.\" It was a headline in a London newspaper of that day. The chancellor was the minister in charge of Britain's money. He had spent billions of pounds to save banks a few months before, and he was thinking of doing it again. Many people read the line as a dig at the banks. It also proved something to everyone who joined in later, and they had good reason to wonder about it. What did it prove?",
+   "answer": "That no coins had been earned before that day",
+   "choices": [
+    "That he was living in London at that time",
+    "That the newspaper had taken his side",
+    "That his coins could be traded for British pounds",
+    "That no coins had been earned before that day"
+   ],
+   "context": "Nobody can know a day's headline before the day comes. If Satoshi had started the list weeks earlier, he could have piled up coins for himself while no one else knew that there were any. In the same way, a photograph of a man holding today's newspaper shows that it was not taken last week.",
+   "facts": [
+    "F8",
+    "F9",
+    "F10"
+   ],
+   "grade_note": "Grade 8: the best-known sentence in Bitcoin, read as evidence; most students know it only as a protest."
+  },
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "Bitcoin is money that exists only on computers. Computers all over the world do the work of keeping its public list of who has paid whom, and their owners are paid for the work in new coins. The man who made it, known only as Satoshi Nakamoto, has been silent since 2011, and no company runs it. Early in 2021 about half of that work was being done in China. The Chinese government said that such money was used in crimes and upset the country's finances. That spring and summer its officials ordered the computers to be switched off, and in September it forbade all trade in bitcoins. What happened to Bitcoin in the rest of the world?",
+   "answer": "It ran slowly for some weeks, and then as well as before",
+   "choices": [
+    "It stopped, until China let some of the computers run again",
+    "It ran on, but the coins that China had earned were wiped out",
+    "It ran slowly for some weeks, and then as well as before",
+    "It split into two moneys, one for China and one for the rest"
+   ],
+   "context": "China could switch off the computers inside its own borders, but there was no maker to arrest and no head office to close. Computers in the United States and other countries took over the work, and by December as much of it was being done as before the ban. An older electronic money, e-gold, had a founder and an office in Florida, and it never recovered from the court case against them in 2008.",
+   "facts": [
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15"
+   ],
+   "grade_note": "Grade 8: what follows when a money has no known maker and no head office; the first guess is that a great government can stop it."
+  },
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "Laszlo Hanyecz, a programmer in Florida, made an offer on a web forum in May 2010: 10,000 bitcoins to anyone who would get him two large pizzas. Bitcoin, a money that exists only on computers, was sixteen months old. He had earned his coins by letting its program run on his computer. People on the forum had sent coins to one another, and some had sold them for less than half a cent each, but nobody was known to have bought a thing with them. For days no one took up his offer. Then a student in California ordered two pizzas to Laszlo's door, paid the pizza shop in dollars with his own card, and was sent the 10,000 coins. What did the trade show that nobody could have been sure of before?",
+   "answer": "That someone would give up a real meal to get the coins",
+   "choices": [
+    "That someone would give up a real meal to get the coins",
+    "That a shop would take the coins as it takes dollars",
+    "That the coins would make their owners rich one day",
+    "That the coins could be sent from one state to another"
+   ],
+   "context": "The shop got dollars. It was the student, Jeremy Sturdivant, who gave something up for the coins, and a money is worth something only while people will do that. He soon spent them on travel. At bitcoin's highest price of November 2021 the 10,000 coins would have brought about $690 million, and people who use bitcoin still eat pizza every May 22.",
+   "facts": [
+    "F16",
+    "F17",
+    "F18",
+    "F19"
+   ],
+   "grade_note": "Grade 8: how a new money first comes to buy things; students remember the price and miss what the trade proved."
+  },
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "Satoshi Nakamoto, the unknown man who made Bitcoin, wrote to a fellow programmer in April 2011, \"I've moved on to other things,\" and fell silent. Bitcoin is money that exists only on computers. Anyone may read and copy the program that runs it, and each person who runs it is free to choose which version to use. In September 2014 a stranger got into Satoshi's old mailbox. He read what was there, wrote letters from it, and demanded coins from the man who looked after the main Bitcoin forum. A thief who can write letters in the name of a bank's head may do great harm to its customers. What could this one do to other people's bitcoins?",
+   "answer": "Nothing, since Satoshi himself could not",
+   "choices": [
+    "Move them, as the maker of a program can",
+    "Freeze them, as a bank freezes an account",
+    "Nothing, since Satoshi himself could not",
+    "Nothing, since he had not found the master password"
+   ],
+   "context": "Satoshi could offer a new program, but he could not make anyone run it, and there was never a master password to other people's coins. So nothing had to stop when he left, and nobody else can give orders in his place. The guide at bitcoin.org says that who he was matters about as much today as who invented paper.",
+   "facts": [
+    "F20",
+    "F21",
+    "F22",
+    "F23"
+   ],
+   "grade_note": "Grade 8: a founder with no power to command, set beside the head of a bank; many students suppose that the maker keeps a master key."
+  },
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "About a million bitcoins that have never moved are thought to belong to Satoshi Nakamoto, the unknown man who made Bitcoin and fell silent in 2011. Bitcoin is money that exists only on computers. Its public list shows every coin that moves from one owner to another, but it does not say who the owners are. On May 20, 2020, fifty coins moved that had lain still since February 2009, and a message went around the world that they might be Satoshi's. About 18 million bitcoins had been made by then, so fifty were next to nothing. Yet people hurried to sell theirs, and in about an hour the price fell by some 5 percent. What were they afraid of?",
+   "answer": "That Satoshi would now sell all that he had",
+   "choices": [
+    "That fifty more were too many for the buyers",
+    "That Satoshi would now sell all that he had",
+    "That coins so old would no longer be taken",
+    "That other owners would soon refuse to sell"
+   ],
+   "context": "A price moves on what people expect, and not only on what has happened. A million more coins for sale would have pushed it down, so owners tried to get out first. People who studied the list soon concluded that the fifty had belonged to somebody else, and Satoshi's million had still not stirred at the end of 2023.",
+   "facts": [
+    "F24",
+    "F25",
+    "F26"
+   ],
+   "grade_note": "Grade 8 (supply and expectations): why a tiny sale by one owner can frighten a whole market."
+  },
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "Hal Finney, a programmer in California, ran the Bitcoin program in January 2009, the first man known to do so after its maker. Bitcoin is money that exists only on computers, and no government or bank stands behind it. Finney's computer earned him some coins, but nobody was paying anything for them, and he soon turned the program off because the noise of the computer's fan bothered him. Late in 2010 he looked at Bitcoin again, and was surprised to find that people were paying money for the coins. There were many more of them in the world by then. His own were still on his computer, just as he had left them, and now they had a price too. What had given it to them?",
+   "answer": "The wish of others to have some",
+   "choices": [
+    "The electricity that had gone into making them",
+    "The small number of them that there were",
+    "The clever work that had gone into the program",
+    "The wish of others to have some"
+   ],
+   "context": "The electricity had been used and the clever program written in 2009, when nobody would give a cent for the coins. What had changed was in the minds of other people. In 2009 Satoshi, the maker, had sent Finney ten bitcoins as a test, the first payment ever made from one person to another.",
+   "facts": [
+    "F27",
+    "F28",
+    "F29"
+   ],
+   "grade_note": "Grade 8 (value): the same coins at no price and then at a price; the common guess is that cost or cleverness makes a thing worth something."
+  },
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "Dorian Nakamoto, an engineer of 64, found a crowd of reporters outside his house in California in March 2014. A magazine had just said that he was the maker of Bitcoin, a man known to the world only as Satoshi Nakamoto. Satoshi was the name that Dorian had been given at birth. He said that he had never heard of Bitcoin until three weeks before. A message in an old account of the maker's said the same, but nobody could be sure who had written it. Bitcoin is money that exists only on computers. Its program is open for anyone to study, and its public list shows every coin that moves. Only the person who holds a coin's secret number can move it, and the first coins of all went to the maker himself. Two years later another man said that he was Satoshi. How could he best have proved it?",
+   "answer": "By moving one of the oldest coins of all",
+   "choices": [
+    "By showing a birth record with the name Satoshi",
+    "By explaining how the program and the list work",
+    "By moving one of the oldest coins of all",
+    "By writing about his coins from the maker's old account"
+   ],
+   "context": "Two men can have one name, anyone can study the program, and a stranger can break into an account. The man of 2016, Craig Wright of Australia, promised to move a coin from the first days, and then wrote, \"I do not have the courage. I cannot.\"",
+   "facts": [
+    "F30",
+    "F31",
+    "F32",
+    "F33"
+   ],
+   "grade_note": "Grade 8: weighing evidence; what would settle who the maker is, when a name and an old account do not."
+  },
+  {
+   "tier": 4,
+   "topic": "the-man-called-satoshi",
+   "strand": "money",
+   "question": "A man who called himself NewLibertyStandard put up a web page in October 2009 to trade bitcoins for dollars. Bitcoin, a money that exists only on computers, was nine months old, and nobody is known to have set a price on a coin before. Anyone could earn new coins by letting its program run on his computer at home, which used up electricity. So he worked out the cost of a month's electricity for such a computer, a little under $13. He divided it by the number of coins that his computer had earned in a month, and wrote up his price: 1,309 bitcoins for a dollar. What could his sum tell him about a coin?",
+   "answer": "What he must get for it so as not to lose by making it",
+   "choices": [
+    "What it was worth to the people who came to buy it",
+    "What he must get for it so as not to lose by making it",
+    "What everybody else would have to ask for one like it",
+    "What it would sell for once more people had heard of it"
+   ],
+   "context": "A cost can tell a maker when to stop making a thing, but it cannot tell him what a buyer will give. Had nobody wanted bitcoins, no electric bill would have given them a price. A week later he bought 5,050 of them from a programmer in Finland for $5.02, the first sale for dollars that is known.",
+   "facts": [
+    "F34",
+    "F35",
+    "F36"
+   ],
+   "grade_note": "Grade 8 (cost and price): the belief that a thing is worth what it cost to make, tried on the first price of a new money."
+  }
+ ]
+}

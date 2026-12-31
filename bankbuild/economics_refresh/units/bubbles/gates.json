@@ -1,24 +1,33 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "b439c6313f: no scene reader has read this stem",
+  "fd7bc7289b: no scene reader has read this stem",
+  "ad554b7a2e: no scene reader has read this stem",
+  "97b4400259: no scene reader has read this stem",
+  "2cc72715ea: no scene reader has read this stem",
+  "521e3be4b7: no scene reader has read this stem",
+  "7a65719856: no scene reader has read this stem",
+  "b6f272cecf: no scene reader has tried these choices: ['There would not be toys enough for every family to buy', 'Most kinds would still be made, and so would stay cheap']"
+ ],
  "questions": {
-  "41ee834729": {
+  "b439c6313f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(156>85)"
+    "voice: too_long(150>85)"
    ],
    "flag": []
   },
-  "e292729c34": {
+  "fd7bc7289b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(152>85)"
+    "voice: too_long(138>85)"
    ],
    "flag": []
   },
-  "3e78c7d5f4": {
+  "ad554b7a2e": {
    "fail": [],
    "warn": [],
    "info": [
@@ -26,11 +35,11 @@
    ],
    "flag": []
   },
-  "39123860c9": {
+  "97b4400259": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(144>85)"
+    "voice: too_long(148>85)"
    ],
    "flag": []
   },
@@ -42,13 +51,15 @@
    ],
    "flag": []
   },
-  "9fe14b965b": {
+  "2cc72715ea": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(131>85)"
+    "voice: too_long(144>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): rich"
+   ]
   },
   "8ff9952da9": {
    "fail": [],
@@ -58,21 +69,23 @@
    ],
    "flag": []
   },
-  "5dfa431fad": {
+  "521e3be4b7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(137>85)"
+    "voice: too_long(141>85)"
    ],
    "flag": []
   },
-  "329e846739": {
+  "7a65719856": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(125>85)"
+    "voice: too_long(134>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): nam"
+   ]
   },
   "b6f272cecf": {
    "fail": [],
@@ -80,8 +93,10 @@
    "info": [
     "voice: too_long(126>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): sell"
+   ]
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }
