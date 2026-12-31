@@ -2,17 +2,13 @@
  "kind": "draft",
  "unit": [],
  "questions": {
-  "615057d6a7": {
-   "fail": [
-    "the stem leaks the answer: ('brought', 'him')"
-   ],
+  "c0f2a7e6a4": {
+   "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(136>85)"
+    "voice: too_long(149>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): brought"
-   ]
+   "flag": []
   },
   "d9a609b4bb": {
    "fail": [],
@@ -24,21 +20,23 @@
     "root_echo: only the key shares with the stem the word root(s): nev"
    ]
   },
-  "d40874f593": {
+  "fc0280a6ce": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(135>85)"
    ],
    "flag": []
   },
-  "b77f391f58": {
+  "dfcb1936ff": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(131>85)"
+    "voice: too_long(132>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): shar"
+   ]
   },
   "e1b60d61cb": {
    "fail": [],
@@ -60,17 +58,17 @@
     "root_echo: only the key shares with the stem the word root(s): tell"
    ]
   },
-  "fbb83f0fd7": {
+  "173fd636e3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(121>85)"
+    "voice: too_long(120>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): ask"
    ]
   },
-  "62692b5437": {
+  "97b74f768a": {
    "fail": [],
    "warn": [],
    "info": [
@@ -80,15 +78,13 @@
     "root_echo: only the key shares with the stem the word root(s): mone"
    ]
   },
-  "d5e72300a7": {
+  "4435a28e35": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(121>85)"
+    "voice: too_long(136>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): countr"
-   ]
+   "flag": []
   },
   "e1d50b5260": {
    "fail": [],
@@ -96,10 +92,8 @@
    "info": [
     "voice: too_long(122>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): brought, paid"
-   ]
+   "flag": []
   }
  },
- "n_fail": 1
+ "n_fail": 0
 }
