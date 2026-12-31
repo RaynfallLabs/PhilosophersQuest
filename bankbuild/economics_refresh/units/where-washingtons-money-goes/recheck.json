@@ -1,0 +1,108 @@
+{
+ "unit": "where-washingtons-money-goes",
+ "questions": {
+  "12d21d80fc": {
+   "verdict": "pass",
+   "why": "Fixed: the $1 is told and the change of mind is asked. 1,505 people, an average guess of 26 percent, 56 percent then 28 percent all stand in the reports. The other three choices would each leave $1 too much, or show nothing about the change.",
+   "sources": [
+    "https://www.kff.org/global-health-policy/poll-finding/data-note-americans-views-on-the-u-s-role-in-global-health/",
+    "https://www.wgbh.org/news/2015-02-11/guess-how-much-of-uncle-sams-money-goes-to-foreign-aid-guess-again"
+   ]
+  },
+  "bdc812bc35": {
+   "verdict": "pass",
+   "why": "Fixed: he is running for president in 2023. $1,695 billion borrowed of $6,134 billion spent is $27.6 of each $100, against about $30 of everything else.",
+   "sources": [
+    "https://fred.stlouisfed.org/data/FYFSD",
+    "https://fred.stlouisfed.org/data/FYONET",
+    "https://crfb.org/blogs/2023-interest-costs-reach-659-billion"
+   ]
+  },
+  "f43c600cd1": {
+   "verdict": "pass",
+   "why": "Fixed: 'more than 16' fits the trustees' 16.5. Nothing else changed.",
+   "sources": [
+    "https://www.ssa.gov/oact/tr/2025/lr4b3.html",
+    "https://www.pewresearch.org/?p=239255"
+   ]
+  },
+  "2ce15eac23": {
+   "verdict": "pass",
+   "why": "Fixed: to borrow just as much as it paid back would have left the debt where it was, so only the key is right. In fiscal 2000 there was a surplus of $236 billion, spending rose, and the debt held by the public fell from $3,632 to $3,410 billion.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/National_Debt_Clock",
+    "https://fred.stlouisfed.org/data/FYFSD",
+    "https://fred.stlouisfed.org/data/FYGFDPUB",
+    "https://fred.stlouisfed.org/data/FYONET"
+   ]
+  },
+  "70f62d5210": {
+   "verdict": "pass",
+   "why": "Fixed: the trouble is told, and why a lender would mind being repaid is asked. The report's year, 2012, the world's dependence on the bonds, the banks' safe place and Seligman's conclusion are in the NPR story. In every month of 2000 the soundest companies paid more than the Treasury. No wrong choice is true: the money came from taxes left over, and a lender has no say.",
+   "sources": [
+    "https://www.wusf.org/2011-10-20/what-if-we-paid-off-the-debt-the-secret-government-report",
+    "https://fred.stlouisfed.org/data/AAA",
+    "https://fred.stlouisfed.org/data/GS10"
+   ]
+  },
+  "e75afded1f": {
+   "verdict": "pass",
+   "why": "Fixed: no figure for the loan. Spending of $1,461.8 billion less $202.9 billion of interest is almost exactly the $1,258.6 billion taken in, and the debt held by the public rose that year.",
+   "sources": [
+    "https://fred.stlouisfed.org/data/FYFR",
+    "https://fred.stlouisfed.org/data/FYONET",
+    "https://fred.stlouisfed.org/data/FYGFDPUB"
+   ]
+  },
+  "ea780841d2": {
+   "verdict": "pass",
+   "why": "Fixed: the choice on refusing to pay is gone, and the letter says nothing of later generations as richer or as having loans of their own. In the same letter Jefferson supposes a loan spent on eating and drinking, from which the later generation gains nothing, but the stem's new sentence shuts that out for this loan. Quotation and nineteen years stand.",
+   "sources": [
+    "https://gutenberg.org/files/16784/16784-h/16784-h.htm",
+    "https://tjrs.monticello.org/node/1358"
+   ]
+  },
+  "878e02e1a6": {
+   "verdict": "pass",
+   "why": "Fixed: 'most of these bonds' leaves room for the floating and the price-linked ones, about 2 and 6 percent of the debt. The rates of 2021 and 2023 and the three-tenths due in 2023 stand.",
+   "sources": [
+    "https://www.stlouisfed.org/on-the-economy/2023/jun/assessing-the-costs-of-rolling-over-government-debt",
+    "https://fred.stlouisfed.org/data/GS10",
+    "https://fred.stlouisfed.org/data/FYGFDPUB"
+   ]
+  },
+  "d4f495e781": {
+   "verdict": "pass",
+   "why": "Fixed: all four choices now name who gets the money, and the army is there to be shut out by 'side line'. Fisher's words are exact (November 14, 2002), and in 2002 Social Security and Medicare alone took more than defense. The scene reader's 'thin' was right: with a flood among the three examples, nothing said that floods are the small part. The mend closes it, and takes out the clause on overspending, which only served the choice that is gone.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "in 2002, a year when the government spent more than it took in. Its money went to",
+     "new": "in 2002. The government's money went to"
+    },
+    {
+     "where": "question",
+     "old": "or a flood takes his home",
+     "new": "or, far more rarely, a flood takes his home"
+    }
+   ],
+   "sources": [
+    "https://home.treasury.gov/news/press-releases/po3622",
+    "https://en.wikipedia.org/wiki/2002_United_States_federal_budget"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "in 2002, a year when the government spent more than it took in. Its money went to",
+     "new": "in 2002. The government's money went to"
+    },
+    {
+     "where": "question",
+     "old": "or a flood takes his home",
+     "new": "or, far more rarely, a flood takes his home"
+    }
+   ],
+   "was": "db8eb8f117"
+  }
+ }
+}

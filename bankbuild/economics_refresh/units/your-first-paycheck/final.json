@@ -29,7 +29,7 @@
    "topic": "your-first-paycheck",
    "strand": "ownmoney",
    "side": "is",
-   "question": "Tina fixes cars in a garage. The law splits the tax for Social Security and Medicare in two. In 2023 her boss held back 7.65 cents of each dollar that she earned, and sent it to the government. He also had to send in as much again out of his own money, though her pay stub said nothing about that. Garages compete for good mechanics, and before a boss takes one on, he works out all that she will cost him. A friend tells Tina that bosses ought to pay both halves. Suppose that Congress made that the law for every boss in the country, with the tax itself no higher and nothing else changed. A few years later, how would Tina's take-home pay most likely compare with what the old law would have left her?",
+   "question": "Tina fixes cars in a garage. The law splits the tax for Social Security and Medicare in two. In 2023 her boss held back 7.65 cents of each dollar that she earned, and sent it to the government. He also had to send in as much again out of his own money, though her pay stub said nothing about that. Garages compete for good mechanics, so a boss will spend on one nearly as much as her work brings in, but no more. He counts all that she will cost him. A friend tells Tina that bosses ought to pay both halves. Suppose that Congress made that the law for every boss in the country, with the tax itself no higher and nothing else changed. A few years later, how would Tina's take-home pay most likely compare with what the old law would have left her?",
    "answer": "About the same, since bosses would offer that much less in pay",
    "choices": [
     "Higher by her half, since it would no longer be held back from her",
@@ -97,7 +97,7 @@
    "topic": "your-first-paycheck",
    "strand": "ownmoney",
    "side": "is",
-   "question": "Milton Friedman was an economist at the Treasury in the Second World War, and he helped to design a new way to collect the income tax. Until then those who owed it had sent it in themselves the next year, in four payments, and almost no boss held it back from his workers' pay. The war needed money fast. In 1943 Congress had bosses hold the tax back from each paycheck and send it in. Congress still set how much each person owed, and a worker from whom too much was held back got the extra back. Yet Friedman's wife Rose chided him in later years for his part in making possible what he too called an \"overgrown government,\" and he said that he wished the holding back could be ended. How could a new way of collecting a tax help a government to grow?",
+   "question": "Milton Friedman was an economist at the Treasury in the Second World War, and he helped to design a new way to collect the income tax. Until 1943 those who owed it had sent it in themselves the next year, in four payments, and almost no boss held it back from his workers' pay. The war needed money fast. In 1943 Congress had bosses hold the tax back from each paycheck and send it in. Congress still set how much each person owed, and a worker from whom too much was held back got the extra back. Yet Friedman's wife Rose chided him in later years for his part in making possible what he too called an \"overgrown government,\" and he said that he wished the holding back could be ended. How could a new way of collecting a tax help a government to grow?",
    "answer": "People hardly miss what never reached them, so they mind less if it goes up",
    "choices": [
     "Small sums taken every payday add up to more than four large payments",
@@ -193,7 +193,7 @@
     "A part of every check, since the record shows no pay for them",
     "All of her checks, since a record with a gap in it does not count"
    ],
-   "context": "Her checks go by her 35 best years, and a year with no pay on the record goes in as a zero. Being paid in cash is lawful when the boss reports it. A pay stub is worth keeping: when a boss takes the tax out of a worker's pay and keeps it for himself, the government will still mend her record if she can show the stub.",
+   "context": "Her checks go by her 35 best years, and she has only about thirty on the record, so each missing year goes in as a zero. Being paid in cash is lawful when the boss reports it. A pay stub is worth keeping: when a boss takes the tax out of a worker's pay and keeps it for himself, the government can still mend her record if she shows the stub.",
    "facts": [
     "F30",
     "F31",
@@ -227,10 +227,6 @@
   }
  ],
  "revised": {
-  "9c2d1bc041": {
-   "old_hash": "9c2d1bc041",
-   "why": "Judge (low, twice): 'nothing would be held back' was loose, since income tax still would be; and 'to begin with' sat oddly on a worker who has the job. Two choices reworded; stem and context stand."
-  },
   "ef7e176e29": {
    "old_hash": "402c5b0c86",
    "why": "Judge (low) and the scene reader: the key said 'the loan', which the stem never named, and 'how he stands now' was loose. Same key, plainer words; context stands."
@@ -239,21 +235,25 @@
    "old_hash": "8bdecd78f9",
    "why": "Fact-check error and judge (high): workers before 1943 were not 'handed their whole pay', since the Social Security tax was held back from 1937. The stem now speaks of the income tax only, and opens with Ruml, so that it no longer begins like the Friedman question. Choices, key and context stand."
   },
-  "e484a24035": {
-   "old_hash": "9295e566da",
-   "why": "Fact-check error and judge (high): the same false line as in the Ruml question. Judge (medium): two wrong choices fell to clauses of the stem. They are now beliefs about how the holding back works, which take a step of thought to answer. The stem opens with Friedman. The key says the same thing without the stem's 'held'; context stands."
-  },
   "b86f0d9b69": {
    "old_hash": "81a46bf476",
    "why": "Fact-check (uncertain): 'A boss has to offer the split' read as if the law made him. Judge (low): one clause of the stem was hard to read aloud. Choices and key stand."
   },
-  "03a5869d77": {
-   "old_hash": "2f0b64d9d2",
-   "why": "Judge (medium): two years that differed in one thing, the proof, gave the key to plain sense. One case is left, pay in cash off the books, with a choice that is worse than the key; the diner goes to the context. New fact F41: the 35 best years, with zeros for the missing ones."
-  },
   "b776abf871": {
    "old_hash": "73bc11eaa6",
    "why": "Judge (low) and the scene reader: the stem left open whether he had leave to do it. One clause added; choices, key and context stand."
+  },
+  "aa158ca077": {
+   "old_hash": "9c2d1bc041",
+   "why": "Judge (low, twice): 'nothing would be held back' was loose, since income tax still would be; and 'to begin with' sat oddly on a worker who has the job. Two choices reworded; stem and context stand."
+  },
+  "ec5cf36df5": {
+   "old_hash": "9295e566da",
+   "why": "Fact-check error and judge (high): the same false line as in the Ruml question. Judge (medium): two wrong choices fell to clauses of the stem. They are now beliefs about how the holding back works, which take a step of thought to answer. The stem opens with Friedman. The key says the same thing without the stem's 'held'; context stands."
+  },
+  "03a5869d77": {
+   "old_hash": "2f0b64d9d2",
+   "why": "Judge (medium): two years that differed in one thing, the proof, gave the key to plain sense. One case is left, pay in cash off the books, with a choice that is worse than the key; the diner goes to the context. New fact F41: the 35 best years, with zeros for the missing ones."
   }
  },
  "added": {},

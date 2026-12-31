@@ -1,0 +1,118 @@
+{
+ "unit": "your-first-paycheck",
+ "questions": {
+  "ef7e176e29": {
+   "verdict": "pass",
+   "why": "Fixed: 'his debt' and 'how the refund leaves him' are plain. Paying $250 a month saves about $275 of the $600 of interest, so 'part'. The form changes when the money comes, not the tax.",
+   "sources": [
+    "https://www.irs.gov/taxtopics/tc753",
+    "https://taxfoundation.org/taxedu/glossary/tax-refund/"
+   ]
+  },
+  "041eaf7cc4": {
+   "verdict": "pass",
+   "why": "Fixed: only the income tax is spoken of, and in 1942 hardly any boss held it back. Ruml's debt of a year, the lower earnings and the executives 'holding on, largely to pay their income tax' are in his article.",
+   "sources": [
+    "https://archive.dartmouthalumnimagazine.com/article/1942/10/1/pay-as-you-go-taxation",
+    "https://fee.org/articles/wartime-origins-of-modern-income-tax-withholding/"
+   ]
+  },
+  "b86f0d9b69": {
+   "verdict": "pass",
+   "why": "Fixed: 'It works only where the boss offers the split' no longer sounds like a duty, and the stem reads aloud well. The order in which the money is used settles all four pairings.",
+   "sources": [
+    "https://www.consumerfinance.gov/archive/blog/looking-easy-way-save-money-make-it-automatic/"
+   ]
+  },
+  "b776abf871": {
+   "verdict": "pass",
+   "why": "Fixed: 'without asking the tax office' tells the reader that the name is only the owner's word. The key stands: his half is now hers, and her pay did not rise to meet it. Form 8919 is for her own share.",
+   "sources": [
+    "https://www.irs.gov/forms-pubs/about-form-8919",
+    "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
+   ]
+  },
+  "aa158ca077": {
+   "verdict": "pass",
+   "why": "The two choices are fixed, and the key holds: which side the law names does not change who bears the tax. The scene reader's 'thin' is real, though: 'garages compete for good mechanics' sounds like a reason for bosses to keep her pay up and bear the tax, which lets in 'Higher by her half'. The mend says what the competing sets, and that a boss goes no higher.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Garages compete for good mechanics, and before a boss takes one on, he works out all that she will cost him.",
+     "new": "Garages compete for good mechanics, so a boss will spend on one nearly as much as her work brings in, but no more. He counts all that she will cost him."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Payroll_tax",
+    "https://grokipedia.com/page/Federal_Insurance_Contributions_Act"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Garages compete for good mechanics, and before a boss takes one on, he works out all that she will cost him.",
+     "new": "Garages compete for good mechanics, so a boss will spend on one nearly as much as her work brings in, but no more. He counts all that she will cost him."
+    }
+   ],
+   "was": "9c2d1bc041"
+  },
+  "ec5cf36df5": {
+   "verdict": "pass",
+   "why": "Fixed: the false line is gone, and the two new wrong choices are live beliefs that are false (Congress votes the spending and sets the tax, and what is held back too much is returned). The mend is small: bosses held back the 5 percent Victory Tax, itself a tax on income, in the first half of 1943, so 'Until 1943' is exact where 'Until then' is not.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Until then those who owed it",
+     "new": "Until 1943 those who owed it"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Current_Tax_Payment_Act_of_1943",
+    "https://en.wikipedia.org/wiki/Victory_Tax",
+    "https://fee.org/articles/wartime-origins-of-modern-income-tax-withholding/",
+    "https://reason.com/1995/06/01/best-of-both-worlds/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Until then those who owed it",
+     "new": "Until 1943 those who owed it"
+    }
+   ],
+   "was": "e484a24035"
+  },
+  "03a5869d77": {
+   "verdict": "pass",
+   "why": "Fixed: one case, and a choice worse than the key. With about thirty other years she has fewer than 35, so the two blank years lower every check. The mends are to the context: a blank year goes in as a zero only for one with fewer than 35, which is her case, and the office decides on the stub, so 'can'.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "and a year with no pay on the record goes in as a zero.",
+     "new": "and she has only about thirty on the record, so each missing year goes in as a zero."
+    },
+    {
+     "where": "context",
+     "old": "the government will still mend her record if she can show the stub",
+     "new": "the government can still mend her record if she shows the stub"
+    }
+   ],
+   "sources": [
+    "https://personal-finance.extension.org/how-many-years-of-work-are-social-security-benefits-based-on/",
+    "https://secure.ssa.gov/poms.nsf/lnx/0301403018",
+    "https://www.law.cornell.edu/cfr/text/20/404.822"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "and a year with no pay on the record goes in as a zero.",
+     "new": "and she has only about thirty on the record, so each missing year goes in as a zero."
+    },
+    {
+     "where": "context",
+     "old": "the government will still mend her record if she can show the stub",
+     "new": "the government can still mend her record if she shows the stub"
+    }
+   ],
+   "was": "03a5869d77"
+  }
+ }
+}
