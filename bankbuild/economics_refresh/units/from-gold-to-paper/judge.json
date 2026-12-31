@@ -1,0 +1,161 @@
+{
+ "unit": "from-gold-to-paper",
+ "questions": {
+  "0b4da3133e": {
+   "verdict": "ok",
+   "blind_pick": "Stop giving gold for its notes (right): $150 million cannot pay for a growing pile, and gold buys more abroad. I had to put the step together myself, which is the idea of the unit.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Not every $10 note of 1900 promised gold: silver certificates did not (factcheck.json).",
+     "fix": "'One kind of $10 note that the United States government printed in 1900 was a promise.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Order shops to take its notes at their full worth' is all but struck out by 'the shipyards take them gladly'.",
+     "fix": "'Order banks to lend it the money at low interest' (a government's usual next thought; the notes already out would still be brought in for gold)."
+    }
+   ]
+  },
+  "8f522afe6a": {
+   "verdict": "revise",
+   "blind_pick": "They hid from people how much the war was taking (right). A tax is seen and a note is not. It is also the only choice in which the government does something sly, and a player learns that lean.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's question is open: how did the notes hide it? The stem never says that prices rose, so it never says how people paid. The key only raises the real question. Mises's account is asked for, and one line of it is given, about cannons and not about people.",
+     "fix": "Put the hiding in the stem and key what came of it, which is Mises's own next step and far more worth keeping: 'war-weariness would set in much earlier' (F10). Whole rewrite (1093 characters with its choices). STEM: Germany's central bank stopped giving gold for its paper money on July 31, 1914, the day before the country went to war. France and others did the same within days. The bank had not run out, for it had been piling up gold since 1912. But now it could print far more notes than its gold would cover, and the government used many of them to pay for the war. By the end of 1918 there was about five times as much money in Germany as before. Prices climbed, and many a man with more notes in his pocket thought that he was growing richer, though he could buy less. Ludwig von Mises, an economist in Vienna, wrote in 1919 that 'not one cannon, not one grenade more' had come of the printing press. Cannons are made of steel and work, and there was only so much of either. Suppose that the government had paid for the same cannons by raising taxes. What would have been different, by his account? KEY: People would have grown tired of the war much sooner. WRONG: People would have had less to eat and wear in the war / The war would have cost the country far less / Their children would have had less of the cost to bear. Find a source for the climb of German prices during the war. The three wrong choices are three real mistakes: that notes cost nobody anything, that the printing itself was the expense, and that notes put the bill off to later people (F9 answers that one)."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'They made the rich and the poor bear an equal share of it' is shut out by nothing in the stem. closing.md says so: 'Nothing in the stem says so.'",
+     "fix": "Gone in the rewrite."
+    }
+   ]
+  },
+  "2520f6759a": {
+   "verdict": "ok",
+   "blind_pick": "The people who handed in gold (right). The stem says that the government gained the difference; turn the order round and they gain it. 'The government, since the gold would have been worth more' is a good trap.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It also gave the government a gain of about $2.8 billion' does half of the work. It should stay all the same: the reader needs to know who gained.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "c03d213b39": {
+   "verdict": "revise",
+   "blind_pick": "He could have done no more with the gold than with the paper (right), copied from the sentence just before the question: gold coin 'could no longer be spent, sold freely or sent abroad'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The last sentence of the stem is the answer in other words. The scene reader also 'matched the answer to the last sentence', and did not see why the Court was not simply wrong. No wrong choice speaks of what gold could be used for, so nothing competes with it.",
+     "fix": "Leave the Court's reason in the stem, where the reader needs it, and key what the case shows. Whole rewrite (1106 characters with its choices). STEM: A man named Perry owned a $10,000 bond that the United States had sold to pay for the First World War. It promised to pay him back in 'gold coin of the present standard of value.' In June 1933 Congress and President Franklin Roosevelt struck out all such promises, and people had to hand in their gold. The next January Roosevelt cut the gold in a dollar by about two-fifths. When the bond came due in 1934, the Treasury would give Perry only 10,000 paper dollars. The gold that he had been promised was now counted as $16,931, so he sued for that much. The Supreme Court ruled in 1935 that Congress had no right to break the promise in the government's own bonds. But other laws now kept gold coin from being spent, sold freely or sent abroad. So Perry had not shown that he had lost anything, said the Court, and he got no more than the paper. What had the government's promise of gold been worth? KEY: Only what its own later laws had left of it. WRONG: Its full weight in gold, since the Court had upheld it / Nothing, since Congress had been free to strike it out / As much as before, since paper could be changed for gold. It turns on the unit's idea: the one who owes is also the one who makes the laws. 'Its full weight, since the Court had upheld it' is the mistake that most readers will make."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Perry was paid 10,000 paper dollars ... so he sued for the rest' is false (factcheck.json): he was offered that sum, and he sued for the whole $16,931.",
+     "fix": "In the rewrite."
+    },
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "'A new law then cut the gold in a dollar' hides who did it. Roosevelt cut it by a proclamation of January 31, 1934, under the law that he had signed the day before.",
+     "fix": "'The next January Roosevelt cut the gold in a dollar by about two-fifths.'"
+    }
+   ]
+  },
+  "dd7848470f": {
+   "verdict": "revise",
+   "blind_pick": "Less well, since the few who could ask could be pressed not to (right), from Blessing's story. The step from one frightened banker to the whole plan was mine to make, so it is fair.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Two errors in the context (factcheck.json). France had been turning dollars into gold for years before 1965. And 'a few dozen governments' is wrong: the Fund had 107 members by 1968.",
+     "fix": "'Millions of people who each want their own gold cannot be talked round, but a government can. ... Not every country held back: France had been turning dollars into gold for years, and it asked for more in 1965.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Not at all, since there was nobody left who could ask' is struck out by the stem.",
+     "fix": "'Not at all, since a promise on paper never holds a government back'. The first sentence of the stem shows that it once had."
+    }
+   ]
+  },
+  "3f3e3d1640": {
+   "verdict": "revise",
+   "blind_pick": "Any need for America to spend less abroad (right), by the tailor: get the money back and you order another suit. The best question of the unit.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Year after year Americans spent more in other countries than they earned there' is false for these years (factcheck.json). America sold more goods and services abroad than it bought; the dollars went out for soldiers, aid and the buying of foreign firms. It is a common mix-up, and the bank would be teaching it.",
+     "fix": "Whole rewrite (936 characters with its choices). STEM: Jacques Rueff, a French economist who had advised President Charles de Gaulle, explained in 1965 what he thought was wrong with the world's money. Year after year more dollars went out of America than came back: for goods, for its soldiers abroad, for aid, and to buy firms in other countries. The people who were paid changed the dollars into their own money at their countries' central banks. Those banks could have asked America for gold. Mostly they lent the dollars back to the American government, which paid them interest. 'If I had an agreement with my tailor that whatever money I pay him he returns to me the very same day as a loan,' said Rueff, 'I would have no objection at all to ordering more suits from him.' What did such loans take away, as he saw it? KEY: Any need for America to spend less abroad. WRONG: Any gain for the firms that sold to America / Any debt that America would have to pay back / Any way for other countries to get gold. The key still holds, since all of that is spending abroad. In the context, 'a country had to pay in gold' stays true."
+    }
+   ]
+  },
+  "9919c92bc8": {
+   "verdict": "ok",
+   "blind_pick": "No, since France could then pay its debts by making francs (right). His complaint was that one country alone makes the money, so another country's paper mends nothing. A good turn on a dry matter, with two live choices on each side.",
+   "issues": []
+  },
+  "2b856ec2da": {
+   "verdict": "ok",
+   "blind_pick": "Other governments would ask for gold before he could refuse it (right), from $40 billion against $10 billion. That is a run, and I had to see it. Bonanza makes it worth telling.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Congress would meet and vote to stop the plan' comes from nowhere in the stem; and Americans are struck out by 'but to nobody else'. So two are live.",
+     "fix": "For Congress: 'Other governments would refuse to lend America any more gold' (he thinks that America borrowed its gold; it paid out its own)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Haldeman's diary gives a second reason against Sunday.",
+     "fix": "'He did not want to speak on Sunday, partly since that would push Bonanza ... off the air.'"
+    }
+   ]
+  },
+  "234131c26e": {
+   "verdict": "ok",
+   "blind_pick": "The limit that gold had set on how many dollars were made (right), from the $7.50. 'Nothing, since only foreigners could have had the gold' is just what Nixon wanted a family to think, and it held me for a while.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the choice that sounds like this bank. The strong 'Nothing' makes up for it.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "e74c7edebd": {
+   "verdict": "revise",
+   "blind_pick": "No, since nobody had to give him a set amount of gold for it (right): 'the price that week' against the same coin all his father's life. To be allowed to own gold is not to be paid in it. A true 9th grade distinction.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem's 'on any day since he was a boy' is too flat (New York's banks held back cash in 1907, and the Treasury discouraged paying out gold coin from 1917). The context's 'the bank had to honor it' is wrong: the duty was the Treasury's (factcheck.json).",
+     "fix": "Stem: 'He could have done the same when he was a boy, and the coin would have been the same.' Context: 'and the Treasury had to honor it.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'No, since gold now cost far too much for most people to buy' is weak: Ray has just bought an ounce, and the question is about the dollar.",
+     "fix": "'No, since it was a dealer and not a bank that had sold it to him' (takes the seller for the point: a bank that sold at the price of the day would change nothing)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Picked right blind: 10 of 10, seven of them by an idea of the unit; 4 was copied from the stem, 5 is told by its story, 2 was half by the bank's lean. The scene reader's two thin stems (2 and 4) are still open. THE CORE: all asked. What a gold dollar was and what it kept a government from doing (1, 10), 1914 (2), 1933 and who gained (3), Bretton Woods and who could ask (5), spending abroad by printing (6), de Gaulle (7), 1971 and 'temporarily' (8, 9), what prices have done since (9). ONE IDEA SEVERAL TIMES: 1, 5 and 9 all rest on 'the right to ask for gold limits the making of money', and the first sentence of 5 says it outright. Each asks another thing of it (what must give way; who may ask; what was lost), so I let them stand. The stem of 7 ('let that country run into debt abroad for nothing') comes near the key of 6; they are different men and different turns. NEIGHBORS: the stem of the freeze question in `the-inflation-of-the-1970s` tells what question 9 keys ('nothing but its own judgment now limited the Federal Reserve'); told, not keyed, so allowed. No key repeats another bank's: history T4 6d269a30e4 (the gold of 1893) is the nearest to 1 and 8, and it keys what savers feared. FRAMING: McKinley, Roosevelt, Ford and Nixon are each named for what he signed or said, with his purpose, and without a verdict. If my rewrite of 4 is used, its key and that of 3 both show Roosevelt's orders undoing a claim to gold; one asks who gained and the other what a promise was worth."
+}

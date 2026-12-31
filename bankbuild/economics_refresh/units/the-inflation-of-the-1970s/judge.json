@@ -1,0 +1,198 @@
+{
+ "unit": "the-inflation-of-the-1970s",
+ "questions": {
+  "741207e3e1": {
+   "verdict": "ok",
+   "blind_pick": "To hold back new money until the election was over (right). I had to turn the lag round and count the months to the vote; nothing in the wording gave it. A fair way to key why the timing tempts a president, with no verdict on Nixon.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'To suit himself, since new money would change nothing in time' is the weakest: it is unclear who 'himself' is, and the higher prices would come in time.",
+     "fix": "'To make as much or as little as he liked, since voters would notice neither in time'."
+    }
+   ]
+  },
+  "d30d4639fd": {
+   "verdict": "revise",
+   "blind_pick": "Holding down the needle of a speedometer (right): the limits touch the reading and not the speed. I knew for myself that 28 percent more dollars push prices up; the stem does not say so.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The 28 percent runs from the end of 1970 to the end of 1972, and the 9 percent sets one whole year against another (factcheck.json). End to end, output grew by about 12 percent.",
+     "fix": "'only about 12 percent more goods and services'. Put both spans in F10."
+    },
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The stem never says that more dollars for each thing on sale push prices up, and it stops at April 1974 without telling what prices then did. So the picture in the key ('the car gains speed') is never borne out.",
+     "fix": "Whole rewrite (1132 characters with its choices). STEM: President Richard Nixon froze prices, wages and rents all over America on August 15, 1971. For ninety days almost nobody might raise them, and after that the government went on limiting how fast they could go up. A poll found that nearly three people in four liked the freeze. The same night Nixon cut the dollar's last tie to gold. So nothing but its own judgment now limited the Federal Reserve, the central bank that makes the country's money. At the end of 1972 Americans had about 28 percent more dollars, in cash and in the bank, than two years before, though the country was turning out only about 12 percent more goods and services. More dollars for each thing on sale push prices up. Yet prices had gone up by less than 4 percent in each of those years. Most of the limits ended in April 1974, and prices climbed by 12 percent that year. What had such limits on prices been like? KEY: Holding down the needle of a speedometer while the car gains speed. WRONG: Lifting a foot from the gas pedal so that the car slows down / Stepping on the brake so hard that the car slides off the road / Stopping the car for a while so that the engine can cool."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Watching the needle of the speedometer climb and doing nothing at all' is struck out by the freeze itself.",
+     "fix": "'Stopping the car for a while so that the engine can cool' (that a pause breaks the habit was the hope of the time; the money went on growing all the while). In the rewrite."
+    }
+   ]
+  },
+  "3a7a10cc6a": {
+   "verdict": "ok",
+   "blind_pick": "His buyers could not pass the higher cost on to shoppers (right). The stem gives both halves (the farm price is free, the store price is frozen) and I had to join them. The puzzle 'the law let him ask, so why did nobody pay?' is a good one.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Grain dealers would have raised the cost of feed yet again' is no reason for a wholesaler to refuse, and 'Farmers were not allowed' is struck out by the sentence before the question.",
+     "fix": "For the grain dealers: 'Buyers thought that the farmer should bear his own costs' (a price seen as fairness; it is what a chicken can be sold for that binds them)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Many of them by drowning': the source gives no share.",
+     "fix": "'some of them by drowning'."
+    }
+   ]
+  },
+  "176af28f30": {
+   "verdict": "revise",
+   "blind_pick": "Little, since the bank lends the $30 to others (right), only because I know what banks do. The stem's last word on the $30 is that it goes into the bank.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The key is the very fact that was left out. Nothing in the stem says that a bank lends out what is saved with it, so 'the $30 lies in the bank and is not spent' fits just as well (the scene reader's gap, still open).",
+     "fix": "Tell where the $30 goes, and ask what the saving can and cannot change. Whole rewrite (990 characters with its choices). STEM: Prices had climbed by 12 percent in a year when President Gerald Ford spoke to Congress in October 1974. He called inflation, the climb in prices as a whole, public enemy number one. The law would force nobody, but that month he asked every American to help: to waste less, to hunt for bargains, to plant a garden and to save. He wore a button that said WIN, for 'Whip Inflation Now,' and tens of thousands of letters came to the White House, most of them asking for one. Suppose that every family did as he asked. The Ruiz family eats less beef and puts the $30 a month that it saves into the bank. The bank lends it to a man who buys a stove with it. The Federal Reserve, the country's central bank, goes on making new money as before. What can the families change by all this saving? KEY: Who spends the dollars, but not how many there are. WRONG: How many dollars there are, but not who spends them / Both who spends the dollars and how many there are / Neither who spends the dollars nor how many there are. Each half can be wrong by itself, and 'both' is what most people would say. The fourth choice is grammatical but heavy: 'Neither one nor the other' may do."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The key as it stands repeats a finished unit. T5 `what-keynes-said` has a town where families eat out less and put the money in the bank, the bank lends all of it, and the borrowers spend it, so that there is as much work as before. Same saving on food, same bank, same turn.",
+     "fix": "The rewrite tells that step and keys the other one."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "THE CORE asks why a button cannot stop a money press. The key speaks of a bank and never of the money that was being made; the point is only in the context.",
+     "fix": "The rewrite keys it: who spends the dollars, but not how many there are."
+    },
+    {
+     "axis": "doer",
+     "severity": "medium",
+     "what": "'Meanwhile the country's money went on growing' hides who made it.",
+     "fix": "'The Federal Reserve, the country's central bank, goes on making new money as before.'"
+    }
+   ]
+  },
+  "6ad782024e": {
+   "verdict": "revise",
+   "blind_pick": "Stay much the same, since one part rises as the other drops (right), straight from the stem's third sentence: prices up, fewer out of work; prices down, more. No knowledge was needed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The reason in the key says over again what the stem has just said ('If prices climbed faster, fewer people would be out of work, and ...'). The writer's own check calls this one of his two weakest. The good part of it, that two things which move against each other add up to a steady sum, is given away by the 'since'.",
+     "fix": "Leave the stem alone (the reader needs all of it) and take the reasons out of the choices, so that the player must do the adding himself. KEY: 'Stay much the same in good years and in bad ones'. WRONG: 'Climb in good years and drop in bad ones' (counts the prices only) / 'Drop in good years and climb in bad ones' (counts the jobs only) / 'Climb a little every year, good or bad' (takes how high prices are for how fast they climb)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T5 `what-keynes-said` keys what this stem tells (prices that climbed fast while many were out of work). The lead has ruled on it: name stagflation and ask something else. This does.",
+     "fix": "None."
+    }
+   ]
+  },
+  "0622074592": {
+   "verdict": "ok",
+   "blind_pick": "He sells fewer tables, and one of his workers loses his job (right): the same dollars at higher prices buy fewer things. 'As many as ever, since his rivals ask the same price' is the first guess, and a good one.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The core item is that people learned to EXPECT the climb and so kept it going. The key is what it costs to stop; how expecting keeps it going is only in the context.",
+     "fix": "None needed. If the reviser touches it, let the context lead with that."
+    }
+   ]
+  },
+  "ba8d9e9d9c": {
+   "verdict": "revise",
+   "blind_pick": "Nearly stopped climbing, at a level above that of 1973 (right): one jump, passed on in two years, then no more push. A true 9th grade idea, and each wrong choice is a real mistake.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Oil stayed costly, but from 1974 to 1978 its price went up by only about a sixth, half as fast as prices as a whole' is true only of oil from abroad. American oil went up by almost half, and all oil together by 37 percent, a little faster than prices as a whole. The lead has ruled (lead_notes): adding 'from abroad' would make it true and still mislead.",
+     "fix": "Rest it on a plain 'suppose', with no figure for 1974 to 1978. Whole rewrite (850 characters with its choices). STEM: Oil from abroad cost America's refiners about $4 a barrel in 1973 and $12.50 in 1974. In between, Arab countries had refused to sell to the United States because it helped Israel in a war. Prices as a whole climbed by 12 percent in the course of 1974, and many people said that oil was what drove prices up all through the 1970s. Suppose that oil jumps once, as it did that winter, and then stays at its new high price for good. Within two years every firm that burns oil, or buys from one that does, has added the cost to its own prices. Suppose too that nothing else is pushing prices up. What do prices as a whole do in the years after that? KEY: Nearly stop climbing, at a level above the old one. WRONG: Go on climbing as before, since oil is still costly / Climb faster, as costly oil reaches more and more goods / Come back down to about the level where they began. CONTEXT: 'A thing that grows costly once can lift prices once. It cannot lift them again each year unless it goes on climbing itself. In fact prices climbed by about 5 percent in 1976, 7 in 1977 and 9 in 1978, and oil climbed along with them. The country's money grew by about 10 percent a year. Prices had been climbing by more than 7 percent a year in September 1973, before the embargo began' (F5, F6)."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T5 `the-inflation-of-2020-to-2023` keys that costly gasoline pulls other prices DOWN when families have the same dollars. A sharp player may set the two side by side: there the climb cannot spread, here every firm adds the cost to its price.",
+     "fix": "Say 'can lift prices once' in the context, and add: 'and only as far as buyers have the dollars to pay it'."
+    }
+   ]
+  },
+  "83b8ee909e": {
+   "verdict": "ok",
+   "blind_pick": "The board would not raise the rate much further (right), from four to three and the rush to gold. It keys why a gentle cure failed, and not that he made loans costly, as the lead asked. A fresh turn on Volcker.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context says that 'they would hold back the money itself'. That was the plan and not what happened (factcheck.json: every count of money went on growing).",
+     "fix": "'they would hold back the reserves that banks lend on, and let interest rates go where they might'. In the stem, if there is a wish to be exact: 'and less new money comes into being than would have'."
+    }
+   ]
+  },
+  "eb0f75fb17": {
+   "verdict": "revise",
+   "blind_pick": "Dean has done worse, and the bank has done better (right): he owes the same dollars, and each is harder to earn than he counted on. A clean two-by-two, and 'both as they expected' is the honest first guess.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Two false statements in the stem (factcheck.json; lead_notes). Volcker did not hold back 'the making of new money': every count of it went on growing, and what slowed was bank loans. And corn did not climb by less than 4 percent a year: it stood still, then leapt 38 percent in 1983.",
+     "fix": "Whole rewrite (1054 characters with its choices). STEM: Dean borrowed money at the end of 1980 to buy more land for his farm in Iowa. He is to pay the bank the same number of dollars each year for twenty years, at a rate of interest that will never change. The rate is high, because the bank expects prices to climb by about 10 percent a year. Dean expects that too, and he counts on his corn to go up along with everything else, as it did in the 1970s. But Paul Volcker, the head of the Federal Reserve, the country's central bank, lets interest rates climb to nearly 20 percent, and bank loans grow only half as fast as before. Prices climb by less than 4 percent in 1982 and again in 1983, and at the end of 1983 corn sells for no more than it did when Dean signed. He still makes every payment on time. How have he and the bank come out, compared with what each expected when they signed? KEY: Dean has done worse, and the bank has done better. WRONG: Dean has done better, and the bank has done worse / Both have done better, since steady prices help everyone / Both have done as they expected, since the payments are the same. Correct F47."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The context ends 'and then their banks lost too', which rubs against a key that says the bank did better.",
+     "fix": "'Dean paid on time. Many farmers could not, and then their banks lost too.'"
+    }
+   ]
+  },
+  "3891464f4c": {
+   "verdict": "revise",
+   "blind_pick": "He would expect the dollars paid back to him to buy much less (right), from 'thirty years' and 'more money'. Fear of not being paid back stood beside it to the end.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The stem never mentions that prices had been climbing, so 'the pain we have suffered' has no purpose, and nothing says what more new money does to prices.",
+     "fix": "Whole rewrite (1154 characters with its choices). STEM: Home builders put stamps on pieces of lumber and mailed them to Paul Volcker, the head of the Federal Reserve, America's central bank. Prices had climbed by 12 percent in the course of 1980, and he had let interest climb to stop that. A loan to buy a house cost more than 17 percent a year in January 1982, and few families could pay it. Many builders were out of work, and they wanted him to make more new money. That month he told 3,000 of them that he would not, for then 'the pain we have suffered would have been for naught.' President Ronald Reagan said the next month that he had confidence in what the Federal Reserve was doing. When more money is made, banks have more to lend, and a loan for a few months gets cheaper. But a loan for a house runs for thirty years, at a rate that is set once. Why would more new money lead a man who lends for so long to ask for more interest, and not for less? KEY: He would expect the dollars paid back to him to buy much less. WRONG: He would expect far more families to come and ask for loans / He would want to earn as much as those who lend for a few months / He would fear that more of the families would fail to pay him back. The new closer asks what MORE MONEY does to the lender's price, and that is the turn."
+    },
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'He would fear that more of the families would fail to pay him back' fits a stem in which builders have no work and few families can pay 17 percent. The context of this unit's farm question makes it truer still ('Many farmers could not pay at all, and then their banks lost too'). closing.md answers it with a fact that the stem never asks about (more money makes an old debt easier to pay).",
+     "fix": "With the new closer it is false on its face: more new money makes a debt easier to pay, not harder."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'He would have fewer dollars than before that he could lend' is struck out by 'banks have more to lend'.",
+     "fix": "'He would want to earn as much as those who lend for a few months' (they now earn less, so it points the wrong way)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Volcker kept on, though in late 1982 more than one worker in ten had no job'. By then he had let up: the Federal Reserve began to cut in July 1982 (factcheck.json).",
+     "fix": "The checker's line: 'Volcker held on into the summer of 1982, though by then more than nine workers in a hundred had no job. The Federal Reserve began to let interest rates down that July, and joblessness still reached almost 11 in a hundred by the end of the year.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Picked right blind: 10 of 10, eight by an idea of the unit; 5 from the stem's own sentence, and 4 only because I know what a bank does. The scene reader's gap (10) and thin stems (2, 4) are still open. THE CORE: all asked but one half. Burns and the election (1), the freeze and what came after (2, 3), the button (4, though its key misses the money press: mended in the rewrite), stagflation by name (5), expecting it (6), oil (7), why Volcker could not do it gently (8), what it cost (6, 9, 10). What it WON (from about 13 percent to about 3) stands only in a context; that is enough, since `what-the-numbers-measure` keys the falling inflation of 1983. That nothing held back the printing with gold gone is told in the stem of 2 and keyed in `from-gold-to-paper`. VOLCKER'S RECORD: only question 9 says as a fact that new money was held back; 6 supposes it, and that is fair; the context of 8 needs the small mend above. KEYS NEAR EACH OTHER: 9 and 10 both turn on what a dollar paid back later will buy, one for less than was expected and one for more. That is two, which the rule allows. SUPPOSE: with my rewrites, five of ten stems close on a 'suppose' (1, 4, 6, 7 and, in a way, 9). It is the honest way to ask these, but the reviser should add no more. FRAMING: Nixon, Ford, Carter and Reagan are each named for what he did, in the same words, and nobody is mocked, Ford's button included."
+}

@@ -1,0 +1,228 @@
+{
+ "unit": "booms-and-busts",
+ "questions": {
+  "51b33d85e2": {
+   "verdict": "ok",
+   "blind_pick": "People have put off their spending (right). The money in the bank is for later, and the question asks about later: the idea of the unit. 'They have lost the habit' is the restaurant owners' own mistake, and a fair trap.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Bricks and workers will be cheap, so she would do better to begin then' does not hang together: the question asks about the year when the hotel OPENS, and nobody begins a hotel in the year when it opens.",
+     "fix": "'Bricks and workers will be cheaper still, so it will cost her less to finish then'."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The opening scene (families eat out less, save more, the bank's rate falls, the restaurants suffer) is also the scene of T5 `what-keynes-said` (the town that eats out less). The keys differ, so it stands; the lead should know it for the audit. The twin with history 68bfdf0214 is fairly marked: that stem says in passing that the money is there 'later to buy them'.",
+     "fix": "Change nothing, or let the families put off cars and trips in place of restaurant meals."
+    }
+   ]
+  },
+  "fe1f3ed278": {
+   "verdict": "revise",
+   "blind_pick": "Nothing, since it was not their doing (right), but from the stem's own set-up: 'When a central bank leaves interest alone, a fall ... tells a builder something' can only be followed by a case where it tells him nothing.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'What did the fall of 1927 tell him about America's savers?' has two answers. A low rate TOLD the builder that people were saving more; it told him wrongly. That is the whole account, and it is what history T5 68bfdf0214 keys ('what had the low rate told the builders that was not so?' People have saved plenty to lend). So this question marks as wrong the very words that another bank marks as right. The scene reader found the same gap ('it is just what the low rate SEEMED to tell a builder').",
+     "fix": "Do not mend it with 'really show': see the next issue. Ask something else of the scene. Whole rewrite (1064 characters with its choices). STEM: Benjamin Strong ran the New York bank of the Federal Reserve, America's central bank. Gold was flowing into America in 1927, and Britain was in danger of running short. Lower interest in America would draw less gold away from Britain, so Strong wanted it, and business at home was slow as well. That summer the Federal Reserve made new money, bought bonds with it, and cut the rate at which it lends to banks from 4 percent to 3.5. By the account of Charles Rist, a French central banker, Strong told him that he was going to give 'a little coup de whiskey to the stock market,' meaning a shot of strong drink. Builders got cheap loans too, and by 1931 New York had the three tallest office buildings in the world. The new money was nobody's savings, and it made no more steel and trained no more workers. What does a shot of whiskey do to a man that is most like what the new money did to the builders? KEY: It makes him feel stronger than he is. WRONG: It gets him to his feet, and then he can walk alone / It warms him until his supper is ready / It makes him slow to begin his work. The false message then stands in the stem as a told fact, and the quotation does some work."
+    },
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "The fact keyed (a rate that a central bank pushes down is not news of saving) is history 68bfdf0214's key, and no `twin` marks it. Question 1 is already tied to the same history question, so a player would meet one history question three times.",
+     "fix": "Use the rewrite above. If the lead wants the false message keyed here as well, he must allow a second twin on one history question, and the closer must then ask what was TRUE of the savers. The whiskey stands near Martin's punch bowl in T5 `the-federal-reserve`; that one keys who filled the bowl, so the two can live together."
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "The coup de whiskey is the best thing in the stem and does no work: the question reads the same without it.",
+     "fix": "The rewrite above asks what the drink is like."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Nothing, since they do not care what loans cost' is struck out by 'a fall in the rate tells a builder something about savers', the sentence just before the question. It is there only to make a second 'Nothing'.",
+     "fix": "Gone in the rewrite."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The words to Rist rest on Rist alone (F5; the checker says so too).",
+     "fix": "'By the account of Charles Rist, a French central banker, Strong told him that ...'"
+    }
+   ]
+  },
+  "2781b9ba1a": {
+   "verdict": "ok",
+   "blind_pick": "They cost more and more, since nobody else has given up any (right): yards full, everyone at work, families buying as before. The reason is the heart of the unit, and 'they cost what they did, since there are as many as before' is a real mistake.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Since banks must earn back what they lose' names a loss that nobody in the scene has had.",
+     "fix": "'Bricks and men cost more and more, since the banks charge builders for the new money'. Loans have just grown cheaper, so it is false, and it is a thing that people do say."
+    }
+   ]
+  },
+  "df434ff767": {
+   "verdict": "ok",
+   "blind_pick": "It leaves fewer bricks for the smaller house (right), from 'a brick once laid cannot be used again'. 'It changes nothing' made me stop, which is to its credit.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the only choice that finds any harm in the silence, and hiding bad news is what a decent child blames first. One of the other three ('a month nearer to a house with a roof') is struck out by 'it will run out long before there is a roof'.",
+     "fix": "Put a second harm in its place: 'It uses up the bricks that would have made the roof' (he thinks that the large house could have been finished if the clerk had spoken; there were too few from the start)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The smaller house first appears in the key.",
+     "fix": "In the stem: 'He plans too large a house, though he has bricks enough for a smaller one, and ...'"
+    }
+   ]
+  },
+  "c31cf99f2c": {
+   "verdict": "revise",
+   "blind_pick": "The builder's (right), and from the first sentence: builders lost the most jobs, and 'low interest had drawn men into some trades far more than into others'. I had it before I met the three loans.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer can be read off the opening. The stem says that builders were hit hardest, that food stores were hardly hit, and that low interest was the cause; then it offers a builder, a bakery and a toy maker. Only the builder is named in both halves (the gate's flag 'build' is real). A player needs no idea of what interest is.",
+     "fix": "Move the job counts to the context, where they are the payoff, and ask the three loans the unit's own question. Whole rewrite (877 characters with its choices). STEM: Three owners each need a loan of $1 million. A bakery buys flour, pays the loan back within the month out of its bread, and then borrows again. A toy maker borrows in the summer and pays back after Christmas. A builder puts up a tower and pays back out of forty years of rent. Then the central bank makes new money, and the interest on every loan falls from 6 percent a year to 3. Each owner works out again what his plan will cost him, and so does everyone else in his trade. A boom made in this way draws men into some trades far more than into others, and those trades have the most to lose when it ends. Into which of the three does the low rate draw the most men? KEY: Building, since the loan lasts so much longer. WRONG: Baking, since a bakery takes out a new loan every month / Toy making, since all its sales come at one season / None more than another, since all three borrow the same sum. CONTEXT opens: 'On a loan for one month the fall saves the bakery about $2,500 ... When America's building boom ended, builders cut about one job in five from December 2007 to June 2009, makers of machines about one in seven, and food stores one in a hundred.'"
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "Two scenes stapled together: the jobs of 2007-09, and a made-up case of three loans. The question touches only the second.",
+     "fix": "As above."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Whose plans does this change the most?' is vague: a plan can change in many ways. And the stem never says that the bakery borrows again each month, though a wrong choice says so.",
+     "fix": "Both are mended in the rewrite."
+    }
+   ]
+  },
+  "5f4a3eeadc": {
+   "verdict": "revise",
+   "blind_pick": "The new money would have to come ever faster (right), by elimination. The others are weak, and 'ran away' sounds like the end of something. Nothing in the stem says why more would be needed each time.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The stem gives Mises's claim and no part of his reason, so the key only raises the real question: why ever faster? What the new money did to a builder's costs is the fact that was left out.",
+     "fix": "Give the costs in the stem, and let all four choices be paces of new money, so that the idea picks between them. Whole rewrite (1066 characters with its choices). STEM: Alan Greenspan was chairman of the Federal Reserve, America's central bank, when it cut its rate of interest to 1 percent in June 2003 to help a weak economy. A central bank holds its rate down by making new money. Loans for houses were cheap, and builders began about two million homes in 2005. But the new dollars made no more land, timber or carpenters. Builders bid against one another for them, and it took more dollars each year to build the same house. The Federal Reserve raised its rate step by step, to 5.25 percent by June 2006. House prices then began a long fall, and by 2009 builders were starting only about a quarter as many homes. Suppose that one of them says, 'If only the rate had been left at 1 percent, the boom could have gone on for good.' What would the Federal Reserve have had to do to keep it going? KEY: Make new money ever faster, until all prices ran away. WRONG: Make new money at the same pace, for as long as people wanted houses / Make a great deal of new money once, and then no more / Make new money more slowly each year, as the houses were finished. Find a source for the rise in the cost of building from 2003 to 2006 (the Census Bureau's cost index). Mises's sentence, the 'froth' and the bubble that did 'not appear likely' go into the context: they are good, and they do no work in the stem, which has 22 characters to spare."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'The new money would go to shares and gold, and leave house prices to fall' is shut out by nothing in the stem, as the reader found. closing.md answers it only with 'there can be more of it'.",
+     "fix": "Gone in the rewrite."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The banks would be so rich that they had no need to lend' and 'no one would borrow again' are beliefs that nobody holds; 'however many people want houses' strikes out the second as well.",
+     "fix": "Gone in the rewrite: a steady pace for good is what most people believe."
+    }
+   ]
+  },
+  "d57371e076": {
+   "verdict": "revise",
+   "blind_pick": "In the two years when it was going up (right): 'had been lost' points to the earliest of four times, and I know the account. The day when the banks refused stayed live to the end.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's gap is open. Nothing says that a FINISHED hotel would have been worth less than it cost. A reader may fairly say that the money was lost on the day when the banks left it 70 percent done, since with $1.6 billion more it would have opened and earned. The owners in the stem say just that.",
+     "fix": "Give the figure that settles it. A rival casino company reckoned on $1.6 billion to finish and stopped bidding at about $145 million, so the finished hotel was worth about $1.75 billion to it, and it would have cost about $3.6 billion. Whole rewrite (1087 characters with its choices). STEM: Work began in 2007 on the Fontainebleau, a hotel and casino in Las Vegas with nearly 3,900 rooms. Loans had been easy to get for years, and the city was booming. Then the boom ended, before the owners could sell about a thousand of the rooms as apartments, and the price of a room in the city's hotels fell by about a fifth. The banks refused to lend any more in the spring of 2009. About $2 billion had been spent, and the tower was about 70 percent done. The owners blamed the banks and sued them. The next winter it was put up for sale. A rival casino company reckoned that it would take $1.6 billion more to finish, and it gave up the bidding at about $145 million. Carl Icahn got it for about $150 million. So even the finished hotel was worth to them only about half of what it would have cost. When had most of the $2 billion been lost? KEY: While it went up, since the steel and work could not be got back. WRONG: When the banks stopped lending, since it could not be finished / When Icahn paid so little, since that set what it was worth / While it stood unfinished, since it could take in no guests. The reasons in the choices show that the question is when the money was used up, not when it was found out. The $145 million is a reported figure (see factcheck.json): 'about' must stay."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Two statements in the stem are false as they stand (factcheck.json): 'Few people bought' (no source says that any apartment was sold, or even put on sale before November 2008), and 'nobody would give more than Carl Icahn did' (another man said that he had bid $170 million, without the deposit).",
+     "fix": "The rewrite drops both."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'another $1.6 billion would have bought still more rooms of the same kind'. It would have finished the same rooms.",
+     "fix": "'would only have finished rooms that the city did not need'."
+    }
+   ]
+  },
+  "bc5c9ccbc3": {
+   "verdict": "revise",
+   "blind_pick": "Soon over, since the lower pay could buy what was made (right), as a guess between 'soon' and 'dragged on', helped by 'start afresh'. The reason puzzled me: pay fell by a fifth and prices by a sixth, so pay bought LESS.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The reason in the key goes against the figures in the stem. Pay fell by about a fifth and prices by about a sixth, so an hour's work bought a little less than before (F30: about 93 percent). A careful student throws the key out for that. The scene reader did the same sum.",
+     "fix": "Rest the key on what the figures do bear out: what it cost to hire a man came down along with what his work would sell for. See the rewrite below."
+    },
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "'What became of the slump?' asks for a fact of history that the stem does not give and nobody could reason to. 'It dragged on for years, since shoppers waited' stands for any reader who has not been told how it ended.",
+     "fix": "Tell the outcome and ask for its cause. Whole rewrite (1013 characters with its choices). STEM: American factories cut the pay for an hour's work by about a fifth in the slump of 1920 and 1921. Prices had soared after the First World War, and then sales dropped. In one year prices in the shops fell by about a sixth. In 1921 around one worker in ten had no job. The government under President Woodrow Wilson had cut its own spending, and under President Warren Harding it was to go on cutting for years. The Federal Reserve, America's central bank, had made loans costly, and it kept them so until the spring of 1921. Harding took office that March and told the country to 'charge off our losses and start afresh.' The slump was over that summer, after about eighteen months, and by 1923 nearly everyone was at work. What had made it pay for the factories to hire again? KEY: Pay had come down along with the prices of what they sold. WRONG: Pay had come down less than prices, so workers could buy more / The government had begun to order more from them than before / Harding had told people that their losses would be made good. Do not offer cheaper loans as a wrong choice: the Federal Reserve did begin to lower its rate in May 1921, so that would be half true. Test the last wrong choice against Harding's words; if the reviser finds a better mistake, change it."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "A 9th grader asks why sales dropped at all.",
+     "fix": "If there is room: 'Then the Federal Reserve, which had lent cheaply until late in 1919, made loans costly, and sales dropped' (history T5 eaa04c52cd tells the first half)."
+    }
+   ]
+  },
+  "7eb705c82d": {
+   "verdict": "revise",
+   "blind_pick": "Made it last longer, since prices still had to fall (right), from the bottom that came only in 2012. I wavered over 'no difference, since prices fell as low all the same'.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'What had the payments done to the slump' does not say whether its depth or its length is meant. By the unit's own account the payments did NOT change how far prices had to fall, so 'Made no difference, since prices fell as low all the same' is true of the depth. The scene reader called it 'could be in part'.",
+     "fix": "Ask about the time, in the closer and in all four choices. CLOSER: 'What had the payments done to the day when the slump in houses would end?' KEY: 'Put it off, since prices still had to fall'. WRONG: 'Put it off, since builders put up more houses' / 'Brought it nearer, since prices had risen for a year' / 'Left it where it was, since prices fell as low all the same'. The stem stays as it is (1,000 characters in all)."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: the Las Vegas sentence does not show the contrast that it claims. The same $8,000 was paid there, and prices there also went on falling to March 2012 (factcheck.json).",
+     "fix": "Cut the sentence, or use the checker's: 'In Las Vegas, where prices had already fallen by more than half by June 2009, the city's real estate agents sold more homes that month than in any month of the boom: when a price is low enough, buyers come.'"
+    }
+   ]
+  },
+  "5e9f2e5c13": {
+   "verdict": "revise",
+   "blind_pick": "The wrong things are built, since cheap loans hide what is wanted (right), from 'not that too much is built' and 'loans had been cheap'. The tax break pulled me toward 'the government chooses them'.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's gap is open. Loans were just as cheap in Dublin as in Leitrim, so they cannot be why the houses stood in the wrong county. The one thing in the stem that sent builders to Leitrim is the government's tax break, and that makes 'the government chooses them' the better answer on the facts given. 'To those who built' is too thin a clause to shut it out.",
+     "fix": "Tell the tax break in the context, where it stands already; say that builders chose for themselves; and say what a cheap loan did to the choice. Whole rewrite (1188 characters with its choices). STEM: Leitrim, a quiet county in the west of Ireland, got almost 3,000 new houses from 2006 to 2009, far more than its people needed. Loans had been cheap all over Ireland for years. The European Central Bank set one interest rate for the dozen countries that shared the euro, and it was too low for one that was booming. Builders chose for themselves where to build, and with loans so cheap a row of houses seemed to pay almost anywhere. Then the boom broke. In 2010 officials counted more than 2,800 groups of new houses that were unfinished or partly empty, and people called the emptiest ones ghost estates. It looked as if Ireland had simply built too much. But in 2014 a research institute warned that Dublin, the capital, could soon be short of homes, while counties like Leitrim would have too many for years to come. Ludwig von Mises had taught that the fault of a boom is not that too much is built. What is its fault, then? KEY: The wrong things are built, since cheap loans hide what is wanted. WRONG: The wrong things are built, since builders do not care what sells / The right things are built, but some years before they are wanted / The right things are built, but with money that must be paid back. The new wrong choice falls to plain sense: a builder who cannot sell loses his own money."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The key says that cheap loans 'hide' what is wanted, and nothing shows how. The reader is left asking.",
+     "fix": "'With loans so cheap a row of houses seemed to pay almost anywhere' (in the rewrite)."
+    },
+    {
+     "axis": "doer",
+     "severity": "medium",
+     "what": "'One interest rate was set for the dozen countries' hides who set it, and this unit is about who sets interest rates.",
+     "fix": "'The European Central Bank set one interest rate for the dozen countries that shared the euro'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Picked right blind: 10 of 10, six of them by an idea of the unit (1, 3, 4, 7, 9, 10); 2 and 5 from the stem's own words, 6 by elimination, 8 by a guess. The scene reader's gaps (2, 6, 7, 8, 10) are all still open in the draft: nothing has been rewritten since he read it. THE CORE: all asked. Honest message (1), false message (2), projects begun as if the bricks were there (3), the master builder and the cost of learning late (4), the bust as the finding out (7), what draws it out (9), what ends it (8, and the context of 10), why builders and not bakers (5). What draws it out is asked only of prices held up; firms kept alive belong to `profit-and-loss`, so that is enough. NOT keyed: 'letting men and steel move to what people want' ends a bust. The reviser may bring it in through question 8 or the context of 10. LEAD TO DECIDE: question 2 is an unmarked twin of history T5 68bfdf0214, the question that 1 is already tied to; my rewrite takes it off that fact. BY KIND: ten keys of the form 'X, since Y'; the reasons do the work, so it is no fault, but 'whose', 'when' and 'which' closers help. In 6 of 10 a central bank or a government does the harm; each time it is named, with its purpose told fairly, and there is no verdict on Strong, Greenspan, Bush or Obama. After the mend, question 6 tells in its stem what question 3 keys (building costs climb). Each is asked alone, so that is allowed, but let the wording differ."
+}
