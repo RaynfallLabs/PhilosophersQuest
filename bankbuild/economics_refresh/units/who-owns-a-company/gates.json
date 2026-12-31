@@ -1,6 +1,14 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "d2aea13808: no scene reader has tried these choices: ['What is left in the shop, but none of his savings', 'What is left in the shop, and his own savings as well', 'What the shop earns from now on, but none of his savings', 'What is left in the shop, and any savings that came from its profits']",
+  "d6d7ddfad3: no scene reader has read this stem",
+  "7354cfd96c: no scene reader has read this stem",
+  "da5a51c758: no scene reader has read this stem",
+  "8f02edf284: no scene reader has read this stem",
+  "5a44af4702: no scene reader has read this stem",
+  "a491f364a3: no scene reader has read this stem"
+ ],
  "questions": {
   "d2aea13808": {
    "fail": [],
@@ -10,19 +18,19 @@
    ],
    "flag": []
   },
-  "712c133a28": {
+  "d6d7ddfad3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(114>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
-  "5189ba064b": {
+  "7354cfd96c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(145>85)"
+    "voice: too_long(157>85)"
    ],
    "flag": []
   },
@@ -42,21 +50,21 @@
    ],
    "flag": []
   },
-  "f5e68495cd": {
+  "da5a51c758": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(154>85)"
+    "voice: too_long(155>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): bank"
+    "root_echo: only the key shares with the stem the word root(s): peopl"
    ]
   },
-  "823a138ad5": {
+  "8f02edf284": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>85)"
+    "voice: too_long(138>85)"
    ],
    "flag": []
   },
@@ -68,22 +76,22 @@
    ],
    "flag": []
   },
-  "4459c2b04c": {
+  "5a44af4702": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(123>85)"
+    "voice: too_long(138>85)"
    ],
    "flag": []
   },
-  "d8be7299d3": {
+  "a491f364a3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(144>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }

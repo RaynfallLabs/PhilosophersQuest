@@ -1,12 +1,20 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "7f2f0bc960: no scene reader has read this stem",
+  "a91ff1b5d1: no scene reader has read this stem",
+  "4c9a67bcf2: no scene reader has read this stem",
+  "02ab48df90: no scene reader has read this stem",
+  "41a54fdf4a: no scene reader has read this stem",
+  "6f12cfbeec: no scene reader has read this stem",
+  "b202d39f19: no scene reader has read this stem"
+ ],
  "questions": {
-  "63f77935ed": {
+  "7f2f0bc960": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(108>85)"
+    "voice: too_long(151>85)"
    ],
    "flag": []
   },
@@ -18,29 +26,32 @@
    ],
    "flag": []
   },
-  "bea24f4e3f": {
+  "a91ff1b5d1": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(136>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
-  "0ed6d3264e": {
+  "4c9a67bcf2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(102>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
-  "d5e0271030": {
+  "02ab48df90": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(112>85)"
+    "voice: too_long(121>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): stonecutt",
+    "tell:key_noun_leak: answer word 'stonecutters' is in the stem and no distractor"
+   ]
   },
   "edb15d4591": {
    "fail": [],
@@ -58,30 +69,30 @@
    ],
    "flag": []
   },
-  "93c5964c9c": {
+  "41a54fdf4a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(98>85)"
+    "voice: too_long(105>85)"
    ],
    "flag": []
   },
-  "38121b4527": {
+  "6f12cfbeec": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(80>70)"
+    "voice: too_long(110>85)"
    ],
    "flag": []
   },
-  "f0d82c396e": {
+  "b202d39f19": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(92>85)"
+    "voice: too_long(123>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }
