@@ -1,24 +1,43 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "8b0df0fbaf: no scene reader has read this stem",
+  "7207472570: no scene reader has read this stem",
+  "d358f153a8: no scene reader has read this stem",
+  "9c2d6491c0: no scene reader has read this stem",
+  "7a270374a7: no scene reader has read this stem",
+  "70ec718e14: no scene reader has tried these choices: ['Iolaus held the necks, and Hercules cut off every head at once', 'Iolaus let the water out of the swamp, and the Hydra died']",
+  "d37524d806: no scene reader has tried these choices: ['He made the cattle drag everything outside']",
+  "5347dbeb99: no scene reader has read this stem",
+  "c6c4bc696f: no scene reader has read this stem",
+  "da8565ed93: no scene reader has read this stem"
+ ],
  "questions": {
-  "65c8dee6e1": {
+  "8b0df0fbaf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(82>60)"
+    "voice: too_long(79>60)"
    ],
    "flag": []
   },
-  "ab1e599bb9": {
+  "7207472570": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(64>60)"
+    "voice: too_long(78>60)"
    ],
    "flag": []
   },
-  "c73a4241b9": {
+  "d358f153a8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(97>60)"
+   ],
+   "flag": []
+  },
+  "9c2d6491c0": {
    "fail": [],
    "warn": [],
    "info": [
@@ -26,19 +45,11 @@
    ],
    "flag": []
   },
-  "6e6831c658": {
+  "7a270374a7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(77>60)"
-   ],
-   "flag": []
-  },
-  "0328477373": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(71>60)"
+    "voice: too_long(78>60)"
    ],
    "flag": []
   },
@@ -58,30 +69,32 @@
    ],
    "flag": []
   },
-  "5a8715f87d": {
+  "5347dbeb99": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(88>60)"
+    "voice: too_long(83>60)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): hold"
+   ]
+  },
+  "c6c4bc696f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(74>60)"
    ],
    "flag": []
   },
-  "3846bdbcd8": {
+  "da8565ed93": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(85>60)"
-   ],
-   "flag": []
-  },
-  "b249a70284": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(78>60)"
+    "voice: too_long(83>60)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }

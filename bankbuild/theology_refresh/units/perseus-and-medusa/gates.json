@@ -1,20 +1,30 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "159ef1d4d9: no scene reader has read this stem",
+  "3049aaadf0: no scene reader has read this stem",
+  "0156075179: no scene reader has tried these choices: ['It made him look like one of them, so they let him pass', 'It put to sleep all who came near it, so they fell behind', 'It made him as hard as iron, so they could not hurt him']",
+  "21775d73e8: no scene reader has read this stem",
+  "8ca8c926c5: no scene reader has read this stem",
+  "b25ed97b91: no scene reader has read this stem",
+  "5266a7b506: no scene reader has read this stem",
+  "5c2d1410f1: no scene reader has read this stem",
+  "485bb00ccc: no scene reader has tried these choices: ['She kept it in its bag, and opened it only in a battle', 'She set it on a ship, to lead the Greeks to war']"
+ ],
  "questions": {
-  "703e09cb5c": {
+  "159ef1d4d9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(92>60)"
+    "voice: too_long(88>60)"
    ],
    "flag": []
   },
-  "5bd76a21a1": {
+  "3049aaadf0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(74>60)"
+    "voice: too_long(84>60)"
    ],
    "flag": []
   },
@@ -34,43 +44,43 @@
    ],
    "flag": []
   },
-  "fc1ebe422f": {
+  "21775d73e8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(83>60)"
+    "voice: too_long(90>60)"
    ],
    "flag": []
   },
-  "b367e756a1": {
+  "8ca8c926c5": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(72>60)"
+    "voice: too_long(78>60)"
    ],
    "flag": []
   },
-  "955d0822ee": {
+  "b25ed97b91": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(84>60)"
+    "voice: too_long(89>60)"
    ],
    "flag": []
   },
-  "e0b4723535": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(81>60)"
-   ],
-   "flag": []
-  },
-  "b5db571314": {
+  "5266a7b506": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(87>60)"
+   ],
+   "flag": []
+  },
+  "5c2d1410f1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(82>60)"
    ],
    "flag": []
   },
@@ -83,5 +93,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

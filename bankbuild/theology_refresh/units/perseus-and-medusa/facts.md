@@ -105,3 +105,27 @@ Other first drafts changed after the check: Q5 asked how he "made" them tell, wh
 Q3 said that he "could not do it blindly", which shut out a second wrong choice.
 
 Kinds: reason 2 (Q1, Q7), power of a thing 2 (Q2, Q4), how it was done 2 (Q3, Q5), what came of it 2 (Q6, Q10), turn 2 (Q8, Q9). No name is keyed.
+
+## Added at the revision (2026-12-31), each read on the web that day
+- F27. The trap: Perseus "boasted he could fetch anything", even the head, and the king "accepted the pledge" gladly, https://grokipedia.com/page/Polydectes ; Ap. 2.4.2 (https://www.theoi.com/Text/Apollodorus2.html). A search of retellings found no bet, no cure and no punishment. Not offered: a promise to leave his mother alone (some modern retellings may have it), or his mother locked up.
+- F28. The grandfather. Ap. 2.4.4, checked: Perseus hastened to Argos "in order that he might behold Acrisius"; the old king, in dread of the oracle, "forsook Argos and departed to the Pelasgian land"; at games in Larissa the discus struck his foot and killed him (https://www.theoi.com/Text/Apollodorus2.html). Pausanias 2.16.2: Perseus went "wishing at all costs to see the father of his mother", who "stepped unnoticed into the path of the quoit", https://www.theoi.com/Text/Pausanias2B.html . In Ovid Perseus wins him back his city, https://www.theoi.com/Text/OvidMetamorphoses5.html . In one late version he doubts that Medusa is dead, is shown the head and so dies, https://en.wikipedia.org/wiki/Perseus : so no choice has them meet face to face.
+- F29. The sisters were "reluctant informants", blind without the eye, https://grokipedia.com/page/Graeae ; in Hyginus they were "guardians of the Gorgones", https://www.theoi.com/Pontios/Graiai.html . No version there has him listen in, promise eyes or play a sister.
+- F30. Poseidon was the god "of the sea, earthquakes, floods, drought and horses", https://www.theoi.com/Olympios/Poseidon.html ; "Hippios", of horses, https://grokipedia.com/page/Poseidon . Hesiod: Pegasus "left the earth", "lives in the household of Zeus", and carries his thunder and lightning, https://www.theoi.com/Ther/HipposPegasos.html . The other three: the fish-tailed horses that drew Poseidon's chariot, https://www.theoi.com/Ther/Hippokampoi.html ; the horses of Ares that breathe fire, children of the North Wind, https://www.theoi.com/Ther/HippoiAreioi.html ; the centaurs.
+- F31. The marriage. Ovid, about 4.672-705: her beauty so took him that he almost forgot to move his wings; "be it conditioned that I win her love", he says before the fight, and the parents agree; her chains come off after it, https://www.theoi.com/Text/OvidMetamorphoses4.html . In Hyginus he does not ask before he saves her, https://en.wikipedia.org/wiki/Andromeda_(mythology) : so the stem names Ovid. No open offer by the king is told.
+- F32. The king's words. Ovid, about 5.242-249: he still hates Perseus and argues that Medusa's death is "a fraud"; Perseus answers with "our true pledge of the truth, avert your eyes!" and the king is "a bloodless stone", https://www.theoi.com/Text/OvidMetamorphoses5.html . In Apollodorus he says nothing, so the stem names Ovid.
+- F33. The cap of Hades hides its wearer and does nothing else, https://en.wikipedia.org/wiki/Cap_of_invisibility
+- F34. Medusa turned to stone by her own reflection is told in some modern cartoons, https://en.wikipedia.org/wiki/Cultural_depictions_of_Medusa_and_Gorgons (from the fact-check).
+- F35. The queen's fault is a boast of beauty in every version found; none has a net, gifts stopped or a pool, https://en.wikipedia.org/wiki/Cassiopeia_(mother_of_Andromeda) . Of the head: no version found has a mask, a ship or a bag kept for battle; Athena did give Hercules a lock of the Gorgon's hair (Ap. 2.7.3), so "lent it to heroes" is not offered. https://en.wikipedia.org/wiki/Gorgoneion
+
+## Check of the revision
+One clause that points to each key without saying it; and what a wrong choice comes from.
+- The trap: "could not say no". / A sick mother, a lost bet, a debt for a wrong: why other heroes are sent.
+- The oracle: "fled to another land" and yet it came true. / Revenge, a mistake in the dark (Oedipus's father died so), a war.
+- The cap: it "belonged to Hades, the god of the dead". / A disguise, the sleep of the dead, a guard against bronze hands.
+- The eye: "from hand to hand", "blind". / A lie to the blind, a fair trade, listening.
+- The creature: "the god of horses", "carried his thunder and lightning". / Poseidon's sea horses, the horses of Ares, a centaur.
+- The queen: the sea goddesses "were angry with the queen". / Three other slights, one of them from the story of Artemis's pool.
+- The marriage: "he was in love", the parents "stood by". / The offer in fairy tales, the hero who asks for nothing, the bride carried off.
+- The king: "sure that he would never come back". / Three other things that a king who hates him might say, each from the stem.
+- The head: "often went into battle". / Three other ways to use it there.
+Read together: no stem or context but its own tells of the boast, the discus, the cap's power, the bargain or the king's words. That Medusa's face turned people to stone (core) is told in five stems and keyed in none, as the lead allowed. How the king was paid back (core) is told in the stem of the question on his words.

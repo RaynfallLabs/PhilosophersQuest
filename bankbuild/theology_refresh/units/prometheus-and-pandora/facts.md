@@ -115,3 +115,22 @@ Q5 ("day after day" in the stem answered to "every day" in the key), Q8 (first a
 Weakest now: Q7, whose laugh leans to the key; the laugh is in Hesiod, and without it the stem would hide that Zeus means harm.
 
 Kinds: the thing or the name 3 (Q1, Q6, Q10), the turn 3 (Q2, Q3, Q5), the reason 2 (Q7, Q8), the point 1 (Q4), what came of it 1 (Q9). No twin is used.
+
+## Added at the revision (2026-12-31), each read on the web that day
+- F35. Zeus "took no notice" of "wretched mortals" and meant to end the whole race; "none dared make stand except me". PB, about 231-241. https://www.theoi.com/Titan/TitanPrometheus.html
+- F36. His mother is Clymene or Asia (daughters of the god Ocean), or Themis or Earth: never a human woman. He is "a god", and no text on that page has him once a mortal or hidden by people as a baby. That he shaped people: Apollodorus 1.7.1, Hyginus, Fables 142, Ovid, Met. 1.82 (page at F35). No text gives it as his reason for helping them, and the question does not say so.
+- F37. Bones and fat for the gods and meat for people was the usual sacrifice, not the only one: some animals were burned whole. https://en.wikipedia.org/wiki/Holocaust_(sacrifice) (from the fact-check). So the stem says "usually".
+- F38. The fire must not go out on the way: Hyginus, Astronomica 2.15, has him run with it "shut in a fennel-stalk", tossing it so that the air inside "should not put out the flame". No text on the page has lightning, music or swallowing. https://www.theoi.com/Titan/TitanPrometheus.html . People of the Greek islands carried fire in fennel: F10. That Greek sailors did is not sourced.
+- F39. Her looks were the snare: "the beautiful evil to be the price for the blessing", and "sheer guile, not to be withstood by men" (Theogony, about 585-589). No text on the page has men fight over her, or has her sent for the fire, or taken back. https://www.theoi.com/Heroine/Pandora.html
+- F40. Epimetheus means "afterthought" or hindsight; no other meaning is given. https://en.wikipedia.org/wiki/Epimetheus_(mythology)
+
+## Check of the revision
+One clause that points to each key without saying it; and what a wrong choice comes from.
+- The old tie: "took their side", when Zeus did not. / A human mother; a debt for hiding him; a man made a god (Hercules): what other tales tell of other gods.
+- The bones: "a clever god who was on the side of people". / Another trick; hungry people; people choosing first. Each would leave Zeus with bones.
+- The stem of the plant: "must not go out", "must not see it glowing". / Three other ways past Zeus; none is shut out.
+- A teacher: "no houses", "dark caves". / Sharing, stories by the fire, a burned finger: what else a fire might teach.
+- Pandora's looks: "meant to make them pay", "if he wanted to hurt people". / Jealous men; charming Prometheus; a loss.
+- The name: "forgot what his brother had told him". / He took her in: trust, greed or no fear.
+- Hope: "People lean on it when times are hard" is as true of the other three.
+Read together: no stem or context but its own says who shaped people, how the fire came down, what the eagle did, what flew out, or what was left. The theft of the fire (core) is told in most stems and keyed in none, as the lead allowed.

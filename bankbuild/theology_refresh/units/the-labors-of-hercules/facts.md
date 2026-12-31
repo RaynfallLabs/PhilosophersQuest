@@ -118,3 +118,22 @@ Fixed after the first check: Q4 had two choices that the arrow in the stem shut 
 new heads; Q9 had a friend left behind, too near to Theseus's friend Pirithous, who did stay there.
 The weakest now is Q5 (a name to know, with nothing in the stem to reason from). It stays because the scope names it as core and the lion
 skin is how anyone knows Hercules in a picture.
+
+## Added at the revision (2026-12-31), each read on the web that day
+- F32. Whom he killed in the madness: his children by Megara and two of Iphicles's (Ap. 2.4.12); Megara too in Euripides and Hyginus. Never his brother or his father. https://grokipedia.com/page/Megara_(wife_of_Heracles) . Iphicles died in a battle or of a wound from one, https://en.wikipedia.org/wiki/Iphicles . The sons of Eurystheus were killed by the Athenians (Ap. 2.8.1). NOT to be offered: a friend, for "going mad again" he threw his guest Iphitus from the walls, and had to serve Queen Omphale for it (Ap. 2.6.2). https://www.theoi.com/Text/Apollodorus2.html
+- F33. The skin: "no cutting that, neither with wood nor with stone nor yet with iron", until "one of the Immortals" put it into his mind to use the lion's own claws (Idyll 25, https://www.theoi.com/Text/TheocritusIdylls4.html ). His knife failed: https://grokipedia.com/page/Nemean_lion . Athena gives him the idea: https://en.wikipedia.org/wiki/Labours_of_Hercules . Whether Theocritus wrote the poem is doubted (https://en.wikipedia.org/wiki/Idyll_XXV ), so the context says "an old Greek poem".
+- F34. Zeus persuaded Hera to take Hercules for her son, and she then married him to Hebe. It was Zeus who would have made him one of the twelve gods, and Hercules said no; Hera asks for no throne for him, and does not leave. Diodorus 4.39, https://www.theoi.com/Text/DiodorusSiculus4B.html ; Ap. 2.7.7.
+- F35. The stables: in Hyginus, Fables 30, Zeus helps him, so no choice has Zeus or rain. No version read has the cattle clear them. https://topostext.org/work/206 ; https://en.wikipedia.org/wiki/Labours_of_Hercules
+- F36. For the other wrong choices: no version on that page has Iolaus hold the necks or drain the swamp, Hades ask for another guard, or any trick on Atlas but the pad (or the cloak). Some have the lion shot in the mouth: not offered.
+
+## Check of the revision
+One clause that points to each key without saying it; and what a wrong choice comes from.
+- Hera: "the wife of Zeus", "his mother was a human woman". / A throne lost, a rival's strength, a boast: what gods in other tales hate people for.
+- The snakes: "the strongest man". / Two other wonders of a baby, and the thing that his parents feared.
+- The deed: "saw whom he had killed", "he had to make up for it". / The brother and the parents of the last question; a dead prince would explain why he serves that king.
+- The lion: "no weapon could cut it", "it ran into its cave". / Three uses of a cave.
+- The skin: "no knife would go in". / His strength, fire, a god's gift.
+- Atlas: "pretended to agree". / Three other lies or tricks, each made from the sky, the king or the apples.
+- Cerberus: "the strongest man". / Orpheus's rule, Persephone's food, and an empty gate.
+- Hera at the end: "would have to see him there every day". / A kinder welcome, a harder one, and leaving.
+Read together: only the question on the madness speaks of his children, and the question on the skin does not say how the lion died.
