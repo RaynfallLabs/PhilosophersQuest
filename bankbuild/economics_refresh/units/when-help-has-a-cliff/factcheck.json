@@ -1,0 +1,422 @@
+{
+ "unit": "when-help-has-a-cliff",
+ "questions": {
+  "c2bf248009": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the whole allowance for each week over the line",
+     "result": "ok",
+     "source": "https://www.gov.uk/government/publications/review-of-carers-allowance-overpayments/independent-review-of-carers-allowance-overpayments",
+     "note": "The review: a claimant gets 'either the whole allowance or none of it', and one who earns a penny over has to pay back 'not one penny but the whole weekly CA'."
+    },
+    {
+     "claim": "The case: 15 hours at the lowest legal pay, no change in her work, 15p a week over, over £2,000 asked for, less than £5 over in all",
+     "result": "ok",
+     "source": "https://www.gov.uk/government/publications/review-of-carers-allowance-overpayments/independent-review-of-carers-allowance-overpayments",
+     "note": "Paragraph 5.2.2, all as told. The review calls the carer she."
+    },
+    {
+     "claim": "The year 2019, about £66 a week, the line at £123",
+     "result": "ok",
+     "source": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2019-to-2020/proposed-benefit-and-pension-rates-2019-to-2020",
+     "note": "£66.15 and £123 from April 2019 (from £64.60 and £120). The review gives no year; it gives a pay rise of 4.9 percent and a rise in the line of 2.5 percent, which fit April 2019 (£7.83 to £8.21; £120 to £123). Worked: 15 x 8.21 = 123.15; 31 weeks x £66.15 = £2,050.65; 31 x 15p = £4.65."
+    },
+    {
+     "claim": "35 hours a week of care",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Carer's_Allowance",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the few pounds; one week as a fine; nothing",
+     "result": "ok",
+     "source": "https://www.gov.uk/government/publications/review-of-carers-allowance-overpayments/independent-review-of-carers-allowance-overpayments",
+     "note": "She was told to pay more than £2,000, so none of the three fits. No exception is made for a rise in the legal pay."
+    }
+   ]
+  },
+  "8e9c55e539": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Moore begged her boss not to give her 50 cents an hour more, so as not to lose day care",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg78761/html/CHRG-112hhrg78761.htm",
+     "note": "Her own words: 'begged my supervisor not to give me a 50 cents an hour raise lest I lose Title 20 day care'."
+    },
+    {
+     "claim": "$17,000 a year, three children, the provider told her to wait for January",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg78761/html/CHRG-112hhrg78761.htm",
+     "note": "She says that the provider told her to take the 50 cents once 'January came around and the automatic increases in Title 20 occurred'."
+    },
+    {
+     "claim": "Key: by waiting she gains both",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg78761/html/CHRG-112hhrg78761.htm",
+     "note": "It is what the provider told her. The transcript does not say that she took it later, and the question does not claim it."
+    },
+    {
+     "claim": "Long before she was elected to Congress",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gwen_Moore",
+     "note": "Elected to the State Assembly in 1988 and to Congress in 2004."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg78761/html/CHRG-112hhrg78761.htm",
+     "note": "Never the raise, or the raise without the day care, both go against the plan she was told of; nothing gives a larger raise."
+    },
+    {
+     "claim": "Context: about a third of parents in a Colorado study",
+     "result": "ok",
+     "source": "https://www.researchgate.net/publication/272123397_Financially_Vulnerable_Families_and_the_Child_Care_Cliff_Effect",
+     "note": "Read in search extracts of papers that cite it: 332 families in four counties who had the help; 33 percent had turned down a raise, a new job or more hours, not married, or not turned in the renewal papers."
+    }
+   ]
+  },
+  "0b3c98f53a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Birken ran Florida's day care help and took the call",
+     "result": "ok",
+     "source": "https://fedcommunities.org/stories/benefits-cliffs-hand-up-not-handout/",
+     "note": "'the administrator of subsidized child care benefits for the State of Florida'. Florida Trend tells it too."
+    },
+    {
+     "claim": "Two small children, ten cents an hour, about $200 a year, help worth about $9,000",
+     "result": "ok",
+     "source": "https://www.floridatrend.com/article/31658/cliff-notes",
+     "note": "Both articles agree. Worked: 10 cents x 2,080 hours = $208."
+    },
+    {
+     "claim": "The help ended all at once at the line",
+     "result": "ok",
+     "source": "https://www.floridatrend.com/article/31658/cliff-notes",
+     "note": "The raise would put her over the threshold 'at which she would completely lose the childcare subsidies'."
+    },
+    {
+     "claim": "Key: her pay stops just under the line",
+     "result": "ok",
+     "source": "https://fedcommunities.org/stories/benefits-cliffs-hand-up-not-handout/",
+     "note": "Follows from the stem: each raise is small, and any small raise that crosses the line costs about $9,000, so she refuses each one. It is put as a Suppose, and no source says what the real mother did."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://fedcommunities.org/stories/benefits-cliffs-hand-up-not-handout/",
+     "note": "Creeping past, passing at once or sinking would each break the rule she follows in the stem."
+    }
+   ]
+  },
+  "4586ae014b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Rent up by about 30 cents",
+     "result": "ok",
+     "source": "https://www.hud.gov/sites/documents/doc_35705.pdf",
+     "note": "30 percent of the family's monthly adjusted income (HUD fact sheets, search extract); Liebman tells the same rule."
+    },
+    {
+     "claim": "Food help down by 24 cents",
+     "result": "ok",
+     "source": "https://www.cbo.gov/sites/default/files/112th-congress-2011-2012/reports/43722-supplementalmaterial-marginaltaxrates.pdf",
+     "note": "30 percent of the 80 cents that are counted (search extract)."
+    },
+    {
+     "claim": "Tax credit down by 21 cents",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/files/2023-11-14_R43805_5d8c9a3dd1de08f0afca710c06b20f27de2ea19d.html",
+     "note": "21.06 percent for two children, from $21,560 in 2023 for a parent who is not married."
+    },
+    {
+     "claim": "Payroll tax of 8 cents",
+     "result": "ok",
+     "source": "https://www.niskanencenter.org/work-disincentives-hit-the-near-poor-hardest-why-and-what-to-do-about-it/",
+     "note": "7.65 percent (search extract), rounded up to 8."
+    },
+    {
+     "claim": "Key and sum: 83 cents gone, $17 kept, $20 for the ride",
+     "result": "ok",
+     "source": "https://www.niskanencenter.org/work-disincentives-hit-the-near-poor-hardest-why-and-what-to-do-about-it/",
+     "note": "Sum of the four rates above, worked in Python: $17.00 - $20 = -$3.00 on the rounded figures, $17.29 - $20 = -$2.71 on the exact ones."
+    },
+    {
+     "claim": "Stem: 'none of them ends all at once'",
+     "result": "uncertain",
+     "source": "https://cosm.aei.org/solving-benefit-cliffs-in-snap/",
+     "note": "Not true of food help everywhere. SNAP has a limit on income before deductions (130 percent of the poverty line, or up to 200 percent where the state has raised it), and a family that passes it loses all that is left at once: for a family of three in 2022, about $3,200 a year at $29,940. It can hold for Paula, who is made up, and the key does not turn on it. Fix: 'and at her pay none of them would end all at once'. The third choice may stay as it is."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/files/2023-11-14_R43805_5d8c9a3dd1de08f0afca710c06b20f27de2ea19d.html",
+     "note": "By the sum she is $3 behind, so more, a little more and just as much are all wrong."
+    },
+    {
+     "claim": "Context: Liebman's caller, $25,000 to $35,000",
+     "result": "ok",
+     "source": "https://politicalcalculations.blogspot.com/2008/04/breaking-welfare-trap.html",
+     "note": "She lived in a suburb and worked in Boston, had a child, 'really did come out behind by several hundred dollars a month', and asked if she should go back."
+    }
+   ]
+  },
+  "fd4c867419": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Old rule: past about $1,050 a month, about a fifth less to live on",
+     "result": "ok",
+     "source": "https://microeconomicinsights.org/financial-incentives-disability-rates/",
+     "note": "'recipients lose about 20 percent of disposable income'."
+    },
+    {
+     "claim": "2005, for those who already had a pension; about 60 cents for each dollar over the line",
+     "result": "ok",
+     "source": "https://microeconomicinsights.org/financial-incentives-disability-rates/",
+     "note": "From January 2005, for those awarded a pension before January 1, 2004."
+    },
+    {
+     "claim": "Two economists; less paid in pensions than under the old rule",
+     "result": "ok",
+     "source": "https://microeconomicinsights.org/financial-incentives-disability-rates/",
+     "note": "Kostol and Mogstad: costs fell through 'a significant decrease in benefits and a small increase in the taxes paid'. The effect was among those aged 18 to 49; at 50 to 61 there was none, which leaves the total lower still."
+    },
+    {
+     "claim": "Key: more worked past the line, each giving up some pension",
+     "result": "ok",
+     "source": "https://microeconomicinsights.org/financial-incentives-disability-rates/",
+     "note": "Up to 8.5 points more of those aged 18 to 49 worked within three years."
+    },
+    {
+     "claim": "Wrong choice: tax covered the cost",
+     "result": "ok",
+     "source": "https://microeconomicinsights.org/financial-incentives-disability-rates/",
+     "note": "Tax did bring in a little, but the stem asks about what was paid out 'in pensions', which tax cannot lower. Keep those two words."
+    },
+    {
+     "claim": "Wrong choices: fewer worked past the line; fewer asked for a pension",
+     "result": "ok",
+     "source": "https://microeconomicinsights.org/financial-incentives-disability-rates/",
+     "note": "More worked; and the rule was only for people who had the pension already."
+    },
+    {
+     "claim": "Context: a like slope in the United States cost more than it gained",
+     "result": "ok",
+     "source": "https://ssa.gov/disabilityresearch/offsetnational.htm",
+     "note": "BOND, $1 off for each $2 (search extract): total cost above total benefit, no clear rise in average earnings."
+    }
+   ]
+  },
+  "5a79d6b99d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Names, savings, the $1,000 limit for the whole family",
+     "result": "ok",
+     "source": "https://hallapproved.com/ct/cases/supreme/1992/7894886",
+     "note": "Sandra $4,964.11, Angel $989.51; the law 'limits the resources for an entire family to $1000'. Cecilia Mercado is in the caption at Leagle (1992291222conn691287)."
+    },
+    {
+     "claim": "What Congress wanted: the aid for those who needed it most",
+     "result": "ok",
+     "source": "https://hallapproved.com/ct/cases/supreme/1992/7894886",
+     "note": "'to assure that aid would be restricted to those most in need'."
+    },
+    {
+     "claim": "1990, 13 months, more than $9,000",
+     "result": "ok",
+     "source": "https://hallapproved.com/ct/cases/supreme/1992/7894886",
+     "note": "Told on August 15, 1990; August 1, 1988 to August 31, 1989; $9,342.75."
+    },
+    {
+     "claim": "Key: spend all of it in the month that it came",
+     "result": "ok",
+     "source": "https://hallapproved.com/ct/cases/supreme/1992/7894886",
+     "note": "The pay was 'disregarded by the state in the month in which they were received', and only what was kept past it counted."
+    },
+    {
+     "claim": "Wrong choices: tell the state; the mother's name; several banks",
+     "result": "ok",
+     "source": "https://hallapproved.com/ct/cases/supreme/1992/7894886",
+     "note": "The combined savings of the family count, whoever holds them and wherever they lie. Telling would have ended the aid sooner, not saved it."
+    },
+    {
+     "claim": "Context: 1992, for the state, perhaps unwise",
+     "result": "ok",
+     "source": "https://hallapproved.com/ct/cases/supreme/1992/7894886",
+     "note": "May 12, 1992: 'may be an unwise perpetuation of a disincentive to save for one's education or other worthy goals'."
+    },
+    {
+     "claim": "Context: she used up her savings and began college part-time",
+     "result": "ok",
+     "source": "https://www.tampabay.com/archive/1992/05/16/welfare-family-must-pay-because-daughter-saved-for-college/",
+     "note": "Search extract of the Tampa Bay Times, May 16, 1992 (the page itself shows only the headline now): forced to use up the savings to keep the family on aid; part-time at South Central Community College, on a scholarship."
+    }
+   ]
+  },
+  "bebc1044f2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: $2,000 paid for less than half as much in 2023 as in 1989",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": "124.0 and 304.7. Worked: prices 2.46 times as high; $2,000 of 2023 buys what $814 bought in 1989; $2,000 of 1989 is $4,915 in 2023."
+    },
+    {
+     "claim": "'Congress set the line at $2,000 in 1989'",
+     "result": "error",
+     "source": "https://www.ssa.gov/policy/docs/statcomps/supplement/2019/ssi.html",
+     "note": "Congress set it in 1984. Public Law 98-369 of that year raised the limit from $1,500 by $100 a year from 1985, and it reached $2,000 in 1989 (search extracts of the SSA supplement, the Social Security Bulletin and CBPP). Fix: 'By a law that Congress passed in 1984, the line reached $2,000 in 1989, and in 2023 it was still $2,000.' Shorter: 'The line has stood at $2,000 since 1989, and in 2023 it was still there.'"
+    },
+    {
+     "claim": "'The check goes up each January to keep pace with prices'",
+     "result": "error",
+     "source": "https://www.everycrsreport.com/files/2026-05-27_94-803_762bfeccaf329e58861fb430cc0290720125f04e.html",
+     "note": "Not each January: in 2010, 2011 and 2016 there was no rise, since prices had not gone up, and SSI is held constant in such years. Small, and the key stands. Fix: 'When prices rise, the check goes up the next January, but the line does not.'"
+    },
+    {
+     "claim": "No check in a month when he has more than $2,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Supplemental_Security_Income",
+     "note": "The count is taken as the month begins; savings are what the stem speaks of, and a home and one car are left out of the count. $2,000 is the limit for one person ($3,000 for a couple), so it does no harm to say that Walter lives alone."
+    },
+    {
+     "claim": "Context: 'No lawmaker voted to make the rule harder'",
+     "result": "uncertain",
+     "source": "https://www.ssa.gov/ssi/spotlights/spot-transfer-resources.htm",
+     "note": "True of the $2,000. But in 1999 Congress did tighten the savings rule: one who gives savings away to get under the line can lose the check for up to 36 months (Public Law 106-169). Fix: 'No lawmaker voted to lower the line, but rising prices did it year by year.'"
+    },
+    {
+     "claim": "Wrong choices: looser; just as strict; the check paid for less than half",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-",
+     "note": "Money bought less, not more; the same number was worth less; the check was raised with prices."
+    }
+   ]
+  },
+  "3e9f73bc37": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "1972: a couple gets one and a half checks, three quarters each",
+     "result": "ok",
+     "source": "https://www.ssa.gov/policy/docs/issuepapers/ip2003-01.html",
+     "note": "Search extract; the first rates were $130 and $195 (Grokipedia), and Python gives 1.5."
+    },
+    {
+     "claim": "The reason: two who live together live more cheaply",
+     "result": "ok",
+     "source": "https://www.ssa.gov/policy/docs/issuepapers/ip2003-01.html",
+     "note": "Search extract: the House committee's report of 1971, carried into the law of 1972."
+    },
+    {
+     "claim": "Two sisters who share a home each get a whole check",
+     "result": "ok",
+     "source": "https://www.ssa.gov/policy/docs/policybriefs/pb2004-03.html",
+     "note": "Search extracts of this brief and of the Social Security Bulletin (v65n2, v73n3): each person in a home with several people on SSI who are not a couple is guaranteed the full rate, and siblings are one example of such a home. No page says 'sisters' in so many words. Each pays half, so she is not living at the other's cost."
+    },
+    {
+     "claim": "Key: for being married",
+     "result": "ok",
+     "source": "https://www.ssa.gov/policy/docs/issuepapers/ip2003-01.html",
+     "note": "Nothing else in the home changed."
+    },
+    {
+     "claim": "Wrong choices: sharing; help with rent; two checks",
+     "result": "ok",
+     "source": "https://www.ssa.gov/policy/docs/issuepapers/ip2003-01.html",
+     "note": "All three were so with her sister too, and she then had a whole check."
+    },
+    {
+     "claim": "Context: 'the smaller check goes only to married couples'",
+     "result": "error",
+     "source": "https://www.npr.org/2024/06/18/g-s1-4991/social-security-ssi-marriage-penalty",
+     "note": "'Only' is false. A man and a woman who live together and present themselves as husband and wife ('holding out') are counted as a married couple with no wedding, and get the smaller check too (SSA Handbook 2122 and issue paper 2003-01, search extracts). Fix: 'but the smaller check goes to couples, and not to sisters or friends who share a home.' The stem and the key stand."
+    },
+    {
+     "claim": "Context: some couples say they have not married because of the rules",
+     "result": "ok",
+     "source": "https://www.kpbs.org/news/national/2024/06/20/couples-say-they-cant-get-married-because-of-this-government-programs-outdated-rules",
+     "note": "NPR, June 2024; one of them is Gabriella Garbero, a lawyer in St. Louis."
+    }
+   ]
+  },
+  "6c78b4741b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: with the slope 'each place would cost the county more on average'",
+     "result": "error",
+     "source": "https://www.atlantafed.org/research-and-data/publications/partners-update/2021/06/21/what-can-be-done-about-the-childcare-benefits-cliff",
+     "note": "This cannot be. Now every family with a place pays nothing, so each place costs the county the whole price. With the slope some families pay a part, so a place costs the county LESS on average. Worked, with $1,000,000 and places at $10,000: today 100 places at $10,000 each; if 20 families over the line stay and pay a fifth, 104 places at $9,615 each, with 84 of them left for families under the line, not 100. The Atlanta Fed's 7.2 to 7.8 percent is the cost of the whole program, not of a place. What the slope costs is the places that families over the line no longer give up. Fix: 'The county's clerk finds that more parents would take their raises, but that keeping the families who pass the line would cost the county more than their payments would bring in.'"
+    },
+    {
+     "claim": "Key: families with no place yet, since fewer could be taken in",
+     "result": "error",
+     "source": "https://www.atlantafed.org/research-and-data/publications/partners-update/2021/06/21/what-can-be-done-about-the-childcare-benefits-cliff",
+     "note": "Right in the mended stem, but not in this one: with each place cheaper on average, the same money pays for more places in all, and it is the places for NEW families that grow fewer. Without the clerk's finding it could go either way, since parents who now refuse raises and hold a free place would begin to pay. Fix: 'Families that have no place yet, since fewer new ones could be taken in'."
+    },
+    {
+     "claim": "Wrong choices: just over the line; under the line; near the line",
+     "result": "ok",
+     "source": "https://www.atlantafed.org/research-and-data/publications/partners-update/2021/06/21/what-can-be-done-about-the-childcare-benefits-cliff",
+     "note": "Those over the line lose the place today; those under it still pay nothing; those near it would keep more of a raise than now."
+    },
+    {
+     "claim": "Context: Florida, 2021, about 7 or 8 percent more",
+     "result": "ok",
+     "source": "https://www.atlantafed.org/research-and-data/publications/partners-update/2021/06/21/what-can-be-done-about-the-childcare-benefits-cliff",
+     "note": "$37.0 to $40.4 million, or 7.2 to 7.8 percent, for a plan of rising payments. Say that the whole program would cost that much more."
+    },
+    {
+     "claim": "Context: lines are drawn to save the money for those who need it most",
+     "result": "ok",
+     "source": "https://fedcommunities.org/stories/benefits-cliffs-hand-up-not-handout/",
+     "note": "Aid is tied to income because a family that earns more needs less of it."
+    }
+   ]
+  },
+  "fe08c8c86f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Flores of Denver, homeless with her children, help with food and a doctor",
+     "result": "ok",
+     "source": "https://fedcommunities.org/stories/benefits-cliffs-hand-up-not-handout/",
+     "note": "SNAP and Medicaid."
+    },
+    {
+     "claim": "A two-year trial at ActivateWork; $20 an hour, paid as $15 and $5 put by in her name",
+     "result": "ok",
+     "source": "https://fedcommunities.org/stories/benefits-cliffs-hand-up-not-handout/",
+     "note": "'a deferred savings account in her name', which she got when the two years were done. The $5 is the gap between the two rates in the article."
+    },
+    {
+     "claim": "Key: keep the help for a time, and have savings at the end",
+     "result": "ok",
+     "source": "https://fedcommunities.org/stories/benefits-cliffs-hand-up-not-handout/",
+     "note": "Her pay was held where it 'would not trigger the loss of her benefits right away'. The article does not say how long the help lasted, so 'for a time' is right, and no line should say that she had it for the whole two years (the context does not)."
+    },
+    {
+     "claim": "Wrong choices: more in all than $20; help for good; do without at once",
+     "result": "ok",
+     "source": "https://fedcommunities.org/stories/benefits-cliffs-hand-up-not-handout/",
+     "note": "$15 and $5 make $20; the rule on pay did not change; going without at once is what the plain $20 would have meant."
+    },
+    {
+     "claim": "Context: a better job in the group, a home bought in 2022, helps others",
+     "result": "ok",
+     "source": "https://fedcommunities.org/stories/benefits-cliffs-hand-up-not-handout/",
+     "note": "She 'quickly rose up the ranks' and is a recruiter there. The article, of December 2, 2022, says 'this year'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Checked on the web 2026-12-30. ssa.gov, cbpp.org, researchgate.net and justia.com refused WebFetch (403), so facts from them rest on search extracts, and each such check says so or names a second source that was opened. The gravest finding is question 9: its made-up county breaks its own arithmetic. For the facts sheet: F22 should say that the law that brought the $2,000 is of 1984 (Public Law 98-369)."
+}
