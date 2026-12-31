@@ -1,0 +1,30 @@
+{
+ "unit": "bohm-bawerk-time-and-capital",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "ea37ce0c8d",
+   "rule": 1,
+   "severity": "low",
+   "what": "By Böhm-Bawerk's reasoning, which gift should he take?",
+   "fix": "Which gift should he take?",
+   "why": "Stem. The answer holds for anyone in the clerk's place, and the card tells it as fact."
+  },
+  {
+   "where": "1fd9b647a8",
+   "rule": 1,
+   "severity": "low",
+   "what": "By what Böhm-Bawerk taught, what is wrong with that?",
+   "fix": "What is wrong with that?",
+   "why": "Stem. The canal's slow money is worth less as a plain fact, and the card tells it so."
+  },
+  {
+   "where": "89583e97ef",
+   "rule": 7,
+   "severity": "low",
+   "what": "Two farmers each own a small wood,",
+   "fix": "Two farmers each own a small woodlot,",
+   "why": "Stem. 'A wood' for a stand of trees is British."
+  }
+ ]
+}

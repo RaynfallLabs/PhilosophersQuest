@@ -134,7 +134,7 @@
    "topic": "saving-up",
    "strand": "ownmoney",
    "side": "used",
-   "question": "Mr. Tate needs his truck for work, and in May it broke down. The garage asked $400 to mend it. He had often meant to put a little money away for trouble, but he had never begun. So he borrowed $400 and paid the garage that day. Over the next year he paid back the $400, and $60 more for the use of it. Suppose that he had put $400 away for trouble before May. What would that have spared him?",
+   "question": "Mr. Tate needs his truck for work, and in May it broke down. The garage asked $400 to fix it. He had often meant to put a little money away for trouble, but he had never begun. So he borrowed $400 and paid the garage that day. Over the next year he paid back the $400, and $60 more for the use of it. Suppose that he had put $400 away for trouble before May. What would that have spared him?",
    "answer": "The $60 that the loan cost him",
    "choices": [
     "The $60 that the loan cost him",
@@ -237,10 +237,6 @@
    "old_hash": "746fd23f04",
    "why": "Judge (medium): it was a sum, and the tool rule says no sums. The forty and the twenty-five are now given, and the question asks what the written plan did for her, with 'nothing would be different' as the first guess."
   },
-  "8444895564": {
-   "old_hash": "4e81058708",
-   "why": "Judge (high) and the scene reader (thin): the stem hid the loan and even hinted that he had the cash. It now tells of the loan, and asks what money put away for trouble would have spared him, which is the core item."
-  },
   "1d07badc83": {
    "old_hash": "3db4c863e2",
    "why": "Scene reader (gap) and judge (high): nothing said what went wrong with one envelope, so the answer left the real 'why' open. The stem now tells what happened to an opened envelope, as the paper found, and the key gives the reason that a second seal helped. The prize and the interest, both dead, give way to live rivals."
@@ -252,6 +248,10 @@
   "89853ad853": {
    "old_hash": "ea214c07ba",
    "why": "Judge (low): a bond of 2020 turns nineteen in 2039, and the stem told it as if it had come; 'would have earned' had no end. The stem now supposes it, and the key says 'by then'."
+  },
+  "5f8b9021b3": {
+   "old_hash": "4e81058708",
+   "why": "Judge (high) and the scene reader (thin): the stem hid the loan and even hinted that he had the cash. It now tells of the loan, and asks what money put away for trouble would have spared him, which is the core item."
   }
  },
  "added": {},

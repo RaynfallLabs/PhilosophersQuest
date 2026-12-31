@@ -1,0 +1,118 @@
+{
+ "unit": "rothbard-hazlitt-and-kirzner",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "cb8730adff",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Hazlitt held that money sinks mostly because its own government prints too much.",
+   "fix": "Money sinks mostly because its own government prints too much, Hazlitt pointed out.",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact (framing 4)."
+  },
+  {
+   "where": "cb8730adff",
+   "rule": 1,
+   "severity": "medium",
+   "what": "If Hazlitt was right, what becomes of the price?",
+   "fix": "What becomes of the price?",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact (framing 4). The context and the card tell this one as fact."
+  },
+  {
+   "where": "cb8730adff",
+   "rule": 7,
+   "severity": "medium",
+   "what": "there is more of the money about than ever, so it is worth less",
+   "fix": "there is more of the money around than ever, so it is worth less",
+   "why": "Context. 'About' for 'around' is British."
+  },
+  {
+   "where": "2602cfe39b",
+   "rule": 1,
+   "severity": "medium",
+   "what": "But Israel Kirzner, an economist who taught in New York, held that people who may keep nothing of what they notice will notice less. If he is right, the country has been losing something ever since the law began.",
+   "fix": "But people who may keep nothing of what they notice will notice less, as Israel Kirzner, an economist who taught in New York, pointed out. So the country has been losing something ever since the law began.",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact, and the card and the context do so here."
+  },
+  {
+   "where": "9cbabf5302",
+   "rule": 1,
+   "severity": "medium",
+   "what": "If he was right, what should have happened by then to the hours of work done in the factories and on the farms?",
+   "fix": "What happened to the hours of work done in the factories and on the farms in those two years?",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact, and the record bears this one out."
+  },
+  {
+   "where": "9cbabf5302",
+   "rule": 1,
+   "severity": "low",
+   "what": "That is what happened: by September 1931 the hours worked in factories",
+   "fix": "By September 1931 the hours worked in factories",
+   "why": "Context. It follows the change to the stem; drop it if the stem stays."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "medium",
+   "what": "The promise, Rothbard wrote, deepened the slump and dragged it out.",
+   "fix": "The promise, Rothbard showed, deepened the slump and dragged it out.",
+   "why": "Card. The same effect left as one man's word."
+  },
+  {
+   "where": "8421fa5636",
+   "rule": 7,
+   "severity": "medium",
+   "what": "a man must choose, put something by to live on, and make his tools",
+   "fix": "a man must choose, save something to live on, and make his tools",
+   "why": "Context. 'Put something by' for 'save' is British."
+  },
+  {
+   "where": "8421fa5636",
+   "rule": 3,
+   "severity": "low",
+   "what": "Human Action, a great book by Ludwig von Mises,",
+   "fix": "Human Action, a big book by Ludwig von Mises,",
+   "why": "Stem. The bank's own praise, as in the unit on Mises."
+  },
+  {
+   "where": "a36627fec6",
+   "rule": 7,
+   "severity": "low",
+   "what": "strangers will not send bread for notes that it prints for itself.",
+   "fix": "strangers will not send bread for paper money that it prints for itself.",
+   "why": "Context. An American does not call his bills notes, and nothing here has taught the word."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "there is more of the money about than ever, so its price falls",
+   "fix": "there is more of the money around than ever, so its price falls",
+   "why": "Card. 'About' for 'around' is British."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "on one side of a river and dear on the other,",
+   "fix": "on one side of a river and costly on the other,",
+   "why": "Card. American teenagers do not say 'dear' for 'costly'."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "and sell on the dear side,",
+   "fix": "and sell on the costly side,",
+   "why": "Card. American teenagers do not say 'dear' for 'costly'."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "and the buyers on the dear side pay less.",
+   "fix": "and the buyers on the costly side pay less.",
+   "why": "Card. American teenagers do not say 'dear' for 'costly'."
+  }
+ ]
+}

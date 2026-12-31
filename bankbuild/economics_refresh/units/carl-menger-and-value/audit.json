@@ -1,0 +1,38 @@
+{
+ "unit": "carl-menger-and-value",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "49a225d631",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Is the boy right, by Menger's account?",
+   "fix": "Is the boy right?",
+   "why": "Stem. That value is in the mind of the one who wants the thing is the bank's own ground (framing 1), and the stem has just said so as fact. The effect is told as one man's opinion. The bank states cause and effect as fact."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "his wine is dear because his land was dear has it backward",
+   "fix": "his wine is costly because his land was costly has it backward",
+   "why": "Card. American teenagers do not say 'dear' for 'costly'."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "in the years when coal is dearest,",
+   "fix": "in the years when coal is costliest,",
+   "why": "Card. American teenagers do not say 'dear' for 'costly'."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Suppose that coal grows dear and every family",
+   "fix": "Suppose that coal grows costly and every family",
+   "why": "Card. American teenagers do not say 'dear' for 'costly'."
+  }
+ ]
+}

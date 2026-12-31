@@ -130,25 +130,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "df24a3265f": {
-  "retell": "Elmford's five elected people vote three to two to buy a fire truck and raise the tax on all houses and land. Mr. Boyd voted for none of them, thinks that it is a waste, and owns only a bare field. Must he pay his $60?",
-  "guessed": [
-   "That three out of five is enough to decide; it seems so"
-  ],
-  "could_be": [
-   "Yes: the people whom the voters chose set it for all land, and his field is land in town",
-   "Yes, though he may vote against them next time"
-  ],
-  "fits": {
-   "No, since he voted for none of the five": "no, because a vote for the losing side does not free anyone from the rule",
-   "Yes, if the truck ever comes to his field": "no, because the tax is on all land, whether the truck comes or not",
-   "Yes, since the voters chose the five to decide": "could be: the five set the taxes, and the voters chose them",
-   "No, since a fire truck is of no use to him": "no, because the tax is on all houses and land, useful or not"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "e38900af3b": {
   "retell": "Colorado Springs asked for a higher property tax, most voters said no, and the city turned off street lamps and cut water to the park grass. A visitor says that the families got nothing in return. What did he miss?",
   "guessed": [
@@ -168,29 +149,6 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
- },
- "849f17ca4d": {
-  "retell": "New York City charged ten cents for a car on the Brooklyn Bridge, then stopped in 1911. The city lost that money but still had to look after the bridge. A man who pays city taxes never uses the bridge. What did ending the tolls do to him?",
-  "guessed": [
-   "That the money for the bridge would now come from the city taxes; the stem hints at it but does not say where else the city's money came from",
-   "Whether his taxes went up, or the city just did less of something else"
-  ],
-  "could_be": [
-   "His taxes now help to pay for a bridge that he never uses",
-   "His taxes might go up",
-   "The city had less to spend on things that he did use",
-   "Nothing at all, if the city had money to spare"
-  ],
-  "fits": {
-   "It changed nothing for him, since he never crossed": "could be, unless the stem says where the city got the money for the bridge once the tolls stopped; if it only did less of something else, he paid no more",
-   "It changed nothing for him, since taxes are not tolls": "no, because the city still had to find the money somewhere",
-   "It saved him money, since no toll takers had to be paid": "no, because the stem says that the city was left with less money than before",
-   "It cost him money, since taxes had to make up for the tolls": "could be: it is the best of the four, but the stem never says that the missing money had to come out of taxes"
-  },
-  "left_asking": "How did it cost him money? Did his tax bill go up, or did the city just do less of something else? The answer says that taxes made up for the tolls, and the stem never told me so.",
-  "verdict": "thin",
-  "needs": "Say where the city's other money came from, and that it did not simply do without: for example, 'Nearly all the rest of the city's money came from the taxes that people paid all over the city, and it did not cut back on anything else.' Without that, 'It changed nothing for him, since he never crossed' could be true.",
-  "mended": "read before a small mend by the re-checker"
  },
  "6d966ef4af": {
   "retell": "A boy from Oregon has one dollar in Indiana. The bar's tag says $1.00 but he is asked for $1.07, because every shop there must add 7 cents to the dollar and may not keep it. He cannot pay and puts it back. What is the 7 cents?",
@@ -212,5 +170,48 @@
   "verdict": "clear",
   "needs": "",
   "mended": "read before a small fix of the audit"
+ },
+ "4ac9f4beca": {
+  "retell": "New York City charged ten cents for a car on the Brooklyn Bridge, then stopped in 1911. The city lost that money but still had to look after the bridge. A man who pays city taxes never uses the bridge. What did ending the tolls do to him?",
+  "guessed": [
+   "That the money for the bridge would now come from the city taxes; the stem hints at it but does not say where else the city's money came from",
+   "Whether his taxes went up, or the city just did less of something else"
+  ],
+  "could_be": [
+   "His taxes now help to pay for a bridge that he never uses",
+   "His taxes might go up",
+   "The city had less to spend on things that he did use",
+   "Nothing at all, if the city had money to spare"
+  ],
+  "fits": {
+   "It changed nothing for him, since he never crossed": "could be, unless the stem says where the city got the money for the bridge once the tolls stopped; if it only did less of something else, he paid no more",
+   "It changed nothing for him, since taxes are not tolls": "no, because the city still had to find the money somewhere",
+   "It saved him money, since no toll takers had to be paid": "no, because the stem says that the city was left with less money than before",
+   "It cost him money, since taxes had to make up for the tolls": "could be: it is the best of the four, but the stem never says that the missing money had to come out of taxes"
+  },
+  "left_asking": "How did it cost him money? Did his tax bill go up, or did the city just do less of something else? The answer says that taxes made up for the tolls, and the stem never told me so.",
+  "verdict": "thin",
+  "needs": "Say where the city's other money came from, and that it did not simply do without: for example, 'Nearly all the rest of the city's money came from the taxes that people paid all over the city, and it did not cut back on anything else.' Without that, 'It changed nothing for him, since he never crossed' could be true.",
+  "mended": "read before a small fix of wording"
+ },
+ "c23fdd19bc": {
+  "retell": "Elmford's five elected people vote three to two to buy a fire truck and raise the tax on all houses and land. Mr. Boyd voted for none of them, thinks that it is a waste, and owns only a bare field. Must he pay his $60?",
+  "guessed": [
+   "That three out of five is enough to decide; it seems so"
+  ],
+  "could_be": [
+   "Yes: the people whom the voters chose set it for all land, and his field is land in town",
+   "Yes, though he may vote against them next time"
+  ],
+  "fits": {
+   "No, since he voted for none of the five": "no, because a vote for the losing side does not free anyone from the rule",
+   "Yes, if the truck ever comes to his field": "no, because the tax is on all land, whether the truck comes or not",
+   "Yes, since the voters chose the five to decide": "could be: the five set the taxes, and the voters chose them",
+   "No, since a fire truck is of no use to him": "no, because the tax is on all houses and land, useful or not"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }

@@ -1,0 +1,30 @@
+{
+ "unit": "playing-with-fire",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "4267a70a32",
+   "rule": 7,
+   "severity": "medium",
+   "what": "so a fall of 4 cents in the dollar was enough to take it all.",
+   "fix": "so a fall of 4 cents on the dollar was enough to take it all.",
+   "why": "Context. 'In the dollar' is British; an American says 'on the dollar'."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "In 1998 its bets lost about 4 cents in the dollar,",
+   "fix": "In 1998 its bets lost about 4 cents on the dollar,",
+   "why": "Card. The same idiom."
+  },
+  {
+   "where": "c4f39ea40d",
+   "rule": 7,
+   "severity": "low",
+   "what": "which is named a margin call,",
+   "fix": "which is called a margin call,",
+   "why": "Context. The usual word."
+  }
+ ]
+}

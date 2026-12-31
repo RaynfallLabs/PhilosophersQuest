@@ -68,7 +68,7 @@
    "tier": 1,
    "topic": "what-taxes-pay-for",
    "strand": "government",
-   "question": "New York City owned the Brooklyn Bridge, and in 1910 a driver paid the city a toll of ten cents to take a car across. The mayor ended the tolls in 1911, so anyone could cross for nothing. That left the city with less money, and it still had to mend the bridge. Most of the city's money came from taxes. Suppose that a man lived far from the bridge, paid those taxes, had no car and never crossed it. What did the end of the tolls do to him?",
+   "question": "New York City owned the Brooklyn Bridge, and in 1910 a driver paid the city a toll of ten cents to take a car across. The mayor ended the tolls in 1911, so anyone could cross for nothing. That left the city with less money, and it still had to repair the bridge. Most of the city's money came from taxes. Suppose that a man lived far from the bridge, paid those taxes, had no car and never crossed it. What did the end of the tolls do to him?",
    "answer": "It cost him money, since taxes had to make up for the tolls",
    "choices": [
     "It changed nothing for him, since he never crossed",
@@ -174,7 +174,7 @@
    "tier": 1,
    "topic": "what-taxes-pay-for",
    "strand": "government",
-   "question": "The voters of Elmford choose five people to run their town, and those five set its taxes. The old fire truck keeps breaking down. Three of the five vote to buy a new one, and to raise the tax on all houses and land in town to pay for it. Two vote no. Mr. Boyd voted for none of the five, and he had told them that the old truck could be mended. All that he owns in Elmford is a bare field with nothing on it that could burn. His part of the new tax is $60 a year. Does he have to pay it?",
+   "question": "The voters of Elmford choose five people to run their town, and those five set its taxes. The old fire truck keeps breaking down. Three of the five vote to buy a new one, and to raise the tax on all houses and land in town to pay for it. Two vote no. Mr. Boyd voted for none of the five, and he had told them that the old truck could be repaired. All that he owns in Elmford is a bare field with nothing on it that could burn. His part of the new tax is $60 a year. Does he have to pay it?",
    "answer": "Yes, since the voters chose the five to decide",
    "choices": [
     "No, since he voted for none of the five",
@@ -226,21 +226,21 @@
    "old_hash": "41ff8b8f2a",
    "why": "Judge (low): 'It made the tax smaller in the end' was false only because lenders are paid interest, and the stem did not say that they are. It does now."
   },
-  "df24a3265f": {
-   "old_hash": "a2e7fbf26f",
-   "why": "Judge (high): 'every house' and 'each own a house' gave the answer by plain logic, and two people had to be kept apart. Now one man, who voted for none of the five, does not want the truck and has nothing that it could save, asks whether he owes the tax."
-  },
   "e38900af3b": {
    "old_hash": "7ebb7bafcf",
    "why": "Fact-check (error) and judge (high): a separate property tax ended on December 31, 2009, so the tax did not stay as it was and 'a smaller tax than the year before' was true. The stem now says that the higher tax never came. That choice and the one on home power bills, which could not be shown false, are replaced."
   },
-  "849f17ca4d": {
-   "old_hash": "d0774c7f55",
-   "why": "Judge (high) and the scene reader (thin): the stem never said that the city was short by the lost tolls. It says so now, which shuts out 'changed nothing' and 'saved him money', and the key names what took the tolls' place."
-  },
   "6d966ef4af": {
    "old_hash": "de7e08f578",
    "why": "Judge (low): the key was the only choice that named a tax or a government, and the bank had nothing to do with the scene. The bank gives way to a tax of the whole country, which the untaxed bar in Oregon shuts out. The context says so. The stem is unchanged."
+  },
+  "4ac9f4beca": {
+   "old_hash": "d0774c7f55",
+   "why": "Judge (high) and the scene reader (thin): the stem never said that the city was short by the lost tolls. It says so now, which shuts out 'changed nothing' and 'saved him money', and the key names what took the tolls' place."
+  },
+  "c23fdd19bc": {
+   "old_hash": "a2e7fbf26f",
+   "why": "Judge (high): 'every house' and 'each own a house' gave the answer by plain logic, and two people had to be kept apart. Now one man, who voted for none of the five, does not want the truck and has nothing that it could save, asks whether he owes the tax."
   }
  },
  "added": {},

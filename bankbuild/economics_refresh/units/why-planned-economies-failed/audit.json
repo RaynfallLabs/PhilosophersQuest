@@ -1,0 +1,134 @@
+{
+ "unit": "why-planned-economies-failed",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "7ad177c810",
+   "rule": 7,
+   "severity": "medium",
+   "what": "The plan said which works would send it steel,",
+   "fix": "The plan said which plants would send it steel,",
+   "why": "Stem. 'A works' for a factory is British, and one bare 'works' beside a verb stops an American reader."
+  },
+  {
+   "where": "7ad177c810",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Suppose that one works is making as many as it can,",
+   "fix": "Suppose that one plant is making as many as it can,",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "7ad177c810",
+   "rule": 7,
+   "severity": "medium",
+   "what": "An official in Moscow telephones the bearing works and has",
+   "fix": "An official in Moscow telephones the bearing plant and has",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "7ad177c810",
+   "rule": 7,
+   "severity": "medium",
+   "what": "since the bearing works has more to make",
+   "fix": "since the bearing plant has more to make",
+   "why": "Wrong choice. The same word."
+  },
+  {
+   "where": "21ffbf6bcc",
+   "rule": 7,
+   "severity": "medium",
+   "what": "when the average works took 12.4. The state owned every works.",
+   "fix": "when the average plant took 12.4. The state owned every plant.",
+   "why": "Stem. The same word. 'The Kornevskii brick works' may stay: it is a name."
+  },
+  {
+   "where": "21ffbf6bcc",
+   "rule": 7,
+   "severity": "medium",
+   "what": "a little harder than what that works had done the year before.",
+   "fix": "a little harder than what that plant had done the year before.",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "21ffbf6bcc",
+   "rule": 7,
+   "severity": "medium",
+   "what": "getting more out of its ovens than works that had met theirs.",
+   "fix": "getting more out of its ovens than plants that had met theirs.",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "21ffbf6bcc",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Suppose that Anton runs one of those other works.",
+   "fix": "Suppose that Anton runs one of those other plants.",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "e0eb4e6ddc",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Suppose that four more works run short of such cotton,",
+   "fix": "Suppose that four more plants run short of such cotton,",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "c01103248e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "The state owned the works that made it,",
+   "fix": "The state owned the factory that made it,",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "c01103248e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Engineers at the works planned better models",
+   "fix": "Engineers at the factory planned better models",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "c01103248e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "had let the works make a better car",
+   "fix": "had let the factory make a better car",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "c01103248e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "the number of cars that the works sold each year?",
+   "fix": "the number of cars that the factory sold each year?",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "c01103248e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "and the works closed in 1991.",
+   "fix": "and the factory closed in 1991.",
+   "why": "Context. The same word."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "One brick works, far faster than the average,",
+   "fix": "One brick plant, far faster than the average,",
+   "why": "Card. The same word."
+  },
+  {
+   "where": "aea8309057",
+   "rule": 7,
+   "severity": "low",
+   "what": "looked at what factories keep in store.",
+   "fix": "looked at what factories keep in storage.",
+   "why": "Stem. 'In store' for 'in storage' is British."
+  }
+ ]
+}

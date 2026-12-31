@@ -1,0 +1,22 @@
+{
+ "unit": "investing-for-a-lifetime",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "825556b4b6",
+   "rule": 1,
+   "severity": "medium",
+   "what": "As the pandemic shut shops and factories in 2020, the price of the fund",
+   "fix": "As the pandemic spread in 2020 and governments shut shops and factories, the price of the fund",
+   "why": "Stem. It was governments that shut them, as 2913cc2ee9 in the unit on 2020 to 2023 says."
+  },
+  {
+   "where": "825556b4b6",
+   "rule": 7,
+   "severity": "low",
+   "what": "Forecasters had looked for even worse,",
+   "fix": "Forecasters had expected even worse,",
+   "why": "Stem. 'Looked for' reads as 'searched for'."
+  }
+ ]
+}

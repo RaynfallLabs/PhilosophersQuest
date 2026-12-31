@@ -1,0 +1,46 @@
+{
+ "unit": "milton-friedman",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "b62119f3db",
+   "rule": 1,
+   "severity": "medium",
+   "what": "If the Friedmans were right about such programs, what would the head be likely to tell the mayor?",
+   "fix": "What would the head be likely to tell the mayor?",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact: officials follow their own interest (framing 8)."
+  },
+  {
+   "where": "08f6ddad32",
+   "rule": 1,
+   "severity": "medium",
+   "what": "By that view Presley was a very costly driver.",
+   "fix": "So Presley was a very costly driver.",
+   "why": "Stem. That a cost is what is given up is the bank's own ground, not one man's view."
+  },
+  {
+   "where": "3e1fe3170f",
+   "rule": 1,
+   "severity": "low",
+   "what": "By Friedman's account, what would it have had to do?",
+   "fix": "What would it have had to do?",
+   "why": "Stem. The context tells the answer as fact."
+  },
+  {
+   "where": "48fa643975",
+   "rule": 7,
+   "severity": "medium",
+   "what": "could in general get another only by moving house.",
+   "fix": "could in general get another only by moving to a new home.",
+   "why": "Stem. 'Moving house' is British."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "with a card that they use at any grocer's,",
+   "fix": "with a card that they use at any grocery,",
+   "why": "Card. 'At any grocer's' for the store is British."
+  }
+ ]
+}

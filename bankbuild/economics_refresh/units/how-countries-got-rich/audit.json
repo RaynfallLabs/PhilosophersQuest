@@ -1,0 +1,62 @@
+{
+ "unit": "how-countries-got-rich",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 2,
+   "severity": "medium",
+   "what": "In the five years to 2018, with no war and before America barred its oil,",
+   "fix": "From 2013 to 2018, under Nicolás Maduro, without war and before America barred its oil,",
+   "why": "Card. The paragraph is about Chávez, who died in 2013, so a reader lays the fall at his door. The framing note asks that each man be named for what he did, and the contexts of 6f2a963c59 and 8462521303 name Maduro. It also mends the British 'in the five years to 2018'. No longer than before."
+  },
+  {
+   "where": "8462521303",
+   "rule": 7,
+   "severity": "medium",
+   "what": "\"He has made the oil works better than they ever were.\"",
+   "fix": "\"He has made the oil industry better than it ever was.\"",
+   "why": "Stem. 'Made the oil works better' reads first as 'made the oil work better', and the question turns on this claim."
+  },
+  {
+   "where": "8462521303",
+   "rule": 7,
+   "severity": "low",
+   "what": "In 2007 he took control of oil works that foreign companies had built.",
+   "fix": "In 2007 he took control of oil projects that foreign companies had built.",
+   "why": "Stem. The British 'works' again."
+  },
+  {
+   "where": "8462521303",
+   "rule": 7,
+   "severity": "low",
+   "what": "so the money said nothing about how well the works were run.",
+   "fix": "so the money said nothing about how well the industry was run.",
+   "why": "Context. It follows the change to the stem."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "To judge how the oil works were run,",
+   "fix": "To judge how the oil industry was run,",
+   "why": "Card. It follows the change to the stem."
+  },
+  {
+   "where": "6f2a963c59",
+   "rule": 7,
+   "severity": "low",
+   "what": "his government had already taken farms, shops and oil works.",
+   "fix": "his government had already taken farms, shops and oil projects.",
+   "why": "Stem. The British 'works' again."
+  },
+  {
+   "where": "32230cc2e5",
+   "rule": 7,
+   "severity": "medium",
+   "what": "and the works that lived had to find out what buyers wanted.",
+   "fix": "and the factories that lived had to find out what buyers wanted.",
+   "why": "Context. 'The works' for factories is British."
+  }
+ ]
+}

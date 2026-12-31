@@ -1,0 +1,14 @@
+{
+ "unit": "how-bitcoin-works",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "acd043b917",
+   "rule": 7,
+   "severity": "medium",
+   "what": "and he wants to rub out a payment that he made yesterday,",
+   "fix": "and he wants to erase a payment that he made yesterday,",
+   "why": "Stem. 'Rub out' for 'erase' is British; to an American it is what a gangster does."
+  }
+ ]
+}

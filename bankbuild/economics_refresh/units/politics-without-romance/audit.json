@@ -1,0 +1,30 @@
+{
+ "unit": "politics-without-romance",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "c7b38bebb1",
+   "rule": 1,
+   "severity": "medium",
+   "what": "By his reasoning, would the payments have been harder to end, or easier?",
+   "fix": "Would the payments have been harder to end, or easier?",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact (framing 8 names Olson)."
+  },
+  {
+   "where": "a13b50cdf5",
+   "rule": 1,
+   "severity": "medium",
+   "what": "By that view, what should Congress change if it wants less of a rush in every office?",
+   "fix": "What should Congress change if it wants less of a rush in every office?",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact: the context says that the rule had made the rush."
+  },
+  {
+   "where": "f04cf673b3",
+   "rule": 7,
+   "severity": "low",
+   "what": "and Congress might turn down the whole list or let the whole of it stand.",
+   "fix": "and Congress could turn down the whole list or let the whole of it stand.",
+   "why": "Stem. 'Might' for 'was allowed to' is lost on an American teenager."
+  }
+ ]
+}

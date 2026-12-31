@@ -1,0 +1,30 @@
+{
+ "unit": "bees-lighthouses-and-smoke",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "cd2c92b4ec",
+   "rule": 7,
+   "severity": "low",
+   "what": "It came from the town's own sewage works,",
+   "fix": "It came from the town's own sewage plant,",
+   "why": "Stem. The British 'works' again."
+  },
+  {
+   "where": "cd2c92b4ec",
+   "rule": 7,
+   "severity": "low",
+   "what": "had given it the power to run its works.",
+   "fix": "had given it the power to run its plant.",
+   "why": "Stem. The same word."
+  },
+  {
+   "where": "f5bd62feb2",
+   "rule": 7,
+   "severity": "low",
+   "what": "The smoke spoiled paint, wallpaper and washing all over the city.",
+   "fix": "The smoke spoiled paint, wallpaper and laundry all over the city.",
+   "why": "Stem. 'Washing' for 'laundry' is British, and this is St. Louis."
+  }
+ ]
+}

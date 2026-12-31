@@ -1,0 +1,70 @@
+{
+ "unit": "what-keynes-said",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "3f32a3cb99",
+   "rule": 1,
+   "severity": "medium",
+   "what": "By that view, what would happen to leave so few new jobs?",
+   "fix": "What would happen to leave so few new jobs?",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact: the context and the card say plainly that the loan comes out of what firms would have borrowed."
+  },
+  {
+   "where": "fd447c1432",
+   "rule": 2,
+   "severity": "medium",
+   "what": "spoke to his own Labour Party in September 1976.",
+   "fix": "spoke to his own party in September 1976.",
+   "why": "Stem. The unit's framing note says 'No party named', and only one is."
+  },
+  {
+   "where": "card",
+   "rule": 4,
+   "severity": "medium",
+   "what": "A government that makes its own money can never run out of it, says Stephanie Kelton, who made Modern Monetary Theory widely known. But it can run out of what money buys.",
+   "fix": "A government that makes its own money cannot run out, says Stephanie Kelton of Modern Monetary Theory, and only climbing prices limit its spending. It can run out of what money buys.",
+   "why": "Card. It leaves out the limit that Kelton names herself (the stem of f6699dc19a gives it), so the 'But' answers a thing that she does not say. No longer than before."
+  },
+  {
+   "where": "1f955eddea",
+   "rule": 7,
+   "severity": "low",
+   "what": "The restaurants take in less, and a cook loses his place.",
+   "fix": "The restaurants take in less, and a cook loses his job.",
+   "why": "Stem. 'His place' for 'his job' is old and British."
+  },
+  {
+   "where": "1f955eddea",
+   "rule": 7,
+   "severity": "low",
+   "what": "The cook has a hard time until he finds a new place,",
+   "fix": "The cook has a hard time until he finds a new job,",
+   "why": "Context. The same word."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "The cook who lost his place is seen,",
+   "fix": "The cook who lost his job is seen,",
+   "why": "Card. The same word."
+  },
+  {
+   "where": "db32631120",
+   "rule": 7,
+   "severity": "low",
+   "what": "and cover them with town rubbish.",
+   "fix": "and cover them with the town's trash.",
+   "why": "Stem. 'Rubbish' is British, and these words stand outside the quotation marks."
+  },
+  {
+   "where": "4c97c2704c",
+   "rule": 7,
+   "severity": "low",
+   "what": "Its forecasters had looked for 8 million out of work by the spring of 1946.",
+   "fix": "Its forecasters had expected 8 million to be out of work by the spring of 1946.",
+   "why": "Stem. 'Looked for' reads as 'searched for'."
+  }
+ ]
+}

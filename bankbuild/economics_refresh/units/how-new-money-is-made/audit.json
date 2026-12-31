@@ -1,0 +1,54 @@
+{
+ "unit": "how-new-money-is-made",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "ea2862798e",
+   "rule": 1,
+   "severity": "medium",
+   "what": "By Cantillon's account, which of these people is the first to be hurt by the new gold?",
+   "fix": "Which of these people is the first to be hurt by the new gold?",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact (framing 4 names this one)."
+  },
+  {
+   "where": "ea2862798e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Suppose that a count let his land to a cattle farmer",
+   "fix": "Suppose that a count leased his land to a cattle farmer",
+   "why": "Stem. 'Let' for 'rent out' is British, and an American reads 'let his land' and waits for a verb."
+  },
+  {
+   "where": "ea2862798e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "The count, who lets out the land",
+   "fix": "The count, who leases out the land",
+   "why": "Key. The same word."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "is the owner who has let out his land for years at a set rent,",
+   "fix": "is the owner who has leased out his land for years at a set rent,",
+   "why": "Card. The same word."
+  },
+  {
+   "where": "2a511b12fb",
+   "rule": 1,
+   "severity": "low",
+   "what": "What would the friend expect the new dollars to do to the day when Kate can buy?",
+   "fix": "What will the new dollars do to the day when Kate can buy?",
+   "why": "Stem. The effect is a friend's guess here, and a fact in the context and the card."
+  },
+  {
+   "where": "2a511b12fb",
+   "rule": 7,
+   "severity": "medium",
+   "what": "In the year to September 2013 house prices",
+   "fix": "In the year that ended in September 2013 house prices",
+   "why": "Context. 'In the year to June' is a British newspaper idiom; an American says 'in the year that ended in June'."
+  }
+ ]
+}

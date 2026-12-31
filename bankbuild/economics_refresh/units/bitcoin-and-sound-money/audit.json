@@ -1,0 +1,38 @@
+{
+ "unit": "bitcoin-and-sound-money",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "54546716c8",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Each peso that people have put by then buys less,",
+   "fix": "Each peso that people have saved then buys less,",
+   "why": "Stem. 'Put by' for 'saved' is British, and 'put by then' misleads."
+  },
+  {
+   "where": "b9c7d113ea",
+   "rule": 7,
+   "severity": "medium",
+   "what": "the bitcoins that its makers had put by were far too few",
+   "fix": "the bitcoins that its makers had set aside were far too few",
+   "why": "Stem. The same idiom."
+  },
+  {
+   "where": "54bbe5c912",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Why, by his account, can a government go on making too much money,",
+   "fix": "Why can a government go on making too much money,",
+   "why": "Stem. The effect is told as one man's opinion. The bank states cause and effect as fact (framing 4), as the card does."
+  },
+  {
+   "where": "96745c6468",
+   "rule": 1,
+   "severity": "low",
+   "what": "More than $4 billion had been taken in when Ignatova flew",
+   "fix": "The company had taken in more than $4 billion when Ignatova flew",
+   "why": "Context. The doer is known."
+  }
+ ]
+}

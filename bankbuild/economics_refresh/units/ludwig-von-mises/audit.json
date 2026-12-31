@@ -1,0 +1,46 @@
+{
+ "unit": "ludwig-von-mises",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "49e87f2de5",
+   "rule": 1,
+   "severity": "low",
+   "what": "By Mises's account, what can be known about the price ahead of time?",
+   "fix": "What can be known about the price ahead of time?",
+   "why": "Stem. That a larger crop sells only at a lower price is told as fact in the context and the card."
+  },
+  {
+   "where": "c342fa27bb",
+   "rule": 3,
+   "severity": "low",
+   "what": "Human Action, his great book of 1949,",
+   "fix": "Human Action, his big book of 1949,",
+   "why": "Stem. The framing note asks for no halo, and 'great' is the bank's own praise. 'Big' is a fact: it runs to about 900 pages."
+  },
+  {
+   "where": "49e87f2de5",
+   "rule": 3,
+   "severity": "low",
+   "what": "Human Action, his great book of 1949.",
+   "fix": "Human Action, his big book of 1949.",
+   "why": "Stem. The framing note asks for no halo, and 'great' is the bank's own praise. 'Big' is a fact: it runs to about 900 pages."
+  },
+  {
+   "where": "card",
+   "rule": 3,
+   "severity": "low",
+   "what": "His great book, Human Action,",
+   "fix": "His big book, Human Action,",
+   "why": "Card. The framing note asks for no halo, and 'great' is the bank's own praise. 'Big' is a fact: it runs to about 900 pages."
+  },
+  {
+   "where": "41297a7d9f",
+   "rule": 1,
+   "severity": "low",
+   "what": "The Soviet army found them in 1945, and they were put in a secret archive in Moscow.",
+   "fix": "The Soviet army found them in 1945, and the Soviet government put them in a secret archive in Moscow.",
+   "why": "Stem. The doer is known."
+  }
+ ]
+}

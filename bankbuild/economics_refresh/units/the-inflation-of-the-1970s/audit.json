@@ -1,0 +1,22 @@
+{
+ "unit": "the-inflation-of-the-1970s",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "0622074592",
+   "rule": 7,
+   "severity": "medium",
+   "what": "and he puts up the price of a table by 10 percent.",
+   "fix": "and he raises the price of a table by 10 percent.",
+   "why": "Stem. 'Puts up the price' is British."
+  },
+  {
+   "where": "a3ddc8f14b",
+   "rule": 7,
+   "severity": "low",
+   "what": "For ninety days almost nobody might raise them,",
+   "fix": "For ninety days almost nobody was allowed to raise them,",
+   "why": "Stem. 'Might' for 'was allowed to' is lost on an American teenager, and the sentence says what the law was."
+  }
+ ]
+}

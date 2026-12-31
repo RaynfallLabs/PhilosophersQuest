@@ -1,22 +1,4 @@
 {
- "e9cbcc1de5": {
-  "retell": "Mr. Ortiz borrows $900, and each month he pays back a part plus a penny for each dollar still owed. He takes three years with small payments instead of one year. What happens to his total interest?",
-  "guessed": [
-   "Nothing: the rule is told."
-  ],
-  "could_be": [
-   "It goes up, since he owes more for longer"
-  ],
-  "fits": {
-   "Raise it, since he will keep the money longer": "yes: a penny a month on every dollar still owed, for three times as many months",
-   "Lower it, since each payment will be smaller": "no, because small payments leave more dollars owed",
-   "Leave it the same, since the loan is still $900": "no, because the charge is on what is still owed each month, not once on the $900",
-   "Leave it the same, since the charge is still a penny": "no, because the penny is the same but there are many more of them"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "2433730b44": {
   "retell": "Mr. Hale is about to spend his whole $1,000 on a saw that will let him make many more tables. A trusty neighbor wants the $1,000 for a year and says that it costs Mr. Hale nothing. Is that right?",
   "guessed": [
@@ -190,5 +172,24 @@
   "verdict": "clear",
   "needs": "",
   "mended": "read before a small fix of the audit"
+ },
+ "38a8ebf8ef": {
+  "retell": "Mr. Ortiz borrows $900, and each month he pays back a part plus a penny for each dollar still owed. He takes three years with small payments instead of one year. What happens to his total interest?",
+  "guessed": [
+   "Nothing: the rule is told."
+  ],
+  "could_be": [
+   "It goes up, since he owes more for longer"
+  ],
+  "fits": {
+   "Raise it, since he will keep the money longer": "yes: a penny a month on every dollar still owed, for three times as many months",
+   "Lower it, since each payment will be smaller": "no, because small payments leave more dollars owed",
+   "Leave it the same, since the loan is still $900": "no, because the charge is on what is still owed each month, not once on the $900",
+   "Leave it the same, since the charge is still a penny": "no, because the penny is the same but there are many more of them"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }

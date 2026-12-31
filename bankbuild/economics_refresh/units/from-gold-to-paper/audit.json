@@ -1,0 +1,30 @@
+{
+ "unit": "from-gold-to-paper",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "b75c728ad9",
+   "rule": 7,
+   "severity": "medium",
+   "what": "cannot be talked round, but a government can.",
+   "fix": "cannot be talked out of asking, but a government can.",
+   "why": "Context. 'Talked round' is British. These are the card's own words."
+  },
+  {
+   "where": "698aee55d2",
+   "rule": 1,
+   "severity": "low",
+   "what": "What would have been different, by his account?",
+   "fix": "What would have been different?",
+   "why": "Stem. The card tells the answer as fact."
+  },
+  {
+   "where": "dacb555994",
+   "rule": 1,
+   "severity": "low",
+   "what": "What did such loans take away, as he saw it?",
+   "fix": "What did such loans take away?",
+   "why": "Stem. The card tells the answer as fact."
+  }
+ ]
+}

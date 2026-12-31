@@ -3,54 +3,84 @@
  "verdict": "flag",
  "flags": [
   {
-   "where": "9abca16e4d",
-   "rule": 1,
+   "where": "ca6371ba67",
+   "rule": 7,
    "severity": "medium",
-   "what": "The money supply that the Federal Reserve calls M2 grew by about two-fifths, from $15.5 trillion in February 2020 to $21.8 trillion in March 2022.",
-   "fix": "The Federal Reserve made trillions of new dollars to buy bonds, so the money supply that it calls M2 grew by about two-fifths, from $15.5 trillion in February 2020 to $21.8 trillion in March 2022."
+   "what": "since they still had to get about.",
+   "fix": "since they still had to get around.",
+   "why": "Stem. 'Get about' is British."
   },
   {
-   "where": "9abca16e4d",
-   "rule": 1,
-   "severity": "low",
-   "what": "Two-fifths more dollars were chasing a twentieth more goods.",
-   "fix": "Two-fifths more dollars were chasing a twentieth more goods, so prices climbed."
+   "where": "437c3849e1",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Inflation was 9.1 percent in the year to June 2022. In the year to June 2023 it was 3.0 percent,",
+   "fix": "Inflation was 9.1 percent in the year that ended in June 2022. In the next year it was 3.0 percent,",
+   "why": "Stem. 'In the year to June' is a British newspaper idiom; an American says 'in the year that ended in June'."
   },
   {
-   "where": "8b2de47ef5",
-   "rule": 4,
-   "severity": "low",
-   "what": "Governments closed shops and sent workers home in March 2020.",
-   "fix": "As a virus spread in March 2020, governments closed shops and sent workers home."
-  },
-  {
-   "where": "10ec8a452a",
-   "rule": 2,
-   "severity": "low",
-   "what": "The Federal Reserve's word for a climb that would soon pass was",
-   "fix": "The Federal Reserve's word for a climb that would pass was"
-  },
-  {
-   "where": "card",
-   "rule": 2,
-   "severity": "low",
-   "what": "were behind the climb, and it would pass.",
-   "fix": "were behind the climb, which would probably pass."
-  },
-  {
-   "where": "card",
-   "rule": 2,
-   "severity": "low",
-   "what": "yet nearly everything cost far more.",
-   "fix": "yet nearly everything cost more."
-  },
-  {
-   "where": "card",
-   "rule": 2,
-   "severity": "low",
-   "what": "Yet prices as a whole climbed 9.1 percent. Only more dollars can do that.",
-   "fix": "Yet prices overall climbed 9.1 percent. The Federal Reserve's new dollars did that."
+   "where": "150ad04dbf",
+   "rule": 7,
+   "severity": "medium",
+   "what": "from 10.4 percent in the year to June 2022 to 2.7 percent in the year to December 2023.",
+   "fix": "from 10.4 percent a year in June 2022 to 2.7 percent a year in December 2023.",
+   "why": "Context. The same idiom, and 'June 2022 to 2.7' runs together."
   }
  ],
- "applied": "all seven, by the lead, 2026-12-25"
+ "earlier": {
+  "unit": "the-inflation-of-2020-to-2023",
+  "verdict": "flag",
+  "flags": [
+   {
+    "where": "9abca16e4d",
+    "rule": 1,
+    "severity": "medium",
+    "what": "The money supply that the Federal Reserve calls M2 grew by about two-fifths, from $15.5 trillion in February 2020 to $21.8 trillion in March 2022.",
+    "fix": "The Federal Reserve made trillions of new dollars to buy bonds, so the money supply that it calls M2 grew by about two-fifths, from $15.5 trillion in February 2020 to $21.8 trillion in March 2022."
+   },
+   {
+    "where": "9abca16e4d",
+    "rule": 1,
+    "severity": "low",
+    "what": "Two-fifths more dollars were chasing a twentieth more goods.",
+    "fix": "Two-fifths more dollars were chasing a twentieth more goods, so prices climbed."
+   },
+   {
+    "where": "8b2de47ef5",
+    "rule": 4,
+    "severity": "low",
+    "what": "Governments closed shops and sent workers home in March 2020.",
+    "fix": "As a virus spread in March 2020, governments closed shops and sent workers home."
+   },
+   {
+    "where": "10ec8a452a",
+    "rule": 2,
+    "severity": "low",
+    "what": "The Federal Reserve's word for a climb that would soon pass was",
+    "fix": "The Federal Reserve's word for a climb that would pass was"
+   },
+   {
+    "where": "card",
+    "rule": 2,
+    "severity": "low",
+    "what": "were behind the climb, and it would pass.",
+    "fix": "were behind the climb, which would probably pass."
+   },
+   {
+    "where": "card",
+    "rule": 2,
+    "severity": "low",
+    "what": "yet nearly everything cost far more.",
+    "fix": "yet nearly everything cost more."
+   },
+   {
+    "where": "card",
+    "rule": 2,
+    "severity": "low",
+    "what": "Yet prices as a whole climbed 9.1 percent. Only more dollars can do that.",
+    "fix": "Yet prices overall climbed 9.1 percent. The Federal Reserve's new dollars did that."
+   }
+  ],
+  "applied": "all seven, by the lead, 2026-12-25"
+ }
 }

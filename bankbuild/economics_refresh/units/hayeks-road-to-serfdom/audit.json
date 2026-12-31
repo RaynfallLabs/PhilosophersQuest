@@ -1,0 +1,30 @@
+{
+ "unit": "hayeks-road-to-serfdom",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "9a700c697a",
+   "rule": 7,
+   "severity": "medium",
+   "what": "An office that sends men round to see that machines are fenced in",
+   "fix": "An office that sends men around to see that machines are fenced in",
+   "why": "Wrong choice. 'Round' for 'around' is British."
+  },
+  {
+   "where": "98f4aedb49",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Margaret Thatcher had not long been the leader of her party, in 1975, when she met",
+   "fix": "Margaret Thatcher had only recently become the leader of her party, in 1975, when she met",
+   "why": "Stem. 'Had not long been' is British, and an American can read it as its opposite."
+  },
+  {
+   "where": "530a762594",
+   "rule": 7,
+   "severity": "low",
+   "what": "and in each he loses his place for it the next day.",
+   "fix": "and in each he loses his job for it the next day.",
+   "why": "Stem. 'His place' for 'his job' is old and British; the first reading is his place in the meeting."
+  }
+ ]
+}

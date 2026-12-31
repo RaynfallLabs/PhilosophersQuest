@@ -1,0 +1,14 @@
+{
+ "unit": "booms-and-busts",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "bc80ef5e9e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "$6.4 billion in the year to June 1920 and only $3.3 billion in the year to June 1922,",
+   "fix": "$6.4 billion in the year that ended in June 1920 and only $3.3 billion in the year that ended in June 1922,",
+   "why": "Context. 'In the year to June' is a British newspaper idiom; an American says 'in the year that ended in June'."
+  }
+ ]
+}

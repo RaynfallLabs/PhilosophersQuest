@@ -1,0 +1,46 @@
+{
+ "unit": "what-the-numbers-measure",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "d3c4a1436c",
+   "rule": 7,
+   "severity": "medium",
+   "what": "climbed by 13 percent in the year to July 1980.",
+   "fix": "climbed by 13 percent in the year that ended in July 1980.",
+   "why": "Stem. 'In the year to June' is a British newspaper idiom; an American says 'in the year that ended in June'."
+  },
+  {
+   "where": "d3c4a1436c",
+   "rule": 7,
+   "severity": "medium",
+   "what": "and in the year to July 1983 it was down to 2.5 percent.",
+   "fix": "and in the year that ended in July 1983 it was down to 2.5 percent.",
+   "why": "Stem. The same idiom."
+  },
+  {
+   "where": "d3c4a1436c",
+   "rule": 7,
+   "severity": "medium",
+   "what": "in the year to July 2009 they came down by 2 percent.",
+   "fix": "in the year that ended in July 2009 they came down by 2 percent.",
+   "why": "Context. The same idiom."
+  },
+  {
+   "where": "bb5d372baa",
+   "rule": 7,
+   "severity": "low",
+   "what": "To mend it he spent all that he had put away,",
+   "fix": "To repair it he spent all that he had put away,",
+   "why": "Stem. An American repairs a flooded house."
+  },
+  {
+   "where": "cbc7820bc2",
+   "rule": 2,
+   "severity": "low",
+   "what": "Nestor Kirchner, the president of Argentina,",
+   "fix": "Néstor Kirchner, the president of Argentina,",
+   "why": "Stem. The tier keeps the accents of other Spanish names (Hugo Chávez, Nicolás Maduro)."
+  }
+ ]
+}
