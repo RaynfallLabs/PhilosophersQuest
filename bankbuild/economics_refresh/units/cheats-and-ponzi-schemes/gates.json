@@ -1,6 +1,14 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "b7221b534b: no scene reader has read this stem",
+  "3454a0302d: no scene reader has read this stem",
+  "6a2b372f07: no scene reader has read this stem",
+  "173fd636e3: no scene reader has tried these choices: ['He could pick the people who knew the most about shares']",
+  "aa53eca42d: no scene reader has read this stem",
+  "f2b20f1f19: no scene reader has read this stem",
+  "7acddb9070: no scene reader has read this stem"
+ ],
  "questions": {
   "c0f2a7e6a4": {
    "fail": [],
@@ -20,23 +28,21 @@
     "root_echo: only the key shares with the stem the word root(s): nev"
    ]
   },
-  "fc0280a6ce": {
+  "b7221b534b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(135>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
-  "dfcb1936ff": {
+  "3454a0302d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(147>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): shar"
-   ]
+   "flag": []
   },
   "e1b60d61cb": {
    "fail": [],
@@ -48,15 +54,13 @@
     "root_echo: only the key shares with the stem the word root(s): bought, nev"
    ]
   },
-  "13e21f5a10": {
+  "6a2b372f07": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(111>85)"
+    "voice: too_long(105>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): tell"
-   ]
+   "flag": []
   },
   "173fd636e3": {
    "fail": [],
@@ -68,32 +72,32 @@
     "root_echo: only the key shares with the stem the word root(s): ask"
    ]
   },
-  "97b74f768a": {
+  "aa53eca42d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): mone"
-   ]
-  },
-  "4435a28e35": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(136>85)"
+    "voice: too_long(127>85)"
    ],
    "flag": []
   },
-  "e1d50b5260": {
+  "f2b20f1f19": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(122>85)"
+    "voice: too_long(139>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): beliz, trad"
+   ]
+  },
+  "7acddb9070": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(123>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }

@@ -1,6 +1,14 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "6b7e6f1ed0: no scene reader has tried these choices: ['\"There is something else that the town will now have to do without\"']",
+  "0cafa3c951: no scene reader has read this stem",
+  "996d4c1b70: no scene reader has read this stem",
+  "c39db40dd0: no scene reader has tried these choices: ['They had only moved a franc from the workman to Jacques', 'They had left Jacques a franc to hire a man for other work', 'They had left less work to be done in the town from then on']",
+  "d8e15e65ab: no scene reader has read this stem",
+  "4f87dbdac0: no scene reader has read this stem",
+  "797b8b5b7e: no scene reader has read this stem"
+ ],
  "questions": {
   "67b040fcc6": {
    "fail": [],
@@ -18,19 +26,19 @@
    ],
    "flag": []
   },
-  "5021f15f08": {
+  "0cafa3c951": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(99>85)"
+    "voice: too_long(104>85)"
    ],
    "flag": []
   },
-  "36e241db16": {
+  "996d4c1b70": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(125>85)"
+    "voice: too_long(124>85)"
    ],
    "flag": []
   },
@@ -40,9 +48,7 @@
    "info": [
     "voice: too_long(124>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): franc"
-   ]
+   "flag": []
   },
   "6f7db4c55b": {
    "fail": [],
@@ -62,32 +68,30 @@
     "root_echo: only the key shares with the stem the word root(s): pay"
    ]
   },
-  "78f76fac29": {
+  "d8e15e65ab": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): john"
-   ]
-  },
-  "e81ed55837": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(125>85)"
+    "voice: too_long(139>85)"
    ],
    "flag": []
   },
-  "fe2a864f23": {
+  "4f87dbdac0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(133>85)"
+   ],
+   "flag": []
+  },
+  "797b8b5b7e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(140>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }

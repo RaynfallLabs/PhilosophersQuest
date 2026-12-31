@@ -99,3 +99,7 @@ Mending what was broken adds to trade. A good economist is a gloomy one, or one 
 Weakest on common sense, for the judge: 8 (John is easy to spot for a careful reader) and 10.
 Not used as a question: his life on its own. The farm, the twenty years of reading, the six years of writing and his death stand in question 10.
 No `twin`. The three nearest to a finished unit: 4 beside Mayor Hale's holes in T4 `no-free-lunch` (there: useless digging adds nothing; here: who bears the loss when it is paid in money); 6 beside Fabra's airport there (here: a vote makes no money); 5 beside T3 `new-things-push-out-old` (here: the franc that is set free).
+
+## Added in the revision (2026-12-30)
+- F45. Why Peter passes John over, in Bastiat's own words. The state says to him: "Lend your plow to James. We will guarantee you reimbursement, and this guarantee is worth more than John's." Cain, section 9. The old translation: "Lend your plough to James, I will be security for its return." No plow is made: it is a "reallocation of a loan". (That the farms are of one size, and that the plow stays on one of them for the season, is supposed in the stem.)
+- F46. The writers of 1847 asked why "the State, the departments, and the towns" did not organize a supply service, and sell at the "return price" (Old), "au prix de revient" (French), that is, at cost with no merchant's profit. Odessa is Bastiat's answer to them: "Would your officials go to Odessa for nothing?" Old, section 6.
