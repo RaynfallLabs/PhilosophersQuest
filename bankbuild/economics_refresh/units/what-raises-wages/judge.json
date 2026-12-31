@@ -1,0 +1,137 @@
+{
+ "unit": "what-raises-wages",
+ "questions": {
+  "63f77935ed": {
+   "verdict": "revise",
+   "blind_pick": "A machine lets a man dig enough to be worth it. Right. Reason: pay follows what an hour brings up. But the stem never says that he dug more.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The stem does not say how much more coal a man brought up, which is the very fact the key rests on (facts.md F4 has it: nearly twice as much in a day), nor what became of the men let go, nor why Lewis chose high pay over their jobs. The answer raises that last question and leaves it.",
+     "fix": "Tell all three, and ask for the other side of it, which only the idea of the unit can answer. New stem: 'John L. Lewis led the union of American coal miners for forty years. By a contract that he signed with the mine owners in 1950, the union would not stand in the way of machines that cut and loaded coal. Men had once done all of that with picks and shovels. By 1959 a miner brought up nearly twice as much coal in a day as ten years before, and an hour of his work paid about twice what it had in 1947. But well under half of the miners were left, and many of the others had found no steady work. Lewis had known that thousands would lose their places. He said that 10,000 contented workers were better than 20,000 who slaved with pick and shovel. Suppose that he had kept the machines out. What would have become of an hour's pay?' KEY: 'It could not have gone up so far, for an hour would have brought up no more coal'. WRONG: 'It would have gone up as far, for the union would have been just as strong'; 'It would have gone up further, for the union would have had twice the men'; 'It would have gone down, for more men would have shared the same pay'. (1025 characters with the choices.) Mistakes: a union can set any wage by its strength; more members mean more power; there is one fixed sum of pay to be split. The last is the best of them, since half the men at twice the pay looks just like it. The context keeps coal's loss of buyers to oil and gas."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'The owners had agreed to go on paying the men who lost their places' is half true. By facts.md F4 about 88,000 older miners drew pensions from the fund, and by F2 the union took a share of what the machines brought. Nothing in the stem shuts it out.",
+     "fix": "Drop it, as the rewrite does."
+    }
+   ]
+  },
+  "3c061a618b": {
+   "verdict": "ok",
+   "blind_pick": "Yes, Apple need not pay so much to keep them. Right. Reason: rivals' offers raise the pay even of those who stay. Strong first guess the other way, and two Yes against two No.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context opens with 'Owners seldom raise pay just because they would like to', which no source line gives.",
+     "fix": "'An owner has most reason to raise pay when rivals may hire his workers away, and he may raise everyone's before the calls come.'"
+    }
+   ]
+  },
+  "bea24f4e3f": {
+   "verdict": "ok",
+   "blind_pick": "More loads every week. Right. Reason: the same man brings more to market where the road is good.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "low",
+     "what": "'He would no longer lose money to the police at every stop' is true in itself. It fails only as the thing that makes his work worth several times more, and 'a small bribe' is there to show it. The scene reader took it as a small part of the answer.",
+     "fix": "'He would keep the money that now goes to the police, and that is most of the gap'. That is plainly false by 'small', and the choice stops being half right."
+    }
+   ]
+  },
+  "0ed6d3264e": {
+   "verdict": "revise",
+   "blind_pick": "Other trades' machines. Right, but only because I know Baumol. From the stem it is an odd thing to say: how does a machine in a bicycle factory reach a man with scissors?",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The answer only raises the real question, and the core item ('his employer must keep him from better-paid work') is told in the context and never asked. The stem does not say that a barber could have gone to a factory, nor that machines are what raised the laborer's pay.",
+     "fix": "Put the machines in the stem and key the reason. New stem: 'A man's haircut in France cost about what a laborer earned in an hour in 1905, and in 1966 it still cost about an hour's pay. A barber took as long over each head as ever, so he cut no more hair in a day than before. In those sixty years machines let a man in a factory make far more in an hour, and pay there went up and up. A laborer had to work about 633 hours to buy a cheap bicycle in 1905, and about 67 hours for a better one in 1966. A young man could learn to cut hair, or he could go to a factory. A barber's pay went up as far as a laborer's. Why did it go up, when he did no more than before?' KEY: 'A shop that paid less would have lost its barbers to the factories'. WRONG: 'A barber had to train for longer, and longer training earns more'; 'A barber was busier, for men with more money came more often'; 'A shop could ask what it liked, for every man needs a haircut'. (854 characters with the choices.) Mistakes: only training raises pay; more customers do it (this one falls to 'cut no more hair in a day', the one spent choice); a seller sets any price he likes. Do not offer 'customers had more money and gladly paid more': it is half true. Do not offer the government: France set some prices in those years."
+    }
+   ]
+  },
+  "d5e0271030": {
+   "verdict": "revise",
+   "blind_pick": "The machines were in place of their raise. Right, by joining three clauses: the machines cost a great deal, these men were in the most danger, and they got nothing.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The stem does not say whether the stonecutters agreed or had it done to them, nor what the owners gave as the reason (facts.md F23 has it). So 'to punish them' and 'pay for running the machines' are shut out by nothing that he can point to.",
+     "fix": "Tell the owners' reason and the union's signature, and ask who paid: the seen bill and the unseen one. New stem: 'In the stone sheds of Barre, Vermont, men cut granite with tools driven by air, and the dust scarred their lungs. Around 1930 the stonecutters there were dying about eleven years younger than other men of the town. Their union had asked for clean air since 1903, but machines that drew off the dust cost a great deal, and few owners would pay for them. At last, in the contract of 1937, the owners agreed to put them in every shed. That contract gave a raise to the other shed workers, and none to the stonecutters. The owners said that the stonecutters would gain the most from the clean air, and the union signed. Who bore the cost of the machines?' KEY: 'The owners and the stonecutters, who went without a raise'. WRONG: 'The owners alone, who paid the bill for the machines'; 'The owners and the other workers, who had to share one raise'; 'The union, which had asked for the machines since 1903'. (873 characters with the choices.) The first guess is 'the owners alone'. To beat it the pupil must see a raise given up as a payment, which is the idea here (safety is one part of what a worker is paid). The scope's 'make a workplace safer' is still asked."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Which would help them most' says again what the stem says in 'who were in the most danger from the dust'.",
+     "fix": "It goes with the rewrite, which moves the owners' reason into the stem."
+    }
+   ]
+  },
+  "edb15d4591": {
+   "verdict": "ok",
+   "blind_pick": "It falls. Right. Reason: more people want the same work. Going the other way are three real beliefs, and 'it stays the same' is a fair first guess.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The context says that 'the town has no more to spend'. The sum shows it only of the printers.",
+     "fix": "'so the printers together have no more to spend'."
+    }
+   ]
+  },
+  "3d9b8191a2": {
+   "verdict": "ok",
+   "blind_pick": "Their edge, a low price. Right. Reason: a set rate takes away the one thing they could offer. 'Nothing, for they would now earn more' is just what most people say. Bacon's aim is told fairly and no motive is guessed at.",
+   "issues": []
+  },
+  "93c5964c9c": {
+   "verdict": "ok",
+   "blind_pick": "They were leaving without a law too. Right, by logic: only that one speaks against the laws. Fair, for each of the others is a finding that a careless reader takes for one.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'She compared the thirteen-year-olds of both' does not say what she compared: how many worked, or how the number changed. The scene reader noticed it.",
+     "fix": "'... and she compared how the work of thirteen-year-olds had changed in both.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Why they left (their parents earned more) is only in the context. That is right, since T2 `how-the-world-got-richer` keys it on Vietnam.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "38121b4527": {
+   "verdict": "revise",
+   "blind_pick": "More land for each. Right. Reason: half the hands on the same land. But the stem never says that the land was the same, and the man asked about is a hired hand, not a family with fields.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The question is about a laborer who is paid by the day, and the key is about families with more land; nothing joins the two. The king's order is offered as a wrong choice, yet nothing in the stem shuts it out, and the real order, which held pay DOWN and is in the scope, is kept for the context.",
+     "fix": "Say 'worker' where the key says 'family', say that the land was the same, and put the king's true order in the stem. New stem: 'The Black Death and the plagues that came after it cut the number of people in England by about half. In 1450 there were half as many mouths to feed as in 1300, and half as many hands to do the work. The land was the same, and farmers used much the same plows, oxen and seed as before. In 1349 the king had ordered that nobody be paid more than before the plague. Yet the pay that a farm laborer got from his lord in 1450 bought far more food than a laborer's pay had in 1300. Why was a day of his work worth more?' KEY: 'There was more land for each worker, and the poorest fields could be given up'. WRONG: 'There were fewer people to eat the grain, and so it went further'; 'There was more money for each person, and the lords could pay more of it out'; 'The lords had grown rich from the empty farms, and could share more with their men'. (813 characters with the choices.) Mistakes: the hands are forgotten; money is taken for goods; pay follows what the owner has. The king's order of 1349 (made law in 1351, and it failed) is now part of the scene."
+    }
+   ]
+  },
+  "f0d82c396e": {
+   "verdict": "revise",
+   "blind_pick": "They took part of the gain as time. Right. Reason: a richer man can buy free time too. But I wondered how he chose his hours at all.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. A reader thinks that the boss sets the hours, and nothing says that a worker had any choice. 'Less work to give' and 'shared the work out' are shut out by no plain fact: the stem never says that the factories were busy.",
+     "fix": "Give both facts. They would kill two of the present choices, so turn the question round. New stem: 'The usual week in an American factory was about sixty hours in 1900, ten hours a day for six days. By 1919 it was about fifty-one. State laws on hours covered only about one worker in eight. Factories were making more goods than ever, and a man who wanted a shorter week could look for a factory that had one. In those same years an hour of factory work came to pay a good deal more, even after the rise in prices is counted. A man now took home more for fifty-one hours than a man of 1900 had for sixty. The man of 1900 was no less tired on a Saturday night. Why had he not looked for a shorter week?' KEY: 'He could not spare the pay that he would have lost'. WRONG: 'He had no law on his side to give him one'; 'He had more work to do, with fewer machines to help him'; 'He had grown up with long days, and wanted no free time'. (802 characters with the choices.) It keys the same idea from the side that surprises. Mistakes: a law makes the short week; machines use up a fixed amount of work; people long ago did not want free time. Source two lines first: that some factories had a shorter week than others and men looked for them (Whaples, F43, says that workers used higher wages to 'buy' shorter hours), and that 51 hours in 1919 paid more than 60 in 1900 after prices (work the sum in Python)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Blind: 10 of 10 right. Five high, and all five are the scene reader's own findings, not yet closed: Lewis, the barber, Barre, the plague and the shorter week. In each the fact that the key rests on is in facts.md and not in the stem. THE CORE is asked, except that the barber's employer 'must keep him from better-paid work' is told only in a context; the rewrite keys it. After that rewrite two keys have the shape 'an owner pays so as not to lose his men' (Apple, the barber), which is the most the unit may have: the plague question must not become a third. A tell across the unit: 'a law did it' is a wrong choice three times (Lewis, the plague, the shorter week), and Moehling's finding goes against the laws as well, so a player learns to strike the law out. The rewrites leave one. STANCE is kept: no union, owner or party is a villain, and what a union can do and cannot do are both asked. Lanes are clear: history keys the plague by name only, and the minimum wage and Ford are left alone. There was no factcheck.json for this unit when I judged it. (I opened the lead's notes before my picks by mistake. Only the first lines showed: they name no key of these three units, and say only that Twain's partnership belongs to `who-owns-a-company`. I read the rest after the picks.)"
+}

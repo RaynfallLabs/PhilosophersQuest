@@ -160,10 +160,17 @@ def main() -> None:
                               "writing each unit's factcheck.json before you start the next."),
                 'revise': 'You do the ONE revision round for these units of the rebuilt economics quiz bank.',
                 'recheck': 'You are the fresh, hostile re-checker for these units of the rebuilt economics quiz bank.'}[step]
-        lines += [what, '',
-                  f'Follow `bankbuild/economics_refresh/specs/{spec}.md` exactly: read it first, then the files it names, '
-                  'and `bankbuild/economics_refresh/lead_notes.md` (the lead\'s cross-unit rulings, which override any '
-                  'older not_here line).', '']
+        if step == 'judge':
+            lines += [what, '',
+                      f'Follow `bankbuild/economics_refresh/specs/{spec}.md` exactly: read it first. Then answer the BLIND '
+                      'SHEETS named below, and write down every pick, before you open any other file. Only after that '
+                      'read the files the spec names and `bankbuild/economics_refresh/lead_notes.md` (the lead\'s '
+                      'cross-unit rulings, which override any older not_here line; it gives some keys away).', '']
+        else:
+            lines += [what, '',
+                      f'Follow `bankbuild/economics_refresh/specs/{spec}.md` exactly: read it first, then the files it names, '
+                      'and `bankbuild/economics_refresh/lead_notes.md` (the lead\'s cross-unit rulings, which override any '
+                      'older not_here line).', '']
         if step == 'research':
             u = by_id[ids[0]]
             pilot = PILOT.get(u['tier'])

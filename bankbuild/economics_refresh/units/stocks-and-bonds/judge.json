@@ -1,0 +1,144 @@
+{
+ "unit": "stocks-and-bonds",
+ "questions": {
+  "094964aed1": {
+   "verdict": "ok",
+   "blind_pick": "A promise of her $100 back. Right. Reason: a bond is a loan, and a loan is paid back. An easy opener, but it is the base of the unit.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Three choices are what an owner has and one is what a lender has, so the key is the only one of its kind. 'A piece of the company that she could sell' also falls to the stem ('a share, which is a piece of a company').",
+     "fix": "Swap that choice for a mistake about lenders: 'A promise of more interest in the years when it earned more'. Then two choices are promises, and the pupil must know which promise a bond makes."
+    }
+   ]
+  },
+  "bd76f90e46": {
+   "verdict": "revise",
+   "blind_pick": "About 6.4 million. Right, because the stem prints it: 'the company took in about 6.4 million, and it sold hardly any more shares after that'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem prints the answer and its reason. It gives the sum the company took in, says that it sold hardly any more, and says that each later owner 'sold his share to somebody else'; the key repeats all three. This is the unit's hidden working part, and it is asked as a test of reading.",
+     "fix": "All of those facts must stay, so tell the surprise outright and ask what follows from it. New stem: 'The Dutch East India Company needed money to send ships to Asia, and in August 1602 it sold shares, which are pieces of a company. Anyone who lived in the country could buy. Neeltgen Cornelis, a maid in Amsterdam who earned less than half a guilder a day, put in 100 guilders. In all, the company took in about 6.4 million, and it sold hardly any more shares after that. From then on, an owner who wanted money sold his share to somebody else, at any price that the two agreed on. Merchants met on a bridge to do it, and later at the city's exchange. In 1720 a share that had first cost 100 guilders sold for about 1,200. None of that rise had come to the company, since each buyer had paid the owner before him. How could the company have turned the high price into money for more ships?' KEY: 'By selling some new shares of its own'. WRONG: 'By asking each owner for a part of his gain'; 'By buying old shares back at 100 guilders each'; 'By waiting for the price to climb higher still'. (960 characters with the choices.) Mistakes: the company has a claim on an owner's gain; an old share can be called in at its first price; a rise reaches the company sooner or later. To answer, the pupil must see that a company is paid only when it sells shares of its own. The context keeps 'It is the same on an exchange today'."
+    }
+   ]
+  },
+  "5991e355cb": {
+   "verdict": "revise",
+   "blind_pick": "Nothing, and he owes nothing. Right. Reason: those who come first got only cents, so nothing is left for the owners.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. 'Most of them went to people and firms whom it owed' leaves the rest unaccounted for, so a careful reader can give Carl a few of the new shares, and the second choice is then not shut out. Nor is it said what became of the old shares while the planes flew on.",
+     "fix": "Say who got the rest: '... Most of them went to people and firms whom it owed about $29 billion, ... The rest were set aside for its managers and workers.' Source that line first (the plan or the 2006 yearly report on the SEC's site); facts.md F16 does not give it. If it cannot be sourced, change the second choice to 'New shares, once the firm had begun to earn money again'. Keep 'His old shares, since the airline was still in business': it is the best mistake here."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "Half of the key (an owner owes nothing more) is what `who-owns-a-company` tells in the stem of the Glasgow bank. The scope asks for it here and the lead's notes know of it.",
+     "fix": "None needed, so long as `who-owns-a-company` does not key what an owner can lose."
+    }
+   ]
+  },
+  "de84e6cb42": {
+   "verdict": "revise",
+   "blind_pick": "Nothing, it never promised. Right. Reason: a dividend is the directors' choice, and the lenders beside it had a promise. 'Skipped means late' is a strong first guess.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'The Walt Disney Company closed its theme parks in March 2020' is not right as it stands: the fact-checker found that Shanghai and Hong Kong had closed in January.",
+     "fix": "One word: 'closed its American theme parks in March 2020'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "It is the only 'Nothing' beside three kinds of debt. The three are real mistakes, so it can pass.",
+     "fix": "If a fourth is wanted, make one of the three a different kind of answer. Do not use 'Nothing, since it had made no profit': the company had a loss in 2020, so that is half true."
+    }
+   ]
+  },
+  "6c93d2e76a": {
+   "verdict": "ok",
+   "blind_pick": "Peter. Right. Reason: his dollars are fixed, and a part of the profit rises with prices. 'Both of them' is a fine first guess, and the stem gives what is needed to beat it.",
+   "issues": [
+    {
+     "axis": "tool",
+     "severity": "low",
+     "what": "Two savers side by side, which the specs warn of. Here it works, because 'both' and 'neither' are live and the first guess is 'both'.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "2510ab9b0a": {
+   "verdict": "ok",
+   "blind_pick": "No medicine, no debt. Right. Reason: a loan is owed whether the work succeeds or not. Each wrong choice is a real mistake about shares.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Medicine' stands in the stem and in the key alone.",
+     "fix": "First wrong choice: 'It could wait until a medicine sold before it paid the money back'. That is the slow-loan mistake said better, and it shares the word."
+    }
+   ]
+  },
+  "504f4c0fda": {
+   "verdict": "revise",
+   "blind_pick": "Most of the fifty will not fail at once. Right, by striking out: the stem contradicts the other three.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The fact-checker found that the fifty bonds were not fifty different ones. The prospectus asked for at least twenty to twenty-five kinds, with two or three of each. 'Fifty loans' stands in the stem, the key, a wrong choice and the context, and 'sugar planters' is not in the sources.",
+     "fix": "See the new stem below. Context: 'If one borrower in twenty failed, each saver would lose about a twentieth of his money, and not all of it.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. 'Fifty times the interest' falls to 'a small part of fifty loans', 'paid before one man' falls to 'ran the same risk', and 'Van Ketwich would make up' falls to 'he had to pay the savers less'. No idea of the unit is needed.",
+     "fix": "New stem: 'Abraham van Ketwich, a broker in Amsterdam, opened the first fund of its kind that is known, in 1774. A bond is a loan that can be bought, and many bonds cost about 1,000 guilders each. A saver with 500 guilders could not buy even one of those. Van Ketwich sold shares of his fund for 500 guilders. With the money from every hundred shares he was to buy fifty bonds, of at least twenty different kinds, so that each saver owned a small part of twenty loans or more. The borrowers were foreign rulers, banks and planters in the Caribbean. In later years, when a war stopped some of the payments, he had to pay the savers less. Say that each of the loans ran the same risk of failing as one that the saver might have made alone. How could the fund still be safer for him than that one loan?' KEY: 'It was not likely that most of the loans would fail at once'. WRONG: 'It was less likely that any of the loans would fail'; 'The good loans would pay more interest to make up for a bad one'; 'Van Ketwich would have to make up for any loan that failed'. (1019 characters with the choices.) The new rival, 'less likely that any of the loans would fail', is the mistake that people really make about spreading: with twenty loans it is MORE likely that one of them fails, and it matters less. Only the last choice now falls to a clause. If the war's date is touched, note that the fact-checker found two wars run into one in the context."
+    }
+   ]
+  },
+  "201cb7c699": {
+   "verdict": "revise",
+   "blind_pick": "$80 had already counted on more growth. Right. Reason: a price is a guess at the future. Hard for grade 8, but the scope asks for it and the stem gives all that is needed.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'One of its shares could be bought for less than $30 in the spring of 1999' is false as told. The fact-checker found that a share cost well over $100 then; $30 is the price counted in shares split later.",
+     "fix": "'Counted in shares of the size that they have today, one cost about $30 in the spring of 1999.' The rise to $80 and the key are untouched."
+    }
+   ]
+  },
+  "1e840ec725": {
+   "verdict": "revise",
+   "blind_pick": "Their pay already hung on it. Right, by plain sense: it is the one choice that is true of any worker anywhere.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "A worker depends on his company for his pay by definition, and the stem has just said that 4,000 lost their jobs. The other three are claims that the stem never touches (that owners pay the debts, that workers are paid after strangers, that they pay more), so a pupil takes the one he knows to be true. The writer's own check names this one as weak. 'Paid back after the strangers' is wrong only by a fact that the reader cannot know.",
+     "fix": "Tell the double loss, since it is the point of the story, and carry it to a case where the tie is not so plain. New stem: 'Enron was an energy company in Texas, and for years the price of its shares climbed. By the end of 2000, more than 60 cents of every dollar in its workers' savings plan for old age was in Enron's own shares. The company had given them some of those shares, but they had chosen to buy most of them. In 2001 it came out that the company had hidden its debts. The shares fell from over $80 to less than $1, the company went bankrupt, and the next day about 4,000 of its workers lost their jobs. One failure had taken both their pay and their savings. Suppose that a car company with a big plant in a small town is about to fail. Who stands to lose in the same way as Enron's workers?' KEY: 'A cook at the diner by the plant, who saves in the car company's shares'. WRONG: 'A teacher in a far-off city, who saves in the car company's shares'; 'A worker at the plant, who saves in shares of many companies'; 'A worker at the plant, who keeps his savings in a bank'. (931 characters with the choices.) Two of the wrong savers lose one thing each and a third loses his job and a scratch; only the cook loses both, though the company is not even his own employer. The poll on shares of one's own company can open the context."
+    }
+   ]
+  },
+  "90de0496c2": {
+   "verdict": "ok",
+   "blind_pick": "A court. Right. Reason: a factory stands under a judge and a foreign government does not. Partly plain sense, but the contrast is the point and the story earns it.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Nothing in the stem shuts out 'The French government, which would pay them in its place'; only plain sense does. The scene reader let it pass.",
+     "fix": "If the stem is opened for another reason, add that the factory's debts are its own: 'by buying the bonds of a French company that owned a factory'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Blind: 10 of 10 right; three without the unit's idea (the maid's company from a printed sum, Van Ketwich by elimination, Enron by plain sense). Two high: the hidden working part printed in its own stem (6.4 million), and United's unaccounted new shares, a scene gap that nobody has closed. THE CORE is all asked, and the sides stand at 5 / 2 / 3, each tag fitting its question. The feared thing that does not happen is Carl's half-key. No advice, no forecast and no firm praised; no 'abused' question has the harshest choice as its key. Three stems carry an error that the fact-checker found (Disney, Van Ketwich, Cisco); the lead's note that calls the fund 'many loans' still fits after the repair. No overlap with another bank or a finished unit: T1 `saving-up` keys the savings bond as a loan with a wait, and T3 `the-house-always-wins` only uses a bond's interest. In a stem 'share' and 'bond' are explained each time, as they should be, since each is asked alone. (I opened the lead's notes before my picks by mistake. Only the first lines showed: they name no key of these three units, and say only that Twain's partnership belongs to `who-owns-a-company`. I read the rest after the picks.)"
+}
