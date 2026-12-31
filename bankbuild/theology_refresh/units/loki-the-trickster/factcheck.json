@@ -1,0 +1,482 @@
+{
+ "unit": "loki-the-trickster",
+ "questions": {
+  "746d2884a1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Odin and Loki mixed their blood long ago, as sworn brothers do (Lokasenna 9)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/lokasenna6-10.htm",
+     "note": "Bellows: 'Remember, Othin, in olden days / That we both our blood have mixed.' His note takes it as blood-brotherhood, and says that no other source tells of the day itself."
+    },
+    {
+     "claim": "Odin's promise never to drink unless Loki had one too (Lokasenna 9)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/lokasenna6-10.htm",
+     "note": "'Then didst thou promise no ale to pour, / Unless it were brought for us both.'"
+    },
+    {
+     "claim": "Loki is told there is no seat for him (Bragi, st. 8); Odin has room made (st. 10, Vithar stands up)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/lokasenna6-10.htm",
+     "note": ""
+    },
+    {
+     "claim": "Loki's father is a giant (Farbauti)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: found as a baby and raised as a son. Only in the Marvel films",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Loki",
+     "note": "No old text says it. The films: https://en.wikipedia.org/wiki/Loki_(Marvel_Cinematic_Universe)"
+    },
+    {
+     "claim": "Wrong: lost a fight to Loki; married Loki's sister. In no version found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Loki",
+     "note": "Odin's wife Frigg is Fjorgyn's daughter; no sister of Loki is named anywhere."
+    },
+    {
+     "claim": "Context: mixing blood made two men sworn brothers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Blood_brother",
+     "note": ""
+    },
+    {
+     "claim": "Context: in the films Odin raises Loki as a son, and Thor is his brother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Loki_(Marvel_Cinematic_Universe)",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'In the old tales the brothers are Loki and Odin'",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": "True of the sworn bond, which the sentence before it sets up. Loki also has two brothers by birth, Byleist and Helblindi (Gylf. 33). Optional: 'In the old tales it is Loki and Odin who are sworn brothers.'"
+    }
+   ]
+  },
+  "98e85cfc40": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: hair of gold that would grow like other hair, sworn by Loki",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "Also https://grokipedia.com/page/Sif : 'a replacement of real gold that grows like natural hair'."
+    },
+    {
+     "claim": "Loki cut off all of Sif's hair, for mischief's sake; no other motive in the text",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": ""
+    },
+    {
+     "claim": "Thor seized him and would have broken every bone in his body, had he not sworn",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": ""
+    },
+    {
+     "claim": "Thor is the strongest of the gods; Sif is his wife",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning21-30.htm",
+     "note": "Gylf. 21; https://en.wikipedia.org/wiki/Sif"
+    },
+    {
+     "claim": "Wrong: a gold crown, a silver comb, a silver mirror. In no version found",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sif",
+     "note": "Wikipedia's Sif page says loosely 'a headpiece made of gold'; the text itself has growing hair, so the crown is still wrong."
+    },
+    {
+     "claim": "Context: it took root as soon as it touched her head; the same dwarves made a magic ship and a spear",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "'the hair would grow to the flesh as soon as it came upon Sif's head'; Skidbladnir and Gungnir."
+    }
+   ]
+  },
+  "b0f59d217d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: he might have the head, but not the neck",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "Same in Anderson: 'the head was his, but not the neck' (https://www.gutenberg.org/files/18947/18947-h/18947-h.htm)."
+    },
+    {
+     "claim": "Stem: the brother 'could not make treasures as fine as the ones the gods already had'",
+     "result": "error",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "Wrong. The three to be matched were the hair, the ship and the spear that the sons of Ivaldi had just made. The gods did not have them yet: Loki made the bet first, and handed all three over only at the judging ('Then Loki gave Odin the spear Gungnir, and to Thor the hair which Sif was to have'). Anderson's translation has the same order. It also disagrees with thor-and-his-hammer, whose stem says 'Some dwarves ... had made him three treasures to give to the gods. Then he met a dwarf named Brokkr'. FIX: 'Loki, the troublemaker among the Norse gods, had three treasures that some dwarves had made for him to give to the gods. He told another dwarf that the dwarf's brother, a smith, could not make three as fine. He bet his own head on it.'"
+    },
+    {
+     "claim": "Loki bet his head; the gods judged; the dwarf won",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "Odin, Thor and Freyr judged."
+    },
+    {
+     "claim": "He ran, and Thor caught him",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "'Then the dwarf prayed Thor to catch him, and Thor did so.'"
+    },
+    {
+     "claim": "'Loki could not run again'",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "Not said in so many words, but it follows from Thor's having caught him."
+    },
+    {
+     "claim": "Wrong: not until he was dead; not with iron; not unless the smith took it. In no version found",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "The text gives only the neck."
+    },
+    {
+     "claim": "Context: he had bet his head and nothing more, so the neck was his own",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": ""
+    }
+   ]
+  },
+  "325e07c461": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the dwarf (Brokk) stitched Loki's lips together",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "Also https://grokipedia.com/page/Loki . Wikipedia's Snaptun page credits the sons of Ivaldi, which is a slip; the stem and context say only 'the dwarf'."
+    },
+    {
+     "claim": "The dwarf wanted the head and was put off by Loki's argument about the neck; then he turned to the lips",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: cut out his tongue; an iron mask; a spell against lying. In no version found",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the knife did not cut; he named his brother's awl and it was there at once",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "'even as he named it, the awl was there, and pierced the lips'"
+    },
+    {
+     "claim": "Context: sewn with a strap, which Loki tore out",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/TM_SIFS_HAIR.html",
+     "note": "'Loki ripped the thong out of the edges.'"
+    },
+    {
+     "claim": "Context: the Snaptun stone, Denmark, about 1000, a face with scarred lips, thought to be Loki",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snaptun_Stone",
+     "note": "'it is thought to be' is the right strength. (The soapstone came from Norway or Sweden; it was found in Denmark, as the context says.)"
+    }
+   ]
+  },
+  "5f475db2b7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Freyja, and the sun and the moon too (Gylf. 42)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'should have possession of Freyja, and would fain have had the sun and the moon'. Same in https://en.wikipedia.org/wiki/Sleipnir and https://grokipedia.com/page/Sleipnir ."
+    },
+    {
+     "claim": "A builder offers a stronghold proof against the giants, early in the gods' days",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "The text says 'citadel'; 'a wall around Asgard' is the usual telling."
+    },
+    {
+     "claim": "The gods talked it over before they answered",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'held parley and took counsel together'"
+    },
+    {
+     "claim": "Wrong: Thor's hammer and the thunder; Odin's throne and the bridge; the land and the sea. In no version of this tale found",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "The hammer is what Thrym stole, and his price was Freyja: another tale."
+    },
+    {
+     "claim": "Context: 'The gods said yes on one condition: he had to finish the whole wall in a single winter.'",
+     "result": "error",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "There were two conditions: one winter, AND 'he was to receive help from no man in the work'. The unit's own mare question gives both in its stem. FIX: 'The gods said yes, but he had to finish the whole wall in a single winter, with no man to help him.'"
+    },
+    {
+     "claim": "Context: later the gods asked who had counseled giving away Freyja and spoiling the sky, and agreed that it was Loki",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    }
+   ]
+  },
+  "5e5ed8298a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he was a giant, and it was Thor that he feared",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Oaths were sworn because it seemed 'unsafe' to the giant to be among the gods 'without truce, if Thor should come home'."
+    },
+    {
+     "claim": "Thor was away in the east fighting trolls",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "When he saw that the work would not be finished he fell into a giant's rage, and then the gods saw for certain that he was a hill giant",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a thief, a dwarf, an outlaw. In no version found",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Every telling read makes him a giant."
+    },
+    {
+     "claim": "Context: they gave no more thought to their oaths and called on Thor, who came at once and killed him with one blow of the hammer",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'paid the wright's wage, and not with the sun and the moon'"
+    }
+   ]
+  },
+  "640b0fd6e2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a mare came and the stallion ran off after her; the mare was Loki",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Snorri tells of a mare that whinnied, and then that Loki bore the foal. Outright in https://grokipedia.com/page/Sleipnir and https://en.wikipedia.org/wiki/Sva%C3%B0ilfari ."
+    },
+    {
+     "claim": "Terms: one winter, no man's help; the horse allowed on Loki's advice",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "The horse did more of the heavy work than the builder",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'did more rough work by half than did the wright'"
+    },
+    {
+     "claim": "Stem: 'That huge stallion'",
+     "result": "uncertain",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "No text gives the horse's size. It is the ROCKS that are great: 'what great rocks that horse drew'. Neither Snorri, Wikipedia nor two retellings (norse-mythology.org, hurstwic.org) calls him huge. FIX: 'That mighty stallion'."
+    },
+    {
+     "claim": "With three days left, only the gate was missing",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Snorri: the work 'had almost reached the gate', so strictly the last bit of wall was missing too. The common tellings say what the stem says ('Only the stones around the gate had yet to be put in place', https://norse-mythology.org/tales/the-fortification-of-asgard/ ; 'only the entrance ... remained to be done', https://hurstwic.org/history/articles/mythology/myths/text/wall_of_asgard.htm ). Optional and exact: 'With three days left, the wall had almost reached the gate.'"
+    },
+    {
+     "claim": "The gods threatened Loki with 'an ill death' if the builder were paid",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "Loki was a shape changer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Loki",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a fly, a wolf, an old man with herbs. In no version of this tale found",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the horses ran all night, the builder after them, and the work stopped; he lost his pay",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'It was in another tale that Loki turned into a fly'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/S%C3%B6rla_%C3%BE%C3%A1ttr",
+     "note": "True outright in Sorla thattr (Freyja's necklace). In the hammer tale Snorri says only 'a fly'; that it was Loki is the usual reading, as the context in thor-and-his-hammer says."
+    }
+   ]
+  },
+  "5459abe572": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: eight legs",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylf. 42 'gray and had eight feet'; Gylf. 15 'he has eight feet' (https://www.voluspa.org/gylfaginning11-20.htm)."
+    },
+    {
+     "claim": "Odin's horse, gray, best of horses among gods and men",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Also Grimnismal, in https://en.wikipedia.org/wiki/Sleipnir ."
+    },
+    {
+     "claim": "Carried a rider to the land of the dead and home again: Hermod on Sleipnir (Gylf. 49)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Hermod 'rode his way back, and came into Asgard'. Odin rides him there in Baldr's Dreams (https://en.wikipedia.org/wiki/Sleipnir)."
+    },
+    {
+     "claim": "A child of Loki, who was his mother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Loki",
+     "note": "Gylf. 42, and the Short Voluspa in Hyndluljod: Loki 'himself gave birth to the horse'."
+    },
+    {
+     "claim": "Wrong: two heads, a horn, wings. In no version found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sleipnir",
+     "note": ""
+    },
+    {
+     "claim": "Context: the riddle of ten feet, three eyes and one tail, answered as Odin on Sleipnir",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/G%C3%A1tur_Gestumblinda",
+     "note": "In Hervarar saga (Heidrek's riddles)."
+    }
+   ]
+  },
+  "c871688ebd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Odin cast Hel down into Niflheim and gave her power over nine worlds, to house the dead (Gylf. 34)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": ""
+    },
+    {
+     "claim": "Three children with a giantess (Angrboda): the wolf, the serpent, Hel",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": ""
+    },
+    {
+     "claim": "The gods learned by prophecy that great harm would come from all three; Odin had them brought to him",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": ""
+    },
+    {
+     "claim": "The serpent thrown into the deep sea; the wolf brought up at home",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": ""
+    },
+    {
+     "claim": "Hel half blue-black and half flesh color, and grim",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": "'half blue-black and half flesh-color', 'very lowering and fierce'"
+    },
+    {
+     "claim": "Wrong: driving the night. That is Night, daughter of the giant Narfi (Gylf. 10)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning1-10.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the rainbow bridge. Heimdall guards it from the hill giants (Gylf. 27)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning21-30.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: choosing who would die in battle. The valkyries do that, and Hel is not among them (Gylf. 36)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: her land has her name; those who die of sickness or old age come to her, and she houses them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hel_(mythological_being)",
+     "note": ""
+    },
+    {
+     "claim": "Context: English 'hell' is a cousin of her name; her land is misty and cold, not fiery",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hel_(mythological_being)",
+     "note": "Both from Proto-Germanic *haljo, a hidden place."
+    }
+   ]
+  },
+  "a46bb06c4a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he brought the gods into great hardship, and then got them out with crafty counsel (Gylf. 33)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": "'and then get them out with crafty counsel'"
+    },
+    {
+     "claim": "Handsome, sly, and changeable",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": "'beautiful and comely to look upon', 'very fickle in habit'. The same sentence calls him 'evil in spirit'; leaving it out follows the unit's framing note."
+    },
+    {
+     "claim": "More than once in danger of his life from the gods",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Threatened with an ill death over the builder; every bone broken over Sif's hair (https://www.germanicmythology.com/works/TM_SIFS_HAIR.html); 'threatened with death, or tortures' over Idunn (https://www.germanicmythology.com/ProseEdda/BRODEURSkaldskaparmal.html)."
+    },
+    {
+     "claim": "Wrong: blamed somebody else; made them pay; told the giants their secrets. Not what the book's sentence says",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": "Snorri elsewhere calls him a slanderer of the gods, and he does lure Idunn out to a giant, but the stem asks for the one summing-up sentence."
+    },
+    {
+     "claim": "Context: the Prose Edda, Iceland, by Snorri Sturluson",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prose_Edda",
+     "note": "'generally considered to have been written or at least compiled by' him, about 1220."
+    },
+    {
+     "claim": "Context: Loki is called a trickster; Anansi the spider of West Africa is another",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trickster",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Read against Brodeur's Prose Edda (voluspa.org, germanicmythology.com), Anderson's (gutenberg.org) and Bellows's Lokasenna. All ten keys stand, and no wrong choice is true in any version found. Two errors, both small wording: b0f59d217d (stem: the gods did not have the three treasures yet when Loki made the bet) and 5f475db2b7 (context: two conditions, not one). One uncertain: 640b0fd6e2 ('huge' stallion is in no source). facts.md F9 has the right order already; only the stem slipped. facts.md, F20: the text of Gylf. 42 leaves the mare unnamed, as the sheet says."
+}

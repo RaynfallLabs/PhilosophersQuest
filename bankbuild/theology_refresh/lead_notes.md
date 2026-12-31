@@ -44,6 +44,8 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `king-midas-and-icarus`, the question on why Minos locked up Daedalus: its stem must not say that the king's daughter had
   fallen in love with Theseus, for that is a key of `theseus-and-the-minotaur`. Say "Daedalus had told the hero Theseus
   the way out of it" or the like.
+- `loki-the-trickster`: do not call Bifrost "the rainbow bridge" (that the bridge is the rainbow is a key of
+  `odin-and-the-nine-worlds`); say "the bridge to Asgard". That the giants are the gods' enemies may be said wherever a story needs it.
 
 ## For the pick (which of the ten to leave out)
 - `saint-nicholas-saint-george-and-saint-christopher`: leave out the patron-of-travelers question (the heavy-child stem

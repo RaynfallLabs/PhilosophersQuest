@@ -122,3 +122,28 @@ which named the sword) and Q10 (it said that nobody got up again, which left onl
 
 Kinds: reason 2 (Q1, Q4), what was it 1 (Q2), the complaint 1 (Q3), the missing piece 2 (Q5, Q9), the turn 1 (Q6), the slip 1 (Q7),
 what came of it 1 (Q8), how the trick worked 1 (Q10). No bare name is keyed, and no twin is used.
+
+## Added at the revision (2026-12-31), each read on the web that day
+- Correction to F27: "perished in the sea" is only in the Dryden translation. Plutarch's Greek has the king throw himself down from the rock, with no sea in it (from the fact-check). The leap into the sea is Hyginus 43's and the later writers'. See F42.
+- Correction to F34: no old source read says that the bed was iron; it comes in with modern retellers (Bulfinch, 1855). See F44.
+- F37. Androgeus: killed by rivals, by Aegeus's order or by the bull before the war (Apollodorus 3.15.7, Diodorus 4.60.5), or in the fighting itself (Hyginus 41 alone). The hunger and sickness are in Athens; Diodorus 4.60-61 tells of no trouble in Crete. No version read has Minos blame Athens for a sickness, a daughter or the monster. https://www.theoi.com/Text/DiodorusSiculus4D.html ; https://topostext.org/work/206
+- F38. Minos prayed for a bull from the sea and promised to sacrifice it; Poseidon sent a fine one, and Minos put it with his herds and killed another; the god was angry. Apollodorus 3.1.3-4. https://www.theoi.com/Text/Apollodorus3.html
+- F39. How Theseus came to go: he offered himself "without any lot" (Plutarch), or was numbered in the third tribute, "as some affirm" of his own will (Apollodorus); in Hellanicus Minos chose him. Wikipedia: he took the place of one of the youths. So neither "his name was drawn", nor "Minos chose him", nor "he took a friend's place" is offered. No version read has him sent by his father, dared to go, or hidden on the ship. http://classics.mit.edu/Plutarch/theseus.html ; https://en.wikipedia.org/wiki/Theseus ; https://grokipedia.com/page/Theseus
+- F40. Ariadne, every old version on one page: left asleep, taken by Dionysus, killed by Artemis, dead by her own hand, or (Plutarch) living with a priest on Naxos. None sends her back to her father, has Theseus wake her and tell her, or has him marry her there and stay. https://www.theoi.com/Georgikos/Ariadne.html
+- F41. The black sail stayed up because he forgot: for joy (Plutarch), for grief over Ariadne (Apollodorus, Diodorus), in "a dark mist" of the mind (Catullus 64). No version found has a storm tear the white one, a surprise, or a sail kept for the dead. https://www.poetryintranslation.com/PITBR/Latin/Catullus.php
+- F42. The king's end: into the sea (Hyginus 43), from a cliff or the citadel (Catullus), from the Acropolis (Apollodorus, Diodorus). None has him set sail, or a wave take him. https://topostext.org/work/206 ; https://grokipedia.com/page/Theseus
+- F43. Medea wanted Aegeus's throne for her son Medus, and saw a rival in Theseus. https://grokipedia.com/page/Theseus ; https://en.wikipedia.org/wiki/Theseus . Plutarch gives the poison and the drawn sword, not this motive. The tokens are a sword and sandals in every version read: no ring, bracelet or chain.
+- F44. Procrustes: one bed (Diodorus, Plutarch) or two (Apollodorus); he stretches or hammers the short and cuts the tall. No old version has a bed that slides, changes by magic or is built again; an adjustable bed is in The Lightning Thief, and an enchanted one in its television series. The stem says "The Greeks told". https://grokipedia.com/page/Procrustes
+
+## Check of the revision
+One clause that points to each key without saying it; and what a wrong choice comes from.
+- The war: "he asked for their children". / A lost daughter (from later in the tale); the monster; a plague paid back with a plague.
+- The shape: a "splendid animal", and a queen who bore it. / The Sphinx, the centaur, a merman for a sea god.
+- Why he went: "their children were sent to die, they said". / A king who saves his name; a dare; a runaway.
+- Ariadne: "that had happened twice", and she had not helped. / Pity, fear of the monster, a king's son who should not die so.
+- The island: the tellers "do not agree on why". / Sent home, told to his face, a happy ending: three deeds that would want explaining too.
+- The sail: the plan is told, and nothing went wrong in it but one man. / The weather, a surprise, honor to the dead.
+- The king: "stood on a high rock", "thought that his son was dead". / A search, revenge, a curse.
+- The sword: "to cut his meat". / Three things of a king's that show when a man leans over.
+- The bed: "none of them was ever seen again". / A trap, a spell, a carpenter.
+Read together: the sail question does not say what the king did, and the king's stem does not say that the sail was forgotten. The two sails are told in both and keyed in neither. No stem but its own says that Ariadne loved him, or that he offered to go.

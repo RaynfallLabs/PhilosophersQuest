@@ -127,3 +127,25 @@ the young man's), Q8 (over the budget, and each choice said "low" and "high" aga
 and Q5 (who Midas was, and why Apollo had done it, were not said).
 
 Kinds: turn 3 (Q1, Q4, Q10), what came of it 3 (Q2, Q3, Q5), reason 3 (Q7, Q8, Q9), where it lives on 1 (Q6). No bare name is keyed and no twin is used.
+
+## Added at the revision (2026-12-31), each read on the web that day
+- F35. Silenus and Midas, every version on one page: Ovid and Hyginus 191 have the king feast him and send or take him back; Herodotus 8.138, Pausanias 1.4.5, Philostratus and Theopompus have him caught in the king's garden or with wine put in a spring, and in Theopompus the two talk. None has a ransom, a house and a pupil, or a scolding. Making him drunk to learn his secrets is close to a real version, so it is not offered. Midas knew him as a companion "in the rites of Bacchus" (More). https://www.theoi.com/Georgikos/Seilenos.html ; https://www.theoi.com/Text/OvidMetamorphoses11.html ; https://grokipedia.com/page/Midas
+- F36. No version read turns his tongue, his hands or his chair to gold. In Hawthorne his suit becomes gold cloth, his spectacles metal and his food gold, and a hot potato burns his tongue, so clothes are not offered. (Hawthorne was read in the first third of the page, up to the daughter.) https://gutenberg.org/files/32242/32242-h/32242-h.htm
+- F37. The Pactolus had gold in its sand (Grokipedia). Ovid has the gold "tinge" the stream, and Nonnus (Dionysiaca 10.142 ff and 12.123 ff) gives it saffron water and "gilded fish", so yellow water and golden fish are NOT wrong and are not offered. No text there has it heal, or kill what lives in it, or turn things to gold. https://grokipedia.com/page/Pactolus ; https://www.theoi.com/Potamos/PotamosPaktolos.html
+- F38. In Hyginus 191 too the judge is a mountain god, and Midas says that the prize should have gone to the other player (Marsyas or, some say, Pan); Apollo is angry and gives him the ears "to match the mind you have in judging". No version read has him sleep, laugh or boast of his own playing. https://topostext.org/work/206 ; https://grokipedia.com/page/Midas
+- F39. "The Midas touch": "an uncanny ability for making money in every venture" (Merriam-Webster); "the ability to make a financial success of everything you do" (Oxford Learner's Dictionaries); nearly always praise (dictionary.com). Read in search results, 2026-12-31. https://www.merriam-webster.com/dictionary/Midas%20touch
+- F40. Why Minos turned on Daedalus: for the way out of the maze (Apollodorus, Epitome 1.8-1.12), or for the wooden cow (Diodorus 4.77, where the queen gives Daedalus himself a ship). None has a secret door, a ship for Theseus or a hiding place. A sword for Theseus is in some tellings, so none is offered. https://www.theoi.com/Text/ApollodorusE.html ; https://www.theoi.com/Text/DiodorusSiculus4D.html
+- F41. Icarus's reason in Ovid: he "began to delight in his daring flight" and was "drawn by desire for the heavens" (Kline, read again; Kline has no pride and no wish to be a god). Pride is More's addition; Diodorus's Icarus is reckless on a ship, and a note on Euripides has the Sun punish his pride. So the stem names Ovid. https://www.poetryintranslation.com/PITBR/Latin/Metamorph8.php ; https://grokipedia.com/page/Icarus
+
+## Check of the revision
+One clause that points to each key without saying it; and what a wrong choice comes from.
+- The good turn: "he worshipped the same god". / The greedy Midas whom everyone knows; the old man as a teacher, since he had brought up a god; a stern king and a drunken man.
+- The dinner: "sat down to dinner". / Three other things that such a touch might do to him there.
+- The river: "the golden touch washed off him", "a real one". / The gift goes on in the water; a holy spring; the harm goes into the water.
+- The ears: they are ears, and it was a contest. / Two other ways to be a bad listener; the boast that ruins people in other tales.
+- The reeds: "filled it up with earth". / A listener; a digger; the rain.
+- The Midas touch: "whatever he touched". / Riches; a rise from nothing; the moral of the tale in place of the saying.
+- The prison: "nobody ... had ever come out", and "he built a maze". / A trick in the building; help with the guards; help with the sea.
+- Too low: "feathers", "island". / The king's ships, the wind, a boy's fear.
+- Too high: "played with the feathers", "grew bold". / Showing off; not believing the warning; beating his father.
+Read together: that all he touched turned to gold is told in five places and keyed nowhere; the ears are told twice and keyed nowhere; the melting wax is told in three stems and keyed nowhere. No stem or context but its own tells of the bread, the gold in the sand, what he said of Pan, the reeds, the wet feathers or the boy's joy. The princess is in no stem (lead's ruling).

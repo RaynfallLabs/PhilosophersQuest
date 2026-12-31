@@ -1,0 +1,410 @@
+{
+ "unit": "thor-and-his-hammer",
+ "questions": {
+  "6d3cf9bf44": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Thor is the strongest of the gods; he fights giants",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning21-30.htm",
+     "note": "Gylfaginning 21: 'strongest of all the gods and men'."
+    },
+    {
+     "claim": "In an old poem he says that if all the giants lived there would be no people on the earth",
+     "result": "ok",
+     "source": "https://www.voluspa.org/harbardsljod21-25.htm",
+     "note": "Harbarthsljoth 23 (Bellows): 'large were the giants' throng if all were alive; No men would there be in Mithgarth more.' (The giants of that verse are giant women; the sense of the stem is right.)"
+    },
+    {
+     "claim": "Key: the thunder was his wagon driving",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haustl%C3%B6ng",
+     "note": "Haustlong 14 (Faulkes): Thor 'drove ... and the moon's way [sky] thundered beneath him'. Also https://grokipedia.com/page/Thor ('rumbling peals as he traverses the skies') and https://grokipedia.com/page/Tanngrisnir_and_Tanngnj%C3%B3str ('thunderous noise from its wheels'). The other old answer, the hammer's blow, is not among the choices."
+    },
+    {
+     "claim": "Wrong: his boots; his fists on the gates",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thor",
+     "note": "No telling found gives either."
+    },
+    {
+     "claim": "Wrong: the sound of his voice calling the giants out",
+     "result": "ok",
+     "source": "https://indoeuropeanmythology.blogspot.com/2019/07/the-red-beard-of-aryan-thunder-god.html",
+     "note": "Looked at hard: Grimm (quoted there) knows a saying that Thor, when angry, 'blows in his red beard, and thunder peals through the clouds'. That is his breath in his beard, not his voice calling the giants out, so the choice stays wrong. Do not reword it toward his beard or his breath."
+    },
+    {
+     "claim": "Context: the path of the moon thunders under Thor in one old poem as he drives to a fight",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haustl%C3%B6ng",
+     "note": "Haustlong 14, on the way to fight Hrungnir."
+    },
+    {
+     "claim": "Context: the Swedish word for thunder comes from words for a god's driving",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/%C3%A5ska",
+     "note": "as (a god) + okja (carting, driving). Wikipedia, Thor: 'the ride of the god'."
+    },
+    {
+     "claim": "Context: lightning was his hammer striking",
+     "result": "ok",
+     "source": "https://norse-mythology.org/gods-and-creatures/the-aesir-gods-and-goddesses/thor/",
+     "note": "Lightning 'the embodiment of his hammer', striking giants as his wagon crossed the sky."
+    }
+   ]
+  },
+  "ea94b7ffa5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Loki was sly and often in trouble",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": "Gylfaginning 33: 'sleight'; he brings the gods 'into great hardships'."
+    },
+    {
+     "claim": "Dwarves had made him three treasures for the gods (gold hair, ship, spear)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "Skaldskaparmal 43 (35): the sons of Ivaldi."
+    },
+    {
+     "claim": "Key: Loki bet his head that Brokkr's brother could not make three as good",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "'Loki wagered his head with the dwarf called Brokkr'. In Hurstwic's retelling Brokkr offers the bet and both stake their heads; the key holds there too: https://mail.hurstwic.org/history/articles/mythology/myths/text/treasures.htm"
+    },
+    {
+     "claim": "Wrong: a trade; a threat of Thor; a promise of gold",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "None is in Snorri, nor in the retellings read (norse-mythology.org/?p=344, Hurstwic, grokipedia.com/page/Brokkr)."
+    },
+    {
+     "claim": "Context: the gods were to judge; the brothers made a ring, a golden boar and the hammer",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "The Aesir 'sat down in the seats of judgment'; boar with gold bristles, Draupnir, the hammer."
+    },
+    {
+     "claim": "Context: Loki did what he could to spoil the work",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Brokkr",
+     "note": "The usual telling (Loki is the fly); Snorri does not name the fly, and the unit says so in the context of af6b2c5df6."
+    }
+   ]
+  },
+  "af6b2c5df6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two dwarf brothers made the hammer; one worked the bellows and was told not to stop",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "He was to 'cease not from his blast until he should return'."
+    },
+    {
+     "claim": "Loki's head was at stake if the work was good",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "'Loki wagered his head with the dwarf called Brokkr.'"
+    },
+    {
+     "claim": "Key: Loki came as a fly and bit the dwarf until he let go, and so the handle is short",
+     "result": "ok",
+     "source": "https://norse-mythology.org/?p=344",
+     "note": "'a fly (who, of course, was none other than Loki in disguise)'. Short handle put down to it: https://grokipedia.com/page/Brokkr and https://en.wikipedia.org/wiki/Mj%C3%B6lnir . Snorri: only 'a fly', and 'the fore-haft was somewhat short'."
+    },
+    {
+     "claim": "Wrong: as the smith; as a mouse; as a cold wind",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "No telling found has any of them. (Saxo has the handle of Thor's club cut off in a battle; it is not offered.)"
+    },
+    {
+     "claim": "Context: hand, neck, eyelid; blood; he let go and brushed it away",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "'settled upon his hand and stung'; 'neck ... half again as hard'; 'stung his eyelid'; 'swept the fly from him'."
+    },
+    {
+     "claim": "Context: the old book says only a fly; nearly every teller says Loki",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brokkr",
+     "note": "Text read: the fly is never called Loki. Retellings and encyclopedias say Loki, or 'often thought to be Loki'."
+    }
+   ]
+  },
+  "6e729752e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Six treasures; three gods gave the judgment (Odin, Thor, Freyr)",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "The Aesir sat in the seats, and the verdict was that of Odin, Thor and Freyr."
+    },
+    {
+     "claim": "The spear could not be stopped; the ring dripped new gold rings; the ship folded like a cloth; the handle was short",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "'would never stop in its thrust'; 'eight rings of the same weight would drop'; the ship folded like a napkin; 'the fore-haft was somewhat short'."
+    },
+    {
+     "claim": "Key: nothing else would keep the giants away so well",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "'the hammer was best of all the precious works, and in it there was the greatest defence against the Rime-Giants'; Anderson: 'the greatest protection against the frost-giants' https://www.gutenberg.org/files/18947/18947-h/18947-h.htm"
+    },
+    {
+     "claim": "Wrong: no giant would be strong enough to steal it",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida6-10.htm",
+     "note": "Thrym the giant stole it and hid it 'eight miles down'."
+    },
+    {
+     "claim": "Wrong: it was the hardest to make; it could make more treasures",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "The verdict gives one reason only, the giants."
+    },
+    {
+     "claim": "Context: it had cracked giants' heads; a giant stole it once and was tricked",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning21-30.htm",
+     "note": "Gylfaginning 21: it has bruised many a skull among them. Thrymskvitha: Thor goes as the bride."
+    }
+   ]
+  },
+  "a2ff78a41e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Strike as hard as he liked; small enough to carry in his shirt",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "'smite as hard as he desired'; 'he might keep it in his sark, it was so small'."
+    },
+    {
+     "claim": "Key: never miss, always come back to his hand",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "'if he threw it at anything, it would never miss, and never fly so far as not to return to his hand'."
+    },
+    {
+     "claim": "Wrong: split in two; grow as big as a hill; stay where it fell for Thor alone",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal41-50.htm",
+     "note": "None is among the dwarf's promises."
+    },
+    {
+     "claim": "Context: iron gloves; belt that made him much stronger",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning21-30.htm",
+     "note": "The belt: strength 'increased by half' (Anderson and Grokipedia: doubled). 'Much stronger' is right for both."
+    },
+    {
+     "claim": "Context: nobody else can lift it is from comics and films, not the old tales",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mjolnir_(comics)",
+     "note": "Marvel: 'may only be lifted by those who are worthy'. In the old poems Thrym steals it, the giants carry it in to the bride, and Thor's sons have it after the end of the world: https://en.wikipedia.org/wiki/M%C3%B3%C3%B0i_and_Magni"
+    }
+   ]
+  },
+  "07c6b9da33": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Loki was with him; they stopped at a farmer's house in the evening",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 44."
+    },
+    {
+     "claim": "Thor gave the meat and asked the farmer, wife and children to eat",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'Thor invited to meat with him the husbandman and his wife, and their children'."
+    },
+    {
+     "claim": "Key: he had killed the two goats that pulled his wagon",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'slaughtered them both; after that they were flayed and borne to the caldron'."
+    },
+    {
+     "claim": "Wrong: a bear; a giant's ox; a whale",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Not in this tale. The ox and the whales belong to the tale of the giant Hymir, and there Thor feeds nobody at a farm."
+    },
+    {
+     "claim": "Context: other gods had horses; Thor's wagon was pulled by two goats",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": "Gylfaginning 15: the Aesir's horses are named and Thor walks. (Freyja has cats and Freyr a boar; 'other gods', not 'all the other gods', so it is right.)"
+    }
+   ]
+  },
+  "a34d85ee4e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The hammer could bless",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mj%C3%B6lnir",
+     "note": "He hallows the goatskins, a bride, Baldr's pyre."
+    },
+    {
+     "claim": "Bones onto the skins; the son split a leg bone for the marrow; before the sun was up",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'cast the bones on the goat-hides'; 'split it with his knife and broke it for the marrow'; Thor rose before day."
+    },
+    {
+     "claim": "Key: both goats alive, one lame",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'the he-goats rose up, and then one of them was lame in a hind leg'."
+    },
+    {
+     "claim": "Wrong: one stayed dead; both ran away; neither moved until the boy told",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Tanngrisnir_and_Tanngnj%C3%B3str",
+     "note": "No version has these. In Hymiskvitha a goat falls 'half-dead', lame, on the road: another scene, and it lives."
+    },
+    {
+     "claim": "Context: Thor knew that a bone had been broken",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "The household 'could not have dealt wisely with the bones of the goat'."
+    },
+    {
+     "claim": "Context: many tellers add a warning; the old book has none",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tanngrisnir_and_Tanngnj%C3%B3str",
+     "note": "The text read has no warning. The Valhalla comics and film: Thor 'strongly warns against breaking the bones'."
+    }
+   ]
+  },
+  "d1d8f97d1b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "His knuckles whitened on the hammer; they begged for peace and offered all they had",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'the knuckles whitened'; 'prayed for peace, offered in recompense all that they had'."
+    },
+    {
+     "claim": "Key: he calmed down and took the son and daughter as servants",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'the fury departed from him'; Thjalfi and Roskva 'became his bond-servants'. Hymiskvitha 38 agrees: both children were paid."
+    },
+    {
+     "claim": "Wrong: took goats; forgave them when the boy owned up; knocked the house down",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "The text has no confession, no goats taken and no house broken."
+    },
+    {
+     "claim": "Context: Thjalfi was a very fast runner; Roskva his sister; they went with Thor from then on",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'swiftest-footed of all men' (Gylfaginning 45)."
+    }
+   ]
+  },
+  "35f0de51f5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Thor was in the east fighting trolls; Hrungnir came and was asked in to drink",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal21-30.htm",
+     "note": "Skaldskaparmal 24: 'gone into the east to slay trolls'; 'the Aesir invited him to drink'."
+    },
+    {
+     "claim": "Only one goddess dared to pour for him",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal21-30.htm",
+     "note": "'Freyja alone dared pour for him'."
+    },
+    {
+     "claim": "He would carry off Odin's hall, kill all the gods but two goddesses, and take those home",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal21-30.htm",
+     "note": "'lift up Valhall and carry it to Jotunheim ... kill all the gods, save that he would take Freyja and Sif home with him'."
+    },
+    {
+     "claim": "Key: they spoke Thor's name and he was there at once",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal21-30.htm",
+     "note": "'Straightway Thor came into the hall, brandishing his hammer'; Anderson: 'they named Thor's name' https://www.gutenberg.org/files/18947/18947-h/18947-h.htm"
+    },
+    {
+     "claim": "Wrong: a raven and too late; Loki's trick; Odin's sleeping spell",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal21-30.htm",
+     "note": "None is in the text or in https://en.wikipedia.org/wiki/Hrungnir"
+    },
+    {
+     "claim": "Context: no honor in killing a guest without a weapon; a duel later; skull broken; a piece of the stone weapon stuck in Thor's head",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal21-30.htm",
+     "note": "'scant renown for killing him, weaponless as he was'; he had come under Odin's safe-conduct; the hone burst and one part 'burst on Thor's head' and stayed there."
+    }
+   ]
+  },
+  "0bb01dce30": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A German churchman wrote of a temple in Sweden more than 900 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Adam_of_Bremen",
+     "note": "Adam of Bremen, head of the cathedral school; wrote after 1069 and died by 1085."
+    },
+    {
+     "claim": "Statues of three gods, Thor in the middle",
+     "result": "ok",
+     "source": "https://jassa.org/?p=15265",
+     "note": "Adam IV.26: 'the mightiest of them, Thor, occupies a throne in the middle of the chamber'."
+    },
+    {
+     "claim": "Most people lived by farming",
+     "result": "ok",
+     "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-people",
+     "note": "'most Vikings were actually ordinary farmers'; the Swedish History Museum says the same of Sweden (historiska.se)."
+    },
+    {
+     "claim": "Key: when they feared hunger",
+     "result": "ok",
+     "source": "https://jassa.org/?p=15265",
+     "note": "Adam IV.27: 'If plague and famine threaten, a libation is poured to the idol Thor'."
+    },
+    {
+     "claim": "Wrong: war; weddings; a king's death",
+     "result": "ok",
+     "source": "https://jassa.org/?p=15265",
+     "note": "War to Wotan, marriages to Frikko; no king's death is named. The stem keeps to what the churchman wrote, so brides hallowed by the hammer elsewhere do not spoil it."
+    },
+    {
+     "claim": "Context: Thor ruled winds, rain and crops; sickness too; war gifts to Odin",
+     "result": "ok",
+     "source": "https://jassa.org/?p=15265",
+     "note": "Same passage ('plague')."
+    },
+    {
+     "claim": "Context: chiefs and poets looked to Odin; plain people loved Thor best",
+     "result": "ok",
+     "source": "https://norse-mythology.org/gods-and-creatures/the-aesir-gods-and-goddesses/thor/",
+     "note": "'the foremost god of the common people'; Odin 'the divine patron of rulers' and a poetry-god (same site, Odin)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten ok. Texts read: Snorri in Brodeur's translation (voluspa.org), with Anderson's beside it for the wager and Hrungnir; Harbarthsljoth and Thrymskvitha in Bellows; Haustlong in Faulkes; Adam of Bremen IV.26-27. Advice only: in 6d3cf9bf44 keep the voice choice as it is, since Grimm knows a saying that Thor made thunder by blowing in his red beard."
+}

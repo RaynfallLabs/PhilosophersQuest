@@ -117,3 +117,22 @@ ones; two now have a color, as the key does), Q6 (only the key spoke of giants),
 
 Kinds: turn 2 (Q1, Q2), reason 2 (Q3, Q5), name 1 (Q4), what he was for 2 (Q6, Q8), what it cost 1 (Q7), meaning 1 (Q9), what came of
 it 1 (Q10). No twin is used.
+
+## Added at the revision (2026-12-31), each read on the web that day
+- Correction to F11: "restless" is only Anderson's English. The old text says that the wall was built against the giants' hostility (from the fact-check; Brodeur has "against the hostility of the giants").
+- F37. The wall of Midgard is against the giants and nobody else; they were given the land "along the outer strand of that sea". Ymir, the first of them, lived before the earth was made. Gylfaginning, Anderson. https://www.gutenberg.org/files/18947/18947-h/18947-h.htm ; https://grokipedia.com/page/Midgard
+- F38. The wrong choices are all in the Norse tales: dwarves "dwell in the earth and in rocks"; the wolves Skoll and Hati chase the sun and the moon; the dead go down to Hel. None is named as the enemy whom the wall keeps out. Same pages.
+- F39. The bridge is the rainbow in Snorri's own words. Some scholars take it for the Milky Way (Lindow, Simek), and one, with many popular pages, for the northern lights (Matthew, 2024), so neither is ever a wrong choice. The sun is drawn by two horses, not by a rope. https://grokipedia.com/page/Bifr%C3%B6st ; https://en.wikipedia.org/wiki/S%C3%B3l_(Germanic_mythology)
+- F40. Heimdall has a horn and a horse (Gulltopp), and once took the shape of a seal; no source gives him a dog, wings or a hundred eyes. The watchman with a hundred eyes is Argus (Ovid). https://grokipedia.com/page/Heimdall ; https://en.wikipedia.org/wiki/Argus_Panoptes
+- F41. The ravens fly over the whole world at dawn and come back at mealtime with the news. No text sends them to Mimir's well, to the other gods or to the dead. https://grokipedia.com/page/Huginn_and_Muninn
+- F42. Muninn is "memory" (some say "mind"), never "wisdom", "dream" or "hope". Why Odin fears more for him is a reading, not the poem's word: "some readers". Same page.
+
+## Check of the revision
+One clause that points to each key without saying it; and what a wrong choice comes from.
+- The enemies: "old enemies", "on the far shore of that sea". / Three other peoples and beasts of the Norse tales.
+- The rainbow: "very strong", "used it every day". / A gate, a rope and a bow would each have to be strong, and be used.
+- Heimdall: "watchman", "less sleep than a bird". / Argus, a watchdog, a falcon.
+- The ravens: "their beaks close to his ears". / Three other things worth bringing home.
+- Muninn: it goes with "Thought". / Wisdom takes up "wanted to be wise"; dream and hope go on in the mind too.
+Read together: only one key is now about keeping the giants out (the lead's point 4). The stem on Heimdall says "the way up" and the context on the tree says only that Bifrost is the rainbow's name, so neither gives away the bridge. That the world was made of the giant's body is told nowhere but in its own question.
+For the lead: two wrong choices in the draft of `loki-the-trickster` say "the rainbow bridge", which gives away the key of the rainbow question here; "Bifrost" or another thing would do there.

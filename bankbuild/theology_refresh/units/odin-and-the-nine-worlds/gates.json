@@ -1,6 +1,12 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "91cd096480: no scene reader has read this stem",
+  "6150400505: no scene reader has read this stem",
+  "53110ceeac: no scene reader has read this stem",
+  "071863895b: no scene reader has tried these choices: ['Flying from god to god, to bring him what they asked', 'Flying to the well of wisdom, to bring him its secrets', 'Flying to the land of the dead, to bring him their advice']",
+  "74b39eb41d: no scene reader has tried these choices: ['Wisdom']"
+ ],
  "questions": {
   "c19b75200c": {
    "fail": [],
@@ -18,11 +24,11 @@
    ],
    "flag": []
   },
-  "f15aad5e7d": {
+  "91cd096480": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(77>60)"
+    "voice: too_long(80>60)"
    ],
    "flag": []
   },
@@ -34,19 +40,19 @@
    ],
    "flag": []
   },
-  "b2d60215c0": {
+  "6150400505": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(80>60)"
+    "voice: long(50>45)"
    ],
    "flag": []
   },
-  "0c4ec393c1": {
+  "53110ceeac": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(74>60)"
+    "voice: too_long(69>60)"
    ],
    "flag": []
   },
@@ -83,5 +89,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 5
 }
