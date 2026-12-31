@@ -50,7 +50,7 @@
    "tier": 4,
    "topic": "ford-and-the-five-dollar-day",
    "strand": "markets",
-   "question": "Henry Ford's company said on January 5, 1914, that it would pay $5 a day at its car plant near Detroit, more than twice the old pay. The news spread fast. The next morning about 10,000 men stood in the cold at the gate, hoping for a job. In the year before, at the old pay, the company had been able to hire about 53,000 men, and it had needed them all just to keep about 14,000 at work. Most of those who left had quit, or had simply stopped coming. Each man did one small task all day long, and most of the tasks could be learned in a week or less. Which men did Ford most need the $5 for?",
+   "question": "Henry Ford's company said on January 5, 1914, that it would pay $5 a day at its car plant near Detroit, more than twice the old pay. The news spread fast. The next morning about 10,000 men stood in the cold at the gate, hoping for a job. In the year before, at the old pay, the company had been able to hire about 53,000 men, and it had needed them all just to keep about 14,000 at work. Most of those who left had quit, or had simply stopped coming. Each man did one small task all day long. Most of the tasks could be learned in a week or less, yet by one estimate it cost the company about $35 to break in each new man, more than two weeks of the old pay. Which men did Ford most need the $5 for?",
    "answer": "Men who already had a job with him",
    "choices": [
     "Skilled men, who could build a whole car",
@@ -214,7 +214,7 @@
    "tier": 4,
    "topic": "ford-and-the-five-dollar-day",
    "strand": "markets",
-   "question": "General Motors brought out new models every year in the middle of the 1920s, with new colors and comforts. Many an owner then traded in a car that still ran well: the dealer took it as part of the price of the new one, and sold it on. One Chevrolet dealer in Oregon asked $325 in November 1925 for a Chevrolet that was a year old, and $295 for a four-year-old Dodge, which had cost over $1,000 when new. Henry Ford brought out no new model. From 1914 to 1925 his Model T came only in black, and it changed little from year to year. But one with five seats was only $290 at the factory in 1925, when a new Chevrolet, the cheapest make of General Motors, was $525. Some families had about $300 to spend on a car and would not borrow. What did the new models do to Ford's sales to them?",
+   "question": "General Motors brought out new models every year in the middle of the 1920s, with new colors and comforts. Many an owner then traded in a car that still ran well: the dealer took it as part of the price of the new one, and sold it on. One Chevrolet dealer in Oregon asked $325 in November 1925 for a Chevrolet that was a year old, and $295 for a four-year-old Dodge, which had cost about $1,000 or more when new. Henry Ford brought out no new model. From 1914 to 1925 his Model T came only in black, and it changed little from year to year. But one with five seats was only $290 at the factory in 1925, when a new Chevrolet, the cheapest make of General Motors, was $525. Some families had about $300 to spend on a car and would not borrow. What did the new models do to Ford's sales to them?",
    "answer": "They lowered them, since a finer car could be had used for that money",
    "choices": [
     "Nothing, since such families could not pay for a new Chevrolet",
@@ -245,10 +245,6 @@
    "old_hash": "931aceef06",
    "why": "Judge (high): the stem quoted the answer ('The new price forces the costs down'). The quotation is now in the context. The stem tells what he did, a maker made up for the question calls it a needless risk, and the player finds Ford's own answer."
   },
-  "57bb751bc7": {
-   "old_hash": "6f0048c8a8",
-   "why": "Scene reader's gap and judge (high): the stem did not say why 53,000 men were needed for 14,000 places. It now says that most of those who left had quit or stopped coming. The choice about men in other cities gives way to the men at the gate, the first guess that the scene invites; the context tells of the new places the company also wanted to fill."
-  },
   "7791be0515": {
    "old_hash": "5d1f5faa94",
    "why": "Judge (medium): the inspectors were only scenery for a subtraction about lodgers. The question now asks what the strings themselves cost a man who passes every visit, shown by the pay he would give up to be rid of them. Stefan is made up."
@@ -257,7 +253,11 @@
    "old_hash": "28a284c181",
    "why": "Scene reader's gap and judge (high): 'they could not have spared $5 a week' was not shut out, and the stem did not say how long a saver waited. The wait is now told (more than a year), and that choice is replaced by a mix-up about interest. Context: 'most new cars', since the counts for 1925 differ."
   },
-  "b14d6b3e01": {
+  "8c517111d7": {
+   "old_hash": "6f0048c8a8",
+   "why": "Scene reader's gap and judge (high): the stem did not say why 53,000 men were needed for 14,000 places. It now says that most of those who left had quit or stopped coming. The choice about men in other cities gives way to the men at the gate, the first guess that the scene invites; the context tells of the new places the company also wanted to fill."
+  },
+  "85fc70c219": {
    "old_hash": "79ab26e198",
    "why": "Fact-check error: the Model T came only in black from 1914 to 1925, not from the start. Scene reader's gap and judge (high): no price was given for a used car, so 'Nothing' could be right. The stem now gives two real used prices from a dealer's advertisement of November 1925. Context: used cars were a large part of what beat Ford, not the whole."
   }

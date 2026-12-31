@@ -1,0 +1,81 @@
+{
+ "unit": "ford-and-the-five-dollar-day",
+ "questions": {
+  "6f9864e07f": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/7213/pg7213.txt"
+   ]
+  },
+  "7959ad928c": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/7213/pg7213.txt"
+   ]
+  },
+  "7791be0515": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/7213/pg7213.txt",
+    "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-sociological-department"
+   ]
+  },
+  "90cba8ea66": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://erenow.org/modern/the-democratic-experience/47.php"
+   ]
+  },
+  "8c517111d7": {
+   "verdict": "pass",
+   "why": "Sound, but the scene reader's 'thin' is just: 'learned in a week or less' makes it sound cheap to replace a man, so the stem should say what each new man cost. Stephen Meyer's estimate is $35 (about 15 days at the old $2.34).",
+   "sources": [
+    "https://delanceyplace.com/view-archives.php?p=2991",
+    "https://ebsco.com/research-starters/history/ford-announces-five-dollar-eight-hour-workday"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "Each man did one small task all day long, and most of the tasks could be learned in a week or less.",
+     "new": "Each man did one small task all day long. Most of the tasks could be learned in a week or less, yet by one estimate it cost the company about $35 to break in each new man, more than two weeks of the old pay."
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Each man did one small task all day long, and most of the tasks could be learned in a week or less.",
+     "new": "Each man did one small task all day long. Most of the tasks could be learned in a week or less, yet by one estimate it cost the company about $35 to break in each new man, more than two weeks of the old pay."
+    }
+   ],
+   "was": "57bb751bc7"
+  },
+  "85fc70c219": {
+   "verdict": "pass",
+   "why": "'Over $1,000 when new' is not safe for a Dodge touring car of 1921: Dodge Brothers cut its price in the middle of that year, and the touring car of the 1922 model year began at $985. The dearer figure ($1,235 and up) is for the cars sold before the cut.",
+   "sources": [
+    "https://2014-stuhr-automobiles.blogspot.com/2014/06/1922-dodge-brothers-touring.html",
+    "https://www.conceptcarz.com/s7170/concepts.aspx",
+    "https://oregonnews.uoregon.edu/lccn/2003260227/1925-11-18/ed-1/seq-5/ocr/"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "which had cost over $1,000 when new",
+     "new": "which had cost about $1,000 or more when new"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "which had cost over $1,000 when new",
+     "new": "which had cost about $1,000 or more when new"
+    }
+   ],
+   "was": "b14d6b3e01"
+  }
+ }
+}

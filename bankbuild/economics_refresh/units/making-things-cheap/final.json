@@ -28,7 +28,7 @@
    "tier": 4,
    "topic": "making-things-cheap",
    "strand": "markets",
-   "question": "John D. Rockefeller's largest rival in Cleveland, Ohio, was the oil refinery of Oliver Payne. Late in 1871 Rockefeller asked Payne to sell it to him. So many refineries were at work that kerosene sold for very little, and a newspaper reckoned that the average refiner was losing money on each barrel. One man's kerosene brought about the same price as another's. A refiner could sell his works, or he could hold on and wait for better times. A firm keeps its account books from its rivals, since they show what it spends and what it earns. Rockefeller let Payne read his. He spent less on a gallon than the others did, and he was making a large profit in that same bad year. Payne was thunderstruck. What did the books tell him about waiting?",
+   "question": "John D. Rockefeller's largest rival in Cleveland, Ohio, was the oil refinery of Oliver Payne. Late in 1871 Rockefeller asked Payne to sell it to him. So many refineries were at work that kerosene sold for very little, and a newspaper reckoned that the average refiner was losing money on each barrel. One man's kerosene brought about the same price as another's. A refiner could sell his works, or he could hold on and wait for better times. A firm keeps its account books from its rivals, since they show what it spends and what it earns. Rockefeller let Payne read his. They showed that Rockefeller spent less on a gallon than the others did, and that he was making a large profit in that same bad year. Payne was thunderstruck. What did the books tell him about waiting?",
    "answer": "The low price could go on, since Rockefeller was able to live on it",
    "choices": [
     "The low price would soon end, since Rockefeller would want to earn more",
@@ -161,7 +161,7 @@
    "tier": 4,
    "topic": "making-things-cheap",
    "strand": "markets",
-   "question": "Andrew Carnegie had won his buyers by selling steel for less. He sold his company in 1901, and it became part of a giant, U.S. Steel, which made about two-thirds of the steel in America. Elbert Gary, who led the giant, wanted prices to stay where they were. From 1907 he gave dinners for the heads of the smaller steel companies and asked them to keep their prices steady, as he did. Year after year a ton of rails sold for about $28. A government count of the big steel companies' books showed that a ton of them cost about $21 to make. The smaller companies built new mills and filled more and more of the country's orders, and by 1911 the giant made only about half of the steel. How had Gary's steady price helped the smaller companies to build?",
+   "question": "Andrew Carnegie had won his buyers by selling steel for less. He sold his company in 1901, and it became part of a giant, U.S. Steel, which made about two-thirds of the steel in America. Elbert Gary, who led the giant, wanted prices to stay where they were. From 1907 he gave dinners for the heads of the smaller steel companies and asked them to keep their prices steady, as he did. Year after year a ton of rails sold for about $28. A government count of the steel companies' books showed that a ton of them cost about $21 to make, and that the smaller companies spent more on their steel than the big ones did. The smaller companies built new mills and filled more and more of the country's orders, and by 1911 the giant made only about half of the steel. How had Gary's steady price helped the smaller companies to build?",
    "answer": "A mill with higher costs than the giant's could still earn a profit",
    "choices": [
     "A new mill could ask more than the giant did for the same steel",
@@ -234,10 +234,6 @@
    "old_hash": "0971c644bb",
    "why": "Judge (low): 'so the kerosene had less to pay for' was a stumble. Only the key's wording changed; the stem and the wrong choices stand."
   },
-  "e23aa7a51f": {
-   "old_hash": "b930473455",
-   "why": "Judge (medium): all three wrong choices were contradicted by a clause. The low cost is now told, and the question asks what it meant for a rival who thought of waiting; new choices (two against waiting, two for it), new context. That he sold is told in the context, since it would point to the key."
-  },
   "10efd5111b": {
    "old_hash": "9a0ace1b95",
    "why": "Judge (medium): two prices for 1870 in one unit (26 cents wholesale, 23 in the stores). Both questions now use the one series, 26 cents in 1870 and 8 in 1885, which is also the year of the one-cent profit; the sum in the context is mended to match."
@@ -250,10 +246,6 @@
    "old_hash": "6d7a4b0c85",
    "why": "Judge (high): 'the leaks' was the first guess of anybody, and a choice about the second drop was also true. The stem now tells that the lost oil cost more than the second drop saved, and the question asks what change would turn the sum round."
   },
-  "0c3842978e": {
-   "old_hash": "8308a77ba8",
-   "why": "Scene reader's gap and judge (high): the stem did not say how the smaller companies grew, and it hinted at a court case. It now tells of their new mills and drops the hint (the case is in the context). Fact-check error: the $21 comes from the government's count of the big companies' books. The key is a step deeper: a high steady price leaves room for a mill with higher costs."
-  },
   "9ea6cf8204": {
    "old_hash": "b51cd3b4f8",
    "why": "Scene reader's gap and judge (high): the stem never said whether the letter was true, and 'It shut the new mill' was half true. That doubt is now the question: what would show whether the company believed its own letter. The clause about a quarter of a dollar on a ton of steel (fact-check error: it was iron) is gone."
@@ -261,6 +253,14 @@
   "4234b2e742": {
    "old_hash": "1ca7066640",
    "why": "Fact-check error: Hill's company did hold some federal land in Dakota, so the clause on land and the choice about his land are gone. New wrong choice: more money for bulls. 'Nearly 250' rests on one source, so 'more than two hundred'. The context no longer says that he had no land or that the whole plan failed."
+  },
+  "8c39fde089": {
+   "old_hash": "b930473455",
+   "why": "Judge (medium): all three wrong choices were contradicted by a clause. The low cost is now told, and the question asks what it meant for a rival who thought of waiting; new choices (two against waiting, two for it), new context. That he sold is told in the context, since it would point to the key."
+  },
+  "762063bc0e": {
+   "old_hash": "8308a77ba8",
+   "why": "Scene reader's gap and judge (high): the stem did not say how the smaller companies grew, and it hinted at a court case. It now tells of their new mills and drops the hint (the case is in the context). Fact-check error: the $21 comes from the government's count of the big companies' books. The key is a step deeper: a high steady price leaves room for a mill with higher costs."
   }
  },
  "added": {},

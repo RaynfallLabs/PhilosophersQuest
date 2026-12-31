@@ -1,0 +1,98 @@
+{
+ "unit": "making-things-cheap",
+ "questions": {
+  "0971c644bb": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+    "https://fee.org/articles/john-d-rockefeller-and-the-oil-industry/"
+   ]
+  },
+  "10efd5111b": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+    "https://fee.org/articles/john-d-rockefeller-and-the-oil-industry/"
+   ]
+  },
+  "1153ab6840": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/",
+    "https://fee.org/articles/john-d-rockefeller-and-the-oil-industry/"
+   ]
+  },
+  "839bba529d": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.econlib.org/archives/2013/01/great_moments_i_6.html"
+   ]
+  },
+  "9ea6cf8204": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t8jd4rk67.txt",
+    "https://explorepahistory.com/hmarker.php?markerId=1-A-23B"
+   ]
+  },
+  "4234b2e742": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://news.prairiepublic.org/show/dakota-datebook-archive/2022-05-25/purebred-bulls-from-james-j-hill",
+    "https://www.minneapolisfed.org/article/2007/claire-strom-on-james-j-hills-legacy-and-influence-on-the-northern-great-plains"
+   ]
+  },
+  "8c39fde089": {
+   "verdict": "pass",
+   "why": "Sound. A small improvement: after 'Rockefeller let Payne read his. He spent less', the 'he' can be read as Payne, and the key turns on whose costs were lower.",
+   "sources": [
+    "https://ari.aynrand.org/issues/government-and-business/capitalism/vindicating-capitalism-the-real-history-of-the-standard-oil-company/"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "He spent less on a gallon than the others did, and he was making a large profit in that same bad year.",
+     "new": "They showed that Rockefeller spent less on a gallon than the others did, and that he was making a large profit in that same bad year."
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He spent less on a gallon than the others did, and he was making a large profit in that same bad year.",
+     "new": "They showed that Rockefeller spent less on a gallon than the others did, and that he was making a large profit in that same bad year."
+    }
+   ],
+   "was": "e23aa7a51f"
+  },
+  "762063bc0e": {
+   "verdict": "pass",
+   "why": "Sound, but the scene reader's 'thin' is just: the key speaks of a mill with higher costs, and the stem never says that the smaller companies' costs were higher. The same government report says so (billets at $19.89 a ton for the large companies and $22.54 for the small ones, by the books), and its $21.27 for rails comes from the books of companies that made about two-thirds of the country's iron and steel.",
+   "sources": [
+    "https://chestofbooks.com/finance/economics/Source-Book-In-Economics/Cost-Of-Production-In-The-Steel-Industry.html",
+    "https://chestofbooks.com/finance/economics/Source-Book-In-Economics/Cost-Of-Production-In-The-Steel-Industry-Continued.html",
+    "https://en.wikipedia.org/wiki/U.S._Steel"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "A government count of the big steel companies' books showed that a ton of them cost about $21 to make.",
+     "new": "A government count of the steel companies' books showed that a ton of them cost about $21 to make, and that the smaller companies spent more on their steel than the big ones did."
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "A government count of the big steel companies' books showed that a ton of them cost about $21 to make.",
+     "new": "A government count of the steel companies' books showed that a ton of them cost about $21 to make, and that the smaller companies spent more on their steel than the big ones did."
+    }
+   ],
+   "was": "0c3842978e"
+  }
+ }
+}
