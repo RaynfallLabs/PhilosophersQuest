@@ -1,0 +1,96 @@
+{
+ "kind": "final",
+ "unit": [
+  "de80018e2c: no scene reader has read this stem",
+  "cf7b80588d: no scene reader has read this stem",
+  "38081ac416: no scene reader has read this stem",
+  "c75cc0e617: no scene reader has tried these choices: ['She told the truth, and asked to take him back to his mother', 'She offered to find a woman to feed him, and fetched his own mother', \"She followed the king's daughter home, to see where he was taken\"]",
+  "3acd06b835: no scene reader has tried these choices: ['Its flames leaned toward him wherever he walked', 'Its flames pointed down at the ground, and not up']",
+  "63a966697b: no scene reader has read this stem",
+  "4875c663ba: no scene reader has tried these choices: ['Go in secret, and lead the people out a few at a time', 'Go to other kings, and ask them to make war on Egypt', \"Go to Pharaoh, and buy the people's freedom with gold\"]",
+  "b147188b09: no scene reader has tried these choices: ['He told Moses to stay at home until he could speak well']"
+ ],
+ "questions": {
+  "de80018e2c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(84>60)"
+   ],
+   "flag": []
+  },
+  "cf7b80588d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(76>60)"
+   ],
+   "flag": []
+  },
+  "6c3e4fcff7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(63>60)"
+   ],
+   "flag": []
+  },
+  "38081ac416": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(80>60)"
+   ],
+   "flag": []
+  },
+  "c75cc0e617": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(71>60)"
+   ],
+   "flag": []
+  },
+  "791a70ac6b": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(62>60)"
+   ],
+   "flag": []
+  },
+  "3acd06b835": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(52>45)"
+   ],
+   "flag": []
+  },
+  "63a966697b": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(77>60)"
+   ],
+   "flag": []
+  },
+  "4875c663ba": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(64>60)"
+   ],
+   "flag": []
+  },
+  "b147188b09": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(66>60)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 8
+}

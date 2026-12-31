@@ -1,0 +1,132 @@
+{
+ "unit": "in-the-beginning",
+ "questions": {
+  "21ffc789ba": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/1.htm"
+   ]
+  },
+  "544b72329f": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/2.htm",
+    "https://en.wikipedia.org/wiki/Shabbat"
+   ]
+  },
+  "f2b47b0203": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/2.htm",
+    "https://en.wikipedia.org/wiki/Atra-Hasis"
+   ]
+  },
+  "d36d8c7185": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/2.htm",
+    "https://biblehub.com/web/genesis/1.htm",
+    "https://grokipedia.com/page/Adam_and_Eve"
+   ]
+  },
+  "66c8fcbafc": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/2.htm",
+    "https://biblehub.com/web/genesis/3.htm"
+   ]
+  },
+  "d5272cfeb4": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/3.htm",
+    "https://www.ccel.org/c/charles/otpseudepig/apcmose.htm"
+   ]
+  },
+  "31d2b82be3": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/3.htm",
+    "https://grokipedia.com/page/Adam_and_Eve"
+   ]
+  },
+  "7d8ad5c2ae": {
+   "verdict": "pass",
+   "why": "Sound. The scene reader calls it thin partly because the stem never says that the trees bore fruit, so 'eat from a tree' comes out of nowhere. Genesis 2:9 has them good for food. The tree's full name is rightly left to the context.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "It was full of fine trees, and a river watered it.",
+     "new": "It was full of fine trees with fruit on them, and a river watered it."
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/2.htm",
+    "https://biblehub.com/genesis/2-9.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "It was full of fine trees, and a river watered it.",
+     "new": "It was full of fine trees with fruit on them, and a river watered it."
+    }
+   ],
+   "was": "240468c2aa"
+  },
+  "f95c815673": {
+   "verdict": "pass",
+   "why": "Sound. In the last sentence 'it' can be read as the serpent; say the fruit.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What did the serpent say that it would do?",
+     "new": "What did the serpent say that the fruit would do?"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/3.htm",
+    "https://www.ccel.org/c/charles/otpseudepig/apcmose.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What did the serpent say that it would do?",
+     "new": "What did the serpent say that the fruit would do?"
+    }
+   ],
+   "was": "adcb27a718"
+  },
+  "69cbfb4129": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 3:17 'all the days of your life', 3:19 'until you return to the ground'. The scene reader calls it thin because the stem jumps from the garden to 'his fields' and never says that this is a punishment. The mend says both: the field crops of 3:18, the ground outside the garden of 3:23.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "From now on, God told him, he would have to sweat for his food, and thorns and thistles would grow in his fields.",
+     "new": "God punished him for it. Now he would have to grow his own food, in fields outside the garden. He would sweat for it, God told him, and thorns and thistles would come up there."
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/3.htm",
+    "https://biblehub.com/commentaries/genesis/3-18.htm",
+    "https://biblehub.com/commentaries/genesis/3-23.htm",
+    "https://grokipedia.com/page/Adam_and_Eve"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "From now on, God told him, he would have to sweat for his food, and thorns and thistles would grow in his fields.",
+     "new": "God punished him for it. Now he would have to grow his own food, in fields outside the garden. He would sweat for it, God told him, and thorns and thistles would come up there."
+    }
+   ],
+   "was": "924fe15c7a"
+  }
+ }
+}

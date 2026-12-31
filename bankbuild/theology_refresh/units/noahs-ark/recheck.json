@@ -1,0 +1,141 @@
+{
+ "unit": "noahs-ark",
+ "questions": {
+  "6621db1fc8": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/6.htm",
+    "https://biblehub.com/web/genesis/1.htm"
+   ]
+  },
+  "e83491129e": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/6.htm",
+    "https://biblehub.com/web/genesis/7.htm",
+    "https://biblehub.com/web/genesis/8.htm",
+    "https://biblehub.com/commentaries/genesis/8-17.htm"
+   ]
+  },
+  "11bc8330e2": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/7.htm",
+    "https://biblehub.com/web/genesis/8.htm",
+    "https://lexundria.com/j_aj/1.69-1.108/wst"
+   ]
+  },
+  "b194f034b8": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/8.htm",
+    "https://lexundria.com/j_aj/1.69-1.108/wst"
+   ]
+  },
+  "7a8579894b": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/9.htm",
+    "https://biblehub.com/web/genesis/8.htm"
+   ]
+  },
+  "48520a98db": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/9.htm",
+    "https://www.myjewishlearning.com/article/rainbows-in-jewish-thought/"
+   ]
+  },
+  "ad65531b11": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/genesis/8.htm",
+    "https://grokipedia.com/page/Olive_branch",
+    "https://en.wikipedia.org/wiki/Olive_branch",
+    "https://en.wikipedia.org/wiki/Doves_as_symbols"
+   ]
+  },
+  "de1b531bff": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 7:1. The scene reader calls it thin because the stem never says why God was sorry. Genesis 6:5-6 does, and the two kind rivals stay as live as before.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "God was sorry that he had ever made people, and he",
+     "new": "God was sorry that he had ever made people, because of all the evil that they did, and he"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/7.htm",
+    "https://biblehub.com/web/genesis/6.htm",
+    "https://biblehub.com/genesis/6-5.htm",
+    "https://en.wikipedia.org/wiki/Noah_in_rabbinic_literature"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "God was sorry that he had ever made people, and he",
+     "new": "God was sorry that he had ever made people, because of all the evil that they did, and he"
+    }
+   ],
+   "was": "3d55254ce5"
+  },
+  "baa172ff92": {
+   "verdict": "pass",
+   "why": "Question and key are sound: from the warning to the rain Genesis reports no word of his. But the context says flatly that the Bible gives 'not one word that he said', and Noah does speak later, in Genesis 9:25-27 (the curse on Canaan). Two words put it right.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "not one word that he said, only",
+     "new": "not one word that he said in answer, only"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/6.htm",
+    "https://biblehub.com/web/genesis/7.htm",
+    "https://www.biblegateway.com/passage/?search=Genesis+9:18-29&version=WEB",
+    "https://rabbisacks.org/covenant-conversation/noach/hero-or-zero/",
+    "https://biblehub.com/hebrews/11-7.htm"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "not one word that he said, only",
+     "new": "not one word that he said in answer, only"
+    }
+   ],
+   "was": "baa172ff92"
+  },
+  "b56b07c843": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 8:18-20. The context defines every altar as one for gifts to God; the Greeks, Romans and Norse had altars too, and this bank tells of them.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "where gifts are offered to God.",
+     "new": "where people offer gifts in worship."
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/genesis/8.htm",
+    "https://en.wikipedia.org/wiki/Altar",
+    "https://lexundria.com/j_aj/1.69-1.108/wst"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "where gifts are offered to God.",
+     "new": "where people offer gifts in worship."
+    }
+   ],
+   "was": "b56b07c843"
+  }
+ }
+}
