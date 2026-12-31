@@ -1,0 +1,488 @@
+{
+ "unit": "americas-money-before-the-fed",
+ "questions": {
+  "595adeb791": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the Illinois note was worth less because merchants doubted that the bank would pay",
+     "result": "ok",
+     "source": "https://finhist.com/bank-runs/episodes/7570542190510.html",
+     "note": "New-York Tribune, April 13, 1842: State Bank paper 'is worth but fifty cents on the dollar', with the writer expecting only part of it ever to be paid. Garnett (distantreader.org text, p. 38) dates the State Bank's crash to February 1842."
+    },
+    {
+     "claim": "In 1842 a $1 Tennessee note was worth 80 cents in Philadelphia and a $1 Illinois note 50 cents",
+     "result": "ok",
+     "source": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Institutional/Education/Publications/the-state-and-national-banking-eras.pdf",
+     "note": "Read in a search extract of the booklet; the PDF itself did not open as text. It says that the discount depended sometimes on distance and sometimes on the bank."
+    },
+    {
+     "claim": "Wrong choices: the bank agreed to pay 50 cents; the State set the worth; easier to copy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bank_note_reporter",
+     "note": "All false. In August 1842 Illinois stopped taking State Bank paper for taxes, but it set no worth for a bank's note, so the second choice stays false."
+    },
+    {
+     "claim": "The printed guide 'came out new every week'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Bank_note_reporter",
+     "note": "These guides 'were generally published on a weekly or monthly basis'. The two frequencies found are Thompson's of New York (twice a week by March 1842) and Bicknell's Counterfeit Detector of Philadelphia, the booklet a Philadelphia shopkeeper would buy, which a library record lists as twice a month in 1845. No source found makes the Philadelphia guide weekly in 1842. Fix: 'which came out new every week or every month', or 'which was printed anew all the time'."
+    },
+    {
+     "claim": "Hundreds of banks printed their own notes in 1842",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/antebellum-banking-in-the-united-states/",
+     "note": "901 banks in 1840, 691 in 1843."
+    },
+    {
+     "claim": "Context: the State Bank of Illinois, for one, had stopped paying coin; it was wound up from 1843",
+     "result": "ok",
+     "source": "https://papersofabrahamlincoln.org/organizations/ST01256",
+     "note": ""
+    },
+    {
+     "claim": "Context: names of the guides; private publishers, no government office",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bank_note_reporter",
+     "note": ""
+    },
+    {
+     "claim": "Context: 8,000 to 10,000 distinct notes in 1860",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/4C107F02ABE8DADB9F456EA0CD4525D4/core-reader",
+     "note": ""
+    },
+    {
+     "claim": "Context: a few notes had pictures of Santa Claus",
+     "result": "ok",
+     "source": "https://money.org/tales-from-the-vault-saint-nicholas-bank-notes",
+     "note": "21 banks in 8 states, 27 notes."
+    }
+   ]
+  },
+  "73381c5b0f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: beside the bank that pays on demand the note counts for its full $10",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/antebellum-banking-in-the-united-states/",
+     "note": "Law required banks to redeem notes in gold or silver on demand; local notes passed at face value (Wikipedia, Bank note reporter)."
+    },
+    {
+     "claim": "A Detroit note at 6 percent off in Philadelphia in January 1844 ($9.40 for $10)",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/econres/notes/feds-notes/a-brief-history-of-bank-notes-in-the-united-states-and-some-lessons-for-stablecoins-accessible-20260206.htm",
+     "note": "Michigan Insurance Company of Detroit, about 6 percent in January 1844. Part of that real discount was doubt, not distance; the stem's own bank has no name and is said to be sound, so nothing false is told of a real bank."
+    },
+    {
+     "claim": "Wrong choices: the guide sets the worth; carrying gains nothing; another 60 cents off",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/econres/notes/feds-notes/a-brief-history-of-bank-notes-in-the-united-states-and-some-lessons-for-stablecoins-20260206.html",
+     "note": "All false: the discount hung on trust and on the trouble of getting coin from the bank, which is gone across the street from it."
+    },
+    {
+     "claim": "Detroit is more than 400 miles from Philadelphia",
+     "result": "ok",
+     "source": "worked out in Python from the coordinates of the two cities",
+     "note": "About 442 miles in a straight line."
+    },
+    {
+     "claim": "Context: brokers bought far-off notes below their face and took them back for coin",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/econres/notes/feds-notes/a-brief-history-of-bank-notes-in-the-united-states-and-some-lessons-for-stablecoins-20260206.html",
+     "note": "Footnote 3: note brokers 'were involved with returning the notes to the issuing banks'. Cato's review of Greenberg also has brokers buying distant notes at a discount."
+    }
+   ]
+  },
+  "b876e359ed": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the bankers disliked that they had to print fewer notes than they wished",
+     "result": "ok",
+     "source": "https://chestofbooks.com/finance/banking/Banking-And-Business/1-New-England-System.html",
+     "note": "They 'were unwilling to join the system', for their notes went farther at a slight discount; quick redemption then cut over-issue. They also disliked the deposit without interest that the Suffolk asked for (eh.net); no choice names it. Later economists dispute how far the plan held down the total of notes, but not that the country bankers fought it for this reason."
+    },
+    {
+     "claim": "Wrong choices: people saved up the notes; Boston shops wanted fewer; neighbors asked for coin",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Suffolk_Bank",
+     "note": "None found in any source; notes in the plan passed at full worth all over New England."
+    },
+    {
+     "claim": "Country notes passed in Boston a few cents on the dollar below their face",
+     "result": "ok",
+     "source": "https://chestofbooks.com/finance/banking/Money-And-Banking-Holdsworth/71-Suffolk-Bank-System.html",
+     "note": "'Discount of from 1/2 to 5 per cent.'"
+    },
+    {
+     "claim": "The Suffolk, a private Boston bank, gathered country notes and sent them home for coin in the 1820s, and took members' notes at par",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Suffolk_Bank",
+     "note": "Chartered 1818; the plan with six other banks from 1824."
+    },
+    {
+     "claim": "Many country bankers fought the plan at first",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/antebellum-banking-in-the-united-states/",
+     "note": "'Most country banks initially refused to join.'"
+    },
+    {
+     "claim": "Context: the average note came home about ten times a year",
+     "result": "ok",
+     "source": "https://chestofbooks.com/finance/banking/Money-And-Banking-Holdsworth/71-Suffolk-Bank-System.html",
+     "note": "Average life of a note about five weeks, which agrees with ten times a year."
+    },
+    {
+     "claim": "Context: no law made a bank join; almost every New England bank had by 1838",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Suffolk_Bank",
+     "note": "Over 300 banks by 1838. Vermont gave a tax break to banks that redeemed at par in Boston, but only from 1842, and it forced no one."
+    }
+   ]
+  },
+  "270b4d7a07": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the makers of the 1851 law had overlooked that what stood behind the notes could lose its worth",
+     "result": "error",
+     "source": "https://archive.org/stream/developmentofban00dowrrich/developmentofban00dowrrich_djvu.txt",
+     "note": "False: the law of 1851 foresaw it. Dowrie, citing Laws of Illinois, 1851, section 34: if there was a 'shrinkage in the value of any securities' the bank had to deposit more bonds or call in some of its notes. Garnett (distantreader.org text, p. 45) says the same: three commissioners looked over the bonds each year, and 'if any of these had depreciated, additional security was to be required'. In 1857 a margin of ten percent was added. In late 1860 the commissioners called on 22 banks for more bonds; many could not find them. FIX: do not ask what the makers overlooked. End the stem: 'Why had the bonds failed to keep the notes safe?' Key: 'The bonds had lost much of their own worth'. Wrong choices: 'The states had asked to have their bonds back in wartime', 'The banks had printed more notes than they had bonds for', 'The bonds had come to be worth more than the notes'. Tell the rule in the context: 'The law said that a bank whose bonds lost worth must hand over more, but nearly all of them sank at once, and most banks could not.'"
+    },
+    {
+     "claim": "Missouri's bonds told as those of a state that left the Union and was at war with it (stem: 'Then Southern states left the Union'; context: 'a promise from a state at war with the Union')",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Missouri_in_the_American_Civil_War",
+     "note": "Missouri stayed in the Union (only a driven-out rump government voted to leave), and Dowrie says that Missouri's bonds were more than two thirds of what stood behind many of the notes. FIX for the context: 'Few people wanted the promise of a state that had left the Union, or of one like Missouri, where the war was being fought, so the price of these bonds sank.' Dowrie: Missouri's bonds fell from 67 cents on the dollar on April 1, 1861, to 35 cents by May 15; Tennessee's to 45 and Virginia's to 43."
+    },
+    {
+     "claim": "'In the fall of 1860 the state had 101 such banks'",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/developmentofban00dowrrich/developmentofban00dowrrich_djvu.txt",
+     "note": "Counts differ: Dowrie has 94 banks reporting on October 1, 1860, and 18 more at work that had not reported (112); Garnett has 110. The article with 101 did not open as text. FIX: 'more than 100 such banks' is true by every count."
+    },
+    {
+     "claim": "By the end of 1861 most of the banks had failed",
+     "result": "ok",
+     "source": "https://archive.org/stream/developmentofban00dowrrich/developmentofban00dowrrich_djvu.txt",
+     "note": "By mid-November 1861 only fifteen were in 'unquestionable standing'. 91 of 112 free banks closed without paying their notes in full (EBHS 2017, search extract)."
+    },
+    {
+     "claim": "Banks handed bonds to a state officer (the auditor), who sold them to pay note holders",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t28913p2g.txt",
+     "note": ""
+    },
+    {
+     "claim": "Notes up to the worth of the bonds",
+     "result": "ok",
+     "source": "https://www.ebhsoc.org/journal/index.php/ebhs/article/download/357/333",
+     "note": "Search extract: at first 100 percent of the market value, never above par; 90 percent from 1857. 'Up to the worth' holds."
+    },
+    {
+     "claim": "Many banks held bonds of Missouri, Tennessee and Virginia, which paid more interest than others",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/HSTBNDMOW052N",
+     "note": "Read in search extracts. True of the yield: Missouri's bonds sold at about 80 to 85 in 1859 while Ohio's sold above 105. The printed rate was often the same 6 percent, so 'paid more for the money' would be exact."
+    },
+    {
+     "claim": "Wrong choices: states ask for the bonds back; notes beyond the bonds; bonds worth more than the notes",
+     "result": "ok",
+     "source": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t28913p2g.txt",
+     "note": "All false. Notes beyond the bonds were barred under heavy penalties."
+    }
+   ]
+  },
+  "d9dc2917b4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: loans where crops were good would still be paid",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/branch-banking-united-states-686/fulltext",
+     "note": "Dunbar, October 1892: branches would 'diffuse business risks over somewhat larger areas than at present'."
+    },
+    {
+     "claim": "Wrong choices: savers would not hear; print more notes; know more about each farmer",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/branch-banking-united-states-686/fulltext",
+     "note": "None is a benefit any source claims, and none would mend loans that are not repaid."
+    },
+    {
+     "claim": "Crops failed in Nebraska for want of rain in 1893 and 1894, in hard times all over the country",
+     "result": "ok",
+     "source": "https://history.nebraska.gov/publications/drought-and-depression-1890s-nebraska",
+     "note": "Read in a search extract: 1893 crops nearly wiped out by drought and hot winds; most of the corn lost in three days from July 26, 1894."
+    },
+    {
+     "claim": "About 500 state banks; 85 failed from 1892 through 1896",
+     "result": "ok",
+     "source": "https://usgennet.org/usa/ne/topic/resources/OLLibrary/Blue_Book/1920/pages/bb200415.htm",
+     "note": "7 + 17 + 8 + 17 + 36 = 85; 513 banks at the end of 1892."
+    },
+    {
+     "claim": "In 1900 only 87 banks in the country had a branch",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/branch-banking-united-states-686/fulltext",
+     "note": "Table 1; about 119 branches."
+    },
+    {
+     "claim": "The national bank law was read to forbid branches; many wanted it so, to shield small banks",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/branch-banking-united-states-686/fulltext",
+     "note": "Dawes, 1902, against letting 'the great central banks of our cities into competition with the smaller banks'."
+    },
+    {
+     "claim": "Context: Charles Dunbar, a Harvard professor, 1892",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Charles_Franklin_Dunbar",
+     "note": "First chair of political economy at Harvard, 1871. The article is 'The Bank Note Question', Quarterly Journal of Economics, October 1892."
+    },
+    {
+     "claim": "Context: Canada had branches and a few dozen banks where America had thousands",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/branch-banking-canada-802/fulltext",
+     "note": "Thirty-six chartered banks at the beginning of the century."
+    }
+   ]
+  },
+  "fb2c970f49": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: more dollars raise the price of wheat; the debt stays at $1,000",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Free_silver",
+     "note": "'Falling prices made fixed debts harder to repay'; free silver was meant to turn that round."
+    },
+    {
+     "claim": "Wrong choices: owes more; price goes down; owes less",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Free_silver",
+     "note": "All false in the stem's case. Some mortgages of the 1890s had to be paid in gold, but the stem says nothing of the kind of Frank's."
+    },
+    {
+     "claim": "The Mint coined gold for anyone but no longer silver",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Free_silver",
+     "note": "Coinage Act of February 12, 1873."
+    },
+    {
+     "claim": "The silver in a dollar was worth about 53 cents in 1896",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/letter-accepting-the-republican-presidential-nomination-1",
+     "note": "McKinley, August 26, 1896: 'now worth 53 cents'."
+    },
+    {
+     "claim": "Silver mine owners and farmers in debt were for the law",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Free_silver",
+     "note": ""
+    },
+    {
+     "claim": "Context: lenders stood to lose what debtors would gain",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cross_of_Gold_speech",
+     "note": ""
+    }
+   ]
+  },
+  "65f4455b1d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a cross of gold, since a dollar tied to gold alone was scarce",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cross_of_Gold_speech",
+     "note": "Silver men blamed 'an artificial scarcity of currency under the de facto gold standard'; Bryan called gold a tool that burdened debtors. The closing lines of the speech do not give the reason themselves. The page also puts much of the fall in prices down to plenty, as question 9 of this unit does; the two do not clash if the key is read as Bryan's reason."
+    },
+    {
+     "claim": "Wrong choices: silver; debt; paper",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cross_of_Gold_speech",
+     "note": "All false."
+    },
+    {
+     "claim": "Quotation: 'You shall not press down upon the brow of labor this crown of thorns'",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-cross-of-gold-speech/",
+     "note": ""
+    },
+    {
+     "claim": "Quotation in the context: 'You shall not crucify mankind upon a cross of gold'",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/the-cross-of-gold-speech/",
+     "note": ""
+    },
+    {
+     "claim": "July 1896, Democratic convention in Chicago; chosen the next day; lost the election",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cross_of_Gold_speech",
+     "note": "July 9; nominated July 10 on the fifth ballot; lost to McKinley 271 to 176."
+    },
+    {
+     "claim": "Prices had been falling for years by 1896",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-",
+     "note": "38 in 1870, 25 in 1896."
+    },
+    {
+     "claim": "Context: new gold from South Africa and elsewhere, and prices rose",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-",
+     "note": "25 in 1896, 28 in 1910; Grokipedia: 'abundant gold discoveries post-1896'."
+    },
+    {
+     "claim": "Context: the Oz tale began with a schoolteacher's article in 1964; Baum never said so",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Political_interpretations_of_The_Wonderful_Wizard_of_Oz",
+     "note": "Henry Littlefield, American Quarterly, 1964; no earlier reading and no word of Baum's is given."
+    }
+   ]
+  },
+  "8e50bb48e8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the saver bears the loss when the bank passes on the same number of weaker dollars",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/letter-accepting-the-republican-presidential-nomination-1",
+     "note": "McKinley named 'savings banks and their depositors' among the losers. Sum: $370 when prices double buys what $185 did."
+    },
+    {
+     "claim": "Wrong choices: the bank; the borrowers; nobody",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/letter-accepting-the-republican-presidential-nomination-1",
+     "note": "The bank takes in and pays out the same dollars; the borrowers gain; somebody does lose."
+    },
+    {
+     "claim": "About $370 was the average in the country's savings banks",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/annual-report-comptroller-currency-56/1896-19118/fulltext",
+     "note": "$376.50 in the Comptroller's report for 1896."
+    },
+    {
+     "claim": "Savings banks lent on houses and farms",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/annual-report-commissioner-banks-state-massachusetts-6252/twenty-sixth-annual-report-board-commissioners-savings-banks-598136/fulltext",
+     "note": "Loans on real estate were a main use of Massachusetts savings banks' money; they held bonds and other loans too."
+    },
+    {
+     "claim": "Context: about five million savers in 1896",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/annual-report-comptroller-currency-56/1896-19118/fulltext",
+     "note": "5,065,494 depositors."
+    },
+    {
+     "claim": "Context: McKinley's two quotations; he won that year",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/letter-accepting-the-republican-presidential-nomination-1",
+     "note": "Both phrases are in the letter of August 26, 1896."
+    }
+   ]
+  },
+  "4b7079531b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: prices fell, as goods grew faster than money",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long_Depression",
+     "note": "Friedman and Schwartz: product 6.8 percent a year, money 2.7 percent, 1869 to 1879."
+    },
+    {
+     "claim": "Wrong choices: prices rose; stayed the same",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-",
+     "note": "All false: 40 in 1869, 28 in 1879."
+    },
+    {
+     "claim": "About 30 percent more money in 1879 than in 1869",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long_Depression",
+     "note": "1.027 to the tenth power is 1.305."
+    },
+    {
+     "claim": "Output had grown more than twice as fast as money, by the figures that they used",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long_Depression",
+     "note": "6.8 / 2.7 = 2.5. Later estimates are lower (Romer 5.46, Balke and Gordon 4.69 percent a year for 1870 to 1879) and would give about twice, or a little less. The words 'by the figures that they used' are needed: keep them."
+    },
+    {
+     "claim": "Context: prices fell by more than a quarter and wages by about as much; a day's pay bought the same",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long_Depression",
+     "note": "CPI down 30 percent; Rothbard has both down about 30 percent; the Cambridge Economic History has real wages at a standstill until the 1880s."
+    },
+    {
+     "claim": "Context: prices slipped a little further in the next ten years while wages rose about 23 percent",
+     "result": "ok",
+     "source": "https://amendt.substack.com/p/bitcoin-a-modern-day-tally-stick/comments",
+     "note": "Rothbard, quoted there: 'from 1879-1889 ... wages rose 23%'. CPI 28 to 27. The figure rests on Rothbard alone."
+    },
+    {
+     "claim": "Context: prices about a third lower in 1896 than in 1870",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-",
+     "note": "38 to 25 is down 34 percent."
+    }
+   ]
+  },
+  "9949819d52": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: each president feared that his own company would be thought in trouble",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/lion-street",
+     "note": "'None of them was willing to call a meeting, fearing that if he did his own institution would be suspected of weakness.'"
+    },
+    {
+     "claim": "Wrong choices: plenty of money; taking over others; orders from Morgan",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/lion-street",
+     "note": "No source gives any of these as the fear."
+    },
+    {
+     "claim": "October 1907: one of the largest trust companies had just closed; lines at sound companies too",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/lion-street",
+     "note": "Knickerbocker, October 22; the Trust Company of America was found 'completely sound' later."
+    },
+    {
+     "claim": "Morgan sent his partner George Perkins to ask the presidents to stand together",
+     "result": "ok",
+     "source": "https://www.americanheritage.com/lion-street",
+     "note": ""
+    },
+    {
+     "claim": "One night in November Morgan locked them in his library and kept the key until they signed for $25 million",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panic_of_1907",
+     "note": "The Morgan Library itself says that he 'quietly locked the front doors' (themorgan.org, stop 23, search extract)."
+    },
+    {
+     "claim": "Context: Morgan led Edward King to the table and handed him the pen; the others signed after him",
+     "result": "ok",
+     "source": "https://trustmarketing.blogspot.com/2008/10/how-jp-morgan-tamed-trust-companies.html",
+     "note": "'There's the place, King, and here's the pen.'"
+    },
+    {
+     "claim": "Context: 'Near dawn'",
+     "result": "uncertain",
+     "source": "https://trustmarketing.blogspot.com/2008/10/how-jp-morgan-tamed-trust-companies.html",
+     "note": "The paper was laid out at 4:15 and the doors opened at 4:45; the New York Times of November 4, 1907, has the talk ending at 4 o'clock. In New York the sun rises near 6:30 at that time of year, so it was still full night. FIX: 'After four in the morning Morgan led one president...'"
+    },
+    {
+     "claim": "Trust companies were much like banks",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/panic-of-1907",
+     "note": "They 'competed with banks for deposits'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The Philadelphia Fed booklet and the 2017 article on Illinois (Essays in Economic and Business History) did not open as text, so their figures were read in search extracts and set beside Garnett (1898) and Dowrie (1913), which opened. Rothbard's book was refused by mises.org; his figures were checked against other pages that quote them. The Illinois question needs a new last line, a new key and a repaired context; the rest of its events are true."
+}
