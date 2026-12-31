@@ -1,46 +1,4 @@
 {
- "2f9ab9c2c1": {
-  "retell": "GDP counts what is paid for goods and services newly made that year. Rosa bought a used truck, bought shares from her cousin, gave her son money towards a house and paid for a haircut. I have to find which of the four is newly made in 2023.",
-  "guessed": [
-   "What a share in a company is (a slice of owning it, not a thing made)",
-   "That the house her son buys is not what is being asked about, only the gift"
-  ],
-  "could_be": [
-   "The haircut only"
-  ],
-  "fits": {
-   "The $30 for the haircut": "could be: a new service, bought in 2023",
-   "The $20,000 for the truck": "no, because the truck was made three years before",
-   "The $9,000 for the shares": "no, because shares change hands and nothing new is made, though I had to know what a share is",
-   "The $5,000 for her son": "no, because it is a gift and nothing was made for it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "7f19febcce": {
-  "retell": "Work done at home for nothing is not counted in the nation's output, paid work is. From 1965 to 2017 many more American women took paid jobs. A second count that also puts a value on housework grew a little more slowly than the usual one, and I am asked why.",
-  "guessed": [
-   "That families did fewer hours of housework once more women had jobs; the stem never says so",
-   "How a value is put on cooking and cleaning nobody pays for",
-   "That the second count is the usual count plus the housework, and nothing else is different"
-  ],
-  "could_be": [
-   "Housework was already in the second count at the start, so moving from home work to paid work added less to it",
-   "The value of housework grew more slowly than the rest because less of it was done",
-   "Machines such as washers cut the hours of housework",
-   "The office put a low price on housework"
-  ],
-  "fits": {
-   "The second count had taken out the yearly rise in prices": "no, because the stem says both counts were in the dollars of the day",
-   "Women with paid jobs often earned less than men did": "no, because it may be true, but the same wages go into both counts, so it cannot part them",
-   "Families were doing more of their own work at home by 2017": "no, because that would make the second count grow faster, not slower",
-   "Some of the new paid work had only taken the place of work at home": "could be: it follows from Pigou's housekeeper, told the other way round, though the stem never says outright that work at home shrank"
-  },
-  "left_asking": "none that matters more; I had to work out that the second count already had the home work in it in 1965",
-  "verdict": "clear",
-  "needs": ""
- },
  "bb5d372baa": {
   "retell": "Hurricanes wrecked $131 billion of buildings. GDP counted the rebuilding and never took off the loss. Luis the roofer lost his house and his savings but earned a lot from all the work. I am asked which number in his life went the way GDP did.",
   "guessed": [
@@ -59,26 +17,6 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
- },
- "58de611aea": {
-  "retell": "Schools spent twice as much per pupil but reading scores did not move. Statisticians count bread at the price the buyer paid, but public school teaching at its cost, so output looks bigger. I am asked why they use the cost.",
-  "guessed": [
-   "That families pay no price for a public school, it is paid by taxes; a kid knows it is free, but the stem leaves it unsaid"
-  ],
-  "could_be": [
-   "Nobody buys the teaching at a price, so there is no price to put down",
-   "No one can measure how much pupils learned",
-   "The government wants the output to look large"
-  ],
-  "fits": {
-   "It is worth far more to the country than anyone could ever pay for it": "no, because that is a reason to put it higher, not to use the cost",
-   "Schools ask families to pay a price that is lower than the cost": "no, but only because I know that public schools are free; the stem does not say who pays or that no price is asked",
-   "No family pays for it by choice, so no price shows what it is worth": "could be: bread has a buyer's price and this has none",
-   "What a thing costs to make is the best sign of what it is worth": "could be what the statisticians believe, unless the stem says that they take a price wherever there is one; the flat test scores show it is a poor sign, not that they do not think it"
-  },
-  "left_asking": "Do the families not pay at all, then? Who does, and is that why there is no price?",
-  "verdict": "thin",
-  "needs": "Say who pays and how: 'Taxes pay for the public schools, and no family is asked for a price.' Say also that where a thing is sold they always go by the price, so that 'cost is the best sign of worth' cannot be the statisticians' own reason."
  },
  "cbc7820bc2": {
   "retell": "Argentina's president put his man over the price count, and the official rise in prices came out far too low. Output is added up in money and then the rise in prices is taken out. I am asked what the low price figure does to the output figure.",
@@ -118,36 +56,22 @@
   "verdict": "clear",
   "needs": ""
  },
- "0e5c6128a2": {
-  "retell": "The price basket used old shares from 2017 and 2018. In spring 2020 gas and air fares fell and food rose. Cavallo used the same prices with the shares people were really buying, and his basket rose more. I am asked how people's spending had shifted.",
-  "guessed": [],
-  "could_be": [
-   "A bigger share on food at home, a smaller share on gasoline and flights"
-  ],
-  "fits": {
-   "They were buying far less of the things that had grown cheap": "could be: gas and flights fell in price, and giving them small shares lifts the basket",
-   "They were buying much the same things, but at higher prices": "no, because the same shares would give the same basket",
-   "They were buying far more of the things that had grown cheap": "no, because that would make his basket cost less than the bureau's",
-   "They were spending more in all, so that any basket cost more": "no, because a basket goes by shares and not by the total spent"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "f7077c04e5": {
-  "retell": "The share of Americans with a job stayed the same from 2009 to 2013 but the unemployment rate fell. You count as unemployed only if you looked in the last four weeks. I am asked how the rate could drop.",
-  "guessed": [],
+  "retell": "The same share of Americans had jobs in 2009 and 2013, yet unemployment fell from 10 to 6.7 percent. You only count as unemployed if you have looked in the last four weeks. How did the rate fall?",
+  "guessed": [
+   "That those who stopped looking are left out of the rate altogether (the rule tells me so)."
+  ],
   "could_be": [
-   "Many people without jobs had stopped looking and so were not counted",
-   "More people were retired or in school and not looking, which is the same thing under the rule"
+   "Many people without jobs stopped looking, so they were no longer counted.",
+   "Many people retired or went back to school."
   ],
   "fits": {
-   "Far fewer of those without a job were looking for one": "could be: the share with a job did not move, so the drop must come from people not looking",
-   "Many of those without a job had found part-time work": "no, because any paid work counts as a job and the share with jobs did not rise",
-   "Many of those without a job had used up their government aid": "no, because it may be true, but the rule asks only about a job and looking",
-   "Far more of those without a job were looking for one": "no, because that would raise the rate"
+   "Far fewer of those without a job were looking for one": "could be: those who do not look are left out.",
+   "Many of those without a job had found part-time work": "no, because any paid work counts as a job, and the share with jobs had not grown",
+   "Those without a job were not counted once their government aid ran out": "no, because the rule says nothing of aid",
+   "Far more of those without a job were looking for one": "no, because it would push the rate up"
   },
-  "left_asking": "none",
+  "left_asking": "Why had they stopped looking: given up, retired, gone to school? I should like to know, but the question asked how the rate could fall, and the rule answers that.",
   "verdict": "clear",
   "needs": ""
  },
@@ -167,25 +91,101 @@
   "verdict": "clear",
   "needs": ""
  },
- "17d277bd1a": {
-  "retell": "Kuznets warned that income does not show how long and hard people work for it. Americans work far fewer hours than in 1870 and output per person is eleven times as large. I am asked what his warning says of using the eleven times as a measure of being better off.",
+ "32b3d4e195": {
+  "retell": "GDP counts what is paid for newly made goods and services in a year. Rosa buys a used truck, shares from a cousin, dental work, and gives her son money toward an old house. Which of the four counts?",
   "guessed": [
-   "Whether the work also grew more or less unpleasant; only the hours are given",
-   "Whether he wants 'too small a figure' or just 'it leaves something out'"
+   "That a share is not a newly made good (the cousin already had it)."
   ],
   "could_be": [
-   "The figure leaves out the hours people were spared, so it understates the gain",
-   "The figure tells nothing certain about welfare",
-   "The figure overstates the gain, if work got nastier, since the stem does not say that it did not"
+   "Only the dentist's $6,000."
   ],
   "fits": {
-   "It makes the gain look too large, since shorter hours mean less pay": "no, because the stem says that income per person grew elevenfold, so the pay was not lost",
-   "It makes the gain look too small, since work had grown more tiring": "no, because more tiring work would make the gain look too large, not too small",
-   "It makes the gain look too large, since machines did much of people's work": "no, because machines doing the work is not effort by people, and it would point the other way",
-   "It makes the gain look too small, since people had won free time too": "could be: 1,300 fewer hours of work a year, which the income figure leaves out"
+   "The $5,000 for her son": "no, because a gift buys nothing new, and the house is old",
+   "The $9,000 for the shares": "no, because the shares only changed hands",
+   "The $6,000 for the dentist": "could be: a service done in that year.",
+   "The $20,000 for the truck": "no, because it was made three years before"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "84b658bb8a": {
+  "retell": "Pigou notes that the count of output falls if a man marries his housekeeper, since her work is no longer paid. In America women moved from unpaid home work into paid jobs. The usual count grew 6.5 percent a year and a count that also valued home work grew 6.3. Why the difference?",
+  "guessed": [
+   "That families did less cooking and cleaning for themselves as more women took jobs.",
+   "What 'the dollars of the day' has to do with it. I think it means that the rise in prices was left in, and that it does not matter here."
+  ],
+  "could_be": [
+   "The second count takes off the home work that women gave up when they took jobs, and the usual count shows only the gain.",
+   "The value of home work grew more slowly than the rest.",
+   "Home work was already there in 1965, so the second count began larger."
+  ],
+  "fits": {
+   "Some of the new paid work had only taken the place of work at home": "could be: the second count sees the home work that stopped.",
+   "The second count had taken out the yearly rise in prices": "could be, unless the reader knows that 'the dollars of the day' means that the rise in prices was left in. The words are never explained",
+   "Families were doing more of their own work at home by 2017": "no, because more women had paid jobs, and more home work would lift the second count",
+   "Women with paid jobs often earned less than men did": "no, because that pay is the same in both counts"
+  },
+  "left_asking": "none, once I know that both counts left the rise in prices in",
+  "verdict": "thin",
+  "needs": "'The dollars of the day' is not explained, and it is the only thing that rules out the choice about the yearly rise in prices. Say it plainly: 'Neither count took out the rise in prices.' It would also help to say that families did fewer hours of this work at home in 2017 than in 1965."
+ },
+ "be29d8b6e9": {
+  "retell": "Schools spent twice as much per pupil but reading scores stayed flat. Since nobody pays a price for public school, the statisticians count teaching at what it cost. If schools taught reading far better for the same money, what happens to the output count?",
+  "guessed": [
+   "That nothing else in the count changes that year."
+  ],
+  "could_be": [
+   "Nothing: it stays the same because the cost is the same."
+  ],
+  "fits": {
+   "Lower it, since each thing that a pupil learned cost less": "no, because the count goes by what was spent, and that is the same",
+   "Nothing, since the teaching cost no more than before": "could be: it is put down at cost, and the cost is the same.",
+   "Raise it, since the pupils were given better teaching": "no, because the count did not see that scores stayed flat either",
+   "Raise it, since the statisticians would put a higher price on it": "no, because nobody sets a price on it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "aa1e433df6": {
+  "retell": "The price index uses a fixed basket whose shares come from 2017 and 2018. In spring 2020 people stopped buying gasoline and plane tickets, which got cheaper, and bought more food, which got dearer. The official figure was up 0.1 percent. Cavallo used what people really were buying. What did he find?",
+  "guessed": [
+   "That weighing the dearer things more heavily lifts the total."
+  ],
+  "could_be": [
+   "Prices had gone up by more than the bureau said.",
+   "About 1 percent, against 0.1."
+  ],
+  "fits": {
+   "A bigger rise than the bureau's, since food now had a bigger share": "could be: food rose and people spent more of their money on it.",
+   "A fall in prices, since the cheap things now had a bigger share": "no, because gasoline and tickets now had a smaller share",
+   "A smaller rise than the bureau's, since people were buying less": "no, because the shares changed, not how much was bought in all",
+   "The same rise as the bureau's, since the prices were its own": "no, because the shares matter as well as the prices"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "1ac22237e0": {
+  "retell": "Kuznets warned that income does not show how hard and unpleasant the work behind it was. Hours fell from 3,100 to 1,800 while output per person rose more than ten times. Somebody uses the tenfold figure to show how much better off people are. What would Kuznets say?",
+  "guessed": [
+   "That fewer hours mean less of the 'effort' he spoke of, though he wrote of how hard and how unpleasant it was, not how long.",
+   "That I may compare 'a full-time worker outside farming' in 1870 with 'the average worker' in 2017, who are not the same kind of worker."
+  ],
+  "could_be": [
+   "The figure leaves out the shorter hours, so people gained even more than it shows.",
+   "The figure cannot show how well off people are at all.",
+   "The figure makes too much of it, since the work may have grown harder or duller."
+  ],
+  "fits": {
+   "It makes the gain look too large, since machines did much of people's work": "no, because machines that spare effort would make people better off still",
+   "It makes the gain look too large, since shorter hours mean less pay": "no, because output for each person grew all the same",
+   "It makes the gain look too small, since people had won free time too": "could be: fewer hours of effort for more goods. I chose it, taking hours for effort and one kind of worker for another",
+   "It makes the gain look too small, since work had grown more tiring": "no, because more tiring work would make the gain look too large"
+  },
+  "left_asking": "How much of the fall in hours is real, if the first figure is for full-time workers and the second is for all workers?",
+  "verdict": "thin",
+  "needs": "The two figures for hours are for different kinds of worker (full-time and outside farming in 1870, the average worker in 2017), so the fall may be partly a trick of the count. Give the same kind of worker in both years, or say that the hours fell greatly for full-time workers too. Kuznets's words are about how hard and unpleasant work is, so add that long hours were part of what he meant."
  }
 }

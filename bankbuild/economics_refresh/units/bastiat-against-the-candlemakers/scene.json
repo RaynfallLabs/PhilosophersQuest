@@ -56,42 +56,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "f7776968fb": {
-  "retell": "A writer in Bordeaux wants a break in the new railway at his city so that local people can earn money from unloading and from travelers who must stop. Bastiat says that if that is good for Bordeaux it is good for every other town on the line.",
-  "guessed": [
-   "Nothing."
-  ],
-  "could_be": [
-   "One made of nothing but gaps, which is no railway at all."
-  ],
-  "fits": {
-   "A railway that carried travelers but no goods": "no, because goods would have to be unloaded too",
-   "A railway with one gap, at the city of Bordeaux": "no, because the same reason works for every town on the line",
-   "A railway made of nothing but gaps": "fits: every town could ask for its own gap",
-   "A railway that made each town on it richer": "no, because Bastiat is making fun of the idea"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "033d38ab3a": {
-  "retell": "Bastiat says that law is only people joining together to do what each may do alone, which is to guard himself and his things. A miller has flour that he came by honestly. Nearly all the village votes to have the police take it and share it out. I am asked whether they may, by Bastiat's idea of law.",
-  "guessed": [
-   "Whether the neighbors are starving; the stem does not say why they want the flour."
-  ],
-  "could_be": [
-   "No: what none of them may do alone, they may not do together by a vote."
-  ],
-  "fits": {
-   "Yes, since the greater number has the right to speak for all": "no, because Bastiat's law can only do what each man may do alone",
-   "No, for they cannot give the law a right that none of them has": "fits: none of them may take the flour alone, so they cannot hand the law the right to",
-   "Yes, so long as they need the flour more than he does": "no, because need is not part of Bastiat's account as told",
-   "No, for a vote cannot bind a man who has not agreed to it": "could be as a view of voting, but police hold thieves who never agreed either, so it is not his account"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "ee70b646ca": {
   "retell": "Bastiat says that a law itself can do the robbing. His test is whether the law takes what belongs to some and gives it to others it does not belong to. I will be shown four laws and must pick the one that fails the test.",
   "guessed": [
@@ -110,78 +74,119 @@
   "verdict": "clear",
   "needs": ""
  },
- "84dbfccb8d": {
-  "retell": "After the revolution of 1848 the people of Paris asked the government to give them many things and to cut taxes too. Bastiat called the state a great fiction by which everyone tries to live at everyone else's expense. I am asked what the made-up part is.",
-  "guessed": [
-   "That the state has no money but what it takes from people."
-  ],
+ "358d55b33e": {
+  "retell": "A Bordeaux writer wants a break in the new Paris to Spain railway so that porters, boatmen and innkeepers get paid. Bastiat agrees they would be. But every town on the line could say the same. What if lawmakers gave every such town its gap?",
+  "guessed": [],
   "could_be": [
-   "That the state can give to everybody without taking from anybody.",
-   "That everybody can live off everybody else at the same time."
+   "A railway made all of gaps, so not a railway at all.",
+   "A line broken at every town."
   ],
   "fits": {
-   "That a new government would keep its word better than a king": "no, because he speaks of living at others' expense, not of promises kept",
-   "That the government had a right to tax people who were poor": "no, because he does not speak of the poor",
-   "That the government's help would go to those who needed it most": "no, because 'everybody' is in his own words, not the needy",
-   "That all of them could take out more than all of them put in": "fits: everybody cannot live off everybody"
+   "A railway with one gap, at the city of Bordeaux": "no, because the reason holds at other towns too",
+   "A railway with gaps at its largest cities, and none between": "no, because the smaller towns had porters and innkeepers too",
+   "A railway that carried travelers but no goods": "no, because goods were to be carried over the gaps",
+   "A railway made of nothing but gaps": "could be: every town could ask for one."
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "e97ba44a56": {
-  "retell": "A carpenter wants to buy cheap Belgian cloth with his pay, but the minister keeps it out to make work for Frenchmen. The carpenter jokes that he should be made to use blunt axes. He says that France has a blunt way and a sharp way of getting cloth by its own work and that the sharp one has been banned.",
+ "9896b064cf": {
+  "retell": "Bastiat says law is only people joining to do together what each has the right to do alone: guard life, freedom and property. In a village nearly everybody votes to have the police take an honest miller's flour and share it out. On his account may they?",
   "guessed": [
-   "That the dull axe is weaving the cloth in France.",
-   "That earning money by carpentry and buying with it counts as getting cloth 'by its own work'."
+   "Whether the neighbors were starving (left out, but the question asks only about Bastiat's account)."
   ],
   "could_be": [
-   "Making other things in France, such as carpentry, and paying the Belgians for cloth with them.",
-   "Better looms or machines, if I missed that the thing forbidden is Belgian cloth."
+   "No: none of them has a right to take it, so all of them together have none either.",
+   "No, the law is there to guard the flour, and here it would be doing the stealing."
   ],
   "fits": {
-   "Making wine and other goods, and trading them abroad for cloth": "fits: France works, sells what it makes, and gets cloth for it; that is what keeping out Belgian cloth stops",
+   "Yes, so long as they need the flour more than he does": "no, because his account says nothing of need",
+   "No, for they cannot give the law a right that none of them has": "could be: a neighbor who took it would be a thief, so the law cannot do it for them.",
+   "Yes, since the greater number has the right to speak for all": "no, because the law can only do what each man may do",
+   "No, for a vote cannot bind a man who has not agreed to it": "no, though it tempts: police may stop a thief who never agreed to it, and the stem's own reason is the right that nobody has"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "6db7867b42": {
+  "retell": "After the 1848 revolution the French want the new government to give them jobs, loans and schools, and also want taxes cut. Bastiat calls the state the great fiction by which everyone tries to live at everyone else's expense. What part of that is made up?",
+  "guessed": [
+   "That the government has no money but what it takes from the people."
+  ],
+  "could_be": [
+   "The idea that the state can give to everybody without taking it from them first.",
+   "A state with money of its own.",
+   "The idea that everyone can live off everyone else at once."
+  ],
+  "fits": {
+   "That a new government would keep its word better than a king": "no, because the saying is about living at each other's cost, not about kings",
+   "That all of them could take out more than all of them put in": "could be: they wanted more given and less paid.",
+   "That the government's help would go to those who needed it most": "no, because the saying speaks of everybody",
+   "That the government had a right to tax people who were poor": "no, because the saying is not about who may be taxed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "50cd7e788f": {
+  "retell": "A made-up carpenter writes to a minister who bans cheap Belgian cloth to make work for Frenchmen. He says: then ban sharp axes too, since we would have to strike more blows. He says France has a dull and a sharp way to get cloth by its own work and the sharp one is banned. What was the sharp way?",
+  "guessed": [
+   "That cloth bought with a carpenter's pay is in a way got by French work, though Belgians wove it."
+  ],
+  "could_be": [
+   "Working at what the French do well, such as carpentry, and buying Belgian cloth with the pay.",
+   "Trade with Belgium.",
+   "Belgian cloth itself.",
+   "Better looms (if I had missed that the ban is on Belgian cloth)."
+  ],
+  "fits": {
    "Making cloth at home with newer and faster machines": "no, because the minister has not forbidden machines",
-   "Paying Belgium in gold, and making less of everything at home": "no, because it is not getting cloth by its own work",
-   "Making cloth at home with weavers who ask for less pay": "no, because the minister has not forbidden cheap weavers"
+   "Paying Belgium in gold, and making less of everything at home": "no, because it is not getting cloth by France's own work",
+   "Making wine and other goods, and trading them abroad for cloth": "could be: like Jacques, France works at one thing and buys cloth with the pay.",
+   "Making cloth at home with weavers who ask for less pay": "no, because nobody has forbidden that"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "fd60d90007": {
-  "retell": "Two towns share a road and each pays men to hinder the other's carts. An old man in Puera says to send their own men away even if Stulta keeps hers. The town refuses. I am asked how Puera would have stood if it had listened.",
+ "50e1138c3e": {
+  "retell": "Two towns build a road, then each pays men to slow the other's carts. An old man in Puera says that it should send its own blockers home even if Stulta keeps its own. The town refuses. What if it had done it and Stulta had not changed?",
   "guessed": [
-   "That goods from Stulta get cheaper for Puera when its own men stop blocking.",
-   "That Puera also saves the pay of the men."
+   "Why a town would take fright at goods coming in: I suppose its own makers feared to lose their buyers.",
+   "That Puera's own carts would still be slowed."
   ],
   "could_be": [
-   "Better off, though not as well off as if both had stopped: cheaper goods come in and there are no blockers to pay.",
-   "Worse off, if I think only of the makers in Puera who would face Stulta's goods; that is the mistake the story is about."
+   "Better off: goods from Stulta come in cheaper and the men need not be paid, though its own carts are still slowed.",
+   "Worse off, because Stulta's goods pour in while its own are held up (the practical man's view).",
+   "No better until both sides stop."
   ],
   "fits": {
-   "No better off: its own carts would still be held up on the road": "no, because the goods coming in from Stulta would be cheaper, though it is true that its own carts would still be held up",
-   "Worse off: goods would come in, and its own could not get out": "no, because its carts were held up before too, so nothing is lost there",
-   "Better off: it would buy for less, and sell to Stulta as before": "fits: cheaper goods come in, nothing changes for what it sells, and it saves the men's pay",
-   "Worse off: it would have nothing to offer Stulta in a bargain": "no, because it had no bargain with Stulta before either"
+   "Worse off: goods would come in, and its own could not get out": "no, because its own goods got out as well as they did before",
+   "No better off: its own carts would still be held up on the road": "no, though half true: its carts are still held up, but what it buys now costs less",
+   "Worse off: it would have nothing to offer Stulta in a bargain": "no, because the old man says that Stulta cannot be made to change anyway",
+   "Better off: it would buy for less, and sell to Stulta as before": "could be: carts from Stulta come through cheaply and nothing else is changed. A reader who shares Stulta's fright, which is never explained, will pick a 'worse off'"
   },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
+  "left_asking": "Why was Stulta afraid of goods it had built a road to get, and would Puera's own makers not suffer in the same way?",
+  "verdict": "thin",
+  "needs": "Say why Stulta took fright: 'Its own makers were losing buyers to Puera's cheaper goods.' As told, a reader does not know what there is to fear in goods that a town built a road to get, and he cannot weigh the 'worse off' choices fairly."
  },
- "c4ea4e6fca": {
-  "retell": "French law let one man quit but could jail a whole shop for walking out together, even peacefully. Bastiat said that a harmless act does not become a crime because many do it. I am asked how the law should then treat workers who strike.",
+ "f31fbcc5c8": {
+  "retell": "French law punished workers who walked out together, even peacefully. Bastiat told the Assembly that one man may refuse to work at a rate he dislikes, and that an innocent act does not turn into a crime when many do it. Which thing would make a walkout a crime on that reasoning?",
   "guessed": [
-   "That violence or threats would still be punished."
+   "That the choices would hold one act that is wrong even when one man does it, such as force or threats."
   ],
   "could_be": [
-   "Leave them alone unless they use force or threats; treat them as it treats one man who quits."
+   "The strikers beat or threaten men who want to go on working.",
+   "They break the shop's machines.",
+   "They had signed a contract and broke it (possible, not raised)."
   ],
   "fits": {
-   "As free to do it, so long as their pay is truly too low": "no, because he says that a man may refuse a rate that does not suit him, with no test of whether it is too low",
-   "As guilty of a crime, since buyers will pay more for the goods": "no, because the price of goods is not in his reasoning",
-   "As free to do it, so long as they use no threats or blows": "fits: the act is innocent for one man and so for many, and force is the only thing that is not innocent",
-   "As guilty of a crime, since they mean the owner to lose by it": "no, because one man who quits may also cost the owner money"
+   "They leave on the day when the owner will lose the most by it": "no, because one man may leave on any day he likes",
+   "They scare away a man who wants to go in and work": "could be: scaring a man off is wrong even when one does it.",
+   "They plan it in secret, so that the owner is taken by surprise": "no, because one man may keep his plans to himself",
+   "They ask for more pay than the workers in other shops get": "no, because one man may ask for what he likes"
   },
   "left_asking": "none",
   "verdict": "clear",

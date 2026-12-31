@@ -35,44 +35,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "fc0280a6ce": {
-  "retell": "A boy bought 18,000 shares of a tiny company that hardly traded, praised it under made-up names, and sold when the price had doubled. What if he had done the same with a giant company?",
-  "guessed": [
-   "Nothing. The stem sets 60,000 shares a day against millions."
-  ],
-  "could_be": [
-   "The price would hardly have moved, because a few hundred messages could not bring enough buyers to matter."
-  ],
-  "fits": {
-   "The price would have doubled too, since the messages were the same": "no, because the messages meet millions of shares, not 60,000",
-   "The price would have gone even higher, since people knew its name": "no, because a known name does not make a few hundred messages count for more",
-   "The price would have hardly moved, and left him little to gain": "could be, and fits best",
-   "The price would have doubled, but he could not have sold in time": "no, because the price would not have doubled"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "dfcb1936ff": {
-  "retell": "Madoff said he bought big companies' shares with protection against big falls. He reported about 1 percent a month with 3 losses in 87 months. The shares themselves earned more but fell in nearly a third of the months. Markopolos saw in five minutes that something was wrong. What?",
-  "guessed": [
-   "That the protection could not have hidden the ordinary small falls. The stem says it was for when the price fell 'far', which is a fine hint, but I had to think about it.",
-   "That his gains were not too high; the stem says so."
-  ],
-  "could_be": [
-   "His results were far too steady for somebody who owned those shares: when they fell, he should have fallen too.",
-   "The protection costs money, so he should have earned a good deal less."
-  ],
-  "fits": {
-   "The gains were larger than anyone could honestly make": "no, because the shares themselves earned more than he said he did",
-   "The gains could not have come from those shares": "could be, and fits best; but the stem gives him an excuse, the protection, and leaves me to see for myself that it would not have helped in an ordinary bad month",
-   "The gains had been luck, and luck of that kind soon runs out": "no, because 84 good months in 87 is too long for luck, though the stem does not say so",
-   "The protection must have cost more than the gains": "no, though the stem does not say what the protection cost, so I cannot shut it out from the figures"
-  },
-  "left_asking": "Why could they not have come from those shares? He had paid for protection, so why should he not have had fewer bad months than other people, and a little less gain?",
-  "verdict": "gap",
-  "needs": "The stem hands the reader an innocent explanation and never takes it away: protection could account for few losses and for a gain a little under the market's. Say what it did and did not do: 'The protection paid only if the shares fell a long way. In an ordinary bad month he should have lost money as other owners did.' Without a word on its price, 'The protection must have cost more than the gains' cannot be shut out either. A better answer would give the reason: 'He hardly ever lost in the months when his shares did'."
- },
  "e1b60d61cb": {
   "retell": "Mr. Hale picks shares for Ruth but never holds her money. Another company keeps the shares in her name and sends her its own list, as Mr. Hale sends his own report. What does the separate keeper guard her against most?",
   "guessed": [
@@ -91,94 +53,145 @@
   "verdict": "clear",
   "needs": ""
  },
- "13e21f5a10": {
-  "retell": "Mrs. Cole looks up Mr. Tate on a government list of people who manage money. He is there with no complaints. The law lets him say that he is on the list but not that the government approves of him. Why the difference?",
-  "guessed": [
-   "What a man has to do to get on the list. The stem says that he must put his name and some facts there, so I guess that nobody tests him."
-  ],
-  "could_be": [
-   "Being on the list is a fact; it only means that he filed his name, and nobody has judged whether he is good or honest."
-  ],
-  "fits": {
-   "The government approves a man only when he has clients who praise him": "no, because the stem speaks of no such praise",
-   "The list tells who he is, and does not vouch that he is honest": "could be, and fits best: he only gave his name and some facts",
-   "The government approves each share he buys, and not the man": "no, because nothing in the stem says that shares are approved",
-   "Everyone on the list is approved, so it would be an empty boast": "no, because if everybody were approved the law would have no reason to forbid saying so"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "173fd636e3": {
-  "retell": "Madoff bought no shares and paid clients out of other clients' money, so he needed new money. Yet he told many people that he was full, then let some in later, and charged no fee. What did saying no do for him?",
+  "retell": "Madoff is running a fraud that needs new money all the time, and yet he turns people away at first and lets some in later. He charges no fee. Why was turning them away useful to a man who needed their money?",
   "guessed": [
-   "Nothing. That people want what they are refused is what is being asked."
+   "That people want a thing more when they are told they cannot have it.",
+   "That a man who turns money away does not look like a man who needs it."
   ],
   "could_be": [
-   "It made people keener to get in and less likely to ask questions, since a man who turns money away does not look like a man who needs it."
+   "It made people more eager to get in, and grateful when they did.",
+   "It made him look as if he did not need the money, so nobody suspected him.",
+   "People who felt lucky to be let in asked fewer questions.",
+   "It kept out people who might ask hard questions."
   ],
   "fits": {
    "Those he let in were ready to pay him a higher fee": "no, because he asked no fee",
-   "With fewer clients, he had less that he must pay back": "no, because he had to have new money coming in all the time",
-   "Those he let in felt lucky, and asked him few questions": "could be, and fits best",
-   "With fewer clients, each one got a larger part of the gains": "no, because there were no gains"
+   "He could pick the people who knew the most about shares": "no, because people who knew shares were a danger to him, though the stem leaves me to see that",
+   "Those he let in felt lucky, and asked him few questions": "could be: being let in after a no feels like luck.",
+   "With fewer clients, each one got a larger part of the gains": "no, because there were no gains to share"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "97b74f768a": {
-  "retell": "Ward borrowed from many people and said that the money went into government contracts. He paid large profits on time, so lenders trusted him, left their money and brought in others. What did the payments really show?",
+ "b7221b534b": {
+  "retell": "A 15-year-old buys a big slice of a tiny company that hardly anybody trades, then praises it online under fake names. Strangers rush to buy, the price doubles, and he sells to them. Now imagine he had tried it on a giant company with millions of shares changing hands daily.",
   "guessed": [
-   "That Ward was a cheat and that there were no such contracts. The stem only says that he 'told them' so, and that the lenders 'took this as a sign'. It never says what he really did with the money or how it ended.",
-   "What Grant is there for. I suppose that his name made people trust the firm, but nothing is made of it."
+   "That the messages are what brought the buyers in (the stem lays the two side by side and lets me join them).",
+   "That more people wanting to buy pushes a price up."
   ],
   "could_be": [
-   "Only that he had money in hand to pay with, wherever it came from.",
-   "That he was paying them out of what newer lenders brought.",
-   "That the contracts were paying well, if he told the truth: the stem does not say he lied."
+   "The price would hardly have moved, so he would have sold for about what he paid.",
+   "His few extra buyers would have been lost among the millions.",
+   "People already know a giant company, so nobody would have listened to him."
   ],
   "fits": {
-   "That Grant had looked into the firm and found it sound": "no, because the payments say nothing about what Grant did; all we are told is that he put in his savings",
-   "That the contracts were paying at least as well as Ward had said": "no, because a payment does not show where the money came from; though the stem never says that the contracts were a lie",
-   "That Ward could pay back all the people who had lent to him": "no, because paying one man's profit does not show that he could pay back everybody",
-   "That Ward had money to pay with, but not where he got it": "could be, and fits best, whether Ward was honest or not"
-  },
-  "left_asking": "So where did he get it? Were there any contracts at all? What became of the lenders, and of Grant?",
-  "verdict": "gap",
-  "needs": "The stem never says whether Ward was a cheat. I can picture an honest man with good contracts who pays on time, and then I do not see what the lenders got wrong. The answer ('but not where he got it') only sends me back to ask where. Say plainly what was true, for example that there were no such contracts and that the firm failed, and what Grant lost by it, or else leave Grant out, since nothing is made of him. Then ask what the payments had really shown."
- },
- "4435a28e35": {
-  "retell": "MacGregor made up a country, Poyais, sold bonds and land in London, and 250 settlers sailed off. People in London took the sailing as a sign the country was real. What would ten ships have proved?",
-  "guessed": [
-   "Nothing. The stem says plainly that it was jungle and that the settlers only believed what he told them."
-  ],
-  "could_be": [
-   "Nothing about Poyais; only that more people had believed MacGregor."
-  ],
-  "fits": {
-   "Not much, since ten ships hold too few people to fill a country": "no, because the number of settlers is not the point, though it is true that ten ships would not fill a country",
-   "Nothing, since everyone aboard would have had only his word for it": "could be, and fits best: they 'believed what he had told them'",
-   "That the country was there, since so many people are seldom wrong": "no, because the stem says it was hardly anything but jungle",
-   "That MacGregor believed in it himself, or he would have sent nobody": "no, because the stem has him making it up, and a cheat could send people all the same"
+   "The price would have hardly moved, and left him little to gain": "could be: his few buyers would be lost among the millions.",
+   "The price would have fallen, since more people would have checked his story": "no, because the messages praised it and nothing says that people would sell",
+   "The price would have doubled too, since the messages were the same": "no, because the same few buyers move a price less when millions of shares trade",
+   "The price would have gone even higher, since people knew its name": "no, because a known name does not make strangers' messages count for more"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "e1d50b5260": {
-  "retell": "Two Albanian companies took people's savings, earned nothing with them and paid old savers with new savers' money, offering bigger and bigger returns. Nearly 2 million people paid in. How could all that new money leave them worse off?",
+ "3454a0302d": {
+  "retell": "An investigator is told to copy Madoff's success. Madoff says he owns big American companies and has protection only against a large fall, yet he shows almost no losing months while those same companies fell in nearly one month in three. The question: if he had truly held them, what would his record look like?",
   "guessed": [
-   "Nothing. They earned nothing, and they promised up to three times what each person brought."
+   "That small falls would have gone straight through to him, because the protection only works on a far fall (stated, I join it up).",
+   "That the protection costs something, so he would earn a bit less than the companies did."
   ],
   "could_be": [
-   "Every new sum brought a promise to pay back far more than it, so they owed more with each saver."
+   "Many more losing months, somewhere near a third of them, rising and falling with the big companies.",
+   "Bumpy, with bigger gains in good months and losses in bad ones.",
+   "About the same total gain but not smooth."
   ],
   "fits": {
-   "They could not find enough businesses to put it into": "no, because they earned nothing with the money and were not looking for businesses",
-   "Every new saver left them owing more than they took in": "could be, and fits best: up to three times what each saver brought",
-   "So much money in one place came to be worth less": "no, because the stem says nothing of prices",
-   "With more savers, there was less for each to be given": "no, because each new saver also brought money; the trouble is how much each was promised"
+   "With as few losses, but with much smaller gains": "no, because the protection helps only in a far fall, so the losing months would still be there",
+   "Much the same, since the protection would have covered each loss": "no, because it did not cover small falls",
+   "With losses in many of the months when those shares went down": "could be: the companies fell in nearly a third of the months and small falls would reach him.",
+   "With losses in most of the months, since shares are a gamble": "no, because they fell in under a third of the months, not most"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "6a2b372f07": {
+  "retell": "Mrs. Cole is thinking of handing her savings to Mr. Tate. There is a free government list of licensed money managers with their job history and punishments. Many cheats are not on it, but Madoff was on it while he was cheating. What use is it to her?",
+  "guessed": [
+   "That being on the list does not mean the government has checked that a man is honest."
+  ],
+  "could_be": [
+   "It can warn her away if he is missing or has been punished, but it cannot prove he is honest.",
+   "It tells her where he has worked and whether he has been punished, no more."
+  ],
+  "fits": {
+   "Warn her against some cheats, but not prove that a man is honest": "could be: it shows who is missing or was punished, and Madoff was on it.",
+   "Nothing at all, since many cheats are not on it in the first place": "no, because it is just by looking that she learns whether he is missing",
+   "Prove that a man is honest, but not that he is good at the work": "no, because Madoff was on it while he cheated",
+   "Nothing at all, since a cheat like Madoff can be on it too": "no, because it can still show her a man who was punished or is missing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "aa53eca42d": {
+  "retell": "Ward borrows from many people for government contracts that do not exist. When profit is due he hands each lender back a bit of the lender's own money, on time, though he could have kept it. Then it all collapses and Grant is ruined. Why did he bother to pay?",
+  "guessed": [
+   "That a lender who is paid on time leaves the rest of his money in and tells his friends."
+  ],
+  "could_be": [
+   "The lenders trusted him, left their money with him and lent more.",
+   "Word spread and new lenders came.",
+   "Nobody went to the police or asked about the contracts."
+  ],
+  "fits": {
+   "The lenders left the rest of their money with him": "could be: men who are paid on time leave their money where it is.",
+   "He was breaking no law so long as he paid on time": "no, because he had lied about the contracts, and he ended in a court",
+   "The lenders took their money home, and sent their friends": "no, because he needed their money to stay, and could not have paid it all back",
+   "Each payment made his debt to the lender smaller": "no, because a profit is paid on top of what is owed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "f2b20f1f19": {
+  "retell": "A Scottish soldier in 1821 London claims to rule a rich country in Central America. He names officers, sells land and borrows on its behalf. A careful lender asks four honest people whether the country is as he says. Whose honest belief counts most?",
+  "guessed": [
+   "That Poyais was not as he said (the stem hints but does not say).",
+   "That honest is not enough: a person must have seen the coast and not had it all from MacGregor."
+  ],
+  "could_be": [
+   "A trader from Belize who has seen that coast and has nothing to sell.",
+   "A sailor or ship's captain who has been there.",
+   "Not an officer he named, a settler who bought land, or the man who sells the bonds."
+  ],
+  "fits": {
+   "A settler who has sold his house, and sails for Poyais next week": "no, because he has all he knows from MacGregor",
+   "A banker who has put much of his own money into the bonds": "no, because he believes in it but has not seen it",
+   "A trader home from Belize, who has never heard of Poyais": "could be: he knows that coast and has nothing to gain.",
+   "An officer of the army of Poyais, who can describe its capital": "no, because MacGregor named the officers in Britain, so he need not have been there"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "7acddb9070": {
+  "retell": "In 1996 two Albanian companies take in people's savings, do no business, and pay the first savers from the later ones' money. They promise huge returns such as three times the money in three months. Nearly 2 million people pour money in. How can more money make the companies worse off?",
+  "guessed": [
+   "That each new saver is also a new debt, larger than the money he brought (the promise is given, so I can work it out)."
+  ],
+  "could_be": [
+   "Every sum that came in brought a promise to pay back far more than it.",
+   "They owed more with each new saver and had no business to earn the difference.",
+   "The owners stole it (not said)."
+  ],
+  "fits": {
+   "So much money in one place came to be worth less": "no, because nothing says that prices rose, and it would not make the companies owe more",
+   "With more savers, there was less for each to be given": "no, because each new saver brought money too",
+   "They could not find enough businesses to put it into": "no, because they did no business and were not looking for any",
+   "Every new saver left them owing more than they took in": "could be: each one was promised far more than he brought."
   },
   "left_asking": "none",
   "verdict": "clear",
