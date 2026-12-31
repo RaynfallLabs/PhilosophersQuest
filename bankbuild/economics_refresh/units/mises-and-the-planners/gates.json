@@ -1,6 +1,14 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "45a1bf6def: no scene reader has read this stem",
+  "bc0a01f9ef: no scene reader has read this stem",
+  "4f4f6b5040: no scene reader has read this stem",
+  "6c09ba8ef6: no scene reader has read this stem",
+  "004094bc4f: no scene reader has read this stem",
+  "b33346bee8: no scene reader has tried these choices: ['He had shown them which goods a board could price and which it could not']",
+  "af5760aca1: no scene reader has read this stem"
+ ],
  "questions": {
   "6fbf2a15b6": {
    "fail": [],
@@ -12,27 +20,27 @@
     "root_echo: only the key shares with the stem the word root(s): anoth"
    ]
   },
-  "daeb28bc0d": {
+  "45a1bf6def": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(96>85)"
+    "voice: too_long(111>85)"
    ],
    "flag": []
   },
-  "de9f6933a7": {
+  "bc0a01f9ef": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(107>85)"
    ],
    "flag": []
   },
-  "16b6abebfe": {
+  "4f4f6b5040": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(137>85)"
+    "voice: too_long(165>85)"
    ],
    "flag": []
   },
@@ -44,19 +52,19 @@
    ],
    "flag": []
   },
-  "07e80a0210": {
+  "6c09ba8ef6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(118>85)"
    ],
    "flag": []
   },
-  "f0b2ca8e01": {
+  "004094bc4f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(114>85)"
    ],
    "flag": []
   },
@@ -68,15 +76,13 @@
    ],
    "flag": []
   },
-  "68b5534e9b": {
+  "af5760aca1": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(118>85)"
+    "voice: too_long(146>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): rott"
-   ]
+   "flag": []
   },
   "34b54f10bd": {
    "fail": [],
@@ -87,5 +93,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }
