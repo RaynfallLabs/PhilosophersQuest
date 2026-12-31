@@ -1,20 +1,6 @@
 {
  "unit": "rothbard-hazlitt-and-kirzner",
  "questions": {
-  "bc4601962a": {
-   "verdict": "pass",
-   "why": "Fixed: houses, shops and looms each have a few words. The scene reader's thin spot is left: with no savings and no loan, what would they weave? The mend gives the city wool close by, and leaves it to the reader that cloth can be sold abroad.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "and the looms on which they wove cloth.",
-     "new": "and the looms on which they wove cloth from the wool of the hills nearby."
-    }
-   ],
-   "sources": [
-    "https://fee.org/ebooks/economics-in-one-lesson/"
-   ]
-  },
   "cb8730adff": {
    "verdict": "pass",
    "why": "Fixed: only one count of nations is left, and the publisher's word to him is told. More printing and the money spent again make the fall greater.",
@@ -37,22 +23,6 @@
     "https://www.econlib.org/library/Enc/bios/Kirzner.html"
    ]
   },
-  "cb66ce020c": {
-   "verdict": "pass",
-   "why": "Fixed: a use found for waste, and no longer a third case of one good at two prices. The new choice is a real mistake. But 'Sawdust does as well' as straw is too flat: stable guides find it absorbent but dusty. The mend keeps it to these stables.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "Sawdust does as well, and she made a good profit by carting it over.",
-     "new": "The stables were glad of it in place of straw, and she made a good profit by carting it over."
-    }
-   ],
-   "sources": [
-    "https://attilarebak.substack.com/p/discovery-and-the-capitalist-process",
-    "https://njaes.rutgers.edu/fs537/",
-    "https://thehorse.com/130673/bedding-benefits-and-risks/"
-   ]
-  },
   "8421fa5636": {
    "verdict": "pass",
    "why": "Fixed: it is clear who the four are and what is asked. Rothbard's berries (20 an hour, 50 with the stick, ten hours to make it, 200 forgone) are his.",
@@ -68,6 +38,52 @@
     "https://www.econlib.org/?p=12265",
     "https://www.eurekalert.org/news-releases/842709"
    ]
+  },
+  "a36627fec6": {
+   "verdict": "pass",
+   "why": "Fixed: houses, shops and looms each have a few words. The scene reader's thin spot is left: with no savings and no loan, what would they weave? The mend gives the city wool close by, and leaves it to the reader that cloth can be sold abroad.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and the looms on which they wove cloth.",
+     "new": "and the looms on which they wove cloth from the wool of the hills nearby."
+    }
+   ],
+   "sources": [
+    "https://fee.org/ebooks/economics-in-one-lesson/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and the looms on which they wove cloth.",
+     "new": "and the looms on which they wove cloth from the wool of the hills nearby."
+    }
+   ],
+   "was": "bc4601962a"
+  },
+  "2602cfe39b": {
+   "verdict": "pass",
+   "why": "Fixed: a use found for waste, and no longer a third case of one good at two prices. The new choice is a real mistake. But 'Sawdust does as well' as straw is too flat: stable guides find it absorbent but dusty. The mend keeps it to these stables.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Sawdust does as well, and she made a good profit by carting it over.",
+     "new": "The stables were glad to use the sawdust instead, and she made a good profit by carting it over."
+    }
+   ],
+   "sources": [
+    "https://attilarebak.substack.com/p/discovery-and-the-capitalist-process",
+    "https://njaes.rutgers.edu/fs537/",
+    "https://thehorse.com/130673/bedding-benefits-and-risks/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Sawdust does as well, and she made a good profit by carting it over.",
+     "new": "The stables were glad to use the sawdust instead, and she made a good profit by carting it over."
+    }
+   ],
+   "was": "cb66ce020c"
   }
  }
 }

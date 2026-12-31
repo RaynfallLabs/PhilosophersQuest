@@ -1,25 +1,6 @@
 {
  "unit": "what-keynes-said",
  "questions": {
-  "2b18c98656": {
-   "verdict": "pass",
-   "why": "Fixed: 'odd' is gone. The scene reader found it thin: 'by his account' points at an account that the stem never gives, and nothing says who keeps the notes. The mends add both in a few words. That the notes are wealth in themselves stays a live mistake.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "when millions of people were out of work.",
-     "new": "when millions of people were out of work and, as he saw it, too little was being spent."
-    },
-    {
-     "where": "question",
-     "old": "Private firms would pay for the right to dig there, and would hire men",
-     "new": "Private firms would pay for the right to dig there and keep what they found, and would hire men"
-    }
-   ],
-   "sources": [
-    "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch10.htm"
-   ]
-  },
   "7eaa794216": {
    "verdict": "pass",
    "why": "Fixed: the stem says whose prices fell, and Keynes's table (295 to 182) is a fall of 38 percent. The quotations stand.",
@@ -33,20 +14,6 @@
    "sources": [
     "https://economicsnetwork.ac.uk/archive/keynes_persuasion/Saving_and_Spending.htm",
     "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch07.htm"
-   ]
-  },
-  "2c9b02d91a": {
-   "verdict": "pass",
-   "why": "Fixed: it now says 'compared with before'. 'Once all of the savings have been spent' can be read as the time after the barns are finished, when 'less than before' would be right, as the scene reader saw. The mend sets the time.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "Once all of the savings have been spent,",
-     "new": "When the borrowers spend those savings,"
-    }
-   ],
-   "sources": [
-    "https://fee.org/ebooks/economics-in-one-lesson/"
    ]
   },
   "3f32a3cb99": {
@@ -90,6 +57,60 @@
     "https://moneyweek.com/investments/investment-strategy/601387/how-john-maynard-keynes-learned-the-folly-of-market-timing",
     "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch12.htm"
    ]
+  },
+  "db32631120": {
+   "verdict": "pass",
+   "why": "Fixed: 'odd' is gone. The scene reader found it thin: 'by his account' points at an account that the stem never gives, and nothing says who keeps the notes. The mends add both in a few words. That the notes are wealth in themselves stays a live mistake.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "when millions of people were out of work.",
+     "new": "when millions of people were out of work and, as he saw it, too little was being spent."
+    },
+    {
+     "where": "question",
+     "old": "Private firms would pay for the right to dig there, and would hire men",
+     "new": "Private firms would pay for the right to dig there and keep what they found, and would hire men"
+    }
+   ],
+   "sources": [
+    "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch10.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "when millions of people were out of work.",
+     "new": "when millions of people were out of work and, as he saw it, too little was being spent."
+    },
+    {
+     "where": "question",
+     "old": "Private firms would pay for the right to dig there, and would hire men",
+     "new": "Private firms would pay for the right to dig there and keep what they found, and would hire men"
+    }
+   ],
+   "was": "2b18c98656"
+  },
+  "1f955eddea": {
+   "verdict": "pass",
+   "why": "Fixed: it now says 'compared with before'. 'Once all of the savings have been spent' can be read as the time after the barns are finished, when 'less than before' would be right, as the scene reader saw. The mend sets the time.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Once all of the savings have been spent,",
+     "new": "When the borrowers spend those savings,"
+    }
+   ],
+   "sources": [
+    "https://fee.org/ebooks/economics-in-one-lesson/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Once all of the savings have been spent,",
+     "new": "When the borrowers spend those savings,"
+    }
+   ],
+   "was": "2c9b02d91a"
   }
  }
 }

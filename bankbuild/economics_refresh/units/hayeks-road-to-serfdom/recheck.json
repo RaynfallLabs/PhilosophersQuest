@@ -31,20 +31,6 @@
     "https://hsalbert.blogspot.com/2013/03/hayeks-prefaces-to-road-to-serfdom.html"
    ]
   },
-  "2a8860b1fb": {
-   "verdict": "pass",
-   "why": "Fixed: the floor is told as fact and the reason is keyed. One loose end: if pay may not fall but may still climb, rising pay elsewhere could still draw men, and the key would not quite follow. Hayek speaks of a guaranteed income, under which the man neither gains nor loses by moving, so 'the choice must be made for him'. The mend says that.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "so that no man would ever be paid less than he was the year before.",
-     "new": "so that no man's pay would hang on how much his trade was wanted."
-    }
-   ],
-   "sources": [
-    "https://archive.org/stream/in.ernet.dli.2015.46585/2015.46585.Road-To-Serfdom_djvu.txt"
-   ]
-  },
   "9a700c697a": {
    "verdict": "pass",
    "why": "Fixed: the quotation is right with or without the 'a', and it is limited to morals and philosophy. The four measures are two laws and two offices, so the key does not stand out. Keynes did want more planning, by men who thought rightly.",
@@ -70,7 +56,7 @@
   },
   "95f2c16d4f": {
    "verdict": "pass",
-   "why": "Fixed: the stem sets law apart from written laws and asks what made the custom law. Hayek's judge looks to the expectations that people form from general practices. The facts of the case are in the opinion.",
+   "why": "Fixed: the stem sets law apart from written laws and asks what made the custom law. Hayek's judge looks to the expectations that people form from general practices. The facts of the case are in the opinion. The context's line, 'those rules that the individuals could reasonably count on' (vol. 1, ch. 5), was seen only through a search report that places it in the book; the scanned page could not be read.",
    "sources": [
     "https://case-law.vlex.com/vid/ghen-v-rich-886492695",
     "https://en.wikiquote.org/wiki/Law,_Legislation_and_Liberty",
@@ -83,6 +69,28 @@
    "sources": [
     "https://press.uchicago.edu/books/excerpt/2011/hayek_constitution.html"
    ]
+  },
+  "4e5dac8fb8": {
+   "verdict": "pass",
+   "why": "Fixed: the floor is told as fact and the reason is keyed. One loose end: if pay may not fall but may still climb, rising pay elsewhere could still draw men, and the key would not quite follow. Hayek speaks of a guaranteed income, under which the man neither gains nor loses by moving, so 'the choice must be made for him'. The mend says that.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "so that no man would ever be paid less than he was the year before.",
+     "new": "so that no man's pay would hang on how much his trade was wanted."
+    }
+   ],
+   "sources": [
+    "https://archive.org/stream/in.ernet.dli.2015.46585/2015.46585.Road-To-Serfdom_djvu.txt"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "so that no man would ever be paid less than he was the year before.",
+     "new": "so that no man's pay would hang on how much his trade was wanted."
+    }
+   ],
+   "was": "2a8860b1fb"
   }
  }
 }
