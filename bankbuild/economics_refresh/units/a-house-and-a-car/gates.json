@@ -1,12 +1,21 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "32c284b1fd: no scene reader has read this stem",
+  "5aefe782da: no scene reader has read this stem",
+  "64d5c132c4: no scene reader has tried these choices: ['When the insurance has cost him $37,500, the sum that he was short']",
+  "611cd96399: no scene reader has read this stem",
+  "448fb67b8e: no scene reader has read this stem",
+  "4d3b969647: no scene reader has read this stem",
+  "9bc8ebfd94: no scene reader has read this stem",
+  "a4c3267728: no scene reader has read this stem"
+ ],
  "questions": {
-  "f4f0ba1bc5": {
+  "32c284b1fd": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>85)"
+    "voice: too_long(132>85)"
    ],
    "flag": []
   },
@@ -26,11 +35,11 @@
    ],
    "flag": []
   },
-  "08d1cfde84": {
+  "5aefe782da": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(124>85)"
+    "voice: too_long(119>85)"
    ],
    "flag": []
   },
@@ -40,33 +49,37 @@
    "info": [
     "voice: too_long(152>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): pric"
+   ]
   },
-  "2f245d1af1": {
+  "611cd96399": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>85)"
+    "voice: too_long(136>85)"
    ],
    "flag": []
   },
-  "076ba88446": {
+  "448fb67b8e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(129>85)"
+    "voice: too_long(167>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): sell"
+   ]
   },
-  "91c9cd546d": {
+  "4d3b969647": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(153>85)"
+    "voice: too_long(145>85)"
    ],
    "flag": []
   },
-  "b1c4e8d1b6": {
+  "9bc8ebfd94": {
    "fail": [],
    "warn": [],
    "info": [
@@ -74,14 +87,14 @@
    ],
    "flag": []
   },
-  "2dc6b4807c": {
+  "a4c3267728": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(129>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }
