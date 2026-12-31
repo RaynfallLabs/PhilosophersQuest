@@ -1,0 +1,421 @@
+{
+ "unit": "prometheus-and-pandora",
+ "questions": {
+  "7b6bce4b4d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Zeus took fire away because of the trick over the ox, and Prometheus stole it back for people (Theogony 561-569; Works and Days 47-52)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html"
+    },
+    {
+     "claim": "Some said that he shaped the first people out of clay (Apollodorus 1.7.1; Hyginus, Fabulae 142; Ovid, Met. 1.82)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Titan/TitanPrometheus.html"
+    },
+    {
+     "claim": "Zeus saw the fire among men from far off and was stung in spirit (Th. 567-569, 'the far-seen ray of fire')",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html"
+    },
+    {
+     "claim": "He was on the side of people ('gave mortals first place in my pity', PB 239-241)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusPrometheus.html"
+    },
+    {
+     "claim": "Wrong choice, grain: not what he stole",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html",
+     "note": "Works and Days 42-50 says that Zeus also hid 'the means of life' (livelihood) from people in anger at Prometheus. But what Prometheus stole back is only the fire, and the stem asks for the thing that was stolen back, so grain stays wrong."
+    },
+    {
+     "claim": "Wrong choices, rain and sheep: no telling found has Zeus take either away, or Prometheus steal it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Prometheus"
+    },
+    {
+     "claim": "Context: Zeus was angry, punished Prometheus, sent trouble to people; people kept the fire (Th. 521-525, 567-572; WD 54-60)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    }
+   ]
+  },
+  "233e3b34f3": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Gods and people settled the shares of a great ox at Mecone, and Prometheus set out two portions (Th. 535-541)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html"
+    },
+    {
+     "claim": "Key: the bones were 'covered with shining fat' (Th. 540-541)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html"
+    },
+    {
+     "claim": "The split held from then on (Th. 556-557; 'setting a precedent for future sacrifices')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prometheus",
+     "note": "Hesiod gives it as what came of the trick, not as a term agreed beforehand. The stem's sentence can be read either way, so it stands."
+    },
+    {
+     "claim": "Zeus was angry when he saw the bones, and kept fire from people for it (Th. 553-564; Hyginus, Astronomica 2.15: 'in anger took fire from mortals')",
+     "result": "ok",
+     "source": "https://www.theoi.com/Titan/TitanPrometheus.html"
+    },
+    {
+     "claim": "Wrong choices (rotten meat, eating the best first, a bitter plant): not in Hesiod or Hyginus, and no other telling found has them",
+     "result": "ok",
+     "source": "https://www.theoi.com/Titan/TitanPrometheus.html"
+    },
+    {
+     "claim": "Context: the good meat was covered with the ox's stomach (Th. 538-539, 'covering them with an ox paunch')",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html"
+    },
+    {
+     "claim": "Context: Hesiod says that Zeus saw through the trick and took the bones anyway (Th. 550-553)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html"
+    },
+    {
+     "claim": "Context: 'people kept the meat, and at every sacrifice the Greeks burned the bones and fat for the gods'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Holocaust_(sacrifice)",
+     "note": "'At every sacrifice' is too flat. The Greeks also burned some animals whole, to the powers of the underworld for example, and then people got no meat; JSTOR Daily says the same ('the entire animal was burnt': https://daily.jstor.org/smoke-gets-in-your-eyes-animal-sacrifice-and-the-greek-gods/ ). Bones and fat for the gods and meat for people was the usual sacrifice. Fix: 'So people kept the meat. At most of their sacrifices, the Greeks burned the bones and fat for the gods and ate the meat themselves.'"
+    }
+   ]
+  },
+  "0ef8c81b45": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he carried the fire in a hollow fennel stalk (Th. 565-567; WD 50-52; PB 109-111; Apollodorus 1.7.1; Hyginus, Fab. 144)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "It was hidden there so that Zeus did not see it (WD 52; Apollodorus: 'unknown to Zeus')",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus1.html"
+    },
+    {
+     "claim": "The gods had the fire in heaven (Hyginus: 'he approached the fire of Jove'; Grokipedia: Olympus or the smith god's forge)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Titan/TitanPrometheus.html"
+    },
+    {
+     "claim": "He felt sorry for people (PB 239-241)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusPrometheus.html"
+    },
+    {
+     "claim": "Wrong choices (music, swallowing it, a storm): none found in any telling. The other versions have a torch lit at the sun's chariot (Bulfinch), and no choice uses that",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-bulfinch/bulfinchs-mythology/text/chapter-1-2"
+    },
+    {
+     "claim": "Context: giant fennel; the dry pith burns slowly and the rind is not harmed (Tournefort, in Frazer's note on Apollodorus 1.7.1)",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0548/tlg001/perseus-eng2/1.7.1-1.7.3"
+    },
+    {
+     "claim": "Context: 'Greek sailors used to carry fire in the same way'",
+     "result": "uncertain",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0548/tlg001/perseus-eng2/1.7.1-1.7.3",
+     "note": "Not shown. The only source found is the French traveler Tournefort (about 1700), in Frazer's note: 'people use this plant to carry fire from one place to another; our sailors laid in a supply of it.' 'Our sailors' seem to be the crew he traveled with; the note does not say that they were Greek, or that sailors made a habit of it. Two searches found no other source for sailors. What he does report is a custom of people on the Greek islands. Fix: 'People on the Greek islands used to carry fire in the same way.'"
+    }
+   ]
+  },
+  "a17e5269ab": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "People had no houses and lived like ants in sunless caves under the ground (PB 450-453)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusPrometheus.html"
+    },
+    {
+     "claim": "He called the stolen fire 'a teacher to mortals in every art and a means to mighty ends' (PB 109-111)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusPrometheus.html"
+    },
+    {
+     "claim": "Key: 'from it they shall learn many arts' (PB 256); fire is the 'source of all arts' (PB 7)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusPrometheus.html",
+     "note": "The play does not itself tie the fire to metal: it lists bronze, iron, silver and gold as a separate gift (PB 500-503). Metal tools are a fair example, and Bulfinch gives weapons and tools as what fire made possible ( https://standardebooks.org/ebooks/thomas-bulfinch/bulfinchs-mythology/text/chapter-1-2 )."
+    },
+    {
+     "claim": "Wrong choices (care, old stories, fear of the gods): none of them is said of the fire in the play",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusPrometheus.html"
+    },
+    {
+     "claim": "Context: 'every art possessed by man comes from Prometheus' (PB 506)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusPrometheus.html"
+    }
+   ]
+  },
+  "6570ae2a75": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "He was bound to a rock at the end of the earth (PB 1-20, 'earth's remotest limit', 'high craggy rocks'); on Mount Caucasus (Apollodorus 1.7.1)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusPrometheus.html"
+    },
+    {
+     "claim": "It was for the theft of fire (PB 7-11; Apollodorus 1.7.1)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus1.html"
+    },
+    {
+     "claim": "He could not die (PB 933, 'I am fated not to die'; Th. 523-525, an immortal liver)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusPrometheus.html"
+    },
+    {
+     "claim": "Key: an eagle ate his liver every day and it grew back every night (Apollodorus 1.7.1; Th. 523-525; Hyginus, Fab. 144)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus1.html",
+     "note": "In a fragment of Aeschylus the eagle comes every third day (Theoi's Prometheus page). Daily is the usual telling, so the key stands."
+    },
+    {
+     "claim": "Wrong choice, the snake: that is Loki, in the Norse tales; his wife catches most of the poison in a bowl",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Loki"
+    },
+    {
+     "claim": "Wrong choice, food and water out of reach: not told of Prometheus in any source read (it is the punishment of Tantalus)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Titan/TitanPrometheus.html"
+    },
+    {
+     "claim": "Wrong choice, turned to stone: no ancient telling has it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prometheus",
+     "note": "Kafka (20th century) wrote a version in which he presses himself into the rock until he 'became one with it'. The stem says 'The Greeks said', so this does not make the choice true."
+    },
+    {
+     "claim": "Context: Loki lies bound under a snake's poison",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Loki"
+    }
+   ]
+  },
+  "05c9e545c6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hercules shot the eagle and set Prometheus free (Th. 526-528; Apollodorus 2.5.11)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus2.html"
+    },
+    {
+     "claim": "It was on the way to the golden apples, one of his tasks (Apollodorus 2.5.11), on the Caucasus",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus2.html"
+    },
+    {
+     "claim": "Zeus allowed it, so that the glory of Hercules 'might be yet greater than it was before' (Th. 529-531)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html",
+     "note": "In Hyginus, Astronomica 2.15, Zeus himself frees him, out of thanks for a warning. The stem has the hero do it, so the key is not touched."
+    },
+    {
+     "claim": "Hercules was the son of Zeus; 'allowing his son to gain immortal fame'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Titan/TitanPrometheus.html"
+    },
+    {
+     "claim": "Wrong choices: Perseus was a son of Zeus, but King Polydectes sent him on one quest and nothing links him with Prometheus",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Perseus"
+    },
+    {
+     "claim": "Wrong choices: Theseus was the son of Aegeus or Poseidon and did not free Prometheus; no telling found gives the rescue to Achilles",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Theseus"
+    },
+    {
+     "claim": "Context: Prometheus told him to send Atlas for the apples (Apollodorus 2.5.11)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus2.html"
+    },
+    {
+     "claim": "Context: Perseus found the princess Andromeda chained to a rock",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Perseus"
+    }
+   ]
+  },
+  "6f74ff870f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Zeus told Prometheus that he would give men an evil thing as the price for fire, and laughed aloud (WD 54-59)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "Key: to bring people trouble as the price of the fire (WD 57-58)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "There were only men before her (Pausanias 1.24.7, 'there was as yet no womankind')",
+     "result": "ok",
+     "source": "https://www.theoi.com/Heroine/Pandora.html"
+    },
+    {
+     "claim": "She was made of earth and water, as the first woman (WD 60-63; Apollodorus 1.7.2)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus1.html"
+    },
+    {
+     "claim": "The gifts: Aphrodite grace, Athena clothes, the Hours flowers, Hermes speech with 'lies and crafty words' (WD 63-80)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "Wrong choices (love for Zeus, to rule, to get the fire back): no telling found gives any of them",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-bulfinch/bulfinchs-mythology/text/chapter-1-2",
+     "note": "Bulfinch has another story, that she was sent in good faith to bless man. No choice says that."
+    },
+    {
+     "claim": "Context: men would be glad while they 'embrace their own destruction' (WD 57-58)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "Context: Pandora means 'all gifts', because each god gave her a gift (WD 80-82)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Heroine/Pandora.html",
+     "note": "Also given as 'all-gifted' or 'all-giving'. The reason in the context is Hesiod's own."
+    }
+   ]
+  },
+  "174e141cd6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Prometheus had told him never to take a gift from Zeus but to send it back, for fear it might be harmful (WD 86-88)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "Key: he 'did not think on what Prometheus had said', and understood only when the evil was already his (WD 85-89)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "She was sent to be his wife (Hyginus, Fabulae 142, 'given in marriage'; in Hesiod she is sent to him as a gift)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Heroine/Pandora.html"
+    },
+    {
+     "claim": "Wrong choices (Zeus had forgiven, a wife is no gift, his brother wanted her): not in Hesiod, and not found in later tellings",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epimetheus",
+     "note": "Later tellers say that he was captivated by her. No choice says that, and the stem asks for the poet's reason."
+    },
+    {
+     "claim": "Context: the names mean forethought and afterthought",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epimetheus_(mythology)",
+     "note": "A few scholars derive 'Prometheus' from a root meaning 'to steal' (Grokipedia); forethought is the standard meaning."
+    },
+    {
+     "claim": "Context: Pandora was the first woman",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus1.html"
+    }
+   ]
+  },
+  "1d64d2c84f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: before this people were free from ills, hard toil and heavy sickness, and the woman scattered all these from the jar (WD 90-95)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "She was made to get even for the stolen fire and was sent to Epimetheus (WD 54-85)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "The great jar was in her new home",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-bulfinch/bulfinchs-mythology/text/chapter-1-2",
+     "note": "Hesiod does not say where the jar stood. Bulfinch does: 'Epimetheus had in his house a jar.' It is the usual telling, it closes no wrong choice, and nothing in Hesiod is against it."
+    },
+    {
+     "claim": "She put the lid back on (Hesiod: the lid stopped Hope, WD 96-99)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "Wrong choices (winds, darkness, snakes): not in Hesiod's jar, and not in any other telling found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pandora%27s_box",
+     "note": "In the fable of Babrius the jar holds good things, which fly away. No choice says that."
+    },
+    {
+     "claim": "Context: Hesiod does not say why she opened it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pandora",
+     "note": "Wikipedia cites M. L. West for this. Its page 'Pandora's box' says that Hesiod told of curiosity, but the text does not."
+    },
+    {
+     "claim": "Context: later tellers say that she was curious (Bulfinch, 'an eager curiosity')",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-bulfinch/bulfinchs-mythology/text/chapter-1-2"
+    }
+   ]
+  },
+  "990f59a553": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'Only Hope remained there ... under the rim of the great jar' (WD 96-99)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "Sickness and countless plagues went out among people (WD 100-104)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodWorksDays.html"
+    },
+    {
+     "claim": "Hesiod does not say whether it was good or bad, and readers are split: kept for people, or kept from them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pandora%27s_box"
+    },
+    {
+     "claim": "Wrong choices (love, courage, truth): no telling found leaves any of these in the jar; Theognis and Babrius also name Hope",
+     "result": "ok",
+     "source": "https://www.theoi.com/Heroine/Pandora.html"
+    },
+    {
+     "claim": "Context: Hesiod lived about 2,700 years ago (mid-8th to early 7th century BC)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hesiod"
+    },
+    {
+     "claim": "Context: the words 'Pandora's box' come from this story",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pandora%27s_box"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Both flags are in the context, not in a stem, key or wrong choice. The classical texts were read on Theoi through WebFetch, which returns short extracts, so line numbers are to the nearest passage. Not reachable: tela-botanica.org (an article on Tournefort and the fennel stalk) and Cook's Zeus at Heidelberg, which might settle the sailors in question 3."
+}

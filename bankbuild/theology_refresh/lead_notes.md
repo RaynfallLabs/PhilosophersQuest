@@ -41,6 +41,14 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
   her for help and not him. The scene in which Ares, wounded, complains to Zeus is already another question of the unit:
   keep the two apart (that one asks what Zeus thought of him).
 
+- `king-midas-and-icarus`, the question on why Minos locked up Daedalus: its stem must not say that the king's daughter had
+  fallen in love with Theseus, for that is a key of `theseus-and-the-minotaur`. Say "Daedalus had told the hero Theseus
+  the way out of it" or the like.
+
 ## For the pick (which of the ten to leave out)
 - `saint-nicholas-saint-george-and-saint-christopher`: leave out the patron-of-travelers question (the heavy-child stem
   gives its key away) and one of the two on Martin's cloak (the dream's stem gives the first one's key away).
+- `baby-moses-and-the-burning-bush`: the stem of e2f576285e gives away the key of cfdb20ed54 (the basket): leave one of the two out.
+
+## Small wording to set right when the bank is built
+- `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.

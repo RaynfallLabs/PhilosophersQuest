@@ -26,19 +26,21 @@
    "tier": 1,
    "topic": "the-wonders-of-jesus",
    "strand": "bible",
-   "question": "The family at a wedding had run out of wine, so Jesus turned water into wine for them. That is how the Gospel of John, in the Bible, tells it. The servants knew where the new wine had come from, but the man in charge of the feast did not. He tasted it, and it was very good. He called the bridegroom over, and told him that other people did not do this at their feasts. What did the man think that the bridegroom had done?",
+   "question": "A family ran out of wine at a wedding, the Gospel of John tells in the Bible, and Jesus turned water into wine for them. The servants knew where the new wine had come from, but the man in charge of the feast did not. He tasted it, and it was better than the wine served before it. At a feast a family served good wine and cheaper wine, and guests who had drunk plenty could hardly tell one from the other. The man told the bridegroom that everyone else served the two the other way round. What did he think that the bridegroom had done?",
    "answer": "Kept his best wine for last",
    "choices": [
     "Kept his best wine for last",
-    "Kept his best wine for his own table",
-    "Bought new wine during the feast",
-    "Sent to a far country for his wine"
+    "Served his best wine first",
+    "Mixed his best wine with the cheap",
+    "Let each guest choose his own wine"
    ],
    "context": "Other people served the good wine first, the man said, and brought out the cheaper wine when the guests had drunk plenty. He did not know that the wine in his cup had been water a little while before.",
    "facts": [
     "F3",
     "F4",
-    "F38"
+    "F38",
+    "F42",
+    "F43"
    ],
    "grade_note": "The line that ends the Cana story: this wine was better than what the family had served first."
   },
@@ -219,10 +221,6 @@
    "old_hash": "60e0ae5c63",
    "why": "Judge, low, and scene reader: nobody lets big stone jars down into a well. Swapped for jars that are turned over. Stem and key unchanged."
   },
-  "66d43191b8": {
-   "old_hash": "4f330bdd08",
-   "why": "Scene reader, gap, and judge, high: the stem never said that the wine was good, and the remark sounded like a complaint. It now says so, and 'mixed with water' and 'too much wine', which fitted a complaint, went out for three things that a man might think on tasting fine wine late in a feast. The judge's 'surprised' is not in John, and the commentators do not say it, so it was left out."
-  },
   "d29aa11a4b": {
    "old_hash": "8bcb364320",
    "why": "Scene reader, thin, and judge, medium: nothing pointed to one owner of the food more than another, and the loaves counted out in each choice looked like a detail question. The boy, who is core, is told in the stem, as the lead approved, and the key is what makes the wonder: more was left than they had begun with. No basket is counted in a choice."
@@ -254,6 +252,10 @@
   "6e2ef7d49a": {
    "old_hash": "c37b23ba4a",
    "why": "Judge, medium, and scene reader, thin: 'before he went to the tomb' could want a word, a prayer or a deed, and the question did not aim at the surprise. The stem now says that he knew they would have Lazarus back, and asks what he did when he saw them crying. 'Along with them' finished the stem's list and is gone. The context has the stone 'taken away', as John does."
+  },
+  "fd9f23e56a": {
+   "old_hash": "4f330bdd08",
+   "why": "Scene reader, gap, and judge, high: the stem never said that the wine was good, and the remark sounded like a complaint. It now says so, and 'mixed with water' and 'too much wine', which fitted a complaint, went out for three things that a man might think on tasting fine wine late in a feast. The judge's 'surprised' is not in John, and the commentators do not say it, so it was left out. | repaired: The custom was missing, so buying new wine or sending abroad for it fitted as well. The stem now says that a feast had good wine and cheaper wine, why the order mattered (guests who had drunk plenty could hardly tell), that this wine was better than the wine served before it, and that others served the two the other way round. The reader works out the order for himself; the four choices are four ways to serve two wines, and the two that fitted are gone."
   }
  },
  "added": {},

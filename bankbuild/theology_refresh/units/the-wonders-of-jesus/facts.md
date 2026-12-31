@@ -133,3 +133,7 @@ In the retelling, for the questions whose key changed:
 - The loaves: "And when they had all eaten, there was more left over than the boy had brought."
 - The storm: "Why are you so afraid? he asked. Do you still not trust me?"
 - The ten: "Only one came back to say thank you, and he was a Samaritan."
+
+## Added at the repair
+- F42. Why the cheaper wine came later: guests who had drunk much "could not readily distinguish the good from that which was worse" (Barnes); "when the palates of the guests have become less sensitive" (Vincent); so too Poole. It is said of feasts in general, not of these guests (Ellicott, Cambridge Bible, Pulpit Commentary). https://biblehub.com/commentaries/john/2-10.htm
+- F43. The new wine was "better than any at the feast" (Jamieson, Fausset and Brown), "much better than they had before" (Poole). It follows from the man's own words, "that which is worse" and "you have kept the good wine until now" (F4). Same page.

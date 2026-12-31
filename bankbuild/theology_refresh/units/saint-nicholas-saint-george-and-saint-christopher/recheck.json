@@ -1,0 +1,119 @@
+{
+ "unit": "saint-nicholas-saint-george-and-saint-christopher",
+ "questions": {
+  "2b20eb24a3": {
+   "verdict": "pass",
+   "why": "Sound. Michael the Archimandrite 12 gives two reasons and no others: 'freeing him from shame' and 'not to trumpet his own charity'. The two old faults (paying back; thieves and greedy neighbors) are gone.",
+   "sources": [
+    "https://www.stnicholascenter.org/who-is-st-nicholas/stories-legends/classic-sources/michael-the-archimandrite"
+   ]
+  },
+  "605f3e2174": {
+   "verdict": "pass",
+   "why": "Sound. The name that sounded like the answer is out of the choices. The scene reader calls it thin because two choices say 'Dutch'; that rival is a fair mistake and is false (the name is Saint Nicholas in Dutch, not a word for a giver), and the context gives Sinterklaas. A clause to close it would hand over the key, so none is given.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Santa_Claus",
+    "https://en.wikipedia.org/wiki/Sinterklaas"
+   ]
+  },
+  "a713632565": {
+   "verdict": "pass",
+   "why": "Sound. He 'refused orders to sacrifice to pagan gods' and was beheaded. No version read has him let go, helped to escape or sent to a desert. His refusal now stands in the stem, so the brave choice no longer picks the key.",
+   "sources": [
+    "https://grokipedia.com/page/Saint_George_and_the_Dragon",
+    "https://grokipedia.com/page/Saint_George",
+    "https://en.wikipedia.org/wiki/Saint_George"
+   ]
+  },
+  "b5f5c51b36": {
+   "verdict": "pass",
+   "why": "Sound. 'Many Christians' is right, the bridge builder is gone, and no source read has him mend a bridge, drive off wolves or cut a road.",
+   "sources": [
+    "https://www.christianiconography.info/goldenLegend/christopher.htm",
+    "https://en.wikipedia.org/wiki/Saint_Christopher",
+    "https://en.wikipedia.org/wiki/Patron_saint"
+   ]
+  },
+  "4e1dc5662f": {
+   "verdict": "pass",
+   "why": "Sound. Sulpicius 3: he had nothing but the cloak, cut it in two and gave one part. The sword is out of the stem, and giving the whole cloak is a live rival that no telling read has.",
+   "sources": [
+    "https://www.newadvent.org/fathers/3501.htm",
+    "https://en.wikipedia.org/wiki/Martin_of_Tours",
+    "https://www.christianiconography.info/goldenLegend/martin.htm"
+   ]
+  },
+  "e0bc581738": {
+   "verdict": "pass",
+   "why": "Sound: the offer is in the Golden Legend, and he never asks for the princess there (she marries him only in Richard Johnson's book of 1596, and the stem names the older book). The scene reader calls it thin: nothing says that George is a Christian. The book does ('I shall help thee in the name of Jesu Christ'), so two words go in. The key then shares a word with the stem, which the whole-scene ruling outranks. Stem and choices come to exactly 660 characters.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "A knight named George rode by",
+     "new": "George, a Christian knight, rode by"
+    }
+   ],
+   "sources": [
+    "https://www.christianiconography.info/goldenLegend/george.htm",
+    "https://en.wikipedia.org/wiki/Saint_George_and_the_Dragon",
+    "https://grokipedia.com/page/Saint_George_and_the_Dragon"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "A knight named George rode by",
+     "new": "George, a Christian knight, rode by"
+    }
+   ],
+   "was": "c84f266d00"
+  },
+  "569bf7c5bb": {
+   "verdict": "pass",
+   "why": "Sound: 'not only the whole world but Him who made it'. The half-true rival is gone. The scene reader calls it thin: 'the Son of God' does not tell a reader who is new to it that the child is the maker of the world. The clause now says what the context says.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "whom Christians call the Son of God",
+     "new": "whom Christians worship as God"
+    }
+   ],
+   "sources": [
+    "https://www.christianiconography.info/goldenLegend/christopher.htm",
+    "https://en.wikipedia.org/wiki/Saint_Christopher",
+    "https://en.wikipedia.org/wiki/Jesus_in_Christianity"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "whom Christians call the Son of God",
+     "new": "whom Christians worship as God"
+    }
+   ],
+   "was": "52e75453cd"
+  },
+  "97bc7b67d8": {
+   "verdict": "pass",
+   "why": "Sound: Sulpicius says that Jesus 'had been clothed in that poor man'. But 'given it away to someone poorer' is dead, since the stem has Jesus say that Martin dressed him. The reward is the mistake that a reader really makes; neither Sulpicius nor the Golden Legend promises Martin a cloak in heaven.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "The beggar had given it away to someone poorer",
+     "new": "Martin would be given a finer cloak in heaven"
+    }
+   ],
+   "sources": [
+    "https://www.newadvent.org/fathers/3501.htm",
+    "https://en.wikipedia.org/wiki/Martin_of_Tours",
+    "https://www.christianiconography.info/goldenLegend/martin.htm"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "The beggar had given it away to someone poorer",
+     "new": "Martin would be given a finer cloak in heaven"
+    }
+   ],
+   "was": "97bc7b67d8"
+  }
+ }
+}

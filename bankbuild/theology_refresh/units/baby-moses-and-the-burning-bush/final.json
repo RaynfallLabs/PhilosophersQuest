@@ -48,20 +48,24 @@
    "tier": 1,
    "topic": "baby-moses-and-the-burning-bush",
    "strand": "bible",
-   "question": "The king of Egypt thought that his slaves, the Israelites, were becoming too many. He ordered that every boy born to them be thrown into the river, but he let the girls live. One Israelite mother, the Bible says, had a fine baby son. She hid him for three months, until she could not hide him any longer. What did she do then?",
+   "question": "The king of Egypt thought that his slaves, the Israelites, were becoming too many. He ordered his people to throw every Israelite baby boy into the river. One Israelite mother, the Bible says, had a fine baby son, and she hid him for three months. But a baby grows, and his crying grows louder, and the time came when she could not keep him hidden at home any longer. What did she do then?",
    "answer": "She put him in a basket that would float, and set it in the reeds",
    "choices": [
     "She put him in a basket that would float, and set it in the reeds",
-    "She dressed him as a girl, and let the neighbors think he was one",
+    "She laid him at the door of an Egyptian house, and went away",
     "She took him to the king's daughter, and begged her to save him",
     "She gave him to a family that was leaving for another land"
    ],
-   "context": "The boy did go into the river, as the king had ordered, but in a little boat, coated with tar to keep the water out. The Bible does not say what his mother hoped for, but his sister stood some way off to see what would happen to him. He was Moses, who would one day lead his people out of Egypt.",
+   "context": "The boy did go into the river, as the king had ordered, but in a little boat, coated with tar to keep the water out. The Bible does not say what his mother hoped for, but many readers think that she wanted somebody kind to find him, and his sister stood some way off to watch. He was Moses, who would one day lead his people out of Egypt.",
    "facts": [
     "F8",
     "F9",
     "F10",
-    "F11"
+    "F11",
+    "F44",
+    "F45",
+    "F46",
+    "F48"
    ],
    "grade_note": "Moses in the basket is one of the best known pictures in the whole Bible."
   },
@@ -69,7 +73,7 @@
    "tier": 1,
    "topic": "baby-moses-and-the-burning-bush",
    "strand": "bible",
-   "question": "The king of Egypt had ordered his people to throw every baby boy born to his slaves, the Israelites, into the river. In the Bible, the king's own daughter went down to the river to bathe. She saw a basket among the reeds, and had her maid fetch it. A baby boy lay in it, crying. She could tell that he was an Israelite child, and she felt sorry for him. What did she do about him in the end?",
+   "question": "The king of Egypt had ordered his people to throw every baby boy born to his slaves, the Israelites, into the river. In the Bible, one Israelite mother hid her baby son for three months, and then set him among the reeds in a basket that would float. The king's own daughter came down to the river to bathe. She saw the basket, and had her maid fetch it. The baby was crying. She could tell that he was an Israelite child, and she felt sorry for him. What did she do about him in the end?",
    "answer": "She brought him up as her own son",
    "choices": [
     "She begged her father to spare all the boys",
@@ -77,11 +81,14 @@
     "She had him taken to a safe land far away",
     "She gave him to a temple, for the priests to raise"
    ],
-   "context": "\"This is one of the Hebrews' children,\" she said when she opened the basket. Hebrew is another name for an Israelite. So she knew whose child he was, and she named him Moses and brought him up in the family of the king who had wanted such boys dead.",
+   "context": "\"This is one of the Hebrews' children,\" she said when she opened the basket, and Hebrew is another name for an Israelite. She paid a nurse to feed him while he was small, and the nurse was his own mother. Then she took him as her son, named him Moses, and brought him up in the family of the king who had wanted such boys dead.",
    "facts": [
     "F8",
+    "F9",
+    "F10",
     "F12",
     "F13",
+    "F15",
     "F17",
     "F40"
    ],
@@ -163,10 +170,10 @@
    "choices": [
     "The place where he stood was holy ground",
     "The fathers of his people were buried there",
-    "A servant must not wear shoes before his master",
+    "He had run away from his people, and was not worthy",
     "A man must come to God with nothing of his own"
    ],
-   "context": "When Moses heard that it was God who spoke to him, he hid his face, because he was afraid to look. A monastery in Egypt has a chapel of the burning bush, and visitors still take off their shoes before they go in.",
+   "context": "What made the ground holy, readers say, was that God was there. When Moses heard that it was God who spoke to him, he hid his face, because he was afraid to look. A monastery in Egypt has a chapel of the burning bush, and visitors still take off their shoes before they go in.",
    "facts": [
     "F21",
     "F22",
@@ -174,7 +181,9 @@
     "F25",
     "F26",
     "F27",
-    "F41"
+    "F41",
+    "F42",
+    "F47"
    ],
    "grade_note": "People still speak of a place as 'holy ground', and this is where the words come from."
   },
@@ -204,7 +213,7 @@
    "tier": 1,
    "topic": "baby-moses-and-the-burning-bush",
    "strand": "bible",
-   "question": "God told Moses, a shepherd, to go to the king of Egypt and bring his people out of slavery there. Moses did not want to go. In the Bible, he said that he had never been good at talking, and that his words came slowly. God promised to teach him what to say. Even then Moses begged God to send somebody else. What did God do?",
+   "question": "God told Moses, a shepherd, to go to the king of Egypt and bring his own people, the Israelites, out of slavery there. Moses did not want to go. In the Bible, he said that he had never been good at talking, and that his words came slowly. God promised to teach him what to say. Even then Moses begged God to send somebody else. What did God do?",
    "answer": "He sent Moses anyway, with his brother Aaron to speak for him",
    "choices": [
     "He sent Moses anyway, with his brother Aaron to speak for him",
@@ -233,14 +242,6 @@
    "old_hash": "36927e08b6",
    "why": "Scene reader, thin, and judge, medium: the stem dropped the midwives, so 'he had the midwives killed' was what a reader expected. What became of them is now in the stem, and that choice is gone. (Egyptian midwives are not offered: Josephus tells it so.)"
   },
-  "6c3e4fcff7": {
-   "old_hash": "6c3e4fcff7",
-   "why": "Scene reader, thin: he asked what the mother hoped for. The Bible does not say, so nothing can go into the stem; the context now says so, and tells that the sister watched. Question and choices unchanged."
-  },
-  "38081ac416": {
-   "old_hash": "56bd1080f6",
-   "why": "Judge, high: 'their baby boys ... this one' printed the key. The stem now tells that she knew whose child he was, and the question asks what she did about him; every choice is a kind deed."
-  },
   "c75cc0e617": {
    "old_hash": "c75cc0e617",
    "why": "Fact-check, error, and judge, high: 'She ran home, and told her mother' is partly true (Exodus 2:8). Swapped for following the king's daughter home. 'Nurse' means a hospital to a 5th grader, so the key now says 'a woman to feed him', and the context explains the word. Stem unchanged."
@@ -249,15 +250,23 @@
    "old_hash": "3acd06b835",
    "why": "Judge, medium, and fact-check, uncertain: a bush in flower is a bush that is not burned up, and Josephus tells it so. Swapped for flames that lean. The heavy rain sat badly in a desert, and is now a fire that points down. Stem and key unchanged."
   },
-  "63a966697b": {
-   "old_hash": "71fcfa2e6c",
-   "why": "Scene reader, thin, and judge, medium: the custom was missing, so the order read as a riddle. The stem now says that a man took off his sandals to show respect, and every choice is a reason for respect."
-  },
   "4875c663ba": {
    "old_hash": "4875c663ba",
    "why": "Judge, medium: only the key and an army of shepherds got anybody out. All four choices would now free the people, and the stem's own fact that Pharaoh wants Moses dead makes the secret way look wise. Stem and key unchanged."
   },
-  "b147188b09": {
+  "cfdb20ed54": {
+   "old_hash": "6c3e4fcff7",
+   "why": "Scene reader, thin: he asked what the mother hoped for. The Bible does not say, so nothing can go into the stem; the context now says so, and tells that the sister watched. Question and choices unchanged. | repaired: He had to guess why the house was no longer safe, and 'he let the girls live' led him to a disguise. The stem now says that a baby grows and cries louder (a plain fact about babies, not a claim about the text), and that she could not keep him hidden at home (Acts 7:20). The clause about the girls and the choice that it fed are gone; the new choice is another way to give a baby up. The Bible does not say what she hoped for, so the context says that, and what readers think."
+  },
+  "e2f576285e": {
+   "old_hash": "56bd1080f6",
+   "why": "Judge, high: 'their baby boys ... this one' printed the key. The stem now tells that she knew whose child he was, and the question asks what she did about him; every choice is a kind deed. | repaired: He could not tell who had put the baby in the basket, and could picture him thrown in by somebody obeying the king. The stem now says that his mother had hidden him for three months and then set him among the reeds. The context answers his other question, what became of the mother."
+  },
+  "63a966697b": {
+   "old_hash": "71fcfa2e6c",
+   "why": "Scene reader, thin, and judge, medium: the custom was missing, so the order read as a riddle. The stem now says that a man took off his sandals to show respect, and every choice is a reason for respect. | repaired: 'A servant must not wear shoes before his master' was the custom in the stem said again (and slaves did go barefoot before their masters), so it fitted. In its place stands a mistake that comes from the runaway in the stem; God blames him for nothing here, and sends him. The context now says what made the ground holy."
+  },
+  "31406083eb": {
    "old_hash": "b147188b09",
    "why": "Judge, low: a man with no voice is no use to anybody. Swapped for a God who waits until Moses can speak well. Stem and key unchanged."
   }

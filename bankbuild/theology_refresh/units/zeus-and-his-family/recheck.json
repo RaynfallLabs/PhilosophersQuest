@@ -1,0 +1,106 @@
+{
+ "unit": "zeus-and-his-family",
+ "questions": {
+  "764d312119": {
+   "verdict": "pass",
+   "why": "Sound. The warning stands in the stem and the deed is the key. No version found has a mountain, a star or a chain; Hyginus's other fates (under the earth, under the sea) are not offered.",
+   "sources": [
+    "https://www.theoi.com/Text/HesiodTheogony.html",
+    "https://www.theoi.com/Text/Apollodorus1.html",
+    "https://en.wikipedia.org/wiki/Cronus",
+    "https://topostext.org/work/206"
+   ]
+  },
+  "aa046aa968": {
+   "verdict": "pass",
+   "why": "Sound. Apollodorus 1.1.7 has Rhea give the stone; Cronus 'kept no blind outlook', so 'was waiting' is fair. The three rivals are in no version read.",
+   "sources": [
+    "https://www.theoi.com/Text/HesiodTheogony.html",
+    "https://www.theoi.com/Text/Apollodorus1.html",
+    "https://en.wikipedia.org/wiki/Cronus"
+   ]
+  },
+  "b8d3320973": {
+   "verdict": "pass",
+   "why": "Sound. The helmet is gone. The page of ancient sources on the Cyclopes gives no sword, chain or wall made for Zeus.",
+   "sources": [
+    "https://www.theoi.com/Titan/Kyklopes.html",
+    "https://www.theoi.com/Text/Apollodorus1.html",
+    "https://www.theoi.com/Text/HesiodTheogony.html"
+   ]
+  },
+  "b4d642f812": {
+   "verdict": "pass",
+   "why": "Sound. Most of the tales of her wrath turn on Zeus's loves. 'Forgot to thank her' is gone, and no source read has Zeus keep her at home. The context no longer invents a reason.",
+   "sources": [
+    "https://www.theoi.com/Olympios/HeraWrath.html",
+    "https://grokipedia.com/page/Hera"
+   ]
+  },
+  "4cae291c15": {
+   "verdict": "pass",
+   "why": "Sound. Odyssey 5: the trident troubles the sea, and 'the wave scattered the long timbers of the raft'. No whirlpool, fog or calm wrecks it, and all four are things that sailors fear.",
+   "sources": [
+    "https://www.theoi.com/Text/HomerOdyssey5.html"
+   ]
+  },
+  "2500352697": {
+   "verdict": "pass",
+   "why": "Sound. Only the context changed, and 'in the oldest stories it is the sky' is right (Hesiod).",
+   "sources": [
+    "https://www.theoi.com/Text/HesiodTheogony.html",
+    "https://en.wikipedia.org/wiki/Atlas_(mythology)",
+    "https://topostext.org/work/206"
+   ]
+  },
+  "9bb6da61f2": {
+   "verdict": "pass",
+   "why": "Sound: three real rivals now, and nothing read has the Giants or the Fates rule before Zeus. In the context 'him' stands two sentences away from Zeus; the name goes in.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "The Giants fought him too",
+     "new": "The Giants fought Zeus too"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Giants_(Greek_mythology)",
+    "https://www.theoi.com/Text/HesiodTheogony.html",
+    "https://www.theoi.com/Text/Apollodorus1.html"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "The Giants fought him too",
+     "new": "The Giants fought Zeus too"
+    }
+   ],
+   "was": "9bb6da61f2"
+  },
+  "82562d6fa1": {
+   "verdict": "pass",
+   "why": "Sound: 'not to be soothed, neither overcome, wherefore he is most hated by mortals of all gods' (Iliad 9). The gap is closed. The scene reader still asks 'change his mind about what?'; the clause answers it. He kept the gates shut so that no shade might return, and 'almost never' leaves room for Eurydice, Alcestis and Sisyphus.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He only kept those who came to him.",
+     "new": "He only kept those who came to him, and almost never let any of them go."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad9.html",
+    "https://www.theoi.com/Khthonios/Haides.html",
+    "https://www.theoi.com/Text/HesiodTheogony.html",
+    "https://en.wikipedia.org/wiki/Greek_underworld"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He only kept those who came to him.",
+     "new": "He only kept those who came to him, and almost never let any of them go."
+    }
+   ],
+   "was": "8f2c99d7e0"
+  }
+ }
+}

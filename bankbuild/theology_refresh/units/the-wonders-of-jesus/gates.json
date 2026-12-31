@@ -1,17 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "60e0ae5c63: no scene reader has tried these choices: ['He had the jars turned over, and wine poured out of them']",
-  "66d43191b8: no scene reader has read this stem",
-  "d29aa11a4b: no scene reader has read this stem",
-  "0d149bec77: no scene reader has read this stem",
-  "058255f746: no scene reader has read this stem",
-  "ecb2e2b546: no scene reader has read this stem",
-  "c5fde4c9a7: no scene reader has read this stem",
-  "d77154fddd: no scene reader has tried these choices: ['Whether he should pay back what he had begged']",
-  "aac0f09cc5: no scene reader has read this stem",
-  "6e2ef7d49a: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
   "60e0ae5c63": {
    "fail": [],
@@ -21,11 +10,11 @@
    ],
    "flag": []
   },
-  "66d43191b8": {
+  "fd9f23e56a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(86>60)"
+    "voice: too_long(106>60)"
    ],
    "flag": []
   },
@@ -94,5 +83,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 0
 }

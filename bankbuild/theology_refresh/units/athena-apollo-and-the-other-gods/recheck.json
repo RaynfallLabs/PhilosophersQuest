@@ -1,0 +1,120 @@
+{
+ "unit": "athena-apollo-and-the-other-gods",
+ "questions": {
+  "71571b80b3": {
+   "verdict": "pass",
+   "why": "Sound. Zeus's wife, the daughter first and then the son (Theogony 886-900), the axe and the armor (Apollodorus). In no version on the page does she come out a baby, does Metis come out, or is there an owl.",
+   "sources": [
+    "https://www.theoi.com/Olympios/AthenaMyths.html"
+   ]
+  },
+  "d9cb2c3971": {
+   "verdict": "pass",
+   "why": "Sound. Callimachus, Hymn 3: arrows and a bow, and 'all mountains'; she seldom goes down to a town. She asks for no wings, ship, islands, rivers or rod. The rod and the rivers fit 'wild places' too, so the stem does not give the key away.",
+   "sources": [
+    "https://www.theoi.com/Text/CallimachusHymns1.html"
+   ]
+  },
+  "5433c5a590": {
+   "verdict": "pass",
+   "why": "Sound. The Hymn has the hooves turned about, and he walks the other way. No version on the page has a decoy, a wind or a second herd; the boots of Apollodorus and the brushwood are not offered.",
+   "sources": [
+    "https://www.theoi.com/Text/HomericHymns2.html",
+    "https://www.theoi.com/Olympios/HermesMyths.html"
+   ]
+  },
+  "d0c8624054": {
+   "verdict": "pass",
+   "why": "Sound. 'Zeus appointed him herald to himself' (Apollodorus 3.10.2). The stem now names the two gifts that the work called for. Spy, judge and driver of the sun are not among his offices.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus3.html",
+    "https://grokipedia.com/page/Hermes"
+   ]
+  },
+  "343520b7ec": {
+   "verdict": "pass",
+   "why": "Sound. She 'was held fast' (Pausanias 1.20.3). In Hyginus 166 she hangs in the air, still stuck to it, so 'threw her off the mountain' is false there too. Mount Olympus is right.",
+   "sources": [
+    "https://www.theoi.com/Olympios/HephaistosMyths.html"
+   ]
+  },
+  "4e37f37eea": {
+   "verdict": "pass",
+   "why": "Sound. The foam (Theogony 190-206), the Seasons and the gods who each wanted her for a wife (Homeric Hymn 6). The versions listed are the foam, Zeus and Dione, and a Syrian egg; none has a rose, marble or the head of Zeus. The egg and the shore are gone.",
+   "sources": [
+    "https://www.theoi.com/Olympios/AphroditeMyths.html"
+   ]
+  },
+  "6ee18e669e": {
+   "verdict": "pass",
+   "why": "Sound, and it asks the contrast that the lead wanted. The fight is Iliad 21.391-414: he reviles her and strikes the aegis, she gives ground, takes up a great stone and fells him. She had helped Diomedes against him first, so 'only to defend herself' is false. One flat clause: 'few cities built him a temple' is true of Greece itself, but his cult is known at 29 places in Asia Minor.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and few cities built him a temple",
+     "new": "and he had few temples in Greece"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad21.html",
+    "https://www.theoi.com/Olympios/Athena.html",
+    "https://en.wikipedia.org/wiki/Ares"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and few cities built him a temple",
+     "new": "and he had few temples in Greece"
+    }
+   ],
+   "was": "918446977f"
+  },
+  "80da19f0c3": {
+   "verdict": "pass",
+   "why": "Sound. Iliad 5.832-834 (the promise broken) and 5.888-891 (the hatred). Zeus neither sends him back nor promises to punish Athena. The key can be read two ways ('more than any other god did'), so it is put plainly.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "That he hated Ares more than any other god",
+     "new": "That of all the gods he hated Ares the most"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad5.html"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "That he hated Ares more than any other god",
+     "new": "That of all the gods he hated Ares the most"
+    }
+   ],
+   "was": "80da19f0c3"
+  },
+  "a80d8e25f4": {
+   "verdict": "pass",
+   "why": "The key is right: Apollo 'gave the kine in exchange for it' (Apollodorus 3.10.2), and in the Hymn Hermes is made keeper of the herds. But 'Apollo took back his cows, and the lyre as well' is close to true in the Hymn, which the stem follows: there Apollo gets the lyre, and the cows are turned back to the sacred meadow. The new choice is in no version: Zeus takes nothing, and only makes the two friends.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Apollo took back his cows, and the lyre as well",
+     "new": "Zeus took the cows and the lyre away from them"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomericHymns2.html",
+    "https://www.theoi.com/Text/Apollodorus3.html",
+    "https://www.theoi.com/Olympios/HermesMyths.html",
+    "https://grokipedia.com/page/Hermes"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Apollo took back his cows, and the lyre as well",
+     "new": "Zeus took the cows and the lyre away from them"
+    }
+   ],
+   "was": "a80d8e25f4"
+  }
+ }
+}

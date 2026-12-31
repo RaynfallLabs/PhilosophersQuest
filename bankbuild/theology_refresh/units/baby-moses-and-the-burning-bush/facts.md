@@ -140,3 +140,9 @@ Kinds: turn 4 (Q2, Q3, Q5, Q10), reason 3 (Q1, Q6, Q8), what she knew 1 (Q4), th
 - F44. The text does not say what the mother hoped for when she set the basket in the reeds (Ex 2:3-4); Josephus says that the parents left the child to God (Antiquities 2.9.4, same page as F39). The context of Q3 says that the Bible does not tell it.
 
 In the retelling, where the question changed: Q4 "She knew that he was a Hebrew child, and she brought him up as her own son."
+
+## Added at the repair
+- F45. Why she could hide him no longer: the text gives no reason. Commentators: "the child growing up was more likely to be discovered" (Poole); neighbors "who might hear the crying of the child" (Gill). https://biblehub.com/commentaries/exodus/2-3.htm . So the stem says only the plain fact that a baby grows and cries louder.
+- F46. What she hoped for, as readers see it: that somebody "would have compassion on it" (Gill), "that possibly it might be found by some compassionate hand" (Keil and Delitzsch), "taken out thence by any kind hand" (Poole). Others say that she left him to the care of God (Geneva Bible). Same page. So the context says "many readers think".
+- F47. What made the ground holy: "It became holy by the presence of God" (Barnes); so too Ellicott, Gill, Benson, Poole and the Pulpit Commentary. Slaves went barefoot before their masters (Benson, Poole), so "a servant must not wear shoes before his master" is too near the custom to be a wrong choice. God blames Moses for nothing here; he sends him (Ex 3:10). https://biblehub.com/commentaries/exodus/3-5.htm
+- F48. "He was nourished three months in his father's house." Acts 7:20 (WEB). https://biblehub.com/acts/7-20.htm . So he was hidden at home.
