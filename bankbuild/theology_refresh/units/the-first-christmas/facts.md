@@ -113,3 +113,23 @@ Column (0) was written from the stem alone. (a) is a bright 12-year-old who has 
 Weakest by this table: Q7 (easy, kept as core). Q3 was rewritten during the check: its first form asked what the order was, and
 "go back to live in the family's town" was as good an answer as the key. Q9's first key repeated the stem's "back to Herod". Q4 lost
 "to hide him from the soldiers" (true in the Gospel of James), and Q9 lost "they had guessed that he was lying".
+
+## Added at the revision
+Read again on the web for the revision (World English Bible at biblehub.com unless another is named).
+
+- F36. "Isn't this the carpenter's son?" the people of Nazareth say of Jesus. Matthew 13:55. The study notes take the carpenter to be Joseph, who was known by his trade. https://biblehub.com/matthew/13-55.htm
+- F37. Zechariah, John's father, asks the same angel: "How can I be sure of this?" Luke 1:18. Mary does not ask it; her one question is "How can this be?" (1:34). https://biblehub.com/web/luke/1.htm
+- F38. The emperor decreed only "that all the world should be enrolled" (Luke 2:1). "All went to enroll themselves, everyone to his own city" (2:3) is told as what people did, and Joseph went to Bethlehem "because he was of the house and family of David" (2:4). https://biblehub.com/web/luke/2.htm ; https://biblehub.com/commentaries/luke/2-3.htm
+- F39. Herod asked the chief priests and scribes where the Christ would be born. "In Bethlehem of Judea, for this is written through the prophet: ... out of you shall come a governor, who shall shepherd my people, Israel." Matthew 2:4-6. The prophet is Micah (5:2). https://biblehub.com/web/matthew/2.htm ; https://grokipedia.com/page/Biblical_Magi
+- F40. Nazareth was a small village then; one estimate gives at most about 480 people. https://en.wikipedia.org/wiki/Nazareth
+- F41. "We saw his star" is all that Matthew's wise men say of how they knew (2:2). No angel speaks to them, and their dream comes only at the end (2:12). Later books differ (the Arabic Infancy Gospel has a prophecy of Zeraduscht), so the stem names Matthew. https://biblehub.com/web/matthew/2.htm ; https://www.newadvent.org/fathers/0806.htm
+- F42. In the Arabic Infancy Gospel (7) an angel in the form of the star guides the wise men home, so "the star led them home" is no longer a wrong choice. The angel who stands in the road and bars it is Balaam's. Numbers 22:22-26. https://biblehub.com/web/numbers/22.htm
+
+In the retelling, for the questions whose key changed:
+- Mary's question: "How can that be, Mary asked, when I have no husband?"
+- Bethlehem: "Everyone was counted in his family's town, and Joseph's family came from Bethlehem."
+- The star: "They had seen his star rise, and they set out to find him."
+- Herod and the priests: "Where is this king to be born? said Herod, and they told him: in Bethlehem."
+- Egypt: "Get up, said the angel, and take them to Egypt."
+
+The core after the revision: Herod's fear and the reason for the flight stand in stems, and what came of each is the key, as the lead ruled.

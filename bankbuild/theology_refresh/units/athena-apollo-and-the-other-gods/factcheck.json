@@ -1,0 +1,459 @@
+{
+ "unit": "athena-apollo-and-the-other-gods",
+ "questions": {
+  "75aee06f2c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Athena came out of Zeus's head armed (Apollodorus 1.3.6 'fully armed'; Homeric Hymn 28 'arrayed in warlike arms of flashing gold'), full grown (the usual telling)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus1.html"
+    },
+    {
+     "claim": "Zeus was warned that Metis would bear first a daughter, then a son who would rule in his place; he swallowed her while she carried the daughter (Theogony 886-900; Apollodorus 1.3.6)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html"
+    },
+    {
+     "claim": "His head hurt past bearing, and another god (Hephaestus or Prometheus) split it with an axe. The pain is in Lucian, Dialogues of the Gods 8 ('I am in the pangs of travail; my brain is in a whirl'); the axe is in Apollodorus 1.3.6",
+     "result": "ok",
+     "source": "https://sacred-texts.com/book/the-works-of-lucian-of-samosata/read/volume-i-viii"
+    },
+    {
+     "claim": "Wrong choice, a baby: no source on the page of ancient texts has her born a baby",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/AthenaMyths.html"
+    },
+    {
+     "claim": "Wrong choice, an owl that turned into Athena: no telling found; the owl is her bird only",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Athena"
+    },
+    {
+     "claim": "Wrong choice, Metis with Athena in her arms: Metis never comes out; she 'remained hidden beneath the inward parts of Zeus'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/AthenaMyths.html"
+    },
+    {
+     "claim": "Context: the war cry (Pindar, Olympian 7: 'her clarion cry of war') and the gods' wonder (Hymn 28: 'awe seized all the gods as they gazed')",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns3.html"
+    },
+    {
+     "claim": "Context: the son was never born and Zeus kept his throne; Athena is goddess of wisdom and war, with the owl as her bird",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Athena"
+    }
+   ]
+  },
+  "ac128e02d0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Athena's gift was the olive (Apollodorus 3.14.1; Pausanias 1.27; Hyginus 164; Ovid Met. 6)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html"
+    },
+    {
+     "claim": "Poseidon struck the rock with his trident and salt water came ('he produced a sea'); she named the city Athens after herself",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html"
+    },
+    {
+     "claim": "Each gave a gift and the better one won: Wikipedia tells it this way with the salt spring, and Cecrops as judge. Apollodorus and Hyginus differ (she planted first), but no wrong choice says that",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Athena"
+    },
+    {
+     "claim": "The olive gave wood, oil and food; the spring was salty and undrinkable",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Athena"
+    },
+    {
+     "claim": "Wrong choice, the first horse: it is Poseidon's gift in Virgil and in the theoi.com translation of Ovid, never Athena's",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/VirgilGeorgics1.html"
+    },
+    {
+     "claim": "Wrong choice, a fire that never went out: Athena's temple had a lamp alight day and night (Pausanias 1.26.6-7), made by a man, Callimachus; never her gift in the contest",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Pausanias1B.html"
+    },
+    {
+     "claim": "Wrong choice, a stone wall: not her gift in any source listed",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/AthenaMyths.html"
+    },
+    {
+     "claim": "Context: in some tellings Poseidon's gift was the first horse, and the olive won (Virgil, Georgics 1; Ovid, Met. 6)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses6.html"
+    }
+   ]
+  },
+  "fa64fd9fc1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Athena took the spear from his hand, because Zeus would 'lay hands upon each in turn, the guilty alike and him in whom is no guilt' (Iliad 15.119-142)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad15.html"
+    },
+    {
+     "claim": "Stem: 'The Greeks had two gods of war, a brother and a sister'",
+     "result": "error",
+     "source": "https://www.theoi.com/Text/HomerIliad5.html",
+     "note": "A flat count, and Homer breaks it: Iliad 5.330-333 names Enyo, 'sacker of cities', beside Athena as a goddess who lords it in battle, and at 5.592 Enyo goes to war at Ares's side (Wikipedia: 'a war-goddess'). Fix: 'Two of the Greek gods were gods of war, a brother and a sister.'"
+    },
+    {
+     "claim": "Stem: he put on his armor, then shouted that he would have revenge",
+     "result": "uncertain",
+     "source": "https://www.theoi.com/Text/HomerIliad15.html",
+     "note": "The order is turned round, and 'shouted' is not in the text: he hears the news, says with wailing that he will avenge his son even if Zeus's bolt strikes him, and then arms. Fix: 'He would have revenge, he cried, even if Zeus struck him with lightning for it, and he put on his armor.'"
+    },
+    {
+     "claim": "Zeus had ordered all the gods to keep out of the war (Iliad 8.1-27); Ares was kept on Olympus by his will (13.518-526)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad8.html"
+    },
+    {
+     "claim": "Ares heard that his own son (Ascalaphus) had been killed; Hera told him",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad15.html"
+    },
+    {
+     "claim": "Wrong choices: she did not arm and join him, plan in secret for him, or go to Zeus; she ran after him and sat him down again",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad15.html"
+    },
+    {
+     "claim": "Context: she took the helmet and the shield too and made him sit",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad15.html"
+    },
+    {
+     "claim": "Context: her war is planned and for a just cause, his is a rage ('the disciplined, strategic side of war'; 'believed to only support those fighting for a just cause')",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Athena"
+    }
+   ]
+  },
+  "1aca0a703c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'Most hateful to me art thou of all gods that hold Olympus, for ever is strife dear to thee and wars and fightings' (Iliad 5.888-891)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad5.html"
+    },
+    {
+     "claim": "Ares had joined the battle; Diomedes, a man, wounded him in the belly with Athena guiding the spear (5.846-863)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad5.html"
+    },
+    {
+     "claim": "He showed Zeus the blood and complained that Zeus does not check Athena (5.864-887)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad5.html"
+    },
+    {
+     "claim": "Wrong choice, proud: the opposite of what Zeus says",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad5.html"
+    },
+    {
+     "claim": "Wrong choice, ashamed that he ran from a man: Zeus calls him 'renegade' (one who changes sides) and tells him not to whine; he never blames him for running",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad5.html"
+    },
+    {
+     "claim": "Wrong choice, he would punish Athena: he does not; he blames Ares's own spirit and Hera's",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad5.html"
+    },
+    {
+     "claim": "Context: Zeus had him healed because he was his own child (5.895-906)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad5.html"
+    },
+    {
+     "claim": "Context: most gods had little love for him, and the Greeks built him few temples: only a few places in mainland Greece had one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ares",
+     "note": "True of Greece itself. The Greek cities of Asia Minor are another matter (cults at 29 sites). If the line is touched, 'in Greece itself he had few temples' is safer."
+    }
+   ]
+  },
+  "fb89c518a4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key, first half: she asked Zeus for a bow and arrows (Callimachus, Hymn 3)",
+     "result": "uncertain",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html",
+     "note": "She asks and takes it back in the same breath: 'And give me arrows and a bow. Stay, Father, I ask thee not for quiver or for mighty bow: for me the Cyclopes will straightway fashion arrows and fashion for me a well-bent bow.' Summaries (Grokipedia, theoi.com) do say that she asked for a bow, so the key is defensible. Fix: end the stem 'What else did she want?', which is true either way."
+    },
+    {
+     "claim": "Key, second half: 'And give to me all mountains'; she asks for a tunic to the knee for killing wild beasts",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html"
+    },
+    {
+     "claim": "Context: 'Zeus smiled and gave her all of it'",
+     "result": "uncertain",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html",
+     "note": "He smiles and says 'Take, child, all that thou askest', but the Cyclopes make her bow and arrows and Pan gives her the hounds. Fix: 'Zeus smiled and said yes to all of it, and the Cyclopes, the one-eyed giants, made her bow.'"
+    },
+    {
+     "claim": "She was still a little girl on her father's knee; asked never to marry; 'seldom is it that Artemis goes down to the town'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html"
+    },
+    {
+     "claim": "Twins, children of Zeus: the usual telling (Homer never says 'twins', and the Hymn to Apollo gives two birthplaces); the stem says 'the Greeks told'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Artemis"
+    },
+    {
+     "claim": "Apollo: lyre, music, bow, healing, prophecy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Apollo"
+    },
+    {
+     "claim": "Wrong choice, a golden throne beside Zeus: not among her wishes",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html"
+    },
+    {
+     "claim": "Wrong choice, a ship and the islands: not among her wishes; Zeus only adds that she will watch over streets and harbors",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html"
+    },
+    {
+     "claim": "Wrong choice, the sun's chariot: it is Helios's",
+     "result": "ok",
+     "source": "https://www.theoi.com/Titan/Helios.html"
+    },
+    {
+     "claim": "Context: Actaeon came upon her bathing, she made him a stag, his own dogs killed him (Ovid, Met. 3)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses3.html"
+    }
+   ]
+  },
+  "5433c5a590": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he drove them backward; their tracks were 'turned backwards towards the flowery meadow' (Hymn 4)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "Born at dawn, stole the cattle that evening; fifty cows; a sandy place",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "Wrong choices (second herd, rainstorm, carried on his back): in no version listed. The other versions have boots on the cows (Apollodorus) and brushwood tied to their tails (Antoninus Liberalis), and neither is offered",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/HermesMyths.html"
+    },
+    {
+     "claim": "Context: he himself walked forward: 'he himself walked the other way', and the old man saw him 'driving them backwards way, with their heads toward him'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "Context: tamarisk and myrtle twigs bound under his feet",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "Context: back in the cradle, 'like a new born child seeking sweet sleep, though in truth he was wide awake'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    }
+   ]
+  },
+  "f8d1c6dde7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'when Apollo heard the lyre, he gave the kine in exchange for it' (Apollodorus 3.10.2); in the Hymn, Hermes gives him the lyre and Apollo makes him keeper of the herds",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "In the Hymn the two drive the cows back to the sacred meadow, but Hermes has charge of them from then on; Apollodorus gives the plain trade."
+    },
+    {
+     "claim": "Zeus made Hermes lead Apollo to the hiding place; Apollo was angry again when he saw the hides, and tried to bind him",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "Hermes made the first lyre from a tortoise shell on the day of his birth, before the theft",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "Wrong choices, broke the lyre; fell asleep and was robbed again: in no version listed",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/HermesMyths.html"
+    },
+    {
+     "claim": "Wrong choice, took the lyre as a fine and his cows too: no version; in all of them Hermes gets the herd, its care or the staff in return",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/HermesMyths.html"
+    },
+    {
+     "claim": "Context: the song 'is worth fifty cows'; no god or man had known such a sound; Zeus 'made them both friends'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "Context: Apollo is shown with the lyre",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Apollo"
+    }
+   ]
+  },
+  "748c45e281": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'Zeus appointed him herald to himself and to the infernal gods' (Apollodorus 3.10.2); Zeus: 'thou art at other times our messenger' (Odyssey 5)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html"
+    },
+    {
+     "claim": "He made the lyre, drove fifty cows by night from Pieria in the north to the Alpheus in the south, and was home in Cyllene at dawn",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "'Zeus laughed out loud to see his evil-plotting child well and cunningly denying guilt'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "Wrong choice, to catch thieves: he is the protector of thieves",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hermes"
+    },
+    {
+     "claim": "Wrong choice, to drive the sun: that is Helios",
+     "result": "ok",
+     "source": "https://www.theoi.com/Titan/Helios.html"
+    },
+    {
+     "claim": "Wrong choice, to play music at the gods' feasts: Apollo calls him 'comrade of the feast' (Hymn 4), but Zeus gives him no such work, and the lyre goes to Apollo",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns2.html"
+    },
+    {
+     "claim": "Context: golden sandals over sea and land 'swift as the blasts of the wind' (Odyssey 5.43-49)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerOdyssey5.html"
+    },
+    {
+     "claim": "Context: guide of the dead; god of travelers and of thieves",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hermes"
+    }
+   ]
+  },
+  "911f94f7df": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'a golden chair with invisible fetters'; she sat down and was held fast (Pausanias 1.20.3)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Pausanias1B.html"
+    },
+    {
+     "claim": "Born lame, a shame to Hera, thrown out by her, fell in the sea (Hymn 3.311-321)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns1.html"
+    },
+    {
+     "claim": "Two sea goddesses, Thetis and Eurynome, took him in for nine years; his mother had wanted to hide him for his lameness (Iliad 18.394-409)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html"
+    },
+    {
+     "claim": "Wrong choice, the chair threw her out of heaven: no version. Nearest is Hyginus 166, where she 'suddenly found herself hanging in the air', still stuck to it",
+     "result": "ok",
+     "source": "https://topostext.org/work/206"
+    },
+    {
+     "claim": "Wrong choices, legs turned to gold; the chair broke: in no version listed",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/HephaistosMyths.html"
+    },
+    {
+     "claim": "Context: the gods begged him; Dionysus made him drunk and brought him back on a mule; he set her free (Libanius; the Francois Vase shows the mule)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/HephaistosMyths.html"
+    },
+    {
+     "claim": "Context: in another story Zeus threw him out for helping Hera (Iliad 1.586-594)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html"
+    }
+   ]
+  },
+  "0687b08e86": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 'a white foam spread around them from the immortal flesh, and in it there grew a maiden' (Theogony 190-206); Hymn 6 has the foam too",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html"
+    },
+    {
+     "claim": "'The best-known story' and 'no mother': right, since Homer and Apollodorus 1.3.1 make her the daughter of Zeus and Dione",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/AphroditeMyths.html"
+    },
+    {
+     "claim": "The Hours met her on Cyprus, dressed her and hung her with gold; each god wished to take her home as his wife (Hymn 6)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns3.html"
+    },
+    {
+     "claim": "Wrong choice, 'hatched out of the egg of a great swan'",
+     "result": "uncertain",
+     "source": "https://topostext.org/work/206",
+     "note": "One old telling does hatch her from an egg: Hyginus, Fabulae 197 (a Syrian tale) says that an egg of wonderful size fell into the Euphrates, fish rolled it to the bank, doves sat on it, and Venus came out. There is no swan in it, and the stem says 'the best-known story', so the choice is still false; but it is the only wrong choice here that stands close to a real version. Safer fix: change it, for example 'She sprang fully grown from the head of Zeus' (that is Athena). Do not use a star that fell from the sky without checking it first."
+    },
+    {
+     "claim": "Context: 'It was Helen of Troy who hatched out of an egg'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Helen_of_Troy",
+     "note": "True of Helen, but the wording says that Aphrodite never did, which Hyginus 197 contradicts. Fix: 'Helen of Troy is the one who hatched out of a swan's egg', or cut the line if the choice is changed."
+    },
+    {
+     "claim": "Wrong choice, shaped from clay: that is Pandora, whom Hephaestus molded from earth and water; no version of Aphrodite's birth on theoi.com has clay",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pandora"
+    },
+    {
+     "claim": "Wrong choice, a statue that a sculptor kissed: that is Pygmalion's statue, which the goddess herself brought to life",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pygmalion_(mythology)"
+    },
+    {
+     "claim": "Context: the west wind carried her to Cyprus (Hymn 6); grass grew under her feet (Theogony)",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns3.html"
+    },
+    {
+     "claim": "Context: Zeus gave her to Hephaestus: 'took her as his bride from the hands of Zeus' (Apollonius, Argonautica 3.36); Quintus Smyrnaeus 2.180. Hesiod and the Iliad give him other wives",
+     "result": "ok",
+     "source": "https://www.theoi.com/Olympios/HephaistosLoves.html"
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is false. (1) fa64fd9fc1 is built on the scene that lead_notes.md rules out ('Athena taking Ares's spear in Iliad 15 is too small a scene to carry the point'): whatever is done with its facts, the lead's ruling asks for the contrast itself instead. The other scene that the ruling allows (Diomedes, the wound, Zeus's scolding) is already 1aca0a703c. (2) How Athena won: Apollodorus and Hyginus say that she planted first; 'the better gift' is the popular telling. Keep 'she was there first' out of the choices. (3) Ovid's gift from Poseidon is a horse in one translation on theoi.com and sea water in another on the same site, so name Virgil and not Ovid if the horse is ever credited. (4) facts.md F19 and F20 should carry the corrections above (the bow taken back; the Cyclopes made it). WebFetch gave short quotations and summaries, not whole pages; Britannica was not used, and Servius's note on the contest could not be read."
+}

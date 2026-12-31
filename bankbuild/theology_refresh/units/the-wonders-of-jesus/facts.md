@@ -118,3 +118,18 @@ Weakest by this table: Q2 and Q6, where a sharp guesser has two live choices and
 
 Kinds: turn 3 (Q1, Q7, Q10), what was said 2 (Q4, Q9), slip or reason 1 (Q5), the point of a remark 2 (Q2, Q6), who 1 (Q3), the
 dispute 1 (Q8). The saying "walk on water" and the hymn stand in contexts. No name is keyed and no twin is used.
+
+## Added at the revision
+Read again on the web for the revision (World English Bible at biblehub.com unless another is named).
+
+- F38. The man in charge calls it "the good wine" (John 2:10). Commentators read a jest, or a plain remark, or praise of the wine; none of them on this page says that he was surprised, and none reads a complaint. https://biblehub.com/commentaries/john/2-10.htm
+- F39. "Gather up the broken pieces which are left over, that nothing be lost." They filled twelve baskets with pieces "from the five barley loaves". John 6:12-13. https://biblehub.com/web/john/6.htm . The meal is in all four Gospels, and the boy is in John alone. https://grokipedia.com/page/Feeding_the_multitude
+- F40. Before the storm the disciples had seen him heal: Simon, Andrew, James and John were there when he healed Simon's wife's mother, and he healed many that evening. Mark 1:29-34. https://biblehub.com/web/mark/1.htm . What he meant by "How is it that you have no faith?": trust in his power to keep them, shown already in what he had done (Gill), even while he slept (Pulpit Commentary). https://biblehub.com/commentaries/mark/4-40.htm
+- F41. Peter was held up by the power of Christ (Gill, Henry); he was "fully convinced it was he" (Gill), and it was a "venture of faith" (Pulpit Commentary). Barnes thinks that his faith was less than he supposed. https://biblehub.com/commentaries/matthew/14-29.htm
+
+Not offered as wrong choices: that Peter forgot Jesus or looked away from him (what many preachers say), and that he took Jesus for a ghost (true of the disciples in Matthew 14:26).
+
+In the retelling, for the questions whose key changed:
+- The loaves: "And when they had all eaten, there was more left over than the boy had brought."
+- The storm: "Why are you so afraid? he asked. Do you still not trust me?"
+- The ten: "Only one came back to say thank you, and he was a Samaritan."

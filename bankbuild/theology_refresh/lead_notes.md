@@ -34,3 +34,9 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
   Sisyphus; Kierkegaard's Abraham; Augustine and Aquinas; Confucius's Golden Rule. Trivia: Mjolnir, Thor, Loki, Pegasus
   and the Sphinx as bare names; the pale horse's rider; Tolkien's characters; Caxton. Cooking: matzah and the Exodus.
   Grammar: dramatic irony in Oedipus. Economics: the widow's coins as shares; Croesus's coins.
+
+## Rulings as the units come in
+- `athena-apollo-and-the-other-gods`, the two gods of war: Athena taking Ares's spear in Iliad 15 is too small a scene to
+  carry the point (the retelling test). Ask the contrast itself: what each of them wanted from a war, and why cities asked
+  her for help and not him. The scene in which Ares, wounded, complains to Zeus is already another question of the unit:
+  keep the two apart (that one asks what Zeus thought of him).

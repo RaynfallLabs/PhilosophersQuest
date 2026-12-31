@@ -121,3 +121,15 @@ Weakest that is left: Q4 and Q7, for fame alone. Both are core items that the br
 
 Kinds: the turn 4 (Q1, Q5, Q7, Q9), the reason 2 (Q3, Q6), the point 1 (Q2), his words 1 (Q4), how she knew 1 (Q8),
 where it lives on 1 (Q10). No name is keyed and no twin is used.
+
+## Added at the revision
+Read again on the web for the revision (World English Bible at biblehub.com unless another is named).
+
+- F43. Zechariah 9 says nothing of an army raised by this king, of taxes, or of feeding the poor; the horse, the chariot and the battle bow are taken away (9:10). The NIV and others call the king "victorious" (9:9), and 9:13-15 has God fight for Zion, so no wrong choice says that he wins. https://biblehub.com/web/zechariah/9.htm ; https://biblehub.com/zechariah/9-9.htm
+- F44. "On the Sabbath they rested according to the commandment." Luke 23:56. https://biblehub.com/web/luke/23.htm . The Sabbath runs from sunset on Friday to nightfall on Saturday, and Jews do no work on it. https://grokipedia.com/page/Shabbat
+- F45. The women waited for the Sabbath (F44), not for a law about tombs: the Jewish custom was that relatives visited the grave during the first three days. https://www.jewishencyclopedia.com/articles/3842-burial
+- F46. Some believed before Jesus stood among them: "The Lord is risen indeed, and has appeared to Simon!" (Luke 24:34); the other disciple "saw and believed" at the tomb (John 20:8). He came to them that evening (Luke 24:36; John 20:19). https://biblehub.com/web/luke/24.htm ; https://biblehub.com/web/john/20.htm
+
+In the retelling, for the questions whose key changed:
+- The prayer: "Father, forgive them, he said, for they do not know what they are doing."
+- The women: "They had to wait until the Sabbath was over, and at dawn on Sunday they went."
