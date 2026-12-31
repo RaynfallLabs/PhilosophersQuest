@@ -1,0 +1,332 @@
+{
+ "unit": "rothbard-hazlitt-and-kirzner",
+ "questions": {
+  "28c4d5f4dc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Hazlitt left college to support his widowed mother and learned economics by reading",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Henry_Hazlitt",
+     "note": "He left City College to support her after his stepfather died; the Reason interview has 'my economic education was from reading'."
+    },
+    {
+     "claim": "Economics in One Lesson, 1946; the whole reduced to one sentence; quotation 'not merely for one group but for all groups'",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economics-in-one-lesson/",
+     "note": ""
+    },
+    {
+     "claim": "Key and sum: $10m gift less $1m paid toward it is $9m; nine other gifts cost each trade $9m; net nothing",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: later years (shut out by 'counting every year since then'), wages, gift already spent: none makes ten true $9m gains cancel",
+     "result": "ok",
+     "source": "worked out from the stem",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: 'Who gains when everyone equally subsidizes everyone else?'",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economics-in-one-lesson/",
+     "note": "Ch. 13, word for word."
+    }
+   ]
+  },
+  "84c37c6e7e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "People in Europe counted the leveled cities that 'will have to be replaced' as a source of trade",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economics-in-one-lesson/",
+     "note": ""
+    },
+    {
+     "claim": "Quotation 'Need is not demand'",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economics-in-one-lesson/",
+     "note": "The text has 'But need is not demand.'"
+    },
+    {
+     "claim": "The poorest countries need the most and do not buy the most",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economics-in-one-lesson/",
+     "note": "His own case is China (1946) and India (1978) set against America; the plural is a fair widening."
+    },
+    {
+     "claim": "Key: only the looms make something the city can sell abroad; houses, shops and home-printed notes cannot pay strangers",
+     "result": "ok",
+     "source": "https://fee.org/ebooks/economics-in-one-lesson/",
+     "note": "'The supply of the thing they make is all that people have, in fact, to offer in exchange for the things they want' (ch. 3), quoted exactly in the context."
+    },
+    {
+     "claim": "Context: later edition (1978), Germans and Japanese, 'immediately wrecking their old plants'",
+     "result": "ok",
+     "source": "https://www.playground.aolson.net/hazlitt/",
+     "note": "Preface dated June 1978; Wikipedia also dates the edition 1978."
+    }
+   ]
+  },
+  "5efbff124c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "44 nations at Bretton Woods, New Hampshire, July 1944; Hazlitt then at the New York Times",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bretton_Woods_Conference",
+     "note": ""
+    },
+    {
+     "claim": "Fixed prices in dollars, held by dealing in the exchange market; members could borrow from the shared fund",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+     "note": "The dollar itself was fixed to gold; 'each nation' is a fair simplification."
+    },
+    {
+     "claim": "Hazlitt's comparison with a worthless share held at $100",
+     "result": "ok",
+     "source": "https://www.lewrockwell.com/2010/06/lew-rockwell/from-loose-money-to-the-destruction-of-civilization/",
+     "note": "Known only through Rockwell's paraphrase ('He offers an analogy'); the stem rightly uses no quotation marks. The 1944 text could not be opened."
+    },
+    {
+     "claim": "Hazlitt held that money sinks because of its own government's policy, chiefly printing",
+     "result": "ok",
+     "source": "https://www.lewrockwell.com/2010/06/lew-rockwell/from-loose-money-to-the-destruction-of-civilization/",
+     "note": "'the policies that are driving down the value of the currency'; his Freeman article on the IMF says the same of printing."
+    },
+    {
+     "claim": "Quotation '43 governments', told him by his publisher; he left the paper in 1946",
+     "result": "ok",
+     "source": "https://fee.org/articles/henry-hazlitt-journalist-of-the-century/",
+     "note": "The Reason interview has '43 nations'."
+    },
+    {
+     "claim": "Key: two more years of printing, and the bought-up money spent again, make the fall greater; the three wrong choices fail",
+     "result": "ok",
+     "source": "worked out from the stem",
+     "note": ""
+    },
+    {
+     "claim": "Context: he wanted America to balance its budget; the fixed prices broke down between 1971 and 1973",
+     "result": "ok",
+     "source": "https://www.lewrockwell.com/2010/06/lew-rockwell/from-loose-money-to-the-destruction-of-civilization/ ; https://en.wikipedia.org/wiki/Nixon_shock",
+     "note": ""
+    }
+   ]
+  },
+  "f6d3922cc0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Kirzner is a rabbi and taught economics in New York",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Israel_Kirzner",
+     "note": ""
+    },
+    {
+     "claim": "Kirzner wrote of a man who pays two dollars for fruit while the next stall sells it for one",
+     "result": "uncertain",
+     "source": "https://khmlibrary.com/catalog/book_crw_001844",
+     "note": "Found only in one unsigned library summary of The Meaning of the Market Process ('If a buyer pays $2 for fruit available next door for $1'); Kirzner's own page could not be opened. The idea is certainly his. Safe fix: 'Take a man who pays two dollars for some fruit while the next stall is selling the same fruit for one,' and give Kirzner only the reasoning that follows."
+    },
+    {
+     "claim": "Searching supposes that one knows what one lacks; alertness is noticing without search, the mark of the entrepreneur",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/bios/Kirzner.html ; https://khmlibrary.com/catalog/book_crw_001844",
+     "note": ""
+    },
+    {
+     "claim": "Key: only the clerk does not know that there is anything to find; driver, shopper and student each know what they lack",
+     "result": "ok",
+     "source": "worked out from the stem",
+     "note": ""
+    }
+   ]
+  },
+  "503f377c7f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Sums: 10 x $120 less $800 is $400; less $50 and $10 is $340",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": ""
+    },
+    {
+     "claim": "Competition and Entrepreneurship, 1973; pure profit is the reward of discovery, apart from pay for labor and capital",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Israel_Kirzner ; https://attilarebak.substack.com/p/competition-and-entrepreneurship",
+     "note": ""
+    },
+    {
+     "claim": "Key: once he knows the price, Webb would still pay $60 for the hauling and the loan ($860 in all, against $1,200, so not looking cost him $340)",
+     "result": "ok",
+     "source": "worked out in Python",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: $340 and $400 need his ignorance; 'nothing' is shut out by his having no truck and no free money",
+     "result": "ok",
+     "source": "worked out from the stem",
+     "note": ""
+    }
+   ]
+  },
+  "4e7ca7e013": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Kirzner: two prices for one good are an error on both sides, which the entrepreneur corrects",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2019/HorwitzKirzner.html",
+     "note": ""
+    },
+    {
+     "claim": "Buying lifts the low price and selling lowers the high one, until the gap is about the carrying cost",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/bios/Kirzner.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: sellers where it was cheap and buyers where it was costly gain; the other three pairings each hold a loser",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Columns/y2019/HorwitzKirzner.html",
+     "note": ""
+    }
+   ]
+  },
+  "b39a4799b9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Kirzner: taking pure profit lessens the incentive to notice an opportunity at all",
+     "result": "ok",
+     "source": "https://attilarebak.substack.com/p/discovery-and-the-capitalist-process",
+     "note": "A reader's summary of Discovery and the Capitalist Process (1985); Grokipedia reports the same argument on regulation."
+    },
+    {
+     "claim": "Key: the loss falls on those who never received discoveries that were never made, so nobody can point to it",
+     "result": "ok",
+     "source": "https://attilarebak.substack.com/p/discovery-and-the-capitalist-process",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: fear, delay ('ever since the law began') and mixed-up laws do not explain it here",
+     "result": "ok",
+     "source": "worked out from the stem",
+     "note": ""
+    }
+   ]
+  },
+  "2a5c4aaa1b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Asked in 1949 to make a college textbook of Mises's Human Action",
+     "result": "ok",
+     "source": "https://fee.org/articles/rothbards-man-economy-and-state-at-50/",
+     "note": ""
+    },
+    {
+     "claim": "Man, Economy, and State, 1962, nearly a thousand pages",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Man,_Economy,_and_State",
+     "note": "987 pages."
+    },
+    {
+     "claim": "Crusoe: 20 berries an hour by hand, 50 with the stick, 10 hours to make it",
+     "result": "ok",
+     "source": "https://mises.org/online-book/man-economy-and-state-power-and-market/1-fundamentals-human-action/9-formation-capital",
+     "note": "Read in the search report of the page; it also gives 200 berries a day."
+    },
+    {
+     "claim": "People have laughed at Crusoe economics",
+     "result": "ok",
+     "source": "https://mises.org/mises-daily/crusoe-social-philosophy",
+     "note": "'One of the most commonly derided constructions of classical economic theory' (search report)."
+    },
+    {
+     "claim": "Key: the stick costs him 200 berries or the rest forgone; no rivals, no wages, no debts are all true of him",
+     "result": "ok",
+     "source": "https://mises.org/online-book/man-economy-and-state-power-and-market/1-fundamentals-human-action/9-formation-capital",
+     "note": ""
+    }
+   ]
+  },
+  "116deab271": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "What Has Government Done to Our Money?, 1963; a bank that lends more than the rest is called on for gold",
+     "result": "ok",
+     "source": "https://archive.org/stream/what-has-government-done-to-our-money_202204/What-Has-Government-Done-to-Our-Money_djvu.txt",
+     "note": ""
+    },
+    {
+     "claim": "Key: when all expand together the claims between them cancel",
+     "result": "ok",
+     "source": "https://archive.org/stream/what-has-government-done-to-our-money_202204/What-Has-Government-Done-to-Our-Money_djvu.txt",
+     "note": "'If all banks are expanding, then there is no redemption problem of one bank upon another.'"
+    },
+    {
+     "claim": "Context quotation 'can all expand together, and at a uniform rate'; central bank ready to lend to any bank in trouble",
+     "result": "ok",
+     "source": "https://archive.org/stream/what-has-government-done-to-our-money_202204/What-Has-Government-Done-to-Our-Money_djvu.txt",
+     "note": "Word for word; also 'stand ready to lend money to any bank in trouble'."
+    },
+    {
+     "claim": "Wrong choices: notes do not stay at home (borrowers spend them elsewhere), debts are not left unpaid, interest does not settle them",
+     "result": "ok",
+     "source": "worked out from the stem",
+     "note": ""
+    }
+   ]
+  },
+  "9cbabf5302": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Hoover met 22 business leaders at the White House in November 1929; they promised not to start wage cuts",
+     "result": "ok",
+     "source": "https://presidency.ucsb.edu/node/208500",
+     "note": ""
+    },
+    {
+     "claim": "Most big firms held to it for about two years",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/E51950FCCD68661FD921337DB8645631",
+     "note": "Rose (2010): the large round of cuts came in September 1931."
+    },
+    {
+     "claim": "Factory wages at about 92 percent in September 1931; farm wages down about 30 percent",
+     "result": "ok",
+     "source": "https://www.eurekalert.org/news-releases/842709",
+     "note": ""
+    },
+    {
+     "claim": "Key: factory hours fell far (42 percent, October 1929 to August 1931); farm hours hardly changed (up about 1.5 percent)",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w15258.pdf ; https://www.econlib.org/?p=12265",
+     "note": "NBER paper read in search reports; the page itself refused the fetch."
+    },
+    {
+     "claim": "Context: 'by September 1931 the factories had about 35 percent fewer workers'",
+     "result": "error",
+     "source": "https://www.eurekalert.org/news-releases/842709 ; https://fraser.stlouisfed.org/title/revised-indexes-factory-employment-pay-rolls-1919-1933-4132/fulltext",
+     "note": "The 35 percent is the UCLA press release's. The Bureau of Labor Statistics index of factory employment fell about 28 or 29 percent over those two years, and that fits Ohanian's own paper (hours down about 42 percent, the workweek down about 20 percent). Fix, which also answers the question asked: 'That is what happened: by the late summer of 1931 the hours worked in factories had fallen by about 40 percent, while the hours worked on farms had hardly changed.' If workers are wanted: 'more than a quarter fewer workers'."
+    },
+    {
+     "claim": "Context quotation 'Propping up wage rates creates mass unemployment', America's Great Depression (1963)",
+     "result": "ok",
+     "source": "https://www.lewrockwell.com/2003/05/murray-n-rothbard/the-george-w-bush-of-1929/",
+     "note": "Word for word, ch. 7."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Mises.org, Cato, CEPR and the NBER PDF refused the fetch, so Rothbard's berries, Kirzner's fruit and Ohanian's paper rest on search reports or summaries. The BLS table on FRASER is badly scanned; both possible readings of September 1929 to September 1931 give a fall of 28 to 29 percent. No key is wrong."
+}
