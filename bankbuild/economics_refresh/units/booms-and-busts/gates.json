@@ -1,0 +1,95 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "51b33d85e2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(144>85)"
+   ],
+   "flag": []
+  },
+  "fe1f3ed278": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(164>85)"
+   ],
+   "flag": []
+  },
+  "2781b9ba1a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(128>85)"
+   ],
+   "flag": []
+  },
+  "df434ff767": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(127>85)"
+   ],
+   "flag": []
+  },
+  "c31cf99f2c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(147>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): build"
+   ]
+  },
+  "5f4a3eeadc": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(168>85)"
+   ],
+   "flag": []
+  },
+  "d57371e076": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(164>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): year"
+   ]
+  },
+  "bc5c9ccbc3": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
+   "flag": []
+  },
+  "7eb705c82d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(148>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): fall"
+   ]
+  },
+  "5e9f2e5c13": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(162>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): cheap, loan"
+   ]
+  }
+ },
+ "n_fail": 0
+}
