@@ -1,0 +1,428 @@
+{
+ "unit": "bees-lighthouses-and-smoke",
+ "questions": {
+  "f3e2de00b1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The whole £290,000 is told as the mills' unpaid bill ('Nobody sent that bill to the mills'); context: 'The soap was a cost of making cloth'",
+     "result": "error",
+     "source": "https://api.parliament.uk/historic-hansard/lords/1920/nov/29/smoke-and-noxious-vapours-abatement",
+     "note": "The £290,000 was the cost of ALL the city's smoke, and much of it came from the fires in people's own homes. Lord Newton, who led the government's smoke committee, told the Lords in 1920 that 'half the smoke, or approximately half,' came from 'domestic houses and chimneys'; some of the day said more. No Manchester figure was found. The key stands, since the mills did make part of it. Fix, stem: '... more than £290,000 a year. Part of that smoke came from house fires and part from the mills, but nobody sent the mills their share of the bill, and the people who bought the cloth never heard of it.' Context: 'The mills' share of that soap was a cost of making cloth ...'"
+    },
+    {
+     "claim": "A 1918 Manchester board, 100 households there and 100 in Harrogate, over £290,000 a year",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=22",
+     "note": "Pigou's footnote 68. 'Fuel and washing material'."
+    },
+    {
+     "claim": "Context: about 7½ pence a week a family; extra labor and buildings left out",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=22",
+     "note": "Sum checked: 7½d a week is £1.625 a year, so £290,000 is about 178,000 households, 4.2 people each in a city of three-quarters of a million."
+    },
+    {
+     "claim": "Externality: a cost on people outside the bargain; such goods are made in too large an amount",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Externalities.html",
+     "note": "'Dirty air has negative externalities, so it tends to be overproduced.'"
+    },
+    {
+     "claim": "Wrong choices: the same (two), smaller",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Externalities.html",
+     "note": "No source shows that buyers left the mills over soot."
+    }
+   ]
+  },
+  "dec32a24de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A Massachusetts company; a small hidden radio that police follow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/LoJack",
+     "note": "Founded by William Reagan in Medfield."
+    },
+    {
+     "claim": "Thieves could not tell which cars had one, so such a car was as likely to be stolen as any",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/nbr/nberwo/5928.html",
+     "note": ""
+    },
+    {
+     "claim": "One theft fewer a year for every three radios in big cities; under a tenth of the good to the owner",
+     "result": "ok",
+     "source": "https://www.nber.org/digest/jul97/lojack-benefits-all-car-owners-its-area",
+     "note": "'Less than 10 percent of the overall social benefits.' Read in the search report."
+    },
+    {
+     "claim": "Key: too few were bought",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/nbr/nberwo/5928.html",
+     "note": "The authors say that the free market supplies too little."
+    },
+    {
+     "claim": "Has a later study overturned it?",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/aea/aejapp/v5y2013i4p92-110.html",
+     "note": "No. Gonzalez-Navarro (2013) found thefts pushed elsewhere in Mexico, where thieves COULD tell which models had it. The stem's 'Nothing on the outside showed' is what matters; keep it."
+    },
+    {
+     "claim": "Context: insurers gave some owners a discount",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/nbr/nberwo/5928.html",
+     "note": "The paper calls the insurance subsidies too small."
+    },
+    {
+     "claim": "Wrong choices: about right (two), too high",
+     "result": "ok",
+     "source": "https://www.nber.org/digest/jul97/lojack-benefits-all-car-owners-its-area",
+     "note": ""
+    }
+   ]
+  },
+  "35fc4d8bc4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Pigou, Cambridge, 1920: the mill's owner leaves out the smoke",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=22",
+     "note": "'Smoke in large towns inflicts a heavy uncharged loss on the community.'"
+    },
+    {
+     "claim": "His answer was a tax as large as the harm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthur_Cecil_Pigou",
+     "note": "He proposed taxes and bounties to close the gap; the exact 'equal to the harm' form is how later writers sum him up. Fair for the grade."
+    },
+    {
+     "claim": "Sum: clean coal costs $1 more (four furnaces) and $9 more (two), against a $4 tax",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=22",
+     "note": "Worked: 1 is less than 4, 9 is more than 4, so four switch and two pay. A made-up mill."
+    },
+    {
+     "claim": "Wrong choices: all six clean, all six smoky, the two old ones clean",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=22",
+     "note": "Each costs the owner more."
+    },
+    {
+     "claim": "Context: someone must find out what the harm comes to",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Arthur_Cecil_Pigou",
+     "note": ""
+    }
+   ]
+  },
+  "de8505f8e0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Two big mortars in the back kitchen for more than twenty years, hardly a complaint",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sturges_v_Bridgman",
+     "note": "'Over twenty years'; one invalid had asked him not to start before eight."
+    },
+    {
+     "claim": "Dr. Sturges built his consulting room against the kitchen wall",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sturges_v_Bridgman",
+     "note": "The physician was Sturges, the confectioner Bridgman."
+    },
+    {
+     "claim": "The judges stopped the mortars in 1879",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sturges_v_Bridgman",
+     "note": "July 1, 1879, Court of Appeal, upholding the order."
+    },
+    {
+     "claim": "Coase in 1960: the usual question is wrong; key: which would lose more",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Problem_of_Social_Cost",
+     "note": "'How should we restrain A? But this is wrong. We are dealing with a problem of a reciprocal nature.'"
+    },
+    {
+     "claim": "Context quotation 'The problem is to avoid the more serious harm'",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/E968F5461138AB05066BDB9EA3F5AFD5/core-reader",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Wrong choices: who was first, how to make him pay, how both lose nothing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sturges_v_Bridgman",
+     "note": "Being first was argued in court and failed; Coase asks none of the three."
+    }
+   ]
+  },
+  "5ba1c6f951": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Coase's rancher and farmer: with free bargaining the herd is the same either way, and only the payment turns round",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Problem_of_Social_Cost",
+     "note": "'The size of the herd will be the same whether the cattle-raiser is liable for damage caused to the crop or not.'"
+    },
+    {
+     "claim": "Sum: steers worth $60, corn worth $100, fence dearer than either",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Problem_of_Social_Cost",
+     "note": "Worked: any payment between $60 and $100 leaves both better off, and the steers go."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Problem_of_Social_Cost",
+     "note": "With $40 to gain from a deal, neither staying nor leaving for nothing fits."
+    },
+    {
+     "claim": "Context: twenty against, then all for him after two hours, as Stigler told it",
+     "result": "ok",
+     "source": "https://www.law.uchicago.edu/node/1257",
+     "note": "'From twenty against and one for Coase to twenty-one for Coase.' Steven Medema (Duke) thinks that Stigler made the turn bigger than it was, so keep 'as George Stigler ... told it'."
+    },
+    {
+     "claim": "'About 1960'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/bios/Coase.html",
+     "note": "Accounts give 1959 or 1960."
+    }
+   ]
+  },
+  "567abdb7e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A day in November 1939 when people could see only a few feet",
+     "result": "ok",
+     "source": "https://environmentalhistory.org/?p=5005",
+     "note": "November 28: 'Even at street level, visibility was just a few feet.'"
+    },
+    {
+     "claim": "About 160,000 chimneys; spoiled paint, wallpaper and washing",
+     "result": "ok",
+     "source": "https://time.com/archive/6762905/missouri-fresh-air",
+     "note": "Time, March 4, 1940."
+    },
+    {
+     "claim": "Years of teaching families to make cleaner fires did little",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1939_St._Louis_smog",
+     "note": "'Almost no impact.'"
+    },
+    {
+     "claim": "April 1940, 28 to 1; cleaner coal cost 10 to 30 percent more",
+     "result": "ok",
+     "source": "https://environmentalhistory.org/?p=5005",
+     "note": "One account has April 5 and one April 8, so 'In April' is right."
+    },
+    {
+     "claim": "Seven bad smoke days the next winter in place of thirty",
+     "result": "ok",
+     "source": "https://www.stltoday.com/exclusive/250/article_1209c20d-5e99-4111-9b72-35afea120511.html",
+     "note": "The Weather Service's count."
+    },
+    {
+     "claim": "Key: with so many payers, each could leave it to the rest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Problem_of_Social_Cost",
+     "note": "Coase: bargains fail where dealing is costly."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://environmentalhistory.org/?p=5005",
+     "note": "Cleaner coal did cost more, but a payment can cover a cost, so it is not the reason. Families knew: the city had been teaching them."
+    }
+   ]
+  },
+  "cd2c92b4ec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "£5 shares, £250 for the fishing in the Derwent, the blue-gray slime",
+     "result": "ok",
+     "source": "https://prideofderby.co.uk/about-the-pride-of-derby/",
+     "note": "50 shares sold at £5 make £250. 'A Blue Gray glutinous substance that lies thick on the bed of the Derwent.'"
+    },
+    {
+     "claim": "The town's sewage works, a factory and a power station, all three taken to court",
+     "result": "ok",
+     "source": "https://prideofderby.co.uk/about-the-pride-of-derby/",
+     "note": "Derby Corporation, British Celanese and the electricity authority. The Earl of Harrington sued beside the club; the stem need not say so."
+    },
+    {
+     "claim": "The town pleaded powers given by Parliament; the judges ordered it stopped in 1952",
+     "result": "ok",
+     "source": "https://www.supremecourt.uk/cases/judgments/uksc-2022-0121",
+     "note": "The plea failed. Court of Appeal, December 15, 1952 (https://vlex.co.uk/vid/pride-of-derby-and-793934633). The order was put off for a time so that the works could be mended; worth a clause in the context, not needed."
+    },
+    {
+     "claim": "In England the right to fish is owned and can be defended in court",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/FreeMarketEnvironmentalism.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: with nothing of his own lost, no angler could have sued",
+     "result": "ok",
+     "source": "https://mansfield.bailii.org/ew/cases/EWCA/Civ/2001/1248.html",
+     "note": "Private persons can sue over a public nuisance only if they suffered special damage; the Attorney General could act. 'As a rule' in the context covers it."
+    },
+    {
+     "claim": "Wrong choices: any angler, sooner, the town",
+     "result": "ok",
+     "source": "https://www.supremecourt.uk/cases/judgments/uksc-2022-0121",
+     "note": "The town was itself one of those fouling the river."
+    }
+   ]
+  },
+  "5ae6c09216": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Meade in 1952: bees and apples, neither pays, so tax and reward",
+     "result": "ok",
+     "source": "https://conversableeconomist.blogspot.com/2014/07/do-markets-work-for-bees.html",
+     "note": "'We can obtain formulae to show what subsidies and taxes must be imposed.'"
+    },
+    {
+     "claim": "Cheung in 1973, Washington State: contracts long routine",
+     "result": "ok",
+     "source": "https://conversableeconomist.blogspot.com/2014/07/do-markets-work-for-bees.html",
+     "note": "'Have long been routine.' No opened page says that they were written, and the stem does not."
+    },
+    {
+     "claim": "Apple blossoms give little or no honey, so the grower pays",
+     "result": "ok",
+     "source": "https://reason.com/2017/07/19/how-capitalism-saved-the-bees/",
+     "note": "'Beekeepers charge apple farmers for pollination.'"
+    },
+    {
+     "claim": "Key: bargained and paid for, so no externality for that grower",
+     "result": "ok",
+     "source": "https://conversableeconomist.blogspot.com/2014/07/do-markets-work-for-bees.html",
+     "note": "Bees that stray to other growers are still a spillover; 'for that grower' shuts that out."
+    },
+    {
+     "claim": "Context: where honey is plentiful the beekeeper may pay; the telephone book; 'a fable'",
+     "result": "ok",
+     "source": "https://reason.com/2017/07/19/how-capitalism-saved-the-bees/",
+     "note": "The yellow pages; his paper is 'The Fable of the Bees'."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://reason.com/2017/07/19/how-capitalism-saved-the-bees/",
+     "note": "The scant honey is why the grower pays, not why there is no externality."
+    }
+   ]
+  },
+  "17170a3fc8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Quotation: 'odd enough to try to make a fortune running a lighthouse business'",
+     "result": "uncertain",
+     "source": "https://nowcomment.com/documents/65597",
+     "note": "These are Coase's words for it, on his p. 368. Where he copies out Paul Samuelson's own passage (footnote 4, from Economics, 6th ed., p. 45) it reads 'a man odd enough to try to make HIS fortune running a lighthouse business'. Samuelson's book itself could not be opened. Fix: 'One of them wrote of \"a man odd enough to try to make his fortune running a lighthouse business.\"' 'Joked' is the writer's own reading; 'wrote' is safer."
+    },
+    {
+     "claim": "46 lighthouses in 1820, 34 built by private men",
+     "result": "ok",
+     "source": "https://nowcomment.com/documents/65597",
+     "note": "Coase, 1974, p. 367; he limits himself to England and Wales."
+    },
+    {
+     "claim": "No keeper had ever put out his light to make a ship pay",
+     "result": "ok",
+     "source": "https://nowcomment.com/documents/65597",
+     "note": "Footnote 43: 'no lighthouse keeper has ever turned off the light for this purpose' (in Britain)."
+    },
+    {
+     "claim": "Key: an agent at the port charged for each light passed",
+     "result": "ok",
+     "source": "https://nowcomment.com/documents/65597",
+     "note": "'The tolls were collected at the ports by agents'; 'for each lighthouse passed'."
+    },
+    {
+     "claim": "Some owners had grown rich",
+     "result": "ok",
+     "source": "https://nowcomment.com/documents/65597",
+     "note": "They 'actually succeeded in doing so'."
+    },
+    {
+     "claim": "Context: the right came from the Crown, agents often customs officers, bought out after the 1836 act, the Skerries £445,000",
+     "result": "ok",
+     "source": "https://nowcomment.com/documents/65597",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a boat, lit only on a signal, a free gift",
+     "result": "ok",
+     "source": "https://nowcomment.com/documents/65597",
+     "note": "Coase has none of the three; the dues were fixed and could not be refused."
+    }
+   ]
+  },
+  "15f04526bf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "President George H. W. Bush signed the law in 1990",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/statement-signing-the-bill-amending-the-clean-air-act",
+     "note": "November 15, 1990."
+    },
+    {
+     "claim": "A limit on the total; one permit, one ton; use, save or sell; anyone may buy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Acid_Rain_Program",
+     "note": "Citizens and groups may bid. A saved permit could be used in a later year, but one put away for good is a ton never sent up."
+    },
+    {
+     "claim": "Glens Falls, 21 permits for $3,171 in 1995",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/FR-1995-04-24/html/95-10060.htm",
+     "note": "21 at $151.00 is $3,171 (worked)."
+    },
+    {
+     "claim": "Sixth graders, bake sales and band concerts, meant to keep them",
+     "result": "ok",
+     "source": "https://theworld.org/stories/2013/08/14/savvy-sixth-graders-young-citizens-purchase-epa-pollution-credits",
+     "note": "This page names only 'one sixth grade class in upstate New York' and 21 tons. A Wall Street Journal piece has Glens Falls sixth graders who 'are going to sit on theirs' (search report, mail.mc4f.ee/Papers/Classes/UTexas/304K/News/ppermits.txt). The two fit."
+    },
+    {
+     "claim": "Key: 21 tons fewer, whoever holds the rest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Acid_Rain_Program",
+     "note": ""
+    },
+    {
+     "claim": "Context: $4.6 billion a year reckoned in 1990, about $2 billion by 1999",
+     "result": "ok",
+     "source": "https://www.epa.gov/sites/default/files/2015-08/documents/1999report.pdf",
+     "note": "EPA's report of November 1999, read in the search report; both are for the full program in 2010. Its report for 2004 says about $3 billion, so keep 'by 1999'."
+    },
+    {
+     "claim": "Context: cheaper low-sulfur coal helped",
+     "result": "ok",
+     "source": "https://dspace.mit.edu/handle/1721.1/72007",
+     "note": "Freed railroads cut the cost of carrying it."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Acid_Rain_Program",
+     "note": "The total was fixed, so buying from somebody else could not bring the 21 tons back."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is true. The one error is in how the Manchester figure is used: it counts the smoke of house fires too. The quotation on lighthouses should follow Samuelson's own words. PDF copies (EPA 1999, Cheung, Coase 1960) could not be read by WebFetch; their figures were seen in search reports or in pages that quote them. Climate policy is not touched."
+}

@@ -1,0 +1,482 @@
+{
+ "unit": "how-countries-got-rich",
+ "questions": {
+  "0d8bd2b5fb": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Celia: 'a country can grow rich with nothing under its soil'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Ma_On_Shan_Iron_Mine",
+     "note": "'Nothing' is too strong. Hong Kong mined iron ore at Ma On Shan from 1906 to 1976 and tungsten at Needle Hill until 1967. FEE's 'no minerals' is loose. Fix: 'So a country can grow rich with hardly anything under its soil.' The stem's 'little else: no oil, no coal' stands, and so does the key."
+    },
+    {
+     "claim": "No oil, no coal, a fine harbor; about 80 percent of the food from outside",
+     "result": "ok",
+     "source": "https://fee.org/articles/hong-kong-a-case-study-in-market-development/",
+     "note": "'No natural resources (with the exception of an excellent harbor), and no coal, oil'; the food figure is in https://fee.org/articles/hong-kong-nothing-but-common-sense"
+    },
+    {
+     "claim": "From June 1963 water ran four hours in every four days",
+     "result": "ok",
+     "source": "https://industrialhistoryhk.org/hong-kong-water-supply-the-1963-water-famine/",
+     "note": "From June 1, 1963."
+    },
+    {
+     "claim": "In 1949 and 1950 one refugee came for every two already there",
+     "result": "ok",
+     "source": "https://fee.org/articles/hong-kong-nothing-but-common-sense",
+     "note": "'During the two years 1949-50 ... one person to the population for every two already there', 750,000. Other counts run from half a million to 700,000 over slightly different years."
+    },
+    {
+     "claim": "Low taxes, nearly no tariffs, British law",
+     "result": "ok",
+     "source": "https://fee.org/articles/hong-kong-nothing-but-common-sense",
+     "note": "Duties on five groups of goods only, for revenue; profits tax 12.5 percent."
+    },
+    {
+     "claim": "Income about a quarter of Britain's in 1960, a third more by 1996",
+     "result": "ok",
+     "source": "https://www.hoover.org/research/hong-kong-experiment",
+     "note": "28 percent and 137 percent (Milton Friedman). tutor2u repeats 'about one-quarter' and 'more than a third'."
+    },
+    {
+     "claim": "Key and wrong choices: only a country with ore and poor people refutes 'is sure to'",
+     "result": "ok",
+     "source": "https://www.hoover.org/research/hong-kong-experiment",
+     "note": "A matter of logic; the other three do not contradict Ruben."
+    }
+   ]
+  },
+  "8c7ebf4dc4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: 'The top rate never went above 15 percent in Cowperthwaite's time'",
+     "result": "error",
+     "source": "https://hkintexts.histsyn.com/page/1721659",
+     "note": "The standard rate was 12.5 percent, then 15 from April 1966, but the salaries tax climbed by steps to TWICE the standard rate on the highest slice; what was capped at the standard rate was the whole bill (government yearbook, 'Public Finances', read in the search report; the page refuses WebFetch). So a top rate of 25 to 30 percent did exist. Fix: 'The tax never took more than 15 percent of what a man earned in Cowperthwaite's time.' The stem's 'took at most 12.5 percent' is right as it stands."
+    },
+    {
+     "claim": "Cowperthwaite was Financial Secretary 1961 to 1971",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_James_Cowperthwaite",
+     "note": "April 17, 1961 to June 30, 1971."
+    },
+    {
+     "claim": "In 1962 the tax took at most 12.5 percent",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/written-answers/1960/dec/02/taxation",
+     "note": "Standard rate 12.5 percent; a salary of 5,000 pounds paid 625, exactly 12.5 percent."
+    },
+    {
+     "claim": "Most of what people bought was not taxed",
+     "result": "ok",
+     "source": "https://fee.org/articles/hong-kong-nothing-but-common-sense",
+     "note": "Duties on five groups of goods; no sales tax."
+    },
+    {
+     "claim": "Quotation of February 28, 1962",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/John_James_Cowperthwaite",
+     "note": "Official Report, p. 51."
+    },
+    {
+     "claim": "Take-home pay doubled 1958 to 1967; shop prices up 9 percent",
+     "result": "ok",
+     "source": "https://fee.org/articles/hong-kong-a-case-study-in-market-development/",
+     "note": ""
+    },
+    {
+     "claim": "About ten times as much revenue in 1970 as in 1950",
+     "result": "ok",
+     "source": "https://hkintexts.histsyn.com/page/1725023",
+     "note": "$292 million in 1950-51, $3,071 million in 1970-71 (10.5 times), in Hong Kong dollars; read in the search report."
+    },
+    {
+     "claim": "'been surprised by the growth of revenue generated at our present tax rates'",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/John_James_Cowperthwaite",
+     "note": "March 29, 1967, p. 248 (the fact sheet has no date for it)."
+    },
+    {
+     "claim": "Wrong choices: lending, spending, the bank",
+     "result": "ok",
+     "source": "https://fee.org/articles/hong-kong-nothing-but-common-sense",
+     "note": "A loan costs the treasury interest; most buying was untaxed; a bank's earnings go to savers and owners."
+    }
+   ]
+  },
+  "b7963718af": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: 'Hong Kong had no mine or oil field to draw it instead'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Ma_On_Shan_Iron_Mine",
+     "note": "False for mines: the Ma On Shan iron mine worked from 1906 to 1976, so it was open in 1967, and the Needle Hill tungsten mine closed only that year (https://en.wikipedia.org/wiki/Mining_in_Hong_Kong). Fix: 'and Hong Kong had no oil and hardly any ore to draw it instead.'"
+    },
+    {
+     "claim": "Britain in 1967: 50 pounds in foreign money and 15 in notes",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1967/jun/19/overseas-travel-allowance",
+     "note": "It bound travel outside the sterling countries."
+    },
+    {
+     "claim": "Hong Kong set hardly any limits on money coming or going",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/economic-history-of-hong-kong/",
+     "note": "'Exchange controls were limited to a few imposed by the U.K., and there were no controls on international flows of capital.'"
+    },
+    {
+     "claim": "Quotations, March 29, 1967",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/John_James_Cowperthwaite",
+     "note": "Official Report, p. 253; both sentences run on from each other."
+    },
+    {
+     "claim": "'Most of it was not sent away again'",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/John_James_Cowperthwaite",
+     "note": "Rests on Cowperthwaite's own 'comes here and stays here'. He spoke before the riots of May 1967, when some money did leave, so do not add a later date."
+    },
+    {
+     "claim": "Wrong choices: earns more, bound in honor, not let back in",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/economic-history-of-hong-kong/",
+     "note": "None was so; money could return freely."
+    }
+   ]
+  },
+  "2489251593": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation 'I have not relaxed rationing ... I have abolished it', to an American colonel, by one account",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GermanEconomicMiracle.html",
+     "note": "From Edwin Hartrich; 'a U.S. Army colonel', July 1948. 'The only rationing ticket the people will need will be the deutschemark' is there too."
+    },
+    {
+     "claim": "Hitler's fixed prices and the ration kept by the occupying armies",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GermanEconomicMiracle.html",
+     "note": "Prices fixed 1936, rationing 1939, both kept by the Allies."
+    },
+    {
+     "claim": "Sunday, June 20, 1948; far less of the new money",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GermanEconomicMiracle.html",
+     "note": "The money supply was cut by about 93 percent."
+    },
+    {
+     "claim": "Each person was given 40 marks to begin with",
+     "result": "ok",
+     "source": "https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/currency-reform-june-20-1948",
+     "note": "'Every resident was given start-up money in the amount of 40 DM'; 20 more later."
+    },
+    {
+     "claim": "Erhard freed many prices and ended rationing of many goods",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GermanEconomicMiracle.html",
+     "note": "From June through August 1948; 'at once' covers the first of them."
+    },
+    {
+     "claim": "Context: 9.5 hours missed a week in May, about four in October; output up by half from June to December",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GermanEconomicMiracle.html",
+     "note": "9.5 and 4.2 hours; 51 to 78 percent of 1936, which is 1.53 times."
+    },
+    {
+     "claim": "Wrong choices: fairer shares, printed at need, low prices",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GermanEconomicMiracle.html",
+     "note": "The new money was scarce and the freed prices did not fall at first."
+    }
+   ]
+  },
+  "458e525d12": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "West Germany's output grew fastest in Europe in the 1950s",
+     "result": "ok",
+     "source": "https://researchonline.lse.ac.uk/id/eprint/22304/1/WP113.pdf",
+     "note": "'Nearly 8 percent per annum, faster than anywhere else in Europe' (1950-59). Some communist governments claimed more in their own figures, so 'any other country in Western Europe' would be safer still. Optional."
+    },
+    {
+     "claim": "About $1.4 billion to West Germany, about $3.3 billion to Britain, 1948 to 1951",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marshall_Plan",
+     "note": "1,448 and 3,297 million, 2.3 times. The Congressional Research Service has 1,390.6 and 3,189.8, also 2.3 times (R45079)."
+    },
+    {
+     "claim": "Most of the help came as goods",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marshall_Plan",
+     "note": "About 83 percent was spent in the United States."
+    },
+    {
+     "claim": "In 1953 West Germany agreed to pay back a large part",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wirtschaftswunder",
+     "note": "Set at a little over $1 billion; last payment June 1971. Of ALL postwar American help that was about a third, so keep the statement tied to this program or say 'about a billion dollars'."
+    },
+    {
+     "claim": "Long hours while output grew",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wirtschaftswunder",
+     "note": ""
+    },
+    {
+     "claim": "Britain's output grew more slowly; food rationed into 1954",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Rationing_in_the_United_Kingdom",
+     "note": "Ended July 4, 1954."
+    },
+    {
+     "claim": "Key: Britain's case tells most against Magda",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GermanEconomicMiracle.html",
+     "note": "Econlib makes the same argument; aid was under 5 percent of German income in 1948-49."
+    }
+   ]
+  },
+  "69495ee810": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Laar taught history, prime minister in October 1992 at 32",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mart_Laar",
+     "note": "Born April 22, 1960; chosen October 21, 1992."
+    },
+    {
+     "claim": "One book, Free to Choose; the warning of Estonian economists; 'walking on water'",
+     "result": "ok",
+     "source": "https://www.cato.org/special/friedman/laar/winner.html",
+     "note": "Read in the search report (Cato refuses WebFetch): 'despite warnings from Estonian economists that it could not be done. They said it was as impossible as walking on water. We did it: we just walked on the water because we did not know that it was impossible.'"
+    },
+    {
+     "claim": "Key: he thought the West had already done it",
+     "result": "ok",
+     "source": "https://www.cato.org/special/friedman/laar/winner.html",
+     "note": "He 'thought it had already been done everywhere'."
+    },
+    {
+     "claim": "Quotation 'I was so ignorant at the time' and 'put into practice in the West'",
+     "result": "ok",
+     "source": "https://www.cato.org/special/friedman/laar/winner.html",
+     "note": "The first half was seen word for word; the tail 'that had been put into practice in the West' was cut off in every copy that would open, so it rests on the writer's reading. The sense is confirmed."
+    },
+    {
+     "claim": "Fourth in the world by 2005",
+     "result": "ok",
+     "source": "https://www.baltictimes.com/news/articles/11699/",
+     "note": "Heritage and Wall Street Journal index, after Hong Kong, Singapore and Luxembourg. The Fraser index had it ninth, so 'a well-known list' is right."
+    },
+    {
+     "claim": "Estonia's 26 percent tax of 1994 the first of its kind in Europe; others followed",
+     "result": "ok",
+     "source": "https://treasury.gov.au/publication/economic-roundup-spring-2005/flat-personal-income-taxes-systems-in-practice-in-eastern-european-economies",
+     "note": "Jersey (1940) and Guernsey (1960), which are not countries, had a 20 percent flat tax earlier. Optional: 'the first in any country of Europe'."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://www.cato.org/special/friedman/laar/winner.html",
+     "note": "Nothing in his account fits any of the three."
+    }
+   ]
+  },
+  "0143d00b00": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Context: the sugar price jumped because of 'the tax on goods from outside'",
+     "result": "uncertain",
+     "source": "https://www.baltictimes.com/news/articles/8977/",
+     "note": "The rise is true, but the paper gives two causes, and the first is not a tariff: Europe's makers were paid a subsidy on sugar sold OUTSIDE the union, so Estonia had bought it cheap, and on joining that ended. The second is the lost free trade with Ukraine, which is the tariff. (Another report, articles/16806, blames the tariffs alone.) Fix: 'Cheap sugar from Ukraine would now be taxed, and the union would stop paying its own makers to sell to Estonia cheaply. Families saw it coming ...' or drop the cause."
+    },
+    {
+     "claim": "Price almost two and a half times within a week; families hoarded",
+     "result": "ok",
+     "source": "https://www.baltictimes.com/news/articles/12050/",
+     "note": "'The retail price of sugar increased almost two-and-a-half times in one week after accession.'"
+    },
+    {
+     "claim": "Nearly all tariffs gone in the 1990s; none on the union's goods",
+     "result": "ok",
+     "source": "https://mjtoimetised.ut.ee/febpdf/febawb45.pdf",
+     "note": "Search report only: the page would not open. 'Estonia didn't have any import tariffs' is also in https://www.baltictimes.com/news/articles/16806/"
+    },
+    {
+     "claim": "Joined May 1, 2004, after a vote, and took over the common list",
+     "result": "ok",
+     "source": "https://mjtoimetised.ut.ee/febpdf/febawb45.pdf",
+     "note": "'A significant increase in tariffs on imports from third countries.'"
+    },
+    {
+     "claim": "Key and wrong choices",
+     "result": "ok",
+     "source": "https://mjtoimetised.ut.ee/febpdf/febawb45.pdf",
+     "note": "Nothing could fall below nothing; outside goods went up."
+    }
+   ]
+  },
+  "68fd26ca91": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Context: 'across New Zealand land lost half of its worth or more'",
+     "result": "uncertain",
+     "source": "https://ag.purdue.edu/commercialag/home/paer-article/getting-the-government-out-of-agriculture-lessons-from-new-zealand",
+     "note": "True only after rising prices are allowed for: 'a 60% drop in the real value of farmland from 1980 to 1989'. In plain dollars the falls reported are 22 percent (1982-88) and 45 percent (1983-88). Fix: 'land lost half of its worth or more, once the rise in other prices is allowed for.'"
+    },
+    {
+     "claim": "Nearly 40 percent of the average sheep and beef farmer's takings from the government in 1984",
+     "result": "ok",
+     "source": "https://www.fwi.co.uk/business/subsidy-withdrawal-efficiency-rules-in-new-zealand",
+     "note": ""
+    },
+    {
+     "claim": "November 1984, a new government began to end the payments; 8,000 failures feared, about 800 forced sales",
+     "result": "ok",
+     "source": "https://www.fwi.co.uk/business/subsidy-withdrawal-efficiency-rules-in-new-zealand",
+     "note": ""
+    },
+    {
+     "claim": "The payments were built into the price of land",
+     "result": "ok",
+     "source": "https://www.milkenreview.org/articles/freedom-to-farm-lessons-from-new-zealand",
+     "note": "'Capitalized into land prices.'"
+    },
+    {
+     "claim": "Key: sold for far less, and the next owner could live from it",
+     "result": "ok",
+     "source": "https://ifreetrade.org/article/liberalising_agriculture_lessons_from_new_zealand",
+     "note": "Land prices collapsed, only about 1 percent of farmers left, and values had steadied by 1990."
+    },
+    {
+     "claim": "Most who left sold to other farmers",
+     "result": "ok",
+     "source": "https://ifreetrade.org/article/liberalising_agriculture_lessons_from_new_zealand",
+     "note": ""
+    },
+    {
+     "claim": "Far fewer sheep, as much meat sold abroad",
+     "result": "ok",
+     "source": "https://www.milkenreview.org/articles/freedom-to-farm-lessons-from-new-zealand",
+     "note": "Over 70 million to 26 million; exports 'have remained steady'."
+    },
+    {
+     "claim": "Wrong choices: no buyer, old price, next owner fails too",
+     "result": "ok",
+     "source": "https://ifreetrade.org/article/liberalising_agriculture_lessons_from_new_zealand",
+     "note": "Farms did find buyers, at lower prices."
+    }
+   ]
+  },
+  "6f2a963c59": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The square, the mayor, 'And this building?', 'Expropriate it'; shops almost empty in two days",
+     "result": "ok",
+     "source": "https://theworld.org/stories/2017/03/10/chavezs-whim-gold-market-no-more",
+     "note": "'A building that has private jewelry businesses'; 91 shops, almost all gone within two days."
+    },
+    {
+     "claim": "A Sunday in February 2010, live, in Caracas",
+     "result": "ok",
+     "source": "https://www.libertaddigital.com/economia/chavez-de-quien-es-ese-edificio-pues-expropiese-expropiese-1276383909/",
+     "note": "Reported February 8 as 'this Sunday': February 7, on Alo Presidente in the Plaza Bolivar."
+    },
+    {
+     "claim": "Farms, shops and oil works already taken; payment promised, owners left waiting",
+     "result": "ok",
+     "source": "https://www.foxnews.com/world/venezuelan-official-says-shareholders-will-be-paid-fair-price-for-expropriated-steel-maker",
+     "note": "The minister promised to pay; the firm said nothing had been paid. The Sambil mall, taken in December 2008, was never paid for by any report found and was given back in 2022."
+    },
+    {
+     "claim": "Sum: a $5,000 oven at $1,000 a year takes five years",
+     "result": "ok",
+     "source": "https://theworld.org/stories/2017/03/10/chavezs-whim-gold-market-no-more",
+     "note": "A made-up case; the sum holds."
+    },
+    {
+     "claim": "More than 1,100 companies from 2002 to 2012, by one count",
+     "result": "ok",
+     "source": "https://www.aljazeera.com/features/2012/10/7/expropriations-stir-controversy-in-venezuela",
+     "note": "1,162 from 2002 to June 2012, by Conindustria."
+    },
+    {
+     "claim": "About three-quarters of output lost after 2013, with no war",
+     "result": "ok",
+     "source": "https://economicsobservatory.com/?p=29148",
+     "note": "74 percent in living standards from 2013 to 2023, 'during peacetime'."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://economicsobservatory.com/?p=29148",
+     "note": "Reasoning only; the flour is back as money in a month."
+    }
+   ]
+  },
+  "111f8a8a97": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 18,000 workers fired in 2003 after the strike, two in every five",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/PDVSA",
+     "note": "'Nearly 19,000' of about 40,000; most accounts say 18,000."
+    },
+    {
+     "claim": "2007: control taken of works built by foreign companies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/PDVSA",
+     "note": ""
+    },
+    {
+     "claim": "Oil about $13 in 1998, $112 in 2012, and down by more than half by 2016",
+     "result": "ok",
+     "source": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=A",
+     "note": "Brent: 12.76, 111.63 (8.7 times), 43.64 (down 61 percent)."
+    },
+    {
+     "claim": "Almost eight times as much money for oil in 2012 as in 1998",
+     "result": "ok",
+     "source": "https://exame.com/economia/os-principais-numeros-da-venezuela-antes-e-depois-de-chavez",
+     "note": "$12.178 billion and $95.188 billion, 7.8 times."
+    },
+    {
+     "claim": "About 30 percent less oil than in 1998, with far more workers",
+     "result": "ok",
+     "source": "https://www.cfr.org/articles/chavezs-troubled-legacy-venezuelas-oil-industry",
+     "note": "'30 percent lower than it was in 1998'. Staff about double 1999's by 2013: https://www.csmonitor.com/Environment/2013/0307/What-will-Venezuela-do-with-its-oil-Top-five-energy-challenges-after-Chavez/PDVSA-s-future"
+    },
+    {
+     "claim": "June 2020: about a tenth of what it once pumped",
+     "result": "ok",
+     "source": "https://economicsobservatory.com/?p=29148",
+     "note": "337,000 barrels a day against about 3.4 million in 1998."
+    },
+    {
+     "claim": "Oil is nearly all that Venezuela sells abroad",
+     "result": "ok",
+     "source": "https://www.statista.com/topics/8140/oil-industry-in-venezuela",
+     "note": "96 percent in 2013. The share moves from year to year, so 'was nearly all that Venezuela sold abroad in those years' would be safer. Optional."
+    },
+    {
+     "claim": "Key: barrels a day; the other three figures do not show how well the works ran",
+     "result": "ok",
+     "source": "https://www.cfr.org/articles/chavezs-troubled-legacy-venezuelas-oil-industry",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is true. Both errors are in contexts (the tax's top rate; 'no mine'). The three uncertain ones are wording: 'nothing under its soil', the cause of the sugar price, and land values without the words about other prices. Cato and the Hong Kong yearbook pages refuse WebFetch and were read in search reports only; the Tartu paper on Estonia's tariffs would not open."
+}
