@@ -1,0 +1,470 @@
+{
+ "unit": "the-man-called-satoshi",
+ "questions": {
+  "5643f126b4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the bank had to look for the coin on its list of coins already spent",
+     "result": "ok",
+     "source": "https://groups.csail.mit.edu/mac/classes/6.805/articles/money/chaum-electronic-privacy.html",
+     "note": "'To prevent double spending, each note must be checked on-line against a central list when it is spent.'"
+    },
+    {
+     "claim": "Wrong choice 'Whether the signature on the coin was really the bank's' is truly wrong",
+     "result": "uncertain",
+     "source": "https://groups.csail.mit.edu/mac/classes/6.805/articles/money/chaum-electronic-privacy.html",
+     "note": "The bank did this too: 'The bank reverifies its signature, checks the note against a list of those already spent and credits Bob's account' (Chaum, 1992); Grokipedia's DigiCash page also has the shop's program asking the bank's server to verify the signature. The stem's 'could check the signature by itself' makes it the weaker answer, but as a statement of what the bank checked it is true. Fix: change only the last sentence of the stem to 'What could only the bank tell the shop?' The key stays right, and the signature is then plainly wrong."
+    },
+    {
+     "claim": "Wrong choice 'enough money left': the coins were paid for when they were drawn, so there was no account to look into",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/DigiCash",
+     "note": "The bank debited the account at withdrawal."
+    },
+    {
+     "claim": "Wrong choice 'still worth what he had paid': a coin stood for a fixed sum",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/DigiCash",
+     "note": ""
+    },
+    {
+     "claim": "Chaum's electronic money was offered by a few banks in the 1990s (Mark Twain Bank from October 1995; Deutsche Bank, Merita, Advance Bank, Bank Austria, Den norske Bank)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/DigiCash",
+     "note": "Also https://en.wikipedia.org/wiki/Ecash"
+    },
+    {
+     "claim": "Coins kept on the customer's own computer, signed by the bank in code; the shop's computer could check the signature",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ecash",
+     "note": "Chaum: 'After verifying the bank's digital signature, Bob transmits the note to the bank'."
+    },
+    {
+     "claim": "The bank could not tell whose coin it was (blind signature)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/DigiCash",
+     "note": ""
+    },
+    {
+     "claim": "Context: a coin that is a number can be copied; Satoshi's paper of 2008 did without the bank",
+     "result": "ok",
+     "source": "https://nakamotoinstitute.org/library/bitcoin/",
+     "note": "'A common solution is to introduce a trusted central authority, or mint, that checks every transaction for double spending.'"
+    }
+   ]
+  },
+  "c1bb363853": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he put the whole program in the open (C++ source included with the first release, January 8, 2009)",
+     "result": "ok",
+     "source": "https://satoshi.nakamotoinstitute.org/emails/cryptography/16/",
+     "note": ""
+    },
+    {
+     "claim": "Nine-page paper sent to the cryptography mailing list on October 31, 2008",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Satoshi_Nakamoto",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'The root problem with conventional currency is all the trust that's required to make it work' (February 11, 2009, a little over three months later)",
+     "result": "ok",
+     "source": "https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/",
+     "note": "The next sentences are on the central bank trusted not to debase the currency, and on banks trusted with our money."
+    },
+    {
+     "claim": "Great banks were failing that autumn, and governments had set aside hundreds of billions ($700 billion in the United States, signed October 3, 2008)",
+     "result": "ok",
+     "source": "https://home.treasury.gov/data/troubled-assets-relief-program/about-tarp",
+     "note": "Britain's plan was announced on October 8: https://en.wikipedia.org/wiki/2008_United_Kingdom_bank_rescue_package"
+    },
+    {
+     "claim": "Context quotation: 'If it was closed source, nobody could verify the security' (Bitcoin forum, December 10, 2009)",
+     "result": "ok",
+     "source": "https://satoshi.nakamotoinstitute.org/quotes/trusted-third-parties/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: no promise to repay, no bank's inspection and no true name given to anyone is in any source",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Satoshi_Nakamoto",
+     "note": "His identity is still unknown."
+    }
+   ]
+  },
+  "ac0cffa1e3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the headline shows that the first block, and so the list and its coins, cannot be older than January 3, 2009",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch11_blockchain.adoc",
+     "note": "Antonopoulos: it was meant as proof of the earliest date on which the block could have been made. The next block is dated January 9."
+    },
+    {
+     "claim": "The words of the line, and that it was a headline in The Times of that day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+     "note": ""
+    },
+    {
+     "claim": "The chancellor (Alistair Darling) had spent billions of pounds on banks the autumn before (37 billion) and was considering a second bailout",
+     "result": "ok",
+     "source": "https://www.calculatedriskblog.com/2009/01/uk-another-round-of-bailouts-for-banks.html",
+     "note": ""
+    },
+    {
+     "claim": "Many read it as a dig at the banks",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+     "note": "'Both a timestamp and a jab at fractional-reserve banking.'"
+    },
+    {
+     "claim": "Wrong choice 'living in London': some have argued it from the paper and his spelling, but it is not proved",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices 'taken his side' and 'traded for pounds': the story was about bank bailouts and nobody was trading coins in January 2009",
+     "result": "ok",
+     "source": "https://www.calculatedriskblog.com/2009/01/uk-another-round-of-bailouts-for-banks.html",
+     "note": ""
+    }
+   ]
+  },
+  "02dfa8a58a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: it ran slowly for some weeks, then recovered (blocks 23 minutes apart on average on June 27, 2021, against a planned 10; puzzle made 28 percent easier on July 3; work back to its old level by December)",
+     "result": "ok",
+     "source": "https://k33.com/research/archive/articles/23-minute-blocks",
+     "note": "Also 14 to 19 minutes, CNBC by way of https://www.benzinga.com/markets/cryptocurrency/21/07/21839226/china-crackdown-leads-to-bitcoin-algorithm-adjustment-mining-becomes-more-profitable-cnbc ; https://www.theblock.co/post/110425/bitcoin-largest-difficulty-drop-ever ; https://nbcphiladelphia.com/news/business/money-report/bitcoin-mining-has-totally-recovered-from-chinese-ban/3075064"
+    },
+    {
+     "claim": "About half of the work was done in China early in 2021 (46 percent in April by Cambridge's count; The Block thought 50 to 60 percent)",
+     "result": "ok",
+     "source": "https://www.theblock.co/post/111475/cambridge-china-bitcoin-mining-fading-crackdown",
+     "note": ""
+    },
+    {
+     "claim": "Officials ordered computers off that spring and summer (Xinjiang, Sichuan and others)",
+     "result": "ok",
+     "source": "https://www.theblock.co/post/109315/bitcoin-hashrate-declines-50-percent-china-mining-crackdown",
+     "note": ""
+    },
+    {
+     "claim": "In September 2021 China forbade all such trade, giving crime and harm to the financial system as reasons",
+     "result": "ok",
+     "source": "https://www.opb.org/article/2021/09/24/china-says-all-crypto-transactions-illegal-bitcoin-tumbles/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (it stopped; China's coins were wiped out; it split in two): none happened",
+     "result": "ok",
+     "source": "https://www.jbs.cam.ac.uk/2021/geographic-shift/",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'China could switch off the computers inside its own borders'",
+     "result": "uncertain",
+     "source": "https://www.jbs.cam.ac.uk/2022/bitcoin-mining-new-data-reveal-a-surprising-resurgence/",
+     "note": "A later count overturns it. China's share fell to about zero in July and August 2021, but Cambridge's update of May 2022 found it back at 22.3 percent in September 2021, second in the world, and took that as a sign of 'significant underground mining activity'. So the ban did not switch them all off. Fix: 'China could shut down computers inside its own borders, though some were soon running again in secret, but there was no maker to arrest and no head office to close.'"
+    },
+    {
+     "claim": "Context: computers in the United States and other countries took over the work (United States from 16.8 to 35.4 percent, April to August 2021)",
+     "result": "ok",
+     "source": "https://www.jbs.cam.ac.uk/2021/geographic-shift/",
+     "note": ""
+    },
+    {
+     "claim": "Context: e-gold had a founder (Douglas Jackson) and an office in Melbourne, Florida, and never recovered from the court case",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/E-gold",
+     "note": "He was charged in 2007 and pleaded guilty in July 2008; 'the court case against them in 2008' is close enough, 'that ended in 2008' would be exact."
+    }
+   ]
+  },
+  "fec98f9e1c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the trade showed that someone would give up a real meal for the coins (Sturdivant paid by card, got 10,000 coins)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bitcoin_Pizza_Day",
+     "note": "Follows from the facts: the first documented trade of bitcoins for goods."
+    },
+    {
+     "claim": "Offer of May 18, 2010, for two large pizzas; no taker by May 21; done by May 22; Laszlo in Jacksonville, Florida",
+     "result": "ok",
+     "source": "https://bitcointalk.org/index.php?topic=137.0",
+     "note": ""
+    },
+    {
+     "claim": "Some had sold coins for less than half a cent each (10,000 were said to fetch $41, or 0.41 cents each)",
+     "result": "ok",
+     "source": "https://bitcointalk.org/index.php?topic=137.0",
+     "note": "NewLibertyStandard paid about a tenth of a cent each in October 2009: https://www.bullionstar.com/blogs/ronan-manly/dawn-of-bitcoin-price-discovery-2009-2011-the-very-early-bitcoin-exchanges/"
+    },
+    {
+     "claim": "'Nobody was known to have bought a thing with them'",
+     "result": "ok",
+     "source": "https://protos.com/bitcoin-first-nft-sale-bitcointalk-sabunir-png-500-btc/",
+     "note": "One rival claim: in January 2010 a forum user, Sabunir, offered a picture for 500 coins, and 500 coins reached him in February. The man who spread the claim in 2023 later said that the sale may never have happened (a gift is as likely). Guinness and Wikipedia keep the pizzas as the first known. 'Was known to' is the right wording; do not harden it."
+    },
+    {
+     "claim": "The student was in California, ordered from Papa John's and paid with his own card; the shop took no bitcoins",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bitcoin_Pizza_Day",
+     "note": "The student: https://uk.finance.yahoo.com/news/no-regrets-meet-crypto-developer-202655038.html"
+    },
+    {
+     "claim": "Wrong choices: the shop was paid in dollars; the trade could not show later riches; coins had been sent between people since January 2009",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bitcoin_Pizza_Day",
+     "note": ""
+    },
+    {
+     "claim": "Context: he spent the coins, mostly on travel",
+     "result": "ok",
+     "source": "https://en.cryptonomist.ch/2021/05/25/10000-pizza-day-bitcoin-spent/",
+     "note": "'Goods and travel' in https://crypto.news/how-jeremy-sturdivant-spent-the-10000-bitcoin-pizza-fortune/"
+    },
+    {
+     "claim": "Context: about $690 million at the highest price of November 2021 ($68,789 to $69,044 x 10,000 = $688 to $690 million)",
+     "result": "ok",
+     "source": "https://forklog.com/en/bitcoin-price-hits-all-time-high-at-69000/",
+     "note": "Worked out in Python."
+    }
+   ]
+  },
+  "1d9e0acaea": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Satoshi had no power over other people's bitcoins, so the thief gained none",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "One thing for the card writer: Satoshi, Gavin Andresen and theymos did hold an 'alert key' that put a warning on every user's screen, and until version 0.3.20 an alert also made the program refuse some orders to send coins. By 2014 it could only show a message (https://en.bitcoin.it/wiki/Alerts). So the key is true for September 2014; never write that Satoshi 'never had any special power'."
+    },
+    {
+     "claim": "Quotation 'I've moved on to other things' (to Mike Hearn, April 23, 2011), then silence",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Satoshi_Nakamoto",
+     "note": "His last known letter, to Gavin Andresen, came three days later."
+    },
+    {
+     "claim": "September 2014: a stranger got into the old mailbox, wrote from it and demanded coins from the head of Bitcointalk ('Michael, send me some coins before I hitman you')",
+     "result": "ok",
+     "source": "https://thenextweb.com/news/bitcoin-creator-satoshi-nakamotos-old-email-address-appears-hacked",
+     "note": ""
+    },
+    {
+     "claim": "'He read what was there'",
+     "result": "ok",
+     "source": "https://www.vice.com/en/article/the-satoshi-nakamoto-email-hacker-says-hes-negotiating-with-the-bitcoin-founder/",
+     "note": "A forwarded letter of 2011 showed that he had the old mail (Peter Todd, reported in the press of September 9, 2014), though how much he read is not known."
+    },
+    {
+     "claim": "Each user is free to choose the version; developers cannot force a change",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices (move, freeze, a password not found): no such power or master password existed in 2014",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": ""
+    },
+    {
+     "claim": "Context: who he was matters about as much as who invented paper",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "The guide says 'probably as relevant today as the identity of the person who invented paper'."
+    }
+   ]
+  },
+  "03be86955a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key and context quotation: 'Lost coins only make everyone else's coins worth slightly more. Think of it as a donation to everyone.' (June 21, 2010)",
+     "result": "ok",
+     "source": "https://bitcointalk.org/index.php?topic=198.0",
+     "note": ""
+    },
+    {
+     "claim": "The worry in the stem: 'So every time a person looses coins, they're lost forever? So the bitcoin network will slowly shrink over time?'",
+     "result": "ok",
+     "source": "https://bitcointalk.org/index.php?topic=198.0",
+     "note": "The writer is known only as 'virtualcoin', so 'a man' is a guess: 'Someone on the Bitcoin forum' is safer."
+    },
+    {
+     "claim": "About a million coins thought to be Satoshi's have never moved (750,000 to 1,100,000)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+     "note": "Grokipedia gives estimates down to 600,000."
+    },
+    {
+     "claim": "A lost coin cannot be used again and is not replaced",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "'Lost bitcoins remain dormant forever'; the guide too says that those left become more valuable."
+    },
+    {
+     "claim": "Wrong choices: the price does not fall for want of coins, no new coins replace lost ones, and 'learn from it' is not what he meant",
+     "result": "ok",
+     "source": "https://bitcointalk.org/index.php?topic=198.0",
+     "note": ""
+    },
+    {
+     "claim": "Context: on May 20, 2020, 50 coins mined in 2009 moved and the price fell about 5 percent in roughly an hour amid talk of Satoshi",
+     "result": "ok",
+     "source": "https://bravenewcoin.com/insights/bitcoin-movement-spooks-the-market-resulting-in-a-5-drop",
+     "note": "CoinDesk gives more than 7 percent for the whole day. The coins do not fit Satoshi's pattern; the context rightly says only that word went around."
+    }
+   ]
+  },
+  "863c164a92": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the coins got a price when other people came to want them; nothing about the coins had changed",
+     "result": "ok",
+     "source": "https://bitcointalk.org/index.php?topic=155054.0",
+     "note": "The Austrian account of value (config framing 1); the facts of the case fit it."
+    },
+    {
+     "claim": "Finney thought that he was the first besides Satoshi to run the program; he earned several blocks, then turned it off for heat and fan noise",
+     "result": "ok",
+     "source": "https://bitcointalk.org/index.php?topic=155054.0",
+     "note": ""
+    },
+    {
+     "claim": "Late 2010: surprised that bitcoins 'actually had monetary value'; his own 'were still there'",
+     "result": "ok",
+     "source": "https://bitcointalk.org/index.php?topic=155054.0",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'small number': there were far more coins by late 2010 (about 5 million)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_bitcoin",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'the clever program written in 2009'",
+     "result": "error",
+     "source": "https://satoshi.nakamotoinstitute.org/emails/cryptography/15/",
+     "note": "The program was written in 2007 and 2008. Satoshi, November 17, 2008: he had worked through the details 'over the last year and a half while coding it'. It was only released in January 2009."
+    },
+    {
+     "claim": "Context: in 2009 'nobody would give a cent for the coins'",
+     "result": "error",
+     "source": "https://atlas21.com/the-first-official-btc-usd-exchange-rate/",
+     "note": "False for the year, and it contradicts this unit's own last question: on October 12, 2009, NewLibertyStandard paid $5.02 for 5,050 coins. It holds only for the first months. Fix for both errors: 'The electricity had been used and the clever program finished by the time Finney turned his computer off, and nobody was paying anything for the coins then.'"
+    },
+    {
+     "claim": "Context: Satoshi sent Finney ten bitcoins as a test on January 12, 2009, the first payment from one person to another",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_bitcoin",
+     "note": "Also https://bitcointalk.org/index.php?topic=155054.0"
+    }
+   ]
+  },
+  "a18ae83486": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: moving one of the oldest coins would be the best proof, since only the holder of its secret number can do it",
+     "result": "ok",
+     "source": "https://www.itpro.com/strategy/26458/craig-wright-fails-to-prove-hes-bitcoin-creator",
+     "note": "Wright himself promised just this, with coins from block 9."
+    },
+    {
+     "claim": "Dorian Nakamoto, 64, engineer, Temple City, California, March 2014; name at birth Satoshi",
+     "result": "ok",
+     "source": "https://www.newsweek.com/2014/03/14/face-behind-bitcoin-247957.html",
+     "note": ""
+    },
+    {
+     "claim": "About a dozen reporters outside his house; he had first heard of Bitcoin about three weeks before",
+     "result": "ok",
+     "source": "https://phys.org/news/2014-03-denies-bitcoin-creator.html",
+     "note": ""
+    },
+    {
+     "claim": "'I am not Dorian Nakamoto' was posted from an old account of Satoshi's, which was later reported hacked",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+     "note": ""
+    },
+    {
+     "claim": "The first coins went to the maker",
+     "result": "ok",
+     "source": "https://bitcointalk.org/index.php?topic=155054.0",
+     "note": "Finney's first block was 'block 70-something'."
+    },
+    {
+     "claim": "Wrong choices: Dorian had the birth name; anyone could study the open program; the old account had been broken into",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+     "note": ""
+    },
+    {
+     "claim": "Two years later (May 2, 2016) Craig Wright of Australia said that he was Satoshi",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Satoshi_Nakamoto",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: 'I do not have the courage. I cannot.'",
+     "result": "ok",
+     "source": "https://techcrunch.com/2016/05/05/craig-wright-backs-out-and-wont-prove-that-he-is-bitcoin-creator-satoshi-nakamoto/",
+     "note": ""
+    }
+   ]
+  },
+  "98df68dc5c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the sum gives the cost in electricity of one coin to him, so the least he must get so as not to lose by making it",
+     "result": "ok",
+     "source": "https://bitcoinmagazine.com/culture/bitcoin-is-up-6-5-billion-percent-since-it-was-first-priced-in-usd",
+     "note": "$1.00 / (1331.5 kWh x $0.1136 / 12 / coins earned in 30 days)."
+    },
+    {
+     "claim": "October 5, 2009: $1.00 = 1,309.03 bitcoins, 'likely the first pricing of Bitcoin in US Dollar terms'",
+     "result": "ok",
+     "source": "https://bitcoinmagazine.com/culture/bitcoin-is-up-6-5-billion-percent-since-it-was-first-priced-in-usd",
+     "note": ""
+    },
+    {
+     "claim": "A month's electricity a little under $13 (1331.5 x 0.1136 / 12 = $12.60)",
+     "result": "ok",
+     "source": "https://bitcoinmagazine.com/culture/bitcoin-is-up-6-5-billion-percent-since-it-was-first-priced-in-usd",
+     "note": "Worked out in Python."
+    },
+    {
+     "claim": "Wrong choices: no buyer is in the sum; other computers earn other numbers of coins; the sum holds nothing of the future",
+     "result": "ok",
+     "source": "https://www.bullionstar.com/blogs/ronan-manly/dawn-of-bitcoin-price-discovery-2009-2011-the-very-early-bitcoin-exchanges/",
+     "note": ""
+    },
+    {
+     "claim": "Context: a week later (October 12) he bought 5,050 coins for $5.02 from Martti Malmi, a programmer in Finland, the first known sale for dollars",
+     "result": "ok",
+     "source": "https://atlas21.com/the-first-official-btc-usd-exchange-rate/",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "(1) Nobody knows whether Satoshi Nakamoto was one man or several: Grokipedia and Wikipedia both say 'person or persons'. His own profile called him a man of 37. The stems say 'a man' or 'the unknown man'. 'He' is fine for a name, but one stem or context (or the card) should say that nobody knows whether he was one man or more. The same goes for NewLibertyStandard ('A man who called himself'), who is known only by that name. (2) The context of question 8 (Finney) and that of question 10 (first price) must agree on 2009: the first known sale for dollars was on October 12, 2009."
+}
