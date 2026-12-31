@@ -47,11 +47,18 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `loki-the-trickster`: do not call Bifrost "the rainbow bridge" (that the bridge is the rainbow is a key of
   `odin-and-the-nine-worlds`); say "the bridge to Asgard". That the giants are the gods' enemies may be said wherever a story needs it.
 
+- `joseph-and-his-brothers`: Reuben was away when Joseph was sold (Genesis 37:29), so say "his brothers sold him", never
+  "his ten brothers sold him".
+- `jacob-and-esau`: Genesis has no veil at the wedding; the later readers put it there. Do not tell it as part of the story.
+
 ## For the pick (which of the ten to leave out)
 - `saint-nicholas-saint-george-and-saint-christopher`: leave out the patron-of-travelers question (the heavy-child stem
   gives its key away) and one of the two on Martin's cloak (the dream's stem gives the first one's key away).
 - `baby-moses-and-the-burning-bush`: the stem of e2f576285e gives away the key of cfdb20ed54 (the basket): leave one of the two out.
 - `thor-and-his-hammer`: the lame goat and "what did Thor do to the farmer" tell each other: leave one of the two out.
+- `the-sword-in-the-stone`: ebc71a6062 and cc5094415d (draft hashes) tell each other: leave ebc71a6062 out.
+- `abraham-and-sarah`: the laugh is keyed twice (Sarah laughs at the tent door; what the name Isaac means): leave the first one out.
+- `cain-abel-and-the-tower-of-babel`: two questions on the mixed-up language (what God did; what the story explains): keep both only if neither tells the other.
 - `loki-the-trickster`: two stems tell the key of ea94b7ffa5: leave that one out, or the two that tell it.
 
 ## Small wording to set right when the bank is built

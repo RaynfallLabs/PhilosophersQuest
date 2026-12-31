@@ -1,0 +1,166 @@
+{
+ "unit": "the-knights-of-the-round-table",
+ "questions": {
+  "0a6bad00bc": {
+   "verdict": "pass",
+   "why": "Sound. Wace: none of the barons would take a lower place, so Arthur had the table made. The custom that makes the key right is now in the stem, the lord no longer sits at the head of a long table, and each rival deals with the same proud men.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Round_Table",
+    "https://encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/medieval-banquets"
+   ]
+  },
+  "0fa69be003": {
+   "verdict": "pass",
+   "why": "Sound. Brumant is burned up in the French Lancelot. No version found has a man turned to stone, put to sleep or driven mad there (the other ends told are the earth, the abyss and plain destruction), and a rival is as deadly now.",
+   "sources": [
+    "https://nightbringer.se/?p=7884",
+    "https://grokipedia.com/page/Siege_Perilous",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-3-4"
+   ]
+  },
+  "f17a5283bd": {
+   "verdict": "pass",
+   "why": "Sound. III.12: he would not tarry, 'he was so eager in his quest'; III.15: 'so furious in my quest that I would not abide', the queen's blame and his lifelong regret. No trap, no mistake and no vow is in the text (he greets her). The old puzzle of the unknown daughter is only in the context.",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-3-12",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-3-15"
+   ]
+  },
+  "3e674a225a": {
+   "verdict": "pass",
+   "why": "Sound. VI.11, VI.13, VI.18: Lancelot rose early and took Kay's armor, shield and horse; 'I rode in good peace, and no man would have ado with me'; 'that one spear hath felled us all four'. The stem now says that Kay rode home in Lancelot's.",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-6-11",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-6-13",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-6-18"
+   ]
+  },
+  "8299886e5f": {
+   "verdict": "pass",
+   "why": "Sound, but thin: a sword handed down fits as well. Malory III.1 has the table full at a hundred and fifty knights, of whom Leodegrance has a hundred to send, so the knights belong with the gift. Saying so tells against the sword and does not name the key.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "A hundred good knights rode along with it.",
+     "new": "A hundred good knights belonged with it, and they rode along."
+    }
+   ],
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-3-1",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-3-2",
+    "https://en.wikipedia.org/wiki/Round_Table"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "A hundred good knights rode along with it.",
+     "new": "A hundred good knights belonged with it, and they rode along."
+    }
+   ],
+   "was": "78ac8f1133"
+  },
+  "387935f2ed": {
+   "verdict": "pass",
+   "why": "Sound, but thin: a guest from a far country fits nearly as well. In Malory VII.1 Arthur dines that day with many other kings, so guests alone were not enough: now said. 'Once a year' also sounded like his only feast; the text has others. The custom is said in fewer words to stay in the budget.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "once a year, on a holy day called Pentecost. Dinner was ready, but the king would not eat.",
+     "new": "every year, on a holy day called Pentecost. One year other kings had come and dinner was ready, but Arthur would not eat."
+    },
+    {
+     "where": "question",
+     "old": "he had a custom: on that day he always waited for one thing before he sat down.",
+     "new": "it was his custom on that day to wait for one thing first."
+    }
+   ],
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-7-1",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-2"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "once a year, on a holy day called Pentecost. Dinner was ready, but the king would not eat.",
+     "new": "every year, on a holy day called Pentecost. One year other kings had come and dinner was ready, but Arthur would not eat."
+    },
+    {
+     "where": "question",
+     "old": "he had a custom: on that day he always waited for one thing before he sat down.",
+     "new": "it was his custom on that day to wait for one thing first."
+    }
+   ],
+   "was": "d214180ae0"
+  },
+  "c3bc1f04cd": {
+   "verdict": "pass",
+   "why": "Sound. The oath is III.15 ('love' is the Winchester reading). The key now says what the fight was about. The context calls the friend a thief, which the choice does not say: he may have had the land from somebody else.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "The friend was a thief, so his side was the wrong side, and",
+     "new": "The land was stolen, so the friend was on the wrong side, and"
+    }
+   ],
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-3-15",
+    "https://en.wikipedia.org/wiki/Pentecostal_Oath"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "The friend was a thief, so his side was the wrong side, and",
+     "new": "The land was stolen, so the friend was on the wrong side, and"
+    }
+   ],
+   "was": "c3bc1f04cd"
+  },
+  "72e38b4a65": {
+   "verdict": "pass",
+   "why": "Facts right (III.7, III.8), and the lady is in the castle now. But 'that blow shamed Gawain' says that the blow landed, which crosses out all three wrong choices by itself. Gaheris's own words, that the shame shall never leave him, do the work and leave them live.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The man lived, but that blow shamed Gawain for the rest of his life.",
+     "new": "The man lived, but the shame of what came next never left Gawain."
+    }
+   ],
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-3-7",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-3-8"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The man lived, but that blow shamed Gawain for the rest of his life.",
+     "new": "The man lived, but the shame of what came next never left Gawain."
+    }
+   ],
+   "was": "c320e64f25"
+  },
+  "8aa6810031": {
+   "verdict": "pass",
+   "why": "Sound, but thin: the reader did not know what a beaten man was. In VI.11 the men whom Lancelot spares go to court as prisoners, so the stem can say that he was a prisoner. The nearest thing to 'never fight again' is Palomides, who swears off armor for a year and a day (VIII.10): not the same, and it was Tristram's own quarrel. No exile found.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He could not take the man along, for his quest was not over.",
+     "new": "The man was his prisoner now, but he could not take him along, for his quest was not over."
+    }
+   ],
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-6-11",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-7-18",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-8-10"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He could not take the man along, for his quest was not over.",
+     "new": "The man was his prisoner now, but he could not take him along, for his quest was not over."
+    }
+   ],
+   "was": "68b3361c04"
+  }
+ }
+}

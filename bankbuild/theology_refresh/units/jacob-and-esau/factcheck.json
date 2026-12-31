@@ -1,0 +1,656 @@
+{
+ "unit": "jacob-and-esau",
+ "questions": {
+  "05532f07ef": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'I am about to die. What good is a birthright to me?' (Gen 25:32)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/25.htm",
+     "note": "WEB: 'Behold, I am about to die. What good is the birthright to me?' A fair plain rendering."
+    },
+    {
+     "claim": "Stem: Jacob said that Esau must sell him the birthright first, 'and swear to it. What did Esau answer?' (order of events)",
+     "result": "error",
+     "source": "https://biblehub.com/web/genesis/25.htm",
+     "note": "The order is wrong. Gen 25:31 'First, sell me your birthright'; 25:32 Esau: 'I am about to die...'; only then 25:33 Jacob: 'Swear to me first', and Esau swears. The key answers the demand to sell, not the demand for an oath. Fix that keeps the oath in the stem (it closes two wrong choices): 'Jacob said that Esau must sell him his birthright first. What did Esau answer, just before he swore an oath to sell it?' The key and the choices can stand."
+    },
+    {
+     "claim": "Stem: twins, sons of Isaac; Esau born first and his father's favorite (Gen 25:24-28)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/25.htm",
+     "note": "'Isaac loved Esau'; Esau came out first."
+    },
+    {
+     "claim": "Stem: the birthright meant leading the family and a larger share of the inheritance",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/genesis/25-31.htm",
+     "note": "Cambridge: 'a larger share of the inheritance'; Keil: 'the rule over the brethren and the entire family'. Deut 21:17 gives the double share. 'The larger share' is safe."
+    },
+    {
+     "claim": "Stem: Esau came home famished from hunting; Jacob was cooking a red stew (Gen 25:29-30)",
+     "result": "ok",
+     "source": "https://biblehub.com/genesis/25-29.htm",
+     "note": "Most translations: 'from the field'; the Good News has 'came in from hunting', and Gen 25:27 calls him a hunter. Josephus (Antiquities 2.1-3) also has him back from hunting, very hungry."
+    },
+    {
+     "claim": "Wrong: 'Father will give it back to me'",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/25.htm",
+     "note": "Nothing like it in Genesis."
+    },
+    {
+     "claim": "Wrong: 'What is a birthright between two brothers?'",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/25.htm",
+     "note": "Not in Genesis."
+    },
+    {
+     "claim": "Wrong: 'No oath counts if a hungry man swears it'",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/25.htm",
+     "note": "Not in Genesis; he never disputes the oath. In 27:36 he complains only that Jacob 'took away my birthright'. Rashi reads 'I am going to die' as death through the duties of the birthright: another sense of the same words, not another answer."
+    },
+    {
+     "claim": "Context: he swore, ate bread and lentil stew, got up and went his way; he despised his birthright (Gen 25:33-34)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/25.htm",
+     "note": "'So Esau despised his birthright.' Heb 12:16 says that he sold it 'for one meal'."
+    },
+    {
+     "claim": "Context: 'sold his birthright for a mess of pottage' is said of giving up something great for something small; pottage is a stew",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mess_of_pottage",
+     "note": "Not in the text of any English Genesis; the context does not say that it is."
+    }
+   ]
+  },
+  "5c63843552": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: she covered his hands and neck with goatskins (Gen 27:16)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "'She put the skins of the young goats on his hands, and on the smooth of his neck.' Josephus: a goatskin on his arm."
+    },
+    {
+     "claim": "Stem: Rebekah 'sent him in first, to say that he was Esau'",
+     "result": "uncertain",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "The text does not have her tell him to say it. Gen 27:6-10 has her tell him to fetch the goats and carry the meal in, 'so that he may bless you'; she dresses him as Esau (27:15-17); the words 'I am Esau your firstborn' are Jacob's own (27:19). The disguise implies it, but the lie in words should be put on Jacob. Fix: '...loved Jacob best, and she sent him in first, in Esau's place. Jacob said that he was Esau, but the voice sounded wrong to Isaac.'"
+    },
+    {
+     "claim": "Stem: Esau a hunter, red and hairy from birth; Jacob a quiet man in tents; Rebekah loved Jacob (Gen 25:25-28)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/25.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Isaac old and blind; sent Esau to hunt and cook; then he would bless him (Gen 27:1-4)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the blessing would set him over his brother (Gen 27:29)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "'Be lord over your brothers.'"
+    },
+    {
+     "claim": "Stem: the voice was wrong, Isaac felt him and took him for Esau (Gen 27:21-23)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "'He didn't recognize him, because his hands were hairy, like his brother Esau's hands.' The remark on the voice comes as he feels him (27:22); Josephus has him notice the voice first."
+    },
+    {
+     "claim": "Wrong: his brother's heavy ring",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "No ring in the story; none found in another telling."
+    },
+    {
+     "claim": "Wrong: his brother's own bow",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "Esau took quiver and bow to the hunt (27:3)."
+    },
+    {
+     "claim": "Wrong: a bound-up hand",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "Not in the story. She did also dress him in Esau's clothes (27:15), which no wrong choice offers."
+    },
+    {
+     "claim": "Context: 'The voice is Jacob's voice, but the hands are the hands of Esau' (Gen 27:22)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "Word for word in the WEB."
+    },
+    {
+     "claim": "Context: the whole plan was Rebekah's; 'Let your curse be on me, my son' (Gen 27:5-13)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": ""
+    }
+   ]
+  },
+  "fe4e9c96d4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Jacob kept it; once spoken it could not be taken back (Gen 27:33, 37)",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/genesis/27-33.htm",
+     "note": "'Yes, he will be blessed.' 'I have made him your lord.' The text shows it and gives no rule; Cambridge: 'irrevocable'; Barnes: 'could not be revoked'; Grokipedia (Jacob): 'the irrevocable blessing'. Josephus: Isaac's prayers were spent on Jacob. Heb 12:17: Esau 'was rejected'. Many add that Isaac saw God's will in it, and Rashi that he then confirmed it freely; neither makes a wrong choice true."
+    },
+    {
+     "claim": "Stem: given before God; it would make Esau head of the family (Gen 27:7, 29)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "'bless you before Yahweh before my death.'"
+    },
+    {
+     "claim": "Stem: Jacob came first, in Esau's clothes, and lied (Gen 27:15-19)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Esau came in soon after with the meal; Isaac trembled; Esau cried out and begged for a blessing too (Gen 27:30-34)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "'Isaac trembled violently'; 'an exceedingly great and bitter cry'."
+    },
+    {
+     "claim": "Wrong: Isaac saw that the cleverer son should lead",
+     "result": "ok",
+     "source": "https://www.sefaria.org/api/texts/Rashi_on_Genesis.27.35?context=0",
+     "note": "Isaac says 'deceit' (27:35). Onkelos and Rashi soften that word to 'cleverness', but neither gives it as the reason that the blessing stood. False in every telling found."
+    },
+    {
+     "claim": "Wrong: Esau got it after all",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "27:35-37 says the opposite."
+    },
+    {
+     "claim": "Wrong: neither son had it",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "'Yes, he will be blessed' (27:33)."
+    },
+    {
+     "claim": "Context: 'I have made him your lord'; Esau will live by his sword and serve his brother until he breaks free (Gen 27:37-40)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": ""
+    }
+   ]
+  },
+  "d68a55aa14": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Esau was waiting for their father to die (Gen 27:41)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "'The days of mourning for my father are at hand. Then I will kill my brother Jacob.' Grokipedia (Esau) reads it so."
+    },
+    {
+     "claim": "Stem: Esau hated Jacob for the blessing; he said this to himself (Gen 27:41)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Rebekah was told, and sent Jacob to her brother, far away (Gen 27:42-43)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "Laban, in Haran."
+    },
+    {
+     "claim": "Wrong: for Jacob to ask his pardon",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "Not in the text."
+    },
+    {
+     "claim": "Wrong: for Jacob to go out alone",
+     "result": "ok",
+     "source": "https://www.sefaria.org/api/texts/Rashi_on_Genesis.29.11?context=0",
+     "note": "Not in Genesis, which the stem names. In a rabbinic legend (Rashi on 29:11) Esau sends his son Eliphaz after Jacob on the road to kill him; even there it is not what he was waiting for."
+    },
+    {
+     "claim": "Wrong: for their father to take the blessing back",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": "Isaac has already said that it stands (27:33, 37)."
+    },
+    {
+     "claim": "Context: 'a few days', until his anger turned away (Gen 27:44)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/27.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: he was gone for twenty years (Gen 31:38, 41)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/31.htm",
+     "note": "'These twenty years I have been with you.'"
+    },
+    {
+     "claim": "Context: the Bible never says that he saw his mother again",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/genesis/27-45.htm",
+     "note": "Cambridge: 'There is no mention of this part of Rebekah's promise being fulfilled.' Gen 35:8 tells only of the death of her nurse."
+    },
+    {
+     "claim": "Context: Isaac lived to see him come home (Gen 35:27-29)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/35.htm",
+     "note": "'Jacob came to Isaac his father'; both sons buried him."
+    }
+   ]
+  },
+  "cff1022160": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a stairway up to heaven, angels going up and down on it (Gen 28:12)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": "'a stairway set upon the earth, and its top reached to heaven... the angels of God were ascending and descending on it.'"
+    },
+    {
+     "claim": "Stem: night caught him on the road, 'far from any house'",
+     "result": "error",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": "Not in the text, which says only 'a certain place' (28:11), and names a city there: 'the name of the city was Luz at the first' (28:19). Commentators differ: far from any dwelling, or near the town and unwilling to go in; Ellicott puts it a mile or two from Luz (https://biblehub.com/commentaries/genesis/28-19.htm). Josephus says that he would not lodge with the people of the land. Fix: cut the four words: 'In the Bible, night caught him on the road, so he put a stone under his head and slept.'"
+    },
+    {
+     "claim": "Stem: running from Esau, who wanted to kill him; the sun had set; a stone under his head (Gen 27:41-45; 28:11)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he woke afraid: God was in this place and he had not known it; the gate of heaven (Gen 28:16-17)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he set up the stone and called the place Bethel, 'house of God' (Gen 28:18-19)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jacob's_Ladder",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a chariot of fire (Elijah's, 2 Kings 2:11)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/2_kings/2.htm",
+     "note": "Not in Jacob's dream in any telling found."
+    },
+    {
+     "claim": "Wrong: a throne in heaven with a rainbow around it (John's, Rev 4:2-3)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/revelation/4.htm",
+     "note": "Not in Jacob's dream."
+    },
+    {
+     "claim": "Wrong: a sky full of angels singing in a great light (the shepherds', Luke 2:9-14)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/luke/2.htm",
+     "note": "Not in Jacob's dream. Luke has them 'praising God and saying'; the context rightly says only 'a sky full of angels'."
+    },
+    {
+     "claim": "Context: 'ladder' is the word in many English Bibles",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Jacob's_Ladder",
+     "note": ""
+    },
+    {
+     "claim": "Context: enslaved Americans made the song about climbing it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/We_Are_Climbing_Jacob%27s_Ladder",
+     "note": "A spiritual made by enslaved African Americans, by 1825 at the latest."
+    },
+    {
+     "claim": "Context: God stood above it and spoke to him (Gen 28:13)",
+     "result": "ok",
+     "source": "https://biblehub.com/genesis/28-13.htm",
+     "note": "WEB, KJV, NIV and ESV: 'above it'. NRSV, CSB, GNT and JPS: 'beside him'. If wanted, 'God spoke to him there' is true in all."
+    }
+   ]
+  },
+  "73ca794425": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: God would go with him everywhere and bring him home again (Gen 28:15)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": "'I am with you, and will keep you, wherever you go, and will bring you again into this land.'"
+    },
+    {
+     "claim": "Stem: the land that he lay on would be his and his children's (Gen 28:13)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": "'I will give the land you lie on to you and to your offspring.'"
+    },
+    {
+     "claim": "Stem: it had been promised to Abraham, his grandfather (Gen 12:7; 28:4, 13)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/12.htm",
+     "note": "'I will give this land to your offspring.'"
+    },
+    {
+     "claim": "Stem: he slept under the open sky",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/genesis/28-11.htm",
+     "note": "Not said in so many words, but he lies on the ground with a stone for a pillow; Josephus and the commentators say the open air."
+    },
+    {
+     "claim": "Wrong: he would wander for years to pay for his lie",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": "Not in 28:13-15."
+    },
+    {
+     "claim": "Wrong: God would forgive him once the blessing was given back",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": "The lie is not spoken of."
+    },
+    {
+     "claim": "Wrong: Esau's anger would soon pass and he could turn back",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": "That is Rebekah's hope (27:44-45), not God's word."
+    },
+    {
+     "claim": "Context: God said nothing about the lie, and the Bible does not say why",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the vow: if God keeps him and brings him home in peace, God will be his God, and he will give a tenth (Gen 28:20-22)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/28.htm",
+     "note": "He also asks for bread and clothing."
+    }
+   ]
+  },
+  "819499efbd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: on the wedding night Laban gave him her older sister (Gen 29:16, 23-25)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/29.htm",
+     "note": "'In the evening, he took Leah his daughter, and brought her to Jacob.'"
+    },
+    {
+     "claim": "Context: 'when it was light and her veil was off, Jacob saw that it was Leah'",
+     "result": "error",
+     "source": "https://biblehub.com/web/genesis/29.htm",
+     "note": "No veil and no darkness stand in Genesis 29; the verse says only 'In the morning, behold, it was Leah!' The veil comes from the commentators (Gill: 'her veil being off'; Barnes), and Josephus says instead that Jacob was in drink and in the dark. It is told here as fact. Fix: 'In the morning, Jacob saw that it was Leah. The Bible does not say why he had not known her in the night, though many readers suppose that it was dark and that she wore a veil.' Sources: https://biblehub.com/commentaries/genesis/29-25.htm ; https://lexundria.com/j_aj/1.267-1.337/wst"
+    },
+    {
+     "claim": "Stem: Laban's two daughters; Jacob is his nephew, his sister's son (Gen 29:10-16)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/29.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a man was expected to give something of value to the bride's father",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/genesis/29-18.htm",
+     "note": "Cambridge (the mohar), Barnes, JFB. Keil doubts a general custom, but speaks of 'the usual dowry'."
+    },
+    {
+     "claim": "Stem: he owned nothing but his walking stick (Gen 32:10)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": "'with just my staff I crossed over this Jordan.' (He also had oil to pour at Bethel, 28:18: 'had come with nothing but his walking stick' is Jacob's own claim, if a softer line is wanted.)"
+    },
+    {
+     "claim": "Stem: seven years offered and agreed; they seemed a few days (Gen 29:18-20)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/29.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: fourteen years of work in the end (Gen 29:27, 30; 31:41)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/31.htm",
+     "note": "31:41 says 'fourteen years for your two daughters'; both sevens were for Rachel (29:18, 25, 27)."
+    },
+    {
+     "claim": "Wrong: the seven years only paid for his food",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/31.htm",
+     "note": "Laban never says it."
+    },
+    {
+     "claim": "Wrong: Rachel was too young to marry",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/29.htm",
+     "note": "Not in Genesis: the reason given is that the elder must marry first (29:26). A search of the midrash found no such reason either."
+    },
+    {
+     "claim": "Wrong: Laban found out that he was a cheat and doubled the price",
+     "result": "ok",
+     "source": "https://www.sefaria.org/api/texts/Rashi_on_Genesis.29.12?context=0",
+     "note": "Not in the text. The midrash in Rashi calls Jacob a match for Laban in deceit, but raises no price for it."
+    },
+    {
+     "claim": "Context: 'Why then have you deceived me?' and the younger not before the older (Gen 29:25-26)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/29.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Rachel given a week later, for seven more years (Gen 29:27-30)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/29.htm",
+     "note": "'Fulfill the week of this one, and we will give you the other also.'"
+    },
+    {
+     "claim": "Context: he had once passed himself off as his own brother (Gen 27:19)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Laban_(Bible)",
+     "note": "The mirror is drawn already in Genesis Rabbah 70."
+    }
+   ]
+  },
+  "b6072f6c97": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he would not let go until the stranger blessed him (Gen 32:26)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": "'I won't let you go unless you bless me.'"
+    },
+    {
+     "claim": "Stem: Esau coming with four hundred men (Gen 32:6)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he sent his family over the river that night and was left alone (Gen 32:22-24)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: wrestled until daybreak; the stranger could not beat him; a touch put the hip out of joint (Gen 32:24-25)",
+     "result": "ok",
+     "source": "https://biblehub.com/genesis/32-25.htm",
+     "note": "KJV, ESV, NRSV: 'out of joint'; WEB: 'strained'."
+    },
+    {
+     "claim": "Stem: 'Let me go, for the day breaks'; 'God face to face' (Gen 32:26, 30)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the full use of his leg",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": "He never asks; he limps on (32:31)."
+    },
+    {
+     "claim": "Wrong: help against Esau",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": "He had prayed to God for that (32:11), but does not ask the stranger."
+    },
+    {
+     "claim": "Wrong: the stranger's word that he had won",
+     "result": "ok",
+     "source": "https://www.sefaria.org/api/texts/Rashi_on_Genesis.32.27?context=0",
+     "note": "The stranger does tell him that he has prevailed (32:28), but Jacob had not asked for it. Rashi reads 'bless me' as 'admit my right to the blessings which my father gave me': still about the blessing, not the fight."
+    },
+    {
+     "claim": "Context: he got it, and met his brother with a limp (Gen 32:29, 31; 33:1-3)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": "'So he blessed him there.'"
+    },
+    {
+     "claim": "Context: a man in Genesis, an angel in Hosea (Hosea 12:4)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/hosea/12.htm",
+     "note": "'he struggled with the angel, and prevailed.'"
+    }
+   ]
+  },
+  "1f5e18a503": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Israel (Gen 32:28)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": "'Your name will no longer be called Jacob, but Israel.' Said again at 35:10."
+    },
+    {
+     "claim": "Stem: the stranger's reason: he had fought with God and with men, and had won (Gen 32:28)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": "'for you have fought with God and with men, and have prevailed.'"
+    },
+    {
+     "claim": "Stem: by a river, until the sun was about to rise; the hip (Gen 32:22-26)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the name can be read as 'he struggles with God'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Israel_(name)",
+     "note": "Others: 'God strives', 'El will rule'. 'Can be read as' is right."
+    },
+    {
+     "claim": "Stem: twelve sons, and the people who came from them took the name (Gen 35:22; 32:32)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/35.htm",
+     "note": "Eleven at the time of the fight (32:22); Benjamin came later. The stem does not say otherwise."
+    },
+    {
+     "claim": "Wrong: Judah (his son)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/35.htm",
+     "note": "35:23."
+    },
+    {
+     "claim": "Wrong: Canaan (the land)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/33.htm",
+     "note": "33:18."
+    },
+    {
+     "claim": "Wrong: Zion (a hill in Jerusalem)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zion",
+     "note": "Later also Jerusalem, the land and its people, but never Jacob's new name."
+    },
+    {
+     "claim": "Context: the children of Israel; the country of Israel; Judah, Canaan and Zion explained",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Israel_(name)",
+     "note": ""
+    }
+   ]
+  },
+  "c6709c87c8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Esau ran to him, embraced and kissed him, and they wept (Gen 33:4)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/33.htm",
+     "note": "'Esau ran to meet him, embraced him, fell on his neck, kissed him, and they wept.' Some rabbis doubted the kiss (Rashi on 33:4); the key tells only what he did."
+    },
+    {
+     "claim": "Stem: twenty years; fled because Esau meant to kill him (Gen 27:41-43; 31:38)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/31.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: four hundred men; Jacob terrified; he prayed; herds sent ahead as presents (Gen 32:6-20)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he went out in front and bowed seven times (Gen 33:3)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/33.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Esau bowed in his turn",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/33.htm",
+     "note": "Only Jacob and his household bow (33:3, 6-7)."
+    },
+    {
+     "claim": "Wrong: took the herds and said that the debt was paid",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/33.htm",
+     "note": "He refuses at first, and takes them only when urged (33:9-11); no debt is spoken of, in Genesis or in the later tellings found."
+    },
+    {
+     "claim": "Wrong: lifted Jacob up and asked his pardon",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Esau",
+     "note": "He asks no pardon in Genesis. In Islamic tellings Esau grants pardon; he does not ask it."
+    },
+    {
+     "claim": "Context: 'I have enough, my brother', until Jacob urged him (Gen 33:9-11)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/33.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Bible does not say when his anger had left him, or why he brought so many men",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/genesis/33-4.htm",
+     "note": "The commentators only guess."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys stand, and no wrong choice is true in any telling found. The three errors are details outside the key: the order of the oath (05532f07ef), 'far from any house' (cff1022160), and the veil told as fact (819499efbd). The uncertain one (5c63843552) puts the words of the lie on Rebekah where Genesis gives them to Jacob. The Bible text was read in the World English Bible at biblehub.com; Josephus, Antiquities 1.267-337, and Rashi were read for other versions."
+}
