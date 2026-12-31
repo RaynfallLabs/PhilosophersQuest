@@ -1,0 +1,500 @@
+{
+ "unit": "what-raises-wages",
+ "questions": {
+  "63f77935ed": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Lewis was president of the United Mine Workers from 1920 to 1960, forty years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/John_L._Lewis",
+     "note": ""
+    },
+    {
+     "claim": "His men earned more than the average factory worker: $1.64 an hour against $1.24 in 1947, $3.25 against $2.22 in 1959",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/technological-change-productivity-bituminous-coal-industry-1920-60-4857/fulltext",
+     "note": ""
+    },
+    {
+     "claim": "Pay an hour in 1959 was about twice that of 1947 (3.25 / 1.64 = 1.98)",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/technological-change-productivity-bituminous-coal-industry-1920-60-4857/fulltext",
+     "note": "In dollars of the day. Prices rose about 30 percent meanwhile, so in goods it was about half as much again. The stem says 'paid', which is true."
+    },
+    {
+     "claim": "Well under half of the miners were left: 402,100 production workers in 1947, 149,200 in 1959 (37 percent)",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/technological-change-productivity-bituminous-coal-industry-1920-60-4857/fulltext",
+     "note": ""
+    },
+    {
+     "claim": "The contract of 1950: the union agreed not to resist machines, in return for a share of the gains",
+     "result": "ok",
+     "source": "https://wvencyclopedia.org/entries/1698",
+     "note": ""
+    },
+    {
+     "claim": "Lewis knew that jobs would go: he judged their loss a price worth paying",
+     "result": "ok",
+     "source": "https://wvencyclopedia.org/entries/1698",
+     "note": ""
+    },
+    {
+     "claim": "Key: the union held that higher wages could come only through machines in the mines",
+     "result": "ok",
+     "source": "https://wvencyclopedia.org/entries/1698",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: owners went on paying the men let go. False: many were left without work, and the union asked for longer unemployment pay for them",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/technological-change-productivity-bituminous-coal-industry-1920-60-4857/fulltext",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: longer hours (the stem's figure is pay for one hour); a law of Congress (it was a contract)",
+     "result": "ok",
+     "source": "https://wvencyclopedia.org/entries/1698",
+     "note": ""
+    },
+    {
+     "claim": "Context: nearly twice as much coal in a day, 6.4 tons in 1949 and 12.2 in 1959; oil and gas took customers",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/technological-change-productivity-bituminous-coal-industry-1920-60-4857/fulltext",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Lewis said openly that 10,000 contented workers were better than 20,000 who worked like slaves with pick and shovel'",
+     "result": "uncertain",
+     "source": "https://time.com/archive/6889178/australia-prosperity-out-of-the-pit/",
+     "note": "The words are real, but they come from one man's memory: Sir Edward Warren, an Australian mine owner, told Time in 1966 what Lewis had said to a party of Australian owners and union men who called on him in America in 1954. 'Openly' is not in the source. Fix: 'and in 1954 Lewis told visitors from Australia that 10,000 contented workers were better than 20,000 who worked like slaves with pick and shovel.' (The fact sheet's F5 has it as said in Australia; the visit was to the United States.)"
+    }
+   ]
+  },
+  "3c061a618b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Apple, Google, Intel, Adobe, Intuit, Pixar and Lucasfilm had secret agreements, in pairs, not to call one another's workers, about 2005 to 2009; all are California companies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/High-Tech_Employee_Antitrust_Litigation",
+     "note": ""
+    },
+    {
+     "claim": "The promise not to call set nobody's pay, and a worker could still apply on his own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/High-Tech_Employee_Antitrust_Litigation",
+     "note": "True of the no-call promise. Some pairs (Lucasfilm and Pixar for certain) added two more: to tell the other of an offer, and not to raise an offer once made. Neither set anyone's pay."
+    },
+    {
+     "claim": "Facebook would make no such promise: Sheryl Sandberg swore that she had declined to limit the hiring of Google's people in 2008",
+     "result": "ok",
+     "source": "https://techcrunch.com/2014/03/24/sheryl-sandberg-facebook-refused-no-poaching-agreement-with-google",
+     "note": ""
+    },
+    {
+     "claim": "In November 2010 Google announced a raise of 10 percent for everyone while it was losing people, mostly to Facebook",
+     "result": "ok",
+     "source": "https://fortune.com/2010/11/10/google-announces-big-raises-and-bonuses-for-all-employees/",
+     "note": ""
+    },
+    {
+     "claim": "Key: the promise held down pay even for those who stayed (salaries at the companies were cut by 5.6 percent on average)",
+     "result": "ok",
+     "source": "https://research.upjohn.org/up_workingpapers/398",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a deal on pay was not made; the harm did not depend on leaving or on asking",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/High-Tech_Employee_Antitrust_Litigation",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'More than 64,000 workers took the companies to court, called or not'",
+     "result": "error",
+     "source": "https://insurancejournal.com/magazines/mag-features/2015/09/21/381723.htm",
+     "note": "Five engineers sued (Michael Devine and the 'other four named plaintiffs'), and the court let their suit stand for a class of more than 64,000. The 64,000 did not go to court. Fix: 'Five engineers took the companies to court for more than 64,000 workers, called or not, and four of the companies paid $415 million to settle.'"
+    },
+    {
+     "claim": "Context: Apple, Google, Intel and Adobe paid $415 million, approved in September 2015",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/High-Tech_Employee_Antitrust_Litigation",
+     "note": ""
+    },
+    {
+     "claim": "Context: one study found a cut of about 5 percent",
+     "result": "ok",
+     "source": "https://research.upjohn.org/up_workingpapers/398",
+     "note": "Matthew Gibson: 4.8 percent in the draft of 2021, 5.6 in that of 2024; his own policy brief says roughly 5. Fair as it stands."
+    }
+   ]
+  },
+  "bea24f4e3f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Robert Guest rode on a beer truck from Douala to Bertoua, Cameroon, in October 2002; about 500 km (311 miles) as the crow flies",
+     "result": "ok",
+     "source": "https://erenow.org/common/theshackledcontinent2004/9.php",
+     "note": ""
+    },
+    {
+     "claim": "Planned for 18 hours with a night's rest (20 by the World Bank's account), it took four days",
+     "result": "ok",
+     "source": "https://blogs.worldbank.org/africacan/how-to-boost-africa-s-exports",
+     "note": ""
+    },
+    {
+     "claim": "Stopped 47 times at roadblocks; bribes were asked for, one of about $12; rain shut the road three times; a fallen bridge ahead turned the truck back",
+     "result": "ok",
+     "source": "https://erenow.org/common/theshackledcontinent2004/9.php",
+     "note": ""
+    },
+    {
+     "claim": "The driver, Martin, 'had handled it with skill all the way'",
+     "result": "uncertain",
+     "source": "https://erenow.org/common/theshackledcontinent2004/9.php",
+     "note": "The book gives him skill once, in the traffic of Douala at the start: 'He inched the eighteen-wheeled beast forward with skill and calculated aggression.' 'All the way' is the writer's, put in to close the choice about a better driver. Fix: 'The driver, Martin, handled the huge truck with skill.'"
+    },
+    {
+     "claim": "A man from Cameroon earns several times as much in the United States as a man like him at home, prices allowed for: 5.9 to 7.0 times in the paper's pooled tables",
+     "result": "ok",
+     "source": "https://documents1.worldbank.org/curated/en/528191468333932945/txt/wps4671.txt",
+     "note": ""
+    },
+    {
+     "claim": "Key: the same worker produces far more where roads, tools and firms are better; the paper lays the gap to 'the institutions, technologies, and other complementary inputs available in the United States'",
+     "result": "ok",
+     "source": "https://documents1.worldbank.org/curated/en/528191468333932945/txt/wps4671.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: a richer company shares more. False: the paper lays the gap to what the work produces",
+     "result": "ok",
+     "source": "https://documents1.worldbank.org/curated/en/528191468333932945/txt/wps4671.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: no more bribes. True, but too small to explain a gap of several times (about $12 was asked in the one case that is priced)",
+     "result": "ok",
+     "source": "https://erenow.org/common/theshackledcontinent2004/9.php",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: a better driver. False: the comparison is of like workers, and selection explains only a modest part",
+     "result": "ok",
+     "source": "https://documents1.worldbank.org/curated/en/528191468333932945/txt/wps4671.txt",
+     "note": ""
+    }
+   ]
+  },
+  "0ed6d3264e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A man's haircut in France: 0.30 francs in 1905 against 0.30 for a laborer's hour; 3.54 in 1966 against 3.56",
+     "result": "ok",
+     "source": "https://stats.fourastie-sauvy.org/include/php/prd2pdf.php?prd=1605",
+     "note": "The series counts the laborer's hour with the payroll taxes that the employer paid for him, so in pay taken home the cut and the bicycle of 1966 cost more hours than this. The comparison, and the source's own wording ('hours of a laborer's work'), stand."
+    },
+    {
+     "claim": "The cheapest bicycle: 633 hours in 1905, 67 in 1966, and a better machine",
+     "result": "ok",
+     "source": "https://stats.fourastie-sauvy.org/include/php/prd2pdf.php?prd=1867",
+     "note": ""
+    },
+    {
+     "claim": "The barber cut no more heads: Fourastie said so of 1900 and 1948, and the service 'always asks the same time of work'",
+     "result": "ok",
+     "source": "https://stats.fourastie-sauvy.org/include/php/prd2pdf.php?prd=1605",
+     "note": ""
+    },
+    {
+     "claim": "Key and context: pay in a trade with no gain of its own must rise to keep workers from trades that do gain; Baumol, with Bowen, showed it in 1965 and 1967",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baumol_effect",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: barbers' own machines, more customers, longer training: none raised what one barber did in an hour, and the laborer without training gained as much",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Baumol_effect",
+     "note": ""
+    }
+   ]
+  },
+  "d5e0271030": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "By 1903 the unions asked for ventilation in the sheds; few owners would pay for it",
+     "result": "ok",
+     "source": "https://vtdigger.org/2023/11/05/then-again-killer-dust-decimated-the-ranks-of-barre-granite-cutters/",
+     "note": ""
+    },
+    {
+     "claim": "From 1926 to 1936 stonecutters lived about 11 years less than men in other trades",
+     "result": "ok",
+     "source": "https://vtdigger.org/2023/11/05/then-again-killer-dust-decimated-the-ranks-of-barre-granite-cutters/",
+     "note": ""
+    },
+    {
+     "claim": "The contract of 1937 called for dust removal in every shed by September; the other shed workers got raises and the stonecutters none",
+     "result": "ok",
+     "source": "https://vtdigger.org/2023/11/05/then-again-killer-dust-decimated-the-ranks-of-barre-granite-cutters/",
+     "note": "A second account has a cut of one dollar a day, in 1938, for the suction equipment (workdaymagazine.org). Both say that the cutters paid for the clean air in wages."
+    },
+    {
+     "claim": "Key: the owners held that the stonecutters gained most, and that freezing their wages would meet part of the cost",
+     "result": "ok",
+     "source": "https://vtdigger.org/2023/11/05/then-again-killer-dust-decimated-the-ranks-of-barre-granite-cutters/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the machines took away dust and did no cutting; no source speaks of a punishment, or of pay for running the machines",
+     "result": "ok",
+     "source": "https://vtdigger.org/2023/11/05/then-again-killer-dust-decimated-the-ranks-of-barre-granite-cutters/",
+     "note": ""
+    },
+    {
+     "claim": "Context: 45 percent of 805 men tested in 1937-38 had silicosis; about 16 percent in the 1950s",
+     "result": "ok",
+     "source": "https://stacks.cdc.gov/view/cdc/234028/cdc_234028_DS1.pdf",
+     "note": ""
+    }
+   ]
+  },
+  "edb15d4591": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: workers priced out by a union's rate move into other work and bid down pay there",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/LaborUnions.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Dina's boss need not match a rate at shops that hire no one; the printers together earn no more (3 x $20 = 2 x $30 = $60); her pay is touched though the union does not speak for her",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/LaborUnions.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: members who keep their jobs gain, and fewer are hired at the higher rate",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/LaborUnions.html",
+     "note": ""
+    },
+    {
+     "claim": "A union may ask for a rate together, as the law lets it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/LaborUnions.html",
+     "note": ""
+    }
+   ]
+  },
+  "3d9b8191a2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A Veterans' Bureau hospital in Bacon's district on Long Island went in 1926 or 1927 to the lowest bidder, from Alabama",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/reports/94-408.html",
+     "note": ""
+    },
+    {
+     "claim": "He brought about a thousand workers and paid them 'a very low wage' (Bacon's words to the committee)",
+     "result": "ok",
+     "source": "https://www.heritage.org/node/21368",
+     "note": "Read in a search extract; the page itself would not open. The Congressional Research Service page confirms the case, and Bernstein the crew."
+    },
+    {
+     "claim": "New York builders were outbid because they had counted on the state's prevailing rate",
+     "result": "ok",
+     "source": "https://faircontracting.org/?p=5860",
+     "note": ""
+    },
+    {
+     "claim": "Bacon and Senator James Davis brought in the bill; it passed in 1931 (signed March 3) and is still in force on federal contracts over $2,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Davis%E2%80%93Bacon_Act_of_1931",
+     "note": ""
+    },
+    {
+     "claim": "The law asks for at least the wage that prevails in the place",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Davis%E2%80%93Bacon_Act_of_1931",
+     "note": ""
+    },
+    {
+     "claim": "Key: a crew from far away could no longer win by costing less",
+     "result": "ok",
+     "source": "https://es.scribd.com/document/31275058/The-Davis-Bacon-Act-Let-039-s-Bring-Jim-Crow-to-an-End-Cato-Briefing-Paper",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the law did not bar outsiders, did not touch pay in Alabama, and did cost them something: the job itself",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Davis%E2%80%93Bacon_Act_of_1931",
+     "note": ""
+    },
+    {
+     "claim": "Context: the usual rate was often the union's; the Alabama crew was black; most of the large building unions took no black members",
+     "result": "ok",
+     "source": "https://es.scribd.com/document/31275058/The-Davis-Bacon-Act-Let-039-s-Bring-Jim-Crow-to-an-End-Cato-Briefing-Paper",
+     "note": ""
+    }
+   ]
+  },
+  "93c5964c9c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Boys of 10 to 15 at work: 26.1 percent in 1900, 6.4 in 1930",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/child-labor-in-the-united-states/",
+     "note": ""
+    },
+    {
+     "claim": "State after state set a lowest age for factory work: 24 states by 1900, seventeen more by 1910",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/child-labor-in-the-united-states/",
+     "note": ""
+    },
+    {
+     "claim": "Moehling (1999) compared thirteen-year-olds in states with a lowest factory age of fourteen and states without, about 1900",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/eee/exehis/v36y1999i1p72-106.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: work fell among thirteen-year-olds not covered as well; the laws explain a small part, if any",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/child-labor-in-the-united-states/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: that they stayed at work without the law is the opposite of the finding; fines are not in it; that those of fourteen stayed at work would speak for the law",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/child-labor-in-the-united-states/",
+     "note": ""
+    },
+    {
+     "claim": "Context: rising incomes let families do without a child's pay; states where child labor was falling may have been likelier to pass laws",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/child-labor-in-the-united-states/",
+     "note": "Whaples says 'it may be', and so does the context ('may well have been')."
+    }
+   ]
+  },
+  "38121b4527": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "England had half as many people in 1450 as in 1300",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Demography_of_England",
+     "note": "By Broadberry's count it was rather fewer than half: about 4.7 million before the plague and 1.9 million in 1450. 'About half' is the usual round figure and holds; 'half as many mouths to feed ... and half as many hands' could read 'about half as many'."
+    },
+    {
+     "claim": "A farm laborer's pay bought far more food in 1450 than in 1300: living standards rose from the last quarter of the 1300s",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/the-economic-impact-of-the-black-death/",
+     "note": ""
+    },
+    {
+     "claim": "Farmers' tools and seed were much the same; the study of Bouscasse, Nakamura and Steinsson finds no growth in productivity before 1600",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w28623",
+     "note": "Read in a search extract; the page itself would not open."
+    },
+    {
+     "claim": "Key: holdings grew, and the less good fields were given up",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/the-economic-impact-of-the-black-death/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: more money each. There was more coin per head, but it raised prices, not what pay bought",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/the-economic-impact-of-the-black-death/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: fewer to eat. The hands fell as much as the mouths",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/the-economic-impact-of-the-black-death/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice and context: the king (1349) and Parliament (1351) held pay to the rate of 1346; it slowed the rise for a time and did not stop it",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/the-economic-impact-of-the-black-death/",
+     "note": ""
+    },
+    {
+     "claim": "Context: land went over to sheep and cattle",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/the-economic-impact-of-the-black-death/",
+     "note": ""
+    }
+   ]
+  },
+  "f0d82c396e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The usual week in factories: 59.6 hours in 1900, 50.8 in 1919",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+     "note": ""
+    },
+    {
+     "claim": "State laws on hours covered 4 percent of workers in 1900 and 12 percent in 1920",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+     "note": ""
+    },
+    {
+     "claim": "Pay an hour rose after prices, by more than 18 percent from 1914 to 1919 alone",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+     "note": ""
+    },
+    {
+     "claim": "Key: workers were willing to use higher wages to 'buy' shorter hours; over 80 percent of economic historians asked lay the fall mainly to growth and higher wages",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: machines left less work. False: 1914 to 1919 was a boom",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+     "note": "Whaples gives electric power 'an important role' in the shorter week, but not by leaving factories short of work, so the choice is still wrong."
+    },
+    {
+     "claim": "Wrong choice: work shared out. That was the plan of the 1930s",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: a law of fifty-one hours. No such law; state laws are found to have had little effect",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+     "note": ""
+    },
+    {
+     "claim": "Context: extra pay after forty hours came with the law of 1938",
+     "result": "ok",
+     "source": "https://socialwelfare.library.vcu.edu/eras/great-depression/new-floors-ceilings-minimum-wage-1939/",
+     "note": "The act began at 44 hours in 1938 and came down to 40 on October 24, 1940. As worded, the context is true."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold and no wrong choice is true as well. The three flags are clauses beside the key: the 64,000 workers who 'took the companies to court' (five did), Martin's skill 'all the way', and what Lewis said 'openly'. The two French price series were read as tables. Sources read only in a search extract are named as such."
+}

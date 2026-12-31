@@ -1,0 +1,458 @@
+{
+ "unit": "banks-and-bank-runs",
+ "questions": {
+  "8adbdb614e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A bank keeps a small part of its deposits in cash (10 percent or less, as at Cedar Falls: $5 million of $50 million) and lends the rest for years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bank_run",
+     "note": ""
+    },
+    {
+     "claim": "Key: only a bank that lent out none of the savings could pay every saver in full on one day with no help",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bank_run",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: good loans, loans of a year or two, and half the savings kept back all leave some savers unpaid on one day (half in cash is $25 million against $50 million owed)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bank_run",
+     "note": ""
+    },
+    {
+     "claim": "A bank that runs short can borrow from other banks",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2026/04/bank-failures-the-roles-of-solvency-and-liqui",
+     "note": ""
+    },
+    {
+     "claim": "Context: a bank with no loans earns nothing from borrowers and would have to charge its savers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bank_run",
+     "note": ""
+    }
+   ]
+  },
+  "14edb27b2d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "December 8, 1973, on a train of the Iida Line: two girls teased a third, promised a job at the Toyokawa Shinkin Bank, that it was dangerous, meaning robbers; she asked a relative about it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Toyokawa_Shinkin_Bank_incident",
+     "note": ""
+    },
+    {
+     "claim": "In less than a week the talk was that the bank would fail (by December 11)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Toyokawa_Shinkin_Bank_incident",
+     "note": ""
+    },
+    {
+     "claim": "'Its loans were good, and it was in no trouble'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Toyokawa_Shinkin_Bank_incident",
+     "note": "The sources say that the bank was financially stable, soundly run, and that the Bank of Japan called its condition sound. None speaks of its loans by themselves; it follows, and is fair."
+    },
+    {
+     "claim": "Thousands of savers came at once (an Asahi headline spoke of 5,000), and the Bank of Japan sent cash through its Nagoya branch",
+     "result": "ok",
+     "source": "https://ja.wikipedia.org/wiki/豊川信用金庫事件",
+     "note": ""
+    },
+    {
+     "claim": "Key: the false story could bring about what it warned of, for a rumor makes savers leave and so runs a sound bank dry; a rumor cannot move a bridge",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bank_run",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: any rumor may grow, outlive its denial, or be believed by strangers, so none sets the bank apart",
+     "result": "ok",
+     "source": "https://ja.wikipedia.org/wiki/豊川信用金庫事件",
+     "note": ""
+    },
+    {
+     "claim": "Context: the bills were stacked about 1 meter high and 5 meters wide (3.3 by 16.4 feet) where savers could see them",
+     "result": "ok",
+     "source": "https://ja.wikipedia.org/wiki/豊川信用金庫事件",
+     "note": ""
+    },
+    {
+     "claim": "Context: the police traced the rumor, gave it out on December 16, and the papers printed it on the 17th; the bank went on",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Toyokawa_Shinkin_Bank_incident",
+     "note": ""
+    }
+   ]
+  },
+  "04d584f940": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Lines outside Northern Rock's branches from September 14, 2007, after news that the Bank of England was lending to it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nationalisation_of_Northern_Rock",
+     "note": ""
+    },
+    {
+     "claim": "The Financial Services Authority judged the bank solvent, with 'a good quality loan book'",
+     "result": "ok",
+     "source": "https://mondovisione.com/news/uk-tripartite-authorities-statement-liquidity-support-facility-for-northern-rock-2011124",
+     "note": "Later critics found fault with some of its loans. The stem gives the words to the office, as it should."
+    },
+    {
+     "claim": "About 75 percent of its money came from other lenders, who stopped lending in August 2007",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nationalisation_of_Northern_Rock",
+     "note": ""
+    },
+    {
+     "claim": "The law paid the first 2,000 pounds in full and 90 percent of the next 33,000",
+     "result": "ok",
+     "source": "https://bankunderground.co.uk/2017/09/19/10-years-after-northern-rock-is-the-uk-more-or-less-likely-to-see-another-bank-run/",
+     "note": ""
+    },
+    {
+     "claim": "Mervyn King told Alistair Darling that it was 'rational to join the run' and that only a government guarantee would stop it",
+     "result": "ok",
+     "source": "https://www.taipeitimes.com/News/editorials/archives/2017/08/08/2003676116",
+     "note": "King's own recollection, given in 2017."
+    },
+    {
+     "claim": "Key: those who wait while others leave may be the ones left unpaid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bank_run",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a line proves nothing about loans; a loan from a central bank is not failure; the law paid by the size of the sum, not by the place in line",
+     "result": "ok",
+     "source": "https://bankunderground.co.uk/2017/09/19/10-years-after-northern-rock-is-the-uk-more-or-less-likely-to-see-another-bank-run/",
+     "note": ""
+    },
+    {
+     "claim": "Context: about two billion pounds had gone by September 17, when the government promised to pay all; the lines gradually disappeared the next day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nationalisation_of_Northern_Rock",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'It was Britain's first run on a bank in more than a hundred years'",
+     "result": "error",
+     "source": "https://natwestgroup.com/heritage/companies/birkbeck-bank.html",
+     "note": "False by the calendar. In November 1910 a rumor started a run on the Birkbeck Bank in London: by the newspapers thousands stood in line, some all night (read in a search extract), and the bank sold about 3 million pounds of its securities to pay them (Hansard, June 15, 1911: https://api.parliament.uk/historic-hansard/commons/1911/jun/15/birkbeck-bank-failure). That is 96 years and 10 months before September 2007. The common line 'the first since the 1800s' (Bank Underground) or 'since 1866' overlooks it, and so does this unit's scope ('Britain's first run in over a century'). Fix: 'Britain had not seen lines like that at a bank since 1910, when a rumor started a run on the Birkbeck Bank in London.' Or drop the sentence."
+    }
+   ]
+  },
+  "f915057bd7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A bank whose cash and loans are worth less than it owes is insolvent; one that is only short of cash is not",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2026/04/bank-failures-the-roles-of-solvency-and-liqui",
+     "note": ""
+    },
+    {
+     "claim": "Key: paying savers with borrowed cash trades one debt for another of the same size (assets 80 and debts 100; borrow 20 and pay 20: assets 80, debts 100)",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2026/04/bank-failures-the-roles-of-solvency-and-liqui",
+     "note": "Sum worked. The page says it outright: 'liquidity provision cannot fix insolvency.'"
+    },
+    {
+     "claim": "Wrong choices: cash was not all that it lacked; it owes the same as before, not far more; a loan to be paid back does not make up for the lost hotel",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2026/04/bank-failures-the-roles-of-solvency-and-liqui",
+     "note": ""
+    },
+    {
+     "claim": "A central bank lends to banks that run short",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2026/04/bank-failures-the-roles-of-solvency-and-liqui",
+     "note": ""
+    },
+    {
+     "claim": "Context: in 160 years of American records (over 5,000 failures) the root cause was usually bad loans or losses, not a run on a sound bank",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2026/04/bank-failures-the-roles-of-solvency-and-liqui",
+     "note": ""
+    }
+   ]
+  },
+  "8d4598f70c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "There was a run on the Manchester branch of Cunliffe, Brooks in 1825; Samuel Brooks filled the tops of open sacks of flour with gold sovereigns and showed them; the rush died down",
+     "result": "ok",
+     "source": "https://www.gracesguide.co.uk/Cunliffe,_Brooks_and_Co",
+     "note": "One modern page and old newspaper tales are all there is, and a letter of 1881 puts it at Blackburn. 'The story goes' covers the sacks."
+    },
+    {
+     "claim": "The bank went on for seventy-five years: it merged with Lloyds Bank in 1900",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cunliffe,_Brooks",
+     "note": ""
+    },
+    {
+     "claim": "1825 was a year when many English banks were failing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Panic_of_1825",
+     "note": ""
+    },
+    {
+     "claim": "Key: when all know that there is not enough for everyone, each hurries to be paid first",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bank_run",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a word about soundness does not answer 'not enough for all of you today'; the paper would still be good for gold later; the first in line would still be paid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bank_run",
+     "note": ""
+    },
+    {
+     "claim": "Context: in March 2014 managers of banks in Yancheng, China, stacked bills behind the teller windows in full sight; the run touched two banks",
+     "result": "ok",
+     "source": "https://finance.yahoo.com/news/rumour-sparked-panic-3-day-050948447.html",
+     "note": ""
+    }
+   ]
+  },
+  "d9ae9128a4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About 4,000 American banks closed in 1933",
+     "result": "ok",
+     "source": "https://www.fdic.gov/about/history/deposit-insurance/1930-1939.html",
+     "note": ""
+    },
+    {
+     "claim": "Federal deposit insurance began on January 1, 1934, at $2,500 a saver",
+     "result": "ok",
+     "source": "https://www.fdic.gov/about/history/deposit-insurance/1930-1939.html",
+     "note": "Raised to $5,000 in the middle of 1934; a saver with $300 was covered either way."
+    },
+    {
+     "claim": "Runs on insured banks all but disappeared after that",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/DepositInsurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: an insured saver loses nothing by being last in line",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/DepositInsurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the promise did not make bad news false, did not keep banks from failing (nine insured banks failed in 1934), and promised no warning",
+     "result": "ok",
+     "source": "https://www.fdic.gov/about/history/deposit-insurance/1930-1939.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: no one has lost a penny of insured deposits, by the FDIC's own account",
+     "result": "ok",
+     "source": "https://www.fdic.gov/90years",
+     "note": ""
+    }
+   ]
+  },
+  "8b0c182c7e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Roosevelt took office on March 4, 1933, closed all banks on March 6, and met reporters on March 8",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Emergency_Banking_Act",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'We do not wish to make the United States Government liable for the mistakes and errors of individual banks, and put a premium on unsound banking in the future'",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/press-conference-25",
+     "note": ""
+    },
+    {
+     "claim": "Key: insured savers have little or no reason to look at how careful a bank is",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/DepositInsurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: insurance pays savers and not the banker; it does not make good his loans or keep his bank from failing; it covers careful and careless alike, so it does not make him the more trusted",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/DepositInsurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: Roosevelt signed the Banking Act, with the insurance in it, on June 16, 1933",
+     "result": "ok",
+     "source": "https://www.fdic.gov/about/history/deposit-insurance/1930-1939.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: moral hazard is the taking of more risk when somebody else bears the loss",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Insurance.html",
+     "note": ""
+    }
+   ]
+  },
+  "64adf67338": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Broken savings and loans were let stay open in the 1980s, nicknamed zombies, and went for broke with riskier and riskier projects",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/savings-and-loan-crisis",
+     "note": ""
+    },
+    {
+     "claim": "Texas was the center of it, and a quarter to 30 percent of the office space in its big cities stood empty from 1986 to 1989",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/texas-banking-crisis-97/fulltext",
+     "note": ""
+    },
+    {
+     "claim": "Key: owners with nothing left in the business lose nothing more if a bet fails, and keep the gain if it pays",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/DepositInsurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: the fund pays back the loan. False: it insured savers, not loans",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/DepositInsurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: luck does not come due, and one huge loan is riskier than many small ones",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/DepositInsurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: they drew in savings by paying high interest, and insured savers had no need to ask why",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/DepositInsurance.html",
+     "note": ""
+    }
+   ]
+  },
+  "17224595b6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "1,043 savings and loans failed from 1986 to 1995",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Savings_and_loan_crisis",
+     "note": ""
+    },
+    {
+     "claim": "The fund insured savers up to $100,000 each (from 1980) and was filled by premiums that the savings and loans paid",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/SavingsandLoanCrisis.html",
+     "note": ""
+    },
+    {
+     "claim": "The fund had about $6 billion in 1983",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/savings-and-loan-crisis",
+     "note": ""
+    },
+    {
+     "claim": "Losses of about $153 billion: $123.8 billion to taxpayers and $29.1 billion to the savings and loans (sum 152.9)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Savings_and_loan_crisis",
+     "note": ""
+    },
+    {
+     "claim": "Key: most of it came from taxpayers, and savers were paid with it ('mainly to pay insured depositors at shuttered thrifts')",
+     "result": "ok",
+     "source": "https://time.com/archive/6715640/no-end-in-sight",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the savings and loans paid about 19 percent; the money was not for the owners",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Savings_and_loan_crisis",
+     "note": ""
+    },
+    {
+     "claim": "Context: the count is by the government's insurance office (Curry and Shibut, FDIC, 2000)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Savings_and_loan_crisis",
+     "note": ""
+    }
+   ]
+  },
+  "580e41944a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The run on Continental Illinois began about May 7, 1984; it lost about 30 percent of its funding in ten days",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/continental-illinois",
+     "note": ""
+    },
+    {
+     "claim": "One of the biggest banks in America: about the eighth largest",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/may/understanding-the-speed-and-size-of-bank-runs-in-historical-comparison",
+     "note": ""
+    },
+    {
+     "claim": "It had bought many oil and gas loans, from the Penn Square Bank, which failed in 1982",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/continental-illinois",
+     "note": ""
+    },
+    {
+     "claim": "The lobby was calm while order after order came over the wires, and some of the clerks cried (Irvine Sprague)",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/may/understanding-the-speed-and-size-of-bank-runs-in-historical-comparison",
+     "note": ""
+    },
+    {
+     "claim": "Savers were insured up to $100,000",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Savings_and_loan_crisis",
+     "note": ""
+    },
+    {
+     "claim": "Key: the run was led by American and foreign financial firms whose holdings went far past the limit",
+     "result": "ok",
+     "source": "https://www.bis.org/publ/work554.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: $50,000, $20,000 and $5,000 are all under the limit; insured deposits were only about 15 percent of what the bank owed",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/continental-illinois",
+     "note": ""
+    },
+    {
+     "claim": "Context: on May 17 the government promised to pay everyone in full",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/continental-illinois",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'a congressman gave the idea the name that stuck: too big to fail'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Too_big_to_fail",
+     "note": "Stewart McKinney did say it at the hearings of September 1984 ('We have a new kind of bank. It is called too big to fail'), and many say that he named it. But newspapers and Newsweek had used the words by July 1984. Fix: 'and a congressman made the name for it famous: too big to fail.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold and no wrong choice is true as well. The one error is in a context: Northern Rock was not Britain's first run in more than a hundred years, for the Birkbeck Bank in London had one in November 1910. The scope line in units.json says the same wrong thing, so the study card must not take it over."
+}
