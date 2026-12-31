@@ -12,7 +12,7 @@ theology-specific gates:
   - no_doctrine_quizzing     (HARD) — flags "Define X" / "What is the
                                       doctrine of X?" stems without
                                       named-figure/event grounding
-  - no_author_attribution    (HARD) — flags "Who wrote X?" / "Who said
+  - no_author_attribution    (HARD, T1-T3) — flags "Who wrote X?" / "Who said
                                       Y?" stems that should be rewritten
                                       to the STORY
   - no_above_grade10_theology (HARD) — research-paper theology jargon
@@ -35,7 +35,7 @@ from tools.quizgen.gates.philosophy import (
 )
 
 
-TIER_CAPS = {1: 280, 2: 480, 3: 680, 4: 900, 5: 1100}
+TIER_CAPS = {1: 660, 2: 770, 3: 930, 4: 1100, 5: 1200}
 
 
 # --------------------------------------------------------------------------
@@ -141,6 +141,9 @@ def gate_no_author_attribution(q: dict) -> Optional[str]:
     - "Who was Polycarp?" — biographical, not author-attribution
     The regex targets WROTE/SAID/COMPOSED specifically.
     """
+    # Brandon, 2026-12-31: who told the story is asked in 8th and 9th grade (T4, T5).
+    if q.get("tier") in (4, 5):
+        return None
     stem = q.get("question", "") or ""
     m = AUTHOR_ATTRIBUTION_PATTERN.search(stem)
     if not m:

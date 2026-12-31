@@ -1,0 +1,106 @@
+{
+  "name": "theology",
+  "built": "2026-12-31",
+  "supersedes": "bankbuild/subjects/theology.json, docs/quiz/subjects/theology.md and proposals/v2_audit/THEOLOGY_FRAMEWORK.md (the May 2026 ladder bank, 2,488 questions in 345 topics). What carries over: all traditions told straight on the same plane, story-led, no invented legends, no seminary words. What no longer applies: its ladders, its tier_note (tier = story difficulty by obscure specifics), its answer hierarchy with the named object first (it led to questions on the name of a valley), its ban on who told the story (now 8th and 9th grade) and its ban on what a holy day or a custom means (now about one question in ten).",
+  "goal": "a kid who finishes the bank knows the great stories that the West grew up on: the Bible and the saints, the Greek and Norse gods, the Irish heroes, King Arthur and Robin Hood. He can tell each story, say what it means, and catch it when a book, a painting or a friend borrows it.",
+  "status": "PILOT. Brandon said yes to the plan on 2026-12-31. Five sample units, one a grade, then STOP for him to read them.",
+  "rulings": [
+    "THE GREAT STORIES, NOT THE MINUTE DETAILS (Brandon, 2026-12-31): 'we need ALL the great Bible stories, and not the minute details from those stories.' The key is what someone did, why he did it, what came of it, what it means, or what we say today because of it. See detail_rule.",
+    "THE SHARES (Brandon, 2026-12-31): 'Once we have determined how many stories we needed from the bible, then we add greek, norse, irish/gael, and arthurian/robin hood. So somewhere between 33 and 50% bible.' story_plan.py holds the list and the count.",
+    "THE WHOLE SCENE (Brandon, 2026-12-25, for every bank): 'You need to make sure the reader understands the context around the scenario.' Each stem says who these people are, what each of them knows, what the custom or law was, what a magic thing can do, and what has happened so far, and closes the other explanations a sensible reader would think of. When the answer only makes the reader ask 'but why?', that reason is the key. This outranks the fear of a tell and outranks length.",
+    "ONE PLANE (Brandon, May 2026): every tradition is told in the same voice, with full seriousness. Nothing says that one is true and another a myth. 'Jesus', never 'the Lord' or 'the Savior'; no prophecy 'fulfilled'; nobody primitive.",
+    "HOLY DAYS AND CUSTOMS are in, at about one question in ten (plan, 2026-12-31): what Passover, Easter, baptism or communion is, and what those who keep it say it means. Never a definition to recite.",
+    "WHO TOLD THE STORY is in, for 8th and 9th grade (plan, 2026-12-31): Homer, Ovid, Snorri Sturluson, Malory, Dante, by what each one did with the story.",
+    "NOT HERE: Islam, Hinduism and Buddhism (history, philosophy and geography teach them), and every modern sect.",
+    "SIZE: 1,000 questions, 200 a tier (standing ruling for every reworked bank).",
+    "TIER = SCHOOL GRADE. A word count is only ever a warning; the character budget is the limit.",
+    "DATES: no plain date is ever the key in this bank.",
+    "AMERICAN SPELLING, and no singular 'they'."
+  ],
+  "detail_rule": "A MINUTE DETAIL is never the key. THE RETELLING TEST: a man who loves this story tells it well at a campfire. If he could leave this fact out, or get it wrong, and nobody would say that he had told it badly, it is a minute detail. FAILS the test, all from the old bank: the name of the valley where David fought, the ten cheeses he carried, how many stones he picked up, the days Goliath came out, the Greek name of the Samaritan's coin, the Arabic name of his road, the town of priests that Saul destroyed. PASSES: why no soldier would go out; why a boy thought that he could win; why he took off the king's armor; what he did when the giant came on; what we mean by 'a David and Goliath fight'. A detail may stand in the stem as color. A lesson with one or two stories never goes down into details to fill its ten questions: it asks the reasons, the people, what each one wanted, what came after, what the story teaches and where it lives on. A NAME is a key only when every educated person knows it (Goliath, Delilah, Excalibur, Loki), mostly at T1 and T2, with four names a reader could mix up. A NUMBER is a key only when the number is the point of the story.",
+  "tier_rule": "A tier is a SCHOOL GRADE. T1 = 5th grade, T2 = 6th, T3 = 7th, T4 = 8th, T5 = 9th. No school teaches these stories as one subject, so the grade is set by how well known a story is and then by how hard it is to understand: T1 'the stories every kid should know'; T2 the longer stories and the parables; T3 heroes who are tested, and how things end; T4 what a story means and where it lives on; T5 the hard questions a story asks, and who told it. A story may come back in a higher grade for its meaning, never for a smaller detail. Every question must be CLEAR to a student of its grade. The limit on length is the character budget (stem plus four choices: T1 660, T2 770, T3 930, T4 1,100, T5 1,200).",
+  "tiers": {
+    "1": {
+      "grade": 5,
+      "asks": "The stories every kid should know, told plainly: who he was, what he did, why, and what came of it.",
+      "example": "King Midas asked that whatever he touched should turn to gold, and the god granted it. He was delighted, until he sat down to supper. What went wrong? (His bread turned to gold before he could eat it)",
+      "craft": "One scene, told in plain words to its turning point, then one plain question. At most two or three names. Say what a prophet, a Philistine, a titan or a knight is the first time."
+    },
+    "2": {
+      "grade": 6,
+      "asks": "The longer stories and the parables: what each person wanted, what he did about it, what the story teaches.",
+      "example": "The Good Samaritan: what does the story teach about who your neighbor is? (Anyone who needs your help, even if his people are your enemies)",
+      "craft": "A story with two sides, or a trick and how it worked. The reason behind a deed. One step of thought."
+    },
+    "3": {
+      "grade": 7,
+      "asks": "Heroes who are tested, and how things end: a loyalty broken, a choice with a price, a doom that somebody helped along.",
+      "example": "Frigg made everything swear never to harm Baldr, but not the mistletoe. What had she gotten wrong? (She thought that so small a thing could do no harm)",
+      "craft": "Cause and effect over a whole tale; two loyalties pulling one man; what he could have done; why the good side lost."
+    },
+    "4": {
+      "grade": 8,
+      "asks": "What a story means and where it lives on: a teaching and its point, a saying and where it comes from, the same story in two traditions, a painting that tells it, a holy day.",
+      "example": "Deucalion is told to throw his mother's bones behind him. What did he throw? (Stones, since the earth is the mother of everyone)",
+      "craft": "A teaching put to work on a case; an image and what it stands for; a phrase used today and the story inside it."
+    },
+    "5": {
+      "grade": 9,
+      "asks": "The hard questions the stories ask, and who told them: Job, Oedipus, Antigone, Revelation beside Ragnarok, Dante, Milton, Faust.",
+      "example": "Oedipus leaves Corinth to escape the oracle's words. What does the story show about his leaving? (It brought about the very thing he was running from)",
+      "craft": "An argument between two people in a story, each at his best; a story set beside another; what a teller changed and why. Where readers differ, whose reading it is."
+    }
+  },
+  "strands": {
+    "bible": "Bible",
+    "saints": "Saints",
+    "greek": "Greek and Roman",
+    "norse": "Norse",
+    "irish": "Irish and Gaelic",
+    "legend": "Arthur, Robin Hood and other legends"
+  },
+  "strand_targets_final": {
+    "T1": {
+      "bible": 80,
+      "saints": 8,
+      "greek": 56,
+      "norse": 24,
+      "irish": 8,
+      "legend": 24
+    },
+    "T2": {
+      "bible": 88,
+      "greek": 56,
+      "norse": 24,
+      "irish": 8,
+      "legend": 24
+    },
+    "T3": {
+      "bible": 96,
+      "saints": 8,
+      "greek": 32,
+      "norse": 32,
+      "irish": 8,
+      "legend": 24
+    },
+    "T4": {
+      "bible": 88,
+      "saints": 8,
+      "greek": 40,
+      "norse": 24,
+      "irish": 16,
+      "legend": 24
+    },
+    "T5": {
+      "bible": 64,
+      "greek": 40,
+      "norse": 32,
+      "irish": 16,
+      "legend": 48
+    }
+  },
+  "voice_rule": "The Chronicler (docs/quiz/HOUSE_VOICE.md), telling a story by the fire, scaled to the grade. TELL IT TO THE TURN, then ask about the turn. THE ANSWER IS THE HEART OF THE STORY: what someone did > why he did it > what it cost or what came of it > what it means > a famous name > a term > a number. The dinner test: would a kid retell this at dinner? The stem names whose story it is in one light clause ('In the Bible,', 'The Greeks told', 'In the Norse tales', 'In Malory's telling'), the same way for every tradition. Things that happen in a story are told in the past tense and as the story tells them, with no 'supposedly', no 'legend has it' for one tradition and plain fact for another. What a story teaches, and what a custom means, is in the present. Third person. Lead with the person or the scene, never with the date. No exclamation marks; at most one dash; no 'Which of the following', 'Imagine', 'Picture', 'Did you know', 'Here is', hype words or capitals for stress; one short question sentence at the end, ending in '?'. Every individual is he, she or it; they/them is only plural. THE TELL TO FEAR IN THIS SUBJECT IS STORY SENSE: the hero wins, the humble son is right, the greedy man is sorry. A question whose key is simply the noblest, the kindest or the most wonderful choice teaches nothing.",
+  "framing": "ONE PLANE. (1) Each story is told as its own people told it, with full seriousness and no judgment on whether it happened. The bank never says that the Bible is history and the rest are myths, nor that the Bible is a myth. Write 'God' for the God of the Bible, as the Bible does, and 'the god Apollo' for the others; write 'Jesus', 'Paul', 'Mary', never 'the Lord', 'the Savior', 'Christ' as a bare name, 'Saint' as praise (a saint's title is part of his name in the saints' units). No prophecy is 'fulfilled': 'the Gospel of Matthew sees in it the words of the prophet Micah'. (2) WHAT IT MEANS is said as whose meaning it is: 'Christians say', 'Jews keep the day to remember', 'the Greeks called it'. Where Jews and Christians read one text differently, each reading is named and neither is the verdict. A parable's or a fable's plain point may be keyed as its point. (3) THE DEATH OF JESUS is told as the Gospels tell it: Pilate gave the order, certain chief priests brought the charge, a crowd in one square shouted. Never 'the Jews' as a people, and his first followers were Jews: say so where it helps. (4) THE DARK PARTS (a murder, a sacrifice, a betrayal, Oedipus and his mother, David and Bathsheba) are told plainly and without gore or titillation; the players are teenagers. What was wrong is told as wrong by what it cost. (5) NO SNEER AND NO SERMON: nothing 'primitive', no 'people used to believe', no 'and so we should'. (6) VERSIONS: a tale told in several ways is told in its best known one; when versions differ on the key or on a wrong choice, the stem says whose version it is ('in the play by Sophocles'). (7) moral_vision.md 3.4: the Bible and the Greeks are the ground the West stands on; the bank says it by showing where the stories live on, never by a speech.",
+  "lanes": "THEOLOGY has the stories, what they mean, and where they live on. HISTORY (rebuilt) keeps what happened: ancient Israel and its kings as history, the spread of the first Christians, Constantine, Islam, the Crusades, the Reformation, Vikings who sailed. PHILOSOPHY (rebuilt) keeps the thinkers: Augustine, Aquinas, the arguments for God, Confucius's Golden Rule, Tolstoy on not resisting evil, the Buddha. GEOGRAPHY keeps sacred places and where each faith is found. SCIENCE and ANIMAL keep the real creatures. GRAMMAR keeps irony and word roots. TRIVIA keeps the films, games and comics that borrow these stories (Marvel's Thor); a question here is about the old tale and says so where the film differs. A SHARED CORE FACT (`twin`): a fact that is the bedrock of two subjects may be asked here even when another bank asks it (Thor's hammer is Mjolnir), if a kid's stories would have a hole without it; at most two a unit; the lead decides. The OLD theology bank is quarry, not a lane: every fact taken from it is sourced again.",
+  "unit_rule": "Units, not ladders. A unit sits in ONE tier, names its line of story_plan.py (curriculum_map.json), belongs to one strand, and holds 9-11 questions, each on a DIFFERENT turn, reason or meaning. A unit is one of four shapes: a STORY (one tale or a few from start to end), a MEANING (a teaching or a hard question, seen through its stories), a LEGACY (sayings, paintings, days of the week, holy days: where the stories live on) or a TELLER (who told it, and what he did with it). No unit keys the same answer twice, and no two units key the same fact. A story that comes back in a higher grade is asked for something new."
+}
