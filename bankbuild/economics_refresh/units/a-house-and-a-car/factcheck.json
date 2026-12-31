@@ -1,0 +1,386 @@
+{
+ "unit": "a-house-and-a-car",
+ "questions": {
+  "f4f0ba1bc5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: what the sale brings beyond the debt goes to Hank",
+     "result": "ok",
+     "source": "https://www.revisor.mn.gov/statutes/cite/580.10",
+     "note": "Minn. Stat. 580.10: after the mortgage, interest, taxes and costs the surplus is paid to the borrower on demand; other lenders with a claim come first, and the stem says he owes nobody else. The Supreme Court says the same of this statute in Tyler."
+    },
+    {
+     "claim": "The county sheriff sells the house",
+     "result": "ok",
+     "source": "https://www.revisor.mn.gov/statutes/cite/580.06",
+     "note": "The sheriff or his deputy sells to the highest bidder."
+    },
+    {
+     "claim": "Wrong choice: sold for no more than the $90,000",
+     "result": "ok",
+     "source": "https://www.revisor.mn.gov/statutes/cite/580.06",
+     "note": "False as a rule: the sale is to the highest bidder. See unit_notes on a sale where only the bank bids."
+    },
+    {
+     "claim": "Wrong choices: the bank gives back all his payments; each gets half",
+     "result": "ok",
+     "source": "https://www.revisor.mn.gov/statutes/cite/580.10",
+     "note": "Neither is in the law; the order of payment is debt, costs, other claims, owner."
+    },
+    {
+     "claim": "No foreclosure begun after two missed payments; more than 120 days in most cases",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/12/1024.41",
+     "note": "12 CFR 1024.41(f): more than 120 days delinquent, with two narrow exceptions. \"In most cases\" fits."
+    },
+    {
+     "claim": "A lender may offer smaller payments for some months",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-forbearance-en-289/",
+     "note": "Forbearance: payments made smaller or paused for a time."
+    },
+    {
+     "claim": "A forced sale costs the bank time and money, so it would usually rather be paid",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Foreclosure",
+     "note": "Also Bernanke, September 20, 2007: workouts are often in the interest of all parties."
+    },
+    {
+     "claim": "Tyler: home sold for $40,000 over a $15,000 tax debt, all kept; the Supreme Court took her side in 2023",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/22-166",
+     "note": "May 25, 2023, unanimous; Hennepin County, Minnesota, kept the other $25,000."
+    }
+   ]
+  },
+  "3d6b8769b6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "$200,000 at 7 percent for 30 years: $1,331 a month; first payment $1,167 interest and $164 on the loan; almost $80,000 paid and about $188,000 owed after five years",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+     "note": "Worked in Python: $1,330.60; $1,166.67; $163.94; $79,836 paid; $188,263 owed."
+    },
+    {
+     "claim": "Key: the interest part is half as big when half of the loan is left",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+     "note": "Interest is charged on the balance, so it halves when the balance halves."
+    },
+    {
+     "claim": "Wrong choices: half of the years; $200,000 paid in all; half of the interest paid",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+     "note": "Worked in Python: at those three points the balance is $148,038, about $160,500 and $168,589, so none is half."
+    },
+    {
+     "claim": "Context: almost twenty-two years until she owes half; extra early payments cut later interest",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+     "note": "Worked in Python: after payment 261, or 21.75 years."
+    }
+   ]
+  },
+  "9d3f1861bb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About $1.5 billion lent in 2006 by JPMorgan Chase and others, on equipment and fixtures at 42 factories",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/40730/000119312519150528/d728061dex101.htm",
+     "note": "Term Loan Agreement of November 29, 2006; the 42 facilities are in the motion there and in the court record."
+    },
+    {
+     "claim": "In 2008 another loan was paid off, and the list made at GM's law firm named the $1.5 billion's main pledge by mistake; nobody saw it; the firm filed it with the state",
+     "result": "ok",
+     "source": "https://www.cfo.com/news/paperwork-error-on-15b-secured-loan-costly-for-jpmorgan/664568/",
+     "note": "About $300 million (a synthetic lease, in effect a loan). A Mayer Brown paralegal's search put it on the list; no one at GM, Mayer Brown, JPMorgan or its counsel noticed. Filed with the Delaware Secretary of State (extracts of the opinion, https://ww3.ca2.uscourts.gov/decisions/OPN/13-2187_2_opn.pdf)."
+    },
+    {
+     "claim": "GM went bankrupt the next year, owing more than twice what it had",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/General_Motors_Chapter_11_reorganization",
+     "note": "$82.29 billion against $172.81 billion: 2.1 times."
+    },
+    {
+     "claim": "A federal court ruled that the paper counted",
+     "result": "ok",
+     "source": "https://www.cfo.com/news/paperwork-error-on-15b-secured-loan-costly-for-jpmorgan/664568/",
+     "note": "Second Circuit, January 21, 2015: authorizing the filing was enough."
+    },
+    {
+     "claim": "Key: they lose their place ahead of the others",
+     "result": "ok",
+     "source": "https://www.cfo.com/news/paperwork-error-on-15b-secured-loan-costly-for-jpmorgan/664568/",
+     "note": "It left the bank in the same position as other unsecured creditors."
+    },
+    {
+     "claim": "Wrong choices: the debt canceled; nothing lost; only the interest lost",
+     "result": "ok",
+     "source": "https://www.cfo.com/news/paperwork-error-on-15b-secured-loan-costly-for-jpmorgan/664568/",
+     "note": "The filing ended the pledge and not the debt; an unsecured lender to a bankrupt that cannot pay everyone does lose, and loses principal too."
+    },
+    {
+     "claim": "Context: paid in full in 2009; $231 million paid back after ten years in court",
+     "result": "ok",
+     "source": "https://www.sec.gov/Archives/edgar/data/40730/000119312519150528/d728061dex101.htm",
+     "note": "$1,481,656,507.70 paid on June 30, 2009. Reuters, 2019, calls the fight decade-long: https://finance.yahoo.com/news/long-fight-over-error-jpmorgan-230238674.html"
+    },
+    {
+     "claim": "Context: a pledge is one reason a house loan has a lower rate than a card",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mortgage",
+     "note": ""
+    }
+   ]
+  },
+  "08d1cfde84": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the sedan costs more a month since it loses more of its price",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/pubs/leasing/resource/different/future.htm",
+     "note": "Worked in Python at 6 percent over 36 months: sedan about $389, truck about $327. The payment covers the expected loss of worth plus the rent charge (also the FTC)."
+    },
+    {
+     "claim": "Wrong choices: the truck for its price, or for its worth at the end; the sedan because more people can pay",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/financing-or-leasing-car",
+     "note": "A higher worth at the end lowers the payment; the stem fixes how the payment is set, so demand has no part."
+    },
+    {
+     "claim": "Context: most of the payment covers the lost worth, $11,000 and $7,000",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/financing-or-leasing-car",
+     "note": "Worked in Python: about 78 percent of the sedan's payment and 59 percent of the truck's."
+    },
+    {
+     "claim": "Context: a limit often of 12,000 or 15,000 miles a year, and a charge for each mile beyond",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/pubs/leasing/resource/different/mileage.htm",
+     "note": "The FTC now says most standard leases have a limit of 15,000 or less."
+    }
+   ]
+  },
+  "64d5c132c4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: it can be ended when he owes no more than four-fifths of the price",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/",
+     "note": "Homeowners Protection Act, signed July 29, 1998: on request at 80 percent of the original value (the lesser of price and appraisal), if he is up to date; the lender may ask for proof that the house has not lost worth."
+    },
+    {
+     "claim": "Wrong choice: \"When he has paid $37,500 for it, the part of the price he lacked\"",
+     "result": "uncertain",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/",
+     "note": "Two readings. If \"it\" is the insurance (as meant), it is false. If \"it\" is the house, it is the key again: he borrowed $237,500, and when he has paid $37,500 of that he owes exactly $200,000, four-fifths of the price. \"The part of the price he lacked\" pulls a reader to the house. FIX: \"When the insurance has cost him $37,500, the sum he was short\"."
+    },
+    {
+     "claim": "Wrong choices: a fifth of the thirty years; when all is paid",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/",
+     "note": "Worked in Python: after six years at 7 percent he still owes $220,142. By law it ends by itself at 78 percent, or at the midpoint of the loan, long before the end."
+    },
+    {
+     "claim": "The insurance pays the bank and not Ben; asked for below a fifth down",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/",
+     "note": "$100 a month is about 0.5 percent of the loan a year, an ordinary figure."
+    },
+    {
+     "claim": "Context: almost eleven years at 7 percent",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+     "note": "Worked in Python: payment 130, 10.8 years."
+    }
+   ]
+  },
+  "2f245d1af1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "4.6 percent in 2018; under 3 percent at the end of 2020; above 7 percent in 2023",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/MORTGAGE30US",
+     "note": "2018 ran from 3.95 to 4.94; December 2020 from 2.66 to 2.71; above 7 from August 17, 2023, with 7.79 on October 26."
+    },
+    {
+     "claim": "Key: the fall can lower her payment and the climb cannot raise it",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2023/05/the-great-pandemic-mortgage-refinance-boom",
+     "note": "She may refinance with no fee for paying early; a fixed rate stays. Those who refinanced without taking cash cut their payments by $220 a month on average."
+    },
+    {
+     "claim": "The other three choices are false",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2023/05/the-great-pandemic-mortgage-refinance-boom",
+     "note": "A full two by two; each contradicts one half of the key."
+    },
+    {
+     "claim": "Context: about 14 million house loans refinanced, spring 2020 to the end of 2021",
+     "result": "ok",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2023/05/the-great-pandemic-mortgage-refinance-boom",
+     "note": "Seven quarters, 2020 Q2 to 2021 Q4."
+    },
+    {
+     "claim": "Papers may allow early payment with no fee; a new loan has fees",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957/",
+     "note": "Not all house loans have such a penalty."
+    }
+   ]
+  },
+  "076ba88446": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: $24,000 of fees is more than he would have paid off in two years",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+     "note": "Worked in Python: $5,684 of the $270,000 paid off in 24 months at 7 percent."
+    },
+    {
+     "claim": "About $9,000 in fees to buy a $300,000 house",
+     "result": "ok",
+     "source": "https://www.wellsfargo.com/mortgage/learn/closing-costs/",
+     "note": "3 percent; 2 to 5 percent is the common range (extract)."
+    },
+    {
+     "claim": "About $15,000 to an agent to sell it",
+     "result": "ok",
+     "source": "https://bankrate.com/real-estate/realtor-fees",
+     "note": "5 percent; surveys of 2026 put the usual total at 5 to 6 percent, and most sellers still pay it (extracts)."
+    },
+    {
+     "claim": "Wrong choices: the bank keeps what he paid off; fees that grow to thirty years of interest; the house loses price each year",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+     "note": "The paid part is his when he sells; interest is owed only on the balance while he has the loan; the stem fixes the selling price."
+    },
+    {
+     "claim": "Context: the reckoning can turn after ten or fifteen years",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/",
+     "note": "Worked in Python: $38,307 paid off in ten years and $70,149 in fifteen, against $24,000."
+    }
+   ]
+  },
+  "91c9cd546d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "A loan made in 2006 at about 8 percent jumps in 2008 to more than she can afford",
+     "result": "error",
+     "source": "https://www.bostonfed.org/news-and-events/speeches/preserving-homeownership-progress-needed-to-prevent-foreclosures.aspx",
+     "note": "Not true of most loans of 2006. Their rate after two years was an index (six-month LIBOR) plus about 6.1 points, and the index fell fast early in 2008. Willen (Boston Fed, July 2009): the rate cuts from the fall of 2007 \"largely eliminated the reset as an issue entirely\". Mayer, Pence and Sherlund (https://www.federalreserve.gov/pubs/feds/2008/200859/index.html): a typical loan resetting in June 2008 went up about 3 percent, or $40 a month on $150,000. The Boston Fed's 2007 essay (extract) gives 8.5 to 9.1 percent for loans of 2006, against 7.3 to 11.5 for 2004 and 7.5 to 10.5 for 2005. Only a loan from the very start of 2006 fits: LIBOR was 4.8 in December 2007 and 3.0 by February (https://fedprimerate.com/libor/libor_rates_history.htm), so 8 percent would go to about 10.9, a payment 28 percent higher (Python). FIX (smallest): \"Rita buys a house in January 2006\" and \"Early in 2008 the jump comes\" (the new rate was set by the index of some weeks before, so December 2007). House prices were by then about 5 percent under January 2006, so the rest still holds. Do not move her to 2005 and 2007: prices in October 2007 were only 1 percent under October 2005."
+    },
+    {
+     "claim": "Seven in ten such loans of 2004 were paid off within two years, by a sale or a new loan",
+     "result": "uncertain",
+     "source": "https://www.bostonfed.org/news-and-events/speeches/subprime-mortgage-problems-research-opportunities-and-policy-considerations.aspx",
+     "note": "The figure is right (71 percent, subprime 2/28 loans). But the two years of the 2004 loans ran out during 2006, and the count was told in December 2007, so it cannot be why she is not worried when she signs. FIX: \"She is not worried. Most people with such loans sell the house or borrow elsewhere before the jump, and house prices have been climbing for years.\" Keep the 71 percent for the context."
+    },
+    {
+     "claim": "Key: no lender would give her a new loan before the jump, because prices fell",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/testimony/bernanke20070920a.htm",
+     "note": "Bernanke, September 2007: refinancing was the usual way out, and low equity made it difficult or impossible for many. She borrowed almost the whole price."
+    },
+    {
+     "claim": "Wrong choice: a larger jump because the house was worth less",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/",
+     "note": "Index plus a fixed margin; the price of the house has no part."
+    },
+    {
+     "claim": "Wrong choices: made to pay for the fall; loan ended because prices fell. Context: a lender cannot ask for more",
+     "result": "ok",
+     "source": "https://www.newyorkfed.org/research/staff_reports/sr713.pdf",
+     "note": "US mortgages have no margin calls (extract)."
+    },
+    {
+     "claim": "Prices stop climbing in mid-2006; down about 27 percent from July 2006 to early 2012",
+     "result": "ok",
+     "source": "https://press.spglobal.com/2016-11-29-The-S-P-CoreLogic-Case-Shiller-National-Index-Reaches-New-High-As-Home-Price-Gains-Continue",
+     "note": "National index: 184.62 in July 2006, 134.01 in February 2012, down 27.4 percent. The 10 and 20 city indexes fell about 34 percent."
+    },
+    {
+     "claim": "Context: many borrowers of 2006 fell behind before their rates jumped",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/pubs/feds/2008/200859/index.html",
+     "note": "Most defaults on such loans came well before the first rate ended."
+    }
+   ]
+  },
+  "b1c4e8d1b6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "$488 a month for four years at 8 percent; $302 for seven years at 7 percent; $186 less",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/financing-or-leasing-car",
+     "note": "Worked in Python: $488.26 and $301.85."
+    },
+    {
+     "claim": "Key: the second loan costs more, since she has the money longer",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/financing-or-leasing-car",
+     "note": "FTC: the longer the loan, the more expensive the deal overall. Worked in Python: $23,436 against $25,356."
+    },
+    {
+     "claim": "Wrong choices: the first for its rate, or its payments; neither",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/financing-or-leasing-car",
+     "note": "The first costs $1,920 less in all."
+    },
+    {
+     "claim": "Context: interest about $3,400 and $5,400; $12,600 owed after three years, which may be more than the car would bring",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/financing-or-leasing-car",
+     "note": "Worked in Python: $3,436, $5,356, $12,605. The FTC warns that a long loan can leave more owed than the car is worth."
+    }
+   ]
+  },
+  "2dc6b4807c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "About $28,000 still owed after fourteen months on $32,000 over seven years",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/financing-or-leasing-car",
+     "note": "Worked in Python: $27,826 at 8 percent, $27,959 at 9, $28,089 at 10."
+    },
+    {
+     "claim": "Key: she owes the $4,000 left",
+     "result": "ok",
+     "source": "https://www.insurance.wa.gov/gap-insurance",
+     "note": "The insurer pays the actual cash value only, and what is left of the loan is hers. A real policy usually takes off a deductible too; the stem states the sum paid, so the key holds."
+    },
+    {
+     "claim": "Wrong choices: the bank bears it; insured in full; the whole $28,000 owed",
+     "result": "ok",
+     "source": "https://www.insurance.wa.gov/gap-insurance",
+     "note": "The debt outlives the car, and the $24,000 went to the bank."
+    },
+    {
+     "claim": "A $32,000 car worth $24,000 after fourteen months; a new car can lose about a fifth in the first year",
+     "result": "ok",
+     "source": "https://www.experian.com/blogs/ask-experian/how-much-do-cars-depreciate-per-year/",
+     "note": "Extracts: Experian about 20 percent, Kelley 16 to 20, Carfax 12.5 or 23.5 by the measure, 6 to 45 by model. \"Can lose\" is right."
+    },
+    {
+     "claim": "Context: faster than a seven-year loan is paid off; gap insurance covers the rest",
+     "result": "ok",
+     "source": "https://www.insurance.wa.gov/gap-insurance",
+     "note": "Worked in Python: only 10 to 12 percent of the loan is paid off in the first year."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Hank (question 1): the key is true as a rule. If nobody outbids the bank, the bank may take the house for about what it is owed and there is no surplus; Hank then has six months (twelve when he owes less than two-thirds of the first loan) to buy it back or sell it, Minn. Stat. 580.23. With $160,000 of equity that is not the usual end, so no change is needed. Rita (question 8): \"her lender takes the house, which is called foreclosure\" does not match question 1, where foreclosure is a forced SALE and the bank does not simply get the house. Better: \"her lender has the house sold, which is called foreclosure\". Sources marked (extract) were read in search results only: the Boston Fed 2007 essay, New York Fed staff report 713, the Second Circuit opinion, Wells Fargo, Bankrate, Experian and Carfax."
+}
