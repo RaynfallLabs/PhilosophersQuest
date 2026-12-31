@@ -145,7 +145,7 @@
    "topic": "how-bitcoin-works",
    "strand": "money",
    "side": "used",
-   "question": "FTX (Futures Exchange) was one of the largest bitcoin exchanges in the world. An exchange is a company that sells bitcoins, and it will also keep them for its customers. Bitcoin is money that exists only on computers. The coins are lines on one public list, and it takes a secret key to move them. Nell bought some coins from FTX in 2021 and moved them at once to a wallet, a program on her own phone. It made her a key out of twelve plain words, which she copied onto paper and kept in a drawer. The same words, typed into any such program on any phone, make the same key again, and nobody else has them. FTX failed in November 2022, because its founder, Sam Bankman-Fried, had let his own trading firm use billions of dollars that belonged to the customers. A court took charge, and people who had left coins with FTX could not get them out. That same week Nell's phone fell off a ferry into the sea. She means to buy another next month. What could still lose her the coins before then?",
+   "question": "FTX (Futures Exchange) was one of the largest bitcoin exchanges in the world. An exchange is a company that sells bitcoins, and it will also keep them for its customers. Bitcoin is money that exists only on computers. The coins are lines on one public list, and it takes a secret key to move them. Nell bought some coins from FTX in 2021 and moved them at once to a wallet, a program on her own phone. It made her a key out of twelve plain words, which she copied onto paper and kept in a drawer. The same words, typed into another program of the same kind, on any phone, make the same key again, and nobody else has them. FTX failed in November 2022, because its founder, Sam Bankman-Fried, had let his own trading firm use billions of dollars that belonged to the customers. A court took charge, and people who had left coins with FTX could not get them out. That same week Nell's phone fell off a ferry into the sea. She means to buy another next month. What could still lose her the coins before then?",
    "answer": "A fire at home that burned the paper",
    "choices": [
     "The failure of the firm that made the wallet",
@@ -170,7 +170,7 @@
    "topic": "how-bitcoin-works",
    "strand": "money",
    "side": "abused",
-   "question": "Paxos, a financial company in New York, set out to send bitcoins worth about $1,900 on September 10, 2023. Bitcoin is money that exists only on computers, and miners are those whose machines race to add each new page of payments to its public list. The sender adds a small fee for the miner who wins the page. About $2 was usual that week. A fault in Paxos's own program set the fee at about $500,000. A group of miners called F2Pool won the page, and the payment went onto the list, fee and all. Other miners went on adding pages after it. The list is kept by thousands of computers in many countries, each with its own owner. They check that a payment was properly signed and that the coins were there to spend, and this one passed. On what did it now depend whether Paxos got its money back?",
+   "question": "Paxos, a financial company in New York, set out to send bitcoins worth about $1,900 on September 10, 2023. Bitcoin is money that exists only on computers, and miners are those whose machines race to add each new page of payments to its public list. The sender adds a small fee for the miner who wins the page. About $2 was usual that week. A fault in Paxos's own program set the fee at about $500,000. A group of miners called F2Pool won the page, and the payment went onto the list, fee and all. Other miners went on adding pages after it. The list is kept by thousands of computers in many countries, each with its own owner. They check that a payment was properly signed and that the coins were there to spend, and this one passed. Leaving the courts aside, on what did it now depend whether Paxos got its money back?",
    "answer": "On whether F2Pool was willing to give it up",
    "choices": [
     "On whether those who run Bitcoin would strike the payment out",
@@ -257,14 +257,6 @@
    "old_hash": "8647e8c102",
    "why": "Context only (the stem and the choices are as they were): one clause answers the question that the scene reader was left with, whether the key can be worked out from the address."
   },
-  "f7a2fe41a3": {
-   "old_hash": "3476692803",
-   "why": "The scene reader's gap: the stem never said that the same words make the key again. It now says so, and the question goes a step deeper: with the phone gone, what is the paper worth? The wrong choices keep the false fears (the wallet's maker, the court, the phone number)."
-  },
-  "da467a4a85": {
-   "old_hash": "6d19c4552e",
-   "why": "The last one standing: the bank and the second payment were struck out by the stem. In their place stand two live beliefs, that a sender can call his payment back and that somebody runs Bitcoin; 'each with its own owner' lets a reader answer the second (F51)."
-  },
   "33f63dca42": {
    "old_hash": "63eb3f7748",
    "why": "The 70 percent belongs to the spring of 2013, not to the year. The coins 'bought back' came from nowhere; in their place stands the belief that a customer's coins lay in a drawer of their own, and the stem says that the company mixed them (F52)."
@@ -272,6 +264,14 @@
   "9248301a74": {
    "old_hash": "463e5747c5",
    "why": "The scene reader's gap: nothing said what the wallet's maker can do, so 'ask the company to cancel the old words' stood. One sentence says that it keeps no copy and has no part in moving the coins (F18, F28)."
+  },
+  "f9e9d9f891": {
+   "old_hash": "3476692803",
+   "why": "The scene reader's gap: the stem never said that the same words make the key again. It now says so, and the question goes a step deeper: with the phone gone, what is the paper worth? The wrong choices keep the false fears (the wallet's maker, the court, the phone number)."
+  },
+  "0a325dd013": {
+   "old_hash": "6d19c4552e",
+   "why": "The last one standing: the bank and the second payment were struck out by the stem. In their place stand two live beliefs, that a sender can call his payment back and that somebody runs Bitcoin; 'each with its own owner' lets a reader answer the second (F51)."
   }
  },
  "added": {},

@@ -1,0 +1,106 @@
+{
+ "unit": "how-bitcoin-works",
+ "questions": {
+  "c9aca39348": {
+   "verdict": "pass",
+   "why": "A few seconds is inside the time that news of a payment takes to reach the computers, so the race is real. First sent, later sent and heard of first all fail: only a page settles it.",
+   "mend": [],
+   "sources": [
+    "https://en.bitcoin.it/wiki/Irreversible_Transactions",
+    "https://developer.bitcoin.org/devguide/block_chain.html"
+   ]
+  },
+  "39f6c8cf31": {
+   "verdict": "pass",
+   "why": "All three old points are mended: 'hardly any more' agrees with 910 and 925 a day, gold is dug faster 'in time', and Omar mines in a group that shares by guesses. Guesses a second went from 255 to 516 exahashes in 2023 and the price gained 149 percent.",
+   "mend": [],
+   "sources": [
+    "https://hashrateindex.com/blog/hashrate-index-2023-bitcoin-mining-year-in-review/",
+    "https://en.wikipedia.org/wiki/Mining_pool"
+   ]
+  },
+  "c22af60f5b": {
+   "verdict": "pass",
+   "why": "City in both places now; Newport City Council refused him. The drive held the key, the count of about 8,000 is the usual one, and the case at the dump is plainly supposed.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill"
+   ]
+  },
+  "8647e8c102": {
+   "verdict": "pass",
+   "why": "Context only. The new clause is true (a key cannot be worked out from its address) and answers the scene reader's question.",
+   "mend": [],
+   "sources": [
+    "https://bitcoin.org/en/protect-your-privacy",
+    "https://consumer.ftc.gov/node/78695"
+   ]
+  },
+  "33f63dca42": {
+   "verdict": "pass",
+   "why": "The 70 percent now belongs to the spring of 2013. September 2011, 647,000 coins, 750,000 missing and the page that showed 464 all stand, and the theft is told as the prosecutors' account. The mixing of the coins shuts out 'other people's coins'.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mt._Gox",
+    "https://www.secretservice.gov/newsroom/releases/2023/06/russian-nationals-charged-hacking-one-cryptocurrency-exchange-and",
+    "https://www.pcworld.com/article/2109240/after-bankruptcy-filings-fallen-mt-gox-exchange-lets-users-see-bitcoin-balances.html"
+   ]
+  },
+  "9248301a74": {
+   "verdict": "pass",
+   "why": "The stem now says what the wallet's maker cannot do, so 'ask the company to cancel' is false by the scene. New words make a new key; a password and the same words do not help.",
+   "mend": [],
+   "sources": [
+    "https://trezor.io/guides/backups-recovery/general-standards/move-crypto-to-a-wallet-with-a-new-wallet-backup"
+   ]
+  },
+  "f9e9d9f891": {
+   "verdict": "pass",
+   "why": "The gap is closed and the key is sound. But 'typed into ANY such program' is too flat: Electrum, for one, makes its words by a rule of its own and not by the common standard, and the book Mastering Bitcoin says 'the same or any COMPATIBLE' program. 'Of the same kind' makes it true and still shuts out the maker's failure.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "typed into any such program on any phone, make",
+     "new": "typed into another program of the same kind, on any phone, make"
+    }
+   ],
+   "sources": [
+    "https://electrum.readthedocs.io/en/latest/seedphrase.html",
+    "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch05_wallets.adoc",
+    "https://en.wikipedia.org/wiki/United_States_v._Bankman-Fried"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "typed into any such program on any phone, make",
+     "new": "typed into another program of the same kind, on any phone, make"
+    }
+   ],
+   "was": "f7a2fe41a3"
+  },
+  "0a325dd013": {
+   "verdict": "pass",
+   "why": "The two new wrong choices are live beliefs and false: a payment on the list cannot be recalled, and nobody runs Bitcoin. The refund of September 15 and Chun Wang's regret are as told. The mend shuts out the judge, whom the scene reader thought of; no report tells of a court case.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "On what did it now depend whether",
+     "new": "Leaving the courts aside, on what did it now depend whether"
+    }
+   ],
+   "sources": [
+    "https://dailycoin.com/f2pool-returns-paxos-overpaid-500k-btc-fee-defying-poll/",
+    "https://www.theblock.co/post/251255/paxos-recovers-its-500000-fat-finger-bitcoin-transaction-fee",
+    "https://bitcoin.org/en/faq"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "On what did it now depend whether",
+     "new": "Leaving the courts aside, on what did it now depend whether"
+    }
+   ],
+   "was": "da467a4a85"
+  }
+ }
+}

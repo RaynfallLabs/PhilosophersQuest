@@ -199,5 +199,50 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "f9e9d9f891": {
+  "retell": "Nell bought coins from FTX in 2021 and moved them to a wallet on her own phone. The wallet's key comes from twelve words that she copied on paper in a drawer. FTX failed, but her coins were not there any more. Her phone sank in the sea. She will buy a new phone next month and type in the words. Until then the paper is the only copy, so if it is burned, lost or read by somebody, the coins are gone.",
+  "guessed": [
+   "That 'another' means another phone. It follows straight after the phone, so yes.",
+   "That she does not know the words by heart.",
+   "That the phone in the sea is dead and nobody will get anything out of it."
+  ],
+  "could_be": [
+   "The paper in the drawer being lost, burned or thrown out",
+   "Someone reading or copying the twelve words",
+   "Someone fishing up the phone and getting into it (far-fetched)"
+  ],
+  "fits": {
+   "A fire at home that burned the paper": "could be, and it is the one that fits: the phone is gone, so the paper is the only copy of the words",
+   "The failure of the firm that made the wallet": "no, because the same words work in any such program on any phone",
+   "A court's order to share out what FTX still held": "no, because her coins had left FTX in 2021",
+   "A stranger who was given her old phone number": "no, because the key comes from the words, and nobody else has them; a phone number is not said to do anything. A reader who has had an account stolen by phone number might stop here a moment"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "0a325dd013": {
+  "retell": "Paxos sent a payment of about $1,900 and its own faulty program added a fee of about $500,000 instead of $2. The miners' group F2Pool won the page and got the fee. The payment was properly signed, it is on the list and more pages came after it, so the thousands of computers see nothing wrong and no one is in charge of them. So Paxos can only ask F2Pool to give the money back.",
+  "guessed": [
+   "That no court could make F2Pool pay it back. The stem does not speak of courts or say where F2Pool is.",
+   "That the list cannot be turned back once other pages have been added after it. It is hinted at, not said."
+  ],
+  "could_be": [
+   "Whether F2Pool chose to give it back",
+   "Whether a court could order F2Pool to give it back",
+   "Whether the other miners would agree to undo the page (hinted against)"
+  ],
+  "fits": {
+   "On whether Paxos called the payment back and sent it again": "no, because the payment was already on the list with other pages after it; the stem does not say in so many words that a payment cannot be called back, but it says that it passed every check",
+   "On whether F2Pool was willing to give it up": "could be, and it is the one that fits: F2Pool had the fee, and there was nobody over it in the system",
+   "On whether most of the computers agreed that it was a mistake": "no, because the computers check only the signature and that the coins were there; they do not judge mistakes",
+   "On whether those who run Bitcoin would strike the payment out": "no, because the stem says that each of the thousands of computers has its own owner, so nobody runs Bitcoin"
+  },
+  "left_asking": "Could Paxos not have gone to court? If a bank pays me too much by mistake, I have to give it back. And did F2Pool give it back?",
+  "verdict": "thin",
+  "needs": "I got there, but I had to decide for myself that the law was not the answer. The computers and 'those who run Bitcoin' are closed off by the stem; a judge is not. Either close with 'Leaving the courts aside, on what did it now depend whether Paxos got its money back?' or ask what could be done within Bitcoin itself. The card could say what F2Pool did in the end.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

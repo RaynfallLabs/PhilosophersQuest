@@ -1,0 +1,92 @@
+{
+ "unit": "politics-without-romance",
+ "questions": {
+  "a13b50cdf5": {
+   "verdict": "pass",
+   "why": "The answer is no longer the last line of the evidence. Each wrong choice is a cure that people propose, and the Justice Department's two kinds of buying (3.4 and 9.3 percent in the last week) rule out the men, the sum and the date.",
+   "mend": [],
+   "sources": [
+    "https://voussoir.net/writing/complicated_topics_insurance/nber_use_it_lose_it.html",
+    "https://www.chicagobooth.edu/review/simple-way-reduce-wasteful-government-spending"
+   ]
+  },
+  "f04cf673b3": {
+   "verdict": "pass",
+   "why": "Context only. 'Nearly every name' and 'nearly the whole list' are no longer too flat, and the later rounds are right.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Base_Realignment_and_Closure"
+   ]
+  },
+  "39276bdfff": {
+   "verdict": "pass",
+   "why": "Both stakes stand in the stem now: the commission itself put the rise of 1946 at $390 million a year. Cooked poultry at nearly 50 percent more, the railroads' part in 1935 and Olney's words are right. No wrong choice is near Stigler's own account.",
+   "mend": [],
+   "sources": [
+    "https://time.com/archive/6606142/lifesaver",
+    "https://www.econlib.org/library/Enc/TruckingDeregulation.html",
+    "https://www.chicagobooth.edu/review/how-george-stigler-changed-analysis-regulation",
+    "https://en.wikipedia.org/wiki/Interstate_Commerce_Commission"
+   ]
+  },
+  "c7b38bebb1": {
+   "verdict": "pass",
+   "why": "Lobbyists and 'hardly anyone knows' are in Rauch's article of May 18, 1991, and the sums are right. The scene reader still held 'harder' to be fair, since the stem names Olson and not what he asked; the mend gives his starting point and asks by his reasoning, without giving the answer.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The economist Mancur Olson wrote in 1965 of how groups win such favors and keep them.",
+     "new": "The economist Mancur Olson asked in 1965 when it is worth the trouble, for each member of a group, to speak up for such a favor."
+    },
+    {
+     "where": "question",
+     "old": "Would the payments have been harder",
+     "new": "By his reasoning, would the payments have been harder"
+    }
+   ],
+   "sources": [
+    "http://jonathanrauch.com/the-golden-fleece/",
+    "https://govinfo.library.unt.edu/npr/library/reports/ag01.html",
+    "https://www.econlib.org/library/Enc/bios/Olson.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The economist Mancur Olson wrote in 1965 of how groups win such favors and keep them.",
+     "new": "The economist Mancur Olson asked in 1965 when it is worth the trouble, for each member of a group, to speak up for such a favor."
+    },
+    {
+     "where": "question",
+     "old": "Would the payments have been harder",
+     "new": "By his reasoning, would the payments have been harder"
+    }
+   ],
+   "was": "17b4f32423"
+  },
+  "7ac10aa2f3": {
+   "verdict": "pass",
+   "why": "The question now needs both halves of Yandle's pair, and the half-true choice is gone. With its comma the stem says that all Eastern coal is full of sulfur, but southern West Virginia and eastern Kentucky dig low-sulfur coal; without it, only the companies meant are named.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "coal companies in the East, whose coal is full of sulfur",
+     "new": "coal companies in the East whose coal is full of sulfur"
+    }
+   ],
+   "sources": [
+    "https://ebsco.com/research-starters/law/clean-air-act-amendments-1977",
+    "https://en.wikipedia.org/wiki/Bootleggers_and_Baptists",
+    "https://www.eia.gov/todayinenergy/detail.php?id=9570",
+    "https://pubs.usgs.gov/pp/1625f/downloads/ChapterH.pdf"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "coal companies in the East, whose coal is full of sulfur",
+     "new": "coal companies in the East whose coal is full of sulfur"
+    }
+   ],
+   "was": "80031be814"
+  }
+ }
+}
