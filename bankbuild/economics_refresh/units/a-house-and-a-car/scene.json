@@ -1,25 +1,4 @@
 {
- "f4f0ba1bc5": {
-  "retell": "Hank owes the bank $90,000 on a house worth $250,000. He is hurt, loses his pay for a while and misses two payments. The bank could have the sheriff sell the house to get its loan paid, but offers him smaller payments for six months instead. His brother thinks the bank passed up a $250,000 house.",
-  "guessed": [
-   "Where the rest of the money goes when the sheriff sells a house for more than the loan. The stem says the sale is 'so that the loan can be paid off', so I guess the bank may keep only what it is owed.",
-   "That a foreclosure costs the bank time and money (not said)."
-  ],
-  "could_be": [
-   "The bank would get only the $90,000 it is owed (and its costs); the rest would be Hank's.",
-   "The bank never gets the house, only money from a sale.",
-   "Foreclosure is slow and costly, so the bank would rather have the payments."
-  ],
-  "fits": {
-   "The bank would have to give back all that Hank has paid so far": "no, because the stem says nothing of giving payments back, and a sale is there to pay off the loan",
-   "The bank and Hank would each get half of what the house brought": "no, because the bank is owed $90,000 and has no claim to half of the house",
-   "What the house brought beyond the $90,000 would go to Hank": "could be, and fits best: the sale is made 'so that the loan can be paid off', and he owes nobody else",
-   "The sheriff would sell the house for no more than the $90,000": "no, because the stem says it would sell for about $250,000; though how a sheriff sells a house is not told"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "3d6b8769b6": {
   "retell": "Nora borrows $200,000 at 7 percent for thirty years and pays the same $1,331 every month. At first nearly all of it is interest. After five years she has paid almost $80,000 and has only cut the loan by about $12,000. The interest part gets smaller with time; I am asked when it will be half of $1,167.",
   "guessed": [
@@ -60,135 +39,151 @@
   "verdict": "clear",
   "needs": ""
  },
- "08d1cfde84": {
-  "retell": "A leasing company buys a car new, rents it out for three years and sells it. The sedan falls from $22,000 to $11,000, the truck from $30,000 to $23,000. The payments must cover what the company loses on the vehicle and earn it 6 percent a year on its money. Which has the higher payment?",
-  "guessed": [
-   "That the payments must make up the fall in the value. It follows from 'earns the same 6 percent', but I had to work it out.",
-   "That 6 percent on the dearer truck is not enough to close a $4,000 gap."
-  ],
-  "could_be": [
-   "The sedan, because it loses $11,000 and the truck only $7,000."
-  ],
-  "fits": {
-   "The truck, since it costs the company more to buy": "no, because the company gets $23,000 of it back at the end",
-   "The sedan, since more people can pay for a small car": "no, because the company sets the payment by its own cost, not by how many want the car",
-   "The sedan, since it will lose more of its price": "could be, and fits best: $11,000 lost against $7,000, and 6 percent on the dearer truck does not close that",
-   "The truck, since it will be worth more at the end": "no, because a higher price at the end makes the payment lower"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "64d5c132c4": {
-  "retell": "Ben puts down $12,500 on a $250,000 house, so he borrows $237,500. Because he put down less than a fifth, the bank makes him pay $100 a month for insurance that protects the bank if the house sells for less than he owes. A law lets him stop once the bank's reason for it is gone. When is that?",
+  "retell": "Ben puts $12,500 down on a $250,000 house, less than a fifth, so the bank makes him pay $100 a month for insurance that covers the bank. A person who puts down a fifth does not pay it. When can he have it ended?",
   "guessed": [
-   "That the bank's reason is gone when he owes no more than a buyer with a fifth down would, which is $200,000."
+   "That the bank's reason ends when he owes no more than a buyer who put down a fifth, $200,000",
+   "Whether it goes by the price he paid or by what the house is worth later"
   ],
   "could_be": [
-   "When he has paid the loan down to about $200,000, four fifths of the price.",
-   "When the house has gone up so much in price that a sale would surely cover the loan."
+   "When he has paid the loan down to four-fifths of the price, $200,000",
+   "When the house has risen enough in value"
   ],
   "fits": {
-   "When he has made a fifth of his thirty years of payments": "no, because after six years of thirty he has paid off much less than a fifth, and the bank's reason is about what he owes",
-   "When he has paid $37,500 for it, the part of the price he lacked": "could be, unless 'it' means the insurance. If 'it' is the house, then paying off $37,500 more of the price brings the loan from $237,500 to $200,000, which is exactly four-fifths. The choice must say that the $37,500 is what the insurance has cost him",
-   "When he has paid the bank all that he owes on the house": "no, because the bank stops being in danger long before that; a buyer with a fifth down never pays it at all",
-   "When he owes the bank no more than four-fifths of the price": "could be, and fits best: he then stands where the buyer with $50,000 down stood"
-  },
-  "left_asking": "none about the answer itself; but I would argue that the $37,500 choice is right as well.",
-  "verdict": "gap",
-  "needs": "The trouble is in a choice, not the scene. 'When he has paid $37,500 for it, the part of the price he lacked' can be read as paying off $37,500 more of the house, and that brings his loan from $237,500 to $200,000, which is the right answer said another way. Make the choice say plainly that the insurance itself has cost him $37,500 ('When the insurance has cost him $37,500 in all'), or use another wrong choice."
- },
- "2f245d1af1": {
-  "retell": "Elena has a fixed 4.6 percent loan from 2018 that she can pay off early with no fee. Rates on new loans fall below 3 percent in 2020 and rise above 7 percent in 2023. She can always get a new loan. What can the two changes do to her monthly payment?",
-  "guessed": [
-   "That she may use a new loan to pay off the old one. The stem gives both halves of it (pay off early, get a new loan) but does not join them.",
-   "That a new loan at a lower rate means a lower payment."
-  ],
-  "could_be": [
-   "The fall can lower her payment, if she takes a new loan to pay off the old; the rise cannot raise it.",
-   "Nothing at all, if she does nothing."
-  ],
-  "fits": {
-   "The fall can lower it, and the climb cannot raise it": "could be, and fits best: she can swap her loan for a cheaper one, and nobody can make her swap it for a dearer one",
-   "The fall can lower it, and the climb can raise it": "no, because the rate is fixed",
-   "The fall cannot lower it, and the climb cannot raise it": "no, because she may pay the old loan off with a new one at under 3 percent",
-   "The fall cannot lower it, and the climb can raise it": "no, because the rate is fixed"
+   "When he has made a fifth of his thirty years of payments": "no, because in years is not how the bank's risk is counted, it is by what he owes",
+   "When the insurance has cost him $37,500, the sum that he was short": "no, because what he has paid for insurance pays off none of the loan",
+   "When he has paid the bank all that he owes on the house": "no, because then there would be no loan left to insure, and the bank asks nothing of a buyer who still owes four-fifths",
+   "When he owes the bank no more than four-fifths of the price": "yes: that is where the buyer with a fifth down begins"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "076ba88446": {
-  "retell": "Theo will be in Denver for just two years. Renting and buying cost the same each month, but buying costs $9,000 in fees at the start and $15,000 at the end, and he will sell for what he paid. His sister says rent is wasted and buying makes the house his.",
+ "32c284b1fd": {
+  "retell": "Hank owes $90,000 on a $250,000 house, gets hurt and misses two payments. The bank could have the sheriff sell the house, but offers him easier payments. His brother thinks the bank has passed up a $250,000 house.",
   "guessed": [
-   "How much of the loan he would pay off in two years. The stem gives the loan, the rate and the thirty years, but not that only a small part of the early payments goes to the loan."
+   "That whatever the sale brings above the $90,000 goes to Hank and not to the bank. The stem says that the sale is 'so that the loan can be paid off', and that he owes nobody else, but it does not say who gets the rest."
   ],
   "could_be": [
-   "The $24,000 in fees, which is more than he would pay off the loan in two years.",
-   "That most of an early payment is interest, which is gone as surely as rent is.",
-   "That his $30,000 could have earned something elsewhere."
+   "The bank would get only what it is owed, and the rest would go to Hank",
+   "The bank does not get the house, only the money from a sale"
   ],
   "fits": {
-   "The house would lose some of its price each year, as a car does": "no, because he expects to sell it for just what he paid",
-   "The fees would grow to take in thirty years of interest": "no, because the stem gives the fees as plain sums",
-   "The fees would be more than he had paid off by then": "could be, and fits best: $24,000 in fees against two years of a thirty-year loan. The stem does not say how little is paid off in two years, but even a thirtieth of the loan a year would be only $18,000",
-   "The bank would keep what he had paid off if he left so soon": "no, though the stem never says that he gets back what he has paid off when he sells; a reader who has never had a loan could believe this one"
+   "The sheriff would sell the house for no more than the $90,000": "no, because it goes to the highest bidder, and the house would sell for about $250,000",
+   "What the house brought beyond the $90,000 would go to Hank": "yes: the bank is owed $90,000 and nobody else is owed anything",
+   "The bank and Hank would each get half of what the house brought": "no, because nothing gives the bank more than its loan",
+   "The bank would have to give back all that Hank has paid so far": "no, because nothing says so"
   },
-  "left_asking": "How much would he have paid off in two years? The answer compares two sums and the stem gives only one of them.",
-  "verdict": "thin",
-  "needs": "Say how slowly such a loan is paid off, for example that only a small part of each early payment goes to the loan and the rest is interest, or give the payment. Say too that when he sells, he pays the bank what he still owes and keeps the rest, so that a reader who has never had a loan can throw out 'The bank would keep what he had paid off'."
+  "left_asking": "none: it also tells me why the bank would sooner have him go on paying",
+  "verdict": "clear",
+  "needs": ""
  },
- "91c9cd546d": {
-  "retell": "Rita borrows almost the whole price of a house on a loan whose rate will jump after two years to a payment she cannot afford. She is counting on selling or on borrowing elsewhere before then, as most people did. Prices fall, the jump comes, she cannot pay and she loses the house.",
+ "5aefe782da": {
+  "retell": "A leasing company buys a car, rents it out three years, and sells it. The sedan drops from $22,000 to $11,000, the truck from $30,000 to $23,000. It wants $2,000 on each. Which has the higher payment?",
   "guessed": [
-   "That her plan was to get a new loan before the jump. The stem says she is not worried and that others did so, so it is well hinted.",
-   "That no lender will lend more than a house is worth."
+   "Nothing. The payments must cover the drop in value plus $2,000: $13,000 against $9,000."
   ],
   "could_be": [
-   "The house was worth less than she owed, so nobody would give her a new loan to pay off the old one.",
-   "She could not sell it for enough to clear the loan either."
+   "The sedan, because it loses more of its value ($11,000 against $7,000)"
   ],
   "fits": {
-   "No lender would give her a new loan before the jump": "could be, and fits best: borrowing elsewhere was the way out, and a house worth less than the loan is no pledge for a new one",
-   "The jump was larger, since the house was worth less": "no, because the jump was written in her papers from the start",
-   "Her lender ended the loan before prices fell further": "no, because it was the jump that she could not pay",
-   "Her lender made her pay for what the house had lost": "no, because nothing in the stem makes her pay for the fall"
-  },
-  "left_asking": "Why would no lender give her a new loan? She had a job and had paid on time. That is the real reason that the fall in prices hurt her, and the answer leaves it out.",
-  "verdict": "thin",
-  "needs": "Say that the house is the pledge for the loan and that a lender will not lend more than the house would sell for, or say that by 2008 it would have sold for less than she owed. Or put the reason in the answer: 'It was worth less than she owed, so nobody would lend her enough to pay off the old loan'. It would also help to say outright that she meant to get a new loan before the jump."
- },
- "b1c4e8d1b6": {
-  "retell": "Tia needs $20,000 for a car. One loan is four years at 8 percent, $488 a month. The other is seven years at 7 percent, $302 a month. No fees, same price. She will pay to the end. Which costs more in all?",
-  "guessed": [
-   "Nothing. I can multiply: $488 x 48 is about $23,400, and $302 x 84 is about $25,400."
-  ],
-  "could_be": [
-   "The seven-year loan, because she pays interest for three more years."
-  ],
-  "fits": {
-   "Neither loan, since she borrows $20,000 with both of them": "no, because the interest is paid on top of the $20,000",
-   "The first loan, since each of its payments is larger": "no, because it has far fewer payments: about $23,400 against $25,400",
-   "The second loan, since she has the use of the money longer": "could be, and fits best, and I can check it by multiplying",
-   "The first loan, since its interest rate is the higher one": "no, because the lower rate runs for three more years and comes to more"
+   "The sedan, since more people can pay for a small car": "no, because the payment is set by the company's costs and the $2,000",
+   "The truck, since it will be worth more at the end": "no, because being worth more at the end makes it cheaper to lease",
+   "The sedan, since it will lose more of its price": "yes: $11,000 against $7,000",
+   "The truck, since it costs the company more to buy": "no, because the company gets most of that back when it sells"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "2dc6b4807c": {
-  "retell": "Kim borrowed the full $32,000 for a car. A tree crushes it when she still owes $28,000. The insurance pays the bank $24,000, which is what the car was worth that day. How does she stand with the bank?",
+ "611cd96399": {
+  "retell": "Elena has a 4.6 percent loan with a rate that the bank cannot change, and she may pay it off at any time without a fee. Rates fall below 3 and then climb above 7. She can always get a new loan at the day's rate.",
   "guessed": [
-   "That the loan does not end when the car does. That is the thing being asked."
+   "That she would use a new loan to pay off the old one",
+   "That the bank gives her the loan with no other costs"
   ],
   "could_be": [
-   "She still owes about $4,000 and has no car."
+   "The fall can lower it, if she takes a new loan; the climb cannot raise it"
   ],
   "fits": {
-   "She owes it the whole $28,000, since the loan was not insured": "no, because the insurance company has sent the bank $24,000",
-   "She owes it nothing, and the bank has to bear the $4,000": "no, because she borrowed the money and a pledge does not take the bank's place; that is the idea being tested",
-   "She owes it nothing, since the car was insured in full": "no, because the policy paid what the car would sell for, not what she owed",
-   "She owes it the $4,000 that is left, and has no car": "could be, and fits best: $28,000 less $24,000"
+   "The fall can lower it, but the next climb will raise it again": "no, because the new loan has a fixed rate too",
+   "The fall can lower it, but only if her own bank agrees to it": "no, because any bank in town will do",
+   "The fall cannot lower it, and the climb cannot raise it": "no, because she can take a new loan and pay off the old one",
+   "The fall can lower it, and the climb cannot raise it": "yes"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "448fb67b8e": {
+  "retell": "Theo is in Denver two years. Rent or buy costs the same per month. Buying costs $9,000 in fees at the start and $15,000 at the end, and in two years he pays off only a little of the loan. His sister says rent is wasted.",
+  "guessed": [
+   "How much of the loan he would pay off in two years. The stem says only a little, so I took it to be less than the $24,000."
+  ],
+  "could_be": [
+   "The $24,000 of fees, which is far more than he would have paid off in two years",
+   "Most of the payment would be interest, which is gone just as rent is"
+  ],
+  "fits": {
+   "Buying and selling would eat up more than he had paid off": "yes: $24,000 against the little that he has paid off",
+   "The house would be the bank's until the whole loan was paid off": "no, because he may sell it when he likes, and it does not answer the sister",
+   "The $30,000 would be spent, and none of it would come back to him": "no, because he keeps what is left after the bank is paid",
+   "He would owe interest for all thirty years, though he left after two": "no, because the loan ends when the house is sold"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "4d3b969647": {
+  "retell": "Rita buys in 2006 with almost no money down, at a rate that jumps after two years. She plans to get a new loan before the jump. Prices fall, the jump comes, she cannot pay, and the house is sold.",
+  "guessed": [
+   "That no lender would lend her more than the house was now worth. The stem says the house is the pledge, so it follows, but it does not say that she tried and was turned down."
+  ],
+  "could_be": [
+   "She owed more than the house was worth, so nobody would give her a new loan, and a sale would not pay off the old one"
+  ],
+  "fits": {
+   "The jump grew as the house lost worth, so she had to pay more than her papers said": "no, because her papers said what the jump would be",
+   "It was worth less than she owed, so nobody would lend her enough to pay it off": "yes: the house is the pledge, and it had fallen below what she owed",
+   "Her lender made her pay for what the house had lost, on top of what she owed": "no, because nothing says so",
+   "Her lender ended the loan when prices fell, before she could borrow elsewhere": "no, because the loan went on until the jump in 2008"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "9bc8ebfd94": {
+  "retell": "Tia borrows $20,000 for a car: four years at 8 percent and $488 a month, or seven years at 7 percent and $302 a month. Which costs more in the end?",
+  "guessed": [
+   "Nothing. $488 x 48 = $23,424 and $302 x 84 = $25,368."
+  ],
+  "could_be": [
+   "The seven-year loan, because she pays interest for three more years"
+  ],
+  "fits": {
+   "The first loan, since each of its payments is larger": "no, because there are far fewer of them: 48 against 84",
+   "The second loan, since the car will be worth less by the end of it": "no, because what the car is worth is the same with either loan",
+   "The first loan, since its interest rate is the higher one": "no, because it runs for only four years: $23,424 against $25,368",
+   "The second loan, since she has the use of the money longer": "yes: three more years of interest"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "a4c3267728": {
+  "retell": "Kim borrows the whole price of a $32,000 car over seven years. After fourteen months she owes $28,000, a tree wrecks it, and the insurance pays the $24,000 that it was worth. She is left owing $4,000.",
+  "guessed": [
+   "Nothing much. That a new car drops in value fast at first."
+  ],
+  "could_be": [
+   "The car lost value faster than she paid off the loan",
+   "The insurance pays what the car is worth, not what is owed"
+  ],
+  "fits": {
+   "Her payments so far had gone to interest, and none to the loan": "no, because she owes $4,000 less than she borrowed",
+   "The insurance company had kept back a part of the car's worth": "no, because it paid what the car would have sold for",
+   "The car had lost its worth faster than she paid off the loan": "yes: down $8,000 while the loan went down $4,000",
+   "The bank had asked to be paid all seven years of interest at once": "no, because she owes what is left of the loan, and nothing says so"
   },
   "left_asking": "none",
   "verdict": "clear",

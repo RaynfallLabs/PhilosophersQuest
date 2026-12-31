@@ -1,22 +1,4 @@
 {
- "5bb53f4374": {
-  "retell": "A payday loan of $100 costs $15 for two weeks. The papers give a yearly rate of 391 percent. Devin sets 15 percent beside his card's 21 percent. He has missed that the 15 is for two weeks and the 21 is for a year.",
-  "guessed": [
-   "That the card's 21 percent is a yearly rate; the stem says that the law makes them state one."
-  ],
-  "could_be": [
-   "The $15 buys only two weeks; the card's 21 percent is for a whole year"
-  ],
-  "fits": {
-   "The $15 is the price of two weeks, and the 21 percent of a year": "fits",
-   "The 391 percent counts the $100 that he gives back, and the $15 does not": "no, because the $100 given back is the loan and not its price",
-   "The 391 percent counts a fee for each week that he is late, and the $15 does not": "no, because no late fee is mentioned",
-   "The 21 percent is the price of a month, and the 391 percent of a year": "no, because the law makes the card state a yearly rate"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "e395496512": {
   "retell": "Carl spends all of his $1,000 every two weeks. He borrows $400 and must pay back $460 at once out of the next pay, so he is short for the rent and borrows again. With no fee he would still have to give up $400 of that pay, so he would still be short, by $400 in place of $460.",
   "guessed": [
@@ -30,44 +12,6 @@
    "He would still have needed a second loan, since $400 would have left his pay": "fits",
    "He would have been free of debt for good, since it was the fee that he could not afford": "no, because the $400 is the greater part of what he could not afford",
    "He would still have needed a second loan, but a far smaller one, since the fee was gone": "no, because he would be short by $400 in place of $460, which is not far smaller"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "1e54d7860c": {
-  "retell": "An internet lender said that a $300 loan would cost $390 in all, but the small print let the company take only the $90 fee each payday and put the loan off. After four paydays and $360, all of it was fees, so the man still owed the whole $300.",
-  "guessed": [
-   "Nothing."
-  ],
-  "could_be": [
-   "All $300"
-  ],
-  "fits": {
-   "All of it, since each $90 had bought him only more time": "fits: the company took only the fee each time",
-   "Almost none of it, since he had now paid all but $30 of the $390": "no, because that is what the large print said, and the small print was what happened",
-   "About half of it, since a part of each $90 had gone to the loan": "no, because the stem says that only the fee was taken",
-   "None of it, since he had now paid back more than he borrowed": "no, because none of it went to the loan"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "79e3db9eff": {
-  "retell": "Maya has bought ten things in parts from five lenders and owes $900, and the payments take half of what she earns. Credit reports mostly do not show it. A bank looks only at her pay and her report, so it will not see the $900 and will most likely lend to her as if she did not owe it.",
-  "guessed": [
-   "That her pay would be enough for a car loan if she owed nothing else. The stem says nothing of how much she earns.",
-   "That there is nothing bad on her report."
-  ],
-  "could_be": [
-   "Lend her the money, not knowing what she owes",
-   "Turn her down because her pay is small or her report is thin"
-  ],
-  "fits": {
-   "Turn her down, since she has plans with five lenders already": "no, because the bank does not see the plans and does not ask",
-   "Lend to her at a lower rate, since she has paid each part on time": "no, because the on-time payments do not show either",
-   "Lend to her as if she owed nothing on the plans": "fits",
-   "Lend to her at a higher rate, since she buys so much on credit": "no, because it does not see what she buys"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -92,97 +36,157 @@
   "verdict": "clear",
   "needs": ""
  },
- "e8ab2ac2ea": {
-  "retell": "A power company has cut off 42,000 accounts and expects to see little of the money they owe. A customer who owes $500 asks to pay it bit by bit. If the company says no and cuts him off, it will most likely never see the $500, and it will lose him as a paying customer.",
-  "guessed": [
-   "That he would not take the payday loan and pay the $500 if the company said no. The stem brings that loan up and then leaves it."
-  ],
-  "could_be": [
-   "Most of the $500 that he owes",
-   "What he would have paid for power in later months"
-  ],
-  "fits": {
-   "Its right to the $500, since it had stopped serving him": "no, because the man still owes the money",
-   "Nothing, since he would still owe it the $500": "no, because the stem says that the company sees little of the money that such people owe",
-   "Nothing, since he would soon pay to have his power back": "no, because he cannot pay it all, and the company expected little back from those it had shut off",
-   "Its best hope of being paid the $500": "fits"
-  },
-  "left_asking": "Would he not just take the payday loan, pay the $500 and have his power back?",
-  "verdict": "thin",
-  "needs": "The stem hands him a way to pay the whole $500 today, and then never says that he would not use it, so 'he would soon pay to have his power back' has something to stand on. Say that he has made up his mind not to borrow from the payday lender, or leave the lender out. It would also help to say that most customers who had been shut off never paid what they owed."
- },
  "6f6efc7f93": {
-  "retell": "Nia pays off her smallest debt first and not the one with the highest rate. She will have one debt gone sooner, but she will pay more interest in all and take longer to be free.",
+  "retell": "Nia has three debts and $150 a month extra. She will kill the smallest first though it has the lowest rate, then roll the payment to the next. How does that turn out, set beside starting with the dearest?",
   "guessed": [
-   "Nothing. A quick win is my own thought about why she does it."
+   "That finishing one debt soon gives her heart. The stem gives no reason why she picks the smallest, but the question does not need it."
   ],
   "could_be": [
-   "The first debt is gone sooner, but she pays more interest in all"
+   "She gets rid of one debt sooner, but pays more interest in all and is done later"
   ],
   "fits": {
-   "She will be rid of one debt later, and she will pay less interest in all": "no, because the smallest debt is gone first",
-   "She will be rid of one debt sooner, and she will pay more interest in all": "fits",
-   "She will be rid of one debt later, and she will pay more interest in all": "no, because the smallest debt is gone first",
-   "She will be rid of one debt sooner, and she will pay less interest in all": "no, because the 30 percent debt is left to grow for longer"
+   "She will be rid of all three sooner, and she will pay less interest in all": "no, because the 30 percent debt stands longer, so more interest is added",
+   "She will be rid of one debt sooner, and she will pay the same interest in all": "no, because the $3,000 at 30 percent waits while she pays off one at 10",
+   "She will be rid of one debt sooner, and she will pay more interest in all": "yes",
+   "She will be rid of one debt sooner, and she will pay less interest in all": "no, because the dearest debt is left till last"
+  },
+  "left_asking": "Then why would anybody begin with the smallest? A small question; being rid of one debt sooner is half an answer.",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "ac7d71bea2": {
+  "retell": "Devin sees $15 on $100 and thinks it is 15 percent, less than his card's 21. But the $15 is for two weeks and the 21 percent is for a year. What would two weeks at 21 percent a year cost on $100?",
+  "guessed": [
+   "That his card's 21 percent is a yearly rate. The stem says a bank with a card must state its price as a yearly rate, so it is there."
+  ],
+  "could_be": [
+   "Less than a dollar, about 80 cents"
+  ],
+  "fits": {
+   "$15 again, since the loan and the two weeks are the same": "no, because the fee is gone and the price goes by a yearly rate",
+   "Less than $15, since the 21 percent is for a whole year": "yes: two weeks is a small part of a year",
+   "Nothing, since a yearly rate is not charged until the year is up": "no, because nothing says so, and he is charged the rate 'for the two weeks'",
+   "More than $15, since 21 percent of $100 is $21": "no, because $21 would be for a whole year"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "742a6d12c7": {
-  "retell": "Omar cannot pay a hospital or his car loan. A judge ends his duty to pay both. But he had pledged the car, and the order does not touch that claim. If he stops paying the bank may take the car, but may not make him pay the $6,000.",
+ "9a6936b1f9": {
+  "retell": "A company lends $300 over the internet. The big print says you pay $390 in all. The small print says that unless you go to a web page and ask to pay in full, it takes a $90 fee each payday and puts the loan off. A man who does nothing has paid $360 after four paydays. How much of the $300 is left?",
   "guessed": [
-   "Nothing."
+   "That a fee does not pay off any of the loan"
   ],
   "could_be": [
-   "Take the car, but not chase him for the money"
+   "All $300",
+   "$30, by the large print ($390 less $360)",
+   "Nothing, since he paid more than $300"
   ],
   "fits": {
-   "Nothing at all, since the judge ended the debt": "no, because the order does not touch the claim on the car",
-   "Take the car, and ask him for nothing more": "fits",
-   "Sue him for the $6,000, and let him keep the car": "no, because his promise to pay has been wiped out",
-   "Take the car, and sue him for what its sale does not bring": "no, because his promise to pay has been wiped out, so nothing is owed beyond the car"
+   "All of it, since each $90 had bought him only more time": "yes: the fee only put the loan off",
+   "About half of it, since a part of each $90 had gone to the loan": "no, because the stem calls each $90 a fee for putting the loan off",
+   "None of it, since he had now paid back more than he borrowed": "no, because the money went to fees",
+   "Almost none of it, since he had now paid all but $30 of the $390": "no, because that is the large print, and the small print says otherwise"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "df24a149ee": {
-  "retell": "Georgia ended payday loans to protect poor families. Two economists found that afterward families there had more checks come back unpaid than families in states that still had the loans. It suggests that some people had used the loans to cover their checks, and that with the loans gone they did something as costly or worse.",
+ "4b71088918": {
+  "retell": "Maya has ten small pay-later plans with five lenders and owes $900, which takes nearly half her pay. The lenders do not report the plans, so the bank that she asks for a car loan sees none of them and offers her most of the price. Suppose it had seen them.",
   "guessed": [
-   "That Georgia's families had not simply grown poorer for some other cause. The comparison with other states is meant to deal with it."
+   "That the bank decides by how much of her pay is already spoken for. The stem says it sets her pay against her debts."
   ],
   "could_be": [
-   "The loans had helped some families to stay out of a worse trouble",
-   "Taking them away did not take away the need for money"
+   "Offered her less, or nothing",
+   "Asked for a higher rate"
   ],
   "fits": {
-   "They had kept some borrowers from running short of money": "fits: with the loans gone, more people ran short",
-   "They had cost borrowers more than checks that came back": "no, because the study in the stem counts checks and not costs",
-   "They had made it harder for borrowers to keep money in the bank": "no, because then fewer checks would have come back once the loans ended",
-   "They had made no difference to whether borrowers ran short of money": "no, because then nothing would have changed beside the other states"
+   "Offered her a lower rate, since she had never once paid late": "no, because it would see how much of her pay was taken already",
+   "Offered her less or nothing, since she had less pay to spare": "yes: it sets her pay against her debts",
+   "Offered her the same sum, since a plan with no interest is no debt": "no, because she owes the money all the same",
+   "Offered her a larger sum, since five lenders had trusted her": "no, because the more she owes the less she can pay back"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "046d3dea93": {
-  "retell": "Esther has an old debt that is too old to be taken to court. A collector offers to settle for part of it and does not tell her so. The six years are counted from the last payment, so if she sends $100 the count starts again and the company can sue her for the rest.",
+ "018a4f994c": {
+  "retell": "A Texas electric company shuts off people who do not pay and mostly never sees that money again. One man owes $500, cannot pay it at once but could pay a bit extra each month. He asks to pay in parts. What does the company lose if it says no?",
   "guessed": [
-   "That a payment made after the six years have already run out starts them again, and not only one made before. The words 'counted from the last payment' lead me there."
+   "That a man who is shut off mostly never pays, which the stem gives for the 42,000",
+   "That it would also lose his monthly bill from then on"
   ],
   "could_be": [
-   "Started the six years again, so that the company could take her to court for the whole debt",
-   "Only brought the debt down by $100"
+   "Most of the $500 that he would have paid off bit by bit",
+   "A customer and his monthly payments"
   ],
   "fits": {
-   "It would have let the company sue her after all": "fits: it would be a new last payment, and the six years are counted from that",
-   "It would have kept the company out of court while she went on paying": "no, because the six years had already kept the company out of court, and a payment starts them again",
-   "It would have changed nothing but the sum that she owed": "could be, if a count that has run out cannot start again; but the rule as given counts from the last payment, and this would be the last",
-   "It would have cut the $1,669 that she had to find to $1,569": "no, because the letter offers to settle for one sum and says nothing of parts"
+   "Its best hope of being paid the $500": "yes: he can pay a little each month, and those who are shut off mostly never pay",
+   "Nothing, since he would still owe it the $500": "no, because the company does not expect to see most of what such people owe",
+   "Its right to the $500, since it had stopped serving him": "no, because nothing says that a shut-off ends the debt",
+   "Nothing, since he would soon pay to have his power back": "no, because he cannot pay it all at once"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "0a0d53b133": {
+  "retell": "Omar owes a hospital and a car bank and goes bankrupt. He need pay neither, but the bank can still take the car if he stops, because the car stands behind the loan. The hospital has nothing. What change would give the hospital a right like that?",
+  "guessed": [
+   "That Omar could have pledged something of his to the hospital"
+  ],
+  "could_be": [
+   "If Omar had pledged something he owned, his house say, for the hospital's bill"
+  ],
+  "fits": {
+   "It had been owed no more than the bank was owed": "no, because the size of the debt gave the bank nothing",
+   "It had sent him its bill before the bank made him the loan": "no, because the order in time gave the bank nothing",
+   "It had been given his signed promise to pay the whole bill": "no, because the judge ended his duty to pay, promise or not",
+   "It had been given a claim on his motorcycle until he paid": "yes: it is like the bank's claim on the car"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "8725eef26c": {
+  "retell": "Georgia banned payday loans in 2004 to protect people. Two economists compared Georgia families with families in states that kept the loans, and found more unpaid checks in Georgia after the ban. What does it say about the loans?",
+  "guessed": [
+   "That the families had used the loans to keep money in the bank for their checks",
+   "That the rise was set against the other states, so it was not just a bad year"
+  ],
+  "could_be": [
+   "The loans had helped some people cover their checks and dodge the fees",
+   "Some borrowers were worse off without them",
+   "The ban did harm as well as good"
+  ],
+  "fits": {
+   "They had been used mostly for things that borrowers could do without": "no, because then ending them would not have left people short",
+   "They had made no difference to whether borrowers ran short of money": "no, because the unpaid checks went up",
+   "They had kept some borrowers from running short of money": "yes: without them more people had too little in the bank",
+   "They had left borrowers with less money to cover their checks": "no, because then the unpaid checks would have gone down after the ban"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "1241f3f33d": {
+  "retell": "Esther owes an old debt that is too old to sue over, but the letter with the offer does not tell her. In Michigan the six years are counted from her latest payment. Suppose that she sent $100.",
+  "guessed": [
+   "That a payment made after the six years have run out starts them again just as one made before would. The stem says 'counted from the borrower's latest payment', so I took it so."
+  ],
+  "could_be": [
+   "It would start the six years again, so the company could sue her for the rest",
+   "It would take $100 off the debt"
+  ],
+  "fits": {
+   "It would have changed nothing but the sum that she owed": "no, because the six years are counted from the latest payment, and this would be the latest. (I had to take it that a payment counts even after the time has run out)",
+   "It would have cut the $1,669 that she had to find to $1,569": "no, because nothing says that the offer could be paid in parts",
+   "It would have kept the company out of court while she went on paying": "no, because nothing says that paying keeps the company from suing",
+   "It would have given the company a case that it could win": "yes: the six years begin again"
+  },
+  "left_asking": "Her time to be sued was already over. How can a payment made after that bring it back?",
+  "verdict": "thin",
+  "needs": "Say that a payment counts whenever it is made: 'the six years are counted afresh from each payment that the borrower makes, however late it comes.' As it stands a reader can say that her six years were over and done with, so that $100 changed only the sum that she owed."
  }
 }
