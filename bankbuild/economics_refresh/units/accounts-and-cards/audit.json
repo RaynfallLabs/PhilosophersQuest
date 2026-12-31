@@ -1,0 +1,38 @@
+{
+ "unit": "accounts-and-cards",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "e0663f4d01",
+   "rule": 7,
+   "severity": "low",
+   "what": "A checking account was the other way round. He could pay any store by check,",
+   "fix": "A checking account was the reverse. Its owner could pay any store by check,",
+   "why": "Stem. 'He' has to reach back past the bank to 'its owner', and Haselton is the only man named so far. 'Other way round' is British."
+  },
+  {
+   "where": "4ca29b066f",
+   "rule": 7,
+   "severity": "low",
+   "what": "He put it back when his customers paid, with interest.",
+   "fix": "When his customers paid, he put it back with interest.",
+   "why": "Stem. As it stands the customers seem to pay the interest. Same length."
+  },
+  {
+   "where": "cd8097e3db",
+   "rule": 7,
+   "severity": "low",
+   "what": "By American law, if Kai calls within two working days",
+   "fix": "By an American law of 1978, if Kai calls within two working days",
+   "why": "Stem. The unit's note asks that limits carry their year, and the $50 and $500 have none. The Electronic Fund Transfer Act of 1978 set both. Not in facts.md (F19 cites the rule): the lead should check the year."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "By American law, if you call within two working days, a thief can cost you $50 at most.",
+   "fix": "By a law of 1978, a call within two working days holds the loss to $50.",
+   "why": "The same limits with no year. Shorter. Apply only with the fix to cd8097e3db."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "unit": "free-enterprise",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "9c29d526d9",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Brodsky was let go after about a year and a half, later had to leave his country, and won the Nobel Prize in Literature in 1987.",
+   "fix": "The government let Brodsky go after about a year and a half and made him leave the country in 1972, and he won the Nobel Prize in Literature in 1987.",
+   "why": "Context. The Soviet government put him out of his country, and 'had to leave' hides who did it. facts.md F12 has 'was made to leave the country in 1972'."
+  },
+  {
+   "where": "244f694568",
+   "rule": 7,
+   "severity": "low",
+   "what": "Each fall Spirit Halloween rents more than a thousand empty stores for its costume shops,",
+   "fix": "By 2020 Spirit Halloween was renting more than a thousand empty stores each fall for its costume shops,",
+   "why": "Context. A count of one company's shops with no year. facts.md F33 has about 1,400 in 2020."
+  },
+  {
+   "where": "d6f673f4ed",
+   "rule": 2,
+   "severity": "low",
+   "what": "still sells over the Internet.",
+   "fix": "still sells over the internet.",
+   "why": "Context. fc4382723a (fairs-bazaars-and-auctions) writes 'over the internet'. One spelling for the tier."
+  }
+ ]
+}

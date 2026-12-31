@@ -1,0 +1,22 @@
+{
+ "unit": "strange-taxes",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "da375731b7",
+   "rule": 7,
+   "severity": "low",
+   "what": "Officers went round to the makers' workshops",
+   "fix": "Officers went around to the makers' workshops",
+   "why": "Stem. American form."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "he would have got less than twice as much,",
+   "fix": "he would have had less than twice as much,",
+   "why": "'Have got' for 'have obtained' is British. Same length. A teaches sentence (3d6ca342bb): change it there too."
+  }
+ ]
+}

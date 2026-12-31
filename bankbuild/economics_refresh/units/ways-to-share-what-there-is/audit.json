@@ -1,0 +1,46 @@
+{
+ "unit": "ways-to-share-what-there-is",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "bd0988a13a",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Fewer people would have got a ride, since fewer cars would have come",
+   "fix": "Fewer people would have had a ride, since fewer cars would have come",
+   "why": "Key (choices and answer). 'Have got' for 'have obtained' is British; an American writes 'gotten'. 'Had' keeps the question inside its 770 characters and matches the card's fix."
+  },
+  {
+   "where": "bd0988a13a",
+   "rule": 7,
+   "severity": "medium",
+   "what": "More people would have got a ride, since more could have paid for one",
+   "fix": "More people would have had a ride, since more could have paid for one",
+   "why": "Wrong choice. 'Have got' for 'have obtained' is British; an American writes 'gotten'. 'Had' keeps the question inside its 770 characters and matches the card's fix."
+  },
+  {
+   "where": "bd0988a13a",
+   "rule": 7,
+   "severity": "medium",
+   "what": "The same number would have got a ride, but not the same people",
+   "fix": "The same number would have had a ride, but not the same people",
+   "why": "Wrong choice. 'Have got' for 'have obtained' is British; an American writes 'gotten'. 'Had' keeps the question inside its 770 characters and matches the card's fix."
+  },
+  {
+   "where": "bd0988a13a",
+   "rule": 7,
+   "severity": "medium",
+   "what": "The same number would have got a ride, and mostly the same people",
+   "fix": "The same number would have had a ride, and mostly the same people",
+   "why": "Wrong choice. 'Have got' for 'have obtained' is British; an American writes 'gotten'. 'Had' keeps the question inside its 770 characters and matches the card's fix."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "so fewer people would have got a ride, however the cars were shared.",
+   "fix": "so fewer people would have had a ride, however the cars were shared.",
+   "why": "The same British form. Same length. A teaches sentence (bd0988a13a): change it there too."
+  }
+ ]
+}

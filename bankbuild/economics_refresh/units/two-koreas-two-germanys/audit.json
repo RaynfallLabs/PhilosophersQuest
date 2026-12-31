@@ -1,0 +1,38 @@
+{
+ "unit": "two-koreas-two-germanys",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "9c3ef7980c",
+   "rule": 2,
+   "severity": "low",
+   "what": "Japan ruled it until August 1945, when Japan lost World War II. In that month two",
+   "fix": "Japan ruled it until it lost the Second World War in August 1945. That month two",
+   "why": "Stem. ab7a7a76a1 and 5cf4cc20e3 in this tier, and the other tiers, write 'the Second World War'. One name for the bank."
+  },
+  {
+   "where": "5bcb9ba6b6",
+   "rule": 1,
+   "severity": "low",
+   "what": "Korea was one country until it was split in 1945, and that a war later left both sides in ruins.",
+   "fix": "Korea was one country until 1945, and that a war the North began in 1950 ruined both sides.",
+   "why": "Stem. The ruin is told with no doer, and no part of the unit says who attacked. Ben's own words still tell of the split. Not in facts.md: the lead should add a source."
+  },
+  {
+   "where": "33562befab",
+   "rule": 7,
+   "severity": "low",
+   "what": "Built trucks in a works with thousands of others",
+   "fix": "Built trucks in a plant with thousands of others",
+   "why": "Wrong choice. 'A works' for a factory is British, and a 6th grader may not know it."
+  },
+  {
+   "where": "1d1d37d667",
+   "rule": 7,
+   "severity": "low",
+   "what": "A company had to pay half as much again for late hours,",
+   "fix": "A company had to pay one and a half times as much for late hours,",
+   "why": "Stem. An American 6th grader may read 'half as much again' as half pay, and the question turns on late hours paying more."
+  }
+ ]
+}

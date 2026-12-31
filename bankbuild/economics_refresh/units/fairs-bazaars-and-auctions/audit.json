@@ -1,0 +1,22 @@
+{
+ "unit": "fairs-bazaars-and-auctions",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "3286cfcceb",
+   "rule": 7,
+   "severity": "medium",
+   "what": "That they could have got more by holding out",
+   "fix": "That they could have gotten more by holding out",
+   "why": "Key (choices and answer). 'Have got' for 'have obtained' is British; an American writes 'gotten'."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "they could have got more if they had held out.",
+   "fix": "they could have had more if they had held out.",
+   "why": "The same British form. Same length. A teaches sentence (3286cfcceb): change it there too."
+  }
+ ]
+}

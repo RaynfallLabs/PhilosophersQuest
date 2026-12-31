@@ -1,0 +1,54 @@
+{
+ "unit": "meet-adam-smith",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "6ee9e036a3",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Each thought that it had got more than it gave",
+   "fix": "Each thought that it got more than it gave",
+   "why": "Key (choices and answer). 'Had got' for 'had gotten' is British; plain 'got' is right in both countries."
+  },
+  {
+   "where": "6ee9e036a3",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Each thought that it had got less than it gave",
+   "fix": "Each thought that it got less than it gave",
+   "why": "Wrong choice. 'Had got' for 'had gotten' is British; plain 'got' is right in both countries."
+  },
+  {
+   "where": "6ee9e036a3",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Each thought that it had got just what it gave",
+   "fix": "Each thought that it got just what it gave",
+   "why": "Wrong choice. 'Had got' for 'had gotten' is British; plain 'got' is right in both countries."
+  },
+  {
+   "where": "6ee9e036a3",
+   "rule": 7,
+   "severity": "medium",
+   "what": "One thought that it had got more, and one less",
+   "fix": "One thought that it got more, and one less",
+   "why": "Wrong choice. 'Had got' for 'had gotten' is British; plain 'got' is right in both countries."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "each side felt that it had got more than it gave.",
+   "fix": "each side felt that it got more than it gave.",
+   "why": "The same British form. One word shorter. A teaches sentence (6ee9e036a3): change it there too."
+  },
+  {
+   "where": "4c6fb9d828",
+   "rule": 7,
+   "severity": "low",
+   "what": "whether there was gold or silver near by.",
+   "fix": "whether there was gold or silver nearby.",
+   "why": "Stem. American spelling; the rest of the tier writes 'nearby'."
+  }
+ ]
+}
