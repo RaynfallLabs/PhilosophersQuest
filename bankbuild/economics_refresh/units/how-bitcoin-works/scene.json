@@ -1,24 +1,4 @@
 {
- "fd80d6355a": {
-  "retell": "Nora pays a bike shop with her only bitcoin, then half a minute later sends the same coin to a friend before any page has been added. Both payments are properly signed, and different computers heard different ones first. No head office. Which one counts?",
-  "guessed": [
-   "That one page cannot hold both payments: it follows from the list refusing a spent coin."
-  ],
-  "could_be": [
-   "Whichever one the miner who wins the next page puts on the list.",
-   "The first one she sent, to the shop (but nobody can tell which was first).",
-   "Neither, because she cheated (nothing in the stem says so)."
-  ],
-  "fits": {
-   "The one that more of the computers heard of first": "no, because the computers do not vote: the winning miner fills the page",
-   "The one that she sent first, since a page takes them in order": "no, because the miner fills the page from what is waiting, and nobody can say which was first",
-   "The one that she sent later, since it cancels the first": "no, because nothing says that a second payment cancels the first",
-   "The one that a winning miner puts on a page": "could be: once it is on the list, the other is refused"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "acd043b917": {
   "retell": "The bitcoin list is made of pages, each needing a number that takes all the machines ten minutes to guess. Pages are chained to each other, and computers keep the sound list with the most guessing in it. Viktor wants to erase a payment 140 pages back. What must he do to make others accept his list?",
   "guessed": [
@@ -38,24 +18,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "125d03f2d8": {
-  "retell": "Miners race to guess a number and get about six new coins a page. The program adjusts the difficulty so that pages come every ten minutes. In 2023 the price went up and the guessing doubled. Omar kept the same ten machines. How do December's new coins, and his share, compare with January's?",
-  "guessed": [
-   "Nothing that matters."
-  ],
-  "could_be": [
-   "About the same number of new coins a day in all, and about half as many for Omar."
-  ],
-  "fits": {
-   "About twice as many were made, and as many went to him": "no, because the program keeps the pages ten minutes apart",
-   "About twice as many were made, and fewer went to him": "no, because the number of pages, and so of coins, does not double",
-   "About as many were made, and fewer went to him": "could be: the same pages a day, shared among twice as many guesses",
-   "About half as many were made, and fewer went to him": "no, because the pay for a page did not change in 2023"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "3a870d48bc": {
   "retell": "Bitcoin pays miners 50 coins a page at first and then the pay is halved every so often, about every four years, until nothing is left around 2140, for a total of 21 million. Looking back over 131 years, when were the coins made?",
   "guessed": [
@@ -70,25 +32,6 @@
    "Half of them were made in the first sixty-five years": "no, because that would need the pay to stay level",
    "Most of them were made late, when there were more miners": "no, because the pay for a page drops whatever the number of miners",
    "About as many were made in each year as in any other": "no, because the pay is cut in half again and again"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "c9d038fe0b": {
-  "retell": "Howells threw out a drive that held the secret number for his 8,000 bitcoins. The coins themselves are lines on a public list; whoever has the number can move them. If a dump worker had copied the number and given the drive back, which of the two could have spent the coins?",
-  "guessed": [
-   "Nothing: the program asks for the number and nothing else."
-  ],
-  "could_be": [
-   "Either of them, whoever did it first.",
-   "By law, only Howells, since they were his (but 'could' is about the program)."
-  ],
-  "fits": {
-   "Howells, since he could show that he had earned them": "no, because the program asks for the number and not for proof of who earned them",
-   "Howells, since the coins were back in his hands": "no, because the coins are not on the drive but on the list, and the other man has the number too",
-   "Whichever of the two was quicker": "could be: either has the number, and a coin once moved is gone",
-   "Both of them, for 8,000 coins each": "no, because there are 8,000 coins on the list and not 16,000"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -114,85 +57,147 @@
   "verdict": "clear",
   "needs": ""
  },
- "3476692803": {
-  "retell": "Nell bought bitcoins at FTX and moved them to a wallet on her own phone, with a key made from twelve words that she copied onto paper at home. FTX went broke and customers' coins were stuck. The same week her phone sank in the sea. What happened to her coins?",
+ "c9aca39348": {
+  "retell": "Iris has one bitcoin. She sends it to a bicycle shop, then seconds later sends the very same coin to a friend. Both payments are properly signed and both are waiting to go on the public list. Some computers heard of the shop first, some of the friend. No one is in charge. A miner wins the next page in about ten minutes and picks what goes on it from the waiting payments. Once one of the two is on the list the coin is spent and the other is refused.",
   "guessed": [
-   "That typing the twelve words into another phone makes the same key again. The stem says that the key was made out of the words, so I get there, but it never says that they can be used a second time."
+   "Whether she is cheating the shop or just changing her mind before she got the bicycle. It does not matter to the question.",
+   "That the winning miner can pick either one, whichever it heard of or likes. The stem says it fills the page from the payments that are waiting, so this is nearly said."
   ],
   "could_be": [
-   "They are still on the list, and she can move them again with the twelve words.",
-   "They are still on the list but nobody can move them, since the wallet was on the phone (if I miss what the words are for)."
+   "Whichever one the miner who wins the next page puts on it",
+   "The shop's, if a reader thinks first sent is first served (but the stem says nobody can tell which was first)"
   ],
   "fits": {
-   "She could have them back only if the wallet's maker let her in": "could be, unless the stem says that the maker keeps nothing of hers: I know shops and games that let you back in only this way",
-   "She could still spend them all, once she had another phone": "could be, if the twelve words make the same key again on a new phone, which the stem lets me guess but does not say",
-   "She had lost them for good, along with the phone": "no, because the coins are on the list and not in the phone, and she has the words at home",
-   "She had to wait for them until the court had settled FTX's debts": "no, because she had moved her coins out of FTX"
-  },
-  "left_asking": "How does another phone get her key back, if the key was on the phone that sank? I guessed that she types in the twelve words.",
-  "verdict": "thin",
-  "needs": "Say what the words are for: 'The same twelve words, typed into a wallet on any phone, make the same key again', or that the wallet's maker keeps no copy of them. As it stands I am told that the key was made from the words, but not that it can be made twice, and 'only if the wallet's maker let her in' is how every other app I know works."
- },
- "6d19c4552e": {
-  "retell": "Paxos sends $1,900 in bitcoin and by a mistake in its program pays about $500,000 as the fee. A miner group, F2Pool, wins the page and gets the fee. The payment is proper and buried under later pages. What decides whether Paxos gets its money back?",
-  "guessed": [
-   "That nobody can undo a page: the stem lets me see it from the later pages and the computers' checks, but does not say it.",
-   "Whether a court could order the money returned: the stem does not mention courts at all."
-  ],
-  "could_be": [
-   "On whether F2Pool chose to give it back.",
-   "On what a court would say.",
-   "On whether the other computers agreed to strike it off."
-  ],
-  "fits": {
-   "On whether most of the computers agreed that it was a mistake": "no, because the computers check only the signing and the coins, and this one passed",
-   "On whether Paxos sent the payment again with the right fee": "no, because a second payment does not bring back the first",
-   "On whether a bank stopped the payment before F2Pool had it": "no, because no bank has a part in it, and the page was already on the list",
-   "On whether F2Pool was willing to give it up": "could be: F2Pool has the coins, and nobody else can move them"
-  },
-  "left_asking": "Did F2Pool give it back? A natural thing to wonder, but the question itself is answered.",
-  "verdict": "clear",
-  "needs": ""
- },
- "63eb3f7748": {
-  "retell": "Customers left bitcoins with Mt. Gox and saw a number on the company's website. Thieves took hundreds of thousands of coins over years. After the company collapsed, a man's page still said 464 bitcoins. Why had the number not changed?",
-  "guessed": [
-   "That the page showed the company's own books and was not read off the public list. The stem says that a customer could not tell which coins were his, which points to it."
-  ],
-  "could_be": [
-   "The number was only the company's own note of what it owed him, not a count of coins really there.",
-   "The company knew and hid the theft.",
-   "The company had not noticed the theft.",
-   "His coins were not among those stolen."
-  ],
-  "fits": {
-   "It was what Mt. Gox had written down that it owed him": "could be: the page was the company's own, and nobody could match it with the list",
-   "It was what the public list said, which the thieves had changed": "no, because the stem says that nobody can change the public list in secret",
-   "It was what Mt. Gox had bought back for him with its own money": "no, because the company said that the coins were missing",
-   "It was what the public list said, which shows payments but not thefts": "no, because every payment is on the list, a thief's too, and the page was the company's"
+   "The one that she sent first, since a page takes them in order": "no, because news reaches the computers at different times and there is nobody to say which was first; the stem has the miner fill the page from what is waiting, not in order",
+   "The one that she sent later, since it cancels the first": "no, because nothing in the stem lets a second payment cancel a first; only a page on the list counts",
+   "The one that a winning miner puts on a page": "could be, and it is the one that fits: the winner fills the page from the payments waiting, and once a coin shows as spent the other is refused",
+   "The one that more of the computers heard of first": "no, because having heard of a payment is not the same as having it on the list, and nobody counts the computers; tempting, but the stem says how a page is filled"
   },
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  },
- "463e5747c5": {
-  "retell": "Ruth is tricked into sending her twelve secret words to a stranger. Anybody with those words has her key. A minute later she finds out, and the coins are still there. What can she do to save them?",
+ "39f6c8cf31": {
+  "retell": "Miners guess numbers to win pages, and each page pays a little over six new coins. The program keeps pages about ten minutes apart by making the number harder when there are more guesses. In 2023 the price doubled, miners plugged in twice the guessing power, and Omar kept the same ten machines in a group that shares by guesses made. So the coins made each day stay about the same, and Omar's part is about half of what it was.",
   "guessed": [
-   "Whether the words can be changed, like a password. The stem says that the key is made from the words, but not that they can never be altered."
+   "That the pay of a page was the same in January and in December. 'A little over six of them a page in 2023' says so.",
+   "That his group's share of all guesses is what counts, not how big the group is. Sharing by guesses covers it."
   ],
   "could_be": [
-   "Send the coins at once to a new wallet with new words.",
-   "Change her words (if that can be done).",
-   "Ask the company to lock the wallet (if it can)."
+   "About the same number of new coins a day, and Omar gets about half as many as in January"
   ],
   "fits": {
-   "Ask the company to cancel the old words and give her new ones": "could be, unless the company has no power over the words: a bank would cancel a stolen card, and the stem does not say that nobody can do so here",
-   "Take the coins off her phone, and rebuild the wallet from the words": "no, because the thief has the same words, and the same words make the same key",
-   "Change the password on her phone and in the wallet program": "no, because the thief can use the words on any phone in the world",
-   "Set up a new wallet, with new words, and send her coins to it": "could be: the coins would then need a key that the thief does not have"
+   "About twice as many were made, and as many went to him": "no, because the number is made harder so that the pages stay about ten minutes apart, so twice the guesses do not make twice the coins",
+   "About as many were made, and fewer went to him": "could be, and it is the one that fits: pages still come every ten minutes, and his ten machines are now a smaller part of all the guesses",
+   "About half as many were made, and fewer went to him": "no, because pages keep their pace and the pay for a page is given for the whole of 2023",
+   "About twice as many were made, and fewer went to him": "no, because the coins made did not double; the program saw to that"
   },
-  "left_asking": "Why can the company not just cancel the old words, as a bank cancels a stolen card?",
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "c22af60f5b": {
+  "retell": "Howells threw out a hard drive holding the secret number to about 8,000 bitcoins. The coins themselves are on a public list, not on the drive. The program asks only for the secret number. If a dump worker had copied the number and given the drive back, both men would have the number, so either could move the coins, and whoever did it first would have them.",
+  "guessed": [
+   "That copying the number leaves it on the drive, so both have it. Plain enough.",
+   "That 'could have spent' means able to, not allowed to by law."
+  ],
+  "could_be": [
+   "Either of them, and whoever moved the coins first would leave the other with nothing"
+  ],
+  "fits": {
+   "Howells, since he could show that he had earned them": "no, because the program asks for the secret number and for nothing else",
+   "Whichever of the two was quicker": "could be, and it is the one that fits: both would have the number, and the first to move the coins has them",
+   "Howells, since the coins were back in his hands": "no, because the coins are lines on the public list, not things on the drive, and the worker kept a copy of the number",
+   "Both of them, for 8,000 coins each": "no, because there are only about 8,000 coins; once one man moved them there would be none for the other"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "f7a2fe41a3": {
+  "retell": "Nell bought coins from FTX in 2021 and moved them to a wallet on her own phone. The wallet's key comes from twelve words that she copied on paper in a drawer. FTX failed, but her coins were not there any more. Her phone sank in the sea. She will buy a new phone next month and type in the words. Until then the paper is the only copy, so if it is burned, lost or read by somebody, the coins are gone.",
+  "guessed": [
+   "That 'another' means another phone. It follows straight after the phone, so yes.",
+   "That she does not know the words by heart.",
+   "That the phone in the sea is dead and nobody will get anything out of it."
+  ],
+  "could_be": [
+   "The paper in the drawer being lost, burned or thrown out",
+   "Someone reading or copying the twelve words",
+   "Someone fishing up the phone and getting into it (far-fetched)"
+  ],
+  "fits": {
+   "A fire at home that burned the paper": "could be, and it is the one that fits: the phone is gone, so the paper is the only copy of the words",
+   "The failure of the firm that made the wallet": "no, because the same words work in any such program on any phone",
+   "A court's order to share out what FTX still held": "no, because her coins had left FTX in 2021",
+   "A stranger who was given her old phone number": "no, because the key comes from the words, and nobody else has them; a phone number is not said to do anything. A reader who has had an account stolen by phone number might stop here a moment"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "da467a4a85": {
+  "retell": "Paxos sent a payment of about $1,900 and its own faulty program added a fee of about $500,000 instead of $2. The miners' group F2Pool won the page and got the fee. The payment was properly signed, it is on the list and more pages came after it, so the thousands of computers see nothing wrong and no one is in charge of them. So Paxos can only ask F2Pool to give the money back.",
+  "guessed": [
+   "That no court could make F2Pool pay it back. The stem does not speak of courts or say where F2Pool is.",
+   "That the list cannot be turned back once other pages have been added after it. It is hinted at, not said."
+  ],
+  "could_be": [
+   "Whether F2Pool chose to give it back",
+   "Whether a court could order F2Pool to give it back",
+   "Whether the other miners would agree to undo the page (hinted against)"
+  ],
+  "fits": {
+   "On whether Paxos called the payment back and sent it again": "no, because the payment was already on the list with other pages after it; the stem does not say in so many words that a payment cannot be called back, but it says that it passed every check",
+   "On whether F2Pool was willing to give it up": "could be, and it is the one that fits: F2Pool had the fee, and there was nobody over it in the system",
+   "On whether most of the computers agreed that it was a mistake": "no, because the computers check only the signature and that the coins were there; they do not judge mistakes",
+   "On whether those who run Bitcoin would strike the payment out": "no, because the stem says that each of the thousands of computers has its own owner, so nobody runs Bitcoin"
+  },
+  "left_asking": "Could Paxos not have gone to court? If a bank pays me too much by mistake, I have to give it back. And did F2Pool give it back?",
   "verdict": "thin",
-  "needs": "Say that the company that made the wallet keeps no copy of the words and has no part in moving the coins, or that words once made cannot be changed. The stem calls it 'the company that made the wallet' and never says what it can and cannot do, so asking it for new words fits."
+  "needs": "I got there, but I had to decide for myself that the law was not the answer. The computers and 'those who run Bitcoin' are closed off by the stem; a judge is not. Either close with 'Leaving the courts aside, on what did it now depend whether Paxos got its money back?' or ask what could be done within Bitcoin itself. The card could say what F2Pool did in the end."
+ },
+ "33f63dca42": {
+  "retell": "Mt. Gox kept its customers' bitcoins mixed together and showed each man a number on his page of its website. Thieves took some 647,000 coins over years. The company stopped in February 2014. In March a man's page still said about 464 bitcoins. The page was only the company's own record of what it owed him. It was not tied to the coins on the public list, so when those left, his number stayed.",
+  "guessed": [
+   "Where the number on the page came from: that it was typed into the company's own books and was never checked against the public list. The stem says 'told him how many he had' but the rest is for me to work out.",
+   "Whether the company knew of the thefts and hid them, or did not notice for years."
+  ],
+  "could_be": [
+   "The page showed the company's own record of what it owed him, not the coins on the public list",
+   "The company knew and hid the thefts from its customers",
+   "The company had not noticed the thefts",
+   "The thieves took other people's coins and not his (ruled out by the mixing)"
+  ],
+  "fits": {
+   "It was what the public list said, which the thieves had changed": "no, because nobody can change the list in secret, and the page could not be read from it, as the coins were mixed",
+   "It was what Mt. Gox had written down that it owed him": "could be, and it is the one that fits: the page was the company's word on what he had, and the coins could go without the word changing",
+   "It was what the thieves had left him, since they took other people's coins": "no, because the coins were mixed together, so no coins were his or another man's",
+   "It was what the public list said, which shows payments but not thefts": "no, because the thieves' payments would be on the list as payments like any others, and nobody could tell which coins on it were his"
+  },
+  "left_asking": "Did Mt. Gox know that the coins were gone, and for how long? I would like to know, but it is a second question; the answer does settle why the number stood still.",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "9248301a74": {
+  "retell": "Ruth was tricked by a false message into sending the twelve words that make the key to her bitcoins. Whoever has the words can move the coins from any phone. The company cannot help, because it has no part in moving coins. The coins are still there this minute. She should move them right away to a wallet with a new set of words, before the thief does.",
+  "guessed": [
+   "That she can set up a second wallet at once and get twelve new words. The stem says a wallet showed her words when she set it up, so a new one would do the same.",
+   "That the old words cannot be changed for the same coins."
+  ],
+  "could_be": [
+   "Move the coins at once to a new wallet with new words",
+   "Send the coins to someone she trusts, or sell them at once (the same idea)"
+  ],
+  "fits": {
+   "Take the coins off her phone, and rebuild the wallet from the words": "no, because the same words make the same key, and the thief has them",
+   "Set up a new wallet, with new words, and send her coins to it": "could be, and it is the one that fits: new words make a new key that the thief does not have",
+   "Change the password on her phone and in the wallet program": "no, because the thief can type the words into a wallet on his own phone and needs no password of hers",
+   "Ask the company to cancel the old words and give her new ones": "no, because the company keeps no copy and has no part in moving the coins"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
  }
 }
