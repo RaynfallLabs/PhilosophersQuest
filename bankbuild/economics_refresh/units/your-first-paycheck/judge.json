@@ -1,0 +1,124 @@
+{
+ "unit": "your-first-paycheck",
+ "questions": {
+  "5b4479f994": {
+   "verdict": "ok",
+   "blind_pick": "The $120 (right), by sorting two taxes under two rules. An untaught student says 'All $426, since he earned too little', and it is offered. A feared thing that half happens: fair.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The stem states both rules outright ('owed none'; 'owed from the first dollar, however little a person earns'), so the wrong choices fall to clauses. It passes as an apply-it question, since the reader must keep the two taxes apart. The gate's 'non' flag ('none') is of no weight.",
+     "fix": "Leave it; or, for more bite, ask what would have become of the $120 if he had never sent in the return, with 'the store would have added it to his last pay' and 'it would have counted toward his Social Security' among the wrong choices."
+    }
+   ]
+  },
+  "9c2d1bc041": {
+   "verdict": "ok",
+   "blind_pick": "About the same (right), from 'he works out all that she will cost him'. The hidden working part is keyed, and 'higher by her half' is what nearly everyone would say. The gate's flag ('boss') clears: a wrong choice has the word too.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Higher by her half, since nothing would be held back from her' is loose: income tax would still be held back.",
+     "fix": "'Higher by her half, since it would no longer be held back from her'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Would offer less to begin with' sits oddly on Tina, who already has the job.",
+     "fix": "'About the same, since bosses would offer that much less in pay'."
+    }
+   ]
+  },
+  "402c5b0c86": {
+   "verdict": "ok",
+   "blind_pick": "Better off, by part of what the loan cost him (right). The $3,000 is his either way, so only the interest differs. 'No different, since the $3,000 is his either way' is a very good wrong choice.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The key says 'the loan', and the stem never calls the card debt a loan (the scene reader noticed too). 'Compared with how he stands now' is also loose, since 'now' is the spring of the story.",
+     "fix": "Key: 'Better off, by part of what the card debt cost him'. Question: 'Would he be better or worse off in the spring than he is in this story, and by what?'"
+    }
+   ]
+  },
+  "8bdecd78f9": {
+   "verdict": "revise",
+   "blind_pick": "The man well paid last year who now lives on a small pension (right): a large tax to pay out of small pay. The man out of work last year draws the pity guess. The four cases are well built.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'American workers before 1943 were handed their whole pay' is wrong. From 1937 bosses held back one cent of each dollar of many workers' pay for Social Security; this bank says so itself in `where-washingtons-money-goes` (Ida May Fuller), and this unit is about that very tax.",
+     "fix": "'Before 1943 hardly any American boss held back income tax from his workers' pay.' The rest of the stem stands."
+    }
+   ]
+  },
+  "9295e566da": {
+   "verdict": "revise",
+   "blind_pick": "People hardly miss what they never held (right), mostly by elimination: the stem says that the tax owed does not change and that only Congress can raise it, and the bosses' share belongs to another tax.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The same wrong statement as in the Ruml question: 'were handed their whole pay'. From 1937 a cent of each dollar was held back from many workers for Social Security.",
+     "fix": "'Before 1943 hardly any American boss held back income tax from his workers' pay. Those who owed the tax sent it in themselves the next year, in four payments.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. 'Does not change how much is owed' ends 'small sums ... add up to more'; 'only Congress can raise a tax' ends 'lost their say'; 'hold the tax back from each paycheck' ends the bosses' share. The key is also the only choice about how people feel.",
+     "fix": "Keep the two closing clauses in the stem and change two choices to mistakes that they do not touch: 'The money came in all year, so Congress no longer had to vote on how to spend it', and 'People got some of it back each spring, so they thought that the government was paying them' only if the fact sheet can show it false here; otherwise 'Bosses did the collecting, so people blamed them and not Congress for the tax'."
+    }
+   ]
+  },
+  "91950c649d": {
+   "verdict": "ok",
+   "blind_pick": "Paid for the hours on the stub (right). None of the three checks looks at the hours that he worked. The rival, 'for the hours that he worked', is as good as a wrong choice can be, and the gate's flag ('stub') clears because of it. The missing hour of the scope is asked in the best way.",
+   "issues": []
+  },
+  "81a46bf476": {
+   "verdict": "ok",
+   "blind_pick": "His spending now, and his savings before (right), by following which money is moved first. All four pairings are live, and each half can be wrong.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'His checking account, which he pays for everything from' is hard to read aloud.",
+     "fix": "'All of it used to go into his checking account, and he paid for everything out of that.'"
+    }
+   ]
+  },
+  "4d27c99cbe": {
+   "verdict": "ok",
+   "blind_pick": "More than a third (right). The third was of the gross, and the net is smaller. No sum is needed, and 'a third of it, since her pay is three times the rent' is what most would say. Gross and net are both taught by name.",
+   "issues": []
+  },
+  "2f0b64d9d2": {
+   "verdict": "revise",
+   "blind_pick": "The diner and not the cleaning (right), at once: the government mends a record when a worker can show it, and one year has a stub while the other has nothing in writing.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem gives the rule of proof and two years that differ in one thing, the proof, and that thing is the key. A student with no idea of Social Security gets it by plain sense. The specs warn of two cases set side by side, where the one difference left is the key. The surprise (the owner's theft does not cost Rosa the year) is lost.",
+     "fix": "Keep one year. For the core item (pay in cash off the books) take the cleaning year: he paid her in cash, held nothing back and told nobody, and she was glad to take home more each week. 'What may that year cost her when she is old?' Key: 'Part of her monthly check, since the record shows no pay'. Wrong: 'Nothing, since she did the work and the years are counted by age'; 'The tax of that one year, taken out of her first check'; 'All of her checks, since one missing year ends the right to them' (worse than the key). The diner goes into the context."
+    }
+   ]
+  },
+  "73bc11eaa6": {
+   "verdict": "ok",
+   "blind_pick": "The owner (right): his half moves to her, and her pay does not rise to meet it. The bigger check pulls toward Kim, and 'the two halves add up as before' is a fine wrong choice. The gate's flag ('own') is only 'owner'.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem leaves open whether the owner may do this, and the context answers it. The question holds without it ('Suppose that they both pay their taxes the way he says').",
+     "fix": "If there is room: 'One day the owner tells Kim, without asking the tax office, that he will call her a contractor from now on.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every item of THE CORE is asked, and the sides fit their tags: four 'is', three 'used', three 'abused'. The hidden working part (the employer's half) is keyed in Tina's question, and Kim's shows it from the other side without repeating it, because her pay is held the same. A feared thing that does not happen (income tax on a small job) is in Jonah's question. In the 'abused' three the key is the harshest choice twice (Nadia, Kim); the rebuilt Rosa question should offer one worse than its key. The gravest fault stands in two stems with the same opening line: workers before 1943 were not 'handed their whole pay', since Social Security tax was held back from 1937. Those two questions (Ruml and Friedman) also open almost word for word alike; give one of them a different first sentence, led by the man. No factcheck.json was in the folder when this was judged. All ten blind picks were right; Friedman's came by elimination and Rosa's by plain sense. Nothing breaks the OPEN framing on how high taxes should be, and no company is recommended."
+}

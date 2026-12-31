@@ -1,0 +1,362 @@
+{
+ "unit": "your-first-paycheck",
+ "questions": {
+  "5b4479f994": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "$4,000 at 7.65 percent is $306; $306 and $120 make $426",
+     "result": "ok",
+     "source": "https://www.irs.gov/taxtopics/tc751",
+     "note": "6.2 percent and 1.45 percent from the worker. Worked in Python: $306.00."
+    },
+    {
+     "claim": "Key: he owed no income tax; a single worker with less than $13,850 in 2023 owed none",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2023",
+     "note": "$13,850 for 2023. For a dependent it was the greater of $1,250 or earned income plus $400, up to $13,850, so a teenager with only his pay owed none either (Intuit and Topic 551 extracts for 2023)."
+    },
+    {
+     "claim": "$120 held back as if the pay would go on all year",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/tips-for-teenage-taxpayers-starting-a-summer-job",
+     "note": "Worked in Python by the 2023 tables: $80 if the $4,000 was spread over 12 weeks, $134 over 10, so $120 is a fair figure."
+    },
+    {
+     "claim": "Wrong choices: the $306 or all $426 comes back; nothing comes back",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/tips-for-teenage-taxpayers-starting-a-summer-job",
+     "note": "Social Security and Medicare are still owed by one who owes no income tax, and are not refunded; a return gets back the income tax."
+    },
+    {
+     "claim": "Context: he must send in the return to get the $120",
+     "result": "ok",
+     "source": "https://taxschool.illinois.edu/post/summer-jobs-and-taxes-helping-teens-navigate-irs-rules/",
+     "note": "Search extracts: one who need not file still files to get back what was held."
+    }
+   ]
+  },
+  "9c2d1bc041": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "7.65 cents held back and as much again paid by the boss in 2023",
+     "result": "ok",
+     "source": "https://www.irs.gov/taxtopics/tc751",
+     "note": ""
+    },
+    {
+     "claim": "Key: take-home pay about the same a few years later, since bosses would offer less",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Payroll_tax",
+     "note": "'almost all economists agree' that who bears the tax does not turn on which side the law names. Worked in Python: at the same cost to the boss ($107.65 for $100 of pay) her take-home pay is about 1 to 2 percent higher, because the part paid by the boss escapes her income tax; that is still 'about the same'."
+    },
+    {
+     "claim": "The case: do bosses' shares really come out of pay?",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Federal_Insurance_Contributions_Act",
+     "note": "70 to 100 percent over time. Chile (Gruber): all of it. A Swedish cut for the young (Saez, Schoefer and Seim, 2019) did not show up in their own pay in the short run, but the stem's change is for every boss in the country and 'a few years later' with 'most likely', which is the setting where it holds."
+    },
+    {
+     "claim": "Wrong choices: higher by her half; higher by both; lower by his half",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Payroll_tax",
+     "note": "None fits: each would leave her costing each boss more, or less, than before for the same work."
+    },
+    {
+     "claim": "Context: the Congressional Budget Office counts both halves as a tax on the worker",
+     "result": "ok",
+     "source": "https://webarchive.library.unt.edu/web/20090814080523/http:/www.cbo.gov/publications/collections/tax/2009/methodology.pdf",
+     "note": "Its words of 2009; its report on 2022 (published January 2026) still counts payroll taxes paid by employers in workers' income (search extract; the page refuses the fetch tool)."
+    }
+   ]
+  },
+  "402c5b0c86": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: better off by part of what the loan cost",
+     "result": "ok",
+     "source": "https://taxfoundation.org/taxedu/glossary/tax-refund/",
+     "note": "Worked in Python: $3,000 at 20 percent for a year costs $600; $250 a month toward it from the start leaves $325 of interest, so about $275 is saved: part, not all."
+    },
+    {
+     "claim": "A new form changes what is held back, and he may hand one in when he likes",
+     "result": "ok",
+     "source": "https://www.irs.gov/taxtopics/tc753",
+     "note": "The boss must use a revised form by the first payroll period ending on or after the 30th day, so it can start a few weeks late; nothing in the question turns on it."
+    },
+    {
+     "claim": "Wrong choices: no difference; $3,000 better; worse by the tax",
+     "result": "ok",
+     "source": "https://www.irs.gov/taxtopics/tc753",
+     "note": "The form changes withholding and not the tax owed; the $3,000 only takes the place of the refund."
+    },
+    {
+     "claim": "Context: overpaying is a loan to the government without interest",
+     "result": "ok",
+     "source": "https://taxfoundation.org/taxedu/glossary/tax-refund/",
+     "note": "'an interest-free loan to the government'"
+    },
+    {
+     "claim": "Context: too little held back brings a bill and perhaps a penalty",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/tax-withholding-how-to-get-it-right",
+     "note": ""
+    },
+    {
+     "claim": "Context: average refund in 2023 about $3,200",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/filing-season-statistics-for-week-ending-dec-29-2023",
+     "note": "$3,167 (it was $3,252 in 2022)."
+    }
+   ]
+  },
+  "8bdecd78f9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'American workers before 1943 were handed their whole pay'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Current_Tax_Payment_Act_of_1943",
+     "note": "Not true. From January 1937 bosses took the Social Security tax (1 percent) out of most workers' pay, and from January 1943 the wartime Victory Tax as well. Wikipedia on the 1943 act: Social Security payments and the Victory Tax 'were already being withheld'. FEE: the payroll taxes of 1935 'were collected at the source, but income taxes still were not'. What was not held back was the income tax. Fix: 'In the years before 1943 hardly any American boss held back income tax from a worker's pay.' (cut 'were handed their whole pay, and'). It also stops the stem from clashing with the unit's other questions on the Social Security tax."
+    },
+    {
+     "claim": "The tax fell due the next year, in four payments",
+     "result": "ok",
+     "source": "https://fee.org/articles/wartime-origins-of-modern-income-tax-withholding/",
+     "note": "'paid the tax during the following year in quarterly installments'"
+    },
+    {
+     "claim": "Ruml, treasurer of Macy's, said in 1942 that nearly everyone who paid was in debt for about a year of the tax",
+     "result": "ok",
+     "source": "https://archive.dartmouthalumnimagazine.com/article/1942/10/1/pay-as-you-go-taxation",
+     "note": "'practically all income tax payers are actually in debt for about one year's full income tax'. Treasurer of R. H. Macy & Co.: FEE."
+    },
+    {
+     "claim": "Key: the well-paid man now on a small pension is hardest pressed",
+     "result": "ok",
+     "source": "https://archive.dartmouthalumnimagazine.com/article/1942/10/1/pay-as-you-go-taxation",
+     "note": "Ruml: the full tax must be met out of the lower earnings; he names sickness, old age and retirement."
+    },
+    {
+     "claim": "Wrong choices: no pay last year; poorly paid last year; well paid all along",
+     "result": "ok",
+     "source": "https://archive.dartmouthalumnimagazine.com/article/1942/10/1/pay-as-you-go-taxation",
+     "note": "No tax, a small tax, and a man with the pay to meet it."
+    },
+    {
+     "claim": "Context: 'largely to pay their income tax'",
+     "result": "ok",
+     "source": "https://archive.dartmouthalumnimagazine.com/article/1942/10/1/pay-as-you-go-taxation",
+     "note": "'executives who are holding on, largely to pay their income tax'"
+    },
+    {
+     "claim": "Context: June 1943, held back from each paycheck, most of one year's tax forgiven",
+     "result": "ok",
+     "source": "https://fee.org/articles/wartime-origins-of-modern-income-tax-withholding/",
+     "note": "Signed June 9, 1943, withholding from July 1; all of a year's tax of $50 or less, and 75 percent above that."
+    }
+   ]
+  },
+  "9295e566da": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'American workers before 1943 were handed their whole pay'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Current_Tax_Payment_Act_of_1943",
+     "note": "Not true. From January 1937 bosses took the Social Security tax (1 percent) out of most workers' pay, and from January 1943 the wartime Victory Tax as well. Wikipedia on the 1943 act: Social Security payments and the Victory Tax 'were already being withheld'. FEE: the payroll taxes of 1935 'were collected at the source, but income taxes still were not'. What was not held back was the income tax. Fix: 'Before 1943 American workers who owed income tax sent it in themselves the next year, in four payments; hardly any boss held it back from their pay.' The key still stands on that."
+    },
+    {
+     "claim": "Congress in 1943 had bosses hold back income tax; the war needed money",
+     "result": "ok",
+     "source": "https://fee.org/articles/wartime-origins-of-modern-income-tax-withholding/",
+     "note": ""
+    },
+    {
+     "claim": "Friedman, an economist at the Treasury, helped to design it",
+     "result": "ok",
+     "source": "https://fee.org/articles/wartime-origins-of-modern-income-tax-withholding/",
+     "note": "'one of the architects'; at the Treasury 1941 to 1943 (Wikipedia, Grokipedia)."
+    },
+    {
+     "claim": "Rose chided him; 'overgrown government'",
+     "result": "ok",
+     "source": "https://mises.org/mises-wire/milton-friedman-his-own-words",
+     "note": "Two Lucky People (1998), page 123: 'the role that I played in making possible the current overgrown government we both criticize so strongly' (search extract; Wikipedia quotes the same passage)."
+    },
+    {
+     "claim": "He wished the holding back could be ended; no apologies; 'a great mistake for peacetime'",
+     "result": "ok",
+     "source": "https://reason.com/1995/06/01/best-of-both-worlds/",
+     "note": "All in the interview of June 1995."
+    },
+    {
+     "claim": "Key: people mind less what they never held",
+     "result": "ok",
+     "source": "https://taxfoundation.org/blog/us-treasury-tax-withholding-reduces-transparency/",
+     "note": "The Treasury's fact sheet: it 'greatly reduced the taxpayer's awareness' and 'made it easier to raise taxes in the future'. The context reports it rightly."
+    },
+    {
+     "claim": "Wrong choices: small sums add up to more; bosses add a share; workers lost their say",
+     "result": "ok",
+     "source": "https://fee.org/articles/wartime-origins-of-modern-income-tax-withholding/",
+     "note": "The tax owed is the same; bosses add nothing to income tax; Congress still set the tax."
+    }
+   ]
+  },
+  "91950c649d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "31 x $15 = $465; less $55 is $410",
+     "result": "ok",
+     "source": "https://www.irs.gov/taxtopics/tc751",
+     "note": "Worked in Python. By the 2023 tables the taxes are $55.44 for a single worker."
+    },
+    {
+     "claim": "Key and wrong choices: the checks reach no further than the stub and the bank",
+     "result": "ok",
+     "source": "https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping",
+     "note": "Plain sense: none of the three looks at the hours worked, the right tax, or what was sent to the government."
+    },
+    {
+     "claim": "Context: the law makes most bosses keep a record of the hours",
+     "result": "ok",
+     "source": "https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping",
+     "note": "Hours each day and week, for every covered worker who is not exempt."
+    },
+    {
+     "claim": "Context: the Supreme Court in 1946 on a worker's own proof",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anderson_v._Mt._Clemens_Pottery_Co.",
+     "note": "June 10, 1946. Congress changed in 1947 what time counts as work, not this rule of proof, which the Court used again in Tyson Foods v. Bouaphakeo (2016)."
+    }
+   ]
+  },
+  "81a46bf476": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: spending gives way now, savings before",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/blog/looking-easy-way-save-money-make-it-automatic/",
+     "note": "Worked: $550 in; before, his usual $550 of spending leaves $0 to save; now $50 is saved and $500 is left to spend."
+    },
+    {
+     "claim": "Wrong choices: the other three pairings",
+     "result": "ok",
+     "source": "https://www.consumerfinance.gov/archive/blog/looking-easy-way-save-money-make-it-automatic/",
+     "note": "Each goes against the order in which the stem says that the money is used."
+    },
+    {
+     "claim": "Context: 'A boss has to offer the split, and many do.'",
+     "result": "uncertain",
+     "source": "https://www.consumerfinance.gov/archive/blog/looking-easy-way-save-money-make-it-automatic/",
+     "note": "The fact is right (the boss must offer it for it to work; in 2011, 71 percent of small firms with direct deposit did), but the sentence reads first as if the law obliges a boss to offer it, which is false. Fix: 'It works only where the boss offers the split, and many do.'"
+    }
+   ]
+  },
+  "4d27c99cbe": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: $1,200 is more than a third of the net pay",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2023",
+     "note": "Worked in Python for a single worker in 2023: $275.17 of income tax and $275.40 of payroll tax, $550.57 a month; $1,200 of $3,050 is 39 percent, 'nearly two fifths'."
+    },
+    {
+     "claim": "Landlords ask for gross pay of three times the rent",
+     "result": "ok",
+     "source": "https://www.mysmartmove.com/blog/rent-to-income-ratio",
+     "note": "Common, not universal; the stem speaks of one landlord."
+    },
+    {
+     "claim": "Wrong choices: a third; rent taken off before tax; the tax comes back",
+     "result": "ok",
+     "source": "https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2023",
+     "note": "Rent does not lower the federal tax, and the $550 is what she owes."
+    },
+    {
+     "claim": "Context: 'Many people plan by the gross ... and then they run short'",
+     "result": "ok",
+     "source": "https://www.comerica.com/insights/personal/assorted-finance/how-to-build-your-financial-life-after-graduation.html",
+     "note": "Advice pages warn of it often; no survey found that counts it. 'Many' is mild enough to stand; 'It is easy to plan by the gross' would need no count."
+    }
+   ]
+  },
+  "2f0b64d9d2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the diner's year can be put right by the stub",
+     "result": "ok",
+     "source": "https://secure.ssa.gov/poms.nsf/lnx/0301403018",
+     "note": "End-of-year pay stubs are 'primary evidence' if they name the worker and the boss and show the year's pay and the tax taken; the stem's stub shows both sums."
+    },
+    {
+     "claim": "A record can be mended long after, when the boss reported nothing",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/20/404.822",
+     "note": "Paragraph (e)(5): wages may be entered if no part of them is on the record."
+    },
+    {
+     "claim": "Wrong choices: only the cleaning year; both; neither",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/20/404.822",
+     "note": "The rule asks for satisfactory evidence, not for the tax. Lesser proof (a witness, say) can count, and the stem shuts it out: 'nothing in writing, and nobody else knew'."
+    },
+    {
+     "claim": "Context: a blank record is taken to mean that no wages were paid",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/cfr/text/20/404.803",
+     "note": "Paragraph (c), after the time limit, but for the exceptions."
+    },
+    {
+     "claim": "Context: pay in cash is lawful when the boss reports it",
+     "result": "ok",
+     "source": "https://gusto.com/resources/articles/payroll/legal-pay-employees-under-table",
+     "note": "From the fact sheet's extract; agrees with the tax rules, which do not turn on how the pay is handed over."
+    }
+   ]
+  },
+  "73bc11eaa6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A contractor pays both halves",
+     "result": "ok",
+     "source": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+     "note": "15.3 percent."
+    },
+    {
+     "claim": "Key: the owner comes out ahead; Kim does not",
+     "result": "ok",
+     "source": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+     "note": "Worked in Python for $30,000 in 2023: she keeps about $25,990 as a worker and $24,630 as a contractor, even with every deduction open to her; he saves $2,295."
+    },
+    {
+     "claim": "Wrong choices: Kim; both; neither",
+     "result": "ok",
+     "source": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+     "note": "The total is about the same, but it has moved from him to her."
+    },
+    {
+     "claim": "Context: the tax office looks at who controls the work; Kim can ask it to decide",
+     "result": "ok",
+     "source": "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee",
+     "note": "Form SS-8, by either side. No one fact settles it, and the context says only what the office looks at."
+    },
+    {
+     "claim": "Context: a form by which she pays her own half and no more",
+     "result": "ok",
+     "source": "https://www.irs.gov/forms-pubs/about-form-8919",
+     "note": "Form 8919: 'your share of the uncollected social security and Medicare taxes'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Two stems (Ruml, Friedman) open with the same false clause, that workers before 1943 were handed their whole pay: the Social Security tax had been held back since 1937. The keys stand once it is cut. SSA, CBO and Mises pages refuse the fetch tool; those points were read in search extracts or on another page."
+}

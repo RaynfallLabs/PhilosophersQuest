@@ -1,0 +1,142 @@
+{
+ "unit": "when-help-has-a-cliff",
+ "questions": {
+  "c2bf248009": {
+   "verdict": "ok",
+   "blind_pick": "The whole allowance for every week (right), from the rule in the stem ('For any week ... no right to the allowance'). The first guess, a few pounds, is offered, and the cliff goes against it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'What did it tell her to pay back?' says that she was told to pay something, so 'Nothing' is half dead.",
+     "fix": "Ask 'How much did the government say that she owed?', and let the last choice be 'Nothing at all, since the government itself had raised her pay'."
+    },
+    {
+     "axis": "doer",
+     "severity": "low",
+     "what": "Context: 'She was told to pay back more than £2,000' hides who told her.",
+     "fix": "'The government told her to pay back more than £2,000 ...'"
+    }
+   ]
+  },
+  "8e9c55e539": {
+   "verdict": "revise",
+   "blind_pick": "The raise and the day care, both (right). It is the best of both, and the only thing worth waiting for. I needed no idea of a cliff.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. 'Put the raise off until then' ends 'never the raise'; she could have the raise without the day care at once, so nobody would wait for it; nothing speaks of a larger raise. The stem also tells how it works (the line moves up each January), so only the sum of its parts is asked.",
+     "fix": "Turn to what is not seen, who gains by the cliff: 'Suppose that she had taken the raise in the fall. Who would have been better off by it?' Key: 'The government, since it would have stopped paying for her day care'. Wrong: 'Moore, since 50 cents an hour adds up over a year'; 'Her day care provider, since Moore would have paid the whole price'; 'Her boss, since she would have worked more hours'. The stem should say that the help was worth more than the raise, if the hearing bears it out, and January goes into the context."
+    }
+   ]
+  },
+  "0b3c98f53a": {
+   "verdict": "ok",
+   "blind_pick": "It stops just under the line and stays there (right), by following the rule raise by raise. 'It creeps past the line, as the small raises add up' is the honest first guess. This is the best question of the unit: it shows how a cliff holds people down with nobody doing anything foolish.",
+   "issues": []
+  },
+  "4586ae014b": {
+   "verdict": "revise",
+   "blind_pick": "A little less (right), only by adding 30, 24, 21 and 8, taking 83 from 100 and setting $17 against $20.",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "medium",
+     "what": "It is a sum. The bank's ruling is 'No arithmetic', and the unit's scope says 'Never ask how much: ask what she does, why'. A student who has the idea (several kinds of help fade on the same dollar) can miss by a slip in adding, and one who adds well needs no idea.",
+     "fix": "Give the sum and ask what explains it: '... She works it out: of the $100 she would keep $17, and the ride costs $20. No single rule takes even a third of a dollar. How can so little be left?' Key: 'Each rule takes its part of the same dollar'. Wrong: 'Each rule takes its part of what the one before it left'; 'Her help stops on any day that she works'; 'The tax on pay is counted once for each kind of help'. Or build it on the real mother near Boston (F13) with each loss told in words."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'None of them ends all at once' is not so of food help everywhere: there is a limit on income past which what is left of it ends (fact-checker).",
+     "fix": "'and at her pay none of them would end all at once'."
+    }
+   ]
+  },
+  "fd4c867419": {
+   "verdict": "ok",
+   "blind_pick": "More worked past the line, and each gave up some of his pension (right). The puzzle (people keep more and it costs less) needs the idea, and 'fewer worked past the line' is the live mistake.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two wrong choices fall to a clause: 'people who already had a pension' ends 'fewer asked for a pension', and 'paid out less in pensions' ends the one on tax.",
+     "fix": "Change the first to 'Those who stayed under the line were paid a smaller pension than before', which a hasty reader would believe. Keep the words 'in pensions'."
+    }
+   ]
+  },
+  "5a79d6b99d": {
+   "verdict": "ok",
+   "blind_pick": "Spent all of it in the month that they got it (right). The key goes against thrift, so no decent guess finds it, and 'told the state' is what a good child would say. The rule teaches the lesson itself, with no sermon.",
+   "issues": []
+  },
+  "bebc1044f2": {
+   "verdict": "revise",
+   "blind_pick": "Stricter, since $2,000 paid for less than half as much (right). The first guess, 'just as strict, since the number was the same', is offered and pulls.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'Congress set the line at $2,000 in 1989' is wrong: Congress set it by a law of 1984 that raised the limit a little each year until it reached $2,000 in 1989 (fact-checker).",
+     "fix": "'The line has stood at $2,000 since 1989, and in 2023 it was still there.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'The check goes up each January' is too flat: in years when prices had not risen it did not go up. The context's 'No lawmaker voted to make the rule harder' is also too wide, by the fact-checker's note.",
+     "fix": "'When prices rise, the check goes up the next January, but the line does not.' Context: 'No lawmaker voted to lower the line, but rising prices did it year by year.'"
+    }
+   ]
+  },
+  "3e9f73bc37": {
+   "verdict": "revise",
+   "blind_pick": "For being married (right). Everything else was the same with her sister, so only the wedding is new. The stated reason for the rule (sharing is cheaper) is a fine trap.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'the smaller check goes only to married couples' is false. A man and a woman who live together as husband and wife are counted as a couple with no wedding (fact-checker, and the unit's own F26).",
+     "fix": "'but the smaller check goes to couples, and not to sisters or friends who share a home.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'What has she lost the other quarter for?' is hard to read aloud.",
+     "fix": "'Why does she now get a smaller check?', with choices that begin 'Because'."
+    }
+   ]
+  },
+  "6c78b4741b": {
+   "verdict": "revise",
+   "blind_pick": "Families that have no place yet (right), but only by taking the clerk's word. By the stem's own rules a family that pays a part makes its place cheaper for the county.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open, and the fact-checker calls it an error: 'each place would cost the county more on average' cannot be. Every place costs the county the whole price now, and with the slope some families would pay a part. What the slope costs is the places that families over the line no longer give up, and the stem never says that a place given up goes to the next family waiting.",
+     "fix": "'Now, when a family passes the line, its place goes to the next family waiting. ... The county's clerk finds that with the slope more parents would take their raises, but that keeping the families who pass the line would cost the county more than their payments would bring in. The county will have no more money than before.' Key: 'Families that have no place yet, since fewer new ones could be taken in'. In the context say that the whole program would cost about 7 or 8 percent more."
+    }
+   ]
+  },
+  "fe08c8c86f": {
+   "verdict": "revise",
+   "blind_pick": "Keep the help for a time, and have savings (right). $15 stays under the line and $20 does not. I had to suppose that the $5 did not count as her pay.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's thin place is still open: why did the $5 put by in her name not count against her? The key rests on it, and a sharp reader can object that she earned $20 all along. The fact sheet (F32) says that the source does not tell how the aid offices counted the account, so that may not be stated.",
+     "fix": "Say what the source does say (F31): 'It held the $5 back so that the higher pay would not end her help right away.' Then ask for what that does not tell: 'What did she have at the end of the two years that a plain $20 an hour would not have left her?', or keep the question and rebuild the choices."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The key is the best of both again (help and savings), the same shape as the Moore question, and 'Do without the help at once' is what the plain $20 would have done.",
+     "fix": "In place of 'Do without the help at once ...' put 'Have the whole $20 an hour to live on, and the help as well', the mistake of one who counts the account as money to spend."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every item of THE CORE is asked: the cliff (the carer, the ten-cent raise), the raise turned down, several kinds of help at once (Paula), the slope (Norway, the county), the limit on savings (the Mercados, Walter), the couple (Ellen), and the purpose of the line (the county). The people helped are shown as sensible throughout, and no party is named. All ten blind picks were right. A habit to watch: in five questions (the carer, Moore, the ten cents, Walter, Ellen) the stem tells the rule in full and asks for its result; it works where the first guess goes the other way and fails for Moore, where it does not. Moore and Flores both end on 'help and money, both': change one. The contrast with a tax bracket is not asked, and the scope makes it optional. The repeated errors here are of fact (the 1984 law, 'only to married couples', the county's costs), so the mended questions need the fact-checker again."
+}
