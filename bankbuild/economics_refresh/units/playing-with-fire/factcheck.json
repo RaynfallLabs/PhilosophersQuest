@@ -1,0 +1,450 @@
+{
+ "unit": "playing-with-fire",
+ "questions": {
+  "24564d304f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the loss falls on Irene alone, and she is out of the shares when the price comes back",
+     "result": "ok",
+     "source": "https://www.sec.gov/files/investor/pubs/margin.htm",
+     "note": "The SEC's page: a margin buyer still owes the loan and its interest, and can lose more than she put in."
+    },
+    {
+     "claim": "A broker may lend half of the price, holds the shares as a pledge and charges interest",
+     "result": "ok",
+     "source": "https://www.sec.gov/files/investor/pubs/margin.htm",
+     "note": "Regulation T: up to 50 percent at the start. No figure is stated as a rule in the stem."
+    },
+    {
+     "claim": "The broker may sell without asking her, and need not make a margin call first",
+     "result": "ok",
+     "source": "https://www.sec.gov/files/investor/pubs/margin.htm"
+    },
+    {
+     "claim": "At $12,000 a sale is what the rules allow",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Margin_(finance)",
+     "note": "Her part is $2,000 of $12,000, or 17 percent, under the 25 percent that must be kept."
+    },
+    {
+     "claim": "Wrong choices: the broker shares the loss; the broker bears it; the loss ends when the price comes back",
+     "result": "ok",
+     "source": "https://www.sec.gov/files/investor/pubs/margin.htm",
+     "note": "All false: a lender is owed the loan whatever the shares do, and she no longer holds the shares."
+    },
+    {
+     "claim": "Sums: $2,000 left before interest; down two fifths; four fifths of her savings; $4,000 with no loan",
+     "result": "ok",
+     "source": "worked in Python"
+    }
+   ]
+  },
+  "ec94401db2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the buyer of an option loses what he paid for it and no more",
+     "result": "ok",
+     "source": "https://dbnl.org/tekst/vega002conf01_01/vega002conf01_01_0005.php",
+     "note": "De la Vega's own words: 'no puedo perder mas de lo que desembolso'. FINRA today: 'the premium paid is your maximum loss' (https://www.finra.org/investors/learn-to-invest/types-investments/options)."
+    },
+    {
+     "claim": "De la Vega, a merchant in Amsterdam, 1688, the first book about a stock exchange",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Joseph_de_la_Vega",
+     "note": "Wikipedia: 'the first study written about the Amsterdam Stock Exchange'. Dumez (https://www.annales.org/gc/GC-english-language-online-edition/2015/DUMEZ.pdf) calls it the very first analysis of a stock market (search report)."
+    },
+    {
+     "claim": "Shares at 580, the right to take at 600, a price paid for the option, a set date",
+     "result": "ok",
+     "source": "https://dbnl.org/tekst/vega002conf01_01/vega002conf01_01_0005.php"
+    },
+    {
+     "claim": "Sails in fair weather and anchors in storms",
+     "result": "ok",
+     "source": "https://dbnl.org/tekst/vega002conf01_01/vega002conf01_01_0005.php",
+     "note": "'de velas para navegar felices en las bonanças y de ancoras para navegar seguros en las tormentas'. The stem gives it as reported speech."
+    },
+    {
+     "claim": "Quotation in the context: 'I know that I cannot lose more than I pay out,' said by the trader in the book",
+     "result": "ok",
+     "source": "https://dbnl.org/tekst/vega002conf01_01/vega002conf01_01_0005.php",
+     "note": "The shareholder (Accionista) says it in the first dialogue. A fair translation."
+    },
+    {
+     "claim": "Wrong choices: he can still sell at 600; he gets his price back; he can wait",
+     "result": "ok",
+     "source": "https://www.finra.org/investors/learn-to-invest/types-investments/options",
+     "note": "False: it is a right to buy; the premium is nonrefundable; the set day has come."
+    }
+   ]
+  },
+  "7995b3874f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the short sellers had to buy at such a price",
+     "result": "ok",
+     "source": "https://internationalbanker.com/?p=12932",
+     "note": "Also https://corpgov.law.harvard.edu/2021/09/15/market-efficiency-and-limits-to-arbitrage-evidence-from-the-volkswagen-short-squeeze/"
+    },
+    {
+     "claim": "About 12 in 100 shares sold short",
+     "result": "ok",
+     "source": "https://internationalbanker.com/?p=12932",
+     "note": "Grokipedia (https://grokipedia.com/page/Short_squeeze) has about 12, later 13; the Motley Fool of October 30, 2008 has 13."
+    },
+    {
+     "claim": "Sunday, October 26, 2008: Porsche owned or had tied up 74 in 100 (42.6 held, 31.5 in options)",
+     "result": "ok",
+     "source": "https://internationalbanker.com/?p=12932",
+     "note": "Grokipedia wrongly folds Lower Saxony's 20 into the 74.1; the sum of 42.6 and 31.5 shows that the stem is right."
+    },
+    {
+     "claim": "Lower Saxony held 20 more and was not selling",
+     "result": "ok",
+     "source": "https://aswathdamodaran.blogspot.com/2008/10/another-strange-incident-in-market-full.html"
+    },
+    {
+     "claim": "From about 210 euros to more than 1,000 by Tuesday; for a short time worth more than any other company",
+     "result": "ok",
+     "source": "https://corpgov.law.harvard.edu/2021/09/15/market-efficiency-and-limits-to-arbitrage-evidence-from-the-volkswagen-short-squeeze/",
+     "note": "211 at Friday's close; past 1,005 on October 28."
+    },
+    {
+     "claim": "Wrong choices: lenders, would-be owners of the whole company, and those who hoped for a further climb did not have to buy",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Short_squeeze"
+    },
+    {
+     "claim": "Context: about 6 left to buy, about twice as many owed; more than 20 billion euros lost by one count; down more than half in four days",
+     "result": "ok",
+     "source": "https://internationalbanker.com/?p=12932",
+     "note": "58 percent in four days. The 20 billion is Harvard's page; International Banker has $30 billion."
+    }
+   ]
+  },
+  "b719208554": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: by selling both kinds he counted on prices that would hardly move",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nick_Leeson",
+     "note": "A 'short straddle'. Newsweek: he was 'betting on the assumption that the Nikkei would not move sharply higher or lower' (https://newsweek.com/id/109939). The Reserve Bank of Australia calls it a 'short volatility' position (https://www.rba.gov.au/publications/bulletin/1995/nov/1.html)."
+    },
+    {
+     "claim": "January 16, 1995, more sold; the Kobe earthquake early on January 17",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nick_Leeson",
+     "note": "5:46 in the morning, Japan's time."
+    },
+    {
+     "claim": "Index at about 19,000, options at about that level",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Nick_Leeson",
+     "note": "A search report has the index at 19,350 on January 17 and the options' set prices from 18,500 to 20,000. The daily closes were not seen on an opened page."
+    },
+    {
+     "claim": "Losses on bets not allowed, hidden in a secret account",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nick_Leeson",
+     "note": "Error account 88888."
+    },
+    {
+     "claim": "Wrong choices: a climb, a fall, or a long jump either way",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nick_Leeson",
+     "note": "Each would have cost the seller of both kinds. He held other bets on a climb, but the stem asks only about selling both kinds."
+    },
+    {
+     "claim": "Barings was more than two hundred years old; a Dutch bank bought it for one pound",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Barings_Bank",
+     "note": "Founded 1762; ING."
+    },
+    {
+     "claim": "827 million pounds by the end of February, about twice what the bank had to trade with; prison",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nick_Leeson",
+     "note": "Six and a half years. The count of 927 million takes in the cost of closing the bets."
+    }
+   ]
+  },
+  "af42791595": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Glen and Vince are worse off at $3",
+     "result": "ok",
+     "source": "https://extension.missouri.edu/publications/g602",
+     "note": "The same case as the guide's Joe Farmer, whose futures gain makes up for a lower price; the other side of the bargain bears it."
+    },
+    {
+     "claim": "Hank ends up with $4 whatever corn sells for",
+     "result": "ok",
+     "source": "https://extension.missouri.edu/publications/g602",
+     "note": "True with one price for corn, as the stem has it. The guide adds small charges, and says that a gap between the local price and the futures price can move the result a little. Fine at this grade."
+    },
+    {
+     "claim": "Planted in April, sold in the fall; the other side may be a man who grows nothing",
+     "result": "ok",
+     "source": "https://extension.missouri.edu/publications/g602"
+    },
+    {
+     "claim": "Wrong choices: Vince alone; Glen alone; Hank and Vince",
+     "result": "ok",
+     "source": "https://extension.missouri.edu/publications/g602",
+     "note": "False: Glen gets $1 less, Vince pays $1 too much, Hank is even."
+    },
+    {
+     "claim": "Context: university advisers say that a man who holds unpriced grain is speculating",
+     "result": "ok",
+     "source": "https://farmdocdaily.illinois.edu/2024/09/post-harvest-grain-marketing-in-a-low-price-environment.html",
+     "note": "Illinois. Texas A&M's and Maryland's extension guides say the same (search report). All speak of stored grain, as the context does."
+    },
+    {
+     "claim": "Context: a candy maker can settle its price for sugar",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/FuturesandOptionsMarkets.html",
+     "note": "Econlib uses this very example."
+    }
+   ]
+  },
+  "f8a8bf6690": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: with options sold at $205, a price of $300 leaves him $205 a share",
+     "result": "ok",
+     "source": "https://www.finra.org/investors/learn-to-invest/types-investments/options",
+     "note": "Follows from the terms as the stem states them. The three wrong choices are false on the same terms."
+    },
+    {
+     "claim": "Yahoo paid him in shares 'at about $95 a share'",
+     "result": "error",
+     "source": "https://247wallst.com/investing/2026/12/10/yeah-i-feel-real-stupid-sitting-on-my-jet-how-mark-cuban-locked-in-1-billion-of-yahoo-stock-before-it-fell-97/",
+     "note": "Wrong day and wrong count. Yahoo closed at $141.625 on June 16, 1999 (merger prospectus, https://www.sec.gov/Archives/edgar/data/0001011006/000104746999024581/0001047469-99-024581.txt), and at the closing in July about 28.6 million shares were worth about $5 billion, near $175 each. Counted as after the split of February 2000 that is about $70 and $87. The $95 belongs to the day of the bargains (in November 1999 the price ran from about $89 to $115.50 in that later count). Fix: end the sentence at 'more than a billion dollars', and put the $95 with the bargains: 'When a share stood at about $95, he bought options to sell his at $85 each.'"
+    },
+    {
+     "claim": "He bought options at $85 and sold options at $205, and the two sums came out even",
+     "result": "uncertain",
+     "source": "https://247wallst.com/investing/2026/12/10/yeah-i-feel-real-stupid-sitting-on-my-jet-how-mark-cuban-locked-in-1-billion-of-yahoo-stock-before-it-fell-97/",
+     "note": "Cuban has not made the exact terms public; the source calls these the option traders' version. They are told alike at https://www.celebritynetworth.com/?p=399406 and https://investmentxyz.blogspot.com/2006/05/cubans-collar-anatomy-of-famous-trade.html, with no first-hand paper. The stem tells them as fact and the key rests on $205. Fix: 'By the account that option traders tell, ...' before the terms."
+    },
+    {
+     "claim": "'He kept his shares'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Broadcast.com",
+     "note": "Sources disagree. Wikipedia: he sold most of his Yahoo shares in 1999 for more than $1 billion. Cuban himself: the price 'went up to where my hedge was and cashed me out' (https://ca.finance.yahoo.com/news/whole-market-cratered-protected-mark-103000153.html, search report), and elsewhere that the bargain turned to cash over two or three years. Fix: drop the clause; 'He made two bargains about his shares.'"
+    },
+    {
+     "claim": "Cuban and a partner (Todd Wagner) sold to Yahoo in 1999 for its shares; his part more than a billion dollars",
+     "result": "ok",
+     "source": "https://247wallst.com/investing/2026/12/10/yeah-i-feel-real-stupid-sitting-on-my-jet-how-mark-cuban-locked-in-1-billion-of-yahoo-stock-before-it-fell-97/",
+     "note": "About 7.3 million Yahoo shares, about $1.2 billion; other accounts say $1.4 billion."
+    },
+    {
+     "claim": "By the fall of 2001 the shares had lost more than nine tenths of their highest price",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yahoo",
+     "note": "$118.75 to $8.11 on September 26, 2001, both in a still later count: down 93 percent."
+    },
+    {
+     "claim": "He still had his fortune",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mark_Cuban"
+    },
+    {
+     "claim": "Context: early in 2000 a share did touch about $237",
+     "result": "uncertain",
+     "source": "https://www.celebritynetworth.com/?p=399406",
+     "note": "True only in the count after the split in two of February 14, 2000; before it, one share sold for about twice that. It fits the $85 and $205, which are in the same count. Fix: 'Around New Year 2000 the price did pass $205 for a few days', which is true in the one count the question uses (24/7 Wall St., above, has it over $205 at the close on 8 trading days; Yahoo's yearly report has a top close of $216.35 in 1999)."
+    }
+   ]
+  },
+  "7f610ea380": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: only a man with no shares who thinks them worth less has no way to act",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Short_(finance)",
+     "note": "Logic on the stem's terms: an owner can sell or keep, and a man who likes the shares can buy. 'Every other bet on a fall' shuts out options."
+    },
+    {
+     "claim": "Chanos read Enron's yearly report in the fall of 2000, saw a return below the likely cost of its money, and sold short from November 2000",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-107hhrg77986/html/CHRG-107hhrg77986.htm",
+     "note": "The report for 1999; 7 percent before taxes, against a cost 'likely in excess of 7% and probably closer to 9%'."
+    },
+    {
+     "claim": "Quotation: 'Almost every such fraud ultimately was unmasked by short sellers and/or financial journalists', to Congress in 2002",
+     "result": "ok",
+     "source": "https://www.govinfo.gov/content/pkg/CHRG-107hhrg77986/html/CHRG-107hhrg77986.htm",
+     "note": "In his prepared statement, word for word."
+    },
+    {
+     "claim": "Shares climbing for years; a year later hidden debts and bankruptcy",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Enron_scandal",
+     "note": "Restated in October and November 2001; filed on December 2, 2001."
+    },
+    {
+     "claim": "Ten of the fifteen analysts still said to buy in November 2001",
+     "result": "ok",
+     "source": "https://www.cbsnews.com/news/analysts-no-signs-of-trouble-at-enron",
+     "note": "As late as November 8."
+    },
+    {
+     "claim": "A fund in New York that sold short; short selling is lawful",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jim_Chanos",
+     "note": "Kynikos, a New York adviser focused on short selling, gained by Enron's fall."
+    }
+   ]
+  },
+  "705ea1c8d8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the account fits badly, since many losers had their answer and went on",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/oup/rasset/v10y2020i1p61-93..html",
+     "note": "The authors find that rational learning does not explain the trading; a working version says that many 'persist despite an extensive experience of losses' (search report)."
+    },
+    {
+     "claim": "'They pay a fee on every trade'",
+     "result": "error",
+     "source": "https://www.npr.org/2019/10/01/766110889/schwab-cuts-commissions-to-zero-as-free-trading-edges-toward-the-norm",
+     "note": "Told of day traders in general, in the present, and not true in the United States now: Schwab, TD Ameritrade, E*Trade and Fidelity all stopped charging a commission on online share trades in October 2019 (also https://www.kiplinger.com/article/investing/t047-c008-s001-charles-schwab-commission-free-stocks-etfs-options.html). A cost remains in the gap between the buying and the selling price. Fix: 'Every trade costs them a little, and most of them lose money.' Taiwan's traders did pay commissions and a tax of 0.3 percent on sales."
+    },
+    {
+     "claim": "Five economists, day trading in Taiwan, 1992 to 2006",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/oup/rasset/v10y2020i1p61-93..html",
+     "note": "Barber, Lee, Liu, Odean, Zhang. The years are in the search report of the working versions."
+    },
+    {
+     "claim": "People who had lost so far did about three quarters of the trading",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/oup/rasset/v10y2020i1p61-93..html",
+     "note": "74 percent of the volume."
+    },
+    {
+     "claim": "Wrong choices: still finding out; the winners stopped; slowly learning to gain",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/oup/rasset/v10y2020i1p61-93..html",
+     "note": "False: a long record of losses is an answer; losers quit more often than winners; as a group they lost in each of the 15 years."
+    },
+    {
+     "claim": "Context: losers gave up more often than winners; about 97 in 100 likely to go on losing; too much trust in their own skill",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/oup/rasset/v10y2020i1p61-93..html"
+    },
+    {
+     "claim": "Context: Brazil, 2013 to 2015, more than 300 days, 97 in 100 lost, no sign of learning",
+     "result": "ok",
+     "source": "https://ideas.repec.org/p/spa/wpaper/2019wpecon47.html",
+     "note": "One market: stock index futures."
+    }
+   ]
+  },
+  "4267a70a32": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with its own money alone it would have lost a little and could have waited",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+     "note": "$4.6 billion lost on about $129 billion is under 4 cents in the dollar."
+    },
+    {
+     "claim": "Connecticut; two Nobel Prize winners among the partners",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Long-Term_Capital_Management",
+     "note": "Greenwich; Scholes and Merton, 1997."
+    },
+    {
+     "claim": "Borrowed about $25 for each dollar of its own",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+     "note": "$124.5 billion on $4.7 billion, 'over 25 to 1'. The Federal Reserve's essay has about 30 at the end of 1997."
+    },
+    {
+     "claim": "August 1998: Russia stopped paying some debts; the gaps grew wider; the money nearly gone by late September",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+     "note": "Down 44 percent in August; about $400 million left by September 25 (Wikipedia)."
+    },
+    {
+     "claim": "Fourteen banks and brokers took most of the fund",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+     "note": "$3.6 billion for 90 percent, September 23."
+    },
+    {
+     "claim": "They had all their money back and a little more by the end of 1999",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+     "note": "Repaid by the end of 1999 (Federal Reserve); 'at a small profit to the rescuers' (Wikipedia)."
+    },
+    {
+     "claim": "Wrong choices: failed as well; gained a little; failed sooner",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+     "note": "False for that September: the gaps had widened, so the bets were down, and with no loan nobody could force a sale."
+    },
+    {
+     "claim": "Context: about $129 billion held on less than $5 billion; a fall of 4 cents takes it all",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Long-Term_Capital_Management",
+     "note": "True of the start of 1998; the reviser may add that date. Much of the loss was on contracts outside the $129 billion ($1.6 billion in swaps, $1.3 billion in bets on share price swings), but the sentence is only about what a fall of that size does."
+    }
+   ]
+  },
+  "1377a714a8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: who was selling while the price was high tells the most",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/GameStop_short_squeeze",
+     "note": "A buyer has gained only if he sold; the page says that some made many times their money and others lost, and that the sum is hard to measure."
+    },
+    {
+     "claim": "About $17 at New Year, $347 on January 27, about $53 eight days later",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/GameStop_short_squeeze",
+     "note": "$17.25 on January 4; $347.51 at the close; $53.50 on February 4."
+    },
+    {
+     "claim": "Funds that had bet on a fall had lost billions by January 27",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/GameStop_short_squeeze",
+     "note": "About $6 billion reported by January 26; $19.75 billion by January 29 (Fortune)."
+    },
+    {
+     "claim": "Wrong choices: how many had bought; how much more the funds lost; what price the funds had bet on",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/GameStop_short_squeeze",
+     "note": "None says who was paid."
+    },
+    {
+     "claim": "Context: fewer than 10,000 accounts a day at the start of the month, nearly 900,000 on January 27",
+     "result": "ok",
+     "source": "https://www.wral.com/archive/19933140/",
+     "note": "The SEC's staff report, by a search report of this page; Reuters has the same (https://ca.investing.com/news/stock-market-news/factboxfun-facts-from-the-us-sec-report-on-januarys-gamestop-saga-2550770)."
+    },
+    {
+     "claim": "Context: Senvest bought most of its shares under $10 the fall before, sold, and made about $700 million",
+     "result": "ok",
+     "source": "https://www.foxbusiness.com/markets/this-hedge-fund-made-700m-on-gamestop",
+     "note": "From September 2020; it chose to sell after the evening of January 26."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The scope's clause that most options die worth nothing is rightly left out. The Cuban question needs the most care: every price in it is in the share count after February 2000, and the terms of his bargain are known only from option traders' accounts. If the lead wants no hearsay under a key, a made-up owner with the same two options teaches the same thing. The papers on Taiwan and the SEC's report on GameStop came back unreadable, so those rest on abstracts and on others' reports."
+}
