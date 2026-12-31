@@ -1,0 +1,126 @@
+{
+ "unit": "investing-for-a-lifetime",
+ "questions": {
+  "3286ffc5a8": {
+   "verdict": "pass",
+   "why": "Context only. The new clause is true (about 3 single shares in 10 beat the whole market over their lives) and no longer pulls a player to the wrong choice in the question on Bogle's fund.",
+   "mend": [],
+   "sources": [
+    "https://www.yxinsights.com/p/bessembinder-most-stocks-lose-to-t-bills",
+    "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills"
+   ]
+  },
+  "e083516115": {
+   "verdict": "pass",
+   "why": "25,332 companies and 1,092 of them (4.3 percent) are right, and 'taken all together' makes the 4 in 100 exact. Small handfuls picked blind fall short of the market more often than not (5 shares beat it in 41 percent of ten-year trials, 25 in 45), so the key holds; all ten falling behind the safest loans would be a rare thing. The folly is now answered.",
+   "mend": [],
+   "sources": [
+    "https://www.yxinsights.com/p/bessembinder-most-stocks-lose-to-t-bills",
+    "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+    "https://jasonzweig.com/?p=5486"
+   ]
+  },
+  "bb40148f20": {
+   "verdict": "pass",
+   "why": "The booklet's figures are word for word, and the sums come out ($22,090 more in fees, $63,711 short). No wrong choice is half true now. The mend only makes the context exact: the $42,000 is what the EXTRA fees would have earned, not all of her fees.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "It is what the fees would have earned for Hana, year upon year, had they been left where they were",
+     "new": "It is what the extra fees would have earned for Hana, year upon year, had they been left where they were"
+    }
+   ],
+   "sources": [
+    "https://corporate.findlaw.com/law-library/the-department-of-labor-issues-a-look-at-401-k-plan-fees.html"
+   ]
+  },
+  "5e4392c026": {
+   "verdict": "pass",
+   "why": "Context only. 'More often' claims no more than can be shown, now that 'most' is gone; the paper itself still does not open as text.",
+   "mend": [],
+   "sources": [
+    "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/WP03_2002.pdf"
+   ]
+  },
+  "9934ba55b2": {
+   "verdict": "pass",
+   "why": "The false rule is gone. Worked again from the yearly closes: the same sum put in at the end of each year from 1989 was worth 0.60 of what was put in at the end of 2011 (0.68 with small dividends). The new wrong choice is false, since the price is only back where it began. The scene reader had to guess that 'beside' meant 'compared with'; the mend says so.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "beside all the money that he has put in?",
+     "new": "compared with all the money that he has put in?"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nikkei_225"
+   ]
+  },
+  "8663c567e8": {
+   "verdict": "pass",
+   "why": "The key can no longer be read as 'until no shares were left', and it says how far the price would go. The three wrong choices stay wrong.",
+   "mend": [],
+   "sources": [
+    "https://longbets.org/362/"
+   ]
+  },
+  "6a83b785bd": {
+   "verdict": "pass",
+   "why": "'More than 200 funds' is the letter's own count, and the stem now says that the 8 percent is before costs, so exactly one choice follows.",
+   "mend": [],
+   "sources": [
+    "https://berkshireletters.com/2017/letter/",
+    "https://longbets.org/362/"
+   ]
+  },
+  "d44ef08b65": {
+   "verdict": "pass",
+   "why": "The two dead choices are gone. The scene reader's 'thin' was fair: 'people who still own shares' fits a plan never to sell, and is wrong only because a bankrupt company's shares are mostly canceled, which the stem did not say. The mend tells it where a share is explained, without pointing to the answer. (The SEC's bulletin refused the fetch; its words, 'in most instances ... cancel the existing shares', were seen in the search report.)",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and its owner gets a part of any profit that the company pays out. She used what hers paid to buy more of them",
+     "new": "and its owner gets a part of any profit that the company pays out. When a company goes bankrupt, its shares are in most cases canceled, and their owners get nothing. Groner used what her shares paid to buy more of them"
+    }
+   ],
+   "sources": [
+    "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-bankruptcy-public-company",
+    "https://mail-archive.com/obrolan-bandar@yahoogroups.com/msg213180.html",
+    "https://en.wikipedia.org/wiki/Grace_Groner"
+   ]
+  },
+  "825556b4b6": {
+   "verdict": "pass",
+   "why": "The gap is closed: the stem tells that forecasters had looked for worse and that prices stood at a record with 10.2 percent still out of work, so the rush on the day fails and 1929-30 (198.60 to 294.07, then 41.22) refutes the climb that cannot turn. 14.7 percent, the forecast of 16, May 8 and August 18 are right.",
+   "mend": [],
+   "sources": [
+    "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+    "https://www.bls.gov/news.release/archives/empsit_08072020.htm",
+    "https://www.fox6now.com/news/jobless-rate-spikes-to-14-7-highest-since-great-depression",
+    "https://www.pbs.org/newshour/economy/sp-500-closes-at-a-record-erasing-last-of-pandemic-losses",
+    "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+    "https://www.fa-mag.com/news/male-investors-more-likely-to--freak-out---mit-study-finds-64244.html?print"
+   ]
+  },
+  "5bb4c8ea91": {
+   "verdict": "mend",
+   "why": "The facts are right, but the scene reader's 'thin' stands: 'most likely' hangs on the chance of one lucky year, which the stem never gives (at 1 in 2 the best of ten has three good years 74 times in 100; at 2 in 5 it is under half). The mend gives it as part of the 'suppose'. It would contradict the choice that darts pick worse, so that one gives way to the mistake that luck treats all ten alike.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Suppose that the ten managers had only thrown darts at a list of companies.",
+     "new": "Suppose that the ten managers had only thrown darts at a list of companies, so that each had about an even chance of beating the market in any one year."
+    },
+    {
+     "where": "choices",
+     "old": "Less than the market in each year, since darts pick worse than people",
+     "new": "About what the other nine had, since all ten only threw darts"
+    }
+   ],
+   "sources": [
+    "https://news.darden.virginia.edu/watch-out-for-fairy-tale-returns",
+    "https://ideas.repec.org/a/bla/jfinan/v65y2010i4p1581-1611.html"
+   ]
+  }
+ }
+}

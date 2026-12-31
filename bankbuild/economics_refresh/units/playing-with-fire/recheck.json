@@ -1,0 +1,93 @@
+{
+ "unit": "playing-with-fire",
+ "questions": {
+  "c4f39ea40d": {
+   "verdict": "pass",
+   "why": "The question now needs the hidden part of margin: the loss has all come out of her part, and the loan is next. The broker may sell without asking, and a loss can pass what she put in. Each wrong choice is a real mistake (partner for lender, holder for owner, interest that stops).",
+   "mend": [],
+   "sources": [
+    "https://www.sec.gov/files/investor/pubs/margin.htm"
+   ]
+  },
+  "5d4ba8d9d7": {
+   "verdict": "pass",
+   "why": "'Index' is explained, and the key is the straddle that the sources describe. One date is doubtful: Wikipedia has him selling in Tokyo and Singapore on January 16, but January 15, 1995 was a Sunday and a national holiday, so by law Monday the 16th was a holiday in Japan. The mend says 'the middle of January', which holds either way.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "On January 16, 1995, he sold more of both kinds. Early the next morning an earthquake struck the city of Kobe.",
+     "new": "In the middle of January 1995 he sold more of both kinds. Early on January 17 an earthquake struck the city of Kobe."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nick_Leeson",
+    "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
+    "https://en.wikipedia.org/wiki/Coming_of_Age_Day",
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Japan"
+   ]
+  },
+  "82097aae66": {
+   "verdict": "pass",
+   "why": "The rule of settling up is told without its direction, so Vince's loss has to be worked out from Hank's $4. It agrees with Missouri's guide, small charges aside.",
+   "mend": [],
+   "sources": [
+    "https://extension.missouri.edu/publications/g602"
+   ]
+  },
+  "3d5c884417": {
+   "verdict": "pass",
+   "why": "The made-up owner carries no hearsay, the terms are a plain zero-cost collar, and above the upper price he comes out with $60. Cuban's words in the context are as the article gives them.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Collar_(finance)",
+    "https://ca.finance.yahoo.com/news/whole-market-cratered-protected-mark-103000153.html"
+   ]
+  },
+  "a4962416fb": {
+   "verdict": "mend",
+   "why": "Facts and key are right (7 percent before taxes against a cost of money 'likely in excess of 7% and probably closer to 9%'). But 'each dollar most likely cost it more than that' still assumes that a 9th grader knows how a dollar costs a company something, and the closing question has to be read twice. Both are said plainly in the mend; the same choice stays the only one that fits.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He saw that it earned only about 7 cents a year on each dollar that it used, and that each dollar most likely cost it more than that.",
+     "new": "He saw that it earned only about 7 cents a year on each dollar that lenders and owners had put into it, and that they would most likely want more than that for the use of their money."
+    },
+    {
+     "where": "question",
+     "old": "Who could then have done nothing in the market about what he thought of Enron's shares, except to stay away from them?",
+     "new": "Who would then have had no way to act on what he thought of Enron's shares, by buying or by selling?"
+    }
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/CHRG-107hhrg77986/html/CHRG-107hhrg77986.htm"
+   ]
+  },
+  "d7407c8003": {
+   "verdict": "pass",
+   "why": "The false fee is gone. 74 percent of the volume from traders with a history of losses, and many who 'persist despite an extensive experience of losses', are the authors' own words (the second from the working version, by the search report). The explanation expects first losses, so 'most lost' does not count against it, and one choice is left.",
+   "mend": [],
+   "sources": [
+    "https://ideas.repec.org/a/oup/rasset/v10y2020i1p61-93..html",
+    "https://ideas.repec.org/p/spa/wpaper/2019wpecon47.html"
+   ]
+  },
+  "4267a70a32": {
+   "verdict": "pass",
+   "why": "Context only. $129 billion on $4.7 billion is the count at the start of 1998, and a fall of 4 cents in the dollar does take it all.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Long-Term_Capital_Management"
+   ]
+  },
+  "b98493a67a": {
+   "verdict": "pass",
+   "why": "The stem now tells how the funds lost the money, and the new wrong choice is the gain on paper that Wes mistakes for money in hand. The accounts (under 10,000 to nearly 900,000) and Senvest are right.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GameStop_short_squeeze",
+    "https://www.wral.com/archive/19933140/",
+    "https://www.foxbusiness.com/markets/this-hedge-fund-made-700m-on-gamestop"
+   ]
+  }
+ }
+}
