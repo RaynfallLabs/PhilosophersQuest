@@ -1,17 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "51b33d85e2: no scene reader has tried these choices: ['Bricks and workers will be cheaper still, so it will cost her less to finish then']",
-  "00853e3599: no scene reader has read this stem",
-  "2781b9ba1a: no scene reader has tried these choices: ['Bricks and men cost more and more, since banks charge the builders for the new money']",
-  "df434ff767: no scene reader has tried these choices: ['It uses up the bricks that would have finished the large house']",
-  "90a3ef1f85: no scene reader has read this stem",
-  "e9c1e826a2: no scene reader has read this stem",
-  "a01ff548f9: no scene reader has read this stem",
-  "bc80ef5e9e: no scene reader has read this stem",
-  "34111f1c5d: no scene reader has read this stem",
-  "f87389f76e: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
   "51b33d85e2": {
    "fail": [],
@@ -58,11 +47,11 @@
     "root_echo: only the key shares with the stem the word root(s): build"
    ]
   },
-  "e9c1e826a2": {
+  "7b93f4caa1": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(167>85)"
+    "voice: too_long(180>85)"
    ],
    "flag": []
   },
@@ -101,5 +90,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 0
 }

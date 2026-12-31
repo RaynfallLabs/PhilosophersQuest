@@ -1,0 +1,169 @@
+{
+ "unit": "booms-and-busts",
+ "questions": {
+  "51b33d85e2": {
+   "verdict": "pass",
+   "why": "The mended choice now speaks of finishing, not beginning, in the year when she opens. It is a forecast that nothing in the rate promises, so it stays false. Nothing left.",
+   "sources": [
+    "https://webhome.auburn.edu/~garriro/a1abc.htm"
+   ]
+  },
+  "2781b9ba1a": {
+   "verdict": "pass",
+   "why": "The new choice has the right effect with a false cause: what the banks charge has just been halved. Nothing left.",
+   "sources": [
+    "https://webhome.auburn.edu/~garriro/a1abc.htm",
+    "https://www.econlib.org/library/Mises/HmA/msHmA20.html"
+   ]
+  },
+  "df434ff767": {
+   "verdict": "pass",
+   "why": "The second harm is live and false, since there were never enough bricks for the large house. Mises's comparison is told in his own terms, and the made-up part is marked by \"Say that\". Nothing left.",
+   "sources": [
+    "https://www.econlib.org/library/Mises/HmA/msHmA20.html"
+   ]
+  },
+  "90a3ef1f85": {
+   "verdict": "pass",
+   "why": "The job counts are out of the stem, so the length of the loan has to do the work. The sums in the context were worked again: $2,500, and about $928,000 over forty equal yearly payments.",
+   "sources": [
+    "https://webhome.auburn.edu/~garriro/a1abc.htm",
+    "https://fred.stlouisfed.org/data/USCONS.txt"
+   ]
+  },
+  "34111f1c5d": {
+   "verdict": "pass",
+   "why": "The closer and all four choices speak only of the day when the slump would end, and the figures were read again (140.84 in May 2009, 147.27 in May 2010, 136.62 in March 2012). A study of 2020 finds no sharp reversal after the payments; the key is the bank's own account, so by the rulings that is no failure. (The study: search report only.)",
+   "sources": [
+    "https://fred.stlouisfed.org/data/SPCS20RSA.txt",
+    "https://www.gao.gov/products/gao-10-166t",
+    "https://www.nber.org/papers/w22903"
+   ]
+  },
+  "f87389f76e": {
+   "verdict": "pass",
+   "why": "Builders choose for themselves, the European Central Bank is named, and the stem shows how a cheap loan hides what is wanted. The Leitrim and Dublin figures were read again.",
+   "sources": [
+    "https://www.irishtimes.com/news/621-ghost-estates-built-across-state-1.1243196",
+    "https://www.esri.ie/node/5790",
+    "https://www.econlib.org/library/Mises/HmA/msHmA20.html"
+   ]
+  },
+  "00853e3599": {
+   "verdict": "pass",
+   "why": "Stem, key and choices are sound: the old double key is gone, and the words to Strong are given as Rist's account. The context says that there was no more steel and there were no more workers than before. As a report of those years that is false: steel output rose by about a quarter from 1927 to 1929. Said of the new money, it is true.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "but there was no more steel, and there were no more workers, than before.",
+     "new": "but the new money itself added no steel and no workers."
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/data/M0135AUSM577NNBR",
+    "https://eh.net/encyclopedia/the-u-s-economy-in-the-1920s/",
+    "https://newworldeconomics.com/blame-benjamin-strong-2-so-obvious-its-hard-to-believe/"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "but there was no more steel, and there were no more workers, than before.",
+     "new": "but the new money itself added no steel and no workers."
+    }
+   ],
+   "was": "00853e3599"
+  },
+  "7b93f4caa1": {
+   "verdict": "pass",
+   "why": "True and mended as asked, but the scene reader still finds it thin: climbs of 8 and then 7 percent look like a steady pace, so \"at the same pace\" is not shut out. One clause gives the missing step, which is Mises's own (buyers and sellers come to count on the climb); small cuts keep it in the budget. The Census figures could not be read here (a PDF); its sister index for houses sold gives about 8 percent in each year, which fits. (Both Census pages: search report only.)",
+   "mend": [
+    {
+     "where": "question",
+     "old": "it took about 8 percent more dollars to build the same house in 2004, and 7 percent more again in 2005.",
+     "new": "the same house took about 8 percent more dollars to build in 2004, and 7 percent more in 2005. Once sellers count on a climb, they ask for it in advance, and the same new money builds fewer houses."
+    },
+    {
+     "where": "question",
+     "old": "The Federal Reserve raised its rate step by step, to 5.25 percent by June 2006.",
+     "new": "The Federal Reserve raised its rate to 5.25 percent by June 2006."
+    },
+    {
+     "where": "question",
+     "old": "House prices then began a long fall, and by 2009 builders were starting only about a quarter as many homes.",
+     "new": "House prices then fell for years, and by 2009 builders were starting about a quarter as many homes."
+    }
+   ],
+   "sources": [
+    "https://www.econlib.org/library/Mises/HmA/msHmA20.html",
+    "https://www.census.gov/construction/nrs/pdf/price_uc.pdf",
+    "https://www.census.gov/construction/nrs/pdf/price_sold.pdf"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "it took about 8 percent more dollars to build the same house in 2004, and 7 percent more again in 2005.",
+     "new": "the same house took about 8 percent more dollars to build in 2004, and 7 percent more in 2005. Once sellers count on a climb, they ask for it in advance, and the same new money builds fewer houses."
+    },
+    {
+     "where": "question",
+     "old": "The Federal Reserve raised its rate step by step, to 5.25 percent by June 2006.",
+     "new": "The Federal Reserve raised its rate to 5.25 percent by June 2006."
+    },
+    {
+     "where": "question",
+     "old": "House prices then began a long fall, and by 2009 builders were starting only about a quarter as many homes.",
+     "new": "House prices then fell for years, and by 2009 builders were starting about a quarter as many homes."
+    }
+   ],
+   "was": "e9c1e826a2"
+  },
+  "a01ff548f9": {
+   "verdict": "pass",
+   "why": "The stem is true now and its figures settle the key. The context is not: \"another $1.5 billion would have gone the same way\" goes against the stem, where $1.5 billion more would have made a hotel worth about $1.65 billion to the bidders. What the figures show is that finishing it would not have saved the money already spent.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "only showed it, and another $1.5 billion would have gone the same way.",
+     "new": "only showed it. With more loans the hotel would have been finished, and it would still have been worth far less than it cost."
+    }
+   ],
+   "sources": [
+    "https://ibtimes.com/icahn-outbids-penn-fontainebleau-las-vegas-347636",
+    "https://www.enr.com/articles/1764-vegas-mega-resort-rolls-snake-eyes",
+    "https://en.wikipedia.org/wiki/Fontainebleau_Las_Vegas"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "only showed it, and another $1.5 billion would have gone the same way.",
+     "new": "only showed it. With more loans the hotel would have been finished, and it would still have been worth far less than it cost."
+    }
+   ],
+   "was": "a01ff548f9"
+  },
+  "bc80ef5e9e": {
+   "verdict": "pass",
+   "why": "The outcome is told and the key fits the figures (pay down 20 percent from its peak, shop prices down 16 in a year). In the context \"prices\" must mean prices in the shops: wholesale prices fell by about 46 percent, far more than pay.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "Pay had fallen a little more than prices, so",
+     "new": "Pay had fallen a little more than prices in the shops, so"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/data/M08142USM055NNBR.txt",
+    "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+    "https://eh.net/encyclopedia/the-u-s-economy-in-the-1920s/"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "Pay had fallen a little more than prices, so",
+     "new": "Pay had fallen a little more than prices in the shops, so"
+    }
+   ],
+   "was": "bc80ef5e9e"
+  }
+ }
+}

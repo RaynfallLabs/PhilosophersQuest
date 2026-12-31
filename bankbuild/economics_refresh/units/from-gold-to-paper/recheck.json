@@ -1,0 +1,108 @@
+{
+ "unit": "from-gold-to-paper",
+ "questions": {
+  "698aee55d2": {
+   "verdict": "pass",
+   "why": "The stem now tells how the notes hid the cost, in Mises's words, and the key is his own next step. The cost of living (313 in 1918, 1913 = 100) was read again. The two choices about food fall to \"the same cannons\". (Mises.org: search report only, which gives the cannon line in full.)",
+   "sources": [
+    "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/inflation-1913-1920",
+    "https://thedailyeconomy.org/article/how-inflation-fed-the-slaughter-of-world-war-i/",
+    "https://mises.org/online-book/nation-state-and-economy/war-and-economy/4-economys-war-costs-and-inflation"
+   ]
+  },
+  "dacb555994": {
+   "verdict": "pass",
+   "why": "The stem now gives the true reasons why dollars left America (aid, soldiers, the buying of foreign firms), and the key still holds. The tailor line was seen in the search report of the printed talk.",
+   "sources": [
+    "https://history.state.gov/milestones/1969-1976/nixon-shock",
+    "https://www.taylorfrancis.com/books/9781351221146/chapters/10.4324/9781351221146-23"
+   ]
+  },
+  "155a8f2125": {
+   "verdict": "pass",
+   "why": "\"Partly since\" covers the diary's other reason, and the new choice is a real mix-up that is false here. Volcker's fear is in the source in nearly the key's words.",
+   "sources": [
+    "https://cambridge.org/core/product/9A537CA65E7EA88911096C7A29115CEB/core-reader",
+    "https://www.nixonlibrary.gov/research/almanac/august-13-1971"
+   ]
+  },
+  "6819425d46": {
+   "verdict": "pass",
+   "why": "The flat \"any day\" is gone, the duty is the Treasury's, and the dealer choice is live and false. Nothing left.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Series_of_1928_(United_States_Currency)",
+    "https://en.wikipedia.org/wiki/January_1975"
+   ]
+  },
+  "5f9b35421b": {
+   "verdict": "pass",
+   "why": "\"One kind of $10 note\" is exact. But the $350 million that follows is all United States notes, of every size, and \"such notes\" now reads as tens alone. Two words mend it.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The government had about $350 million of such notes out,",
+     "new": "The government had about $350 million of such notes out, large and small,"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/United_States_Note"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The government had about $350 million of such notes out,",
+     "new": "The government had about $350 million of such notes out, large and small,"
+    }
+   ],
+   "was": "4831ad6ae9"
+  },
+  "8191a3738f": {
+   "verdict": "pass",
+   "why": "Perry's offer and his suit now match the opinion, and the reader must turn the Court's reason round. Small: the stem reads as if gold was called in that June; the order was of April, with a deadline of May 1.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and people had to hand in their gold.",
+     "new": "and people had already had to hand in their gold."
+    }
+   ],
+   "sources": [
+    "https://www.law.cornell.edu/supremecourt/text/294/330",
+    "https://www.presidency.ucsb.edu/documents/message-congress-gold-clauses-government-bonds",
+    "https://www.presidency.ucsb.edu/documents/executive-order-6102-forbidding-the-hoarding-gold-coin-gold-bullion-and-gold-certificates"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and people had to hand in their gold.",
+     "new": "and people had already had to hand in their gold."
+    }
+   ],
+   "was": "81aa738d53"
+  },
+  "b75c728ad9": {
+   "verdict": "pass",
+   "why": "Both errors of the context are mended and true. Small: \"until 1933\" has no beginning, and from 1862 to the end of 1878 the government gave no gold for its notes.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Anyone with a paper dollar could have gold for it until 1933,",
+     "new": "Anyone with a paper dollar could have gold for it in the fifty years before 1933,"
+    }
+   ],
+   "sources": [
+    "https://bundesbank.de/en/tasks/topics/from-our-archive-the-blessing-letter-626930",
+    "https://time.com/archive/6874993/money-the-gold-war",
+    "https://en.wikipedia.org/wiki/United_States_Note"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Anyone with a paper dollar could have gold for it until 1933,",
+     "new": "Anyone with a paper dollar could have gold for it in the fifty years before 1933,"
+    }
+   ],
+   "was": "dd7848470f"
+  }
+ }
+}

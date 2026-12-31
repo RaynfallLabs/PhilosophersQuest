@@ -78,7 +78,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "90a3ef1f85": {
   "retell": "Baker, toy maker and builder each borrow a million, for a month, half a year and forty years. New money cuts the rate from 6 to 3. Each reworks his costs. Which trade draws the most new men?",
@@ -137,7 +138,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "bc80ef5e9e": {
   "retell": "In the slump of 1920-21 the Fed made loans dear, sales fell, shop prices dropped by a sixth and a tenth of workers had no job. Factories cut hourly pay by a fifth. The government cut spending. The slump ended after eighteen months, prices still low. Why did it pay the factories to hire again?",
@@ -159,7 +161,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "34111f1c5d": {
   "retell": "House prices fell by a third; too many had been built. The government paid buyers up to $8,000 to prop prices up. Buyers rushed, prices rose 5 percent, the payments stopped, prices fell again to a lower bottom in 2012. What did the payments do to the day the slump would end?",
@@ -199,5 +202,26 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": "none"
+ },
+ "7b93f4caa1": {
+  "retell": "Greenspan's Fed cut its rate to 1 percent in 2003, holding it down with new money. Builders bid up land, timber and carpenters. The rate went up to 5.25, prices fell and building collapsed. A builder says it could have lasted for ever at 1 percent. What would the Fed have had to do?",
+  "guessed": [
+   "That builders' rising costs mean that each year they need more dollars"
+  ],
+  "could_be": [
+   "Make more and more new money, ever faster",
+   "Cut the rate below 1 percent",
+   "Let prices climb without end"
+  ],
+  "fits": {
+   "Make new money more slowly each year, as the houses were finished": "no, the houses cost more dollars each year, not fewer",
+   "Make a great deal of new money once, and then no more": "no, the costs went on climbing",
+   "Make new money ever faster, with all prices climbing faster too": "fits: each house took more dollars every year",
+   "Make new money at the same pace, with prices climbing no faster": "no, builders would need more dollars for the same houses as costs rose"
+  },
+  "left_asking": "Why ever faster? Why would the same amount of new money each year not have kept the boom going?",
+  "verdict": "thin",
+  "needs": "Nothing in the stem shows why the same pace would not do. The builders' costs rose by 8 percent and then 7, which looks like a steady pace, so 'the same pace, with prices climbing no faster' could be. Add the missing step: as costs climb, a builder needs a larger loan for the same house, and once sellers count on a yearly climb they ask for it in advance, so the same new money starts fewer houses.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

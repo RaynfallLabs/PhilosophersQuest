@@ -200,5 +200,71 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": "none"
+ },
+ "5f9b35421b": {
+  "retell": "In 1900 a $10 note could be swapped for gold at the Treasury. $350 million of notes, $150 million of gold. Suppose it prints $500 million more for warships, prices go up at home but gold still buys as much abroad. It wants to do this again and again. What must it do first?",
+  "guessed": [
+   "That people would now bring in notes for gold and send it abroad: the stem only hints at it",
+   "That the gold would run out"
+  ],
+  "could_be": [
+   "Stop giving gold for the notes",
+   "Get a great deal more gold",
+   "Change the 1900 law",
+   "Raise taxes after all"
+  ],
+  "fits": {
+   "Promise in law to give gold for every new note": "no, that would drain the gold faster",
+   "Order shops to take its notes at their full worth": "no, the shipyards take the notes gladly already, and it would not save the gold",
+   "Order shops to keep their prices down": "no, that would not stop people from taking gold abroad",
+   "Stop giving gold for its notes": "fits: otherwise people would bring in notes for gold that buys more abroad until the gold was gone"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "8191a3738f": {
+  "retell": "Perry had a bond that promised gold coin. Congress and Roosevelt cancelled such promises, took in gold and cut the gold in a dollar. The Treasury gave him 10,000 paper dollars; the gold would have counted as $16,931. The Court said that the promise should not have been broken but he had lost nothing, since gold could not be sold freely anyway. If people had been free to keep and sell gold, how would he have come out?",
+  "guessed": [
+   "That the gold could be sold for about $16,931 in a free market",
+   "That a proven loss would have been paid"
+  ],
+  "could_be": [
+   "He would have shown a loss and been paid about $16,931",
+   "He would still have got the $10,000",
+   "He would have got the gold itself"
+  ],
+  "fits": {
+   "Better, since he had bought the bond long before": "no, when he bought it is not the point",
+   "Better, since he could have sold the gold for more": "fits: then paper dollars would have been worth less to him than the gold, a loss that he could show",
+   "No better, since the promise of gold had been struck out": "no, the Court said that Congress had no right to strike it out",
+   "No better, since a dollar was still a dollar": "no, a dollar held two-fifths less gold"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "b75c728ad9": {
+  "retell": "After 1944 only foreign governments and central banks could change dollars for gold. West Germany held many dollars but needed American soldiers to guard it, so the head of its central bank promised not to ask for gold. How well did the right to ask for gold hold America back from making too many dollars?",
+  "guessed": [
+   "That other countries were in a like position. The stem tells only about West Germany.",
+   "That the promise was not forced on him by a threat: 'feared that they would be sent home'."
+  ],
+  "could_be": [
+   "Poorly, since those who had the right were afraid to use it",
+   "Well enough, since the other countries could still ask"
+  ],
+  "fits": {
+   "Not at all, since there was nobody left who could ask": "no, because foreign governments could still ask",
+   "As well as before, since the price was still fixed in gold": "no, because far fewer people could ask",
+   "Better, since each of the few could ask for so much at once": "no, because the man who could ask for a great deal promised not to",
+   "Less well, since the few who could ask could be pressed not to": "could be, my pick: West Germany was afraid to ask"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

@@ -33,7 +33,7 @@
     "It keeps him warm until his supper is ready",
     "It gets him to his feet, and then he can walk alone"
    ],
-   "context": "The cheap loans let builders act as if more had been saved, but there was no more steel, and there were no more workers, than before. Strong had aimed at Britain's gold and at slow business, and the new money went wherever people borrowed it. The Empire State Building, the tallest of the three, made no profit until the early 1950s.",
+   "context": "The cheap loans let builders act as if more had been saved, but the new money itself added no steel and no workers. Strong had aimed at Britain's gold and at slow business, and the new money went wherever people borrowed it. The Empire State Building, the tallest of the three, made no profit until the early 1950s.",
    "facts": [
     "F3",
     "F4",
@@ -109,7 +109,7 @@
    "tier": 5,
    "topic": "booms-and-busts",
    "strand": "money",
-   "question": "Alan Greenspan was chairman of the Federal Reserve, America's central bank, when it cut its rate of interest to 1 percent in June 2003 to help a weak economy. A central bank holds its rate down by making new money. Loans for houses were cheap, and builders began about two million homes in 2005. But the new dollars made no more land, timber or carpenters. Builders bid against one another for them, and it took about 8 percent more dollars to build the same house in 2004, and 7 percent more again in 2005. The Federal Reserve raised its rate step by step, to 5.25 percent by June 2006. House prices then began a long fall, and by 2009 builders were starting only about a quarter as many homes. Suppose that one of them says, \"If only the rate had been left at 1 percent, the boom could have gone on for good.\" What would the Federal Reserve have had to do to keep the boom going?",
+   "question": "Alan Greenspan was chairman of the Federal Reserve, America's central bank, when it cut its rate of interest to 1 percent in June 2003 to help a weak economy. A central bank holds its rate down by making new money. Loans for houses were cheap, and builders began about two million homes in 2005. But the new dollars made no more land, timber or carpenters. Builders bid against one another for them, and the same house took about 8 percent more dollars to build in 2004, and 7 percent more in 2005. Once sellers count on a climb, they ask for it in advance, and the same new money builds fewer houses. The Federal Reserve raised its rate to 5.25 percent by June 2006. House prices then fell for years, and by 2009 builders were starting about a quarter as many homes. Suppose that one of them says, \"If only the rate had been left at 1 percent, the boom could have gone on for good.\" What would the Federal Reserve have had to do to keep the boom going?",
    "answer": "Make new money ever faster, with all prices climbing faster too",
    "choices": [
     "Make new money at the same pace, with prices climbing no faster",
@@ -141,7 +141,7 @@
     "When Icahn paid so little, since that set what it was worth",
     "While it stood unfinished, since it could take in no guests"
    ],
-   "context": "The money was gone once the steel and the work had been put into a hotel that was not worth its cost. The banks' refusal and Icahn's price only showed it, and another $1.5 billion would have gone the same way. A bust \"merely makes visible\" the mistakes of the boom, wrote the economist Ludwig von Mises. The tower stood unfinished for years, and it opened at last in December 2023.",
+   "context": "The money was gone once the steel and the work had been put into a hotel that was not worth its cost. The banks' refusal and Icahn's price only showed it. With more loans the hotel would have been finished, and it would still have been worth far less than it cost. A bust \"merely makes visible\" the mistakes of the boom, wrote the economist Ludwig von Mises. The tower stood unfinished for years, and it opened at last in December 2023.",
    "facts": [
     "F12",
     "F23",
@@ -165,7 +165,7 @@
     "They could sell to the government what the shops did not take",
     "They could ask the government to make good what they had lost"
    ],
-   "context": "What a factory pays for work has to fit what its goods will bring. Prices had dropped, and once pay had come down too, it was worth hiring again. Pay had fallen a little more than prices, so an hour's work bought nearly as much as before, but not more. The government spent $6.4 billion in the year to June 1920 and only $3.3 billion in the year to June 1922, so its spending did not bring the jobs back.",
+   "context": "What a factory pays for work has to fit what its goods will bring. Prices had dropped, and once pay had come down too, it was worth hiring again. Pay had fallen a little more than prices in the shops, so an hour's work bought nearly as much as before, but not more. The government spent $6.4 billion in the year to June 1920 and only $3.3 billion in the year to June 1922, so its spending did not bring the jobs back.",
    "facts": [
     "F28",
     "F29",
@@ -229,10 +229,6 @@
    "old_hash": "51b33d85e2",
    "why": "Judge (low): the choice about bricks spoke of beginning a hotel in the year when it opens. It now says that they will be cheaper still, so that finishing costs her less. Stem, key and context stand."
   },
-  "00853e3599": {
-   "old_hash": "fe1f3ed278",
-   "why": "Judge (high): the old question marked as wrong what history T5 68bfdf0214 marks as right, and the coup de whiskey did no work. By the lead's ruling the false message about savers is no longer keyed: the stem tells that the new money was nobody's savings and made no steel, and the question asks what the drink is like. The three wrong choices are real beliefs about cheap money (it helps men do more, it tides them over, it only starts them off). 'By the account of Charles Rist' (F5)."
-  },
   "2781b9ba1a": {
    "old_hash": "2781b9ba1a",
    "why": "Judge (low): 'banks must earn back what they lose' named a loss that nobody in the scene has had. The choice now blames what the banks charge, which has just been halved. Stem, key and context stand."
@@ -245,7 +241,19 @@
    "old_hash": "c31cf99f2c",
    "why": "Judge (high, medium): the answer could be read off the job counts in the opening, and two scenes were stapled together. The counts moved to the context, and the three loans are asked the unit's own question. The wrong choice about 'a new loan every month' gave way to 'paid back the soonest', since a baker who borrows a million every month for forty years would save as much in a year as the builder."
   },
-  "e9c1e826a2": {
+  "34111f1c5d": {
+   "old_hash": "7eb705c82d",
+   "why": "Judge (medium): 'made no difference, since prices fell as low all the same' was true of the depth of the slump. The closer and all four choices now speak only of the day when it would end. Fact-check error: the Las Vegas sentence of the context did not show the contrast that it claimed, and it is cut."
+  },
+  "f87389f76e": {
+   "old_hash": "5e9f2e5c13",
+   "why": "Scene reader (gap) and judge (high): the tax break in the stem made 'the government chooses them' the better answer, and nothing showed how a cheap loan hides what is wanted. The stem now says that builders chose for themselves and that a row of houses seemed to pay almost anywhere; the tax break is told in the context. The European Central Bank is named as the one that set the rate. The wrong choice about the government gave way to builders who do not care what sells, and another now speaks of loans, so that the word does not mark the key."
+  },
+  "00853e3599": {
+   "old_hash": "fe1f3ed278",
+   "why": "Judge (high): the old question marked as wrong what history T5 68bfdf0214 marks as right, and the coup de whiskey did no work. By the lead's ruling the false message about savers is no longer keyed: the stem tells that the new money was nobody's savings and made no steel, and the question asks what the drink is like. The three wrong choices are real beliefs about cheap money (it helps men do more, it tides them over, it only starts them off). 'By the account of Charles Rist' (F5)."
+  },
+  "7b93f4caa1": {
    "old_hash": "5f4a3eeadc",
    "why": "Scene reader (gap) and judge (high): the stem gave Mises's claim and no piece of his reason. It now tells what the new money did to the cost of building the same house (Census figures, F45), and the four choices are four paces of new money, so that the idea picks between them. Greenspan's 'froth' and Mises's sentence moved to the context."
   },
@@ -256,14 +264,6 @@
   "bc80ef5e9e": {
    "old_hash": "bc5c9ccbc3",
    "why": "Scene reader (gap) and judge (high, twice): the old key's reason went against the stem's own figures (pay fell more than shop prices), and the outcome was a fact that nobody could reason to. The stem now tells the outcome, and that prices never climbed back (F47), and asks what made it pay to hire. The key is that goods could be made as cheaply as they had to be sold. It also says why sales dropped (the Federal Reserve made loans costly, F47)."
-  },
-  "34111f1c5d": {
-   "old_hash": "7eb705c82d",
-   "why": "Judge (medium): 'made no difference, since prices fell as low all the same' was true of the depth of the slump. The closer and all four choices now speak only of the day when it would end. Fact-check error: the Las Vegas sentence of the context did not show the contrast that it claimed, and it is cut."
-  },
-  "f87389f76e": {
-   "old_hash": "5e9f2e5c13",
-   "why": "Scene reader (gap) and judge (high): the tax break in the stem made 'the government chooses them' the better answer, and nothing showed how a cheap loan hides what is wanted. The stem now says that builders chose for themselves and that a row of houses seemed to pay almost anywhere; the tax break is told in the context. The European Central Bank is named as the one that set the rate. The wrong choice about the government gave way to builders who do not care what sells, and another now speaks of loans, so that the word does not mark the key."
   }
  },
  "added": {},

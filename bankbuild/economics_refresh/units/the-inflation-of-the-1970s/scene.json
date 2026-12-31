@@ -96,7 +96,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "a1375c75d1": {
   "retell": "Farmers killed chicks in 1973 because feed cost more than chickens brought in: 49 cents a pound to raise, 40 paid. Nixon had frozen what stores and wholesalers could charge but left farm animals free. The farmer could ask 49. Why did nobody pay it?",
@@ -174,7 +175,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": "none"
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  },
  "c8cc7d6730": {
   "retell": "Builders posted lumber to Volcker because house loans cost 17 percent and nobody could buy. He would not make new money. More money makes short loans cheaper, but a house loan runs thirty years at a fixed rate. Why would more new money make a long lender ask for more?",
@@ -194,5 +196,25 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": "none"
+ },
+ "1d086c2bff": {
+  "retell": "Builders posted lumber to Volcker because house loans cost 17 percent and nobody could buy. He would not make new money. More money makes short loans cheaper, but a house loan runs thirty years at a fixed rate. Why would more new money make a long lender ask for more?",
+  "guessed": [
+   "Nothing important; new money driving prices up is in the stem"
+  ],
+  "could_be": [
+   "He expects prices to climb, so the dollars he is paid back will buy less",
+   "He fears the borrower will not pay"
+  ],
+  "fits": {
+   "He would want to earn as much as those who lend for a few months": "no, the short loans are getting cheaper",
+   "He would find himself with more dollars to lend than before": "no, more to lend would make him ask for less",
+   "He would fear that more of the families would fail to pay him back": "no, nothing says that families would pay any worse",
+   "He would expect the dollars paid back to him to buy much less": "fits: new money drives prices up and his rate is set once for thirty years"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "mended": "read before a small mend by the re-checker"
  }
 }

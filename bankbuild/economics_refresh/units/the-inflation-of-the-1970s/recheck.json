@@ -1,0 +1,129 @@
+{
+ "unit": "the-inflation-of-the-1970s",
+ "questions": {
+  "741207e3e1": {
+   "verdict": "pass",
+   "why": "The mended choice is clear now, and false, since in the turned order the higher prices come before the vote. Nothing left.",
+   "sources": [
+    "https://prde.upress.virginia.edu/conversations/4006733",
+    "https://fred.stlouisfed.org/data/M2SL.txt"
+   ]
+  },
+  "a1375c75d1": {
+   "verdict": "pass",
+   "why": "\"Some of them by drowning\" is all that the source gives. The 49 and 40 cents, the first days of June and the free farm price were read again.",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,907529,00.html",
+    "https://www.presidency.ucsb.edu/documents/address-the-nation-announcing-price-control-measures"
+   ]
+  },
+  "7500a6d71c": {
+   "verdict": "pass",
+   "why": "The stem tells where the $30 goes and who makes the money, so the two halves of the key can be worked out. Ford did praise a family that bought a government bond each month.",
+   "sources": [
+    "https://www.presidency.ucsb.edu/documents/remarks-the-annual-convention-the-future-farmers-america-kansas-city-missouri",
+    "https://en.wikipedia.org/wiki/Whip_Inflation_Now"
+   ]
+  },
+  "6ad782024e": {
+   "verdict": "pass",
+   "why": "With the reasons gone from the choices, the player must add the two moving parts himself. The sums of 1962, 1966 and 1980 bear out the context.",
+   "sources": [
+    "https://www.econlib.org/library/Enc/PhillipsCurve.html",
+    "https://www.bls.gov/cps/aa1999/aat1.txt"
+   ]
+  },
+  "b0a804cffb": {
+   "verdict": "pass",
+   "why": "It rests on a plain \"suppose\", as the lead ruled, and the context says openly that oil went on climbing. The $4 and $12.50 were read again.",
+   "sources": [
+    "https://www.eia.gov/totalenergy/data/annual/showtext.cfm?t=ptb0521",
+    "https://fred.stlouisfed.org/data/CPIAUCNS.txt"
+   ]
+  },
+  "83b8ee909e": {
+   "verdict": "pass",
+   "why": "The context now speaks of the reserves that banks lend on, and no longer says that the money itself was held back. The reading of the vote and the jump in gold are in the source.",
+   "sources": [
+    "https://www.frbsf.org/research-and-insights/publications/economic-letter/2004/12/october-6-1979/",
+    "https://home.treasury.gov/news/press-releases/js2001"
+   ]
+  },
+  "a3ddc8f14b": {
+   "verdict": "pass",
+   "why": "The spans agree now (28.0 and 11.6 percent, worked again). The stem goes from 1972 to 1974 and leaves out that prices climbed by 8.7 percent in 1973, with limits still in force. The key holds, but the context should say so.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "but not the number of dollars waiting to be spent.",
+     "new": "but not the number of dollars waiting to be spent. In 1973, when Nixon loosened the limits and then froze prices again, they climbed by almost 9 percent."
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/data/GDPC1.txt",
+    "https://fred.stlouisfed.org/data/M2SL.txt",
+    "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+    "https://www.presidency.ucsb.edu/documents/special-message-the-congress-announcing-phase-iii-the-economic-stabilization-program-and",
+    "https://www.presidency.ucsb.edu/documents/address-the-nation-announcing-price-control-measures"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "but not the number of dollars waiting to be spent.",
+     "new": "but not the number of dollars waiting to be spent. In 1973, when Nixon loosened the limits and then froze prices again, they climbed by almost 9 percent."
+    }
+   ],
+   "was": "a3ddc8f14b"
+  },
+  "50d2d01992": {
+   "verdict": "pass",
+   "why": "Both false statements are gone: loans grew 14.6 and then 7.2 percent a year, and corn stood at 136.8 and then 132.2. In the context \"about 65 percent\" is one count (Purdue, from the government's figures); Iowa State's own survey gives $2,147 an acre in 1981 and $875 in 1987, or 59 percent. \"Well over half\" is true of both. (Iowa State's table: search report only.)",
+   "mend": [
+    {
+     "where": "context",
+     "old": "lost about 65 percent of its price from 1981 to 1987.",
+     "new": "lost well over half of its price from 1981 to 1987."
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/data/LOANS.txt",
+    "https://fred.stlouisfed.org/data/WPU012202.txt",
+    "https://ag.purdue.edu/commercialag/home/resource/2016/08/trends-in-land-price-cash-rents-and-price-to-rent-ratios-for-iowa-illinois-and-indiana",
+    "https://farmland.card.iastate.edu/files/inline-files/1999%20Land%20Value%20Survey%20Background%20Paper.pdf"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "lost about 65 percent of its price from 1981 to 1987.",
+     "new": "lost well over half of its price from 1981 to 1987."
+    }
+   ],
+   "was": "50d2d01992"
+  },
+  "1d086c2bff": {
+   "verdict": "pass",
+   "why": "The fight is named, the closer asks what more new money does to a long lender, and the fear of not being paid no longer fits. Small: prices rose by 12.5 percent from December 1979 to December 1980 (76.7 to 86.3), so \"more than 12\".",
+   "mend": [
+    {
+     "where": "question",
+     "old": "prices up by 12 percent in the course of 1980",
+     "new": "prices up by more than 12 percent in the course of 1980"
+    }
+   ],
+   "sources": [
+    "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+    "https://fred.stlouisfed.org/data/MORTGAGE30US.txt",
+    "https://fraser.stlouisfed.org/title/statements-speeches-paul-a-volcker-451/remarks-national-association-home-builders-38th-annual-convention-exposition-las-vegas-nevada-8249/fulltext",
+    "https://www.stlouisfed.org/publications/review/2025/jan/volcker-tightening-cycle-explaining-1982-course-reversal"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "prices up by 12 percent in the course of 1980",
+     "new": "prices up by more than 12 percent in the course of 1980"
+    }
+   ],
+   "was": "c8cc7d6730"
+  }
+ }
+}
