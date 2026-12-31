@@ -1,15 +1,9 @@
 {
  "kind": "final",
  "unit": [
-  "60c0f15f12: no scene reader has read this stem",
-  "84b6fad228: no scene reader has read this stem",
-  "52139ee054: no scene reader has tried these choices: ['He turned around and ran all the way home again']",
-  "cdc19deea9: no scene reader has read this stem",
-  "a737ca619b: no scene reader has read this stem",
-  "bcacf8022b: no scene reader has tried these choices: ['A judge sent him away, to punish him for a theft', \"His uncle sold him, to get his father's land\"]",
-  "3c777146df: no scene reader has read this stem",
-  "cb85c282ba: no scene reader has read this stem",
-  "b077cf427b: no scene reader has read this stem"
+  "dde45f3ba3: no scene reader has read this stem",
+  "f31ce23220: no scene reader has read this stem",
+  "2ea4be4b23: no scene reader has read this stem"
  ],
  "questions": {
   "fe8f7e96fb": {
@@ -28,11 +22,11 @@
    ],
    "flag": []
   },
-  "84b6fad228": {
+  "dde45f3ba3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(93>60)"
+    "voice: too_long(94>60)"
    ],
    "flag": []
   },
@@ -76,22 +70,22 @@
    ],
    "flag": []
   },
-  "cb85c282ba": {
+  "f31ce23220": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(82>60)"
+    "voice: too_long(90>60)"
    ],
    "flag": []
   },
-  "b077cf427b": {
+  "2ea4be4b23": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(68>60)"
+    "voice: too_long(81>60)"
    ],
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 3
 }

@@ -1,0 +1,145 @@
+{
+ "unit": "thor-and-his-hammer",
+ "questions": {
+  "b29fd2f4da": {
+   "verdict": "pass",
+   "why": "Sound. The three stings, the bellows gone flat and the short haft are in the text; the context says that Snorri names no Loki there. The bet is out of the stem, so ea94b7ffa5 is safe. No version read has a smith, a mouse or a child.",
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal41-50.htm",
+    "https://grokipedia.com/page/Loki"
+   ]
+  },
+  "887d93cb42": {
+   "verdict": "pass",
+   "why": "Sound. He crosses the sky in his goat-drawn wagon while other gods ride horses. The travel is told now, and 'long, low rumble' points to wheels without saying it. No source has boots, an eagle or a ship; the hammer's blow is not offered.",
+   "sources": [
+    "https://www.voluspa.org/gylfaginning11-20.htm",
+    "https://www.voluspa.org/gylfaginning21-30.htm",
+    "https://norse-mythology.org/gods-and-creatures/the-aesir-gods-and-goddesses/thor/"
+   ]
+  },
+  "4f537075e7": {
+   "verdict": "pass",
+   "why": "Sound. The hammer was judged best because it was the greatest defense against the giants. That they would come up if they could is in the text. All four choices speak to the giants; Thrym stole it, and the sword that fights by itself is Freyr's.",
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal41-50.htm",
+    "https://www.voluspa.org/gylfaginning11-20.htm"
+   ]
+  },
+  "3a4215e69d": {
+   "verdict": "pass",
+   "why": "Sound. Thor's own words: if all the giants were alive, no men would be left in Midgard. The gods, elves and dwarves are not in his answer. 'Trusted him to keep them safe' has a source (people in need of protection called on him).",
+   "sources": [
+    "https://www.voluspa.org/harbardsljod21-25.htm",
+    "https://norse-mythology.org/gods-and-creatures/the-aesir-gods-and-goddesses/thor/"
+   ]
+  },
+  "456470757f": {
+   "verdict": "pass",
+   "why": "Sound. Thjalfi's warning, the shield under his feet, the lightning, the throw from afar and the clay man are all in the text; no bog, taunt or lost hammer is. One clause was loose: the giant's whetstone did meet the hammer in the air, so 'nothing in front of him' says too much. It was the shield that he lacked.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "So there was nothing in front of him when Thor threw his hammer",
+     "new": "So he had no shield in front of him when Thor threw his hammer"
+    }
+   ],
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal21-30.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "So there was nothing in front of him when Thor threw his hammer",
+     "new": "So he had no shield in front of him when Thor threw his hammer"
+    }
+   ],
+   "was": "9bc28a8d66"
+  },
+  "1fc4953dcb": {
+   "verdict": "pass",
+   "why": "The scene reader's gap stood: nothing said that a bone holds food, and the marrow is a small detail. It is told in the stem now, and the turn of the tale is asked. Every version read (Snorri, Hurstwic, Skjalden, the comics on the Wikipedia page) has both goats alive and one lame in a hind leg; in none does one stay dead, do both rise sound, or does a bone point to the boy. The first judge feared that a leg bone spells a lame leg: two of the new choices are goats fully healed and a goat lost for good, so that both are live.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "split it open with his knife.",
+     "new": "split it open with his knife, to eat the soft, rich marrow inside."
+    },
+    {
+     "where": "question",
+     "old": "over the skins to bless them. Both goats stood up alive, but one of them was lame. Why had the boy split the bone?",
+     "new": "over the skins and the bones to bless them. What happened?"
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to eat the marrow inside it",
+     "new": "Both goats stood up alive, but one of them was lame"
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to make a needle out of it",
+     "new": "The split bone flew up and pointed at the boy"
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to give half of it to his dog",
+     "new": "Both goats stood up alive, as strong as they ever were"
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to see if Thor would stop him",
+     "new": "Only one goat stood up, and the other one stayed dead"
+    },
+    {
+     "where": "context",
+     "old": "Marrow is the soft fat inside a bone, and it is good to eat. When Thor saw the lame goat, he knew that somebody had broken the bone.",
+     "new": "The goat was lame in a hind leg, the one whose bone the boy had split. When Thor saw it, he knew that somebody had broken the bone."
+    }
+   ],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning41-50.htm",
+    "https://hurstwic.org/history/articles/mythology/myths/text/thor_utgard.htm",
+    "https://skjalden.com/thors-goats/",
+    "https://en.wikipedia.org/wiki/Tanngrisnir_and_Tanngnj%C3%B3str"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "split it open with his knife.",
+     "new": "split it open with his knife, to eat the soft, rich marrow inside."
+    },
+    {
+     "where": "question",
+     "old": "over the skins to bless them. Both goats stood up alive, but one of them was lame. Why had the boy split the bone?",
+     "new": "over the skins and the bones to bless them. What happened?"
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to eat the marrow inside it",
+     "new": "Both goats stood up alive, but one of them was lame"
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to make a needle out of it",
+     "new": "The split bone flew up and pointed at the boy"
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to give half of it to his dog",
+     "new": "Both goats stood up alive, as strong as they ever were"
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to see if Thor would stop him",
+     "new": "Only one goat stood up, and the other one stayed dead"
+    },
+    {
+     "where": "context",
+     "old": "Marrow is the soft fat inside a bone, and it is good to eat. When Thor saw the lame goat, he knew that somebody had broken the bone.",
+     "new": "The goat was lame in a hind leg, the one whose bone the boy had split. When Thor saw it, he knew that somebody had broken the bone."
+    }
+   ],
+   "was": "48e9f99fbf"
+  }
+ }
+}

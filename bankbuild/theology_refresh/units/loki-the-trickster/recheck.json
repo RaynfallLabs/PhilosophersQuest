@@ -1,0 +1,90 @@
+{
+ "unit": "loki-the-trickster",
+ "questions": {
+  "746d2884a1": {
+   "verdict": "pass",
+   "why": "Sound. Only the context changed: 'sworn brothers' is right, since Loki has two brothers by birth.",
+   "sources": [
+    "https://www.voluspa.org/lokasenna6-10.htm",
+    "https://grokipedia.com/page/Loki"
+   ]
+  },
+  "98e85cfc40": {
+   "verdict": "pass",
+   "why": "Sound. 'For mischief's sake', every bone, the oath, and hair of gold that grows like other hair. All four choices would now put it right, and none of the three others is in the text.",
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal41-50.htm"
+   ]
+  },
+  "84899d8778": {
+   "verdict": "pass",
+   "why": "Sound. The order is right now: three treasures made, then the bet, then the judging. He ran, Thor caught him, and the dwarf 'might have the head, but not the neck'. The other three are quibbles that no version read has.",
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal41-50.htm"
+   ]
+  },
+  "5f475db2b7": {
+   "verdict": "pass",
+   "why": "Sound. Freyja, and the sun and the moon. The context has both terms (one winter, no man's help), and 'the rainbow bridge' is gone. Each wrong choice is a loss to the whole world, and none is in the text.",
+   "sources": [
+    "https://www.voluspa.org/gylfaginning41-50.htm"
+   ]
+  },
+  "3ca5050f9f": {
+   "verdict": "pass",
+   "why": "Sound. 'Mighty' for 'huge', 'almost reached the gate' and 'letting him bring his horse' are true to the text. The mare is Loki in every reading; the fly belongs to another tale.",
+   "sources": [
+    "https://www.voluspa.org/gylfaginning41-50.htm",
+    "https://grokipedia.com/page/Loki"
+   ]
+  },
+  "70a4f62123": {
+   "verdict": "pass",
+   "why": "Sound. The oath was sworn because he did not feel safe if Thor should come home, and in his rage they saw a hill giant. The stem now names whom the wall was to keep out. That leans toward the key, but the reader needs it, and 'giants' stands in a wrong choice too.",
+   "sources": [
+    "https://www.voluspa.org/gylfaginning41-50.htm"
+   ]
+  },
+  "cc3b0a933a": {
+   "verdict": "pass",
+   "why": "Sound. Odin sent her to Niflheim, with power over those who die of sickness or old age; half blue-black, half flesh color. The likeness to a corpse is in the reference works, and the battlefields keep the key from being the only choice about death. No 'rainbow bridge'.",
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://grokipedia.com/page/Hel_(mythological_being)"
+   ]
+  },
+  "3c7bb36973": {
+   "verdict": "pass",
+   "why": "Sound but for two flat phrases. The Old Norse says that he always (jafnan) got the gods into trouble and often (oft) got them out, so 'each time' is wrong. 'Just as often glad' is a count that no text gives.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and just as often glad.",
+     "new": "and sometimes they were glad."
+    },
+    {
+     "where": "question",
+     "old": "that he did each time, once the gods were in trouble?",
+     "new": "that he often did, once the gods were in trouble?"
+    }
+   ],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://netutgafan.snerpa.is/snorri/gylf.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and just as often glad.",
+     "new": "and sometimes they were glad."
+    },
+    {
+     "where": "question",
+     "old": "that he did each time, once the gods were in trouble?",
+     "new": "that he often did, once the gods were in trouble?"
+    }
+   ],
+   "was": "276b76211f"
+  }
+ }
+}

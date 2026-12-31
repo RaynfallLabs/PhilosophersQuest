@@ -48,15 +48,15 @@
    "tier": 1,
    "topic": "finn-the-giants-and-saint-patrick",
    "strand": "irish",
-   "question": "For seven years an old poet fished for one magic salmon, an Irish story says, because it held all the wisdom in the world. An old prophecy had made him think that he would be the one to eat it. When he had it, he gave it to his pupil Finn to cook, and told him not to eat any. Finn got a taste of it by accident and became wise, and he told the old man the truth. Then the poet gave Finn the whole fish, and kept none for himself. Why?",
+   "question": "For seven years an old poet fished for one magic salmon. There was a prophecy about it, an Irish story says: somebody would eat that fish, and then he would know everything there was to know. The poet took it for granted that he was the one. When he had the fish, he gave it to his pupil Finn to cook, and told him not to eat any. But Finn got a taste of it by accident, and became wise. Then the poet gave Finn the whole fish, and kept none for himself. Why?",
    "answer": "He saw that it had been meant for Finn all along",
    "choices": [
     "He was afraid of a boy who had grown so wise",
-    "He wanted to reward Finn for telling the truth",
+    "He was proud that his own pupil was so wise now",
     "He saw that it had been meant for Finn all along",
     "He hoped that Finn would teach him in return"
    ],
-   "context": "The prophecy was about Finn and not about him, the poet said. Finn grew up to lead the Fianna, the band of warriors who guarded Ireland.",
+   "context": "It was to Finn and not to himself that the salmon had been promised, the poet said. Finn grew up to lead the Fianna, the band of warriors who guarded Ireland.",
    "facts": [
     "F2",
     "F3",
@@ -64,7 +64,8 @@
     "F6",
     "F7",
     "F10",
-    "F32"
+    "F32",
+    "F37"
    ],
    "grade_note": "It is how the story ends: the man who had waited seven years sees whose the prize is, and gives it away."
   },
@@ -178,21 +179,23 @@
    "tier": 1,
    "topic": "finn-the-giants-and-saint-patrick",
    "strand": "irish",
-   "question": "Ireland has no wild snakes. An old story says that Saint Patrick stood on a hill and drove every one of them into the sea. Patrick wrote about his own life, and he says nothing of it. The story was first written down about seven hundred years after his time. Scientists have looked through the fossils and the old records of Ireland for snakes of any age, before Patrick and after him. They say that the story cannot be true. Why not?",
-   "answer": "There had never been any snakes there at all",
+   "question": "An old story says that Saint Patrick stood on a hill and drove every snake out of Ireland. But Patrick wrote about his own life, and he says nothing of it. Scientists have searched the fossils and the old records, and they have found no sign that Ireland ever had wild snakes at all. It was too cold for them there in the ice age. Then the ice melted, and snakes spread north from warmer lands as far as Britain, right beside Ireland. Why did they never live in Ireland?",
+   "answer": "The sea had cut the island off before they came",
    "choices": [
-    "Farmers had killed all the snakes before he came",
-    "There had never been any snakes there at all",
-    "The snakes were still there long after he died",
-    "What people had called snakes there were only eels"
+    "The farmers there killed every one that came",
+    "The sea had cut the island off before they came",
+    "The land there was too wet for them to live on",
+    "The air there killed them as soon as they came"
    ],
-   "context": "It was too cold for snakes in the ice age, and then the sea rose and cut Ireland off. Some people think that the snakes in the story stand for the old religion of Ireland, which Patrick's teaching drove out.",
+   "context": "The melting ice made the sea rise. It cut off Ireland first and Britain about two thousand years later, so snakes could still reach Britain by land. A monk named Bede once wrote that the smell of Irish air killed snakes, and some people think that the snakes in Patrick's story stand for the old religion of Ireland, which his teaching drove out.",
    "facts": [
     "F25",
     "F26",
     "F27",
     "F28",
-    "F36"
+    "F36",
+    "F38",
+    "F39"
    ],
    "grade_note": "It is the most famous story about Patrick, and a kid should know that it is a later legend."
   },
@@ -200,18 +203,20 @@
    "tier": 1,
    "topic": "finn-the-giants-and-saint-patrick",
    "strand": "irish",
-   "question": "Saint Patrick taught the people of Ireland about the Christian God. Christians believe in the Father, the Son and the Holy Spirit. Most Christians say that these are three, and yet that there is only one God. People have always found that hard to understand. A story told long after Patrick's time says that he held something up, to show how three could be one. What was it?",
+   "question": "Saint Patrick taught the people of Ireland about the Christian God. Christians believe in the Father, the Son and the Holy Spirit. Most Christians say that these are three, and yet that there is only one God. People have always found that hard to understand. A story told long after Patrick's time says that he bent down and picked something that grew there, to show how three could be one. The Irish still wear it on his day. What was it?",
    "answer": "A shamrock, with three leaves on one stem",
    "choices": [
-    "An egg, with a shell, a white and a yolk",
-    "A rope, with three strands twisted together",
+    "A thistle, with three heads on one stalk",
+    "A rose, with three buds on one branch",
     "A shamrock, with three leaves on one stem",
-    "A candle, with its wax, its wick and its flame"
+    "A daffodil, with three flowers on one stalk"
    ],
-   "context": "The shamrock became a sign of Ireland. People wear it, and the color green, on March 17, the day that is kept as the day Patrick died.",
+   "context": "The shamrock became a sign of Ireland. His day is March 17, which is kept as the day Patrick died, and people wear green on it too. The thistle is the sign of Scotland, the rose of England and the daffodil of Wales.",
    "facts": [
     "F29",
-    "F30"
+    "F30",
+    "F40",
+    "F41"
    ],
    "grade_note": "The shamrock is everywhere on Saint Patrick's Day, and this is the story behind it."
   }
@@ -220,10 +225,6 @@
   "60c0f15f12": {
    "old_hash": "03b3c497d2",
    "why": "Judge (medium) and scene reader (thin): the smoke and the talking fish fitted, since the stem did not say how the wisdom came. Now he had tasted it by accident, said without the rule that fe8f7e96fb keys, and all four are accidents of tasting."
-  },
-  "84b6fad228": {
-   "old_hash": "2f0e4ac444",
-   "why": "Judge (high) and scene reader (gap): why would he give away what he had fished for seven years? The answer only raised that. Now what he did is told and the reason is asked; the prophecy that he had misread points to it. The opening is changed, for fe8f7e96fb begins with the same words."
   },
   "52139ee054": {
    "old_hash": "52139ee054",
@@ -245,13 +246,17 @@
    "old_hash": "d5a3b68759",
    "why": "Fact-check error: he never says that the night made up his mind, nor that his parents were full of joy. Judge (medium) and scene reader (thin): what the six years were and what he went back to do were missing, and a friend at the door fitted. Now 'against his will' (not 'slave', the key of bcacf8022b), his purpose, and four things of one night that could each send a man back."
   },
-  "cb85c282ba": {
-   "old_hash": "ccfeb12d54",
-   "why": "Judge (high) and scene reader (gap): 'snakes that lived in Ireland long ago' argued against the key. Now they looked for snakes of any age. The swimming snakes, which fell to 'Ireland has no wild snakes', gave way to eels. The key and the question are the same."
+  "dde45f3ba3": {
+   "old_hash": "2f0e4ac444",
+   "why": "Judge (high) and scene reader (gap): why would he give away what he had fished for seven years? The answer only raised that. Now what he did is told and the reason is asked; the prophecy that he had misread points to it. The opening is changed, for fe8f7e96fb begins with the same words. | repaired: The stem did not say what the prophecy was, and 'he told the old man the truth' made the gift look like a reward. The stem now tells what the prophecy promised and that the poet had taken it for granted that he was the one; the truth-telling and the choice about a reward are gone."
   },
-  "b077cf427b": {
+  "f31ce23220": {
+   "old_hash": "ccfeb12d54",
+   "why": "Judge (high) and scene reader (gap): 'snakes that lived in Ireland long ago' argued against the key. Now they looked for snakes of any age. The swimming snakes, which fell to 'Ireland has no wild snakes', gave way to eels. The key and the question are the same. | repaired: What the scientists found was the answer itself, and the real question was why there were never any snakes. The stem now tells the finding and keys the reason. 'Then the ice melted' and 'as far as Britain' point to the sea without naming it. Cold is not offered as a wrong choice, for one source gives it as part of the reason."
+  },
+  "2ea4be4b23": {
    "old_hash": "7e8293fb5a",
-   "why": "Judge (low) and fact-check note: not every church says so; now 'Most Christians say'. Nothing else is changed."
+   "why": "Judge (low) and fact-check note: not every church says so; now 'Most Christians say'. Nothing else is changed. | repaired: He could not tell what sort of thing it was, and an egg, a rope or a candle showed three in one just as well. The stem now says that Patrick bent down and picked it, and that the Irish still wear it on his day. The wrong choices are the plants that stand for the lands next door."
   }
  },
  "added": {},

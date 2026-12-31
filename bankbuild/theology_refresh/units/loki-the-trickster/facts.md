@@ -146,3 +146,8 @@ One clause that points to each key without saying it; and where the wrong choice
 - In and out: "so angry", and "still there". / A joker, a beggar for pardon, a maker of promises.
 Read together: the stem of the wall says that giants are the enemies, and the stem of the builder only "their enemies"; none says what he was. The bet stands in two stems here
 and is the key of a question in `thor-and-his-hammer` (known to the lead, for the pick).
+
+## Added at the repair (2026-12-31), each read on the web that day
+- F39. Thor is "the indefatigable defender" of the gods and of Asgard "from the encroachments of the giants", https://norse-mythology.org/gods-and-creatures/the-aesir-gods-and-goddesses/thor/ : "who fought their enemies for them" in the stem. The oath again: "it seemed unsafe to the giant to be among the aesir without truce, if Thor should come home". G41. He was after his pay (F15). The trolls are left out of the stem, for they led a reader to guess a troll.
+- F40. The blue-black half of Hel is "dark blue or black, resembling a decomposing corpse", and the other half stands for the living. https://grokipedia.com/page/Hel_(mythological_being) . The likeness is the readers'; Snorri gives only the two colors (F29).
+- F41. In the book's sentence Loki gets them out "with crafty counsel", and he had "artifices for all occasions". Gylf. 33, G31. No help from the giants, no gifts to an enemy and no fighting at Thor's side stand there. "Often sorry, and just as often glad" is our summing up of F3, F7, F8 and F19; no text gives the gods' reason for keeping him, and the stem gives none.

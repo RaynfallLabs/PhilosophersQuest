@@ -1,0 +1,422 @@
+{
+ "unit": "robin-hood",
+ "questions": {
+  "c3462f3ad8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: anyone could kill an outlaw and not be punished",
+     "result": "ok",
+     "source": "https://amesfoundation.law.harvard.edu/Bracton/Unframed/English/v2/362.htm",
+     "note": "Bracton (13th century), f. 362: from the time he is outlawed he 'bears the wolf's head' and may be slain by anyone with impunity, 'especially if he resists or flees'. Also Wikipedia, Outlaw ('might be killed with impunity') and Grokipedia, Outlaw. A note on Bentham's page says that the rule was changed under Edward III, so keep 'in those days'."
+    },
+    {
+     "claim": "A man called to court again and again who never came was named an outlaw",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Outlaw",
+     "note": "Proclaimed at 'five successive sittings of the county court', then declared an outlaw."
+    },
+    {
+     "claim": "Wrong: he had to leave England and could never come home",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Outlaw",
+     "note": "Neither article makes exile part of English outlawry in this period; lifelong exile was the Icelandic form. The stem has him in Sherwood, in England."
+    },
+    {
+     "claim": "Wrong: no judge could try him and so he was free; his family could be put in jail",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Outlaw",
+     "note": "Neither is found. His goods and lands were forfeit; a caught outlaw could be put to death."
+    },
+    {
+     "claim": "Context: it was a crime even to give him food or a bed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Outlaw",
+     "note": "'No one was allowed to give him food, shelter, or any other sort of support'. Bracton: whoever knowingly harbors an outlaw faces the same penalty."
+    },
+    {
+     "claim": "Robin Hood is the hero of old ballads, an outlaw in Sherwood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robin_Hood",
+     "note": "The Gest is set mainly in Barnsdale, but the Monk ballad and the legend as a whole have Sherwood: the stem speaks of the legend as a whole."
+    }
+   ]
+  },
+  "edabd8027c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he had killed a deer, and the deer were the king's",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+     "note": "Pyle, Prologue: 'Knowest thou not that thou hast killed the King's deer', and by the king's laws 'thine ears should be shaven close to thy head'."
+    },
+    {
+     "claim": "Walking through Sherwood with his bow; the foresters mock him; the bet on the best hart of a far herd; one arrow; no payment",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+     "note": "Pyle, Prologue: 'little lad, with thy one-penny bow'; the bet is twenty marks, at more than sixty rods; one arrow. The forester bets that he will kill nothing, which carries 'They were sure that he would miss'."
+    },
+    {
+     "claim": "Wrong: he had not paid the sheriff first; the church did not allow the bet",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+     "note": "No forester says either. The forester who lost only refuses to pay."
+    },
+    {
+     "claim": "Wrong: he had carried a bow, and only soldiers were allowed to",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Royal_forest",
+     "note": "Looked at hard: people who lived in a royal forest were 'forbidden to bear hunting weapons', so a bow in the forest could itself be an offense. The choice is still wrong, since it was no rule about soldiers and the foresters of the book do not object to the bow. Do not reword it toward 'nobody might carry a bow in the forest'."
+    },
+    {
+     "claim": "Context: Sherwood was a royal forest; a forester shot at Robin, Robin shot back and killed him, and hid in the forest as an outlaw",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+     "note": "Pyle: outlawed 'not only because he had killed a man, but also because he had poached upon the King's deer'. Royal forest: https://en.wikipedia.org/wiki/Royal_forest ."
+    }
+   ]
+  },
+  "366378203c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: 'In the oldest long song about him'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Gest_of_Robyn_Hode",
+     "note": "The Gest is 'one of the earliest surviving texts' but 'it is not the oldest surviving work'; it is 'the longest and most complete' of the early ones. The oldest surviving ballad is Robin Hood and the Monk (manuscript about 1450), and at ninety stanzas that is a long song too. 'Oldest long song' can be defended (it is the oldest of its great length) but is easily read as 'the oldest'. Fix: 'In the longest of the old songs about him'. (Also https://en.wikipedia.org/wiki/Robin_Hood_and_the_Monk and https://en.wikipedia.org/wiki/Robin_Hood .)"
+    },
+    {
+     "claim": "Key: bishops",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 15: 'These bisshoppes and these archebishoppes, Ye shall them bete and bynde.'"
+    },
+    {
+     "claim": "He prayed every day before he would eat dinner",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 8-9: three masses every day before he would dine."
+    },
+    {
+     "claim": "No harm to a farmer at his plow, or to any honest working man",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 13-14: no husbandman 'that tilleth with his ploughe', and no good yeoman who walks in the greenwood. 'Honest working man' is a loose but fair plain word for 'gode yeman'."
+    },
+    {
+     "claim": "Wrong: merchants, lords, judges",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "None is named in Gest 11-15. A knight or a squire who would be a good fellow is to be left alone. (Robin's hope in stanza 6 that some bold baron may come and pay for the dinner is no order to beat or bind.)"
+    },
+    {
+     "claim": "Context: the Sheriff of Nottingham to be kept in mind; no harm to a company with a woman in it, for love of Mary",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 15 ('Hym holde ye in your mynde') and 10."
+    },
+    {
+     "claim": "Context: the great churchmen of these songs are rich and hard on people who owe them money",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "The abbot of St. Mary's and his cellarer, Gest 54-55, 85-125, 213-260."
+    }
+   ]
+  },
+  "448552862e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the monk had lied about how much he had",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 243-247: he says twenty marks; Robin says that if that is all he will take not a penny, and if there is more the monk 'shalte it forgone'; Little John counts 'Eyght hondred pounde and more'."
+    },
+    {
+     "claim": "The knight had too little, and Robin took nothing",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 37-42: ten shillings, and Little John finds 'even halfe a pounde', which is ten shillings."
+    },
+    {
+     "claim": "He was ready to treat a monk in the same way",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 244."
+    },
+    {
+     "claim": "Wrong: stolen from a church; false coins",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Neither is said. The money is that of his own abbey."
+    },
+    {
+     "claim": "Wrong: he had said he would call the sheriff",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robin_Hood_and_the_Monk",
+     "note": "Looked at hard: in another ballad, Robin Hood and the Monk, a monk whom Robin had robbed tells the sheriff where he is. That comes after the robbery, in another song, with no dinner. In the Gest the monk never speaks of the sheriff."
+    },
+    {
+     "claim": "Context: Little John looked in the bags; ten shillings; twenty marks; more than eight hundred pounds",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 39-42, 243-247."
+    }
+   ]
+  },
+  "d8d43130ed": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Stem: 'His son had killed a man'",
+     "result": "uncertain",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 53: he slew 'a knyght of Lancashire' AND a bold squire, so two men. (Pyle's book has one, Sir Walter of Lancaster, but the stem names the old song.) 'A man' is not false, but it is short of the text. Fix: 'His son had killed two men'."
+    },
+    {
+     "claim": "It cost the knight all that he had; four hundred pounds owed to an abbot; the land lost if he misses the day; his friends left him",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 53-60."
+    },
+    {
+     "claim": "Key: Robin lent him all the money, to be paid back in a year",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 67-81; 'This day twelve moneth', 79."
+    },
+    {
+     "claim": "Wrong: he robbed the abbot that night and gave him the money",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+     "note": "Looked at hard: in Pyle the five hundred pounds come from the strongbox of the Bishop of Hereford, Robin's guest, and they are lent. That is not the abbot, not that night, and not the old song. In the Gest it is Robin's own store (67-68), and the abbey's money is taken a year later. Do not reword it toward a bishop."
+    },
+    {
+     "claim": "Wrong: took the abbot prisoner; gave the knight a home in the forest",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Neither happens in the Gest or in Pyle."
+    },
+    {
+     "claim": "Context: nobody but Mary to promise for him; no better name in England; he paid in time and kept his land",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 62-66 ('to seche all Englonde thorowe') and 82-125."
+    }
+   ]
+  },
+  "f1cab5f876": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the dishes were his own, and he had been robbed",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 191: he is served on his own silver and cannot eat for sorrow."
+    },
+    {
+     "claim": "Little John under a false name in the sheriff's service; the sheriff out hunting; the herd of deer; the sheriff led to Robin",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 149-151 (Reynold Greenleaf), 155, 181-188 (a fair hart and seven score deer)."
+    },
+    {
+     "claim": "Wrong: the king's; a church's; a gift",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Nobody says so. (When he brings them, Little John tells Robin that the sheriff sends them, 177-180: that is his joke, and the gift would be to Robin, not to the sheriff.)"
+    },
+    {
+     "claim": "Context: Little John and the sheriff's cook carried them off that same day",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 155-191: it is all inside the one hunt. The sheriff goes out, the silver is taken, Little John brings it to Robin, then runs five miles and finds the sheriff still hunting."
+    },
+    {
+     "claim": "Context: a night on the ground in a green cloak; an oath never to harm the outlaws; he did not keep it",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 193-204 and 296-298."
+    }
+   ]
+  },
+  "e9d4d1d47c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a bold man who would want to show his skill",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+     "note": "Pyle: the sheriff thinks that Robin 'might be overpersuaded by his spirit to come to the butts'. Golden Arrow 5-7: at such a match the outlaws, being bowmen, would be there. The key is a fair plain English of the two together."
+    },
+    {
+     "claim": "A great match for all the best archers in the north; an arrow of silver and gold",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 282-285. The Golden Arrow has a golden head and a silver shaft; Pyle has beaten gold."
+    },
+    {
+     "claim": "The match was a trap from the start",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Golden_Arrow",
+     "note": "Said outright in the Golden Arrow and in Pyle. The Gest shows it only when the horns blow (296)."
+    },
+    {
+     "claim": "Wrong: gold for the poor; to steal the prize; a trusting man who would think it safe",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+     "note": "None is a reason of the sheriff in the Gest, the Golden Arrow or Pyle."
+    },
+    {
+     "claim": "Context: a friend warned him in a famous book, and he only wanted to go all the more",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+     "note": "David of Doncaster; Robin: 'what thou tellest me maketh me to desire the prize even more than I else should do.'"
+    },
+    {
+     "claim": "Context: in the old songs he splits a thin stick",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 292 'And alway he slist the wand'; Guy of Gisborne: 'he clove the good prick-wand'."
+    },
+    {
+     "claim": "Context: splitting another man's arrow comes from later books",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal152.html",
+     "note": "Its introduction: 'likely borrowed from Sir Walter Scott's 1819 novel Ivanhoe', or possibly from a newly found version of Robin Hood and Queen Catherine (I could not read that version). World Archery also credits Scott: https://worldarchery.org/news/178452/ . Keep the sentence as it is, and do not make it 'was invented in'."
+    }
+   ]
+  },
+  "93d06aee8b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: They had mixed with the crowd one by one",
+     "result": "error",
+     "source": "https://boldoutlaw.com/rhbal/bal152.html",
+     "note": "Wrong. Golden Arrow, stanza 24: 'By three or four, no less no more, As they went in came out'. Stanza 16 says only that they mixed with the rest and did not keep together. Pyle does not say in what numbers they went in. Fix: 'They had mixed with the crowd, three or four at a time, so that nobody would see that they all belonged together.'"
+    },
+    {
+     "claim": "Key: a letter tied to an arrow and shot into the town",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Golden_Arrow",
+     "note": "Golden Arrow 28-32, on the advice of Little John."
+    },
+    {
+     "claim": "The sheriff looked over the crowd, did not see Robin, and said that he was afraid to come",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Golden_Arrow",
+     "note": "Golden Arrow 18-19."
+    },
+    {
+     "claim": "The prize went to a stranger in red",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Golden_Arrow",
+     "note": "Golden Arrow 21-23. The arrow has a golden head and a silver shaft, and the song itself calls it the golden arrow. In Pyle he is in tattered scarlet with a patch over one eye."
+    },
+    {
+     "claim": "Robin wanted the sheriff to know who had won it",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Golden_Arrow",
+     "note": "Golden Arrow 26-27."
+    },
+    {
+     "claim": "Wrong: a robbed man sent home; riding by in the red coat; a paid singer",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Golden_Arrow",
+     "note": "None is in the song or in Pyle, where a blunt arrow with a scroll falls on the sheriff's table."
+    },
+    {
+     "claim": "Context: the sheriff read the letter and was wild with rage; the green clothes left at home for other colors",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Golden_Arrow",
+     "note": "Golden Arrow 32 and 14-16 (white, red, yellow, blue)."
+    }
+   ]
+  },
+  "bc220b3650": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: Later the sheriff caught him, and Robin rode out and set him free",
+     "result": "error",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Wrong: Robin went on foot. Gest 342: 'Hedge ne dyche spared they none'; 344: 'They walked in the strete'; 346, Robin to the sheriff: 'Ne yede I this fast on fote' in seven years; 352, to the knight: 'Leve thy hors thee behynde, And lerne for to renne.' (It is the knight's wife who rides, 334.) Fix: 'Later the sheriff caught him, and Robin and his men ran to Nottingham and set him free.'"
+    },
+    {
+     "claim": "Stem: 'in the oldest long song about him'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Gest_of_Robyn_Hode",
+     "note": "The Gest is 'one of the earliest surviving texts' but 'it is not the oldest surviving work'; it is 'the longest and most complete' of the early ones. The oldest surviving ballad is Robin Hood and the Monk (manuscript about 1450), and at ninety stanzas that is a long song too. 'Oldest long song' can be defended (it is the oldest of its great length) but is easily read as 'the oldest'. Fix: 'In the longest of the old songs about him'. (Also https://en.wikipedia.org/wiki/Robin_Hood_and_the_Monk and https://en.wikipedia.org/wiki/Robin_Hood .)"
+    },
+    {
+     "claim": "Key: Robin had lent him the money to pay a debt",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 310: Sir Richard at the Lee, 'That Robyn had lent his good'; 312: he thanks Robin for his comfort, courtesy and kindness."
+    },
+    {
+     "claim": "Robin wins; the horns blow; the sheriff's men attack; the outlaws fight their way out; Little John badly hurt; the castle; the gates shut",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 294-315. Little John is hit in the knee."
+    },
+    {
+     "claim": "The knight could lose everything; not long before he had nearly lost all his land",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 54-55 and 317-325: the sheriff calls him a traitor, and the king means to take him with Robin."
+    },
+    {
+     "claim": "Wrong: spared in a sword fight; taught to shoot; half of his gold",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "None is in the Gest or in Pyle."
+    },
+    {
+     "claim": "Context: Sir Richard at the Lee; he loved no man in the world so much",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Gest 310-313."
+    }
+   ]
+  },
+  "2bb462bb90": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she moved money from rich people to people in debt",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/2009/1125/124640-germany",
+     "note": "7.6 million euros in 117 transfers, December 2003 to February 2005."
+    },
+    {
+     "claim": "Called 'the Robin Hood banker'; found guilty by a court in Germany",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/2009/1125/124640-germany",
+     "note": "The court in Bonn: 22 months, suspended. Media gave her the name."
+    },
+    {
+     "claim": "Wrong: hid in a forest; robbed her own bank in a mask; a false name",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/2009/1125/124640-germany",
+     "note": "None is in the report."
+    },
+    {
+     "claim": "Context: she kept none of the money for herself",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/2009/1125/124640-germany",
+     "note": "So the report says."
+    },
+    {
+     "claim": "Context: the oldest songs say little about giving to the poor; the longest ends by saying that he did poor men much good",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gest_of_Robyn_Hode",
+     "note": "The closing lines: 'And did poor men much good'. Wikipedia, Robin Hood: no early ballad clearly shows it, and John Stow (1592) is the first to say outright that he robbed the rich to give to the poor."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys are right and no wrong choice is true in a telling I could find. Two errors, both in contexts: 93d06aee8b ('one by one'; the song has three or four at a time, and facts.md F21 has 'a few at a time') and bc220b3650 ('rode out'; Robin went on foot). Two small doubts in stems: 'the oldest long song' (366378203c, bc220b3650; better 'the longest of the old songs', and the grade_note of d8d43130ed has it too) and 'had killed a man' (d8d43130ed; the text has two men). The card must keep clear of all four. Texts read: the Gest (Sidgwick), Guy of Gisborne, the Golden Arrow (Child 152) and Pyle, through WebFetch, which gives summaries and short quotations and not whole pages. Not read: the newly found version of Robin Hood and Queen Catherine, which one editor says may have an older split arrow."
+}

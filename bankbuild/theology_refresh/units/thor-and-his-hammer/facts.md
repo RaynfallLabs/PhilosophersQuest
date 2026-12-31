@@ -156,3 +156,10 @@ One clause that points to each key without saying it; and where the wrong choice
 - The duel: he "stood on it". / A bog (for the standing), a taunt and a lost hammer (for putting the shield down).
 - The giants: "the one whom farmers loved best". / The end of the gods, the endless winter, the sun swallowed: all from the tale of the last battle.
 Read together: no stem says what makes the thunder, tells the bet but its own, says why the hammer was judged best, or gives what the gods did about the loud guest.
+
+## Added at the repair (2026-12-31), each read on the web that day
+- F48. How they travel. Eleven horses of the gods are named, and "each day the Aesir ride thither" over the bridge to their court; "Thor walks to the judgment". GYLF XV, https://www.voluspa.org/gylfaginning11-20.htm . He rides across the sky "in his goat-drawn chariot", norse-mythology.org as in F4. So the stem says that other gods rode horses and that Thor had his own way, not that he never sat on one. No page read has the thunder made by boots, an eagle or a ship; the ship that sails anywhere is Freyr's (F16).
+- F49. The giants would come if they could: "the Hill-Giants might go up to heaven, if passage on Bifrost were open to all those who would cross." GYLF XV, same page. The wall was built against them (F19).
+- F50. (For a wrong choice) Freyr had a sword "which is so good that it fights of itself", and he gave it to Skirnir. GYLF XXXVII, https://www.voluspa.org/gylfaginning31-40.htm . Nothing of the kind is said of the hammer.
+- F51. HARB 23 again: if all the giants were alive, their host would be great, and no men would be in Midgard. The gods, the elves and the dwarves are not in it. https://www.voluspa.org/harbardsljod21-25.htm . People turned to Thor for "protection", and he was "the foremost god of the common people", norse-mythology.org as in F4: "trusted him to keep them safe" in the stem.
+- Not in the text: that the family did throw every bone onto the skins. GYLF XLIV has only Thor's order, and that he knew that the thigh bone was broken. The stem of the lame goat does not claim it.

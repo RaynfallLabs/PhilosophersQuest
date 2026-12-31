@@ -1,14 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "98e85cfc40: no scene reader has tried these choices: [\"A magic knife that would give her Loki's own hair instead\", 'A gold ring that would make her look as she had before']",
-  "84899d8778: no scene reader has read this stem",
-  "5f475db2b7: no scene reader has tried these choices: ['Thor as his servant, and the thunder and the rain as well', 'Every summer from then on, and the harvest as well']",
-  "26a2d7f2df: no scene reader has read this stem",
-  "3ca5050f9f: no scene reader has read this stem",
-  "c871688ebd: no scene reader has tried these choices: ['He sent her over the sea, to be queen of the giants']",
-  "a46bb06c4a: no scene reader has tried these choices: ['He got them into trouble, and then made them laugh about it', 'He got them into trouble, and then begged until they forgave him', 'He got them into trouble, and then swore never to do it again', 'He got them into trouble, and then got them out of it again']"
- ],
+ "unit": [],
  "questions": {
   "746d2884a1": {
    "fail": [],
@@ -50,11 +42,11 @@
    ],
    "flag": []
   },
-  "26a2d7f2df": {
+  "70a4f62123": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(84>60)"
+    "voice: too_long(91>60)"
    ],
    "flag": []
   },
@@ -74,22 +66,22 @@
    ],
    "flag": []
   },
-  "c871688ebd": {
+  "cc3b0a933a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(84>60)"
+    "voice: too_long(90>60)"
    ],
    "flag": []
   },
-  "a46bb06c4a": {
+  "3c7bb36973": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(80>60)"
+    "voice: too_long(95>60)"
    ],
    "flag": []
   }
  },
- "n_fail": 7
+ "n_fail": 0
 }

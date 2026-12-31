@@ -109,20 +109,23 @@
    "tier": 1,
    "topic": "loki-the-trickster",
    "strand": "norse",
-   "question": "A stranger was building a wall for the Norse gods, to keep their enemies out. Before he started, he had made them swear an oath. The god Thor was away in the east just then, fighting trolls. The stranger did not feel safe among the gods unless they swore that nobody would harm him, even if Thor came home. When the work went wrong at the end, he flew into a rage, and then the gods saw what he really was. What was he?",
+   "question": "A stranger was building a wall around the home of the Norse gods, to keep out the giants, their enemies. The god Thor, who fought their enemies for them, was away from home just then. Before the stranger started, he had made the gods swear an oath that nobody would harm him, even if Thor came home. He did not feel safe among them without it. When the work went wrong at the end, he flew into a rage, and then the gods saw what he really was. What was he?",
    "answer": "A giant, and Thor killed giants",
    "choices": [
-    "A dwarf, and he had cheated Thor",
+    "A dwarf, and he was hiding from the giants",
     "A giant, and Thor killed giants",
     "A wolf in a man's shape, and Thor hunted wolves",
     "A dead man, and it was Thor who had killed him"
    ],
-   "context": "The wall was meant to keep the giants out, and a giant was building it. When the gods saw that, they cared no more about their oath, and called for Thor. He came at once, and paid the builder with a blow of his hammer.",
+   "context": "The wall was meant to keep the giants out, and a giant was building it, for the sake of the pay. When the gods saw that, they cared no more about their oath, and called for Thor. He came at once, and paid the builder with a blow of his hammer.",
    "facts": [
     "F14",
+    "F15",
     "F18",
+    "F19",
     "F22",
-    "F37"
+    "F37",
+    "F39"
    ],
    "grade_note": "It is the surprise in the tale of the wall: the gods had let in the very enemy that they wanted to keep out."
   },
@@ -173,7 +176,7 @@
    "tier": 1,
    "topic": "loki-the-trickster",
    "strand": "norse",
-   "question": "Loki, who lived among the Norse gods, had three children with a giantess: a wolf, a serpent and a girl. The gods were warned that all three would do them great harm, so Odin, the chief of the gods, had them brought to him. He threw the serpent into the sea, and the gods kept the wolf at home. The girl looked grim. One half of her was the color of flesh, and the other half was blue-black. What did Odin do with her?",
+   "question": "Loki, who lived among the Norse gods, had three children with a giantess: a wolf, a serpent and a girl. The gods were warned that all three would do them great harm, so Odin, the chief of the gods, had them brought to him. He threw the serpent into the sea, and the gods kept the wolf at home. The girl looked grim. One half of her was the color of flesh, and the other half was blue-black, like the skin of a corpse. What did Odin do with her?",
    "answer": "He sent her far below, to rule over the dead",
    "choices": [
     "He sent her far below, to rule over the dead",
@@ -189,7 +192,8 @@
     "F28",
     "F29",
     "F30",
-    "F33"
+    "F33",
+    "F40"
    ],
    "grade_note": "Hel, the serpent and the wolf are the three most dreaded names in the Norse tales, and all three are Loki's children."
   },
@@ -197,22 +201,23 @@
    "tier": 1,
    "topic": "loki-the-trickster",
    "strand": "norse",
-   "question": "Loki was a giant's son who lived among the Norse gods. An old book says that he was handsome and sly, and that nobody could tell what he would do next. More than once he made the gods so angry that he was in danger of his life. Yet in one tale after another he is still there, living among them. The book tells in one sentence what Loki did to the gods time after time. What does it say?",
-   "answer": "He got them into trouble, and then got them out of it again",
+   "question": "Loki was a giant's son who lived among the Norse gods. An old book says that he was handsome and sly, and that nobody could tell what he would do next. Time after time he got the gods into great trouble, and more than once he was in danger of his life for it. Yet in one tale after another he is still there, living among them. They were often sorry that they had him, and sometimes they were glad. What does the book say that he often did, once the gods were in trouble?",
+   "answer": "He thought up a way to get them out of it",
    "choices": [
-    "He got them into trouble, and then made them laugh about it",
-    "He got them into trouble, and then begged until they forgave him",
-    "He got them into trouble, and then swore never to do it again",
-    "He got them into trouble, and then got them out of it again"
+    "He asked the giants, his own people, to help",
+    "He fought beside Thor until it was over",
+    "He gave their enemies gifts, to make peace",
+    "He thought up a way to get them out of it"
    ],
-   "context": "He got them out of it by his wits, says the book. It is the Prose Edda, written in Iceland by Snorri Sturluson. People who study old tales call someone like Loki a trickster, and Anansi the spider, in the tales of West Africa, is another.",
+   "context": "He did it by his wits, says the book. It is the Prose Edda, written in Iceland by Snorri Sturluson. People who study old tales call someone like Loki a trickster, and Anansi the spider, in the tales of West Africa, is another.",
    "facts": [
     "F1",
     "F2",
     "F3",
     "F7",
     "F19",
-    "F31"
+    "F31",
+    "F41"
    ],
    "grade_note": "It is what Loki is for in the stories: he makes the gods' troubles, and he ends them."
   }
@@ -234,21 +239,21 @@
    "old_hash": "5f475db2b7",
    "why": "Fact-check error in the context (two conditions, not one). The lead's ruling: no 'rainbow bridge' in this unit. Judge (medium): 'the whole world' struck out the hammer and the throne. Stem unchanged; each rival is now a thing that the whole world would miss."
   },
-  "26a2d7f2df": {
-   "old_hash": "5e5ed8298a",
-   "why": "Judge (2 medium) and scene reader (thin): the stem never said whom the wall was to keep out, and nobody can see in a rage that a man is a thief or an outlaw. Now it is 'their enemies', and each of the four can be seen and explains the oath."
-  },
   "3ca5050f9f": {
    "old_hash": "640b0fd6e2",
    "why": "Fact-check (uncertain) and judge (low): 'huge' is in no source, for it is the rocks that are great; now 'mighty', for his work. 'Almost reached the gate' is the book's own wording, and 'letting him bring his horse' says whose horse it was. Choices unchanged."
   },
-  "c871688ebd": {
-   "old_hash": "c871688ebd",
-   "why": "The lead's ruling (no 'rainbow bridge' in this unit), and judge (medium): nobody would set a danger to guard the door. That choice is now the giants over the sea, her mother's people. Stem unchanged."
+  "70a4f62123": {
+   "old_hash": "5e5ed8298a",
+   "why": "Judge (2 medium) and scene reader (thin): the stem never said whom the wall was to keep out, and nobody can see in a rage that a man is a thief or an outlaw. Now it is 'their enemies', and each of the four can be seen and explains the oath. | repaired: The enemies had no name, and Thor was fighting trolls, so he looked for a troll. The stem now names the giants, says that it is Thor who fights the gods' enemies, and leaves the trolls out. The dwarf is now hiding from the giants: it explains the wall, and keeps 'giants' from being a word that only the key shares, but such a dwarf would have no reason to fear Thor."
   },
-  "a46bb06c4a": {
+  "cc3b0a933a": {
+   "old_hash": "c871688ebd",
+   "why": "The lead's ruling (no 'rainbow bridge' in this unit), and judge (medium): nobody would set a danger to guard the door. That choice is now the giants over the sea, her mother's people. Stem unchanged. | repaired: Blue-black was the only clue, and beside a choice about the night it read as the color of night. The stem now says what it is the color of, a corpse. The battlefield choice stays, so that the key is not the only choice about death."
+  },
+  "3c7bb36973": {
    "old_hash": "a46bb06c4a",
-   "why": "Judge (medium): only the key answered both halves of the stem's puzzle. Now each choice explains the anger and the staying, and all four open alike. 'By his wits' left the key, for it echoed 'sly' in the stem; the context has it. Stem unchanged."
+   "why": "Judge (medium): only the key answered both halves of the stem's puzzle. Now each choice explains the anger and the staying, and all four open alike. 'By his wits' left the key, for it echoed 'sly' in the stem; the context has it. Stem unchanged. | repaired: Begging, joking and promising all explained why he was still there. The stem now tells the first half of the book's sentence (he got them into trouble), says that they were as often glad of him as sorry, and asks for the second half. Each wrong choice is another way in which a giant's son could be of use to them, and 'sly' is the clause that points to the key."
   }
  },
  "added": {},
