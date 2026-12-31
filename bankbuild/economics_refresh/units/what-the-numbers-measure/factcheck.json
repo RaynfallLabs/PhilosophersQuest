@@ -1,0 +1,518 @@
+{
+ "unit": "what-the-numbers-measure",
+ "questions": {
+  "2f9ab9c2c1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a haircut is a newly made service and counts in the GDP of the year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gross_domestic_product",
+     "note": "GDP is the value of all final goods and services produced in the country in a period."
+    },
+    {
+     "claim": "WRONG: the $20,000 for the three-year-old truck, bought from a neighbor",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/NationalIncomeAccounts.html",
+     "note": "'Sales of used goods ... are excluded.' No dealer stood between them, so not even a margin counts."
+    },
+    {
+     "claim": "WRONG: the $9,000 for shares bought from a cousin",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gross_domestic_product",
+     "note": "'Financial transactions like stock purchases' and 'transfers of existing assets' are left out. No broker is named."
+    },
+    {
+     "claim": "WRONG: the $5,000 given to her son",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gross_domestic_product",
+     "note": "Transfers are left out, as they do not buy final output. OPTIONAL: if his house was newly built that year, the house (not the gift) would count, and a sharp reader may stop there. 'To help him buy an old house' closes it."
+    },
+    {
+     "claim": "CONTEXT: a dealer's fee for the sale would have counted",
+     "result": "ok",
+     "source": "https://bea.gov/help/faq/323",
+     "note": "The BEA counts the value added in the margins on used vehicles; Econlib: 'the services of dealers, agents, and brokers ... are included.'"
+    },
+    {
+     "claim": "CONTEXT: the truck was counted in the year when it was built",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/NationalIncomeAccounts.html",
+     "note": "True if it was built in the country; a truck built abroad was never in this country's GDP. OPTIONAL: 'If it was built here, the truck was counted in the year when it was built.'"
+    }
+   ]
+  },
+  "7f19febcce": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Arthur Pigou, English economist: a man who marries his housekeeper lowers the national count; paid work of women counts, unpaid does not",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=5",
+     "note": "'Thus, if a man marries his housekeeper or his cook, the national dividend is diminished.' Told in paraphrase, no quotation marks."
+    },
+    {
+     "claim": "'About a hundred years ago'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arthur_Cecil_Pigou",
+     "note": "The Economics of Welfare came out in 1920; Pigou was born on the Isle of Wight in 1877."
+    },
+    {
+     "claim": "About two in five women had a paid job or were looking in 1965, nearly three in five in 2017",
+     "result": "ok",
+     "source": "https://www.bls.gov/opub/reports/womens-databook/2020/home.htm",
+     "note": "Yearly averages: 39.3 percent in 1965 and 57.0 in 2017."
+    },
+    {
+     "claim": "BEA: the usual count grew 6.5 percent a year, the count with household production 6.3, both in the dollars of the day",
+     "result": "ok",
+     "source": "https://apps.bea.gov/scb/2019/06-june/0619-household-production.htm",
+     "note": "Both figures as stated, 1965 to 2017, nominal. Recomputed from the table: 6.49 and 6.26."
+    },
+    {
+     "claim": "KEY: some of the new paid work had only taken the place of work at home",
+     "result": "ok",
+     "source": "https://apps.bea.gov/scb/2019/06-june/0619-household-production.htm",
+     "note": "The BEA: 'Household production has declined in significance over time as more women engage in market work.' Unpaid work alone fell from 30 to 17 percent of GDP, so it, and not the household machines, makes the difference."
+    },
+    {
+     "claim": "WRONG: the second count had taken out the rise in prices",
+     "result": "ok",
+     "source": "https://apps.bea.gov/scb/2019/06-june/0619-household-production.htm",
+     "note": "False: 'These figures are not adjusted for inflation.'"
+    },
+    {
+     "claim": "WRONG: families were doing more of their own work at home by 2017",
+     "result": "ok",
+     "source": "https://www.bea.gov/index.php/news/blog/2012-06-11/what-value-household-work",
+     "note": "False: women's hours fell from 40 a week in 1965 to 26 in 2010; men's rose only from 14 to 17."
+    },
+    {
+     "claim": "WRONG: women with paid jobs often earned less than men",
+     "result": "ok",
+     "source": "https://apps.bea.gov/scb/2019/06-june/0619-household-production.htm",
+     "note": "True of the world but no cause: the same pay stands in both counts."
+    },
+    {
+     "claim": "CONTEXT: work at home would have added 37 percent to output in 1965 and 23 percent in 2017",
+     "result": "error",
+     "source": "https://apps.bea.gov/scb/2019/06-june/0619-household-production.htm",
+     "note": "WRONG FIGURES FOR 'WORK'. The 37 and 23 percent take in the services of the families' own cars and machines as well ($55.0 billion in 1965, $1,258.9 billion in 2017). The unpaid work alone ('nonmarket services') is $222.4 billion of $742.3 billion in 1965 and $3,257.2 billion of $19,485.4 billion in 2017: 30 and 17 percent, as the BEA's Table 2 also says. FIX: 'Work at home would have added 30 percent to the nation's output in 1965, and 17 percent in 2017.'"
+    }
+   ]
+  },
+  "bb5d372baa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Harvey and Irma struck Texas and Florida in the late summer of 2017; BEA put the loss at about $131 billion",
+     "result": "ok",
+     "source": "https://www.bea.gov/system/files/2018-02/tech3q17_adv.pdf",
+     "note": "Seen through search: $121.0 billion of private and $10.4 billion of government fixed assets, 131.4 in all. The White House economists' page gives $121 and $10 billion from the BEA: https://trumpwhitehouse.archives.gov/articles/effects-hurricanes-harvey-irma-employment-industrial-production-real-gdp-growth-q3"
+    },
+    {
+     "claim": "The rebuilding of houses that autumn was counted in GDP",
+     "result": "ok",
+     "source": "https://home.treasury.gov/news/press-releases/sm0269",
+     "note": "Home building 'surged 11.6 percent at an annual rate in the fourth quarter ... reflecting reconstruction efforts after the hurricanes'."
+    },
+    {
+     "claim": "The $131 billion was never taken off",
+     "result": "ok",
+     "source": "https://www.bea.gov/help/faq/1013",
+     "note": "GDP is 'a measure of the nation's current production'; it is not adjusted for destroyed assets, and disaster losses are not in the count of wear either."
+    },
+    {
+     "claim": "KEY: GDP behaves like what he earned in the year",
+     "result": "ok",
+     "source": "https://www.bea.gov/help/faq/1013",
+     "note": "A flow of what was made; the loss of what stood before does not enter."
+    },
+    {
+     "claim": "WRONG: what he owned / had saved / owed at the end of the year",
+     "result": "ok",
+     "source": "https://www.bea.gov/help/faq/1013",
+     "note": "What is owned is another account, and it shows the loss. Saving and debt are not GDP. The stem settles all three (house ruined, savings spent, nothing borrowed)."
+    },
+    {
+     "claim": "A roofer in Houston with no flood insurance and more work than he could do",
+     "result": "ok",
+     "source": "https://www.npr.org/2017/08/30/547373273/in-storm-tossed-houston-area-most-homeowners-lack-flood-insurance",
+     "note": "Luis is made up, and likely: most Houston homeowners had no flood insurance, and builders were short after the storm."
+    },
+    {
+     "claim": "CONTEXT: a count of what people own shows the loss, and the same office keeps one",
+     "result": "ok",
+     "source": "https://www.bea.gov/help/faq/1013",
+     "note": "The BEA's fixed assets accounts, 'other changes in volume of assets'."
+    }
+   ]
+  },
+  "58de611aea": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Public schools spent more than twice as much on each pupil in 2011 as in 1971, with the rise in prices taken out",
+     "result": "ok",
+     "source": "https://nces.ed.gov/programs/digest/d13/tables/dt13_236.55.asp",
+     "note": "Dollars of 2012-13: $5,650 in 1970-71 and $12,608 in 2010-11, 2.23 times. Running costs alone: $4,905 and $11,153, 2.27 times."
+    },
+    {
+     "claim": "Seventeen-year-olds scored about the same in reading in 2012 as in 1971",
+     "result": "ok",
+     "source": "https://nces.ed.gov/programs/digest/d13/tables/dt13_221.85.asp",
+     "note": "285 and 287; the NCES report says no significant change."
+    },
+    {
+     "claim": "The teaching in public schools is counted at what it cost",
+     "result": "ok",
+     "source": "https://www.bea.gov/resources/methodologies/nipa-handbook/pdf/chapter-09.pdf",
+     "note": "Seen through search: 'the value of this output is measured by the cost of inputs'. Grokipedia names public education, 'imputed at cost rather than sale price'. The rise-in-prices version is built from costs too (Fraumeni and others, NBER w14099)."
+    },
+    {
+     "claim": "KEY: no price shows what it is worth",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/NationalIncomeAccounts.html",
+     "note": "'Because government expenditures are neither voluntarily elicited nor priced in the market' they are 'valued at cost'."
+    },
+    {
+     "claim": "KEY, its first words: 'No family pays for it by choice'",
+     "result": "uncertain",
+     "source": "https://docs.legis.wisconsin.gov/document/statutes/121.78",
+     "note": "A flat word with an exception: some public districts take pupils from outside for tuition that a parent agrees to pay (Wisconsin's law; Washington, D.C., posts its rates: https://osse.dc.gov/sites/default/files/dc/sites/osse/page_content/attachments/SY26_27_Nonresident%20Tuition%20Rates.pdf). FIX: 'Taxes pay for it, so no price shows what it is worth to families.'"
+    },
+    {
+     "claim": "WRONG: cost is the best sign of worth",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/NationalIncomeAccounts.html",
+     "note": "Not the reason; the same page says that such services 'will typically be worth less than they cost'."
+    },
+    {
+     "claim": "WRONG: worth more than anyone could pay / schools ask a price lower than the cost",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/NationalIncomeAccounts.html",
+     "note": "Neither is given as a reason anywhere; public schools ask no price of the families in their district."
+    },
+    {
+     "claim": "CONTEXT: the police, the courts and the army are counted the same way",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gross_domestic_product",
+     "note": "Government services, defense among them, are put in at cost."
+    },
+    {
+     "claim": "CONTEXT: nine-year-olds did read better in 2012 than in 1971",
+     "result": "ok",
+     "source": "https://nces.ed.gov/nationsreportcard/pubs/main2012/2013456.aspx",
+     "note": "208 and 221, a gain of 13 points."
+    }
+   ]
+  },
+  "cbc7820bc2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "President Nestor Kirchner put a political ally over the count of prices in January 2007; its figures came in lower ever since",
+     "result": "ok",
+     "source": "https://stabroeknews.com/2011/03/10/news/regional/argentina-economists-fight-data-crackdown",
+     "note": "Reuters says just that. Second source: Graciela Bevacqua was put out on January 29, 2007, and Beatriz Paglieri took her place by Kirchner's decree 100/2007 (La Nacion and the prosecutors' index, seen through search)."
+    },
+    {
+     "claim": "For 2012: 10.8 percent by the government",
+     "result": "ok",
+     "source": "https://www.diariodecuyo.com.ar/noticias/segun-el-indec-la-inflacion-del-2012-fue-del-108-714092.html",
+     "note": "As stated."
+    },
+    {
+     "claim": "Nine private firms, 25.6 percent on average, read out by members of Congress",
+     "result": "ok",
+     "source": "https://en.mercopress.com/2013/01/15/argentina-s-inflation-in-2012-climbed-to-25.6-according-to-private-agencies",
+     "note": "'Nine private agencies'; opposition members gave it out so that the firms would not be fined."
+    },
+    {
+     "claim": "The government fined economists who published counts of their own",
+     "result": "ok",
+     "source": "https://en.mercopress.com/2013/05/14/argentine-inflation-controversy-court-vindicates-private-stats-agencies",
+     "note": "Guillermo Moreno, the trade secretary, fined them; courts threw the fines out by May 2013 (not needed in the text)."
+    },
+    {
+     "claim": "KEY: a low count of prices makes output look larger than it was",
+     "result": "ok",
+     "source": "https://chequeado.com/el-explicador/tasas-chinas-con-menos-brillo-mitos-secretos-y-sorpresas-sobre-el-crecimiento-del-pbi/",
+     "note": "Coremberg finds this effect in this very case (28 percent of the gap)."
+    },
+    {
+     "claim": "WRONG: less than it was / left as it was / led the country to make more",
+     "result": "ok",
+     "source": "https://chequeado.com/el-explicador/tasas-chinas-con-menos-brillo-mitos-secretos-y-sorpresas-sobre-el-crecimiento-del-pbi/",
+     "note": "The first two are false by the figures. The third is about goods and not the count; no source gives it."
+    },
+    {
+     "claim": "CONTEXT: Coremberg, about 16 percent from 2007 to 2012 and not 30; the price count was one of the reasons",
+     "result": "ok",
+     "source": "https://chequeado.com/el-explicador/tasas-chinas-con-menos-brillo-mitos-secretos-y-sorpresas-sobre-el-crecimiento-del-pbi/",
+     "note": "15.9 against 30. 'One of the reasons' is right: other changes of method made up 72 percent of the gap."
+    },
+    {
+     "claim": "CONTEXT: real output is what is left when the rise in prices is taken out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gross_domestic_product",
+     "note": "As stated."
+    }
+   ]
+  },
+  "447cf84823": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The statistics office said in July 2016 that output had grown by 26 percent in 2015, prices taken out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leprechaun_economics",
+     "note": "26.3 percent, July 12, 2016; now put at 24.6. The stem says what was said then."
+    },
+    {
+     "claim": "For each person, nearly a quarter",
+     "result": "ok",
+     "source": "https://api.worldbank.org/v2/country/IRL/indicator/NY.GDP.PCAP.KD.ZG?date=2014:2016&format=json",
+     "note": "23.5 percent."
+    },
+    {
+     "claim": "Jobs grew by two or three percent, families' spending by 4.5",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/business/economy/handful-of-multinationals-behind-26-3-growth-in-gdp-1.2719047",
+     "note": "2.6 and 4.5 percent."
+    },
+    {
+     "claim": "A few large foreign companies caused most of the jump by moving the rights to their inventions; low tax on profits",
+     "result": "ok",
+     "source": "https://www.irishtimes.com/business/economy/handful-of-multinationals-behind-26-3-growth-in-gdp-1.2719047",
+     "note": "'A handful of multinational companies'; Apple the largest. Aircraft leasing and mergers played a part, and 'most' leaves room for them. Tax on trading profits was 12.5 percent (Ireland's Revenue manual of May 2015, seen through search)."
+    },
+    {
+     "claim": "KEY: the new income belonged to the companies' owners, in other lands",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/analysis-and-comment/2017/0204/850115-leprechaun-economics",
+     "note": "'The benefits accrue to foreign investors.'"
+    },
+    {
+     "claim": "WRONG: the government had taken most of it as taxes",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leprechaun_economics",
+     "note": "Looked at hard, for it did rise: company tax went up by 2.26 billion euros in 2015, against about 50 billion of new output. Not 'most'."
+    },
+    {
+     "claim": "WRONG: takes some years to reach workers / families had put it away",
+     "result": "ok",
+     "source": "https://www.rte.ie/news/analysis-and-comment/2017/0204/850115-leprechaun-economics",
+     "note": "It was never theirs."
+    },
+    {
+     "claim": "CONTEXT: in 2017 Ireland's central bank took up another figure",
+     "result": "error",
+     "source": "https://www.cso.ie/en/csolatestnews/pressreleases/2017pressreleases/pressstatementmacroeconomicreleasesyear2016andquarter12017/",
+     "note": "WRONG OFFICE. The statistics office (CSO) first published modified GNI, on July 14, 2017, on the advice of a review group that it had called together; the governor of the central bank only chaired the group (https://www.cso.ie/en/methods/nationalaccounts/din/nie2017faq/). Wikipedia credits the bank. FIX: 'In 2017 Ireland's statistics office began to give out another figure as well, one that leaves such income out.'"
+    }
+   ]
+  },
+  "0e5c6128a2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Gasoline a third less, plane tickets over a quarter less, food for the home about 5 percent more, the basket 0.1 percent more, May 2019 to May 2020",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/cpi_06102020.htm",
+     "note": "-33.8, -28.8, +4.8 and +0.1 percent."
+    },
+    {
+     "claim": "The shares for 2020 came from what families bought in 2017 and 2018",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2021/february/covid19-affecting-inflation",
+     "note": "'Based on consumer spending habits in 2017-18.'"
+    },
+    {
+     "claim": "Alberto Cavallo kept the prices, changed the shares by card payments, and got 1 percent",
+     "result": "ok",
+     "source": "https://aiinstitute.hbs.edu/?p=23300",
+     "note": "1.02 against 0.13 percent. The October 2020 draft says 0.95; both round to 1."
+    },
+    {
+     "claim": "KEY: people were buying far less of the things that had grown cheap",
+     "result": "ok",
+     "source": "https://aiinstitute.hbs.edu/?p=23300",
+     "note": "More on food, less on transportation and recreation."
+    },
+    {
+     "claim": "WRONG: far more of the cheap things / much the same things",
+     "result": "ok",
+     "source": "https://aiinstitute.hbs.edu/?p=23300",
+     "note": "Both false by the same card figures."
+    },
+    {
+     "claim": "WRONG: spending more in all, so that any basket cost more",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/PCE.txt",
+     "note": "False: families spent at a rate of $12.2 trillion a year in April 2020 and $13.3 trillion in May, against $13.3 trillion in 2017 and $13.9 trillion in 2018. And a price index does not follow the size of the bill."
+    },
+    {
+     "claim": "CONTEXT: a basket is always a little late",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2021/february/covid19-affecting-inflation",
+     "note": "The weights in use were two to three years old."
+    }
+   ]
+  },
+  "f7077c04e5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Between 58 and 59 of every 100 had a job in October 2009 and in December 2013",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/EMRATIO.txt",
+     "note": "58.5 and 58.7; never under 58.2 or over 58.8 between."
+    },
+    {
+     "claim": "The rate fell from 10 percent to 6.7",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/UNRATE.txt",
+     "note": "10.0 and 6.7."
+    },
+    {
+     "claim": "60,000 households a month; any paid work counts; no job and has looked in the last four weeks",
+     "result": "ok",
+     "source": "https://www.bls.gov/cps/cps_htgm.htm",
+     "note": "As stated. (He must also be free to start, and those waiting to be called back need not look; too fine for the stem.)"
+    },
+    {
+     "claim": "KEY: far fewer of those without a job were looking",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/UNEMPLOY.txt",
+     "note": "15.35 million unemployed in October 2009, 10.40 million in December 2013. Share at work or looking: 65.0 and 62.9 percent."
+    },
+    {
+     "claim": "WRONG: many had found part-time work / far more were looking",
+     "result": "ok",
+     "source": "https://www.bls.gov/cps/cps_htgm.htm",
+     "note": "Part-time work counts as a job, so the share with a job would have risen. More lookers would raise the rate."
+    },
+    {
+     "claim": "WRONG: many had used up their government aid",
+     "result": "uncertain",
+     "source": "https://www.frbsf.org/research-and-insights/publications/working-papers/2015/01/the-effect-of-extended-unemployment-insurance-benefits-evidence-from-the-2012-2013-phase-out/",
+     "note": "THIS ALSO HAPPENED. Aid ran out for many in 2012 and 2013, and Farber, Rothstein and Valletta find that its end led some to leave the labor force, which lowers the rate (a small part: about 0.1 of a point of participation). FIX: make it the false belief itself: 'The bureau no longer counted those whose government aid had run out.' The BLS page says that it does count them."
+    },
+    {
+     "claim": "CONTEXT: some had retired, some had given up",
+     "result": "ok",
+     "source": "https://www.kcur.org/2014-07-21/latest-wrinkle-in-the-jobs-debate-blame-the-boomers",
+     "note": "The president's economists: 1.6 points of 3.1 to retirement, 0.5 to lost heart."
+    },
+    {
+     "claim": "CONTEXT: in April 2010 employers added 290,000 jobs and the rate rose from 9.7 percent to 9.9",
+     "result": "error",
+     "source": "https://fred.stlouisfed.org/data/UNRATE.txt",
+     "note": "OUT OF DATE. That was the first report (https://www.bls.gov/news.release/archives/empsit_05072010.htm). In the bureau's figures today the rate was 9.9 in March AND in April 2010: it did not rise; the new jobs are now put at 254,000 (https://fred.stlouisfed.org/data/PAYEMS.txt). The stem uses today's figures. FIX, true in the first report and today: 'Employers added more than 200,000 jobs in June 2018, many people began to look, and the rate rose from 3.8 percent to 4.0.' (213,000 at first, 218,000 now; 601,000 more in the labor force: https://www.bls.gov/news.release/archives/empsit_07062018.htm)"
+    }
+   ]
+  },
+  "d3c4a1436c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Prices climbed 13 percent in the year to July 1980 and 2.5 in the year to July 1983",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "73.1 to 82.7 is 13.1 percent; 97.5 to 99.9 is 2.5."
+    },
+    {
+     "claim": "A $100 basket of July 1978 cost $152 in July 1983",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "65.7 to 99.9: $152.05."
+    },
+    {
+     "claim": "KEY: inflation would have to fall below zero and stay there for some time",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "Only falling prices bring $152 back to $100."
+    },
+    {
+     "claim": "WRONG: to zero / below the rise in his pay / 2.5 percent for as long",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "At zero the basket stays at $152; pay does not change its price; at 2.5 it goes on climbing."
+    },
+    {
+     "claim": "CONTEXT: prices would have to fall by about a third",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "34.2 percent."
+    },
+    {
+     "claim": "CONTEXT: in the year to July 2009 prices came down by 2 percent",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "219.964 to 215.351: 2.1 percent."
+    }
+   ]
+  },
+  "17d277bd1a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Kuznets's count was laid before the Senate in 1934",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/national-income-1929-1932-971/fulltext",
+     "note": "Sent on January 4, 1934; he planned and supervised the study."
+    },
+    {
+     "claim": "QUOTATION: 'reverse side' and 'the intensity and unpleasantness of effort going into the earning of income'; welfare can hardly be read from income",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/national-income-1929-1932-971/fulltext",
+     "note": "Both are in chapter I, section 4; the welfare line is a fair paraphrase of 'can, therefore, scarcely be inferred'."
+    },
+    {
+     "claim": "The average American worker put in about 3,100 hours a year in 1870, about 1,800 in 2017",
+     "result": "uncertain",
+     "source": "https://ourworldindata.org/grapher/annual-working-hours-per-worker",
+     "note": "3,096 and 1,795.6 are the chart's figures, but they do not count the same people. The page says that before 1950 they cover only 'full-time production workers (non-agricultural activities)', and from 1950 all workers, part-time too. Close to half of Americans at work in 1870 were on farms (46 percent, by the Cato review below), so 3,100 is not 'the average American worker'. FIX: 'A full-time worker off the farm put in about 3,100 hours a year in 1870. The average worker of 2017 put in about 1,800.'"
+    },
+    {
+     "claim": "Output for each person grew to about eleven times as much",
+     "result": "uncertain",
+     "source": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database",
+     "note": "The Maddison Project's present figures give 11.3 ($4,803 to $54,152). Charles Jones (The Facts of Economic Growth) gives about $3,000 in 1870 and over $50,000 in 2014, 'a nearly 17-fold increase' (https://www.nber.org/papers/w21142.pdf, seen through search), and the Dallas Fed's 1.9 percent a year makes about 16 (https://www.dallasfed.org/research/economics/2026/0929). FIX, true by every count: 'to more than ten times as much'."
+    },
+    {
+     "claim": "KEY: the gain looks too small, since people had won free time too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gross_domestic_product",
+     "note": "GDP 'overlooks ... leisure time'; hours fell steeply by any count (factory weeks of 61 to 63 hours in 1870: https://eh.net/encyclopedia/hours-of-work-in-u-s-history/). It holds with either fix."
+    },
+    {
+     "claim": "WRONG: work had grown more tiring",
+     "result": "ok",
+     "source": "https://www.cato.org/regulation/summer-2016/great-data-disappointing-economics.md",
+     "note": "The wrong way round: jobs of 1870 were longer, more tedious and more dangerous (seen through search)."
+    },
+    {
+     "claim": "WRONG: too large, since machines did the work / since shorter hours mean less pay",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/national-income-1929-1932-971/fulltext",
+     "note": "Neither follows from the warning, and pay is inside the count already."
+    },
+    {
+     "claim": "CONTEXT: about 1,300 more hours a year to himself by 2017",
+     "result": "uncertain",
+     "source": "https://ourworldindata.org/grapher/annual-working-hours-per-worker",
+     "note": "It rests on the same two unlike groups. FIX: 'over a thousand more hours a year'."
+    },
+    {
+     "claim": "CONTEXT: came to America from Russia at about 21; Nobel prize in economics in 1971",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Simon_Kuznets",
+     "note": "Born April 30, 1901; 'emigrated from Soviet Russia' in 1922; the prize was announced in October 1971."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All three errors are in contexts; every key holds. No change to a key is needed but the first words of question 4's. Sums recomputed in Python. The BEA's PDF pages, Jones's paper and the Cato review were seen only through the search tool's report. Coremberg's figures rest on one source, as the fact sheet says; Cavallo's on two versions of his own paper (1.02 and 0.95 percent). Two figures in the stem of question 10 need softer words, and the fact sheet's F5, F24, F33, F37 and F38 should be mended with the text."
+}
