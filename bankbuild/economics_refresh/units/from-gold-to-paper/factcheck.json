@@ -1,0 +1,566 @@
+{
+ "unit": "from-gold-to-paper",
+ "questions": {
+  "0b4da3133e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a government that prints far more notes than its gold must stop redeeming them",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GoldStandard.html",
+     "note": "Follows from redemption on demand. The United States did just this in 1862 (https://grokipedia.com/page/Gold_standard)."
+    },
+    {
+     "claim": "United States notes were payable in gold coin on demand in 1900",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_Note",
+     "note": "True of United States notes and the Treasury notes of 1890. The government also printed silver certificates, which did not promise gold; 'One kind of $10 note that the United States government printed in 1900' would be exact. Optional."
+    },
+    {
+     "claim": "about $350 million of these notes were out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_Note",
+     "note": "$346,681,016, held at that sum from 1878."
+    },
+    {
+     "claim": "McKinley signed the law in March 1900",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gold_Standard_Act",
+     "note": "March 14, 1900."
+    },
+    {
+     "claim": "the law set aside $150 million in gold to pay for them",
+     "result": "ok",
+     "source": "https://www.gold.org/sites/default/files/documents/1900mar14.pdf",
+     "note": "Text seen in the search tool's extract only. The reserve stood behind the Treasury notes of 1890 as well."
+    },
+    {
+     "claim": "WRONG CHOICES: price orders, a promise of gold for the new notes, orders to take the notes at full worth",
+     "result": "ok",
+     "source": "https://www.gold.org/sites/default/files/documents/1900mar14.pdf",
+     "note": "None keeps gold in the Treasury while any holder may still ask for it."
+    },
+    {
+     "claim": "CONTEXT: notes issued every month for silver; $49 million in gold paid for them in about 14 months of 1892-93",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/special-session-message-0",
+     "note": "May 1, 1892 to July 15, 1893: about $49,000,000."
+    },
+    {
+     "claim": "CONTEXT: Congress ended the law",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Sherman_Silver_Purchase_Act",
+     "note": "November 1, 1893, at President Cleveland's call."
+    }
+   ]
+  },
+  "8f522afe6a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "the Reichsbank stopped giving gold on July 31, 1914",
+     "result": "ok",
+     "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation-1923.html",
+     "note": "Also https://en.wikipedia.org/wiki/Reichsbank. The laws of August 4 confirmed it, so some sources give August 4."
+    },
+    {
+     "claim": "the day before Germany went to war",
+     "result": "ok",
+     "source": "https://www.history.com/this-day-in-history/august-1/first-world-war-erupts",
+     "note": "War on Russia, August 1."
+    },
+    {
+     "claim": "France and others did the same within days",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gold_standard",
+     "note": "France, August 5."
+    },
+    {
+     "claim": "piling up gold since 1912; it had not run out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Reichsbank",
+     "note": "From $184 million (December 31, 1912) to $336 million (June 30, 1914)."
+    },
+    {
+     "claim": "about five times as much money by the end of 1918",
+     "result": "ok",
+     "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation-1923.html",
+     "note": "'verfuenffachte sich ... auf 33 Milliarden Mark'."
+    },
+    {
+     "claim": "notes paid for part of the war, not all of it",
+     "result": "ok",
+     "source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation-1923.html",
+     "note": "Mostly loans, 97 billion marks. 'Used many of them' is fair."
+    },
+    {
+     "claim": "QUOTE: 'Not one cannon, not one grenade more' (Mises, 1919)",
+     "result": "ok",
+     "source": "https://mises.org/online-book/nation-state-and-economy/war-and-economy/4-economys-war-costs-and-inflation",
+     "note": "The page refuses the fetch (403); the words were seen in the search tool's extract of it."
+    },
+    {
+     "claim": "KEY: by Mises's account the notes hid the cost",
+     "result": "ok",
+     "source": "https://mises.org/online-book/nation-state-and-economy/war-and-economy/4-economys-war-costs-and-inflation",
+     "note": "The extract: people would soon have seen it 'if inflation had not drawn a veil around all these facts.' Also https://thedailyeconomy.org/article/how-inflation-fed-the-slaughter-of-world-war-i/."
+    },
+    {
+     "claim": "WRONG CHOICES: as much to eat; cost put off; equal shares",
+     "result": "ok",
+     "source": "https://thedailyeconomy.org/article/how-inflation-fed-the-slaughter-of-world-war-i/",
+     "note": "Mises says that wealth was dwindling during the war, and that the cost was borne then."
+    },
+    {
+     "claim": "QUOTE in the context: 'war-weariness would set in much earlier'",
+     "result": "ok",
+     "source": "https://thedailyeconomy.org/article/how-inflation-fed-the-slaughter-of-world-war-i/",
+     "note": "Quoted there, with 'the individual believed that he had become richer.'"
+    }
+   ]
+  },
+  "2520f6759a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "gold was leaving the banks early in 1933",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
+     "note": ""
+    },
+    {
+     "claim": "April 1933 order, May 1 deadline, up to $100 kept, member banks pass the gold to the Federal Reserve",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/executive-order-6102-forbidding-the-hoarding-gold-coin-gold-bullion-and-gold-certificates",
+     "note": "Sections 2, 4 and 5. Rare coins were let off too; leaving that out misleads nobody."
+    },
+    {
+     "claim": "paid $20.67 an ounce",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Executive_Order_6102",
+     "note": ""
+    },
+    {
+     "claim": "law of January 1934 gave the government all of it; $35 set a day later",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/gold-reserve-act",
+     "note": "Signed January 30; proclamation January 31 (https://www.presidency.ucsb.edu/documents/white-house-statement-proclamation-2072)."
+    },
+    {
+     "claim": "he hoped to raise other prices",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
+     "note": ""
+    },
+    {
+     "claim": "a gain of about $2.8 billion",
+     "result": "ok",
+     "source": "https://mises.org/online-book/economics-and-public-welfare/52-gold-reserve-act-1934",
+     "note": "$2,806,000,000 (search extract); Grokipedia has $2.81 billion."
+    },
+    {
+     "claim": "KEY: with the price first, those who handed in gold would have had more dollars",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/white-house-statement-proclamation-2072",
+     "note": "$35 against $20.67 an ounce."
+    },
+    {
+     "claim": "WRONG CHOICES: the government, the banks, nobody",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/executive-order-6102-forbidding-the-hoarding-gold-coin-gold-bullion-and-gold-certificates",
+     "note": "The government would have paid $35 for what was handed in; the banks pay and are paid the same price."
+    },
+    {
+     "claim": "CONTEXT: he could not buy it back; a paper dollar stood for about two-fifths less gold",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/white-house-statement-proclamation-2072",
+     "note": "59.06 percent of the old weight; worked out, 40.9 percent less."
+    }
+   ]
+  },
+  "c03d213b39": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "a $10,000 Fourth Liberty Loan bond, 'gold coin of the present standard of value'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/294/330",
+     "note": ""
+    },
+    {
+     "claim": "June 1933: Congress and Roosevelt struck out the gold promises",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/roosevelts-gold-program",
+     "note": "Resolution of June 5, 1933."
+    },
+    {
+     "claim": "the bond came due in 1934",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/294/330",
+     "note": "It was called for redemption on April 15, 1934; the certified question says 'payable on and after April 15, 1934.'"
+    },
+    {
+     "claim": "'Perry was paid 10,000 paper dollars ... so he sued for the rest'",
+     "result": "error",
+     "source": "https://www.law.cornell.edu/supremecourt/text/294/330",
+     "note": "The record says otherwise. The Treasury 'refused to redeem the bond except by the payment of 10,000 dollars in legal tender currency,' and he sought judgment for the whole $16,931.25, not for a balance. FIX: 'When the bond came due in 1934, the Treasury would give Perry only 10,000 paper dollars for it. The gold that he had been promised was now counted as $16,931, so he sued for that much.' Then: 'But it gave Perry no more than the 10,000, for he had not shown that he had lost anything.' The key is not touched. (Wikipedia speaks of a suit for an 'additional $7,000'; the opinion is the better source.)"
+    },
+    {
+     "claim": "'A new law then cut the gold in a dollar by about two-fifths'",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/white-house-statement-proclamation-2072",
+     "note": "The law gave the president the power and his proclamation made the cut; true enough at this grade."
+    },
+    {
+     "claim": "$16,931",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/294/330",
+     "note": "$16,931.25."
+    },
+    {
+     "claim": "ruled in 1935: Congress had no right to break the promise, but no damages; five to four",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/294/330",
+     "note": ""
+    },
+    {
+     "claim": "KEY: he could have done no more with the gold than with the paper",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/294/330",
+     "note": "No free market at home, no export, dealings 'only for limited purposes and under license.'"
+    },
+    {
+     "claim": "WRONG CHOICES: bought long before; interest made it up; gold still to be had at the old price",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/294/330",
+     "note": "None is in the Court's reasoning, and the last was unlawful."
+    },
+    {
+     "claim": "CONTEXT: he had not shown that his dollars bought any less",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/supremecourt/text/294/330",
+     "note": "'in relation to buying power he has sustained any loss whatever.'"
+    }
+   ]
+  },
+  "dd7848470f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Bretton Woods, 1944; gold at $35 an ounce, only to foreign governments and central banks",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bretton_Woods_system",
+     "note": ""
+    },
+    {
+     "claim": "until 1933 a holder of paper dollars could have gold",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GoldStandard.html",
+     "note": ""
+    },
+    {
+     "claim": "Blessing's letter of March 1967 to the head of the Federal Reserve; no large conversions",
+     "result": "ok",
+     "source": "https://bundesbank.de/en/tasks/topics/from-our-archive-the-blessing-letter-626930",
+     "note": "March 30, 1967, to William Martin."
+    },
+    {
+     "claim": "he feared that American soldiers would be sent home",
+     "result": "ok",
+     "source": "https://bundesbank.de/en/tasks/topics/from-our-archive-the-blessing-letter-626930",
+     "note": "He gave it as one of his reasons in the 1971 interview."
+    },
+    {
+     "claim": "KEY: the few who could ask could be pressed not to",
+     "result": "ok",
+     "source": "https://bundesbank.de/en/tasks/topics/from-our-archive-the-blessing-letter-626930",
+     "note": "The page says that he gave in to American demands. Historians differ on how much the letter changed; the stem claims nothing about that."
+    },
+    {
+     "claim": "WRONG CHOICES: as well as before; better; not at all",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bretton_Woods_system",
+     "note": "Governments could still ask, and some did."
+    },
+    {
+     "claim": "QUOTE: 'I feel myself to be personally culpable in this matter', 1971",
+     "result": "ok",
+     "source": "https://bundesbank.de/en/tasks/topics/from-our-archive-the-blessing-letter-626930",
+     "note": "Der Spiegel, May 3, 1971. He had died in late April, so 'in an interview printed in 1971' is a shade safer."
+    },
+    {
+     "claim": "CONTEXT: 'France had been asking for gold since 1965'",
+     "result": "error",
+     "source": "https://history.state.gov/historicaldocuments/frus1964-68v08/d25",
+     "note": "Too late. The Treasury's memo of January 1965 speaks of French takings of $34 million a month in 1964, and Time (January 15, 1965, https://time.com/archive/6874993/money-the-gold-war) says that France 'routinely cashes in' $400 to $500 million a year. 1965 is when it asked for more. FIX: 'Not every country held back: France had been turning dollars into gold for years, and it asked for more in 1965.'"
+    },
+    {
+     "claim": "CONTEXT: 'a few dozen governments can'",
+     "result": "error",
+     "source": "https://time.com/archive/6631965/business-imfs-members",
+     "note": "The Fund had 107 member nations in March 1968, not a few dozen (44 nations met in 1944). FIX: drop the number: 'Millions of people who each want their own gold cannot be talked round, but a government can.'"
+    }
+   ]
+  },
+  "3f3e3d1640": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Rueff, a French economist, had advised de Gaulle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jacques_Rueff",
+     "note": "From 1958."
+    },
+    {
+     "claim": "'Year after year Americans spent more in other countries than they earned there'",
+     "result": "error",
+     "source": "https://fraser.stlouisfed.org/docs/publications/ERP/1964/ERP1964_Chapter5.pdf",
+     "note": "Not so in these years, and it is a common mix-up. The President's Economic Report of 1964 (search extract) says that the United States 'earns a large surplus on commercial account,' its exports of goods and services being larger than its imports; the deficit came because it sent abroad still more dollars 'through military expenditures, foreign assistance, and private capital movements.' The State Department says the same: 'foreign aid, military spending, and foreign investment' (https://history.state.gov/milestones/1969-1976/nixon-shock). FIX: 'Year after year more dollars went out of America than came back: for goods, for its soldiers abroad, for aid, and to buy firms in other countries. The people who were paid changed the dollars into their own money at their countries' central banks.' The key still holds, since all of that is spending abroad."
+    },
+    {
+     "claim": "central banks could ask for gold, and mostly lent the dollars back at interest",
+     "result": "ok",
+     "source": "https://www.aier.org/?p=107091",
+     "note": "Foreign central banks changed their dollars for 'interest-earning safe dollar assets,' above all Treasury bonds."
+    },
+    {
+     "claim": "QUOTE: the tailor",
+     "result": "ok",
+     "source": "https://scholarship.law.columbia.edu/cgi/viewcontent.cgi?article=3545&context=faculty_scholarship",
+     "note": "Search extract; that paper gives the words to Rueff and cites Rueff and Hirsch, 'The Role and the Rule of Gold' (1965). The talk was in Paris on February 7, 1965 (https://ies.princeton.edu/pdf/E47.pdf). Neither text could be opened and read."
+    },
+    {
+     "claim": "KEY: the loans took away any need for America to spend less abroad",
+     "result": "ok",
+     "source": "https://scholarship.law.columbia.edu/cgi/viewcontent.cgi?article=3545&context=faculty_scholarship",
+     "note": "Rueff: the key-currency country 'never feels the effect of a deficit.'"
+    },
+    {
+     "claim": "WRONG CHOICES: gain for the sellers; debt to pay back; any way to get gold",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1964-68v08/d25",
+     "note": "Sellers were paid, the loans were debts, and France was taking gold."
+    }
+   ]
+  },
+  "9919c92bc8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "de Gaulle's press conference, February 1965",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1964-68v08/d36",
+     "note": "February 4."
+    },
+    {
+     "claim": "his complaint: dollars that America alone can make; debt abroad for nothing",
+     "result": "ok",
+     "source": "https://fresques.ina.fr/de-gaulle/fiche-media/Gaulle00105/conference-de-presse-du-4-fevrier-1965.html",
+     "note": "'qu'il ne tient qu'a eux d'emettre'; 's'endetter gratuitement vis-a-vis de l'etranger'."
+    },
+    {
+     "claim": "France had just turned $150 million into gold and meant to turn in more",
+     "result": "ok",
+     "source": "https://time.com/archive/6634666/money-de-gaulle-v-the-dollar/",
+     "note": "January 1965, with another $150 million planned. It had taken gold in earlier years too; the stem does not deny it."
+    },
+    {
+     "claim": "settle debts between nations in gold",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1964-68v08/d36",
+     "note": ""
+    },
+    {
+     "claim": "QUOTE: gold 'has no nationality'",
+     "result": "ok",
+     "source": "https://fresques.ina.fr/de-gaulle/fiche-media/Gaulle00105/conference-de-presse-du-4-fevrier-1965.html",
+     "note": "'qui n'a pas de nationalite'."
+    },
+    {
+     "claim": "QUOTE in the context: 'the mark of any individual country'",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1964-68v08/d36",
+     "note": ""
+    },
+    {
+     "claim": "KEY: No, since France could then pay its debts by making francs",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1964-68v08/d36",
+     "note": "He asked for a money that no one country makes."
+    },
+    {
+     "claim": "WRONG CHOICES",
+     "result": "ok",
+     "source": "https://history.state.gov/historicaldocuments/frus1964-68v08/d36",
+     "note": "A franc was worth less than a dollar, but that was not his complaint; America paying in full, or gold behind the francs, leaves the arrangement as it was."
+    }
+   ]
+  },
+  "2b856ec2da": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Camp David, Friday, August 13, 1971; told to say nothing",
+     "result": "ok",
+     "source": "https://www.nixonlibrary.gov/research/almanac/august-13-1971",
+     "note": "'everybody here is to say nothing.'"
+    },
+    {
+     "claim": "$10 billion in gold against about $40 billion",
+     "result": "ok",
+     "source": "https://www.imf.org/external/pubs/ft/fandd/2021/08/book-review-three-days-at-camp-david-garten.htm",
+     "note": ""
+    },
+    {
+     "claim": "first planned for Monday night",
+     "result": "ok",
+     "source": "https://www.nixonlibrary.gov/research/almanac/august-13-1971",
+     "note": "'an announcement Monday night at 9:00.'"
+    },
+    {
+     "claim": "he did not want to push Bonanza off the air",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/commandingheights/shared/minitext/ess_nixongold.html",
+     "note": "Haldeman's diary gives another reason as well: Sunday would look like a crisis and be bad politics. 'Partly since' would cover both. Optional."
+    },
+    {
+     "claim": "Volcker warned that it was too risky to wait",
+     "result": "ok",
+     "source": "https://cambridge.org/core/product/9A537CA65E7EA88911096C7A29115CEB/core-reader",
+     "note": ""
+    },
+    {
+     "claim": "KEY: a rush of foreign governments for gold as early as Monday",
+     "result": "ok",
+     "source": "https://cambridge.org/core/product/9A537CA65E7EA88911096C7A29115CEB/core-reader",
+     "note": "'a tidal wave of gold redemptions could come as early as Monday.'"
+    },
+    {
+     "claim": "WRONG CHOICES: Congress; bans on dollars; Americans at the banks",
+     "result": "ok",
+     "source": "https://cambridge.org/core/product/9A537CA65E7EA88911096C7A29115CEB/core-reader",
+     "note": "None is in the account, and Americans had no right to gold."
+    },
+    {
+     "claim": "spoke on Sunday at nine",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-nation-outlining-new-economic-policy-the-challenge-peace",
+     "note": "9 p.m., August 15."
+    },
+    {
+     "claim": "CONTEXT: France and Switzerland had just taken gold; Britain about $3 billion 'by some accounts'",
+     "result": "ok",
+     "source": "https://www.bullionstar.com/blogs/ronan-manly/british-requests-for-3-billion-in-us-treasury-gold-the-trigger-that-closed-the-gold-window",
+     "note": "$191 million and $50 million. Britain's Treasury denied the $3 billion, and Coombs says $750 million, so 'by some accounts' must stay."
+    }
+   ]
+  },
+  "234131c26e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "QUOTES: 'suspend temporarily'; 'worth just as much tomorrow as it is today'; a little less abroad",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-nation-outlining-new-economic-policy-the-challenge-peace",
+     "note": ""
+    },
+    {
+     "claim": "since 1933 no American had had a right to gold for dollars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Executive_Order_6102",
+     "note": "Licensed trades could buy some; that was leave, not a right."
+    },
+    {
+     "claim": "$7.50 in August 2023 for $1 in August 1971",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "40.8 and 307.026; worked out, 7.53."
+    },
+    {
+     "claim": "no gold given for dollars since",
+     "result": "ok",
+     "source": "https://history.state.gov/milestones/1969-1976/nixon-shock",
+     "note": "The great currencies floated from March 1973."
+    },
+    {
+     "claim": "KEY: the limit that gold had set on how many dollars were made",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/GoldStandard.html",
+     "note": "By the bank's framing."
+    },
+    {
+     "claim": "WRONG CHOICES: a share of Fort Knox; nothing; spending abroad",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-nation-outlining-new-economic-policy-the-challenge-peace",
+     "note": "The first right ended in 1933, and Americans could still spend dollars abroad."
+    },
+    {
+     "claim": "CONTEXT: other currencies came loose from gold too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bretton_Woods_system",
+     "note": ""
+    }
+   ]
+  },
+  "e74c7edebd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "a $20 gold coin held nearly an ounce",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Executive_Order_6102",
+     "note": "20 / 20.67 = 0.968 of an ounce (worked out)."
+    },
+    {
+     "claim": "'He could have done it on any day since he was a boy'",
+     "result": "uncertain",
+     "source": "https://www.federalreservehistory.org/essays/panic-of-1907",
+     "note": "'Any day' is too flat. New York's banks restricted the paying out of cash from October 1907, and from 1917 the Treasury discouraged banks from paying out gold coin (https://coinbooks.org/v20/esylum_v20n10a12.html, search extract). FIX: 'He could have done the same when he was a boy, and the coin would have been the same.'"
+    },
+    {
+     "claim": "little gold allowed from 1933; Ford's law; the last day of 1974",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Executive_Order_6102",
+     "note": "Public Law 93-373, in effect December 31, 1974."
+    },
+    {
+     "claim": "$175 an ounce that week",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/January_1975",
+     "note": "'the European market price of $175 an ounce'; London's afternoon price on January 2 was $175.00 (https://sdbullion.com/gold-prices-1975, search extract)."
+    },
+    {
+     "claim": "KEY: nobody had to give him a set amount of gold for a dollar",
+     "result": "ok",
+     "source": "https://fee.org/articles/gold-is-legal-but/",
+     "note": ""
+    },
+    {
+     "claim": "WRONG CHOICES",
+     "result": "ok",
+     "source": "https://fee.org/articles/gold-is-legal-but/",
+     "note": "He could buy gold, and the law did allow it, but neither makes a dollar a claim on gold."
+    },
+    {
+     "claim": "CONTEXT: 'the bank had to honor it'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Series_of_1928_(United_States_Currency)",
+     "note": "The duty was not his bank's. The bills of 1928 say 'Redeemable in gold on demand at the United States Treasury, or in gold or lawful money at any Federal Reserve Bank.' A local bank paid out gold because it could always get more there. FIX: 'and the Treasury had to honor it.'"
+    },
+    {
+     "claim": "CONTEXT: the government's sale brought about $166 an ounce",
+     "result": "ok",
+     "source": "https://files.stlouisfed.org/files/htdocs/publications/review/75/01/Monetary_Jan1975.pdf",
+     "note": "Average $165.65 (search extract)."
+    },
+    {
+     "claim": "CONTEXT: $850 one day in January 1980",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gold_fixing",
+     "note": "January 21, 1980 (search extract)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold. The four errors are in a stem's detail (Perry's payment; why dollars left America) or in a context (France since 1965; a few dozen governments; the bank's duty). Mises.org, the Columbia paper and the scanned PDFs could not be opened, so the cannon line, the tailor line and three figures rest on the search tool's extracts, as each note says. For the card as well: it must not say that America bought more from abroad than it sold in the 1960s."
+}
