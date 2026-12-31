@@ -9,23 +9,6 @@
     "https://www.sec.gov/files/investor/pubs/margin.htm"
    ]
   },
-  "5d4ba8d9d7": {
-   "verdict": "pass",
-   "why": "'Index' is explained, and the key is the straddle that the sources describe. One date is doubtful: Wikipedia has him selling in Tokyo and Singapore on January 16, but January 15, 1995 was a Sunday and a national holiday, so by law Monday the 16th was a holiday in Japan. The mend says 'the middle of January', which holds either way.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "On January 16, 1995, he sold more of both kinds. Early the next morning an earthquake struck the city of Kobe.",
-     "new": "In the middle of January 1995 he sold more of both kinds. Early on January 17 an earthquake struck the city of Kobe."
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Nick_Leeson",
-    "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
-    "https://en.wikipedia.org/wiki/Coming_of_Age_Day",
-    "https://en.wikipedia.org/wiki/Public_holidays_in_Japan"
-   ]
-  },
   "82097aae66": {
    "verdict": "pass",
    "why": "The rule of settling up is told without its direction, so Vince's loss has to be worked out from Hank's $4. It agrees with Missouri's guide, small charges aside.",
@@ -41,25 +24,6 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Collar_(finance)",
     "https://ca.finance.yahoo.com/news/whole-market-cratered-protected-mark-103000153.html"
-   ]
-  },
-  "a4962416fb": {
-   "verdict": "mend",
-   "why": "Facts and key are right (7 percent before taxes against a cost of money 'likely in excess of 7% and probably closer to 9%'). But 'each dollar most likely cost it more than that' still assumes that a 9th grader knows how a dollar costs a company something, and the closing question has to be read twice. Both are said plainly in the mend; the same choice stays the only one that fits.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "He saw that it earned only about 7 cents a year on each dollar that it used, and that each dollar most likely cost it more than that.",
-     "new": "He saw that it earned only about 7 cents a year on each dollar that lenders and owners had put into it, and that they would most likely want more than that for the use of their money."
-    },
-    {
-     "where": "question",
-     "old": "Who could then have done nothing in the market about what he thought of Enron's shares, except to stay away from them?",
-     "new": "Who would then have had no way to act on what he thought of Enron's shares, by buying or by selling?"
-    }
-   ],
-   "sources": [
-    "https://www.govinfo.gov/content/pkg/CHRG-107hhrg77986/html/CHRG-107hhrg77986.htm"
    ]
   },
   "d7407c8003": {
@@ -88,6 +52,63 @@
     "https://www.wral.com/archive/19933140/",
     "https://www.foxbusiness.com/markets/this-hedge-fund-made-700m-on-gamestop"
    ]
+  },
+  "27265b52a3": {
+   "verdict": "pass",
+   "why": "'Index' is explained, and the key is the straddle that the sources describe. One date is doubtful: Wikipedia has him selling in Tokyo and Singapore on January 16, but January 15, 1995 was a Sunday and a national holiday, so by law Monday the 16th was a holiday in Japan. The mend says 'the middle of January', which holds either way.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "On January 16, 1995, he sold more of both kinds. Early the next morning an earthquake struck the city of Kobe.",
+     "new": "In the middle of January 1995 he sold more of both kinds. Early on January 17 an earthquake struck the city of Kobe."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nick_Leeson",
+    "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
+    "https://en.wikipedia.org/wiki/Coming_of_Age_Day",
+    "https://en.wikipedia.org/wiki/Public_holidays_in_Japan"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "On January 16, 1995, he sold more of both kinds. Early the next morning an earthquake struck the city of Kobe.",
+     "new": "In the middle of January 1995 he sold more of both kinds. Early on January 17 an earthquake struck the city of Kobe."
+    }
+   ],
+   "was": "5d4ba8d9d7"
+  },
+  "e865d4eafb": {
+   "verdict": "pass",
+   "why": "Facts and key are right (7 percent before taxes against a cost of money 'likely in excess of 7% and probably closer to 9%'). But 'each dollar most likely cost it more than that' still assumes that a 9th grader knows how a dollar costs a company something, and the closing question has to be read twice. Both are said plainly in the mend; the same choice stays the only one that fits.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He saw that it earned only about 7 cents a year on each dollar that it used, and that each dollar most likely cost it more than that.",
+     "new": "He saw that it earned only about 7 cents a year on each dollar that lenders and owners had put into it, and that they would most likely want more than that for the use of their money."
+    },
+    {
+     "where": "question",
+     "old": "Who could then have done nothing in the market about what he thought of Enron's shares, except to stay away from them?",
+     "new": "Who would then have had no way to act on what he thought of Enron's shares, by buying or by selling?"
+    }
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/CHRG-107hhrg77986/html/CHRG-107hhrg77986.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He saw that it earned only about 7 cents a year on each dollar that it used, and that each dollar most likely cost it more than that.",
+     "new": "He saw that it earned only about 7 cents a year on each dollar that lenders and owners had put into it, and that they would most likely want more than that for the use of their money."
+    },
+    {
+     "where": "question",
+     "old": "Who could then have done nothing in the market about what he thought of Enron's shares, except to stay away from them?",
+     "new": "Who would then have had no way to act on what he thought of Enron's shares, by buying or by selling?"
+    }
+   ],
+   "was": "a4962416fb"
   }
  }
 }

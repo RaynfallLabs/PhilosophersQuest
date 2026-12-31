@@ -142,7 +142,8 @@
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": ""
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  },
  "6a83b785bd": {
   "retell": "Buffett bet that a fund that picks nothing would beat five others run by highly paid pickers, and it did. His reason: all shares are owned either by people who own a bit of everything or by pickers. If all shares together go up 8 percent and the own-everything people get 8 percent, I have to say what the pickers get as a group.",
@@ -205,5 +206,71 @@
   "left_asking": "How likely is it that one of only ten dart throwers beats the market three years running? Is ten really enough?",
   "verdict": "thin",
   "needs": "The question asks what is MOST LIKELY, but I had to supply the chance myself. A reader who feels that three lucky years in a row are close to impossible will choose 'One good year out of the three, since luck seldom lasts for long', and nothing in the stem shows him that he is wrong. Give the one fact that lets him work it out: 'In any one year, a man who throws darts has about an even chance of beating the market.' Then ten become about five, then two or three, then one."
+ },
+ "b938567766": {
+  "retell": "Dev puts in $100 every month. The price of one part slides from $10 to $5 over a year, then climbs back to $10 over the next year. He never skips and never sells. I am asked how the worth of his parts now compares with all the money he put in.",
+  "guessed": [
+   "That 'beside all the money that he has put in' means 'compared with' and not 'on top of'",
+   "That $100 can buy any number of parts, and bits of a part"
+  ],
+  "could_be": [
+   "Clearly more than he put in, because most of his parts were bought for less than $10 and all are now worth $10",
+   "The same as he put in, since the price is back where it started (the trap)",
+   "A figure: about $2,500 put in and something like $3,500 now"
+  ],
+  "fits": {
+   "The same, since the price is back where it began": "no, because that holds only for the first and last parts; those bought in between cost less",
+   "Less, since he went on buying parts while the price was falling": "no, because every part he bought cost $10 or less and is now worth $10",
+   "More, since shares that are held for two years have had time to gain": "no, because the price is only back where it began, so time alone gained nothing",
+   "More, since his $100 bought more parts while the price was low": "yes: every $100 spent below $10 bought more than ten parts, and all are worth $10 now"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "ad3ec940b1": {
+  "retell": "A secretary bought three shares of the company she worked for in 1935, kept putting the payouts back in, never sold, and died with $7 million. Papers told her story. Seth wants to put all his savings in his own employer's shares and never sell. He wants to know how such a plan usually turns out, and I must say whom he should look for and count.",
+  "guessed": [
+   "That Groner's story was told because it came out so well, and those that went badly were not in the papers",
+   "That it is possible to find such people at all"
+  ],
+  "could_be": [
+   "Everybody who did the same thing long ago, at every sort of company, however it came out, including those whose company went bust",
+   "Other workers at Abbott who bought shares and kept them",
+   "People who bought and sold instead, to compare"
+  ],
+  "fits": {
+   "People who still own shares of the company where they worked": "no, because those whose company failed, or who sold up, would be left out; this one is tempting, since Seth plans never to sell",
+   "People who grew rich from shares of the company where they worked": "no, because it counts only those for whom it came out well",
+   "People who put their savings into the company where they worked": "yes: it is everybody who did what Seth plans, however it came out",
+   "People who put their savings into companies that did as well as Abbott": "no, because it chooses the companies by how well they did"
+  },
+  "left_asking": "Seth means never to sell, so why not count the people who never sold and still own their shares?",
+  "verdict": "thin",
+  "needs": "The choice 'People who still own shares of the company where they worked' fits the 'never sell' half of Seth's plan better than the right one does, which would also take in people who sold after a year. It is wrong only because people whose company went under hold nothing now, and the stem never says that this happens to shares. Say it in the stem, for example: 'When a company fails, its shares are worth nothing, and after a while nobody holds them any more.' Or let the right choice carry the point: 'Everyone who once put his savings into the company where he worked and did not sell, however it came out.'",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "738f1f14df": {
+  "retell": "An ad brags that a fund beat the market three years in a row. In truth the company secretly ran ten small funds, then opened only the best to the public and shut the other nine. If the ten managers had only thrown darts, I am asked what the best of the ten would likely have to show.",
+  "guessed": [
+   "That a dart thrower has about an even chance of beating the market in one year",
+   "That among ten such throwers one is quite likely to beat it three times running"
+  ],
+  "could_be": [
+   "A record about as fine as the one in the ad, by luck alone",
+   "A better record than the market, though maybe not all three years in a row",
+   "Nothing special, about the same as the market (what a careless reader would say)"
+  ],
+  "fits": {
+   "One good year out of the three, since luck seldom lasts for long": "no, because that may fit one ordinary dart thrower, but not the best of ten",
+   "Three years of beating the market, since one of ten may well be lucky": "yes: with roughly even chances each year, one in eight would do it, and there were ten",
+   "About the same gain as the market, since luck evens out over three years": "no, because that fits the ten taken together, not the best one picked afterwards",
+   "About what the other nine had, since all ten only threw darts": "no, because darts have no reason to land on worse shares every year, and this is the best of the ten"
+  },
+  "left_asking": "How likely is it that one of only ten dart throwers beats the market three years running? Is ten really enough?",
+  "verdict": "thin",
+  "needs": "The question asks what is MOST LIKELY, but I had to supply the chance myself. A reader who feels that three lucky years in a row are close to impossible will choose 'One good year out of the three, since luck seldom lasts for long', and nothing in the stem shows him that he is wrong. Give the one fact that lets him work it out: 'In any one year, a man who throws darts has about an even chance of beating the market.' Then ten become about five, then two or three, then one.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

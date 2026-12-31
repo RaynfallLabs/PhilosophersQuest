@@ -204,5 +204,47 @@
   "left_asking": "Who was it, then? I would like to be told, but the question is fairly about what Wes would have to find out",
   "verdict": "clear",
   "needs": ""
+ },
+ "27265b52a3": {
+  "retell": "Leeson, a trader for Barings, was hiding losses and betting to win them back. He sold buyers the right to buy a Japanese index at about 19,000 and also the right to sell it at about 19,000. The bank kept what buyers paid but had to pay whatever they gained. He sold more the day before the Kobe earthquake. I am asked what he was counting on by selling both kinds together.",
+  "guessed": [
+   "That a buyer of the right to buy gains when the index rises, and of the right to sell when it falls, so either move costs the bank",
+   "Why anybody would buy both kinds from him, but I do not need that"
+  ],
+  "could_be": [
+   "That the index would stay close to 19,000 until the set day, so that he would owe little and keep what the buyers paid",
+   "That gains on one kind would make up for losses on the other"
+  ],
+  "fits": {
+   "That share prices would hardly move": "yes: then neither sort of buyer gains much and the bank keeps what they paid",
+   "That share prices would fall": "no, because the buyers of the right to sell would gain and the bank would have to pay them",
+   "That share prices would jump a long way, up or down": "no, because either sort of jump makes one set of buyers gain a great deal at the bank's cost",
+   "That share prices would climb": "no, because the buyers of the right to buy would gain and the bank would have to pay them"
+  },
+  "left_asking": "What did the earthquake do to share prices and to the bank? It is the end of the story and not the point of the question",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "e865d4eafb": {
+  "retell": "Chanos borrowed shares and sold them, hoping to buy them back cheaper. He read Enron's report, saw that it earned too little, and bet against it. A year later Enron went bankrupt. If betting on a fall had been forbidden, I must say who could have done nothing in the market about his opinion of Enron except stay away.",
+  "guessed": [
+   "That 'what he thought' could be a good or a bad opinion, and that only a bad one leaves a person stuck",
+   "That a person who already owns shares can sell them, and one who likes them can buy"
+  ],
+  "could_be": [
+   "Anyone who thought the shares were priced too high and did not own any",
+   "Chanos himself, and other short sellers like him"
+  ],
+  "fits": {
+   "A man with no shares who thought them worth more than their price": "no, because he could buy some",
+   "An owner who thought them worth more than their price": "no, because he could keep them or buy more",
+   "A man with no shares who thought them worth less than their price": "yes: he has nothing to sell and may not bet on a fall",
+   "An owner who thought them worth less than their price": "no, because he could sell his"
+  },
+  "left_asking": "So what? What happens to the price of a share when the people who think it too high, and own none, are shut out?",
+  "verdict": "thin",
+  "needs": "Two things. First, 'each dollar most likely cost it more than that' is used as if I knew how a dollar can cost a company something; say it plainly, for example 'and it most likely had to pay more than that to the people whose money it was using'. Second, the closing question ('Who could then have done nothing in the market about what he thought of Enron's shares, except to stay away from them?') has to be read twice, and its answer only sorts people into boxes. The stem already says that a price comes from what people are ready to buy and to sell, so the better question is next door: whose opinion would then have been missing from the price, or which way would the price have been likely to go wrong?",
+  "mended": "read before a small mend by the re-checker"
  }
 }
