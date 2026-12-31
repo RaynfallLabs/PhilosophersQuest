@@ -1,0 +1,488 @@
+{
+ "unit": "how-bitcoin-works",
+ "questions": {
+  "fd80d6355a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: of two conflicting payments, the one that a winning miner puts on a page counts",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch01_intro.adoc",
+     "note": "'a transaction must be included in a block and added to the blockchain' to be confirmed; the Bitcoin Wiki (Irreversible_Transactions) tells how the second of two conflicting payments 'will be mined into a block and accepted by bitcoin nodes as genuine'."
+    },
+    {
+     "claim": "Once the list shows a coin as spent, no computer lets it be spent again; thousands keep the list",
+     "result": "ok",
+     "source": "https://developer.bitcoin.org/devguide/block_chain.html",
+     "note": "A second spending is 'a forbidden double spend'; each node stores only blocks it has checked. Grokipedia: 'thousands of voluntary participants worldwide'."
+    },
+    {
+     "claim": "Wrong: sent first; heard of first by more computers",
+     "result": "ok",
+     "source": "https://en.bitcoin.it/wiki/Irreversible_Transactions",
+     "note": "The page describes a merchant who hears of his payment first and still loses it to a conflicting one. Being heard of first makes a payment likelier to win but does not settle it."
+    },
+    {
+     "claim": "Wrong: sent later, since it cancels the first",
+     "result": "ok",
+     "source": "https://en.bitcoin.it/wiki/RBF",
+     "note": "A waiting payment can be replaced by a later one that pays a higher fee, but this is each computer's own policy and not a rule of the list, and the later one still counts only when a page takes it. The stem gives no higher fee, so the choice is wrong as worded."
+    },
+    {
+     "claim": "A page about every ten minutes; the winner fills it from waiting payments",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch12_mining.adoc",
+     "note": "A miner builds its block from the unconfirmed payments it holds. Grokipedia: one block every 10 minutes on average."
+    },
+    {
+     "claim": "Context: a shop waits for a few more pages after its payment",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/you-need-to-know",
+     "note": "'Transactions do not become irreversible immediately'; six are advised for a large sum."
+    }
+   ]
+  },
+  "acd043b917": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: redo the guessing for that page and all after it, and overtake the other miners",
+     "result": "ok",
+     "source": "https://nakamotoinstitute.org/library/bitcoin/",
+     "note": "Section 4: 'To modify a past block, an attacker would have to redo the proof-of-work of the block and all blocks after it', then catch up with the honest miners."
+    },
+    {
+     "claim": "Each computer checks for itself and keeps the sound list with more guessing behind it",
+     "result": "ok",
+     "source": "https://developer.bitcoin.org/devguide/block_chain.html",
+     "note": "'normal peers always follow the most difficult chain to recreate'; Mastering Bitcoin ch. 12: most cumulative proof of work. Grokipedia says the same."
+    },
+    {
+     "claim": "Wrong: change more than half of the computers that keep the list",
+     "result": "ok",
+     "source": "https://developer.bitcoin.org/devguide/block_chain.html",
+     "note": "Each node keeps only blocks that it has checked; what counts is the majority of guessing, not of copies. The page on proof of work in the paper: one CPU, one vote."
+    },
+    {
+     "claim": "Wrong: that one page only; show that it was a mistake",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch12_mining.adoc",
+     "note": "Later pages are tied to the changed one, so they fail too; the computers check rules, not reasons."
+    },
+    {
+     "claim": "He can undo his own payment of yesterday in this way",
+     "result": "ok",
+     "source": "https://nakamotoinstitute.org/library/bitcoin/",
+     "note": "Section 11: 'An attacker can only try to change one of his own transactions to take back money he recently spent.'"
+    },
+    {
+     "claim": "About 140 pages in a day",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bitcoin",
+     "note": "One every ten minutes is 144 a day (worked out in Python)."
+    },
+    {
+     "claim": "Quotation: 'ought to find it more profitable to play by the rules'",
+     "result": "ok",
+     "source": "https://nakamotoinstitute.org/library/bitcoin/",
+     "note": "Section 6: 'He ought to find it more profitable to play by the rules'. The words quoted match, and the sentence goes on to speak of the new coins he would earn."
+    }
+   ]
+  },
+  "125d03f2d8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: about as many coins a day, fewer to Omar",
+     "result": "ok",
+     "source": "https://mempool.space/api/v1/mining/blocks/timestamp/1701388800",
+     "note": "Counted from the page numbers: January 2023, 4,726 pages, 953 coins a day; December 2023, 4,599 pages, 927 a day. His ten machines were about half as large a part of all the guessing."
+    },
+    {
+     "claim": "Guesses a second about doubled in 2023",
+     "result": "ok",
+     "source": "https://hashrateindex.com/blog/hashrate-index-2023-bitcoin-mining-year-in-review/",
+     "note": "255 to 516 exahashes, up 102 percent; Cointelegraph gives 266 to 542, and the difficulty from 35 to 72 trillion."
+    },
+    {
+     "claim": "The price more than doubled in 2023",
+     "result": "ok",
+     "source": "https://hashrateindex.com/blog/hashrate-index-2023-bitcoin-mining-year-in-review/",
+     "note": "Up 149 percent from just under $17,000; other counts say about 155 percent."
+    },
+    {
+     "claim": "A little over six new coins a page in 2023; reset about every two weeks",
+     "result": "ok",
+     "source": "https://en.bitcoin.it/wiki/Controlled_supply",
+     "note": "6.25 from May 11, 2020 to April 20, 2024. Every 2,016 blocks: developer guide and Grokipedia."
+    },
+    {
+     "claim": "Wrong: twice as many made; half as many made",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "'As more people start to mine, the difficulty of finding valid blocks is automatically increased by the network.' The counts above rule out both."
+    },
+    {
+     "claim": "Context: about 910 a day in 2022 and 925 a day in 2023",
+     "result": "ok",
+     "source": "https://mempool.space/api/v1/mining/blocks/timestamp/1704067200",
+     "note": "Page numbers 716,598, 769,786 and 823,785 at the three year ends: 911 and 925 a day."
+    },
+    {
+     "claim": "Context: 'When bitcoins grow costly, no more are made: about 910 a day came in 2022 and about 925 a day in 2023'",
+     "result": "error",
+     "source": "https://mempool.space/api/v1/mining/blocks/timestamp/1672531200",
+     "note": "Small, context only. The sentence is denied by its own figures: 925 is a little more than 910, because the puzzle is made harder only after the new machines have sped the pages up. FIX: 'When bitcoins grow costly, hardly any more are made: about 910 a day came in 2022 and about 925 a day in 2023.'"
+    },
+    {
+     "claim": "Context: 'When gold grows costly, miners dig more of it out of the ground'",
+     "result": "uncertain",
+     "source": "https://www.gold.org/goldhub/gold-focus/2026/01/you-asked-we-answered-mined-gold-production-peaking",
+     "note": "True only with a long delay: the World Gold Council says a higher price brings new and reopened mines, but 'mined production lags the gold price by at least six years'. FIX: 'When gold grows costly, miners in time dig more of it out of the ground.'"
+    }
+   ]
+  },
+  "3a870d48bc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: half of all the coins were made in the first four years",
+     "result": "ok",
+     "source": "https://en.bitcoin.it/wiki/Controlled_supply",
+     "note": "10,500,000 by November 28, 2012, which is 50 percent of the final total; worked out again in Python: 0.5000 of 20,999,999.98."
+    },
+    {
+     "claim": "50 a page from January 2009; 25 late in 2012; 12.5 in summer 2016; 6.25 in May 2020",
+     "result": "ok",
+     "source": "https://en.bitcoin.it/wiki/Controlled_supply",
+     "note": "January 3, 2009; November 28, 2012; July 9, 2016; May 11, 2020. Grokipedia gives the same dates."
+    },
+    {
+     "claim": "Never more than 21 million; the last about 2140; 131 years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Bitcoin",
+     "note": "'issuance tapering to zero around 2140'; the wiki gives May or October 2140. 2140 less 2009 is 131."
+    },
+    {
+     "claim": "Wrong: first sixty-five years; even; late",
+     "result": "ok",
+     "source": "https://en.bitcoin.it/wiki/Controlled_supply",
+     "note": "87.5 percent were made by 2020 and the yearly number falls by half every four years, so all three are false."
+    },
+    {
+     "claim": "Context: more than nine-tenths made by the end of 2023",
+     "result": "ok",
+     "source": "https://en.bitcoin.it/wiki/Controlled_supply",
+     "note": "19,586,162 of 21,000,000, or 93 percent (Python, from the page number)."
+    },
+    {
+     "claim": "Context: miners will then live on fees",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "'probably be supported exclusively by numerous small transaction fees'."
+    }
+   ]
+  },
+  "c9d038fe0b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'the town dump'; 'The town would not let him dig'",
+     "result": "error",
+     "source": "https://api.parliament.uk/historic-hansard/written-answers/2002/mar/14/golden-jubilee-civic-honours",
+     "note": "Newport was made a city in 2002, eleven years before this, and it was Newport City Council that refused him (Wikipedia on the landfill calls it a city throughout). FIX: 'it went to the city dump' and 'The city would not let him dig'. (The Hansard page was seen through search; the council's name is on the Wikipedia page, which was opened.)"
+    },
+    {
+     "claim": "Key: whoever has the key and moves first has the coins",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch01_intro.adoc",
+     "note": "If someone else controls the keys, he controls the bitcoins; 'Not your keys, not your coins'. A coin moved once cannot be moved again (developer guide)."
+    },
+    {
+     "claim": "Thrown out by mistake in the summer of 2013",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill",
+     "note": "Between June 20 and August 10, 2013, 'mistaking one device for another'. His partner took the bags to the dump; the stem's 'it went to' leaves room for that."
+    },
+    {
+     "claim": "About 8,000 bitcoins, earned with his own computer from 2009",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill",
+     "note": "He began on February 15, 2009. 8,000 is the figure since 2021; earlier reports said 7,500."
+    },
+    {
+     "claim": "The drive held the private key",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill",
+     "note": "Wikipedia: the drive held the private key and was encrypted. The stem SUPPOSES that the worker copied the number, so the lock on the drive does not spoil the key."
+    },
+    {
+     "claim": "The drive has never been found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bitcoin_buried_in_Newport_landfill",
+     "note": "The court dismissed his claim on January 9, 2025; in August 2025 he said that he had given up. A search in December 2026 shows no find."
+    },
+    {
+     "claim": "Wrong: back in his hands; could show that he had earned them; both, 8,000 each",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "'bitcoins exist as records on the blockchain', not in the wallet or the drive; the network asks for a signature made with the key and for no other proof."
+    },
+    {
+     "claim": "Context: the coins lie on the list until somebody brings the number",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/faq",
+     "note": "Lost coins stay on the ledger and cannot be spent without the key."
+    }
+   ]
+  },
+  "8647e8c102": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: anyone can see what an address holds, and only the key moves it",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/protect-your-privacy",
+     "note": "'Anyone can see the balance and all transactions of any address.' Mastering Bitcoin ch. 1: an address can be shared 'without worrying about the security of your bitcoins'."
+    },
+    {
+     "claim": "Invasion February 24, 2022; the government posted an address that Saturday",
+     "result": "ok",
+     "source": "https://fortune.com/2022/02/28/ukraine-crypto-donations-tweet-bitcoin-ethereum-usdt-russia-invasion/",
+     "note": "Tweet of Saturday, February 26, 2022: a bitcoin address, and one for ether and tether."
+    },
+    {
+     "claim": "By Sunday more than $10 million, in bitcoins and other money of the kind",
+     "result": "ok",
+     "source": "https://www.nbclosangeles.com/news/business/money-report/ukraine-government-raises-over-10-million-in-cryptocurrency-donations/2836289/",
+     "note": "$10.2 million to the government's own wallets by Sunday, by Elliptic's count; Fortune says over $12 million."
+    },
+    {
+     "claim": "Wrong: take them first; take back his own; see nothing",
+     "result": "ok",
+     "source": "https://bitcoin.org/en/you-need-to-know",
+     "note": "A payment 'can only be refunded by the person receiving the funds'; the list is public."
+    },
+    {
+     "claim": "Context: in March 2022 the FTC warned of thieves posting their own addresses",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/node/78695",
+     "note": "Alert of March 25, 2022: in place of the government's address they use their own."
+    },
+    {
+     "claim": "Context: look up the address, send a small sum first; no payment can be called back",
+     "result": "ok",
+     "source": "https://www.kraken.com/learn/how-to-safely-send-receive-cryptocurrency",
+     "note": "'Sending a small test transaction before you send your full amount can help make sure all the details are correct.' The FTC page advises checking the address; its general page says payments 'typically are not reversible'."
+    }
+   ]
+  },
+  "3476692803": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the twelve words on paper give her the coins on another phone",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch05_wallets.adoc",
+     "note": "The words can 'recover and re-create all the keys in the same or any compatible wallet application'; a wallet 'contains only keys'."
+    },
+    {
+     "claim": "FTX stands for Futures Exchange and was one of the largest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/FTX",
+     "note": "Third largest by volume in July 2021 and in November 2022."
+    },
+    {
+     "claim": "Failed November 2022 because he let his trading firm use billions of customers' dollars",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/FTX",
+     "note": "Withdrawals stopped November 8 or 9; bankruptcy in Delaware on November 11, 2022; about $8 billion to $10 billion had gone to Alameda."
+    },
+    {
+     "claim": "A court took charge, and customers could not get their coins out",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/FTX",
+     "note": "Chapter 11 in the Delaware bankruptcy court; the first payments came in 2025."
+    },
+    {
+     "claim": "Wrong: lost with the phone; wait for the court; needs the maker",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch05_wallets.adoc",
+     "note": "Coins are not in the phone; hers had left FTX in 2021, long before the 90 days that a bankruptcy court looks back over; any compatible wallet takes the words, so the maker has no say."
+    },
+    {
+     "claim": "Context: the saying 'Not your keys, not your coins'",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch01_intro.adoc",
+     "note": "Quoted there word for word as a saying."
+    },
+    {
+     "claim": "Context: a jury convicted Bankman-Fried of fraud a year later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/United_States_v._Bankman-Fried",
+     "note": "November 2, 2023, seven counts. Upheld on appeal June 12, 2026 (Al Jazeera, The Block, seen through search)."
+    },
+    {
+     "claim": "Context: Bitcoin's list went on as before",
+     "result": "ok",
+     "source": "https://mempool.space/api/v1/mining/blocks/timestamp/1668988800",
+     "note": "2,034 pages from November 6 to November 20, 2022, against 2,016 at ten minutes each."
+    },
+    {
+     "claim": "'An exchange is a company that sells bitcoins'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/FTX",
+     "note": "Fair at this level. More exact, if the line is touched: 'a company where people buy and sell bitcoins'."
+    }
+   ]
+  },
+  "6d19c4552e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: it hung on whether F2Pool would give the money back",
+     "result": "ok",
+     "source": "https://en.cryptonomist.ch/2023/09/15/f2pool-returned-20-bitcoin-btc-mega-fee-paxos/",
+     "note": "F2Pool 'had no obligation to Paxos'; bitcoin.org: a payment 'can only be refunded by the person receiving the funds'."
+    },
+    {
+     "claim": "September 10, 2023; about $1,900 sent; fee about $500,000; F2Pool won the page",
+     "result": "ok",
+     "source": "https://mempool.space/api/tx/d5392d474b4c436e1c9d1f4ff4be5f5f9bb0eb2e26b61d2781751474b7e870fd",
+     "note": "The payment itself: 0.074 bitcoin sent, fee 19.82 bitcoins, page 807,057, September 10. About $1,911 and $511,000 (Python)."
+    },
+    {
+     "claim": "About $2 was usual; the fault was in Paxos's own program",
+     "result": "ok",
+     "source": "https://www.investing.com/news/cryptocurrency-news/paxos-overpays-500000-in-bitcoin-transaction-fee-due-to-bug-93CH-3174532",
+     "note": "'approximately $2'; 'This was due to a bug on a single transfer'."
+    },
+    {
+     "claim": "Paxos is a financial company in New York",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Paxos_Trust_Company",
+     "note": "Headquartered in New York City."
+    },
+    {
+     "claim": "Wrong: a bank; sending again; most computers agreeing",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch12_mining.adoc",
+     "note": "The payment was already on a page with pages after it. Nodes check rules only; a second payment would be a new one and would not bring the fee back."
+    },
+    {
+     "claim": "Context: sent back five days later; a founder regretted agreeing",
+     "result": "ok",
+     "source": "https://dailycoin.com/f2pool-returns-paxos-overpaid-500k-btc-fee-defying-poll/",
+     "note": "Returned September 15. Chun Wang, September 13: 'I was annoyed and regretted agreeing to refund that 20 BTC.'"
+    },
+    {
+     "claim": "Context: once Paxos had shown who it was",
+     "result": "ok",
+     "source": "https://cryptoslate.com/f2pool-returns-19-btc-to-paxos-after-overpayment-of-over-500k/",
+     "note": "Seen through search: F2Pool said that it had verified who owned the coins."
+    },
+    {
+     "claim": "Context: a card payment can be disputed",
+     "result": "ok",
+     "source": "https://consumer.ftc.gov/articles/what-know-about-cryptocurrency-scams",
+     "note": "The FTC sets card protections against cryptocurrency, which typically has none."
+    }
+   ]
+  },
+  "63eb3f7748": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'handled about 70 percent of the world's trade in bitcoins in 2013'",
+     "result": "error",
+     "source": "https://www.coindesk.com/markets/2013/11/04/btc-china-beats-mt-gox-and-bitstamp-to-become-the-worlds-no-1-bitcoin-exchange",
+     "note": "True of the spring, not of the year. In April 2013 Mt. Gox itself claimed 80 percent of dollar trades and 70 percent of the rest (PCWorld, April 4, 2013), but by early November it was only third: BTC China 109,841 coins in a week, Bitstamp 93,372, Mt. Gox 76,673. Wikipedia's '70 percent into 2014' is wrong on this. FIX: 'handled about 70 percent of the world's trade in bitcoins in the spring of 2013'."
+    },
+    {
+     "claim": "Key: the number was the company's own record of what it owed him",
+     "result": "ok",
+     "source": "https://www.pcworld.com/article/2109240/after-bankruptcy-filings-fallen-mt-gox-exchange-lets-users-see-bitcoin-balances.html",
+     "note": "Balances were shown after the coins were gone. The site added that they were not 'an acknowledgment by MtGox', so the page was its record and not a promise to pay: the key's 'had written down that it owed him' still holds."
+    },
+    {
+     "claim": "Prosecutors: in from September 2011, some 647,000 coins taken",
+     "result": "ok",
+     "source": "https://www.secretservice.gov/newsroom/releases/2023/06/russian-nationals-charged-hacking-one-cryptocurrency-exchange-and",
+     "note": "'at least approximately 647,000 bitcoins', 'the vast majority' of them customers'. The men are charged, not convicted; the stem gives it as the prosecutors' account and names nobody."
+    },
+    {
+     "claim": "Stopped trading February 2014; about 750,000 of customers' coins missing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mt._Gox",
+     "note": "February 24, 2014; 'almost 750,000 of its customers' bitcoins, and around 100,000 of its own'."
+    },
+    {
+     "claim": "In March customers could sign in; one man's page showed about 464",
+     "result": "ok",
+     "source": "https://www.pcworld.com/article/2109240/after-bankruptcy-filings-fallen-mt-gox-exchange-lets-users-see-bitcoin-balances.html",
+     "note": "March 18, 2014: Aaron G., about 464 bitcoins. TechCrunch tells of the same sign-in page."
+    },
+    {
+     "claim": "Wrong: the thieves changed the list; it shows no thefts; coins bought back",
+     "result": "ok",
+     "source": "https://blog.wizsec.jp/2015/04/the-missing-mtgox-bitcoins.html",
+     "note": "The investigators traced the thefts on the public list itself; coins left with no withdrawal in the logs. No source tells of coins bought back for him."
+    },
+    {
+     "claim": "Context: some 200,000 found that same month in an old wallet",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mt._Gox",
+     "note": "Found March 7 and announced March 20, 2014."
+    },
+    {
+     "claim": "Context: in September 2023 the day for paying was put off another year",
+     "result": "ok",
+     "source": "https://cointelegraph.com/news/mt-gox-trustee-changes-repayment-deadline-october-2024",
+     "note": "Seen through search, and on Wikipedia: September 21, 2023, from October 31, 2023 to October 31, 2024."
+    }
+   ]
+  },
+  "463e5747c5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a new wallet with new words, and send the coins there",
+     "result": "ok",
+     "source": "https://trezor.io/guides/backups-recovery/general-standards/move-crypto-to-a-wallet-with-a-new-wallet-backup",
+     "note": "'assume that is the case and move your funds elsewhere immediately', to a wallet with a new backup."
+    },
+    {
+     "claim": "Whoever has the words has the same key on any phone",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch05_wallets.adoc",
+     "note": "'If someone else gets your seed, they can also generate all of the private keys'; any compatible wallet takes the words. (An extra password can be added to the words in some wallets; the stem gives her none.)"
+    },
+    {
+     "claim": "Wrong: change the password; cancel the old words",
+     "result": "ok",
+     "source": "https://revoke.cash/learn/security/seed-phrase-compromise",
+     "note": "Seen through search with other guides: a password or app lock does not stop a man who has the words, and the words cannot be changed or revoked."
+    },
+    {
+     "claim": "Wrong: take the coins off the phone and rebuild from the words",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch05_wallets.adoc",
+     "note": "The same words make the same key, which the thief has as well."
+    },
+    {
+     "claim": "The real company says that it never asks for the words",
+     "result": "ok",
+     "source": "https://www.ledger.com/ongoing-phishing-campaigns",
+     "note": "'Ledger and Ledger support will never ask for them'; the page also tells of false messages about faults and break-ins, as in the stem."
+    },
+    {
+     "claim": "Context: twelve words are called a seed phrase; no company can cancel them",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/bitcoinbook/bitcoinbook/develop/ch05_wallets.adoc",
+     "note": "The key is made from the words alone."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three small errors, none in a key: Newport is a city (question 5), 'no more are made' beside 910 and 925 a day (question 3, context), and Mt. Gox's 70 percent belongs to the spring of 2013 (question 9). Each has a fix of a few words. One uncertain line in question 3's context: gold mining answers a higher price only after years ('in time'). The lead's notes and the unit's scope also say 'the town dump'; the card should say 'city'. The card should not repeat 'about 70 percent in 2013' without the month. Grokipedia has no page for James Howells (404)."
+}
