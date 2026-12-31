@@ -1,14 +1,22 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "148828a9a6: no scene reader has read this stem",
+  "44daad2394: no scene reader has read this stem",
+  "47b1eb80a3: no scene reader has read this stem",
+  "e1a79576cf: no scene reader has read this stem",
+  "f77917c3b7: no scene reader has read this stem"
+ ],
  "questions": {
-  "48a04f6f32": {
+  "148828a9a6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(129>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): without"
+   ]
   },
   "c6ceba29ab": {
    "fail": [],
@@ -34,11 +42,11 @@
    ],
    "flag": []
   },
-  "582bdb3ac3": {
+  "44daad2394": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(134>85)"
+    "voice: too_long(143>85)"
    ],
    "flag": []
   },
@@ -50,7 +58,7 @@
    ],
    "flag": []
   },
-  "cea20d368d": {
+  "47b1eb80a3": {
    "fail": [],
    "warn": [],
    "info": [
@@ -68,22 +76,22 @@
     "root_echo: only the key shares with the stem the word root(s): peopl"
    ]
   },
-  "56e1a2ad04": {
+  "e1a79576cf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(104>85)"
+    "voice: too_long(115>85)"
    ],
    "flag": []
   },
-  "ce19dc3591": {
+  "f77917c3b7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(140>85)"
+    "voice: too_long(141>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 5
 }
