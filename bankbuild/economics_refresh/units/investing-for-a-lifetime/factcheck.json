@@ -1,0 +1,446 @@
+{
+ "unit": "investing-for-a-lifetime",
+ "questions": {
+  "3286ffc5a8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Lehman Brothers was one of the 500 and went bankrupt in September 2008",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500",
+     "note": "Row of September 16, 2008: Harris in, Lehman out, \"Lehman Brothers filed for bankruptcy.\""
+    },
+    {
+     "claim": "The loss was less than $30 for each $10,000 in the fund",
+     "result": "ok",
+     "source": "https://companiesmarketcap.com/lehman-brothers/marketcap/",
+     "note": "All of Lehman was worth $34.68 billion at the end of 2007; the 500 together were worth about $13.2 trillion (https://www.finhacker.cz/en/top-20-sp-500-companies-by-market-cap/), so $26 in $10,000 (Python). By September 2008 it was far less. Only when measured from its peak of February 2007 ($45.68 billion) would it be about $35; the stem speaks of the bankruptcy, so it stands."
+    },
+    {
+     "claim": "In 2008 a fund like hers lost 37 percent",
+     "result": "ok",
+     "source": "https://berkshireletters.com/2017/letter/",
+     "note": "S&P index fund, 2008: -37.0%."
+    },
+    {
+     "claim": "Key: she gave up the chance to have all of it in one of the few great winners",
+     "result": "ok",
+     "source": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+     "note": "A few shares make the whole gain; the average of a blind pick is no better than the average of all."
+    },
+    {
+     "claim": "Wrong choices: some of the average; nothing at all; protection in a year when nearly all fall",
+     "result": "ok",
+     "source": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+     "note": "The first is shut out by \"nobody had known of any reason ... better than the 500, or worse.\" The second takes a slice for the whole. One share gives no shelter from a general fall."
+    }
+   ]
+  },
+  "328f928de6": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Bessembinder followed the shares of \"nearly 26,000 American companies\" from 1926 to 2016",
+     "result": "error",
+     "source": "https://www.yxinsights.com/p/bessembinder-most-stocks-lose-to-t-bills",
+     "note": "The count of nearly 26,000 (25,967) is of STOCKS. They were issued by about 25,300 companies (25,332 in this summary of the paper; an earlier draft has 25,335), since some companies had more than one kind of share. The university page also says \"nearly 26,000 stocks.\" Fix: \"followed nearly 26,000 American stocks, the shares of more than 25,000 companies, from 1926 to 2016,\" or only \"followed the shares of more than 25,000 American companies.\" The key is not touched."
+    },
+    {
+     "claim": "More than half brought less than the safest loans to the government",
+     "result": "ok",
+     "source": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+     "note": "58 percent failed to beat Treasury bills over their lives (57.4 in the final paper)."
+    },
+    {
+     "claim": "All of the gain beyond such loans came from about 4 companies in every 100",
+     "result": "ok",
+     "source": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+     "note": "1,092 companies, 4.3 percent, account for all of the $35 trillion. This is a net figure: others gained too, and their gains only made up for the losses of the rest. \"Taken all together\" would make it exact."
+    },
+    {
+     "claim": "Key: ten picked blind most likely do worse than shares as a whole",
+     "result": "ok",
+     "source": "https://www.yxinsights.com/p/bessembinder-most-stocks-lose-to-t-bills",
+     "note": "Random handfuls beat the whole market over ten years only 40.8 percent of the time with 5 shares and 45.4 percent with 25, so ten most likely fall short. Over a longer life it is worse (one share at a time beat the market in 4 percent of trials)."
+    },
+    {
+     "claim": "Context: two times in three he holds none of the 4 in 100",
+     "result": "ok",
+     "source": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+     "note": "0.957 to the tenth power is 64 percent; 0.96 gives 66 (Python)."
+    },
+    {
+     "claim": "Wrong choices: about as well; better; probably lose it all",
+     "result": "ok",
+     "source": "https://www.yxinsights.com/p/bessembinder-most-stocks-lose-to-t-bills",
+     "note": "Five shares picked blind beat Treasury bills in 72 percent of ten-year trials, so he does not probably lose it all."
+    },
+    {
+     "claim": "Bogle opened the fund in 1976; it picked nothing; it was to own a bit of each of 500",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Index_fund",
+     "note": "August 31, 1976, the first index mutual fund for ordinary savers. Wells Fargo had run one for a pension fund in 1971 (https://jasonzweig.com/?p=5486), so keep \"a new kind of fund\" and never \"the first\" without \"for the public.\" \"It was to own\" is right: at first the money bought only 280 of the 500."
+    },
+    {
+     "claim": "People called it Bogle's Folly; $150 million hoped for, about $11 million raised; decades to catch on",
+     "result": "ok",
+     "source": "https://jasonzweig.com/?p=5486",
+     "note": "$150 million target, $11.3 million. The nickname is in many later accounts (https://www.ifa.com/articles/fifty_years_bogle_folly and Morningstar's fiftieth anniversary article, both seen in search); none says who said it first, and the stem does not either."
+    }
+   ]
+  },
+  "29c82f7a5d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Department of Labor: $25,000, 35 years, 7 percent; $227,000 at 0.5 percent, $163,000 at 1.5 percent; 28 percent less",
+     "result": "ok",
+     "source": "https://corporate.findlaw.com/law-library/the-department-of-labor-issues-a-look-at-401-k-plan-fees.html",
+     "note": "The booklet word for word."
+    },
+    {
+     "claim": "The higher fee brought the company only about $22,000 more",
+     "result": "ok",
+     "source": "https://corporate.findlaw.com/law-library/the-department-of-labor-issues-a-look-at-401-k-plan-fees.html",
+     "note": "Worked in Python: fees of $37,594 against $15,504, so $22,090 more; other ways of taking the fee give $21,400 to $22,900. She is short by $63,711."
+    },
+    {
+     "claim": "Context: \"The other $42,000 went to nobody.\"",
+     "result": "error",
+     "source": "https://corporate.findlaw.com/law-library/the-department-of-labor-issues-a-look-at-401-k-plan-fees.html",
+     "note": "Not so, or at least nobody can say so. The fees did not stop existing when Hana paid them: whoever holds them can earn the growth. If the company left its fees in the same shares at 7 percent, the higher fee would make it exactly $63,711 richer at the end, just what she is short (Python). Fix: \"The other $42,000 was never charged as a fee. It is what the fees would have earned for Hana, year upon year, had they been left where they were, so it appears on no bill.\" In the stem, \"when the company has been paid only $22,000 more\" is safer than \"has gained only $22,000 by it.\""
+    },
+    {
+     "claim": "Key: each fee, left in the fund, would have gone on growing for her",
+     "result": "ok",
+     "source": "https://corporate.findlaw.com/law-library/the-department-of-labor-issues-a-look-at-401-k-plan-fees.html",
+     "note": "$41,620 of the gap is growth on the fees."
+    },
+    {
+     "claim": "Wrong choices: years of loss; shares gain less; dollars lose worth",
+     "result": "ok",
+     "source": "https://corporate.findlaw.com/law-library/the-department-of-labor-issues-a-look-at-401-k-plan-fees.html",
+     "note": "The stem has a gain of 7 percent every year before any charge, and all of the sums are counts of dollars."
+    }
+   ]
+  },
+  "5e4392c026": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Three large companies matched savings up to 6 percent of pay and put new workers in between January 1997 and April 1998",
+     "result": "ok",
+     "source": "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/WP03_2002.pdf",
+     "note": "Seen through the search tool, which quotes the paper: \"All three companies match employee contributions up to 6 percent of compensation\"; \"implemented automatic enrollment between January 1997 and April 1998.\" The PDF itself did not open as text."
+    },
+    {
+     "claim": "They were put in at 2 or 3 percent and could change it or leave",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w8651",
+     "note": "\"2% or 3% for our three companies\" (search report of the paper)."
+    },
+    {
+     "claim": "Before, fewer than half had joined at six months; after, nearly nine in ten or more",
+     "result": "ok",
+     "source": "https://www.nber.org/system/files/chapters/c10341/c10341.pdf",
+     "note": "26 to 43 percent before; over 85 percent at all three after (search reports of the paper and of the Richmond Fed; a later review by the same authors gives a rise of 50 to 67 points at six months)."
+    },
+    {
+     "claim": "Many never touched the number; context: afterward fewer than half of those in the plan saved 6 percent or more; hardly anyone dropped out",
+     "result": "ok",
+     "source": "https://www.nber.org/system/files/working_papers/w8655/w8655.pdf",
+     "note": "42 to 71 percent sat at the 2 or 3; 26 to 49 percent were at 6 or more; \"few choose\" to leave (search reports)."
+    },
+    {
+     "claim": "Context: \"Before the change most of those who signed up chose at least 6 percent\"",
+     "result": "uncertain",
+     "source": "https://www.nber.org/reporter/fall-2005/impatience-and-savings",
+     "note": "I could not see the figure for these three companies: the papers are PDFs that do not open as text, and NBER refuses the fetch. A piece in the NBER Reporter says that most employees who enroll save up to the full match (search report), so it is very likely true. The fact sheet gives 63 to 79 percent (F13). Fix: keep it if the reviser can see that figure in the paper; if not, say \"Before the change more of those who signed up had chosen 6 percent or more.\""
+    },
+    {
+     "claim": "Key and wrong choices: only the one who would have saved 6 percent is worse off",
+     "result": "ok",
+     "source": "https://www.nber.org/papers/w8651",
+     "note": "He loses part of the match. The one who drops out and the one who wanted that number stand where they stood; the one who put it off gains."
+    },
+    {
+     "claim": "A 401(k) is a savings account for old age through a job, often with money from the employer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/401(k)",
+     "note": "\"An employer-sponsored defined-contribution personal pension (savings) account.\""
+    }
+   ]
+  },
+  "9934ba55b2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: his parts are worth more than he put in",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nikkei_225",
+     "note": "Worked in Python: 25 payments, $2,500 in, $3,429 at the end. No page is needed for the sum."
+    },
+    {
+     "claim": "Context: the $100 at $5 bought twenty parts, which doubled; the first ten lost nothing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nikkei_225",
+     "note": "Arithmetic."
+    },
+    {
+     "claim": "Context: \"The plan works only if the price comes back\"",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Nikkei_225",
+     "note": "False by the stem's own numbers. By the time the price has climbed from $5 to about $7.10 (the eighteenth payment) his parts are worth $1,857 and he has put in $1,800, so he is ahead long before the price is back at $10 (Python). See the next check for the fix."
+    },
+    {
+     "claim": "Context: Japan's share prices, lower at the end of 2023 than at the end of 1989, as a case where the plan fails",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Nikkei_225",
+     "note": "The figures are true (38,915.87 and 33,464.17), but the case shows the opposite. A man who put the same sum into that list at the end of each year from 1989 to 2023 had bought at 15,625 on the average and had 2.1 times his money at the end of 2023, with the price still below its start (Python, year-end closes, no dividends). What Japan does show is how long the wait can be: at the end of 2011, after 22 years, the same man had about 60 cents for each dollar put in (about 68 with small dividends). Fix: \"The plan works only if the price climbs again while he can still wait, which is no sure thing: a man who put the same sum into Japan's best-known list of shares at the end of every year from 1989 was still far behind in 2011.\""
+    },
+    {
+     "claim": "Wrong choices: the same; less; more because long holding always gains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nikkei_225",
+     "note": "The first two are wrong by the sum. The third is refuted by Japan: a sum put in once at the end of 1989 was still behind in price 34 years later."
+    }
+   ]
+  },
+  "8663c567e8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Over most long stretches shares have brought far more than a savings account",
+     "result": "ok",
+     "source": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+     "note": "Worked in Python from the yearly table, 1928 to 2023: of the 77 stretches of twenty years and the 67 of thirty, shares beat Treasury bills in all."
+    },
+    {
+     "claim": "Context: since 1928 about one stretch of two years in six ended with a loss",
+     "result": "ok",
+     "source": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+     "note": "16 of 95 pairs of calendar years, 17 percent, dividends counted."
+    },
+    {
+     "claim": "Key: a gain that everyone is sure of is bid away",
+     "result": "ok",
+     "source": "https://longbets.org/362/",
+     "note": "A matter of reasoning, and the stem says that all know it and that owners must agree to the price. No source is needed for the case, which is a \"suppose.\""
+    },
+    {
+     "claim": "Wrong choices: still there; greater still; split among more owners",
+     "result": "ok",
+     "source": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+     "note": "A gain depends on the price paid; nobody has a reason to pay more than what all know the shares will be worth; buying from an owner makes no new shares."
+    }
+   ]
+  },
+  "4827a5bdc9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The bet was made in 2007, for ten years, an index fund of 500 companies against five funds of funds",
+     "result": "ok",
+     "source": "https://berkshireletters.com/2017/letter/",
+     "note": "December 19, 2007; January 1, 2008 to December 31, 2017."
+    },
+    {
+     "claim": "Buffett's fund gained more than any of the five",
+     "result": "ok",
+     "source": "https://berkshireletters.com/2017/letter/",
+     "note": "125.8 percent against 21.7, 42.3, 87.7, 2.8 and 27.0."
+    },
+    {
+     "claim": "The five put the money with more than 200 well-paid managers",
+     "result": "ok",
+     "source": "https://berkshireletters.com/2017/letter/",
+     "note": "The letter says \"more than 200 hedge funds.\" \"With the managers of more than 200 funds\" would be exact."
+    },
+    {
+     "claim": "He had given his reason before it began",
+     "result": "ok",
+     "source": "https://berkshireletters.com/2016/letter/",
+     "note": "He says that he argued it in the 2005 annual report (February 2006): professionals as a whole would fall behind amateurs who sat still, because of fees. The halves of the argument are in his Long Bets text, https://longbets.org/362/ ."
+    },
+    {
+     "claim": "Key: the pickers together gain 8 percent before costs and less after",
+     "result": "ok",
+     "source": "https://longbets.org/362/",
+     "note": "\"Therefore the balance of the universe, the active investors, must do about average as well,\" and worse after costs."
+    },
+    {
+     "claim": "Wrong choices: more, if enough are skilled; less before costs; nobody can say",
+     "result": "ok",
+     "source": "https://berkshireletters.com/2016/letter/",
+     "note": "If B gets average results before costs, \"so, too, must A.\" Simple arithmetic."
+    },
+    {
+     "claim": "Context: clients paid about 2.5 percent each year; in 2008 all five lost less than he did",
+     "result": "ok",
+     "source": "https://berkshireletters.com/2017/letter/",
+     "note": "\"Fixed fees averaging a staggering 2 1/2% of assets or so were paid every year.\" 2008: -16.5, -22.3, -21.3, -29.3, -30.1 against -37.0."
+    },
+    {
+     "claim": "Buffett had grown rich by choosing companies himself",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Warren_Buffett",
+     "note": ""
+    }
+   ]
+  },
+  "d44ef08b65": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Groner, a secretary at Abbott, bought three shares in 1935 for $180, used the dividends to buy more and never sold",
+     "result": "ok",
+     "source": "https://mail-archive.com/obrolan-bandar@yahoogroups.com/msg213180.html",
+     "note": "\"In 1935, she bought three specially issued shares of Abbott for $180\"; \"She never sold a share, even after repeated stock splits.\" Dividends: https://en.wikipedia.org/wiki/Grace_Groner"
+    },
+    {
+     "claim": "She died in 2010 at the age of 100, with about $7 million, left to help students of her old college",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grace_Groner",
+     "note": "Born April 4, 1909; January 2010 (the day differs between sources, and the stem gives none). Lake Forest College."
+    },
+    {
+     "claim": "Abbott, a medicine company near Chicago",
+     "result": "ok",
+     "source": "https://www.abbott.com/about/history.htm",
+     "note": "In North Chicago from the 1920s (search report of its own timeline); https://grokipedia.com/page/Abbott_Laboratories gives Nembutal and Pentothal in the 1930s."
+    },
+    {
+     "claim": "Newspapers told her story",
+     "result": "ok",
+     "source": "https://www.nbcnews.com/news/amp/wbna35729174",
+     "note": "The Chicago Tribune, and many after it (titles seen in search)."
+    },
+    {
+     "claim": "Quotation: \"more like one big, lucky gamble than a lifetime of scrimping and saving\"",
+     "result": "ok",
+     "source": "https://mail-archive.com/obrolan-bandar@yahoogroups.com/msg213180.html",
+     "note": "Robert Frank, March 2010. Word for word in the copy of his article."
+    },
+    {
+     "claim": "Context: of all American shares since 1926, more than half brought less than the safest loans",
+     "result": "ok",
+     "source": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+     "note": "58 percent, 1926 to 2016; a later count to 2025 has 59."
+    },
+    {
+     "claim": "Key and wrong choices: count all who made his plan, not the winners, and not Abbott",
+     "result": "ok",
+     "source": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+     "note": "A matter of reasoning; each wrong choice counts winners only, or one company known to have done well."
+    }
+   ]
+  },
+  "cce8628f4a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "\"14.7 percent of the people who wanted work had none in April\"",
+     "result": "error",
+     "source": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+     "note": "The rate does not count all who wanted work. The same report says that another 9.9 million people \"currently want a job\" and were not counted, because they had not been looking or could not start. With them it would be about 20 percent (Python). Most of those counted were on temporary layoff. Fix: \"the government reported that 14.7 percent of the country's workers had no work in April, the most since its count began in 1948.\" The key is not touched."
+    },
+    {
+     "claim": "May 8, 2020; the highest since the count began in 1948",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+     "note": "\"The highest rate and the largest over-the-month increase in the history of the series\"; data back to January 1948."
+    },
+    {
+     "claim": "The fund fell by about a third in less than five weeks, to March 23; by August 18 prices were higher than ever",
+     "result": "ok",
+     "source": "https://www.pbs.org/newshour/economy/sp-500-closes-at-a-record-erasing-last-of-pandemic-losses",
+     "note": "Nearly 34 percent from February 19 to March 23, 33 days; 3,389.78 against 3,386.15."
+    },
+    {
+     "claim": "After the crash of 1929 prices had not reached the bottom for almost three years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+     "note": "September 3, 1929 to July 8, 1932."
+    },
+    {
+     "claim": "Share prices climbed that day",
+     "result": "ok",
+     "source": "https://www.aljazeera.com/economy/2020/5/8/wall-street-jumps-as-historic-job-losses-are-less-than-expected",
+     "note": "S&P 500 up 1.69 percent."
+    },
+    {
+     "claim": "Key: buyers had expected it and were paying for what might come after",
+     "result": "ok",
+     "source": "https://www.aljazeera.com/economy/2020/5/8/wall-street-jumps-as-historic-job-losses-are-less-than-expected",
+     "note": "\"Investors are really now starting to look out to the 2021 numbers.\" The page also names government help and trade talks with China, which are no choices here."
+    },
+    {
+     "claim": "Wrong choice: they thought the count was wrong and fewer were out of work",
+     "result": "ok",
+     "source": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+     "note": "No source says so. The bureau itself warned that its count was too LOW, by almost 5 points."
+    },
+    {
+     "claim": "Wrong choices: fewer to pay means more earned; prices can fall no farther",
+     "result": "ok",
+     "source": "https://www.aljazeera.com/economy/2020/5/8/wall-street-jumps-as-historic-job-losses-are-less-than-expected",
+     "note": "Neither is among the reasons given."
+    },
+    {
+     "claim": "Context: forecasters had looked for 16 percent",
+     "result": "ok",
+     "source": "https://ca.finance.yahoo.com/news/stock-market-news-live-may-8-2020-222101291.html",
+     "note": "Search report: \"sending the unemployment rate higher to 16%.\""
+    },
+    {
+     "claim": "Context: nearly 31 percent of those who sold in a panic never went back",
+     "result": "ok",
+     "source": "https://www.fa-mag.com/news/male-investors-more-likely-to--freak-out---mit-study-finds-64244.html?print",
+     "note": "\"Never return to reinvest in risky assets.\" The accounts were followed from 2003 to 2015, so \"had not gone back by the end of the study\" is a little safer."
+    }
+   ]
+  },
+  "5ecc2be7ed": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Nearly a quarter of the new American funds of 1996 to 2005 had first been tried in private, by the count of Richard Evans",
+     "result": "ok",
+     "source": "https://news.darden.virginia.edu/watch-out-for-fairy-tale-returns",
+     "note": "\"Almost 25 percent of new funds.\" Later papers give about 23 percent, and say that his count was of funds that buy American shares. \"New American stock funds\" would be exact."
+    },
+    {
+     "claim": "Small funds are started privately, the best are opened and the rest closed",
+     "result": "ok",
+     "source": "https://news.darden.virginia.edu/watch-out-for-fairy-tale-returns",
+     "note": "\"House money\"; the rest are killed off."
+    },
+    {
+     "claim": "Key: one of ten dart throwers may well be lucky three times",
+     "result": "ok",
+     "source": "https://news.darden.virginia.edu/watch-out-for-fairy-tale-returns",
+     "note": "1 - (7/8)^10 = 74 percent (Python). With a chance of only 45 in 100 each year it is still 61."
+    },
+    {
+     "claim": "Quotation: \"You take 10 funds,\" Evans said, \"one is going to hit.\"",
+     "result": "ok",
+     "source": "https://news.darden.virginia.edu/watch-out-for-fairy-tale-returns",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Context: they did better while private and no better once public",
+     "result": "ok",
+     "source": "https://ideas.repec.org/a/bla/jfinan/v65y2010i4p1581-1611.html",
+     "note": "3.5 percent better, risk counted; it disappears afterward."
+    },
+    {
+     "claim": "Wrong choices: as well as the market; lost money; made up",
+     "result": "ok",
+     "source": "https://news.darden.virginia.edu/watch-out-for-fairy-tale-returns",
+     "note": "The ad shows only the best of the ten; darts do not pick worse than chance; the figures would be real."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is right. The four errors are in a stem's wording (2, 9) or in a context (3, 5). Pages that do not open as text (the 401(k) papers, the Department of Labor booklet, Bogle's memoir, Berkshire's own PDFs) were checked through copies on other sites or through the search tool's report, and the notes say which."
+}
