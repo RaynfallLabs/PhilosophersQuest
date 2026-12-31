@@ -1,0 +1,98 @@
+{
+ "unit": "how-new-money-is-made",
+ "questions": {
+  "24389d1573": {
+   "verdict": "ok",
+   "blind_pick": "Nothing from either (right): the bank only wrote the sum into his account. 'All of it from the bank's own money' was a live rival.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Many people would have told him' and 'Others would have said' both sound like views about to be proved wrong, and that points at the choice which denies both.",
+     "fix": "Give them flatly: 'Some hold that a bank lends out what its savers have put in. Some hold that it pays out of money of its own, which it keeps at other banks.'"
+    }
+   ]
+  },
+  "5a879011aa": {
+   "verdict": "ok",
+   "blind_pick": "Less than before (right), by running the loan backward: her account goes down and nobody's goes up. 'The bank has it now' is the true first guess.",
+   "issues": []
+  },
+  "8e9322389c": {
+   "verdict": "revise",
+   "blind_pick": "More in all the accounts together (right), from 'No other account changes'. Then I counted again and got $20 million, not $10 million.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "The key is not right by the stem's own count. The stem names two accounts that go up by $10 million: the one that her bank keeps with the Federal Reserve, and the fund's. A careful player who adds up 'all the country's accounts together' gets $20 million and finds no choice that says so.",
+     "fix": "Say whose accounts are counted. KEY 'There is $10 million more in the accounts of people and firms together'. The other three can stay, and so can the stem."
+    }
+   ]
+  },
+  "4f92a123de": {
+   "verdict": "revise",
+   "blind_pick": "Nothing, an account goes down (right), read straight off the machine: '$900, where there was $1,000 a minute ago'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem shows the account going down by $100, and the key says that the account goes down. The opening ('Mr. Abbott thinks ... and he blames') has already told the player that he is wrong. The belief in the printing press is never put to the test.",
+     "fix": "Keep the scene as the worked example and ask for the general case: 'Suppose that everyone in the country now took out all that he could in bills, and the plants printed day and night to supply them. How much money would people have?' KEY 'As much as before, with more of it in bills and less in accounts'. Wrong: 'More than before, by as much as the plants had printed'; 'More than before, by the bills that did not replace worn ones'; 'Less than before, since so little would be left in the accounts'."
+    }
+   ]
+  },
+  "ea2862798e": {
+   "verdict": "ok",
+   "blind_pick": "The count (right): his rent stays the same for nine years while his meat and wine cost more. The farmer, who must pay it, is the natural first guess. The gate's flag on 'count' is no tell, since the farmer is named in the same sentence.",
+   "issues": []
+  },
+  "32899bcee8": {
+   "verdict": "ok",
+   "blind_pick": "Costs as much to make as it brings (right), from 'paid for them, and had them flown in' beside a note worth 3 cents. 'As many notes as goods' is a real rival.",
+   "issues": []
+  },
+  "8282d93b66": {
+   "verdict": "ok",
+   "blind_pick": "Put it off (right), against the pull of the lower interest: others bid first, and her fifth of the price grows.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'What would he expect them to do' leans on two pronouns after a sentence with Cantillon, the friend and the dollars in it.",
+     "fix": "'What would the friend expect the new dollars to do to the day when Kate can buy?'"
+    }
+   ]
+  },
+  "0ccf523daa": {
+   "verdict": "ok",
+   "blind_pick": "Banks making many more loans (right): the dollars have to leave the banks and be spent. Each of the others holds prices down, and each has to be thought through.",
+   "issues": []
+  },
+  "a3abf1dda1": {
+   "verdict": "revise",
+   "blind_pick": "Everyone who had Portuguese money (right), from more notes for the same goods. The Bank of Portugal stayed open to me to the end.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's finding is still open. A note is a bank's promise, as this bank teaches from T2 to T5, so a player who has learned that lesson may fairly say that the Bank of Portugal had to make good 200,000 notes printed in its name. Nothing in the stem says that it owed nothing for them, and in fact it did take them back.",
+     "fix": "Say what a note was then, before 'Suppose': 'The bank gave no gold for its notes in those years, and a note was worth only what the shops would sell for it.' Source it first (Portugal had left gold long before 1925). If it cannot be sourced, change the choice for 'The London firm, since it had printed the notes for him'."
+    }
+   ]
+  },
+  "8cbe37f01a": {
+   "verdict": "ok",
+   "blind_pick": "Up, by promising (right): the gold price fell 'before' one ounce was sold, and cheaper dollars mean higher prices. The fall in the gold price pulls toward 'down'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Before the alchemist had produced and marketed a single ounce' settles one half of each choice by itself, and falling prices as the trouble to be cured lean toward 'up'.",
+     "fix": "It can stay: the slip between the price of gold and the price of bread is real, and it is the point of the question."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The best of the three units. Every core item is asked: the loan written in, the loan paid back, the bond bought, numbers and not paper, who is hurt first and who has the money last, houses before pay, and the transfer that no one sees. The mechanism questions have choices that run both ways. Cantillon's own story (he saw through John Law, sold out and lent to those who stayed) is left to this unit by the lead's notes and is not asked; it would be the first choice if a question has to be replaced, and it belongs on the card in any case. Werner's question rests on its twin, history a359262c3d, which gives the fact in its stem; that is within the rule. Errors found by the fact-checker (580,000 notes; no other buyer can do that) are not counted again here. All ten were picked right blind."
+}
