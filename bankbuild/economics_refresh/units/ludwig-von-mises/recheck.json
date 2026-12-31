@@ -1,0 +1,115 @@
+{
+ "unit": "ludwig-von-mises",
+ "questions": {
+  "76fca95a94": {
+   "verdict": "pass",
+   "why": "Fixed: the stem says what a school is in that sense and gives 'first among equals', so only the key fits. The three quotations and the hours are in the memoir.",
+   "sources": [
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html"
+   ]
+  },
+  "e705e4c218": {
+   "verdict": "pass",
+   "why": "Fixed: what was strange is told and the belief under it is asked. 'Without a salary' and the New York clause are right. Passed over in all three appointments of the 1920s (Klausinger); Hayek's 'some sort of monstrosity' (read in a search listing, since Mises.org refuses the fetch).",
+   "sources": [
+    "https://econpapers.repec.org/RePEc:wiw:wiwwuw:wuwp155",
+    "https://mises.org/library/mises-we-knew-him",
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html"
+   ]
+  },
+  "452755aee7": {
+   "verdict": "pass",
+   "why": "Fixed: the papers open the scene and the question asks for his test. The raid, the find of 1945, the secret archive and his belief that all was destroyed are at FEE; the orders to 'shop managers' and both patterns are in Human Action, chapter XXVII.",
+   "sources": [
+    "https://fee.org/resources/mission-to-moscow-the-mystery-of-the-lost-papers-of-ludwig-von-mises/",
+    "https://www.econlib.org/library/Mises/HmA/msHmA27.html"
+   ]
+  },
+  "4944c9bc70": {
+   "verdict": "pass",
+   "why": "Fixed: no motive is keyed. Röpke was offered work in New York in 1940 and died in Geneva in 1966; the bus turned back more than once; Germany began to plan on June 25, 1940. Both quotations are in Human Action, chapter VI.",
+   "sources": [
+    "https://fee.org/articles/wilhelm-rpke-a-centenary-appreciation/",
+    "https://mises.org/online-book/my-years-ludwig-von-mises/chapter-iv-escape-europe",
+    "https://en.wikipedia.org/wiki/Operation_Tannenbaum",
+    "https://www.econlib.org/library/Mises/HmA/msHmA6.html",
+    "https://www.independent.org/news/article.asp?id=11684"
+   ]
+  },
+  "85461508fd": {
+   "verdict": "pass",
+   "why": "Fixed: it asks what a name does for a bank and gives Mises no thought that is not his. The boards, the promise refused and 'insolvent and irretrievably lost' are in the memoir; the offer of 1929 and the crash go back to Margit.",
+   "sources": [
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+    "https://noworldborders.com/2009/11/12/mark-spitznagel-the-man-who-predicted-the-depression-wsj-com/",
+    "https://en.wikipedia.org/wiki/Creditanstalt"
+   ]
+  },
+  "5fb9ac9acc": {
+   "verdict": "pass",
+   "why": "Fixed: the reader uses the difference that Mises drew, and the warning is shut out by his own twenty years of it. The quotations and the fight of 1922 are in the memoir.",
+   "sources": [
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html"
+   ]
+  },
+  "c44450e11c": {
+   "verdict": "pass",
+   "why": "Fixed: Bauer is undecided, no plan is laid to him, and only he is named. The scene reader's thin is left: the stem never says who the Bolsheviks were, on which 'true Marxist' and 'Bolshevik Vienna' rest. The mend tells it.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The Bolsheviks had seized power in Russia a year before,",
+     "new": "The Bolsheviks, who were communists and followers of Karl Marx, had seized power by force in Russia a year before,"
+    }
+   ],
+   "sources": [
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+    "https://en.wikipedia.org/wiki/Otto_Bauer",
+    "https://en.wikipedia.org/wiki/Bolsheviks",
+    "https://en.wikipedia.org/wiki/October_Revolution"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The Bolsheviks had seized power in Russia a year before,",
+     "new": "The Bolsheviks, who were communists and followers of Karl Marx, had seized power by force in Russia a year before,"
+    }
+   ],
+   "was": "c2dfe19dcd"
+  },
+  "29fee7de9c": {
+   "verdict": "pass",
+   "why": "The choice about the subject is closed now, and Friedman himself (Reason, 1995) says that they were discussing progressive income taxes and that some 'were expressing the view that there could be a justification for it'. Two small things are left. 'Up to a point' is in no source. And the scene reader still asks why evening out incomes is a step to socialism; Mises says that under it 'the government determines each citizen's income'.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Some of those there held that it might rightly do so, up to a point.",
+     "new": "Some of those there thought that there could be good grounds for it."
+    },
+    {
+     "where": "question",
+     "old": "Ludwig von Mises, who had no quarrel with taxes that paid for courts, police and soldiers, got up.",
+     "new": "Ludwig von Mises had no quarrel with taxes that paid for courts, police and soldiers. Under socialism, though, as he saw it, the government settles what every man earns. He got up."
+    }
+   ],
+   "sources": [
+    "https://reason.com/1995/06/01/best-of-both-worlds/",
+    "https://www.pbs.org/wgbh/commandingheights/press_site/people/friedman_intv.html",
+    "https://fee.org/articles/middle-of-the-road-policy-leads-to-socialism/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Some of those there held that it might rightly do so, up to a point.",
+     "new": "Some of those there thought that there could be good grounds for it."
+    },
+    {
+     "where": "question",
+     "old": "Ludwig von Mises, who had no quarrel with taxes that paid for courts, police and soldiers, got up.",
+     "new": "Ludwig von Mises had no quarrel with taxes that paid for courts, police and soldiers. Under socialism, though, as he saw it, the government settles what every man earns. He got up."
+    }
+   ],
+   "was": "6af84a4ba5"
+  }
+ }
+}

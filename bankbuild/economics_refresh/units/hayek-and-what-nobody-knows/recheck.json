@@ -1,0 +1,79 @@
+{
+ "unit": "hayek-and-what-nobody-knows",
+ "questions": {
+  "e24151d895": {
+   "verdict": "pass",
+   "why": "Fixed: the best rival has the word 'use' too, and it is still false, since the bits change overnight and are never written down.",
+   "sources": [
+    "https://www.econlib.org/library/Essays/hykKnw.html"
+   ]
+  },
+  "a3bc7d8447": {
+   "verdict": "pass",
+   "why": "Fixed: the steamer sails whether or not she is full. Both quotations are in the essay.",
+   "sources": [
+    "https://www.econlib.org/library/Essays/hykKnw.html"
+   ]
+  },
+  "57d6912205": {
+   "verdict": "pass",
+   "why": "Fixed: the facts could be gathered once and would go stale, so the key mends the whole trouble. Lange's words and Hayek's 'always and only in consequence of change' check.",
+   "sources": [
+    "https://calculemus.org/lect/L-I-MNS/12/ekon-i-modele/lange-comp-market.htm",
+    "https://www.econlib.org/library/Essays/hykKnw.html"
+   ]
+  },
+  "ed7c4b02e6": {
+   "verdict": "pass",
+   "why": "Fixed: the stem says who bids in each case, and 'each would last for years' makes the new rival false. The quotations are in the essay.",
+   "sources": [
+    "https://www.econlib.org/library/Essays/hykKnw.html"
+   ]
+  },
+  "ffcb1210db": {
+   "verdict": "pass",
+   "why": "Fixed: the context now says no more than the stem.",
+   "sources": [
+    "https://www.econlib.org/library/Essays/hykKnw.html"
+   ]
+  },
+  "eab00b2a44": {
+   "verdict": "pass",
+   "why": "Fixed: a disease and not a fire, and the question asks how the news travels. A ration is shut out by 'as much cork as he likes', and rivals only move the question back. The quotations are in the essay.",
+   "sources": [
+    "https://www.econlib.org/library/Essays/hykKnw.html",
+    "https://en.wikipedia.org/wiki/Quercus_suber"
+   ]
+  },
+  "f0ce5083d8": {
+   "verdict": "pass",
+   "why": "Fixed: the jar is gone, and the sentence says no more than the lecture ('more harm than good', 'as the craftsman shapes his handiwork').",
+   "sources": [
+    "https://fee.org/resources/the-pretense-of-knowledge/"
+   ]
+  },
+  "773da41786": {
+   "verdict": "pass",
+   "why": "Fixed: the stem says who listens to an economist, and the choice near Hayek's first reason is gone. Every quotation is in the speech. The mend gives his own condition, 'if I had been consulted', without which 'would have' hangs.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "told the guests that he would have",
+     "new": "told the guests that, had anyone asked him, he would have"
+    }
+   ],
+   "sources": [
+    "https://en.wikiquote.org/wiki/Friedrich_Hayek",
+    "https://en.wikipedia.org/wiki/Gunnar_Myrdal"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "told the guests that he would have",
+     "new": "told the guests that, had anyone asked him, he would have"
+    }
+   ],
+   "was": "7ec05be9be"
+  }
+ }
+}

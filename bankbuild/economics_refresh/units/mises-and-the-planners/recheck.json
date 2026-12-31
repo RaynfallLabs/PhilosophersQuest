@@ -1,0 +1,82 @@
+{
+ "unit": "mises-and-the-planners",
+ "questions": {
+  "45a1bf6def": {
+   "verdict": "pass",
+   "why": "Fixed: the stem now says what the missing prices take away from the planners. The sentence on angels and 'intellectual, not moral, incapacity' are in Socialism.",
+   "sources": [
+    "https://www.econlib.org/library/Mises/msS.html?chapter_num=38"
+   ]
+  },
+  "bc0a01f9ef": {
+   "verdict": "pass",
+   "why": "Fixed: all four now sound like ways to find the better plan, and the word cost is gone from the key. The water-course and the coal mine are Mises's own pair.",
+   "sources": [
+    "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth"
+   ]
+  },
+  "4f4f6b5040": {
+   "verdict": "pass",
+   "why": "Fixed: the sum is told, and the question asks why the count does not help once copper is short. Engels's words and the P and Q case are in Mises's essay; the wires are marked as supposed; 2 + 8 and 1 + 9 both stay ten.",
+   "sources": [
+    "https://fee.org/ebooks/economic-calculation-in-the-socialist-commonwealth"
+   ]
+  },
+  "6c09ba8ef6": {
+   "verdict": "pass",
+   "why": "Fixed: the missing world market is told and its meaning is asked. Wiles (1957) has world prices 'used in all intra-bloc trade' and 'great difficulty' over electricity; coal and wheat are gone.",
+   "sources": [
+    "https://colectivoburbuja.org/?p=20846"
+   ]
+  },
+  "004094bc4f": {
+   "verdict": "pass",
+   "why": "Fixed: the claim is narrowed to trade among the communist countries, which Wiles documents. The joke is word for word.",
+   "sources": [
+    "https://modernagejournal.com/its-time-to-get-rid-of-capitalism/248783/",
+    "https://colectivoburbuja.org/?p=20846",
+    "https://www.econlib.org/library/Mises/HmA/msHmA26.html"
+   ]
+  },
+  "b33346bee8": {
+   "verdict": "pass",
+   "why": "Fixed: Lange was chairman of the advisory Economic Council from 1957 (Kowalik, Gadomski). The new choice is wrong for Lange, whose board names every price. The statue and 'very existence of such a problem' are his words.",
+   "sources": [
+    "https://www.stephenhicks.org/2024/08/26/mises-as-socialist-hero/",
+    "https://bazhum.muzhp.pl/media/files/Organon/Organon-r1966-t3/Organon-r1966-t3-s245-258/Organon-r1966-t3-s245-258.pdf",
+    "https://ageconsearch.umn.edu/record/349691/files/Gadomski.pdf"
+   ]
+  },
+  "34b54f10bd": {
+   "verdict": "pass",
+   "why": "Fixed: 1990 is right. The line is cited to Dissent, Fall 1990, and the passage it follows from stands there at pp. 429-430; only Boaz says 1992.",
+   "sources": [
+    "https://www.economiaysociedad.cl/blog-chiles-road-to-freedom",
+    "https://www.stephenhicks.org/?p=53366",
+    "https://reason.com/2005/01/21/the-man-who-told-the-truth/"
+   ]
+  },
+  "d49a34ea04": {
+   "verdict": "pass",
+   "why": "Fixed: Heilbroner's line on officials is in the stem and the key follows from it. One slip: the office sets the price and does not pay it; the source has the ministry ask it to lower the price.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "to pay less for them",
+     "new": "to lower the price"
+    }
+   ],
+   "sources": [
+    "https://www.econlib.org/library/Enc/Socialism.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "to pay less for them",
+     "new": "to lower the price"
+    }
+   ],
+   "was": "af5760aca1"
+  }
+ }
+}

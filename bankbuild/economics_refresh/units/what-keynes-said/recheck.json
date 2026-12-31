@@ -1,0 +1,95 @@
+{
+ "unit": "what-keynes-said",
+ "questions": {
+  "2b18c98656": {
+   "verdict": "pass",
+   "why": "Fixed: 'odd' is gone. The scene reader found it thin: 'by his account' points at an account that the stem never gives, and nothing says who keeps the notes. The mends add both in a few words. That the notes are wealth in themselves stays a live mistake.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "when millions of people were out of work.",
+     "new": "when millions of people were out of work and, as he saw it, too little was being spent."
+    },
+    {
+     "where": "question",
+     "old": "Private firms would pay for the right to dig there, and would hire men",
+     "new": "Private firms would pay for the right to dig there and keep what they found, and would hire men"
+    }
+   ],
+   "sources": [
+    "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch10.htm"
+   ]
+  },
+  "7eaa794216": {
+   "verdict": "pass",
+   "why": "Fixed: the stem says whose prices fell, and Keynes's table (295 to 182) is a fall of 38 percent. The quotations stand.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/65278/pg65278.txt"
+   ]
+  },
+  "97b79b68cd": {
+   "verdict": "pass",
+   "why": "Fixed: 'saved' for 'put by', and 'by his account' in the question. The talk, the count of the jobless and the quotation of 1936 stand.",
+   "sources": [
+    "https://economicsnetwork.ac.uk/archive/keynes_persuasion/Saving_and_Spending.htm",
+    "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch07.htm"
+   ]
+  },
+  "2c9b02d91a": {
+   "verdict": "pass",
+   "why": "Fixed: it now says 'compared with before'. 'Once all of the savings have been spent' can be read as the time after the barns are finished, when 'less than before' would be right, as the scene reader saw. The mend sets the time.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Once all of the savings have been spent,",
+     "new": "When the borrowers spend those savings,"
+    }
+   ],
+   "sources": [
+    "https://fee.org/ebooks/economics-in-one-lesson/"
+   ]
+  },
+  "3f32a3cb99": {
+   "verdict": "pass",
+   "why": "Fixed: Churchill gives the Treasury's view, as in Hansard ('the orthodox Treasury view'). The quotations are exact. Higher taxes and men lost to the roads are no part of that view.",
+   "sources": [
+    "https://api.parliament.uk/historic-hansard/commons/1929/apr/15/disposal-of-surplus",
+    "https://en.wikipedia.org/wiki/Treasury_view"
+   ]
+  },
+  "4c97c2704c": {
+   "verdict": "pass",
+   "why": "Fixed: the count was 2.3 to 2.7 million in the spring of 1946, the six months are back, and the cars, the savings and the 20 million (10.5 from the forces, 10.2 from war industry) are sourced. 'Fewer people than they had thought' is now shut out.",
+   "sources": [
+    "https://fred.stlouisfed.org/data/M08K4BUSM148NNBR",
+    "https://www.hoover.org/research/fiscal-history-lesson",
+    "https://www.presidency.ucsb.edu/documents/special-message-the-congress-the-presidents-first-economic-report"
+   ]
+  },
+  "fd447c1432": {
+   "verdict": "pass",
+   "why": "Fixed: the trade is told both ways, and only one of the four cases breaks it. Callaghan's words and the figures (joblessness of 5.5 percent in July 1976, prices up 24 percent in 1975) stand.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Callaghan",
+    "https://www.econlib.org/library/Enc/PhillipsCurve.html",
+    "https://api.parliament.uk/historic-hansard/written-answers/1977/apr/26/inflation-and-unemployment"
+   ]
+  },
+  "f6699dc19a": {
+   "verdict": "pass",
+   "why": "Fixed: it asks who went without, against the first guess that nobody did. Kelton's claims are as she made them ('the limit is inflation'), and the minister's boast is his and not hers.",
+   "sources": [
+    "https://www.dissentmagazine.org/online_articles/monetary-mythbusting-an-interview-with-stephanie-kelton"
+   ]
+  },
+  "efed46c397": {
+   "verdict": "pass",
+   "why": "Fixed: he held rubber and cotton, among other goods, when prices fell in 1928, lost about 80 percent of what he owned by the end of 1929, and made his later fortune in shares. The contest is as he tells it.",
+   "sources": [
+    "https://www.fa-mag.com/news/keynes-s-way-to-wealth-18090.html?section=47",
+    "https://moneyweek.com/investments/investment-strategy/601387/how-john-maynard-keynes-learned-the-folly-of-market-timing",
+    "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch12.htm"
+   ]
+  }
+ }
+}
