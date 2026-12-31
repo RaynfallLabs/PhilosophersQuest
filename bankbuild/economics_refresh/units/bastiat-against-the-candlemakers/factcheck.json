@@ -1,0 +1,506 @@
+{
+ "unit": "bastiat-against-the-candlemakers",
+ "questions": {
+  "5e8c4084e5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the rival in the candlemakers' petition is the sun",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Mock petition by Bastiat, 1845 (Liberty Fund and Cato say October 1845; Grokipedia says January; the stem gives only the year)",
+     "result": "ok",
+     "source": "https://www.cato.org/blog/draft-bastiat",
+     "note": ""
+    },
+    {
+     "claim": "Petitioners: candlemakers and everyone connected with lighting, tallow and oil producers among them (so whalers' oil is no foreign rival to them)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "\"The moment he appears, their sales stop, and every buyer goes over to him\"",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "They suspect that England has stirred him up, since he shows that island a respect that he does not show France",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": "The text says \"haughty island\"; \"foggy\" is the stem's own word, taken from the translator's note 47. It is the fair clue to the riddle, so it may stand."
+    },
+    {
+     "claim": "Wrong choices: London's gasworks, the moon and American whalers are nowhere in the petition",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Context: the law would close windows, skylights and shutters",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Context: \"The sun is polite to England, they think, because the fog so often hides it there\"",
+     "result": "error",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": "The petitioners never speak of fog and never give this reason. What they think is that England (\"perfidious Albion\") has stirred the sun up against France, and his respect for England is their proof. The fog is the translator's explanation of the joke (note 47). Fix: \"The sun seems polite to England because fog so often hides it there: that is the joke.\" Leave out \"they think\"."
+    },
+    {
+     "claim": "Context: real makers of iron and cloth asked for shelter from cheaper foreign goods",
+     "result": "ok",
+     "source": "https://www.napoleon.org/histoire-des-2-empires/articles/coup-detat-douanier-et-liberalisation-des-echanges-le-grand-tournant-de-1860/",
+     "note": ""
+    }
+   ]
+  },
+  "aef068cfec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the lawmakers have sacrificed the consumer whenever his interest was opposed to the producer's, so they may not plead it now",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Ironmasters and textile makers were numerous in the Chambers and blocked freer trade",
+     "result": "ok",
+     "source": "https://www.napoleon.org/histoire-des-2-empires/articles/coup-detat-douanier-et-liberalisation-des-echanges-le-grand-tournant-de-1860/",
+     "note": ""
+    },
+    {
+     "claim": "The law shut out cheap foreign iron and cloth (most cast iron and most cotton cloth banned; steel taxed at 200%)",
+     "result": "ok",
+     "source": "https://www.napoleon.org/histoire-des-2-empires/articles/coup-detat-douanier-et-liberalisation-des-echanges-le-grand-tournant-de-1860/",
+     "note": ""
+    },
+    {
+     "claim": "The petitioners foresee the objection that they gain and the consumer bears the expense, and have an answer ready",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the petition nowhere says that candles will grow cheap, that taxes will make up the loss, or that the loss is small",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: \"You no longer have the right to invoke the interests of the consumer\"",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    }
+   ]
+  },
+  "66ca43a8a3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A Lisbon orange sells for half the price of a Paris orange; natural heat of the sun against artificial heat that must be paid for",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "The lawmakers' reason: French labor does all the work, the foreigner only half, the sun does the rest",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Key: what comes wholly free should by that reason be shut out with even more zeal",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the reason given speaks only of who does the work, so not of what France cannot make, of what cost most work (the reverse of the reason), or of what is most wanted",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: the light of the sun, \"whose price is zero all day long\"",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Context: an orange at half price is half a gift (\"given to us half free of charge\")",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11",
+     "note": ""
+    }
+   ]
+  },
+  "f7776968fb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Simiot asked in a Bordeaux newspaper for a break in the Paris to Spain line at Bordeaux",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=21",
+     "note": ""
+    },
+    {
+     "claim": "Simiot was a writer",
+     "result": "ok",
+     "source": "https://fr.wikipedia.org/wiki/Alexandre_Simiot",
+     "note": "Alexandre-Etienne Simiot (1807 to 1879), a journalist for Gironde papers from 1834 and a member of Bordeaux's city council. \"A writer\" is right."
+    },
+    {
+     "claim": "A line from Paris to the Spanish border by Tours, Poitiers, Angouleme, Bordeaux and Bayonne was planned by the law of June 11, 1842",
+     "result": "ok",
+     "source": "https://www.techno-science.net/fr/definitions/loi-relative-a-l-etablissement-des-grandes-lignes-de-chemin-de-fer-en-france",
+     "note": ""
+    },
+    {
+     "claim": "Boatmen, porters and hotel owners would profit; Bastiat takes the gain as given and argues from it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=21",
+     "note": ""
+    },
+    {
+     "claim": "Key: a railway composed of a whole series of gaps, the \"negative railway\"",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44145/44145-h/44145-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Bastiat's conclusion is not richer towns, one gap, or a line for travelers alone",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=21",
+     "note": ""
+    },
+    {
+     "claim": "Context: Angouleme, Poitiers, Tours and Orleans named as next to ask",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=21",
+     "note": ""
+    },
+    {
+     "claim": "Context: Erie, 1853: the mayor's constables cut up bridges in the city, people of Harborcreek near by tore up track, to keep the change of trains",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Erie_Gauge_War",
+     "note": ""
+    }
+   ]
+  },
+  "033d38ab3a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The Law, 1850: each man has a right to defend his person, liberty and property, \"even by force\"",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "\"One man alone cannot guard them well. So people join together ..., and that, he said, is what law is\"",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": "Not found in the text. Bastiat says only that since each has the right, a number of men have the right to combine and organize a common force. He does not say that a man alone guards badly. The sentence stands between \"Bastiat wrote\" and \"he said\", so it reads as his. Fix: \"So a number of men may join together and set up a common force, with judges and police, to do it for them all, and that, he said, is what law is.\""
+    },
+    {
+     "claim": "Law is \"the organization of the natural right of lawful defense\"",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: the common force may not do what no single man may do",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Bastiat rests law on each man's right, not on number, on each man's consent or on need",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the common force cannot lawfully be used to destroy the person, liberty or property \"of individuals or of classes\"",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    }
+   ]
+  },
+  "ee70b646ca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Bastiat (1850): the law can put magistrates, police and prisons at the service of the plunderer; the phrase \"legal plunder\"",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Quotation of the test, word for word: \"See whether the law takes from some persons that which belongs to them, to give to others what does not belong to them\"",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: a law that shuts out foreign cloth for the mills' gain; tariffs and protection come first on his list",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: paying a debt, making good a damage, and giving back stolen goods each return to a man what is his, so none is plunder by the test",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: abolish such a law \"without delay\"",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm",
+     "note": ""
+    }
+   ]
+  },
+  "84dbfccb8d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The king was driven out in February 1848 (Louis Philippe gave up the throne on February 24)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/French_Revolution_of_1848",
+     "note": ""
+    },
+    {
+     "claim": "Bastiat elected to the Assembly on April 23, 1848",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fr%C3%A9d%C3%A9ric_Bastiat",
+     "note": ""
+    },
+    {
+     "claim": "The State printed in the Journal des debats, September 25, 1848",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "The wished-for prize of a million francs",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "\"The people of Paris ... asked\": find work for all, lend without interest, teach the young; \"In the same breath they asked it to end the taxes on salt, on drink and on letters\"",
+     "result": "error",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=8",
+     "note": "The list is Bastiat's own, and he gives it to other speakers: \"the hundred thousand tongues of press and rostrum\" (old translation: \"mouths of the press and of the platform\"). Paris is not named in the essay. The taxes do not come \"in the same breath\": the state first answers that it needs new taxes, and only then does the public raise a great cry against them and call for an end to those on salt, drink and letters. Fix: \"The French drove out their king in February 1848, and a great deal was asked of the new government. As Frederic Bastiat told it, newspapers and speakers cried out that the state should organize work for all, lend money without interest and teach the young. But when it asked for new taxes to pay for this, the public cried out against them, and wanted the taxes on salt, on drink and on letters ended too.\" The key still follows."
+    },
+    {
+     "claim": "Quotation: \"the great fiction, through which everybody endeavors to live at the expense of everybody else\"",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/15962/15962-h/15962-h.htm",
+     "note": "The old translation has \"Government is\"; Bastiat's word is the state, so \"It is\" is fair. Spelling made American."
+    },
+    {
+     "claim": "Key: all cannot take out more than all put in",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: kept promises, help for the neediest and the right to tax the poor are not what he calls the fiction",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=8",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: \"one to receive and the other to give\"; the state giving more than it takes was never seen and never will be",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/15962/15962-h/15962-h.htm",
+     "note": ""
+    }
+   ]
+  },
+  "e97ba44a56": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Letter from the carpenter Jacques Bonhomme to Cunin-Gridaine, minister of commerce and a textile manufacturer",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=30",
+     "note": ""
+    },
+    {
+     "claim": "A Belgian would sell the cloth for less and is driven out; the minister prizes the way that takes more labor",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=30",
+     "note": ""
+    },
+    {
+     "claim": "He asks that sharp hatchets be forbidden",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=30",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: \"Where we now strike a hundred blows with the hatchet, we shall then strike three hundred\"",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=30",
+     "note": ""
+    },
+    {
+     "claim": "Key: cloth straight from French looms is the dull hatchet; cloth \"by way of our vines\" (wine traded for it) is the sharp one, and the poorer of the two is forced on France",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=30",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: newer machines, cheaper weavers and paying in gold are not the sharp hatchet of the letter",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=30",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: protection and dull hatchets are \"simply two names for one and the same thing\"",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=30",
+     "note": ""
+    }
+   ]
+  },
+  "fd60d90007": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stulta and Puera built a road at great expense; Stulta, flooded with Puera's goods, paid Obstructors; Puera did the same",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "The old man: remove our Obstructors without asking that Stulta do the same",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=14",
+     "note": "He speaks after \"several centuries\" and some years of failed talks; \"years later\" is loose but not false."
+    },
+    {
+     "claim": "\"said a man who called himself practical\"",
+     "result": "error",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=14",
+     "note": "He does not call himself practical. It is Bastiat, the teller, who calls him \"a practical man of affairs\" (Stirling: \"a practical, matter-of-fact man\"). Fix: \"Never, said a practical man, for the obstacles on both sides must be kept equal, and the town voted with him.\" This is also closer to what he argued than \"unless Stulta does it too\"."
+    },
+    {
+     "claim": "The town voted to keep the obstacles",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Key: Stulta's obstacles hinder Puera's sales, Puera's own hinder its purchases, so taking away its own helps the buying and leaves the selling as it was",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the selling is no worse than before; the lost bargaining point had won nothing in years of talks; \"no better off\" forgets the buying",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Context: Britain voted in 1846 to end its tax on foreign grain, with no promise from others (\"I have no guarantee to give you that other countries will immediately follow our example,\" Peel, January 27, 1846)",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1846/jan/27/commercial-policy-customs-corn-laws",
+     "note": ""
+    },
+    {
+     "claim": "Context: the bill passed in May and June 1846, and the tax ended by steps on February 1, 1849",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Corn_Laws",
+     "note": ""
+    },
+    {
+     "claim": "Context: Peel gave the credit to Richard Cobden, June 29, 1846",
+     "result": "ok",
+     "source": "https://api.parliament.uk/historic-hansard/commons/1846/jun/29/resignation-of-the-ministry",
+     "note": ""
+    },
+    {
+     "claim": "Context: Cobden was Bastiat's friend",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Fr%C3%A9d%C3%A9ric_Bastiat/Notice_sur_la_vie_et_les_%C3%A9crits_de_Fr%C3%A9d%C3%A9ric_Bastiat",
+     "note": "The life printed with his works says that he shook Cobden's hand in England in 1845 and calls Cobden his \"political friend\" and brother in arms."
+    }
+   ]
+  },
+  "c4ea4e6fca": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Articles 414 to 416 punished combinations of workers and of employers, very unequally; for workers no word of force was needed",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Workers who combined could go to prison (one to three months, leaders longer); employers six days to a month",
+     "result": "ok",
+     "source": "https://fr.wikipedia.org/wiki/D%C3%A9lit_de_coalition",
+     "note": "The page confirms prison for workers. The terms come from search extracts of assets.erudit.tech and a Belgian labor law history, and the stem does not use them."
+    },
+    {
+     "claim": "Bastiat had fought the National Workshops and a right to a job in the constitution (1848)",
+     "result": "ok",
+     "source": "https://oll.libertyfund.org/publications/liberty-matters/2015-03-20-revolutionary-moments-and-the-expansion-of-production-of-pamphlets-ii-when-the-economists-took-to-the-streets",
+     "note": ""
+    },
+    {
+     "claim": "He spoke on November 17, 1849: a man may refuse to sell his labor at a rate that does not suit him; an innocent act is not criminal because many do it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Key: free to combine, with violence and intimidation the only offense",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: he sets no test of fair pay, and does not make the owner's or the buyer's loss a crime",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: \"this is what you ought to punish\"",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Context: to his voters in 1849, with the right against the left to resist false popular ideas, with the left against the right for the just complaints of the poor",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Profession_de_foi_%C3%A9lectorale_de_1849",
+     "note": ""
+    },
+    {
+     "claim": "Context: strikes lawful in France from May 25, 1864 (Ollivier law)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ollivier_law",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is right. The three errors and the one uncertain line are words given to the wrong speaker, each mended by a clause. The scope's \"vote in 1848 to end slavery\" is rightly left out: the writer found no source for it."
+}
