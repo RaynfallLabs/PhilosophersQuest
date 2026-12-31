@@ -1,0 +1,94 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "2f9ab9c2c1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(98>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): haircut",
+    "tell:key_noun_leak: answer word 'haircut' is in the stem and no distractor"
+   ]
+  },
+  "7f19febcce": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(155>85)"
+   ],
+   "flag": []
+  },
+  "bb5d372baa": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(138>85)"
+   ],
+   "flag": []
+  },
+  "58de611aea": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(107>85)"
+   ],
+   "flag": []
+  },
+  "cbc7820bc2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(134>85)"
+   ],
+   "flag": []
+  },
+  "447cf84823": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(123>85)"
+   ],
+   "flag": []
+  },
+  "0e5c6128a2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(148>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): les"
+   ]
+  },
+  "f7077c04e5": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(112>85)"
+   ],
+   "flag": []
+  },
+  "d3c4a1436c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(88>85)"
+   ],
+   "flag": []
+  },
+  "17d277bd1a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(127>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): tim"
+   ]
+  }
+ },
+ "n_fail": 0
+}
