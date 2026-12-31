@@ -1,0 +1,470 @@
+{
+ "unit": "insurance",
+ "questions": {
+  "39fb736a75": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Robert Wallace and Alexander Webster, Church of Scotland ministers, planned the widows' fund in the 1740s (sanctioned 1742 to 1743, begun March 25, 1744)",
+     "result": "ok",
+     "source": "https://electricscotland.com/history/men/webster_alexander.htm",
+     "note": ""
+    },
+    {
+     "claim": "The act obliged every minister to pay in yearly; his widow got a set sum each year (10 to 25 pounds, by the rate he paid)",
+     "result": "ok",
+     "source": "https://electricscotland.com/history/men/webster_alexander.htm",
+     "note": ""
+    },
+    {
+     "claim": "Webster worked from 'an accurate list of the ministers'; 30 reckoned to die a year; 630 reckoned and 615 true for 1744 to 1765, 21 years (the list also held the university men who were in the fund, which does not change the point)",
+     "result": "ok",
+     "source": "https://electricscotland.com/history/men/webster_alexander.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: in a group of ten at about 3 deaths in 100 a year, two or more die in one year about once in 26 years, or better than an even chance once in 21 years, so the small fund is in more danger",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the average share that dies is the same in a small group and a large one; fewer members do leave fewer widows, but the swing from the average is larger; knowing a man's health stops no death",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Insurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: losses in a large group can be foretold well (law of large numbers)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Insurance.html",
+     "note": ""
+    }
+   ]
+  },
+  "661b080dd9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: for his premium the company stood ready to pay $250,000; without it he would have had no such sum had the house burned",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Insurance.html",
+     "note": ""
+    },
+    {
+     "claim": "The bank's sum: $1,000 a year is $3,122 to $3,506 after three years and $41,000 to $122,000 after thirty at 2 to 8 percent, far under $250,000",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "The company keeps the premium when a year passes with no loss; the nephew is right about the bank",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Insurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the premium is not savings held for him, does not make a fire less likely, and the cover was real though no fire came",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Insurance.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The premiums went to the few who did have a fire'",
+     "result": "uncertain",
+     "source": "https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance",
+     "note": "Not all of the money goes to those who had a loss. The company's costs and profit come out of it too: the Insurance Information Institute gives losses of 53.6 percent of home premiums in 2025 (61.1 percent with the cost of handling claims), and even critics of the insurers put the older share at 70 to 80 cents of the dollar (https://www.citizen.org/article/home-insurers-are-ripping-people-off-amid-the-climate-crisis/). Fix: 'Most of the premiums went to the few who did have a fire, and nobody knew ahead of time who they would be.'"
+    }
+   ]
+  },
+  "c5cac9ed57": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "A deductible is the part the customer bears first; the insurer pays what is above it, and nothing when the damage is less than the deductible",
+     "result": "ok",
+     "source": "https://www.tdi.texas.gov/tips/deductibles.html",
+     "note": ""
+    },
+    {
+     "claim": "Car and house deductibles apply to each claim; a health plan's usually covers a year",
+     "result": "ok",
+     "source": "https://www.tdi.texas.gov/tips/deductibles.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: $400 is under $500, so nothing; $2,000 less $500 is $1,500",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: $400 and $500 treats the deductible as the company's limit; all but $100 carries the $400 over; the premium does not cancel the deductible",
+     "result": "ok",
+     "source": "https://www.tdi.texas.gov/tips/deductibles.html",
+     "note": ""
+    }
+   ]
+  },
+  "b87fb99bb6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a crash that was his fault marks him as likelier to have another claim, and that is what an insurer charges for",
+     "result": "ok",
+     "source": "https://insurify.com/car-insurance/cheap-car-insurance/driving-record/after-accident",
+     "note": ""
+    },
+    {
+     "claim": "Insurers look up past claims with other companies in a shared list (up to seven years of car claims)",
+     "result": "ok",
+     "source": "https://consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/companies-list/comprehensive-loss-underwriting-exchange",
+     "note": ""
+    },
+    {
+     "claim": "$400 a year is an ordinary rise: one count has $97 a month before and $130 after one such crash, about $396 a year",
+     "result": "ok",
+     "source": "https://insurify.com/car-insurance/cheap-car-insurance/driving-record/after-accident",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the second company paid none of the $9,000; it is not a penalty (it wants customers); a discount for others is not what his price is made of",
+     "result": "ok",
+     "source": "https://insurify.com/car-insurance/cheap-car-insurance/driving-record/after-accident",
+     "note": ""
+    },
+    {
+     "claim": "Kentucky study (Chandraratna, Stamatiadis and Stromberg, 2006): earlier at-fault crashes are strongly tied to causing a later one",
+     "result": "ok",
+     "source": "https://www.sciencedirect.com/science/article/abs/pii/S0001457505001995",
+     "note": ""
+    },
+    {
+     "claim": "The Mutual Assurance Company of Philadelphia was formed in 1784 and charged an extra premium for houses with trees nearby",
+     "result": "ok",
+     "source": "https://findingaids.library.upenn.edu/records/HSP_PHI.2189",
+     "note": ""
+    },
+    {
+     "claim": "'No law makes it ask more of him' stands as a condition of the made-up case. Massachusetts, for one, has state rules on such surcharges",
+     "result": "ok",
+     "source": "https://www.mass.gov/info-details/surchargeable-incidents",
+     "note": ""
+    }
+   ]
+  },
+  "bc679317f5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Liability cover pays for harm to others and their things; collision cover pays for his own car",
+     "result": "ok",
+     "source": "https://content.naic.org/article/what-does-auto-insurance-cover",
+     "note": ""
+    },
+    {
+     "claim": "Most states require liability cover (all but New Hampshire)",
+     "result": "ok",
+     "source": "https://content.naic.org/article/what-does-auto-insurance-cover",
+     "note": ""
+    },
+    {
+     "claim": "A bad injury can cost more than the state minimum pays",
+     "result": "ok",
+     "source": "https://www.cnbc.com/select/state-minimum-car-insurance-requirements/",
+     "note": ""
+    },
+    {
+     "claim": "Key: a $20,000 loss is five times his $4,000 savings, so he could not bear it; a $1,500 loss he can, even twice ($3,000)",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: more crashes change how often and not how hard; more savings make the loss easier to bear; the state's demand concerns the second kind only",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Insurance.html",
+     "note": ""
+    }
+   ]
+  },
+  "8fa789d3ce": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: $1,500 less $500 is $1,000, the most that the low deductible adds to any one payment",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "$300 a year for twenty years is $6,000 against $1,000",
+     "result": "ok",
+     "source": "worked in Python",
+     "note": ""
+    },
+    {
+     "claim": "A higher deductible lowers the premium (up to 20 percent from $500 to $1,000), so $1,300 against $1,000 is in a likely range",
+     "result": "ok",
+     "source": "https://www.tdi.texas.gov/tips/deductibles.html",
+     "note": ""
+    },
+    {
+     "claim": "About one insured house in twenty has a claim in a year: 5.57 per 100 for 2020 to 2024",
+     "result": "ok",
+     "source": "https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a $300 window is under both deductibles; the company does not pay $500 each time",
+     "result": "ok",
+     "source": "https://www.tdi.texas.gov/tips/deductibles.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice 'Safety from a loss too big for them to pay for', when 'them' is most people",
+     "result": "uncertain",
+     "source": "https://www.federalreserve.gov/publications/2023-economic-well-being-of-us-households-in-2022-expenses.htm",
+     "note": "The question asks about 'them' (most people who are offered the choice), not Mrs. Ito with her $8,000. In the Federal Reserve's survey of 2022, 43 percent of adults could not meet a $1,000 bill out of savings and only 46 percent could meet $2,000 or more, so for many families a $1,500 share IS a loss too big to pay, and the low deductible does guard them against it. The context says so itself ('a family with nothing saved might not be able to'). Fix: end the stem 'What would the extra $300 a year buy for Mrs. Ito?'"
+    },
+    {
+     "claim": "'Most people who are offered such a choice take the lower deductible', told as true now and everywhere",
+     "result": "uncertain",
+     "source": "https://libertystreeteconomics.newyorkfed.org/2026/04/what-millions-of-homeowners-insurance-contracts-reveal-about-risk-sharing/",
+     "note": "This rests on one study (Sydnor, 2010, buyers at one company; most took a deductible lower than the highest offered). In 2021 policies studied by the New York Federal Reserve the most common choice was $1,000. Fix: 'In one study, published in 2010, most of the buyers who were offered such a choice took a low deductible,' or drop the sentence and keep the study in the context."
+    },
+    {
+     "claim": "Context: the 2010 study found that most buyers take low deductibles though they cost far more than they are likely to bring back",
+     "result": "ok",
+     "source": "https://www.aeaweb.org/articles?id=10.1257/app.2.4.177",
+     "note": ""
+    }
+   ]
+  },
+  "03929ca4ba": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Paul and Julie Leonard, Pascagoula, Hurricane Katrina 2005; a storm surge of seventeen feet; five feet of water on the ground floor",
+     "result": "ok",
+     "source": "https://caselaw.findlaw.com/court/us-5th-circuit/1015907.html",
+     "note": ""
+    },
+    {
+     "claim": "The policy covered wind, and rain 'driven through roof or wall openings made by direct action of wind'",
+     "result": "ok",
+     "source": "https://caselaw.findlaw.com/court/us-5th-circuit/1015907.html",
+     "note": ""
+    },
+    {
+     "claim": "The quoted words: 'flood, surface water, waves, tidal waves ...' and 'whether or not driven by wind'",
+     "result": "ok",
+     "source": "https://caselaw.findlaw.com/court/us-5th-circuit/1015907.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: the appeals court gives this very case, a roof blown off and rain coming in, as one that is covered (unless the flood then covers the same place)",
+     "result": "ok",
+     "source": "https://caselaw.findlaw.com/court/us-5th-circuit/1015907.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: storm surge is wind-driven flood and excluded; damage by 'water-borne material' is excluded (the boat); rain that has filled the street is surface water",
+     "result": "ok",
+     "source": "https://caselaw.findlaw.com/court/us-5th-circuit/1015907.html",
+     "note": ""
+    },
+    {
+     "claim": "The judge upheld the water exclusion, and the appeals court agreed in 2007",
+     "result": "ok",
+     "source": "https://caselaw.findlaw.com/court/us-5th-circuit/1015907.html",
+     "note": ""
+    },
+    {
+     "claim": "Repairs put at more than $130,000; $1,661 paid; $1,228 added by Judge Senter",
+     "result": "ok",
+     "source": "https://www.insurancejournal.com/news/national/2007/09/04/83166.htm",
+     "note": ""
+    },
+    {
+     "claim": "The yearly renewal notice said that the policy did not cover flood and that cover could be had through the National Flood Insurance Program",
+     "result": "ok",
+     "source": "https://caselaw.findlaw.com/court/us-5th-circuit/1015907.html",
+     "note": ""
+    }
+   ]
+  },
+  "77054886b5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Before 1774 anyone in England could insure anyone's life, with or without an interest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Life_Assurance_Act_1774",
+     "note": ""
+    },
+    {
+     "claim": "The German emigrants were left without food in a London field 'in 1765'",
+     "result": "error",
+     "source": "https://www.edeana.com/post/crowd-funding-in-1764-london",
+     "note": "The year is wrong. The camp in Goodman's Fields (Whitechapel) was in August 1764: Pastor Wachsel's letter in Lloyd's Evening Post, which begged for help, is dated August 29, 1764, and the Gentleman's Magazine of October 1764 reports that the camp had broken up and its people had sailed for South Carolina (https://www.carolana.com/SC/Towns/Londonborough_Township_SC.html). The 1765 comes from John Francis's book of 1853, and later writers copied it. Fix: 'in August 1764'."
+    },
+    {
+     "claim": "'More than 800' emigrants",
+     "result": "uncertain",
+     "source": "https://www.edeana.com/post/crowd-funding-in-1764-london",
+     "note": "Francis says upwards of 800 and the London Picture Archive about 800; other accounts say about 600, with 400 ashore and 200 held on the ship. Fix: 'hundreds of German emigrants'."
+    },
+    {
+     "claim": "Men bet on how many of them would die that week",
+     "result": "uncertain",
+     "source": "https://gutenberg.org/files/50380/old/50380-h/50380-h.htm",
+     "note": "The only source found is Francis (1853), who had the year wrong; modern writers (Clark, Sandel) repeat him, and accounts drawn from the papers of 1764 mention no bets. Fix: give it to him: 'and, as one history tells it, men bet on how many of them would die that week.'"
+    },
+    {
+     "claim": "The act of 1774: no insurance on a life in which the buyer has 'no interest', or by way of 'gaming or wagering'; no more to be recovered than the value of the interest",
+     "result": "ok",
+     "source": "https://www.legislation.gov.uk/apgb/Geo3/14/48",
+     "note": ""
+    },
+    {
+     "claim": "Key: a creditor has an interest in his debtor's life, up to the debt",
+     "result": "ok",
+     "source": "https://www.uniset.ca/lloydata/2003EWCACiv885.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a hope of inheriting is not an interest; affection is not enough; leave from the man himself is no ground in the act, and the stranger loses nothing",
+     "result": "ok",
+     "source": "https://www.uniset.ca/lloydata/2003EWCACiv885.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'William Pitt had been prime minister for years when his coachmakers insured his life in 1803'",
+     "result": "error",
+     "source": "https://grokipedia.com/page/William_Pitt_the_Younger",
+     "note": "This reads as if he held the office in 1803. He did not: he resigned on March 14, 1801, and came back on May 10, 1804. Fix: 'William Pitt was out of office, between his two terms as prime minister, when his coachmakers insured his life in 1803, because he owed them money.'"
+    },
+    {
+     "claim": "Pitt's coachmakers (Godsall and Company) insured his life for 500 pounds in 1803 because he owed them more than that",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/50380/old/50380-h/50380-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "A man may not insure his neighbor's house, for want of an interest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Insurable_interest",
+     "note": ""
+    }
+   ]
+  },
+  "8a552d7f3f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Antwerp merchants insured goods at sea in the 1540s, and capture by pirates or an enemy was among the risks insured",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/product/048D793EB3C9EA9781DA2412736973BC/core-reader",
+     "note": ""
+    },
+    {
+     "claim": "The Netherlands government's drafts of the 1540s dealt with arming ships, since 'it was thought that insured ships were less armed and thus more prone to capture'",
+     "result": "ok",
+     "source": "https://bmgn-lchr.nl/article/view/6350/6364",
+     "note": ""
+    },
+    {
+     "claim": "The law of January 1550 (January 19) let cargo be insured for at most nine-tenths of its value",
+     "result": "ok",
+     "source": "https://bmgn-lchr.nl/article/view/6350/6364",
+     "note": ""
+    },
+    {
+     "claim": "The article gives no purpose for the nine-tenths. The stem asks only how such a rule could work, so nothing false is said; keep it so in any rewrite",
+     "result": "ok",
+     "source": "https://bmgn-lchr.nl/article/view/6350/6364",
+     "note": ""
+    },
+    {
+     "claim": "Key and term: moral hazard is less care by those who are covered, with no dishonesty needed; leaving the insured a part of the loss gives him back a reason for care",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moral_hazard",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the rule limits the insurance and not the cargo; it gives an insurer no guns to buy and no right to inspect them",
+     "result": "ok",
+     "source": "https://bmgn-lchr.nl/article/view/6350/6364",
+     "note": ""
+    },
+    {
+     "claim": "Context: to burn one's own property for the insurance is a crime by state law",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/wex/arson_with_intent_to_defraud_an_insurer",
+     "note": ""
+    }
+   ]
+  },
+  "88cc9bd99d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "John Jordan Upchurch, a railroad mechanic, founded the Ancient Order of United Workmen at Meadville, Pennsylvania, October 27, 1868; it spread widely (more than 318,000 members in 1895)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ancient_Order_of_United_Workmen",
+     "note": ""
+    },
+    {
+     "claim": "From October 1869 each member paid $1 when a member died, and the family was paid",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ancient_Order_of_United_Workmen",
+     "note": ""
+    },
+    {
+     "claim": "The dollar was the same at every age until the rates were set by age (1901 in Iowa)",
+     "result": "ok",
+     "source": "https://hallapproved.com/ia/cases/supreme/1917/7206221",
+     "note": ""
+    },
+    {
+     "claim": "Life insurance companies priced by age (the Equitable of London led the way from 1762)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Equitable_Life_Assurance_Society",
+     "note": ""
+    },
+    {
+     "claim": "'The first members were mostly young, so few died and a dollar was seldom called for', said of Upchurch's own order",
+     "result": "uncertain",
+     "source": "https://chestofbooks.com/finance/economics/Economics2-Modern-Economic-Problems/Principles-Of-Insurance-Part-4.html",
+     "note": "Fetter says this of such societies in general ('very low in a new organization with a membership of young men'). No source found gives the ages or the deaths of the Workmen's first years. Fix: 'In a new lodge most members were young, so few died and a dollar was seldom called for.'"
+    },
+    {
+     "claim": "Key: young men were 'averse to entering' and 'the rate of assessment must be steadily increased'",
+     "result": "ok",
+     "source": "https://chestofbooks.com/finance/economics/Economics2-Modern-Economic-Problems/Principles-Of-Insurance-Part-4.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the plan favored the old, so they did not stay away; an older membership has more deaths and not fewer",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/life-insurance-in-the-united-states-through-world-war-i/",
+     "note": ""
+    },
+    {
+     "claim": "The quotation 'carries with it the seeds of its own decay' is Frank Fetter's, word for word",
+     "result": "ok",
+     "source": "https://chestofbooks.com/finance/economics/Economics2-Modern-Economic-Problems/Principles-Of-Insurance-Part-4.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: many such societies failed and others took rates by age; by 1900 most assessment companies had 'collapsed or reorganized'",
+     "result": "ok",
+     "source": "https://eh.net/encyclopedia/life-insurance-in-the-united-states-through-world-war-i/",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "One error (question 8: the year 1765, and Pitt in office in 1803); three uncertain (2, 6, 10), each with a small fix. Question 7, not an error: the bed 'was soaked after the wind tore off part of the roof' leaves out the rain, and the real policy would not pay if the flood then reached the same bed; 'whose upstairs bed was soaked by rain after the wind tore off part of the roof' would close both. Sources that could not be opened and were read only in search extracts: the Kentucky study (ScienceDirect) and the Consumer Financial Protection Bureau's page on claim reports."
+}
