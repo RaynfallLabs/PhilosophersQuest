@@ -1,0 +1,105 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "fb71319595": {
+   "fail": [
+    "voice: imagine_picture"
+   ],
+   "warn": [],
+   "info": [
+    "voice: too_long(126>85)"
+   ],
+   "flag": []
+  },
+  "daeb28bc0d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(96>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): cannot, steel"
+   ]
+  },
+  "419061c620": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(111>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): countr"
+   ]
+  },
+  "2d3da1d7df": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(134>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): hour, tak, work"
+   ]
+  },
+  "642cdf7320": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
+   "flag": []
+  },
+  "2a21fd8518": {
+   "fail": [
+    "the stem leaks the answer: ('world', 'price')"
+   ],
+   "warn": [],
+   "info": [
+    "voice: too_long(129>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): pric, world"
+   ]
+  },
+  "1fadf90f17": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): steel"
+   ]
+  },
+  "3a1ec65491": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>85)"
+   ],
+   "flag": []
+  },
+  "793db3c9c8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(114>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): rott"
+   ]
+  },
+  "6a5abcbada": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(111>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): heilbron"
+   ]
+  }
+ },
+ "n_fail": 2
+}

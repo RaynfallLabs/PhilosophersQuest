@@ -1,0 +1,148 @@
+{
+ "unit": "meet-thomas-sowell",
+ "questions": {
+  "68e86dd98e": {
+   "verdict": "ok",
+   "blind_pick": "It uses up wealth, and wealth keeps people alive too (right). The storm shows that riches save lives, but I still had to join that to the rule: money spent on it is wealth gone. That step is the idea of the unit.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'No one can know beforehand how many lives it will save' is the one choice that the storm says nothing about, so it is dead for a careful reader. The two about rich and poor are live.",
+     "fix": "'It saves lives, and wealth once spent can always be earned again' (the belief of those he is answering: money comes back and a life does not)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The bank's own voice gives riches as the reason that fewer died in Florida. It is his reading; Haiti's dead were mostly lost to floods and mudslides.",
+     "fix": "'Florida is rich, he wrote, with sturdier houses and better hospitals.'"
+    }
+   ]
+  },
+  "296f7f4c0d": {
+   "verdict": "ok",
+   "blind_pick": "What she could earn at other work in Cambodia (right), from 'better off' and from the month's wages paid to get in. Most of a class would say American pay, which is there as a choice, so it goes against the first guess.",
+   "issues": []
+  },
+  "f74858765b": {
+   "verdict": "ok",
+   "blind_pick": "People who owned no home there yet (right), from few new homes and a price of $921,000: supply held down by law. 'Everyone alike' and 'families who bought long ago' are both real beliefs.",
+   "issues": []
+  },
+  "8d3b04e269": {
+   "verdict": "revise",
+   "blind_pick": "Six books that repeat one study are no stronger than the study (right), only because the sentence before says that every one of them had it 'from the same single study'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer says the stem again. The stem tells that all six took it from one study, and the key is that six books which repeat one study are worth one study. No idea of evidence is needed, and the other three choices speak of things the stem never raises (a worker's own eyes, anyone's opinion, a larger number of books).",
+     "fix": "Ask for the step that Sowell took, and let the context give what he found, which is the surprise. Stem: '\"What hard evidence do you have?\" is one of the questions that Thomas Sowell puts to any claim. He was once reading a textbook on work and pay. After forty hours in a week, it said, people get less done in each hour, so a law was needed to hold the week to forty hours. The textbook named six other books that said the same about the hours. Six books that agree look like strong evidence. Sowell borrowed all six from the library and went through them. What would tell him how strong the evidence of the six really was?' Choices: 'Where each writer had learned it' (key) / 'How well known each writer was' / 'How sure each writer was of it' / 'How long ago each writer had said it'. The wrong choices are what people do go by: a great name, a confident tone, a fresh date. Context opens: 'Every one of the six had taken it from the same single study, so he had one piece of evidence and not six.' The rest of the context stands."
+    }
+   ]
+  },
+  "0df8ec5b1e": {
+   "verdict": "revise",
+   "blind_pick": "It can stop a firm from dismissing them, but not make it hire them (right), by elimination: it is the only choice about the law that the stem describes.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. No jobs that nobody wants, no judge and no old workers dropped appear anywhere in the scene, so three choices are dead on reading. The scene reader struck out all three with 'nothing says that'.",
+     "fix": "See the next fix, which changes the choices as well."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "The core here is to judge a law by what it did. What this law did (firms grew slow to hire the young) stands only in the context, and the key says no more than that a law cannot make a firm hire. The but-why is the better question.",
+     "fix": "Key the mechanism, which Sowell gives himself (F20). Stem: 'French law had long made it slow and costly for most firms to dismiss a worker once a short trial was over. The aim was to keep people in work. Yet in 2005 about 10 of every 100 people in the French work force had no job, and among those under 25 it was 23 of every 100. The government planned to let firms dismiss a worker under 26 more freely in his first two years, and hoped that more of the young would find work. Early in 2006 students marched against the plan, for they saw a job that is hard to lose as a right, and the government gave way. Thomas Sowell wrote that the old law was itself helping to keep the young out of work. How could it do that?' Choices: 'Firms were slow to take a chance on a newcomer whom they could not dismiss' (key) / 'Newcomers were slow to take a job that they could not easily leave' / 'It set the pay of a newcomer higher than most firms could afford' / 'It made firms let their older workers go before they hired a newcomer'. Mistakes: who is bound by the law; a wage law in place of this one; a fixed number of jobs. The line 'The right to a job is obviously not the same thing as a job' goes to the context, with 'what sounds good and what works'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Three months at most' and 'a firm' are wrong or too flat (factcheck.json).",
+     "fix": "Mended in the stem above."
+    }
+   ]
+  },
+  "ec05aeef41": {
+   "verdict": "ok",
+   "blind_pick": "The school and the park (right): the other three each say what will be given up, and this one only says how much it is wanted. A need offered as a reason is a good trap. The best question in the unit.",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The last sentence of the context (his column ended in 2016, at 86) has nothing to do with the promise.",
+     "fix": "Cut it, or give the battlefield doctors of F23 there: they must choose whom to treat, 'though not a dime changes hands'."
+    }
+   ]
+  },
+  "7325f3a630": {
+   "verdict": "revise",
+   "blind_pick": "The cane standing before each storm (right), but only from the word 'before'. I had to supply for myself that a company which cannot pay its workers plants less.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. Nothing says what the wage would do to the cane, and he could also picture MORE cane left standing, with nobody to cut it. Then the answer leaves him asking how it tells the two stories apart.",
+     "fix": "Let the companies say what the wage did to the planting (F26: too expensive to produce as before), and mend the farm hands as factcheck.json asks. Stem: 'Workers in the sugar industry of Puerto Rico were losing their jobs, and Thomas Sowell, a student with a summer job at the United States Department of Labor in 1960, was asked to look into it. Washington set the lowest wage that the sugar companies could pay, and it had been raising it. At such a wage, the companies said, they could not afford to grow as much cane as before, or to keep as many workers. Union officials blamed the hurricanes, which had struck several years in a row and destroyed part of the crop. Either way there would be less sugar in the end and less work, so both stories fitted what everyone knew. Late in the summer Sowell thought of one set of figures that could tell the two apart. What did he ask for?' Choices: 'How much cane was standing in the fields before each storm' (key) / 'How much cane was cut and sold after each storm' / 'How many workers were out of a job after each storm' / 'How high the lowest wage had been before each storm'. The reader must still see that a storm can do nothing until it comes."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Cane cutters and farms were not under the Labor Department's wage law (factcheck.json).",
+     "fix": "Mended in the stem above."
+    }
+   ]
+  },
+  "bee534df89": {
+   "verdict": "revise",
+   "blind_pick": "Each looks after itself (right), by joining the third of its money to the shocked faces. 'Too few people' was the choice that held me up. The question itself is sound.",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "Context: 'the others had their own jobs to think of' gives real people a motive in the bank's own voice, and no fact in the sheet supports it. What Sowell wrote is about the agency and not about the men in the room.",
+     "fix": "'What he had asked for could have shown that the law was hurting the people it was meant to help. Government agencies, he wrote, \"have their own self-interest to look after.\" A year among the free-market teachers of the University of Chicago had not changed his mind about Marx, but this summer began to.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Sugar farms' and 'the owners of the farms' (factcheck.json).",
+     "fix": "'costing poor workers in Puerto Rico's sugar industry their jobs' and 'The sugar companies were saying that it was.' Choice 2 then reads 'Each does what the owners of the big companies want of it'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Marxist' is not explained to an 8th grader.",
+     "fix": "'still a Marxist, a follower of Karl Marx, at 30'."
+    }
+   ]
+  },
+  "c987dc8fc6": {
+   "verdict": "revise",
+   "blind_pick": "The first group earns more, though every boss was fair (right), but only because I know that pay climbs with years of practice. By the stem alone 'the same' is just as good.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The stem gives the same schooling, the same work and pay for nothing but what a worker can do, and never says that practice makes a worker able to do more. On those facts 'The two groups earn the same' follows, and 'the young work faster' cannot be shut out. If the missing clause is simply put in, those two choices are spent and the key is left standing, so the question has to move as well.",
+     "fix": "State what practice does, tell the gap, and ask what is left of it when like is set beside like. That is his point: a gap alone does not prove its cause. Stem: 'Two groups of people live in the same country. They have had the same schooling and do the same kinds of work. Every boss pays for what a worker can do, and for nothing else, and in both groups a worker learns to do more with each year on the job. But half of the workers in the first group are over 48, and half of those in the second are under 28. Gaps as wide as that between two groups are real, Thomas Sowell pointed out in a talk in 1998. A newspaper finds that the first group earns far more, on average, and says that the bosses must favor it. Suppose that it looks again, and sets workers of 30 beside workers of 30, and workers of 50 beside workers of 50. What should it find?' Choices: 'Hardly any gap between the two groups at either age' (key) / 'The same gap between the two groups at either age' / 'A small gap between the two groups at 30, and a wide one at 50' / 'A wide gap between the two groups at 30, and a small one at 50'. The second choice is the newspaper's own view, and the last two take the growth of pay with age for a growth of the gap."
+    }
+   ]
+  },
+  "7e96c39cee": {
+   "verdict": "revise",
+   "blind_pick": "The other children had talked on time (right), at once: it is the only one of the four that has anything to do with how the mother raised a child.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Three choices are facts about the late talkers and one is about the mother's other children, so a reader picks it with no thought about evidence. The key also says more than the source, which has 'usually' (factcheck.json).",
+     "fix": "Turn it round and ask what the blame would lead one to expect, which is how a claim is tested. Stem: 'Thomas Sowell's son was almost four before he began to talk, though he was so bright that he could open child-proof locks before he could walk. Sowell wrote about him in his newspaper column, and letters came from parents all over the country whose bright children had talked late as well. Many people were ready to blame the parents for it, the mother above all. Sowell wanted evidence, and he sent the families long lists of questions. Suppose that the mothers had been the cause, by something that they did or failed to do at home. What should he then have found in most of the families?' Choices: 'Brothers and sisters who had talked late as well' (key) / 'Fathers who had talked late when they were small' / 'Homes that were all in one part of the country' / 'Late talkers who were nearly always boys'. Mistakes: a thing passed on by birth taken for a thing done at home; a shared place taken for a shared cause; boys, who had the same mothers as their sisters. Context opens: 'In fact the other children of the same parents had mostly talked on time.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every item of the core is asked, and the three questions for any plan have a scene each. Four of the ten (six books, the cane, the two ages, the son) are about how evidence is weighed. That is Sowell's way and the scope asks for it, but add no fifth. Questions 7 and 8 are two halves of one summer, as the core wants, and neither gives the other away. Every fact error in factcheck.json is a correction of wording; no key falls with them. All fixes are inside 1,100 characters. New stems need a fact-check: the companies' words on growing less cane (F26 says 'too expensive to produce as before') and Sowell on the young kept out of work (F20). Nothing overlaps the other banks."
+}

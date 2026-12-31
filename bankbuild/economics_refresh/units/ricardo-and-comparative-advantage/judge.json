@@ -1,0 +1,115 @@
+{
+ "unit": "ricardo-and-comparative-advantage",
+ "questions": {
+  "f7464e9157": {
+   "verdict": "revise",
+   "blind_pick": "More, since those 90 men would have made more wine than Portugal used to pay (right), but I had to assume that one lot of wine went for one lot of cloth.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The key turns on how much wine Portugal used to pay, and 'they swap the one for the other' does not say how much went for how much. Without that nobody can set 90 men against 80.",
+     "fix": "One clause closes it, and the question and the choices stand. Stem: 'David Ricardo, an English economist, gave this case in 1817. To make a certain amount of cloth takes England the work of 100 men for a year, and to make a certain amount of wine takes it 120. Portugal can make as much cloth with 90 men, and as much wine with 80. So Portugal makes the wine, England makes the cloth, and Portugal pays for that amount of cloth with that amount of wine. Every man in both countries has work. Now suppose that a minister in Portugal objects. \"Why buy cloth from people who are worse at making it than we are?\" he says. \"Take 90 men out of the vineyards, and let them make it here.\" He gets his way. What does the cloth cost Portugal now, compared with before?' Choices: 'More, since those 90 men would have made more wine than Portugal used to pay' (key) / 'The same, since as many men in Portugal are at work as before' / 'Less, since the wine that Portugal used to pay now stays at home' / 'Less, since 90 men now do the work that took England 100'."
+    }
+   ]
+  },
+  "198ec50107": {
+   "verdict": "ok",
+   "blind_pick": "More cloth and more wine (right), by setting 120 men against 100 and 90 against 80. The slower country making all the cloth pulls hard toward 'less cloth, but more wine'. Two plain comparisons and no sum. The best question in the unit.",
+   "issues": []
+  },
+  "f041c07ff3": {
+   "verdict": "ok",
+   "blind_pick": "Hats alone (right), since he is a fifth behind there and a third behind in shoes. Both terms are shown before they are asked for, and each of the four is a slip that a student makes.",
+   "issues": []
+  },
+  "e3f7c6a60a": {
+   "verdict": "ok",
+   "blind_pick": "She sits idle for half the day (right): only then does her hour of typing cost nothing. 'She learns to type twice as fast' is what most would say. Turning the old example round has saved it.",
+   "issues": []
+  },
+  "c08f270a34": {
+   "verdict": "ok",
+   "blind_pick": "Weeding (right), from 20 minutes saved for 25 spent. The soonest done and the longest job are both good traps, and 'No job' is the very belief that the unit answers.",
+   "issues": []
+  },
+  "fb9d36fa57": {
+   "verdict": "ok",
+   "blind_pick": "Cotton goods, but not radios (right), by holding each lead against the gap in pay. All four pairs are offered, so half an answer fails.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The last sentence is hard to say aloud.",
+     "fix": "'Which of these did Britain sell more of abroad than America did?'"
+    }
+   ]
+  },
+  "423bc130db": {
+   "verdict": "ok",
+   "blind_pick": "Both (right), since 45 is more than 30 and 90 is more than 60. That the quicker one loses as well goes against the first guess.",
+   "issues": []
+  },
+  "1eec8e4bb5": {
+   "verdict": "revise",
+   "blind_pick": "Both gain even if one makes everything with less work (right): one of the others is obvious, and the 'even if' sounds like a surprise. Two I struck out only because I know that they are false.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The stem never says that the answer was about trade, so it could be anything in the social sciences. Two choices (sells more than it buys, low pay) are wrong by facts that no word of the stem gives. And the answer only raises the real question: how can both gain?",
+     "fix": "Tell what his answer was, and ask what the doubter leaves out. Stem: 'Stanislaw Ulam, a mathematician, once set a test for Paul Samuelson, an economist. \"Name me one proposition in all of the social sciences which is both true and non-trivial,\" he said. A proposition is a statement, the social sciences study how people live together, and non-trivial means not obvious. Samuelson failed the test. About thirty years went by before he had an answer. It was David Ricardo's idea of 1817: two countries both gain by trade even if one of them makes everything with less work than the other. It was not obvious, he said, for thousands of intelligent men had never been able to believe it, even after it was explained to them. Suppose that such a man says, \"We make everything with less work than they do, so we gain nothing by buying from them.\" What has he forgotten?' Choices: 'What his own people must leave unmade to make the goods themselves' (key) / 'What his own people would learn by making the goods themselves' / 'What the other country would lose if nobody bought its goods' / 'What the other country would owe his own if it only bought'. The three wrong choices are the case for making it at home, pity for the other side, and money as wealth; none of them is a gain from buying. This key says in words what question 1 shows in numbers. If the lead finds the two too near, keep the old question, add 'His answer was an idea about trade between two countries, which David Ricardo had worked out in 1817', and change the choice on low pay to 'One country can gain by trade only as much as the other one loses'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'He gave it in 1969' (factcheck.json: given in 1968, printed in 1969).",
+     "fix": "The stem above leaves the year out."
+    }
+   ]
+  },
+  "75f6fd00a5": {
+   "verdict": "revise",
+   "blind_pick": "At pitching, since the others were the furthest behind him there (right), because the stem had just said that the other pitchers were 'far worse than he was'. But batting every day against one day in four could be argued as well.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. 'Almost as well' leaves him a small gain at bat every day, against a large one on the mound one day in four, and the stem itself says that pitchers rest. Nor does it say that the three could have taken his place. A stubborn reader can defend batting.",
+     "fix": "See the next fix, which takes the made-up numbers away."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "If that gap is closed ('hit just as well as he did'), the key only says the 'suppose' again: 'far worse than he was' and 'the furthest behind him' are one thing.",
+     "fix": "Keep the true story whole and ask what would make the opposite choice right. Stem: 'Babe Ruth was one of the best left-handed pitchers in baseball, and he won 24 games for the Boston Red Sox in 1917. A pitcher who starts a game then rests his arm for about three days, while other players can bat every day. In 1918 Boston began to use Ruth at first base and in the outfield, so that he could bat in more games, and he pitched in fewer. Three other Boston pitchers were about as hard to score on as he was. But nobody in the league hit more home runs than Ruth, and he hit more than the rest of his team put together. Suppose that a fan says, \"It is a waste to send so good a pitcher to the outfield.\" What would have to be true for the fan to be right?' Choices: 'Boston's other pitchers were further behind him than its other batters' (key) / 'He was a better pitcher than any other man in the American League' / 'He was a better pitcher than he was a batter, good as he was at both' / 'He won far more of the games that he pitched for Boston than he lost'. The wrong choices are the best man in the trade, the man's own best skill, and a good record, and none of them says who would stand in for him."
+    }
+   ]
+  },
+  "ef7abacc97": {
+   "verdict": "revise",
+   "blind_pick": "The same, since there would be no more grain (right), because Ricardo's sentence says that the rent does not make the price, and only one choice has the price stay where it is.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The quotation gives the answer. 'Corn is not high because a rent is paid' means that the price would not move, and the key is the only choice in which it does not. Without the line it goes against the first guess, as the writer meant it to.",
+     "fix": "Move the quotation to the context and give the key a rival. Stem: 'David Ricardo, an English economist, owned a great deal of land and let farmers have the use of it for a rent. The Corn Laws of his day kept foreign grain out of Britain until grain at home had grown very costly. Corn was the British word for grain. A buyer who paid too much for bread might well blame landowners like Ricardo, since the farmers had to pay them so much rent. Suppose that every landowner had let the farmers have the same land for nothing, and that the laws had stayed as they were. What would have happened to the price of grain?' Choices: 'It would have stayed the same, since there would be no more grain to sell' (key) / 'It would have stayed the same, since the Corn Laws set the price of grain' / 'It would have fallen, since the farmers would have one large cost fewer' / 'It would have fallen, since farmers would ask less to win each other's buyers'. The second choice takes a law that shut the ports for one that fixed the price."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'By Ricardo's account' puts in his mouth a reason that was not his (factcheck.json, an error).",
+     "fix": "The stem above asks what would have happened. The context may say that Ricardo gave the same answer, and then his line on rent."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The father, the Quaker wife and the Stock Exchange are a second story, and the question makes no use of them.",
+     "fix": "Put them in the context: he had made his own fortune, his land was most of it, and cheap grain would have cut his rents."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every item of the core is asked. Questions 1 and 2 share Ricardo's case, as the core requires (what each gives up; what the two have between them), and question 7 shows the same loss as question 1 between two neighbors; that is the limit, so no reviser should add another quarrel or another minister. Six questions turn on numbers. Each needs only a comparison and no sum, except that Sam's jobs ask for a rough ratio. Question 10 is about rent and not about comparative advantage: it belongs to the man and not to the idea, and is the one to give up if a place is wanted. The lead's rule on tariffs is kept, for the Corn Laws are only told. All fixes are inside 1,200 characters."
+}
