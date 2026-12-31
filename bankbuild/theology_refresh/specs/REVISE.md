@@ -78,6 +78,18 @@ check these in turn:
    stem and in the context.
 Fix what fails before you write `final.json`.
 
+## The two readers pull against each other: satisfy both (2026-12-31)
+In the first twenty lessons the rewrites pleased the judge, and then a second blind reader called about one in five of them
+a gap or thin: in curing the tell, the writer had taken out the clause that the answer hangs on. So, after check 1 above:
+- Cover the key. For EACH wrong choice, ask "could it be so, from what the stem says?" A good rival is a fair FIRST guess
+  that one clause of the stem, once weighed, tells against. If no clause tells against it, it is a second right
+  answer: put the clause in, or change that choice.
+- Then ask what in the stem points toward the key. It must be one clause that a careful reader can lean on (that the
+  dead goat's bones were all there; that no snake had ever left a bone in Ireland; that her other half was the color of a
+  dead body), and it must not say the key.
+- Where that clause would give the key away, do not leave the hole. Change the rival that fits, or tell the thing and
+  ask what came of it.
+
 ## Lessons of the six shipped banks
 - **Do not say more than the source.** A flat word where the truth is "most" or "many" ("every",
   "only", "never", "nothing"); one study told as if it held everywhere; a cause, a motive or a
