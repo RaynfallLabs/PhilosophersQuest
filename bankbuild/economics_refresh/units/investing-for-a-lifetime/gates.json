@@ -1,6 +1,15 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "e083516115: no scene reader has read this stem",
+  "bb40148f20: no scene reader has read this stem",
+  "9934ba55b2: no scene reader has tried these choices: ['More, since shares that are held for two years have had time to gain']",
+  "8663c567e8: no scene reader has tried these choices: ['Gone, since buyers would have bid the price up by about that much']",
+  "6a83b785bd: no scene reader has read this stem",
+  "d44ef08b65: no scene reader has tried these choices: ['People who still own shares of the company where they worked', 'People who put their savings into companies that did as well as Abbott']",
+  "825556b4b6: no scene reader has read this stem",
+  "5bb4c8ea91: no scene reader has read this stem"
+ ],
  "questions": {
   "3286ffc5a8": {
    "fail": [],
@@ -10,19 +19,19 @@
    ],
    "flag": []
   },
-  "328f928de6": {
+  "e083516115": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(141>85)"
+    "voice: too_long(152>85)"
    ],
    "flag": []
   },
-  "29c82f7a5d": {
+  "bb40148f20": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(137>85)"
    ],
    "flag": []
   },
@@ -50,11 +59,11 @@
    ],
    "flag": []
   },
-  "4827a5bdc9": {
+  "6a83b785bd": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(152>85)"
+    "voice: too_long(158>85)"
    ],
    "flag": []
   },
@@ -66,22 +75,22 @@
    ],
    "flag": []
   },
-  "cce8628f4a": {
+  "825556b4b6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(184>85)"
+   ],
+   "flag": []
+  },
+  "5bb4c8ea91": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(159>85)"
    ],
    "flag": []
-  },
-  "5ecc2be7ed": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(149>85)"
-   ],
-   "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }
