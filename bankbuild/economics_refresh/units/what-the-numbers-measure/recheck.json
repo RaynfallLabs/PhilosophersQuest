@@ -1,0 +1,107 @@
+{
+ "unit": "what-the-numbers-measure",
+ "questions": {
+  "32b3d4e195": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the key is no longer the smallest sum, and the son's house is an old one. The Bureau of Economic Analysis counts dental services in what families buy; used goods, shares and gifts are left out.",
+   "mend": [],
+   "sources": [
+    "https://fred.stlouisfed.org/series/DDENRC1A027NBEA",
+    "https://www.econlib.org/library/Enc/NationalIncomeAccounts.html"
+   ]
+  },
+  "be29d8b6e9": {
+   "verdict": "pass",
+   "why": "Old gap closed: who pays, and that no price is asked, is told, and the key goes one step on. The bureau's usual method for public schooling counts what goes in, so better teaching by the same teachers for the same money leaves that year's count as it was. It goes against the first guess.",
+   "mend": [],
+   "sources": [
+    "https://bea.gov/help/faq/1410",
+    "https://www.econlib.org/library/Enc/NationalIncomeAccounts.html",
+    "https://nces.ed.gov/programs/digest/d13/tables/dt13_236.55.asp"
+   ]
+  },
+  "447cf84823": {
+   "verdict": "pass",
+   "why": "Context only, and now right: the statistics office first published the modified figure in July 2017. It leaves out moved companies' profits and the wear on foreign-owned rights, so 'much of such income' is fair.",
+   "mend": [],
+   "sources": [
+    "https://www.cso.ie/en/methods/nationalaccounts/din/nie2017faq/"
+   ]
+  },
+  "aa1e433df6": {
+   "verdict": "pass",
+   "why": "Old problem fixed: what people bought is told, and the key is what it does to the figure. Cavallo: 1.02 percent against 0.13 in May 2020, from card payments, with the bureau's shares taken from 2017 and 2018. The false choice on cheap things is ruled out by the stem's 'far less gasoline'.",
+   "mend": [],
+   "sources": [
+    "https://aiinstitute.hbs.edu/?p=23300",
+    "https://www.bls.gov/news.release/archives/cpi_06102020.htm"
+   ]
+  },
+  "f7077c04e5": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the choice on government aid is now the false rule itself, and the rule in the stem has no aid in it. Context checked: 213,000 jobs in June 2018, 601,000 more people at work or looking, 3.8 to 4.0 percent.",
+   "mend": [],
+   "sources": [
+    "https://www.bls.gov/news.release/archives/empsit_07062018.htm",
+    "https://www.bls.gov/cps/cps_htgm.htm"
+   ]
+  },
+  "ab5f7156fc": {
+   "verdict": "pass",
+   "why": "Context mended rightly: the unpaid work alone is $222.4 of $742.3 billion in 1965 and $3,257.2 of $19,485.4 billion in 2017, 30 and 17 percent. The scene reader's thin spot is real: 'the dollars of the day' is not explained, and without it the choice about prices could stand. A clause explains it; the bureau says that the figures are not adjusted for inflation.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Both were made in the dollars of the day.",
+     "new": "Both were made in the dollars of the day, with the rise in prices left in."
+    }
+   ],
+   "sources": [
+    "https://apps.bea.gov/scb/2019/06-june/0619-household-production.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Both were made in the dollars of the day.",
+     "new": "Both were made in the dollars of the day, with the rise in prices left in."
+    }
+   ],
+   "was": "84b658bb8a"
+  },
+  "e193cee43b": {
+   "verdict": "pass",
+   "why": "'More than ten times' is safe. But the hours still set full-time workers off the farm (1870) beside all workers, part-time ones too (2017), so the fall is partly a trick of the count, as the scene reader saw. The mend compares factory workers with factory workers: 61.1 or 63.0 hours a week in 1870 (two government reports), 41.8 to 42.1 in 2017. The context follows: about twenty hours a week. Key and choices stand.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "A full-time worker outside farming put in about 3,100 hours a year in 1870, and the average worker about 1,800 in 2017.",
+     "new": "The average American factory worker put in more than 60 hours a week in 1870, and about 42 in 2017."
+    },
+    {
+     "where": "context",
+     "old": "A worker of 2017 had over a thousand more hours a year to himself.",
+     "new": "A factory worker of 2017 had about twenty more hours a week to himself than one of 1870."
+    }
+   ],
+   "sources": [
+    "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+    "https://fred.stlouisfed.org/data/AWHMAN.txt",
+    "https://ourworldindata.org/grapher/annual-working-hours-per-worker",
+    "https://grokipedia.com/page/Simon_Kuznets"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "A full-time worker outside farming put in about 3,100 hours a year in 1870, and the average worker about 1,800 in 2017.",
+     "new": "The average American factory worker put in more than 60 hours a week in 1870, and about 42 in 2017."
+    },
+    {
+     "where": "context",
+     "old": "A worker of 2017 had over a thousand more hours a year to himself.",
+     "new": "A factory worker of 2017 had about twenty more hours a week to himself than one of 1870."
+    }
+   ],
+   "was": "1ac22237e0"
+  }
+ }
+}

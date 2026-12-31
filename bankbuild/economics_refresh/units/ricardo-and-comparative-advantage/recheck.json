@@ -1,0 +1,65 @@
+{
+ "unit": "ricardo-and-comparative-advantage",
+ "questions": {
+  "f697c47dd9": {
+   "verdict": "pass",
+   "why": "Old gap closed: the stem says how much wine pays for how much cloth. Ricardo's four numbers read again; 90 men make an eighth more wine than the 80 men's wine that Portugal used to pay. Each wrong choice is false by the stem.",
+   "mend": [],
+   "sources": [
+    "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=8"
+   ]
+  },
+  "da3be9168d": {
+   "verdict": "pass",
+   "why": "Only the closing sentence changed, and it is now plain. The key follows from twice the pay against one and a half times and more than twice the output. I could not open MacDougall's table myself (a scanned file); its figures stand on the fact-checker's reading of it.",
+   "mend": [],
+   "sources": [
+    "https://dergipark.org.tr/en/download/article-file/1175413",
+    "https://www.econbiz.de/Record/british-and-american-exports-a-study-suggested-by-the-theory-of-comparative-costs/10002420830"
+   ]
+  },
+  "f9b0b9cd51": {
+   "verdict": "pass",
+   "why": "Old problems fixed: no year, and the stem tells the answer and its reason. Equal leads in both goods are the one case with no comparative advantage; the other three pairs give up different amounts (0.2, 4 and 0.5 lots of cloth for wine against 1). 1,191 characters of 1,200, so add nothing.",
+   "mend": [],
+   "sources": [
+    "https://www.econlib.org/two-economic-ideas-that-are-true-and-nontrivial/",
+    "https://saylordotorg.github.io/text_international-trade-theory-and-policy/s05-the-ricardian-theory-of-compar.html",
+    "https://www.wto.org/english/res_e/reser_e/cadv_e.htm"
+   ]
+  },
+  "006ba1bd7c": {
+   "verdict": "pass",
+   "why": "Both old problems fixed: the true story is whole, and only the key speaks of who could stand in for him. Baseball-Reference: Ruth 11 home runs and the rest of the team 4; earned runs 2.22 against 2.11, 2.21 and 2.25.",
+   "mend": [],
+   "sources": [
+    "https://www.baseball-reference.com/teams/BOS/1918.shtml",
+    "https://sabr.org/bioproj/person/babe-ruth/"
+   ]
+  },
+  "756f374ead": {
+   "verdict": "pass",
+   "why": "The tell and 'by Ricardo's account' are gone, and his line on rent stands in the context. But the repair states as history that 'the farms already grew all the grain that they could'. No source says so (the fact sheet has none), and it was put in to shut out a wrong choice. It belongs inside the 'suppose', where it does the same work and claims nothing.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The farms already grew all the grain that they could, and every bushel of it found a buyer at the going price. Suppose that every landowner had let",
+     "new": "Suppose that the farms were already growing all the grain that they could, and that every bushel of it found a buyer at the going price. Suppose too that every landowner had let"
+    }
+   ],
+   "sources": [
+    "https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=3",
+    "https://api.parliament.uk/historic-hansard/commons/1821/mar/07/motion-for-a-committee-on-agricultural",
+    "https://en.wikipedia.org/wiki/Corn_Laws"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The farms already grew all the grain that they could, and every bushel of it found a buyer at the going price. Suppose that every landowner had let",
+     "new": "Suppose that the farms were already growing all the grain that they could, and that every bushel of it found a buyer at the going price. Suppose too that every landowner had let"
+    }
+   ],
+   "was": "6f09978616"
+  }
+ }
+}

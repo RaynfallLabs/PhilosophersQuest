@@ -1,0 +1,117 @@
+{
+ "unit": "meet-thomas-sowell",
+ "questions": {
+  "f28e4c0c54": {
+   "verdict": "pass",
+   "why": "Both old problems fixed: the dead choice is now the belief of those he answers, and Florida's riches are given as his point. Column opened again: slogan, 'many lives at small costs', thousands dead against fewer than twelve, 'wealth saves many human lives'.",
+   "mend": [],
+   "sources": [
+    "https://capitalismmagazine.com/2004/10/the-safety-zealots",
+    "https://en.wikipedia.org/wiki/Hurricane_Jeanne"
+   ]
+  },
+  "23b043ca86": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the stem no longer says that the six share one study; the question asks for his step and the context gives the surprise. Interview opened: textbook, six books, 'the same other study', pieceworkers, the later study, Stigler's day in the library.",
+   "mend": [],
+   "sources": [
+    "https://www.minneapolisfed.org/article/2001/interview-with-thomas-sowell"
+   ]
+  },
+  "ec05aeef41": {
+   "verdict": "pass",
+   "why": "Context only. The battlefield doctors are his own case of scarcity with no money in it: 'It is an economic problem, though not a dime changes hands.' Stem, key and choices unchanged and sound.",
+   "mend": [],
+   "sources": [
+    "https://capitalismmagazine.com/2001/09/what-is-economics",
+    "https://wist.info/author/sowell-thomas/"
+   ]
+  },
+  "dabb3c529f": {
+   "verdict": "pass",
+   "why": "Both old problems fixed: the sugar industry and its companies in place of farm hands, and the stem now says what the wage does to the cane. Told as he tells it: wage raised, jobs fell, storms several years in a row, cane standing before the storm. Only the key can set the two stories apart.",
+   "mend": [],
+   "sources": [
+    "https://thegreymatter.substack.com/p/tidbits-from-tom-sowell",
+    "https://www.hoover.org/research/thomas-sowell-my-life"
+   ]
+  },
+  "140b44e677": {
+   "verdict": "pass",
+   "why": "Old problems fixed: no farms, 'Marxist' explained, and no motive given to the men in the office. The third of its money is told as his own figure. The key is his own conclusion, 'government agencies have their own self-interest to look after'.",
+   "mend": [],
+   "sources": [
+    "https://thegreymatter.substack.com/p/tidbits-from-tom-sowell",
+    "https://www.hoover.org/research/thomas-sowell-my-life"
+   ]
+  },
+  "8bee429640": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the stem says that practice makes a worker able to do more, so only one answer follows. The talk of June 18, 1998 has 'differences of two decades are not unknown' and names discrimination as one of many factors, as the context says.",
+   "mend": [],
+   "sources": [
+    "https://www.hoover.org/research/race-culture-and-equality"
+   ]
+  },
+  "8377f0595c": {
+   "verdict": "pass",
+   "why": "The mechanism is now the key and it is Sowell's own reason. Two clauses to mend. (1) 'A short trial was over' can be read as a trial in court (scene reader, thin); trials ran from a few days to six months, so 'a few weeks or months' holds. (2) The 10 and 23 of every 100 are the French statistics office's count of that time (9.6 and 22.8 in November 2005); the figures for 2005 have since been changed to about 8.9 and 21.3, so the stem must say whose count it is.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "once a short trial was over",
+     "new": "once he had been in the job for a few weeks or months"
+    },
+    {
+     "where": "question",
+     "old": "Yet in 2005 about 10 of every 100",
+     "new": "Yet in 2005, by the government's count at the time, about 10 of every 100"
+    }
+   ],
+   "sources": [
+    "https://capitalismmagazine.com/2006/03/french-student-riots",
+    "https://en.wikipedia.org/wiki/First_Employment_Contract",
+    "https://www.haver.com/articles/archive-economy-french-unemployment-decreases-in-november-even-in-the-midst-of-social-unrest",
+    "https://api.worldbank.org/v2/country/FRA/indicator/SL.UEM.TOTL.NE.ZS?date=2004:2006&format=json",
+    "https://api.worldbank.org/v2/country/FRA/indicator/SL.UEM.1524.NE.ZS?date=2004:2006&format=json"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "once a short trial was over",
+     "new": "once he had been in the job for a few weeks or months"
+    },
+    {
+     "where": "question",
+     "old": "Yet in 2005 about 10 of every 100",
+     "new": "Yet in 2005, by the government's count at the time, about 10 of every 100"
+    }
+   ],
+   "was": "c955236ae0"
+  },
+  "b0482c64c5": {
+   "verdict": "pass",
+   "why": "Old problem fixed: the question asks what the blame would lead one to expect. The questionnaires (1994 and 1996), the 46 children and 'usually the other children raised by the same parents talk at the normal time' are borne out. The scene reader's thin spot, that the stem never says there were other children, is closed by a short sentence; 'often' is as far as his 'usually the other children' goes.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "whose bright children had talked late as well.",
+     "new": "whose bright children had talked late as well. Often there were other children in the family too."
+    }
+   ],
+   "sources": [
+    "https://jewishworldreview.com/cols/sowell052098.html",
+    "https://www.goodreads.com/book/show/429768.Late_Talking_Children",
+    "https://www.deseret.com/1997/9/7/19332755/don-t-wring-your-hands-if-child-is-a-late-talker/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "whose bright children had talked late as well.",
+     "new": "whose bright children had talked late as well. Often there were other children in the family too."
+    }
+   ],
+   "was": "37c925a806"
+  }
+ }
+}
