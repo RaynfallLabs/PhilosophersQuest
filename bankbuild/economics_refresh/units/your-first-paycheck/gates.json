@@ -1,6 +1,14 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "9c2d1bc041: no scene reader has tried these choices: ['Higher by her half, since it would no longer be held back from her', 'About the same, since bosses would offer that much less in pay']",
+  "ef7e176e29: no scene reader has read this stem",
+  "041eaf7cc4: no scene reader has read this stem",
+  "e484a24035: no scene reader has read this stem",
+  "b86f0d9b69: no scene reader has read this stem",
+  "03a5869d77: no scene reader has read this stem",
+  "b776abf871: no scene reader has read this stem"
+ ],
  "questions": {
   "5b4479f994": {
    "fail": [],
@@ -23,27 +31,27 @@
     "root_echo: only the key shares with the stem the word root(s): boss"
    ]
   },
-  "402c5b0c86": {
+  "ef7e176e29": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(151>85)"
+    "voice: too_long(152>85)"
    ],
    "flag": []
   },
-  "8bdecd78f9": {
+  "041eaf7cc4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(123>85)"
+    "voice: too_long(126>85)"
    ],
    "flag": []
   },
-  "9295e566da": {
+  "e484a24035": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(138>85)"
+    "voice: too_long(145>85)"
    ],
    "flag": []
   },
@@ -57,11 +65,11 @@
     "root_echo: only the key shares with the stem the word root(s): stub"
    ]
   },
-  "81a46bf476": {
+  "b86f0d9b69": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(129>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
@@ -73,24 +81,24 @@
    ],
    "flag": []
   },
-  "2f0b64d9d2": {
+  "03a5869d77": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(149>85)"
+    "voice: too_long(117>85)"
    ],
    "flag": []
   },
-  "73bc11eaa6": {
+  "b776abf871": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(127>85)"
+    "voice: too_long(132>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): own"
    ]
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }

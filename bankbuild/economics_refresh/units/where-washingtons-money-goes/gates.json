@@ -1,6 +1,15 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "db8eb8f117: no scene reader has tried these choices: ['More of it goes to the army and its weapons than to anything else', 'More of it goes to highways, schools and space flights than to anything else']",
+  "12d21d80fc: no scene reader has read this stem",
+  "bdc812bc35: no scene reader has read this stem",
+  "2ce15eac23: no scene reader has tried these choices: ['It was borrowing just as much as it paid back']",
+  "70f62d5210: no scene reader has read this stem",
+  "e75afded1f: no scene reader has read this stem",
+  "ea780841d2: no scene reader has read this stem",
+  "878e02e1a6: no scene reader has read this stem"
+ ],
  "questions": {
   "db8eb8f117": {
    "fail": [],
@@ -10,19 +19,19 @@
    ],
    "flag": []
   },
-  "1dcb9871d8": {
+  "12d21d80fc": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(104>85)"
+    "voice: too_long(108>85)"
    ],
    "flag": []
   },
-  "6a47c9a9aa": {
+  "bdc812bc35": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>85)"
+    "voice: too_long(129>85)"
    ],
    "flag": []
   },
@@ -50,31 +59,31 @@
    ],
    "flag": []
   },
-  "8a7681e79b": {
+  "70f62d5210": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(135>85)"
+    "voice: too_long(164>85)"
    ],
    "flag": []
   },
-  "2cece3ef41": {
+  "e75afded1f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(107>85)"
+    "voice: too_long(106>85)"
    ],
    "flag": []
   },
-  "be2761d226": {
+  "ea780841d2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(139>85)"
+    "voice: too_long(155>85)"
    ],
    "flag": []
   },
-  "618895ac29": {
+  "878e02e1a6": {
    "fail": [],
    "warn": [],
    "info": [
@@ -83,5 +92,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }
