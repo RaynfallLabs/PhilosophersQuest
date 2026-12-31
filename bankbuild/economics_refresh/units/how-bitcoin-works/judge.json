@@ -1,0 +1,136 @@
+{
+ "unit": "how-bitcoin-works",
+ "questions": {
+  "fd80d6355a": {
+   "verdict": "ok",
+   "blind_pick": "The one that a winning miner puts on a page (right): 'no head office', and a page is filled 'from the payments that are waiting'. 'The one sent first' and 'more of the computers' both held me first; they are what most people would say.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Half a minute is long for this network: by then nearly every computer would have heard of the shop's payment, so 'some of the computers heard of one payment first and some of the other' does not sit well with it.",
+     "fix": "'A second later she changes her mind, and she sends the same coin to a friend instead.' Then the news really does race."
+    }
+   ]
+  },
+  "acd043b917": {
+   "verdict": "ok",
+   "blind_pick": "Guess anew for that page and all that follow, and overtake (right), by joining three clauses: the number fits the page only as it stands, each page is tied to the last, and the list with more guessing wins. 'More than half of the computers' is the half-remembered answer, and it is wrong here for a reason that the stem gives. A fair chain to follow.",
+   "issues": []
+  },
+  "125d03f2d8": {
+   "verdict": "revise",
+   "blind_pick": "About as many, and fewer to him (right): pages stay ten minutes apart, so the same coins are shared among twice the guesses. The idea of the unit; each half can be wrong alone.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context (factcheck.json, still open): 'no more are made: about 910 a day came in 2022 and about 925 a day in 2023' is denied by its own figures.",
+     "fix": "'When bitcoins grow costly, hardly any more are made: about 910 a day came in 2022 and about 925 a day in 2023.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: gold miners answer a higher price only after years (the checker's note).",
+     "fix": "'When gold grows costly, miners in time dig more of it out of the ground.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "By the stem only the first to find the number is paid. A man with ten machines against all the world's would almost never be first, so a sharp reader asks how he had any 'part' at all.",
+     "fix": "'Omar ran the same ten machines from January to December, in a group of miners who shared what any of them won, by the guesses that each had made.' There is room (999 characters now)."
+    }
+   ]
+  },
+  "3a870d48bc": {
+   "verdict": "ok",
+   "blind_pick": "Half in the first four years (right): 50, then 25, then 12.5, so the first stretch is as much as all the rest. 'The first sixty-five years' is a very good trap, and no sum has to be worked.",
+   "issues": []
+  },
+  "c9d038fe0b": {
+   "verdict": "revise",
+   "blind_pick": "Whichever was quicker (right), from 'asks for the secret number ... and for nothing else' and 'copied the number for himself'. 'Back in his hands' is what anybody would say who thinks that the coins are in the drive. The best question of the unit.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Newport has been a city since 2002, and it was Newport City Council that refused him (factcheck.json, still open). The stem says 'town' twice.",
+     "fix": "'it went to the city dump' and 'The city would not let him dig'. Say 'city' in the card as well."
+    }
+   ]
+  },
+  "8647e8c102": {
+   "verdict": "ok",
+   "blind_pick": "See all, take none (right): the list is public, and moving coins out takes the key. 'Neither see nor take' was my first thought, before I went back to 'public list'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Take back the coins that he had sent there' supposes a thief who has given something, and nothing in the stem says that he has.",
+     "fix": "'Send the coins back to the givers, but not keep them' (he thinks that an address lets a stranger give orders, though not to his own gain)."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The scene reader asked whether the key can be worked out from the address, since it 'goes with' it. No choice turns on it.",
+     "fix": "One clause in the context: 'and nobody can work out the key from the address'."
+    }
+   ]
+  },
+  "3476692803": {
+   "verdict": "revise",
+   "blind_pick": "She could still spend them all (right), since the words are on paper at home. I knew what the words are for; the stem does not say it. It is also the only happy choice of the four.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The stem says that the key was MADE out of twelve words, never that the same words make it again, so the key rests on the very fact that was left out. 'Only if the wallet's maker let her in' is how every other app works, and no clause shuts it out.",
+     "fix": "Say it, and then ask the deeper question, since the old one answers itself once it is said: what the paper is now worth. The three wrong choices keep the three false fears (the maker, the court, the phone). The old context fits. Whole rewrite (1162 characters with its choices). STEM: FTX (Futures Exchange) was one of the largest bitcoin exchanges in the world. An exchange is a company that sells bitcoins, and it will also keep them for its customers. Bitcoin is money that exists only on computers. The coins are lines on one public list, and it takes a secret key to move them. Nell bought some coins from FTX in 2021 and moved them at once to a wallet, a program on her own phone. It made her a key out of twelve plain words, which she copied onto paper and kept in a drawer. The same words, typed into a wallet on any phone, make the same key again, and nobody else has them. FTX failed in November 2022, because its founder, Sam Bankman-Fried, had let his own trading firm use billions of dollars that belonged to the customers. A court took charge, and people who had left coins with FTX could not get them out. That same week Nell's phone fell off a ferry into the sea. She means to buy another next month. What could still lose her the coins before then? KEY: 'A fire at home that burned the paper'. WRONG: 'The failure of the firm that made the wallet' / 'An order of the court to give back what FTX had sold' / 'The giving of her old phone number to someone else'."
+    }
+   ]
+  },
+  "6d19c4552e": {
+   "verdict": "revise",
+   "blind_pick": "On whether F2Pool would give it up (right), by striking out the others. The bank had already missed its chance, a second payment does not bring back a first, and the computers 'check' two things and 'this one passed'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. 'Before F2Pool had it' is over by the time of the question; 'sent the payment again' does nothing for the first; the computers' choice is answered by 'this one passed'. The writer calls this the weakest of the ten, and the specs say that such a one is rewritten.",
+     "fix": "Keep the stem, the key and the computers. Change the other two for beliefs that a reader of the whole stem may still hold: 'On whether Paxos called the payment back and sent it again' (a sender can recall his own payment) and 'On whether those who run Bitcoin would strike the payment out' (somebody must be in charge)."
+    }
+   ]
+  },
+  "63eb3f7748": {
+   "verdict": "revise",
+   "blind_pick": "What Mt. Gox had written down that it owed him (right), by elimination: 'nobody can change in secret' and 'every payment is shown' killed the two about the list, and 'missing' killed the coins bought back.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'About 70 percent of the world's trade in bitcoins in 2013' is false of the year (factcheck.json, still open). It was true in the spring; by early November Mt. Gox was third.",
+     "fix": "'handled about 70 percent of the world's trade in bitcoins in the spring of 2013'. The card must carry the season too."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "All three wrong choices fall to clauses of the stem (closing.md quotes the words for each), where one is the limit. 'Bought back for him with its own money' comes from nowhere.",
+     "fix": "Put in its place: 'It was what the thieves had left him, since they took other people's coins' (he thinks that his coins lay in a drawer of their own). The stem already says that a customer could not tell which coins were being kept for him; if the WizSec page (F36) bears it out, add 'for the company kept them all together'."
+    }
+   ]
+  },
+  "463e5747c5": {
+   "verdict": "revise",
+   "blind_pick": "A new wallet with new words (right), from 'made from those words' and 'on any phone in the world'. A password was my first guess. I also stopped at asking the company: a bank cancels a stolen card.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open: nothing says what the wallet's maker can and cannot do, so 'Ask the company to cancel the old words' stands.",
+     "fix": "One sentence, after 'has the same key that she has': 'The company that made the wallet keeps no copy of the words, and it has no part in moving the coins.' Then: 'One evening a message says that it comes from that company.' Stem and choices come to about 1,010 characters. All four choices can stay."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Picked right blind: 10 of 10. By an idea of the unit: 2, 3, 4, 5, 6, 10; half from the stem's words: 1; from what I know and the stem does not say: 7; by elimination: 8, 9. The scene reader's two thin stems (7, 10) and the fact-checker's three errors (3, 5, 9) are all still open. THE CORE: all asked but one. The shared list (1, 2), the race, the ten minutes and the puzzle that adjusts itself (3), the halving and the 21 million (4), coins on the list and a key in the hand (5, 6), the words on paper (7, 10), a border on a weekend (6), own key against an exchange (7, 9), no calling back (8). The falls in the price are not asked here; `bitcoin-and-sound-money` 9 and 10 carry them, so that is enough. ONE IDEA OFTEN: 5, 6, 7 and 10 all rest on 'whoever has the key moves the coins'. As drafted, 7 keys what the stem of 10 tells (the same words make the same key); my rewrite of 7 parts them. SIDES: five 'is', two 'used', three 'abused'. The tags fit, though 6 asks what a thief can do; the small sum sent first is told only in its context, so the card should teach it. No product is recommended, no price forecast, no sum asked, and the harshest choice is the key in none of the three 'abused'. LANES: the AI bank (T2 2b1389719a) tells of FTX and keys another thing. No key repeats T4 `the-man-called-satoshi`."
+}

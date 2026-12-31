@@ -1,0 +1,168 @@
+{
+ "unit": "bitcoin-and-sound-money",
+ "questions": {
+  "7d5a5322b7": {
+   "verdict": "revise",
+   "blind_pick": "Worse off, each coin buys less (right), at once: more money, each piece buys less. That is 7th grade work. The French story did nothing for me.",
+   "issues": [
+    {
+     "axis": "grade",
+     "severity": "medium",
+     "what": "The idea that finds the key is T3's (`when-money-loses-its-worth`: more money, each piece buys less). The idea of this grade, that the men who would have to break the promise are the men who would lose by it, stands in the context and is never asked.",
+     "fix": "Ask it. The old context fits as it is. Whole rewrite (1075 characters with its choices). STEM: The National Assembly of France was short of money in September 1790. It voted for 800 million livres more in paper notes, and it solemnly declared that there would never be more than 1,200 million in use. In June 1791 it voted for 600 million more, and so it had that much more to spend. Bitcoin is money that exists only on computers, and its program holds a limit too, of 21 million coins. People wrote that limit, and people could change it, as they have changed other things in the program. But the program runs on thousands of computers that belong to people who own and use bitcoins, and nobody can make them take a new one. All new coins go to the miners, whose machines write up the payments, and any coins above the limit would go to them as well. Why is this limit harder to break than the Assembly's was? KEY: 'Those who would have to agree to it are those who would lose by it'. WRONG: 'A program does only what was written in it when it was first made' / 'The miners, who make the coins, would have no use for more of them' / 'The Assembly needed more money, and nobody needs more bitcoins'."
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "Two scenes stapled: the question reads the same with the Assembly cut out.",
+     "fix": "In the rewrite the Assembly is the other half of the comparison, and does the work."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The new coins would be theirs to spend' is struck out by the sentence before the question.",
+     "fix": "Gone in the rewrite."
+    }
+   ]
+  },
+  "2e03452a13": {
+   "verdict": "revise",
+   "blind_pick": "New coins, which few would have wanted (right), from 'most of these users stayed with the old one'. But 58 companies and four-fifths of the power sound like a great many friends, and I was guessing at who the buyers were.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open: nothing says who wanted the coins, so 'each worth the same as a bitcoin' stands. The fact that settles it, what traders were giving for the new coin (F10), is in the context.",
+     "fix": "Tell the price in the stem and ask what follows from it: a miner goes where his pay buys more, so the users' wish rules the machines. The old context fits; drop from it what the stem now tells. Check first that the new program kept the same pay for a page. Whole rewrite (1186 characters with its choices). STEM: Bitcoin is money that exists only on computers. Miners run machines that add pages of payments to one public list, and their pay is so many new coins a page. In May 2017 some 58 companies agreed to change the program so that a page could hold more payments, and miners with more than four-fifths of all the computing power were for it. The change was set for that November. But thousands of users kept the list on computers of their own, which turn away whatever breaks the rules of the program that they run, and most of them stayed with the old one. So there would have been two lists from that day on, each with its own kind of coin and the same number of new coins a page. A miner could work on either. Traders were already selling promises of the new coin, for a quarter of the price of a bitcoin or less. About a week before the day, the leaders of the plan called it off. Suppose that they had gone on. Which list would most miners have worked on in the end? KEY: 'The old one, since its coins would have bought them more'. WRONG: 'The new one, since most of the computing power was for it' / 'The new one, since a page of it could hold more payments' / 'Either one, since both paid as many new coins a page'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Few people' is flat for a coin that sold for 10 to 25 percent of a bitcoin (the checker would say 'far fewer').",
+     "fix": "Gone in the rewrite."
+    }
+   ]
+  },
+  "cb00c79949": {
+   "verdict": "revise",
+   "blind_pick": "Prices fall, half a coin buys the same (right): twice the goods, the same money, spent as fast. 'They split the coins, so there is more money' is a fine wrong choice.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "'Beside gold: as scarce, and easier to divide, to check and to carry over a border' is a core item and no question asks it. This stem tells half of it, and the bread and the little cube do no work in the question; the context tells the rest.",
+     "fix": "Swap for a question on gold, from the page that F16 names (I opened it: the threats in 2016, the jewelry and cash stolen on the way, the slip of paper, Germany in 2017, some coins sold there). Each wrong choice is something that gold does as well, so a player who credits Bitcoin with everything is caught. Whole rewrite (987 characters with its choices). STEM: Laleh Farzan looked after the computers of a software company in Afghanistan. She earned some bitcoins there, a money that exists only on computers. The coins are lines on a public list, and whoever has the right row of plain words can move them from any phone in the world. In 2016 the Taliban threatened her for her work, and she fled. People who flee have carried gold for thousands of years, since it is scarce, it lasts, and it can be sold in every country. She took jewelry and cash, and on the long way to Germany thieves and guides stole all of it. The words were on a tiny piece of paper among her things. In Germany she sold some of the coins to begin a new life. Bitcoins are scarce too, for there will never be more than 21 million. What had they done for her that gold could not have done? KEY: 'Gone past thieves who saw nothing there to take'. WRONG: 'Kept their worth however long she was on the way' / 'Found a buyer in a land where nobody knew her' / 'Stayed scarce, whatever any government wished'. The island may go on the card, with the splitting of coins."
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "The key is the idea of T4 `americas-money-before-the-fed` ('prices fell because there was more for each dollar to buy'), as lead_notes.md warns.",
+     "fix": "Gone in the swap. If the lead keeps the island, let its key be about the splitting: what cutting each coin into a hundred parts would do to prices (nothing)."
+    }
+   ]
+  },
+  "eb0573584c": {
+   "verdict": "revise",
+   "blind_pick": "Less, since few are holding pesos to lose by it (right), only because I know the inflation tax. From the stem alone, 'as much as ever, since it could always make more' is as good.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The stem never says that what the savers lose is what the government gains, and that is the whole reason for the key. Nothing gives the measure either (less than what?), and 'spent them as quickly' does not say as quickly as whom.",
+     "fix": "Put the gain in the stem, fix the number of new pesos, and ask what follows. The old context fits, but for its first sentence, which the stem now tells. Whole rewrite (1156 characters with its choices). STEM: Argentina's government spent more than it took in, and in 2022 its central bank made new pesos to cover part of the gap. Prices nearly doubled that year. New pesos drive prices up, so each peso that people have put by buys less, and what they lose in this way is what the government gains. The central bank let each person buy no more than $200 a month in American dollars, to keep its own dollars from running out. In May it told banks not to offer bitcoins, since it held them to be risky. Bitcoin is money that exists only on computers, and its program limits how many coins there can be. Many people bought bitcoins from other firms all the same. Suppose that nearly everyone had moved his savings into bitcoins or dollars, had kept no more pesos than he needed for that week, and had spent any others as soon as he was paid them. How much could the government then have bought by making as many new pesos as it did? KEY: 'Less, since few people would be holding pesos to lose by it'. WRONG: 'As much, since it would have had just as many pesos to spend' / 'Less, since most of the pesos would have been sent abroad' / 'More, since pesos would have become scarce and so worth more'."
+    }
+   ]
+  },
+  "d60bab3c81": {
+   "verdict": "revise",
+   "blind_pick": "It can keep its people from using another money (right): the plan changes one thing, 'whichever they liked'. 'For almost nothing' is a strong rival until one sees that a bank prints as cheaply.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'In May 1984' has no source: the talk was printed in the Cato Institute's issue for May and June 1984, so it came earlier (factcheck.json, still open).",
+     "fix": "'told an interviewer in 1984'."
+    },
+    {
+     "axis": "two_right",
+     "severity": "low",
+     "what": "'It is trusted by its people above any bank' is shut out by nothing plain; the scene reader could hold on to it 'for a while'.",
+     "fix": "'It has clever men to tell it how much money is needed' (he thinks that skill is what holds a money back; the banks could hire such men too)."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "'By some sly roundabout way', the line worth remembering, does no work in the question.",
+     "fix": "Leave it, since the scope wants it, and let the card say what he meant: a money that nobody can stop."
+    }
+   ]
+  },
+  "f7eb6eaff7": {
+   "verdict": "ok",
+   "blind_pick": "The good sense of those who could get the list changed (right). 'The program' was my first thought, and the story turns it over. A subtle point, well led up to.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'The fund' is struck out by 'whether he had money in the fund or not'.",
+     "fix": "'The great number of its users, too many for anyone to change the list' (safety in numbers; most miners ran the new program within weeks)."
+    }
+   ]
+  },
+  "96745c6468": {
+   "verdict": "ok",
+   "blind_pick": "Its price was not made by buying and selling (right): twice as many coins and the price stands still. The price in the company's own market had put me on the scent, but the doubling is what proves it.",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "A figure too smooth to be true is also the point of Madoff's figures in T4 `cheats-and-ponzi-schemes`. This one turns on supply, so it stands.",
+     "fix": "Change nothing; for the lead's audit."
+    }
+   ]
+  },
+  "f2c143228e": {
+   "verdict": "revise",
+   "blind_pick": "Each new Luna cut the price, so the next man got more (right): a dollar's worth takes more coins as the coin sinks. The idea at work, and the numbers make it.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'No dollars were kept behind it. What stood behind it was a promise' leaves out some 80,000 bitcoins that a foundation tied to its makers held to defend the price, and spent that week (factcheck.json, still open). In a unit on Bitcoin a player may well know it.",
+     "fix": "Tell it in a clause, and name what made the Lunas. Whole rewrite (1092 characters with its choices). STEM: TerraUSD was a coin on computers that was sold as always worth a dollar. No dollars were kept behind it, and the bitcoins that its makers had put by were far too few to pay everyone. What was meant to hold it at a dollar was a promise. Anyone could hand in one TerraUSD and get a dollar's worth of a second coin, called Luna. The program made the Lunas new for him on the spot, as many as it took at that day's price, and he could sell them at once. Early in May 2022 there were about 18 billion TerraUSD, and a Luna sold for about $80. People began to fear for the promise, and great numbers of them handed theirs in and sold the Lunas that they got. On May 8 there were about 343 million Lunas in the world. Five days later, when the program was halted, there were about 6.5 trillion. Why did it take so many? KEY: 'Each new Luna cut the price of them all, so the next man was given more'. WRONG: 'Each new Luna raised the price of them all, so more people came for some' / 'Each man brought in more TerraUSD than the last, so he was given more' / 'Each Luna was split into smaller parts, so that there would be enough'."
+    }
+   ]
+  },
+  "ee268e5517": {
+   "verdict": "ok",
+   "blind_pick": "Less for her customers, less toward her rent (right), worked out half by half. 'As much for them, less for her' held me. Plain work for this grade, but it is the one question on what Bitcoin still lacks for a shop, and every pair is a real mistake.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'How do her lunches stand by then?' is a vague closer.",
+     "fix": "'By then, what has happened to the cost of a lunch for her customers, and to what it pays for?'"
+    }
+   ]
+  },
+  "9e85db8c7b": {
+   "verdict": "revise",
+   "blind_pick": "Larger, since coins could not come faster or slower (right). I had to ask 'larger than what?' and to supply the other half myself.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open: larger than what? With no measure given, 'It did nothing to them, since it was the same in both years' can be defended.",
+     "fix": "Give the ordinary case in one sentence and name the comparison in the closer. Whole rewrite (868 characters with its choices). STEM: Bitcoin is money that exists only on computers. The makers of most things turn out more when the price is high and less when it is low. Nobody can do that with bitcoins: the program lets new coins come at a set pace, whatever a coin sells for, and about 4 were added for every 100 in 2017, and again in 2018. A great many more people wanted bitcoins in 2017, and the price of one went from about $1,000 in January to nearly $20,000 in December. In 2018 far fewer wanted them, and a year after the peak a coin sold for about $3,200. Compared with a pace that answered the price, what did the set pace do to these swings? KEY: 'It made them larger, since coins could not come faster or slower'. WRONG: 'It made them smaller, since no flood of new coins could come' / 'It did nothing to them, since it was the same in both years' / 'It made the rise larger, since coins were scarce, but not the fall'."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'even gold is dug faster when it grows costly' is true only after years (the checker's note on `how-bitcoin-works` 3).",
+     "fix": "'and even gold is in time dug faster when it grows costly'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Picked right blind: 10 of 10. By an idea of the unit: 3, 5, 6, 7, 8, 9; by a 7th grade idea: 1; from the stem's words: 2; from what I know and the stem does not say: 4, 10. The scene reader's three findings (2, 4, 10) and the checker's two (5, 8) are all still open. THE CORE: one item is missing. 'Beside gold' is told in the stem and context of 3 and asked nowhere, so 3 is to be swapped. Asked: a limit that no one man can change (1, 2), a money that is melting (4, though from the government's side; the saver himself is in its context), Hayek (5), the other coins as a warning (6, 7, 8), what Bitcoin still lacks (9, 10). THE STORIES: Roya Mahboob is asked nowhere; the swap for 3 brings in a woman from her own firm. NEAR ONE ANOTHER: 9 and 10 both rest on the swinging price, one from the shop's side and one from the supply's; they can both stay. 1 and 2 both show who holds the rules: after my rewrites 1 asks why the owners would say no, and 2 what their no does to the miners. FRAMING: sound. No forecast, no advice; Bukele and Argentina's bank are each told by what they did, with the bank's purpose; 2022 is told against Bitcoin as plainly as for it. No key repeats T4 `the-man-called-satoshi` or either Hayek unit."
+}
