@@ -1,0 +1,236 @@
+{
+ "unit": "how-bitcoin-works",
+ "questions": [
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "is",
+   "question": "Bitcoin is money that exists only on computers. Thousands of computers around the world each keep the same list of every payment, and once the list shows a coin as spent, none of them will let its old owner spend it again. New payments go onto the list a page at a time. Computers called miners race for the right to add each page. One of them wins about every ten minutes, and it fills the page from the payments that are waiting. Nora sends her only coin to a bicycle shop at noon. Half a minute later she changes her mind, and before any new page has come she sends the same coin to a friend instead. She has signed both payments properly. News takes a moment to travel, so some of the computers heard of one payment first and some of the other, and there is no head office to say which it was. Which of the two payments will count?",
+   "answer": "The one that a winning miner puts on a page",
+   "choices": [
+    "The one that she sent first, since a page takes them in order",
+    "The one that she sent later, since it cancels the first",
+    "The one that a winning miner puts on a page",
+    "The one that more of the computers heard of first"
+   ],
+   "context": "Until a page comes, both payments are only waiting. A miner can put just one of them on its page, which is called a block, and then every computer that keeps the list, the blockchain, turns the other away. That is how thousands of strangers agree on what came first with no judge and no common clock, and it is why a shop that sells something costly waits until its payment is on the list, with a few more pages after it.",
+   "facts": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "grade_note": "Grade 9 (G9.7): how one shared list settles which payment counts, with no bank to decide."
+  },
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "is",
+   "question": "Bitcoin is money that exists only on computers. Thousands of them keep the same list of every payment, and the list is made of pages. To add a page, machines called miners race to guess a number that fits it. All of them together need about ten minutes to find one, and a great deal of electricity, but any computer can check it in an instant. The number fits the page only as it stands: change one word, and it fits no longer. Each page is also tied to the page before it, so a change in an old page spoils every one that was added later. Each computer that keeps the list checks the numbers for itself, and of two lists that are both sound it keeps the one with more guessing behind it. Viktor is rich, and he wants to rub out a payment that he made yesterday, some 140 pages ago. He can change his own copy in a second. What must he do before the others will take his list for the true one?",
+   "answer": "Guess anew for that page and all that follow it, and overtake the miners",
+   "choices": [
+    "Make the same change on more than half of the computers that keep the list",
+    "Guess anew for that page and all that follow it, and overtake the miners",
+    "Guess anew for that one page, until he has a number that fits the change",
+    "Show the computers that keep the list that the payment was a mistake"
+   ],
+   "context": "A page whose number does not fit is turned away by every computer that checks it, however many copies he has changed. So he would have to guess faster than all the other miners together until he had caught up. Satoshi Nakamoto, who made Bitcoin, wrote that anyone with so much power \"ought to find it more profitable to play by the rules\" and earn new coins with it.",
+   "facts": [
+    "F1",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "grade_note": "Grade 9 (G9.7): what the miners' costly guessing is for, applied to one cheat."
+  },
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "is",
+   "question": "Bitcoin is money that exists only on computers, and new coins are made in one way. Machines called miners race to guess a number. The first to find it adds a page to the public list of payments, and its owner is paid in new coins, a little over six of them a page in 2023. About every two weeks the program looks at how fast the pages have been coming, and it makes the number harder or easier to find, so that they go on coming about ten minutes apart. The price of a bitcoin more than doubled in 2023. Miners plugged in so many new machines that by the end of the year they were making about twice as many guesses a second as at the start. Omar ran the same ten machines from January to December. How did the new coins made each day in December, and Omar's part of them, compare with January's?",
+   "answer": "About as many were made, and fewer went to him",
+   "choices": [
+    "About as many were made, and fewer went to him",
+    "About twice as many were made, and as many went to him",
+    "About twice as many were made, and fewer went to him",
+    "About half as many were made, and fewer went to him"
+   ],
+   "context": "The program made the number harder to find, so twice the guessing brought in no more coins and was only shared among more machines. When gold grows costly, miners dig more of it out of the ground. When bitcoins grow costly, no more are made: about 910 a day came in 2022 and about 925 a day in 2023.",
+   "facts": [
+    "F9",
+    "F10",
+    "F11",
+    "F12"
+   ],
+   "grade_note": "Grade 9 (G9.7): why a higher price does not bring more coins; each half of the pair can be wrong alone."
+  },
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "is",
+   "question": "Bitcoin began in January 2009. It is money that exists only on computers, and new coins are made in only one way: they are the pay of the miners, whose machines add a page to the public list of payments about every ten minutes, year in and year out. At first the pay was 50 new coins a page. The program cut it to 25 late in 2012, to 12.5 in the summer of 2016 and to 6.25 in May 2020. It is written to go on cutting the pay in half, each time after the same number of pages, until there is nothing left to pay, about the year 2140. That is why there will never be more than 21 million coins. Suppose that somebody looks back in 2140 over the whole 131 years. What will he find about when the coins were made?",
+   "answer": "Half of them were made in the first four years",
+   "choices": [
+    "Half of them were made in the first sixty-five years",
+    "About as many were made in each year as in any other",
+    "Most of them were made late, when there were more miners",
+    "Half of them were made in the first four years"
+   ],
+   "context": "Each cut is called a halving, and each four years brings half as many coins as the four before, so the 10.5 million of the first four years are as many as all the later years will bring together. By the end of 2023 more than nine-tenths of all the coins there can ever be had been made. When the last has been paid out, the miners will have to live on the small fees that people add to their payments.",
+   "facts": [
+    "F10",
+    "F13",
+    "F14",
+    "F15"
+   ],
+   "grade_note": "Grade 9 (G9.7): how a pay that is halved again and again leads to a fixed total; no sum is asked."
+  },
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "is",
+   "question": "James Howells of Newport, in Wales, threw out a computer's hard drive by mistake in the summer of 2013, and it went to the town dump. People said later that a fortune was buried there. Howells had earned about 8,000 bitcoins with his computer, starting in 2009, when few people had heard of them. Bitcoin is money that exists only on computers. The coins are lines on one public list of payments, kept by thousands of computers around the world. What Howells had on the drive was a long secret number, called a private key. To move a coin, the program asks for the secret number that goes with it, and for nothing else. The town would not let him dig, and the drive has never been found. Suppose, though, that a worker at the dump had found it that summer, copied the number for himself, and given the drive back to Howells. Which of the two could have spent the coins?",
+   "answer": "Whichever of the two was quicker",
+   "choices": [
+    "Howells, since the coins were back in his hands",
+    "Whichever of the two was quicker",
+    "Howells, since he could show that he had earned them",
+    "Both of them, for 8,000 coins each"
+   ],
+   "context": "The coins were never in the dump. They are on the list, where they will lie until somebody brings the number, and two copies of one key still open only one box. A court might have said that the coins were Howells's by right, but the program cannot hear a court: whoever has the key can move the coins.",
+   "facts": [
+    "F16",
+    "F17",
+    "F18",
+    "F19"
+   ],
+   "grade_note": "Grade 9 (G9.7), the hidden working part: the coins are on the list, and what a person holds is a key."
+  },
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "used",
+   "question": "Russia invaded Ukraine on February 24, 2022. That Saturday, Ukraine's government put a line of letters and numbers on its public Twitter page and asked the world for bitcoins. Bitcoin is money that exists only on computers. Every payment goes onto one public list, which takes payments at any hour of any day and needs no bank to pass them on. The line was an address: a giver in any country could type it in and send coins to that place on the list. To move coins out again takes something else, a secret number called a private key, which goes with the address and which its owner shows to nobody. By Sunday more than $10 million had come in, in bitcoins and other money of the kind. Thieves could read the address as easily as givers could. What could a thief do with it?",
+   "answer": "See all the coins that came in, but take none of them",
+   "choices": [
+    "See all the coins that came in, but take none of them",
+    "Take the coins, if he got to them before the government did",
+    "Take back the coins that he had sent there, but no others",
+    "Neither see the coins nor take them, unless he had the key"
+   ],
+   "context": "An address is like the slot of a glass money box: anyone can drop a coin in and anyone can look, but only the key opens it. So some thieves did something else, and in March 2022 the Federal Trade Commission warned that they were posting addresses of their own in place of Ukraine's. A careful giver looks up the address on the owner's own page and sends a small sum first, for no payment can be called back.",
+   "facts": [
+    "F19",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24"
+   ],
+   "grade_note": "Grade 9 (G9.7): sending money over a border on a weekend, and what may be shown and what must be kept."
+  },
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "used",
+   "question": "FTX (Futures Exchange) was one of the largest bitcoin exchanges in the world. An exchange is a company that sells bitcoins, and it will also keep them for its customers by holding the secret keys, without which a coin cannot be moved. Nell bought some coins from FTX in 2021 and did not leave them there. She moved them to a wallet, a program on her own phone. It made a secret key for her out of twelve plain words, and she copied them onto paper, which she kept at home. FTX failed in November 2022, because its founder, Sam Bankman-Fried, had let his own trading firm use billions of dollars that belonged to the customers. A court took charge of the company, and people who had left coins with it could not get them out. That same week Nell's phone fell off a ferry into the sea. Bitcoin is money that exists only on computers, and its coins are lines on one public list, kept by thousands of computers. What had become of her coins?",
+   "answer": "She could still spend them all, once she had another phone",
+   "choices": [
+    "She had lost them for good, along with the phone",
+    "She had to wait for them until the court had settled FTX's debts",
+    "She could still spend them all, once she had another phone",
+    "She could have them back only if the wallet's maker let her in"
+   ],
+   "context": "The coins were never in the phone, and FTX had no more say over them, so she could type the twelve words into a wallet on a new phone and have the same key again. \"Not your keys, not your coins,\" say people who keep their own, though no company could have helped her if she had lost the paper as well. It was FTX that failed and not Bitcoin, whose list went on as before, and a jury convicted Bankman-Fried of fraud a year later.",
+   "facts": [
+    "F18",
+    "F25",
+    "F26",
+    "F28",
+    "F29",
+    "F30"
+   ],
+   "grade_note": "Grade 9 (G9.7): keeping one's own key against leaving coins with a company; two feared losses that do not happen."
+  },
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "abused",
+   "question": "Paxos, a financial company in New York, set out to send bitcoins worth about $1,900 on September 10, 2023. Bitcoin is money that exists only on computers, and miners are those whose machines race to add each new page of payments to its public list. The sender adds a small fee for the miner who wins the page. About $2 was usual that week. A fault in Paxos's own program set the fee at about $500,000. A group of miners called F2Pool won the page, and the payment went onto the list, fee and all. Other miners went on adding pages after it. The list is kept by thousands of computers in many countries, which check that a payment was properly signed and that the coins were there to spend, and this one passed. On what did it now depend whether Paxos got its money back?",
+   "answer": "On whether F2Pool was willing to give it up",
+   "choices": [
+    "On whether a bank stopped the payment before F2Pool had it",
+    "On whether Paxos sent the payment again with the right fee",
+    "On whether most of the computers agreed that it was a mistake",
+    "On whether F2Pool was willing to give it up"
+   ],
+   "context": "No bank had a hand in it, and the computers judge only whether a payment follows the rules, not whether it was wise. F2Pool sent the money back five days later, once Paxos had shown who it was, though one of its founders wrote that he regretted having agreed to. A payment by card can be disputed, but a bitcoin that has gone to the wrong place comes back only if the one who has it is willing.",
+   "facts": [
+    "F6",
+    "F24",
+    "F31",
+    "F32",
+    "F33",
+    "F34"
+   ],
+   "grade_note": "Grade 9 (G9.7): a payment that cannot be called back, in a documented case."
+  },
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "abused",
+   "question": "Mt. Gox, a company in Tokyo, handled about 70 percent of the world's trade in bitcoins in 2013. A customer could buy coins there and leave them with the company, and his page on its website told him how many he had. Bitcoin is money that exists only on computers. Every payment is shown on one public list, which nobody can change in secret, but a customer could not tell which of the coins there were being kept for him. By the account of American prosecutors, thieves had got into the company's computers in September 2011, and in time they sent some 647,000 coins to themselves. Mt. Gox stopped all trading in February 2014 and said that about 750,000 of its customers' coins were missing. In March it let customers sign in again to look, and one man's page still told him that he had about 464 bitcoins. Why had the thefts not changed the number on his page?",
+   "answer": "It was what Mt. Gox had written down that it owed him",
+   "choices": [
+    "It was what the public list said, which the thieves had changed",
+    "It was what Mt. Gox had written down that it owed him",
+    "It was what the public list said, which shows payments but not thefts",
+    "It was what Mt. Gox had bought back for him with its own money"
+   ],
+   "context": "The thefts were on Bitcoin's list for anyone to see, as payments like any other, but the number on his page was only the company's own record. What he had left with Mt. Gox was no longer coins but a promise of coins. Some 200,000 were found that same month in an old wallet of the company's, and in September 2023 the day for paying the customers was put off by another year.",
+   "facts": [
+    "F19",
+    "F35",
+    "F36",
+    "F37",
+    "F38",
+    "F39",
+    "F40"
+   ],
+   "grade_note": "Grade 9 (G9.7): the number on an exchange's screen is the company's word, shown by a famous failure."
+  },
+  {
+   "tier": 5,
+   "topic": "how-bitcoin-works",
+   "strand": "money",
+   "side": "abused",
+   "question": "Ruth keeps bitcoins with a wallet, a program on her phone. When she set it up, it showed her twelve plain words and told her to write them on paper. The secret key that moves her coins is made from those words, so anyone who types them into a wallet, on any phone in the world, has the same key that she has. One evening a message says that it comes from the company that made the wallet. It has found a fault, it says, and needs her twelve words to keep her coins safe. She sends them. A minute later she reads on the company's real website that it never asks for the words. She looks at once, and her coins are still there. What can she do now that will keep them from being taken?",
+   "answer": "Set up a new wallet, with new words, and send her coins to it",
+   "choices": [
+    "Set up a new wallet, with new words, and send her coins to it",
+    "Change the password on her phone and in the wallet program",
+    "Ask the company to cancel the old words and give her new ones",
+    "Take the coins off her phone, and rebuild the wallet from the words"
+   ],
+   "context": "The twelve words are called a seed phrase, and the key is made from them, so no company can cancel them. A password guards only her own phone, which the thief does not need. New words make a new key, and coins that she moves to it in time are out of his reach; anyone who asks for the words is after the coins.",
+   "facts": [
+    "F18",
+    "F28",
+    "F41",
+    "F42",
+    "F43"
+   ],
+   "grade_note": "Grade 9 (G9.7): what the twelve words are, applied to the commonest trick played on those who hold them."
+  }
+ ]
+}
