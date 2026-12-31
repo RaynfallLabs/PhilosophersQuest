@@ -1,6 +1,11 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "8e9322389c: no scene reader has tried these choices: [\"There is $10 million more in all the customers' accounts at the banks\", \"There is $10 million less in the insurance company's bank account\"]",
+  "9d70f811b2: no scene reader has read this stem",
+  "2a511b12fb: no scene reader has read this stem",
+  "101d56f1cc: no scene reader has read this stem"
+ ],
  "questions": {
   "24389d1573": {
    "fail": [],
@@ -26,11 +31,11 @@
    ],
    "flag": []
   },
-  "4f92a123de": {
+  "9d70f811b2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(118>85)"
+    "voice: too_long(145>85)"
    ],
    "flag": []
   },
@@ -52,11 +57,11 @@
    ],
    "flag": []
   },
-  "8282d93b66": {
+  "2a511b12fb": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(158>85)"
+    "voice: too_long(161>85)"
    ],
    "flag": []
   },
@@ -68,11 +73,11 @@
    ],
    "flag": []
   },
-  "a3abf1dda1": {
+  "101d56f1cc": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>85)"
+    "voice: too_long(152>85)"
    ],
    "flag": []
   },
@@ -85,5 +90,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 4
 }

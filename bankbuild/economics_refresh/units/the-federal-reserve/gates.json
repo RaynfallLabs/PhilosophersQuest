@@ -1,40 +1,52 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "d867549f9a: no scene reader has read this stem",
+  "93e44e09f2: no scene reader has read this stem",
+  "a00d838814: no scene reader has read this stem",
+  "08654a7af9: no scene reader has read this stem",
+  "18209b10de: no scene reader has read this stem",
+  "0b10f27c30: no scene reader has read this stem",
+  "1fa165db2c: no scene reader has read this stem",
+  "a7f2e666dc: no scene reader has read this stem",
+  "f7ad28e49a: no scene reader has read this stem"
+ ],
  "questions": {
-  "226e99f132": {
+  "d867549f9a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(127>85)"
+    "voice: too_long(136>85)"
    ],
    "flag": []
   },
-  "2762c65e8d": {
+  "93e44e09f2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(149>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): pay"
+   ]
   },
-  "5c3360c63a": {
+  "a00d838814": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
-  "ce51f886a5": {
+  "08654a7af9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(167>85)"
    ],
    "flag": []
   },
-  "ed43c9439a": {
+  "18209b10de": {
    "fail": [],
    "warn": [],
    "info": [
@@ -42,11 +54,11 @@
    ],
    "flag": []
   },
-  "5dc2065fb0": {
+  "0b10f27c30": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)"
+    "voice: too_long(124>85)"
    ],
    "flag": []
   },
@@ -58,30 +70,30 @@
    ],
    "flag": []
   },
-  "823607b893": {
+  "1fa165db2c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(150>85)"
+    "voice: too_long(175>85)"
    ],
    "flag": []
   },
-  "46a2060d1b": {
+  "a7f2e666dc": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(123>85)"
+    "voice: too_long(138>85)"
    ],
    "flag": []
   },
-  "e9932bb8f2": {
+  "f7ad28e49a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(135>85)"
+    "voice: too_long(140>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }
