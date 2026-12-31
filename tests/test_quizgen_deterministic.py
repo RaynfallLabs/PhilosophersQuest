@@ -234,7 +234,7 @@ def test_anti_rote_lets_grade_aligned_low_tiers_ask_basics(tier, status):
     q = make_question(question="What is the chemical symbol for gold?", tier=tier)
     assert validate_anti_rote(q, subject="science").status == status
     # A bank that is not grade-aligned has no such pass at T1.
-    assert validate_anti_rote(q, subject="economics").status == GateStatus.FAIL
+    assert validate_anti_rote(q, subject="theology").status == GateStatus.FAIL
 
 
 @pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
@@ -247,7 +247,7 @@ def test_anti_rote_philosophy_is_grade_aligned_and_names_its_thinkers(tier, stat
     who = make_question(question="Who wrote the line 'I think, therefore I am'?", tier=tier)
     assert validate_anti_rote(who, subject="philosophy").status in (GateStatus.NA, GateStatus.PASS)
     # Only philosophy: another bank's "Who wrote" still fails.
-    assert validate_anti_rote(who, subject="economics").status == GateStatus.FAIL
+    assert validate_anti_rote(who, subject="theology").status == GateStatus.FAIL
 
 
 @pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
