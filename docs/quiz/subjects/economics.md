@@ -4,11 +4,12 @@ date: 2026-05-14
 subject: economics
 in_game_action: lockpicking (threshold mode)
 style_verdict: AUSTRIAN + BITCOIN — sound money over fiat, voluntary exchange over central planning
+status: SUPERSEDED 2026-12-31 — replaced by the grade-aligned bank (bankbuild/economics_refresh/, PIPELINE.md §17.5); this design is history
 ---
 
 # Subject: Economics
 
-> **Superseded (2026-12-25).** The bank is being rebuilt grade-aligned: `bankbuild/economics_refresh/config.json` holds the goal, the voice, the stance and the lanes. This page describes the May 2026 bank, which stays live until the rebuild ships.
+> **SUPERSEDED (2026-12-31).** The 2,294-question ladder bank of 345 topics that this page describes is retired. The live bank is grade-aligned: tier = school grade (T1 5th ... T5 9th), 1,000 questions, 200 a tier, in 127 one-tier units (ideas, stories, financial tools and economists). It is still Austrian throughout, stated as fact, and Bitcoin has three units. The live design is `bankbuild/economics_refresh/` (README.md, config.json, specs/) and PIPELINE.md §17.5. The old bank and cards are archived in `bankbuild/economics/_pre_refresh_backup/`.
 
 The economics bank is **substantively Austrian** in its intellectual frame and treats **Bitcoin (not crypto) as a great human achievement** of monetary engineering. The bank carries forward the anti-authoritarian thread from the other banks: Mises and Hayek showed that central planning fails for the same fundamental reason the Holodomor and Great Leap Forward happened — central planners cannot replicate the dispersed price-signal information that voluntary exchange generates. Bitcoin solves the same political-economic problem in a different way: it removes the central-issuance trust requirement entirely.
 

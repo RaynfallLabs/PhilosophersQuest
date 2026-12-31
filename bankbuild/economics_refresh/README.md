@@ -5,7 +5,7 @@ history: a new economics bank where each tier is a school grade (T1 = 5th grade 
 9th), to replace the 2,294-question ladder bank of 345 topics. The template is
 `bankbuild/PIPELINE.md` 17 to 17.4; the scripts are forked from `bankbuild/history_refresh/`.
 
-**STATUS: FULL BUILD** (since 2026-12-27). The plan is `ECONOMICS_REFRESH_PLAN_2026_12_25.md` (root); Brandon
+**STATUS: BUILT** (2026-12-31): 127 units, 1,269 finished questions, 1,000 picked, `data/questions/economics.json` written on the branch. It goes into main only on Brandon's word. The plan is `ECONOMICS_REFRESH_PLAN_2026_12_25.md` (root); Brandon
 answered it the same day (`config.json` `rulings`). Of the pilot (five units, one a grade) he sent the
 first edition back for want of context, and all 50 questions were written again
 (`ECONOMICS_REFRESH_REVIEW_V2_STOP_FOR_BRANDON_2026_12_25.md`); on 2026-12-27 he said "Build them".

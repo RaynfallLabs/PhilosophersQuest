@@ -65,7 +65,7 @@ CORE_NAMES = ('Adam Smith', 'Ricardo', 'Bastiat', 'Marx', 'Menger', 'Böhm-Bawer
 # The British forms the build kept finding. "Labour" is the name of a party, and
 # Adam Smith's own words keep his spelling, so neither is listed.
 BRITISH = re.compile(r'\b(?:colour|favour|neighbour|honour|harbour|centre|metre|grey|plough|cheque|'
-                     r'programme|jewellery|travell(?:ed|er|ing)|organis|realis|recognis)\w*', re.I)
+                     r'jewellery|travell(?:ed|er|ing)|organis|realis|recognis)\w*|\bprogrammes?\b', re.I)
 
 
 def _everything() -> str:

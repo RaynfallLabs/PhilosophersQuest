@@ -6,6 +6,8 @@ subject: economics
 
 # Economics strategy taxonomy
 
+> **SUPERSEDED (2026-12-31).** This is the taxonomy of the May 2026 ladder bank. The live bank follows `bankbuild/economics_refresh/config.json` (strands, voice, stance) and PIPELINE.md §17.5.
+
 The economics bank is **substantively Austrian** and treats **Bitcoin (not crypto) as a great human achievement**. Same anti-authoritarian thread as the other banks: central planning fails for the same reason wherever tried (Mises 1920 calculation problem; Hayek knowledge problem); the Federal Reserve + fiat money + Keynesianism + MMT are honest critiques of authoritarian-friendly monetary regimes; Bitcoin solves the political-economic trust problem at the protocol layer.
 
 Three priorities:
