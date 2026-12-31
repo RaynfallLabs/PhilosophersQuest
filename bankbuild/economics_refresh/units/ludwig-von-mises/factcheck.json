@@ -1,0 +1,554 @@
+{
+ "unit": "ludwig-von-mises",
+ "questions": {
+  "c342fa27bb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'Human action is purposeful behavior', set against reflexes (the knee); it opens chapter I of Human Action",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA1.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: to leave the boat and stay in bed is to act: 'to do nothing and to be idle are also action, they too determine the course of events'; a man acts 'no matter whether he interferes or refrains from interfering'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA1.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: not moving, a bad result and blame are no part of Mises's test, which is a purpose and a choice",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA1.html",
+     "note": ""
+    },
+    {
+     "claim": "Human Action came out in 1949 (September 14)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ludwig_von_Mises",
+     "note": ""
+    },
+    {
+     "claim": "The fisherman is made up, and the stem does not give him to Mises",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA1.html",
+     "note": ""
+    }
+   ]
+  },
+  "49e87f2de5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The case of Atlantis: potatoes, a rise of 10 percent in supply, a fall of 8 percent in the price",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA2.html",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'He has established a unique and individual historical fact'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA2.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: the direction can be known, 'other things being equal', but 'we cannot predict the extent'; such prediction 'can never imply anything regarding quantitative matters' (he gives demand; the same rule holds from the side of supply)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA6.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 8 percent again, or more than 8, would be a measure, and he says that nothing has been 'measured' for 'another country or another time'; 'nothing yet' is shut out by the rule on direction",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA2.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: no laboratory experiments can be made with human action",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA2.html",
+     "note": ""
+    }
+   ]
+  },
+  "4fb89520fd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "As Mises told it: many nights with the Bauers in the winter of 1918-19, food from former enemies, never more than eight or nine days' supply, 'without lifting a finger' the Allies could have ended a Bolshevist regime, Bauer's restraint",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Bauer's vow never to betray his Marxism and never to become a Millerand (a socialist who joined an ordinary cabinet)",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "He sat up with 'Bauer and his wife'",
+     "result": "error",
+     "source": "https://de.wikipedia.org/wiki/Helene_Bauer",
+     "note": "She was not yet his wife. Helene Gumplowicz was divorced from Max Landau in October 1918 and married Otto Bauer early in 1920 in the Vienna Stadttempel (German Wikipedia; English Wikipedia and the Neue Deutsche Biographie also give 1920; encyclopedia.com alone says 1914). Mises, writing in 1940, calls them 'the Bauers' and 'the couple'. Fix: 'sat up through many nights with Bauer and Helene, whom Bauer later married', or simply 'sat up with Bauer through many nights'."
+    },
+    {
+     "claim": "Key: the argument is about the way and not the goal",
+     "result": "uncertain",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": "The sense is right, but the key says 'the way he MEANT to take', and no source shows that Bauer meant to seize power as the Bolsheviks had. Mises says only that he had to convince the couple that a Bolshevist experiment would collapse; Wikipedia says that Bauer helped to stop the communist risings of November 12, 1918 and June 14, 1919. Fix: 'The Bolsheviks' way to the goal, and not the goal' (and turn choice 1 round to match)."
+    },
+    {
+     "claim": "Bauer: a leader of the Social Democrats from November 1918, worked for Austrian socialism until he died in 1938",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Otto_Bauer",
+     "note": ""
+    },
+    {
+     "claim": "Mises had studied beside Bauer (both sat in Böhm-Bawerk's seminar at the University of Vienna)",
+     "result": "ok",
+     "source": "https://privatarchiv-mises.uni-graz.at/en/mises-private-archive/ludwig-mises-and-the-vienna-private-archive/",
+     "note": ""
+    },
+    {
+     "claim": "The former enemies had troops in Russia against the Bolsheviks that winter (British, French, American, Italian)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Allied_intervention_in_the_Russian_Civil_War",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: nothing in the argument turns on the leaders or on the workers; hunger would come under any of them",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: 'a science of means, not of ends' (chapter I says it of the whole science of action, of which economics is a part)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA1.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: Bauer knew that he was right, never forgave him, and incited professors and students against him, by Mises's account",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    }
+   ]
+  },
+  "163ce88833": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "About once in two weeks, from seven to half past ten, in his office at the Chamber of Commerce, which held 20 to 25; begun in 1920; no official standing",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Friday, 1920 to 1934, and supper afterward at an Italian restaurant (Haberler's account says every Friday; Mises himself and the notes to the seminar's songs say every second week)",
+     "result": "ok",
+     "source": "https://mises.org/library/misess-private-seminar-reminiscences-gottfried-haberler",
+     "note": ""
+    },
+    {
+     "claim": "Hayek, Haberler, Machlup and Morgenstern were regulars; women came too",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Haberler at Harvard, 1936 to 1971",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Gottfried_Haberler",
+     "note": ""
+    },
+    {
+     "claim": "Machlup at Princeton, 1960 to 1971",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fritz_Machlup",
+     "note": ""
+    },
+    {
+     "claim": "Morgenstern at Princeton, 1938 to 1970",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Oskar_Morgenstern",
+     "note": ""
+    },
+    {
+     "claim": "Quotations: 'We formed neither school, congregation, nor sect'; 'We helped each other more through contradiction than agreement'; first among equals ('primus inter pares')",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: they learned by arguing and not by taking his word",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: fourteen years of informal discussion shut out 'parted too soon' and 'said little'; 'contradiction' shuts out 'agreed on so much'",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'nothing held these people in the room but the talk'",
+     "result": "error",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": "Too flat, and false of the very men named. Mises writes that in 1926 he founded the Austrian Institute for Business Cycle Research; Hayek was its first head, by Mises's doing, and Morgenstern and Haberler were later paid to work there. Mises was also the Rockefeller Foundation's chief contact in Vienna after 1926 (https://mises.org/online-book/austrian-school-economics/16-between-wars-re-formation-exodus, read in the search tool's report, which adds that he did not use that power to win followers). Fix: cut the last clause and end 'The professors who gave out degrees were other men.'"
+    }
+   ]
+  },
+  "2b71a989dc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Passed over 'in all three appointments of economics chairs in the 1920s'; the paper treats it under academic anti-Semitism",
+     "result": "ok",
+     "source": "https://econpapers.repec.org/RePEc:wiw:wiwwuw:wuwp155",
+     "note": ""
+    },
+    {
+     "claim": "Some professors wanted no Jews: about 18 of them, in the Philosophical Faculty, worked in secret to block Jewish and left-wing scholars (read in the search tool's report)",
+     "result": "ok",
+     "source": "https://geschichte.univie.ac.at/en/node/31372",
+     "note": ""
+    },
+    {
+     "claim": "Known as an expert in money and banking (his own words: 'so extensively recognized')",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Hayek's two comparisons and the words 'some sort of monstrosity' (introduction to the memoirs, Hoppe's translation; read in the search tool's report)",
+     "result": "ok",
+     "source": "https://mises.org/library/mises-we-knew-him",
+     "note": ""
+    },
+    {
+     "claim": "Key: a Jewish scholar who justified capitalism fitted neither class",
+     "result": "ok",
+     "source": "https://mises.org/library/mises-we-knew-him",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: Hayek names neither the chair, nor the unpaid teaching, nor the day's work as what seemed strange",
+     "result": "ok",
+     "source": "https://mises.org/library/mises-we-knew-him",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he lectured 'without pay, as men of his rank did'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Privatdozent",
+     "note": "He was an 'unsalaried lecturer' (his own words). A lecturer of that rank by custom 'received fees from his students rather than a university salary', so 'without pay' may say too much. Fix: 'lecturing there without a salary', and in choice 3 'and yet he had no salary'."
+    },
+    {
+     "claim": "Context quotations: 'A university professorship was closed to me'; 'interventionists and socialists'",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: New York University 'never paid him a salary' from 1945 to 1969",
+     "result": "error",
+     "source": "https://www.libertarianism.org/publications/essays/planned-chaos-biography-ludwig-von-mises",
+     "note": "'Never' is wrong by the fuller accounts. Jim Powell: he was to be paid $1,000 a semester for his course from 1945, and 'when New York University announced it wouldn't pay him anymore' the Volker Fund came through with $8,500 a year. Rothbard: a part-time post at 'the pittance of $2,000 a year', renewed until 1949 (https://cdn.mises.org/The%20Essential%20von%20Mises_3.pdf). Reason: 'as of 1949 his salary was paid not by the university but mostly by the Volker Fund' (https://reason.com/2025/03/08/the-american-right-is-abandoning-mises/). Wikipedia and Sennholz do say 'not salaried by the university', and Wikipedia's page on Lawrence Fertig says that Fertig paid 'part' of it at the start. (Powell and Rothbard read in the search tool's report.) Fix: 'New York was little better: he taught at New York University from 1945 to 1969 as a visiting professor, and for most of those years his salary came from foundations and businessmen who admired him, and not from the university.'"
+    }
+   ]
+  },
+  "9b8759e36e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Gestapo came to his flat within days of March 12, 1938 (Wikipedia says the same day)",
+     "result": "ok",
+     "source": "https://fee.org/resources/mission-to-moscow-the-mystery-of-the-lost-papers-of-ludwig-von-mises/",
+     "note": ""
+    },
+    {
+     "claim": "They took letters, papers and the part of his library that he had not brought to Geneva",
+     "result": "ok",
+     "source": "https://fee.org/articles/misess-lost-papers-plundered-by-the-nazis-buried-by-the-soviets-rediscovered-by-me/",
+     "note": ""
+    },
+    {
+     "claim": "The Nazis left most firms in private hands, and profits rose; historians say that owners kept more freedom of contract than Mises allows, and the stem rightly says 'as Mises described it'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economy_of_Nazi_Germany",
+     "note": ""
+    },
+    {
+     "claim": "Key: he calls the German pattern socialism, which 'nominally and seemingly preserves private ownership'; the office sets products, prices, suppliers and wages, and must be obeyed",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA27.html",
+     "note": ""
+    },
+    {
+     "claim": "Quotations: 'only shop managers'; 'This is socialism under the outward guise of the terminology of capitalism'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA27.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, a middle way: he sets interventionism apart, since it 'is still a market economy'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA27.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices, capitalism and 'neither one': both are against his own words",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA27.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: he believed until his death in 1973 that all was destroyed; the Soviet army found the papers in 1945; the secret archive in Moscow was closed until after 1991 (clearer as 'lay unknown in a secret archive', since no source says that the originals have left it)",
+     "result": "ok",
+     "source": "https://fee.org/resources/mission-to-moscow-the-mystery-of-the-lost-papers-of-ludwig-von-mises/",
+     "note": ""
+    }
+   ]
+  },
+  "9514b6716e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Geneva from 1934, a paid professorship; Vienna had given him no salary",
+     "result": "ok",
+     "source": "https://privatarchiv-mises.uni-graz.at/en/mises-private-archive/ludwig-mises-and-the-vienna-private-archive/",
+     "note": ""
+    },
+    {
+     "claim": "Born September 29, 1881, so 58 in July 1940",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ludwig_von_Mises",
+     "note": ""
+    },
+    {
+     "claim": "The bus of July 4, 1940, across France, with the driver turning back more than once to keep clear of German troops (Margit von Mises; read in the search tool's report)",
+     "result": "ok",
+     "source": "https://mises.org/online-book/my-years-ludwig-von-mises/chapter-iv-escape-europe",
+     "note": ""
+    },
+    {
+     "claim": "The colleague who stayed: Röpke left Germany in 1933 as a foe of the Nazis, came to Geneva in 1937 and lived there until 1966",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6pke",
+     "note": ""
+    },
+    {
+     "claim": "His English was poor ('much weaker than his French')",
+     "result": "ok",
+     "source": "https://www.independent.org/news/article.asp?id=11684",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'In New York he would have no post'",
+     "result": "error",
+     "source": "https://freecapitalists.org/courses/mises-the-last-knight-of-liberalism/16-the-geneva-years/",
+     "note": "He did not leave for nothing. In June 1940 Dean Calkins of the University of California at Berkeley invited him as lecturer and research associate professor for July to December; Hülsmann says that he 'accepted an invitation to Berkeley' and got his visa with it, and only after he landed did Calkins write that there was no money for it (https://freecapitalists.org/courses/mises-the-last-knight-of-liberalism/18-emigre-in-new-york-2/ ; https://www.independent.org/news/article.asp?id=11684). The clause is also what shuts out choice 4, so it must be true. Fix: 'He had no lasting post to go to in America, and his English was poor.'"
+    },
+    {
+     "claim": "Key: that what he wanted was safety",
+     "result": "uncertain",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": "Mises gives another reason in his memoir: 'In July 1940, I left the Institut because I could no longer face living in a country that considered my presence a political liability and a danger to its security.' The others do give safety: Hülsmann ('His residence in Geneva would soon be unsafe'), the Mises Institute (to avoid capture, or being handed over by the Swiss), and his wife's pleading (Independent Institute). Fix: keep 'safety' and put his own words into the context, or make the key 'He wanted to get away more than he wanted all that he had in Geneva'."
+    },
+    {
+     "claim": "Wrong choices: the colleague who stayed shuts out 'no choice'; he was happy in Geneva and 'very reluctant to leave', which shuts out 'did not care'; no source has him sure of a better life",
+     "result": "ok",
+     "source": "https://www.independent.org/news/article.asp?id=11684",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: action 'always involves both taking and renunciation'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA1.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the German book, 756 pages, Geneva, spring of 1940 (announced in the press on June 16-17), and its rewriting in English as Human Action, 1949",
+     "result": "ok",
+     "source": "https://fee.org/articles/human-action-the-60th-anniversary/",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'No university ever paid him a salary again'",
+     "result": "error",
+     "source": "https://www.libertarianism.org/publications/essays/planned-chaos-biography-ludwig-von-mises",
+     "note": "False by the same accounts as in the question on the chair (2b71a989dc): New York University paid him something from 1945 to about 1949 ($1,000 a semester, or $2,000 a year). Fix: 'He never held a full-time university post again' (https://www.independent.org/news/article.asp?id=11684: he never held one at any American university)."
+    }
+   ]
+  },
+  "ae4f586c5a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Several big banks offered him a place on their boards; he declined 'until 1921' because they would not promise to follow his advice, and after 1921 because he thought all banks 'insolvent and irretrievably lost'",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "The Kreditanstalt's offer of a high post in 1929 and the words 'A great crash is coming, and I don't want my name in any way connected with it' (they go back to Margit von Mises's memoir; read in the search tool's report)",
+     "result": "ok",
+     "source": "https://uneasymoney.com/2012/02/10/ludwig-von-mises-and-the-great-depression/",
+     "note": ""
+    },
+    {
+     "claim": "The bank could not publish its accounts on May 11, 1931 and had to be rescued",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Creditanstalt",
+     "note": ""
+    },
+    {
+     "claim": "He married Margit later (1938)",
+     "result": "ok",
+     "source": "https://uneasymoney.com/2012/02/10/ludwig-von-mises-and-the-great-depression/",
+     "note": ""
+    },
+    {
+     "claim": "Key: that he thought he would be giving the bank a reason for people to trust it with their savings",
+     "result": "uncertain",
+     "source": "https://uneasymoney.com/2012/02/10/ludwig-von-mises-and-the-great-depression/",
+     "note": "No source gives him this thought. His words guard his own name from a crash; they say nothing of savers or of what the bank would gain. The writer's own sheet (F38) calls it 'the bank's own reading'. Fix: ask what the words show and key what they say, for example 'What was he guarding?' with 'His good name, which would be tied to a ruin that he saw coming'; or ask in the bank's own voice what a well-known name on its list is worth to a bank."
+    },
+    {
+     "claim": "Wrong choices: no source has the bank wanting a warning, a friend at the government or his silence",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    }
+   ]
+  },
+  "b2081f2a32": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "April 1947, Mont Pelerin, Switzerland, 39 people, on the future of liberty as central planning spread",
+     "result": "ok",
+     "source": "https://thedailyeconomy.org/article/in-the-beginning-the-mont-pelerin-society-1947/",
+     "note": ""
+    },
+    {
+     "claim": "Friedman's telling: a debate on 'the distribution of income'; people 'you would hardly call socialist or egalitarian'; 'You're all a bunch of socialists', and he walked out",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/commandingheights/press_site/people/friedman_intv.html",
+     "note": ""
+    },
+    {
+     "claim": "Taxes on incomes were part of that debate (read in the search tool's report)",
+     "result": "ok",
+     "source": "https://www.hoover.org/sites/default/files/research/docs/mps_burns.pdf",
+     "note": ""
+    },
+    {
+     "claim": "Key: that they had gone part of the way to socialism; this is his own argument in 1950: 'a method for the realization of socialism by installments'",
+     "result": "ok",
+     "source": "https://fee.org/articles/middle-of-the-road-policy-leads-to-socialism/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, any tax: 'To levy taxes for these purposes is fully compatible with the freedom the individual enjoys'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA15.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices, hiding and being led by socialists: neither is in Friedman's account",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/commandingheights/press_site/people/friedman_intv.html",
+     "note": ""
+    },
+    {
+     "claim": "Context quotations: the middle-of-the-road policy (April 18, 1950); 'a heavy progressive or graduated income tax'",
+     "result": "ok",
+     "source": "https://fee.org/articles/middle-of-the-road-policy-leads-to-socialism/",
+     "note": ""
+    },
+    {
+     "claim": "Context: the tax was meant 'to wrest, by degrees, all capital from the bourgeoisie'",
+     "result": "ok",
+     "source": "https://fee.org/articles/inequality-of-wealth-and-incomes/",
+     "note": ""
+    },
+    {
+     "claim": "Context: Friedman's 'rather intolerant about any differences of opinion'",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/commandingheights/press_site/people/friedman_intv.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'To make incomes equal by law was an aim of the socialists'",
+     "result": "uncertain",
+     "source": "https://fee.org/articles/middle-of-the-road-policy-leads-to-socialism/",
+     "note": "Small. I found no source for it, the 1950 speech does not say it, and it is too flat: many socialists wanted this, and others (Marx among them) did not ask for equal incomes. Fix: 'Many socialists wanted incomes made more equal by law'."
+    }
+   ]
+  },
+  "1ba7b7a986": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Autumn of 1940: small hotels, no teaching post, no books to hand, the memoir finished at the end of December",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "He was 59 (born September 29, 1881)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ludwig_von_Mises",
+     "note": ""
+    },
+    {
+     "claim": "More than twenty years of warnings: on money from 1912, on socialism from 1920",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ludwig_von_Mises",
+     "note": ""
+    },
+    {
+     "claim": "Quotations: 'I set out to be a reformer, but only became the historian of decline'; just before it, 'my theories explain the degeneration of a great civilization; they do not prevent it'",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: he could explain the ruin and not stop it",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: he had not left economics, he says that his theories 'explain' the decline (so he did not think them mistaken), and he does not say that his advice was followed",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: with Rosenberg he fought the inflation for three years and won in 1922",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the motto from Virgil, chosen in high school, 'Do not yield to the bad, but always oppose it with courage'",
+     "result": "ok",
+     "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2603/Mises_1617.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: he taught until 1969, at 87",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ludwig_von_Mises",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys stand in substance; the errors are in clauses of the stems and in the contexts. Mises.org refused WebFetch (403) and libertarianism.org answered 429, so pages on those two sites were read only in the search tool's report. The memoir is the Liberty Fund's open file. Human Action was read in Econlib's text, which is a later edition than that of 1949. How much New York University paid Mises, and until when, is told differently by the sources; 'never' is not safe in either context. The same mend is needed in 2b71a989dc and 9514b6716e, and in facts.md (F22, F29)."
+}
