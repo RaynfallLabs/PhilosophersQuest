@@ -142,7 +142,7 @@ def selfcheck_problems(uid: str) -> list[str]:
     return []
 
 
-SMALL_WORDS = frozenset('a an the and or nor but of in on at to for by with from as vs via into'.split())
+SMALL_WORDS = frozenset('a an the and or nor but of in on at to for by with from as vs via into von'.split())
 
 
 def scene_problems(uid: str, qs: list[dict]) -> list[str]:
