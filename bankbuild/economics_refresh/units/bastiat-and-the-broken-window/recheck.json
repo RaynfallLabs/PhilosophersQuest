@@ -1,0 +1,73 @@
+{
+ "unit": "bastiat-and-the-broken-window",
+ "questions": {
+  "6b7e6f1ed0": {
+   "verdict": "pass",
+   "why": "Only the wording of the key changed; it is still the one remark about a thing that nobody can see.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=4"
+   ]
+  },
+  "0cafa3c951": {
+   "verdict": "pass",
+   "why": "Four live choices, and the second member's fear is among them. Bastiat: the step that increases the supply of workers also increases the demand.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=4",
+    "https://en.wikisource.org/wiki/That_Which_Is_Seen,_and_That_Which_Is_Not_Seen"
+   ]
+  },
+  "996d4c1b70": {
+   "verdict": "pass",
+   "why": "The second right answer is gone. Bastiat: money in place of labor 'changes nothing in the general results'.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=4"
+   ]
+  },
+  "c39db40dd0": {
+   "verdict": "pass",
+   "why": "The two new wrong choices are what a real doubter says, and both are false by the franc that is left. Bastiat has the idle franc set free at the same time as the man.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=4"
+   ]
+  },
+  "d8e15e65ab": {
+   "verdict": "pass",
+   "why": "Peter's reason is now Bastiat's own: the state's guarantee 'is worth more than John's'. One plow, one farm, either way.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=4"
+   ]
+  },
+  "4f87dbdac0": {
+   "verdict": "pass",
+   "why": "Odessa and the officials are now Bastiat's picture, and the sale is at cost with shipping. Seen: what is paid to the merchant; not seen: what would be paid to the state's agents.",
+   "sources": [
+    "https://en.wikisource.org/wiki/That_Which_Is_Seen,_and_That_Which_Is_Not_Seen"
+   ]
+  },
+  "10c49d49d6": {
+   "verdict": "pass",
+   "why": "Sound but for 'his longest book', which no source gives: his book on Cobden's League fills more than 500 pages of his works. Economic Harmonies was his main work, and unfinished.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harmonies_of_Political_Economy",
+    "https://oll.libertyfund.org/pages/FB-Treatises",
+    "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=4",
+    "https://fr.wikisource.org/wiki/Livre:%C5%92uvres_compl%C3%A8tes_de_Fr%C3%A9d%C3%A9ric_Bastiat,_Guillaumin,_3.djvu"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "with his longest book unfinished",
+     "new": "with his main work, a book called Economic Harmonies, unfinished"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "with his longest book unfinished",
+     "new": "with his main work, a book called Economic Harmonies, unfinished"
+    }
+   ],
+   "was": "797b8b5b7e"
+  }
+ }
+}

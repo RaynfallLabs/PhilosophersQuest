@@ -1,0 +1,85 @@
+{
+ "unit": "bastiat-against-the-candlemakers",
+ "questions": {
+  "5e8c4084e5": {
+   "verdict": "pass",
+   "why": "The fog is now the bank's own explanation of the joke, not the petitioners' reason.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=11"
+   ]
+  },
+  "358d55b33e": {
+   "verdict": "pass",
+   "why": "The supposition no longer grants that a gap makes a town richer, and the new choice stops halfway and is false, since the smaller towns had the same claim.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=21",
+    "https://en.wikipedia.org/wiki/Erie_Gauge_War"
+   ]
+  },
+  "6db7867b42": {
+   "verdict": "pass",
+   "why": "The demands now come from press and platform, and the outcry after the new taxes, in Bastiat's own order.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=8"
+   ]
+  },
+  "50cd7e788f": {
+   "verdict": "pass",
+   "why": "'Jacques' is clear. The sharp axe is cloth got by way of the vines.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=30"
+   ]
+  },
+  "f31fbcc5c8": {
+   "verdict": "pass",
+   "why": "The key is no longer in the stem's words, and the three wrong choices are all innocent in one man, so innocent in many. Bastiat: the offense is 'violence and intimidation'.",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basEss.html?chapter_num=14"
+   ]
+  },
+  "76db5bff2f": {
+   "verdict": "pass",
+   "why": "The line that was not Bastiat's is gone. Small mend: his own words are 'a common force'; judges and police are our plain name for it.",
+   "sources": [
+    "https://www.gutenberg.org/files/44800/44800-h/44800-h.htm"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "set up judges and police to do it for them all",
+     "new": "set up a common force, with judges and police, to do it for them all"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "set up judges and police to do it for them all",
+     "new": "set up a common force, with judges and police, to do it for them all"
+    }
+   ],
+   "was": "9896b064cf"
+  },
+  "b91b196f93": {
+   "verdict": "pass",
+   "why": "The practical man now gives his own reason. The scene reader's thin spot is closed by a clause: why goods from Puera should frighten Stulta. (In the tale she asks her manufacturers and farmers before she breaks off the talks.)",
+   "sources": [
+    "https://www.econlib.org/library/Bastiat/basSoph.html?chapter_num=14"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "Then Stulta took fright at all the goods that came in from Puera.",
+     "new": "Then Stulta took fright at all the goods that came in from Puera, for its own makers and farmers now had rivals."
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Then Stulta took fright at all the goods that came in from Puera.",
+     "new": "Then Stulta took fright at all the goods that came in from Puera, for its own makers and farmers now had rivals."
+    }
+   ],
+   "was": "50e1138c3e"
+  }
+ }
+}
