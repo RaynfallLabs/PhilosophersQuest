@@ -1,0 +1,39 @@
+{
+ "unit": "meet-thomas-sowell",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "f74858765b",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Who, by his account, bore the cost of the laws that kept them open?",
+   "fix": "Who bore the cost of the laws that kept them open?",
+   "why": "Stem. The effect of building limits is asked as one man's opinion; the card tells it as fact."
+  },
+  {
+   "where": "dabb3c529f",
+   "rule": 7,
+   "severity": "medium",
+   "what": "so both stories fitted what everyone knew.",
+   "fix": "so both stories fit what everyone knew.",
+   "why": "Stem. 'Fitted' as the past of 'fit' is British."
+  },
+  {
+   "where": "8377f0595c",
+   "rule": 7,
+   "severity": "low",
+   "what": "The aim was to keep people in work.",
+   "fix": "The aim was to keep people in their jobs.",
+   "why": "Stem. 'In work' is British."
+  },
+  {
+   "where": "8377f0595c",
+   "rule": 7,
+   "severity": "low",
+   "what": "meant to keep people in work helped",
+   "fix": "meant to keep people in their jobs helped",
+   "why": "Context. The same."
+  }
+ ],
+ "applied": true
+}

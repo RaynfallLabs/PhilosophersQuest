@@ -1,22 +1,4 @@
 {
- "e395496512": {
-  "retell": "Carl spends all of his $1,000 every two weeks. He borrows $400 and must pay back $460 at once out of the next pay, so he is short for the rent and borrows again. With no fee he would still have to give up $400 of that pay, so he would still be short, by $400 in place of $460.",
-  "guessed": [
-   "Nothing."
-  ],
-  "could_be": [
-   "He would still have come up short and had to borrow again, though by $60 less"
-  ],
-  "fits": {
-   "He would have been free of debt for good, since the truck was mended and he could work": "no, because $400 out of $1,000 would still leave him short for the rent",
-   "He would still have needed a second loan, since $400 would have left his pay": "fits",
-   "He would have been free of debt for good, since it was the fee that he could not afford": "no, because the $400 is the greater part of what he could not afford",
-   "He would still have needed a second loan, but a far smaller one, since the fee was gone": "no, because he would be short by $400 in place of $460, which is not far smaller"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "44e05bf158": {
   "retell": "A lender gives Denise $1,000 for a month against a car worth $5,000. If she fails to pay he may sell the car and keep it all. So he does well either way, and hardly needs to care whether she can afford to pay it back.",
   "guessed": [
@@ -208,5 +190,24 @@
   "verdict": "thin",
   "needs": "Say that a payment counts whenever it is made: 'the six years are counted afresh from each payment that the borrower makes, however late it comes.' As it stands a reader can say that her six years were over and done with, so that $100 changed only the sum that she owed.",
   "mended": "read before a small mend by the re-checker"
+ },
+ "2480655c91": {
+  "retell": "Carl spends all of his $1,000 every two weeks. He borrows $400 and must pay back $460 at once out of the next pay, so he is short for the rent and borrows again. With no fee he would still have to give up $400 of that pay, so he would still be short, by $400 in place of $460.",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "He would still have come up short and had to borrow again, though by $60 less"
+  ],
+  "fits": {
+   "He would have been free of debt for good, since the truck was repaired and he could work": "no, because $400 out of $1,000 would still leave him short for the rent",
+   "He would still have needed a second loan, since $400 would have left his pay": "fits",
+   "He would have been free of debt for good, since it was the fee that he could not afford": "no, because the $400 is the greater part of what he could not afford",
+   "He would still have needed a second loan, but a far smaller one, since the fee was gone": "no, because he would be short by $400 in place of $460, which is not far smaller"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }

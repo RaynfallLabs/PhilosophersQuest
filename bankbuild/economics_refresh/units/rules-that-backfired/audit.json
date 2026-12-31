@@ -1,0 +1,31 @@
+{
+ "unit": "rules-that-backfired",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "5ba41ca51f",
+   "rule": 7,
+   "severity": "low",
+   "what": "killed it there and then,",
+   "fix": "killed it then and there,",
+   "why": "Stem. 'There and then' is the British order."
+  },
+  {
+   "where": "a28a5d1208",
+   "rule": 7,
+   "severity": "low",
+   "what": "print that it 'may contain' some.",
+   "fix": "print that it \"may contain\" some.",
+   "why": "Stem. The rest of the bank quotes with double marks, as Americans do."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "By a law of 1975, a car company pays a fine if its trucks, on average, burn too much gas.",
+   "fix": "By a law of 1975, a car company paid a fine if its trucks, on average, burned too much gas.",
+   "why": "As I recall, Congress set this fine to zero in July 2025, so the present tense would be false. The stem of b9a33385aa already uses the past. For the lead to check. Same number of words."
+  }
+ ],
+ "applied": true
+}

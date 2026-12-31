@@ -5,7 +5,7 @@
    "tier": 4,
    "topic": "when-help-has-a-cliff",
    "strand": "government",
-   "question": "The British government pays an allowance to a person who looks after someone sick or disabled for at least 35 hours a week. In 2019 it was about £66 a week. Such a person may have a small job as well, but there is a line. For any week in which she earns more than £123, she has no right to the allowance. One of these carers worked 15 hours a week at the lowest hourly pay that the law allowed. That April the government raised the lowest pay. Her employer paid it, her hours stayed the same, and from then on she earned 15 pence a week too much. A pound is 100 pence, so by the time the government found out, she was less than £5 over in all. How much did the government say that she owed?",
+   "question": "The British government pays an allowance to a person who looks after someone sick or disabled for at least 35 hours a week. In 2019 it was about £66 a week. Such a person may have a small job as well, but there is a line. For any week in which she earned more than £123 that year, she had no claim to the allowance. One of these carers worked 15 hours a week at the lowest hourly pay that the law allowed. That April the government raised the lowest pay. Her employer paid it, her hours stayed the same, and from then on she earned 15 pence a week too much. A pound is 100 pence, so by the time the government found out, she was less than £5 over in all. How much did the government say that she owed?",
    "answer": "The whole allowance for every week that she was over the line",
    "choices": [
     "The few pounds that she had earned over the line",
@@ -138,7 +138,7 @@
     "It was stricter, since the check paid for less than half as much",
     "It was stricter, since $2,000 paid for less than half as much"
    ],
-   "context": "No lawmaker voted to lower the line, but rising prices did it year by year. What a man could put by for a new roof or a bad winter in 1989 would have come to nearly $5,000 at the prices of 2023, and with that much in savings he would have lost his check.",
+   "context": "No lawmaker voted to lower the line, but rising prices did it year by year. What a man could save for a new roof or a bad winter in 1989 would have come to nearly $5,000 at the prices of 2023, and with that much in savings he would have lost his check.",
    "facts": [
     "F22",
     "F23",
@@ -209,10 +209,6 @@
   }
  ],
  "revised": {
-  "8ac42fc4f6": {
-   "old_hash": "c2bf248009",
-   "why": "Judge (low, twice): the closing question said that she had to pay something, which half killed 'Nothing'; and the context hid who told her. Choices and key stand."
-  },
   "622690d8f1": {
    "old_hash": "8e9c55e539",
    "why": "Judge (medium): the key was the best of both and the other three fell to the stem. The question now asks who would have gained by the raise that she refused, which is the unseen side of the cliff. January moves to the context."
@@ -236,6 +232,10 @@
   "2ce0621a00": {
    "old_hash": "fe08c8c86f",
    "why": "Scene reader's 'thin' and judge (medium): the stem never said why the $5 mattered, and the key was again the best of both. The stem now gives what the source says (at $20 the help would have begun to go right away), and the question sets the plan beside the same saving done by herself."
+  },
+  "b013cbda78": {
+   "old_hash": "c2bf248009",
+   "why": "Judge (low, twice): the closing question said that she had to pay something, which half killed 'Nothing'; and the context hid who told her. Choices and key stand."
   }
  },
  "added": {},

@@ -1,0 +1,15 @@
+{
+ "unit": "what-raises-wages",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "3d9b8191a2",
+   "rule": 2,
+   "severity": "medium",
+   "what": "The Alabama crew was black, and many building unions of the time took no black members,",
+   "fix": "The Alabama crew was Black, and many building unions of the time took no Black members,",
+   "why": "Context. 929c28ea32 and its card (how-shopping-changed) write 'Black families'. One spelling for the tier."
+  }
+ ],
+ "applied": true
+}

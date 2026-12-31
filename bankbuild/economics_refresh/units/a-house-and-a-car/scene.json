@@ -59,25 +59,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "32c284b1fd": {
-  "retell": "Hank owes $90,000 on a $250,000 house, gets hurt and misses two payments. The bank could have the sheriff sell the house, but offers him easier payments. His brother thinks the bank has passed up a $250,000 house.",
-  "guessed": [
-   "That whatever the sale brings above the $90,000 goes to Hank and not to the bank. The stem says that the sale is 'so that the loan can be paid off', and that he owes nobody else, but it does not say who gets the rest."
-  ],
-  "could_be": [
-   "The bank would get only what it is owed, and the rest would go to Hank",
-   "The bank does not get the house, only the money from a sale"
-  ],
-  "fits": {
-   "The sheriff would sell the house for no more than the $90,000": "no, because it goes to the highest bidder, and the house would sell for about $250,000",
-   "What the house brought beyond the $90,000 would go to Hank": "yes: the bank is owed $90,000 and nobody else is owed anything",
-   "The bank and Hank would each get half of what the house brought": "no, because nothing gives the bank more than its loan",
-   "The bank would have to give back all that Hank has paid so far": "no, because nothing says so"
-  },
-  "left_asking": "none: it also tells me why the bank would sooner have him go on paying",
-  "verdict": "clear",
-  "needs": ""
- },
  "5aefe782da": {
   "retell": "A leasing company buys a car, rents it out three years, and sells it. The sedan drops from $22,000 to $11,000, the truck from $30,000 to $23,000. It wants $2,000 on each. Which has the higher payment?",
   "guessed": [
@@ -170,25 +151,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "a4c3267728": {
-  "retell": "Kim borrows the whole price of a $32,000 car over seven years. After fourteen months she owes $28,000, a tree wrecks it, and the insurance pays the $24,000 that it was worth. She is left owing $4,000.",
-  "guessed": [
-   "Nothing much. That a new car drops in value fast at first."
-  ],
-  "could_be": [
-   "The car lost value faster than she paid off the loan",
-   "The insurance pays what the car is worth, not what is owed"
-  ],
-  "fits": {
-   "Her payments so far had gone to interest, and none to the loan": "no, because she owes $4,000 less than she borrowed",
-   "The insurance company had kept back a part of the car's worth": "no, because it paid what the car would have sold for",
-   "The car had lost its worth faster than she paid off the loan": "yes: down $8,000 while the loan went down $4,000",
-   "The bank had asked to be paid all seven years of interest at once": "no, because she owes what is left of the loan, and nothing says so"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "710abb34f9": {
   "retell": "Elena has a 4.6 percent loan with a rate that the bank cannot change, and she may pay it off at any time without a fee. Rates fall below 3 and then climb above 7. She can always get a new loan at the day's rate.",
   "guessed": [
@@ -208,5 +170,45 @@
   "verdict": "clear",
   "needs": "",
   "mended": "read before a small mend by the re-checker"
+ },
+ "3a88d9b57f": {
+  "retell": "Hank owes $90,000 on a $250,000 house, gets hurt and misses two payments. The bank could have the sheriff sell the house, but offers him easier payments. His brother thinks the bank has passed up a $250,000 house.",
+  "guessed": [
+   "That whatever the sale brings above the $90,000 goes to Hank and not to the bank. The stem says that the sale is 'so that the loan can be paid off', and that he owes nobody else, but it does not say who gets the rest."
+  ],
+  "could_be": [
+   "The bank would get only what it is owed, and the rest would go to Hank",
+   "The bank does not get the house, only the money from a sale"
+  ],
+  "fits": {
+   "The sheriff would sell the house for no more than the $90,000": "no, because it goes to the highest bidder, and the house would sell for about $250,000",
+   "What the house brought beyond the $90,000 would go to Hank": "yes: the bank is owed $90,000 and nobody else is owed anything",
+   "The bank and Hank would each get half of what the house brought": "no, because nothing gives the bank more than its loan",
+   "The bank would have to give back all that Hank has paid so far": "no, because nothing says so"
+  },
+  "left_asking": "none: it also tells me why the bank would sooner have him go on paying",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "d1edf31a0b": {
+  "retell": "Kim borrows the whole price of a $32,000 car over seven years. After fourteen months she owes $28,000, a tree wrecks it, and the insurance pays the $24,000 that it was worth. She is left owing $4,000.",
+  "guessed": [
+   "Nothing much. That a new car drops in value fast at first."
+  ],
+  "could_be": [
+   "The car lost value faster than she paid off the loan",
+   "The insurance pays what the car is worth, not what is owed"
+  ],
+  "fits": {
+   "Her payments so far had gone to interest, and none to the loan": "no, because she owes $4,000 less than she borrowed",
+   "The insurance company had kept back a part of the car's worth": "no, because it paid what the car would have sold for",
+   "The car had lost its worth faster than she paid off the loan": "yes: down $8,000 while the loan went down $4,000",
+   "The bank had asked to be paid all seven years of interest at once": "no, because she owes what is left of the loan, and nothing says so"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }

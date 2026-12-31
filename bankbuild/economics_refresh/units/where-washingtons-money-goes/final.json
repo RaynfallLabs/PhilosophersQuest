@@ -46,7 +46,7 @@
    "tier": 4,
    "topic": "where-washingtons-money-goes",
    "strand": "government",
-   "question": "A man is running for president in 2023, and he promises that the government will borrow nothing more. He will not raise any tax. And he will not take a dollar from five things: Social Security, which sends checks to retired people; Medicare and Medicaid, which pay the doctors' bills of the old and the poor; the armed forces; and the interest on what is already owed. Those five took about $70 of every $100 that the government spent that year. Everything else took the other $30: courts, prisons, highways, border guards, food for poor families, care for old soldiers, space flights, foreign aid and more. Of every $100 that it spent, the government had borrowed about $28. What would he have to do to keep his whole promise?",
+   "question": "Say that a man is running for president in 2023, and he promises that the government will borrow nothing more. He will not raise any tax. And he will not take a dollar from five things: Social Security, which sends checks to retired people; Medicare and Medicaid, which pay the doctors' bills of the old and the poor; the armed forces; and the interest on what is already owed. Those five took about $70 of every $100 that the government spent that year. Everything else took the other $30: courts, prisons, highways, border guards, food for poor families, care for old soldiers, space flights, foreign aid and more. Of every $100 that it spent, the government had borrowed about $28. What would he have to do to keep his whole promise?",
    "answer": "Stop nearly all of everything else that it does",
    "choices": [
     "Stop the waste in its offices, and keep what they do",
@@ -107,7 +107,7 @@
    "tier": 4,
    "topic": "where-washingtons-money-goes",
    "strand": "government",
-   "question": "Seymour Durst, who put up office buildings in New York, hung a great electric sign near Times Square in 1989. It showed the national debt, which is all the money that the United States government has borrowed and not yet paid back, and the number climbed from second to second. \"If it bothers people,\" he said, \"then it's working.\" The government borrows in any year when its taxes do not cover its costs, and that one year's gap is called the deficit. The number climbed for years. Then, in 2000, the debt began to go down, and Durst's son covered the sign with a curtain. What must have been true of the government in that year?",
+   "question": "Seymour Durst, who put up office buildings in New York, hung a great electric sign near Times Square in 1989. It showed the national debt, which is all the money that the United States government has borrowed and not yet paid back, and the number climbed from second to second. \"If it bothers people,\" he said, \"then it's working.\" The government borrows in any year when its taxes do not cover its costs, and that one year's gap is called the deficit. The number climbed for years. Then, in 2000, the debt was going down, and Durst's son covered the sign with a curtain. What must have been true of the government in that year?",
    "answer": "It was taking in more than it spent",
    "choices": [
     "It was taking in more than it spent",
@@ -215,17 +215,9 @@
    "old_hash": "1dcb9871d8",
    "why": "Scene reader's gap and judge (high): nothing in the stem led to $1 and not to $9. The $1 is now told, and the question asks what the change of mind shows. The judge's choice on giving more was not used: those who said 'too little' did rise from 11 to 26 percent (F30)."
   },
-  "bdc812bc35": {
-   "old_hash": "6a47c9a9aa",
-   "why": "Judge (low): 'wants to be president in 2023' could be read as wanting the office in that year. One clause changed; choices, key and context stand."
-  },
   "f43c600cd1": {
    "old_hash": "f43c600cd1",
    "why": "Judge (low), from the fact-check: the trustees' count for 1950 is 16.5. Context only; stem, choices and key stand."
-  },
-  "2ce15eac23": {
-   "old_hash": "2ce15eac23",
-   "why": "Fact-check error and judge (high): 'borrowing only to pay back old loans' was true of 2000. It is now 'borrowing just as much as it paid back', which would have left the debt where it was. Stem, key and context stand."
   },
   "70f62d5210": {
    "old_hash": "8a7681e79b",
@@ -246,6 +238,14 @@
   "d4f495e781": {
    "old_hash": "db8eb8f117",
    "why": "Judge (medium): two wrong choices were weak (private insurers, money put away) and the belief that students really hold was missing. All four now name who gets the money, the army among them. Stem, key and context stand."
+  },
+  "1272fb30dd": {
+   "old_hash": "6a47c9a9aa",
+   "why": "Judge (low): 'wants to be president in 2023' could be read as wanting the office in that year. One clause changed; choices, key and context stand."
+  },
+  "3752e45cf9": {
+   "old_hash": "2ce15eac23",
+   "why": "Fact-check error and judge (high): 'borrowing only to pay back old loans' was true of 2000. It is now 'borrowing just as much as it paid back', which would have left the debt where it was. Stem, key and context stand."
   }
  },
  "added": {},

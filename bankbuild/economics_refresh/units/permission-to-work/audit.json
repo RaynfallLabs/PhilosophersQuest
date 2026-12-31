@@ -1,0 +1,47 @@
+{
+ "unit": "permission-to-work",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "148828a9a6",
+   "rule": 7,
+   "severity": "low",
+   "what": "A license is leave from the government to do a job for pay,",
+   "fix": "A license is permission from the government to do a job for pay,",
+   "why": "Stem. An 8th grader reads 'leave' as time off. The card says 'permission'."
+  },
+  {
+   "where": "148828a9a6",
+   "rule": 7,
+   "severity": "low",
+   "what": "a person could need leave for a job",
+   "fix": "a person could need permission for a job",
+   "why": "Context. The same word."
+  },
+  {
+   "where": "644b196f45",
+   "rule": 7,
+   "severity": "low",
+   "what": "and a pass in a national exam.",
+   "fix": "and a passing score on a national exam.",
+   "why": "Stem. 'A pass in' an exam is British."
+  },
+  {
+   "where": "e1a79576cf",
+   "rule": 7,
+   "severity": "low",
+   "what": "while florists who had the license gave the marks.",
+   "fix": "while florists who had the license graded the work.",
+   "why": "Stem. 'Marks' for grades is British."
+  },
+  {
+   "where": "e1a79576cf",
+   "rule": 7,
+   "severity": "low",
+   "what": "florists from both states marked fifty arrangements,",
+   "fix": "florists from both states graded fifty arrangements,",
+   "why": "Context. The same."
+  }
+ ],
+ "applied": true
+}

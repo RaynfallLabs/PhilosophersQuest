@@ -6,7 +6,7 @@
    "topic": "a-house-and-a-car",
    "strand": "ownmoney",
    "side": "is",
-   "question": "Hank bought his house in Minnesota long ago. He still owes a bank $90,000 on his mortgage, which is a loan with the house itself as the pledge, and he owes nobody else. The house would sell for about $250,000. If he falls far enough behind, the bank may have the county sheriff sell it to the highest bidder, so that the loan can be paid off. That is called foreclosure. Hank hurts his back, his pay stops for a while, and he misses two payments. The bank does not start a foreclosure. It writes to offer him smaller payments for six months. His brother cannot make sense of the letter. \"The bank could have had a $250,000 house for a loan of $90,000,\" he says. What has the brother got wrong?",
+   "question": "Hank bought his house in Minnesota long ago. He still owes a bank $90,000 on his mortgage, which is a loan with the house itself as the pledge, and he owes nobody else. The house would sell for about $250,000. If he falls far enough behind, the bank may have the county sheriff sell it to the highest bidder, so that the loan can be paid off. That is called foreclosure. Hank hurts his back, his pay stops for a while, and he misses two payments. The bank does not start a foreclosure. It writes to offer him smaller payments for six months. His brother cannot make sense of the letter. \"The bank could have had a $250,000 house for a loan of $90,000,\" he says. What did the brother get wrong?",
    "answer": "What the house brought beyond the $90,000 would go to Hank",
    "choices": [
     "What the house brought beyond the $90,000 would go to Hank",
@@ -202,7 +202,7 @@
     "The first loan, since each of its payments is larger",
     "The second loan, since the car will be worth less by the end of it"
    ],
-   "context": "The four-year loan costs her about $3,400 in interest, and the seven-year loan about $5,400. A salesman who asks only, 'How much can you pay a month?' can make almost any price fit by adding years. A long loan has a second danger as well: after three years Tia would still owe about $12,600, and by then the car might sell for less than that.",
+   "context": "The four-year loan costs her about $3,400 in interest, and the seven-year loan about $5,400. A salesman who asks only, \"How much can you pay a month?\" can make almost any price fit by adding years. A long loan has a second danger as well: after three years Tia would still owe about $12,600, and by then the car might sell for less than that.",
    "facts": [
     "F36",
     "F37",
@@ -215,7 +215,7 @@
    "topic": "a-house-and-a-car",
    "strand": "ownmoney",
    "side": "abused",
-   "question": "Kim buys a new car for $32,000. She has no savings to put in, so a bank lends her the whole price, to be paid back over seven years, and the car is the pledge for the loan. She makes every payment on time. After fourteen months she still owes about $28,000. That week a tree falls on the car in a storm, and it cannot be mended. She had insured the car, and the insurance company pays the bank $24,000, since such a car would have sold for that on the day before the storm. Her policy promised just that. Kim now owes the bank about $4,000 for a car that she no longer has. How did an insured driver who never paid late come to owe it?",
+   "question": "Kim buys a new car for $32,000. She has no savings to put in, so a bank lends her the whole price, to be paid back over seven years, and the car is the pledge for the loan. She makes every payment on time. After fourteen months she still owes about $28,000. That week a tree falls on the car in a storm, and it cannot be repaired. She had insured the car, and the insurance company pays the bank $24,000, since such a car would have sold for that on the day before the storm. Her policy promised just that. Kim now owes the bank about $4,000 for a car that she no longer has. How did an insured driver who never paid late come to owe it?",
    "answer": "The car had lost its worth faster than she paid off the loan",
    "choices": [
     "The bank had asked to be paid all seven years of interest at once",
@@ -223,7 +223,7 @@
     "The car had lost its worth faster than she paid off the loan",
     "The insurance company had kept back a part of the car's worth"
    ],
-   "context": "In fourteen months the car lost about $8,000 of its worth, and her payments took about $4,000 off the loan. A new car can lose about a fifth of its worth in the first year, which is faster than a seven-year loan is paid off. The loan is a promise to pay, and it does not end when the car does. A larger down payment or a shorter loan makes the gap smaller, and some buyers pay for 'gap' insurance to cover it.",
+   "context": "In fourteen months the car lost about $8,000 of its worth, and her payments took about $4,000 off the loan. A new car can lose about a fifth of its worth in the first year, which is faster than a seven-year loan is paid off. The loan is a promise to pay, and it does not end when the car does. A larger down payment or a shorter loan makes the gap smaller, and some buyers pay for \"gap\" insurance to cover it.",
    "facts": [
     "F39",
     "F40",
@@ -234,10 +234,6 @@
   }
  ],
  "revised": {
-  "32c284b1fd": {
-   "old_hash": "f4f0ba1bc5",
-   "why": "Judge (low): the stem did not say how a sheriff sells a house, which left 'no more than the $90,000' a little to stand on. It now says that he sells to the highest bidder, which is Minnesota's rule. Choices stand."
-  },
   "5aefe782da": {
    "old_hash": "08d1cfde84",
    "why": "Judge (medium): with 6 percent on the money tied up, the costlier truck pulled the other way, and a careful student had to work out which side was larger. The company now earns the same sum on each, so that only the fall in price is left to weigh. Choices stand."
@@ -258,13 +254,17 @@
    "old_hash": "b1c4e8d1b6",
    "why": "Judge (medium): the key was the only choice that named the second loan, so the reason was never tested. 'Neither loan' gave way to the second loan with a wrong reason. Since she keeps the car ten years with either loan, its fall in worth is the same for both."
   },
-  "a4c3267728": {
-   "old_hash": "2dc6b4807c",
-   "why": "Judge (medium): a plain subtraction. The $4,000 now stands in the stem, and the question asks how an insured driver who paid on time came to owe it, which is the item of the core. Each wrong choice is a real belief about interest or insurance that the figures of the stem rule out."
-  },
   "710abb34f9": {
    "old_hash": "2f245d1af1",
    "why": "Judge (medium): 'the bank cannot change it' struck out both choices with 'raise', so it was a choice of two. Two real mistakes stand in their place (a new loan moves with the market; she is bound to her lender), and the stem says that a new loan has the same terms."
+  },
+  "3a88d9b57f": {
+   "old_hash": "f4f0ba1bc5",
+   "why": "Judge (low): the stem did not say how a sheriff sells a house, which left 'no more than the $90,000' a little to stand on. It now says that he sells to the highest bidder, which is Minnesota's rule. Choices stand."
+  },
+  "d1edf31a0b": {
+   "old_hash": "2dc6b4807c",
+   "why": "Judge (medium): a plain subtraction. The $4,000 now stands in the stem, and the question asks how an insured driver who paid on time came to owe it, which is the item of the core. Each wrong choice is a real belief about interest or insurance that the figures of the stem rule out."
   }
  },
  "added": {},

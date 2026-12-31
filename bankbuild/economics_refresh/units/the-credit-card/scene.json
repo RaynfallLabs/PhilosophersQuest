@@ -113,24 +113,6 @@
   "verdict": "clear",
   "needs": "none"
  },
- "3f12ba4474": {
-  "retell": "Gus buys a $600 bike on a store card. No interest if he pays it all in 12 months. The terms, which he did not read, say that interest is counted from the first day and forgiven only if all is paid. He still owes $50 at the end. I am asked what interest he is charged.",
-  "guessed": [
-   "Nothing that matters. The rule is told in the stem."
-  ],
-  "could_be": [
-   "All of the interest that was counted over the twelve months, on what he owed in each of them."
-  ],
-  "fits": {
-   "All the interest that was counted since the day of the sale": "could be, and it fits best: The whole count is forgiven only if all $600 is paid, and it was not.",
-   "Interest on the last $50, counted from the day of the sale": "no, because the terms count it on all that he owed in each month.",
-   "Interest on the last $50, counted from now on": "no, because the terms count it from the day of the sale.",
-   "None, because he was on time with every payment": "no, because the terms ask for the whole $600 and not for payments on time."
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "none"
- },
  "39ec35e539": {
   "retell": "In 1958 a bank mailed live credit cards to people who had not asked. Thieves stole some and spent with them, and by the bank's rules the person named on the card owed it all. In 1970 a law said that he owes $50 at most. I am asked who had more reason to stop thieves before the law and who after it.",
   "guessed": [
@@ -189,5 +171,24 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "388c9359ee": {
+  "retell": "Gus buys a $600 bike on a store card. No interest if he pays it all in 12 months. The terms, which he did not read, say that interest is counted from the first day and forgiven only if all is paid. He still owes $50 at the end. I am asked what interest he is charged.",
+  "guessed": [
+   "Nothing that matters. The rule is told in the stem."
+  ],
+  "could_be": [
+   "All of the interest that was counted over the twelve months, on what he owed in each of them."
+  ],
+  "fits": {
+   "All the interest that was counted since the day of the sale": "could be, and it fits best: The whole count is forgiven only if all $600 is paid, and it was not.",
+   "Interest on the last $50, counted from the day of the sale": "no, because the terms count it on all that he owed in each month.",
+   "Interest on the last $50, counted from now on": "no, because the terms count it from the day of the sale.",
+   "None, because he was on time with every payment": "no, because the terms ask for the whole $600 and not for payments on time."
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "mended": "read before a small fix of wording"
  }
 }

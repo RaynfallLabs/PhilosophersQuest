@@ -1,0 +1,39 @@
+{
+ "unit": "making-things-cheap",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "8c39fde089",
+   "rule": 1,
+   "severity": "medium",
+   "what": "One owner who held back was told that he would end by being crushed.",
+   "fix": "Rockefeller's side told one owner who held back that he would end by being crushed.",
+   "why": "Context. A threat in the passive when its doer is known (facts.md F10)."
+  },
+  {
+   "where": "8c39fde089",
+   "rule": 7,
+   "severity": "low",
+   "what": "A refiner could sell his works, or",
+   "fix": "A refiner could sell his refinery, or",
+   "why": "Stem. 'Works' for a factory is British."
+  },
+  {
+   "where": "9ea6cf8204",
+   "rule": 7,
+   "severity": "low",
+   "what": "into all its other works,",
+   "fix": "into all its other mills,",
+   "why": "Context. The same British word; the stem and the card say 'mills'."
+  },
+  {
+   "where": "daa8f6069f",
+   "rule": 7,
+   "severity": "low",
+   "what": "\"That is mad,\" he says.",
+   "fix": "\"That is crazy,\" he says.",
+   "why": "Stem. To an American, 'mad' is angry."
+  }
+ ],
+ "applied": true
+}

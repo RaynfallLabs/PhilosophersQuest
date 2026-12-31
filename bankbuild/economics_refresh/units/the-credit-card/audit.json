@@ -1,5 +1,23 @@
 {
  "unit": "the-credit-card",
  "verdict": "clean",
- "flags": []
+ "flags": [
+  {
+   "where": "3f12ba4474",
+   "rule": 7,
+   "severity": "low",
+   "what": "'No interest if paid in full in 12 months.'",
+   "fix": "\"No interest if paid in full in 12 months.\"",
+   "why": "Stem. The rest of the bank quotes with double marks."
+  },
+  {
+   "where": "3f12ba4474",
+   "rule": 7,
+   "severity": "low",
+   "what": "the word 'if' on the sign",
+   "fix": "the word \"if\" on the sign",
+   "why": "Context. The same."
+  }
+ ],
+ "applied": true
 }

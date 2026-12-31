@@ -1,0 +1,31 @@
+{
+ "unit": "cheats-and-ponzi-schemes",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "b7221b534b",
+   "rule": 7,
+   "severity": "medium",
+   "what": "To buy a cheap share, praise it to strangers and then sell it to them is called a pump and dump.",
+   "fix": "To buy a cheap share, push its price up with false praise and then sell it is called a pump and dump, and it is against the law.",
+   "why": "Context. Neither the stem, the context nor the card says that this is unlawful, and the boy in it is 15. The airplane game's stem does say so. The words stay general, so nothing is added against him."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "A pump and dump works with shares, or pieces of companies. In 2000 a boy of 15 from New Jersey bought shares",
+   "fix": "A pump and dump is fraud with shares, or pieces of companies. In 2000 a New Jersey boy of 15 bought shares",
+   "why": "The same hole in the card. Same number of words."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "In the end the sums catch up.",
+   "fix": "In the end the numbers catch up.",
+   "why": "'Sums' for arithmetic is British. Same number of words."
+  }
+ ],
+ "applied": true
+}

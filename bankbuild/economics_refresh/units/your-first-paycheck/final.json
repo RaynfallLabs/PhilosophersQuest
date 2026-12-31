@@ -37,7 +37,7 @@
     "Lower by his half, since the boss would take both from her pay",
     "About the same, since bosses would offer that much less in pay"
    ],
-   "context": "A boss looks at the whole cost of a worker, and a dollar that goes to the government is a dollar that he cannot offer to her. So the half that the boss sends in comes out of her pay as well, though no stub shows it. The Congressional Budget Office, which does the sums for Congress, counts both halves as a tax on the worker.",
+   "context": "A boss looks at the whole cost of a worker, and a dollar that goes to the government is a dollar that he cannot offer to her. So the half that the boss sends in comes out of her pay as well, though no stub shows it. The Congressional Budget Office, which works out the numbers for Congress, counts both halves as a tax on the worker.",
    "facts": [
     "F3",
     "F6",
@@ -51,7 +51,7 @@
    "topic": "your-first-paycheck",
    "strand": "ownmoney",
    "side": "used",
-   "question": "Carlos owes about $3,000 on a credit card all year long, and the bank charges him 20 percent a year on it. His boss holds back income tax from each of his paychecks and sends it to the government. How much is held back depends on a form that Carlos filled in when he was hired, and he may hand in a new one whenever he likes. The form is out of date, so each month about $250 more is held back than the tax that he will owe. In the spring the government sends Carlos the extra $3,000, which is called a tax refund, and he pays off the card with it. Suppose that he had handed in a new form at the start of the year, and had paid that $250 to the bank every month. How would he stand in the spring, compared with how the refund leaves him?",
+   "question": "Carlos owes about $3,000 on a credit card all year long, and the bank charges him 20 percent a year on it. His boss holds back income tax from each of his paychecks and sends it to the government. How much is held back depends on a form that Carlos filled out when he was hired, and he may hand in a new one whenever he likes. The form is out of date, so each month about $250 more is held back than the tax that he will owe. In the spring the government sends Carlos the extra $3,000, which is called a tax refund, and he pays off the card with it. Suppose that he had handed in a new form at the start of the year, and had paid that $250 to the bank every month. How would he stand in the spring, compared with how the refund leaves him?",
    "answer": "Better off, by part of what his debt cost him",
    "choices": [
     "No different, since the $3,000 is his either way",
@@ -164,7 +164,7 @@
    "topic": "your-first-paycheck",
    "strand": "ownmoney",
    "side": "abused",
-   "question": "Nadia takes a job that pays $3,600 a month. That is her gross pay, the sum before any tax is held back. She finds an apartment for $1,200 a month. The landlord wants tenants who will not fall behind with the rent, so he takes only those whose gross pay is at least three times the rent. Nadia's is, and he asks her nothing more. Her boss will hold back about $550 a month, which is just about the tax that she will owe. What is left is her net pay, and it is all that she has to live on. How much of her net pay will go to the landlord?",
+   "question": "Nadia takes a job that pays $3,600 a month. That is her gross pay, the sum before any tax is held back. She finds an apartment for $1,200 a month. The landlord wants tenants who will not fall behind on the rent, so he takes only those whose gross pay is at least three times the rent. Nadia's is, and he asks her nothing more. Her boss will hold back about $550 a month, which is just about the tax that she will owe. What is left is her net pay, and it is all that she has to live on. How much of her net pay will go to the landlord?",
    "answer": "More than a third, since the tax is gone before the rent is paid",
    "choices": [
     "A third of it, since her pay is three times the rent",
@@ -193,7 +193,7 @@
     "A part of every check, since the record shows no pay for them",
     "All of her checks, since a record with a gap in it does not count"
    ],
-   "context": "Her checks go by her 35 best years, and she has only about thirty on the record, so each missing year goes in as a zero. Being paid in cash is lawful when the boss reports it. A pay stub is worth keeping: when a boss takes the tax out of a worker's pay and keeps it for himself, the government can still mend her record if she shows the stub.",
+   "context": "Her checks go by her 35 best years, and she has only about thirty on the record, so each missing year goes in as a zero. Being paid in cash is lawful when the boss reports it. A pay stub is worth keeping: when a boss takes the tax out of a worker's pay and keeps it for himself, the government can still correct her record if she shows the stub.",
    "facts": [
     "F30",
     "F31",
@@ -227,10 +227,6 @@
   }
  ],
  "revised": {
-  "ef7e176e29": {
-   "old_hash": "402c5b0c86",
-   "why": "Judge (low) and the scene reader: the key said 'the loan', which the stem never named, and 'how he stands now' was loose. Same key, plainer words; context stands."
-  },
   "041eaf7cc4": {
    "old_hash": "8bdecd78f9",
    "why": "Fact-check error and judge (high): workers before 1943 were not 'handed their whole pay', since the Social Security tax was held back from 1937. The stem now speaks of the income tax only, and opens with Ruml, so that it no longer begins like the Friedman question. Choices, key and context stand."
@@ -254,6 +250,10 @@
   "d47e6b88f8": {
    "old_hash": "9c2d1bc041",
    "why": "Judge (low, twice): 'nothing would be held back' was loose, since income tax still would be; and 'to begin with' sat oddly on a worker who has the job. Two choices reworded; stem and context stand."
+  },
+  "bace690cb3": {
+   "old_hash": "402c5b0c86",
+   "why": "Judge (low) and the scene reader: the key said 'the loan', which the stem never named, and 'how he stands now' was loose. Same key, plainer words; context stands."
   }
  },
  "added": {},

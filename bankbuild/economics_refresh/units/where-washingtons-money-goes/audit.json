@@ -1,0 +1,31 @@
+{
+ "unit": "where-washingtons-money-goes",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "bdc812bc35",
+   "rule": 2,
+   "severity": "low",
+   "what": "A man is running for president in 2023, and he promises",
+   "fix": "Say that a man is running for president in 2023, and he promises",
+   "why": "Stem. With a real year and no 'say', he can be taken for a living candidate."
+  },
+  {
+   "where": "2ce15eac23",
+   "rule": 2,
+   "severity": "low",
+   "what": "Then, in 2000, the debt began to go down, and",
+   "fix": "Then, in 2000, the debt was going down, and",
+   "why": "Stem. The context has money left over from 1998, and 70f62d5210 has lenders being paid back out of it, so 'began' in 2000 makes a reader ask why the debt still climbed in 1998 and 1999. The debt owed to the public fell from 1998 (facts.md F16)."
+  },
+  {
+   "where": "card",
+   "rule": 2,
+   "severity": "low",
+   "what": "When the debt began to fall in 2000,",
+   "fix": "When the debt was falling in 2000,",
+   "why": "The same. One word shorter."
+  }
+ ],
+ "applied": true
+}

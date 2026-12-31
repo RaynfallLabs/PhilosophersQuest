@@ -1,0 +1,31 @@
+{
+ "unit": "when-help-has-a-cliff",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "8ac42fc4f6",
+   "rule": 7,
+   "severity": "medium",
+   "what": "For any week in which she earns more than £123, she has no right to the allowance.",
+   "fix": "For any week in which she earned more than £123 that year, she had no claim to the allowance.",
+   "why": "Stem. A limit that changes, told in the present tense with no year of its own. It was £123 only from April 2019 (facts.md F3). 'Claim' and not 'right', since the card gate stops the card repeating the stem."
+  },
+  {
+   "where": "29c8ca3dba",
+   "rule": 7,
+   "severity": "low",
+   "what": "What a man could put by for a new roof",
+   "fix": "What a man could save for a new roof",
+   "why": "Context. 'Put by' is British."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "and $8 goes in tax.",
+   "fix": "and $8 goes to taxes.",
+   "why": "'Goes in tax' is British. Same number of words."
+  }
+ ],
+ "applied": true
+}

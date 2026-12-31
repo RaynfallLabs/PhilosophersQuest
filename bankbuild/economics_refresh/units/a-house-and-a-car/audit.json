@@ -1,0 +1,31 @@
+{
+ "unit": "a-house-and-a-car",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "32c284b1fd",
+   "rule": 7,
+   "severity": "medium",
+   "what": "What has the brother got wrong?",
+   "fix": "What did the brother get wrong?",
+   "why": "Stem, the question itself. 'Has got wrong' is British."
+  },
+  {
+   "where": "9bc8ebfd94",
+   "rule": 7,
+   "severity": "low",
+   "what": "'How much can you pay a month?'",
+   "fix": "\"How much can you pay a month?\"",
+   "why": "Context. Double marks, as in the card."
+  },
+  {
+   "where": "a4c3267728",
+   "rule": 7,
+   "severity": "low",
+   "what": "pay for 'gap' insurance",
+   "fix": "pay for \"gap\" insurance",
+   "why": "Context. The same."
+  }
+ ],
+ "applied": true
+}

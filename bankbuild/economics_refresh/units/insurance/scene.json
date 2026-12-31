@@ -1,22 +1,4 @@
 {
- "c5cac9ed57": {
-  "retell": "Beth has car insurance with a $500 deductible that starts again with each crash. One crash costs $400 and one $2,000. What does the company pay?",
-  "guessed": [
-   "Nothing. The rule is given."
-  ],
-  "could_be": [
-   "$1,500: nothing for the first crash and $1,500 for the second."
-  ],
-  "fits": {
-   "All of the cost of both crashes, since she has paid her premium": "no, because of the deductible",
-   "All of the $400 for the first crash, and $500 for the second": "no, because the first crash is below $500, and the choice has the rule backward",
-   "Nothing for the first crash, and all but $500 for the second": "could be, and fits best: $0 and $1,500",
-   "Nothing for the first crash, and all but $100 for the second": "no, because the count starts again with each crash"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "b87fb99bb6": {
   "retell": "Curtis caused a crash, his insurer paid $9,000 and raised his price by $400. He thinks it wants its money back, but a second company that never paid for him asks the same extra.",
   "guessed": [
@@ -228,5 +210,24 @@
   "verdict": "clear",
   "needs": "",
   "mended": "read before a small mend by the re-checker"
+ },
+ "c04e078af8": {
+  "retell": "Beth has car insurance with a $500 deductible that starts again with each crash. One crash costs $400 and one $2,000. What does the company pay?",
+  "guessed": [
+   "Nothing. The rule is given."
+  ],
+  "could_be": [
+   "$1,500: nothing for the first crash and $1,500 for the second."
+  ],
+  "fits": {
+   "All of the cost of both crashes, since she has paid her premium": "no, because of the deductible",
+   "All of the $400 for the first crash, and $500 for the second": "no, because the first crash is below $500, and the choice has the rule backward",
+   "Nothing for the first crash, and all but $500 for the second": "could be, and fits best: $0 and $1,500",
+   "Nothing for the first crash, and all but $100 for the second": "no, because the count starts again with each crash"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }

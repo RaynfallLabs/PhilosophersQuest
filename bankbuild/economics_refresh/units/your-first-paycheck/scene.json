@@ -56,43 +56,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "4d27c99cbe": {
-  "retell": "Nadia earns $3,600 before tax and $3,050 after it. Rent is $1,200. That is a third of the gross, but about 39 percent of what she really gets.",
-  "guessed": [
-   "Nothing. I did the sum."
-  ],
-  "could_be": [
-   "About two fifths, or 39 percent"
-  ],
-  "fits": {
-   "More than a third, since the tax is gone before the rent is paid": "fits: $1,200 of $3,050",
-   "Less than a third, since rent is taken off before tax is worked out": "no, because the tax is held back before she is paid",
-   "A third of it, since her pay is three times the rent": "no, because it is her gross pay that is three times the rent",
-   "Less than a third, since the tax will come back to her in the spring": "no, because the tax held back is just about what she will owe"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "ef7e176e29": {
-  "retell": "Carlos owes $3,000 on a card at 20 percent and also lets the government hold $250 a month too much, which he gets back in spring as a refund and uses to clear the card. Suppose he fixed the form and paid $250 a month to the card instead.",
-  "guessed": [
-   "That he goes on paying the card's interest as it comes, so that the debt stays about $3,000",
-   "That the government pays him no interest on what it held"
-  ],
-  "could_be": [
-   "Card paid off either way, but he would have saved a few hundred dollars of interest"
-  ],
-  "fits": {
-   "Better off, by part of what his debt cost him": "yes: the interest on a debt that would have shrunk month by month",
-   "Worse off, by the tax on his bigger paychecks": "no, because the tax that he owes is the same",
-   "No different, since the $3,000 is his either way": "no, because it forgets the interest",
-   "Better off, by the $3,000 of bigger paychecks": "no, because the $3,000 comes to him either way"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "041eaf7cc4": {
   "retell": "Before 1943 or so, people paid last year's income tax in this year, often out of this year's pay. The man who runs Macy's money wants them to pay as they earn. Which man is hardest hit when last year's tax comes due?",
   "guessed": [
@@ -230,6 +193,45 @@
   "left_asking": "If garages compete for good mechanics, how can they get away with offering her less?",
   "verdict": "thin",
   "needs": "Say what holds her whole cost where it is: 'What a garage can spend on a mechanic, pay and tax together, goes by what her work brings in, and the new law would not change that.' As it stands, 'garages compete for good mechanics' sounds like a reason for bosses to keep her pay up and bear the tax themselves, which makes 'Higher by her half' fit.",
+  "mended": "read before a small fix of wording"
+ },
+ "bace690cb3": {
+  "retell": "Carlos owes $3,000 on a card at 20 percent and also lets the government hold $250 a month too much, which he gets back in spring as a refund and uses to clear the card. Suppose he fixed the form and paid $250 a month to the card instead.",
+  "guessed": [
+   "That he goes on paying the card's interest as it comes, so that the debt stays about $3,000",
+   "That the government pays him no interest on what it held"
+  ],
+  "could_be": [
+   "Card paid off either way, but he would have saved a few hundred dollars of interest"
+  ],
+  "fits": {
+   "Better off, by part of what his debt cost him": "yes: the interest on a debt that would have shrunk month by month",
+   "Worse off, by the tax on his bigger paychecks": "no, because the tax that he owes is the same",
+   "No different, since the $3,000 is his either way": "no, because it forgets the interest",
+   "Better off, by the $3,000 of bigger paychecks": "no, because the $3,000 comes to him either way"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "464b026b46": {
+  "retell": "Nadia earns $3,600 before tax and $3,050 after it. Rent is $1,200. That is a third of the gross, but about 39 percent of what she really gets.",
+  "guessed": [
+   "Nothing. I did the sum."
+  ],
+  "could_be": [
+   "About two fifths, or 39 percent"
+  ],
+  "fits": {
+   "More than a third, since the tax is gone before the rent is paid": "fits: $1,200 of $3,050",
+   "Less than a third, since rent is taken off before tax is worked out": "no, because the tax is held back before she is paid",
+   "A third of it, since her pay is three times the rent": "no, because it is her gross pay that is three times the rent",
+   "Less than a third, since the tax will come back to her in the spring": "no, because the tax held back is just about what she will owe"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
   "mended": "read before a small fix of wording"
  }
 }

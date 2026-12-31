@@ -1,0 +1,23 @@
+{
+ "unit": "bastiat-and-the-broken-window",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "0cafa3c951",
+   "rule": 1,
+   "severity": "medium",
+   "what": "By Bastiat's account, how would the country be different once the men were home?",
+   "fix": "How would the country be different once the men were home?",
+   "why": "Stem. The unit's note: his argument is right, stated as fact. The effect is asked as one man's opinion."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "accidents keep glaziers in work.",
+   "fix": "accidents keep glaziers working.",
+   "why": "'In work' is British. One word shorter."
+  }
+ ],
+ "applied": true
+}

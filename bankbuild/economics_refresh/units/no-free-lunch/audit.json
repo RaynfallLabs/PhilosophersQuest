@@ -1,0 +1,15 @@
+{
+ "unit": "no-free-lunch",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "e0dab3683e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "had let the dealers sell the old cars on.",
+   "fix": "had let the dealers resell the old cars.",
+   "why": "Stem. 'Sell on' is British; an American waits for the rest of the sentence, and the question turns on this clause."
+  }
+ ],
+ "applied": true
+}

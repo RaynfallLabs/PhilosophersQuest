@@ -58,26 +58,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "2ce15eac23": {
-  "retell": "A builder hung up a sign that counts the national debt, to bother people. It climbed until 2000, when the debt started to fall and the sign was covered up. The question is what the government must have been doing that year.",
-  "guessed": [
-   "That the debt fell because the government paid some back out of taxes left over"
-  ],
-  "could_be": [
-   "It took in more than it spent",
-   "It had no deficit that year",
-   "It paid back more than it borrowed"
-  ],
-  "fits": {
-   "It was spending less than the year before": "no, because it could spend less and still spend more than it took in",
-   "It was taking in more than it spent": "yes: a debt goes down only if something is left over to pay it back",
-   "It was borrowing just as much as it paid back": "no, because then the debt would have stood still",
-   "Its deficit was smaller than the year before": "no, because a smaller deficit still adds to the debt"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "12d21d80fc": {
   "retell": "Pollsters asked people how much of the government's money goes abroad. They guessed far too high, $26 in $100, and over half said it was too much. Told it was really $1, only about half as many still said too much.",
   "guessed": [
@@ -94,25 +74,6 @@
    "They had minded a sum that was not being given": "yes: they were told only that the sum was about $1 and not $26, and that was enough to change them",
    "They had wanted the country to give nothing at all": "no, because then $1 would still have been too much for them",
    "They had wanted the money for people at home": "no, because then $1 sent abroad would still be money not spent at home; it may have been in somebody's mind, but the change does not show it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "bdc812bc35": {
-  "retell": "A candidate promises no borrowing, no new tax, and no cuts to five big things that eat $70 of each $100. The other $30 pays for everything else. $28 of each $100 was borrowed, so if borrowing stops, $28 has to come out of the $30.",
-  "guessed": [
-   "Nothing much. That taxes would not grow by themselves."
-  ],
-  "could_be": [
-   "Cut nearly everything else, $28 of the $30",
-   "Shut down almost all the courts, prisons, highways and so on"
-  ],
-  "fits": {
-   "Stop foreign aid and space flights, and keep the rest": "no, because those are only two things in a long list, and he has to find $28 of the $30 (it would have to be known that they are not most of the $30, but anybody would guess so)",
-   "Stop about half of everything else that it does": "no, because half of $30 is $15 and he needs $28",
-   "Stop the waste in its offices, and keep what they do": "no, because waste in offices could not be $28 of $30, and nothing says so",
-   "Stop nearly all of everything else that it does": "yes: $28 of the $30"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -214,5 +175,46 @@
   "verdict": "thin",
   "needs": "One sentence on size, so that flood help is ruled out by the stem and not by my own guess: 'Floods strike a few towns in a year, but the checks and the doctors' bills are paid every month for tens of millions of people.' Or drop the flood from the three examples of what an insurance company pays for, since it makes the flood answer look like the match.",
   "mended": "read before a small mend by the re-checker"
+ },
+ "1272fb30dd": {
+  "retell": "A candidate promises no borrowing, no new tax, and no cuts to five big things that eat $70 of each $100. The other $30 pays for everything else. $28 of each $100 was borrowed, so if borrowing stops, $28 has to come out of the $30.",
+  "guessed": [
+   "Nothing much. That taxes would not grow by themselves."
+  ],
+  "could_be": [
+   "Cut nearly everything else, $28 of the $30",
+   "Shut down almost all the courts, prisons, highways and so on"
+  ],
+  "fits": {
+   "Stop foreign aid and space flights, and keep the rest": "no, because those are only two things in a long list, and he has to find $28 of the $30 (it would have to be known that they are not most of the $30, but anybody would guess so)",
+   "Stop about half of everything else that it does": "no, because half of $30 is $15 and he needs $28",
+   "Stop the waste in its offices, and keep what they do": "no, because waste in offices could not be $28 of $30, and nothing says so",
+   "Stop nearly all of everything else that it does": "yes: $28 of the $30"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "3752e45cf9": {
+  "retell": "A builder hung up a sign that counts the national debt, to bother people. It climbed until 2000, when the debt started to fall and the sign was covered up. The question is what the government must have been doing that year.",
+  "guessed": [
+   "That the debt fell because the government paid some back out of taxes left over"
+  ],
+  "could_be": [
+   "It took in more than it spent",
+   "It had no deficit that year",
+   "It paid back more than it borrowed"
+  ],
+  "fits": {
+   "It was spending less than the year before": "no, because it could spend less and still spend more than it took in",
+   "It was taking in more than it spent": "yes: a debt goes down only if something is left over to pay it back",
+   "It was borrowing just as much as it paid back": "no, because then the debt would have stood still",
+   "Its deficit was smaller than the year before": "no, because a smaller deficit still adds to the debt"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }

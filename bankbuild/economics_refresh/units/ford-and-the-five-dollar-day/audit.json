@@ -1,0 +1,47 @@
+{
+ "unit": "ford-and-the-five-dollar-day",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "188665a085",
+   "rule": 2,
+   "severity": "medium",
+   "what": "there were about 14,000 of them,",
+   "fix": "there were about 13,000 of them,",
+   "why": "Context. ad026e33fb says about 13,000 workers in 1914 (facts.md F18). The 14,000 is Ford's figure for 1913 (F11), and this sentence is about 1914."
+  },
+  {
+   "where": "85fc70c219",
+   "rule": 7,
+   "severity": "medium",
+   "what": "as part of the price of the new one, and sold it on.",
+   "fix": "as part of the price of the new one, and resold it.",
+   "why": "Stem. 'Sold it on' is British, and the question turns on the used cars being for sale."
+  },
+  {
+   "where": "fefaad1cc2",
+   "rule": 7,
+   "severity": "low",
+   "what": "to build new works and to sell",
+   "fix": "to build new plants and to sell",
+   "why": "Stem. 'Works' for a factory is British; the unit says 'plant' everywhere else."
+  },
+  {
+   "where": "7959ad928c",
+   "rule": 7,
+   "severity": "low",
+   "what": "to pay for bigger works,",
+   "fix": "to pay for bigger plants,",
+   "why": "Context. The same British word."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "to spend it on new works and lower prices.",
+   "fix": "to spend it on new plants and lower prices.",
+   "why": "The same British word. Same number of words."
+  }
+ ],
+ "applied": true
+}
