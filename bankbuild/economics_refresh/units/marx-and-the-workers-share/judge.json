@@ -1,0 +1,143 @@
+{
+ "unit": "marx-and-the-workers-share",
+ "questions": {
+  "c7d78bb0b9": {
+   "verdict": "revise",
+   "blind_pick": "Fallen by half (right), by using the rule that the stem tells: the hours that count are those needed with the tools in common use, and these were halved. 'Stayed the same' pulls hard.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'A yard of cloth could then be woven with about half as much labor as before' is told as a fact of history. It is Marx's own guess ('probably reduced by one-half'), and records of the time show a much larger saving (factcheck.json, an error).",
+     "fix": "Give him the figure: 'The mills of England put in power looms, driven by steam, and Karl Marx reckoned that a yard of cloth could then be woven with about half as much labor as before. Some men went on weaving at hand looms. They worked as well as ever and no faster. Marx wrote of them in Das Kapital (1867) ...' The key and choices can stay."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It had risen by half, since cloth woven by hand was now harder to find' has nothing to do with labor, so the rule kills it at once.",
+     "fix": "'It had doubled, since his yard now took twice as much labor as a mill's' (counts the man's own hours, and draws the opposite end from them). It is the strongest misuse of the rule, and it is a second choice about labor."
+    }
+   ]
+  },
+  "1613a56256": {
+   "verdict": "ok",
+   "blind_pick": "None (right), by the stem's own figures: six hours add 3 shillings and he is paid 3. 'Half of it' is what comes first to mind, and the reckoning has to be done.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "Marx himself says that when hours are cut the pace of the work is stepped up (factcheck.json), and nothing here shuts that out.",
+     "fix": "'Suppose that a new law cuts the day to six hours, that the spinner works no faster than before, and that his pay for the day stays the same.'"
+    }
+   ]
+  },
+  "8795a1ad5c": {
+   "verdict": "ok",
+   "blind_pick": "Ben, he gives more hours to the owner (right), by the measure that the stem tells. Pity pulls to Anna twice, for two different reasons, so the measure has to be used.",
+   "issues": []
+  },
+  "6baaa2270d": {
+   "verdict": "revise",
+   "blind_pick": "He lets the price tell him how much labor counts (right): I saw the circle in 'it sells for less. This proves ...'. The other three are about weavers, and none of them touches the argument.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem gives Marx a case that is not his. In his page the market has more linen than it can take at 2 shillings. The wish for linen has not shrunk, and 'the weavers and their work stay just the same' is the writer's too (factcheck.json, uncertain). A man's own argument must be told as he made it before it is answered.",
+     "fix": "'Suppose that linen sells for 2 shillings a yard, and that no yard has more labor in it than weavers commonly need to make one. But there is more linen for sale than people will buy at that price, and so it sells for less. This \"proves,\" Marx wrote, that too much of the country's labor has gone into weaving, so that part of it does not count.' In the context: 'No yard had more labor in it than before. It fetched less because people did not want so many yards.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'He now counts the labor of a slow weaver as he counts a fast one's' is spent: the stem says that no yard has more labor in it than is commonly needed.",
+     "fix": "'He now counts the labor that was wasted as if it had been well spent' (hears 'does not count' the wrong way round), or 'He forgets that linen lasts, so that the yards left over can be sold next year'."
+    }
+   ]
+  },
+  "fea028a3ee": {
+   "verdict": "revise",
+   "blind_pick": "No, the £10 gained must be work of theirs (right), only because I held on to the 'if' in the last sentence. As a reader of twelve I would have said Yes, since nobody has touched the wine, and I would have been right about the world.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The 'if' alone shuts out two answers that are true, the stem never says that Böhm-Bawerk is following the rule to a foolish end, and a player who gets it right may take away that the owner does owe the £10. It is also not told that wine gets better as it lies.",
+     "fix": "Ask it by the rule from start to finish, and say what he was doing. Stem: 'Those who taught, as Karl Marx did, that every profit is work that somebody has not been paid for were answered in 1884 by Eugen von Böhm-Bawerk, an Austrian economist. He followed their rule to its end in a case of his own. A man who owns a vineyard has a cask of new wine, which would sell for £10. He leaves it in his cellar for twelve years. Nobody does any more work on it, but good wine gets better as it lies, and people will then pay £20 for it. Suppose that the owner wants to be quite sure that he keeps nothing that belongs to the workers who made the wine. By the rule that Böhm-Bawerk was answering, how much must he pay them for the cask?' Choices: '£20, since all that he gains must be work of theirs' (key) / '£20, since old wine has more of their labor in it than new wine' / '£10, since that is all that the wine was worth when they made it' / '£10, since nobody has done any work on the wine since that day'. The context keeps 'The idea is too absurd', and says first that the rule asks him to pay £20 for a cask worth £10. (His page has it: the owner 'will only be free from it if he has paid the full £20'.)"
+    }
+   ]
+  },
+  "5a42f88703": {
+   "verdict": "ok",
+   "blind_pick": "The most to the man who began (right), from the 5 percent and 'no money to share' until the end. 'A fifth of the work' is a very good trap, since it is what most people call fair.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The core says that the OWNER'S share is for the waiting, and the question stops at the five men. The owner comes in only in the context.",
+     "fix": "Leave the question as it is (its trap is the best in the unit), but let the card make the step from the first man to the owner in plain words, and keep the £50 in the context."
+    }
+   ]
+  },
+  "7a69ab3e7d": {
+   "verdict": "revise",
+   "blind_pick": "Less, they bear the loss (right). 'Everyone is making a loss' and wages already paid lead there. But I had to supply 'less than their wages' myself.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is open: 'What would they have earned?' is answered by 'the same', 'more' and 'less', and the stem never says than what. Nor does it say whether 'what it had cost' takes in the wages.",
+     "fix": "'... and nobody would now pay them what the cotton and the wages had cost. ... Suppose that there had been no partners, and that the spinners had bought the cotton together and shared whatever was left when it was paid for. How would each man's share of that yarn have compared with the wages that he was in fact paid for it?' Choices: 'The same, since he would have spun just as much' / 'More, since no partner would have taken a share of the money' / 'Less, since the loss would have been his to bear' (key) / 'Less, since he would have spun slower with no owner over him'. If women are meant as well, write 'the spinners' throughout."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: Marx 'left out what the owner stood to lose' is too flat, since he does speak of risk in volume three (factcheck.json).",
+     "fix": "'Marx counted the profit as unpaid labor and gave the owner no credit for what he stood to lose.'"
+    }
+   ]
+  },
+  "53ff223e85": {
+   "verdict": "revise",
+   "blind_pick": "It raises pay, he can offer more and still gain (right), from the idle looms and the hands who may leave. But 'Take him at his word' made me stop: his word on what?",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "The scene reader's finding is open. 'Take him at his word' follows two claims, that wages sink and that a hand's work is worth twice his pay. A reader who takes him at his word on the first must answer that pay is lowered or left alone. Nothing says, either, that the ten owners have not agreed to hold pay down.",
+     "fix": "Put 'Suppose that he is right about that gain' in place of 'Take him at his word', and add to the town: 'The owners have made no agreement with one another about pay.' The town is made up, so this may simply be stated."
+    }
+   ]
+  },
+  "3351831610": {
+   "verdict": "revise",
+   "blind_pick": "The baker (right), in one step: the stem says that profit comes only from workers, that the mill has 'only a few' and the bakery 'a great many'. I had not finished reading before I knew.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The rule is stated and then the two counts of workers, so the answer only joins two sentences, and it raises the real question (do bakers in fact grow richer than mill owners?), which only the context answers. The knot in Marx's own book is the core item, and here it is thrown away after the question. It is also the fourth question of the unit in which the player is told Marx's rule and must do what it says.",
+     "fix": "Tell what everyone could see, and ask why it was a trouble. Stem: 'Only workers make new worth, Karl Marx taught in Das Kapital (1867). Machines and materials just pass on what they cost. So all of an owner's profit comes out of the hours that his workers are not paid for. But Marx saw a difficulty. The owner of a cotton mill puts most of his money into machines and cotton, and a baker puts most of his into the pay of his workers. Yet £1,000 brings in about as much profit in the one trade as in the other, and everyone knew it. Marx promised to clear this up in a later volume, and he died before it was printed. His readers waited 27 years in all. Why was this a difficulty for his rule?' Choices: 'By his rule the baker should gain more, since he has more workers' (key) / 'By his rule the baker should gain less, since he has more wages to pay' / 'By his rule the mill owner should gain more, since machines do more work' / 'By his rule both should gain nothing, since both sell at a fair price'. The reviser should source 'about as much profit in the one trade as in the other' from volume three, chapter 8, or from Böhm-Bawerk's first chapter; F32 gives only that the mill owner does not gain less."
+    }
+   ]
+  },
+  "7cd996dc12": {
+   "verdict": "revise",
+   "blind_pick": "It does not say why one thing sells for more than another (right), by matching the race to the sum. It took thought, and it is the best story in the unit.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'Labor had been the answer in 1867, and by 1894 it no longer was' has the order wrong (factcheck.json, an error). It reads as if Marx changed his mind over 27 years, eleven of them after his death. The third volume was drafted before the first was printed.",
+     "fix": "'Labor was the answer in the first volume, and in the third it no longer was.' No years."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'It does not count the goods that were made and never sold' falls to 'if all the goods in the country are added up'.",
+     "fix": "'It does not say how much of each good the country needs' (asks of a theory of price what it was not asked for)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All five parts of the core are asked, and Marx is told so that he would own it. Blind picks 10 of 10. (1) Too many of one kind: the hand weaver, the spinner's six hours, Anna and Ben, the wine and the two owners all tell a rule of Marx's and ask what follows by it. The first three are his claim, and they are worth it. The wine must stay by his rule, since that is its point. So the mill and the bakery should change, and ask what was wrong and not what the rule says. (2) Three findings of the scene reader stand open, since the draft has not been touched since his reading: the wine, Engels's yarn and the ten mills. Read the three again after the rewrite. (3) The third answer (owners bid, so pay ROSE) is keyed for a made-up town only, and what happened to pay in Britain stands in the context. That will do, if the card tells it. (4) T1 `starting-a-business` keys that the owner alone bears the loss. Engels's yarn goes a grade deeper by turning it on the workers who would have no owner, and should keep to that."
+}

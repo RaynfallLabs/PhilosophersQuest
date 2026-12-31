@@ -1,0 +1,136 @@
+{
+ "unit": "carl-menger-and-value",
+ "questions": {
+  "ec3bf9be49": {
+   "verdict": "revise",
+   "blind_pick": "No, nobody knew yet of a want that it could fill (right), from 'the importance that they have for us'. My second choice was 'nobody had yet offered any money', and I could not have proved it wrong.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'No, since nobody had yet offered any money for the waste' is true of the time, its 'No' is right, and the boy speaks of 'a fortune', which is money. Only the word 'importance' stands against it. The scene reader calls it close as well. To put Menger's word on it into the stem (a man alone on an island prizes his water, though nobody bids for it) would only spend the choice.",
+     "fix": "Change the choice and keep that line for the context: 'No, since there was too little radium in it to be worth a fortune' (takes the amount for the worth). The stem answers it: the same waste, with no more radium in it, later 'grew costly'."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Nobody knew yet of a want that the waste could fill' is not quite so on the day of the gift: Marie Curie wanted it, and she asked for it.",
+     "fix": "Key: 'No, since nobody knew yet that it could help the sick'. It is plainer, and it answers 'sick people had needed a cure all along' word for word."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'By about 1907 the government let nobody sell it abroad' is too flat (factcheck.json).",
+     "fix": "'and by 1908 the government let hardly any of it leave the country.'"
+    }
+   ]
+  },
+  "46f20a0f8a": {
+   "verdict": "ok",
+   "blind_pick": "Nothing for the leaf, less for the field (right). The leaf is told; for the field I had to see that half of its price had been for the tobacco. 'As much as before, since wheat grows there' is the natural slip.",
+   "issues": []
+  },
+  "fa7268283a": {
+   "verdict": "revise",
+   "blind_pick": "What people pay for the wine has made the land costly (right), but from the order in which the stem tells it: cheap land, good wine, men bidding for the land. The belief that a price must cover the cost still pulls.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'The gravel is the same as it was, and there is as much of it as ever' was put in to shut out a rival cause, and it is not quite true: a contractor was fined in 2023 for digging some of it away (factcheck.json, an error).",
+     "fix": "'The gravel is the same as it was, and nearly all of it is still there.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'He has paid a good deal more for the land than it is worth' is spent, since others were 'competing fiercely', and it does not answer what the man said about his wine. With it gone only the cost belief stands against the key.",
+     "fix": "'It is how much he hopes to earn that sets the price of a wine, not the land' (the seller sets the price). Do NOT turn the question into 'suppose that he had got the land for nothing': T5 `ricardo-and-comparative-advantage` asks that of grain and rent."
+    }
+   ]
+  },
+  "0b261278d0": {
+   "verdict": "ok",
+   "blind_pick": "Neither, since the loss of either costs him flowers (right), and only after I had thought it through: he drinks the other pail. 'He would soon die of thirst' is what nearly everyone will say. The best question in the unit.",
+   "issues": []
+  },
+  "834000ec87": {
+   "verdict": "revise",
+   "blind_pick": "Each taker gives the next man more reason (right), because it is the only choice about the taking. The other three say what the goods were like or who had them. 'Others saw how well they did' says nearly the same thing.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the odd one out: one thing that goes on and grows, against three that stand still. The writer's own check says so. And 'What made those few goods pull so far ahead?' can be heard as 'why those goods and not others?' (they keep, they are easy to carry and to divide), which is a true answer of Menger's and is not among the choices. The scene reader was not sure which was meant.",
+     "fix": "End: 'At first these goods were easier to pass on than others. What made the gap grow wider and wider?' Four choices of one shape: 'Each man who took them gave the next man more reason to take them' (key) / 'Each man who took them kept some, so that they grew scarce and costly' / 'Each man who took them had worked for them, so that they gained in worth' / 'Each man who took them came to need more of them in his own house'. In the stem, 'He has no use for them himself, and he means to pass them on' answers the second and the last."
+    }
+   ]
+  },
+  "187126d21b": {
+   "verdict": "revise",
+   "blind_pick": "Last year's wheat (right), by looking in each line for a change of cost. It is a sorting job, but a fair one: hail does seem to make wheat cost more to grow.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'The books of the time taught that the price of a thing comes from what it costs to make' is too flat, and the question rests on it. The best-known books, Smith's among them, said that cost rules in the long run, and they knew this very case (factcheck.json). A reader who has met Smith could say that all four fit.",
+     "fix": "'The usual rule in the books of the time was that the price of a thing comes from what it costs to make.' And the end: 'Three of them fit that rule. Which one does not?' In the context: 'The books called such a rise a passing thing. Menger built his whole account of price on it.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'The men who bought and sold for a living went by other things' leaves the reader asking what things.",
+     "fix": "'... went by other signs, such as the weather and the next harvest, and the contrast struck him' only if a source has it. If not, leave it, for the context says what they were."
+    }
+   ]
+  },
+  "20bf164034": {
+   "verdict": "ok",
+   "blind_pick": "Slow work means few, and so they stay scarce (right): the only answer in which the work is not the cause. 'He has to be paid for all his weeks' sounds like plain sense, and it took a moment to see that it gives up his rule.",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T3 `diamonds-and-water` keys the other half of the same idea (diamonds that fell from the sky would be worth as much, since there would be no more of them).",
+     "fix": "No change to the question. It goes a grade deeper by asking for the answer to an objection. The card should not tell Whately's diamonds again."
+    }
+   ]
+  },
+  "768e8b3c6b": {
+   "verdict": "revise",
+   "blind_pick": "A record does not tell what causes what (right), and I needed no economics. The stem gives the cold winters, and every science class teaches that two things which go together need not be cause and effect.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem names the hidden cause and the key says over again that there was one. 'Cannot be put into numbers' is spent, since he did put it into numbers. What Menger held against Schmoller, that more facts will not do the work of a theory, is not needed for the answer.",
+     "fix": "Keep the scene, say what the books hold, and ask for the cure. '... Say that a scholar reads the account books of a coal yard for fifty years. They give the price and the amount sold in each year, and nothing else. In the years when coal cost the most, people bought the most of it. So he writes down a law: the more a thing costs, the more of it people will buy. But those were the years with the coldest winters. By what Menger taught, what must he do to learn what a higher price does?' Choices: 'Reason out what a buyer does when nothing changes but the price' (key) / 'Read the account books of a hundred other coal yards in the city' / 'Read the account books of the same yard for fifty years more' / 'Leave out the years in which coal cost more than it commonly did'. The first guess is more facts, which is Schmoller's answer, so the quarrel itself is in the choices."
+    }
+   ]
+  },
+  "0258f73e65": {
+   "verdict": "revise",
+   "blind_pick": "How much one more would mean (right), by crossing out. He 'may count and measure as much as he likes', and the other three can be counted. The clause did it, not the idea.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing: one clause of the stem disposes of all three wrong choices, and the writer's own check calls this one of the two weakest. T5 `mises-and-the-planners` also asks which of four things the experts cannot answer.",
+     "fix": "Ask who should decide, and why. Stem, after the quotation: 'Say that coal costs twice as much this winter, so that every family in a city must do with less of something: meat, coal or schoolbooks. An official has counted all that each family bought last year. He is honest, he works late, and he offers to settle for every family what it should give up. By what Menger taught, who ought to settle it?' Choices: 'Each family, since no count shows what it would miss the least' (key) / 'Each family, since an official looks after his own house first' / 'The official, since he alone has seen what all the families buy' / 'The official, since he can see that they all give up the same'. Two and two, so that the bank's lean does not give it away, and only one clause ('He is honest') falls on a choice."
+    }
+   ]
+  },
+  "584f12ed73": {
+   "verdict": "ok",
+   "blind_pick": "The railway by June (right): the machine works for the summer. 'Ice is free in this town' is a strong trap, and the four reasons, all true, make a good question.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'So nobody would pay for yours now' can be heard as 'for your machine'. Since all that he says is true, that would make it the best reason of the four.",
+     "fix": "'\"Ice is free in this town, so nobody would pay for your ice now.\"'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every part of the core is asked, and all four of the stories with it. Blind picks 10 of 10. (1) The tobacco field, the gravel and the ice machine all turn on one idea, that the worth of land and tools comes from what they make. Each takes a new side (a want that dies, cost and price, the time to come), so all three may stay, but no fourth should be added in the revision. (2) In four questions the pick came from crossing out or from the odd one out, and not from the idea (the coal yard, the official, the few goods, and in part the gravel). The rewrites change the ask or the choices and cut nothing from the scenes. (3) Read against each other's choices, the contexts make no wrong choice true. (4) The scene reader cleared all ten. Every question whose stem or choices change needs a new reading."
+}
