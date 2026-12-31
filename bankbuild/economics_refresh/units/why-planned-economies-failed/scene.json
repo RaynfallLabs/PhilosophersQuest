@@ -1,59 +1,4 @@
 {
- "7ad177c810": {
-  "retell": "Moscow plans who gets which bearings. There are no spare bearings anywhere. A tractor factory runs out, an official sends it the next truckload, and it starts up again. He does this each time. What happens to the number of idle factories?",
-  "guessed": [
-   "That the truckload was meant for some other factory, which now runs out. It follows from 'no factory has any to spare'."
-  ],
-  "could_be": [
-   "It stays about the same: the trouble only moves to whoever was to have had that truckload.",
-   "It goes up, if the switching makes a muddle of its own."
-  ],
-  "fits": {
-   "Nothing, since each call stops one factory to start another": "could be, and it is the one that fits: there are no spares, so the truckload was somebody else's",
-   "They make it smaller, since the bearings go where the need is greatest": "no, because no factory has any to spare, so another goes short",
-   "They make it smaller, since each call starts one more factory": "no, because it forgets the factory that was to have had the truckload",
-   "They make it larger, since the bearing works has more to make": "no, because the works is already making as many as it can"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "21ffbf6bcc": {
-  "retell": "A brick works that was faster than most got a still harder plan, missed it when materials ran short, and lost its bonus, though slower works with easier plans got theirs. Anton runs one of those. His plan is 11.9 hours and he knows how to do it in 11. What will he do?",
-  "guessed": [
-   "That fewer hours is better, and that he can choose to go slowly; both are easy to see."
-  ],
-  "could_be": [
-   "About 11.9 hours, or a hair under, so that he gets the bonus and next year's plan does not jump."
-  ],
-  "fits": {
-   "About 11 hours, so that no harder plan can be set for him": "no, because the stem says that next year's plan is set a little harder than what was done",
-   "About 12 hours, so that his next plan will be no harder": "no, because at 12 hours he misses his plan and loses this year's bonus",
-   "About 11 hours, so that he beats his plan by a wide margin": "no, because beating it by a lot brings a hard plan next year, and the bonus is for meeting the plan",
-   "About 11.9 hours, so that he meets his plan and no more": "could be, and it is the one that fits: he gets the bonus and keeps next year's plan easy"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "c01103248e": {
-  "retell": "East Germans waited ten years for a poor little car because the state planned how many were made. Engineers had better models and were stopped. If a better one had been allowed at the same price, how many would the works have sold each year?",
-  "guessed": [
-   "That the plan for how many cars would stay the same even with the new model."
-  ],
-  "could_be": [
-   "The same number, since they already sold every car that they made; only the line would grow."
-  ],
-  "fits": {
-   "Not at all, since people were used to the car that they knew": "no, because people waited ten years for want of cars, not out of habit, and nothing says that they liked the old one better",
-   "It would have gone down, since a better car would have lasted longer": "no, because the line was so long that nobody's old car mattered to the number sold",
-   "Not at all, since every car that it made already had a buyer": "could be, and it is the one that fits: the plan fixed the number, and a family was waiting for each car",
-   "It would have gone up, since many more people would have wanted one": "no, because more people wanting one only makes the line longer when the number is planned"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "0fb572b034": {
   "retell": "An economist compared two piles in factories' storerooms: materials waiting to be used, and finished goods waiting to be sold. In America in 1981-85 the piles were about equal. In communist Hungary the pile of materials was six times the pile of finished goods, even though stored steel earns nothing and has to be paid for. I think the managers were hoarding because they could not count on getting more steel when they needed it, and the finished goods flew out the door because everything was short.",
   "guessed": [
@@ -156,29 +101,6 @@
   "verdict": "thin",
   "needs": "Say what the steel was for on the farm, for example: \"A farm with no steel could not mend its machines in time for the harvest.\" And say that the factory it was stolen from used steel and did not make it: as the stem stands, 'a factory can soon make another' answers the official nearly as well, since a reader may picture a steelworks."
  },
- "aea8309057": {
-  "retell": "An economist compared two piles in factories' storerooms: materials waiting to be used, and finished goods waiting to be sold. In America in 1981-85 the piles were about equal. In communist Hungary the pile of materials was six times the pile of finished goods, even though stored steel earns nothing and has to be paid for. I think the managers were hoarding because they could not count on getting more steel when they needed it, and the finished goods flew out the door because everything was short.",
-  "guessed": [
-   "How a Hungarian factory got its steel: could it order it and be refused, or did it just arrive? The stem never says supplies were hard to get; I had to work that out as the answer.",
-   "Whether a manager cared about the waste, since the state owned the place."
-  ],
-  "could_be": [
-   "materials were hard to get, so factories hoarded whatever they could",
-   "finished goods were snapped up at once because buyers were short of everything",
-   "managers were careless with money because the state paid",
-   "both kinds of goods were scarce, so it was an economy of shortage"
-  ],
-  "fits": {
-   "Materials were hard to get, and goods were easy to sell": "could be: this fits best. Factories pile up steel because they cannot count on getting more, and finished goods leave at once.",
-   "Materials were easy to get, and goods were easy to sell": "could be, unless the stem says that each factory chose and bought its own materials. If the state simply sent it steel by plan, a big pile could mean steel was plentiful. The line that steel must be paid for long before it is used points against this, but only if the factory cares about the bill, and the state owned it.",
-   "Materials were hard to get, and goods were hard to sell": "no, because goods that were hard to sell would have piled up too, and the finished pile was the small one.",
-   "Materials were easy to get, and goods were hard to sell": "no, because hard-to-sell goods would have piled up, and the finished pile was the small one."
-  },
-  "left_asking": "Did a factory choose how much steel to take, or did the state just send it? Only if it chose does the big pile show that steel was hard to get.",
-  "verdict": "thin",
-  "needs": "Say that each factory ordered and paid for its own materials, for example: \"Each factory bought its own materials, and could keep a small store or a large one as it saw fit.\" Without that, 'materials were easy to get' also fits: the state owned the factories, so it might simply have sent them more steel than they needed, and nobody there need have minded the bill.",
-  "mended": "read before a small mend by the re-checker"
- },
  "4ba54eb432": {
   "retell": "Brezhnev complained that factories avoided new machines. A manager gets a large bonus when he meets the plan and none if he misses. He meets it every year now. If he takes the free machine he will miss this year's plan and lose the bonus, and afterward the plan is raised to match, so he is no better off than before. He loses one bonus and gains nothing.",
   "guessed": [
@@ -241,7 +163,27 @@
   "needs": "",
   "mended": "read before a small fix of wording"
  },
- "e0eb4e6ddc": {
+ "0b713624bd": {
+  "retell": "Moscow plans who gets which bearings. There are no spare bearings anywhere. A tractor factory runs out, an official sends it the next truckload, and it starts up again. He does this each time. What happens to the number of idle factories?",
+  "guessed": [
+   "That the truckload was meant for some other factory, which now runs out. It follows from 'no factory has any to spare'."
+  ],
+  "could_be": [
+   "It stays about the same: the trouble only moves to whoever was to have had that truckload.",
+   "It goes up, if the switching makes a muddle of its own."
+  ],
+  "fits": {
+   "Nothing, since each call stops one factory to start another": "could be, and it is the one that fits: there are no spares, so the truckload was somebody else's",
+   "They make it smaller, since the bearings go where the need is greatest": "no, because no factory has any to spare, so another goes short",
+   "They make it smaller, since each call starts one more factory": "no, because it forgets the factory that was to have had the truckload",
+   "They make it larger, since the bearing plant has more to make": "no, because the works is already making as many as it can"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "356d5f7338": {
   "retell": "Soviet factories had men called tolkachi who went looking for supplies the plan had promised and not delivered. They swapped goods, half against the rules, because rubles alone did not entitle anybody to machines or steel. Now four works all want the same cotton from one mill that can spare enough for only one. The one with something the mill itself needs will get it.",
   "guessed": [
    "That none of the four is the one the plan had put down for the cotton.",
@@ -256,6 +198,67 @@
    "The one that offers the most rubles for the cotton": "no, because the state set the prices and rubles gave the mill no right to machines or steel.",
    "The one that makes something the mill can use": "could be: this fits. The mill took electrical equipment for its cotton the last time.",
    "The one that will stand idle longest without it": "no, because nothing in the stem says the mill gave by need."
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "8b6fe947ab": {
+  "retell": "East Germans waited ten years for a poor little car because the state planned how many were made. Engineers had better models and were stopped. If a better one had been allowed at the same price, how many would the works have sold each year?",
+  "guessed": [
+   "That the plan for how many cars would stay the same even with the new model."
+  ],
+  "could_be": [
+   "The same number, since they already sold every car that they made; only the line would grow."
+  ],
+  "fits": {
+   "Not at all, since people were used to the car that they knew": "no, because people waited ten years for want of cars, not out of habit, and nothing says that they liked the old one better",
+   "It would have gone down, since a better car would have lasted longer": "no, because the line was so long that nobody's old car mattered to the number sold",
+   "Not at all, since every car that it made already had a buyer": "could be, and it is the one that fits: the plan fixed the number, and a family was waiting for each car",
+   "It would have gone up, since many more people would have wanted one": "no, because more people wanting one only makes the line longer when the number is planned"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "253d9518b5": {
+  "retell": "An economist compared two piles in factories' storerooms: materials waiting to be used, and finished goods waiting to be sold. In America in 1981-85 the piles were about equal. In communist Hungary the pile of materials was six times the pile of finished goods, even though stored steel earns nothing and has to be paid for. I think the managers were hoarding because they could not count on getting more steel when they needed it, and the finished goods flew out the door because everything was short.",
+  "guessed": [
+   "How a Hungarian factory got its steel: could it order it and be refused, or did it just arrive? The stem never says supplies were hard to get; I had to work that out as the answer.",
+   "Whether a manager cared about the waste, since the state owned the place."
+  ],
+  "could_be": [
+   "materials were hard to get, so factories hoarded whatever they could",
+   "finished goods were snapped up at once because buyers were short of everything",
+   "managers were careless with money because the state paid",
+   "both kinds of goods were scarce, so it was an economy of shortage"
+  ],
+  "fits": {
+   "Materials were hard to get, and goods were easy to sell": "could be: this fits best. Factories pile up steel because they cannot count on getting more, and finished goods leave at once.",
+   "Materials were easy to get, and goods were easy to sell": "could be, unless the stem says that each factory chose and bought its own materials. If the state simply sent it steel by plan, a big pile could mean steel was plentiful. The line that steel must be paid for long before it is used points against this, but only if the factory cares about the bill, and the state owned it.",
+   "Materials were hard to get, and goods were hard to sell": "no, because goods that were hard to sell would have piled up too, and the finished pile was the small one.",
+   "Materials were easy to get, and goods were hard to sell": "no, because hard-to-sell goods would have piled up, and the finished pile was the small one."
+  },
+  "left_asking": "Did a factory choose how much steel to take, or did the state just send it? Only if it chose does the big pile show that steel was hard to get.",
+  "verdict": "thin",
+  "needs": "Say that each factory ordered and paid for its own materials, for example: \"Each factory bought its own materials, and could keep a small store or a large one as it saw fit.\" Without that, 'materials were easy to get' also fits: the state owned the factories, so it might simply have sent them more steel than they needed, and nobody there need have minded the bill.",
+  "mended": "read before a small fix of wording"
+ },
+ "22c95cfbaa": {
+  "retell": "A brick works that was faster than most got a still harder plan, missed it when materials ran short, and lost its bonus, though slower works with easier plans got theirs. Anton runs one of those. His plan is 11.9 hours and he knows how to do it in 11. What will he do?",
+  "guessed": [
+   "That fewer hours is better, and that he can choose to go slowly; both are easy to see."
+  ],
+  "could_be": [
+   "About 11.9 hours, or a hair under, so that he gets the bonus and next year's plan does not jump."
+  ],
+  "fits": {
+   "About 11 hours, so that no harder plan can be set for him": "no, because the stem says that next year's plan is set a little harder than what was done",
+   "About 12 hours, so that his next plan will be no harder": "no, because at 12 hours he misses his plan and loses this year's bonus",
+   "About 11 hours, so that he beats his plan by a wide margin": "no, because beating it by a lot brings a hard plan next year, and the bonus is for meeting the plan",
+   "About 11.9 hours, so that he meets his plan and no more": "could be, and it is the one that fits: he gets the bonus and keeps next year's plan easy"
   },
   "left_asking": "none",
   "verdict": "clear",

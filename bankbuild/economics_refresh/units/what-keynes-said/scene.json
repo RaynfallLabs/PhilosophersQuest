@@ -91,61 +91,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "3f32a3cb99": {
-  "retell": "Britain has a million out of work. Keynes wants the government to borrow £100 million a year for roads and houses. Churchill gives the Treasury's view: the government is a new competitor with industry for loans, and makes few new jobs. Why few?",
-  "guessed": [
-   "That the savings would otherwise have been lent to businesses; 'competitor with industry' gives it."
-  ],
-  "could_be": [
-   "The savings lent to the government would have gone to businesses, which would then hire fewer men."
-  ],
-  "fits": {
-   "Firms would wait for the government's orders, and so would make less": "no, because the view is that government competes with industry, and not that it orders from it",
-   "Firms would lose their men to the roads, and so would make less": "no, because more than a million were idle, so there were men to spare",
-   "Firms would get fewer loans, and so would hire fewer men": "fits: the same savings can't be lent twice",
-   "Firms would pay higher taxes, and so would hire fewer men": "no, because the plan was to borrow, and not to tax"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "4c97c2704c": {
-  "retell": "In the war the US government spent two fifths of everything. No cars, families saved a quarter. Samuelson said that a sudden end would bring terrible unemployment. The war ended, spending was cut by more than half, 20 million people came out of war work, and few were jobless. What had forecasters missed about the war spending?",
-  "guessed": [
-   "That the families then spent their savings on cars and the like, and that factories turned back to them. The stem only hints at it."
-  ],
-  "could_be": [
-   "It had been taking workers and materials away from things that people wanted to buy.",
-   "It had left families with savings that they were waiting to spend."
-  ],
-  "fits": {
-   "It had been using up men and steel that others had a use for": "fits: no cars had been made, and families had savings and wanted them",
-   "It had been giving work to fewer people than they had thought": "no, because 20 million people came out of it",
-   "It had gone mostly overseas, so few people at home would miss it": "no, because the stem says nothing of where it was spent, and the point is why so few were idle",
-   "It had been so large that it would keep firms busy for years": "no, because the spending was cut by more than half"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "fd447c1432": {
-  "retell": "After the war British governments spent more in slumps as Keynes advised. His followers said that you can trade a bit more rising prices for fewer jobless. In 1976 Callaghan says that spending your way out no longer works. What had they seen that the trade couldn't explain?",
-  "guessed": [
-   "Nothing."
-  ],
-  "could_be": [
-   "Prices climbing fast and unemployment rising, both at once."
-  ],
-  "fits": {
-   "Prices that climbed fast while few people were out of work": "no, because that is what the trade says would happen",
-   "Prices that climbed fast while many people were out of work": "fits: the trade says that you get one or the other",
-   "Prices that held steady while many people were out of work": "no, because that is the other side of the trade",
-   "Prices that climbed faster as more people found work": "no, because that is the trade itself"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "f6699dc19a": {
   "retell": "Kelton says a government that makes its own money can't run out; the limit is rising prices. In a country where every builder is busy on houses, the government makes new money and outbids others for builders for a hundred schools. The minister says the schools cost nothing. Who went without?",
   "guessed": [
@@ -184,7 +129,64 @@
   "verdict": "clear",
   "needs": ""
  },
- "db32631120": {
+ "8debc403cf": {
+  "retell": "Britain has a million out of work. Keynes wants the government to borrow £100 million a year for roads and houses. Churchill gives the Treasury's view: the government is a new competitor with industry for loans, and makes few new jobs. Why few?",
+  "guessed": [
+   "That the savings would otherwise have been lent to businesses; 'competitor with industry' gives it."
+  ],
+  "could_be": [
+   "The savings lent to the government would have gone to businesses, which would then hire fewer men."
+  ],
+  "fits": {
+   "Firms would wait for the government's orders, and so would make less": "no, because the view is that government competes with industry, and not that it orders from it",
+   "Firms would lose their men to the roads, and so would make less": "no, because more than a million were idle, so there were men to spare",
+   "Firms would get fewer loans, and so would hire fewer men": "fits: the same savings can't be lent twice",
+   "Firms would pay higher taxes, and so would hire fewer men": "no, because the plan was to borrow, and not to tax"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "a732327bcd": {
+  "retell": "After the war British governments spent more in slumps as Keynes advised. His followers said that you can trade a bit more rising prices for fewer jobless. In 1976 Callaghan says that spending your way out no longer works. What had they seen that the trade couldn't explain?",
+  "guessed": [
+   "Nothing."
+  ],
+  "could_be": [
+   "Prices climbing fast and unemployment rising, both at once."
+  ],
+  "fits": {
+   "Prices that climbed fast while few people were out of work": "no, because that is what the trade says would happen",
+   "Prices that climbed fast while many people were out of work": "fits: the trade says that you get one or the other",
+   "Prices that held steady while many people were out of work": "no, because that is the other side of the trade",
+   "Prices that climbed faster as more people found work": "no, because that is the trade itself"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "ddead62f08": {
+  "retell": "Families eat out less and put the money in the town bank. A cook loses his job. The bank lowers its rate until all the new savings are borrowed for barns, shops and houses. No money comes from outside. How does the work compare with before?",
+  "guessed": [
+   "That the borrowers spend it in town; 'none has gone out' covers it."
+  ],
+  "could_be": [
+   "About as much work as before, but of another kind: builders and not cooks."
+  ],
+  "fits": {
+   "More than before, since the same money has been used twice": "no, because the money goes to the barn in place of the restaurant, once and not twice",
+   "About as much as before, but some of it is in other trades": "fits: the same money is spent on other things",
+   "Less than before, until the families begin to eat out again": "could be only if 'once all of the savings have been spent' is read as the time after the barns are finished; as I first read it, no",
+   "Less than before, and a little less with each month that passes": "no, because nothing is leaking out of the town"
+  },
+  "left_asking": "none; 'once all of the savings have been spent' could be taken as the time after the barns are finished, but I read it rightly the first time",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "7de0ac3bb8": {
   "retell": "Keynes, in a time of mass unemployment, imagines the Treasury burying bottles of banknotes and firms hiring men to dig them up. It would be better to build houses, but the bottles would be better than nothing and would make the country richer. How?",
   "guessed": [
    "That the men hired had been out of work and will spend their pay; the stem says out of work, not what they do with the pay."
@@ -202,25 +204,26 @@
   "left_asking": "Why would a firm pay to dig up the Treasury's money (does it keep the notes?), and why were so many people out of work in the first place, that a few wages spent in shops would mend it?",
   "verdict": "thin",
   "needs": "Say that the firms would keep the notes that they dug up, and give Keynes's reason for the idle men: 'He held that so many were idle because too little was being spent, so that shops did not order and mills did not hire.' Without it, a reader who takes banknotes for wealth can pick 'the notes would be new wealth', and 'by his account' points at an account the stem never gives.",
-  "mended": "read before a small mend by the re-checker"
+  "mended": "read before a small fix of wording"
  },
- "1f955eddea": {
-  "retell": "Families eat out less and put the money in the town bank. A cook loses his job. The bank lowers its rate until all the new savings are borrowed for barns, shops and houses. No money comes from outside. How does the work compare with before?",
+ "31760b4c05": {
+  "retell": "In the war the US government spent two fifths of everything. No cars, families saved a quarter. Samuelson said that a sudden end would bring terrible unemployment. The war ended, spending was cut by more than half, 20 million people came out of war work, and few were jobless. What had forecasters missed about the war spending?",
   "guessed": [
-   "That the borrowers spend it in town; 'none has gone out' covers it."
+   "That the families then spent their savings on cars and the like, and that factories turned back to them. The stem only hints at it."
   ],
   "could_be": [
-   "About as much work as before, but of another kind: builders and not cooks."
+   "It had been taking workers and materials away from things that people wanted to buy.",
+   "It had left families with savings that they were waiting to spend."
   ],
   "fits": {
-   "More than before, since the same money has been used twice": "no, because the money goes to the barn in place of the restaurant, once and not twice",
-   "About as much as before, but some of it is in other trades": "fits: the same money is spent on other things",
-   "Less than before, until the families begin to eat out again": "could be only if 'once all of the savings have been spent' is read as the time after the barns are finished; as I first read it, no",
-   "Less than before, and a little less with each month that passes": "no, because nothing is leaking out of the town"
+   "It had been using up men and steel that others had a use for": "fits: no cars had been made, and families had savings and wanted them",
+   "It had been giving work to fewer people than they had thought": "no, because 20 million people came out of it",
+   "It had gone mostly overseas, so few people at home would miss it": "no, because the stem says nothing of where it was spent, and the point is why so few were idle",
+   "It had been so large that it would keep firms busy for years": "no, because the spending was cut by more than half"
   },
-  "left_asking": "none; 'once all of the savings have been spent' could be taken as the time after the barns are finished, but I read it rightly the first time",
+  "left_asking": "none",
   "verdict": "clear",
   "needs": "",
-  "mended": "read before a small mend by the re-checker"
+  "mended": "read before a small fix of wording"
  }
 }

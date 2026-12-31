@@ -27,7 +27,7 @@
    "tier": 5,
    "topic": "from-gold-to-paper",
    "strand": "money",
-   "question": "Germany's central bank stopped giving gold for its paper money on July 31, 1914, the day before the country went to war. France and others did the same within days. The bank had not run out, for it had been piling up gold since 1912. But now it could print far more notes than its gold would cover, and the government used many of them to pay for the war. By the end of 1918 there was about five times as much money in Germany as before, and it cost a family about three times as much to live. Ludwig von Mises, an economist in Vienna, looked back in 1919. \"Not one cannon, not one grenade more\" had come of the printing press, he wrote, for there was only so much steel and so much work. But the man with more notes in his pocket \"believed that he had become richer,\" though he was growing poorer. Suppose that the government had paid for the same cannons by raising taxes. What would have been different, by his account?",
+   "question": "Germany's central bank stopped giving gold for its paper money on July 31, 1914, the day before the country went to war. France and others did the same within days. The bank had not run out, for it had been piling up gold since 1912. But now it could print far more notes than its gold would cover, and the government used many of them to pay for the war. By the end of 1918 there was about five times as much money in Germany as before, and it cost a family about three times as much to live. Ludwig von Mises, an economist in Vienna, looked back in 1919. \"Not one cannon, not one grenade more\" had come of the printing press, he wrote, for there was only so much steel and so much work. But the man with more notes in his pocket \"believed that he had become richer,\" though he was growing poorer. Suppose that the government had paid for the same cannons by raising taxes. What would have been different?",
    "answer": "People would have grown tired of the war much sooner",
    "choices": [
     "People would have had more to eat and wear in the war",
@@ -102,7 +102,7 @@
     "Less well, since the few who could ask could be pressed not to",
     "Not at all, since there was nobody left who could ask"
    ],
-   "context": "Millions of people who each want their own gold cannot be talked round, but a government can. \"I feel myself to be personally culpable in this matter,\" Blessing said in an interview printed in 1971, and he thought that the dollars should have been turned into gold. Not every country held back: France had been turning dollars into gold for years, and it asked for more in 1965.",
+   "context": "Millions of people who each want their own gold cannot be talked out of asking, but a government can. \"I feel myself to be personally culpable in this matter,\" Blessing said in an interview printed in 1971, and he thought that the dollars should have been turned into gold. Not every country held back: France had been turning dollars into gold for years, and it asked for more in 1965.",
    "facts": [
     "F19",
     "F20",
@@ -117,7 +117,7 @@
    "tier": 5,
    "topic": "from-gold-to-paper",
    "strand": "money",
-   "question": "Jacques Rueff, a French economist who had advised President Charles de Gaulle, explained in 1965 what he thought was wrong with the world's money. Year after year more dollars went out of America than came back: for goods, for its soldiers abroad, for aid, and to buy firms in other countries. The people who were paid changed the dollars into their own money at their countries' central banks. Those banks could have asked America for gold. Mostly they lent the dollars back to the American government, which paid them interest. \"If I had an agreement with my tailor that whatever money I pay him he returns to me the very same day as a loan,\" said Rueff, \"I would have no objection at all to ordering more suits from him.\" What did such loans take away, as he saw it?",
+   "question": "Jacques Rueff, a French economist who had advised President Charles de Gaulle, explained in 1965 what he thought was wrong with the world's money. Year after year more dollars went out of America than came back: for goods, for its soldiers abroad, for aid, and to buy firms in other countries. The people who were paid changed the dollars into their own money at their countries' central banks. Those banks could have asked America for gold. Mostly they lent the dollars back to the American government, which paid them interest. \"If I had an agreement with my tailor that whatever money I pay him he returns to me the very same day as a loan,\" said Rueff, \"I would have no objection at all to ordering more suits from him.\" What did such loans take away?",
    "answer": "Any need for America to spend less abroad",
    "choices": [
     "Any gain for the firms that sold to America",
@@ -224,14 +224,6 @@
   }
  ],
  "revised": {
-  "698aee55d2": {
-   "old_hash": "8f522afe6a",
-   "why": "Scene reader (thin) and judge (high): the stem never said that prices rose or how the notes hid the cost, and the key only raised that question. The stem now tells both, in Mises's own words, with the climb in the cost of living (F46), and the question asks what came of the hiding, his own next step (F10). 'An equal share' was shut out by nothing. The new wrong choices count the prices only, count the taxes only, or put the cost off to later people (F9)."
-  },
-  "dacb555994": {
-   "old_hash": "3f3e3d1640",
-   "why": "Fact-check error and judge (high): Americans did not spend more abroad than they earned there in these years. More dollars went out than came back because of soldiers, aid and the buying of foreign firms (F49), and the stem now says so. Key and choices stand."
-  },
   "155a8f2125": {
    "old_hash": "2b856ec2da",
    "why": "Judge (low, twice): Haldeman's diary gives a second reason against Sunday, so 'partly since'; and Congress came from nowhere in the stem. The new choice takes America's gold for gold that it had borrowed."
@@ -251,6 +243,14 @@
   "b75c728ad9": {
    "old_hash": "dd7848470f",
    "why": "Fact-check errors, both in the context: France had been turning dollars into gold for years before 1965, and 'a few dozen governments' was wrong (F48). Stem, choices and key stand."
+  },
+  "94f7c5115c": {
+   "old_hash": "8f522afe6a",
+   "why": "Scene reader (thin) and judge (high): the stem never said that prices rose or how the notes hid the cost, and the key only raised that question. The stem now tells both, in Mises's own words, with the climb in the cost of living (F46), and the question asks what came of the hiding, his own next step (F10). 'An equal share' was shut out by nothing. The new wrong choices count the prices only, count the taxes only, or put the cost off to later people (F9)."
+  },
+  "3bc4616fd8": {
+   "old_hash": "3f3e3d1640",
+   "why": "Fact-check error and judge (high): Americans did not spend more abroad than they earned there in these years. More dollars went out than came back because of soldiers, aid and the buying of foreign firms (F49), and the stem now says so. Key and choices stand."
   }
  },
  "added": {},

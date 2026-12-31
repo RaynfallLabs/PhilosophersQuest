@@ -18,25 +18,6 @@
   "verdict": "clear",
   "needs": "none"
  },
- "0622074592": {
-  "retell": "Everybody in 1979 expects prices to go up 10 percent, so workers, the sawmill, Al and every other business put 10 percent on. Normally the central bank makes the extra money. This year it does not, and families together have no more to spend than last year. What happens to Al?",
-  "guessed": [
-   "Nothing important. That he is stuck with the pay and wood contracts is told ('he signs with them both')."
-  ],
-  "could_be": [
-   "He sells fewer tables at the new price, while his costs are up.",
-   "He is left with unsold tables and has to cut the price or let workers go."
-  ],
-  "fits": {
-   "He goes back to the old price, and he is no worse off for it": "no, because he has signed to pay 10 percent more for work and wood",
-   "He sells fewer tables, and one of his workers loses his job": "could be: families have no more to spend and everything costs 10 percent more",
-   "He sells as many tables as ever, since his rivals ask the same price": "no, because all the table makers together meet families with no more money",
-   "He sells as many tables as ever, since other workers got raises too": "no, because the stem says that families taken together have no more to spend"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "83b8ee909e": {
   "retell": "Volcker is hired to stop inflation. His board votes to raise the rate to 11 percent, which should cool prices, but it passes only four to three and everyone hears of it. People rush to buy gold, which they do when they think money will lose its worth. What did a 4-3 vote tell them?",
   "guessed": [
@@ -56,27 +37,6 @@
   "left_asking": "none; I took a vote against the rise to mean 'no more rises', and the rush to gold bears it out",
   "verdict": "clear",
   "needs": ""
- },
- "a3ddc8f14b": {
-  "retell": "Nixon froze prices in 1971 and went on limiting them. At the same time the Fed made far more money than the growth in goods. Prices rose by less than 4 percent a year while limited. When the limits ended in 1974, prices jumped 12 percent. What had the limits been like?",
-  "guessed": [
-   "That the jump in 1974 was the held-back climb and not something new, such as oil"
-  ],
-  "could_be": [
-   "A lid on a pot that goes on heating",
-   "A dam holding water back",
-   "A spring held down"
-  ],
-  "fits": {
-   "Stopping the car for a while so that the engine can cool": "no, the money went on growing, so nothing cooled",
-   "Holding down the needle of a speedometer while the car gains speed": "fits: the dial was held and the car went faster",
-   "Stepping on the brake so hard that the car slides off the road": "no, prices jumped afterwards, they did not crash from braking",
-   "Lifting a foot from the gas pedal so that the car slows down": "no, the Federal Reserve did not ease off"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "none",
-  "mended": "read before a small mend by the re-checker"
  },
  "a1375c75d1": {
   "retell": "Farmers killed chicks in 1973 because feed cost more than chickens brought in: 49 cents a pound to raise, 40 paid. Nixon had frozen what stores and wholesalers could charge but left farm animals free. The farmer could ask 49. Why did nobody pay it?",
@@ -212,6 +172,47 @@
    "To make as much new money, since the jobs would come in the end": "no, the higher prices would come before the vote",
    "To hold back new money until the election was over": "fits: the bad part would come first, so keep it until after the vote",
    "To do as he liked, since voters would notice neither prices nor jobs in time": "no, voters would notice the prices"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "none",
+  "mended": "read before a small fix of wording"
+ },
+ "4659a90bdc": {
+  "retell": "Everybody in 1979 expects prices to go up 10 percent, so workers, the sawmill, Al and every other business put 10 percent on. Normally the central bank makes the extra money. This year it does not, and families together have no more to spend than last year. What happens to Al?",
+  "guessed": [
+   "Nothing important. That he is stuck with the pay and wood contracts is told ('he signs with them both')."
+  ],
+  "could_be": [
+   "He sells fewer tables at the new price, while his costs are up.",
+   "He is left with unsold tables and has to cut the price or let workers go."
+  ],
+  "fits": {
+   "He goes back to the old price, and he is no worse off for it": "no, because he has signed to pay 10 percent more for work and wood",
+   "He sells fewer tables, and one of his workers loses his job": "could be: families have no more to spend and everything costs 10 percent more",
+   "He sells as many tables as ever, since his rivals ask the same price": "no, because all the table makers together meet families with no more money",
+   "He sells as many tables as ever, since other workers got raises too": "no, because the stem says that families taken together have no more to spend"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "84a333c7ca": {
+  "retell": "Nixon froze prices in 1971 and went on limiting them. At the same time the Fed made far more money than the growth in goods. Prices rose by less than 4 percent a year while limited. When the limits ended in 1974, prices jumped 12 percent. What had the limits been like?",
+  "guessed": [
+   "That the jump in 1974 was the held-back climb and not something new, such as oil"
+  ],
+  "could_be": [
+   "A lid on a pot that goes on heating",
+   "A dam holding water back",
+   "A spring held down"
+  ],
+  "fits": {
+   "Stopping the car for a while so that the engine can cool": "no, the money went on growing, so nothing cooled",
+   "Holding down the needle of a speedometer while the car gains speed": "fits: the dial was held and the car went faster",
+   "Stepping on the brake so hard that the car slides off the road": "no, prices jumped afterwards, they did not crash from braking",
+   "Lifting a foot from the gas pedal so that the car slows down": "no, the Federal Reserve did not ease off"
   },
   "left_asking": "none",
   "verdict": "clear",

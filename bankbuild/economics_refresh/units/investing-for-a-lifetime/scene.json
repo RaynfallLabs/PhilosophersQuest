@@ -166,26 +166,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "825556b4b6": {
-  "retell": "Ravi had his old-age savings in a fund of 500 companies. In the 2020 pandemic it fell by a third in weeks and he sold everything on March 23, meaning to come back when the news was good. The news stayed bad, with terrible unemployment, yet prices climbed and hit a new high by August 18, and he was still waiting. I am asked why someone who waits for good news tends to buy too late.",
-  "guessed": [
-   "That buyers of shares look ahead to what they expect, and do not wait for the news itself to be good (hinted at by forecasters having looked for worse)"
-  ],
-  "could_be": [
-   "Share prices move on what people expect next, so they climb before the news turns good",
-   "Prices rise when the news is merely less bad than people feared",
-   "Once the news is good everybody knows it, and the price already has it in it"
-  ],
-  "fits": {
-   "Buyers who expect good news pay for it before it comes": "yes: prices climbed in May while the news was terrible, because it was less bad than expected",
-   "Prices that have begun to climb do not turn back": "no, because the stem says that after 1929 prices climbed for months and then sank again",
-   "Buyers all rush in together on the day that good news comes": "no, because in the stem prices had reached a new high before the good news came",
-   "Companies ask more for their shares once the news is good": "no, because the price comes from buyers and sellers of the fund's shares; a reader who thinks companies set the price might fall for it, but the climb came before the news was good anyway"
-  },
-  "left_asking": "none; the May 8 report that was bad, but less bad than expected, shows the answer at work",
-  "verdict": "clear",
-  "needs": ""
- },
  "5bb4c8ea91": {
   "retell": "An ad brags that a fund beat the market three years in a row. In truth the company secretly ran ten small funds, then opened only the best to the public and shut the other nine. If the ten managers had only thrown darts, I am asked what the best of the ten would likely have to show.",
   "guessed": [
@@ -272,5 +252,26 @@
   "verdict": "thin",
   "needs": "The question asks what is MOST LIKELY, but I had to supply the chance myself. A reader who feels that three lucky years in a row are close to impossible will choose 'One good year out of the three, since luck seldom lasts for long', and nothing in the stem shows him that he is wrong. Give the one fact that lets him work it out: 'In any one year, a man who throws darts has about an even chance of beating the market.' Then ten become about five, then two or three, then one.",
   "mended": "read before a small mend by the re-checker"
+ },
+ "f63cfe7689": {
+  "retell": "Ravi had his old-age savings in a fund of 500 companies. In the 2020 pandemic it fell by a third in weeks and he sold everything on March 23, meaning to come back when the news was good. The news stayed bad, with terrible unemployment, yet prices climbed and hit a new high by August 18, and he was still waiting. I am asked why someone who waits for good news tends to buy too late.",
+  "guessed": [
+   "That buyers of shares look ahead to what they expect, and do not wait for the news itself to be good (hinted at by forecasters having looked for worse)"
+  ],
+  "could_be": [
+   "Share prices move on what people expect next, so they climb before the news turns good",
+   "Prices rise when the news is merely less bad than people feared",
+   "Once the news is good everybody knows it, and the price already has it in it"
+  ],
+  "fits": {
+   "Buyers who expect good news pay for it before it comes": "yes: prices climbed in May while the news was terrible, because it was less bad than expected",
+   "Prices that have begun to climb do not turn back": "no, because the stem says that after 1929 prices climbed for months and then sank again",
+   "Buyers all rush in together on the day that good news comes": "no, because in the stem prices had reached a new high before the good news came",
+   "Companies ask more for their shares once the news is good": "no, because the price comes from buyers and sellers of the fund's shares; a reader who thinks companies set the price might fall for it, but the climb came before the news was good anyway"
+  },
+  "left_asking": "none; the May 8 report that was bad, but less bad than expected, shows the answer at work",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }

@@ -1,23 +1,4 @@
 {
- "acd043b917": {
-  "retell": "The bitcoin list is made of pages, each needing a number that takes all the machines ten minutes to guess. Pages are chained to each other, and computers keep the sound list with the most guessing in it. Viktor wants to erase a payment 140 pages back. What must he do to make others accept his list?",
-  "guessed": [
-   "That the honest miners keep adding pages while he works: not said here, but 'to add a page' tells me they go on."
-  ],
-  "could_be": [
-   "Guess new numbers for that page and all 140 or so after it, and get ahead of everyone else's list.",
-   "Own more guessing machines than all the others together."
-  ],
-  "fits": {
-   "Guess anew for that one page, until he has a number that fits the change": "no, because every page after it is spoiled too",
-   "Make the same change on more than half of the computers that keep the list": "no, because each computer checks the numbers for itself and the changed page would fail",
-   "Guess anew for that page and all that follow it, and overtake the miners": "could be: his list must be sound and have the most guessing behind it",
-   "Show the computers that keep the list that the payment was a mistake": "no, because the computers go by the numbers and not by anybody's word"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "3a870d48bc": {
   "retell": "Bitcoin pays miners 50 coins a page at first and then the pay is halved every so often, about every four years, until nothing is left around 2140, for a total of 21 million. Looking back over 131 years, when were the coins made?",
   "guessed": [
@@ -242,6 +223,26 @@
    "It was what the public list said, which shows payments but not thefts": "no, because the thieves' payments would be on the list as payments like any others, and nobody could tell which coins on it were his"
   },
   "left_asking": "Did Mt. Gox know that the coins were gone, and for how long? I would like to know, but it is a second question; the answer does settle why the number stood still.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "3e6941658f": {
+  "retell": "The bitcoin list is made of pages, each needing a number that takes all the machines ten minutes to guess. Pages are chained to each other, and computers keep the sound list with the most guessing in it. Viktor wants to erase a payment 140 pages back. What must he do to make others accept his list?",
+  "guessed": [
+   "That the honest miners keep adding pages while he works: not said here, but 'to add a page' tells me they go on."
+  ],
+  "could_be": [
+   "Guess new numbers for that page and all 140 or so after it, and get ahead of everyone else's list.",
+   "Own more guessing machines than all the others together."
+  ],
+  "fits": {
+   "Guess anew for that one page, until he has a number that fits the change": "no, because every page after it is spoiled too",
+   "Make the same change on more than half of the computers that keep the list": "no, because each computer checks the numbers for itself and the changed page would fail",
+   "Guess anew for that page and all that follow it, and overtake the miners": "could be: his list must be sound and have the most guessing behind it",
+   "Show the computers that keep the list that the payment was a mistake": "no, because the computers go by the numbers and not by anybody's word"
+  },
+  "left_asking": "none",
   "verdict": "clear",
   "needs": "",
   "mended": "read before a small fix of wording"

@@ -5,7 +5,7 @@
    "tier": 5,
    "topic": "carl-menger-and-value",
    "strand": "economists",
-   "question": "The government of Austria owned a mine at Joachimsthal, where workers took uranium out of the ore to color glass. What was left of the ore was thrown out as waste. Marie Curie, a scientist in Paris, thought that a new metal might be hidden in it, and in 1898 the government let her have a load of the waste free. She got radium out of it. Before long doctors were using radium against cancer, the waste grew costly, and by 1909 the government let hardly any of it leave the country. \"So that waste had been worth a fortune for years, and they gave it away,\" says a boy who reads the story. But Carl Menger of Vienna, who founded the Austrian school of economics, had written in 1871 that value is \"nothing inherent in goods.\" It is the importance that they have for us. Is the boy right, by Menger's account?",
+   "question": "The government of Austria owned a mine at Joachimsthal, where workers took uranium out of the ore to color glass. What was left of the ore was thrown out as waste. Marie Curie, a scientist in Paris, thought that a new metal might be hidden in it, and in 1898 the government let her have a load of the waste free. She got radium out of it. Before long doctors were using radium against cancer, the waste grew costly, and by 1909 the government let hardly any of it leave the country. \"So that waste had been worth a fortune for years, and they gave it away,\" says a boy who reads the story. But Carl Menger of Vienna, who founded the Austrian school of economics, had written in 1871 that value is \"nothing inherent in goods.\" It is the importance that they have for us. Is the boy right?",
    "answer": "No, since nobody knew yet that it could help the sick",
    "choices": [
     "Yes, since the radium had been in the waste all along",
@@ -212,10 +212,6 @@
   }
  ],
  "revised": {
-  "49a225d631": {
-   "old_hash": "ec3bf9be49",
-   "why": "Judge (medium): 'nobody had yet offered any money' was true of the time and could not be shown wrong; the new choice takes the amount of radium for the worth, and the context answers it. Judge (low): the key is plainer and no longer untrue of Marie Curie's own wish. Fact-check (uncertain): the ban on sales abroad was not total; the new wording follows the Austrian records (F32)."
-  },
   "a076c79dda": {
    "old_hash": "fa7268283a",
    "why": "Fact-check error and judge (medium): a little of the gravel has been dug away (F33), so 'as much of it as ever' was not true. Judge (low): the bad bargain was ruled out by the fierce bidding, and gives way to the belief that the seller sets the price."
@@ -239,6 +235,10 @@
   "db67e3b345": {
    "old_hash": "768e8b3c6b",
    "why": "Judge (medium): the stem named the hidden cause and the key only said that there was one, so no economics was needed. Same scene, and the question now asks for Menger's cure. Three choices reason and one gathers facts, so the pick turns on taking the price by itself and not on 'reason or facts' (the judge's three choices of more facts would all have fallen to Menger's own words in the stem)."
+  },
+  "0241c75afb": {
+   "old_hash": "ec3bf9be49",
+   "why": "Judge (medium): 'nobody had yet offered any money' was true of the time and could not be shown wrong; the new choice takes the amount of radium for the worth, and the context answers it. Judge (low): the key is plainer and no longer untrue of Marie Curie's own wish. Fact-check (uncertain): the ban on sales abroad was not total; the new wording follows the Austrian records (F32)."
   }
  },
  "added": {},

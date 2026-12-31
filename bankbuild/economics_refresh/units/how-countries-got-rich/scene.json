@@ -83,27 +83,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "6f2a963c59": {
-  "retell": "Chávez pointed at a building on TV and said the state would take it. His government had already taken many things and paid late. Beatriz owns a bakery nearby. She may buy flour and sell the bread in a month, or buy an oven that pays back over five years. I am asked which plan the news gives her more reason to drop.",
-  "guessed": [
-   "That she fears her bakery may be taken next; the stem says nobody has named it, which points me to that.",
-   "How much she gains from the flour plan; it is not said, but time is what matters."
-  ],
-  "could_be": [
-   "The oven, because it takes five years to pay for itself and the bakery may be taken before then.",
-   "The flour, because it is more money at once ($8,000 against $5,000)."
-  ],
-  "fits": {
-   "The oven, since it would take years to pay for itself": "could be; it needs five years to earn back the $5,000, and the state may come before that",
-   "Neither, since the state had not named her shop": "no, because the shops on the square had not been named either until that Sunday",
-   "The flour, since she would have more money at stake in it": "no, because the flour is turned into money within a month; $8,000 is more, but it is in danger for a short time only",
-   "Both alike, since the state may take oven or flour in any year": "no, because the flour is sold in a month and the oven has to be safe for years, so they are not alike"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": "",
-  "mended": "read before a small mend by the re-checker"
- },
  "696c9f3e49": {
   "retell": "West Germany brought in new money and freed prices in 1948, and in the 1950s grew faster than anyone in Western Europe. It also had $1.4 billion of American aid. Magda says the aid made it rich. I must pick the true statement that hurts her claim the most. I would look for one saying that other countries got more aid and grew more slowly.",
   "guessed": [
@@ -144,27 +123,6 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
- },
- "8462521303": {
-  "retell": "Chávez fired two in five of the state oil company's workers and took over foreign oil works. The oil price went from $13 to $112 while the money from oil went up almost eight times. Felix thinks the money proves the works are better. The price alone rose more than eight times, so the money tells nothing about the works. He should look up how many barrels were pumped in each year.",
-  "guessed": [
-   "Nothing much. I did the division myself: 112 over 13 is a bit more than 8."
-  ],
-  "could_be": [
-   "how many barrels Venezuela pumped",
-   "how many barrels each worker pumped",
-   "what it cost to pump a barrel"
-  ],
-  "fits": {
-   "How many barrels of oil were known to lie underground": "no, because oil in the ground says nothing about how well the works run.",
-   "How much of the money was spent on the poor": "no, because that is about spending, not about the works.",
-   "How many people the company gave work to": "no, because more workers does not mean better works.",
-   "How many barrels of oil the country pumped each day": "could be: this fits. It takes the price out and shows what the works really did."
-  },
-  "left_asking": "Small: he took over foreign companies' works in 2007, so 'the company' might pump more in 2012 only because it had more wells. Barrels pumped in the whole country would be a cleaner figure. It is still plainly the best of the four.",
-  "verdict": "clear",
-  "needs": "",
-  "mended": "read before a small mend by the re-checker"
  },
  "225664bb9f": {
   "retell": "In western Germany in 1948 there is about five times as much money as before the war, but prices are still held by law near Hitler's old level, and goods are rationed by card. Sellers will not part with goods for so little, so they hide them and the shelves are bare. In June 1948 two things happen at once: the occupying armies swap the old money for a much smaller amount of a new one, and Erhard frees many prices and drops much of the rationing. I am asked to picture only the second half being done: all prices free, but all the old money still about. What would the shops look like some months on?",
@@ -239,6 +197,48 @@
   "left_asking": "none that matters more. I might ask why this crowded place managed it when others did not, but the stem already gives the low taxes, the open trade and the fair courts.",
   "verdict": "clear",
   "needs": "Nothing needed. If the line is ever touched, the one small step I supplied myself was that the newcomers worked in those factories: 'its own factories, where many of the newcomers worked' would say it, if the facts bear it out.",
+  "mended": "read before a small fix of wording"
+ },
+ "33255217f3": {
+  "retell": "Chávez fired two in five of the state oil company's workers and took over foreign oil works. The oil price went from $13 to $112 while the money from oil went up almost eight times. Felix thinks the money proves the works are better. The price alone rose more than eight times, so the money tells nothing about the works. He should look up how many barrels were pumped in each year.",
+  "guessed": [
+   "Nothing much. I did the division myself: 112 over 13 is a bit more than 8."
+  ],
+  "could_be": [
+   "how many barrels Venezuela pumped",
+   "how many barrels each worker pumped",
+   "what it cost to pump a barrel"
+  ],
+  "fits": {
+   "How many barrels of oil were known to lie underground": "no, because oil in the ground says nothing about how well the works run.",
+   "How much of the money was spent on the poor": "no, because that is about spending, not about the works.",
+   "How many people the company gave work to": "no, because more workers does not mean better works.",
+   "How many barrels of oil the country pumped each day": "could be: this fits. It takes the price out and shows what the works really did."
+  },
+  "left_asking": "Small: he took over foreign companies' works in 2007, so 'the company' might pump more in 2012 only because it had more wells. Barrels pumped in the whole country would be a cleaner figure. It is still plainly the best of the four.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "1764681b38": {
+  "retell": "Chávez pointed at a building on TV and said the state would take it. His government had already taken many things and paid late. Beatriz owns a bakery nearby. She may buy flour and sell the bread in a month, or buy an oven that pays back over five years. I am asked which plan the news gives her more reason to drop.",
+  "guessed": [
+   "That she fears her bakery may be taken next; the stem says nobody has named it, which points me to that.",
+   "How much she gains from the flour plan; it is not said, but time is what matters."
+  ],
+  "could_be": [
+   "The oven, because it takes five years to pay for itself and the bakery may be taken before then.",
+   "The flour, because it is more money at once ($8,000 against $5,000)."
+  ],
+  "fits": {
+   "The oven, since it would take years to pay for itself": "could be; it needs five years to earn back the $5,000, and the state may come before that",
+   "Neither, since the state had not named her shop": "no, because the shops on the square had not been named either until that Sunday",
+   "The flour, since she would have more money at stake in it": "no, because the flour is turned into money within a month; $8,000 is more, but it is in danger for a short time only",
+   "Both alike, since the state may take oven or flour in any year": "no, because the flour is sold in a month and the oven has to be safe for years, so they are not alike"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
   "mended": "read before a small fix of wording"
  }
 }
