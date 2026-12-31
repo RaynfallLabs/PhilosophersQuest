@@ -1,0 +1,350 @@
+{
+ "unit": "bohm-bawerk-time-and-capital",
+ "questions": {
+  "ea37ce0c8d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Böhm-Bawerk's clerk: 'in his fiftieth year', income £100, and ten years later 'a small retiring allowance of £30'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=34",
+     "note": ""
+    },
+    {
+     "claim": "The Positive Theory of Capital came out in 1889",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eugen_von_B%C3%B6hm-Bawerk",
+     "note": ""
+    },
+    {
+     "claim": "Key: goods in hand need not be spent now; money is durable and can be 'reserved for the service of the future', and is also a reserve 'for anything that may turn up in the meantime'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=34",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: the later gift would win only 'if present goods were necessarily spent in the present'; 'either one' leaves out the reserve for the years between (his only exceptions are things that spoil, such as ice and fruit); more need now is contradicted by the case itself",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=34",
+     "note": ""
+    },
+    {
+     "claim": "Context: his first two causes (short now and better off later; too little thought for the future), and the name time preference",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/bios/BohmBawerk.html",
+     "note": ""
+    }
+   ]
+  },
+  "734ba36cec": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The two woods: A's plantation is 'two hours' journey' off, B's lies beside him, the wood is of the same quality, and A gives ten loads 'or perhaps twelve loads, including a premium' for ten",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=38",
+     "note": ""
+    },
+    {
+     "claim": "Key: he says that time earns a premium just as place does",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=38",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'A loan is nothing else than a real and true exchange of present goods for future goods'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=38",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, risk: it 'has no causal connection with the phenomenon of interest'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=33",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices, use and trouble: he rejects interest as pay for the use of the thing lent, and names no pay for the lender's work",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=38",
+     "note": ""
+    }
+   ]
+  },
+  "15446dda1f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "'Present goods are, as a rule, worth more than future goods of like kind and number'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=33",
+     "note": ""
+    },
+    {
+     "claim": "The manufacturer sells to personal friends at cost, 'say, of 4s. the article', in place of the market's 5s.",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=38",
+     "note": ""
+    },
+    {
+     "claim": "Key: he puts the loan without interest, made for 'friendship, charity, humanity', in the same class",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=38",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: £105 is the market's price and no favor; a gift takes back nothing, while the manufacturer's friend still pays 4s.; the borrower is the one who gets the favor",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=38",
+     "note": ""
+    },
+    {
+     "claim": "Context: interest is no sign of doubt, since risk is another matter",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=33",
+     "note": ""
+    }
+   ]
+  },
+  "4b73df5dd8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The fisher-folk (after Roscher): three fish a day by hand, thirty with boat and net, a month to make them; 90 fish borrowed, 180 promised, 'nine hundred fish instead of ninety'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=36",
+     "note": ""
+    },
+    {
+     "claim": "Sums: 3 x 30 = 90; 30 x 30 = 900; 900 - 180 = 720; 720 / 90 = 8 (worked in Python)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=36",
+     "note": ""
+    },
+    {
+     "claim": "Key: he lives on the loan while he makes the tools, which without it he could not do",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=36",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 90 fish in a month is what he caught by hand; wood and reeds are free and the work his own; without the loan he had nothing to live on",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=36",
+     "note": ""
+    },
+    {
+     "claim": "Context: saving must come before tools",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=13",
+     "note": ""
+    }
+   ]
+  },
+  "38e3f0dc06": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The spring 'some distance from his house'; the hollow of the hand; a felled tree and 'perhaps, a day' in cutting out the pail; a number of trees split, hollowed and laid 'end for end' to bring 'a full head of water to his cottage'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=5",
+     "note": ""
+    },
+    {
+     "claim": "Key and context quotation: 'Every roundabout way means the enlisting in our service of a power which is stronger or more cunning than the human hand'; the work passes 'to the prodigal powers of nature'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=5",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: stored work, the same work done at once, and more hours all make labor the source of the gain; the stem's month of water is already more than those days of carrying would give",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=5",
+     "note": ""
+    },
+    {
+     "claim": "Context: the direct way satisfies at once; the longer way must wait",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=5",
+     "note": ""
+    }
+   ]
+  },
+  "13b892044a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Land that yields £100 net a year for ever is worth 'not £100,000, not even £10,000, but only some £2000'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=45",
+     "note": ""
+    },
+    {
+     "claim": "£100 due in a hundred years is worth .76 today at 5 percent (his figure; worked again: 0.76; 100 / 0.05 = 2,000)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=45",
+     "note": ""
+    },
+    {
+     "claim": "Key and context quotation: if future yields counted as much as present ones, 'no finite price would be high enough to impel its owner to sell it' (Mises, Human Action)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=22",
+     "note": ""
+    },
+    {
+     "claim": "Context: Mises sat in Böhm-Bawerk's seminar",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ludwig_von_Mises",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: £10,000 stops at a hundred years of an endless row; the price rests on how harvests are valued as well as on their size; caring more for far harvests cannot lower it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=45",
+     "note": ""
+    }
+   ]
+  },
+  "57648715e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The baker's day makes bread worth 'perhaps, 4s.'; the forester plants one hundred saplings, worth 20s. apiece in a hundred years 'without added labour' (100 x 20 = 2,000 shillings)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=47",
+     "note": ""
+    },
+    {
+     "claim": "Key and context quotation: if each were paid the full future worth and might choose his trade, 'everybody would be a forester and nobody would bake bread'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=47",
+     "note": ""
+    },
+    {
+     "claim": "Context: the state must pay about 4s. and keep the £99 16s., 'real interest'; interest is 'an economic category, which springs from elementary economic causes'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=47",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: full pay for bakers does not hold them beside 2,000 shillings in the woods; no owner's share is at work; lazy bakers are no part of his case, and the pay is for what the day makes",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=47",
+     "note": ""
+    }
+   ]
+  },
+  "356c034a47": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The community of ten million: to keep its capital it 'must not spend more than four million labour-years in present-time production'; the other six million keep the stock of tools and materials up to its level",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: more can be consumed for a time, but 'at the expense of the stock of capital' (it falls from thirty to twenty-eight million labor-years). The two million workers who move are the bank's, and marked 'Say that'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Key: more now, and less later when the stock has run down; he states the reverse case outright (saving now, 'increased consumption in the future')",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=14",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 'stays up' forgets the tools that are not replaced; 'no more people' forgets that two million changed their work; 'down, then up' is the path of saving",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=14",
+     "note": ""
+    }
+   ]
+  },
+  "a518767d7c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The five sacks: life, health and strength, poultry, coarse spirits, and parrots 'whose antics amuse him'; he lives alone in the forest until the next harvest",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=19",
+     "note": ""
+    },
+    {
+     "claim": "Key: he would let one of five 'go pretty cheap', 'charge considerably more for one of the three sacks', and not part with the single one 'for any price whatever'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=19",
+     "note": ""
+    },
+    {
+     "claim": "Context: one of five is worth its least use, while the five together carry all the uses (his scale: 10, 8, 6, 4, 1; sum 29 against five times 1)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=19",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: like sacks are not worth the same when fewer are left; a lower price for many is the rule of a seller with plenty; the first sack cost him only the parrots, and he was pleased. The trader and his dollars are marked 'Say that'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=19",
+     "note": ""
+    }
+   ]
+  },
+  "f731e0e6a6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Koerber was prime minister from January 1900 to December 1904",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ernest_von_Koerber",
+     "note": ""
+    },
+    {
+     "claim": "Koerber 'planned railways and canals all across the empire'",
+     "result": "uncertain",
+     "source": "https://austria-forum.org/af/AustriaWiki/Ernest_von_Koerber",
+     "note": "FEE says that the lines were 'to connect various parts of the Austro-Hungarian Empire', but the Austrian encyclopedia limits the plan to Cisleithania, the Austrian half; Koerber was prime minister of that half only, and Hungary had its own government. FIX: 'planned railways and canals all across Austria.' The key does not turn on it."
+    },
+    {
+     "claim": "Böhm-Bawerk held that it would need 'higher taxes and greater debt' with 'no persuasive evidence' that the gain would justify the cost, and he prevented 'most of' it (FEE; Princeton's page on Gerschenkron also lays its failure mainly to him; the Austrian encyclopedia: only a small part was carried out)",
+     "result": "ok",
+     "source": "https://fee.org/articles/eugen-von-bhm-bawerk-a-sesquicentennial-appreciation/",
+     "note": ""
+    },
+    {
+     "claim": "Key: a sum that comes back over fifty years is worth less than the same sum today, by his rule of present and future goods",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=33",
+     "note": ""
+    },
+    {
+     "claim": "Context: at 5 percent, fifty equal yearly payments are worth 36.5 percent of their sum, 'little more than a third' (worked in Python)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=45",
+     "note": ""
+    },
+    {
+     "claim": "Context: minister in 1895, 1897 and 1900 to 1904; sought a balanced budget; resigned in 1904 when the army's demands 'threatened to unbalance the budget'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eugen_von_B%C3%B6hm-Bawerk",
+     "note": ""
+    },
+    {
+     "claim": "Context: his face on the hundred-schilling note from 1984 until the euro in 2002",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Eugen_von_B%C3%B6hm-Bawerk",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: having all the money back leaves out the years; the diggers' pay is part of the cost; who receives the money does not change the man's sum",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=33",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every case was read in Smart's translation at Econlib; its pounds and shillings are the translator's. For the card: do not say that Koerber's railways were never built. The new lines over the Alps, begun in 1901, were finished by 1909 (https://de.wikipedia.org/wiki/Neue_Alpenbahnen); the canal from the Danube to the Oder was not begun until 1939 (https://en.wikipedia.org/wiki/Danube%E2%80%93Oder_Canal). His resignation has a second account (FEE's author: irregularities in the army's budget), so keep the army's demands in a context and never key them. The story of Otto Bauer in his seminar was not checked here, since no question tells it."
+}
