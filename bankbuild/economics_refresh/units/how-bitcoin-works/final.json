@@ -195,7 +195,7 @@
    "topic": "how-bitcoin-works",
    "strand": "money",
    "side": "abused",
-   "question": "Mt. Gox, a company in Tokyo, handled about 70 percent of the world's trade in bitcoins in the spring of 2013. A customer could buy coins there and leave them with the company, and his page on its website told him how many he had. Bitcoin is money that exists only on computers. Every payment is shown on one public list, which nobody can change in secret. But Mt. Gox mixed its customers' coins together, so none of them could tell which coins on the list were his. By the account of American prosecutors, thieves had got into the company's computers in September 2011, and in time they sent some 647,000 coins to themselves. Mt. Gox stopped all trading in February 2014 and said that about 750,000 of its customers' coins were missing. In March it let customers sign in again to look, and one man's page still told him that he had about 464 bitcoins. Why had the thefts not changed the number on his page?",
+   "question": "Mt. Gox, a company in Tokyo, handled about 70 percent of the world's trade in bitcoins in the spring of 2013. A customer could buy coins there and leave them with the company, and his page on its website told him how many he had. Bitcoin is money that exists only on computers. Every payment is shown on one public list, which nobody can change in secret. But Mt. Gox mixed its customers' coins together, so none of them could tell which coins on the list were his. By the account of American prosecutors, thieves had gotten into the company's computers in September 2011, and in time they sent some 647,000 coins to themselves. Mt. Gox stopped all trading in February 2014 and said that about 750,000 of its customers' coins were missing. In March it let customers sign in again to look, and one man's page still told him that he had about 464 bitcoins. Why had the thefts not changed the number on his page?",
    "answer": "It was what Mt. Gox had written down that it owed him",
    "choices": [
     "It was what the public list said, which the thieves had changed",
@@ -257,10 +257,6 @@
    "old_hash": "8647e8c102",
    "why": "Context only (the stem and the choices are as they were): one clause answers the question that the scene reader was left with, whether the key can be worked out from the address."
   },
-  "33f63dca42": {
-   "old_hash": "63eb3f7748",
-   "why": "The 70 percent belongs to the spring of 2013, not to the year. The coins 'bought back' came from nowhere; in their place stands the belief that a customer's coins lay in a drawer of their own, and the stem says that the company mixed them (F52)."
-  },
   "9248301a74": {
    "old_hash": "463e5747c5",
    "why": "The scene reader's gap: nothing said what the wallet's maker can do, so 'ask the company to cancel the old words' stood. One sentence says that it keeps no copy and has no part in moving the coins (F18, F28)."
@@ -272,6 +268,10 @@
   "0a325dd013": {
    "old_hash": "6d19c4552e",
    "why": "The last one standing: the bank and the second payment were struck out by the stem. In their place stand two live beliefs, that a sender can call his payment back and that somebody runs Bitcoin; 'each with its own owner' lets a reader answer the second (F51)."
+  },
+  "7aa155ec25": {
+   "old_hash": "63eb3f7748",
+   "why": "The 70 percent belongs to the spring of 2013, not to the year. The coins 'bought back' came from nowhere; in their place stands the belief that a customer's coins lay in a drawer of their own, and the stem says that the company mixed them (F52)."
   }
  },
  "added": {},

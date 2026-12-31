@@ -158,28 +158,6 @@
   "verdict": "thin",
   "needs": "I got there, but I had to decide for myself that the law was not the answer. The computers and 'those who run Bitcoin' are closed off by the stem; a judge is not. Either close with 'Leaving the courts aside, on what did it now depend whether Paxos got its money back?' or ask what could be done within Bitcoin itself. The card could say what F2Pool did in the end."
  },
- "33f63dca42": {
-  "retell": "Mt. Gox kept its customers' bitcoins mixed together and showed each man a number on his page of its website. Thieves took some 647,000 coins over years. The company stopped in February 2014. In March a man's page still said about 464 bitcoins. The page was only the company's own record of what it owed him. It was not tied to the coins on the public list, so when those left, his number stayed.",
-  "guessed": [
-   "Where the number on the page came from: that it was typed into the company's own books and was never checked against the public list. The stem says 'told him how many he had' but the rest is for me to work out.",
-   "Whether the company knew of the thefts and hid them, or did not notice for years."
-  ],
-  "could_be": [
-   "The page showed the company's own record of what it owed him, not the coins on the public list",
-   "The company knew and hid the thefts from its customers",
-   "The company had not noticed the thefts",
-   "The thieves took other people's coins and not his (ruled out by the mixing)"
-  ],
-  "fits": {
-   "It was what the public list said, which the thieves had changed": "no, because nobody can change the list in secret, and the page could not be read from it, as the coins were mixed",
-   "It was what Mt. Gox had written down that it owed him": "could be, and it is the one that fits: the page was the company's word on what he had, and the coins could go without the word changing",
-   "It was what the thieves had left him, since they took other people's coins": "no, because the coins were mixed together, so no coins were his or another man's",
-   "It was what the public list said, which shows payments but not thefts": "no, because the thieves' payments would be on the list as payments like any others, and nobody could tell which coins on it were his"
-  },
-  "left_asking": "Did Mt. Gox know that the coins were gone, and for how long? I would like to know, but it is a second question; the answer does settle why the number stood still.",
-  "verdict": "clear",
-  "needs": ""
- },
  "9248301a74": {
   "retell": "Ruth was tricked by a false message into sending the twelve words that make the key to her bitcoins. Whoever has the words can move the coins from any phone. The company cannot help, because it has no part in moving coins. The coins are still there this minute. She should move them right away to a wallet with a new set of words, before the thief does.",
   "guessed": [
@@ -244,5 +222,28 @@
   "verdict": "thin",
   "needs": "I got there, but I had to decide for myself that the law was not the answer. The computers and 'those who run Bitcoin' are closed off by the stem; a judge is not. Either close with 'Leaving the courts aside, on what did it now depend whether Paxos got its money back?' or ask what could be done within Bitcoin itself. The card could say what F2Pool did in the end.",
   "mended": "read before a small mend by the re-checker"
+ },
+ "7aa155ec25": {
+  "retell": "Mt. Gox kept its customers' bitcoins mixed together and showed each man a number on his page of its website. Thieves took some 647,000 coins over years. The company stopped in February 2014. In March a man's page still said about 464 bitcoins. The page was only the company's own record of what it owed him. It was not tied to the coins on the public list, so when those left, his number stayed.",
+  "guessed": [
+   "Where the number on the page came from: that it was typed into the company's own books and was never checked against the public list. The stem says 'told him how many he had' but the rest is for me to work out.",
+   "Whether the company knew of the thefts and hid them, or did not notice for years."
+  ],
+  "could_be": [
+   "The page showed the company's own record of what it owed him, not the coins on the public list",
+   "The company knew and hid the thefts from its customers",
+   "The company had not noticed the thefts",
+   "The thieves took other people's coins and not his (ruled out by the mixing)"
+  ],
+  "fits": {
+   "It was what the public list said, which the thieves had changed": "no, because nobody can change the list in secret, and the page could not be read from it, as the coins were mixed",
+   "It was what Mt. Gox had written down that it owed him": "could be, and it is the one that fits: the page was the company's word on what he had, and the coins could go without the word changing",
+   "It was what the thieves had left him, since they took other people's coins": "no, because the coins were mixed together, so no coins were his or another man's",
+   "It was what the public list said, which shows payments but not thefts": "no, because the thieves' payments would be on the list as payments like any others, and nobody could tell which coins on it were his"
+  },
+  "left_asking": "Did Mt. Gox know that the coins were gone, and for how long? I would like to know, but it is a second question; the answer does settle why the number stood still.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }
