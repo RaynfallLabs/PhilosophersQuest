@@ -1,0 +1,22 @@
+{
+ "unit": "when-money-loses-its-worth",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "5bc17c4703",
+   "rule": 7,
+   "severity": "low",
+   "what": "The new notes are still about,",
+   "fix": "The new notes are still around,",
+   "why": "Context. 'About' for 'around' is British."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "With fewer notes about, prices can stop climbing.",
+   "fix": "With fewer notes around, prices can stop climbing.",
+   "why": "The same British form. Same length."
+  }
+ ]
+}

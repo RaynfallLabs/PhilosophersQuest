@@ -1,0 +1,30 @@
+{
+ "unit": "diamonds-and-water",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "3d23c25903",
+   "rule": 7,
+   "severity": "medium",
+   "what": "since its finder would have got it for nothing",
+   "fix": "since its finder would have paid nothing for it",
+   "why": "Wrong choice. 'Would have got' is British."
+  },
+  {
+   "where": "66decfcb03",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Its owner had got it cheaply, so he asked for less",
+   "fix": "Its owner had bought it cheaply, so he asked for less",
+   "why": "Wrong choice. 'Had got' for 'had gotten' is British."
+  },
+  {
+   "where": "66decfcb03",
+   "rule": 7,
+   "severity": "low",
+   "what": "by mistake and soon mended it.",
+   "fix": "by mistake and soon fixed it.",
+   "why": "Stem. An American does not mend a printer's mistake."
+  }
+ ]
+}

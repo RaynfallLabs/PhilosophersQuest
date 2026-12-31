@@ -1,0 +1,22 @@
+{
+ "unit": "where-buyers-and-sellers-meet",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "3167d41fbe",
+   "rule": 7,
+   "severity": "medium",
+   "what": "A student who had got too much from the others asked for less",
+   "fix": "A student who had gained too much from the others asked for less",
+   "why": "Wrong choice. 'Had got' for 'had gotten' is British."
+  },
+  {
+   "where": "0535377aca",
+   "rule": 7,
+   "severity": "low",
+   "what": "and at ten to twelve forty baskets are left.",
+   "fix": "and ten minutes before noon, forty baskets are left.",
+   "why": "Stem. The three numbers run together ('ten to twelve forty'), and the forty baskets are what the answer turns on."
+  }
+ ]
+}

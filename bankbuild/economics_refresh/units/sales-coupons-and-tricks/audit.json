@@ -1,0 +1,22 @@
+{
+ "unit": "sales-coupons-and-tricks",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "b223d16383",
+   "rule": 7,
+   "severity": "medium",
+   "what": "those who had not got around to stopping it.",
+   "fix": "those who had put off stopping it.",
+   "why": "Context. 'Had not got around to' is British; an American writes 'gotten'. The card has 'put off stopping it'."
+  },
+  {
+   "where": "ce488b7ea6",
+   "rule": 7,
+   "severity": "low",
+   "what": "fill in a form,",
+   "fix": "fill out a form,",
+   "why": "Stem. American form; d42a46eaf1 in this tier has 'fills out a tax return'."
+  }
+ ]
+}

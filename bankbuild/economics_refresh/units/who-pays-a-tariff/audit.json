@@ -1,0 +1,22 @@
+{
+ "unit": "who-pays-a-tariff",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Since 1963 America has put 25 percent on foreign trucks and vans,",
+   "fix": "From 1963 America put 25 percent on foreign trucks and vans,",
+   "why": "The rulings: a tax rate is never stated as if fixed, and nothing after 2023. 'Has put' says that the rate stands today; the stem of f8cddcf84f gives it only for 1963 and 2009. One word shorter."
+  },
+  {
+   "where": "fdcd14c20b",
+   "rule": 1,
+   "severity": "low",
+   "what": "He asked to have it taken off the list, and was told no.",
+   "fix": "He asked the trade office to take it off the list, and the answer was no.",
+   "why": "Stem. The doer is known (facts.md F17: the trade office)."
+  }
+ ]
+}

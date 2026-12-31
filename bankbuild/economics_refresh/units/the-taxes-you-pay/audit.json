@@ -1,0 +1,22 @@
+{
+ "unit": "the-taxes-you-pay",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "71f927b862",
+   "rule": 7,
+   "severity": "medium",
+   "what": "The federal government takes 18.4 cents a gallon more in much the same way, and has done so since 1993.",
+   "fix": "In 2022 the federal government took 18.4 cents a gallon more in much the same way.",
+   "why": "Context. The rulings: a tax rate is never stated as if fixed, and a figure carries its year. 'Takes' says that it stands today."
+  },
+  {
+   "where": "71f927b862",
+   "rule": 7,
+   "severity": "low",
+   "what": "but neither had been the ones to bear most of it.",
+   "fix": "but neither of them had borne most of it.",
+   "why": "Context. 'Neither had been the ones' does not agree."
+  }
+ ]
+}

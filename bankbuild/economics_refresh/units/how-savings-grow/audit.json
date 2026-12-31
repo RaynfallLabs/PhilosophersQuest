@@ -1,0 +1,14 @@
+{
+ "unit": "how-savings-grow",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "6044d9ab05",
+   "rule": 7,
+   "severity": "low",
+   "what": "every month, always on the day.",
+   "fix": "every month, always on time.",
+   "why": "Stem. 'On the day' for 'on the day it was due' is British."
+  }
+ ]
+}

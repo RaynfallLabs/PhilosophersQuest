@@ -1,5 +1,30 @@
 {
  "unit": "when-the-price-is-held-down",
  "verdict": "clean",
- "flags": []
+ "flags": [
+  {
+   "where": "d6147ad9f2",
+   "rule": 7,
+   "severity": "low",
+   "what": "A tenant to fall behind with his rent",
+   "fix": "A tenant to fall behind on his rent",
+   "why": "Wrong choice. American form; a7f515e29e has 'behind on his bills'."
+  },
+  {
+   "where": "52f3d1955c",
+   "rule": 7,
+   "severity": "low",
+   "what": "His tenants do the mending and take the cost off the rent",
+   "fix": "His tenants make the repairs and take the cost off the rent",
+   "why": "Wrong choice. An American repairs a home and mends a shirt."
+  },
+  {
+   "where": "52f3d1955c",
+   "rule": 7,
+   "severity": "low",
+   "what": "His tenants trust him to mend the homes in the end",
+   "fix": "His tenants trust him to repair the homes in the end",
+   "why": "Wrong choice. The same."
+  }
+ ]
 }

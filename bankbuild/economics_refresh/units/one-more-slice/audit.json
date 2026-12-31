@@ -1,0 +1,14 @@
+{
+ "unit": "one-more-slice",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "2810dfe61b",
+   "rule": 7,
+   "severity": "medium",
+   "what": "cannot be got back is called a sunk cost.",
+   "fix": "cannot be recovered is called a sunk cost.",
+   "why": "Context. 'Be got back' is British; an American writes 'gotten'."
+  }
+ ]
+}

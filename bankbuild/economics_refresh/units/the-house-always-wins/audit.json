@@ -1,0 +1,14 @@
+{
+ "unit": "the-house-always-wins",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "card",
+   "rule": 5,
+   "severity": "medium",
+   "what": "A careful player decides beforehand what the night may cost, and leaves the rest at home.",
+   "fix": "A careful player sets a limit. Some are ill and cannot stop, and doctors can help.",
+   "why": "The unit's note asks the card to say once, kindly, that some players are ill with it, and the card never does (facts.md F36: it can be treated). Only the context of 8c87f0a24e comes near it. Same number of words."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "unit": "when-the-price-is-held-up",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "41099fda38",
+   "rule": 7,
+   "severity": "low",
+   "what": "put it in cold stores,",
+   "fix": "put it in cold storage,",
+   "why": "Context. 'Cold stores' is British, and a 7th grader may think of shops."
+  },
+  {
+   "where": "b04994dca5",
+   "rule": 7,
+   "severity": "low",
+   "what": "Most of the sugar used in America is grown there.",
+   "fix": "Most of the sugar that America uses is grown at home.",
+   "why": "Stem. 'There' can be read as the other countries of the sentence before."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "Marvin Horne sold his whole crop in 2002 and was fined.",
+   "fix": "The government fined Marvin Horne for selling his whole 2002 crop.",
+   "why": "The stem of 0c662fbc22 names who fined him; the card hides it. Same number of words."
+  }
+ ]
+}

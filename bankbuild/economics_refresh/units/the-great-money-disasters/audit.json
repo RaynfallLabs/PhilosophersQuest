@@ -1,0 +1,30 @@
+{
+ "unit": "the-great-money-disasters",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "c36e94e0a6",
+   "rule": 7,
+   "severity": "low",
+   "what": "They could spend it before the shops put prices up again",
+   "fix": "They could spend it before the shops raised prices again",
+   "why": "Key (choices and answer). 'Put prices up' is British."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "In Hungary shops put up their prices again and again in one day.",
+   "fix": "In Hungary shops raised their prices again and again in one day.",
+   "why": "The same British form. One word shorter."
+  },
+  {
+   "where": "dac3481985",
+   "rule": 7,
+   "severity": "low",
+   "what": "A man who had put money by for thirty years",
+   "fix": "A man who had saved for thirty years",
+   "why": "Context. 'Put money by' is British."
+  }
+ ]
+}
