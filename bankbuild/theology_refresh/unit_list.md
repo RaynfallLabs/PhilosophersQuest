@@ -14,7 +14,7 @@ Made from `story_plan.py`. A star marks a story told in a lower grade that comes
 | 6 | Daniel in the Lions' Den | Bible | Daniel in the lions' den; The fiery furnace |
 | 7 | Jonah and the Great Fish | Bible | Jonah and the great fish; Nineveh is spared |
 | 8 | The First Christmas | Bible | Gabriel and Mary; The birth in Bethlehem and the shepherds; The wise men, Herod and the flight to Egypt |
-| 9 | The Wonders of Jesus | Bible | Water into wine; Feeding the five thousand; Calming the storm and walking on the water; Healing the blind, the lame and the lepers; Lazarus is raised |
+| 9 | The Wonders of Jesus | Bible | Water into wine; Feeding the five thousand; Calming the storm and walking on the water; Healing the blind, the lame and the lepers; Jairus's daughter; Lazarus is raised |
 | 10 | The First Easter | Bible | Palm Sunday; The crucifixion; The empty tomb |
 | 11 | Saint Nicholas, Saint George and Saint Christopher | Saints | Nicholas and the gold in the night; George and the dragon; Christopher and the child; Martin divides his cloak |
 | 12 | Zeus and His Family | Greek and Roman | Zeus, Hera, Poseidon and Hades; How Zeus beat the Titans |
@@ -74,7 +74,7 @@ Made from `story_plan.py`. A star marks a story told in a lower grade that comes
 | 6 | Queen Esther | Bible | Esther becomes queen and hides who she is; Haman and his gallows; Esther saves her people |
 | 7 | By the Rivers of Babylon | Bible | Jeremiah and the fall of Jerusalem; The king's dream of the statue; The writing on the wall; Nehemiah rebuilds the wall |
 | 8 | People Who Met Jesus | Bible | The woman at the well; Zacchaeus in the tree; Mary and Martha; The man through the roof; The Transfiguration on the mountain; The rich young man; The widow's two coins; Jesus and the children |
-| 9 | The Last Supper and the Garden | Bible | The money changers driven out; The Last Supper; He washes their feet; The garden and the kiss of Judas; Peter's denial |
+| 9 | The Last Supper and the Garden | Bible | The money changers driven out; The woman with the perfume; The Last Supper; He washes their feet; The garden and the kiss of Judas; Peter's denial |
 | 10 | After Easter | Bible | The walk to Emmaus; Doubting Thomas; Peter is asked three times; Jesus rises to heaven; Pentecost |
 | 11 | The First Christians | Bible | Stephen is stoned; Philip and the Ethiopian; Peter and Cornelius; Peter freed from prison |
 | 12 | The Road to Damascus | Bible | Paul on the Damascus road; The jail at Philippi; Paul in Athens; The riot at Ephesus; The shipwreck |
