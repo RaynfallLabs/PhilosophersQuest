@@ -1,0 +1,137 @@
+{
+ "unit": "what-keynes-said",
+ "questions": {
+  "4a28688dd7": {
+   "verdict": "ok",
+   "blind_pick": "Borrow in bad times, hold back in good (right), by joining 'spend too little' to the one and 'only pushes prices up' to the other. 'In good times as well' is what most people think he said, and each half can be wrong.",
+   "issues": []
+  },
+  "334b53abea": {
+   "verdict": "ok",
+   "blind_pick": "The diggers spend their wages (right), by following the money. The stem never says that he blamed too little spending, so it is not handed over. 'New wealth' is a live mistake.",
+   "issues": [
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "'An odd piece of advice' is the bank's own adjective, and he meant the bottles as a picture to shame governments that would do nothing better.",
+     "fix": "'John Maynard Keynes drew a picture for governments in The General Theory (1936) ...'"
+    }
+   ]
+  },
+  "8fc7b614f9": {
+   "verdict": "ok",
+   "blind_pick": "The doctor who says that fevers pass (right): true in the end, and no help today. The doctor who says that the man will die catches whoever knows only the famous line.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'They fell by a third or so' is Keynes's figure for the prices that merchants paid; shop prices fell less (factcheck.json).",
+     "fix": "'Prices that merchants paid in Britain shot up in and after the First World War, and in 1921 they fell by more than a third.'"
+    }
+   ]
+  },
+  "cf3a6e08ef": {
+   "verdict": "ok",
+   "blind_pick": "No more than before, since incomes would have dropped (right), from the shopkeeper who does not take the money in. Two choices say 'no more', so the reason has to be found as well.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Put by' for 'saved' is strange to an American teenager, and it stands in the question itself. The next question has it too.",
+     "fix": "'By his account, how much more would the whole country have saved?' and 'will still have more saved at the end of the year'."
+    }
+   ]
+  },
+  "54c3e1e9eb": {
+   "verdict": "ok",
+   "blind_pick": "About as much, in other trades (right), by following the money through the bank. 'Less, until they eat out again' is what I would have said on seeing only the cook.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'How much work is there in the town' does not say compared with what; only the choices do.",
+     "fix": "'Once the savings have been borrowed and spent, how does the work in the town compare with what there was before?'"
+    }
+   ]
+  },
+  "3435b14716": {
+   "verdict": "ok",
+   "blind_pick": "Fewer loans for firms (right), from 'comes to borrow' and 'a new competitor'. I weighed the men lost to the roads until I went back to the million out of work.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Churchill gave this as the Treasury's view (factcheck.json).",
+     "fix": "'A government that comes to borrow, he said, giving the Treasury's view, is ...'"
+    }
+   ]
+  },
+  "79cf942809": {
+   "verdict": "revise",
+   "blind_pick": "It had been using up men and steel that others had a use for (right), because this bank would say so. I had to supply for myself that people wanted cars and could pay for them.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's finding is open. Who were these 'others', and with what did they buy once the government stopped spending? The stem has just said that slumps come when too little is spent, so this is what the reader most wants to know, and only 'from tanks back to cars' hints at it. 'It had been giving work to fewer people than they had thought' is not shut out either: it would explain 3 million in place of 8 very well.",
+     "fix": "Tell what the war had kept from people, and how many lived by it, each with a source: 'About 11 million people were making things for the war (F24), and no cars had been made for the public since February 1942 (F25). To pay for it all the government had borrowed a great part of what families and firms saved.' (Source that last one.) That shuts out 'fewer people than they had thought' and shows what was set free, and the key is still a step away. If room is short, cut 'Within two years' to the bare cut in spending and the ten million."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'There were about 3 million' is too high: the monthly count was 2.7 million in March 1946 and 2.3 million in April and May (factcheck.json). And Samuelson's warning is cut short: he wrote 'within the next 6 months', and the war went on for two more years.",
+     "fix": "'There were fewer than 3 million', and 'If the war ended suddenly in the next six months, Samuelson wrote in 1943, ...'. The case grows stronger and he is treated fairly."
+    }
+   ]
+  },
+  "b2e9eb6bc7": {
+   "verdict": "revise",
+   "blind_pick": "Prices faster, and later joblessness worse (right), because it is the gloomiest and fits both figures. The stem shows one year; 'each time' I had to take on trust.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's finding is open. The question asks what had followed 'each time that it was tried', and the only figures are for 1975 and 1976. So the key is a guess at Callaghan's next sentence, which stands in the context and not in the stem. A reader could as well suppose that it had worked well until 1975.",
+     "fix": "Tell what he said, and ask what it did to the belief. Stem: the trade as now; then 'It had only worked, Callaghan said in September 1976, by \"a bigger dose of inflation\" each time, \"followed by a higher level of unemployment as the next step.\" In 1975 prices in Britain were 24 percent higher than in the year before, and in July 1976 more than one worker in twenty had no job. If the trade had been as those followers taught, what should Britain have had in those years?' KEY 'Hardly anyone out of work'. Wrong: 'More people out of work than ever' (reads the trade backward); 'Prices that soon came down again' (thinks that the climb is the short part); 'Pay that climbed more slowly than prices' (brings in another worry). This asks the core item itself: what their picture had said could not be. Leave out why it failed, which T5 `milton-friedman` keys."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'A choice that no longer exists' tells the reader that it went badly, so the worst of the four is the safe pick.",
+     "fix": "The rewrite above cures it."
+    }
+   ]
+  },
+  "7eb57dc7d9": {
+   "verdict": "revise",
+   "blind_pick": "Which buildings are put up (right), by striking out: every builder already works all he can, a new man needs years, and money makes no brick.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. 'All the hours he can' shuts out how much is built, 'needs years to learn the trade' shuts out how many can build, and brick comes from nowhere. The stem also says that the government hires builders away from houses for schools, which is the key. And it asks over again what the town with the savings asks (the total stays, the kind changes).",
+     "fix": "Keep the scene and ask who paid, where the first guess is 'nobody'. After 'until it has enough builders for the schools': 'The schools have cost the people nothing, says the minister, for he has taxed nobody and owes nobody. Who has gone without something so that the schools could be built?' KEY 'Families whose houses were not built that year'. Wrong: 'Nobody, until the new money has to be paid back' (takes new money for a loan); 'Nobody, since the builders were paid in full' (takes pay for the whole cost); 'The builders, who had to leave the houses for the schools' (they chose better pay). The context then needs only its middle sentence and its last."
+    }
+   ]
+  },
+  "ba32b7454d": {
+   "verdict": "revise",
+   "blind_pick": "Those that he thinks the others expect to be picked most (right): everyone knows how the prize is won, so everyone is guessing at the rest. 'Most people find the prettiest' stops one step short, and it is a true mistake.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The first sentence is wrong on two points (factcheck.json): the money that he made in the 1920s came from betting on currencies and goods, not from shares, and the great loss began in 1928, before the crash.",
+     "fix": "The checker's line: 'John Maynard Keynes lost most of what he owned in 1928 and 1929, when the prices of rubber, cotton and shares fell, and went on to make a fortune in shares.' Mend F38, and keep the old line off the card."
+    },
+    {
+     "axis": "wonder",
+     "severity": "low",
+     "what": "The link to shares is told and never asked, so a player may remember a beauty contest and not what it was a picture of.",
+     "fix": "Close with 'Which faces does a clever player pick, and so what does such a buyer of shares look for?' only if four short pairs can be made; otherwise leave it to the context, which does it well."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Picked right blind: 10 of 10. Seven by an idea; the schools by striking out, Callaghan because it was the gloomiest, and 1946 because it is what this bank would say. THE CORE is all asked: his claim, the bottles, the long run, the paradox of thrift and its answer, whose money it is, 1946, the 1970s and Modern Monetary Theory. The core line on the 1970s ('which his followers' picture had said could not be') is asked only sideways; the rewrite under b2e9eb6bc7 asks it straight. ONE IDEA TOO OFTEN: the town's savings and the hundred schools both key that the total stays and the kind changes, and Churchill and 1946 stand close by; the rewrite under 7eb57dc7d9 parts them. FACTS: two stems carry an error that the checker found (1946 and the shares). Both of the scene reader's thin stems, 1946 and Callaghan, are still open. Tone is right: his claims are told as he made them, with his own second thoughts (houses 'more sensible'), and no party is named beyond the Labour Party that Callaghan spoke to. NEIGHBOR: T4 `no-free-lunch` has Higgs on 1943 (busy people who could get less), so 1946 must keep to what was set free when the war stopped."
+}

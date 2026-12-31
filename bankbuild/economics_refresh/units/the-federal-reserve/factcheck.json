@@ -1,0 +1,446 @@
+{
+ "unit": "the-federal-reserve",
+ "questions": {
+  "226e99f132": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Lewis v. United States (9th Cir. 1982): a vehicle owned and run by the Los Angeles branch of a Reserve Bank hurt John Lewis in July 1979; he sued the United States; the judges held that the Reserve Banks are not part of the government for that law",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F2/680/680.F2d.1239.80-5905.html",
+     "note": "The opinion itself opens at this address. The bank is the Federal Reserve Bank of San Francisco, through its Los Angeles branch."
+    },
+    {
+     "claim": "Key: it hands nearly all of its profit to the Treasury, which leans to the government's side",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20220114a.htm",
+     "note": "The opinion does not weigh this fact; the stem says only that it 'spoke for Lewis', which is fair."
+    },
+    {
+     "claim": "Wrong: it can sue and be sued in its own name (against Lewis)",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F2/680/680.F2d.1239.80-5905.html",
+     "note": "The court gives this among its reasons that the banks are not federal."
+    },
+    {
+     "claim": "Wrong: it asks Congress for no money (against Lewis)",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F2/680/680.F2d.1239.80-5905.html",
+     "note": "The court: they 'receive no appropriated funds from Congress', a reason against him."
+    },
+    {
+     "claim": "Wrong: private banks choose most of its directors (against Lewis)",
+     "result": "ok",
+     "source": "https://law.resource.org/pub/us/case/reporter/F2/680/680.F2d.1239.80-5905.html",
+     "note": "The court: the banks 'elect two thirds' of the nine directors, a reason against him."
+    },
+    {
+     "claim": "2021: profit of $107.8 billion, $107.4 billion of it to the Treasury",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20220114a.htm",
+     "note": "The release's preliminary figures."
+    },
+    {
+     "claim": "Shares may not be sold; what they pay is limited by law; almost no taxes",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/in-plain-english/who-owns-the-federal-reserve-banks",
+     "note": "Taxes: 12 U.S.C. 531, exempt 'except taxes upon real estate' (https://www.law.cornell.edu/uscode/text/12/531). The court also names freedom from state taxes as a mark of the public side."
+    }
+   ]
+  },
+  "2762c65e8d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "In 2023 it paid out $114 billion more than it took in",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20240112a.htm",
+     "note": "$114.3 billion; interest paid $281.1 billion, up from $102.4 billion."
+    },
+    {
+     "claim": "Its costs jumped with the rate while its bond income hardly moved; nobody made up the gap; it met its bills",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/nov/fed-remittances-treasury-explaining-deferred-asset",
+     "note": "The Treasury does not have to recapitalize it, and the loss does not affect its ability 'to meet its financial obligations'."
+    },
+    {
+     "claim": "Key: it can make as many dollars as it needs",
+     "result": "ok",
+     "source": "https://fee.org/articles/how-does-the-federal-reserve-create-money/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: wait to pay; keep the profit (there was none in 2023); raise its rate (that raises what it pays)",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20240112a.htm",
+     "note": ""
+    },
+    {
+     "claim": "'An ordinary bank with such a loss has to get the money from somebody or close'",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/nov/fed-remittances-treasury-explaining-deferred-asset",
+     "note": "Optional: flat. A very large bank could bear a loss out of what its owners have put in. 'An ordinary bank that lost far more than its owners had put in would have to get the money from somebody or close' is safe."
+    },
+    {
+     "claim": "Context: 'until that is done the Treasury gets almost nothing from it'",
+     "result": "error",
+     "source": "https://www.federalreserve.gov/monetarypolicy/November-2026-Federal-Reserve-Balance-Sheet-Developments.htm",
+     "note": "No longer true. The loss still stood at $233 billion on September 30, 2026, yet about $7.4 billion had gone to the Treasury since March 25, 2026: each regional bank clears its own loss, and those that have done so pay again. Fix: 'It wrote the loss down as a sum to be made good out of later profits, and until that is done the Treasury gets far less from it than it used to.'"
+    }
+   ]
+  },
+  "5c3360c63a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem, as a thing of today: 'Banks often lend money to one another for a single night'",
+     "result": "error",
+     "source": "https://www.federalreserve.gov/econres/notes/feds-notes/bankers-banks-and-their-role-in-the-federal-funds-market-20260130.html",
+     "note": "True before 2008 and not now. Lenders that are not banks, above all the Federal Home Loan Banks, make over 90 percent of these loans today, and lending from bank to bank has 'declined sharply' (a second Federal Reserve note of October 16, 2026 agrees). Fix: give the scene its year. 'It is 2005, and Priya wants to borrow $20,000 ... Banks often lend money to one another for a single night ... and this month it moves the rate up.' It raised the rate eight times in 2005, and it paid banks no interest on their money yet, so the key and every clause then hold, and the context's 'Since 2008 the Federal Reserve has also paid banks interest' follows on well."
+    },
+    {
+     "claim": "Key: the bank could now earn more by lending to other banks",
+     "result": "error",
+     "source": "https://www.federalreserve.gov/econres/notes/feds-notes/ripples-in-the-reserve-pool-unveiling-liquidity-signals-from-the-federal-funds-market-20261016.html",
+     "note": "The reasoning is right, but in a scene of today a bank with money to spare would leave it with the Federal Reserve for interest, not lend it to other banks. Set in 2005 the key is true as it stands. Dates: https://www.frbdiscountwindow.org/Archive?year=2005"
+    },
+    {
+     "claim": "Wrong: pays more for the money it lends her; wants fewer borrowers; must earn more on each loan",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/open-vault/2018/january/federal-funds-rate-affect-consumers",
+     "note": "The first is the usual reason given for real banks, and the stem shuts it out ('has not borrowed any', 'pays its savers just what it paid them before')."
+    },
+    {
+     "claim": "The Federal Reserve steers the overnight rate; it reaches car loans and cards quickly, and 30-year house loans more loosely",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/open-vault/2018/january/federal-funds-rate-affect-consumers",
+     "note": ""
+    },
+    {
+     "claim": "Since 2008 it has paid banks interest on money left with it",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081006a.htm",
+     "note": "From October 9, 2008."
+    }
+   ]
+  },
+  "ce51f886a5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "House loans about 7 percent in October 2022 and about 3 percent a year before",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/MORTGAGE30US.txt",
+     "note": "7.08 percent on October 27, 2022, by the writer's Freddie Mac source; that week was not read again here."
+    },
+    {
+     "claim": "It raised its rate again and again in 2022",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+     "note": "Five times from March 17 to September 22, to 3.00-3.25 percent."
+    },
+    {
+     "claim": "Twelve members, seven named by the president, five heads of regional banks; eight meetings a year",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: nobody can order it changed",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/about_14986.htm",
+     "note": "Its decisions 'do not require approval by the President or anyone else in the executive or legislative branches'."
+    },
+    {
+     "claim": "Wrong: the president, the Senate; the rate must stay up",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/about_14986.htm",
+     "note": ""
+    },
+    {
+     "claim": "Fourteen-year terms; a president names a new member when a place comes open",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/about_12799.htm",
+     "note": "Still true. In June 2026 the Supreme Court let Governor Lisa Cook keep her place while her case goes on (https://www.scotusblog.com/2026/06/court-prevents-trump-from-firing-fed-governor/). The question does not touch dismissal; leave it so."
+    }
+   ]
+  },
+  "ed43c9439a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The American law of November 16, 1977: maximum employment, stable prices, moderate long-term interest rates",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/12/225a",
+     "note": ""
+    },
+    {
+     "claim": "New Zealand's law of 1989 set steady prices alone; jobs were added in March 2018",
+     "result": "ok",
+     "source": "https://www.rbnz.govt.nz/news/2018/03/new-pta-requires-reserve-bank-to-consider-employment-alongside-price-stability-mandate",
+     "note": "Read in the search report (the page refuses a fetch); the law itself followed in December 2018."
+    },
+    {
+     "claim": "Its head could lose his post if he missed the mark",
+     "result": "ok",
+     "source": "https://www.newyorkfed.org/medialibrary/media/research/epr/97v03n3/9708part4.pdf",
+     "note": "'is subject to possible dismissal by the government if the target is breached'"
+    },
+    {
+     "claim": "Key: only the American could plead jobs, 'in one of those years' (1989 to 2018)",
+     "result": "uncertain",
+     "source": "https://www.scoop.co.nz/stories/BU9912/S00076.htm",
+     "note": "True of jobs by name. But from December 16, 1999 the agreement made under New Zealand's law told its bank to 'avoid unnecessary instability in output', which comes close to the same plea (wording read in the search report; the page came back empty). Before that it had nothing of the kind. Fix: put the year inside the first ten: 'Suppose that in 1995 prices had climbed by 6 percent in both countries' (and 'the head of each bank had been called in')."
+    },
+    {
+     "claim": "Wrong: a climb that began in another country",
+     "result": "ok",
+     "source": "https://www.newyorkfed.org/medialibrary/media/research/epr/97v03n3/9708part4.pdf",
+     "note": "Truly wrong: the New Zealander had this excuse in writing (a jump in import prices was one of the listed escape clauses)."
+    },
+    {
+     "claim": "Wrong: only one year; workers asking for more pay",
+     "result": "ok",
+     "source": "https://www.newyorkfed.org/medialibrary/media/research/epr/97v03n3/9708part4.pdf",
+     "note": "Neither law gives the American either one."
+    },
+    {
+     "claim": "Moderate long-term rates are taken to follow from steady prices",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/12/225a",
+     "note": "The usual reading."
+    }
+   ]
+  },
+  "5dc2065fb0": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The law: the notes 'shall be redeemed in lawful money on demand'",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/uscode/text/12/411",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Milam v. United States, 1974: he wanted gold or silver for a $50 note, was offered $50 in Federal Reserve notes, refused, went to court and lost",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/money_15197.htm",
+     "note": "Also https://hallapproved.com/us/cases/ca9/1974/330708"
+    },
+    {
+     "claim": "Quotation: 'entitled to redeem his note, but not in precious metal'",
+     "result": "ok",
+     "source": "https://hallapproved.com/us/cases/ca9/1974/330708",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Key: the note was itself the thing that it promised (lawful money)",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/money_15197.htm",
+     "note": "Courts have held that the notes are 'lawful money'."
+    },
+    {
+     "claim": "Wrong: a broken promise; worth less than the notes offered; money only when a bank takes it",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/faqs/money_15197.htm",
+     "note": "All legal tender since 1933."
+    },
+    {
+     "claim": "Context: the first notes, of 1914, 'had said on their face that they could be turned in for gold'",
+     "result": "error",
+     "source": "https://www.si.edu/object/nmah_984738",
+     "note": "The promise is real, but it stood on the BACK. The Smithsonian's record of a 1914 $10 note gives the words 'redeemable in gold on demand' as reverse text, and so does its record of an early $1,000 note (both read in the search reports, since the pages refuse a fetch). The gold line moved to the face with the notes of 1928. Wikipedia has the words and not the side. Fix: 'The first of these notes, printed in 1914, had said in print that they could be turned in for gold.'"
+    }
+   ]
+  },
+  "943a1c0697": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Prices were no higher in 1913 than a hundred years before",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-",
+     "note": "58 in 1813 (a war year), 51 in 1812, 47 in 1810, 29.7 in 1913. The page calls the years before 1913 estimates, as the stem's 'best counts that we have' allows."
+    },
+    {
+     "claim": "About $31 in 2023 for what $1 bought in 1913; a dollar down to about three cents",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-",
+     "note": "915.6 / 29.7 = 30.8; 3.2 cents (Python)."
+    },
+    {
+     "claim": "Since 2012 it has held 2 percent a year to fit its orders best",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120125c.htm",
+     "note": ""
+    },
+    {
+     "claim": "Its economists: a small climb leaves room before prices would fall",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/open-vault/2019/january/fed-inflation-target-2-percent",
+     "note": "'you want to err on the side of having a positive number'"
+    },
+    {
+     "claim": "Key: about half; the other three are wrong",
+     "result": "ok",
+     "source": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-",
+     "note": "1.02 to the 35th power is 1.9999 (Python), so $100 buys what $50 buys now."
+    }
+   ]
+  },
+  "823607b893": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Six men, November 1910, a private car in New Jersey, one at a time, first names only so that the staff should not learn who they were, 'a duck hunting trip'",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/jekyll-island-conference",
+     "note": "Grokipedia's Jekyll Island page says seven and contradicts itself on the names; the Federal Reserve's own history names six."
+    },
+    {
+     "claim": "One had never shot a duck in his life",
+     "result": "ok",
+     "source": "https://www.richmondfed.org/publications/research/econ_focus/2015/q1/federal_reserve",
+     "note": "Paul Warburg."
+    },
+    {
+     "claim": "Congress had set up a commission with Aldrich at its head",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/National_Monetary_Commission",
+     "note": "1908."
+    },
+    {
+     "claim": "Quotation: 'Discovery, we knew, simply must not happen, or else all our time and effort would be wasted'",
+     "result": "ok",
+     "source": "https://www.saturdayeveningpost.com/2021/08/our-best-reporting-from-farm-boy-to-financier-stories-of-railroad-moguls/",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Key: Congress would vote it down because bankers had written it",
+     "result": "ok",
+     "source": "https://www.saturdayeveningpost.com/2021/08/our-best-reporting-from-farm-boy-to-financier-stories-of-railroad-moguls/",
+     "note": "'that bill would have no chance whatever of passage by Congress'. The Federal Reserve's history gives the same reason."
+    },
+    {
+     "claim": "Wrong: a run on the banks; reporters printing it; other bankers crowding in",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/jekyll-island-conference",
+     "note": "Neither account gives any of these as the fear."
+    },
+    {
+     "claim": "Quotation: 'would have been denounced as a piece of Wall Street chicanery'",
+     "result": "ok",
+     "source": "https://www.saturdayeveningpost.com/2021/08/our-best-reporting-from-farm-boy-to-financier-stories-of-railroad-moguls/",
+     "note": "His subject is 'the effort'; 'Their work' is fair."
+    },
+    {
+     "claim": "Aldrich gave out the plan without a word of the meeting; denied for about twenty years; never passed, but much came back in 1913",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/jekyll-island-conference",
+     "note": "Also https://en.wikipedia.org/wiki/Aldrich_Plan"
+    }
+   ]
+  },
+  "46a2060d1b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The Democrats' platform of 1912 opposed 'the establishment of a central bank'",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/1912-democratic-party-platform",
+     "note": "'We oppose the so-called Aldrich bill or the establishment of a central bank.'"
+    },
+    {
+     "claim": "Stem: the law 'named the new thing the Federal Reserve System'",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/Federal_Reserve_Act",
+     "note": "The law of 1913 nowhere uses that name (read through to its end; the full text at https://fraser.stlouisfed.org/title/federal-reserve-act-966/fulltext agrees). It speaks of 'Federal reserve banks', a 'Federal Reserve Board', 'the reserve banking system' and 'the system established by this Act'. The whole came to be called the Federal Reserve System. Fix: 'The law did not call it a central bank, though. It spoke of Federal Reserve Banks and a Federal Reserve Board, after something that every bank has.'"
+    },
+    {
+     "claim": "Stem: 'The new law made each bank that joined put its reserve in the care of one of twelve regional banks'",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/Federal_Reserve_Act",
+     "note": "Only a part of it. By section 19 a country bank was to keep four twelfths of its reserve in its own vault and five twelfths with its Reserve Bank, and city banks were split in a like way; the share was phased in. All of it had to go there only from the amendment of June 21, 1917 (https://chestofbooks.com/finance/banking/Banking-Principles-And-Practice-2/Amendments-To-Reserve-Requirements.html). Fix: 'The new law made each bank that joined put part of its reserve in the care of ...'. The context's 'gathered many of the pails' already fits."
+    },
+    {
+     "claim": "1907: savers came for their money, and many banks held on to their cash",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/panic-of-1907",
+     "note": "New York's clearing banks limited what they paid out in cash."
+    },
+    {
+     "claim": "Key: money not lent out, kept for savers who come for theirs",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/FederalReserveSystem.html",
+     "note": "'Reserve' in the title stood for its part as holder and supplier of reserves; the authors left out 'central bank' on purpose."
+    },
+    {
+     "claim": "Wrong: owners' money; profit kept back; money borrowed from other banks",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/FederalReserveSystem.html",
+     "note": "Capital, retained profit and a loan, none of them the reserve meant here."
+    },
+    {
+     "claim": "Members that ran short could borrow from their Reserve Bank",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/feds-formative-years",
+     "note": ""
+    },
+    {
+     "claim": "No set reserve required since March 2020",
+     "result": "ok",
+     "source": "https://www.federalreserve.gov/monetarypolicy/reservereq.htm",
+     "note": "Zero from March 26, 2020."
+    }
+   ]
+  },
+  "e9932bb8f2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Martin was chairman from 1951 to 1970",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_McChesney_Martin",
+     "note": "April 2, 1951 to the end of January 1970."
+    },
+    {
+     "claim": "Slow business early in 1954; the rate lowered twice",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/annual-report-board-governors-federal-reserve-system-117/1954-2411/fulltext",
+     "note": "February, and April to May: 2 to 1.75 to 1.5 percent."
+    },
+    {
+     "claim": "Raised three times from April to October 1955; borrowing at a great pace",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/annual-report-board-governors-federal-reserve-system-117/1955-2412/fulltext",
+     "note": "April, August, September; a fourth in November."
+    },
+    {
+     "claim": "Quotation, October 19, 1955, to investment bankers: 'the chaperone who has ordered the punch bowl removed just when the party was really warming up'",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/statements-speeches-william-mcchesney-martin-jr-448/address-new-york-group-investment-bankers-association-america-7800/fulltext",
+     "note": "Word for word. He said 'as one writer put it', so the picture was not his own. The stem says only that he told them so, which is true; do not let the card call it his invention."
+    },
+    {
+     "claim": "Key: the chaperone had filled the bowl",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/annual-report-board-governors-federal-reserve-system-117/1954-2411/fulltext",
+     "note": "In 1954 the Federal Reserve itself was making credit easy."
+    },
+    {
+     "claim": "Wrong: the guests had nearly stopped; had asked for it; no right to end it",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/annual-report-board-governors-federal-reserve-system-117/1955-2412/fulltext",
+     "note": ""
+    },
+    {
+     "claim": "December 1965: the rate raised; Johnson called Martin to his ranch; 'You've got me in a position where you can run a rapier into me and you've done it'",
+     "result": "ok",
+     "source": "https://www.richmondfed.org/publications/research/econ_focus/2016/q3-4/federal_reserve",
+     "note": "Told by his biographer Robert Bremner."
+    }
+   ]
+  }
+ },
+ "unit_notes": "5 ok, 4 error, 1 uncertain. No key is false. The errors: the 'Treasury gets almost nothing' line is out of date (2762c65e8d, context); overnight lending between banks is told as a thing of today (5c3360c63a: date it 2005); the gold promise stood on the back of the 1914 notes, not the face (5dc2065fb0, context); the law of 1913 did not use the name Federal Reserve System, and took only part of each bank's reserve (46a2060d1b, stem). Uncertain: New Zealand's agreement from December 1999 (ed43c9439a: say 1995)."
+}
