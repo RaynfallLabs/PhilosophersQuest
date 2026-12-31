@@ -1,0 +1,93 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "67b040fcc6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(123>85)"
+   ],
+   "flag": []
+  },
+  "6b7e6f1ed0": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(127>85)"
+   ],
+   "flag": []
+  },
+  "5021f15f08": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(99>85)"
+   ],
+   "flag": []
+  },
+  "36e241db16": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(125>85)"
+   ],
+   "flag": []
+  },
+  "c39db40dd0": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(124>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): franc"
+   ]
+  },
+  "6f7db4c55b": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(91>85)"
+   ],
+   "flag": []
+  },
+  "a3232475e3": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(100>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): pay"
+   ]
+  },
+  "78f76fac29": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(109>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): john"
+   ]
+  },
+  "e81ed55837": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(125>85)"
+   ],
+   "flag": []
+  },
+  "fe2a864f23": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(132>85)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
