@@ -1,0 +1,518 @@
+{
+ "unit": "the-inflation-of-the-1970s",
+ "questions": {
+  "741207e3e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: with prices first and jobs two years later, a president facing a vote has reason to ask for less new money until it is over",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Monetarism.html",
+     "note": "Follows from the stem's own reversed order. Only the higher prices would fall before the vote."
+    },
+    {
+     "claim": "Nixon and Burns, Oval Office, March 19, 1971; 'late summer and fall this year in order to affect next year'; the lag; the tape",
+     "result": "ok",
+     "source": "https://prde.upress.virginia.edu/conversations/4006733",
+     "note": "Words match. Nixon: 'there's a hell of a lag.' Burns: 'Exactly.'"
+    },
+    {
+     "claim": "Most of the climb in prices comes a year or two after the money, and output moves first",
+     "result": "ok",
+     "source": "https://www.bankofengland.co.uk/external-mpc-discussion-paper/2001/the-lag-from-monetary-policy-actions-to-inflation-friedman-revisited",
+     "note": "Read in the search extract only: Friedman's twenty months (M1) and twenty-three months (M2); later American studies about two years."
+    },
+    {
+     "claim": "Wrong choices: as much new money; more new money; nothing would change in time",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Monetarism.html",
+     "note": "In the reversed order each leaves the higher prices before the vote and the jobs after it."
+    },
+    {
+     "claim": "CONTEXT: Burns made loans cheaper that fall",
+     "result": "ok",
+     "source": "https://www.econlib.org/nixonflation/",
+     "note": "Burns to Nixon, November 10, 1971: 'we are reducing the discount rate today.' The rate between banks fell from 5.57 percent in August 1971 to 3.30 in February 1972 (https://fred.stlouisfed.org/data/FEDFUNDS.txt)."
+    },
+    {
+     "claim": "CONTEXT: money grew about 13 percent in 1971 and again in 1972",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "M2, December to December: 13.4 and 13.0."
+    },
+    {
+     "claim": "CONTEXT: fewer people out of work on Election Day than a year before",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/UNEMPLOY.txt",
+     "note": "4,602,000 in November 1972 against 5,161,000 in November 1971; 5.3 percent against 6.0."
+    },
+    {
+     "claim": "CONTEXT: prices up less than 4 percent a year at the vote, almost 9 in 1973, 12 in 1974",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "3.7 percent; 8.7; 12.3."
+    }
+   ]
+  },
+  "d30d4639fd": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: limits on prices are like holding the speedometer's needle while the car speeds up",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/great-inflation",
+     "note": "The controls 'only temporarily slowed the rise in prices.' Money grew by 28 percent meanwhile, and prices rose 8.7 percent in 1973 and 12.3 in 1974."
+    },
+    {
+     "claim": "At the end of 1972 there were 28 percent more dollars than two years before, 'though the country was turning out only about 9 percent more goods and services'",
+     "result": "error",
+     "source": "https://fred.stlouisfed.org/data/GDPC1.txt",
+     "note": "The two figures cover different spans. The 28 percent runs from the end of 1970 to the end of 1972. The 9 percent (8.7) sets the whole year 1972 against the whole year 1970 (F10). End to end, like the money, output rose from 5,299.7 to 5,912.2, which is 11.6 percent. FIX: 'though the country was turning out only about 12 percent more goods and services.' The key is untouched. Put both spans in F10."
+    },
+    {
+     "claim": "28 percent more dollars, in cash and in the bank",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "626.6 to 802.3, up 28.0 percent."
+    },
+    {
+     "claim": "August 15, 1971; ninety days; prices, wages and rents; 'nobody might raise them'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Executive_Order_11615",
+     "note": "OPTIONAL: 'nobody' has one exception. Section 1(c) left out 'the prices charged for raw agricultural products.' 'Almost nobody' would be exact."
+    },
+    {
+     "claim": "Nearly three people in four liked the freeze",
+     "result": "ok",
+     "source": "https://time.com/archive/6876941/the-nation-support-from-the-rank-and-file/",
+     "note": "73 percent for, 16 against, 1,114 asked."
+    },
+    {
+     "claim": "Nixon cut the dollar's tie to gold the same night",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-nation-outlining-new-economic-policy-the-challenge-peace",
+     "note": "Same speech."
+    },
+    {
+     "claim": "Prices up less than 4 percent in each of the two years; 12 percent in the course of 1974",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "3.3, 3.4 and 12.3."
+    },
+    {
+     "claim": "The government went on limiting rises after the ninety days; most limits ended in April 1974",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/commandingheights/shared/minitext/ess_nixongold.html",
+     "note": "Limits on oil and natural gas stayed longer, so 'most' is right."
+    },
+    {
+     "claim": "Wrong choices: easing the gas pedal; braking too hard; watching and doing nothing",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "Nothing slowed the money, and the freeze was an act."
+    },
+    {
+     "claim": "CONTEXT: Nixon in February 1971, 'in peacetime on a broad basis will not work'; 'strong support'",
+     "result": "ok",
+     "source": "https://udel.edu/udaily/2017/february/nixon-tapes-research-unearths-economic-surprises",
+     "note": "Two talks a few days apart in the same month."
+    }
+   ]
+  },
+  "3a7a10cc6a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: buyers would not pay 49 cents because their own selling prices were frozen",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,907529,00.html",
+     "note": "'wholesalers and retailers refuse to pay more for supplies since their own prices are frozen.' A newspaper of June 27, 1973 says the same of Maine's poultry firms (https://abacus.bates.edu/muskie-archives/ajcr/1973/Chicken%20Feed.html)."
+    },
+    {
+     "claim": "About a million chicks killed, many of them by drowning, early summer 1973",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,907529,00.html",
+     "note": "Time: 'gassing, drowning and suffocating a million baby chicks.' No source gives the share drowned. OPTIONAL: 'some of them by drowning.'"
+    },
+    {
+     "claim": "Mississippi: about 49 cents a pound to raise, 40 cents paid",
+     "result": "ok",
+     "source": "https://content.time.com/time/subscriber/article/0,33009,907529,00.html",
+     "note": "Jim Buck Ross, the state's agriculture commissioner."
+    },
+    {
+     "claim": "Freeze of June 1973: up to 60 days, at the prices of the first days of June",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-nation-announcing-price-control-measures",
+     "note": "June 13; first eight days of June."
+    },
+    {
+     "claim": "Farm crops and animals left free, for fear that farmers would raise less",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-the-nation-announcing-price-control-measures",
+     "note": "A freeze there would 'reduce supplies instead of increasing them.'"
+    },
+    {
+     "claim": "Wrong choices: shoppers would switch meats; farmers were not allowed; feed would go up again",
+     "result": "ok",
+     "source": "https://abacus.bates.edu/muskie-archives/ajcr/1973/Chicken%20Feed.html",
+     "note": "The store price could not move; raw farm prices were free; the cost of feed is no reason for a buyer to refuse."
+    },
+    {
+     "claim": "CONTEXT: feed went on climbing; ranchers held back cattle; shoppers emptied the shelves",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/commandingheights/shared/minitext/ess_nixongold.html",
+     "note": "Corn kept rising in June 1973 (the Maine page above)."
+    }
+   ]
+  },
+  "176af28f30": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: money put in a bank is lent and spent, so saving it does little to the climb as a whole",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": "True as the stem supposes it. For the reviser: in 1975 itself bank loans shrank slightly (https://fred.stlouisfed.org/data/LOANS.txt: 531.3 to 528.5), so no context should say that the banks did lend it out that year."
+    },
+    {
+     "claim": "Prices up 12 percent in a year when Ford spoke in October 1974",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "11.9 percent to September, 12.1 to October."
+    },
+    {
+     "claim": "Public enemy number one; the WIN button; October 8, 1974",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/address-joint-session-the-congress-the-economy",
+     "note": ""
+    },
+    {
+     "claim": "Waste less, hunt for bargains, plant a garden, save",
+     "result": "ok",
+     "source": "https://www.presidency.ucsb.edu/documents/remarks-the-annual-convention-the-future-farmers-america-kansas-city-missouri",
+     "note": "October 15, the same month."
+    },
+    {
+     "claim": "Tens of thousands of letters, most of them asking for a button",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Whip_Inflation_Now",
+     "note": "80,000 pieces of mail, mostly for buttons."
+    },
+    {
+     "claim": "Money went on growing",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "893.3 in October 1974, 925.0 in March 1975."
+    },
+    {
+     "claim": "Wrong choices: the $30 lies still; stores sell beef for less; families would tire",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": "A bank lives by lending; one price is not all prices; the stem has every family do it."
+    },
+    {
+     "claim": "CONTEXT: given up in March 1975",
+     "result": "ok",
+     "source": "https://www.history.com/articles/ford-inflation-win-program",
+     "note": ""
+    }
+   ]
+  },
+  "6ad782024e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: on the 1960s view the sum should stay much the same",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PhillipsCurve.html",
+     "note": "On the curve fitted to 1961-69, joblessness falling from 6 percent to 4 costs a little more than half a point and then 1.25 points of inflation, so the sum hardly moves."
+    },
+    {
+     "claim": "Okun advised President Johnson; he added the two figures",
+     "result": "ok",
+     "source": "https://www.brookings.edu/articles/the-brookings-institutions-arthur-okun-father-of-the-misery-index/",
+     "note": "He called it the discomfort index (Time, below); the stem rightly says that people came to call it the misery index."
+    },
+    {
+     "claim": "12.8 on Election Day 1976; Carter used it against Ford",
+     "result": "ok",
+     "source": "https://time.com/archive/6858387/business-trying-to-measure-misery/",
+     "note": "Inflation 5, joblessness 7.8. Reagan in 1980 put the figure that Carter had used at 12.5, so the stem is right to tie 12.8 to Election Day only."
+    },
+    {
+     "claim": "Over 20 late in 1980; Reagan used it against Carter",
+     "result": "ok",
+     "source": "https://www.debates.org/voter-education/debate-transcripts/october-28-1980-debate-transcript/",
+     "note": "'in excess of 20 percent.' Worked out: 20.1 in September, 20.3 in October."
+    },
+    {
+     "claim": "Wrong choices: climbs in good years; climbs every year; drops in good years",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/PhillipsCurve.html",
+     "note": "Each counts one half, or takes the level of prices for the speed of their climb."
+    },
+    {
+     "claim": "CONTEXT: 1962 about 1 and 5.5; 1966 3 and 3.8; 1980 13.5 and 7.1",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/UNRATE.txt",
+     "note": "Worked out from the monthly figures: 1.2 and 5.6; 3.0 and 3.8; 13.5 and 7.2. The yearly tables print 5.5 and 7.1."
+    }
+   ]
+  },
+  "0622074592": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the same dollars at prices 10 percent higher buy fewer tables, so fewer hands are needed",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": "1/1.10 leaves 9.1 percent fewer things. Al is made up."
+    },
+    {
+     "claim": "Prices climbed faster each year since 1976",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "4.9, 6.7, 9.0, 13.3."
+    },
+    {
+     "claim": "The Federal Reserve had made the extra dollars in the years before",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "M2 up 13.4, 10.3 and 7.5 percent in 1976, 1977 and 1978. 'Suppose that this year it makes none' is rightly a supposition: it did not happen in 1979 or after."
+    },
+    {
+     "claim": "Wrong choices: rivals ask the same; others got raises; back to the old price at no loss",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": "All families together have no more to spend, and he has signed for the higher pay and wood."
+    },
+    {
+     "claim": "CONTEXT: Volcker, January 1980, 'tends to become a self-fulfilling prophecy'",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/statements-speeches-paul-a-volcker-451/remarks-national-press-club-washington-dc-8210/fulltext",
+     "note": "January 2, 1980, National Press Club. Words match."
+    }
+   ]
+  },
+  "ba8d9e9d9c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: driven by oil alone, prices should nearly have stopped climbing from 1976 to 1978, at a higher level",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": "Such shocks are 'seldom large enough to account for much inflation.' The key holds with the fix below."
+    },
+    {
+     "claim": "'Oil stayed costly, but from 1974 to 1978 its price went up by only about a sixth, half as fast as prices as a whole'",
+     "result": "error",
+     "source": "https://www.eia.gov/totalenergy/data/annual/showtext.cfm?t=ptb0521",
+     "note": "True only of oil from abroad: $12.52 to $14.57, up 16.4 percent. American oil rose from $7.18 to $10.61, up 47.8 percent, and all the oil that refiners bought from $9.07 to $12.46, up 37.4 percent, which is faster than prices as a whole (32.3). The second mention drops the words 'from abroad.' FIX: 'Oil from abroad stayed costly, but from 1974 to 1978 its price went up by only about a sixth, half as fast as prices as a whole.' In the context: 'It cannot lift them again each year while oil from abroad stands almost still.' Add the other two rows to F29."
+    },
+    {
+     "claim": "About $4 a barrel in 1973 and $12.50 in 1974 for oil from abroad",
+     "result": "ok",
+     "source": "https://www.eia.gov/totalenergy/data/annual/showtext.cfm?t=ptb0521",
+     "note": "$4.08 and $12.52."
+    },
+    {
+     "claim": "Arab countries refused to sell over the help to Israel, and sold again that spring",
+     "result": "ok",
+     "source": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+     "note": "October 19, 1973 to March 1974."
+    },
+    {
+     "claim": "Prices up 12 percent in the course of 1974; CONTEXT: about 5, 7 and 9 percent in 1976 to 1978",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "12.3; 4.9, 6.7, 9.0."
+    },
+    {
+     "claim": "CONTEXT: money grew about 10 percent a year over those three years",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "10.4 a year."
+    },
+    {
+     "claim": "Wrong choices: gone on as before; faster; back down to 1973",
+     "result": "ok",
+     "source": "https://www.eia.gov/totalenergy/data/annual/showtext.cfm?t=ptb0521",
+     "note": "A price that is high but hardly moving adds little more; the two years of passing it on were over; oil from abroad never fell back."
+    }
+   ]
+  },
+  "83b8ee909e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the split vote told people that the board would not go much further",
+     "result": "ok",
+     "source": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2004/12/october-6-1979/",
+     "note": "The press read it as 'an indication that the Fed was not going to undertake further actions.' The Treasury's speech agrees: the chance of more 'was all but gone' (https://home.treasury.gov/news/press-releases/js2001)."
+    },
+    {
+     "claim": "Carter put Volcker in, August 1979; prices up about 12 percent in a year",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Paul_Volcker",
+     "note": "Named July 25, sworn in August 6. CPI to August 1979: 11.8 percent."
+    },
+    {
+     "claim": "September 18: 11 percent, four to three, made public",
+     "result": "ok",
+     "source": "https://home.treasury.gov/news/press-releases/js2001",
+     "note": "The 11 percent is at https://www.centralbanking.com/central-banks/governance/people/4597466/paul-volcker-1927-2019 ."
+    },
+    {
+     "claim": "Gold and silver jumped once the vote was known",
+     "result": "ok",
+     "source": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2004/12/october-6-1979/",
+     "note": "'Gold and silver prices jumped ... once the news of the discount rate vote became public.'"
+    },
+    {
+     "claim": "When the rate goes up, loans cost more, fewer are made, and less new money comes into being",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/LOANS.txt",
+     "note": "Sound as a rule. In 1980-82 the first two showed plainly and the third did not (see unit_notes). OPTIONAL: 'and less new money comes into being than would have.'"
+    },
+    {
+     "claim": "Wrong choices: much too far; costlier loans push prices up; banks borrow elsewhere",
+     "result": "ok",
+     "source": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2004/12/october-6-1979/",
+     "note": "None is what buyers of gold took from the count."
+    },
+    {
+     "claim": "CONTEXT: Volcker's 'too little, too late to influence expectations'",
+     "result": "ok",
+     "source": "https://ca.finance.yahoo.com/news/william-watson-central-bankers-read-152519780.html",
+     "note": "Quoted from his memoir in a newspaper column; the book itself was not opened."
+    },
+    {
+     "claim": "CONTEXT: October 6, a Saturday, every member behind him; 'they would hold back the money itself and let interest rates go where they might'",
+     "result": "ok",
+     "source": "https://home.treasury.gov/news/press-releases/js2001",
+     "note": "True as what they set out to do. Do not turn it into a report that the money was held back. Safer: 'they would hold back the reserves that banks lend on,' which is Volcker's own account (https://fraser.stlouisfed.org/title/statements-speeches-paul-a-volcker-451/remarks-national-press-club-washington-dc-8210/fulltext)."
+    },
+    {
+     "claim": "CONTEXT: near 14 percent by the end of the year, later near 20",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FEDFUNDS.txt",
+     "note": "13.8 in December 1979; 19.1 in January and June 1981 as monthly averages."
+    }
+   ]
+  },
+  "eb0f75fb17": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Dean has done worse and the bank better than each expected",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": "When inflation comes in below what was expected, the lender gains at the borrower's expense. Holds with both fixes below."
+    },
+    {
+     "claim": "Volcker 'holds back the making of new money'",
+     "result": "error",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "The record does not bear it out: every count of money went on growing, and the widest one grew faster than in 1978 and 1979 (figures in unit_notes). FIX: 'But Paul Volcker, the head of the Federal Reserve, the country's central bank, lets interest rates climb to nearly 20 percent, and bank loans grow only half as fast as before.' Bank loans grew 14.6 percent a year from 1976 to 1979 and 7.2 from 1979 to 1982 (https://fred.stlouisfed.org/data/LOANS.txt)."
+    },
+    {
+     "claim": "'By 1983 prices, corn among them, climb by less than 4 percent a year'",
+     "result": "error",
+     "source": "https://fred.stlouisfed.org/data/WPU012202.txt",
+     "note": "Right for prices as a whole (3.8 percent in 1982 and in 1983), wrong for corn. Corn fell in 1981 and stood no higher at the end of 1982, then leapt 38 percent in the course of 1983 (index 95.9 to 132.2). At the end of 1983 it was still a little below the end of 1980 (136.8). FIX: 'Prices climb by less than 4 percent in 1982 and again in 1983, and at the end of 1983 corn sells for no more than it did at the end of 1980.' This serves the key better, since Dean counted on about 10 percent a year. 'Dean borrowed money at the end of 1980' would match it exactly."
+    },
+    {
+     "claim": "Corn went up along with everything else in the 1970s",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/WPU012202.txt",
+     "note": "From 50.2 in December 1971 to 107.9 in December 1979, though it fell for some years after 1974."
+    },
+    {
+     "claim": "Wrong choices: Dean better and the bank worse; both better; both as expected",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": "The payments are fixed, so what one gains the other loses."
+    },
+    {
+     "claim": "CONTEXT: Iowa farm land lost about 65 percent from 1981 to 1987",
+     "result": "ok",
+     "source": "https://ag.purdue.edu/commercialag/home/resource/2016/08/trends-in-land-price-cash-rents-and-price-to-rent-ratios-for-iowa-illinois-and-indiana",
+     "note": "65 percent by the Department of Agriculture's figures; Wikipedia gives 60 percent to 1986."
+    },
+    {
+     "claim": "CONTEXT: many farmers could not pay, and their banks lost too",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1980s_farm_crisis",
+     "note": "About 300,000 defaulted; farm banks were over half of the failures by 1985."
+    }
+   ]
+  },
+  "3891464f4c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: a lender for thirty years asks more because he expects the dollars paid back to buy much less",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": "Expected inflation is 'passed through entirely to the nominal rate.'"
+    },
+    {
+     "claim": "Builders put stamps on lumber and mailed it to Volcker",
+     "result": "ok",
+     "source": "https://insurancenewsnet.com/oarticle/2-by-4s-a-lasting-legacy-of-volckers-bold-interest-rate-tinkering",
+     "note": "'put postage stamps on bricks and on 2-by-4 wooden planks.' The kept piece is dated about 1980, and the stem rightly gives the mailing no date."
+    },
+    {
+     "claim": "More than 17 percent for a house loan in January 1982",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/MORTGAGE30US.txt",
+     "note": "17.30 to 17.61."
+    },
+    {
+     "claim": "That month he told 3,000 builders no; 'the pain we have suffered would have been for naught'",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/statements-speeches-paul-a-volcker-451/remarks-national-association-home-builders-38th-annual-convention-exposition-las-vegas-nevada-8249/fulltext",
+     "note": "January 25, 1982, Las Vegas. The 3,000 is Time's: https://time.com/archive/6699020/volcker-on-the-spot/ ."
+    },
+    {
+     "claim": "More money, Volcker held, would not make such long loans cheap",
+     "result": "ok",
+     "source": "https://fraser.stlouisfed.org/title/statements-speeches-paul-a-volcker-451/remarks-national-association-home-builders-38th-annual-convention-exposition-las-vegas-nevada-8249/fulltext",
+     "note": "Giving up control of money 'could only raise fresh questions about inflation' and so harm the hope of lower rates."
+    },
+    {
+     "claim": "Reagan the next month: confidence in the Federal Reserve",
+     "result": "ok",
+     "source": "https://www.reaganlibrary.gov/research/speeches/21882b",
+     "note": "February 18, 1982."
+    },
+    {
+     "claim": "Wrong choices: more families come; fewer dollars to lend; families fail to pay",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Inflation.html",
+     "note": "Few could pay that rate; more money leaves banks more to lend; faster inflation makes an old debt easier to pay."
+    },
+    {
+     "claim": "CONTEXT: 'Volcker kept on, though in late 1982 more than one worker in ten had no job'",
+     "result": "error",
+     "source": "https://www.stlouisfed.org/publications/review/2025/jan/volcker-tightening-cycle-explaining-1982-course-reversal",
+     "note": "By late 1982 he had already let up. The Federal Reserve began cutting in July 1982, and the rate between banks fell from 14.15 percent in June to 8.95 in December (https://fred.stlouisfed.org/data/FEDFUNDS.txt). Joblessness passed 10 percent only in September. FIX: 'Volcker held on into the summer of 1982, though by then more than nine workers in a hundred had no job. The Federal Reserve began to let interest rates down that July, and joblessness still reached almost 11 in a hundred by the end of the year.' (9.4 in May, 9.6 in June, 10.8 in November and December: https://fred.stlouisfed.org/data/UNRATE.txt)"
+    },
+    {
+     "claim": "CONTEXT: money more than doubled from 1971 to 1979; house loans about 7 percent, then 11",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/M2SL.txt",
+     "note": "2.08 times; 7.33 percent in April 1971, 11.08 in August 1979."
+    },
+    {
+     "claim": "CONTEXT: prices up more than 12 percent in 1980, less than 4 in 1983; about 9 percent for a house loan at the end of 1986",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/CPIAUCNS.txt",
+     "note": "12.5; 3.8; 9.29."
+    }
+   ]
+  }
+ },
+ "unit_notes": "WHAT DID VOLCKER'S FEDERAL RESERVE HOLD BACK, 1979 TO 1983? THE PLAINEST TRUE SENTENCE FOR A STEM: 'Paul Volcker, the head of the Federal Reserve, let interest rates climb to nearly 20 percent, and bank loans then grew only half as fast as before.' Not money itself. Growth in percent, December to December, worked out from FRED. Widest count (M2): 1977 10.3, 1978 7.5, 1979 7.9, then 1980 8.5, 1981 9.7, 1982 8.6, 1983 11.4. Narrow count (M1): 8.1, 8.0, 6.9, then 7.0, 6.9, 8.7, 9.8 (Econlib's Monetarism page prints the same M1 figures for 1979-82). So the second half of F47 is wrong as well: the narrower count hardly slowed. The one clear exception is 1981, when M1 with the shift into new kinds of accounts taken out grew only 2.3 percent while M2 grew 9.4 (Board staff memo of February 1982, https://www.federalreserve.gov/monetarypolicy/files/FOMC19820201Memo01.pdf, read in the search extract only). The money that the Federal Reserve itself makes (the monetary base, adjusted; BOGAMBSL) grew 8.9 in 1979, then 8.3, 4.9, 7.5 and 9.6. WHAT IT SET OUT TO HOLD BACK was the reserves that banks lend on. Volcker, January 2, 1980: 'by means of restraining the volume of reserves available to support deposits in the banking system' (https://fraser.stlouisfed.org/title/statements-speeches-paul-a-volcker-451/remarks-national-press-club-washington-dc-8210/fulltext). WHAT DID SLOW was lending. Bank loans grew 13.6, 17.3 and 12.9 percent in 1977, 1978 and 1979, then 7.2, 7.1 and 7.2 in 1980, 1981 and 1982 (https://fred.stlouisfed.org/data/LOANS.txt): 14.6 a year against 7.2, which is 'half as fast.' The Federal Reserve's report of early 1981 shows the same turn, bank credit up 12.3 percent in 1979 and 7.9 in 1980, while M2 went from 9.0 to 9.8 (https://fraser.stlouisfed.org/title/monetary-policy-objectives-1981-1230/fulltext). The rate between banks averaged 19.1 percent in January and June 1981 (https://fred.stlouisfed.org/data/FEDFUNDS.txt), so 'nearly 20 percent' is right. DO NOT WRITE that he stopped, cut or held back the making of new money, that money grew more slowly, or that no new money was made. A stem may say what he set out to do ('to hold back the reserves that banks lend on'). The sentence says 'and,' not 'so,' because limits on credit in 1980 and two slumps slowed lending too. WHERE IT TOUCHES THIS UNIT: only question 9 states it as fact. Question 6 supposes it, question 8's context tells it as a plan, and question 10 says only that the builders wanted more. Correct F47, and the line in lead_notes stands. SOURCES NOT OPENED: the Bank of England paper on the lag and the staff memo (search extracts only). Volcker's memoir was read through a newspaper column."
+}
