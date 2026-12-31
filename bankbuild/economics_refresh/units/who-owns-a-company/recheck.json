@@ -1,0 +1,81 @@
+{
+ "unit": "who-owns-a-company",
+ "questions": {
+  "d2aea13808": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.law.cornell.edu/wex/sole_proprietorship",
+    "https://www.nclc.org/debt-collectors-are-emptying-families-bank-accounts/"
+   ]
+  },
+  "177c5d45ba": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://static.case.law/nc/249/cases/0467-01.json"
+   ]
+  },
+  "da5a51c758": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.cambridge.org/core/product/8A3C53E4533F78C759932C21A7B438C9/core-reader",
+    "https://electricscotland.com/history/banking/chapter25.htm"
+   ]
+  },
+  "8f02edf284": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Automatic_Self-Cleansing_Filter_Syndicate_Co_Ltd_v_Cuninghame"
+   ]
+  },
+  "cc6baf6851": {
+   "verdict": "pass",
+   "why": "Context only was changed; it is right.",
+   "sources": [
+    "https://www.irs.gov/businesses/small-businesses-self-employed/forming-a-corporation"
+   ]
+  },
+  "5a44af4702": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.nrn.com/restaurant-franchising/bk-franchisees-10-lost-on-each-1-double-cheeseburger",
+    "https://www.lathropgpm.com/insights/florida-federal-court-grants-burger-kings-motion-to-dismiss-franchisee-class-action-suit"
+   ]
+  },
+  "a491f364a3": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Green_Bay_Packers,_Inc.",
+    "https://en.wikipedia.org/wiki/Green_Bay_Packers_Foundation"
+   ]
+  },
+  "7354cfd96c": {
+   "verdict": "pass",
+   "why": "The scene reader's 'thin': 'Savings in the names of the other two' can be read as Wayne's own money hidden under their names. The idea and the other choices stand.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Savings in the names of the other two",
+     "new": "Partners who had savings of their own"
+    }
+   ],
+   "sources": [
+    "https://nextshark.com/ronald-wayne-interview",
+    "https://en.wikipedia.org/wiki/Ronald_Wayne"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Savings in the names of the other two",
+     "new": "Partners who had savings of their own"
+    }
+   ],
+   "was": "7354cfd96c"
+  }
+ }
+}

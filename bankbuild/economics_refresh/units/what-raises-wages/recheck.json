@@ -1,0 +1,115 @@
+{
+ "unit": "what-raises-wages",
+ "questions": {
+  "3c061a618b": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/High-Tech_Employee_Antitrust_Litigation",
+    "https://research.upjohn.org/up_workingpapers/398"
+   ]
+  },
+  "a91ff1b5d1": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://erenow.org/common/theshackledcontinent2004/9.php"
+   ]
+  },
+  "4c9a67bcf2": {
+   "verdict": "pass",
+   "why": "The French tables would not open as text here: the bicycle's 633 hours and 'almost always close to one hourly wage' for the haircut were confirmed in search extracts, and the haircut's prices of 1905 and 1966 rest on the fact-checker's reading.",
+   "sources": [
+    "https://grokipedia.com/page/Baumol_effect",
+    "https://stats.fourastie-sauvy.org/include/php/prd2pdf.php?prd=1605"
+   ]
+  },
+  "edb15d4591": {
+   "verdict": "pass",
+   "why": "Context only was changed; the sum is right (3 x $20 = 2 x $30).",
+   "sources": [
+    "https://www.econlib.org/library/Enc/LaborUnions.html"
+   ]
+  },
+  "41a54fdf4a": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://eh.net/encyclopedia/child-labor-in-the-united-states/"
+   ]
+  },
+  "6f12cfbeec": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://eh.net/encyclopedia/the-economic-impact-of-the-black-death/",
+    "https://en.wikipedia.org/wiki/Ordinance_of_Labourers_1349"
+   ]
+  },
+  "b202d39f19": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://eh.net/encyclopedia/hours-of-work-in-u-s-history/",
+    "https://fred.stlouisfed.org/data/A0107AUSA322NNBR"
+   ]
+  },
+  "6550594cdc": {
+   "verdict": "pass",
+   "why": "Lewis's words of 1954 come from one Australian visitor's memory (Sir Edward Warren, told to Time in 1966), and the stem gives them as plain record. A few words close it (the lead's ruling).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He told visitors from Australia in 1954 that",
+     "new": "He told visitors from Australia in 1954, as one of them recalled, that"
+    }
+   ],
+   "sources": [
+    "https://time.com/archive/6889178/australia-prosperity-out-of-the-pit/",
+    "https://wvencyclopedia.org/entries/1698",
+    "https://fraser.stlouisfed.org/title/technological-change-productivity-bituminous-coal-industry-1920-60-4857/fulltext"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He told visitors from Australia in 1954 that",
+     "new": "He told visitors from Australia in 1954, as one of them recalled, that"
+    }
+   ],
+   "was": "7f2f0bc960"
+  },
+  "30c8705903": {
+   "verdict": "pass",
+   "why": "The scene reader's 'thin': nothing ties the missing raise to the machines, so 'the owners, and nobody else' stays open. The source has the owners give the clean air as their reason for no raise. The same source compares the stonecutters with 'men in other professions', not with men of the town.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The owners said that the stonecutters would gain the most from the clean air.",
+     "new": "The owners' reason for giving them none was that the stonecutters would gain the most from the clean air."
+    },
+    {
+     "where": "question",
+     "old": "than other men of the town",
+     "new": "than men in other trades"
+    }
+   ],
+   "sources": [
+    "https://vtdigger.org/2023/11/05/then-again-killer-dust-decimated-the-ranks-of-barre-granite-cutters/",
+    "https://workdaymagazine.org/artistry-and-activism-stonecutters-have-made-their-mark-in-communities-workplaces-2"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The owners said that the stonecutters would gain the most from the clean air.",
+     "new": "The owners' reason for giving them none was that the stonecutters would gain the most from the clean air."
+    },
+    {
+     "where": "question",
+     "old": "than other men of the town",
+     "new": "than men in other trades"
+    }
+   ],
+   "was": "02ab48df90"
+  }
+ }
+}
