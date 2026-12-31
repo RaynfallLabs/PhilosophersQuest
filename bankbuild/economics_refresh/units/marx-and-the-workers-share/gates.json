@@ -1,20 +1,29 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "df44f0f721: no scene reader has read this stem",
+  "16bc7607fd: no scene reader has read this stem",
+  "e11050a70a: no scene reader has read this stem",
+  "650c746f9e: no scene reader has read this stem",
+  "dd135d8863: no scene reader has read this stem",
+  "bc3cd24b9f: no scene reader has read this stem",
+  "3214a3cd69: no scene reader has read this stem",
+  "7cd996dc12: no scene reader has tried these choices: ['It does not say how much of each good the country needs']"
+ ],
  "questions": {
-  "c7d78bb0b9": {
+  "df44f0f721": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(139>85)"
+    "voice: too_long(144>85)"
    ],
    "flag": []
   },
-  "1613a56256": {
+  "16bc7607fd": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(143>85)"
+    "voice: too_long(150>85)"
    ],
    "flag": []
   },
@@ -26,19 +35,21 @@
    ],
    "flag": []
   },
-  "6baaa2270d": {
+  "e11050a70a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(138>85)"
+    "voice: too_long(136>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): count"
+   ]
   },
-  "fea028a3ee": {
+  "650c746f9e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(116>85)"
+    "voice: too_long(133>85)"
    ],
    "flag": []
   },
@@ -50,27 +61,27 @@
    ],
    "flag": []
   },
-  "7a69ab3e7d": {
+  "dd135d8863": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(147>85)"
+    "voice: too_long(171>85)"
    ],
    "flag": []
   },
-  "53ff223e85": {
+  "bc3cd24b9f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(139>85)"
    ],
    "flag": []
   },
-  "3351831610": {
+  "3214a3cd69": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(124>85)"
+    "voice: too_long(123>85)"
    ],
    "flag": []
   },
@@ -83,5 +94,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }

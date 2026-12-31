@@ -74,3 +74,7 @@ Interest is only for risk; interest is pay for the use of the thing; a loan retu
 | 10 canal | "Is it certain? Is upkeep counted?" closed by "sure figures" and "after its upkeep is paid" | Nothing, the money is back | None | Only it speaks of time; the stem gives fifty years | Pounds counted and not years; wages are a cost |
 
 Weakest as first planned, and changed before the draft was written: question 9 (it was to key the least use, which `carl-menger-and-value` owns; it now keys why five are worth more than five times one), question 10 (it was to ask for "worth more than they cost," plain common sense), question 5 (three choices would each have fallen to a clause). The untaught guess is the key in none of the ten.
+
+## Added in the revision (pages opened 2026-12-30)
+- F40. Koerber's plan of 1901 was for railways and waterways in Cisleithania, the Austrian half of the empire, and only a small part of it was carried out. So the stem says "all across Austria." https://austria-forum.org/af/AustriaWiki/Ernest_von_Koerber
+- F41. Böhm-Bawerk says only that the spring is "some distance from his house," and does not say how the water moves (PTC 5, read again). That the spring lies higher, and that the pipe brings many times as much, are the bank's, and stand after "Say that." https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=5
