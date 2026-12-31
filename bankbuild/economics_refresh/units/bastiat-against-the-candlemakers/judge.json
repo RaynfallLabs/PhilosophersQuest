@@ -1,0 +1,124 @@
+{
+ "unit": "bastiat-against-the-candlemakers",
+ "questions": {
+  "5e8c4084e5": {
+   "verdict": "revise",
+   "blind_pick": "The sun (right). I solved it as a riddle: floods the country with light, the moment he appears, a foggy island. No idea about trade was needed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "By the test of this spec the reason is the finding, and mine was the clues. Whalers, London gas and the moon all fall to them, so a 5th grader gets it, and it leaves an 8th grader with a name and not with the point. aef068cfec names the sun as well, so for half of the players the riddle is spoiled before they meet it. Meanwhile one item of the core is told and never keyed: whose real pleas he was mocking.",
+     "fix": "Tell the riddle's answer and key the target. Stem: 'Frédéric Bastiat, a French writer, made up a petition in 1845. A petition is a written plea to the lawmakers, and this one came from the candlemakers of France. The sun, they say, floods the whole country with light and asks nothing for it. The moment he appears, their sales stop, and every buyer goes over to him. So they beg for a law to have every window and shutter closed by day. Then people would have to buy candles, and the candlemakers would have work. No candlemaker had really asked for such a thing. But other people had asked the lawmakers for a law of just that kind, and had meant it, and they were the ones whom Bastiat was laughing at. Which of these had they asked for?' Choices: 'A law to keep cheap foreign wheat out of France' (key) / 'A law to hold down the price that bakers ask for bread' / 'A law to end the tax that people pay on salt' / 'A law to keep children from working in the mills'. The wrong choices are other things that people do ask of a government, and the reader has to see what is alike: a maker who wants a cheaper rival shut out. Wheat and not iron or cloth, because aef068cfec tells of those two. Source that French landowners asked for it (F5 and F6 come near). IF THE LEAD WANTS THE RIDDLE KEPT as the unit's one easy question, since the scope lists 'who the rival is', it can stand as it is, and this counts as low."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'The sun is polite to England, they think, because the fog so often hides it there.' The petitioners never say this; the fog is the translator's explanation of the joke (factcheck.json).",
+     "fix": "'The sun seems polite to England because fog so often hides it there: that is the joke.'"
+    }
+   ]
+  },
+  "aef068cfec": {
+   "verdict": "ok",
+   "blind_pick": "It had never stopped the lawmakers before (right), from the law on iron and cloth that had made buyers pay more. The three others are what a real petitioner would say. The best question in the unit, and the answer has a bite.",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "THE LEAD'S QUESTION: can this stem do without the word 'sun'? No. Without it 'light that is free now' and windows 'closed by day' have no meaning, and the reader asks who gives light away and why. That would open a hole in the scene, which outranks a leak. The cure is in 5e8c4084e5.",
+     "fix": "Leave this stem as it is."
+    }
+   ]
+  },
+  "66ca43a8a3": {
+   "verdict": "ok",
+   "blind_pick": "One that came for nothing at all (right), by carrying 'half the work' to its end. The good that people want the most is a live rival. It asks for the point of the whole petition without naming it.",
+   "issues": []
+  },
+  "f7776968fb": {
+   "verdict": "revise",
+   "blind_pick": "Nothing but gaps (right), from the many towns with porters of their own.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'Suppose that Simiot's reason was a good one' grants that a gap makes a town richer. On that supposition 'A railway that made each town on it richer' follows too, and a sharp student can defend it.",
+     "fix": "Replace it with 'A railway with gaps at its largest cities, and none between' (stops halfway; the stem says that the other towns had porters too). And ask: 'Suppose that the lawmakers had followed Simiot's reason all the way down the line.' The key and the other two stand."
+    }
+   ]
+  },
+  "033d38ab3a": {
+   "verdict": "ok",
+   "blind_pick": "No, for they cannot give the law a right that none of them has (right), from the neighbor who would be a thief. Two are yes and two are no, and 'the greater number' is what most of the class would say.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'One man alone cannot guard them well' stands between 'Bastiat wrote' and 'he said', and it is not in his text (factcheck.json).",
+     "fix": "'So a number of men may join together, he wrote, and set up judges and police to do it for them all, and that is what law is.'"
+    }
+   ]
+  },
+  "ee70b646ca": {
+   "verdict": "ok",
+   "blind_pick": "The law that keeps out foreign cloth (right). In the other three a man gives up what was owed or was never his. The stolen sheep is a fine trap, since its buyer did no wrong. The test is really used.",
+   "issues": []
+  },
+  "84dbfccb8d": {
+   "verdict": "revise",
+   "blind_pick": "All could take out more than all put in (right), from help asked for and taxes refused.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The stem puts Bastiat's list into the mouths of 'the people of Paris'. He gives it to the press and the platform, and does not name Paris. Nor do they ask for an end to the taxes 'in the same breath': the state first says that it needs new taxes, and then comes the outcry (factcheck.json).",
+     "fix": "The true order is the better story. Stem: 'The French drove out their king in February 1848, and a great deal was asked of the new government. As Frédéric Bastiat told it, newspapers and speakers cried out that it should find work for all, lend money without interest and teach the young. But when it asked for new taxes to pay for this, the public cried out against them, and wanted the taxes on salt, on drink and on letters ended too. Bastiat sat in the new Assembly, and in September he published an essay about the state. He wished that somebody would offer a prize of a million francs, he wrote, for a good account of what it is. Then he gave his own. It is \"the great fiction, through which everybody endeavors to live at the expense of everybody else.\" A fiction is a thing made up. What was made up here?' Choices: 'That all of them could take out more than all of them put in' (key) / 'That a new government would keep its word better than a king' / 'That the government had a right to tax people who were poor' / 'That the government's help would go to those who needed it most'."
+    }
+   ]
+  },
+  "e97ba44a56": {
+   "verdict": "ok",
+   "blind_pick": "Wine traded for cloth (right), by asking what the minister had forbidden. Machines are the first guess, and nobody forbade them. Hard, and fair.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'He means the law on cloth to look just as foolish. France too has a dull axe and a sharp one, he says': is 'he' Jacques or Bastiat?",
+     "fix": "'Jacques means the law on cloth to look just as foolish.'"
+    },
+    {
+     "axis": "lane",
+     "severity": "low",
+     "what": "T2 `why-nations-trade` keys near to this: Scotland's work 'could make things to swap for far more wine'. This goes a grade deeper, since trade itself has to be seen as the tool, and the lead has given the axe to this unit.",
+     "fix": "None needed. For the audit."
+    }
+   ]
+  },
+  "fd60d90007": {
+   "verdict": "revise",
+   "blind_pick": "Better off, buying for less and selling as before (right), from 'Stulta had changed nothing'. The practical man's fear is offered twice and well.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'A man who called himself practical': he does not. Bastiat calls him so, and he argues for keeping the obstacles on both sides equal (factcheck.json).",
+     "fix": "'Never, said a practical man, unless Stulta does it too, for the two must be kept equal. And the town voted with him.'"
+    }
+   ]
+  },
+  "c4ea4e6fca": {
+   "verdict": "revise",
+   "blind_pick": "Free, so long as they use no threats or blows (right), from the stem's own 'even if nobody had been threatened or hurt'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Threatened or hurt' in the stem becomes 'threats or blows' in the key, and the quotation has already said that the act is innocent when many do it. The reader has only to match words. The clause closes a gap and must stay, so the question should go further.",
+     "fix": "Lay his reasoning on cases: 'By that reasoning, which of these would make a walkout a crime?' Choices: 'They stop a man at the gate who wants to go in and work' (key) / 'They leave on the day when the owner will lose the most by it' / 'They ask for more pay than workers in other shops get' / 'They agree on it in secret and give the owner no warning'. The wrong ones are the real mistakes: that to cause a loss is a crime, that the demand must be fair, that a plan made together is a plot. The key gives the other man the same right to sell his work, which is Bastiat's own ground."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core is asked: the petition, its rival, its point, the gap at Bordeaux, what law is for, the test for plunder, and the great fiction; then the axe, the two towns and the strike. One core item, whose real pleas he was mocking, is told in aef068cfec and in a context but is never the key (see 5e8c4084e5). The unit has wit, and most keys go against a first guess. ON THE LEAD'S QUESTION: aef068cfec cannot do without the word 'sun'; the riddle should give way, or stand as an easy one. KEYS: four turn on a tariff (aef068cfec, 66ca43a8a3, ee70b646ca, fd60d90007), each on a different idea, as the thinker's own work was. FACTS: three stems or contexts give words to the wrong speaker (5e8c4084e5, 84dbfccb8d, fd60d90007), and one line in 033d38ab3a is not Bastiat's; no key changes. The vote on slavery was rightly left out for want of a source. Philosophy and history ask nothing about him. T5 `ricardo-and-comparative-advantage` has a Corn Laws question (Ricardo and his rents), and the context of fd60d90007 only names the repeal of 1846: no clash."
+}

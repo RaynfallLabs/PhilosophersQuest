@@ -1,0 +1,154 @@
+{
+ "unit": "cheats-and-ponzi-schemes",
+ "questions": {
+  "c0f2a7e6a4": {
+   "verdict": "ok",
+   "blind_pick": "Out of what others brought in later (right). He had no money of his own, the coupons were far too few, so only the people's own millions were left. That is a deduction, and the deduction is the idea.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "Two choices lean on a clause of the stem: his savings on 'had not had the money to start such a business himself', the bank interest on 'about 5 percent in a whole year'. 'A smaller trade than he claimed' is a real rival and carries the question, since the reader must weigh 27,000 coupons at six cents against millions of dollars.",
+     "fix": "If the choices are touched at all, change the interest: 'They came from selling the coupons to other people for more' (thinks that the paper itself was the business; there were too few of them)."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'When his books were opened that August' has no source for the month (see factcheck.json).",
+     "fix": "'A final audit of his company found only about $61 worth of coupons.'"
+    }
+   ]
+  },
+  "d9a609b4bb": {
+   "verdict": "ok",
+   "blind_pick": "Most would have paid and never been paid (right), from eight who pay for one who leaves. What most people say ('only the last few') is offered, and so is the slip about the plane that splits in two. The best question in the unit.",
+   "issues": []
+  },
+  "fc0280a6ce": {
+   "verdict": "revise",
+   "blind_pick": "Hardly moved (right), from 60,000 shares a day against millions. It was also the only choice in which the price did not shoot up.",
+   "issues": [
+    {
+     "axis": "framing",
+     "severity": "medium",
+     "what": "The stem and the context name Jonathan Lebed. The lead has ruled that the name stays out of the stem, the context and the card: he was a child of 15, he is living, and he settled without admitting anything.",
+     "fix": "Open with 'A boy of 15 in New Jersey bought 18,000 shares, or pieces, of a tiny company on a day in January 2000.' In the context: 'The boy gave up $285,000 in a settlement in September 2000, without admitting or denying what the agency said.' Keep the made-up names as the agency's words."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Odd one out: two choices say 'doubled', one says 'even higher', and the key alone says that the price stood still. The four outcomes should lie on both sides of 'the same'.",
+     "fix": "Replace 'The price would have doubled, but he could not have sold in time' with 'The price would have fallen, since more people would have checked his story' (false: a few hundred messages move the price of such a company neither way). The other three stand."
+    }
+   ]
+  },
+  "dfcb1936ff": {
+   "verdict": "revise",
+   "blind_pick": "The gains could not have come from those shares (right), from 3 losses against nearly a third of the months. But I wavered: the stem gives him 'protection', which could explain few losses, and 'The protection must have cost more than the gains' looked just as clever.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The stem hands the reader an innocent explanation (he had paid for protection) and never takes it away, so a sensible reader asks why few losses and a somewhat smaller gain are not just what protection buys. The key then only raises the real question: why could they not?",
+     "fix": "Say what the protection did, and ask how true figures would have looked. That is what the scope wants here (honest gains go up AND down), and it teaches how honest investing looks, not how to cheat better. Stem: 'Harry Markopolos worked for an investment firm in Boston, and his bosses wanted him to find out how Bernie Madoff of New York did so well, so that they could do the same. Madoff said that he bought shares, or pieces, of some of the largest companies in America, and paid for protection that would help him only if their price fell far. Both are common and lawful. He reported gains of about 1 percent a month, and only 3 losses in 87 months. In those same years the shares of America's large companies, taken together, had earned their owners even more than that, but they had fallen in nearly a third of the months. Markopolos said that he needed about five minutes with the figures to know that something was wrong. Suppose that Madoff had really done what he said. How would his figures have looked?' Choices: 'With losses in many of the months when those shares fell' (key) / 'With losses in most of the months, since shares are a gamble' / 'With as few losses, but with much smaller gains' / 'Much the same, since the protection would have covered each loss'. Give the protection clause a source; Madoff's own claim, or Markopolos's letters."
+    },
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'The protection must have cost more than the gains' is close to a second red flag that Markopolos himself raised (factcheck.json: protection good enough to give so few losses would have cost more than the plan could earn). Nothing in the stem gives its price, so nothing shuts the choice out.",
+     "fix": "It goes in the rewrite above. If the old question is kept, use 'The protection had failed him, since he had 3 losses'."
+    }
+   ]
+  },
+  "e1b60d61cb": {
+   "verdict": "ok",
+   "blind_pick": "Shares that were never bought (right), from two lists that can be laid side by side. An untaught student goes for the fall in price, because 'keeping' sounds safe, and that is offered. The hidden working part of the tool is keyed.",
+   "issues": []
+  },
+  "13e21f5a10": {
+   "verdict": "revise",
+   "blind_pick": "It does not vouch that he is honest (right), from the stem's own words: he 'put his name and some facts about himself' on a list, and may not say that he is approved.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The answer says again what the stem has said. If the law forbids him to say that the government has approved of him, then it has not vouched for him; and 'names and some facts about themselves' becomes 'tells who he is'. The rest are no rivals: a true boast would not be forbidden, nobody spoke of approving shares, and 'when he has clients who praise him' comes from nowhere. It is also the one modest choice of the four.",
+     "fix": "Tell that fact and ask what the list is good for, which the unit never keys. Stem, in outline: a man fills in the facts about himself, and being on the list promises his clients nothing; Bernie Madoff was put on it in 2006, two years before he confessed. 'Why is it still worth Mrs. Cole's while to look up Mr. Tate?' Key: 'It would show if he was missing, or had been punished before'. Wrong: 'A cheat would not dare to put his name on it', 'The government would have taken a cheat off it by now', 'It would show how much his clients had gained'. Say in the stem that it holds a man's past work and any punishment, so that the key is not a guess and the last choice is shut out."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'nobody has weighed his honesty or his skill' is too flat, since most states make such people pass an exam (factcheck.json).",
+     "fix": "'Being on it is no promise that he is honest or skilled.'"
+    }
+   ]
+  },
+  "173fd636e3": {
+   "verdict": "revise",
+   "blind_pick": "They felt lucky and asked few questions (right), but by striking out the rest: no fee, no gains, and he needed new money.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'With fewer clients, he had less that he must pay back' is true, and this unit keys it elsewhere: in e1d50b5260 'Every new saver left them owing more than they took in', with the context 'Each deposit was also a debt, and a larger one than the money that came with it'. That he needed new money tells against it but does not make it false.",
+     "fix": "Replace it with 'He could choose the people who knew the most about shares' (thinks that a select club is a club of experts; those are the last people whom a man with no shares would want)."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The higher fee falls to 'He asked no fee'. With the change above it is the only choice that a clause strikes out, and may stay.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "97b74f768a": {
+   "verdict": "revise",
+   "blind_pick": "Money to pay with, but not where he got it (right). It is the only careful claim among three rash ones, and 'What had the payments really shown them?' asks for it.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is still open. The stem never says whether Ward was a cheat. A reader can picture an honest man with good contracts who pays on time, and then the lenders made no mistake. The answer only sends him back to ask 'So where did he get it?', which is the real question. Grant takes up two sentences, and nothing is made of him.",
+     "fix": "Tell what was true and ask why it worked: 'There were no contracts. Ward told a court later that he took the profit out of the very money that the man had lent him. He could have kept it all. Why did he pay out so much of it, and so promptly?' Key: 'The man would then leave the rest of his money with Ward' (his own account in court, F36). Wrong: 'Each payment took something off the debt that he owed the man' (takes a profit for a repayment), 'The law could not touch him while he paid on time' (thinks that a paid lender has not been robbed), and one more real mistake. Move 'They left it with him' out of the stem, since it becomes the key. Keep Grant by what he lost (about $210 left in cash), or leave him to the context."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Third key of one shape. 'Does not vouch that he is honest' (13e21f5a10), 'but not where he got it' (here) and 'Nothing, since everyone aboard would have had only his word for it' (4435a28e35) all say 'it proves little'. A player who has met one takes the modest choice in the other two.",
+     "fix": "The rewrites here and in the other two take it down to one at most."
+    }
+   ]
+  },
+  "4435a28e35": {
+   "verdict": "revise",
+   "blind_pick": "Nothing, only his word (right), from 'who believed what he had told them' and 'in the same way'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key puts the stem's own clause in other words: the settlers 'believed what he had told them', so they had 'only his word for it'. And since the stem has said that there was hardly anything but jungle, 'What would that have proved?' can only be answered by 'nothing' or 'not much'. The clause is needed and must not be cut; the question has to go a step deeper.",
+     "fix": "Ask for the idea at work: who knows it from some source other than MacGregor? Stem: 'Gregor MacGregor, a Scottish soldier, came to London in 1821 and said that he ruled Poyais, a country on the coast of Central America. In truth there was hardly anything there but jungle. Few people in Britain knew anything of that coast. In October 1822 he had bonds sold in London: people lent money to the government of Poyais, and it promised to pay them interest every year. He also sold land there, and about 250 settlers sailed off in two ships to live in Poyais. Suppose that a man in London is thinking of buying a bond, and that he asks four people whether the country is as MacGregor says. All four tell him what they honestly believe. Whose answer is worth the most to him?' Choices: 'A sailor who once traded on that coast for another owner' (key) / 'A settler who has sold his house to go and live there' / 'A banker who has sold many of the bonds and bought some' / 'A printer who has set the whole guidebook to Poyais in type'. Three of the four have it from MacGregor and stake their own money or name on it; one does not. Check that the printer and the banker claim nothing about real people."
+    },
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "If the present question stays, 'Not much, since ten ships hold too few people to fill a country' is near to true (the scene reader said so).",
+     "fix": "'Not much, since the ships might have turned back before they landed'."
+    }
+   ]
+  },
+  "e1d50b5260": {
+   "verdict": "ok",
+   "blind_pick": "Every new saver left them owing more (right), from three times the money after three months and nothing earned. 'More money coming in makes it stronger' is the natural error, and the question turns on it.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'They earned nothing with the money' is too flat: by one account the two kept it in bank deposits, which pay a little (factcheck.json).",
+     "fix": "'They put it into no business, and paid the first savers out of what later ones brought.' The last wrong choice is still shut out."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core is asked: a Ponzi scheme, a pyramid, a pump and dump, the line that never dips, the separate keeper, the list, and four true swindles. Sides: is 3, used 3, abused 4, and each tag fits. No product is praised, and nobody is told how to carry one out. The victims are not mocked. THE FAULT OF THE UNIT is one shape used three times: 'what did this really prove? less than they thought' (13e21f5a10, 97b74f768a, 4435a28e35). THE GAPS that the scene reader found in dfcb1936ff and 97b74f768a are not closed. LEAKS: the stems of e1d50b5260 and 173fd636e3 tell that the first are paid with the money of the next, which is the key of c0f2a7e6a4; each needs it for its scene, so let it stand. Madoff has two questions (his figures; his refusals), as the scope asks, and stands in the context of two more; that is enough. No other bank asks any of these stories. After the rewrites, run the scene reader again on all six."
+}
