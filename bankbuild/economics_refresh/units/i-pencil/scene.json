@@ -168,25 +168,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "233718cccf": {
-  "retell": "A student tries to make a toaster from raw ore. Modern college textbooks were useless to him because he had no iron works. A book from the 1500s showed a small furnace he could copy in a backyard. I am asked why the old book was the one that he could use.",
-  "guessed": [
-   "Not much: the stem almost tells me already that the old book's furnace was small enough for one man."
-  ],
-  "could_be": [
-   "the new books teach a job done by great works with many people, the old one a job that a few people could do by hand"
-  ],
-  "fits": {
-   "It came from a time when books used plainer words": "could be, unless the reader already knows that iron was made by smiths and crews for sale: a small furnace fit for a backyard goes just as well with every family making its own",
-   "It came from a time when a few men did the whole job": "yes, this fits: a small furnace that a few people could build and work",
-   "It came from a time before companies kept their secrets": "no, because the stem says that anyone may read the new books",
-   "It came from smiths who knew more than engineers do now": "no, because the engineers get thousands of tons a day"
-  },
-  "left_asking": "none",
-  "verdict": "thin",
-  "needs": "A small furnace fit for a backyard goes as well with 'a time when every family made its own iron' as with the key; only a reader who knows that iron was made by smiths and small crews can rule it out. Add: 'In the 1500s iron was made for sale by small crews, not at home', or change that choice. Also, 'it showed a small furnace that he could copy in his mother's backyard' already hands over half of the answer.",
-  "mended": "read before a small mend by the re-checker"
- },
  "aabebd6f8f": {
   "retell": "Millions help make a pencil and none of them did it because he wanted a pencil. Suppose none of them had any use for one. Children still need them and parents will pay. I am asked what the shops would have.",
   "guessed": [
@@ -205,5 +186,24 @@
   "verdict": "thin",
   "needs": "Every worker has a boss, so 'the company would order the work to go on' sounds true to somebody who has never had a job; 'many different companies' is only a hint against it. Say it outright: 'No one company was over them all, and any of them could leave his job.'",
   "mended": "read before a small mend by the re-checker"
+ },
+ "b48032f375": {
+  "retell": "A student tries to make a toaster from raw ore. Modern college textbooks were useless to him because he had no iron works. A book from the 1500s showed a small furnace he could copy in a backyard. I am asked why the old book was the one that he could use.",
+  "guessed": [
+   "Not much: the stem almost tells me already that the old book's furnace was small enough for one man."
+  ],
+  "could_be": [
+   "the new books teach a job done by great works with many people, the old one a job that a few people could do by hand"
+  ],
+  "fits": {
+   "It came from a time when books used plainer words": "could be, unless the reader already knows that iron was made by smiths and crews for sale: a small furnace fit for a backyard goes just as well with every family making its own",
+   "It came from a time when a few men did the whole job": "yes, this fits: a small furnace that a few people could build and work",
+   "It came from a time before companies kept their secrets": "no, because the stem says that anyone may read the new books",
+   "It came from smiths who knew more than engineers do now": "no, because the engineers get thousands of tons a day"
+  },
+  "left_asking": "none",
+  "verdict": "thin",
+  "needs": "A small furnace fit for a backyard goes as well with 'a time when every family made its own iron' as with the key; only a reader who knows that iron was made by smiths and small crews can rule it out. Add: 'In the 1500s iron was made for sale by small crews, not at home', or change that choice. Also, 'it showed a small furnace that he could copy in his mother's backyard' already hands over half of the answer.",
+  "mended": "read before a small fix of wording"
  }
 }

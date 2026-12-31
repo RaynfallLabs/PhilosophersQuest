@@ -1,25 +1,4 @@
 {
- "0535377aca": {
-  "retell": "Six farmers have forty baskets of peaches left ten minutes before closing, and the peaches will be worthless by the next market. One cuts his price and the others follow. I know how many people would buy at each price. Where does it stop?",
-  "guessed": [
-   "That each person buys one basket and that the forty who would buy at two dollars include the twenty who would buy at three",
-   "That what the peaches cost to grow no longer matters, which is what is tested"
-  ],
-  "could_be": [
-   "About two dollars, where forty people want the forty baskets",
-   "Three dollars, because they will not sell below what it cost them",
-   "One dollar, if they panic"
-  ],
-  "fits": {
-   "At about four dollars, since that is halfway from five to three": "no, because only ten people would buy at four dollars and forty baskets are left",
-   "At about one dollar, since most of the people would buy at that": "no, because all forty would already be gone at two dollars",
-   "At about two dollars, since there would then be a buyer for each basket": "fits: forty baskets and forty people who would buy",
-   "At about three dollars, since no farmer will sell a basket at a loss": "no, because only twenty would buy at three, and the other twenty baskets would be worth nothing at noon"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "3c8de60821": {
   "retell": "A teacher reads four newspaper stories. In each somebody did not get what he wanted. A shortage means that at the price asked people want more than there is for sale. I must find the one that fits.",
   "guessed": [
@@ -89,12 +68,13 @@
   "fits": {
    "A student could tell by then what all of the other cards said": "no, because only Smith had seen every card",
    "A student who found no partner asked for less, or offered more": "fits: he wants a deal, hears the others, and moves his offer until somebody says yes",
-   "A student who had got too much from the others asked for less": "no, because each tried to get the best deal he could",
+   "A student who had gained too much from the others asked for less": "no, because each tried to get the best deal he could",
    "A seller would not go below what all the sellers had agreed on": "no, because nothing says that the sellers had agreed on anything"
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": ""
+  "needs": "",
+  "mended": "read before a small fix of wording"
  },
  "4bc6232c29": {
   "retell": "Twenty families sell the same crabs for ten dollars and have plenty left that will be thrown away at noon. A film star says loudly that he would pay a hundred. He would like to pay less, and the other sellers can call out to him. What does he pay?",
@@ -153,26 +133,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "d4b2671f29": {
-  "retell": "Cottage cheese in Israel went from under five shekels to seven. No law fixed the price. A man asked shoppers to stop buying until it was five, and 100,000 signed up. The biggest dairy refused, lost a quarter of its sales, and then lowered its price. Shops then asked a little under six. What does this show about who sets a price?",
-  "guessed": [
-   "Whether 'it gave way' means that it lowered its price (the next sentence makes it clear enough)"
-  ],
-  "could_be": [
-   "Neither side alone: the seller asks, but the buyers can refuse, and the price settles between them",
-   "The buyers, if they stand together",
-   "The big dairies, since the price never came down to five"
-  ],
-  "fits": {
-   "The dairies and the shops set it, since shoppers can only pay it or not": "no, because the price came down when shoppers stopped buying",
-   "The shoppers set it once enough of them join, since dairies need buyers": "no, because they asked for five and it stopped a little under six",
-   "The dairies and the shoppers each move it, and neither can set it alone": "fits: the dairies had it at seven, the shoppers brought it down, and it ended where neither had wanted it",
-   "The biggest dairy sets it, since the others must follow what it asks": "no, because the biggest dairy had to give way, and nothing is said of the others following it"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "b01a6a6c16": {
   "retell": "In a made-up horse fair ten men want to buy and eight want to sell, each with his own limit. At £13 ten would buy and two would sell, at £27 two would buy and eight would sell. Bargaining lands a little above £21, with five sold. If the price had been the one that the buyers wish for, or the one that the sellers wish for, how many would have been sold?",
   "guessed": [
@@ -190,5 +150,48 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "ff9b0358e9": {
+  "retell": "Six farmers have forty baskets of peaches left ten minutes before closing, and the peaches will be worthless by the next market. One cuts his price and the others follow. I know how many people would buy at each price. Where does it stop?",
+  "guessed": [
+   "That each person buys one basket and that the forty who would buy at two dollars include the twenty who would buy at three",
+   "That what the peaches cost to grow no longer matters, which is what is tested"
+  ],
+  "could_be": [
+   "About two dollars, where forty people want the forty baskets",
+   "Three dollars, because they will not sell below what it cost them",
+   "One dollar, if they panic"
+  ],
+  "fits": {
+   "At about four dollars, since that is halfway from five to three": "no, because only ten people would buy at four dollars and forty baskets are left",
+   "At about one dollar, since most of the people would buy at that": "no, because all forty would already be gone at two dollars",
+   "At about two dollars, since there would then be a buyer for each basket": "fits: forty baskets and forty people who would buy",
+   "At about three dollars, since no farmer will sell a basket at a loss": "no, because only twenty would buy at three, and the other twenty baskets would be worth nothing at noon"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "1168737388": {
+  "retell": "Cottage cheese in Israel went from under five shekels to seven. No law fixed the price. A man asked shoppers to stop buying until it was five, and 100,000 signed up. The biggest dairy refused, lost a quarter of its sales, and then lowered its price. Shops then asked a little under six. What does this show about who sets a price?",
+  "guessed": [
+   "Whether 'it gave way' means that it lowered its price (the next sentence makes it clear enough)"
+  ],
+  "could_be": [
+   "Neither side alone: the seller asks, but the buyers can refuse, and the price settles between them",
+   "The buyers, if they stand together",
+   "The big dairies, since the price never came down to five"
+  ],
+  "fits": {
+   "The dairies and the shops set it, since shoppers can only pay it or not": "no, because the price came down when shoppers stopped buying",
+   "The shoppers set it once enough of them join, since dairies need buyers": "no, because they asked for five and it stopped a little under six",
+   "The dairies and the shoppers each move it, and neither can set it alone": "fits: the dairies had it at seven, the shoppers brought it down, and it ended where neither had wanted it",
+   "The biggest dairy sets it, since the others must follow what it asks": "no, because the biggest dairy had to give way, and nothing is said of the others following it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }

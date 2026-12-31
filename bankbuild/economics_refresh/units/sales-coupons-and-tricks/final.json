@@ -28,7 +28,7 @@
    "topic": "sales-coupons-and-tricks",
    "strand": "ownmoney",
    "side": "is",
-   "question": "A rebate is money that a company sends back to a buyer after the sale. TiVo, which made a box that records TV shows, used to offer one of $100. A buyer paid the full price at the store. Then he had to start TiVo's service, fill in a form, mail it with his receipt before a certain day, and wait for a check. TiVo reported in 2005 that in its latest $100 offers between 50 and 67 of every hundred buyers had sent for the money. So on average a $100 rebate cost it about $57 for each box, and it reckoned the cost of a new offer by such counts. Suppose that a new law had made the stores send in the papers for each buyer, at no cost to TiVo. What would TiVo most likely have done with its next rebate?",
+   "question": "A rebate is money that a company sends back to a buyer after the sale. TiVo, which made a box that records TV shows, used to offer one of $100. A buyer paid the full price at the store. Then he had to start TiVo's service, fill out a form, mail it with his receipt before a certain day, and wait for a check. TiVo reported in 2005 that in its latest $100 offers between 50 and 67 of every hundred buyers had sent for the money. So on average a $100 rebate cost it about $57 for each box, and it reckoned the cost of a new offer by such counts. Suppose that a new law had made the stores send in the papers for each buyer, at no cost to TiVo. What would TiVo most likely have done with its next rebate?",
    "answer": "Made it smaller, since it would have to pay every buyer",
    "choices": [
     "Made it bigger, since more buyers would come for it",
@@ -122,7 +122,7 @@
     "Readers who read the paper more often than the others did",
     "Readers who were charged more for a month than the others"
    ],
-   "context": "A trial that goes on by itself takes silence for a yes. A reader who liked the paper could go on after either kind, so what this kind added was the money of those who had not got around to stopping it. The researchers figured that about half of the people who took it ended up paying for a paper that they did not want, and those who stayed with it seldom opened it. Someone who does take such a trial can write its last day on a calendar at once, as the Federal Trade Commission advises.",
+   "context": "A trial that goes on by itself takes silence for a yes. A reader who liked the paper could go on after either kind, so what this kind added was the money of those who had put off stopping it. The researchers figured that about half of the people who took it ended up paying for a paper that they did not want, and those who stayed with it seldom opened it. Someone who does take such a trial can write its last day on a calendar at once, as the Federal Trade Commission advises.",
    "facts": [
     "F17",
     "F18",
@@ -241,10 +241,6 @@
    "old_hash": "c9592b9dcd",
    "why": "Clarity (judge high, scene thin): 'few coupons were ever used' made the anger senseless, and a reader could think that the company broke its word on prices. The stem now says that many families used some, and what the company reported of its prices (F33). Key and choices unchanged."
   },
-  "ce488b7ea6": {
-   "old_hash": "6e55292213",
-   "why": "Fact error: a buyer also had to start TiVo's service. Tell (judge medium): the stem struck out three choices and left the key. That many never got the money is now told, and the question asks what the offer leans on (F34)."
-  },
   "b223d16383": {
    "old_hash": "32998c0772",
    "why": "Tell (judge medium): the key was the only choice that could be a reason, and what is worth knowing stood in the context. The question now asks where this kind of trial gets its money. Fact-check: 'more than a million' and 'far fewer' are true of both versions of the study (F35). The side is now 'abused'."
@@ -252,6 +248,10 @@
   "527e6c1cd6": {
    "old_hash": "e3c4cc15fe",
    "why": "Gap (scene, judge high): that buyers of older clothes had them already fitted too, and the mended question would have been a third on what a price is set beside. It moves to another fact of the same trick: shoppers go by the first number of a price (F22, F36)."
+  },
+  "a1c6ec632d": {
+   "old_hash": "6e55292213",
+   "why": "Fact error: a buyer also had to start TiVo's service. Tell (judge medium): the stem struck out three choices and left the key. That many never got the money is now told, and the question asks what the offer leans on (F34)."
   }
  },
  "added": {},

@@ -59,24 +59,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "6044d9ab05": {
-  "retell": "Victor owes $10,000 and pays $50 a month, as he was allowed to. Each month the lender counts interest on all that he owes. After five years he owes more, not less. How?",
-  "guessed": [
-   "That interest that is not paid is added to the debt; the stem comes close with 'on all that he owes'."
-  ],
-  "could_be": [
-   "the interest each month is more than $50, and what is left unpaid is added to the debt"
-  ],
-  "fits": {
-   "His payments just covered the interest, and the loan stayed as it was": "no, because then the debt would have stayed at $10,000",
-   "Prices had gone up for five years, and the debt had gone up with them": "no, because a debt is counted in dollars and does not follow prices",
-   "His payments were less than the interest, and the rest joined the debt": "could be",
-   "The interest for all the years had been added on the first day": "no, because then each $50 would have made the debt smaller"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "d806ea27ee": {
   "retell": "Mrs. Dunn had $100 in the bank in 1955 at two percent with prices still, and $100 in 1980 at 5.25 percent with prices up over 12 percent. In which year did her savings buy more at the end than at the start?",
   "guessed": [
@@ -211,5 +193,24 @@
   "verdict": "clear",
   "needs": "",
   "mended": "read before a small mend by the re-checker"
+ },
+ "791329e93f": {
+  "retell": "Victor owes $10,000 and pays $50 a month, as he was allowed to. Each month the lender counts interest on all that he owes. After five years he owes more, not less. How?",
+  "guessed": [
+   "That interest that is not paid is added to the debt; the stem comes close with 'on all that he owes'."
+  ],
+  "could_be": [
+   "the interest each month is more than $50, and what is left unpaid is added to the debt"
+  ],
+  "fits": {
+   "His payments just covered the interest, and the loan stayed as it was": "no, because then the debt would have stayed at $10,000",
+   "Prices had gone up for five years, and the debt had gone up with them": "no, because a debt is counted in dollars and does not follow prices",
+   "His payments were less than the interest, and the rest joined the debt": "could be",
+   "The interest for all the years had been added on the first day": "no, because then each $50 would have made the debt smaller"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }
