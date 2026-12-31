@@ -1,46 +1,4 @@
 {
- "97e5005066": {
-  "retell": "Smith says you could grow wine grapes in heated glasshouses in Scotland, but the wine would cost thirty times what foreign wine costs. If a law banned foreign wine, Scots would have to make it themselves. The money stays home and people have jobs, but Smith still says the country is poorer. Why?",
-  "guessed": [
-   "That the glasshouse workers would otherwise be doing something else useful",
-   "That Scotland had other things it could sell to pay for wine"
-  ],
-  "could_be": [
-   "All that work goes into wine when a thirtieth of it, spent on something else, would have bought the same wine",
-   "People pay thirty times as much for wine and have less for other things",
-   "Other countries stop buying from Scotland in return"
-  ],
-  "fits": {
-   "The same work could make things to swap for far more wine": "yes: thirty times the cost means thirty times the work for one bottle",
-   "Wine is a luxury, and no country can grow rich on luxuries": "no, because the stem's trouble is the cost, not whether wine is a luxury",
-   "There would be little work once the glasshouses were built": "no, because the stem says many Scots would have work there, and vines need tending every year",
-   "Most of the money would go to the few who owned the glass": "no, because the stem says nothing of who owned the glass, and money that stays in Scotland does not make the whole country poorer"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "8d4e83e5f9": {
-  "retell": "Landsburg says America can get cars by building them in Detroit or by growing a crop in Iowa and trading it to Japan for Toyotas. Congress keeps out Japanese cars to help Detroit. What happens to the Iowa farmers?",
-  "guessed": [
-   "That Japan pays for the crop with what it earns by selling cars, so no cars in means no crop out",
-   "That Japan would not just pay for the crop some other way"
-  ],
-  "could_be": [
-   "They lose work and sales, because their crop was the other way of making cars",
-   "They pay more for cars",
-   "Nothing, if Japan still wants the food"
-  ],
-  "fits": {
-   "They would sell as much, since people in Japan must still eat": "no, because Japan has to pay with something; this is the mistake the question is testing",
-   "They would sell as much, since the law was only about cars": "no, because the stem ties the crop going out to the Toyotas coming in",
-   "They would sell more, since Detroit would have more to spend": "no, because nothing in the stem ties Detroit's money to crops",
-   "They would sell less, since Japan buys with what its cars earn": "yes: the crop is traded for the cars"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "eee9094106": {
   "retell": "In the 1700s many British people thought France's gain was Britain's loss. Hume, even during a war with France, said he prayed for France's trade to do well. How would a richer France be good for Britain?",
   "guessed": [
@@ -260,5 +218,49 @@
   "verdict": "clear",
   "needs": "",
   "mended": "read before a small mend by the re-checker"
+ },
+ "b27f6912d1": {
+  "retell": "Smith says you could grow wine grapes in heated glasshouses in Scotland, but the wine would cost thirty times what foreign wine costs. If a law banned foreign wine, Scots would have to make it themselves. The money stays home and people have jobs, but Smith still says the country is poorer. Why?",
+  "guessed": [
+   "That the glasshouse workers would otherwise be doing something else useful",
+   "That Scotland had other things it could sell to pay for wine"
+  ],
+  "could_be": [
+   "All that work goes into wine when a thirtieth of it, spent on something else, would have bought the same wine",
+   "People pay thirty times as much for wine and have less for other things",
+   "Other countries stop buying from Scotland in return"
+  ],
+  "fits": {
+   "The same work could make things to swap for far more wine": "yes: thirty times the cost means thirty times the work for one bottle",
+   "Wine is a luxury, and no country can grow rich on luxuries": "no, because the stem's trouble is the cost, not whether wine is a luxury",
+   "There would be little work once the glasshouses were built": "no, because the stem says many Scots would have work there, and vines need tending every year",
+   "Most of the money would go to the few who owned the glass": "no, because the stem says nothing of who owned the glass, and money that stays in Scotland does not make the whole country poorer"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of the audit"
+ },
+ "ecc83698c1": {
+  "retell": "Landsburg says America can get cars by building them in Detroit or by growing a crop in Iowa and trading it to Japan for Toyotas. Congress keeps out Japanese cars to help Detroit. What happens to the Iowa farmers?",
+  "guessed": [
+   "That Japan pays for the crop with what it earns by selling cars, so no cars in means no crop out",
+   "That Japan would not just pay for the crop some other way"
+  ],
+  "could_be": [
+   "They lose work and sales, because their crop was the other way of making cars",
+   "They pay more for cars",
+   "Nothing, if Japan still wants the food"
+  ],
+  "fits": {
+   "They would sell as much, since people in Japan must still eat": "no, because Japan has to pay with something; this is the mistake the question is testing",
+   "They would sell as much, since the law was only about cars": "no, because the stem ties the crop going out to the Toyotas coming in",
+   "They would sell more, since Detroit would have more to spend": "no, because nothing in the stem ties Detroit's money to crops",
+   "They would sell less, since Japan buys with what its cars earn": "yes: the crop is traded for the cars"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of the audit"
  }
 }

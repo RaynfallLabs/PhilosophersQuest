@@ -25,7 +25,7 @@
    "tier": 2,
    "topic": "the-pasture-nobody-owns",
    "strand": "government",
-   "question": "Six friends rent a house together. Each has a room of his own, and all six rooms are neat. They share the kitchen, and nobody has the job of washing up. On most days two or three of them are in a hurry, and each of those leaves a cup or a plate in the sink and thinks that one more will hardly matter. By Friday the sink is so full that nobody can cook. \"One of us must be a slob,\" says Theo. Is he most likely right?",
+   "question": "Six friends rent a house together. Each has a room of his own, and all six rooms are neat. They share the kitchen, and nobody has the job of washing the dishes. On most days two or three of them are in a hurry, and each of those leaves a cup or a plate in the sink and thinks that one more will hardly matter. By Friday the sink is so full that nobody can cook. \"One of us must be a slob,\" says Theo. Is he most likely right?",
    "answer": "No, since each is tidy where the mess is his alone",
    "choices": [
     "Yes, since tidy people are tidy wherever they are",
@@ -156,7 +156,7 @@
     "His own, since someone else would soon get the buffalo",
     "Neither, since money today is better than a calf to come"
    ],
-   "context": "He could count on his own cow's calf, and nobody could count on the buffalo's. So the buffalo were shot until about a thousand were left. In the same years ranchers sent cattle to be killed by the million, and yet the country had about 29 million of them in 1867 and about 60 million in 1890.",
+   "context": "He could count on his own cow's calf, and nobody could count on the buffalo's. So hunters shot the buffalo until about a thousand were left. In the same years ranchers sent cattle to be killed by the million, and yet the country had about 29 million of them in 1867 and about 60 million in 1890.",
    "facts": [
     "F23",
     "F24",
@@ -210,10 +210,6 @@
   }
  ],
  "revised": {
-  "11d84b7baa": {
-   "old_hash": "9c90ab55e9",
-   "why": "Judge (high) and scene reader (thin): 'now and then a friend' could be one man each time, and too few things to fill a sink. The stem now says how many leave something and how often."
-  },
   "c9c5dbcb1b": {
    "old_hash": "f4960c64c1",
    "why": "Fact-check error: the grass did not cost the families nothing, since each cow sent up cost work or a fee. The stem now says that nobody had to sow or cut it, and the context says 'the shared grass'. The key is not touched."
@@ -229,6 +225,10 @@
   "f8bf5adf13": {
    "old_hash": "bcf0c21b7a",
    "why": "Judge (high) and scene reader (thin): the stem did not say why the next man would let her go, and 'let her go' stood in stem and key. The law that protected a notched lobster is told with its date, 1948 (fact-checker; F35 corrects F21). The question now puts the pasture's own trap in the stem (other men catch her young) and keys the way out of it. | repaired: a scene reader: one man would catch the young of others' females whether or not he cut a notch himself, so it now asks how they could all come out ahead | repaired: the notch was named in the right choice alone"
+  },
+  "30cf12f905": {
+   "old_hash": "9c90ab55e9",
+   "why": "Judge (high) and scene reader (thin): 'now and then a friend' could be one man each time, and too few things to fill a sink. The stem now says how many leave something and how often."
   }
  },
  "added": {},

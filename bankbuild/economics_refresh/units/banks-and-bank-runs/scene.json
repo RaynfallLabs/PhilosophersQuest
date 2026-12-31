@@ -1,24 +1,4 @@
 {
- "14edb27b2d": {
-  "retell": "A girl misheard a tease about robbers and asked if her new bank was weak. The question turned into a story that the bank was failing, and thousands came for their money at once. The bank was sound but had not enough cash for everybody, so the central bank sent more. Then I am asked what a false story about a bank can do that a false story about a bridge cannot.",
-  "guessed": [
-   "That without the central bank's cash the bank could really have failed (nearly said)"
-  ],
-  "could_be": [
-   "Make itself come true: enough people believing it can break a sound bank, but belief cannot break a bridge",
-   "Spread to other banks",
-   "Cost people their savings"
-  ],
-  "fits": {
-   "Get worse as it passed from one person to the next": "no, because a story about a bridge would grow in the same way",
-   "Be believed by people who had never seen the place": "no, because that is as true of a bridge",
-   "Bring about the very thing that it warned of": "could be: if enough savers believe it and come, a sound bank can fail; no belief brings a bridge down",
-   "Go on being told after it was shown to be false": "no, because people go on telling any story"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "f915057bd7": {
   "retell": "A bank lost $30 million on a hotel. It now has less, counting everything, than it owes its savers, and nobody outside knows. A false rumor about robbers starts a rush, the bank runs out of bills, the central bank lends it cash for up to a year, all in the crowd are paid. The mayor says that the bank has been saved. Is he?",
   "guessed": [
@@ -75,26 +55,6 @@
    "The government's fund will pay back the loan if the tower fails": "no, because the fund pays the savers, not the loan"
   },
   "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "320352a8ed": {
-  "retell": "A small-town bank holds $50 million of people's savings and can be asked for any of it on any day. The owner keeps $5 million in cash and has lent the other $45 million for thirty-year house loans, all being paid on time. A false rumor makes savers ask for $9 million in a morning, so she must borrow. She wants to be able to pay everybody in one day with no outside help. What change does that?",
-  "guessed": [
-   "Nothing important. The rule, the sums and the reason that she ran short are all given."
-  ],
-  "could_be": [
-   "Keep all $50 million in cash, and lend none of the savers' on-demand money",
-   "Take savings only on terms that match the loans, so that nobody can ask on any day (but she wants to pay every saver in full on a single day, so this does not quite fit)",
-   "Keep more cash, such as $9 or $10 million (not enough, if everybody came)"
-  ],
-  "fits": {
-   "To lend out none of the savings": "yes, my pick: with all $50 million in the safe she can pay everybody on one day",
-   "To lend for no longer than a year or two": "no, because money out for a year is still not there on the day",
-   "To lend out no more than half of the savings": "no, because half is $25 million and they could ask for $50 million",
-   "To lend to no family that might pay late": "no, because every family pays on time already"
-  },
-  "left_asking": "none that matters more. (How would the bank earn anything then? A good next question, not a hole in this one.)",
   "verdict": "clear",
   "needs": ""
  },
@@ -196,5 +156,47 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "856465966f": {
+  "retell": "A small-town bank holds $50 million of people's savings and can be asked for any of it on any day. The owner keeps $5 million in cash and has lent the other $45 million for thirty-year house loans, all being paid on time. A false rumor makes savers ask for $9 million in a morning, so she must borrow. She wants to be able to pay everybody in one day with no outside help. What change does that?",
+  "guessed": [
+   "Nothing important. The rule, the sums and the reason that she ran short are all given."
+  ],
+  "could_be": [
+   "Keep all $50 million in cash, and lend none of the savers' on-demand money",
+   "Take savings only on terms that match the loans, so that nobody can ask on any day (but she wants to pay every saver in full on a single day, so this does not quite fit)",
+   "Keep more cash, such as $9 or $10 million (not enough, if everybody came)"
+  ],
+  "fits": {
+   "To lend out none of the savings": "yes, my pick: with all $50 million in the safe she can pay everybody on one day",
+   "To lend for no longer than a year or two": "no, because money out for a year is still not there on the day",
+   "To lend out no more than half of the savings": "no, because half is $25 million and they could ask for $50 million",
+   "To lend to no family that might pay late": "no, because every family pays on time already"
+  },
+  "left_asking": "none that matters more. (How would the bank earn anything then? A good next question, not a hole in this one.)",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "4dbb668f25": {
+  "retell": "A girl misheard a tease about robbers and asked if her new bank was weak. The question turned into a story that the bank was failing, and thousands came for their money at once. The bank was sound but had not enough cash for everybody, so the central bank sent more. Then I am asked what a false story about a bank can do that a false story about a bridge cannot.",
+  "guessed": [
+   "That without the central bank's cash the bank could really have failed (nearly said)"
+  ],
+  "could_be": [
+   "Make itself come true: enough people believing it can break a sound bank, but belief cannot break a bridge",
+   "Spread to other banks",
+   "Cost people their savings"
+  ],
+  "fits": {
+   "Get worse as it passed from one person to the next": "no, because a story about a bridge would grow in the same way",
+   "Be believed by people who had never seen the place": "no, because that is as true of a bridge",
+   "Bring about the very thing that it warned of": "could be: if enough savers believe it and come, a sound bank can fail; no belief brings a bridge down",
+   "Go on being told after it was shown to be false": "no, because people go on telling any story"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }

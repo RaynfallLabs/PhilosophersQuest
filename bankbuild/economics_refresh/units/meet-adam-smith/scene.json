@@ -135,25 +135,6 @@
   "verdict": "thin",
   "needs": "Nothing in the stem shows how a British workman works differently from a hunter, so skill is reached only by crossing out, and gold is not crossed out at all. One sentence would do it: what one man, or a few men in a shop, could turn out in a day in Britain, beside what a day's hunting brought in. It should also be plain that 'how much it has' means food, clothes and tools, not money."
  },
- "4c6fb9d828": {
-  "retell": "The Spaniards judged a land by its gold. A king locks all the new gold in a tower and nobody ever spends it. Is the country richer, by Smith's view?",
-  "guessed": [
-   "Smith's view. The stem says what the Spaniards thought and only hints, by 'as they did', that Smith thought otherwise."
-  ],
-  "could_be": [
-   "No: gold that is never spent gets the country nothing to eat, wear or use",
-   "Yes, if you count gold itself as riches, as the Spaniards did"
-  ],
-  "fits": {
-   "Yes, since it has more gold than it had before": "no, because that is the Spaniards' way of thinking, not Smith's",
-   "Yes, since the gold will never be used up": "no, because gold that is never used does nobody any good",
-   "No, unless other countries have less gold": "no, because gold in a tower buys nothing, whatever other countries have",
-   "No, since gold is good only for what it buys": "could be: it is never spent, so it never buys anything"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "6ee9e036a3": {
   "retell": "Smith leaves in the middle of the winter and wants to give the students' fees back. They say that they have already had more than their money's worth. He says that he promised a whole winter, and he pushes the money on them.",
   "guessed": [
@@ -164,14 +145,15 @@
    "Each side thought that the other ought to have the money"
   ],
   "fits": {
-   "Each thought that it had got more than it gave": "could be: they had heard more than their fee was worth, and he had been paid for a winter that he did not give",
-   "Each thought that it had got just what it gave": "no, because then nobody would have argued",
-   "One thought that it had got more, and one less": "no, because Smith too thought that he had more than he had earned",
-   "Each thought that it had got less than it gave": "no, because then each would have asked for the money and not pushed it away"
+   "Each thought that it got more than it gave": "could be: they had heard more than their fee was worth, and he had been paid for a winter that he did not give",
+   "Each thought that it got just what it gave": "no, because then nobody would have argued",
+   "One thought that it got more, and one less": "no, because Smith too thought that he had more than he had earned",
+   "Each thought that it got less than it gave": "no, because then each would have asked for the money and not pushed it away"
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": ""
+  "needs": "",
+  "mended": "read before a small fix of the audit"
  },
  "7786b8a01f": {
   "retell": "Adam Smith quits teaching, travels with a rich young duke as his tutor, starts a big book, and comes home with pay from the duke's family that lasts for life. So he can sit at home and write for ten years. He is slow. When he later has a job, he hardly writes. Now imagine the family had paid only for the trip: he comes home with no income and must find work while he writes.",
@@ -239,5 +221,25 @@
   "verdict": "clear",
   "needs": "",
   "mended": "read before a small mend by the re-checker"
+ },
+ "4ddb9a2324": {
+  "retell": "The Spaniards judged a land by its gold. A king locks all the new gold in a tower and nobody ever spends it. Is the country richer, by Smith's view?",
+  "guessed": [
+   "Smith's view. The stem says what the Spaniards thought and only hints, by 'as they did', that Smith thought otherwise."
+  ],
+  "could_be": [
+   "No: gold that is never spent gets the country nothing to eat, wear or use",
+   "Yes, if you count gold itself as riches, as the Spaniards did"
+  ],
+  "fits": {
+   "Yes, since it has more gold than it had before": "no, because that is the Spaniards' way of thinking, not Smith's",
+   "Yes, since the gold will never be used up": "no, because gold that is never used does nobody any good",
+   "No, unless other countries have less gold": "no, because gold in a tower buys nothing, whatever other countries have",
+   "No, since gold is good only for what it buys": "could be: it is never spent, so it never buys anything"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of the audit"
  }
 }

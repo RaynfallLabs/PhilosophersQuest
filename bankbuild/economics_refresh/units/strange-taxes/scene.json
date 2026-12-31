@@ -120,26 +120,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "da375731b7": {
-  "retell": "A law of 1712 taxed patterned wallpaper a penny a square yard. Officers stamped it at the maker's workshop, and the maker put the penny on his price. Plain paper was free of it. Families who wanted a pattern without the tax would buy the plain paper and put the pattern on it themselves at home.",
-  "guessed": [
-   "That nobody taxed a pattern put on at home. 'Given a pattern there' hints at it."
-  ],
-  "could_be": [
-   "They bought plain paper and painted or stencilled it at home.",
-   "They bought paper smuggled in, or paper without a stamp.",
-   "They painted the bare wall, or hung patterned cloth."
-  ],
-  "fits": {
-   "They bought plain paper and had it stenciled on the wall": "could be, and it fits best: the officers stamped the sheets that were given a pattern in the workshop, and plain paper did not owe the penny. The stem does not say whether a pattern put on at home owed anything by law, but no officer was there to see it",
-   "They bought printed paper in a great many small sheets": "no, because the tax goes by the square yard, so small sheets add up to the same",
-   "They bought printed paper with a very small pattern": "no, because printed paper owes the penny whatever the size of the pattern",
-   "They bought plain paper and had a maker print it": "no, because a maker's workshop is just where the officers stamp what gets a pattern"
-  },
-  "left_asking": "Was that allowed? The law taxed paper that was 'painted', and paper stenciled at home is painted too. It does not change which answer fits, since the officers stamped only what was given a pattern in the workshop.",
-  "verdict": "clear",
-  "needs": ""
- },
  "da3b68b13b": {
   "retell": "Peter the Great wants Russian townsmen to shave like western Europeans. He orders it, and any man who wants his beard has to pay a yearly tax and carry a token. He hopes the tax makes men shave. If it worked perfectly every man would shave and nobody would pay, so he would get nothing.",
   "guessed": [
@@ -197,5 +177,26 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "14d1b33506": {
+  "retell": "A law of 1712 taxed patterned wallpaper a penny a square yard. Officers stamped it at the maker's workshop, and the maker put the penny on his price. Plain paper was free of it. Families who wanted a pattern without the tax would buy the plain paper and put the pattern on it themselves at home.",
+  "guessed": [
+   "That nobody taxed a pattern put on at home. 'Given a pattern there' hints at it."
+  ],
+  "could_be": [
+   "They bought plain paper and painted or stencilled it at home.",
+   "They bought paper smuggled in, or paper without a stamp.",
+   "They painted the bare wall, or hung patterned cloth."
+  ],
+  "fits": {
+   "They bought plain paper and had it stenciled on the wall": "could be, and it fits best: the officers stamped the sheets that were given a pattern in the workshop, and plain paper did not owe the penny. The stem does not say whether a pattern put on at home owed anything by law, but no officer was there to see it",
+   "They bought printed paper in a great many small sheets": "no, because the tax goes by the square yard, so small sheets add up to the same",
+   "They bought printed paper with a very small pattern": "no, because printed paper owes the penny whatever the size of the pattern",
+   "They bought plain paper and had a maker print it": "no, because a maker's workshop is just where the officers stamp what gets a pattern"
+  },
+  "left_asking": "Was that allowed? The law taxed paper that was 'painted', and paper stenciled at home is painted too. It does not change which answer fits, since the officers stamped only what was given a pattern in the workshop.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of the audit"
  }
 }

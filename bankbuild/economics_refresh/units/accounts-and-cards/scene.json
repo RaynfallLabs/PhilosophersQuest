@@ -1,22 +1,4 @@
 {
- "e0663f4d01": {
-  "retell": "In 1970 a savings account earned interest but could not be spent by check, and a checking account could be spent but earned nothing. Haselton invented a slip that let savers pay stores straight out of savings. The court let him do it.",
-  "guessed": [
-   "That the savings went on earning interest once the slips were allowed. The stem does not say it was still paid, but nothing says it stopped."
-  ],
-  "could_be": [
-   "An account that paid interest and could also pay a store, both at once."
-  ],
-  "fits": {
-   "A check in all but name, on money that earned interest": "yes: a signed slip that pays a store, out of savings that earned interest",
-   "A loan in all but name, with their savings behind it": "no, because the store was paid out of their own savings",
-   "A check in all but name, on money that earned no interest": "no, because a savings account paid interest",
-   "Cash in all but name, good for whoever held it": "no, because the slip named one store and was signed"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "500958dc0a": {
   "retell": "Zoe pays for three books with three cards. One takes the money from her checking account at once, one was loaded with her own $50, and one sends a bill next month.",
   "guessed": [
@@ -50,26 +32,6 @@
    "It works, since nothing has left his account yet": "no, because the $100 is set aside, though he can still see it",
    "It works, since he has $100 left after the gas": "no, because the bank does not know yet that he took only $20",
    "It is refused, since a card must rest until a bill is paid": "no, because the stem gives no such rule and gives another reason"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "cd8097e3db": {
-  "retell": "Kai has lost his debit card and is putting off calling the bank. By law he loses at most $50 if he calls within two days, and more if he waits. The question is what happens if it were $50 however late he called.",
-  "guessed": [
-   "That a thief can go on spending until Kai calls (the stem says that the bank would stop the card if he called)."
-  ],
-  "could_be": [
-   "Kai would have less reason to call soon.",
-   "The bank would bear more of the loss.",
-   "Thieves would have longer to spend."
-  ],
-  "fits": {
-   "A thief would have less to gain from his card": "no, because the longer he waits, the more the thief can take",
-   "Kai would have more to lose by calling at once": "no, because calling at once costs him the same $50 at most as before",
-   "Kai would have less to lose by waiting": "yes: waiting could no longer cost him more than $50",
-   "The bank would have less to lose by his waiting": "no, because the bank bears the rest, and that would grow"
   },
   "left_asking": "none",
   "verdict": "clear",
@@ -111,25 +73,6 @@
    "Put it in a bank account under Tapper's name": "no, because the money was gone and he had to ask a court"
   },
   "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
- "4ca29b066f": {
-  "retell": "A merchant's customers paid him late, so in 1728 a bank let him take out money when his account was empty, up to a limit, and pay it back with interest. American banks do nearly the same with debit cards: the bank pays the store what you are short, you owe it back, often with a fee. The question asks the name.",
-  "guessed": [
-   "The name itself, which you know or do not."
-  ],
-  "could_be": [
-   "An overdraft.",
-   "A line of credit, or a cash credit."
-  ],
-  "fits": {
-   "A bounced check": "no, because a bounced check is one that the bank does not pay, and here the bank pays",
-   "An overdraft": "could be, and it fits best: he draws out more than is there",
-   "A credit limit": "no, because that is the most that he may borrow, not the borrowing. The stem does say 'up to a limit', so a reader who does not know the words could be pulled this way, but that is the word being tested",
-   "A grace period": "no, because that is extra time to pay with no charge, and here he pays interest or a fee"
-  },
-  "left_asking": "none. It asks for a name, and the stem shows the thing twice over before it asks.",
   "verdict": "clear",
   "needs": ""
  },
@@ -216,5 +159,65 @@
   "verdict": "thin",
   "needs": "Say outright what the fee was for: 'A bank charged a fee when a bill came due and there was too little in the account to pay it.' I had to work that out backward from 'he owed no fee'. Also say what the text told them, for example 'It said that the account was short, and by what hour to put money in.' Without it, a man who knew that he was short, but not that he still had until a set hour, fits 'could find the money, and had known' as well.",
   "mended": "read before a small mend by the re-checker"
+ },
+ "dbb638e8ce": {
+  "retell": "In 1970 a savings account earned interest but could not be spent by check, and a checking account could be spent but earned nothing. Haselton invented a slip that let savers pay stores straight out of savings. The court let him do it.",
+  "guessed": [
+   "That the savings went on earning interest once the slips were allowed. The stem does not say it was still paid, but nothing says it stopped."
+  ],
+  "could_be": [
+   "An account that paid interest and could also pay a store, both at once."
+  ],
+  "fits": {
+   "A check in all but name, on money that earned interest": "yes: a signed slip that pays a store, out of savings that earned interest",
+   "A loan in all but name, with their savings behind it": "no, because the store was paid out of their own savings",
+   "A check in all but name, on money that earned no interest": "no, because a savings account paid interest",
+   "Cash in all but name, good for whoever held it": "no, because the slip named one store and was signed"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of the audit"
+ },
+ "09324af220": {
+  "retell": "A merchant's customers paid him late, so in 1728 a bank let him take out money when his account was empty, up to a limit, and pay it back with interest. American banks do nearly the same with debit cards: the bank pays the store what you are short, you owe it back, often with a fee. The question asks the name.",
+  "guessed": [
+   "The name itself, which you know or do not."
+  ],
+  "could_be": [
+   "An overdraft.",
+   "A line of credit, or a cash credit."
+  ],
+  "fits": {
+   "A bounced check": "no, because a bounced check is one that the bank does not pay, and here the bank pays",
+   "An overdraft": "could be, and it fits best: he draws out more than is there",
+   "A credit limit": "no, because that is the most that he may borrow, not the borrowing. The stem does say 'up to a limit', so a reader who does not know the words could be pulled this way, but that is the word being tested",
+   "A grace period": "no, because that is extra time to pay with no charge, and here he pays interest or a fee"
+  },
+  "left_asking": "none. It asks for a name, and the stem shows the thing twice over before it asks.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of the audit"
+ },
+ "7f7f25a07d": {
+  "retell": "Kai has lost his debit card and is putting off calling the bank. By law he loses at most $50 if he calls within two days, and more if he waits. The question is what happens if it were $50 however late he called.",
+  "guessed": [
+   "That a thief can go on spending until Kai calls (the stem says that the bank would stop the card if he called)."
+  ],
+  "could_be": [
+   "Kai would have less reason to call soon.",
+   "The bank would bear more of the loss.",
+   "Thieves would have longer to spend."
+  ],
+  "fits": {
+   "A thief would have less to gain from his card": "no, because the longer he waits, the more the thief can take",
+   "Kai would have more to lose by calling at once": "no, because calling at once costs him the same $50 at most as before",
+   "Kai would have less to lose by waiting": "yes: waiting could no longer cost him more than $50",
+   "The bank would have less to lose by his waiting": "no, because the bank bears the rest, and that would grow"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of the audit"
  }
 }

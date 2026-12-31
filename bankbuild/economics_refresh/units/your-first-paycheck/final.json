@@ -29,7 +29,7 @@
    "topic": "your-first-paycheck",
    "strand": "ownmoney",
    "side": "is",
-   "question": "Tina fixes cars in a garage. The law splits the tax for Social Security and Medicare in two. In 2023 her boss held back 7.65 cents of each dollar that she earned, and sent it to the government. He also had to send in as much again out of his own money, though her pay stub said nothing about that. Garages compete for good mechanics, so a boss will spend on one nearly as much as her work brings in, but no more. He counts all that she will cost him. A friend tells Tina that bosses ought to pay both halves. Suppose that Congress made that the law for every boss in the country, with the tax itself no higher and nothing else changed. A few years later, how would Tina's take-home pay most likely compare with what the old law would have left her?",
+   "question": "Tina fixes cars in a garage. The law splits the tax for Social Security and Medicare in two. In 2023 her boss held back 7.65 cents of each dollar that she earned, and sent it to the government. He also had to send in an equal sum out of his own money, though her pay stub said nothing about that. Garages compete for good mechanics, so a boss will spend on one nearly as much as her work brings in, but no more. He counts all that she will cost him. A friend tells Tina that bosses ought to pay both halves. Suppose that Congress made that the law for every boss in the country, with the tax itself no higher and nothing else changed. A few years later, how would Tina's take-home pay most likely compare with what the old law would have left her?",
    "answer": "About the same, since bosses would offer that much less in pay",
    "choices": [
     "Higher by her half, since it would no longer be held back from her",
@@ -243,10 +243,6 @@
    "old_hash": "73bc11eaa6",
    "why": "Judge (low) and the scene reader: the stem left open whether he had leave to do it. One clause added; choices, key and context stand."
   },
-  "aa158ca077": {
-   "old_hash": "9c2d1bc041",
-   "why": "Judge (low, twice): 'nothing would be held back' was loose, since income tax still would be; and 'to begin with' sat oddly on a worker who has the job. Two choices reworded; stem and context stand."
-  },
   "ec5cf36df5": {
    "old_hash": "9295e566da",
    "why": "Fact-check error and judge (high): the same false line as in the Ruml question. Judge (medium): two wrong choices fell to clauses of the stem. They are now beliefs about how the holding back works, which take a step of thought to answer. The stem opens with Friedman. The key says the same thing without the stem's 'held'; context stands."
@@ -254,6 +250,10 @@
   "03a5869d77": {
    "old_hash": "2f0b64d9d2",
    "why": "Judge (medium): two years that differed in one thing, the proof, gave the key to plain sense. One case is left, pay in cash off the books, with a choice that is worse than the key; the diner goes to the context. New fact F41: the 35 best years, with zeros for the missing ones."
+  },
+  "d47e6b88f8": {
+   "old_hash": "9c2d1bc041",
+   "why": "Judge (low, twice): 'nothing would be held back' was loose, since income tax still would be; and 'to begin with' sat oddly on a worker who has the job. Two choices reworded; stem and context stand."
   }
  },
  "added": {},
