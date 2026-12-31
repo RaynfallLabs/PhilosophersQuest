@@ -149,3 +149,8 @@ One clause that points to each key without saying it; and what a wrong choice co
 - Too low: "feathers", "island". / The king's ships, the wind, a boy's fear.
 - Too high: "played with the feathers", "grew bold". / Showing off; not believing the warning; beating his father.
 Read together: that all he touched turned to gold is told in five places and keyed nowhere; the ears are told twice and keyed nowhere; the melting wax is told in three stems and keyed nowhere. No stem or context but its own tells of the bread, the gold in the sand, what he said of Pan, the reeds, the wet feathers or the boy's joy. The princess is in no stem (lead's ruling).
+
+## Added at the repair (2026-12-31), each read on the web that day
+- F42. The Lydians washed gold out of the gravel of the Pactolus from about 700 BC; Herodotus (1.93) knew its gold-dust; by Strabo's day, early in the first century AD, it had nearly run out. https://grokipedia.com/page/Pactolus
+- F43. The harm to the wings from the sea: the damp spray weighs them down (Ovid 8.204-205), or the damp loosens them (Apollodorus, Epitome 1.12, F27). So no wrong choice has the damp loosen the wax or the thread. None of the texts read speaks of wind, cold or birds.
+- F44. Icarus at play: "ore renidenti", with a beaming face, he caught at the feathers that the breeze moved, "lusuque suo", with his play, getting in his father's way (8.195-200). In the air: "audaci coepit gaudere volatu", he began to take joy in his bold flight (8.223). No text read has him afraid of the sea. https://www.thelatinlibrary.com/ovid/ovid.met8.shtml

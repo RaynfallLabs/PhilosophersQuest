@@ -84,7 +84,8 @@
   },
   "left_asking": "none",
   "verdict": "thin",
-  "needs": "The parents are angry with the king for keeping his son safe, so 'his father sent him, so that the parents would be quiet' fits just as well, and so does hiding on the ship. Add that the king begged him not to go."
+  "needs": "The parents are angry with the king for keeping his son safe, so 'his father sent him, so that the parents would be quiet' fits just as well, and so does hiding on the ship. Add that the king begged him not to go.",
+  "mended": "read before a small mend by the re-checker"
  },
  "39bb41c413": {
   "retell": "A king on an island feeds young Athenians to a monster in a maze. The third time, Theseus, the son of Athens's king, is among them. The island king's daughter, Ariadne, helps him kill the monster and get out, against her own father. I am asked why.",
@@ -146,11 +147,12 @@
    "Theseus wanted to give his father a surprise": "no, because a surprise like that would be cruel, and he knew what black meant",
    "A storm had torn the white one to pieces": "could be, since nothing says that the white sail was still whole; fair, as the reason is the turn being tested",
    "It was kept up for those who had died before him": "no, because he knew that his father would read the black sail as his own death",
-   "Theseus had forgotten all about it": "yes: the plain human slip that makes the sad story"
+   "Theseus had forgotten to change it": "yes: the plain human slip that makes the sad story"
   },
   "left_asking": "What did the king do when he saw it? That is the next part of the story.",
   "verdict": "clear",
-  "needs": ""
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  },
  "ccda7c42db": {
   "retell": "King Aegeus is on a high rock watching for his son's ship. A white sail would mean that Theseus lives. The sail is black, so he thinks his son is dead, though he is not. The sea was named after him because of what he did next.",
@@ -212,6 +214,50 @@
   },
   "left_asking": "none; it is a grim and good answer",
   "verdict": "thin",
-  "needs": "A magic bed or a trap with moving ends also fits everyone and also explains why nobody was seen again. Say that the bed itself never grew longer or shorter by an inch. That rules both out, and makes the riddle better."
+  "needs": "A magic bed or a trap with moving ends also fits everyone and also explains why nobody was seen again. Say that the bed itself never grew longer or shorter by an inch. That rules both out, and makes the riddle better.",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "75c3ba6d4c": {
+  "retell": "The sea god sends Minos an animal to be killed for him. Minos keeps it, the god is angry, and the queen gives birth to a monster called the Minotaur, two creatures in one. The king is ashamed, hides it in a maze and feeds it on people. I am asked what it looked like.",
+  "guessed": [
+   "What the splendid animal was: the stem does not say, and the monster must be partly that",
+   "That the queen gave birth to it because of the animal"
+  ],
+  "could_be": [
+   "A man with the head of a bull",
+   "A bull with the head of a man",
+   "Half man and half some other animal, such as a horse, a lion or a sea creature"
+  ],
+  "fits": {
+   "It had the head of a woman and the body of a lion": "no, because the queen's child would more likely be part man; but it is what the question tests, so fair",
+   "It had the head of a bull and the body of a man": "yes: the name Minotaur is known, and the animal could be a bull",
+   "It had the chest of a man and the tail of a fish": "no, because it lives in a maze on land, though the sea god sent the animal",
+   "It had the chest of a man and the legs of a horse": "could be, since the splendid animal is never named and could be a horse; but the look of the famous monster is the very thing asked, so fair"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "a87a9f5694": {
+  "retell": "King Aegeus is on a high rock watching for his son's ship. A white sail would mean that Theseus lives. The sail is black, so he thinks his son is dead, though he is not. The sea was named after him because of what he did next.",
+  "guessed": [
+   "Why the sail was black (it does not matter to the question)"
+  ],
+  "could_be": [
+   "He threw himself down into the sea",
+   "He sailed out to look for his son and was lost",
+   "He cursed the sea"
+  ],
+  "fits": {
+   "He cursed the sea, and a great wave took him": "could be, but a curse does not go with a father's grief",
+   "He put out to sea to find the body, and drowned": "no, because the ship is in sight, and he would wait for it to bring the body",
+   "He sailed off to take revenge, and was lost at sea": "no, because the ship is in sight, and grief comes before revenge",
+   "He threw himself down into the sea, and died": "yes: he stands on a high rock over the sea, and thinks that his son is dead"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

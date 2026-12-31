@@ -136,3 +136,7 @@ One clause that points to each key without saying it; and what a wrong choice co
 - Muninn: it goes with "Thought". / Wisdom takes up "wanted to be wise"; dream and hope go on in the mind too.
 Read together: only one key is now about keeping the giants out (the lead's point 4). The stem on Heimdall says "the way up" and the context on the tree says only that Bifrost is the rainbow's name, so neither gives away the bridge. That the world was made of the giant's body is told nowhere but in its own question.
 For the lead: two wrong choices in the draft of `loki-the-trickster` say "the rainbow bridge", which gives away the key of the rainbow question here; "Bifrost" or another thing would do there.
+
+## Added at the repair (2026-12-31), each read on the web that day
+- F43. Heimdall's hearing, read again (PE 27): the grass, the wool on the sheep, "and of course all things that sound louder than these". So no wrong choice is a mere sound. No source read has him hear thoughts, tell a lie by ear, or understand birds (that is Sigurd). One poem says that he knew the future, so that is not offered. https://www.gutenberg.org/files/18947/18947-h/18947-h.htm ; https://en.wikipedia.org/wiki/Heimdallr
+- F44. The readers' reason for Muninn, read again: thoughts come and go, but what memory has kept is irreplaceable. It is a reading, so the stem says "some readers". https://grokipedia.com/page/Huginn_and_Muninn

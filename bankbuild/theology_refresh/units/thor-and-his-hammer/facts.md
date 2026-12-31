@@ -135,3 +135,24 @@ out), Q2, Q4 and Q5 (a word shared with the stem).
 
 Kinds: what it was 1 (Q1), how it came about 2 (Q2, Q3), the reason 1 (Q4), the promise 1 (Q5), the turn 2 (Q6, Q9), what came of it 2 (Q7, Q8),
 what people looked to him for 1 (Q10). No name is keyed, and no twin is used.
+
+## Added at the revision (2026-12-31), each read on the web that day
+- F43. What makes the noise: the page on the goats has the wagon's wheels, and Grokipedia's Thor the wagon's rumble. No page read gives Thor a horse, a war drum or a horn; he drives with goats (F2). The hammer's blow is the other old answer (F4) and is not offered. https://grokipedia.com/page/Tanngrisnir_and_Tanngnjóstr
+- F44. What the boy did: he split the bone with a knife for the marrow, in every version read. None has him throw it to a dog, burn it or keep it. https://www.voluspa.org/gylfaginning41-50.htm ; https://grokipedia.com/page/Tanngrisnir_and_Tanngnjóstr . Thor said that somebody had not "dealt wisely" with the bones (F28): "careless" in the stem.
+- F45. The duel. Hrungnir waited with a broad, thick shield of stone "before him" and a whetstone for a weapon. Thjalfi ran ahead and told him, "Thou standest unwarily, Giant, having the shield before thee": Thor had seen him, and was coming at him from below the earth. The giant put the shield under his feet and stood on it. SKALD XXV, https://www.voluspa.org/skaldskaparmal21-30.htm . That it was a trick: "falsely claiming that Thor would burrow underground", https://grokipedia.com/page/Hrungnir . No page read has a bog, a word about cowards, or a lost hammer.
+- F46. Then he "saw lightnings and heard great claps of thunder", and saw Thor, who threw the hammer "from afar off". The giants had made a man of clay, nine miles high, to stand with Hrungnir; "it is said that he wet himself when he saw Thor". Same place; https://en.wikipedia.org/wiki/Hrungnir
+- F47. HARB 22-23 (Bellows): the ferryman tells of his own doings and asks Thor what he was doing the while. Thor: he went east and felled giants (giants' women, by the verse), and if they were all alive, "No men would there be in Mithgarth more". https://www.voluspa.org/harbardsljod21-25.htm ; the same words, and the ferryman's question ("What, Thor, didst thou the while?"), at https://norron-mytologi.info/sgndok/english07harbardsljoth.htm . The ferryman, Harbarth, is taken by most scholars for Odin in disguise: https://en.wikipedia.org/wiki/Hárbarðsljóð ; https://grokipedia.com/page/Hárbarðsljóð . The gods, the summer and the sun are not in his answer. That farmers loved him best: F42, and the same page of norse-mythology.org ties him to "the rain that enables crops to grow".
+
+## Core after the revision
+What pulls the wagon and the supper of his own goats have no question now. Two stems have to tell them (the lame goat, the servants), and one question
+may not answer another; the lead's notes put that question first to leave out. What Thor kept safe has one (F47), and the duel has one (F45).
+
+## Check of the revision
+One clause that points to each key without saying it; and where the wrong choices come from.
+- The thunder: "set off across the sky", "hear him go by". / A rider's horse, an army's drum, a hunter's or watchman's horn.
+- The short handle: "told not to stop for a moment", and Loki "could change his shape". / Three other shapes: a false order, a torn bellows, a cry for help.
+- The best treasure: "the giants were the gods' old enemies". / The film's rule that nobody can lift it, conquest, peace by fear.
+- The leg bone: "careless with a leg bone". / A dog, a fire, a flute: each would leave a goat without a sound leg.
+- The duel: he "stood on it". / A bog (for the standing), a taunt and a lost hammer (for putting the shield down).
+- The giants: "the one whom farmers loved best". / The end of the gods, the endless winter, the sun swallowed: all from the tale of the last battle.
+Read together: no stem says what makes the thunder, tells the bet but its own, says why the hammer was judged best, or gives what the gods did about the loud guest.

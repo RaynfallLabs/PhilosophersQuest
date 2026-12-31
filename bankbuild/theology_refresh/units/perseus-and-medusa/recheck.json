@@ -1,0 +1,139 @@
+{
+ "unit": "perseus-and-medusa",
+ "questions": {
+  "0fcc8e7852": {
+   "verdict": "pass",
+   "why": "Sound. She was asleep, Athena guided his hand, and he looked in the bronze shield (Apollodorus 2.4.2). 'In some cartoons' has a source and claims no more than it says.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus2.html"
+   ]
+  },
+  "0156075179": {
+   "verdict": "pass",
+   "why": "Sound. 'They could not see him on account of the cap, for he was hidden by it.' The three rivals are now powers that would save him from such hunters; none is in a version read.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus2.html"
+   ]
+  },
+  "21775d73e8": {
+   "verdict": "pass",
+   "why": "Sound. One eye and one tooth, passed in turn; he kept them until they showed the way, and gave them back (Apollodorus). Why they would not simply tell is now in the stem.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus2.html"
+   ]
+  },
+  "8ca8c926c5": {
+   "verdict": "pass",
+   "why": "Sound. Pegasus, by Poseidon, who then served Zeus with the thunder. All four are strange horses of the Greek tales, and the stem does not say that it flew.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus2.html"
+   ]
+  },
+  "485bb00ccc": {
+   "verdict": "pass",
+   "why": "Sound. Athena set the head 'in the middle of her shield'. The other three are uses in war, and in no version read.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus2.html"
+   ]
+  },
+  "30de4db0d9": {
+   "verdict": "pass",
+   "why": "Sound. The friends, the horses, and the boast that he 'would not stick even at the Gorgon's head' (Apollodorus 2.4.2). The stem now brings up what bound him.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus2.html"
+   ]
+  },
+  "ba907a1ad6": {
+   "verdict": "pass",
+   "why": "Sound. The oracle, the chest, the flight, the games and the discus (Apollodorus 2.4.1 and 2.4.4); no grudge, and 'stepped unnoticed into the path of the quoit' (Pausanias 2.16.2). By the oracle Perseus himself must do it, so the crowd and the fright do not fit.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus2.html",
+    "https://www.theoi.com/Text/Pausanias2B.html"
+   ]
+  },
+  "808787e83f": {
+   "verdict": "pass",
+   "why": "Sound. The king makes out that Medusa's death is 'a fraud'; 'we give our true pledge of the truth, avert your eyes!' (Ovid 5.236-249). Only the charge of lying is answered by 'see for himself'.",
+   "sources": [
+    "https://www.theoi.com/Text/OvidMetamorphoses5.html"
+   ]
+  },
+  "34236d8da4": {
+   "verdict": "pass",
+   "why": "Sound. She 'boasted to be better than them all', and the Nereids were angry. A small mend: a boast is not 'done to' them, and those words pointed at the net (the scene reader).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What had the queen done to the sea goddesses?",
+     "new": "What had the queen done to anger the goddesses?"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus2.html",
+    "https://en.wikipedia.org/wiki/Andromeda_(mythology)"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What had the queen done to the sea goddesses?",
+     "new": "What had the queen done to anger the goddesses?"
+    }
+   ],
+   "was": "b25ed97b91"
+  },
+  "43a5648066": {
+   "verdict": "pass",
+   "why": "The gap: anyone who sees the head turns to stone, so 'shut their eyes' was as good as the key. That choice is changed to gold; no version read has him ask for gold (Ovid, Apollodorus, Wikipedia on Andromeda, two searches), and in Ovid he takes her without a dowry. The kingdom, which the parents add themselves, is not offered. The head goes out of the stem, since later tellers have him use it on the monster, and the sword (Ovid) goes in. The key now has the shape of the other three. Needs a new scene reading, as its stem has changed.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "with the head of the monster Medusa in his bag. Anyone who saw it turned to stone. Below him",
+     "new": "after he had killed the monster Medusa. Below him"
+    },
+    {
+     "where": "question",
+     "old": "They agreed, and he killed it.",
+     "new": "They agreed, and he killed it with his sword."
+    },
+    {
+     "where": "choices",
+     "old": "That they would shut their eyes",
+     "new": "That they would pay him her weight in gold"
+    },
+    {
+     "where": "choices",
+     "old": "That she would be his wife",
+     "new": "That they would give her to him as his wife"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/OvidMetamorphoses4.html",
+    "https://www.theoi.com/Text/Apollodorus2.html",
+    "https://en.wikipedia.org/wiki/Andromeda_(mythology)"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "with the head of the monster Medusa in his bag. Anyone who saw it turned to stone. Below him",
+     "new": "after he had killed the monster Medusa. Below him"
+    },
+    {
+     "where": "question",
+     "old": "They agreed, and he killed it.",
+     "new": "They agreed, and he killed it with his sword."
+    },
+    {
+     "where": "choices",
+     "old": "That they would shut their eyes",
+     "new": "That they would pay him her weight in gold"
+    },
+    {
+     "where": "choices",
+     "old": "That she would be his wife",
+     "new": "That they would give her to him as his wife"
+    }
+   ],
+   "was": "b21334201f"
+  }
+ }
+}

@@ -49,7 +49,7 @@
    "tier": 1,
    "topic": "king-midas-and-icarus",
    "strand": "greek",
-   "question": "Whatever King Midas touched, in the Greek story, turned to gold. The god Dionysus had given him this gift, but the king soon came to hate it. He held up his arms, said that he had done wrong, and begged to be free of it. The god was kind. He told Midas to go to the place where a certain river began, and to wash himself there from head to foot. Midas did, and the golden touch washed off him. The river was a real one. How was it different after that day?",
+   "question": "Whatever King Midas touched, in the Greek story, turned to gold. The god Dionysus had given him this gift, but the king soon came to hate it, and begged to be free of it. The god was kind. He told Midas to go to the place where a certain river began, and to wash himself there from head to foot. Midas did, and the golden touch washed off him. The river is a real one. So is what his gift left there, and long after Midas people could go and see it. How was the river different after that day?",
    "answer": "There was gold in its sand",
    "choices": [
     "Whatever fell in turned to gold",
@@ -57,13 +57,14 @@
     "Nothing could live in its water",
     "There was gold in its sand"
    ],
-   "context": "The golden touch had gone from the king into the water. The river was the Pactolus, in what is now Turkey, and there really was gold in its sand. After that day Midas wanted no more riches, and he went to live in the woods and fields.",
+   "context": "The golden touch had gone from the king into the water. The river was the Pactolus, in what is now Turkey, and people washed gold out of its sand for hundreds of years. After that day Midas wanted no more riches, and he went to live in the woods and fields.",
    "facts": [
     "F8",
     "F9",
     "F10",
     "F11",
-    "F37"
+    "F37",
+    "F42"
    ],
    "grade_note": "It tells how the king was saved, and it is how the Greeks explained a real river with gold in it."
   },
@@ -155,19 +156,20 @@
    "tier": 1,
    "topic": "king-midas-and-icarus",
    "strand": "greek",
-   "question": "Daedalus, the cleverest builder in the Greek tales, was held on an island with his son Icarus. The king who held them ruled the land and the sea, but he did not rule the sky. So Daedalus laid out feathers in rows, joined them with thread and wax, and made wings for the two of them. Before they took off, he told the boy to keep to the middle. If he flew too high, the sun would melt the wax. What did he fear if the boy flew too low?",
-   "answer": "The sea would wet the feathers and weigh him down",
+   "question": "Daedalus, the cleverest builder in the Greek tales, was held on an island with his son Icarus. The king who held them ruled the land and the sea, but he did not rule the sky. So Daedalus laid out feathers in rows, joined them with thread and wax, and made wings for the two of them. Before they took off, he told the boy to keep to the middle. If he flew too high, the sun would melt the wax. What harm did he fear for the wings if the boy flew too low?",
+   "answer": "The sea would wet the feathers and make them heavy",
    "choices": [
-    "The boy would look down at the waves and lose his nerve",
     "The wind off the waves would pull the feathers out",
-    "The sea would wet the feathers and weigh him down",
-    "The king's ships would see him and shoot him down"
+    "The cold air by the sea would make the wax crack",
+    "The sea would wet the feathers and make them heavy",
+    "The sea birds would fly at them and tear them"
    ],
    "context": "Wet feathers are too heavy to fly with. Most people remember only the sun, but Daedalus warned the boy about the sea as well. Icarus kept to the middle for a while, close behind his father.",
    "facts": [
     "F25",
     "F26",
-    "F27"
+    "F27",
+    "F43"
    ],
    "grade_note": "Everyone remembers the warning about the sun; the story has two warnings, and both come from what the wings were made of."
   },
@@ -175,23 +177,23 @@
    "tier": 1,
    "topic": "king-midas-and-icarus",
    "strand": "greek",
-   "question": "Daedalus made wings of feathers and wax for himself and his young son, Icarus, to escape from a king's island. The boy played with the feathers while his father worked. Daedalus told him to stay close and not to fly high, or the sun would melt the wax. They left the island far behind. People below took them for gods. The boy grew bold. He left his father and climbed toward the sun. The wax melted, and he fell into the sea and drowned. In the Roman poet Ovid's telling, why did he fly so high?",
-   "answer": "Flying was a joy, and he longed for the sky",
+   "question": "Daedalus made wings of feathers and wax for himself and his young son, Icarus, to escape from a king's island. While he worked, the boy laughed and chased the feathers. Daedalus told him to stay close and not to fly high, or the sun would melt the wax. They left the island far behind. The boy found that he could fly like a bird, and he grew bold. He left his father and climbed toward the sun. The wax melted, and he fell into the sea and drowned. As the poet Ovid tells it, why did the boy fly so high?",
+   "answer": "He loved flying, and longed for the sky",
    "choices": [
-    "He did not believe that wax could melt",
-    "He wanted to be worshipped as a god",
-    "Flying was a joy, and he longed for the sky",
-    "He wanted to fly better than his father"
+    "He wanted to bring home fire from the sun",
+    "He was afraid of the sea below him",
+    "He loved flying, and longed for the sky",
+    "He was looking for his father up there"
    ],
-   "context": "Ovid says that the boy began to delight in his bold flight, and that he was drawn on by a longing for the sky. Today a person who is too daring and comes to grief is said to have flown too close to the sun.",
+   "context": "Ovid says that the boy began to delight in his bold flight, and that he was drawn on by a longing for the sky. The poem never says that the boy had forgotten the warning. Today a person who is too daring and comes to grief is said to have flown too close to the sun.",
    "facts": [
     "F26",
     "F27",
     "F28",
-    "F29",
     "F30",
     "F34",
-    "F41"
+    "F41",
+    "F44"
    ],
    "grade_note": "The boy was not wicked or stupid; he was happy, and that is what makes the story sad."
   },
@@ -226,10 +228,6 @@
    "old_hash": "d0afbaddd2",
    "why": "Judge (tell): guests, servants and a greedy god had nothing to do with the gift. The stem stays (it is config's own pattern); all four choices are now things that such a touch might do at the table. No robe is offered, since Hawthorne's Midas has clothes of gold (F36)."
   },
-  "af1cbfc804": {
-   "old_hash": "afd716c031",
-   "why": "Judge (clarity, high) and scene reader (gap): 'what else came of it' did not say what was asked about. The river is now asked about, and the stem says that it was a real one. The bread and the wine are gone, since they gave away d0afbaddd2. Golden fish and yellow water are not offered: Nonnus and Ovid have them (F37)."
-  },
   "f225240f66": {
    "old_hash": "ffc0790e3f",
    "why": "Scene reader (thin) and judge (clarity): deafness fitted at least as well as the ears, and the next question tells the ears in its stem. The ears are now told and what he did to earn them (the item of the scope) is asked. Two rivals are other ways to be a bad listener, and the third is the boast that costs people dear in other tales. In every version he sides with Apollo's rival (F38)."
@@ -246,13 +244,17 @@
    "old_hash": "9ff895ea24",
    "why": "Lead's ruling and judge (lane): the stem no longer says that the king's daughter had fallen in love. Judge (tell): only the key had to do with getting out; a secret door now does too, and the guards and the ship take up the young man and the sea. No sword is offered, since some tellers give Theseus one (F40)."
   },
-  "8594e5c065": {
-   "old_hash": "98bfc2e6bc",
-   "why": "Judge (tell): the melting wax is told in two other stems, so it is told here too, and the half that people forget is asked. Each rival is a danger that this father might fear: the men who hunt them, the wind on wings of feathers, a boy's fear."
+  "3d8f5498eb": {
+   "old_hash": "afd716c031",
+   "why": "Judge (clarity, high) and scene reader (gap): 'what else came of it' did not say what was asked about. The river is now asked about, and the stem says that it was a real one. The bread and the wine are gone, since they gave away d0afbaddd2. Golden fish and yellow water are not offered: Nonnus and Ovid have them (F37). | repaired: 'The river was a real one' was too quiet to stop him from thinking that the touch went on working in the water. The stem now says that what the gift left there is as real as the river, and that people long after Midas could go and see it."
   },
-  "84d0038686": {
+  "a2ec8ea5ea": {
+   "old_hash": "98bfc2e6bc",
+   "why": "Judge (tell): the melting wax is told in two other stems, so it is told here too, and the half that people forget is asked. Each rival is a danger that this father might fear: the men who hunt them, the wind on wings of feathers, a boy's fear. | repaired: A king who rules the sea made ships that shoot at a low flyer fit as well. The question is now about harm to the wings, and the king's ships and the boy's fear have given way to two more things that might harm wings over the sea."
+  },
+  "d5983cf95e": {
    "old_hash": "76f3e961f2",
-   "why": "Scene reader (thin) and judge (clarity): nothing told the boy's mood, so 'grew bold' (Ovid's word) is in, beside his play with the feathers. Judge (tell): the rivals are now the mistakes that readers make about Icarus: he showed off, he did not believe the warning, he wanted to beat his father. Ovid is named, since other tellers have pride (F41)."
+   "why": "Scene reader (thin) and judge (clarity): nothing told the boy's mood, so 'grew bold' (Ovid's word) is in, beside his play with the feathers. Judge (tell): the rivals are now the mistakes that readers make about Icarus: he showed off, he did not believe the warning, he wanted to beat his father. Ovid is named, since other tellers have pride (F41). | repaired: The line about people taking them for gods led straight to 'he wanted to be worshipped as a god'. Both are gone. The stem now shows the boy's delight without naming it: he laughs and chases the feathers (Ovid), and finds that he can fly like a bird. Fear of the sea is the new wrong choice; it is what a first flyer over the sea might well feel, and 'he grew bold' settles it."
   }
  },
  "added": {},

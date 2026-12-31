@@ -125,3 +125,23 @@ said "called him there" and the parents "begged", which spelled the key; now all
 One question beside another: Q5 and Q6 do not say how Finn came to be at home (Q4); Q6 says that the giant was fooled, not how (Q5); Q8 says that
 Patrick spent "six hard years" in Ireland, not that he was a slave (Q7); Q3 says "by accident", not how (Q2). The contexts do say some of these
 things, as they must.
+
+## Added at the revision (2026-12-31), each read on the web that day
+- F31. He tasted it by the thumb in every version read: burned on the fish (Meyer), on a blister (Gregory, Stephens, Grokipedia), or by a drop of hot fat (Wikipedia). None has bread, a bowl of washing water or a knife. https://celt.ucc.ie/published/T303023.html ; https://www.gutenberg.org/files/2892/2892-h/2892-h.htm ; https://grokipedia.com/page/Salmon_of_Knowledge ; https://en.wikipedia.org/wiki/Salmon_of_Knowledge
+- F32. The prophecy. Meyer 18: it had been foretold of the old poet "that he would eat the salmon of Fec, when nothing would remain unknown to him". Gregory: "it was in the prophecy that he would eat the salmon of knowledge", and afterward "it is to you and not to myself the salmon was given in the prophecy". In Stephens (1920) the poet knew all along that it was for one named Fionn. In none is the gift a reward, a bargain for teaching, or done from fear. Same pages; https://www.gutenberg.org/files/14465/14465-h/14465-h.htm . On Wikipedia the wisdom has already gone to the boy, and so he gets the rest: that reason is not offered.
+- F33. Finn is taken for a baby in every version read (cradle, or bed and bonnet), never for a brother, a mother or a servant. Benandonner destroys the road in each, never Finn's wife or a storm; one blog turns the tale around (fact-check), and "Finn's wife fooled Benandonner" shuts it out. https://en.wikipedia.org/wiki/Giant%27s_Causeway ; https://grokipedia.com/page/Giant's_Causeway ; https://www.earthmagazine.org/article/legend-finn-maccools-causeway/
+- F34. The Confession names no judge who sent him away, no uncle, no sale by his family and no theft of his. https://www.confessio.ie/etexts/confessio_english . (One modern scholar, Flechner, doubts the raid: https://grokipedia.com/page/Saint_Patrick . The stem asks what Patrick wrote.)
+- F35. The Confession has no vow in a storm, no fire, no star and no sailor who saved him; Grokipedia's page has none that led him back. In section 46 he says that he was not quick to accept what he was shown (from the fact-check). Same pages.
+- F36. "The fossil record suggests the island has never hosted wild serpents", https://www.scientificamerican.com/article/the-real-reason-ireland-has-no-snakes/ ; Monaghan searched the fossils and other records: "At no time has there ever been any suggestion of snakes in Ireland" (F27). No page read speaks of eels, or of farmers who killed snakes. "The ice age killed them" is not offered, being too near to the true reason why none came.
+
+## Check of the revision
+One clause that points to each key without saying it; and where the wrong choices come from.
+- The thumb: "cook over the fire", "by accident". / Three other ways to get a taste of a fish without meaning to.
+- The whole fish: the prophecy that "had made him think that he would be the one". / A reward for truth, a bargain, fear: each from the stem.
+- Home again: "far bigger than Finn". / Three plans of clever heroes.
+- The baby: "in plain sight", "took him for somebody else". / People of the house whose size would tell on Finn's own.
+- The road: "he ran for home". / Finn's own good reason, the wife's, and the weather.
+- Raiders: "had not chosen to come", "got away". / A sentence, a sale, a hostage.
+- The dream: "one night", "to teach the Irish". / A vow, a debt of thanks, a sign.
+- The snakes: "of any age, before Patrick and after him". / Killed before him, still there after him, never snakes at all.
+Read together: no stem says that the first taste takes the wisdom, that Finn burned his thumb, that he was dressed as a baby, or that Patrick was a slave.

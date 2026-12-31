@@ -128,3 +128,21 @@ price or the horse, Q8 does not say how Loki came to have a foal, Q9 leaves out 
 
 Kinds: the bond 1 (Q1), what he promised 1 (Q2), turn 4 (Q3, Q4, Q7, Q9), what was asked 1 (Q5), the thing hidden 1 (Q6), a famous
 fact 1 (Q8), the point 1 (Q10). No name is keyed and no twin is used.
+
+## Added at the revision (2026-12-31), each read on the web that day
+- F35. For Sif the dwarves made the hair and nothing else: no comb, ring, crown or knife. The knife in the tale is the one that would not cut Loki's lips. SH.
+- F36. Loki's answer about the head is told in one line: the head, but not the neck. Nothing is said there of blood, of a day, or of cutting. SH; https://www.voluspa.org/skaldskaparmal41-50.htm . The order is: the three treasures are made, Loki bets, the brothers work, and only at the judging are the gifts handed out (from the fact-check). The rival with the blood is Shakespeare's: Shylock may take his pound of flesh, but no blood. https://en.wikipedia.org/wiki/The_Merchant_of_Venice
+- F37. The builder is "a certain wright", and then "the hill-giant"; no page read makes him a dwarf, a wolf or a dead man. G41; https://grokipedia.com/page/Loki . With three days left the work "had almost reached the gate of the stronghold"; it is the rocks that are "great", not the horse. G41.
+- F38. Hel is sent to Niflheim and set over the dead, in every version read; nobody sends her to the giants. G31.
+
+## Check of the revision
+One clause that points to each key without saying it; and where the wrong choices come from.
+- The hair: "have them make something to put it right". / A cure, a glamour, a fair revenge: each would put it right, and each is a smith's work.
+- The neck: "the exact words of the bet". / Shylock's blood, no day named, no word of cutting: each fits the words and would have saved him.
+- The price: "the whole world would be the worse for it". / No thunder and rain, no land, no summer.
+- The builder: "even if Thor came home", and "saw what he really was". / A dwarf (they are the builders in these tales), a man who turns into a wolf, a dead man who walks: each shows, and each has a grudge or a fear.
+- The mare: "stallion", "a shape changer". Unchanged choices.
+- Hel: "brought to him", and each of the others is put out of the way. / Her mother's people, Night, the valkyries.
+- In and out: "so angry", and "still there". / A joker, a beggar for pardon, a maker of promises.
+Read together: the stem of the wall says that giants are the enemies, and the stem of the builder only "their enemies"; none says what he was. The bet stands in two stems here
+and is the key of a question in `thor-and-his-hammer` (known to the lead, for the pick).

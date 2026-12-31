@@ -134,3 +134,7 @@ One clause that points to each key without saying it; and what a wrong choice co
 - The name: "forgot what his brother had told him". / He took her in: trust, greed or no fear.
 - Hope: "People lean on it when times are hard" is as true of the other three.
 Read together: no stem or context but its own says who shaped people, how the fire came down, what the eagle did, what flew out, or what was left. The theft of the fire (core) is told in most stems and keyed in none, as the lead allowed.
+
+## Added at the repair (2026-12-31), each read on the web that day
+- F41. Zeus gives people "an evil thing" as "the price for fire", and has Hermes take her to Epimetheus "as a gift" (WD 54-85, read again). No text on Theoi's Pandora page has Zeus ask for the fire back, take her away again, or send her to charm Prometheus. "Harm to come into their homes with her" is the Theogony's "beautiful evil to be the price for the blessing". https://www.theoi.com/Text/HesiodWorksDays.html ; https://www.theoi.com/Heroine/Pandora.html
+- F25, read again: "But he took the gift, and afterwards, when the evil thing was already his, he understood." The stem on his name now tells this.

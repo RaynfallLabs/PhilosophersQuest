@@ -1,0 +1,167 @@
+{
+ "unit": "theseus-and-the-minotaur",
+ "questions": {
+  "a77711a92f": {
+   "verdict": "pass",
+   "why": "Sound. The dead son is the only cause of the war in Apollodorus 3.15.7-8 and Hyginus 41. No version read has a sickness in Crete, or puts the monster or the daughter's flight (which comes later) to Athens's account before the war. 'Asked for their children' now fits a lost daughter as well as a lost son. Scene reader (thin): he asks for a king in mourning, but that would give the key away, so no clause is added.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus3.html",
+    "https://topostext.org/work/206",
+    "https://en.wikipedia.org/wiki/Theseus"
+   ]
+  },
+  "39bb41c413": {
+   "verdict": "pass",
+   "why": "Sound. Love is the reason in Plutarch, Apollodorus, Hyginus and the rest; the theoi.com page of old passages has no pity for the others and no fear of the monster. 'That had happened twice' tells the choices apart.",
+   "sources": [
+    "http://classics.mit.edu/Plutarch/theseus.html",
+    "https://www.theoi.com/Text/ApollodorusE.html",
+    "https://topostext.org/work/206",
+    "https://www.theoi.com/Georgikos/Ariadne.html"
+   ]
+  },
+  "f13b322da3": {
+   "verdict": "pass",
+   "why": "Sound. Asleep on the shore and left (Hyginus 43, Ovid). The stem says that the tellers do not agree on why. In no version read is she sent home to her father, told to her face, or married there by a Theseus who never goes home.",
+   "sources": [
+    "https://www.theoi.com/Georgikos/Ariadne.html",
+    "https://topostext.org/work/206",
+    "http://classics.mit.edu/Plutarch/theseus.html"
+   ]
+  },
+  "a8e3790279": {
+   "verdict": "pass",
+   "why": "Sound. Plutarch: the sword drawn as if to cut, the king knows it and the cup goes down. The wife's reason (the throne for her son Medus) is in Wikipedia and Grokipedia. The tokens are a sword and sandals only, so ring, chain and bracelet are false.",
+   "sources": [
+    "http://classics.mit.edu/Plutarch/theseus.html",
+    "https://www.theoi.com/Text/ApollodorusE.html",
+    "https://en.wikipedia.org/wiki/Theseus",
+    "https://grokipedia.com/page/Theseus"
+   ]
+  },
+  "75c3ba6d4c": {
+   "verdict": "pass",
+   "why": "Sound. Apollodorus 3.1.3-4: the bull from the sea, kept back; the god's anger; 'the face of a bull, but the rest of him was human'. The man's head on a bull's body is not offered. 'In his honor' could be read as the king's honor, so it is put plainly (659 characters).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "to be killed in his honor",
+     "new": "to be killed in the god's honor"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus3.html",
+    "https://topostext.org/work/206"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "to be killed in his honor",
+     "new": "to be killed in the god's honor"
+    }
+   ],
+   "was": "438fd9ce41"
+  },
+  "74010eab78": {
+   "verdict": "pass",
+   "why": "Sound. He 'offered himself for one without any lot' (Plutarch); no version read has a dare, a stowaway or a father who sends him. Scene reader (thin): the king sending him fits the stem. There is no room to shut it out there, but Plutarch 17 has the king beg him not to go, and the context now says so.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "He told his father that he would kill the monster",
+     "new": "His father begged him not to go. Theseus told him that he would kill the monster"
+    }
+   ],
+   "sources": [
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0067%3Achapter%3D17",
+    "http://classics.mit.edu/Plutarch/theseus.html",
+    "https://topostext.org/work/206",
+    "https://grokipedia.com/page/Theseus"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "He told his father that he would kill the monster",
+     "new": "His father begged him not to go. Theseus told him that he would kill the monster"
+    }
+   ],
+   "was": "74010eab78"
+  },
+  "4ff96c9c28": {
+   "verdict": "pass",
+   "why": "Sound. He forgot in every version read, and none has a storm tear the white sail. The key's 'forgotten all about it' does not say what 'it' is, so it is put plainly.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Theseus had forgotten all about it",
+     "new": "Theseus had forgotten to change it"
+    }
+   ],
+   "sources": [
+    "http://classics.mit.edu/Plutarch/theseus.html",
+    "https://www.theoi.com/Text/ApollodorusE.html",
+    "https://topostext.org/work/206",
+    "https://grokipedia.com/page/Theseus"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Theseus had forgotten all about it",
+     "new": "Theseus had forgotten to change it"
+    }
+   ],
+   "was": "4ff96c9c28"
+  },
+  "a87a9f5694": {
+   "verdict": "pass",
+   "why": "Sound. The leap into the sea and the name are Hyginus 43, and 'An old story tells' no longer gives them to the Greeks. No version read has revenge, a search or a wave. The stem never said whose king Aegeus was.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "King Aegeus stood on a high rock",
+     "new": "King Aegeus of Athens stood on a high rock"
+    }
+   ],
+   "sources": [
+    "https://topostext.org/work/206",
+    "https://www.theoi.com/Text/ApollodorusE.html",
+    "http://classics.mit.edu/Plutarch/theseus.html",
+    "https://grokipedia.com/page/Theseus"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "King Aegeus stood on a high rock",
+     "new": "King Aegeus of Athens stood on a high rock"
+    }
+   ],
+   "was": "ccda7c42db"
+  },
+  "7970792d88": {
+   "verdict": "pass",
+   "why": "Sound, and the iron is gone. He stretched and cut in every version read (one bed or two); none has a bed that moves, changes by magic or is built again. Scene reader (thin): a trap or a spell fits too. A clause in the stem that the bed never changed would kill all three wrong choices, so the context says it.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "Theseus made Procrustes lie down",
+     "new": "The bed stayed as it was, and the guests were made to fit it. Theseus made Procrustes lie down"
+    }
+   ],
+   "sources": [
+    "http://classics.mit.edu/Plutarch/theseus.html",
+    "https://www.theoi.com/Text/ApollodorusE.html",
+    "https://topostext.org/work/206",
+    "https://en.wikipedia.org/wiki/Procrustes",
+    "https://grokipedia.com/page/Theseus"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "Theseus made Procrustes lie down",
+     "new": "The bed stayed as it was, and the guests were made to fit it. Theseus made Procrustes lie down"
+    }
+   ],
+   "was": "7970792d88"
+  }
+ }
+}

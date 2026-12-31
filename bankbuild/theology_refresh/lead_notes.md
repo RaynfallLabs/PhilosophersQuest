@@ -51,6 +51,8 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `saint-nicholas-saint-george-and-saint-christopher`: leave out the patron-of-travelers question (the heavy-child stem
   gives its key away) and one of the two on Martin's cloak (the dream's stem gives the first one's key away).
 - `baby-moses-and-the-burning-bush`: the stem of e2f576285e gives away the key of cfdb20ed54 (the basket): leave one of the two out.
+- `thor-and-his-hammer`: leave out 07c6b9da33 (the supper) first, if its key is still told by a neighbor.
+- `loki-the-trickster`: two stems tell the key of ea94b7ffa5: leave that one out, or the two that tell it.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
