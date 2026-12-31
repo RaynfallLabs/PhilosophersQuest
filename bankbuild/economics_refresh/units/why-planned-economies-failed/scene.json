@@ -1,0 +1,191 @@
+{
+ "7ad177c810": {
+  "retell": "Moscow plans who gets which bearings. There are no spare bearings anywhere. A tractor factory runs out, an official sends it the next truckload, and it starts up again. He does this each time. What happens to the number of idle factories?",
+  "guessed": [
+   "That the truckload was meant for some other factory, which now runs out. It follows from 'no factory has any to spare'."
+  ],
+  "could_be": [
+   "It stays about the same: the trouble only moves to whoever was to have had that truckload.",
+   "It goes up, if the switching makes a muddle of its own."
+  ],
+  "fits": {
+   "Nothing, since each call stops one factory to start another": "could be, and it is the one that fits: there are no spares, so the truckload was somebody else's",
+   "They make it smaller, since the bearings go where the need is greatest": "no, because no factory has any to spare, so another goes short",
+   "They make it smaller, since each call starts one more factory": "no, because it forgets the factory that was to have had the truckload",
+   "They make it larger, since the bearing works has more to make": "no, because the works is already making as many as it can"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "104f0ad6ed": {
+  "retell": "American factories kept about as much material as finished goods in store. Hungarian factories, owned by the state, kept six times as much material as finished goods, though it earned them nothing. What does that show about Hungary?",
+  "guessed": [
+   "Whether the odd thing is that they had so much steel, or that they had so few finished goods.",
+   "Whether a factory could get steel whenever it wanted. The stem never says.",
+   "What the state's low or high prices for materials had to do with it."
+  ],
+  "could_be": [
+   "Factories could not count on supplies coming, so they hoarded whatever they could get.",
+   "Finished goods were so scarce that they were snapped up at once and never lay in store.",
+   "Materials were priced so low that it cost little to pile them up.",
+   "The factories were badly run and could not turn their steel into goods."
+  ],
+  "fits": {
+   "Materials were easy to get, and goods were hard to sell": "no, because goods that were hard to sell would pile up, and the pile of finished goods was small beside the materials",
+   "Materials were hard to get, and goods were easy to sell": "could be, and it is the one that fits: you pile up what you may not get again, and what sells at once never lies in store",
+   "Materials were easy to get, and goods were easy to sell": "could be for a moment, if materials were cheap and plentiful, but then nobody would need to keep six times as much of what earns nothing",
+   "Materials were hard to get, and goods were hard to sell": "no, because unsold goods would have piled up too"
+  },
+  "left_asking": "Why were materials hard to get, in a country at peace where the state owned the factories and planned for them?",
+  "verdict": "thin",
+  "needs": "I got there by working backward from the two piles, but 'set the prices of many of their materials' sent me the wrong way first: I thought that the materials were cheap and so were piled up for that reason. Say what those prices did, for instance that they were kept so low that every factory asked for more than there was, or leave the prices out. One line on how a factory got its materials (it could not simply order more when it ran low) would close the other reading, that Hungary's factories were slow to turn steel into goods."
+ },
+ "21ffbf6bcc": {
+  "retell": "A brick works that was faster than most got a still harder plan, missed it when materials ran short, and lost its bonus, though slower works with easier plans got theirs. Anton runs one of those. His plan is 11.9 hours and he knows how to do it in 11. What will he do?",
+  "guessed": [
+   "That fewer hours is better, and that he can choose to go slowly; both are easy to see."
+  ],
+  "could_be": [
+   "About 11.9 hours, or a hair under, so that he gets the bonus and next year's plan does not jump."
+  ],
+  "fits": {
+   "About 11 hours, so that no harder plan can be set for him": "no, because the stem says that next year's plan is set a little harder than what was done",
+   "About 12 hours, so that his next plan will be no harder": "no, because at 12 hours he misses his plan and loses this year's bonus",
+   "About 11 hours, so that he beats his plan by a wide margin": "no, because beating it by a lot brings a hard plan next year, and the bonus is for meeting the plan",
+   "About 11.9 hours, so that he meets his plan and no more": "could be, and it is the one that fits: he gets the bonus and keeps next year's plan easy"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "0e97f14ba9": {
+  "retell": "A cloth mill swapped its cotton for a works' electrical equipment, outside the plan. If the works had offered twice the price in rubles instead, would the mill have liked that better or worse?",
+  "guessed": [
+   "That the mill needed the electrical equipment. The stem says only that it got some."
+  ],
+  "could_be": [
+   "Worse, because the rubles would not get it any machines or steel."
+  ],
+  "fits": {
+   "Better, since it would have earned twice as much for its cotton": "no, because the stem says that rubles gave nobody a right to machines or steel",
+   "Better, since it could have bought equipment and had rubles left": "no, because the stem says that rubles could not get it equipment",
+   "Worse, since rubles lose their worth and equipment keeps it": "no, because nothing is said of rubles losing their worth, and prices were set by the state",
+   "Worse, since the rubles could not have bought it equipment": "could be, and it is the one that fits"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "c01103248e": {
+  "retell": "East Germans waited ten years for a poor little car because the state planned how many were made. Engineers had better models and were stopped. If a better one had been allowed at the same price, how many would the works have sold each year?",
+  "guessed": [
+   "That the plan for how many cars would stay the same even with the new model."
+  ],
+  "could_be": [
+   "The same number, since they already sold every car that they made; only the line would grow."
+  ],
+  "fits": {
+   "Not at all, since people were used to the car that they knew": "no, because people waited ten years for want of cars, not out of habit, and nothing says that they liked the old one better",
+   "It would have gone down, since a better car would have lasted longer": "no, because the line was so long that nobody's old car mattered to the number sold",
+   "Not at all, since every car that it made already had a buyer": "could be, and it is the one that fits: the plan fixed the number, and a family was waiting for each car",
+   "It would have gone up, since many more people would have wanted one": "no, because more people wanting one only makes the line longer when the number is planned"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "6dd35030fc": {
+  "retell": "Soviet shops kept prices still, goods were scarce, and people stood in line with money in hand. In 1989 pay went up much faster than prices or goods. What happened to the lines?",
+  "guessed": [],
+  "could_be": [
+   "They grew longer, since more rubles were chasing goods that had hardly grown."
+  ],
+  "fits": {
+   "It made them longer, since people had more rubles to spend": "could be, and it is the one that fits",
+   "It made them shorter, since people had the rubles for what they needed": "no, because they had had the rubles before too, and what was short was the goods",
+   "It left them the same, since the shops had little more to sell": "no, because more rubles for nearly the same goods must go somewhere, and the prices hardly moved",
+   "It made them longer, since there were fewer goods than before": "no, because the stem says that there was more in the shops, not less"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "501c856fd2": {
+  "retell": "Bread was so cheap that farmers fed loaves to pigs in place of grain. The pig grows just as fat either way. What did the country lose by it?",
+  "guessed": [
+   "That the grain he did not feed is still there for somebody else, so that no grain is lost.",
+   "That the money the state paid the bakers only moved from one hand to another and is not a loss to the whole country."
+  ],
+  "could_be": [
+   "The work and fuel that went into milling, baking and carrying the loaf.",
+   "The rubles that the state had paid toward the loaf.",
+   "Bread that people could have eaten."
+  ],
+  "fits": {
+   "The grain in the loaves, which people could have eaten": "no, because the pig would have eaten as much grain if it had had no loaves",
+   "The work and fuel that had turned the grain into bread": "could be, and it is the one that fits: a pig does not need its grain milled and baked",
+   "The money that the state had paid to keep bread cheap": "could be, for many readers: the state did pay it. I had to work out that money paid inside the country is still somebody's, and only 'the country as a whole' hints at that. It is the idea being tested, so it is fair",
+   "Nothing, since the pig would have eaten the grain anyway": "no, because the grain is the same, but the baking was done for nothing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "b85733e9ce": {
+  "retell": "A Soviet manager gets his bonus only if he meets his plan. A free machine would stop part of his factory for weeks, so he would miss this year's plan, and after that his plan would be raised to match what the machine can do. What is he being asked to do?",
+  "guessed": [
+   "That losing those weeks means missing the plan; the stem comes close to saying it."
+  ],
+  "could_be": [
+   "To give up this year's bonus and get nothing for it later but a harder plan."
+  ],
+  "fits": {
+   "To give up a bonus now for a gain that would not be his": "could be, and it is the one that fits: he misses the plan this year, and the gain goes into a larger plan",
+   "To give up a method that he knew for one that might fail": "no, because the stem says that the machine has been tried and is known to work",
+   "To give up some of his men, since the machine did their work": "no, because nothing is said of sending men away",
+   "To give up a bonus now and earn larger ones in later years": "no, because the next plan rises to match, so the later bonuses are no easier to get and nothing says that they are larger"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "9144001be3": {
+  "retell": "A great deal in the Soviet Union was bought and sold against the law. Some of it robbed the state's own factories, of men and of steel, and some of it got them bolts and tires that the plan had promised and not sent. If the police had ended it all in a night, what would have become of the plan's targets?",
+  "guessed": [
+   "Whether the help to the factories was bigger than the harm. The stem gives me both and does not say which weighed more.",
+   "Why the rulers let it go on; I take it as a hint that the plan needed it."
+  ],
+  "could_be": [
+   "More of them would have been missed, because factories got missing parts there.",
+   "More of them would have been met, because the men would be back at their jobs and the stolen steel would stay in the factories."
+  ],
+  "fits": {
+   "Fewer would have been met, since factories would lack parts": "could be: managers got from the dealers the bolts and tires that the plan had failed to send",
+   "Just as many would have been met, since the plan did not count on it": "no, because the stem says that what the plan had promised did not come, so somebody was counting on the dealers",
+   "Fewer would have been met, since the state would lose what it took in": "no, because the state took in nothing from sales that were against the law, though the stem does not say so",
+   "More would have been met, since no more steel would go missing": "could be: the stem itself says that drivers traded away the state's steel and that men skipped their state jobs, and all of that would stop too. To settle it the stem would have to say that the factories got more out of the hidden market than they lost to it"
+  },
+  "left_asking": "But the hidden market was also robbing the factories of steel and of men. Why would stopping that not have helped the plan?",
+  "verdict": "gap",
+  "needs": "The stem gives both sides and does not weigh them. Men skipped their state jobs and drivers traded away the state's steel, so 'more would have been met, since no more steel would go missing' fits what I was told as well as the answer does. Say which weighed more, for instance: 'Much of the stolen steel ended in other state factories, and few managers met a plan without a dealer's help.' (Check the fact first.) Or drop the stolen steel and the skipped jobs from the stem, or ask only about the manager whose bolts had not come."
+ },
+ "ee88f4a5e7": {
+  "retell": "Soviet planners tried to measure glass by weight and then by area, and each time the glassmakers made whatever counted best. For many goods they added up the prices of everything made. Prices were set at cost and a little more. Which goods help a works most to meet that kind of plan?",
+  "guessed": [
+   "That dear materials put into a thing raise its price; it follows from the rule given."
+  ],
+  "could_be": [
+   "The goods that cost the most to make, with the dearest materials in them, wanted or not."
+  ],
+  "fits": {
+   "Those that cost the most to make": "could be, and it is the one that fits: the price is the cost and a little more, and the count adds up prices",
+   "Those that its workers make the best": "no, because the count does not look at how well a thing is made",
+   "Those that shops ask for most often": "no, because the stem says that it counted whether anyone wanted the thing or not",
+   "Those that cost the least to make": "no, because a cheap thing adds little to the count"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ }
+}
