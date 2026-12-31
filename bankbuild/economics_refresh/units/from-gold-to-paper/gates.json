@@ -1,20 +1,27 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "4831ad6ae9: no scene reader has read this stem",
+  "698aee55d2: no scene reader has read this stem",
+  "81aa738d53: no scene reader has read this stem",
+  "dacb555994: no scene reader has read this stem",
+  "155a8f2125: no scene reader has read this stem",
+  "6819425d46: no scene reader has read this stem"
+ ],
  "questions": {
-  "0b4da3133e": {
+  "4831ad6ae9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(160>85)"
+    "voice: too_long(162>85)"
    ],
    "flag": []
   },
-  "8f522afe6a": {
+  "698aee55d2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(156>85)"
+    "voice: too_long(177>85)"
    ],
    "flag": []
   },
@@ -28,13 +35,15 @@
     "root_echo: only the key shares with the stem the word root(s): peopl"
    ]
   },
-  "c03d213b39": {
+  "81aa738d53": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(161>85)"
+    "voice: too_long(185>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): sold"
+   ]
   },
   "dd7848470f": {
    "fail": [],
@@ -44,13 +53,15 @@
    ],
    "flag": []
   },
-  "3f3e3d1640": {
+  "dacb555994": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>85)"
+    "voice: too_long(140>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): abroad"
+   ]
   },
   "9919c92bc8": {
    "fail": [],
@@ -60,11 +71,11 @@
    ],
    "flag": []
   },
-  "2b856ec2da": {
+  "155a8f2125": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(143>85)"
+    "voice: too_long(144>85)"
    ],
    "flag": []
   },
@@ -76,14 +87,14 @@
    ],
    "flag": []
   },
-  "e74c7edebd": {
+  "6819425d46": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(129>85)"
+    "voice: too_long(127>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 6
 }
