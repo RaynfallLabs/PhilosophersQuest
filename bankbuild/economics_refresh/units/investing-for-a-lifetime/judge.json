@@ -1,0 +1,162 @@
+{
+ "unit": "investing-for-a-lifetime",
+ "questions": {
+  "3286ffc5a8": {
+   "verdict": "ok",
+   "blind_pick": "The chance to have all of it in one of the few that climb the most (right). The first guess is 'some of the average, since safety has its price'; only 'nobody had known of any reason ... better than the 500, or worse' turned me back. The idea does the work.",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "The context says that a company picked blind brings as much 'on the average' as the fund does. Read beside the question on Bogle, that pulls a player to its wrong choice 'About as well, since any ten should come out near the average'.",
+     "fix": "After 'brings on the average' add: ', though most single companies fall short of it and a few make up for them all'."
+    }
+   ]
+  },
+  "328f928de6": {
+   "verdict": "revise",
+   "blind_pick": "Worse, since he will have missed the few great winners (right), from '4 companies in every 100' set against ten picks. That is the idea at work.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'The shares of nearly 26,000 American companies' is wrong: nearly 26,000 is the count of stocks, from about 25,300 companies (the fact-checker found it too, and F6 itself says 'stocks').",
+     "fix": "'followed the shares of more than 25,000 American companies'."
+    },
+    {
+     "axis": "wonder",
+     "severity": "medium",
+     "what": "Two scenes are stapled together. The stem opens on Bogle and his Folly, then leaves him for a professor and a man with ten companies, and the question never comes back. With the first five sentences cut, it reads the same, so the player never learns why the fund was no folly.",
+     "fix": "Measure the man against a fund like Bogle's. Whole rewrite (1097 characters with its choices); the old context fits. STEM: John Bogle opened a new kind of fund in 1976. A fund takes in many people's money and buys shares, which are pieces of companies, for them all. Other funds paid managers to pick good shares. Bogle's picked nothing. It was to own a bit of each of 500 large American companies, and people called it \"Bogle's Folly.\" Much later a professor, Hendrik Bessembinder, followed the shares of more than 25,000 American companies from 1926 to 2016. More than half had brought their owners less than the safest loans to the government would have. Taken all together, what shares had gained beyond such loans came from about 4 companies in every 100. Suppose that a man who knows no more than other people laughs at Bogle, picks ten companies himself and keeps their shares for life. How will he most likely do, beside a fund that owns a bit of every company? KEY: 'Worse, since he will probably have missed the few great winners'. WRONG: 'About as well, since any ten should come out near the average' / 'About as well in the end, since he keeps his shares for life' / 'Better, since he can leave out the many that are going to do poorly'."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'He will probably lose it all, since most companies fail' does not answer 'how will his ten do, beside shares as a whole', and it is the one choice that opens in another way.",
+     "fix": "In the rewrite it gives way to 'About as well in the end, since he keeps his shares for life' (he thinks that time evens luck out; it widens the gap)."
+    }
+   ]
+  },
+  "29c82f7a5d": {
+   "verdict": "revise",
+   "blind_pick": "Each fee would have gone on growing for her (right), but by striking out: 'every single year' kills the years of loss, 'before any charge they gain 7 percent' kills the poorer shares, and falling dollars would hit the company's $22,000 too.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing: two wrong choices are contradicted outright by clauses of the stem. One of them, 'the shares gain less each year in a fund with a higher fee', is also half true: her money does gain less each year, 5.5 percent against 6.5, and a sharp student may mean that.",
+     "fix": "Keep the stem and add after the fee: 'and that is all that anybody takes from her'. Offer the guess that the scene reader made first, that somebody else took the rest. KEY: 'Each fee, left in the fund, would have gone on growing for her'. WRONG: 'The rest went to the managers who picked the shares for the fund' / 'A company that charges a higher fee picks shares that gain less' / 'Dollars lose worth over 35 years, so her last ones count for less'. (Somebody else took it; the fee changes the companies; worth for count.)"
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'The other $42,000 went to nobody.' Nobody can say so. The company may have put its fees to work and had just that growth.",
+     "fix": "'The other $42,000 was never charged as a fee. It is what the fees would have earned for Hana, year upon year, had they been left where they were, so it appears on no bill.' In the stem, 'has been paid only $22,000 more' is safer than 'has gained only $22,000 by it'."
+    }
+   ]
+  },
+  "5e4392c026": {
+   "verdict": "ok",
+   "blind_pick": "One who would have picked 6 percent, but let the number stand (right), by setting each worker before the change beside himself after it. That the kinder rule could leave somebody worse off is a real turn.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The context's 'most of those who signed up chose at least 6 percent' rests on F13; the fact-checker could not see the figure.",
+     "fix": "Confirm the 63 to 79 percent in the paper, or say 'more of those who signed up had chosen 6 percent or more'."
+    }
+   ]
+  },
+  "9934ba55b2": {
+   "verdict": "revise",
+   "blind_pick": "More, since his $100 bought more parts while the price was low (right). The first guess is 'the same'. The question itself is sound and may stay word for word.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The context teaches a false rule. 'The plan works only if the price comes back': by the stem's own numbers Dev is ahead at his eighteenth payment, with the price near $7 (checked in Python). Japan is given as a case of failure, but by the fact-checker's count a man who bought every year from 1989 to 2023 had about doubled his money, with the price still below its start.",
+     "fix": "Change the last sentence of the context: 'The plan works only if the price climbs again while he can still wait, which is no sure thing.' Then, if the reviser can confirm the fact-checker's figure: 'A man who put the same sum into Japan's best-known list of shares at the end of every year from 1989 was still far behind in 2011.'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'Shares that are held for long enough will always gain' carries the one absolute among the four.",
+     "fix": "'More, since shares that are held for two years have had time to gain'."
+    }
+   ]
+  },
+  "8663c567e8": {
+   "verdict": "ok",
+   "blind_pick": "Gone, since buyers would have bid the price up (right), from 'everybody did know it' and 'a price that the two agree on'. 'Greater still' held me for a moment. The idea is needed.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'Bid the price up until none was left' can be read as 'until no shares were left'.",
+     "fix": "'Gone, since buyers would have bid the price up until no gain was left'."
+    }
+   ]
+  },
+  "4827a5bdc9": {
+   "verdict": "ok",
+   "blind_pick": "8 percent before any costs, and less after (right): the whole gains 8, one part gains 8, so the rest must. All three wrong choices are what people do say. The best question of the unit.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem does not say whether the owners of everything 'come out 8 percent ahead' before or after costs.",
+     "fix": "'come out about 8 percent ahead too, since they pay almost nothing'."
+    }
+   ]
+  },
+  "d44ef08b65": {
+   "verdict": "revise",
+   "blind_pick": "People who put their savings into the company where they worked (right), partly by matching words: Seth 'will put all of his savings into shares of the company where he works'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key repeats Seth's plan nearly word for word, and both Abbott choices fall to 'the company where he works' (the writer's own table says so). Two are left, and 'how such a plan mostly turns out' already warns against counting only the rich.",
+     "fix": "Keep the stem. Let every wrong choice leave out the losers in a way that is harder to see. KEY: 'People who put their savings into the company where they worked'. WRONG: 'People who grew rich from shares of the company where they worked' / 'People who still own shares of the company where they worked' / 'People who put their savings into a company as strong as Abbott is now'. (Winners only; only those whose company is still there and who kept on; a company already known to have done well.) Add to the context that a man whose company failed owns no shares now, so he would be missed."
+    }
+   ]
+  },
+  "cce8628f4a": {
+   "verdict": "revise",
+   "blind_pick": "They had expected it, and were paying for what might come after (right), because I know that prices look ahead. Nothing in the stem says that anybody had expected it.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The key is the very fact that the stem leaves out, so 'they thought that the count was wrong' fits the stem as well. Other explanations stand open too: the number was better than forecast, and the Federal Reserve was making new money that spring.",
+     "fix": "Tell that forecasters had looked for worse, and ask what the scene is there to teach: why a man who waits for good news buys late. The key then holds whatever else lifted prices. Whole rewrite (1164 characters with its choices). STEM: Ravi had all of his savings for old age in a fund that owned shares, or pieces, of 500 large American companies. He would not need the money for 25 years. As the pandemic shut shops and factories in 2020, the price of the fund fell by about a third in less than five weeks. Nobody could tell how long the fall would last. After the crash of 1929 prices had climbed for months, sunk again, and not reached the bottom for almost three years. Ravi sold everything on March 23 and put the money in a savings account. He meant to buy again as soon as the news was good. On May 8 the government reported that 14.7 percent of the country's workers had no work in April, the most since its count began in 1948. Forecasters had looked for even worse, and share prices climbed that day. By August 18 they were higher than ever before, and Ravi was still waiting. Why is a man who waits for good news likely to buy too late? KEY: 'Buyers who look for good news will have paid for it before it comes'. WRONG: 'Companies will ask more for their shares once the news is good' / 'Prices that have begun to climb go on climbing and do not turn back' / 'His savings will have shrunk while they lay in the bank'. (Takes the company for the one who sets the price; thinks that a climb cannot turn, against 1929; takes a higher price for a smaller purse.) Source the climb of the winter of 1929-30 before use, and the forecast of 16 percent, which F28 has from a search report only. The context may name the Federal Reserve's new money as one thing that lifted prices, if sourced."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'14.7 percent of the people who wanted work had none' is wrong: the same report has 9.9 million more who wanted a job and were not counted (the fact-checker found it).",
+     "fix": "'14.7 percent of the country's workers had no work in April', as in the rewrite."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'never went back' is more than a study that ended in 2015 can say.",
+     "fix": "'had not gone back by the end of the study'."
+    }
+   ]
+  },
+  "5ecc2be7ed": {
+   "verdict": "revise",
+   "blind_pick": "Much the same, since one of ten may well be lucky three times (right). The turn is good, but one choice was dead on sight: no company buys an ad to say that its fund lost money.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'That the fund had lost money for three years' cannot be what an ad says, whatever darts do, and 'as well as the market' is a poor boast too. Two choices open 'Much the same' and two open 'That the fund', which leaves the player a choice between two.",
+     "fix": "Ask for the record and not for the ad, so that all four are the same kind of thing. Whole rewrite (1102 characters with its choices); the old context fits. STEM: An ad says that a new fund has beaten the market three years in a row. That means that the shares its manager picked, which are pieces of companies, gained more in each year than American shares as a whole. The figures are true. What the ad leaves out is how the fund began. The company started ten small funds with its own money, each with a manager who picked shares in his own way, and the public could not buy them. After three years it opened the best of the ten to the public and closed the other nine. Nearly a quarter of the new American stock funds of 1996 to 2005 had first been tried out in private, by the count of Richard Evans, a professor. Suppose that the ten managers had only thrown darts at a list of companies. What would the best of the ten most likely have had to show after the three years? KEY: 'Three years of beating the market, since one of ten may well be lucky'. WRONG: 'About the same gain as the market, since luck evens out over three years' / 'One year of beating the market, since luck does not come three times running' / 'Less than the market in each year, since darts pick worse than people do'. (Luck over all ten for the luck of the best; one lucky year but never three; chance as worse than nothing.) 'Stock funds' is what Evans counted."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The core is met: a fund, the index fund, the plan at work, the yearly fee; adding each month, money needed soon, Buffett, Groner; panic, one firm. Of the first group only 'shares swing hard, bonds less of both' is not asked; the scope asks for three of five, so it can go to the card. Two pairs stand close. Seth's count and the ten trial funds both turn on losers nobody sees: the fixes keep them apart (whom to count; what luck alone can do), and there should be no third. Sara and the ten companies both rest on 'the few great winners', once as what she gives up and once as what he misses: allowed, but no more. Diversification is named only in a context, and the card should name it too. Sides fit (3 is, 4 used, 3 abused), nothing is recommended, and no 'abused' key is the harshest choice. Clear of T4 stocks-and-bonds (Enron's workers, van Ketwich) and of T3 how-savings-grow."
+}
