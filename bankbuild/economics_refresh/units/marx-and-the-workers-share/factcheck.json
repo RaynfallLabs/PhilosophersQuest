@@ -1,0 +1,476 @@
+{
+ "unit": "marx-and-the-workers-share",
+ "questions": {
+  "c7d78bb0b9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem, told as fact: with power looms a yard of cloth 'could then be woven with about half as much labor as before'",
+     "result": "error",
+     "source": "https://sourcebooks.fordham.edu/mod/1823cotton.asp",
+     "note": "The half is Marx's own guess, not a known figure: 'The introduction of power-looms into England PROBABLY reduced by one-half the labour required' (ch. 1). Records of the time show a much larger saving. Guest, 1823: a boy or girl of 14 or 15 with two steam looms wove seven pieces a week against two for a hand weaver ('three and a half times as much'). For 1833 EBSCO's history gives twelve to one for each loom (https://www.ebsco.com/research-starters/history/patenting-steam-powered-loom). FIX: give the figure to Marx. 'The mills of England put in power looms, driven by steam, and Karl Marx reckoned that a yard of cloth could then be woven with about half as much labor as before. Some men went on weaving at hand looms. They worked as well as ever and no faster. Marx wrote of them in Das Kapital (1867) ...' The key and the choices can stay."
+    },
+    {
+     "claim": "Hand weavers 'worked as well as ever and no faster' (Marx: 'continued to require the same time as before')",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+     "note": ""
+    },
+    {
+     "claim": "The rule: not one man's own hours, but those needed under 'the normal conditions of production, and with the average degree of skill and intensity prevalent at the time'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key and context quotation: the product of an hour of their labor 'fell to one-half its former value'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+     "note": ""
+    },
+    {
+     "claim": "'This is called the labor theory of value': the name others gave it, and the stem does not say that Marx used it",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Enc/Marxism.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: 'stayed the same' is the reading Marx rejects (the idle and unskilful man); rarity is no part of the rule; a yard still needs half the old labor, so its worth is not nothing",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+     "note": ""
+    },
+    {
+     "claim": "Das Kapital, volume one: September 1867",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Das_Kapital",
+     "note": ""
+    }
+   ]
+  },
+  "1613a56256": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The figures: a day's keep is 3 shillings, made good in six hours; 10 + 2 + 3 = 15 shillings, which is what the six hours' yarn is worth, so no gain; twelve hours, 30 for 27, a gain of 3 (sums worked in Python)",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+     "note": ""
+    },
+    {
+     "claim": "Cotton bought 'at its full value', yarn sold at 'its exact value', 'Equivalent has been exchanged for equivalent': nobody is cheated",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+     "note": ""
+    },
+    {
+     "claim": "Pay is what a man needs to live (the 'means of subsistence necessary for the maintenance of the labourer')",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: with the day cut to six hours and the day's pay the same, nothing is left. Marx takes up this very case (a shorter day, all else the same) and says that surplus value falls while the worth of the labor does not",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch17.htm",
+     "note": "True as the stem puts it, since it says what a spinner adds in six hours. Marx goes on that in real life the pace of work is stepped up when hours are cut ('in reality the very contrary is the case'). If the stem is touched, 'he works no faster than before' would shut that door."
+    },
+    {
+     "claim": "Wrong choices: the first six hours only replace the pay; cotton passes on at cost; the price of a pound of yarn does not change",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Our capitalist stares in astonishment' comes after the six-hour day",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Marx called profit unpaid labor ('surplus labour or unpaid labour')",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm",
+     "note": ""
+    }
+   ]
+  },
+  "8795a1ad5c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The measure: the rate of surplus value (hours for the owner over hours for his own pay) is 'an exact expression for the degree of exploitation of labour-power by capital'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch09.htm",
+     "note": "Marx's footnote says that the rate does not give the absolute amount. Both spinners work twelve hours, so both ways of counting give Ben."
+    },
+    {
+     "claim": "Key: Ben 8 hours to 4 (200 percent), Anna 4 to 8 (50 percent); worked in Python",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch09.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: low pay, hard work and slowness in earning back one's pay do not raise the rate; the last lowers it",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch09.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: in the richer nation the wage is 'frequently' higher, while the price of labor against surplus value and against the product is higher in the poorer one",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch22.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation 'golden chain': a rise in pay only allows 'a relaxation of the tension of it'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: a man may live better and be more exploited year by year (Marx: the price of labor-power may 'keep on falling' beside 'a constant growth in the mass of the labourer's means of subsistence')",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch17.htm",
+     "note": ""
+    }
+   ]
+  },
+  "6baaa2270d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The mud pie is a real and common argument against Marx",
+     "result": "ok",
+     "source": "https://www.worldsocialism.org/spgb/socialist-standard/2020s/2026/no-1464-august-2026/mud-slinging/",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: labor on a useless thing 'does not count as labor' (spelling made American)",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+     "note": ""
+    },
+    {
+     "claim": "Linen at 2 shillings a yard, with no more labor in any piece than is socially necessary; 'this proves' that too much of the community's labor has gone into weaving; the effect is as if each weaver had spent more labor than needed",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch03.htm",
+     "note": ""
+    },
+    {
+     "claim": "The stem gives as Marx's case: 'The weavers and their work stay just the same. But people no longer want so much linen at that price'",
+     "result": "uncertain",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch03.htm",
+     "note": "Both sentences are the writer's. Marx's case is too much linen, not a wish that has shrunk: 'If the market cannot stomach the whole quantity at the normal price of 2 shillings a yard', and the want for linen, like every want, has its limit and may already be filled by rival weavers. The argument and the key hold either way. FIX, to keep to his case: 'But there is more linen for sale than people will buy at that price, and it sells for less', and drop 'The weavers and their work stay just the same'. Then the context should not say 'What changed was how much people wanted it'; say 'No yard had more labor in it than before. It fetched less because people did not want so many yards.' Or keep the stem and mark the change as the bank's own: 'Suppose, to put his case another way, ...'"
+    },
+    {
+     "claim": "Key: he reads from the price how much of the labor counts",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: slow and fast weavers do not come into it (no piece has more than the needed labor); a later rise in price would be no fault in the rule; what weavers live on is the worth of their labor-power, not of linen",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: Menger, Principles (1871), a diamond found by accident or won with 'a thousand days of labor is completely irrelevant for its value'",
+     "result": "ok",
+     "source": "https://libertarianinstitute.org/articles/tgif-invaluable-menger",
+     "note": "Second copy: https://en.wikipedia.org/wiki/Portal:Business/Selected_quote/25 . The English is Dingwall and Hoselitz's of 1950."
+    }
+   ]
+  },
+  "fea028a3ee": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The case: a cask of new wine worth 10 pounds lies in the cellar a dozen years and is worth 20, with 'no further labour expended on the wine'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+     "note": ""
+    },
+    {
+     "claim": "Capital and Interest, first volume, 1884; Böhm-Bawerk was Austrian",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eugen_von_B%C3%B6hm-Bawerk",
+     "note": ""
+    },
+    {
+     "claim": "'to those who taught, as Karl Marx did': the case is put to Karl Rodbertus; the next chapter says that Marx falls into 'almost all the mistakes' of Rodbertus and asks him at what hour the worker makes what wine gains 'between the fifth and the tenth year of its lying in the cellar'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI26.html",
+     "note": "The stem's wording is fair. Do not change it to 'put to Marx'."
+    },
+    {
+     "claim": "Key: 'Even if he pays them the entire £10' the charge stands, and 'he will only be free from it if he has paid the full £20'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: both 'yes' answers are true remarks that the rule overrides; no labor is added to old wine",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: twenty-four years, 40 pounds, and 'The idea is too absurd'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+     "note": ""
+    }
+   ]
+  },
+  "5a42f88703": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Five workers in turn (ore, smelting, steel, parts, putting together), each 'one year's labour', an equal amount of work, the engine worth 550 pounds",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+     "note": ""
+    },
+    {
+     "claim": "Interest at 5 percent a year; shares of 120, 115, 110, 105 and 100 pounds (sum 550, simple interest; worked in Python)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+     "note": ""
+    },
+    {
+     "claim": "Key: the first man gets the most, since he waits 'four years after the conclusion of his year's work'",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: equal shares are what he argues against, though the work is equal; the last man, paid at once, gets the least",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: an owner who pays each man 100 pounds as his year ends pays 500 in all, 'entirely equal in value' to the 550 at the end; 50 pounds is left (550 - 500 = 20 + 15 + 10 + 5)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: Marx held that such a profit is unpaid labor",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm",
+     "note": ""
+    }
+   ]
+  },
+  "7a69ab3e7d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Engels became a partner in Ermen and Engels, cotton spinners and thread makers of Manchester, in 1864, and his money kept the Marx family in London",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Friedrich_Engels",
+     "note": "Wikipedia agrees on 1864, and puts his gifts at 3,000 to 4,000 pounds over twenty years."
+    },
+    {
+     "claim": "Cotton 31 3/4 pence in July (1864), and on April 12, 1865 it 'hardly fetches 14d'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/letters/65_04_12.htm",
+     "note": ""
+    },
+    {
+     "claim": "War in America kept most of the crop from getting out (the planters' own holding back first, then the Union blockade)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lancashire_Cotton_Famine",
+     "note": ""
+    },
+    {
+     "claim": "'As the war ended the price fell': still 27 pence on December 30, 1864 and 14 by April 12, 1865",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/letters/65_04_12.htm",
+     "note": "The first break in the price came in September 1864, so 'As the war drew to its end' would be a shade closer. Not an error."
+    },
+    {
+     "claim": "Quotation 'Everyone is making a loss'; his own firm too: 'We too could sing you a woeful song about that'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/letters/65_04_12.htm",
+     "note": ""
+    },
+    {
+     "claim": "The spinners had already been paid (Marx: wages fall due after the work, as at 'the end of each week')",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: without partners the loss on the yarn falls on those who own the cotton",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/letters/65_04_12.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: there was no gain for a partner to take; what is shared is what the yarn brings, not the work done; the yarn was already spun",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/letters/65_04_12.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: 'That's what comes of being an associé' (French for a partner)",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/letters/65_04_12.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Marx 'left out what the owner stood to lose'",
+     "result": "uncertain",
+     "source": "https://www.marxists.org/archive/marx/works/1894-c3/ch12.htm",
+     "note": "Too flat. In volume three (ch. 12) Marx does take up risk: he says that owners in dangerous trades such as shipping are made whole by higher prices, and that this only shares out the surplus value and does not create it. So he spoke of the loss and gave the owner no credit for it. FIX: 'Marx counted the profit as unpaid labor and gave the owner no credit for what he stood to lose.'"
+    }
+   ]
+  },
+  "53ff223e85": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Quotation: 'the general tendency of capitalistic production is not to raise, but to sink the average standard of wages'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Told to the General Council of the International Workingmen's Association, London, June 20 and 27, 1865",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Value,_Price_and_Profit",
+     "note": ""
+    },
+    {
+     "claim": "In his examples a day's work adds twice the pay (6 shillings against 3)",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: with idle looms, no one out of work and hands free to leave, owners outbid each other (Smith's scarcity of hands)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: an owner's wish for gain does not lower pay when hands can leave; need does not hold pay down when a better offer is made; sharing out of riches is not the cause",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=11",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: masters 'bid against one another, in order to get workmen' (1776)",
+     "result": "ok",
+     "source": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=11",
+     "note": "In the same chapter Smith says that masters commonly combine to hold pay down, and that scarce hands break this up. The context keeps his condition ('where hands are scarce'), so the use is fair."
+    },
+    {
+     "claim": "Context: pay in Britain bought 'about half as much again' in 1900 as in 1865: 0.65 to 0.90 pounds a week, prices 1.25 to 1.13, so 53 percent more (worked in Python)",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/AWEPPUKA.txt",
+     "note": "Prices: https://fred.stlouisfed.org/data/CPIUKA.txt . Wikipedia gives a larger rise (65 percent from 1871 to 1901), and older series a smaller one (Wood, 36 percent from about 1874 to 1900). The phrase fits the Bank of England's figures."
+    }
+   ]
+  },
+  "3351831610": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Means of production 'never transfer more value to the product than they themselves lose'; only labor 'produces an excess, a surplus-value'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch08.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: with the same hours and pay, the business with more workers should gain more by this rule",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch11.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: fewer workers mean less surplus by the rule; daily custom is no part of it; equal profit on equal money is what life shows and what the rule denies",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch11.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Everyone knows' that a cotton spinner (the owner, who 'employs' capital) does not on this account 'pocket less profit or surplus-value than a baker'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1867-c1/ch11.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: he promised to clear it up in a later volume (Böhm-Bawerk: put off 'to later volumes of his work'; Engels, 1885: 'this solution will be provided in Book III')",
+     "result": "ok",
+     "source": "https://www.marxists.org/subject/economy/authors/bohm/intro.htm",
+     "note": "Engels's words: https://www.marxists.org/archive/marx/works/1885-c2/ch00.htm"
+    },
+    {
+     "claim": "Context: Marx died on March 14, 1883; volume three, brought out by Engels, 1894; 1894 - 1867 = 27",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Das_Kapital",
+     "note": ""
+    }
+   ]
+  },
+  "7cd996dc12": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Volume three (1894, after his death): some goods sell above their value and others below, by rule; the two agree only where the share of machines is average",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1894-c3/ch09.htm",
+     "note": ""
+    },
+    {
+     "claim": "The sum of the prices of production of all goods 'is equal to the sum of their values'",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/marx/works/1894-c3/ch09.htm",
+     "note": ""
+    },
+    {
+     "claim": "Böhm-Bawerk, 1896: the race, 'all the competitors together had taken twenty-five minutes and thirteen seconds'",
+     "result": "ok",
+     "source": "https://www.marxists.org/subject/economy/authors/bohm/ch03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key: the total does not tell why one good trades for more than another",
+     "result": "ok",
+     "source": "https://www.marxists.org/subject/economy/authors/bohm/ch03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: he does not speak of unsold goods; he says that prices differ from labor value 'of necessity and permanently'; the race is not about an average",
+     "result": "ok",
+     "source": "https://www.marxists.org/subject/economy/authors/bohm/ch03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context quotation: 'Marx's third volume contradicts the first'; the coat and the linen are his example too",
+     "result": "ok",
+     "source": "https://www.marxists.org/subject/economy/authors/bohm/ch03.htm",
+     "note": ""
+    },
+    {
+     "claim": "The essay came out in 1896",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Karl_Marx_and_the_Close_of_His_System",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Labor had been the answer in 1867, and by 1894 it no longer was'",
+     "result": "error",
+     "source": "https://www.marxists.org/archive/marx/works/1894-c3/pref.htm",
+     "note": "Wrong order of events. It reads as if Marx changed his answer over 27 years, eleven of them after his death. Engels's preface: 'Between 1863 and 1867, Marx not only completed the first draft of the two last volumes of Capital' but made the first ready for the printer; Grokipedia dates the main draft of volume three to 1864-1865. So the third volume's answer was written BEFORE the first volume was printed. FIX: 'Labor was the answer in the first volume, and in the third it no longer was.' No years."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Checked on the web 2026-12-30, mostly in the texts themselves (Marx at Marxists.org; Böhm-Bawerk at Econlib and Marxists.org). Two errors, both easy: question 1 tells Marx's guess of 'one-half' as a known fact, and the last line of question 10's context has the order of the two volumes' writing wrong. Two uncertain: question 4 gives Marx a case in which people want less linen, where his own is too much linen; question 7's context says that he left out the owner's loss, where he spoke of risk and gave no credit for it. For the card: the draft of volume three is of 1864-1865, so never write that Marx changed his mind between the volumes. No invented scene was found; Anna, Ben and the ten mills are plainly made up."
+}
