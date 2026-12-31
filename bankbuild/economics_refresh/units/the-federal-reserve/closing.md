@@ -4,7 +4,7 @@ For each question: the reason for the key, each fact with the words of the stem 
 
 **1. Lewis and the bank's vehicle.** The profit speaks for Lewis because he needs the bank to be "a part of the government," and the Treasury is the government's purse (every child of this grade knows it): a private firm's profit goes to its owners.
 - Sue and be sued in its own name: thinks that a thing which goes to court must be the government's. It stands apart from the government in its own name, so it speaks against him.
-- Picks its own workers: hears "workers" and thinks of the law on workers. Workers whom the bank picks are the bank's and not "one of [the government's] own workers."
+- Asks Congress for no money: sees "Congress" and thinks of the government. A government office lives on what Congress votes it, and a firm pays its own way, so this speaks against him.
 - Private banks choose most directors: sees that somebody chooses. They are "private," so it is the strongest fact against him.
 All four facts are true; the question asks whose side each is on.
 
