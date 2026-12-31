@@ -104,12 +104,13 @@
   "fits": {
    "He forgets that the price will climb again if some weavers quit": "no, because even if the price climbs later, that does not tell me what is wrong with the rule now",
    "He lets the owners of the linen decide what it should sell for": "no, because the stem says that the price falls since people will not buy, not since owners choose it",
-   "He forgets that the weavers must be paid for their labor all the same": "no, because the stem is about what the cloth is worth, not about whether weavers get paid",
+   "He forgets that the labor which does not count must be paid for too": "no, because the stem is about what the cloth is worth, not about whether weavers get paid",
    "He lets the price tell him how much of the labor counts": "could be, and it is the only one that fits: he knows that part of the labor does not count only because the price fell"
   },
   "left_asking": "none; if the price says which labor counts, then labor is not what decides the price",
   "verdict": "clear",
-  "needs": ""
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  },
  "650c746f9e": {
   "retell": "Some writers say all profit is unpaid work. Böhm-Bawerk tests that: a man has a cask of new wine worth 10 pounds, leaves it twelve years with no work done, and it is then worth 20 pounds. The owner wants to keep nothing that belongs to the workers. By that rule what should he pay them for the cask?",
@@ -187,5 +188,47 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "61f0323ef6": {
+  "retell": "Some writers say all profit is unpaid work. Böhm-Bawerk tests that: a man has a cask of new wine worth 10 pounds, leaves it twelve years with no work done, and it is then worth 20 pounds. The owner wants to keep nothing that belongs to the workers. By that rule what should he pay them for the cask?",
+  "guessed": [
+   "Whether the workers have been paid anything for making the wine already, or whether this is the whole payment",
+   "Whether he pays them now or in twelve years",
+   "That the grapes and the vineyard are not counted as a cost of his"
+  ],
+  "could_be": [
+   "20 pounds, all that it will ever fetch",
+   "10 pounds, what it is worth when their work is done (if you do not follow the rule all the way)",
+   "10 pounds more, if they have already had the first 10"
+  ],
+  "fits": {
+   "£20, since all that he gains must be work of theirs": "could be, and it fits: the rule says that every profit is unpaid work, and the 10 pounds he gains is a profit",
+   "£20, since old wine has more of their labor in it than new wine": "no, because nobody did any more work on it, so it cannot have more labor in it",
+   "£10, since nobody has done any more work on it since it was new": "no, because then he would keep a 10 pound profit, and the rule says that every profit is somebody's unpaid work",
+   "£10, since that is all that the wine was worth when they made it": "no, for the same reason: he would be keeping the gain"
+  },
+  "left_asking": "He gains 10 pounds on the cask, so why does he owe 20? Had he paid them anything for making it?",
+  "verdict": "thin",
+  "needs": "Say whether the workers have had anything yet, since the gain is 10 pounds and the answer is 20: 'He has paid them nothing for it so far, and he means to pay them once, when the wine is sold.'",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "3f685c1844": {
+  "retell": "Marx says only workers make new worth, so profit comes from unpaid hours only. The mill owner spends mostly on machines and cotton, the baker mostly on workers. But both make about the same profit on each 1,000 pounds. Marx promised to explain this and died first. Why was it a problem for his rule?",
+  "guessed": [
+   "That the 1,000 pounds means money that the owner puts into the business"
+  ],
+  "could_be": [
+   "Because by the rule the baker, with far more workers for his 1,000 pounds, should make far more profit than the mill owner, and he does not"
+  ],
+  "fits": {
+   "By his rule both should gain nothing, since both sell at a fair price": "no, because the stem says that profit comes from the unpaid hours, so they do gain",
+   "By his rule the baker should gain less, since he has more wages to pay": "no, because by the rule wages are where the profit comes from",
+   "By his rule the mill owner should gain more, since machines do more work": "no, because the stem says that machines only pass on what they cost",
+   "By his rule the baker should gain more, since his £1,000 hires more workers": "could be, and it is the only one that fits: more of his money goes on workers, so more unpaid hours"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  }
 }

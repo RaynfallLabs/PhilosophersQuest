@@ -1,0 +1,138 @@
+{
+ "unit": "marx-and-the-workers-share",
+ "questions": {
+  "df44f0f721": {
+   "verdict": "pass",
+   "why": "Fixed: the half is Marx's own reckoning now ('probably reduced by one-half'), and the new choice turns his rule the wrong way round. The key is his own result.",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+    "https://en.wikipedia.org/wiki/Power_loom"
+   ]
+  },
+  "16bc7607fd": {
+   "verdict": "pass",
+   "why": "Fixed: the faster pace is shut out. 3 shillings added and 3 paid leave nothing, as in Marx's own six-hour day; he says too that a shorter day, all else the same, cuts surplus value and not the worth of the labor.",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+    "https://www.marxists.org/archive/marx/works/1867-c1/ch17.htm"
+   ]
+  },
+  "dd135d8863": {
+   "verdict": "pass",
+   "why": "Fixed: the share is set against the wages that were paid, and the cost takes in the wages. The yarn brought in less than cotton and wages together, so what is left after the cotton is less than the wages. Prices, dates and Engels's words are as in his letter of April 12, 1865.",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1865/letters/65_04_12.htm",
+    "https://grokipedia.com/page/Friedrich_Engels"
+   ]
+  },
+  "bc3cd24b9f": {
+   "verdict": "pass",
+   "why": "Fixed: the stem says which claim is granted, and that the owners have no pact. Idle looms, no idle hands and freedom to leave make the bidding certain. The quotation is exact, and the Bank of England's figures give 53 percent for the context.",
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch03.htm",
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=11",
+    "https://fred.stlouisfed.org/data/AWEPPUKA.txt",
+    "https://fred.stlouisfed.org/data/CPIUKA.txt"
+   ]
+  },
+  "7cd996dc12": {
+   "verdict": "pass",
+   "why": "Fixed: the context no longer says that Marx changed his mind between 1867 and 1894. The new choice asks of the sum what the man in the race did not ask, so only the key fits the race.",
+   "sources": [
+    "https://www.marxists.org/subject/economy/authors/bohm/ch03.htm",
+    "https://www.marxists.org/archive/marx/works/1894-c3/pref.htm",
+    "https://www.marxists.org/archive/marx/works/1894-c3/ch09.htm"
+   ]
+  },
+  "e11050a70a": {
+   "verdict": "pass",
+   "why": "Fixed: the linen is told as Marx told it (too much of it for the market at 2 shillings), and the key is the circle in his argument. The mend is for a small echo: 'count' stands twice in the stem and in no choice but the key. The changed choice makes the same mistake as before (pay for the work, which is not what the linen is worth).",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "He forgets that the weavers must be paid for their labor all the same",
+     "new": "He forgets that the labor which does not count must be paid for too"
+    }
+   ],
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1867-c1/ch03.htm",
+    "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "He forgets that the weavers must be paid for their labor all the same",
+     "new": "He forgets that the labor which does not count must be paid for too"
+    }
+   ],
+   "was": "e11050a70a"
+  },
+  "61f0323ef6": {
+   "verdict": "pass",
+   "why": "The old problem is fixed: the question is asked by the rule from start to finish. One gap is left, and the scene reader fell into it: the gain is £10 and the answer is £20, and the stem never says whether the workers have had anything yet. Böhm-Bawerk speaks of their whole wage for the wine ('only be free from it if he has paid the full £20'), so the mend says that nothing is paid so far and asks for the sum in all.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Suppose that the owner wants to be quite sure that he keeps nothing that belongs to the workers who made the wine.",
+     "new": "Suppose that the owner has so far paid nothing to the workers who made the wine, and that he wants to be quite sure that he keeps nothing that belongs to them."
+    },
+    {
+     "where": "question",
+     "old": "how much should he pay them for the cask?",
+     "new": "how much should he pay them in all for the cask?"
+    }
+   ],
+   "sources": [
+    "https://www.econlib.org/library/BohmBawerk/bbCI25.html",
+    "https://www.econlib.org/library/BohmBawerk/bbCI26.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Suppose that the owner wants to be quite sure that he keeps nothing that belongs to the workers who made the wine.",
+     "new": "Suppose that the owner has so far paid nothing to the workers who made the wine, and that he wants to be quite sure that he keeps nothing that belongs to them."
+    },
+    {
+     "where": "question",
+     "old": "how much should he pay them for the cask?",
+     "new": "how much should he pay them in all for the cask?"
+    }
+   ],
+   "was": "650c746f9e"
+  },
+  "3f685c1844": {
+   "verdict": "pass",
+   "why": "The knot is now the scene, and the equal profit is sourced. Two wordings are not true as they stand. (1) 'A baker puts most of his into the pay of his workers': Marx says only that he 'relatively sets in motion much variable and little constant capital', and flour is a baker's great cost. (2) The key, 'since he has more workers': a cotton mill has far more workers than a bakery; it is the baker's £1,000 that hires more of them, as the context says. Both are mended in a few words.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and a baker puts most of his into the pay of his workers.",
+     "new": "and a baker puts a much larger share of his into the pay of his workers."
+    },
+    {
+     "where": "choices",
+     "old": "By his rule the baker should gain more, since he has more workers",
+     "new": "By his rule the baker should gain more, since his £1,000 hires more workers"
+    }
+   ],
+   "sources": [
+    "https://www.marxists.org/archive/marx/works/1867-c1/ch11.htm",
+    "https://www.marxists.org/archive/marx/works/1894-c3/ch08.htm",
+    "https://www.marxists.org/subject/economy/authors/bohm/ch02.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and a baker puts most of his into the pay of his workers.",
+     "new": "and a baker puts a much larger share of his into the pay of his workers."
+    },
+    {
+     "where": "choices",
+     "old": "By his rule the baker should gain more, since he has more workers",
+     "new": "By his rule the baker should gain more, since his £1,000 hires more workers"
+    }
+   ],
+   "was": "3214a3cd69"
+  }
+ }
+}

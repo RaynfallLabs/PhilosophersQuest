@@ -1,0 +1,90 @@
+{
+ "unit": "bohm-bawerk-time-and-capital",
+ "questions": {
+  "ea37ce0c8d": {
+   "verdict": "pass",
+   "why": "Fixed: the key is in plain words. The clerk, his £100 and his £30 are Böhm-Bawerk's, and so is the reason: money keeps, and it can meet a need that comes sooner.",
+   "sources": [
+    "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=34"
+   ]
+  },
+  "89583e97ef": {
+   "verdict": "pass",
+   "why": "Fixed: the lender has no doubt, so the wait alone is like the journey, and the borrower's toil does not lie between the lender and his money. The two woods, the twelve loads and the quotation are in the text.",
+   "sources": [
+    "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=38"
+   ]
+  },
+  "696f034d95": {
+   "verdict": "pass",
+   "why": "Fixed: the spring lies higher (marked as the bank's by 'Say that'), and a gain of many times the carrying cannot be the same work paid back. Three ways, the pail's day of work and the quotation are in the text.",
+   "sources": [
+    "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=5"
+   ]
+  },
+  "706784ebb3": {
+   "verdict": "pass",
+   "why": "Fixed: the buyer pays for all the harvests to come, so the reader need not guess it. £2,000 and the harvest a hundred years off (about £0.76) are Böhm-Bawerk's figures, and Mises says that 'no finite price would be high enough'.",
+   "sources": [
+    "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=45",
+    "https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=22"
+   ]
+  },
+  "6cd8585be2": {
+   "verdict": "pass",
+   "why": "The tense is fixed, and the fish are Böhm-Bawerk's. But one choice can now be read as true: 'More to eat than he would have caught by hand in that month'. The last month named in the stem is the second one, in which the loan leaves him 720 fish against 90 by hand. The mend ties the choice to the month of building, where 90 borrowed fish are just the 90 that he would have caught.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "More to eat than he would have caught by hand in that month",
+     "new": "More to eat in the month of building than he could have caught by hand"
+    }
+   ],
+   "sources": [
+    "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=36"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "More to eat than he would have caught by hand in that month",
+     "new": "More to eat in the month of building than he could have caught by hand"
+    }
+   ],
+   "was": "6cd8585be2"
+  },
+  "1fd9b647a8": {
+   "verdict": "pass",
+   "why": "The invented meeting is gone, 'Austria' is right, and the new choice is a belief that people hold. The scene reader's two gaps are left: 'by what Böhm-Bawerk taught' is asked and the stem never hints at what he taught, and since the plan meant borrowing, 'he forgot the interest on the loan' is a fair answer. The first mend says where he looked for the root of interest without saying which way it goes; the second has taxes alone pay for this canal.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "who wrote on why people pay interest,",
+     "new": "who traced interest to how people feel about having a thing now or later,"
+    },
+    {
+     "where": "question",
+     "old": "had sure figures for one canal.",
+     "new": "had sure figures for one canal, which taxes alone would pay for."
+    }
+   ],
+   "sources": [
+    "https://fee.org/articles/eugen-von-bhm-bawerk-a-sesquicentennial-appreciation/",
+    "https://austria-forum.org/af/AustriaWiki/Ernest_von_Koerber",
+    "https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=38"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "who wrote on why people pay interest,",
+     "new": "who traced interest to how people feel about having a thing now or later,"
+    },
+    {
+     "where": "question",
+     "old": "had sure figures for one canal.",
+     "new": "had sure figures for one canal, which taxes alone would pay for."
+    }
+   ],
+   "was": "63dc76f9c3"
+  }
+ }
+}
