@@ -1,0 +1,566 @@
+{
+ "unit": "the-sermon-on-the-mount",
+ "questions": {
+  "5fb485979e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the list calls fortunate those whom the world thinks unlucky (Matthew 5:3-5)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beatitudes",
+     "note": "The article says Jesus calls makarioi those the world considers unfortunate, a reversal of worldly ranks. Augustine and others also read the list as virtues, which does not make a wrong choice true."
+    },
+    {
+     "claim": "Crowds followed and brought their sick; he went up the mountain and taught (Matthew 4:24-25; 5:1-2)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/4.htm",
+     "note": "5:1-2 has the disciples come to him and be taught; 7:28 has the crowds astonished at the teaching, so 'gave them a talk' and 'the crowd' stand."
+    },
+    {
+     "claim": "'Blessed' (makarios) means happy and fortunate; poor in spirit = depending on God; meek = not self-assertive",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beatitudes",
+     "note": ""
+    },
+    {
+     "claim": "'shall be comforted' (5:4), 'shall inherit the earth' (5:5), in that order",
+     "result": "ok",
+     "source": "https://biblehub.com/kjv/matthew/5.htm",
+     "note": "KJV has 'the meek'; the WEB has 'the gentle'."
+    },
+    {
+     "claim": "Wrong: sorrow sent to make people stronger",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beatitudes",
+     "note": "Not in 5:3-12. Some modern readers speak of endurance in affliction, but none is reported as saying that the list teaches that God sends sorrow for strength."
+    },
+    {
+     "claim": "Wrong: God gives most to those content with little",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "Not in 5:3-12."
+    },
+    {
+     "claim": "Wrong: all people get just what they have earned",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beatitudes",
+     "note": "A medieval reading tied some of the blessings to merit, but no reading makes the list say that all get only what they have earned."
+    },
+    {
+     "claim": "Context: 'Beatitudes' comes from the Latin for 'blessed'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beatitudes",
+     "note": "Vulgate beati; Latin beatitudo."
+    },
+    {
+     "claim": "Context: a land that Rome ruled by force",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Herod_Antipas",
+     "note": "Galilee, where the talk is set, was under Rome's client Herod Antipas; Judea was under Rome directly. True of the land as a whole."
+    }
+   ]
+  },
+  "424a5ebb12": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: murder begins in the heart, with anger (Matthew 5:21-22)",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/5-22.htm",
+     "note": "Matthew Henry ('heart murder'), Barnes, Jamieson-Fausset-Brown ('hatred in the bud, as hatred is incipient murder'), Poole and Bengel say this; the IVP commentary also (biblegateway.com/resources/ivp-nt/Angry-Enough-Kill)."
+    },
+    {
+     "claim": "'You shall not murder' is one of the Ten Commandments",
+     "result": "ok",
+     "source": "https://biblehub.com/web/exodus/20.htm",
+     "note": "Exodus 20:13."
+    },
+    {
+     "claim": "The murderer, the angry man and the man who says 'fool' must each answer (5:21-22)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "The KJV and WEB have 'angry with his brother without a cause'. Most modern scholars think those words a later addition (Wikipedia, Matthew 5:22), so the stem may leave them out."
+    },
+    {
+     "claim": "Condition: 'Such a man may never have struck anyone, and nobody else may even know that he is angry'",
+     "result": "uncertain",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "'Such a man' follows straight after the man who calls his brother a fool, and that man's brother has heard him. The clause is true only of the first man. FIX: 'The angry man may never have struck anyone, and nobody else may even know that he is angry.'"
+    },
+    {
+     "claim": "Wrong choice: 'a cruel word can hurt a man as much as a blow can'",
+     "result": "uncertain",
+     "source": "https://intertextual.bible/text/matthew-5.21/bava-metzia-58b",
+     "note": "Close to a real reading of the 'fool' half of the verse: Michal Bar-Asher Siegal calls the slurs of 5:22 'genuine social weapons intended to cause serious injury' and sets them beside the Talmud (Bava Metzia 58b), where shaming a man in public is like spilling blood. It is wrong only if the question is about anger alone. FIX: take 'and so must a man who calls his brother a fool' out of the stem (it can go in the context), or end the stem 'What did Jesus mean by setting that silent anger beside murder?' Either one shuts the choice out."
+    },
+    {
+     "claim": "Wrong: nobody is free of anger, so nobody may judge a murderer",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/5-22.htm",
+     "note": "No commentary says it; 5:21 keeps the judgment on the murderer."
+    },
+    {
+     "claim": "Wrong: an angry man makes enemies who may murder him",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/5-22.htm",
+     "note": "No commentary says it."
+    },
+    {
+     "claim": "Context: the gift left at the altar until peace is made (5:23-24)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": ""
+    }
+   ]
+  },
+  "40cd20b629": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he gives up paying back, and may be struck again (Matthew 5:38-39)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "'Don't resist him who is evil; but whoever strikes you on your right cheek, turn to him the other also.' The IVP commentary and Wikipedia (Turning the other cheek) read it as giving up retaliation."
+    },
+    {
+     "claim": "'An eye for an eye, and a tooth for a tooth' is an old law of Israel",
+     "result": "ok",
+     "source": "https://biblehub.com/web/exodus/21.htm",
+     "note": "Exodus 21:24, Leviticus 24:19-20, Deuteronomy 19:21; the stem's wording is that of Matthew 5:38."
+    },
+    {
+     "claim": "The law held payback to the size of the harm",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Eye_for_an_eye",
+     "note": ""
+    },
+    {
+     "claim": "Many scholars: a blow on the right cheek is a backhanded slap, meant as an insult",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Turning_the_other_cheek",
+     "note": "Davies and Allison, France, Keener (IVP) and others. No source counts them, but 'many' is fair."
+    },
+    {
+     "claim": "Wrong: take less in payback",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "5:39 asks for none."
+    },
+    {
+     "claim": "Wrong: walk away before he hits again",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "He turns the other cheek to the striker."
+    },
+    {
+     "claim": "Wrong: forgive as soon as he says he is sorry",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "No apology in 5:38-42; that is Luke 17:3-4."
+    },
+    {
+     "claim": "Context: some use the saying to mean looking the other way",
+     "result": "ok",
+     "source": "https://christianity.com/wiki/christian-terms/what-christians-get-wrong-about-turn-the-other-cheek.html",
+     "note": "The article names this as a common misreading. Dictionaries give 'not hitting back', so 'sometimes' is right."
+    },
+    {
+     "claim": "Context: Christians disagree; some rule out all fighting, others hold it is about personal insults and not protecting others",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Turning_the_other_cheek",
+     "note": "Anabaptists and others on one side; Aquinas, Luther, Calvin and just-war readers on the other. Told as open."
+    }
+   ]
+  },
+  "ea82319405": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: loving those who love you is no great thing, for even tax collectors do it (Matthew 5:46)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "Same reading in Ellicott, Barnes, Jamieson-Fausset-Brown, Meyer and the Pulpit Commentary: https://biblehub.com/commentaries/matthew/5-46.htm"
+    },
+    {
+     "claim": "'Love your neighbor' is an old law; 'hate your enemy' is only what people had heard (5:43)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matthew_5:43",
+     "note": "Leviticus 19:18. No Old Testament law says to hate an enemy, and the stem does not say that one does."
+    },
+    {
+     "claim": "Love your enemies and pray for those who treat you badly (5:44)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": ""
+    },
+    {
+     "claim": "'Tax collectors there were Jews who took money from their own people for the Romans, the foreigners who ruled the land'",
+     "result": "uncertain",
+     "source": "https://biblehub.com/commentaries/matthew/9-9.htm",
+     "note": "The talk is set in Galilee, which Herod Antipas ruled as Rome's client. The Pulpit Commentary, after Schurer, says the customs of Capernaum went 'undoubtedly' to Antipas's treasury and not to Rome; the Encyclopedia of the Bible (biblegateway.com) reports the same. Wikipedia (Matthew 5:46) and older commentaries say simply 'for the Romans', which holds for Judea. FIX: 'Tax collectors there were Jews who took money from their own people for Rome, the foreign power over the land, and for rulers who served it.'"
+    },
+    {
+     "claim": "Many took extra; their neighbors despised them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matthew_5:46",
+     "note": "Also Luke 3:12-13, where John the Baptist tells them to collect no more than is appointed."
+    },
+    {
+     "claim": "Wrong: even a hated man has some good in him",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/5-46.htm",
+     "note": "No commentary gives this as the point; the verse asks 'what reward do you have?' of the man who loves only his friends."
+    },
+    {
+     "claim": "Wrong: which enemies to love first",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "Not in 5:43-48."
+    },
+    {
+     "claim": "Wrong: love of money drives out love of people",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": "5:46 says that tax collectors do love those who love them."
+    },
+    {
+     "claim": "Context: sun on the evil and the good, rain on the just and the unjust (5:45)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": ""
+    }
+   ]
+  },
+  "2135e73b8f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: not to do it to be admired (Matthew 6:1, 2, 5)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/6.htm",
+     "note": "The text gives the motive: 'to be seen by them', 'that they may get glory from men', 'that they may be seen by men'."
+    },
+    {
+     "claim": "Trumpet, street corners, 'They have received their reward' said of both (6:2, 6:5)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/6.htm",
+     "note": ""
+    },
+    {
+     "claim": "Left hand and right hand; the room with the door shut; God sees in secret and will reward (6:3-6)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/6.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: to spare the poor from shame",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/6-4.htm",
+     "note": "A real reason elsewhere, but none of the commentaries on 6:4 gives it here, Wikipedia (Matthew 6:2) has none, and it cannot cover prayer."
+    },
+    {
+     "claim": "Wrong: so that people who could do less would not feel small",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/6-4.htm",
+     "note": "No commentary gives it."
+    },
+    {
+     "claim": "Wrong: so that nobody would make trouble for them",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/6.htm",
+     "note": "Not in 6:1-6."
+    },
+    {
+     "claim": "Context: the reward already received is the praise of those watching",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matthew_6:5",
+     "note": ""
+    },
+    {
+     "claim": "Context: let good works be seen, like a lamp on a stand, so that people praise God (5:15-16), earlier in the talk",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/5.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'to hide your light under a bushel' comes from that line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lamp_under_a_bushel",
+     "note": "KJV Matthew 5:15 'under a bushel'; also in Mark 4 and Luke 11."
+    }
+   ]
+  },
+  "3bf6033f59": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the man who will not forgive asks, by the words of the line, not to be forgiven (Matthew 6:12)",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/6-12.htm",
+     "note": "Benson (from Macknight) and Poole say this outright: he asks for God's vengeance on himself. Cyprian: we ask to be forgiven in the way that we forgive (Wikipedia, Matthew 6:12)."
+    },
+    {
+     "claim": "'Forgive us our debts, as we forgive our debtors'",
+     "result": "ok",
+     "source": "https://biblehub.com/kjv/matthew/6.htm",
+     "note": "KJV 6:12, without its opening 'And'."
+    },
+    {
+     "claim": "It comes between daily bread (6:11) and 'deliver us from evil' (6:13)",
+     "result": "ok",
+     "source": "https://biblehub.com/kjv/matthew/6.htm",
+     "note": ""
+    },
+    {
+     "claim": "A debt here is a wrong done",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matthew_6:12",
+     "note": ""
+    },
+    {
+     "claim": "Said by Christians all over the world",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lord%27s_Prayer",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: forgive his brother in his place",
+     "result": "ok",
+     "source": "https://biblehub.com/kjv/matthew/6.htm",
+     "note": "The line asks for 'our debts'."
+    },
+    {
+     "claim": "Wrong: help him to forgive",
+     "result": "ok",
+     "source": "https://biblehub.com/kjv/matthew/6.htm",
+     "note": "Many Christians would pray this, but the line has no such words, and the stem says 'Going by the words of that line'."
+    },
+    {
+     "claim": "Wrong: judge which brother did more wrong",
+     "result": "ok",
+     "source": "https://biblehub.com/kjv/matthew/6.htm",
+     "note": "Not in the line."
+    },
+    {
+     "claim": "Context: straight after the prayer, those who do not forgive will not be forgiven (6:14-15)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matthew_6:14",
+     "note": ""
+    },
+    {
+     "claim": "Context: many churches say 'trespasses'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lord%27s_Prayer",
+     "note": "Catholics, Lutherans, Anglicans, Methodists; Presbyterian and Reformed churches say 'debts'."
+    }
+   ]
+  },
+  "542576f1a6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: from the less to the greater: God cares for these, and people are worth more (Matthew 6:26, 30)",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/6-26.htm",
+     "note": "Nearly every commentary there says so; the text says 'Aren't you of much more value than they?' and 'won't he much more clothe you?'"
+    },
+    {
+     "claim": "Birds do not sow, reap or gather into barns; lilies do not spin; Solomon; the grass in the oven tomorrow (6:26-30)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/6.htm",
+     "note": ""
+    },
+    {
+     "claim": "Solomon was famous for his riches",
+     "result": "ok",
+     "source": "https://biblehub.com/web/1_kings/10.htm",
+     "note": "1 Kings 10:23."
+    },
+    {
+     "claim": "Wrong: God wants people to do no work",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matthew_6:26",
+     "note": "An old literal reading, answered there and by the Cambridge Bible and Gill; it does not answer 'why such small things'."
+    },
+    {
+     "claim": "Wrong: they are glad of what God gives, and people should be too",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/6-26.htm",
+     "note": "Barnes notes that birds sing and Ellicott speaks of thankfulness, but each still draws the point from people's greater worth, and the text says nothing of gladness."
+    },
+    {
+     "claim": "Wrong: they soon die, and people should know that they will too",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/6-30.htm",
+     "note": "The grass's short life is used to show how little it is worth, not to warn of death."
+    },
+    {
+     "claim": "Context: 'Aren't you of much more value than they?' said about the birds (6:26)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/6.htm",
+     "note": "WEB, word for word."
+    },
+    {
+     "claim": "Context: worry, not work; no one can add a moment to his life by being anxious (6:27)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/6.htm",
+     "note": "The KJV has 'one cubit unto his stature'; the WEB and most newer versions have the life."
+    }
+   ]
+  },
+  "e10f4591c9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: mend his own fault first, then help with the other's (Matthew 7:5)",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/7-5.htm",
+     "note": "Matthew Henry, Gill, Bengel, Vincent and the Pulpit Commentary all give that order, and none says that the brother is not to be helped."
+    },
+    {
+     "claim": "Quotation: 'First remove the beam out of your own eye ... and then you can see clearly to remove the speck out of your brother's eye'",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": "WEB, word for word."
+    },
+    {
+     "claim": "The man offers to take out the speck (7:4)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": ""
+    },
+    {
+     "claim": "A beam is a great piece of timber",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Mote_and_the_Beam",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: say nothing",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/7-5.htm",
+     "note": "The Pulpit Commentary says plainly that the passage does not forbid removing the mote."
+    },
+    {
+     "claim": "Wrong: talk kindly and admit his own lateness",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": "The beam is still in; 7:5 says to remove it first."
+    },
+    {
+     "claim": "Wrong: ask another coach",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": "Not in 7:1-5."
+    },
+    {
+     "claim": "Context: that part begins 'Don't judge' (7:1); he calls the man a hypocrite (7:5)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": ""
+    }
+   ]
+  },
+  "dfc7561bc7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: putting himself in the farmer's place (Matthew 7:12)",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/7-12.htm",
+     "note": "Barnes: 'put yourself in the place of the other'."
+    },
+    {
+     "claim": "The rule as the stem words it, and its name",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matthew_7:12",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'I owe him this'",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/7-12.htm",
+     "note": "No commentary takes the rule as the repaying of a favor."
+    },
+    {
+     "claim": "Wrong: 'God's law says to help a man whose donkey is down'",
+     "result": "ok",
+     "source": "https://biblehub.com/web/exodus/23.htm",
+     "note": "There is such a law (Exodus 23:5). He is keeping one law because it is the law, which is another reason from the one in 7:12."
+    },
+    {
+     "claim": "Wrong: 'the strong ought to help the weak'",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": "Pity or duty; not the test of 7:12."
+    },
+    {
+     "claim": "Context: 'the law and the prophets' means that the teaching of the Hebrew Bible is summed up in it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Matthew_7:12",
+     "note": "Stands. Gill, Poole and Bengel limit it to the teaching about other people, since Matthew 22:37-40 also names love of God. Closer, if the line is touched: 'what the Hebrew Bible teaches about how to treat other people is summed up in it'."
+    }
+   ]
+  },
+  "043623e329": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: both hear; one does his words and the other does not (Matthew 7:24, 26)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": ""
+    },
+    {
+     "claim": "Rock and sand; rain, floods and wind on both houses (7:24-27)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'and great was the fall of it' (7:27)",
+     "result": "ok",
+     "source": "https://biblehub.com/kjv/matthew/7.htm",
+     "note": "KJV."
+    },
+    {
+     "claim": "It ends the talk (7:28)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": ""
+    },
+    {
+     "claim": "'Lord, Lord' is not enough (7:21)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": "'... but he who does the will of my Father who is in heaven.'"
+    },
+    {
+     "claim": "Wrong: both do, only one believes",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": "7:26 says that the foolish man does not do them. Some commentators (Gill) add faith in Christ as the rock, but not in place of doing."
+    },
+    {
+     "claim": "Wrong: only one asks God for help",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/7-24.htm",
+     "note": "No commentary there speaks of prayer."
+    },
+    {
+     "claim": "Wrong: only one puts God ahead of money",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": "That is 6:24, not this story."
+    },
+    {
+     "claim": "Context: the foolish builder heard and did nothing; the storm comes to both",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/7.htm",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong. Two repairs asked for: 424a5ebb12 (the 'nobody may know' clause does not fit the man who says 'fool', and that half of the verse lends some truth to the 'cruel word' choice) and ea82319405 (in Galilee the taxes went to Herod Antipas, Rome's client). The fact sheet's F15 carries the same simplification. Mishnah Bava Kamma 8:6 (the higher fine for a backhanded slap) could not be opened at Sefaria; no question uses it."
+}

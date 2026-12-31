@@ -1,0 +1,198 @@
+{
+ "unit": "thor-among-the-giants",
+ "questions": {
+  "44f2c9e5b1": {
+   "verdict": "revise",
+   "blind_pick": "Low tide. Worked out: he drank from the sea, so there is less of it, so the water draws back. Waves, whirlpools and salt do not show that anything is gone.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem tells the secret of the horn, which is the core item, and then asks for a step that anyone can take from 'how much he had drunk'. No rival shows water missing. The story is not needed.",
+     "fix": "Key the secret and give the tide in the context. Stem: \"In the Norse tales, the god Thor was a guest of Utgard-Loki, a giant king whose castle was full of magic tricks. (He is not the god Loki.) The king sent for a long drinking horn and said that even a weak drinker could empty it in three pulls. Thor was a mighty drinker, and he was thirsty. He took three enormous swallows, and the drink had hardly gone down. He gave up, ashamed. The next day the king told him what the trick had been. Why could Thor not empty the horn?\" Choices (key first): \"Its far end lay in the sea, and he was drinking that\" / \"A spell filled it again each time that he stopped for breath\" / \"It held all the rain that falls on the world in a year\" / \"The drink had turned to ice below the first mouthful\". ('Thirsty' and 'mighty drinker' need a line in facts.md, or leave them out.)"
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The king did not hand him the horn; a serving boy did (Gylfaginning 46).",
+     "fix": "'The king sent for a long drinking horn', as in the rewrite."
+    }
+   ]
+  },
+  "812ca5b22d": {
+   "verdict": "revise",
+   "blind_pick": "The serpent, as the biggest thing on the list ('almost to the sky', 'around the whole world'). The tied wolf was fully live: it has paws, and a bound beast that gets a paw loose is a good reason for fear.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The gap that the scene reader found is open. The bound wolf fits a paw, an arched back and frightened giants better than a serpent does, and only the tale rules it out. The stem gives nothing that belongs to a creature of great length.",
+     "fix": "Give the length, which is in the king's own words in some translations (source the line first, at Gylfaginning 47, since translations differ on it), and change the choices so that all four are of the size of the world. In the stem: 'Thor had raised its back almost to the sky, and its head and tail could hardly touch the ground.' Choices (key first): \"The serpent that lies around the whole world\" / \"The dragon that gnaws at the roots of the world tree\" / \"The wolf that chases the sun across the sky\" / \"The eagle that sits at the top of the world tree\". The dragon stays live beside the length."
+    }
+   ]
+  },
+  "738c3fa251": {
+   "verdict": "revise",
+   "blind_pick": "Old age. The stem says it twice: 'a woman far on in years', and 'everyone who lives long enough to meet her'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'Lives long enough to meet her' was put in to shut out Death, and it names the answer; 'far on in years' names it again. Sleep and winter are dead on arrival. It is a riddle with the answer printed on it.",
+     "fix": "Keep the core item and move the old woman out of the stem, so that each choice is a riddle that solves itself and only the tale chooses. Stem: \"In the Norse tales, the god Thor had lost at everything he tried in the castle of a giant king, where nothing was what it seemed. He lost his temper and dared anyone there to wrestle him. The king said that his men would think it beneath them, and he called in somebody else, who forced Thor down on one knee. The next day the king said that it was a marvel he had gone no lower, for nobody had ever beaten that wrestler, or ever would. Who was it?\" Choices (key first): \"An old nurse, who was really old age\" / \"A small boy, who was really thought\" / \"A thin cook, who was really hunger\" / \"A blind beggar, who was really death\". The boy who was thought is real (he outran Thjalfi), so he is the best mistake. Source the king's 'beneath them' line at Gylfaginning 46."
+    }
+   ]
+  },
+  "211ca1bea9": {
+   "verdict": "revise",
+   "blind_pick": "How strong he was. 'Had done wonders without knowing it' says so. The hammer, the spying and the temper have nothing to do with anything in this stem.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The king has just said that Thor 'had done wonders'; the one thing that he had not known about him can only be his strength. The other three have no footing in the stem.",
+     "fix": "Ask what the scope asks: why he told the truth only outside the gates. Stem: \"In the Norse tales, Utgard-Loki, a giant king, set the god Thor three contests in his castle, and Thor failed at each while the giants looked on. (This king is not the god Loki.) Thor was ashamed. In the morning the king walked with him out through the gates, and only there told him that every contest had been a magic trick. The man who had beaten Thor's friend at eating, for one, had really been fire. Why had the king waited until they were outside?\" Choices (key first): \"Thor's strength had scared him, and he wanted him out of the castle\" / \"The magic could not be undone until the guest had passed the gates\" / \"A host had no right to shame a guest under his own roof\" / \"He had wanted Thor to be ashamed all night, and learn to be humble\"."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "Three contests, tricks and wonders, and the stem never tells one of them; the reader has to supply that they were feats of strength. (The scene reader called it thin.)",
+     "fix": "The rewrite gives Loki's eating match with fire, which no other question of the unit keys."
+    }
+   ]
+  },
+  "55de6c2095": {
+   "verdict": "revise",
+   "blind_pick": "The bride's dress. Thrym will take only Freyja as his wife, so the plan must give him a Freyja; it is also the funniest, and Thor would be mocked for it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing: 'only if the goddess Freyja became his wife' shuts out begging, Sif, and (since she will not go) the chest among her wedding presents. All three wrong choices fall to one clause.",
+     "fix": "Offer other tricks and other shames that a reader would still say. Choices (key first): \"To go to Thrym as Freyja, in a bride's dress and veil\" / \"To let the god Loki go as Freyja, and carry his chests like a servant\" / \"To work for Thrym for a year as a farmhand, and find the hammer\" / \"To swear to Thrym that he would never fight a giant again\". The second is the commonest mistake about this tale."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "The stem never says whose story this is; the other traditions are named in a light clause each time.",
+     "fix": "Open: 'In the Norse tales, Thor's hammer was ...'"
+    }
+   ]
+  },
+  "d9c4152121": {
+   "verdict": "revise",
+   "blind_pick": "The giants move into the gods' home: with the weapon they feared gone, nothing stops them. 'Laugh at him' is ruled out by 'far worse'. The thunder was live.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "Loki comes in with no word about who he is, though everyone else is explained, and the thunder choice also fits: the giants do hold the thunder god's weapon. (The scene reader called it thin.)",
+     "fix": "'The sly god Loki told him to hush', and drop the thunder choice."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The other gods would laugh at him' is what Thor already fears, and 'something far worse' rules it out in so many words.",
+     "fix": "Choices (key first): \"The giants would soon be living in the gods' own home\" / \"The giants would learn to make more hammers like it\" / \"The gods would have to give Freyja to Thrym after all\" / \"Thor would lose his strength and grow old like a man\"."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "No clause says whose story this is.",
+     "fix": "Open: 'In the Norse tales, the giant Thrym stole ...'"
+    }
+   ]
+  },
+  "7e02818f90": {
+   "verdict": "revise",
+   "blind_pick": "Too eager to eat or sleep. 'Just what a bridegroom would love to hear' leaves only one: weeping, custom and a long road please nobody.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem asks for the flattering excuse and only one of the four flatters. The scene reader ruled out the other three in a line each.",
+     "fix": "Keep the stem and make all four excuses that a bridegroom would love to hear, each covering the hunger and the eyes. Choices (key first): \"She had longed to come so much that she could not eat or sleep\" / \"She had sat up sewing his wedding shirt, and had forgotten to eat\" / \"She had fasted and prayed all night for him to have a long life\" / \"She had wept for fear that he would change his mind, and ate nothing\". The eight nights go into the stem, to stay inside 770 characters: 'Loki explained both by what she had been doing for the last eight nights, just what a bridegroom would love to hear.'"
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "No clause says whose story this is.",
+     "fix": "'In the Norse tales, Thor went to a wedding ...'"
+    }
+   ]
+  },
+  "b7f2c0ea1d": {
+   "verdict": "revise",
+   "blind_pick": "To bless the marriage. The stem says 'as part of the wedding' and 'a holy thing as well as a weapon'; no other choice uses either.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'A holy thing' laid on a bride 'as part of the wedding' is a blessing; the key only names what the stem has described. 'Completely fooled' also rules out the test of the bride.",
+     "fix": "Ask what the scope asks: how Thor got the hammer into his hands. Stem: \"In the Norse tales, the giant Thrym stole Thor's hammer and buried it deep in the ground. He would give it back only if the goddess Freyja became his wife. Thor went to the wedding in her place, in a bride's dress and veil, and Thrym was completely fooled. But the hammer was still hidden, and Thor sat with no weapon in a hall full of giants. How did he get it back?\" Choices (key first): \"Thrym had it brought in and laid on the bride's knees, to bless her\" / \"Loki, dressed as the maid, found where it was buried and dug it up\" / \"The bride would not say her vows until she had held it in her hands\" / \"Thrym drank too much, and told the bride where he had buried it\"."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The stem never says that the hammer was the price of the bride, so the theft and the wedding read as two separate things. (The scene reader called it thin.)",
+     "fix": "The rewrite says it."
+    }
+   ]
+  },
+  "965b17ce6d": {
+   "verdict": "revise",
+   "blind_pick": "The ox's head. Two clues: it had to tempt a huge monster, and Hymir grumbled, so it was his. The cup is his but is no bait; the herring is far too small.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The two clues leave one choice. The herring falls to 'a monster of that size', the cup to common sense, and the goat to the grumble.",
+     "fix": "Ask for the deed, with every choice costing Hymir something. End the stem: 'How had Thor gotten his bait?' Choices (key first): \"He had torn the head off the best ox in Hymir's herd\" / \"He had killed the big dog that guarded Hymir's house\" / \"He had emptied Hymir's whole winter store of herring\" / \"He had cut up a whale that Hymir had just brought home\"."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'It had to be something that would tempt a monster of that size' stands right after Hymir's order and reads as his condition. In neither text does he say it, or know what Thor is after.",
+     "fix": "'Thor wanted something that would tempt a monster of that size.' In the context, the serpent bit on the ox's head and the hook caught in its jaw; it did not swallow it."
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'His own wagon' could be Hymir's or Thor's.",
+     "fix": "Gone in the new choices; else 'Thor's own wagon'."
+    },
+    {
+     "axis": "voice",
+     "severity": "low",
+     "what": "No clause says whose story this is.",
+     "fix": "'In the Norse tales, Thor wanted to catch ...'"
+    }
+   ]
+  },
+  "28ddc854f9": {
+   "verdict": "revise",
+   "blind_pick": "He cut the line: the plain thing that a frightened man in a fishing boat can do. The other three were possible, and the push was live. Fair.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says 'Some said that he had thrown his hammer after the serpent and killed it'. In Snorri the throw is told as fact, and only the killing is what 'men say'. 'Swallowed' in the stem is also more than Snorri has.",
+     "fix": "Context: 'Then Thor threw his hammer after the serpent. Some said that it killed the monster, but the teller in Snorri's book says that it is still alive, down in the sea. Thor knocked Hymir overboard and waded ashore.' Stem: 'The serpent took Thor's bait.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "'He rowed out so far that Hymir was afraid': 'he' stands right after 'the Icelander Snorri' and 'Hymir'.",
+     "fix": "'Thor rowed out so far ...'"
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'He jumped into the sea and swam away from the serpent' sends a man who fears the serpent into the serpent's sea.",
+     "fix": "\"He seized Thor's arm, and the serpent tore itself off the hook\"."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Every core item has a question, but the horn's secret is given in the stem and the tide keyed instead (44f2c9e5b1); the rewrite puts it right. The common fault of the unit: a clause put in to shut out a rival names the key ('lives long enough', 'done wonders', 'a bridegroom would love to hear', 'a holy thing', 'how much he had drunk'). Most of the ten fell to reasoning from the stem; only 28ddc854f9 was fair as it stands. The cure is in the choices, not in cutting the scene. The bride's dress, keyed in 55de6c2095, stands in the stems of d9c4152121, 7e02818f90 and b7f2c0ea1d: allowed, as each is asked alone, but four questions on one tale is the most that it can bear. Only 44f2c9e5b1 and 812ca5b22d open with 'In the Norse tales'; the config wants whose story it is named the same way for every tradition, so add the clause to the others. The giants as rivals of the gods are shown well in the context of d9c4152121. No overlap with trivia, and no twin is needed."
+}

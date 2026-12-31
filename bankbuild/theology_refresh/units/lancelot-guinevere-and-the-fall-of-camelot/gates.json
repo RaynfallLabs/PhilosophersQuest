@@ -1,0 +1,89 @@
+{
+ "kind": "final",
+ "unit": [],
+ "questions": {
+  "0b5c954d3d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(75>70)"
+   ],
+   "flag": []
+  },
+  "aeba781dc0": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
+   "flag": []
+  },
+  "ab5b2c8de2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(86>85)"
+   ],
+   "flag": []
+  },
+  "89650a387d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(95>85)"
+   ],
+   "flag": []
+  },
+  "9399227e06": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(75>70)"
+   ],
+   "flag": []
+  },
+  "8079913937": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(77>70)"
+   ],
+   "flag": []
+  },
+  "ae07b4b3bc": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(89>85)"
+   ],
+   "flag": []
+  },
+  "03f4d83c87": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(103>85)"
+   ],
+   "flag": []
+  },
+  "adf4f35919": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(83>70)"
+   ],
+   "flag": []
+  },
+  "75b4c44461": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(118>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): lov"
+   ]
+  }
+ },
+ "n_fail": 0
+}

@@ -1,0 +1,97 @@
+# Oedipus (T5, 9th grade): fact sheet
+
+## The story in short (Sophocles, Oedipus the King; the Sphinx from Apollodorus)
+Apollo's oracle told Laius, king of Thebes, that his own son would kill him. When Queen Jocasta bore a son, the baby's ankles were pinned and he was given to a shepherd to be left on Mount Cithaeron to die. The shepherd pitied him and gave him to another shepherd, from Corinth, who took him to its childless king, Polybus. Oedipus grew up as the king's son. A drunken man said that he was no true son. He went to Delphi to ask, and the god told him instead that he would kill his father and marry his mother. He turned his back on Corinth to keep his parents safe. Where three roads meet, an old man in a carriage tried to drive him off the road and struck him, and Oedipus killed him. He came to Thebes, answered the riddle of the Sphinx, was made king and married the widowed queen.
+
+Years later a plague came. The oracle said that the killer of Laius was in the land. Oedipus cursed the man and swore to find him. The blind prophet Tiresias named Oedipus himself. Jocasta, to show that oracles are worthless, told how Laius had died where three roads meet, and Oedipus was afraid. A messenger from Corinth came to free him from his fear, and told him that he was a foundling. Jocasta understood, begged him to stop, and hanged herself. The shepherd told the rest. Oedipus put out his eyes, and asked to be driven out of the land.
+
+## Facts
+Line numbers are those of the Greek text, as Perseus gives them; "about" marks a line that the page did not number itself.
+Texts: [J] Jebb's prose, 1917, https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King ; [P] Perseus, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0192 (add %3Acard%3D and the line); [S] Storr, 1912, https://www.gutenberg.org/cache/epub/31/pg31.txt ; [A] Apollodorus, Library 3.5.7-9, https://www.theoi.com/Text/Apollodorus3.html
+
+- F1: An oracle of Apollo told Laius that he would die by the hand of his own son by Jocasta. [P] 711-714; [A] 3.5.7.
+- F2: Laius had the baby thrown "by others' hands, on a trackless mountain." [J], [P] 717-719.
+- F3: The shepherd was given the child to do away with "from fear of evil prophecies," and knew the tale that he would kill his father. He gave him to the man from Corinth "through pity," supposing that he would take him "to another land." [J] the Herdsman's scene, about 1170-1181.
+- F4: By the shepherd's account it was Jocasta who handed him the baby. [J] about 1173. By her own account it was Laius who had it done (F2).
+- F5: Polybus of Corinth had no child, and loved Oedipus as his own. Oedipus did not know that he had been a gift from another's hands until the messenger told him. [J] about 1016-1024.
+- F6: A drunken man at a feast told Oedipus that he was not his father's true son. The king and queen were angry at the man. The thing kept rankling, and he went to Delphi without telling them. [J], [S] about 779-788.
+- F7: Apollo sent him away without the knowledge that he had come for, and said that he would kill his father and marry his mother. [J], [S] about 788-793. Then he "turned to flight from the land of Corinth." [J] about 794-797.
+- F8: Where three roads meet, a herald and an old man in a carriage tried to force him off the road. He struck the driver in anger, the old man struck him on the head with a goad, and he killed the old man and, he says, all of them. [P] 800-813. He did not know who the old man was; he asks whether the stranger could have had a tie to Laius. [P] 813-814.
+- F9: The Sphinx had a woman's face, a lion's body and a bird's wings. When the Thebans failed at her riddle, she carried one of them off and ate him. [A] 3.5.8.
+- F10: The riddle: "What is that which has one voice and yet becomes four-footed and two-footed and three-footed?" Oedipus said that it is man: a baby on four limbs, a grown man on two, an old man with a staff for a third. The Sphinx threw herself from the citadel. [A] 3.5.8. The play does not give the riddle's words. The form with morning, noon and evening is the best known today (https://grokipedia.com/page/Sphinx).
+- F11: What it says of a life: weakness in infancy, strength in maturity, frailty in old age. https://grokipedia.com/page/Sphinx
+- F12: Plague and blight are on Thebes. Apollo says that the land is stained by the killing of Laius, that the killer is in the land, and that he must be banished or pay blood for blood. [J], [S] about 22-30 and 95-110.
+- F13: Tiresias tells Oedipus that he will go to a strange land blind and a beggar, "feeling the ground before him with his staff." [J] about 454-456.
+- F14: Nobody hunted for the killer at the time, because the Sphinx made them "let dark things go." [J] about 130.
+- F15: Oedipus's decree: no one may shelter the killer or speak to him, and every house must ban him. He curses the killer, and prays that the curse may fall on himself if the man lives in his own house with his knowledge. [P] 235-251.
+- F16: Tiresias begs to go home. Oedipus calls him a traitor and then a plotter, and the prophet says that Oedipus is the killer. Oedipus calls him blind "in ear, and in wit, and in eye," and says that Creon has put him up to it. Tiresias answers: "thou hast sight, yet seest not in what misery thou art," nor where he lives, nor with whom, and asks whether he knows whose son he is. [J]; [P] 412-417 (the rest about 316-403).
+- F17: Jocasta's proof: Laius was to die by his son's hand, but the son was left on the mountain and Laius was killed by "foreign robbers at a place where the three highways meet." [P] 707-725. What troubles Oedipus is the place: he asks about the three roads, then when it was, then how Laius looked and how many were with him. [P] 726-755. He still takes Polybus for his father. [P] 822-827.
+- F18: The messenger from Corinth says that Polybus is dead of old age. Oedipus still fears the prophecy about his mother. To free him from that fear, the man tells him that Polybus was "nothing to thee in blood," and that he himself had the baby from a shepherd of the house of Laius. [J] about 924-1044.
+- F19: Jocasta begs him to stop, for the sake of his own life. He "will not hear of not discovering the whole truth." She wishes that he may never know who he is, and goes in. He supposes that she is proud and "feels ashamed of my lowly origin." [P] 1060-1081. She hangs herself, and he puts out his eyes with the pins of her dress. [S] the Second Messenger, about 1235-1279.
+- F20: He asks Creon: "Cast me out of this land with all speed, to a place where no mortal shall be found to greet me more." [J], [P] about 1436. He says that it was his own command that all should thrust the man away. [J] about 1381.
+- F21: Creon has him taken indoors, so that only kin should see and hear a kinsman's troubles, and will not send him away until he has asked the god. [P] about 1424-1445. The play ends with that not settled.
+- F22: The last words of the chorus: we must call no one happy "until he hath crossed life's border, free from pain." [J] 1524-1530. (Philosophy T1 keys Solon's form of this saying, so it stands only in a context.)
+- F23: Aristotle: "the messenger comes to cheer Oedipus and free him from his alarms about his mother, but by revealing who he is, he produces the opposite effect." "The best form of recognition is coincident with a Reversal of the Situation, as in the Oedipus." Poetics XI, Butcher, https://www.gutenberg.org/files/1974/1974-h/1974-h.htm
+- F24: Aristotle: the hero falls "not by vice or depravity, but by some error or frailty," and plays that reward the good and punish the bad come second. Poetics XIII, the same page.
+- F25: He will learn his birth, however lowly, and calls himself the son of Fortune. [P] 1076-1085. The shepherd then says that the child was called the son of Laius. [J] about 1171.
+- F26: The chorus says that he would be better dead than living and blind. He answers that he does not know with what eyes he could have looked on his father in the house of Hades, or on his mother. Nor could he look on his children, the city or the statues of its gods. He would have stopped his hearing too. [J] 1367-1368; [P] 1369-1390.
+- F27: The chorus asks what god drove him. "It was Apollo, friends, Apollo who brought these troubles," but the hand that struck his eyes was no other than his own. Why should he see, when nothing was sweet to see? [P] 1327-1335.
+- F28: Readers differ on fate and choice. Many have taken him for a puppet of fate. E. R. Dodds held that everything he does on the stage he does as a free agent. https://en.wikipedia.org/wiki/Oedipus_Rex ; https://grokipedia.com/page/Oedipus_Rex (Dodds's own essay could not be read as text; his view is taken from Wikipedia and from later critics' summaries.)
+
+## Versions
+- In Homer (Odyssey 11) Oedipus goes on ruling Thebes, and is not blinded. The stems say "in the play by Sophocles."
+- In Apollodorus the baby is left out on the mountain and found by herdsmen, and Hera sends the Sphinx. No stem says who sent her.
+- Who gave the shepherd the baby: see F2 and F4. The stem of Q1 follows Jocasta's account, and its context gives the shepherd's.
+- Euripides's lost Oedipus and Statius let Jocasta live on. Seneca brings up the ghost of Laius.
+- In some later tellings Laius is doomed for an old crime against Pelops's son. Sophocles does not say so in this play.
+
+## The mistakes a 9th grader makes
+That Oedipus killed his father knowingly, or for revenge. That his pride is the crime for which he is punished. That Jocasta knew all along. That Creon plotted against him. That he realized he was her son as soon as she spoke of the crossroads. That a tragedy keeps its secret for the end. That Creon drove him out at once.
+
+## In the retelling
+- Q1: "The shepherd could not do it, so the boy grew up in Corinth and never knew who he was."
+- Q2: "He ran from Corinth to keep his father and mother safe, and they were not his father and mother."
+- Q3: "The answer is a man, and he was the man."
+- Q4: "He had cursed the killer, and now he asked to be driven out under his own curse."
+- Q5: "You have eyes, the blind man said, and you do not see whom you live with."
+- Q6: "She told him not to worry, for Laius was killed where three roads meet, and he turned cold."
+- Q7: "The messenger thought that he was bringing good news."
+- Q8: "She begged him to stop, and he thought that she was only ashamed of him."
+- Q9: "How could I look at my father down there, he said."
+- Q10: "Apollo did this to me, he said, but the hand was mine."
+
+## Self-check
+| Q | (0) left open by the stem alone | (a) the guess of a bright 12-year-old | (b) wrong choices that the stem contradicts | (c) what only the key has | (d) the mistake behind each wrong choice, and why it is false | (e) in the retelling |
+|---|---|---|---|---|---|---|
+| 1 | Who is Oedipus? "They raised the boy, Oedipus, as theirs." Did the son know? "never told him that he had been found." Was it planned? "met by chance." | Revenge, as in most tales of a lost son; the key only if he weighs "never told him." | One: the wrong he meant to avenge ("never told him"). | "father" is in no wrong choice, and it is not in the stem. | Revenge: the lost heir's tale; he knew nothing. The queen: Clytemnestra; Jocasta gave the baby up herself. The angry god: the moral expected; Apollo is never said to be angry at it. | Yes |
+| 2 | Why did he doubt? "a drunken man told him." What did the god say of it? "gave him no answer to that." | The king followed him and they fought as strangers: the neatest tale. | None outright. The third strains against "fled from Corinth." | "parents" is in no wrong choice, and it is not in the stem. | All three keep Corinth's king and queen as the parents, which was his own mistake. He never saw them again in the play. | Yes |
+| 3 | What is the Sphinx? "a monster." Why was he made king? He rid the city of her. | "He cannot see the trouble that is nearest": true of him, but the riddle says nothing about it. | One: help from first to last ("walks upright when he is grown"). | "strength" is not in the stem or in any wrong choice. | Blind to trouble: the play's other theme laid on the riddle. Beast: four feet taken literally. Help: the baby and the stick, with the middle forgotten. | Yes |
+| 4 | How could he not know? "never learned who he was." Who rules? "Creon ... now ruled in his place." | The elders or the oracle, as the fair thing to do. The key takes a reader who has seen what the curse said. | None outright; each is a thing that he might have asked. | "others": a small word. "law" is shared with the first choice. | Elders: a modern trial; there is none in the play. Oracle and palace: both are Creon's wishes, not his. | Yes |
+| 5 | Why did the prophet not speak at first? He begged to go home. Who is the queen? "the dead man's widow." | That she had helped to kill her husband. | None outright; "whose son he was" fits the key alone. | "mother", which answers to "son" in the stem. It is the step that the reader has to take. | Guessed: a common reading; she learns after the messenger comes. Helped: Clytemnestra again. Brother: Oedipus's own suspicion; Creon says that he does not want the throne. | Yes |
+| 6 | Did he suspect that he was her son? "believed that his own father was the king of Corinth." Was he with others? "walking alone." | The oracle about a son. | One: the robbers, who were many, while he was alone. | "place" only; all four are parts of her story. | Baby and oracle: the reader who knows the end runs ahead of him; at this point he asks only about the roads. Robbers: the one thing that gives him hope. | Yes |
+| 7 | Why is it ruin? "a shepherd who served Laius", "married Laius's widow", "called him Laius's killer." | The secret kept for the end, as in a mystery. | One, softly: the secret ("a prophet had already called him Laius's killer"). | "news", which is not in the stem. | Secret: the mystery story; the play tells it early. Pride: the lesson often taught; Aristotle speaks of an error. Punished: he ranks that second. | Yes |
+| 8 | What did she know? "this was the son she had given up to die." Did he know? "She did not say so." | Grief for the baby: the kindest guess, and she did lose one. | None outright; each is something that he could have thought. | "birth"; the stem has "anyone's child." | Corinth: he was offered its throne, but he does not speak of this fear. Laius's death: it was his own fear. Grief: true to her, but not what he says. | Yes |
+| 9 | Why blind and not dead? It is what is asked. What is Hades? "one dark country" of the dead. | The judges. | One: the gods below, since "the dead go down to one dark country" and his mother had taken her own life. | "parents", the only kin. The stem's "father" and "mother" point to them. | Heroes and judges: other tales of Hades. The gods below: a later idea, best known from Dante, laid on the Greeks. He names only his father and his mother (F26). | Yes |
+| 10 | Did he mean the first two deeds? "without knowing it." Why his eyes? "nothing left that would be sweet to see." | That a god moved his hand: the old men think so. | None outright; the last strains against "without knowing it." | Nothing: the four are two halves in every pairing. | All fate; all his own doing; the halves turned round. Each is a reading of the play, but not what he says. | Yes |
+
+Weakest at first and rewritten: Q4 (the key shared "rule", "himself" and "Thebes" with the stem), Q7 (the stem said "news"), Q6 (nothing shut out the robbers) and Q9 (a choice about the plague's dead was not shut out by anything in the stem).
+
+## Added at the revision (2026-12-31)
+- F29: Tiresias: "This day shall show thy birth and shall bring thy ruin." [J] about 438.
+- F30: People in the play speak of Apollo as one who brings about what he foretells. Tiresias: "Apollo is enough, whose care it is to work that out" (Oedipus's fall), [J] about 376-377. Jocasta: "Apollo brought it not to pass" that the son should kill his father, [J] about 720. The stem of Q10 says this of the people in the play, not of all Greeks.
+- F31: Oedipus to Jocasta: "though I be found the son of servile mother,-aye, a slave by three descents,-thou wilt not be proved base-born"; "leave yon woman to glory in her princely stock"; she "thinks shame of my base source"; "I, who hold myself son of Fortune that gives good, will not be dishonoured." [J]; [P] 1062-1085. That foundlings were MOSTLY low born was not sourced, and no stem says it.
+- F32: Where Laius died the road forks: "branching roads lead to the same spot from Delphi and from Daulia." [J], [P] 733-734. Oedipus was "near to those three roads" when he killed the old man. [J] about 800.
+- F33: The messenger gave the baby to the king: Polybus "had received thee as a gift from my hands." [J], [P] about 1016-1024. (Apollodorus has the queen receive him.)
+- F34: "Do not tell me that things have not been best done in this way." [P] 1369-1370, his answer to the chorus, before the lines of F26.
+- F35: His daughters are children: he speaks of their age, of minds not yet mature, and of the day when they will be old enough to marry. [P] about 1489-1513; "at this tender age," [J].
+- F36: In the Greek tales the dead go to a realm beneath the earth, the house of Hades. https://grokipedia.com/page/Greek_underworld . ("One dark country" for all the dead was too flat.)
+- Aristotle, Poetics IX: known stories "are known only to a few, and yet give pleasure to all" (the page of F23). So no stem says that the whole audience knew the tale.
+
+## Added at the repair (2026-12-31)
+- F37: As he struck his eyes he cried to them: "No longer will you behold such horrors as I was suffering and performing!" and "henceforth you shall be dark!" [P] about 1270-1275.
+- F38: Oedipus sends for the shepherd after the messenger has spoken: "Go, some one, fetch me the herdsman." [P] 1069. The shepherd says that it was a child "of the house of Laius," and "'twas said to be his own child." [P] 1167; [J] about 1171.
+- F39: Aristotle: "the most powerful elements of emotional interest in Tragedy" are "Peripeteia or Reversal of the Situation, and Recognition scenes." Poetics VI. "Reversal of the Situation is a change by which the action veers round to its opposite"; "Recognition, as the name indicates, is a change from ignorance to knowledge." Poetics XI (the page of F23).
+- F40: Aristotle: this recognition, "combined with Reversal, will produce either pity or fear; and actions producing these effects are those which, by our definition, Tragedy represents." Poetics XI. The other kind that he praises is a discovery that comes in time to stop the deed, as when Merope is about to kill her son and learns who he is. Poetics XIV (the same page).
+- F41: He calls himself "the utterly lost, the thrice-accursed, the mortal most hateful to the gods!" [P] about 1341-1346, after "the hand that struck my eyes was none other than my own" and "Why should I see, when sight showed me nothing sweet?" [P] about 1331-1335.
+- His age: the play does not give it. "In his prime" in the stem of the riddle rests on his small daughters (F35) and on the chorus's words, "a most mighty man" ([P] 1525).
+- The blinding was foretold: Tiresias tells him that he will be "a blind man, though now he sees." [P] about 454. So no stem says that nobody had foretold it.

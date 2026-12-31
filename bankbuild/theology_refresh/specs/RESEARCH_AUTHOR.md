@@ -231,6 +231,18 @@ If (0) leaves anything open, (a) is the key by story sense, (b) lists two or mor
 say why a choice is false, or (e) has no sentence, rewrite the question before you hand in.
 Fix what fails. Then re-run the gate.
 
+## Lessons of this bank's own pilot (2026-12-31)
+The judge sent back 42 of the first 50 drafts, and the blind reader could not follow 19. Four causes:
+- **The stem names the answer.** "Everyone who lives long enough to meet her" is old age; "a holy thing, laid
+  on her as part of the wedding" is a blessing. Read the stem alone: if its words spell the key, move that fact to the
+  context, or tell the fact and ask the next thing (why he waited, how he got it back).
+- **The fact that makes the key right comes only in the context.** The player reads that too late. The person,
+  the place or the belief that the answer hangs on stands in the stem (where Oedipus killed the old man; that
+  Gareth had a brother at the king's side; that people thought God helped the side in the right).
+- **Wrong choices with nothing behind them in the scene.** Each one takes up something the stem tells, and is what a
+  thoughtful reader might really say. Then something in the stem or the tale settles it.
+- **Every stem opening alike.** Say whose story it is once, lightly, and vary where the clause stands.
+
 ## Lessons of the six shipped banks
 - **Do not say more than the source.** A flat word where the text says less ("every", "only", "never"); a
   motive that the text does not give; a later version told as the first.

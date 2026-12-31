@@ -1,0 +1,228 @@
+{
+ "unit": "oedipus",
+ "questions": {
+  "f3e6aa0bc7": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King"
+   ]
+  },
+  "c40134375c": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King",
+    "https://www.gutenberg.org/cache/epub/31/pg31.txt"
+   ]
+  },
+  "fed77ab0b0": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King"
+   ]
+  },
+  "64856bddea": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King"
+   ]
+  },
+  "c0f1d70b1c": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King"
+   ]
+  },
+  "0c6bae3893": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0192%3Acard%3D1367",
+    "https://www.gutenberg.org/cache/epub/31/pg31.txt"
+   ]
+  },
+  "1d364edc7f": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King",
+    "https://www.gutenberg.org/cache/epub/31/pg31.txt"
+   ]
+  },
+  "ac0ed1106f": {
+   "verdict": "pass",
+   "why": "Sound. One small thing in the context: 'The queen, Jocasta' reads as the only queen in the stem, who is Corinth's. Say whose queen she was.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "The queen, Jocasta, had handed",
+     "new": "Laius's queen, Jocasta, had handed"
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "The queen, Jocasta, had handed",
+     "new": "Laius's queen, Jocasta, had handed"
+    }
+   ],
+   "was": "ac0ed1106f"
+  },
+  "622673d532": {
+   "verdict": "pass",
+   "why": "The stem said that he 'had lost' his wife, his throne and his sight, but not how the truth cost him them. The new clause joins them, and says 'the truth was out' and not 'learned', so that the reader still has to see which event is the discovery and which the turn. Also, by the time the messenger comes he no longer disbelieves the prophet: after Jocasta's story he fears that the seer can see, and that the man he killed was Laius. Saying so also settles the killing. That Creon alone is left to guard the land in his stead bears out 'king no more'. The question now names the two.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "A prophet had already called Oedipus the killer of Laius, whose widow he had married, but he did not believe it.",
+     "new": "Oedipus had married the widow of Laius, and feared that a man he had once killed on a road was Laius."
+    },
+    {
+     "where": "question",
+     "old": "Now he sent for the shepherd",
+     "new": "He sent for the shepherd"
+    },
+    {
+     "where": "question",
+     "old": "But Oedipus was no child",
+     "new": "But he was no child"
+    },
+    {
+     "where": "question",
+     "old": "swing round to their opposite",
+     "new": "swing to their opposite"
+    },
+    {
+     "where": "question",
+     "old": "So Oedipus had done both things, and before the day was over he had lost his wife, his throne and his sight.",
+     "new": "So Oedipus had done both things. When the truth was out, his wife took her own life, and he put out his own eyes and was king no more."
+    },
+    {
+     "where": "question",
+     "old": "A messenger from Corinth came to Oedipus, king of Thebes, in the play by Sophocles, to free him from a fear.",
+     "new": "In the play by Sophocles, a messenger from Corinth came to free Oedipus, king of Thebes, from a fear."
+    },
+    {
+     "where": "question",
+     "old": "They had him as a baby from the messenger himself, who got him from a shepherd of Laius, the old king of Thebes.",
+     "new": "They had him as a baby from the messenger, who got him from a shepherd of Laius, the old king of Thebes."
+    },
+    {
+     "where": "question",
+     "old": "What did the one have to do with the other here?",
+     "new": "In this scene, what did the discovery have to do with the turn?"
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King",
+    "https://www.gutenberg.org/cache/epub/31/pg31.txt",
+    "https://www.theoi.com/Text/Apollodorus3.html",
+    "https://www.gutenberg.org/files/1974/1974-h/1974-h.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "A prophet had already called Oedipus the killer of Laius, whose widow he had married, but he did not believe it.",
+     "new": "Oedipus had married the widow of Laius, and feared that a man he had once killed on a road was Laius."
+    },
+    {
+     "where": "question",
+     "old": "Now he sent for the shepherd",
+     "new": "He sent for the shepherd"
+    },
+    {
+     "where": "question",
+     "old": "But Oedipus was no child",
+     "new": "But he was no child"
+    },
+    {
+     "where": "question",
+     "old": "swing round to their opposite",
+     "new": "swing to their opposite"
+    },
+    {
+     "where": "question",
+     "old": "So Oedipus had done both things, and before the day was over he had lost his wife, his throne and his sight.",
+     "new": "So Oedipus had done both things. When the truth was out, his wife took her own life, and he put out his own eyes and was king no more."
+    },
+    {
+     "where": "question",
+     "old": "A messenger from Corinth came to Oedipus, king of Thebes, in the play by Sophocles, to free him from a fear.",
+     "new": "In the play by Sophocles, a messenger from Corinth came to free Oedipus, king of Thebes, from a fear."
+    },
+    {
+     "where": "question",
+     "old": "They had him as a baby from the messenger himself, who got him from a shepherd of Laius, the old king of Thebes.",
+     "new": "They had him as a baby from the messenger, who got him from a shepherd of Laius, the old king of Thebes."
+    },
+    {
+     "where": "question",
+     "old": "What did the one have to do with the other here?",
+     "new": "In this scene, what did the discovery have to do with the turn?"
+    }
+   ],
+   "was": "1342c74785"
+  },
+  "d34a2c332c": {
+   "verdict": "pass",
+   "why": "The key says that his strength does not last, but he needs the stick because he is blind. What he shares with the old man of the riddle is the third foot. The new key says that, with 'legs' and not the riddle's own word 'feet', so that it is no match of words. The other three stand: two are true of Oedipus but are not in the riddle, and the third forgets the grown man who walks upright. 'In his prime' is not in the play (his sons are grown men, his daughters small), so 'not yet an old man'. The context now says why each man needs the stick.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "still in his prime",
+     "new": "not yet an old man"
+    },
+    {
+     "where": "question",
+     "old": "Each time they failed",
+     "new": "Whenever they failed"
+    },
+    {
+     "where": "choices",
+     "old": "His strength does not stay with him to the end",
+     "new": "A time comes when his own two legs are not enough"
+    },
+    {
+     "where": "context",
+     "old": "The stick comes to most men slowly, with old age. It came to Oedipus in a single day.",
+     "new": "The stick is the riddle's third foot. Most men come to it slowly, as they grow old and weak. Oedipus had need of it in a single day, because he was blind."
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/Tragedies_of_Sophocles_(Jebb_1917)/Oedipus_the_King",
+    "https://www.theoi.com/Text/Apollodorus3.html",
+    "https://grokipedia.com/page/Oedipus_Rex"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "still in his prime",
+     "new": "not yet an old man"
+    },
+    {
+     "where": "question",
+     "old": "Each time they failed",
+     "new": "Whenever they failed"
+    },
+    {
+     "where": "choices",
+     "old": "His strength does not stay with him to the end",
+     "new": "A time comes when his own two legs are not enough"
+    },
+    {
+     "where": "context",
+     "old": "The stick comes to most men slowly, with old age. It came to Oedipus in a single day.",
+     "new": "The stick is the riddle's third foot. Most men come to it slowly, as they grow old and weak. Oedipus had need of it in a single day, because he was blind."
+    }
+   ],
+   "was": "4a3447b9a6"
+  }
+ }
+}

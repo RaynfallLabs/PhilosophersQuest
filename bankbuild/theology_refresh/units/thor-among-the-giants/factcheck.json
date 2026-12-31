@@ -1,0 +1,416 @@
+{
+ "unit": "thor-among-the-giants",
+ "questions": {
+  "44f2c9e5b1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the sea sank where Thor drank, and that is now called the ebb tide",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 47: 'the other end of the horn was out in the sea'; at the sea he can 'mark what a diminishing thou hast drunk'; it is called the ebb-tides."
+    },
+    {
+     "claim": "The king handed Thor the horn",
+     "result": "error",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 46: the king called his serving-boy, and 'the serving-lad came forward with the horn and put it into Thor's hand'. Fix: 'The king sent for a long drinking horn and said that even a weak drinker could empty it in three pulls.'"
+    },
+    {
+     "claim": "Long horn; even a weak drinker empties it in three; after three great pulls the drink had hardly gone down",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'no one is so poor a man at drinking that it fails to drain off in three'; after the third, 'at least some space had been made'."
+    },
+    {
+     "claim": "Utgard-Loki is a giant king and not the god Loki, who is there with Thor",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Útgarða-Loki",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices salt and whirlpool: the tales give both to the mill Grotti, not to Thor",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grottasöngr",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice waves: no source gives waves to Thor's drinking; the text names the ebb only",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: a magic mill grinding at the bottom of the sea explains the salt and the whirlpool",
+     "result": "ok",
+     "source": "https://www.vikingeskibsmuseet.dk/en/news/the-swelchie-and-why-the-sea-is-salt",
+     "note": "The ships sank with the mill; the whirlpool is where the sea falls into its eye; Litla Skalda has the sea roar when the mill does."
+    },
+    {
+     "claim": "Context: the king would not have believed it possible",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    }
+   ]
+  },
+  "812ca5b22d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the cat was the Midgard Serpent, which lies about all the land",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 47."
+    },
+    {
+     "claim": "Gray cat, lifted under the belly; it arched as he stretched up; one foot came up",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 46: 'a gray cat, and a very big one'. (Grokipedia's 'black cat' is wrong.)"
+    },
+    {
+     "claim": "Almost to the sky; all who saw the foot leave the ground were afraid",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'it was then but a little way more to heaven'; 'all were afraid who saw how thou didst lift one foot clear of the earth'."
+    },
+    {
+     "claim": "Thor was ashamed",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Right after the cat the text has him angry ('now I am angry'); the shame is his own word the next morning ('much shame in their dealings together'). True of the visit as a whole. 'Thor was angry and ashamed' would be exact."
+    },
+    {
+     "claim": "Wrong choices: Sleipnir, the wind eagle Hraesvelgr and the bound wolf Fenrir are none of them the cat; their tags are right",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hræsvelgr",
+     "note": "The fetter 'soft and smooth as a silken ribbon': https://www.voluspa.org/gylfaginning31-40.htm"
+    },
+    {
+     "claim": "Context: Thor went looking for the serpent afterward, with a fishing line",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "End of Gylfaginning 47 ('resolved to seek ... a meeting between himself and the Midgard Serpent') and 48."
+    }
+   ]
+  },
+  "738c3fa251": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Elli was Old Age",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 47; also https://grokipedia.com/page/Elli"
+    },
+    {
+     "claim": "Thor strongest of the gods",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning21-30.htm",
+     "note": "Gylfaginning 21: 'he is strongest of all the gods and men'."
+    },
+    {
+     "claim": "He was angry and asked for anyone to wrestle; the king sent for his nurse Elli, 'an old woman, stricken in years'; he fell to one knee",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "A marvel that he fell no farther than one knee; nobody who lives to meet Old Age keeps from falling",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices Winter, Sleep, Death: no telling names Elli as any of them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Elli",
+     "note": ""
+    }
+   ]
+  },
+  "211ca1bea9": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he would never have let Thor in had he known how much strength he had",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 47: 'thou shouldst never have come into it, if I had known before that thou haddest so much strength in thee'."
+    },
+    {
+     "claim": "Told outside the gates, the next morning; the contests were eye-illusions; Thor shall never come in again",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "'now that thou art come out of the castle'; 'if I live and am able to prevail, then thou shalt never again come into it'."
+    },
+    {
+     "claim": "Wrong choice hammer: the king knew of it already, for Thor had struck at him with it on the road",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices spying and temper: the king says neither",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: nearly brought them into great peril; Thor raised the hammer; king and castle gone, a wide plain left",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    }
+   ]
+  },
+  "55de6c2095": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Heimdall proposes the bridal veil and a woman's dress for Thor",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida11-15.htm",
+     "note": "Thrymskvitha 14-15."
+    },
+    {
+     "claim": "Hammer hidden eight miles down; returned only for Freyja as wife",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida6-10.htm",
+     "note": ""
+    },
+    {
+     "claim": "Freyja's rage shook the hall; gods and goddesses met in council",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida11-15.htm",
+     "note": "Stanzas 12-13."
+    },
+    {
+     "claim": "Heimdall is the gods' watchman",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning21-30.htm",
+     "note": "Gylfaginning 27: 'the warder of the gods'."
+    },
+    {
+     "claim": "The hammer was the greatest defense against the giants",
+     "result": "ok",
+     "source": "https://pantheon.org/articles/b/brokkr.html",
+     "note": "Skaldskaparmal, as quoted there."
+    },
+    {
+     "claim": "Thor: the gods would call him unmanly (told as 'mock him')",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida16-20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices begging, chest, Sif: not in the poem, nor in the later ballads as summarized there",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Þrymskviða",
+     "note": ""
+    },
+    {
+     "claim": "Context: necklace, keys at the belt, Loki goes as the maid",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida16-20.htm",
+     "note": "Stanzas 15, 19 and 20."
+    }
+   ]
+  },
+  "d9c4152121": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the giants will live in Asgard if the hammer is not brought home",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida16-20.htm",
+     "note": "Thrymskvitha 17."
+    },
+    {
+     "claim": "Thor: the gods would call him unmanly; Loki tells him to be silent",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida16-20.htm",
+     "note": "Stanzas 16-17."
+    },
+    {
+     "claim": "Wrong choices: Loki says nothing of thunder, of giving up Freyja after all, or of laughter over the lost hammer",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida16-20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Giants know and fear the hammer",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning21-30.htm",
+     "note": "Gylfaginning 21."
+    },
+    {
+     "claim": "Context: giants are the gods' rivals; Loki goes as the maid",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida16-20.htm",
+     "note": ""
+    }
+   ]
+  },
+  "7e02818f90": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no food and no sleep for eight nights, from longing for Jotunheim",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida26-33.htm",
+     "note": "Stanzas 26 and 28; the Old Norse has 'atta nottum' (eight nights) both times. Wikipedia's 'eight days' for the food follows a translator."
+    },
+    {
+     "claim": "A whole ox and eight salmon; Thrym amazed",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida21-25.htm",
+     "note": "Stanzas 24-25."
+    },
+    {
+     "claim": "Thrym lifts the veil for a kiss and leaps back from burning eyes",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida26-33.htm",
+     "note": "Stanza 27."
+    },
+    {
+     "claim": "Wrong choices road, custom, weeping: the maid gives only longing, in the poem and in the summaries of later versions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Þrymskviða",
+     "note": ""
+    },
+    {
+     "claim": "Context: said twice; Thrym then calls for the hammer",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida26-33.htm",
+     "note": "His sister asks for a bridal fee in between (stanza 29); nothing in the context is false."
+    }
+   ]
+  },
+  "b7f2c0ea1d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the hammer is brought to hallow the bride and bless the pair",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida26-33.htm",
+     "note": "Stanza 30: 'Bring in the hammer to hallow the bride'."
+    },
+    {
+     "claim": "Laid on the bride's knees; Thor takes it and kills Thrym, then all the giants there",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida26-33.htm",
+     "note": "Stanzas 30-32: 'Then all the folk of the giants he felled'."
+    },
+    {
+     "claim": "The hammer was a holy sign as well as a weapon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mjölnir",
+     "note": "The note to stanza 30 says the same."
+    },
+    {
+     "claim": "Wrong choices test, show, thieves: the poem gives only the hallowing",
+     "result": "ok",
+     "source": "https://www.voluspa.org/thrymskvida26-33.htm",
+     "note": ""
+    }
+   ]
+  },
+  "965b17ce6d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the head of one of Hymir's oxen",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 48 (cut from the largest ox) and Hymiskvitha 19 (broken off an all black ox)."
+    },
+    {
+     "claim": "Thor set out to meet the serpent; he asked to row out with Hymir; Hymir told him to get his own bait",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "End of 47, and 48: 'Hymir bade him get bait for himself'."
+    },
+    {
+     "claim": "'It had to be something that would tempt a monster of that size'",
+     "result": "uncertain",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Put in to shut out the herring and the cup. It stands right after Hymir's order and reads as his condition, but in neither text does Hymir say it or know what Thor is after. Fix: 'Thor wanted something that would tempt a monster of that size.'"
+    },
+    {
+     "claim": "Hymir grumbles that he liked Thor better sitting still",
+     "result": "ok",
+     "source": "https://www.voluspa.org/hymiskvida16-20.htm",
+     "note": "Hymiskvitha 20. Only the poem has it, while the wish to catch the serpent is Snorri's; the two do not clash."
+    },
+    {
+     "claim": "Wrong choices goat, cup, herring: in neither text",
+     "result": "ok",
+     "source": "https://www.voluspa.org/hymiskvida16-20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: he pulled the head off a great black ox",
+     "result": "ok",
+     "source": "https://www.voluspa.org/hymiskvida16-20.htm",
+     "note": "Stanza 19."
+    },
+    {
+     "claim": "Context: the serpent swallowed the ox's head, hook and all",
+     "result": "uncertain",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Snorri: the serpent 'snapped at the ox-head, and the hook caught in its jaw'. Not swallowed. Fix: 'the serpent bit on the ox's head, and the hook caught in its jaw.'"
+    }
+   ]
+  },
+  "28ddc854f9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Hymir cut the line and the serpent sank",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 48: he 'hacked off Thor's line at the gunwale'. Snorri is named, rightly: the poem does not have it."
+    },
+    {
+     "claim": "Rowed past where Hymir dared go; feet through the boat; serpent hauled to the side; Hymir pale; hammer raised",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "The serpent swallowed Thor's bait",
+     "result": "uncertain",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "It 'snapped at the ox-head, and the hook caught in its jaw'. Fix: 'The serpent took Thor's bait.'"
+    },
+    {
+     "claim": "Wrong choices: Hymir does not grab the hammer, push Thor or jump; he goes overboard only when Thor hits him",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Some said that he had thrown his hammer after the serpent and killed it'",
+     "result": "error",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "The throw is told as fact ('Thor hurled his hammer after it'); only the killing is what 'men say'. Fix: 'Thor threw his hammer after the serpent. Some said that it killed the monster, but the teller in Snorri's book says that it is still alive, down in the sea.'"
+    },
+    {
+     "claim": "Context: 'Thor was so angry that he knocked Hymir overboard'",
+     "result": "uncertain",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Snorri gives the blow and no feeling; his 'Then Thor was angered' comes earlier, when the serpent pulls. Fix: 'Then he knocked Hymir overboard and waded ashore.' (after the hammer, which is Snorri's order)"
+    },
+    {
+     "claim": "Snorri was an Icelander; the teller (High) thinks the serpent lives",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hymiskviða",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys stand in the texts (Brodeur's Gylfaginning 46-48; Bellows's Thrymskvitha and Hymiskvitha), and no wrong choice is true in any version found. The faults are in details of stems and contexts. The texts were read through the fetch tool in short quotations, not as whole pages; sacred-texts.com refused the fetch. The grade_note of 965b17ce6d (not shown to players) says that the bait is in 'every old carving': on the Hordum stone no ox head can be seen (https://en.wikipedia.org/wiki/Hørdum_stone)."
+}

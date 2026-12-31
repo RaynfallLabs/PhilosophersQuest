@@ -12,3 +12,6 @@ more lessons on what they mean and where they live on: 52 of 125 lessons, 41.6 i
 
 ## The pilot
 Five units, one a grade, are written first. Nothing else is written until he has read them.
+Written and checked 2026-12-31; his page is THEOLOGY_REFRESH_REVIEW_STOP_FOR_BRANDON_2026_12_31.md in the main folder.
+Open until he answers: whether the brother's anger (David, question 4) is too small a detail; the saints'
+three lessons; the seven other old legends; the Bible stories left out.

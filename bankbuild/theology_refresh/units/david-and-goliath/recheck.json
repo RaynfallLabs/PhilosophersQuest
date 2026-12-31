@@ -1,0 +1,109 @@
+{
+ "unit": "david-and-goliath",
+ "questions": {
+  "d98ee50bd6": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=1+Samuel+16&version=WEB"
+   ]
+  },
+  "89451857d4": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=1+Samuel+16&version=WEB"
+   ]
+  },
+  "ca20d50716": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/kjv/1_samuel/17.htm",
+    "https://www.biblegateway.com/passage/?search=1+Samuel+17&version=WEB"
+   ]
+  },
+  "d601bc991e": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/17.htm",
+    "https://biblehub.com/kjv/1_samuel/17.htm"
+   ]
+  },
+  "77dc9af59b": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/17.htm"
+   ]
+  },
+  "133623aea5": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/17.htm"
+   ]
+  },
+  "80c4971df3": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/kjv/1_samuel/17.htm",
+    "https://www.biblegateway.com/passage/?search=1+Samuel+17&version=WEB"
+   ]
+  },
+  "4b4e5a0f83": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=1+Samuel+17&version=WEB",
+    "https://en.wikipedia.org/wiki/Goliath"
+   ]
+  },
+  "985614873c": {
+   "verdict": "pass",
+   "why": "The stem never says that David was the youngest (1 Samuel 17:14), which is why a brother who had run would be stung by him. The clause goes in; three small trims keep it inside the 660 characters. 'Ran in fear' is nearer to the text ('fled from him', 17:24) than 'ran back in fear'.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "David kept the sheep at home.",
+     "new": "David, the youngest, kept the sheep at home."
+    },
+    {
+     "where": "question",
+     "old": "were soldiers in Israel's army, facing a giant named Goliath",
+     "new": "served in Israel's army, facing the giant Goliath"
+    },
+    {
+     "where": "question",
+     "old": "ran back in fear",
+     "new": "ran in fear"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/kjv/1_samuel/17.htm",
+    "https://biblehub.com/web/1_samuel/17.htm",
+    "https://biblehub.com/commentaries/1_samuel/17-28.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "David kept the sheep at home.",
+     "new": "David, the youngest, kept the sheep at home."
+    },
+    {
+     "where": "question",
+     "old": "were soldiers in Israel's army, facing a giant named Goliath",
+     "new": "served in Israel's army, facing the giant Goliath"
+    },
+    {
+     "where": "question",
+     "old": "ran back in fear",
+     "new": "ran in fear"
+    }
+   ],
+   "was": "5ec68b408b"
+  }
+ }
+}

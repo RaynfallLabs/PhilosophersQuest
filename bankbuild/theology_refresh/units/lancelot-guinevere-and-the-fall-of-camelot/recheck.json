@@ -1,0 +1,87 @@
+{
+ "unit": "lancelot-guinevere-and-the-fall-of-camelot",
+ "questions": {
+  "0b5c954d3d": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-20-2"
+   ]
+  },
+  "aeba781dc0": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-20-7",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-19-7",
+    "https://grokipedia.com/page/Trial_by_combat"
+   ]
+  },
+  "ab5b2c8de2": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-20-8"
+   ]
+  },
+  "89650a387d": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-20-16"
+   ]
+  },
+  "9399227e06": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-21-1"
+   ]
+  },
+  "03f4d83c87": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-21-5",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-1-25"
+   ]
+  },
+  "adf4f35919": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-21-5",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-21-7"
+   ]
+  },
+  "75b4c44461": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-21-9"
+   ]
+  },
+  "ae07b4b3bc": {
+   "verdict": "pass",
+   "why": "Small: 'a dream had warned him' could be the king, Mordred or the knight. It was Arthur's own dream (Lucan: 'remember ye of your night's dream').",
+   "mend": [
+    {
+     "where": "question",
+     "old": "a dream had warned him not to fight that day. Arthur took a spear",
+     "new": "a dream had warned Arthur not to fight that day. The king took a spear"
+    }
+   ],
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-21-4"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "a dream had warned him not to fight that day. Arthur took a spear",
+     "new": "a dream had warned Arthur not to fight that day. The king took a spear"
+    }
+   ],
+   "was": "0a58cd4823"
+  }
+ }
+}
