@@ -202,5 +202,49 @@
   "left_asking": "The cost of a month divided by the coins of a month is dollars for one coin. How did it come out as coins for one dollar?",
   "verdict": "thin",
   "needs": "Put the sum the right way round. 'He divided it by the number of coins that his own had earned in a month' gives the cost of one coin, not '1,309 bitcoins for a dollar'. Say, for example: 'That gave the cost of one coin, far less than a cent, so he wrote it up the other way round: 1,309 bitcoins for a dollar.' The answer stands on the sum being the cost of one coin, and the stem as written never shows that figure."
+ },
+ "ef5ffdc526": {
+  "retell": "In 2009 a trader sets up a page to swap bitcoins for dollars. No price exists. He takes the cost of a month's electricity for a computer like his, divides by the coins his computer earned, and gets 1,309 coins to the dollar. What does this figure tell him about a coin?",
+  "guessed": [
+   "He divided $13 by the coins to get a cost per coin and then turned it round to coins per dollar: 'wrote up the answer: 1,309 bitcoins for a dollar' is the sum the other way up, and I had to put that right myself",
+   "That what a thing costs to make is not the same as what somebody will pay for it (this seems to be the test)"
+  ],
+  "could_be": [
+   "What it had cost him, on his computer and at his electricity price, to earn one",
+   "Not what a buyer would pay for it",
+   "Not what it cost other people to earn one"
+  ],
+  "fits": {
+   "What everybody else would have to ask for one like it": "no, because electricity and computers differ from place to place, as the stem says",
+   "What it would sell for once more people had heard of it": "no, because his sum has nothing in it about what buyers will want later",
+   "What it was worth to the people who came to buy it": "no, because his sum counts his own cost and not the wishes of buyers",
+   "What he must get for it so as not to lose by making it": "could be, and it is the best: the sum is his cost of making one"
+  },
+  "left_asking": "The cost of a month divided by the coins of a month is dollars for one coin. How did it come out as coins for one dollar?",
+  "verdict": "thin",
+  "needs": "Put the sum the right way round. 'He divided it by the number of coins that his own had earned in a month' gives the cost of one coin, not '1,309 bitcoins for a dollar'. Say, for example: 'That gave the cost of one coin, far less than a cent, so he wrote it up the other way round: 1,309 bitcoins for a dollar.' The answer stands on the sum being the cost of one coin, and the stem as written never shows that figure.",
+  "mended": "read before a small mend by the re-checker"
+ },
+ "416742ad1c": {
+  "retell": "An unknown man starts Bitcoin in January 2009. New coins go to whoever keeps the list, and at first that was only him, with nobody watching. At the top of the list he put that day's newspaper headline. People who joined later could learn something for certain from it.",
+  "guessed": [
+   "That the line at the top cannot be changed afterwards or that everything on the list came after it ('still stands there' nearly says so)",
+   "That people who came later would be worried about him having made coins in secret for months before"
+  ],
+  "could_be": [
+   "That the list was not begun before 3 January 2009, so he had not been piling up coins secretly for months or years before",
+   "That he read a London paper, so perhaps lived in Britain (not proof)",
+   "That he disliked bank bailouts (the stem has already set this apart with 'also')"
+  ],
+  "fits": {
+   "That no coins had been earned before that day": "could be, and it is the best: the list opens with a headline of that day, so nothing on it can be older",
+   "That he was living in London at that time": "no, because a London headline can be read elsewhere; it is a hint and no proof",
+   "That no coins had been lost or stolen since that day": "no, because a line written on the first day can say nothing about later days",
+   "That he had heard of the bailout before others did": "no, because the headline was already in print"
+  },
+  "left_asking": "How do they know that he did not write the line in later, or slip older coins in above it? The proof rests on that, and the stem never says that the list cannot be changed.",
+  "verdict": "thin",
+  "needs": "One clause on how the list works, such as: 'New lines can be added only at the end of the list, and nobody can change an old one.' With that the headline really proves something; without it I have to trust that the top of the list came first and stayed as it was.",
+  "mended": "read before a small mend by the re-checker"
  }
 }

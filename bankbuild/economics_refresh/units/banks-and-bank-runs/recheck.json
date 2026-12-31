@@ -1,0 +1,102 @@
+{
+ "unit": "banks-and-bank-runs",
+ "questions": {
+  "320352a8ed": {
+   "verdict": "pass",
+   "why": "Now asks what would be ENOUGH, and only lending out nothing is: good loans, short loans and half kept back all leave some savers unpaid on one day. The case is plainly made up, and the context is true.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bank_run"
+   ]
+  },
+  "f915057bd7": {
+   "verdict": "pass",
+   "why": "The key now turns on the lost loan, which is what sets this bank apart from a sound one that is short of cash ('liquidity provision cannot fix insolvency'). The four choices stand two against two, and each wrong one falls to the stem. The line on the long record of failures is the New York Fed's finding.",
+   "mend": [],
+   "sources": [
+    "https://libertystreeteconomics.newyorkfed.org/2026/04/bank-failures-the-roles-of-solvency-and-liqui"
+   ]
+  },
+  "8d4598f70c": {
+   "verdict": "pass",
+   "why": "The half-true choice is gone; 'worth nothing' is a plain misreading of the notice. The sacks are told as a story, as they should be, and Yancheng's two banks did stack bills behind the teller windows.",
+   "mend": [],
+   "sources": [
+    "https://www.gracesguide.co.uk/Cunliffe,_Brooks_and_Co",
+    "https://finance.yahoo.com/news/rumour-sparked-panic-3-day-050948447.html"
+   ]
+  },
+  "20dcf8ff63": {
+   "verdict": "pass",
+   "why": "Now asks what the race is worth once the promise is made, two answers against two, and no longer repeats the promise. About 4,000 suspensions in 1933, $2,500 from January 1, 1934, and nine insured failures that year are the FDIC's own figures.",
+   "mend": [],
+   "sources": [
+    "https://www.fdic.gov/about/history/deposit-insurance/1930-1939.html",
+    "https://www.econlib.org/library/Enc/DepositInsurance.html"
+   ]
+  },
+  "6b4009aa25": {
+   "verdict": "pass",
+   "why": "The stem now says what a careless banker gains, and the key answers the word 'reward'. Roosevelt's words of March 8, 1933, are exact. 'All but ended the runs' is right.",
+   "mend": [],
+   "sources": [
+    "https://www.presidency.ucsb.edu/documents/press-conference-25",
+    "https://www.econlib.org/library/Enc/DepositInsurance.html"
+   ]
+  },
+  "64adf67338": {
+   "verdict": "pass",
+   "why": "All four choices are now beliefs about who bears the loss, and the stem settles each: the fund pays savers, not loans; the savers are covered; a lost loan is lost. The betting of broken savings and loans is documented.",
+   "mend": [],
+   "sources": [
+    "https://www.econlib.org/library/Enc/DepositInsurance.html",
+    "https://www.federalreservehistory.org/essays/savings-and-loan-crisis"
+   ]
+  },
+  "0a667ce5b3": {
+   "verdict": "pass",
+   "why": "The gap is closed: the open savings and loans were charged more, and the law of 1987 said that the government stood behind insured deposits. 1,043 failures, $123.8 billion from taxpayers and $29.1 billion from the industry hold.",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Savings_and_loan_crisis",
+    "https://www.econlib.org/library/Enc/SavingsandLoanCrisis.html",
+    "https://www.sechistorical.org/collection/papers/1980/1987_0804_ProxmireCompetitive.pdf (search extract)"
+   ]
+  },
+  "048db944ae": {
+   "verdict": "pass",
+   "why": "All four could now wire, and need, fear and early news pull the wrong way; only the $100,000 limit decides. 30 percent in ten days, the calm lobby and the crying clerks hold, and the congressman now made the name famous instead of coining it.",
+   "mend": [],
+   "sources": [
+    "https://www.federalreservehistory.org/essays/continental-illinois",
+    "https://www.stlouisfed.org/on-the-economy/2023/may/understanding-the-speed-and-size-of-bank-runs-in-historical-comparison",
+    "https://en.wikipedia.org/wiki/Too_big_to_fail"
+   ]
+  },
+  "a69ecb8878": {
+   "verdict": "pass",
+   "why": "The false 'first run in over a hundred years' is gone and the Birkbeck run of November 1910 is right (an anonymous letter began it). 2,000 pounds in full, 90 percent of the next 33,000, King's words to Darling, the two billion pounds and September 17 all hold. The scene reader found one choice close to the key, since the last in line are the ones left with only the law's part; the mend makes that choice plainly false (the law went by the sum, not by the place in line).",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "The law would pay back less to the savers who came last",
+     "new": "The law would pay back only the savers who had come first"
+    }
+   ],
+   "sources": [
+    "https://bankunderground.co.uk/2017/09/19/10-years-after-northern-rock-is-the-uk-more-or-less-likely-to-see-another-bank-run/",
+    "https://www.taipeitimes.com/News/editorials/archives/2017/08/08/2003676116",
+    "https://en.wikipedia.org/wiki/Nationalisation_of_Northern_Rock",
+    "https://natwestgroup.com/heritage/companies/birkbeck-bank.html"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "The law would pay back less to the savers who came last",
+     "new": "The law would pay back only the savers who had come first"
+    }
+   ],
+   "was": "a69ecb8878"
+  }
+ }
+}

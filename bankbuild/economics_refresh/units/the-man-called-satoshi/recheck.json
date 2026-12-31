@@ -1,0 +1,106 @@
+{
+ "unit": "the-man-called-satoshi",
+ "questions": {
+  "af5cc88188": {
+   "verdict": "pass",
+   "why": "Old faults closed: the signature is no longer a choice, and the silver dollar shuts out theft and the missing name. Chaum: a note is a number and can be copied, so it is checked on-line against a list of those spent.",
+   "sources": [
+    "https://groups.csail.mit.edu/mac/classes/6.805/articles/money/chaum-electronic-privacy.html"
+   ]
+  },
+  "369090adac": {
+   "verdict": "pass",
+   "why": "The two-week adjustment is told, so both halves of the key can be worked out; the context no longer says that China switched everything off.",
+   "sources": [
+    "https://k33.com/research/archive/articles/23-minute-blocks",
+    "https://www.jbs.cam.ac.uk/2022/bitcoin-mining-new-data-reveal-a-surprising-resurgence/"
+   ]
+  },
+  "1579769b7c": {
+   "verdict": "pass",
+   "why": "One answer: the student alone was left with nothing but coins. Student, California, own card and the shop paid in dollars all hold.",
+   "sources": [
+    "https://uk.finance.yahoo.com/news/no-regrets-meet-crypto-developer-202655038.html",
+    "https://grokipedia.com/page/Bitcoin_Pizza_Day"
+   ]
+  },
+  "7c836f4198": {
+   "verdict": "pass",
+   "why": "The stem now says who can move a coin, so the master number and the bank powers are real mistakes and only the key is right.",
+   "sources": [
+    "https://thenextweb.com/news/bitcoin-creator-satoshi-nakamotos-old-email-address-appears-hacked",
+    "https://bitcoin.org/en/faq"
+   ]
+  },
+  "1f6ccb105a": {
+   "verdict": "pass",
+   "why": "Fifty coins, February 2009, about 5.2 percent in an hour after the widely read message, and the fear of a great holder selling are all in the source; the context says that the coins do not fit his pattern.",
+   "sources": [
+    "https://bravenewcoin.com/insights/bitcoin-movement-spooks-the-market-resulting-in-a-5-drop"
+   ]
+  },
+  "503ef8bae0": {
+   "verdict": "pass",
+   "why": "Both errors of the old context are gone, and the stem fits Finney's own account.",
+   "sources": [
+    "https://bitcointalk.org/index.php?topic=155054.0"
+   ]
+  },
+  "b63e6349b2": {
+   "verdict": "pass",
+   "why": "Each wrong choice is now something that others could do as well; the key is what Craig Wright himself first promised (block 9).",
+   "sources": [
+    "https://www.itpro.com/strategy/26458/craig-wright-fails-to-prove-hes-bitcoin-creator",
+    "https://phys.org/news/2014-03-denies-bitcoin-creator.html",
+    "https://techcrunch.com/2016/05/05/craig-wright-backs-out-and-wont-prove-that-he-is-bitcoin-creator-satoshi-nakamoto/"
+   ]
+  },
+  "ef5ffdc526": {
+   "verdict": "pass",
+   "why": "Sound: costs and computers differ, so \"everybody else\" is shut out. Small mend: dividing $13 by the coins gives dollars for a coin, not coins for a dollar, and the scene reader had to turn the sum round himself.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He divided it by the number of coins that his own had earned in a month, and wrote up the answer: 1,309 bitcoins for a dollar.",
+     "new": "He divided it among the coins that his own had earned in a month. That came to a dollar for every 1,309 bitcoins, and he wrote this up as his price."
+    }
+   ],
+   "sources": [
+    "https://bitcoinmagazine.com/culture/bitcoin-is-up-6-5-billion-percent-since-it-was-first-priced-in-usd",
+    "https://www.bullionstar.com/blogs/ronan-manly/dawn-of-bitcoin-price-discovery-2009-2011-the-very-early-bitcoin-exchanges/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He divided it by the number of coins that his own had earned in a month, and wrote up the answer: 1,309 bitcoins for a dollar.",
+     "new": "He divided it among the coins that his own had earned in a month. That came to a dollar for every 1,309 bitcoins, and he wrote this up as his price."
+    }
+   ],
+   "was": "4bc3a57ba3"
+  },
+  "416742ad1c": {
+   "verdict": "pass",
+   "why": "The doubt a latecomer would have is now told. The program was not given out until January 8, 2009, so nobody else could have earned coins in the first days. (Lead: the scene reader's one clause on how the list works is put in as a small mend.)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+    "https://satoshi.nakamotoinstitute.org/emails/cryptography/16/",
+    "https://bitcointalk.org/index.php?topic=155054.0"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "At the very top of the list he set a line that still stands there:",
+     "new": "New lines can be added only at the end of the list, and nobody can change an old one unseen. At the very top he set a line that still stands there:"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "At the very top of the list he set a line that still stands there:",
+     "new": "New lines can be added only at the end of the list, and nobody can change an old one unseen. At the very top he set a line that still stands there:"
+    }
+   ],
+   "was": "7fd88649cb"
+  }
+ }
+}

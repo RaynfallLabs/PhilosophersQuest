@@ -1,0 +1,126 @@
+{
+ "unit": "the-kings-rules-and-the-tariff",
+ "questions": {
+  "8971b8f6e8": {
+   "verdict": "pass",
+   "why": "\"East Indies\" now stands in all three places, as in Mun's chapter 4 (£100,000 sent, at least £700,000 back).",
+   "sources": [
+    "https://publicpolicy.pepperdine.edu/academics/research/faculty-research/intellectual-foundations/17th-18th-century/mun_engl.htm"
+   ]
+  },
+  "daa3b8da9c": {
+   "verdict": "pass",
+   "why": "The Navigation Acts are named; the law of 1660 is told truly.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Navigation_Acts"
+   ]
+  },
+  "0d132617c1": {
+   "verdict": "pass",
+   "why": "The price is no longer told as an event: all else is held still, and the context says that London in fact paid more for beaver from 1723.",
+   "sources": [
+    "https://eh.net/encyclopedia/the-economic-history-of-the-fur-trade-1670-to-1870/"
+   ]
+  },
+  "9bf877857a": {
+   "verdict": "pass",
+   "why": "The king no longer fits, and the key is Smith's own point. Both quotations match the text.",
+   "sources": [
+    "https://www.econlib.org/library/Smith/smWN.html?chapter_num=32"
+   ]
+  },
+  "704dfa3df3": {
+   "verdict": "pass",
+   "why": "\"Most of them\" is right, the bale sold at home is closed, and \"purely nominal\" with its reason (an article extensively exported) stands in Gallatin's memorial.",
+   "sources": [
+    "https://archive.org/stream/statepapersspee00taus/statepapersspee00taus_djvu.txt"
+   ]
+  },
+  "e9225fff68": {
+   "verdict": "pass",
+   "why": "The English mills are in the stem and the context says outright that the mills had not grown up; Taussig bears it out.",
+   "sources": [
+    "https://www.econlib.org/library/Taussig/tsgSTQ.html?chapter_num=22"
+   ]
+  },
+  "ccbda08b6a": {
+   "verdict": "pass",
+   "why": "Sound, and the old tell is gone. Two small faults: iron pots were cast in molds at furnaces, not made by smiths from plain iron; and \"the next steps\" does not say toward what, which left the scene reader asking what steel and sheets are to a toolmaker.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "nails, tools and pots",
+     "new": "nails, tools and other goods"
+    },
+    {
+     "where": "question",
+     "old": "a few had begun on the next steps as well",
+     "new": "a few had begun on the next steps toward such goods as well"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iron_Act",
+    "https://en.wikipedia.org/wiki/Cast-iron_cookware",
+    "https://encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/iron-act-1750"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "nails, tools and pots",
+     "new": "nails, tools and other goods"
+    },
+    {
+     "where": "question",
+     "old": "a few had begun on the next steps as well",
+     "new": "a few had begun on the next steps toward such goods as well"
+    }
+   ],
+   "was": "9c3c37ac08"
+  },
+  "b13fa76349": {
+   "verdict": "pass",
+   "why": "The penny on British molasses is told and closed (3 gallons in 100). Small mend: \"what happened to the money\" could be read as where it went.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What happened to the money that the tax brought in?",
+     "new": "What happened to the amount of money that the tax brought in each year?"
+    }
+   ],
+   "sources": [
+    "https://allthingsliberty.com/2018/09/the-sugar-act-a-brief-history/",
+    "https://allthingsliberty.com/2019/09/the-exception-to-no-taxation-without-representation/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What happened to the money that the tax brought in?",
+     "new": "What happened to the amount of money that the tax brought in each year?"
+    }
+   ],
+   "was": "ee68a30555"
+  },
+  "17f575b6d0": {
+   "verdict": "pass",
+   "why": "The old gap is closed: skill and the voyage are told, and the question asks what makes a maker pass the saving on. Small mend for the scene reader's \"where did the other makers come from\": Hamilton too speaks of many makers, not one.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "In time a maker here would learn to do the work for less.",
+     "new": "In time the makers here would learn to do the work for less."
+    }
+   ],
+   "sources": [
+    "https://constitution.org/2-Authors/ah/rpt_manufactures.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "In time a maker here would learn to do the work for less.",
+     "new": "In time the makers here would learn to do the work for less."
+    }
+   ],
+   "was": "5316cad7f5"
+  }
+ }
+}
