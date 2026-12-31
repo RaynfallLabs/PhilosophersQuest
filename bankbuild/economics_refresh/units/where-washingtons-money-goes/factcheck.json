@@ -1,0 +1,416 @@
+{
+ "unit": "where-washingtons-money-goes",
+ "questions": {
+  "db8eb8f117": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Fisher's words, office and date",
+     "result": "ok",
+     "source": "https://home.treasury.gov/news/press-releases/po3622",
+     "note": "Under Secretary of the Treasury, Columbus, Ohio, November 14, 2002; 'a gigantic insurance company' and 'with a side line business in national defense and homeland security'."
+    },
+    {
+     "claim": "The government spent more than it took in",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYFSD",
+     "note": "A deficit of $158 billion in fiscal 2002."
+    },
+    {
+     "claim": "Key: more to the old and the sick than to anything else",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2002_United_States_federal_budget",
+     "note": "Fiscal 2002: Social Security $456 billion and Medicare $231 billion, before Medicaid, against defense $348 billion, of $2,011 billion in all."
+    },
+    {
+     "claim": "Wrong choices: private insurers, floods, money put away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2002_United_States_federal_budget",
+     "note": "None is near these sums, and the year ended in a deficit."
+    },
+    {
+     "claim": "Context: $46, $13, $11 and $30 of every $100 in 2023",
+     "result": "ok",
+     "source": "https://usafacts.org/articles/how-much-of-the-federal-budget-is-mandatory-spending/",
+     "note": "Worked again: Social Security $1.35 trillion, Medicare about $0.85 trillion, Medicaid $620 billion (MACPAC), interest $659 billion (CRFB), of $6,134 billion."
+    }
+   ]
+  },
+  "1dcb9871d8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Poll of December 2014: 1,505 people, average guess 26, 56 percent, then 28 percent",
+     "result": "ok",
+     "source": "https://www.kff.org/global-health-policy/poll-finding/data-note-americans-views-on-the-u-s-role-in-global-health/",
+     "note": "Agrees with NPR's report (search extracts)."
+    },
+    {
+     "claim": "Key: about $1 of every $100",
+     "result": "ok",
+     "source": "https://www.kff.org/global-health-policy/poll-finding/data-note-americans-views-on-the-u-s-role-in-global-health/",
+     "note": "They were told about 1 percent, or less."
+    },
+    {
+     "claim": "Context: one person in twenty knew",
+     "result": "ok",
+     "source": "https://www.kff.org/global-health-policy/poll-finding/data-note-americans-views-on-the-u-s-role-in-global-health/",
+     "note": ""
+    },
+    {
+     "claim": "Context: $72 billion in 2023, a little over $1 of every $100",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/short-reads/2025/02/06/what-the-data-says-about-us-foreign-aid/",
+     "note": "$71.9 billion, 1.2 percent."
+    },
+    {
+     "claim": "Context: at $26 it would top Social Security, the largest item",
+     "result": "ok",
+     "source": "https://usafacts.org/articles/how-much-of-the-federal-budget-is-mandatory-spending/",
+     "note": "Social Security was about 22 percent."
+    }
+   ]
+  },
+  "6a47c9a9aa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Five things took about $70 of every $100 in 2023; the rest $30",
+     "result": "ok",
+     "source": "https://crfb.org/blogs/2023-interest-costs-reach-659-billion",
+     "note": "Worked again: 70.1 percent."
+    },
+    {
+     "claim": "About $28 of every $100 was borrowed",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYFSD",
+     "note": "1,695 of 6,134 is 27.6 percent."
+    },
+    {
+     "claim": "Key and wrong choices",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYONET",
+     "note": "28 of 30 is more than nine-tenths; half would be 15, foreign aid and space under 2."
+    },
+    {
+     "claim": "Context: foreign aid about $1 of the $30",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/short-reads/2025/02/06/what-the-data-says-about-us-foreign-aid/",
+     "note": ""
+    }
+   ]
+  },
+  "7c0fcc43d7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The Constitution and the Treasury",
+     "result": "ok",
+     "source": "https://www.law.cornell.edu/constitution/articlei",
+     "note": "Article I, section 9."
+    },
+    {
+     "claim": "October 1, 2013; 800,000 sent home, 1.3 million without a known day of pay; 16 days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/2013_United_States_federal_government_shutdown",
+     "note": ""
+    },
+    {
+     "claim": "The national parks closed; the Social Security checks went out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/List_of_agencies_affected_by_the_United_States_federal_government_shutdown_of_2013",
+     "note": "All 401 units closed; a few reopened later with money from the states."
+    },
+    {
+     "claim": "Key: an older law orders them paid",
+     "result": "ok",
+     "source": "https://www.crfb.org/papers/government-shutdowns-qa-everything-you-should-know",
+     "note": "Not subject to the yearly laws. CBS (search extract): permanent and not annual appropriations."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://www.crfb.org/papers/government-shutdowns-qa-everything-you-should-know",
+     "note": ""
+    },
+    {
+     "claim": "Context: nearly three-fourths of spending in 2023",
+     "result": "ok",
+     "source": "https://usafacts.org/articles/how-much-of-the-federal-budget-is-mandatory-spending/",
+     "note": "$3.8 trillion and $659 billion of interest, of $6.13 trillion: 73 percent."
+    }
+   ]
+  },
+  "f43c600cd1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "One cent from each side from 1937, for many workers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Social_Security_(United_States)",
+     "note": ""
+    },
+    {
+     "claim": "Fuller: $24.75, $22.54 in January 1940, $22,888.92, lived to 100",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ida_May_Fuller",
+     "note": ""
+    },
+    {
+     "claim": "After three checks she had more than the two had paid in",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ida_May_Fuller",
+     "note": "Worked: 3 x 22.54 = 67.62, against 49.50."
+    },
+    {
+     "claim": "Key and wrong choices",
+     "result": "ok",
+     "source": "https://www.pewresearch.org/?p=239255",
+     "note": "The taxes of those at work pay those retired; interest or early deaths could not make 460 times her own and her employer's sum."
+    },
+    {
+     "claim": "Context: about 16 workers for each in 1950, fewer than three in 2023",
+     "result": "ok",
+     "source": "https://www.ssa.gov/oact/tr/2025/lr4b3.html",
+     "note": "16.5 and 2.7 (search extract). 'More than 16' would be closer."
+    }
+   ]
+  },
+  "2ce15eac23": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Wrong choice: 'It was borrowing only to pay back old loans'",
+     "result": "error",
+     "source": "https://home.treasury.gov/news/press-releases/ls602",
+     "note": "TRUE of the year 2000. The government went on selling bonds in the years of surplus, only to replace old ones that came due. The Treasury on May 3, 2000: 'We are offering $20 billion of notes to refund approximately $27.8 billion of privately held notes maturing on May 15.' The surplus paid off the rest. A student who knows this has a second right answer. FIX: 'It was borrowing just as much as it paid back', which would have left the debt where it was."
+    },
+    {
+     "claim": "Durst's sign: 1989, near Times Square; his words; covered in 2000 by his son",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/National_Debt_Clock",
+     "note": "February 20, 1989; 'if it bothers people, then it's working'; Douglas Durst, September 7, 2000."
+    },
+    {
+     "claim": "In 2000 the debt began to go down",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/National_Debt_Clock",
+     "note": "Debt held by the public fell from $3,632 to $3,410 billion in fiscal 2000 (FRED)."
+    },
+    {
+     "claim": "Key",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYFSD",
+     "note": "A surplus of $236 billion."
+    },
+    {
+     "claim": "Wrong choices: a smaller deficit; spending less than the year before",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYONET",
+     "note": "There was no deficit; spending rose from $1,702 to $1,789 billion."
+    },
+    {
+     "claim": "Context: the deficit shrank and the debt grew each year from 1992 to 1997; money left over from 1998 to 2001",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYGFDPUB",
+     "note": ""
+    },
+    {
+     "claim": "Context: lit again in 2002; out of digits in 2008",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/National_Debt_Clock",
+     "note": ""
+    }
+   ]
+  },
+  "8a7681e79b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Third year in a row of more taken in than spent, in 2000",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYFSD",
+     "note": ""
+    },
+    {
+     "claim": "'Life After Debt': 2000, never printed, got by reporters in 2011; nothing owed by 2012",
+     "result": "ok",
+     "source": "https://www.wusf.org/2011-10-20/what-if-we-paid-off-the-debt-the-secret-government-report",
+     "note": ""
+    },
+    {
+     "claim": "Paying down good, paying off all not",
+     "result": "ok",
+     "source": "https://www.wusf.org/2011-10-20/what-if-we-paid-off-the-debt-the-secret-government-report",
+     "note": "The view of Jason Seligman, its main author."
+    },
+    {
+     "claim": "Key: a safe place for money would be lost",
+     "result": "ok",
+     "source": "https://www.wusf.org/2011-10-20/what-if-we-paid-off-the-debt-the-secret-government-report",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://www.wusf.org/2011-10-20/what-if-we-paid-off-the-debt-the-secret-government-report",
+     "note": "With a surplus the workers are paid, taxes need not rise, and lenders are paid in full."
+    },
+    {
+     "claim": "Context: who holds the bonds; about $70 of every $100 owed at home at the end of 2023",
+     "result": "ok",
+     "source": "https://www.everycrsreport.com/files/2025-05-23_RS22331_14d7d7a44a6f940f863a68cf786aa3b0b14304ba.html",
+     "note": "Lenders abroad held 30 percent of the debt held by the public (31 in the edition of 2024)."
+    },
+    {
+     "claim": "Context: borrowing again by 2002",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYFSD",
+     "note": ""
+    }
+   ]
+  },
+  "2cece3ef41": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'So the government borrowed another $203 billion and paid them'",
+     "result": "error",
+     "source": "https://fred.stlouisfed.org/data/FYGFDPUB",
+     "note": "$203 billion is the deficit of fiscal 1994, not the sum that it borrowed. Debt held by the public rose from $3,248.4 to $3,433.1 billion, or $185 billion, that year; the rest was met in other ways. The mistake is small and the key does not rest on it. FIX: 'So the government borrowed the money to pay them' (no figure), and in the context 'with the new loan on top' in place of 'with $203 billion on top'."
+    },
+    {
+     "claim": "What it took in nearly covered all but the interest",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYFR",
+     "note": "Worked: spent 1,461.752 less interest 202.932 is 1,258.820, against 1,258.566 taken in."
+    },
+    {
+     "claim": "$203 billion in interest for the year",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYOINT",
+     "note": "$202.9 billion, net."
+    },
+    {
+     "claim": "Key and wrong choices",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYGFDPUB",
+     "note": "The debt rose; the taxes had covered all the rest, highways among it."
+    },
+    {
+     "claim": "Context: $659 billion in 2023, more than Medicaid",
+     "result": "ok",
+     "source": "https://crfb.org/blogs/2023-interest-costs-reach-659-billion",
+     "note": "Medicaid $619.9 billion (MACPAC)."
+    }
+   ]
+  },
+  "be2761d226": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Wrong choice: 'They might refuse to pay back the loan'",
+     "result": "error",
+     "source": "https://gutenberg.org/files/16784/16784-h/16784-h.htm",
+     "note": "Jefferson says very nearly this in the same letter. He asks if a later generation must honor such a debt, and answers that it owes nothing: 'the laws of nature impose no obligation on them to pay this debt'. The people of another country are not bound to pay it either, so a careful reader can defend this choice as what the two have in common. FIX: put in its place a belief that the letter does not hold, such as 'They would be better able to pay back the loan'."
+    },
+    {
+     "claim": "Jefferson to Eppes, June 1813; four years out of the White House",
+     "result": "ok",
+     "source": "https://tjrs.monticello.org/node/1358",
+     "note": "June 24, 1813."
+    },
+    {
+     "claim": "Eppes: son-in-law, and head of the committee on taxes in the House",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_Wayles_Eppes",
+     "note": "Ways and Means in the Thirteenth Congress, 1813 to 1815."
+    },
+    {
+     "claim": "Paid off in less than nineteen years",
+     "result": "ok",
+     "source": "https://tjrs.monticello.org/node/1358",
+     "note": "'within a fixed term, less than 19. years'."
+    },
+    {
+     "claim": "The quotation on a distinct nation",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/16784/16784-h/16784-h.htm",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Key: they had no vote on the loan",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/16784/16784-h/16784-h.htm",
+     "note": "It follows from 'by the will of its majority, to bind themselves'."
+    },
+    {
+     "claim": "Wrong choices: gain nothing; loans of their own",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/16784/16784-h/16784-h.htm",
+     "note": "Neither is in the passage."
+    },
+    {
+     "claim": "Context: 'swindling futurity on a large scale', 1816",
+     "result": "ok",
+     "source": "https://teachingamericanhistory.org/document/letter-to-john-taylor/",
+     "note": "To John Taylor, May 28, 1816."
+    },
+    {
+     "claim": "Context: bonds of thirty years",
+     "result": "ok",
+     "source": "https://www.treasurydirect.gov/marketable-securities/treasury-bonds/",
+     "note": ""
+    }
+   ]
+  },
+  "618895ac29": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'The rate of interest on a bond is fixed on the day that it is sold, and it cannot be changed after that'",
+     "result": "error",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/jun/assessing-the-costs-of-rolling-over-government-debt",
+     "note": "Too flat. Since 2014 the Treasury has also sold floating rate notes, whose rate moves with that of three-month loans, and the payments on inflation-protected bonds rise with prices. The St. Louis Fed's article leaves both out of its fixed-rate count for this reason. Together they are a little under a tenth of its marketable debt ( https://www.pgpf.org/article/how-does-the-treasury-issue-debt/ : about 2 and 7 percent in 2025). FIX: 'On most of these bonds the rate of interest is fixed on the day of the sale, and cannot be changed after that.' The key and the wrong choices then stand."
+    },
+    {
+     "claim": "Rates of 2021 and 2023, three months",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/TB3MS",
+     "note": "0.02 to 0.08 percent, then 4.5 to 5.3."
+    },
+    {
+     "claim": "Rates of 2021 and 2023, ten years",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/GS10",
+     "note": "1.1 to 1.6 percent, then 3.5 to 4.8."
+    },
+    {
+     "claim": "Key: old bonds are replaced at the new rate",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/jun/assessing-the-costs-of-rolling-over-government-debt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/jun/assessing-the-costs-of-rolling-over-government-debt",
+     "note": "The owner of an old fixed-rate bond cannot ask for more."
+    },
+    {
+     "claim": "Context: interest $352 billion in 2021 and $659 billion in 2023; debt up by less than a fifth",
+     "result": "ok",
+     "source": "https://fred.stlouisfed.org/data/FYGFDPUB",
+     "note": "Debt held by the public $22,284 to $26,236 billion: 17.7 percent. Both sums of interest are in the news report of the Treasury's figures: https://www.yahoo.com/news/u-payments-debt-spike-659-202342513.html ."
+    },
+    {
+     "claim": "Context: about three-tenths of the fixed-rate debt due in 2023",
+     "result": "ok",
+     "source": "https://www.stlouisfed.org/on-the-economy/2023/jun/assessing-the-costs-of-rolling-over-government-debt",
+     "note": "'About 30%'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The CBO's pages gave no figures to WebFetch; the shares of 2023 were worked out again in full from USAFacts, MACPAC, CRFB and FRED. 'Only from 1998 to 2001 was there money left over' (question 6, context) is true of the years since the sign went up; there were surpluses before, the last in 1969."
+}

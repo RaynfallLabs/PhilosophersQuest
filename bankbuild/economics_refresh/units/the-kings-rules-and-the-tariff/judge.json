@@ -1,0 +1,130 @@
+{
+ "unit": "the-kings-rules-and-the-tariff",
+ "questions": {
+  "ad13b8a6e2": {
+   "verdict": "ok",
+   "blind_pick": "Much of the pepper would be sold abroad for more silver. Right. Reason: he must win men who count silver, and only this brings any home. The idea is needed, and the other three are good modern answers. The best question of the unit.",
+   "issues": []
+  },
+  "bf1661334a": {
+   "verdict": "ok",
+   "blind_pick": "No, since the extra stop would still cost money. Right. Reason: equal bidding cannot take away a cost. 'Best bid wins' is a strong trap.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "THE CORE has the Navigation Acts by name, and no stem or context of the unit gives the name.",
+     "fix": "'By a law of 1660, one of the Navigation Acts, a planter could send his tobacco only to England...'"
+    }
+   ]
+  },
+  "2e4ab88c3d": {
+   "verdict": "revise",
+   "blind_pick": "Skins less, hat more. Right. Reason: count who is left to bid and who is left to sell. The two-by-two is the right shape.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The key tells a price as an event, and the record goes the other way: beaver rose after 1722, since other things had changed. (This is the fact-checker's finding in factcheck.json, not mine; the reasoning of the question is sound.)",
+     "fix": "End it so: 'Suppose that as many skins came in as before, and as many people wanted hats. What would the first rule do to the price of a hunter's skins, and the second to the price of a hat in a colony with no hat maker?' Choices: 'The skins would sell for less, and the hat would cost more', and the other three pairs. The context's 'fewer buyers bid for the skins' may stay."
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The Hat Act is a name of the scope and is not given.",
+     "fix": "'From 1732, by the Hat Act, no hat might be sent out of the colony where it was made.'"
+    }
+   ]
+  },
+  "3d104ddcd0": {
+   "verdict": "revise",
+   "blind_pick": "New works for steel or nail rods. Right. Reason: it guards the smiths. But I saw it first because the stem says that a few colonists 'made steel, or rods to be cut into nails'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key repeats the stem ('steel', 'rods', 'nails'), and no wrong choice does (the gate's flag is real). The clause 'a few went further and made steel, or rods' has no other work in the stem than to be the key. The forest choice is weak: nothing leads a reader to it.",
+     "fix": "Stem: 'Colonists already made plain iron, and a few had begun on the next steps as well.' KEY 'Build new works for turning plain iron into other things'. WRONG 'Build new works for melting plain iron out of the ore' (takes the ironworks' side for the smiths'); 'Sell plain iron for less than the English ironworks did'; 'Send plain iron to England in ships of their own' (mixes it up with the rule against Dutch ships). Name steel and nail rods in the context."
+    }
+   ]
+  },
+  "2d5f0e518e": {
+   "verdict": "ok",
+   "blind_pick": "It rose, since paying cost no more than smuggling. Right. Reason: a penny against a bribe of a penny and a half. It goes against the first guess (it fell), which is what this grade should meet.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The penny of 1766 fell on British molasses too, and only the context says so. A sharp reader (the scene reader was one) may lay the rise to that.",
+     "fix": "In the stem: 'In 1766 it cut the tax to one penny, and put the penny on British molasses too, though very little of that came.'"
+    }
+   ]
+  },
+  "bed8c65043": {
+   "verdict": "revise",
+   "blind_pick": "The people of Britain, who paid the taxes. Right, but only on the word 'cost'. The king was as good for a long moment: he grants land, and an estate is land.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'The king of Britain, who granted them land' fits the story as well as the key does. The other person gives an estate AND an order; a king does both, and taxpayers give no orders. The stem says only that the colonies cost 'Britain'. The scene reader found the same, and it is open.",
+     "fix": "New stem: 'American colonists had to buy most of their European goods through British merchants, though others might have sold them for less. The colonies had cost Britain a great deal. By Adam Smith's count, one war with France that began as a quarrel over them had cost more than £90 million, and people all over Britain were taxed to pay for it. In 1776 Smith told a small story about all this. A customer says to a shopkeeper, \"Buy me a good estate, and I shall always buy my clothes at your shop.\" The shopkeeper will not do it. But let some other person buy the customer an estate, and order him to buy all his clothes at that shop, and the shopkeeper will be delighted. The shopkeeper stands for Britain's merchants, and the customer for the colonists. What did Smith mean to show?' KEY: 'The merchants had the gain, and the rest of Britain had the bill'. WRONG: 'The merchants had the bill, and the colonists had the gain'; 'The merchants had paid the bill, and trade had paid them back'; 'The whole of Britain had gained more by the trade than it had paid'. (1026 characters with the choices.) It also puts the core item (the rule serves the merchants who want it and is paid for by everyone else) into the key."
+    }
+   ]
+  },
+  "9285c2709f": {
+   "verdict": "ok",
+   "blind_pick": "Buyers of the cheapest. Right. Reason: a tax reckoned on 25 cents weighs most on a 10-cent yard. 'All alike' and 'the finest' are both honest first guesses, and who really pays is this unit's idea.",
+   "issues": []
+  },
+  "7aa558cf02": {
+   "verdict": "revise",
+   "blind_pick": "A port tax cannot lift a price made abroad. Right. Reason: he sells in Britain. The first choice (no share of the tax) is a very good trap, and the stem shuts it out fairly.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is open: one bale in four was sold at home, where foreign cotton was taxed. Why could the planter not ask American mills for more, as the mill owner asked for his cloth? The stem leaves the hole that a sharp kid will find.",
+     "fix": "Add: 'The South grew far more cotton than American mills could use, and they paid no more for a bale than buyers across the sea did.' (Gallatin's argument, F33.) There is room for it: 1,083 characters with the choices."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Nearly all of them to Britain' is too strong: about 71 to 74 in 100 (the fact-checker's finding, not mine).",
+     "fix": "'...across the sea, most of them to Britain, and sold them there for what the mills of Europe would give.'"
+    }
+   ]
+  },
+  "6722ef6155": {
+   "verdict": "revise",
+   "blind_pick": "More makers at home. Right, from 'the maker gains', which draws others in. The old firms of Europe were live to the end.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The gap that the scene reader found is open. 'Old firms in Europe, out to win back their buyers' fits a price that falls 'even below what the foreign goods had cost', and no words shut it out. Hamilton's own text gives two other causes as well (makers get better at the work, and they save the cost of the voyage), and the stem is silent on both.",
+     "fix": "New stem: 'Alexander Hamilton, the first Secretary of the Treasury, wanted America to make more of what it used, so that it would not have to count on foreigners, above all in war. But a new maker here had to sell against old firms in Europe that had mastered the work long before. In 1791 Hamilton asked Congress to help new makers get started, partly with taxes on foreign goods. He granted that such a tax raises the price at first, so that buyers pay more and the maker gains. The old firms of Europe would have the tax and the voyage to pay. In time a maker here would learn to do the work for less. A man who makes a thing for less need not sell it for less, but Hamilton was sure that he would. What did he think would bring the price down?' KEY: 'Other makers at home, each out to win the buyers'. WRONG: 'Congress, which would set the most that he could ask'; 'Buyers, who would refuse to pay more than before'; 'Workers from Europe, who would come and work for less'. (937 characters with the choices.) The workers choice is now the mistake of thinking that a low cost makes a low price by itself."
+    }
+   ]
+  },
+  "c5b0f632ef": {
+   "verdict": "ok",
+   "blind_pick": "Outselling the English in other lands. Right. Reason: the tariff does not shelter them there. The twin choice ('in America') is just the mistake to offer.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The English mills come in only with the choices.",
+     "fix": "'...very little wool cloth came from abroad, where the mills of England had long led the trade.' (Source it, or say 'the mills of England, their chief rivals'.)"
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "What became of such industries is a core item, and only the context tells that these mills never grew up.",
+     "fix": "Enough as it stands if the context opens with it: 'They never were. A board under President William Howard Taft...'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Core: every item is asked. Mercantilism is named and used; the Navigation Acts and the Hat Act are asked and not named (low, two easy clauses). Who asked for a tariff stands in the Lowell stem, who paid it is keyed twice from two sides (the poor buyer, the planter), which is right. Good spread: no two keys of one shape. No breach of history's lane: each question asks what a rule did, not what happened. The fact-checker's two errors (the hats, 'nearly all') must go in with the rewrites. Three of the scene reader's findings (1 gap, 2 thin) were still open when I judged."
+}

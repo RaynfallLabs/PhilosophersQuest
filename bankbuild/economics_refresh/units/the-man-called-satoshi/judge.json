@@ -1,0 +1,131 @@
+{
+ "unit": "the-man-called-satoshi",
+ "questions": {
+  "5643f126b4": {
+   "verdict": "revise",
+   "blind_pick": "Already spent somewhere else. Right. 'Only a long number' helped, but I also got there by striking out: the shop checks the signature itself, and the coins were paid for beforehand.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Last one standing. The signature falls to 'could check the signature by itself'; the money left falls to 'paid his bank in dollars' and again to 'could not tell whose coin it was'; the coin's worth is idle. The unit's idea (what is on a computer can be copied) is never needed. The signature choice is also true in fact: facts.md and Chaum's own article have the bank checking its signature again.",
+     "fix": "New stem: 'David Chaum, an American computer scientist, worked out a kind of electronic money that a few banks offered in the 1990s. A customer paid his bank in dollars for electronic coins and kept them on his own computer. Each coin was only a long number, with the bank's signature on it in secret code. A shop's computer could check the signature by itself, and nobody but the bank could make one. The bank kept a list of every coin that had been spent. Before a shop handed over the goods, its computer had to send the coin to the bank and wait to hear that it was not on that list. No shop asks such a thing about a silver dollar. Why did it have to ask about an electronic coin?' KEY: 'A buyer who had paid with one could still have it too'. WRONG: 'A buyer could have made one up on his own computer'; 'The shop could not tell from it who the buyer was'; 'It lost some of its worth each time it was spent'. (874 characters with the choices.) One choice falls to the stem (made up); a silver dollar does not name its owner either; the third is a real mistake."
+    }
+   ]
+  },
+  "c1bb363853": {
+   "verdict": "ok",
+   "blind_pick": "The program where anyone could read it. Right. Reason: each of the others asks for trust, which is what he said was wrong with money. That is the idea of the unit.",
+   "issues": []
+  },
+  "ac0cffa1e3": {
+   "verdict": "revise",
+   "blind_pick": "No coins earned before that day. Right. Reason: a headline cannot be known sooner, and keepers of the list are paid in coins. A fine idea. But only London stood against it.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is open: 'they had good reason to wonder about it' never says what they wondered, so a reader asks why anyone would care.",
+     "fix": "After 'paid in new coins' add: 'While he was the only one keeping the list, every new coin went to him, and nobody else was there to see when he had begun.' Then cut 'and they had good reason to wonder about it'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two choices are dead. Nobody thinks that a newspaper takes a man's side because he copies its headline, and nothing in the line touches the trading of coins for pounds.",
+     "fix": "Use mistakes about what a dated line can show: 'That nobody had changed the list since that day' (a date at the top says nothing of what came later) and 'That he had known of the bailout before other people did' (it was in the newspaper). Keep London and the key."
+    }
+   ]
+  },
+  "02dfa8a58a": {
+   "verdict": "revise",
+   "blind_pick": "Slow for some weeks, then as before. Right. Reason: half of the work was elsewhere, so it could not stop. Nothing told me why it got its speed back; I took it as the least dramatic choice.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is open. Half of the work was gone, and the stem has no word on why the list was only slow or how it mended. That half of the key is a guess at a fact. The context seems to put the mending in December, against 'some weeks'.",
+     "fix": "After 'paid for the work in new coins' add: 'About every two weeks the program looks at how fast the work is going, and makes it easier if it has slowed down.' Then slow at first, and right again after, can be worked out. In the context say that the program made the work easier in early July (facts.md F13), and that the lost computers had been made up for by December."
+    }
+   ]
+  },
+  "fec98f9e1c": {
+   "verdict": "revise",
+   "blind_pick": "Someone would give up a real meal. Right, by striking out: coins had been sent already, the shop was paid in dollars, and one trade shows nothing about getting rich.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Three choices fall to the stem or to plain sense, and the key is what is left; the writer's own self-check calls this the weakest and hands it in. What is left is not quite what happened either: the student gave up dollars, not a meal, and the stem says that people had given money for coins before.",
+     "fix": "New stem: 'Laszlo Hanyecz, a programmer in Florida, made an offer on a web forum in May 2010: 10,000 bitcoins to anyone who would get him two large pizzas. Bitcoin, a money that exists only on computers, was sixteen months old. He had earned his coins by letting its program run on his computer. Some people had sold coins for less than half a cent each, but nobody was known to have bought a thing with them. For days no one took up his offer. Then a student in California ordered two pizzas to Laszlo's door, paid the pizza shop in dollars with his own card, and was sent the 10,000 coins. Suppose that from the next day on nobody had ever wanted a bitcoin again. Who would have lost by the trade?' KEY: 'The student, who had paid for the pizzas in dollars'. WRONG: 'Laszlo, who had given 10,000 coins for one dinner'; 'The pizza shop, which had let its pizzas go for coins'; 'Nobody, since each man had got what he asked for'. (889 characters with the choices.) This keys why the trade mattered: a new money buys something only when a man will risk real goods on others wanting it later. The context says that it was the first known purchase, and what the coins fetched in 2021."
+    }
+   ]
+  },
+  "1d9e0acaea": {
+   "verdict": "revise",
+   "blind_pick": "Nothing, since Satoshi himself could do nothing. Right, from 'free to choose which version', but the password choice held me up, and I could not shut it out.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The gap that the scene reader found is open: the stem never says who can move a coin. So 'Move them, as the maker of a program can' is not shut out, and 'he had not found Satoshi's password' fits as well as the key, since we are not told what the thief found.",
+     "fix": "After 'which version to use' add: 'A coin moves only for the person who holds its secret number, and each owner keeps his own.' Then the choices: KEY 'Nothing, since even Satoshi had no power over them'. WRONG 'Nothing, until he found Satoshi's own secret number' (the belief in a master key; that number opens only Satoshi's coins); 'Move them, since he could now write as the maker'; 'Freeze them, until their owners proved who they were'."
+    }
+   ]
+  },
+  "03be86955a": {
+   "verdict": "revise",
+   "blind_pick": "Each coin left buys a little more. Right. Reason: fewer coins and no new ones. A 6th grader who has done this bank's Virginia tobacco question has it at once.",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "Two faults with one cure. (1) T2 `what-makes-good-money` keys the same idea in nearly the same words (Virginia burned tobacco 'so that each pound that was left would buy more'). (2) THE CORE asks for the million coins that have never moved. Here they are only the opening, and the question goes off to a forum letter of 2010 about other people's lost coins.",
+     "fix": "New stem: 'About a million bitcoins, thought to belong to Satoshi Nakamoto, have lain still since the first years of Bitcoin. He is the unknown man who made it, and he fell silent in 2011. Bitcoin is money that exists only on computers, and nobody knows whether he could still spend his coins. A public list shows every coin that moves, but not who moved it. In May 2020 somebody moved fifty coins that had been earned in February 2009, when few people but Satoshi were earning any. There were about 18 million coins in the world by then. Within about an hour, before anyone could tell whether the fifty had been sold, the price of a bitcoin fell by about 5 percent. Why would so few coins do that?' KEY: 'People feared that a great many more might soon be sold'. WRONG: 'Fifty more coins were for sale than there had been before'; 'People took it as proof that coins could be stolen'; 'Coins that have lain still for years are worth less'. (900 characters with the choices.) The 'donation to everyone' line moves to the context. The fact-checker should confirm 'before anyone could tell' and that those who sold gave this reason (F25)."
+    }
+   ]
+  },
+  "863c164a92": {
+   "verdict": "revise",
+   "blind_pick": "The wish of others to have some. Right. Reason: it is what changed. But the stem had just said that people were paying for them, which is nearly the key.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is open: the answer only raises the real question, why others had come to want them. And 'people were paying money for the coins' says the key in other words.",
+     "fix": "After 'fan bothered him' go on: 'While he was away more people heard of Bitcoin, and some began to trade the coins and to buy things with them. Late in 2010 he looked again, and was surprised to find that a coin now had a price. There were many more of them in the world by then. His own were still on his computer, just as he had left them. What had changed, to give his coins a price?' KEY 'How much other people wanted them'. WRONG 'How much it had cost to make them'; 'How many of them there were in the world' (that did change, and the wrong way); 'How long he had kept them'."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context says that in 2009 'nobody would give a cent for the coins'. This unit's own price question tells of 5,050 coins sold for dollars in October 2009. The program was written before 2009 as well (the fact-checker found this).",
+     "fix": "'The electricity had been used, and the program written, before anybody paid a cent for his coins. What had changed was in the minds of other people.'"
+    }
+   ]
+  },
+  "a18ae83486": {
+   "verdict": "revise",
+   "blind_pick": "By moving one of the oldest coins. Right, by reading: the stem says that only the holder can move a coin and that the first coins went to the maker.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The key is put together from two sentences of the stem, and each wrong choice is struck out by another: the birth record by Dorian's own name at birth, explaining by 'open for anyone to study', the old account by 'nobody could be sure who had written it'. The gate's flag ('mov') is real. It also joins two stories, Dorian's in 2014 and another man's in 2016.",
+     "fix": "New stem: 'Dorian Nakamoto, an engineer of 64, found a crowd of reporters outside his house in California in March 2014. A magazine had just said that he was the maker of Bitcoin, a man known to the world only as Satoshi Nakamoto. Satoshi had been Dorian's name at birth, but he said that he had never heard of Bitcoin until three weeks before. Bitcoin is money that exists only on computers. Its maker gave the program out to everyone in January 2009. He earned the first coins of all himself, and soon others were earning them too. A public list shows every coin, and only the person who holds a coin's secret number can use it. Two years later another man said that he was Satoshi. What would have been the best proof?' KEY: 'Spending one of the first coins of all'. WRONG: 'Showing on the list which coins were the maker's'; 'Paying out 10,000 bitcoins while reporters watched'; 'Showing a computer that had run the program in 2009'. (897 characters with the choices.) Each wrong choice is what a man who has read every word might still take for proof: anyone can read the list, anyone can buy coins, and others ran the program that year."
+    }
+   ]
+  },
+  "98df68dc5c": {
+   "verdict": "revise",
+   "blind_pick": "What he must get so as not to lose. Right. Reason: a sum made of costs knows nothing of buyers. A good idea for the grade.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'What everybody else would have to ask for one like it' is not shut out. The stem says that anyone could run the program at home and prices the electricity 'for such a computer', as if one cost fitted everybody. The scene reader stuck here too, and the finding is open.",
+     "fix": "Add after 'which used up electricity': 'Electricity cost more in some places than in others, and some computers earned more coins than his.' Say 'the cost of a month's electricity for his computer'. Or change the choice to 'How many people would want one at that price'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Core: the copied coin, the paper, the headline, the pizzas and the silence of 2011 are asked. The million coins that never moved are only named (see 03be86955a). Why he used a false name is unsourced and rightly left out; what follows from it is asked twice (China, the mailbox), which is the most the unit can bear. Three questions lean on 'a thing is worth what others will give for it' (pizzas, Finney, the first price); the pizza rewrite moves one of them to who bears the risk. Five of the scene reader's findings (1 gap, 4 thin) were still open when I judged. The fact-checker's note stands: nobody knows whether Satoshi was one man or several, and one context or the card should say so. No overlap found in the other banks; trivia does not ask the pizzas."
+}
