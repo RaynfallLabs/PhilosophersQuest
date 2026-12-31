@@ -1,0 +1,23 @@
+{
+ "unit": "borrowing-and-paying-back",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "13f096826e",
+   "rule": 7,
+   "severity": "medium",
+   "what": "What would it have got for them?",
+   "fix": "What would it have brought them?",
+   "why": "Stem. 'Have got' for 'have obtained' is British; an American writes 'gotten'. 'Brought' echoes 'They brought $120' two sentences before."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "they would have got almost nothing,",
+   "fix": "they would have won almost nothing,",
+   "why": "The same British form. Same length."
+  }
+ ],
+ "applied": true
+}

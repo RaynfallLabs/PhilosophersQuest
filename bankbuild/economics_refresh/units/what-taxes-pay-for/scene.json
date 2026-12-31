@@ -1,24 +1,4 @@
 {
- "de7e08f578": {
-  "retell": "A boy from Oregon has one dollar in Indiana. The bar's tag says $1.00 but he is asked for $1.07, because every shop there must add 7 cents to the dollar and may not keep it. He cannot pay and puts it back. What is the 7 cents?",
-  "guessed": [
-   "Who gets the 7 cents; the stem says only that the shop may not keep it, so I supplied the state",
-   "Who made the rule that every shop must add it"
-  ],
-  "could_be": [
-   "A sales tax",
-   "A tax that goes to the state of Indiana"
-  ],
-  "fits": {
-   "A fee that goes to the maker of the bar": "no, because the shop must add it to toys and soap too, by a rule of Indiana",
-   "A tax that goes to the state": "could be: a rule for every shop in one state, and the shop may not keep it",
-   "A tip that goes to the clerk": "no, because a tip is not something that every shop must add",
-   "A tax that goes to the whole country": "no, because the bar costs just a dollar in Oregon, so it is not a rule of the whole country"
-  },
-  "left_asking": "Why does Oregon have no such tax? A side question; the answer still satisfies.",
-  "verdict": "clear",
-  "needs": ""
- },
  "9928fb063e": {
   "retell": "A plow driver, a police officer, a librarian and a letter carrier all work for some part of the government. Taxes pay for three. The fourth one's work is paid for by the people who use it.",
   "guessed": [
@@ -211,5 +191,26 @@
   "verdict": "thin",
   "needs": "Say where the city's other money came from, and that it did not simply do without: for example, 'Nearly all the rest of the city's money came from the taxes that people paid all over the city, and it did not cut back on anything else.' Without that, 'It changed nothing for him, since he never crossed' could be true.",
   "mended": "read before a small mend by the re-checker"
+ },
+ "6d966ef4af": {
+  "retell": "A boy from Oregon has one dollar in Indiana. The bar's tag says $1.00 but he is asked for $1.07, because every shop there must add 7 cents to the dollar and may not keep it. He cannot pay and puts it back. What is the 7 cents?",
+  "guessed": [
+   "Who gets the 7 cents; the stem says only that the shop may not keep it, so I supplied the state",
+   "Who made the rule that every shop must add it"
+  ],
+  "could_be": [
+   "A sales tax",
+   "A tax that goes to the state of Indiana"
+  ],
+  "fits": {
+   "A fee that goes to the maker of the bar": "no, because the shop must add it to toys and soap too, by a rule of Indiana",
+   "A tax that goes to the state": "could be: a rule for every shop in one state, and the shop may not keep it",
+   "A tip that goes to the clerk": "no, because a tip is not something that every shop must add",
+   "A tax that goes to the whole country": "no, because the bar costs just a dollar in Oregon, so it is not a rule of the whole country"
+  },
+  "left_asking": "Why does Oregon have no such tax? A side question; the answer still satisfies.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of the audit"
  }
 }

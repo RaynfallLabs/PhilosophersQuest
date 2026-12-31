@@ -152,7 +152,25 @@
   "verdict": "clear",
   "needs": ""
  },
- "13f096826e": {
+ "c5b171cfa4": {
+  "retell": "Carla borrows ten from Hannah to pay Grace, then borrows from Ivy to pay Hannah, then from June to pay Ivy. Each of the last three wants one dollar more than she lent. I am asked whom she owes now, and how much.",
+  "guessed": [
+   "That each time she borrows just what she needs: eleven from Ivy, twelve from June. She has no money, so it follows."
+  ],
+  "could_be": [
+   "She owes June thirteen dollars."
+  ],
+  "fits": {
+   "June alone, and ten dollars, as at first": "no, because each girl wants a dollar more than she lent",
+   "June alone, and more than ten dollars": "could be, and it is the only one: thirteen dollars to June",
+   "All three girls, and ten dollars in all": "no, because Hannah and Ivy have been paid",
+   "All three girls, and more than ten dollars": "no, because Hannah and Ivy have been paid"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "8b71f037a9": {
   "retell": "Lincoln owed about $1,100 after his store failed. One man went to court and had his horse and tools sold for $120. He owned little else. The others waited and he paid everybody in the end. I am asked what the others would have got from a court.",
   "guessed": [
    "That a court can only sell what a man owns, and cannot take his later pay or lock him up; the stem shows only the sale."
@@ -171,24 +189,6 @@
   "left_asking": "none that matters more; I do wonder how he measured land after his tools were sold",
   "verdict": "clear",
   "needs": "",
-  "mended": "read before a small mend by the re-checker"
- },
- "c5b171cfa4": {
-  "retell": "Carla borrows ten from Hannah to pay Grace, then borrows from Ivy to pay Hannah, then from June to pay Ivy. Each of the last three wants one dollar more than she lent. I am asked whom she owes now, and how much.",
-  "guessed": [
-   "That each time she borrows just what she needs: eleven from Ivy, twelve from June. She has no money, so it follows."
-  ],
-  "could_be": [
-   "She owes June thirteen dollars."
-  ],
-  "fits": {
-   "June alone, and ten dollars, as at first": "no, because each girl wants a dollar more than she lent",
-   "June alone, and more than ten dollars": "could be, and it is the only one: thirteen dollars to June",
-   "All three girls, and ten dollars in all": "no, because Hannah and Ivy have been paid",
-   "All three girls, and more than ten dollars": "no, because Hannah and Ivy have been paid"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
+  "mended": "read before a small fix of the audit"
  }
 }

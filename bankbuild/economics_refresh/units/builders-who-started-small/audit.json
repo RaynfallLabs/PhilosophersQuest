@@ -1,0 +1,39 @@
+{
+ "unit": "builders-who-started-small",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "b58e03b6d9",
+   "rule": 2,
+   "severity": "medium",
+   "what": "a black woman who washed clothes for about a dollar a day, was losing her hair, and other black women were too.",
+   "fix": "a Black woman who washed clothes for about a dollar a day, was losing her hair, and other Black women were too.",
+   "why": "Stem. This unit writes 'black' for people; giving-it-away writes 'Black children' (4bd2c8bd45 and its card), as the history and philosophy banks do everywhere."
+  },
+  {
+   "where": "b58e03b6d9",
+   "rule": 2,
+   "severity": "medium",
+   "what": "other black women wanted help as much as she did. Companies owned by white people were slow to see what black buyers wanted",
+   "fix": "other Black women wanted help as much as she did. Companies owned by white people were slow to see what Black buyers wanted",
+   "why": "Context. The same spelling, against 4bd2c8bd45."
+  },
+  {
+   "where": "e6eea6ce08",
+   "rule": 2,
+   "severity": "medium",
+   "what": "made hair goods for black women. Around 1915 a great many black women cooked",
+   "fix": "made hair goods for Black women. Around 1915 a great many Black women cooked",
+   "why": "Stem. The same spelling, against 4bd2c8bd45."
+  },
+  {
+   "where": "card",
+   "rule": 2,
+   "severity": "medium",
+   "what": "slow to see what black women wanted. She was a black woman with",
+   "fix": "slow to see what Black women wanted. She was a Black woman with",
+   "why": "The same spelling, against the card of giving-it-away."
+  }
+ ],
+ "applied": true
+}

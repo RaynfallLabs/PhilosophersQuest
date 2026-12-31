@@ -1,0 +1,15 @@
+{
+ "unit": "when-prices-rise",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "28bfd3da31",
+   "rule": 1,
+   "severity": "medium",
+   "what": "Pay goes up over the years as prices do, so",
+   "fix": "Pay for this job had gone up as much as the price, so",
+   "why": "Context. It turns one made-up case into a rule that pay keeps up with prices, against framing (4): inflation takes from wage earners. The key and the card keep to the case."
+  }
+ ],
+ "applied": true
+}

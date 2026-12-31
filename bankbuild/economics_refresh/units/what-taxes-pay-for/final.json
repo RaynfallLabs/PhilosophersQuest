@@ -5,7 +5,7 @@
    "tier": 1,
    "topic": "what-taxes-pay-for",
    "strand": "government",
-   "question": "A chocolate bar with $1.00 on its tag costs one dollar in Oregon. A boy from Oregon is on a trip to Indiana, and he has just one dollar left. He picks a chocolate bar with $1.00 on its tag, but the clerk asks him for $1.07. The tag is right, she says. Every shop in Indiana must add 7 cents to each dollar for candy, toys, soap and many other things, and the shop may not keep it. The boy puts the bar back. What is the extra 7 cents?",
+   "question": "A chocolate bar with $1.00 on its tag costs one dollar in Oregon. A boy from Oregon is on a trip to Indiana in 2023, and he has just one dollar left. He picks a chocolate bar with $1.00 on its tag, but the clerk asks him for $1.07. The tag is right, she says. Every shop in Indiana must add 7 cents to each dollar for candy, toys, soap and many other things, and the shop may not keep it. The boy puts the bar back. What is the extra 7 cents?",
    "answer": "A tax that goes to the state",
    "choices": [
     "A tip that goes to the clerk",
@@ -214,10 +214,6 @@
   }
  ],
  "revised": {
-  "de7e08f578": {
-   "old_hash": "de7e08f578",
-   "why": "Judge (low): the key was the only choice that named a tax or a government, and the bank had nothing to do with the scene. The bank gives way to a tax of the whole country, which the untaxed bar in Oregon shuts out. The context says so. The stem is unchanged."
-  },
   "55a3bf4d47": {
    "old_hash": "bc0405c09c",
    "why": "Judge (medium): 'asks each year' made the tax sound like a request, while the policeman 'made him pay' the fine. Now the town makes every owner pay, so the house and the parking are both musts and the reader must tell a tax from a fine."
@@ -241,6 +237,10 @@
   "849f17ca4d": {
    "old_hash": "d0774c7f55",
    "why": "Judge (high) and the scene reader (thin): the stem never said that the city was short by the lost tolls. It says so now, which shuts out 'changed nothing' and 'saved him money', and the key names what took the tolls' place."
+  },
+  "6d966ef4af": {
+   "old_hash": "de7e08f578",
+   "why": "Judge (low): the key was the only choice that named a tax or a government, and the bank had nothing to do with the scene. The bank gives way to a tax of the whole country, which the untaxed bar in Oregon shuts out. The context says so. The stem is unchanged."
   }
  },
  "added": {},

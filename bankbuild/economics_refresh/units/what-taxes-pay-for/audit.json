@@ -1,0 +1,23 @@
+{
+ "unit": "what-taxes-pay-for",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "de7e08f578",
+   "rule": 7,
+   "severity": "medium",
+   "what": "A boy from Oregon is on a trip to Indiana, and",
+   "fix": "A boy from Oregon is on a trip to Indiana in 2023, and",
+   "why": "Stem. The ruling on numbers that change: a tax rate is never stated as if fixed, and a figure in a stem carries its year. facts.md F1 gives 7 percent for 2023."
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "medium",
+   "what": "In Indiana it is seven cents on a dollar. The shop only gathers this tax, and the money goes to the state.",
+   "fix": "In Indiana it was seven cents on a dollar in 2023. The shop gathers it, and the money goes to the state.",
+   "why": "The same tax rate with no year. Same number of words."
+  }
+ ],
+ "applied": true
+}

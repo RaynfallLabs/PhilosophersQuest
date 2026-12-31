@@ -18,27 +18,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "da364a6043": {
-  "retell": "In 1928 you could swap a twenty for gold at the Treasury. Not now. The bill costs a few cents to print, yet Eli can buy twenty dollars of food with it anywhere in town. What gives it its worth now?",
-  "guessed": [
-   "Whether the shops have to take it by law."
-  ],
-  "could_be": [
-   "People take it because they trust that others will take it from them",
-   "The government says it is money and the law makes shops take it",
-   "Gold that the government still keeps",
-   "The food it can buy"
-  ],
-  "fits": {
-   "A law says how much food each shop must give for it": "no, because every shop sets its own prices",
-   "The government promises that it will always buy as much": "no, because everyone has seen prices go up",
-   "The government keeps gold in a vault to match each bill": "no, because he cannot have the gold, so it could not be what the shop wants; this is the idea being tested",
-   "Sellers accept it, since others will accept it from them": "could be, and it fits: the shop takes it because it can spend it in turn"
-  },
-  "left_asking": "Why does the first person accept it? The old promise of gold in the stem half answers that.",
-  "verdict": "clear",
-  "needs": ""
- },
  "0539bb9208": {
   "retell": "Crooks wash the ink off real five-dollar bills and print hundreds on the paper. A hidden copy of the face on the five stays in the paper. Whose face is hidden in the fake hundreds?",
   "guessed": [
@@ -191,5 +170,27 @@
   "left_asking": "none",
   "verdict": "clear",
   "needs": ""
+ },
+ "01d6523875": {
+  "retell": "In 1928 you could swap a twenty for gold at the Treasury. Not now. The bill costs a few cents to print, yet Eli can buy twenty dollars of food with it anywhere in town. What gives it its worth now?",
+  "guessed": [
+   "Whether the shops have to take it by law."
+  ],
+  "could_be": [
+   "People take it because they trust that others will take it from them",
+   "The government says it is money and the law makes shops take it",
+   "Gold that the government still keeps",
+   "The food it can buy"
+  ],
+  "fits": {
+   "A law says how much food each shop must give for it": "no, because every shop sets its own prices",
+   "The government promises that it will always buy as much": "no, because everyone has seen prices go up",
+   "The government keeps gold in a vault to match each bill": "no, because he cannot have the gold, so it could not be what the shop wants; this is the idea being tested",
+   "Sellers accept it, since others will accept it from them": "could be, and it fits: the shop takes it because it can spend it in turn"
+  },
+  "left_asking": "Why does the first person accept it? The old promise of gold in the stem half answers that.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of the audit"
  }
 }

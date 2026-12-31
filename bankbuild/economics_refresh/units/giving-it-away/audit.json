@@ -1,0 +1,15 @@
+{
+ "unit": "giving-it-away",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "c405c694e7",
+   "rule": 5,
+   "severity": "low",
+   "what": "says that they get food",
+   "fix": "says that it gets food",
+   "why": "Context. 'They' stands for one food bank, and after 'the head of a food bank' it can be read as a singular they."
+  }
+ ],
+ "applied": true
+}

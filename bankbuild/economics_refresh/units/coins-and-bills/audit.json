@@ -1,0 +1,31 @@
+{
+ "unit": "coins-and-bills",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "da364a6043",
+   "rule": 1,
+   "severity": "medium",
+   "what": "That ended long ago. Today Eli can",
+   "fix": "The government ended that in 1933. Now Eli can",
+   "why": "Stem. The government stopped giving gold for paper, and the stem hides it as a thing that just ended. T5 from-gold-to-paper has the year 1933."
+  },
+  {
+   "where": "544e8e0ca6",
+   "rule": 1,
+   "severity": "low",
+   "what": "after President William McKinley had been shot, and",
+   "fix": "after Leon Czolgosz had shot President William McKinley, and",
+   "why": "Context. A killing in the passive when its doer is known."
+  },
+  {
+   "where": "card",
+   "rule": 1,
+   "severity": "low",
+   "what": "Many people think that gold still stands behind each bill, but none does.",
+   "fix": "The government gave that up in 1933. No gold stands behind a bill now.",
+   "why": "The card, like the stem of da364a6043, says that the Treasury gave gold in 1928 and never says who stopped it. Same number of words."
+  }
+ ],
+ "applied": true
+}
