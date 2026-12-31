@@ -1,0 +1,434 @@
+{
+ "unit": "why-planned-economies-failed",
+ "questions": {
+  "7ad177c810": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: with every bearing already assigned and none to spare, a redirected truckload only moves the idleness",
+     "result": "ok",
+     "source": "https://eml.berkeley.edu/~groland/e161_f01/socecon_2.pdf",
+     "note": "Roland: a 90 percent delivery means a 90 percent result for the next factory, so a shortage is passed on. Follows from the stem's own conditions."
+    },
+    {
+     "claim": "Wrong choices: 'smaller' (two reasons) and 'larger' are false when output is at its limit and nobody has any to spare",
+     "result": "ok",
+     "source": "https://eml.berkeley.edu/~groland/e161_f01/socecon_2.pdf",
+     "note": ""
+    },
+    {
+     "claim": "Gosplan set targets for about 2,000 goods in the 1970s",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Material_balance_planning",
+     "note": "1,943 items in 1973; Grokipedia's Gosplan page also gives 'only about 2,000 goods'."
+    },
+    {
+     "claim": "Other offices (ministries, Gossnab) split the plan further and named suppliers and receivers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Material_balance_planning",
+     "note": ""
+    },
+    {
+     "claim": "Context: Kazakhstan's planners changed rolled steel allocations 538 times in 1959",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s2.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 753 tractors stood in a Stalingrad factory's yards for want of parts from other plants (Pravda, October 27, 1940)",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s1.htm",
+     "note": "The man was the chief engineer. The source says parts worth 100,000 rubles against tractors worth 18 million; 'small' is the writer's word and may be dropped."
+    }
+   ]
+  },
+  "104f0ad6ed": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: materials hard to get, goods easy to sell",
+     "result": "ok",
+     "source": "https://www.kornai-janos.hu/media/konyvek_cikkek/w20825/Kornai1995_Eliminating_the_shortage_economy,_part_1_-_EconTrans.pdf",
+     "note": "Kornai says just this: supplies are uncertain, so firms hoard, while sales are easy because of the shortage."
+    },
+    {
+     "claim": "Each wrong pair is contradicted by the six to one",
+     "result": "ok",
+     "source": "https://www.kornai-janos.hu/media/konyvek_cikkek/w20825/Kornai1995_Eliminating_the_shortage_economy,_part_1_-_EconTrans.pdf",
+     "note": "Kornai's own survey (1987): 41 percent of firms named lack of home materials, 26 percent lack of buyers."
+    },
+    {
+     "claim": "1981 to 1985: United States about 1 to 1, Hungary about 6 to 1",
+     "result": "ok",
+     "source": "https://www.kornai-janos.hu/media/konyvek_cikkek/w20825/Kornai1995_Eliminating_the_shortage_economy,_part_1_-_EconTrans.pdf",
+     "note": "Table 2: 1.02 and 6.10."
+    },
+    {
+     "claim": "Hungary's state 'set the prices of many of their materials' in 1981 to 1985",
+     "result": "error",
+     "source": "https://www.kornai-janos.hu/media/konyvek_cikkek/w20825/Kornai1995_Eliminating_the_shortage_economy,_part_1_-_EconTrans.pdf",
+     "note": "The same paper says otherwise for the very material that the stem names. Table 6: 96 percent of sales in metallurgy were at market prices in 1980 and in 1985, 100 percent in engineering, 80 to 84 in building materials, and 81 in all industry (1980). Only power, mining and part of chemicals stayed under set prices. The writer's source (ministries fix basic materials) describes the rules of 1968. Fix: cut the clause, so that it reads 'In Hungary, a communist country, the state owned most of the factories.' The key does not need it."
+    },
+    {
+     "claim": "The state owned most of Hungary's factories",
+     "result": "ok",
+     "source": "https://www.csmonitor.com/1984/0525/052527.html",
+     "note": "93 to 94 percent of industrial output in 1984 (page seen only in the search extract)."
+    },
+    {
+     "claim": "Context: Premier Bulganin said in 1955 that a home-made bolt cost fourteen times as much",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s1.htm",
+     "note": "1 ruble 40 against 10 kopecks = 14. He was premier from February 8, 1955."
+    },
+    {
+     "claim": "Context: the cheap bolt came from 'a works that made bolts and nothing else'",
+     "result": "error",
+     "source": "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s1.htm",
+     "note": "Bulganin's words are 'the specialised plants making metal articles', so not bolts alone. Fix: '... fourteen times what it cost at a works that specialized in such parts.'"
+    }
+   ]
+  },
+  "21ffbf6bcc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: about 11.9 hours, meeting the plan and no more",
+     "result": "ok",
+     "source": "https://eml.berkeley.edu/~groland/e161_f01/socecon_2.pdf",
+     "note": "Ratchet effect; Berliner found that plans were beaten only mildly. Encyclopedia.com's article on the ratchet effect agrees."
+    },
+    {
+     "claim": "Wrong: 12 hours loses the bonus; 11 hours brings a harder plan next year",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ratchet-effect",
+     "note": "Targets were built on the year before ('planning from the achieved level')."
+    },
+    {
+     "claim": "Kornevskii: 9.8 hours in 1954, average 12.4, plan of 9.7 for 1955, missed when materials ran short, more made per unit of equipment than at plants that met theirs",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s2.htm",
+     "note": "The miss was of the first quarter's plan; 'that winter' covers it."
+    },
+    {
+     "claim": "Large bonus for meeting the plan, none below it",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ratchet-effect",
+     "note": "40 to 60 percent of monthly salary."
+    },
+    {
+     "claim": "Context: managers hid what they could do and asked for more materials and men than they needed",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ratchet-effect",
+     "note": "Men: a CIA paper quotes ministries that 'artificially overstated their manpower requirements', https://www.cia.gov/readingroom/print/484557 (search extract)."
+    }
+   ]
+  },
+  "0e97f14ba9": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: worse, since rubles would not have got the mill equipment",
+     "result": "ok",
+     "source": "https://www.kornai-janos.hu/media/konyvek_cikkek/w20825/Kornai1995_Eliminating_the_shortage_economy,_part_1_-_EconTrans.pdf",
+     "note": "Kornai: producers' goods went by planning commands and the effect of prices was weak."
+    },
+    {
+     "claim": "Wrong: 'could have bought equipment' and 'twice as much' fail because rubles gave no right to goods; 'rubles lose their worth' fails under state-set prices",
+     "result": "ok",
+     "source": "https://www.kornai-janos.hu/media/konyvek_cikkek/w20825/Kornai1995_Eliminating_the_shortage_economy,_part_1_-_EconTrans.pdf",
+     "note": ""
+    },
+    {
+     "claim": "A tolkach ('pusher') found supplies through favors",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/tolkach",
+     "note": ""
+    },
+    {
+     "claim": "A Kharkov electrical works and an Ivanovo mill swapped insulating cotton for electrical equipment outside the plan",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/tolkach",
+     "note": "One source only. Grokipedia cites The Atlantic, December 1958, which could not be opened."
+    },
+    {
+     "claim": "The Kharkov works 'was short of cotton to cover its wires'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/tolkach",
+     "note": "The source says only that 'insulating cotton was swapped directly for electrical equipment'. It tells of no shortage at Kharkov and does not say what the cotton was for; both are guesses. Fix: 'An electrical works in Kharkov wanted insulating cotton. A mill in Ivanovo sent it some, and got electrical equipment in return.'"
+    },
+    {
+     "claim": "Officials frowned on such dealings and often let them be",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/tolkach",
+     "note": "'Illegal under formal protocols' yet 'tacitly essential'; campaigns against them failed."
+    },
+    {
+     "claim": "Context: over 4,800 came to the Gorky plant for cars and parts in eight months of 1958, and it sent out over 3,900 for materials and equipment",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s2.htm",
+     "note": ""
+    }
+   ]
+  },
+  "c01103248e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: sales would not change, since output was set by the plan and each car had a waiting buyer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trabant",
+     "note": "Demand 'vastly outstripped supply'; waits of 10 to 15 years."
+    },
+    {
+     "claim": "Wrong: 'gone up', 'used to it' and 'gone down' all fail against a ten-year list; people did want better cars",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trabant_601",
+     "note": "Buyers left for Western cars as soon as they could."
+    },
+    {
+     "claim": "Most common car in East Germany; body of resin and cotton waste",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trabant",
+     "note": ""
+    },
+    {
+     "claim": "Steel was scarce",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Trabant",
+     "note": ""
+    },
+    {
+     "claim": "A used one could sell for more than a new one",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trabant",
+     "note": "More than twice the price; FEE says the same."
+    },
+    {
+     "claim": "Engineers planned better models and built some; the government stopped them as not needed and too costly",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trabant_601",
+     "note": "Nine P603 cars were built (Grokipedia). Wikipedia's main Trabant article gives shortage of raw materials as the reason; that does not contradict the stem."
+    },
+    {
+     "claim": "Sold with few changes from 1964 to 1990; 2,818,547 built; works closed in 1991",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Trabant_601",
+     "note": "Holds for the 601. The Trabant 1.1 with a Volkswagen engine came only in 1990."
+    }
+   ]
+  },
+  "6dd35030fc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: lines grew longer because people had more rubles to spend",
+     "result": "ok",
+     "source": "https://gwern.net/doc/economics/2002-kim.pdf",
+     "note": "Kim: shortages 'intensified significantly in 1989 because household money income increased much faster than the availability of consumer goods'."
+    },
+    {
+     "claim": "Wrong: shorter; longer for want of goods; the same",
+     "result": "ok",
+     "source": "https://gwern.net/doc/economics/2002-kim.pdf",
+     "note": "Retail sales to households rose about 7.6 percent in 1989 and income about 11 (figure 2), so goods did not fall."
+    },
+    {
+     "claim": "'There was more in the shops too'",
+     "result": "error",
+     "source": "https://richardjwood.blogspot.com/1994/11/goskomstat-report-for-1989-economy-out.html",
+     "note": "What grew was what was made and sold, not what stood in the shops. In 1989 shelves were 'relatively bare', and meat, sausage and butter were rationed in a fifth of the cities surveyed. The question's own context says 'barer shelves'. Fix: 'More goods were made for the shops too, but they did not grow nearly as fast as the pay.' (Goskomstat: consumer goods up 7 percent.) The key and the wrong choices still stand."
+    },
+    {
+     "claim": "Incomes up about 13 percent and shop prices about 2 percent by the government's count",
+     "result": "ok",
+     "source": "https://richardjwood.blogspot.com/1994/11/goskomstat-report-for-1989-economy-out.html",
+     "note": "12.9 percent in the first report, and a 2 percent price index. Average wages alone rose from 220 to 240 rubles, or 9 percent, so 'people took in' is the right wording."
+    },
+    {
+     "claim": "'Shops in the Soviet Union belonged to the state'",
+     "result": "uncertain",
+     "source": "https://gwern.net/doc/economics/2002-kim.pdf",
+     "note": "Not all did: Kim counts 'government and cooperative' retail trade together, so some shops were cooperatives. No source was found for their share. Fix: 'The Soviet state ran the country's shops, and held many of their prices nearly still ...'"
+    },
+    {
+     "claim": "The string bag in the pocket; joining a line first and asking afterward",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/String_bag",
+     "note": "Joining before knowing: https://qminder.com/queues-in-ussr"
+    },
+    {
+     "claim": "'It was said that a woman spent two hours a day in lines' in the 1970s",
+     "result": "ok",
+     "source": "https://www.scribd.com/document/1048114563/OceanofPDF-com-the-Russians-Hedrick-Smith",
+     "note": "Hedrick Smith calls it the accepted norm (search extract)."
+    },
+    {
+     "claim": "Context: the joke 'They pretend to pay us, and we pretend to work'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Russian_political_jokes",
+     "note": "Wording varies; no known author, and none is claimed."
+    }
+   ]
+  },
+  "501c856fd2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: what was lost is the work and fuel of milling, baking and hauling",
+     "result": "ok",
+     "source": "https://fee.org/articles/feeding-bread-to-pigs/",
+     "note": "FEE: the subsidy misled farmers into a feed that cost the country more."
+    },
+    {
+     "claim": "Wrong: nothing; the grain; the state's money",
+     "result": "ok",
+     "source": "https://fee.org/articles/feeding-bread-to-pigs/",
+     "note": "Each fails on the stem's terms: the pig eats the same grain either way, and the subsidy is a transfer."
+    },
+    {
+     "claim": "A rye loaf at 16 kopecks for some thirty years; peasants fed it to pigs",
+     "result": "ok",
+     "source": "https://www.themoscowtimes.com/1994/04/08/from-the-humble-loaf-dough-a213584",
+     "note": ""
+    },
+    {
+     "claim": "The state paid the rest of the cost of bread",
+     "result": "ok",
+     "source": "https://gwern.net/doc/economics/2002-kim.pdf",
+     "note": "Table 2: the buyer paid 94 percent of the cost of bread in 1970 and 69 percent in 1989. FEE: the state subsidized bakers."
+    },
+    {
+     "claim": "A loaf cost less than the grain in it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Economic_history_of_the_Russian_Federation",
+     "note": "Said of wheat."
+    },
+    {
+     "claim": "Whether farmers were allowed to do it: the stem says only that signs called it unpatriotic and that rulers asked for strictness in 1984",
+     "result": "error",
+     "source": "https://www.fontanka.ru/2007/05/06/66744067/",
+     "note": "It was against the law, and the stem reads as if it were not. A decree of May 6, 1963 set a fine of 10 to 50 rubles in the Russian republic for feeding animals bread bought in shops; for doing it again, or on a large scale, a man could get up to a year of corrective labor or one to three years in prison, and lose his animals (Article 154-1, in force until December 1991). See also https://russian7.ru/post/statya-za-khleb-za-chto-v-sssr-sudili-tekh/ . Fix: 'From 1963 a man could be fined for it, or even jailed, and signs told him that it was unpatriotic, but many went on.' The key is not touched."
+    },
+    {
+     "claim": "In 1984 the rulers called for greater strictness in the use of bread",
+     "result": "ok",
+     "source": "https://www.csmonitor.com/1985/0916/obread.html",
+     "note": "Search extract: the Politburo asked for 'greater strictness', meaning bread fed to pigs and other livestock."
+    }
+   ]
+  },
+  "b85733e9ce": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a bonus given up now for a gain that would not be his",
+     "result": "ok",
+     "source": "https://www.cato.org/cato-journal/spring/summer-1989/implementation-integration-innovations-soviet-type-economies",
+     "note": "Search extract only (the page refuses to open): the special bonuses did not offset the risk, so managers held back."
+    },
+    {
+     "claim": "Wrong: larger bonuses later (the plan rises to match); might fail ('known to work'); fewer men (nothing in the stem)",
+     "result": "ok",
+     "source": "https://www.marxists.org/archive/cliff/works/1964/russia/ch12-s2.htm",
+     "note": "Savings were folded into the next target; Liberman, 1955: 'rewarding technical stagnation'."
+    },
+    {
+     "claim": "Brezhnev: 'as the devil shies away from incense'",
+     "result": "ok",
+     "source": "https://macroresilience.substack.com/p/more-complex-control-cannot-overcome",
+     "note": "Read on this page. Search extracts show the same words, given to Brezhnev, in the Cato Journal for 1989 and 1991. No original speech was found."
+    },
+    {
+     "claim": "Brezhnev led the Soviet Union from 1964 to 1982",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Leonid_Brezhnev",
+     "note": ""
+    },
+    {
+     "claim": "Context: special bonuses for new things did not make up for the lost plan bonus",
+     "result": "ok",
+     "source": "https://www.cato.org/cato-journal/spring/summer-1989/implementation-integration-innovations-soviet-type-economies",
+     "note": "Search extract only. The essay in the next check says that such bonuses were added, but not that they fell short."
+    },
+    {
+     "claim": "Context: Izvestia wrote that a factory 'merely changes a button'",
+     "result": "uncertain",
+     "source": "https://macroresilience.substack.com/p/more-complex-control-cannot-overcome",
+     "note": "Found only in one blog essay, which names Izvestia but gives no date, issue or translator; two searches found no other source. Fix: cut the sentence, or drop the quotation marks and the newspaper's name: 'Much that was called new was hardly new at all.' (The essay says such innovation 'was often a sham'.)"
+    }
+   ]
+  },
+  "9144001be3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: fewer targets met, since factories would lack parts",
+     "result": "ok",
+     "source": "https://time.com/archive/6700741/the-soviets-sinking-deeper-into-a-quagmire/",
+     "note": "Managers turned to the 'shadow economy' to meet quotas."
+    },
+    {
+     "claim": "Wrong: no more steel missing; the state's lost takings; the plan did not count on it",
+     "result": "ok",
+     "source": "https://time.com/archive/6855904/business-living-conveniently-on-the-left/",
+     "note": "The trade was illegal and paid the state nothing; farm managers said that it was often the only way to meet targets."
+    },
+    {
+     "claim": "Apartment painters, truck drivers with stolen state steel, long prison terms, a government that put up with much of it",
+     "result": "ok",
+     "source": "https://time.com/archive/6855904/business-living-conveniently-on-the-left/",
+     "note": "Yelizaveta Tyntareva got twelve years; the Kremlin 'grudgingly accepts the underground economy'."
+    },
+    {
+     "claim": "Smuggled jeans; bolts and truck tires from an underground dealer",
+     "result": "ok",
+     "source": "https://time.com/archive/6700741/the-soviets-sinking-deeper-into-a-quagmire/",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'the economy would come close to collapsing', a Western diplomat in Moscow, TIME, 1980",
+     "result": "ok",
+     "source": "https://time.com/archive/6855904/business-living-conveniently-on-the-left/",
+     "note": "TIME, June 23, 1980; words exact."
+    }
+   ]
+  },
+  "ee88f4a5e7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: goods that cost the most to make",
+     "result": "ok",
+     "source": "https://eml.berkeley.edu/~groland/e161_f01/socecon_2.pdf",
+     "note": "Slide 5: value targets with prices at cost plus a fixed markup give an 'incentive to produce goods with the highest costs'."
+    },
+    {
+     "claim": "Wrong: cost the least; what shops ask for; what workers make best",
+     "result": "ok",
+     "source": "https://eml.berkeley.edu/~groland/e161_f01/socecon_2.pdf",
+     "note": "None raises the count of prices."
+    },
+    {
+     "claim": "Nove: window glass too thick and heavy by the ton, too thin by the square meter",
+     "result": "ok",
+     "source": "https://newleftreview.org/issues/i119/articles/alec-nove-problems-and-prospects-of-the-soviet-economy",
+     "note": ""
+    },
+    {
+     "claim": "Nove was born in Russia and taught in Britain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Alec_Nove",
+     "note": "Saint Petersburg, 1915; London and Glasgow."
+    },
+    {
+     "claim": "Context: Khrushchev on chandeliers that pulled ceilings down; 'To whom does it give light?'",
+     "result": "ok",
+     "source": "https://time.com/archive/6634626/russia-borrowing-from-the-capitalists/",
+     "note": "TIME, February 12, 1965; words exact."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong and no wrong choice is true. The errors are in stems and contexts, and each has a fix that leaves the key alone. The fact sheet's self-check line for question 7 ('Was it allowed? Signs and a call from the rulers, no more') is wrong too, and F8 rests on Hungary's rules of 1968. The Kharkov and Ivanovo swap rests on one source, since The Atlantic (December 1958) could not be opened."
+}
