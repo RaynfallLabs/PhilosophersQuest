@@ -28,7 +28,7 @@
    "tier": 4,
    "topic": "how-shopping-changed",
    "strand": "markets",
-   "question": "Many Black families in the South of the 1910s grew cotton on another man's land and had little cash until the crop was sold. They bought food and cloth on credit at a country store, often the only one they could use, and often the landowner's own. Its prices were high, and the storekeeper made them wait until every white customer had been served. By then the Sears catalog came in the mail as well, with cloth, shoes, tools and much else. Sears was in Chicago. It sold to anyone who sent in an order, some of it on credit, at prices printed for all to see. Say that one of these families reads the catalog and goes on buying at the store. What has the catalog changed for that family all the same?",
+   "question": "Many Black families in the South of the 1910s grew cotton on another man's land and had little cash until the crop was sold. They bought food and cloth on credit at a country store, and for many of them it was the only store that they could use. Its prices were high, and the storekeeper made them wait until every white customer had been served. By then the Sears catalog came in the mail as well, with cloth, shoes, tools and much else, at prices printed for all to see. Sears was in Chicago, and it sold to anyone who sent in an order. Say that one such family has sold its cotton and paid what it owed at the store. It has cash left and a Sears catalog at home, and the storekeeper knows it. It has not sent in an order yet. What has the catalog changed for that family already?",
    "answer": "The storekeeper can now lose its trade, so he has a reason to treat it better",
    "choices": [
     "The storekeeper can now lose its trade, so he has a reason to treat it better",
@@ -40,7 +40,6 @@
    "facts": [
     "F9",
     "F10",
-    "F11",
     "F12",
     "F13"
    ],
@@ -228,10 +227,6 @@
   }
  ],
  "revised": {
-  "e78c0bb862": {
-   "old_hash": "693dbdcbae",
-   "why": "Fact-check error: the catalog had been coming for years by the 1910s, so 'began to come' is now 'By then ... came in the mail as well'. A few words say what Sears sold (scene reader), and the context tells what is new in this story: the store was often the landowner's (judge)."
-  },
   "33412c427d": {
    "old_hash": "e9bdfef112",
    "why": "Fact-check error: the lawyers did not take the equal cost for granted, it was fought over in court. Scene reader's gap and judge (high): the stem did not say what the A&P was guilty of or why a can cost less to sell to it. It now tells what the makers told the judge, and asks what that does to the argument. New choices."
@@ -255,6 +250,10 @@
   "1707e6434a": {
    "old_hash": "22fde31e27",
    "why": "Fact-check error: from February 2000 a late film was charged as a new rental, not by the day. Judge (medium): the key only gave back the stem's figures, and the reason was T3's Kodak over again. The reason is now told, and the student has to know the same trap in another trade. New choices, new context."
+  },
+  "929c28ea32": {
+   "old_hash": "693dbdcbae",
+   "why": "Fact-check error: the catalog had been coming for years by the 1910s, so 'began to come' is now 'By then ... came in the mail as well'. A few words say what Sears sold (scene reader), and the context tells what is new in this story: the store was often the landowner's (judge). | repaired: The scene reader's gap: 'nothing' could be argued, since a family in debt to a store that its landlord owned could not leave, and nothing said that the storekeeper knew of the catalog. The stem now gives the family cash, no debt at the store and a catalog that the storekeeper knows of; the landowner's store moved to the context alone."
   }
  },
  "added": {},
