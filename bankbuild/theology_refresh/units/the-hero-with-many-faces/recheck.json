@@ -1,0 +1,183 @@
+{
+ "unit": "the-hero-with-many-faces",
+ "questions": {
+  "c18fcbc752": {
+   "verdict": "pass",
+   "why": "Sound: Odyssey 11.467-540 and Iliad 9.410-416 were checked before; Plato does strike out the serf of a poor man first, and his reason is courage in battle (Republic 3).",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.4.iii.html"
+   ]
+  },
+  "b015c55e46": {
+   "verdict": "pass",
+   "why": "Sound, by the same translation as ETCSL's (read at CDLI, since the Oxford page did not open): the servant, Shara and Lulal in the dust in filthy clothes (307-341), and Dumuzi 'clothed in a magnificent garment and seated magnificently on a throne'; 'it was the look of death'; 'Take him away' (349-357).",
+   "sources": [
+    "https://cdli.earth/artifacts/468903",
+    "https://omnika.org/texts/112"
+   ]
+  },
+  "2ddbd7991f": {
+   "verdict": "pass",
+   "why": "Sound: the tooth of the comb, her shame, the rock at the pass, a thousand against fifteen hundred (Kojiki, section 9). He offers no fight and no gift, and calls on no gods.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Kojiki_(Chamberlain,_1882)/Section_9"
+   ]
+  },
+  "a75f42dcc4": {
+   "verdict": "pass",
+   "why": "Sound: 'Reach me thy hand!', the iron bar, 'It gladdens me that there are still men in Denmark!', and the ravens and the hundred years in the tale of Barbarossa.",
+   "sources": [
+    "https://sites.pitt.edu/~dash/sleep.html"
+   ]
+  },
+  "9bbf7a7e70": {
+   "verdict": "pass",
+   "why": "Sound: the vine over all Asia, the king in the game, and 'he shall not be ruler again the second time' (1.108-120). The wise men were put to death (1.128). In the explanation Sargon 'says on clay tablets', as if he had written them; they are of the 7th century BC, many hundred years after him: mended.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "The same shape is told of kings far older. Sargon, who ruled what is often called the first empire, says on clay tablets that his mother",
+     "new": "The same shape is told of a king far older, Sargon, who ruled what is often called the first empire. On clay tablets written long after his time he says that his mother"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/files/2707/2707-h/2707-h.htm",
+    "https://en.wikipedia.org/wiki/Sargon_of_Akkad"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "The same shape is told of kings far older. Sargon, who ruled what is often called the first empire, says on clay tablets that his mother",
+     "new": "The same shape is told of a king far older, Sargon, who ruled what is often called the first empire. On clay tablets written long after his time he says that his mother"
+    }
+   ],
+   "was": "9bbf7a7e70"
+  },
+  "36e19d136d": {
+   "verdict": "pass",
+   "why": "The gap is closed with her own reason, which the English book of about 1500 gives twice: she 'made no semblaunt' because he had shown the matter to no man (ch. 37), and at the parting 'for this, that thou haddest not yet dyscouered nor shewed my secret to no man nor woman, myn herto forgafe the' (ch. 43). So a second look would be forgiven for the same reason, and only telling could cost him. The rule is in the book too: by her mother's sentence the husband must never see her on that day, nor 'declare ne reherce' it to any person (ch. 1). It goes into the explanation, for in the stem it would be the key.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and yet she let it pass, and they lived on together",
+     "new": "and yet she let it pass, for he had shown her secret to nobody, and they lived on together"
+    },
+    {
+     "where": "context",
+     "old": "She had let the first wrong pass because he had told nobody.",
+     "new": "By her mother's old curse she could live and die like other women only if her husband never saw her on that day, and never told anyone what she was."
+    }
+   ],
+   "sources": [
+    "https://archive.org/stream/melusine00jeanuoft/melusine00jeanuoft_djvu.txt"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and yet she let it pass, and they lived on together",
+     "new": "and yet she let it pass, for he had shown her secret to nobody, and they lived on together"
+    },
+    {
+     "where": "context",
+     "old": "She had let the first wrong pass because he had told nobody.",
+     "new": "By her mother's old curse she could live and die like other women only if her husband never saw her on that day, and never told anyone what she was."
+    }
+   ],
+   "was": "f4aaaf473a"
+  },
+  "c5e46f04b7": {
+   "verdict": "pass",
+   "why": "Sound. Robert Nassau wrote the tortoise's tale down at Libreville, from the Mpongwe, and called his book West African; each end of the vine, and both own him their equal. In the explanation Odysseus did not find his giant asleep (he made him drunk first): mended.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "The tailor and Odysseus found theirs asleep",
+     "new": "The tailor and Odysseus began while theirs were asleep"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/files/58900/58900-h/58900-h.htm"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "The tailor and Odysseus found theirs asleep",
+     "new": "The tailor and Odysseus began while theirs were asleep"
+    }
+   ],
+   "was": "c5e46f04b7"
+  },
+  "464cb90d82": {
+   "verdict": "pass",
+   "why": "Sound: bouki is the hyena in Wolof, a language of Senegal, where the hare Leuk fools him; 'Laid comme un bouki' is a saying of Louisiana; Fortier's book is of 1895. The slaves are spoken of plainly. The stem says 'word' and only the key said it again: turned around.",
+   "mend": [
+    {
+     "where": "answer",
+     "old": "In Senegal, in Africa, \"bouki\" is the word for a hyena",
+     "new": "In Senegal, in Africa, a hyena is called a \"bouki\""
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ti_Malice_and_Bouki",
+    "https://en.wikipedia.org/wiki/Alc%C3%A9e_Fortier",
+    "https://www.mentalfloss.com/article/63635/17-bon-figures-speech-louisiana-french"
+   ],
+   "mended": [
+    {
+     "where": "answer",
+     "old": "In Senegal, in Africa, \"bouki\" is the word for a hyena",
+     "new": "In Senegal, in Africa, a hyena is called a \"bouki\""
+    }
+   ],
+   "was": "464cb90d82"
+  },
+  "e0afc7d05d": {
+   "verdict": "pass",
+   "why": "Sound: 'Aeson's son followed in fear', and he takes the fleece at her bidding (4.149-163). Campbell: 'with the juice of a certain herb the couple put the formidable monster to sleep'. Toelken's sentence stands as told. Campbell speaks of differences between 'mythologies and religions', not between the tales, so two words go.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "There were differences between the tales, he said",
+     "new": "There were differences, he said"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/ApolloniusRhodius4.html",
+    "https://archive.org/stream/Birdsfrogsandmirrors/JosephCampbell%20-%20The%20Hero%20With%20a%20Thousand%20Faces%20Commemorative%20Edition_djvu.txt",
+    "https://stenudd.com/myth/jungians_on_myth_and_religion/JosephCampbell.htm",
+    "https://en.wikipedia.org/wiki/Hero%27s_journey"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "There were differences between the tales, he said",
+     "new": "There were differences, he said"
+    }
+   ],
+   "was": "ed776cb29f"
+  },
+  "21da552060": {
+   "verdict": "pass",
+   "why": "Sound: 'He did well' is the first thing that the old man says, and nobody says any of the three others. Two stems in a row opened 'X, an American': this one opens another way now.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Laura Bohannan, an American, went to live with the Tiv, a people in West Africa, to learn how they lived.",
+     "new": "The Tiv are a people in West Africa, and Laura Bohannan, an American, went to live with them to learn their ways."
+    }
+   ],
+   "sources": [
+    "https://www.naturalhistorymag.com/picks-from-the-past/12476/shakespeare-in-the-bush?page=2"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Laura Bohannan, an American, went to live with the Tiv, a people in West Africa, to learn how they lived.",
+     "new": "The Tiv are a people in West Africa, and Laura Bohannan, an American, went to live with them to learn their ways."
+    }
+   ],
+   "was": "733a5b1565"
+  }
+ },
+ "unit_notes": "Weakest: f4aaaf473a, since the clause that closes the gap also points at the key. If eight had to stay, leave out f4aaaf473a (Izanagi carries the thing that must not be done) and b015c55e46 (the third among the dead). Not checked again: the Oxford page of Inanna did not open (the same translation was read at CDLI); the fox of France; the lines of Achilles and his mother, for which the fact sheet was trusted. Cleared for a parent: Izanami's body and the slaves of Louisiana are told plainly."
+}

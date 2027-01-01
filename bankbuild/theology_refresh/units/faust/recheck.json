@@ -1,0 +1,158 @@
+{
+ "unit": "faust",
+ "questions": {
+  "7ce7aa30ab": {
+   "verdict": "pass",
+   "why": "Sound. Ingolstadt banished him in 1528, and a Nuremberg official's note of 1532 refuses him passage. The boast of the miracles is in Trithemius's letter of 1507, by an enemy, so 'it was said' is right. Nothing shows that Robert Johnson told the crossroads tale of himself.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Johann_Georg_Faust",
+    "https://en.wikipedia.org/wiki/Robert_Johnson"
+   ]
+  },
+  "bce3ce854d": {
+   "verdict": "pass",
+   "why": "Sound. 'This word damnation terrifies not' him, the ten thousand hells and 'Learn thou of Faustus manly fortitude' stand in both forms, in this order, and he says none of the three others.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/779/pg779.txt",
+    "https://www.gutenberg.org/cache/epub/811/pg811.txt"
+   ]
+  },
+  "45daa0cf56": {
+   "verdict": "pass",
+   "why": "Sound. Where the blood stops he asks only what it portends, whether it is unwilling, why it does not stream, why he should not, and 'is not thy soul thine own?' Nothing there on mere blood, on anyone seeing a soul, or on years to repent in.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/779/pg779.txt",
+    "https://www.gutenberg.org/cache/epub/811/pg811.txt"
+   ]
+  },
+  "792a100fdd": {
+   "verdict": "pass",
+   "why": "Sound: the torment, 'His faith is great; I cannot touch his soul', and the serpent that tempted Eve are all in the text.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/779/pg779.txt",
+    "https://www.gutenberg.org/cache/epub/811/pg811.txt"
+   ]
+  },
+  "38abf49cfc": {
+   "verdict": "pass",
+   "why": "Sound: 'all beasts are happy, for, when they die, their souls are soon dissolv'd in elements'. The line before, that no end is set to it, settles it among the four.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/779/pg779.txt",
+    "https://www.gutenberg.org/cache/epub/811/pg811.txt"
+   ]
+  },
+  "3ea8a926c1": {
+   "verdict": "pass",
+   "why": "Sound: 'Judgment of God! To thee my soul I give!', then 'I shudder now to look on thee!' The child and the sentence have a clause each, without gore.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+    "https://www.gutenberg.org/cache/epub/2229/pg2229.txt"
+   ]
+  },
+  "eac46b9172": {
+   "verdict": "pass",
+   "why": "Sound: 'lay full length, from head to heel', the others lift the turf around him, many millions, the daily report of the ditch, the moat and the grave, and the Lemures lay him on the ground. Goethe to Eckermann: 'gerade hundert Jahre alt'. Graben and Grab are the devil's own two words.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VI",
+    "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/chapter/209"
+   ]
+  },
+  "d11e7b2e8d": {
+   "verdict": "pass",
+   "why": "Sound: she asks Mary to look kindly on her joy, and then, since the new day still dazzles him, to let her teach him, and for nothing else. Goethe's words on the key are in Eckermann.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VII",
+    "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/chapter/209"
+   ]
+  },
+  "dc8c3e084a": {
+   "verdict": "pass",
+   "why": "The reader was right: the key did not say what was left out, and 'words for the wicked' was half true (Faustus does lay the death of the unforgiven on everyone). The key now says it, and it is true of both lines: Romans 6:23 goes on 'but the gift of God is eternal life', and the verse after 1 John 1:8 is 'If we confess our sins, he is faithful and just to forgive us'. The three others are false by the stem itself: the lines agree, 'we' is everybody, and he says that one dies 'forever'. The turned pages are in the form of 1616.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "He had taken words for the wicked as if they were for all",
+     "new": "He had taken what was said to a few bad men as said to all"
+    },
+    {
+     "where": "choices",
+     "old": "He had put two books together that do not agree",
+     "new": "He had put together two lines that say opposite things"
+    },
+    {
+     "where": "choices",
+     "old": "He had trusted one book, when he had read a hundred",
+     "new": "He had taken death to mean the death of the body alone"
+    },
+    {
+     "where": "answer",
+     "old": "He had left off each time in the middle of the thought",
+     "new": "He had stopped each time just before the words of hope"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/779/pg779.txt",
+    "https://www.gutenberg.org/cache/epub/811/pg811.txt",
+    "https://www.biblegateway.com/passage/?search=Romans+6%3A20-23%3B+1+John+1%3A7-10&version=KJV"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "He had taken words for the wicked as if they were for all",
+     "new": "He had taken what was said to a few bad men as said to all"
+    },
+    {
+     "where": "choices",
+     "old": "He had put two books together that do not agree",
+     "new": "He had put together two lines that say opposite things"
+    },
+    {
+     "where": "choices",
+     "old": "He had trusted one book, when he had read a hundred",
+     "new": "He had taken death to mean the death of the body alone"
+    },
+    {
+     "where": "answer",
+     "old": "He had left off each time in the middle of the thought",
+     "new": "He had stopped each time just before the words of hope"
+    }
+   ],
+   "was": "dc8c3e084a"
+  },
+  "7d25a360e8": {
+   "verdict": "pass",
+   "why": "The reader was right that the stem never said what the bet was about. The new sentence holds to his own terms: a bed of ease, being pleased with himself, being fooled by enjoyment, each would be his last day, and the devil's food 'never satiates'. With that in the stem, honest thanks for a gift would be contentment, and so would win the bet too: that choice is gone. In its place stands a deed that he does do in the play (Gretchen, the old couple), and the devil wins nothing by it. 'Pressed on and on' is the devil's word of him after the bet, when he has left the room.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Gold would only run through his fingers.",
+     "new": "Nothing that he was shown would ever content him."
+    },
+    {
+     "where": "choices",
+     "old": "Thank the devil for a gift, and mean it",
+     "new": "Do a wrong that he could never undo"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+    "https://www.gutenberg.org/cache/epub/14591/pg14591.txt",
+    "https://www.gutenberg.org/cache/epub/2229/pg2229.txt"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Gold would only run through his fingers.",
+     "new": "Nothing that he was shown would ever content him."
+    },
+    {
+     "where": "choices",
+     "old": "Thank the devil for a gift, and mean it",
+     "new": "Do a wrong that he could never undo"
+    }
+   ],
+   "was": "5d43b759ee"
+  }
+ },
+ "unit_notes": "Weakest: eac46b9172, where the turf cut around a man lying down leaves only one answer. If eight had to stay, leave out eac46b9172 and dc8c3e084a (it rests on two verses that the stem does not finish). Not checked: that readers still argue over the bet was not opened again. Cleared for a parent: the child and the sentence are a clause each, Hell is words only."
+}
