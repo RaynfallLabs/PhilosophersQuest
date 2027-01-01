@@ -7,17 +7,32 @@ units/<id>/recheck.json, per question: "verdict": "mend" (sound once this is cha
     "mend": [{"where": "question" | "answer" | "choices" | "context", "old": "...", "new": "..."}]
 `old` must stand exactly once in that field (for "choices", in one choice). A mend is a clause, not a new
 question: the scene reading and the maps move to the new hash, each marked `mended`, and the verdict
-becomes `pass`. (A question that was still a `gap` goes back to a scene reader instead.) A mend that cannot be applied leaves the question as the re-checker found it, so finalize
+becomes `pass`. A question that was still a `gap`, or whose mend is more than a clause (`heavy`: a new
+choice, or more than 8 new words in the stem), goes back to a scene reader instead. A mend that cannot be applied leaves the question as the re-checker found it, so finalize
 drops it unless he had passed it.
 """
 from __future__ import annotations
 
 import sys
 
+from collections import Counter
+
 from bankbuild.cards.common import stem_hash
 from bankbuild.theology_refresh.common import UNITS_DIR, read_json, write_json
 
 MAX_NEW_WORDS = 30      # more than this is a rewrite, and a rewrite needs a reader
+HEAVY_STEM, HEAVY_CHOICE = 8, 3     # more new words than this: the old reading no longer holds
+
+
+def fresh_words(old: str, new: str) -> int:
+    return sum((Counter(new.lower().split()) - Counter(old.lower().split())).values())
+
+
+def heavy(mends: list[dict]) -> bool:
+    """Is this more than a clause, so that the question must be read again?"""
+    stem = sum(fresh_words(m['old'], m['new']) for m in mends if m['where'] == 'question')
+    return stem > HEAVY_STEM or any(fresh_words(m['old'], m['new']) > HEAVY_CHOICE
+                                    for m in mends if m['where'] in ('choices', 'answer'))
 
 
 def one(q: dict, m: dict) -> str | None:
@@ -62,7 +77,7 @@ def apply(uid: str) -> str:
                 final[key][nh] = final[key].pop(h)
         v = checks.pop(h)
         checks[nh] = {**v, 'verdict': 'pass', 'mended': v.pop('mend'), 'was': h}
-        if h in scene and scene[h].get('verdict') != 'gap':     # a mended gap is read again
+        if h in scene and scene[h].get('verdict') != 'gap' and not heavy(mends):
             s = dict(scene[h])
             turned = dict(zip(q['choices'], new['choices']))
             s['fits'] = {turned.get(c, c): w for c, w in (s.get('fits') or {}).items()}

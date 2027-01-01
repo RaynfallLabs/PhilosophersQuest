@@ -52,7 +52,7 @@
     "https://biblehub.com/web/genesis/17.htm"
    ]
   },
-  "139ba116ea": {
+  "51948073a7": {
    "verdict": "pass",
    "why": "Sound: Genesis 16:2-7. The scene reader calls it thin because Sarah's reason is not told. The mend gives it (16:2) in the words that all four choices of 02329ecb94 share, so it does not tell that key (that the child would count as Sarah's own).",
    "mend": [
@@ -74,7 +74,20 @@
      "new": "Sarah had no child, and she did this in the hope that Hagar would have one. In those days"
     }
    ],
-   "was": "0fb7fd1318"
+   "was": "0fb7fd1318",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "Sarah had no child, and she did this in the hope that Hagar would have one.",
+     "new": "Sarah had no child, and by the custom of that time a child that her slave had for her would count as her own."
+    },
+    {
+     "where": "choices",
+     "old": "Hagar had said that she would keep the baby for herself",
+     "new": "Hagar had told Abraham lies about Sarah"
+    }
+   ],
+   "was_late": "139ba116ea"
   }
  }
 }

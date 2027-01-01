@@ -1,0 +1,142 @@
+{
+ "unit": "the-trojan-horse",
+ "questions": {
+  "ce0c2ec66e": {
+   "verdict": "pass",
+   "why": "Tenedos, in sight of Troy, in every well-known teller. The three rivals are in none.",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid2.html",
+    "https://www.theoi.com/Text/ApollodorusE.html"
+   ]
+  },
+  "6a6f84df47": {
+   "verdict": "pass",
+   "why": "Sinon's words in Aeneid 2.183-194: it would guard the people, and Asia would carry the war to the walls of Pelops. The old gap is closed.",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid2.html"
+   ]
+  },
+  "f2afa66ab3": {
+   "verdict": "pass",
+   "why": "The snakes, the sons, and the spear as the crime: Aeneid 2.199-231. The statue was dug up in Rome, and the context no longer says that it stands there.",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid2.html"
+   ]
+  },
+  "3d9355f346": {
+   "verdict": "pass",
+   "why": "\"We part the walls\": Aeneid 2.234. No version has the horse taken apart.",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid2.html",
+    "https://www.theoi.com/Text/EpicCycle.html"
+   ]
+  },
+  "0ee7e1b295": {
+   "verdict": "pass",
+   "why": "Three times around, the wives' voices, Menelaus, Diomedes and Anticlus: Odyssey 4.274-289. The ten years belong to the war now.",
+   "sources": [
+    "https://www.theoi.com/Text/HomerOdyssey4.html"
+   ]
+  },
+  "4ebbd71f0c": {
+   "verdict": "pass",
+   "why": "The rope, the watch killed and the open gates: Aeneid 2.250-267. The stem says now that the army is on its way.",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid2.html"
+   ]
+  },
+  "9c1f39701f": {
+   "verdict": "pass",
+   "why": "Aeneid 2.49. Only the rival is an old enemy, and that is the point of the saying.",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid2.html",
+    "https://www.phrases.org.uk/meanings/beware-of-greeks-bearing-gifts.html"
+   ]
+  },
+  "7ae677b5c0": {
+   "verdict": "pass",
+   "why": "Only one of the four is let in by its victim. The other three are a worm, password guessing and an unmended hole.",
+   "sources": [
+    "https://csrc.nist.gov/glossary/term/trojan_horse",
+    "https://en.wikipedia.org/wiki/Malware"
+   ]
+  },
+  "bfc9125a53": {
+   "verdict": "pass",
+   "why": "Thin: the stem never said that the gift had a price. It does now (Apollodorus 3.12.5; Aeschylus, Agamemnon 1206-1212), and each choice is a promise that she broke, so the key does not stand alone; that the god had lost his heart to her is the clause to lean on. No version has temple service, gold or a prayer to Athena as the cause. \"No one ever\" is now \"her own people never\" (Aeneid 2.247), for in Aeschylus the old men find her words true.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The god Apollo fell in love with her, and he offered to teach her to see what was going to happen, and she learned it from him.",
+     "new": "The god Apollo lost his heart to her. He offered to teach her to see what would happen, if she would give him something for it. She agreed, and learned it from him."
+    },
+    {
+     "where": "question",
+     "old": "found the great wooden horse",
+     "new": "found the wooden horse"
+    },
+    {
+     "where": "question",
+     "old": "she cried out that there were armed men in it, and no one believed her. No one ever believed her warnings.",
+     "new": "she cried out that there were armed men in it. But her own people never believed her."
+    },
+    {
+     "where": "choices",
+     "old": "She had fallen in love with one of the Greeks outside the walls",
+     "new": "She had promised to serve in his temple, and then ran away"
+    },
+    {
+     "where": "choices",
+     "old": "She had laughed at his music, and said that Pan played better",
+     "new": "She had promised him gold for his temple, and then sent none"
+    },
+    {
+     "where": "choices",
+     "old": "She had warned people of a sickness that he meant to send",
+     "new": "She had promised to pray to him alone, and then prayed to Athena"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus3.html",
+    "https://www.theoi.com/Text/AeschylusAgamemnon.html",
+    "https://www.theoi.com/Text/VirgilAeneid2.html",
+    "https://topostext.org/work/206",
+    "https://en.wikipedia.org/wiki/Cassandra",
+    "https://grokipedia.com/page/Cassandra"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The god Apollo fell in love with her, and he offered to teach her to see what was going to happen, and she learned it from him.",
+     "new": "The god Apollo lost his heart to her. He offered to teach her to see what would happen, if she would give him something for it. She agreed, and learned it from him."
+    },
+    {
+     "where": "question",
+     "old": "found the great wooden horse",
+     "new": "found the wooden horse"
+    },
+    {
+     "where": "question",
+     "old": "she cried out that there were armed men in it, and no one believed her. No one ever believed her warnings.",
+     "new": "she cried out that there were armed men in it. But her own people never believed her."
+    },
+    {
+     "where": "choices",
+     "old": "She had fallen in love with one of the Greeks outside the walls",
+     "new": "She had promised to serve in his temple, and then ran away"
+    },
+    {
+     "where": "choices",
+     "old": "She had laughed at his music, and said that Pan played better",
+     "new": "She had promised him gold for his temple, and then sent none"
+    },
+    {
+     "where": "choices",
+     "old": "She had warned people of a sickness that he meant to send",
+     "new": "She had promised to pray to him alone, and then prayed to Athena"
+    }
+   ],
+   "was": "34f78d85a3"
+  }
+ }
+}

@@ -47,31 +47,6 @@
     "https://biblehub.com/commentaries/judges/16-3.htm"
    ]
   },
-  "718a927940": {
-   "verdict": "pass",
-   "why": "Sound: Judges 13:3-7 and Numbers 6:2-18; the key has no vow of Samson's own now. Thin because 'the time' was never named, which left the parents' thanks and the fight open. The mend says what it was (a promise to God, for a time), and not what the hair showed.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "sometimes let their hair grow long too, for a time. When the time was over, they cut it off",
-     "new": "sometimes made God a promise for a time, and let their hair grow until that time was over. Then they cut it off"
-    }
-   ],
-   "sources": [
-    "https://bible-api.com/judges+13:1-25?translation=web",
-    "https://bible-api.com/numbers+6:1-21?translation=web",
-    "https://biblehub.com/commentaries/numbers/6-18.htm",
-    "https://grokipedia.com/page/Nazirite"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "sometimes let their hair grow long too, for a time. When the time was over, they cut it off",
-     "new": "sometimes made God a promise for a time, and let their hair grow until that time was over. Then they cut it off"
-    }
-   ],
-   "was": "6f42e66fc5"
-  },
   "9e91a4f9ba": {
    "verdict": "pass",
    "why": "The key stands (Judges 16:28). Thin: the feast, the temple and the laughing point to their god as strongly as the blinding points to his eyes. To name both his people and their god in the stem would kill two rivals and leave only the weak one beside the key, so the god's rival is changed, and the stem says only that he said nothing of his people (true: the prayer names neither Israel nor Dagon; Poole remarks on it). The crowd on the roof goes, to make room. Not offered: that they had laughed at him, which is his motive in Josephus.",
@@ -117,6 +92,44 @@
     }
    ],
    "was": "1f7cb5f314"
+  },
+  "95ba78f3fc": {
+   "verdict": "pass",
+   "why": "Sound: Judges 13:3-7 and Numbers 6:2-18; the key has no vow of Samson's own now. Thin because 'the time' was never named, which left the parents' thanks and the fight open. The mend says what it was (a promise to God, for a time), and not what the hair showed.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "sometimes let their hair grow long too, for a time. When the time was over, they cut it off",
+     "new": "sometimes made God a promise for a time, and let their hair grow until that time was over. Then they cut it off"
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/judges+13:1-25?translation=web",
+    "https://bible-api.com/numbers+6:1-21?translation=web",
+    "https://biblehub.com/commentaries/numbers/6-18.htm",
+    "https://grokipedia.com/page/Nazirite"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "sometimes let their hair grow long too, for a time. When the time was over, they cut it off",
+     "new": "sometimes made God a promise for a time, and let their hair grow until that time was over. Then they cut it off"
+    }
+   ],
+   "was": "6f42e66fc5",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "sometimes made God a promise for a time, and let their hair grow until that time was over.",
+     "new": "sometimes promised God to live by strict rules for a time. They drank no wine, and let their hair grow until that time was over."
+    },
+    {
+     "where": "choices",
+     "old": "That he must fight until his people were free",
+     "new": "That he would be king of Israel one day"
+    }
+   ],
+   "was_late": "718a927940"
   }
  }
 }

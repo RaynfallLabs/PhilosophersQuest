@@ -125,27 +125,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "2d28bb6d9e": {
-  "retell": "Arthur has a new sword and its scabbard, with Merlin's help. Days ago he was badly wounded. Merlin asks which he likes better, and says he is wrong to say the sword, for the scabbard is worth ten of them.",
-  "guessed": [
-   "That the scabbard is magic; 'what could it do' tells me. The wound in the stem hints that it has to do with being hurt."
-  ],
-  "could_be": [
-   "Whoever wore it would lose no blood however badly he was hurt.",
-   "It healed wounds.",
-   "It kept him from being hit at all.",
-   "It made him unseen."
-  ],
-  "fits": {
-   "Whoever wore it could not be seen by his enemies": "could be, but nothing in the stem is about hiding",
-   "Whoever wore it would lose no blood, however badly hurt": "yes: the stem has just told of a deep wound",
-   "Whoever wore it would win every fight that he began": "could be, since he was beaten days before; but then the talk of the wound and the healing would be for nothing",
-   "Whoever wore it would have the strength of ten men": "could be, since the other knight was stronger; the wound still points to blood"
-  },
-  "left_asking": "none. One small oddity: a wound 'so deep that it took three days to heal' sounds to me like a shallow one, for three days is quick.",
-  "verdict": "clear",
-  "needs": ""
- },
  "6d96915742": {
   "retell": "King Uther of England is at war with a duke and wants to get inside one of the duke's strong castles. The wizard Merlin can disguise him with the duke's face so the guards open the gate. Merlin wants a payment, and makes the king swear to give it before saying what it is. It is something the king does not have yet, and no army could win it.",
   "guessed": [
@@ -169,31 +148,6 @@
   "left_asking": "What did Merlin want with a baby, and who did the child turn out to be? The price itself settles the question asked. The thing I still do not know is why the king wanted to be inside that castle so badly that he swore to pay before he heard the price. detail: no",
   "verdict": "thin",
   "needs": "The answer is safe, but I had to make up the king's reason, and I guessed that it was to win the war. Say in a few words what he wanted inside, for example: 'He had fallen in love with the duke's wife, and the duke had shut her up in one of his strong castles.' Then the rash oath makes sense."
- },
- "6515de2698": {
-  "retell": "King Uther is dying and names his son as the next king in front of the lords. The son is a small child who was sent away as a baby, and nobody at hand, not even his mother, knows where he is. So there is no king. The lords have private soldiers. The land is in danger for a long time, until the lords pray for a sign of who should be king.",
-  "guessed": [
-   "Why the boy was sent away, and who does know where he is.",
-   "What the lords wanted for themselves: the stem only says that they had soldiers of their own.",
-   "Whether the danger came from the lords or from an enemy outside; the last line says that the lords did it."
-  ],
-  "could_be": [
-   "Each lord wanted to be king himself, and they fought or got ready to fight one another",
-   "They would not search for the boy, or hid that he was lost",
-   "They called in foreign armies to help them",
-   "They took their soldiers home and left the coast open to raiders",
-   "They robbed the people with their soldiers"
-  ],
-  "fits": {
-   "They had asked a king from over the sea to rule them": "no, because the stem says that England had no king and that the lords were still asking who should be king",
-   "They had made the queen ruler, but would not obey her": "could be on a stubborn reading, since the stem names the queen and never says who ruled meanwhile; but nothing in the stem hints at it, and the soldiers would have no part in it",
-   "They had armed themselves, for many hoped to be king": "could be, and it fits best: no king, many lords with soldiers of their own, and a quarrel that only a sign could settle",
-   "They had crowned the boy, who was too small to rule": "could be on a stubborn reading, since the boy is lost and the lords have soldiers; but then they would be praying to find the boy, not to be told who should be king"
-  },
-  "left_asking": "Did nobody look for the boy, and why did whoever had taken him away not speak up? detail: no",
-  "verdict": "thin",
-  "needs": "A lost heir makes a search the obvious thing to do, and the stem never says whether anyone tried it, so 'sent their soldiers far away to find the boy' is not closed off. One sentence would do it: 'The lords did not look for him.' or 'Most of them did not even believe that there was a boy.' It would also help to say who had sent him away.",
-  "mended": "read before a small mend by the re-checker"
  },
  "6aace15aec": {
   "retell": "Arthur grew up thinking that Ector and his wife were his parents. He pulls the sword from the stone, which makes him king of England. Ector kneels to him. Arthur calls him father and asks why he kneels, and Ector says that he is not his father, and that a wizard brought him as a baby. The question is what Arthur does on hearing it.",
@@ -221,26 +175,46 @@
   "needs": "",
   "mended": "read before a small mend by the re-checker"
  },
- "14e5619444": {
-  "retell": "Arthur has a new sword and its scabbard, with Merlin's help. Days ago he was badly wounded. Merlin asks which he likes better, and says he is wrong to say the sword, for the scabbard is worth ten of them.",
+ "6515de2698": {
+  "retell": "King Uther dies naming his small son king, but nobody knows where the boy is. England has no king, many lords have soldiers, and the land is in danger for a long time. How had the lords put it in danger?",
   "guessed": [
-   "That the scabbard is magic; 'what could it do' tells me. The wound in the stem hints that it has to do with being hurt."
+   "That each lord wanted to be king himself"
   ],
   "could_be": [
-   "Whoever wore it would lose no blood however badly he was hurt.",
-   "It healed wounds.",
-   "It kept him from being hit at all.",
-   "It made him unseen."
+   "Each made himself strong and wanted to be king",
+   "They fought one another",
+   "They let enemies in",
+   "They searched for the boy and left the land unguarded"
   ],
   "fits": {
-   "Whoever wore it could not be seen by his enemies": "could be, but nothing in the stem is about hiding",
-   "Whoever wore it would lose no blood, however badly hurt": "yes: the stem has just told of a deep wound",
-   "Whoever wore it would win every fight that he began": "could be, since he was beaten days before; but then the talk of the wound and the healing would be for nothing",
-   "Whoever wore it would have the strength of ten men": "could be, since the other knight was stronger; the wound still points to blood"
+   "They had asked a king from over the sea to rule them": "could be, but the stem speaks of their own soldiers",
+   "They had made the queen ruler, but would not obey her": "could be, but the stem says only that she did not know where he was",
+   "They had armed themselves, for many hoped to be king": "yes: no king, and many lords with soldiers",
+   "They had crowned the boy, who was too small to rule": "no, because nobody knew where the boy was"
   },
-  "left_asking": "none. One small oddity: a wound 'so deep that it took three days to heal' sounds to me like a shallow one, for three days is quick.",
+  "left_asking": "none",
   "verdict": "clear",
-  "needs": "",
-  "mended": "read before a small mend by the re-checker"
+  "needs": ""
+ },
+ "14e5619444": {
+  "retell": "Arthur, lately wounded badly, gets a sword and scabbard with Merlin's help. Merlin says that the scabbard is worth ten swords. What could it do?",
+  "guessed": [
+   "That it has magic, and that the wounds are a clue"
+  ],
+  "could_be": [
+   "Whoever wore it would lose no blood",
+   "It healed wounds",
+   "No one could beat the man who wore it",
+   "It made him unseen"
+  ],
+  "fits": {
+   "Whoever wore it would lose no blood, however badly hurt": "yes: he had just been badly wounded",
+   "Whoever wore it would have the strength of ten men": "could be, by the words ten of the swords, but the wounds point elsewhere",
+   "Whoever wore it would win every fight that he began": "could be, since he had just been beaten; wrong by the turn of the story",
+   "Whoever wore it could not be seen by his enemies": "could be, but nothing points to it"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
  }
 }

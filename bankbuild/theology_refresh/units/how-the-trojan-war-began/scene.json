@@ -165,30 +165,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "107e0136f1": {
-  "retell": "Three goddesses want to be called the most beautiful. Paris of Troy judges and picks Aphrodite for her gift. No other Trojan was involved. Hera and Athena never forgave it, and I am asked what they did.",
-  "guessed": [
-   "That there was a war between the Greeks and Troy. This stem never mentions one.",
-   "What Aphrodite's gift was. 'Promised him a gift' is all I am told."
-  ],
-  "could_be": [
-   "They turned on the whole city of Troy and helped its enemies",
-   "They killed Paris",
-   "They sent a plague on Troy",
-   "They took the gift away from him",
-   "They fought Aphrodite"
-  ],
-  "fits": {
-   "They had Paris killed, and left the rest of Troy alone": "no, because the line that nobody else in Troy had any part in it points to harm for all of Troy",
-   "They sent a sickness to Troy, until its king built them temples": "no, because they never forgave it, and this ends with them being satisfied",
-   "They cursed the fields of Troy, so that nothing would grow there": "could be, unless the stem says that Troy had a war on its hands; it harms all of Troy just as well",
-   "They turned on all of Troy, and helped its enemies destroy it": "could be, and fits best if I know of a war; the stem never says that Troy had enemies"
-  },
-  "left_asking": "What enemies? The stem never says that Troy had any, or that there was a war, or what it had to do with Paris's choice.",
-  "verdict": "thin",
-  "needs": "A line on the war and where it came from, such as: 'The gift was Helen, the wife of a Greek king, and the Greeks came to Troy with an army to take her back.' Without it, a curse on the fields of Troy fits just as well, and the answer brings in enemies whom I have never heard of.",
-  "mended": "read before a small mend by the re-checker"
- },
  "3f0eb8e065": {
   "retell": "Helen, once a Greek queen, now lives in Troy with Prince Paris, and the Greeks have been fighting nine years to get her back. The Greeks said it all started when three goddesses argued over who was prettiest and one of them promised Helen to Paris for picking her. Helen comes up on the wall. The chiefs mutter that she should go home, but the old king, Paris's father, is kind to her and says the war is not her fault. Then he says whose fault it is.",
   "guessed": [
@@ -212,5 +188,26 @@
   "left_asking": "Why does he not blame his own son, who took the offer?",
   "verdict": "thin",
   "needs": "One clause that takes the people out of it, for example: 'He did not blame his son either.' As it stands, Paris chose the goddess who promised him Helen, so a reader can fairly say that the king blamed Paris."
+ },
+ "107e0136f1": {
+  "retell": "Three goddesses want to be called the most beautiful. Paris of Troy picks Aphrodite for the gift of Helen, and the Greeks come to fetch her back. Nobody else in Troy had a part in it. Hera and Athena never forgave it. What did they do?",
+  "guessed": [
+   "That they took it out on the whole city, not only on Paris"
+  ],
+  "could_be": [
+   "They helped the Greeks against all Troy",
+   "They punished Paris alone",
+   "They attacked Aphrodite",
+   "They cursed Helen"
+  ],
+  "fits": {
+   "They cursed the fields of Troy, so that nothing would grow there": "could be, but there is a war on, and the stem points to that",
+   "They sent a sickness to Troy, until its king built them temples": "could be, but it ends with them being pleased, and they never forgave",
+   "They turned on all of Troy, and helped its enemies destroy it": "yes: they never forgave, and an army was there to help",
+   "They had Paris killed, and left the rest of Troy alone": "could be, since nobody else had a part in it, but that is the turn that the question is testing"
+  },
+  "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
  }
 }

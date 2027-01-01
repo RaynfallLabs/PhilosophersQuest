@@ -59,39 +59,6 @@
    ],
    "was": "78ac8f1133"
   },
-  "387935f2ed": {
-   "verdict": "pass",
-   "why": "Sound, but thin: a guest from a far country fits nearly as well. In Malory VII.1 Arthur dines that day with many other kings, so guests alone were not enough: now said. 'Once a year' also sounded like his only feast; the text has others. The custom is said in fewer words to stay in the budget.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "once a year, on a holy day called Pentecost. Dinner was ready, but the king would not eat.",
-     "new": "every year, on a holy day called Pentecost. One year other kings had come and dinner was ready, but Arthur would not eat."
-    },
-    {
-     "where": "question",
-     "old": "he had a custom: on that day he always waited for one thing before he sat down.",
-     "new": "it was his custom on that day to wait for one thing first."
-    }
-   ],
-   "sources": [
-    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-7-1",
-    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-2"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "once a year, on a holy day called Pentecost. Dinner was ready, but the king would not eat.",
-     "new": "every year, on a holy day called Pentecost. One year other kings had come and dinner was ready, but Arthur would not eat."
-    },
-    {
-     "where": "question",
-     "old": "he had a custom: on that day he always waited for one thing before he sat down.",
-     "new": "it was his custom on that day to wait for one thing first."
-    }
-   ],
-   "was": "d214180ae0"
-  },
   "c3bc1f04cd": {
    "verdict": "pass",
    "why": "Sound. The oath is III.15 ('love' is the Winchester reading). The key now says what the fight was about. The context calls the friend a thief, which the choice does not say: he may have had the land from somebody else.",
@@ -161,6 +128,67 @@
     }
    ],
    "was": "68b3361c04"
+  },
+  "1834d6085f": {
+   "verdict": "pass",
+   "why": "Sound, but thin: a guest from a far country fits nearly as well. In Malory VII.1 Arthur dines that day with many other kings, so guests alone were not enough: now said. 'Once a year' also sounded like his only feast; the text has others. The custom is said in fewer words to stay in the budget.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "once a year, on a holy day called Pentecost. Dinner was ready, but the king would not eat.",
+     "new": "every year, on a holy day called Pentecost. One year other kings had come and dinner was ready, but Arthur would not eat."
+    },
+    {
+     "where": "question",
+     "old": "he had a custom: on that day he always waited for one thing before he sat down.",
+     "new": "it was his custom on that day to wait for one thing first."
+    }
+   ],
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-7-1",
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-2"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "once a year, on a holy day called Pentecost. Dinner was ready, but the king would not eat.",
+     "new": "every year, on a holy day called Pentecost. One year other kings had come and dinner was ready, but Arthur would not eat."
+    },
+    {
+     "where": "question",
+     "old": "he had a custom: on that day he always waited for one thing before he sat down.",
+     "new": "it was his custom on that day to wait for one thing first."
+    }
+   ],
+   "was": "d214180ae0",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "One year other kings had come, the hall was full",
+     "new": "One year the hall was full"
+    },
+    {
+     "where": "question",
+     "old": "guests, and dinner was ready",
+     "new": "guests and dinner was ready"
+    },
+    {
+     "where": "question",
+     "old": "a dwarf was walking beside them",
+     "new": "a dwarf walked beside them"
+    },
+    {
+     "where": "question",
+     "old": "Gawain did not know who they were or what they wanted",
+     "new": "Gawain did not know what they wanted"
+    },
+    {
+     "where": "choices",
+     "old": "For a poor man to come, so that he could feed him",
+     "new": "For a poor man to come and be fed"
+    }
+   ],
+   "was_late": "a8976709f3"
   }
  }
 }

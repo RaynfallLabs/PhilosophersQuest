@@ -1,15 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "eb64f667e8: no scene reader has tried these choices: ['If the giant cried out, more giants might come running to help him', 'If the giant were found dead in the cave, his sons would hunt them', 'If the giant lived, he could be made to tell them the way home']",
-  "af1067af62: no scene reader has read this stem",
-  "b154b5e819: no scene reader has read this stem",
-  "4c843f938e: no scene reader has read this stem",
-  "7775e92d6e: no scene reader has read this stem",
-  "4b9e10e8e8: no scene reader has read this stem",
-  "fc384c6c6e: no scene reader has read this stem",
-  "34d105e3dc: no scene reader has read this stem",
-  "8d25715517: no scene reader has tried these choices: ['He wrecked the ship, and every man but Odysseus was lost', 'He blew the ship back, and the men had to herd cattle until they died']"
+  "42eeb5ba5c: no scene reader has read this stem",
+  "d868392041: no scene reader has read this stem"
  ],
  "questions": {
   "2fd4bcc4a1": {
@@ -52,19 +45,19 @@
    ],
    "flag": []
   },
-  "7775e92d6e": {
+  "42eeb5ba5c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>70)"
+    "voice: too_long(118>70)"
    ],
    "flag": []
   },
-  "4b9e10e8e8": {
+  "d868392041": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(114>70)"
+    "voice: too_long(106>70)"
    ],
    "flag": []
   },
@@ -93,5 +86,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 2
 }

@@ -1,15 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "0586dd0ab7: no scene reader has read this stem",
-  "3928226396: no scene reader has read this stem",
-  "371dc62463: no scene reader has read this stem",
-  "7fb9d22e04: no scene reader has read this stem",
-  "68d37484cd: no scene reader has read this stem",
-  "a9a189d4bf: no scene reader has read this stem",
-  "b55391e48b: no scene reader has read this stem",
-  "91043c8d66: no scene reader has tried these choices: ['They weep all their lives, but where nobody can see', 'They weep for him, and then they give thanks for his life', 'They weep until the gods send them a sign to stop']",
-  "955a9210de: no scene reader has read this stem"
+  "7c71624795: no scene reader has read this stem",
+  "2dab210a1a: no scene reader has read this stem"
  ],
  "questions": {
   "f6602d979e": {
@@ -52,11 +45,11 @@
    ],
    "flag": []
   },
-  "68d37484cd": {
+  "7c71624795": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(92>70)"
+    "voice: too_long(105>70)"
    ],
    "flag": []
   },
@@ -84,14 +77,14 @@
    ],
    "flag": []
   },
-  "955a9210de": {
+  "2dab210a1a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(91>70)"
+    "voice: too_long(105>70)"
    ],
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 2
 }
