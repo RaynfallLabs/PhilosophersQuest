@@ -1,0 +1,196 @@
+{
+ "unit": "valhalla-and-the-valkyries",
+ "reread": [
+  {
+   "was": "66ae0cd400",
+   "mended": "0dc83e2dd7",
+   "chars": 820
+  },
+  {
+   "was": "dd5fce25d0",
+   "mended": "62c00b6824",
+   "chars": 1099
+  }
+ ],
+ "questions": {
+  "7290d14924": {
+   "verdict": "pass",
+   "why": "Sound. The one reason that Odin gives in the poem is that nobody knows when the gray wolf will come; no word of fate, pride or anger.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eir%C3%ADksm%C3%A1l",
+    "https://www.voluspa.org/gylfaginning31-40.htm"
+   ]
+  },
+  "0cece06336": {
+   "verdict": "pass",
+   "why": "Sound. Snorri: the boar 'is boiled every day and is whole at evening', with one cook and one kettle named, for 'a very mighty multitude' that will grow.",
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm"
+   ]
+  },
+  "893929a9e6": {
+   "verdict": "pass",
+   "why": "Sound. His spirits rise as he makes the poem that Thorgerd asked for, and then he 'rose from his bed, and took his place in the high-seat'. The sea, he says in it, is out of reach of his revenge.",
+   "sources": [
+    "https://www.sagadb.org/egils_saga.en",
+    "https://en.wikipedia.org/wiki/Sonatorrek"
+   ]
+  },
+  "9bc35c584b": {
+   "verdict": "pass",
+   "why": "Sound. The song says that the king's life is not to be lost and that the choice of the slain is theirs; they tear the cloth up, so it is no shroud, and they ask nobody for anything.",
+   "sources": [
+    "https://boudicca.de/song-of-the-valkyries/",
+    "https://www.sagadb.org/brennu-njals_saga.en"
+   ]
+  },
+  "19e2826123": {
+   "verdict": "pass",
+   "why": "Sound. Snorri, chapter 34: those sent to her are 'men dead of sickness or of old age'. Egil's poem ends with him waiting for Hel gladly. The stem keeps to that chapter.",
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.sagadb.org/egils_saga.en"
+   ]
+  },
+  "ac00e01303": {
+   "verdict": "pass",
+   "why": "Sound. Some of them will likely go to the house of Ran, and will not do well there unless they come 'in glorious array'; so each should have gold on him.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/24420/pg24420-images.html"
+   ]
+  },
+  "c9ee149f1e": {
+   "verdict": "pass",
+   "why": "Sound. Beds, looms, a mill, kitchen things, food, tents, a wagon and sleds: the same needs and work, whether for a journey or for a life in the mound.",
+   "sources": [
+    "https://grokipedia.com/page/Oseberg_Ship",
+    "https://en.wikipedia.org/wiki/Oseberg_Ship"
+   ]
+  },
+  "5161264572": {
+   "verdict": "pass",
+   "why": "Sound. A pole stood on the breast 'until a priest came'; then it was pulled out, holy water was poured into the hole, and the service was held. Nothing in the saga of a stake that holds the dead down, stands for a cross or lets a soul out.",
+   "sources": [
+    "https://canadianmysteries.ca/sites/vinland/archives/chapterinbook/3845en.html",
+    "https://www.sagadb.org/eiriks_saga_rauda.en"
+   ]
+  },
+  "0dc83e2dd7": {
+   "verdict": "pass",
+   "why": "The reader's thin is mended from Snorri himself: dying, Odin said that he was going to Godheim, the home of the gods, and would welcome his friends there. 'He grew old' is not in the text (he died of sickness), so that is set right too, and 'he too fell sick' now has something to point to.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He grew old and died in his bed.",
+     "new": "He ruled the Swedes, and he fell sick and died in his bed."
+    },
+    {
+     "where": "question",
+     "old": "died by weapons were to be his.",
+     "new": "died by weapons were to be his. He was going to the home of the gods, he said, and he would welcome his friends there."
+    },
+    {
+     "where": "question",
+     "old": "After him King Njord ruled the Swedes.",
+     "new": "After him Njord was king."
+    }
+   ],
+   "sources": [
+    "https://is.wikisource.org/wiki/Heimskringla/Ynglinga_saga/9",
+    "https://en.wikisource.org/wiki/Heimskringla/Ynglinga_Saga"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He grew old and died in his bed.",
+     "new": "He ruled the Swedes, and he fell sick and died in his bed."
+    },
+    {
+     "where": "question",
+     "old": "died by weapons were to be his.",
+     "new": "died by weapons were to be his. He was going to the home of the gods, he said, and he would welcome his friends there."
+    },
+    {
+     "where": "question",
+     "old": "After him King Njord ruled the Swedes.",
+     "new": "After him Njord was king."
+    }
+   ],
+   "was": "66ae0cd400"
+  },
+  "62c00b6824": {
+   "verdict": "pass",
+   "why": "The reader's thin is mended with two facts from Ibn Fadlan: each trader speaks to his god as 'Lord', and in about an hour ('scarcely an hour') all was ash. Two wrong choices would still have made the man glad for the chief (a god pleased with the burial, a loving father who had come), so a few words of each are changed: both stay beliefs about the wind, and neither is a reason to be glad for the dead man. The context gives his own words.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Most scholars take them for Norsemen.",
+     "new": "Most scholars take them for Norsemen. Each man prayed to a god whom he called his lord."
+    },
+    {
+     "where": "question",
+     "old": "sprang up and drove the flames higher.",
+     "new": "sprang up and drove the flames higher. In about an hour it was all ash."
+    },
+    {
+     "where": "question",
+     "old": "One of the men told",
+     "new": "As it burned, one of the men told"
+    },
+    {
+     "where": "choices",
+     "old": "A god had sent it to show that the burial pleased him",
+     "new": "A god had sent it to show who must be chief next"
+    },
+    {
+     "where": "choices",
+     "old": "who loved him, had come in it",
+     "new": "who loved him, was weeping in it"
+    },
+    {
+     "where": "context",
+     "old": "In about an hour it was all ash, and the men raised a round mound over the place.",
+     "new": "Out of love for the chief, he said, his lord had sent the wind to take him away within the hour. When the fire was out, the men raised a round mound over the place."
+    }
+   ],
+   "sources": [
+    "https://voluspa.org/ibn.htm",
+    "https://ethicsofsuicide.lib.utah.edu/selections/ibn-fadlan/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Most scholars take them for Norsemen.",
+     "new": "Most scholars take them for Norsemen. Each man prayed to a god whom he called his lord."
+    },
+    {
+     "where": "question",
+     "old": "sprang up and drove the flames higher.",
+     "new": "sprang up and drove the flames higher. In about an hour it was all ash."
+    },
+    {
+     "where": "question",
+     "old": "One of the men told",
+     "new": "As it burned, one of the men told"
+    },
+    {
+     "where": "choices",
+     "old": "A god had sent it to show that the burial pleased him",
+     "new": "A god had sent it to show who must be chief next"
+    },
+    {
+     "where": "choices",
+     "old": "who loved him, had come in it",
+     "new": "who loved him, was weeping in it"
+    },
+    {
+     "where": "context",
+     "old": "In about an hour it was all ash, and the men raised a round mound over the place.",
+     "new": "Out of love for the chief, he said, his lord had sent the wind to take him away within the hour. When the fire was out, the men raised a round mound over the place."
+    }
+   ],
+   "was": "dd5fce25d0"
+  }
+ }
+}
