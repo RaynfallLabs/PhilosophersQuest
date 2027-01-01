@@ -272,6 +272,11 @@ question for BOTH before you hand in.
   things that a reader asks. Genesis and Judges do not tell. A stem that says "the Bible does not say why" closes the question; a stem that is silent leaves
   the reader hunting for a reason among the choices.
 - **Never carry a person through two sentences and then drop that person.** If the man with Saul's crown stands in the stem, the question is about him, or he goes.
+- **For a Bible story, look for each wrong choice in the later Jewish and Christian tellings too** (the Greek Esther, Josephus, the Talmud and the Midrash,
+  Rashi, the old commentaries). Haman's charge that the Jews paid no taxes, and Nathan's story as a reminder of David's poor days, were both offered as
+  wrong, and both are old and honored readings.
+- **Choices that answer the same question in the same shape.** If the scene is a charge, all four are charges; if it is a fear, four fears; if it is a small
+  sound after great ones, four small things. The one of its own kind is the key, and everyone sees it.
 - **When a key names a motive, the stem must show that motive at work.** Gareth wanted to find out who would be his friend, and the stem spoke only of
   those who laughed at him, so four motives fitted. One clause on the two knights who were kind to him decides it.
 

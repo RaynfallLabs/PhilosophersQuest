@@ -85,6 +85,9 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `saul-jonathan-and-david`: the stem of 07d5bb85f3 (Saul and Jonathan dead) hints at the key of e6221ee20a (Endor). Keep both only if nothing better is lost.
 - `deborah-gideon-and-the-judges`: f7baa19482 (the honor will go to a woman) and 8ca25dad1d (Jael) help each other; the two on Jephthah's vow
   (98b3953482, 8e82bc250b) tell one scene, so keep one.
+- `king-david-and-his-sins`: the question on Uriah at the palace door leans on the one on what David hoped for; if one must go, drop the latter. The four
+  Absalom stems hint at Nathan's warning.
+- `queen-esther`: what was done for Mordecai (nothing) is the lightest.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
