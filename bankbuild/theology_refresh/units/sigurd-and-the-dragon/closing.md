@@ -38,7 +38,7 @@
 - Told Brynhild: the faithful lover. The same.
 - Another drink: what worked once. The same.
 
-**Q9. What proved it?** Because whoever "had really come to her through the fire" had been given something by her, and only he could have passed it on, a ring on Gudrun's hand proved it.
+**Q9. What proved it?** Because Brynhild had met the rider alone, only he ("who had really come to her through the fire") could have had a ring from her own hand, and now his wife was wearing it. (The stem does not say that she gave him anything: that is the turn that is asked.)
 - The words: only the rider heard them. Against it: nothing in the stem; the tale decides.
 - The cloak: fire burns. Against it: nothing in the stem; the tale decides.
 - The shape: magic did it once. Against it: the two queens are bathing, and no one else is there in the stem.
