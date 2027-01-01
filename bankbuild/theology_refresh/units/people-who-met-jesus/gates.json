@@ -1,12 +1,22 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "349e0aa603: no scene reader has read this stem",
+  "7ff0bf0df0: no scene reader has tried these choices: ['To give all of his goods to the poor, and go wherever Jesus went', 'To take no more than was due from then on, and make all his men do the same', 'To give the poor half of his goods, and pay back more than he had taken wrongly', 'To give up his post that same day, and never collect a tax for Rome again']",
+  "d114ead286: no scene reader has read this stem",
+  "66e919b17b: no scene reader has read this stem",
+  "33803b1838: no scene reader has tried these choices: ['He asked for some time to think it over', 'He sold it all gladly, and went with Jesus', 'He asked if giving a part would be enough']",
+  "615c23c3d4: no scene reader has tried these choices: ['God would ask a rich man how he had come by his riches', 'A rich man could, if he prayed harder than a poor man had to']",
+  "e551a2aa94: no scene reader has read this stem",
+  "10fc00b43e: no scene reader has read this stem",
+  "673f2d4457: no scene reader has tried these choices: ['He told them that their law let no one arrest a teacher']"
+ ],
  "questions": {
-  "3fb618f219": {
+  "349e0aa603": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(143>85)"
+    "voice: too_long(138>85)"
    ],
    "flag": []
   },
@@ -26,19 +36,19 @@
    ],
    "flag": []
   },
-  "866b60e7de": {
+  "d114ead286": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(131>85)"
+    "voice: too_long(133>85)"
    ],
    "flag": []
   },
-  "0344022e5e": {
+  "66e919b17b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(120>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
@@ -58,19 +68,19 @@
    ],
    "flag": []
   },
-  "18d65e943f": {
+  "e551a2aa94": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(88>85)"
+    "voice: long(85>70)"
    ],
    "flag": []
   },
-  "9f5a898626": {
+  "10fc00b43e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(86>85)"
+    "voice: too_long(106>85)"
    ],
    "flag": []
   },
@@ -83,5 +93,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }
