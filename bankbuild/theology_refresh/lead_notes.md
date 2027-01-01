@@ -68,6 +68,8 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 
 - `the-stories-in-paint-and-stone` (T4): what the friends did when Jesus said that one of them would betray him ("Is it I?") is keyed in
   `the-last-supper-and-the-garden`. The painting question must key the picture (which moment Leonardo chose, or how he marks Judas), and not the friends' question.
+- **To be read again:** `orpheus-echo-and-narcissus` 6447b67060 (Pygmalion's kiss) had one wrong choice changed after its last reading ("Her lips had turned to gold").
+  Put the unit in the next blind re-reading, whatever lesson that is for.
 
 ## For the pick (which of the ten to leave out)
 - `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.
