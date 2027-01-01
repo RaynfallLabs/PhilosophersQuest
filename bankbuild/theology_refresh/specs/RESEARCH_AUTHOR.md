@@ -266,6 +266,10 @@ question for BOTH before you hand in.
   Odysseus "something": an herb, a ring, a cup? It changes nothing.) Hook it to a reason, or tell it and ask what came of it.
 - **A spent rival.** When a clause of the stem rules out each wrong choice in turn, the key is what is left, and nobody
   needs the story. Change the choice, and take the clause out again.
+- **Do not ask "who was he?" when the stem holds nothing that tells one name from the next.** Who taught Cu Chulainn was asked three ways, and blind
+  readers could only guess. Tell the name in the stem, and ask what happened or why.
+- **When a key names a motive, the stem must show that motive at work.** Gareth wanted to find out who would be his friend, and the stem spoke only of
+  those who laughed at him, so four motives fitted. One clause on the two knights who were kind to him decides it.
 
 ## Lessons of the six shipped banks
 - **Do not say more than the source.** A flat word where the text says less ("every", "only", "never"); a

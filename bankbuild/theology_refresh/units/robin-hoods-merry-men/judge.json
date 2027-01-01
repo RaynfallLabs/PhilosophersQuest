@@ -1,0 +1,161 @@
+{
+ "unit": "robin-hoods-merry-men",
+ "questions": {
+  "f1b8aefb29": {
+   "verdict": "revise",
+   "blind_pick": "The stranger knocks Robin in, and right. 'The stranger said that he would pay it back.'",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The right thing to ask, and most kids will say that the hero wins. But the last line before the question hands them the other answer. The scene reader: 'that line leans hard the other way', and after it a draw 'leads nowhere'.",
+     "fix": "Take that line out, and give the rule of the fight in its place (F3). Stem: \"The outlaw Robin Hood met a stranger on a long, narrow bridge over a brook. An old ballad, a song that tells a story, says that neither man would step back to let the other pass. Robin reached for an arrow. The stranger, who had only a long wooden staff, called him a coward. So Robin put his bow down and got himself a staff of oak, and they fought on the bridge. The man who was knocked into the water would lose. Robin got in the first hard blow. How did the fight end?\" Choices (key first): \"The stranger knocked Robin into the brook\" / \"Robin knocked the stranger into the brook\" / \"The bridge broke, and they both fell in\" / \"Neither could win, and they shook hands\"."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The ballad does not say that they met in the middle, and he gets his staff from a thicket, not from a tree that he cuts (the fact-checker).",
+     "fix": "As in the stem above."
+    }
+   ]
+  },
+  "5d847a38b8": {
+   "verdict": "revise",
+   "blind_pick": "Seven feet tall, and right. A man named Little, and it is 'such a good joke': so he was big. No story needed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'Little' and 'such a good joke' spell the key by its opposite. The scene reader worked it out 'from the name being funny', and crossed out the smallest man because calling him Little is no joke. Nobody needs the ballad, and everybody who has heard of Little John knows it already.",
+     "fix": "Tell the joke (the scope's core item stands in the stem), and ask for the scene that makes it (F5, F6). Stem: \"Robin Hood had fought a stranger on a bridge, and liked him so well that he asked him to join his band of outlaws. The man was about seven feet tall, with huge arms and legs. In the old ballad, he said that his name was John Little. One of the outlaws said that such a name would have to be changed. They turned it around, and he was Little John ever after. They held a feast for him that day, with plenty of strong drink. How did they give the giant his new name?\" Choices (key first): \"They baptized him, as if he were a newborn baby\" / \"They knighted him, as if he were a great lord\" / \"They crowned him, as if he were a king of the woods\" / \"They buried his old name, as if a man had died\". Context: 'The ballad calls him a \"pretty sweet babe\". Little John became Robin's second in command, and he is in the oldest songs about Robin Hood that we have.'"
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context is wrong: nobody pours ale in the ballad (that is Howard Pyle's, 1883), and 'Robin's best friend' has no source. The ale at the christening is Pyle's too; the ballad has strong drink (the fact-checker).",
+     "fix": "Use the context above, and 'strong drink' in the stem."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "'Why was it such a good joke?' can mean the whole christening, and then an old graybeard or a priest baptized like a baby is a good joke too (the scene reader).",
+     "fix": "The rewrite above mends it."
+    }
+   ]
+  },
+  "58ebd41234": {
+   "verdict": "ok",
+   "blind_pick": "He threw Robin in. The silence until the middle of the stream leads there, but taking him back and dipping him were live. Fair.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Robin had heard that the friar could beat him and all his men, with the bow; the ballad does not say 'in a fight'. And 'Later tellers' call him Friar Tuck cannot be shown: a play of about 1560 tells this very fight and names him (the fact-checker).",
+     "fix": "'... could beat him, and all his men too.' Context: 'This ballad never gives his name, but other old tellings of the same fight call him Friar Tuck.'"
+    }
+   ]
+  },
+  "b2148ceb46": {
+   "verdict": "revise",
+   "blind_pick": "The dogs, and right. A whistle calls a dog, and 'Who, or what' says that they are not men.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Who, or what, were they?' shuts out the two choices that are people: the scene reader says so of both. That leaves a dog and a hawk for a man who whistles.",
+     "fix": "End on the whistle, and let it call three kinds of animal. Stem: \"Robin Hood fought a friar, a man of the church, beside a stream. In an old ballad they fought with swords for six hours. At last Robin asked a favor: to blow his horn three times. The friar let him, and fifty of Robin's men came running with their bows. Then the friar asked a favor of the same kind, to whistle three times, and Robin agreed. What happened when he whistled?\" Choices (key first): \"Fifty fierce dogs came running, one for each of Robin's men\" / \"Fifty monks came running, with swords under their robes\" / \"Fifty hawks came down, one for each of Robin's men\" / \"His great horse came running, and he rode off laughing\"."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The context has it the wrong way around: Robin had not 'seen enough'. Little John shot ten of the dogs, and it was the friar who called for peace (the fact-checker). And in the old play the friar's helpers carry clubs and staves, so no clubs in a wrong choice.",
+     "fix": "Context: 'The dogs caught the arrows in their mouths. Then Little John shot ten of them, and the friar called for peace. Robin offered him gold every Sunday and new clothes on every holy day, if he would come and live with him.'"
+    }
+   ]
+  },
+  "eef3457a76": {
+   "verdict": "revise",
+   "blind_pick": "The robe on Little John, as the funniest; the archers were just as likely. Fair.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is open: the key leans on a man whom the stem never names ('Who is Little John? Nobody has told me'), and the stem does not say that the girl wanted Alan. The archers in a wrong choice come from nowhere, though the ballad has them in the church.",
+     "fix": "Say 'one of his outlaws' in the key, and name Little John in the context. Bring the archers in, as the ballad does (F15). Stem: \"Alan-a-Dale and the girl he loved were going to marry, but she was taken from him and promised to a rich old knight. In an old ballad, Robin Hood walked into the church on the day, and stopped the wedding. The bride, he said, should choose for herself. He blew his horn, and his archers came in with Alan. Then he told the bishop to marry her to Alan at once. The bishop refused. By law, the names of the two had to be called out in church three times first, in case anybody knew a reason against it. What did Robin do?\" Choices (key first): \"He put the bishop's robe on one of his outlaws, who did it all\" / \"He had his archers take aim, until the bishop gave in\" / \"He kept everyone in the church until three days had gone by\" / \"He gave the bishop a bag of gold to forget about the law\"."
+    }
+   ]
+  },
+  "839aadf336": {
+   "verdict": "revise",
+   "blind_pick": "Maid Marian, and right. 'The two were put together' sounds like a couple, and she is the only woman.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The only woman of the four, and 'in time the two were put together' makes a couple. The scene reader got there 'only by guessing that'. Anyone who has seen a film picks her.",
+     "fix": "Turn it around: say that she is missing, and ask where she came from, which is the scope's core item (F18). Stem: \"A girl who loves the books about Robin Hood reads the oldest songs about him that we have, more than five hundred years old. She finds the sheriff, Little John and Will Scarlet. But nobody in them is called Maid Marian, the woman whom Robin loves in the books. People in England knew a Maid Marian before writers gave her to Robin, and not from a song about outlaws. Where did this Marian come from?\" Choices (key first): \"From the games and dances that villages held every May\" / \"From the stories of King Arthur and his knights\" / \"From an old song about a poor miller's daughter\" / \"From the true story of a queen who ran away\". Context: 'In some villages Marian was the queen of the May games, and wore flowers. Someone played Robin Hood there too, and by the 1500s the two were put together.'"
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "Nothing in the stem shuts out the sheriff, Will Scarlet or Little John: that they are in the oldest songs is a fact that the reader cannot know (the scene reader).",
+     "fix": "The stem above says who is in them."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'To welcome the spring' is not in the sources, and nobody knows who was in Robin's story 'from the start' (the fact-checker).",
+     "fix": "Leave both out, as above."
+    }
+   ]
+  },
+  "1c751376c3": {
+   "verdict": "revise",
+   "blind_pick": "She knew his voice, and right. 'He called out to him to stop' comes just before the question. Without that I would have said the hair.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem ends on his calling out to her, and then asks how they knew each other. The scene reader: the key 'follows straight from his calling out', and the ring and the hair have nothing to lead to them.",
+     "fix": "Move his words out of the stem and into the key. The hair, which everyone expects, is then live. Stem: \"Maid Marian loved Robin Hood, but he had to go and live in the forest. In one of the later ballads, she missed him so much that she dressed as a serving boy, took a sword and a bow, and went to look for him. When they met, Robin was in disguise too, and neither knew the other. They fought for an hour, and blood ran down Robin's face. He admired the boy's courage. How did they find out who they were?\" Choices (key first): \"He told the boy to stop, and she knew his voice\" / \"He blew his horn for help, and she knew the sound\" / \"Her hat was knocked off, and her long hair fell down\" / \"She wore a ring, and he saw that he had given it to her\"."
+    }
+   ]
+  },
+  "e2d2e43398": {
+   "verdict": "ok",
+   "blind_pick": "A feast, and not a penny taken. He denies being a traitor, so something loyal; but half the gold for the king, and 'speak up for me', are loyal as well. Fair: the rivals are as loyal as the key.",
+   "issues": []
+  },
+  "c14504f1ce": {
+   "verdict": "revise",
+   "blind_pick": "The strong blow, and right. 'Told him not to be gentle' leads to it, and no king wears a crown under a hood. But the key did not tell me how he knew.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. 'How did Robin find out who his guest was?' is not answered by 'he looked hard at the man's face', for the stem does not say that Robin had ever seen the king. The crown and the ring with the king's seal are better answers to that question than the key is. The answer stops one step short.",
+     "fix": "Tell how he knew him, and ask what he did (F26, F28, F29). Stem: \"The king of England rode into the forest dressed as an abbot, the head of a house of monks. He had come to catch Robin Hood. In the longest of the old songs, Robin did not know him, and let him watch the outlaws shoot. Anyone who missed the mark had to take a blow on the head. Then Robin himself missed. He told his guest to hit him, and not to be gentle, and the blow nearly knocked him down. There was strength in that arm, said Robin. He looked hard at the man's face, and saw that he was the king. What did he do?\" Choices (key first): \"He knelt, with all his men, and asked the king for mercy\" / \"He held the king prisoner, until he had promised a pardon\" / \"He struck the king in his turn, for a game was a game\" / \"He led his men away, and left the king alone in the trees\". Keep the context's last two lines on Edward and Richard, and say there that the king forgave him and all his men."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'So strong a blow that he looked' is a cause that the song does not give: the blow comes, and then he looks (the fact-checker). Asking 'what made him look?' would key the same thing.",
+     "fix": "The stem above tells the two in order and gives no cause."
+    }
+   ]
+  },
+  "bac6c6e773": {
+   "verdict": "ok",
+   "blind_pick": "He stayed. 'So sad he felt he would die' and 'near his old forest' lean that way, but the man who keeps his word on the seventh day is a real rival. Fair.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "The song has mercy for Robin and his men, and no word for 'everything' (the fact-checker).",
+     "fix": "'... met Robin Hood in the forest, and forgave him and all his men.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Core: all asked or told. Why neither man would step back has no reason in the ballad, so it is rightly told and not keyed; what Robin offered the friar is in a context. Two keys have the same outcome, Robin in the water (f1b8aefb29 in the brook, 58ebd41234 in the stream): both are core and both may stand, but a player who has met one will guess the other, so if the pick leaves one of this unit out, think of these two together. Two questions had keys that the stem gave away by plain sense (5d847a38b8, 839aadf336), and both are mended by telling that half and asking the next thing. After the change Little John's size stands only in the stem of 5d847a38b8. In c14504f1ce the king must not be called Richard, and in e2d2e43398 he must be. Contexts need the fact-checker's four corrections."
+}

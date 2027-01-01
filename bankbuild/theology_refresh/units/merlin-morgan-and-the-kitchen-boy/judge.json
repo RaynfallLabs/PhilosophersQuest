@@ -1,0 +1,144 @@
+{
+ "unit": "merlin-morgan-and-the-kitchen-boy",
+ "questions": {
+  "dd68e7a7fa": {
+   "verdict": "ok",
+   "blind_pick": "Nothing could stop it. He sees what is going to happen; but the king dying in his place, and magic only for the king, are both things that a wizard would say. Fair.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "In the context the order is turned around: Merlin says that the king will miss him before the king's advice, not after (the fact-checker).",
+     "fix": "'He had told the king that he would miss him, and would rather have him back than keep all his lands.'"
+    }
+   ]
+  },
+  "561d46d129": {
+   "verdict": "revise",
+   "blind_pick": "Only Nimue could free him, and right. 'She used magic to shut him in.'",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem says who shut him in and how, and the key names her again. The rivals have nothing in the scene behind them: a dead man does not talk to a knight, and the scene reader says of the king and of Nimue's death that the stem 'does not lead there'.",
+     "fix": "Leave her deed for the key, and give each rival a root in the scene (F8, F9). Stem: \"The wizard Merlin was in love with Nimue, a young lady at King Arthur's court, and followed her everywhere. She did not love him. She was tired of him, and afraid of him too, for people said that his father was a devil. But she was friendly until she had learned his magic. Then she asked him to go under a great stone and tell her about a wonder that was there. He went, and he did not come out. Later, in Malory's tale, a knight heard his sad cries and tried to lift the stone. Merlin told him to stop. Why was it no use?\" Choices (key first): \"Nimue had shut him in there, and only she could free him\" / \"He had promised Nimue to stay there, and he would not break it\" / \"The stone would have fallen on them both, and crushed them\" / \"Only King Arthur, who drew the sword, could lift that stone\". The context stays."
+    }
+   ]
+  },
+  "4408dd31d5": {
+   "verdict": "revise",
+   "blind_pick": "The swap, and right. Excalibur cuts steel, and it is the other man's sword that cuts. But a spell on Excalibur fitted every line too.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open twice. First, 'Morgan had put a spell on Excalibur to make it weak' fits every sentence, and 'she knew magic' pushes the reader to it: that any sharp sword draws blood does not rule it out. That is a second right answer. Second, why is Morgan sending Arthur his own sword?",
+     "fix": "Say how he came to be without it, drop the spell on Excalibur, and let each rival explain one half and not the other. Stem: \"King Arthur fell asleep on a ship and woke up in a prison, and he had to fight a knight to go free. Helmets hid their faces, and neither man knew who the other was. Before the fight, a girl brought him a sword. It was Excalibur, she said, and his half sister, Morgan le Fay, had sent it with her love. Arthur trusted her. But in Malory's telling she knew magic, and wanted him dead. Excalibur used to cut through steel. The king struck hard, but his sword would not bite. The other knight's drew blood at every blow. What was wrong?\" Choices (key first): \"The other knight had Excalibur, and Arthur had only a copy\" / \"The other knight was Morgan herself, in the shape of a man\" / \"Morgan had cursed Arthur, so that no sword would serve him\" / \"The other knight had armor that even Excalibur could not cut\". Malory says that Arthur gave Morgan the scabbard to keep, and not the sword (II.11), so do not write that she had the sword in her care. The ship and the prison are in IV.6 and F12."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Accolon was no stranger: he was a knight of Arthur's own court, and had been hunting with him. What is true is that neither knew who the other was in the fight (the fact-checker).",
+     "fix": "'Neither man knew who the other was', and 'the other knight' for 'the stranger' all through."
+    }
+   ]
+  },
+  "0c4556498e": {
+   "verdict": "ok",
+   "blind_pick": "The other man's sword falls. Mending the broken sword and showing him the king's face were just as likely, and the stem leans to those. Fair.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "In the context, 'Arthur forgave him' is more than Malory says: he grants mercy, and calls him a traitor in the same speech (the fact-checker).",
+     "fix": "'Arthur spared him, though he called him a traitor. He put more of the blame on his own half sister, Morgan le Fay, who had planned it all.'"
+    }
+   ]
+  },
+  "8aaee7f784": {
+   "verdict": "ok",
+   "blind_pick": "Into deep water. She wants him dead, so if she cannot keep it he shall not have it; putting it on was live. Fair.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "'She gave it back to him' falls to 'wanted him dead', and the key is a little longer than the rest.",
+     "fix": "Change it to \"She gave it to one of her men, who rode off another way\"."
+    }
+   ]
+  },
+  "27784ad481": {
+   "verdict": "ok",
+   "blind_pick": "The girl must wear it. It is the plain test of a gift that may be a trap, but sending it back for Morgan to wear is the same idea. Fair.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "An oath is no test, for a liar would swear (the scene reader).",
+     "fix": "\"He must have a priest bless it before the whole court\"."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "In the context, 'a king's robe was not fit for her' can be read as 'not good enough for her' (the fact-checker).",
+     "fix": "'The girl said that it was not right for her to wear a king's robe, but Arthur made her put it on.'"
+    }
+   ]
+  },
+  "6dd8c1f67f": {
+   "verdict": "revise",
+   "blind_pick": "Food and drink, but only because the other stems on the sheet call him a kitchen boy. From this stem alone the stables fitted as well.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is open: 'a servant's place in the stables for a year' fits every sentence as well as the key. It is humble, it lasts the year, and no gentleman's son would ask for it. The silver for his mother has nothing behind it.",
+     "fix": "Give the king's own words, which settle it: he had never refused that to friend or foe (Malory VII.1, in the same chapter as F26 and F27). Stem: \"A tall young stranger came to King Arthur's feast and would not tell his name. In Malory's telling, he asked the king for three gifts, the first one now and the other two in a year. Arthur liked the look of him. When he heard what the first one was, he told him to ask for something better, for he would give that much to any man, friend or enemy. But Kay, who ran the king's house, sneered. This was no gentleman's son, he said, for a gentleman's son would have asked for a horse and armor. What was the first gift?\" Choices (key first): \"Enough to eat and drink for a year\" / \"A place to sleep in the king's hall for a year\" / \"A warm coat and a pair of good boots\" / \"A seat at the king's table for one night\"."
+    }
+   ]
+  },
+  "4c52e6a908": {
+   "verdict": "ok",
+   "blind_pick": "Lynette must ask for the man's life. An apology to the kitchen boy was just as likely. Fair, and a fine turn.",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'A knight in green armor' will be taken for the Green Knight of the Gawain lesson, in this same grade. He has nothing to do with him (F33).",
+     "fix": "Say only 'Then a knight fought him and lost, and begged for his life.'"
+    }
+   ]
+  },
+  "835bb313e6": {
+   "verdict": "revise",
+   "blind_pick": "They made him angry. It is the only one that joins insults to fighting, but keeping him from pride is the moral that a teacher would choose. Fair, once the stem says helped to do what.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's finding is open: 'helped him' to do what? For a boy who wins fight after fight and stays polite, 'kept him from being too proud' is as good an answer as the anger.",
+     "fix": "Say 'to win', as Malory does (they 'furthered me in my battle', F37). Stem: \"A boy from King Arthur's kitchen was on his way to save a lady from her enemy. Her sister Lynette showed him the road, and she did not want him, for she had asked the king for a great knight. As Malory tells it, she insulted him for days. He smelled of grease, she said, and he won his fights only by luck. He won one after another, and never gave her a rude word back. At last she was ashamed, and wondered aloud what kind of man would put up with her so politely. Her insults had even helped him to win, he said. How had they helped?\" Choices (key first): \"They had made him angry, and he had fought harder\" / \"They had taken his mind off his fear in the fights\" / \"They had kept him from being too proud of himself\" / \"They had made the other knights think him weak\". The new fourth choice takes the place of the faults that he mended, for nobody can mend a smell of grease."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "She does not ask him how he can put up with her; she says that she marvels what manner of man he is (the fact-checker).",
+     "fix": "As in the stem above."
+    }
+   ]
+  },
+  "5fee689c51": {
+   "verdict": "revise",
+   "blind_pick": "Who would be his friend, half by guess. The stem spoke for the other three: the brother who did not know him, the two gifts that the king owed, the year of work and laughing.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The stem feeds the three wrong choices and says nothing at all of friends: 'The stem shows me only Kay, who laughed, and a brother who did not know him.' The key comes from nowhere.",
+     "fix": "One clause mends it: how others treated him (F40). Stem: \"No one at King Arthur's court knew who the new kitchen boy was, and he would not say. He was Gareth, a king's son. King Arthur was his uncle, and the great knight Gawain was his own brother, but even Gawain did not know him. In Malory's telling, he ate and slept among the kitchen boys for a whole year. Kay, who ran the king's house, laughed at him. Two of the knights gave him money and clothes. When the year was over, the king was to give him two gifts. He could have lived well elsewhere, he told a lady later, and had done it all as a test. What did he want to find out?\" Choices (key first): \"Who would be his friend when he seemed to be nobody\" / \"How long it would take his brother to know him\" / \"Whether the king would keep his word to a poor man\" / \"How much hard work and laughter he could stand\". The context then says who the two were: Gawain, who did not know that he was helping his own brother, and Lancelot."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Three tales well chosen from Malory, and nobody is made better or worse than the text has him or her. Core: one thing is only in a context, the other two gifts that Gareth asked for (a quest, and to be made a knight by Lancelot). It can stay there: the stem of 4c52e6a908 tells the quest. Who Gareth was is told in 5fee689c51, and what Arthur lost in Merlin is in the context of dd68e7a7fa. Two scene gaps (4408dd31d5, 5fee689c51) and two thin stems were still open. Pairs: the stems that say 'kitchen boy' help with 6dd8c1f67f (that is how I picked it), so if the pick leaves one out, 6dd8c1f67f is the one. With the rewrite of 561d46d129, 0c4556498e may still say that Nimue had learned her magic from Merlin."
+}
