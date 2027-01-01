@@ -1,0 +1,105 @@
+# Who Told the Myths? (T5, 9th grade): fact sheet
+
+## The story in short
+Somebody made every one of these stories. First there were singers. They could not write, and they made their long songs as they sang, with a stock of ready phrases that fit the beat. Of things no living man had seen, they asked the Muses. Homer's two poems come out of that craft, by one man or by many. Hesiod, a shepherd, said that the Muses had met him among his sheep and told him that they could lie as well as tell the truth. Then he set all the gods in order.
+
+Three hundred years later, in Athens, poets put the old stories on the stage at the spring festival of Dionysus, for a prize. They changed what they liked. Euripides let women and slaves speak their minds, and people quarreled over whether a poet ought to show such things. No book and no priest settled which story was right. A poet could ask Zeus himself which of two peoples had lied about his birth.
+
+Then the Romans took the stories up. Virgil spent eleven years on a poem that was to be for Rome what Homer's were for the Greeks, and when he was dying he wanted it burned. Ovid told the stories of people changed into other things, with a smile, and ended his days in exile for a poem and a mistake.
+
+And the stories went on growing. The river that made Achilles safe, and the little daughter of King Midas, both came in long after the first tellers were dead.
+
+## Facts
+- F1: Milman Parry went to Yugoslavia in 1933-35 with Albert Lord and a recording machine that cut aluminum discs, to hear how long poems are made by singers who do not write. He died in 1935, at 33. https://grokipedia.com/page/Milman_Parry ; https://en.wikipedia.org/wiki/Milman_Parry . The Iliad has about 15,700 lines (https://grokipedia.com/page/Iliad).
+- F2: They asked in a Turkish coffee house for the best singer, and were sent to Avdo Mededovic, a peasant farmer. "Does he know how to read or write?" "No, brother!" He sang to a gusle, a fiddle with one string. https://mpc.chs.harvard.edu/intro . His longest songs had 13,331 and 12,311 lines. https://en.wikipedia.org/wiki/Avdo_Mededovic (the page spells it with its Slavic letters).
+- F3: Mumin Vlahovljak sang "Beciragic Meho," which Avdo did not know, while Avdo sat in the room. Avdo had not been told that he would be asked for it. Asked, he said that it was a good song and well sung, but that he thought he could sing it better. Mumin's had 2,294 lines, and Avdo's 6,313. "The ornamentation and richness accumulated, and the human touches of character ... imparted a depth of feeling that had been missing." Albert Lord, The Singer of Tales, chapter 5, https://chs.harvard.edu/chapter/5-songs-and-the-song-pp-99-123 (read through the search tool; the page itself came back empty).
+- F4: "In answer to him spoke swift-footed Achilles," Iliad 1.84, and "In answer to him spoke swift-footed brilliant Achilles," 1.121, Murray. He "sat beside his swift-faring ships," "swift-footed Achilles," and went neither to the gathering nor to war, 1.488-491. https://www.theoi.com/Text/HomerIliad1.html . The ships were "drawn up on the shore of the grey sea," 14.30. https://www.theoi.com/Text/HomerIliad14.html
+- F5: In the Greek of 1.84 (ton d' apameibomenos prosephe podas okys Achilleus) the opening is the longer and the name the shorter; in 1.121 (ton d' emeibet' epeita podarkes dios Achilleus) the opening is the shorter and the name the longer. The line has six feet. The two English lines in the stem are our own, made so that each has six beats, as the Greek has. https://www.uvm.edu/~jbailly/courses/CLAS24TrojanWar/epithetsFormulaeMeterTLG.html
+- F6: Parry, 1928: the epithet is chosen by how much of the line is still to be filled, and not by what the hero is doing. His formula is "a group of words which is regularly employed under the same metrical conditions to express a given essential idea." https://en.wikipedia.org/wiki/Milman_Parry ; https://grokipedia.com/page/Epithets_in_Homer
+- F7: The Phaeacians: "Far off we dwell in the surging sea, the furthermost of men, and no other mortals have dealings with us," Odyssey 6.204-205. https://www.theoi.com/Text/HomerOdyssey6.html . Odysseus has not told his name when the singer sings of Troy. He draws his cloak over his head and weeps, while the Phaeacians take delight, 8.83-92.
+- F8: At supper he sends Demodocus a cut of the boar, and praises him above all mortals: the Muse must have taught him, or Apollo, for he sings all that the Achaeans did and suffered "as though haply thou hadst thyself been present, or hadst heard the tale from another." Odyssey 8.474-491, Murray, https://www.theoi.com/Text/HomerOdyssey8.html ; Butler has "so accurately do you sing," https://www.gutenberg.org/files/1727/1727-h/1727-h.htm . He says the same of the song of the horse: if it is told aright, he will tell all men that the god gave the gift, 8.496-498.
+- F9: Before the list of the ships: "Ye are goddesses and are at hand and know all things, whereas we hear but a rumour and know not anything." Iliad 2.485-486, Murray. https://www.theoi.com/Text/HomerIliad2.html
+- F10: The Muses taught Hesiod "while he was shepherding his lambs under holy Helicon": "Shepherds of the wilderness, wretched things of shame, mere bellies, we know how to speak many false things as though they were true; but we know, when we will, to utter true things." They gave him a rod of laurel, breathed a voice into him, and bade him sing of the gods. Theogony 22-34, Evelyn-White, 1914. https://www.theoi.com/Text/HesiodTheogony.html
+- F11: The Theogony is the oldest Greek poem we have that sets out the birth and the families of the gods in order. https://grokipedia.com/page/Theogony
+- F12: In Homer, Aphrodite is a daughter of Zeus, and her mother is Dione. Iliad 5.312 and 5.370. https://www.theoi.com/Text/HomerIliad5.html . In Hesiod she rises from the foam of the sea, before Zeus is born. Theogony 188-206; Zeus from 453.
+- F13: Some readers take the Muses' words as a blow at Homer's kind of song (Cambridge University Press, "Hesiod and the poetics of lyric"), and others as a way to ready hearers for a story that is not the one they know. https://theconversation.com/the-ancient-greeks-had-alternative-facts-too-they-were-just-more-chill-about-it-131815 . Herodotus 2.53: Homer and Hesiod made the families of the gods for the Greeks, and gave the gods their names, honors, skills and looks; he says that this is his own opinion. https://www.uvm.edu/~bsaylor/classics/hdt.2.50.html
+- F14: The plays were put on at the festival of Dionysus in Athens, in the spring, and poets competed for a prize. The Medea, in 431 BC, came third of three. https://grokipedia.com/page/Medea_(play)
+- F15: In the play Medea poisons the bride with a robe and a crown, and kills her two sons with a sword. Her husband, Jason, had left her for the king's daughter. Coleridge, https://classics.mit.edu/Euripides/medea.html
+- F16: Other old tellings: the Corinthian women killed the children at the altar of Hera, where they had fled (Parmeniscus); or the kin of King Creon killed them, and spread it about that Medea had done it (Creophylus). Each year seven boys and seven girls of the best families spent a year in the goddess's precinct, to make up for it. Notes to the Medea, https://diotima-doctafemina.org/translations/greek/hypotheses-and-selected-scholia-to-euripides-medea/ . Pausanias 2.3.6-7: the Corinthians stoned them. https://www.theoi.com/Text/Pausanias2A.html
+- F17: "Euripides, upon receipt of five talents from the Corinthians, transferred to Medea the charge of murdering the children" (the same notes, as a story that people told). Aelian has heard it too, Varia Historia 5.21. https://sententiaeantiquae.com/2015/07/22/the-tale-of-medea-was-corinthian-slander-aelian-varia-historia-5-21/ . Some think that another poet, Neophron, had Medea do it first. So the stem says "it may be only a tale," and nothing says that Euripides was the first.
+- F18: Aristophanes, Frogs. Euripides let the woman speak, and the slave, the master, the maiden and the old woman. Aeschylus: every man who saw his Seven Against Thebes longed to fight; nobody can say that he ever drew a woman in love. Rogers, https://www.gutenberg.org/files/7998/7998-h/7998-h.htm ; Johnston, https://web.viu.ca/johnstoi/aristophanes/frogs.htm
+- F19: Euripides: "My Phaedra story, did I make that up?" Aeschylus: "No, it was there. But it's a poet's task to conceal disgrace, not put it on parade." Children have a teacher, and grown men have the poets. Johnston, as in F18 (about line 1052). Rogers has the same sense.
+- F20: Dionysus goes down to fetch Euripides, because Athens has no good poet left, and takes Aeschylus home. https://grokipedia.com/page/The_Frogs . Phaedra, the wife of Theseus, falls in love with his son Hippolytus, and both die: Euripides, Hippolytus.
+- F21: Virgil worked at the Aeneid for eleven years. Augustus, away in the Cantabrian (Spanish) war, "demanded in entreating, and even jocosely threatening letters" something from it, a first draft or any part. Suetonius (Donatus), Life of Virgil 31, Rolfe. https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp . The same page: the poem was "a mirror of both the poems of Homer." Grokipedia says that no order for it is on record; an old note by Servius says that Augustus proposed it. The stem says only that he could hardly wait.
+- F22: He left some things unfinished so as not to check the flow of his thought, and put in props for the time being (Life 24). He wanted three years more. In his last illness he called for the boxes to burn the poem himself; nobody brought them (Life 35-39).
+- F23: Augustus had Varius and Tucca correct it, and the rule was to take out what was too much, and to add nothing: "Hence we find some of his half-complete short verses ... and others which were taken away as at the opening." Servius, Life of Virgil, https://livingpoets.awh.durham.ac.uk/w/index.php/Vita_Servii . https://en.wikipedia.org/wiki/Plotius_Tucca
+- F24: Varius left "the incomplete lines just as they were"; many afterwards tried to finish them, and failed (Life 41). Nisus the grammarian had heard from older men that Varius struck out the lines at the beginning of the first book (Life 42); they are four, "Ille ego qui quondam." There are 57 or 58 half-lines. https://grokipedia.com/page/Aeneid
+- F25: The Metamorphoses are stories of "forms transformed to bodies new and strange," 1.1. https://www.theoi.com/Text/OvidMetamorphoses1.html . Actaeon wanders in a wood that he does not know, comes on the goddess bathing, is made a stag before he can speak, and is killed by his own dogs. Metamorphoses 3.138-252. https://www.theoi.com/Text/OvidMetamorphoses3.html . In this bank Ovid's gods carry their Greek names.
+- F26: "Two charges, carmen et error, a poem and an error"; of the second he must be silent: "I'm not important enough to re-open your wound, Caesar." Tristia 2.207-210, Kline. https://www.poetryintranslation.com/PITBR/Latin/OvidTristiaBkTwo.php . The poem was the Art of Love. https://grokipedia.com/page/Ovid
+- F27: "Why did I see anything? Why make my eyes guilty?" "Actaeon, unaware, saw Diana unclothed: none the less he became his own hounds' prey." Tristia 2.103-106, Kline. The Latin has "inscius," not knowing.
+- F28: Augustus sent him to Tomis, on the Black Sea, in AD 8, when he was 50, and he died there. What he had seen was never known. https://en.wikipedia.org/wiki/Exile_of_Ovid
+- F29: Callimachus, Hymn 1, to Zeus: "My soul is all in doubt, since debated is his birth"; some say Ida in Crete, and some Arcadia; "did these or those, O Father, lie? 'Cretans are ever liars.' Yea, a tomb, O Lord, for thee the Cretans builded; but thou didst not die, for thou art for ever." Mair, 1921. https://www.theoi.com/Text/CallimachusHymns1.html . It is to be sung at libations.
+- F30: The Arcadians said that Zeus was reared on Mount Lycaeus, where he had an altar on the top. Pausanias 8.38.2 and 8.38.7. https://www.theoi.com/Text/Pausanias8C.html
+- F31: The Greeks had no creed, no holy book that settled belief, and no class of priests who ruled on it. https://grokipedia.com/page/Ancient_Greek_religion
+- F32: It would be a hopeless task "to enumerate all the peoples who claim that Zeus was born and brought up among them." Pausanias 4.33.1. https://www.theoi.com/Text/Pausanias4B.html
+- F33: A spear of Asteropaeus grazes the right arm of Achilles, and "the black blood gushed forth." Iliad 21.166-167, Murray. https://www.theoi.com/Text/HomerIliad21.html
+- F34: The oldest book we have with the dipping in the Styx is the Achilleid of Statius, in the first century AD (1.133-134 and 1.268-270). https://www.theoi.com/Text/StatiusAchilleid1A.html ; https://grokipedia.com/page/Achilles%27_heel . Statius speaks of the river and not of the heel, so the stem says "the river."
+- F35: True of Achilles in the Iliad, and no proof against the river, since the heel leaves him mortal: his mother weeps for his short life (18.94-96, https://www.theoi.com/Text/HomerIliad18.html); he will fall to the arrows of Apollo (21.277-278); he has the choice of a long life or great fame (9.410-416, https://www.theoi.com/Text/HomerIliad9.html).
+- F36: Agenor the Trojan: "Even his flesh too, I ween, may be pierced with the sharp bronze, and in him is but one life." Iliad 21.568-569 (the page of F33). Not used in a question.
+- F37: Hawthorne, A Wonder-Book (1851): Midas "had a little daughter, whom nobody but myself ever heard of." https://www.gutenberg.org/files/32242/32242-h/32242-h.htm
+
+## Versions, and where the outline and the texts differ
+- The outline has Virgil "asked to give Rome" its poem. The old Life speaks only of the emperor's eager letters, and the proposal stands in Servius (F21). The stem says what the poem was to do, and not who ordered it.
+- Whether there was one Homer stays open (the context of Q1).
+- The payment to Euripides is told as a tale (F17).
+- Zogic's boast that he sang a song "word for word" the same could not be sourced, and is not used.
+
+## What students get wrong
+- That a singer who cannot write must have learned the whole poem by heart (Q1).
+- That "swift-footed" praises him, or tells what he is doing (Q2).
+- That a Muse gives a poet ideas (Q3).
+- That the Greeks had one true version, or a holy book (Q4, Q9).
+- That Medea always killed her sons (Q5).
+- That the heel is in Homer (Q10).
+
+## In the retelling
+- Q1: In the retelling: the singers could not write, and a good one made the song anew, and longer, each time.
+- Q2: In the retelling: they had ready names of every length, so that the line came out on the beat.
+- Q3: In the retelling: they asked the Muses, because the Muses had been there.
+- Q4: In the retelling: the Muses told Hesiod that they could lie as well as tell the truth.
+- Q5: In the retelling: a poet could change a story, and the change could stick to a woman's name for ever.
+- Q6: In the retelling: people quarreled over whether a poet should show such things.
+- Q7: In the retelling: Virgil wanted it burned, and the emperor had it kept, with its holes.
+- Q8: In the retelling: Ovid was sent away for a poem and a mistake.
+- Q9: In the retelling: no book and no priest settled which story was right.
+- Q10: In the retelling: the river came in long after Homer.
+
+## Core items with no question of their own
+- Ovid's smiling tone: told in the context of Q8. A question on it would need a long quotation, or would ask for a taste. A spare is below.
+- What all Ovid's stories have in common: told in the stem of Q8. It stands in the book's first line and asks nothing of the reader.
+- Midas's daughter: told in the context of Q10. A T1 context tells it already.
+- How most plays were lost (MORE): a spare. It would be a third key found by a modern scholar.
+
+## Spares (not gated)
+- S1: Hawthorne's storyteller is told never to meddle with an old Greek story again. What does he answer? That the old poets themselves had changed them as they pleased. (Helped by the stem of Q5.) A Wonder-Book, as F37.
+- S2: Ten plays of Euripides were kept as a school choice; nine more have Greek titles that begin with E, H, I or K. What had been saved? One part of a complete set, in the order of the alphabet. https://en.wikipedia.org/wiki/Euripides
+- S3: Stesichorus went blind, as the story goes, after a song that blamed Helen. What did his new song say? That she had never gone to Troy. https://grokipedia.com/page/Stesichorus
+- S4: Medea would rather stand three times in battle than bear one child. Would Aeschylus or Euripides have given her the line? Medea 250-251. https://classics.mit.edu/Euripides/medea.html
+
+No `twin` is used. Keys that a modern scholar found: two, Q1 and Q2.
+
+## Self-check
+| Q | (0) left open by the stem | (a) a bright 12-year-old's guess | (b) each wrong choice written into the stem | (c) what only the key has | (d) the mistake behind each, and why false | (e) the retelling |
+|---|---|---|---|---|---|---|
+| 1 | Who is Avdo? "a farmer who could not read." Why should it change? He thought that he could do it better. | Word for word: a marvel of memory. | Word for word: strained by "he could sing it better." Forgotten: strained by the same words. Cut down: strained by his songs of twelve thousand lines. | A number; but the stem gives a number only for the other man. | Memory; a poor memory; an editor's "better." It had 6,313 lines against 2,294 (F3). | Yes |
+| 2 | Who picks the name? The poem. Six beats: told. | What he is doing. | Doing: "even on a day when he ... does nothing but sit." Praise: strained by "the two lines say the same thing." The last time: "again and again" he gets the same one. | "Line" stands in one wrong choice as well. | Names as description; as praise; as a change for the ear. Parry (F6). | Yes |
+| 3 | Who is he? He fought at Troy. Why hide his face? He has not said who he is. | That he made him weep. | Weep: he hid it. Joy for everyone: he himself wept. Glorious: the same. | Nothing: all four begin "He had." | Art as feeling; art as pleasure; hero songs as glory. His own words are F8. | Yes |
+| 4 | Do both hold? No: a daughter cannot be older than her father. | One part each. | One part each: both cannot be true of her birth. Made up: they "breathed a voice into him," and Homer asks a Muse. Less to a shepherd: none outright, but less is not a different story. | Truth stands in one wrong choice too; "lie" is the plain word for "false things," and it is the use of it that is asked. | Harmony; the poet's own fancy; the insult taken as the reason. | Yes |
+| 5 | Who killed them, in Corinth's telling? The stem does not say; the yearly service points to it. | The blame. | The king: the service is for the children. Mourned in Athens: none outright; it would not be worth a fortune. The prize: they paid the poet, and not the judges. | Nothing: each has its pair of names. | The king who loses a daughter; grief; the pride of a city. F16-F17. | Yes |
+| 6 | Who is right? Left open. | Good endings. | Good ending: none outright; he had kept such women off the stage. As he finds it: he did not make it up. Punished: "both of them die of it." | Nothing: all four have one form. | The happy ending; the fixed story; the moral at the end. His words are F19. | Yes |
+| 7 | Why are lines short? Virgil "had left a line as it was." Why not finish them? It is what is asked. | They might finish it. | Finish and mark: the lines still stop short. Change nothing: four lines are gone. Cut unfinished lines: they are still there. | Two halves, each with its own clue. | A modern editor; reverence; tidiness. F23-F24. | Yes |
+| 8 | What did he see? Nobody knows: told after. | That he saw something by chance. | Told of it: "Before he can say a word." Warned: "loses his way in a strange wood." Nothing seen: "there is the goddess." | Nothing: three share the first half. | Gossip; the forbidden door; the slandered man. F27. | Yes |
+| 9 | How can a thing that is built give a liar away? "the undying king of the gods." | The cradle, from the birth. | Cradle: it would speak for them, and not against them. Throne, house: nothing in them that an undying god could not have. | Death; but the word is not in the stem, and "undying" is the one clue. | Birth; rule; the god who lives among men. F29. | Yes |
+| 10 | Could the heel explain it? For three of the four, yes. | The blood. | His mother weeps, Apollo's arrows, the choice of lives: all in the Iliad, and all fit a man who can die by the heel. | Blood and a wound; the wound is in the arm. | That a man dipped in the Styx could not die at all. F33-F35. | Yes |
+
+Weakest at first and rewritten: Q7 (one clue shut out all three wrong choices; the four lost lines were put in), Q3 (two wrong choices had nothing against them), Q6 (two wrong choices were near to things that Aeschylus says elsewhere in the play), Q2 (the English lines did not keep six beats) and Q10 (all four scenes stand in the Iliad, so the question now asks which one settles it).
