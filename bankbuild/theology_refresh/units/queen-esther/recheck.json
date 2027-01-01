@@ -1,0 +1,171 @@
+{
+ "unit": "queen-esther",
+ "questions": {
+  "6e42f4411c": {
+   "verdict": "pass",
+   "why": "Sound: Esther 1:3-22. The fear is of wives alone; servants are spoken of in none of the tellings in the fact sheet.",
+   "sources": [
+    "https://biblehub.com/esther/1-17.htm"
+   ]
+  },
+  "72cc04968a": {
+   "verdict": "pass",
+   "why": "Sound: Esther 2:7-20. The order is about her people alone; no telling in the fact sheet has him ask her to help the Jews when she can.",
+   "sources": [
+    "https://biblehub.com/kjv/esther/2.htm"
+   ]
+  },
+  "c69a08243f": {
+   "verdict": "pass",
+   "why": "Sound: Esther 4:11-16. The key is the common reading; none of the three rivals is in the commentaries read. For the pick: 'she would not be safe even in the palace' hints at the key of a6c83cda81.",
+   "sources": [
+    "https://ebible.org/engwebp/EST04.htm",
+    "https://biblehub.com/commentaries/esther/4-14.htm"
+   ]
+  },
+  "a6c83cda81": {
+   "verdict": "pass",
+   "why": "Sound: Esther 5:4-8, 7:1-4; the Greek has the same two requests, and Ibn Ezra on 5:8 is rightly given. The stem of 16b457b37e says only that she told what was planned for the Jews, so it does not give this key away; and nothing here tells how Haman ended.",
+   "sources": [
+    "https://ebible.org/engwebp/EST07.htm",
+    "https://ebible.org/eng-web/ESG07.htm",
+    "https://www.sefaria.org/api/texts/Ibn_Ezra_on_Esther.5.8?context=0"
+   ]
+  },
+  "057dfb07db": {
+   "verdict": "pass",
+   "why": "Sound: Esther 2:21-23, 6:1-4. None of the three rivals is said there.",
+   "sources": [
+    "https://ebible.org/engwebp/EST06.htm"
+   ]
+  },
+  "5be19abfc2": {
+   "verdict": "pass",
+   "why": "Sound: Esther 6:4-12. The crown is out of the throne choice.",
+   "sources": [
+    "https://ebible.org/engwebp/EST06.htm"
+   ]
+  },
+  "16b457b37e": {
+   "verdict": "pass",
+   "why": "Sound: Esther 7:4-10; the king gives the order. No wrong choice is in the Hebrew or the Greek. Nothing in the stem of a6c83cda81 gives the key away.",
+   "sources": [
+    "https://ebible.org/engwebp/EST07.htm",
+    "https://ebible.org/eng-web/ESG07.htm"
+   ]
+  },
+  "eeb3b102e9": {
+   "verdict": "pass",
+   "why": "Sound: Esther 8:3-14. No leaving, no reward and no counting as Persians in the second order.",
+   "sources": [
+    "https://ebible.org/engwebp/EST08.htm"
+   ]
+  },
+  "afe436e50e": {
+   "verdict": "pass",
+   "why": "The scene reader's thin place: 'they came from a conquered land' is a true thing too. 'The way they lived' shuts it out, since it is where they came from and not how they lived. Read again for that choice, the numbers and the robbery: none is a charge of Haman's in the Hebrew, the Greek with its letter, Josephus, the Talmud, either Targum, Esther Rabbah 7:12-13 or Rashi. The context now says what their own laws were: the First Targum reads the laws of 3:8 as those of the Torah, and Josephus (Against Apion 2.277) says that no Jew goes so far from home that he fears a master more than the law.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He took one true thing about them, and",
+     "new": "He took one true thing about the way they lived, and"
+    },
+    {
+     "where": "context",
+     "old": "Haman said nothing of Mordecai,",
+     "new": "Wherever they lived, the Jews kept the law that Moses had given them. Haman said nothing of Mordecai,"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/commentaries/esther/3-8.htm",
+    "https://ebible.org/eng-web/ESG03.htm",
+    "https://lexundria.com/j_aj/11.209-11.219/wst",
+    "https://www.sefaria.org/api/texts/Megillah.13b?context=0",
+    "https://www.sefaria.org/api/texts/Aramaic_Targum_to_Esther.3.8?context=0",
+    "https://www.sefaria.org/api/texts/Targum_Sheni_on_Esther.3.8?context=0",
+    "https://www.sefaria.org/api/texts/Esther_Rabbah.7.12?context=0",
+    "https://www.sefaria.org/api/texts/Esther_Rabbah.7.13?context=0",
+    "https://www.sefaria.org/api/texts/Rashi_on_Esther.3.8?context=0",
+    "https://lexundria.com/j_ap/2.276-2.280/wst"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He took one true thing about them, and",
+     "new": "He took one true thing about the way they lived, and"
+    },
+    {
+     "where": "context",
+     "old": "Haman said nothing of Mordecai,",
+     "new": "Wherever they lived, the Jews kept the law that Moses had given them. Haman said nothing of Mordecai,"
+    }
+   ],
+   "was": "b2c9a2ceb7"
+  },
+  "4e33e663fd": {
+   "verdict": "pass",
+   "why": "The scene reader's gap: nothing told what Haman cared about, so any slight fitted. The stem now gives the king's order (his seat above all the lords, 3:1; the order to honor him, 3:2) and what it was worth to him (5:11-13: riches, sons and honors are nothing to him without it). It does not say that they had to bow. The talkers in the street were nearly the key's own insult; beggars at the gate take their place. The throne and the tall house are placed where he could see them on his way out (the king's throne faced the entrance, 5:1). In the Hebrew, the Greek, Josephus, both Targums, the Talmud, Rashi and Esther Rabbah it is Mordecai alone who spoils his joy; no beggars, throne or house.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He left in high spirits, but on his way out",
+     "new": "By the king's own order, people at the palace had to honor Haman above all the other lords, and he prized this more than anything he owned. He left the dinner in high spirits, but on his way out"
+    },
+    {
+     "where": "choices",
+     "old": "People in the street who went on talking while he passed by",
+     "new": "Beggars at the palace gate who held out their hands as he passed"
+    },
+    {
+     "where": "choices",
+     "old": "The king's own throne, which he himself would never sit on",
+     "new": "The king's throne through an open door, where he himself would never sit"
+    },
+    {
+     "where": "choices",
+     "old": "Another lord's new house, which stood higher than his own",
+     "new": "Another lord's new house by the gate, which stood higher than his own"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/kjv/esther/3.htm",
+    "https://biblehub.com/kjv/esther/5.htm",
+    "https://biblehub.com/commentaries/esther/3-1.htm",
+    "https://biblehub.com/commentaries/esther/3-2.htm",
+    "https://biblehub.com/commentaries/esther/5-9.htm",
+    "https://biblehub.com/commentaries/esther/5-13.htm",
+    "https://ebible.org/eng-web/ESG05.htm",
+    "https://lexundria.com/j_aj/11.243-11.248/wst",
+    "https://www.sefaria.org/api/texts/Aramaic_Targum_to_Esther.5?context=0",
+    "https://www.sefaria.org/api/texts/Targum_Sheni_on_Esther.5.9-14?context=0",
+    "https://www.sefaria.org/api/texts/Targum_Sheni_on_Esther.5.1?context=0",
+    "https://www.sefaria.org/api/texts/Megillah.15b?context=0",
+    "https://www.sefaria.org/api/texts/Rashi_on_Esther.5.13?context=0",
+    "https://www.sefaria.org/api/texts/Esther_Rabbah.9?context=0"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He left in high spirits, but on his way out",
+     "new": "By the king's own order, people at the palace had to honor Haman above all the other lords, and he prized this more than anything he owned. He left the dinner in high spirits, but on his way out"
+    },
+    {
+     "where": "choices",
+     "old": "People in the street who went on talking while he passed by",
+     "new": "Beggars at the palace gate who held out their hands as he passed"
+    },
+    {
+     "where": "choices",
+     "old": "The king's own throne, which he himself would never sit on",
+     "new": "The king's throne through an open door, where he himself would never sit"
+    },
+    {
+     "where": "choices",
+     "old": "Another lord's new house, which stood higher than his own",
+     "new": "Another lord's new house by the gate, which stood higher than his own"
+    }
+   ],
+   "was": "745aaf7bdb"
+  }
+ }
+}
