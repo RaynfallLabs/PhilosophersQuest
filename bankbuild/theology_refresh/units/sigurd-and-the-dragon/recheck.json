@@ -32,41 +32,6 @@
     "https://www.marxists.org/archive/morris/works/1870/volsungs/chapters/chapter29.htm"
    ]
   },
-  "cc1999a948": {
-   "verdict": "pass",
-   "why": "The blind reader could not tell what had become of the father's sword. The stem now says that it broke (chapters 11 and 12), and that his wife sat with him until he died, as the saga has it, so that she was there when the pieces were left. The grave choice asked for 'the old sword' as if it were whole, and it fitted as well as the key; now he goes there to ask the dead king for help, which other Norse heroes do and Sigurd does not. Odin gives him no sword, and he does not ask for the king's. 848 characters.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "until it failed him in his last battle. His wife found him dying on the field, and Sigurd was born after that.",
-     "new": "until it broke in his last battle. His wife found him dying on the field, and sat with him until the end. Sigurd was born after that."
-    },
-    {
-     "where": "choices",
-     "old": "He opened his father's grave, to look for the old sword",
-     "new": "He went to his father's grave, to ask the dead king for help"
-    }
-   ],
-   "sources": [
-    "https://www.marxists.org/archive/morris/works/1870/volsungs/chapters/chapter12.htm",
-    "https://www.marxists.org/archive/morris/works/1870/volsungs/chapters/chapter15.htm",
-    "https://en.wikipedia.org/wiki/Gram_(mythology)",
-    "https://en.wikipedia.org/wiki/Sigurd"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "until it failed him in his last battle. His wife found him dying on the field, and Sigurd was born after that.",
-     "new": "until it broke in his last battle. His wife found him dying on the field, and sat with him until the end. Sigurd was born after that."
-    },
-    {
-     "where": "choices",
-     "old": "He opened his father's grave, to look for the old sword",
-     "new": "He went to his father's grave, to ask the dead king for help"
-    }
-   ],
-   "was": "4574e0985f"
-  },
   "29b40de1ce": {
    "verdict": "pass",
    "why": "The blind reader took the several pits for a hiding trick, so the fresh earth stayed alive. It gives way to a danger that more pits could not help with: the dragon falling dead across the pit, which is in no telling. 'One pit was not enough' is the old man's 'rather dig thee many', and leans away from hiding without naming the blood. The context now says that the saga does not tell what the blood would have done to him, which the reader also asked; chapter 18 tells only of his bloody arm. 825 characters.",
@@ -181,6 +146,54 @@
     }
    ],
    "was": "391036937d"
+  },
+  "2c252f00a2": {
+   "verdict": "pass",
+   "why": "The blind reader could not tell what had become of the father's sword. The stem now says that it broke (chapters 11 and 12), and that his wife sat with him until he died, as the saga has it, so that she was there when the pieces were left. The grave choice asked for 'the old sword' as if it were whole, and it fitted as well as the key; now he goes there to ask the dead king for help, which other Norse heroes do and Sigurd does not. Odin gives him no sword, and he does not ask for the king's. 848 characters.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "until it failed him in his last battle. His wife found him dying on the field, and Sigurd was born after that.",
+     "new": "until it broke in his last battle. His wife found him dying on the field, and sat with him until the end. Sigurd was born after that."
+    },
+    {
+     "where": "choices",
+     "old": "He opened his father's grave, to look for the old sword",
+     "new": "He went to his father's grave, to ask the dead king for help"
+    }
+   ],
+   "sources": [
+    "https://www.marxists.org/archive/morris/works/1870/volsungs/chapters/chapter12.htm",
+    "https://www.marxists.org/archive/morris/works/1870/volsungs/chapters/chapter15.htm",
+    "https://en.wikipedia.org/wiki/Gram_(mythology)",
+    "https://en.wikipedia.org/wiki/Sigurd"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "until it failed him in his last battle. His wife found him dying on the field, and Sigurd was born after that.",
+     "new": "until it broke in his last battle. His wife found him dying on the field, and sat with him until the end. Sigurd was born after that."
+    },
+    {
+     "where": "choices",
+     "old": "He opened his father's grave, to look for the old sword",
+     "new": "He went to his father's grave, to ask the dead king for help"
+    }
+   ],
+   "was": "4574e0985f",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "until it broke in his last battle.",
+     "new": "until it broke on Odin's own spear in his last battle."
+    },
+    {
+     "where": "context",
+     "old": "Sigmund's sword had broken on Odin's own spear, and the dying king told his wife to keep the pieces for their son.",
+     "new": "The dying king had told his wife to keep the pieces for their son."
+    }
+   ],
+   "was_late": "cc1999a948"
   }
  }
 }
