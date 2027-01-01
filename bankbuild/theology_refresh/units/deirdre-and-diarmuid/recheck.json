@@ -1,0 +1,170 @@
+{
+ "unit": "deirdre-and-diarmuid",
+ "questions": {
+  "8b4c658345": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://celt.ucc.ie/published/T301020B.html",
+    "https://celt.ucc.ie/published/T100054/text042.html"
+   ]
+  },
+  "e48ee6a86f": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://celt.ucc.ie/published/T301020B.html"
+   ]
+  },
+  "2a911ba30b": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://celt.ucc.ie/published/T301020B.html",
+    "https://www.gutenberg.org/cache/epub/38041/pg38041.txt"
+   ]
+  },
+  "17e38e62da": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+    "https://en.wikipedia.org/wiki/The_Pursuit_of_Diarmuid_and_Gr%C3%A1inne"
+   ]
+  },
+  "ec2bc40e94": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+    "https://maryjones.us/ctexts/f15.html"
+   ]
+  },
+  "4f23223f36": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+    "https://maryjones.us/ctexts/f15.html"
+   ]
+  },
+  "902403b75d": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+    "https://maryjones.us/ctexts/f15.html"
+   ]
+  },
+  "e8e7c90854": {
+   "verdict": "pass",
+   "why": "Sound. In the oldest telling the druid speaks of the high kings at the feast before the birth, and speaks again once she is born (one translation has her born some days later); Keating has it all on one day. 'When Deirdre was born' is true of each.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "On the day that Deirdre was born,",
+     "new": "When Deirdre was born,"
+    }
+   ],
+   "sources": [
+    "https://celt.ucc.ie/published/T301020B.html",
+    "https://celt.ucc.ie/published/T100054/text042.html",
+    "https://www.gutenberg.org/cache/epub/5678/pg5678.txt"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "On the day that Deirdre was born,",
+     "new": "When Deirdre was born,"
+    }
+   ],
+   "was": "deee4d79f8"
+  },
+  "bf68093938": {
+   "verdict": "pass",
+   "why": "Sound. 'When the year was nearly over' is in no telling: the oldest text tells of the year and then has the question, and Leahy, Keating and Wikipedia put her going to Eogan after the year.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "When the year was nearly over, he asked",
+     "new": "When the year was over, he asked"
+    }
+   ],
+   "sources": [
+    "https://celt.ucc.ie/published/T301020B.html",
+    "https://celt.ucc.ie/published/T100054/text042.html",
+    "https://www.gutenberg.org/cache/epub/5678/pg5678.txt",
+    "https://en.wikipedia.org/wiki/Deirdre"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "When the year was nearly over, he asked",
+     "new": "When the year was over, he asked"
+    }
+   ],
+   "was": "741281a014"
+  },
+  "eb3a25232f": {
+   "verdict": "pass",
+   "why": "Thin to the scene reader: 'it would kill more men' still fitted, and nothing said why he blames Finn for the hunt. That choice is now Finn's glory, which the stem shuts out (Finn wanted the hill left to the boar, and has gone) and no telling has. That Finn had known of the curse, and his men were out after this boar all the same, is in the texts. The running men are cut to make room.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "said Finn, and the rest were running from it.",
+     "new": "said Finn."
+    },
+    {
+     "where": "question",
+     "old": "Diarmuid would not leave for fear of a boar, he said.",
+     "new": "Diarmuid would not leave a hill for fear of a boar, he said."
+    },
+    {
+     "where": "question",
+     "old": "Only then did Finn speak of something that he had known for years. A curse laid long ago said that this boar would be Diarmuid's death, and so he was under a bond never to hunt one. Diarmuid had never heard of it. He asked to borrow Finn's hound. Finn said no, and left him there alone.",
+     "new": "Only then did Finn tell him of a curse laid long ago. This boar would be Diarmuid's death, and so he was under a bond never to hunt one. Diarmuid had never heard of it. Finn had known for years, and yet his men were out after this very boar. He would not lend Diarmuid his hound, and he left him there alone."
+    },
+    {
+     "where": "choices",
+     "old": "If nobody stopped the boar, it would kill more men",
+     "new": "If he left, Finn would have the glory of killing it"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+    "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+    "https://maryjones.us/ctexts/f15.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "said Finn, and the rest were running from it.",
+     "new": "said Finn."
+    },
+    {
+     "where": "question",
+     "old": "Diarmuid would not leave for fear of a boar, he said.",
+     "new": "Diarmuid would not leave a hill for fear of a boar, he said."
+    },
+    {
+     "where": "question",
+     "old": "Only then did Finn speak of something that he had known for years. A curse laid long ago said that this boar would be Diarmuid's death, and so he was under a bond never to hunt one. Diarmuid had never heard of it. He asked to borrow Finn's hound. Finn said no, and left him there alone.",
+     "new": "Only then did Finn tell him of a curse laid long ago. This boar would be Diarmuid's death, and so he was under a bond never to hunt one. Diarmuid had never heard of it. Finn had known for years, and yet his men were out after this very boar. He would not lend Diarmuid his hound, and he left him there alone."
+    },
+    {
+     "where": "choices",
+     "old": "If nobody stopped the boar, it would kill more men",
+     "new": "If he left, Finn would have the glory of killing it"
+    }
+   ],
+   "was": "875b80fed6"
+  }
+ }
+}

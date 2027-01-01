@@ -1,0 +1,147 @@
+{
+ "unit": "the-gods-under-the-hills",
+ "questions": {
+  "f10fc685c9": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.maryjones.us/ctexts/2maghtured.html",
+    "https://celt.ucc.ie/published/T300011.html"
+   ]
+  },
+  "c2e6afe809": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.maryjones.us/ctexts/2maghtured.html"
+   ]
+  },
+  "3b78b4d4cd": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.maryjones.us/ctexts/2maghtured.html"
+   ]
+  },
+  "774f46c08c": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm"
+   ]
+  },
+  "041624c18e": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.maryjones.us/ctexts/2maghtured.html",
+    "https://celt.ucc.ie/published/T300010.html"
+   ]
+  },
+  "f445a26665": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://iso.ucc.ie/Mesca-ulad/Mesca-ulad-text.html"
+   ]
+  },
+  "1de1dc0142": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://rte.ie/brainstorm/2025/0903/1531549-folklore-fairy-belief-ireland"
+   ]
+  },
+  "3fe6edf0b3": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.maryjones.us/ctexts/nera.html"
+   ]
+  },
+  "b03499662f": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stingy_Jack"
+   ]
+  },
+  "98953009be": {
+   "verdict": "pass",
+   "why": "Sound. The context is wrong on one point: the war was not planned during the thirteen days. On the day after them Lugh met the Dagda and Ogma, and the secret planning took a full year (both old text and Lady Gregory).",
+   "mend": [
+    {
+     "where": "context",
+     "old": "and left him his place, while they planned how to be free of their enemies.",
+     "new": "and left him his place. Then Lugh and a few of the chief gods made their plans in secret, for a whole year."
+    }
+   ],
+   "sources": [
+    "https://www.maryjones.us/ctexts/2maghtured.html",
+    "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+    "https://en.wikipedia.org/wiki/Cath_Maige_Tuired"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "and left him his place, while they planned how to be free of their enemies.",
+     "new": "and left him his place. Then Lugh and a few of the chief gods made their plans in secret, for a whole year."
+    }
+   ],
+   "was": "98953009be"
+  },
+  "dcf9dc5dcc": {
+   "verdict": "pass",
+   "why": "Thin to the scene reader: a king who scolds a father for selling his own daughter fitted as well. That choice is now that the father had hidden his reason, which the book does not give and the stem shuts out: he told the king why ('she stayeth not from selling my wealth and giving it to the poor'), while she was outside with the sword. The sword is now given to set her free, and the king does not keep her (soon after, a man comes to her father to ask for her hand).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and left her outside with his sword.",
+     "new": "and left her outside with his sword while he told the king why he was selling her."
+    },
+    {
+     "where": "question",
+     "old": "He gave the man a sword with an ivory handle for her, and from that day she was free.",
+     "new": "He gave the man a sword with an ivory handle to set her free, and he did not keep her."
+    },
+    {
+     "where": "choices",
+     "old": "No price was high enough for a man's own daughter",
+     "new": "He had hidden from the king why he was selling her"
+    }
+   ],
+   "sources": [
+    "https://celt.ucc.ie/published/T201010.html",
+    "https://celt.ucc.ie/published/T201002.html",
+    "https://en.wikipedia.org/wiki/Brigid_of_Kildare"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and left her outside with his sword.",
+     "new": "and left her outside with his sword while he told the king why he was selling her."
+    },
+    {
+     "where": "question",
+     "old": "He gave the man a sword with an ivory handle for her, and from that day she was free.",
+     "new": "He gave the man a sword with an ivory handle to set her free, and he did not keep her."
+    },
+    {
+     "where": "choices",
+     "old": "No price was high enough for a man's own daughter",
+     "new": "He had hidden from the king why he was selling her"
+    }
+   ],
+   "was": "75d7b829da"
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "unit": "the-wisdom-of-odin",
+ "questions": {
+  "3181ab6089": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://sites.pitt.edu/~dash/havamal.html",
+    "https://www.voluspa.org/havamal1-5.htm"
+   ]
+  },
+  "ba31bc5bbe": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://sites.pitt.edu/~dash/havamal.html"
+   ]
+  },
+  "f10ffff02e": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://sites.pitt.edu/~dash/havamal.html",
+    "https://www.voluspa.org/havamal11-15.htm"
+   ]
+  },
+  "6ca844cc6a": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://sites.pitt.edu/~dash/havamal.html"
+   ]
+  },
+  "25a75efe82": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://sites.pitt.edu/~dash/havamal.html"
+   ]
+  },
+  "728f4302bb": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://sites.pitt.edu/~dash/havamal.html"
+   ]
+  },
+  "1ebf426743": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://sites.pitt.edu/~dash/havamal.html"
+   ]
+  },
+  "a3e793fa8a": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning11-20.htm"
+   ]
+  },
+  "657ece8c9b": {
+   "verdict": "pass",
+   "why": "",
+   "mend": [],
+   "sources": [
+    "https://sites.pitt.edu/~dash/havamal.html",
+    "https://www.voluspa.org/vafthrudnismal51-55.htm",
+    "https://en.wikipedia.org/wiki/Baldrs_draumar"
+   ]
+  },
+  "f20d508cdb": {
+   "verdict": "pass",
+   "why": "A gap to the scene reader: nothing tied the last kind of man to the rich man at the fire, so a lazy man or a coward fitted as well. Now the rich man 'had become that kind of man'. With that line 'An old man' would fit too (he had grown old, and his wealth could not help him), so it goes out with 'A lazy man'. In their place: a poor man, whom the rich man rules out and whom nobody should scorn (Bellows 75), and a thief, whom the poem warns of (131) and never calls useless. The coward does not explain the man at the door. The context follows the new choices.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "for that kind is no use to anybody. What kind of man is that?",
+     "new": "for that kind is no use to anybody. The rich man outside his own door had become that kind of man, and all that he owned could not help him. What kind is it?"
+    },
+    {
+     "where": "choices",
+     "old": "A lazy man",
+     "new": "A poor man"
+    },
+    {
+     "where": "choices",
+     "old": "An old man",
+     "new": "A thief"
+    },
+    {
+     "where": "context",
+     "old": "In other places the poem has hard words for the coward and for the man who sleeps late, and it says that old men often give good advice. But nobody is so bad, it says, that he is good for nothing.",
+     "new": "In other places the poem warns a man to look out for thieves, and it has hard words for the coward. But nobody is so bad, it says, that he is good for nothing, and nobody should be scorned for being poor."
+    }
+   ],
+   "sources": [
+    "https://sites.pitt.edu/~dash/havamal.html",
+    "https://www.voluspa.org/havamal71-75.htm",
+    "https://www.voluspa.org/havamal131-135.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "for that kind is no use to anybody. What kind of man is that?",
+     "new": "for that kind is no use to anybody. The rich man outside his own door had become that kind of man, and all that he owned could not help him. What kind is it?"
+    },
+    {
+     "where": "choices",
+     "old": "A lazy man",
+     "new": "A poor man"
+    },
+    {
+     "where": "choices",
+     "old": "An old man",
+     "new": "A thief"
+    },
+    {
+     "where": "context",
+     "old": "In other places the poem has hard words for the coward and for the man who sleeps late, and it says that old men often give good advice. But nobody is so bad, it says, that he is good for nothing.",
+     "new": "In other places the poem warns a man to look out for thieves, and it has hard words for the coward. But nobody is so bad, it says, that he is good for nothing, and nobody should be scorned for being poor."
+    }
+   ],
+   "was": "ccea8b4649"
+  }
+ }
+}
