@@ -118,7 +118,159 @@
    ],
    "was": "e95ef65cc6"
   },
-  "0e2959b3d4": {
+  "416b38d52b": {
+   "verdict": "pass",
+   "why": "Sound: \"I advise them to be silent concerning the kings of the Britons, since they have not that book\" (XII, last chapter). That hardly any scholar now believes in the old book holds (\"no modern scholars take this claim seriously\"). Two small mends: he names the two men, and does not speak to them; and the key, the shortest of the four, says what they are to be silent about, as he does.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Geoffrey speaks to the two of them by name. He has some advice for them about the old kings of Britain.",
+     "new": "Geoffrey names the two of them, and he has some advice for them about the old kings of Britain."
+    },
+    {
+     "where": "choices",
+     "old": "To keep silent, since they did not have the old book",
+     "new": "To keep silent about them, since they did not have the old book"
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/Six_Old_English_Chronicles/Geoffrey%27s_British_History/Book_12",
+    "https://en.wikipedia.org/wiki/Historia_Regum_Britanniae"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Geoffrey speaks to the two of them by name. He has some advice for them about the old kings of Britain.",
+     "new": "Geoffrey names the two of them, and he has some advice for them about the old kings of Britain."
+    },
+    {
+     "where": "choices",
+     "old": "To keep silent, since they did not have the old book",
+     "new": "To keep silent about them, since they did not have the old book"
+    }
+   ],
+   "was": "d82e2935e3"
+  },
+  "1c17f12869": {
+   "verdict": "pass",
+   "why": "Thin: \"bring back the king\" and \"stay out of foreign wars\" were things that he might well have told them. The question now asks for the fault, and the four choices are four faults. To have driven out the rightful king is not offered, for it comes too near his own words (\"might not these Englishmen hold them content with him\"). Ingratitude is on the page too, and is not offered. XXI.1 was read again: nothing on lords who want to be king, on taking pay, or on a love of wars abroad. Against each there is a clause: it is the people he blames; Arthur had given many of them their lands; and war was what they complained of.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What did he tell them?",
+     "new": "What fault did he find in them?"
+    },
+    {
+     "where": "choices",
+     "old": "They had too many lords, and each one wanted to be king",
+     "new": "Each great lord wanted to be king himself"
+    },
+    {
+     "where": "choices",
+     "old": "They were no better, for nothing could please them for long",
+     "new": "Nothing could keep them pleased for long"
+    },
+    {
+     "where": "choices",
+     "old": "They should keep a good king at home, and out of foreign wars",
+     "new": "They were too fond of wars in other lands"
+    },
+    {
+     "where": "choices",
+     "old": "They ought to bring back the king whom they had driven out",
+     "new": "They would follow any man who paid them"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/files/1252/1252-h/1252-h.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What did he tell them?",
+     "new": "What fault did he find in them?"
+    },
+    {
+     "where": "choices",
+     "old": "They had too many lords, and each one wanted to be king",
+     "new": "Each great lord wanted to be king himself"
+    },
+    {
+     "where": "choices",
+     "old": "They were no better, for nothing could please them for long",
+     "new": "Nothing could keep them pleased for long"
+    },
+    {
+     "where": "choices",
+     "old": "They should keep a good king at home, and out of foreign wars",
+     "new": "They were too fond of wars in other lands"
+    },
+    {
+     "where": "choices",
+     "old": "They ought to bring back the king whom they had driven out",
+     "new": "They would follow any man who paid them"
+    }
+   ],
+   "was": "143e4f543b"
+  },
+  "64a4b6ca0c": {
+   "verdict": "pass",
+   "why": "Sound. The name Avalon stands first in Geoffrey, about 1136, more than six hundred years after 500, and scholars take the cross for late 12th-century work, so \"most historians\" and \"not long before it was dug up\" both hold. The key was the shortest choice by fifteen characters, so the three rivals are cut, with no change of sense.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Arthur's own people had laid it there when they buried him",
+     "new": "Arthur's own people had buried it with him"
+    },
+    {
+     "where": "choices",
+     "old": "Geoffrey's very old book was real, and had told him of the grave",
+     "new": "Geoffrey's old book was real, and told of the grave"
+    },
+    {
+     "where": "choices",
+     "old": "Geoffrey had seen the cross, and had taken the name from it",
+     "new": "Geoffrey had seen the cross, and took the name from it"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Avalon",
+    "https://en.wikipedia.org/wiki/Glastonbury_Abbey",
+    "https://d.lib.rochester.edu/camelot/text/gerald-of-wales-arthurs-tomb.html"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Arthur's own people had laid it there when they buried him",
+     "new": "Arthur's own people had buried it with him"
+    },
+    {
+     "where": "choices",
+     "old": "Geoffrey's very old book was real, and had told him of the grave",
+     "new": "Geoffrey's old book was real, and told of the grave"
+    },
+    {
+     "where": "choices",
+     "old": "Geoffrey had seen the cross, and had taken the name from it",
+     "new": "Geoffrey had seen the cross, and took the name from it"
+    }
+   ],
+   "was": "341997eb2d",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "on the Isle of Avalon.\" Arthur is said",
+     "new": "on the Isle of Avalon.\" The monks' church had burned down a few years before, and they had to find the money for a new one. Arthur is said"
+    },
+    {
+     "where": "context",
+     "old": "The monks' church had burned down in 1184, and a great man's grave brings pilgrims, and pilgrims bring gifts.",
+     "new": "A great man's grave brings pilgrims, and pilgrims bring gifts."
+    }
+   ],
+   "was_late": "341997eb2d"
+  },
+  "c19742ff02": {
    "verdict": "pass",
    "why": "A gap: nothing said that the fight was a sign. The boy does say so (\"I will now unfold to you the meaning of this mystery\"), and he tells how it ends: \"at length, however, our people shall rise and drive away the Saxon race\" (42). With that in the stem, the white one's winning is a fair guess from the land that the Saxons held, and the Welsh who tell the tale are what tells against it. \"Never seen again\" fell at a touch, since the Welsh were there to write the book, so that choice is now the plain defeat. The book has a citadel whose stones vanish and not a tower (the tower is Geoffrey's), so the first line and the explanation are put right. A few clauses are shortened to make room.",
    "mend": [
@@ -219,148 +371,22 @@
      "new": "put the tale into his own history, dragons and all, and wrote"
     }
    ],
-   "was": "919d5e4f46"
-  },
-  "416b38d52b": {
-   "verdict": "pass",
-   "why": "Sound: \"I advise them to be silent concerning the kings of the Britons, since they have not that book\" (XII, last chapter). That hardly any scholar now believes in the old book holds (\"no modern scholars take this claim seriously\"). Two small mends: he names the two men, and does not speak to them; and the key, the shortest of the four, says what they are to be silent about, as he does.",
-   "mend": [
+   "was": "919d5e4f46",
+   "late_mend": [
     {
      "where": "question",
-     "old": "Geoffrey speaks to the two of them by name. He has some advice for them about the old kings of Britain.",
-     "new": "Geoffrey names the two of them, and he has some advice for them about the old kings of Britain."
+     "old": "asked the wise men what was hidden under that ground",
+     "new": "asked them what was hidden under that ground"
     },
-    {
-     "where": "choices",
-     "old": "To keep silent, since they did not have the old book",
-     "new": "To keep silent about them, since they did not have the old book"
-    }
-   ],
-   "sources": [
-    "https://en.wikisource.org/wiki/Six_Old_English_Chronicles/Geoffrey%27s_British_History/Book_12",
-    "https://en.wikipedia.org/wiki/Historia_Regum_Britanniae"
-   ],
-   "mended": [
     {
      "where": "question",
-     "old": "Geoffrey speaks to the two of them by name. He has some advice for them about the old kings of Britain.",
-     "new": "Geoffrey names the two of them, and he has some advice for them about the old kings of Britain."
-    },
-    {
-     "where": "choices",
-     "old": "To keep silent, since they did not have the old book",
-     "new": "To keep silent about them, since they did not have the old book"
+     "old": "brought to a hill in Wales",
+     "new": "brought to a hill there"
     }
    ],
-   "was": "d82e2935e3"
+   "was_late": "9ebef97518"
   },
-  "341997eb2d": {
-   "verdict": "pass",
-   "why": "Sound. The name Avalon stands first in Geoffrey, about 1136, more than six hundred years after 500, and scholars take the cross for late 12th-century work, so \"most historians\" and \"not long before it was dug up\" both hold. The key was the shortest choice by fifteen characters, so the three rivals are cut, with no change of sense.",
-   "mend": [
-    {
-     "where": "choices",
-     "old": "Arthur's own people had laid it there when they buried him",
-     "new": "Arthur's own people had buried it with him"
-    },
-    {
-     "where": "choices",
-     "old": "Geoffrey's very old book was real, and had told him of the grave",
-     "new": "Geoffrey's old book was real, and told of the grave"
-    },
-    {
-     "where": "choices",
-     "old": "Geoffrey had seen the cross, and had taken the name from it",
-     "new": "Geoffrey had seen the cross, and took the name from it"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Avalon",
-    "https://en.wikipedia.org/wiki/Glastonbury_Abbey",
-    "https://d.lib.rochester.edu/camelot/text/gerald-of-wales-arthurs-tomb.html"
-   ],
-   "mended": [
-    {
-     "where": "choices",
-     "old": "Arthur's own people had laid it there when they buried him",
-     "new": "Arthur's own people had buried it with him"
-    },
-    {
-     "where": "choices",
-     "old": "Geoffrey's very old book was real, and had told him of the grave",
-     "new": "Geoffrey's old book was real, and told of the grave"
-    },
-    {
-     "where": "choices",
-     "old": "Geoffrey had seen the cross, and had taken the name from it",
-     "new": "Geoffrey had seen the cross, and took the name from it"
-    }
-   ],
-   "was": "341997eb2d"
-  },
-  "1c17f12869": {
-   "verdict": "pass",
-   "why": "Thin: \"bring back the king\" and \"stay out of foreign wars\" were things that he might well have told them. The question now asks for the fault, and the four choices are four faults. To have driven out the rightful king is not offered, for it comes too near his own words (\"might not these Englishmen hold them content with him\"). Ingratitude is on the page too, and is not offered. XXI.1 was read again: nothing on lords who want to be king, on taking pay, or on a love of wars abroad. Against each there is a clause: it is the people he blames; Arthur had given many of them their lands; and war was what they complained of.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "What did he tell them?",
-     "new": "What fault did he find in them?"
-    },
-    {
-     "where": "choices",
-     "old": "They had too many lords, and each one wanted to be king",
-     "new": "Each great lord wanted to be king himself"
-    },
-    {
-     "where": "choices",
-     "old": "They were no better, for nothing could please them for long",
-     "new": "Nothing could keep them pleased for long"
-    },
-    {
-     "where": "choices",
-     "old": "They should keep a good king at home, and out of foreign wars",
-     "new": "They were too fond of wars in other lands"
-    },
-    {
-     "where": "choices",
-     "old": "They ought to bring back the king whom they had driven out",
-     "new": "They would follow any man who paid them"
-    }
-   ],
-   "sources": [
-    "https://www.gutenberg.org/files/1252/1252-h/1252-h.htm"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "What did he tell them?",
-     "new": "What fault did he find in them?"
-    },
-    {
-     "where": "choices",
-     "old": "They had too many lords, and each one wanted to be king",
-     "new": "Each great lord wanted to be king himself"
-    },
-    {
-     "where": "choices",
-     "old": "They were no better, for nothing could please them for long",
-     "new": "Nothing could keep them pleased for long"
-    },
-    {
-     "where": "choices",
-     "old": "They should keep a good king at home, and out of foreign wars",
-     "new": "They were too fond of wars in other lands"
-    },
-    {
-     "where": "choices",
-     "old": "They ought to bring back the king whom they had driven out",
-     "new": "They would follow any man who paid them"
-    }
-   ],
-   "was": "143e4f543b"
-  },
-  "a8aecce7d4": {
+  "f568141c9f": {
    "verdict": "pass",
    "why": "Sound: chapter 29. Her two daughters do lie in the loft (\"her sister ... here overhead\"), so \"where the rest of her family lay\" holds. \"On his arm\" is how one walks a lady in to dinner; he carries the girl on his breast, in one arm.",
    "mend": [
@@ -380,7 +406,20 @@
      "new": "He came down with her dying daughter held in one arm"
     }
    ],
-   "was": "a8aecce7d4"
+   "was": "a8aecce7d4",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "with both of them dressed as poor men",
+     "new": "both of them dressed as poor men"
+    },
+    {
+     "where": "question",
+     "old": "and near her lay her husband. He had been dead for three hours.",
+     "new": "and near her lay her husband, three hours dead."
+    }
+   ],
+   "was_late": "a15334e718"
   }
  }
 }
