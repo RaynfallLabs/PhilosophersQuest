@@ -1,24 +1,37 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "3992471e08: no scene reader has read this stem",
+  "a2fad08457: no scene reader has read this stem",
+  "62ca19cdf4: no scene reader has read this stem",
+  "379719bac6: no scene reader has read this stem",
+  "adff6dcf00: no scene reader has read this stem",
+  "ec84f633bc: no scene reader has read this stem",
+  "bd0fb0a32a: no scene reader has tried these choices: ['The man owes his life to a god who worked against another']",
+  "9c42d79799: no scene reader has tried these choices: ['All the houses but their own had fallen down']",
+  "9083f9af33: no scene reader has read this stem",
+  "84e5852acf: no scene reader has read this stem"
+ ],
  "questions": {
-  "8cb0adb48b": {
+  "3992471e08": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(144>85)"
+    "voice: too_long(126>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): iron"
+   ]
   },
-  "056e4648a4": {
+  "a2fad08457": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(130>85)"
+    "voice: too_long(142>85)"
    ],
    "flag": []
   },
-  "c9d9075cc8": {
+  "62ca19cdf4": {
    "fail": [],
    "warn": [],
    "info": [
@@ -26,27 +39,29 @@
    ],
    "flag": []
   },
-  "2419fb986b": {
+  "379719bac6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(156>85)"
+    "voice: too_long(172>85)"
    ],
    "flag": []
   },
-  "5ed9306868": {
+  "adff6dcf00": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(101>85)"
+    "voice: too_long(115>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): god"
+   ]
   },
-  "48bc141c2f": {
+  "ec84f633bc": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(144>85)"
+    "voice: too_long(149>85)"
    ],
    "flag": []
   },
@@ -66,24 +81,22 @@
    ],
    "flag": []
   },
-  "5e07f15285": {
+  "9083f9af33": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(135>85)"
+    "voice: too_long(161>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): goos"
-   ]
+   "flag": []
   },
-  "936b29cb63": {
+  "84e5852acf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(159>85)"
+    "voice: too_long(141>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }

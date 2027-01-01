@@ -1,34 +1,42 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "e1daa7c22b: no scene reader has read this stem",
+  "34d5275b89: no scene reader has read this stem",
+  "197f2e675e: no scene reader has read this stem",
+  "c9e5947742: no scene reader has read this stem",
+  "285b69a0d4: no scene reader has read this stem",
+  "984cbddbde: no scene reader has read this stem",
+  "1c59e2173a: no scene reader has read this stem",
+  "0bedab2816: no scene reader has read this stem",
+  "d284f91283: no scene reader has read this stem"
+ ],
  "questions": {
-  "158b7e381e": {
+  "e1daa7c22b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(147>85)"
+    "voice: too_long(145>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): merop"
    ]
   },
-  "0a7ad345ca": {
+  "34d5275b89": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(148>85)"
+    "voice: too_long(166>85)"
    ],
    "flag": []
   },
-  "3360962163": {
+  "197f2e675e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(118>85)"
+    "voice: too_long(152>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): behind, chariot"
-   ]
+   "flag": []
   },
   "157de2359c": {
    "fail": [],
@@ -40,54 +48,56 @@
     "root_echo: only the key shares with the stem the word root(s): rain, send, took"
    ]
   },
-  "91d65c6ee0": {
+  "c9e5947742": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(136>85)"
+    "voice: too_long(157>85)"
    ],
    "flag": []
   },
-  "22e550fa7f": {
+  "285b69a0d4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(144>85)"
+    "voice: too_long(147>85)"
    ],
    "flag": []
   },
-  "e2a172bc95": {
+  "984cbddbde": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(135>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): against"
+   ]
+  },
+  "1c59e2173a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(149>85)"
    ],
    "flag": []
   },
-  "223197a0aa": {
+  "0bedab2816": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(144>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
-  "003d59ba5b": {
+  "d284f91283": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
-   ],
-   "flag": []
-  },
-  "4ab61969a2": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(118>85)"
+    "voice: too_long(119>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

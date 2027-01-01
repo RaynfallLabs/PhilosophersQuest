@@ -1,40 +1,27 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "02595f3132: no scene reader has read this stem",
+  "5210e585f6: no scene reader has read this stem",
+  "543de17f9f: no scene reader has read this stem",
+  "7d35826171: no scene reader has read this stem",
+  "78402ee910: no scene reader has read this stem",
+  "354e64ebd5: no scene reader has read this stem",
+  "7986e5dbe5: no scene reader has read this stem",
+  "4443d9c4f1: no scene reader has read this stem",
+  "ba1769e605: no scene reader has tried these choices: ['For half of each trip, she cannot see her daughter', 'At the end of each trip, she is dipped in the cold sea']",
+  "3d934301c7: no scene reader has read this stem"
+ ],
  "questions": {
-  "04f50c17ee": {
+  "02595f3132": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(142>85)"
+    "voice: too_long(153>85)"
    ],
    "flag": []
   },
-  "522d809afc": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(139>85)"
-   ],
-   "flag": []
-  },
-  "b962cba2bf": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(148>85)"
-   ],
-   "flag": []
-  },
-  "1e6b23d5a7": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(116>85)"
-   ],
-   "flag": []
-  },
-  "8ec62643fb": {
+  "5210e585f6": {
    "fail": [],
    "warn": [],
    "info": [
@@ -42,31 +29,53 @@
    ],
    "flag": []
   },
-  "43be3765c3": {
+  "543de17f9f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(117>85)"
+    "voice: too_long(160>85)"
    ],
    "flag": []
   },
-  "60f4ea668b": {
+  "7d35826171": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(135>85)"
+    "voice: too_long(137>85)"
    ],
    "flag": []
   },
-  "a29577b1f5": {
+  "78402ee910": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(139>85)"
+    "voice: too_long(163>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): god"
-   ]
+   "flag": []
+  },
+  "354e64ebd5": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
+   "flag": []
+  },
+  "7986e5dbe5": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(131>85)"
+   ],
+   "flag": []
+  },
+  "4443d9c4f1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(165>85)"
+   ],
+   "flag": []
   },
   "ba1769e605": {
    "fail": [],
@@ -76,14 +85,14 @@
    ],
    "flag": []
   },
-  "dea02b6255": {
+  "3d934301c7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(114>85)"
+    "voice: too_long(140>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }
