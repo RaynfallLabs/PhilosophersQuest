@@ -1,91 +1,105 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "db2c0c8c38: no scene reader has read this stem",
+  "e4f7b7c243: no scene reader has read this stem",
+  "458272227e: no scene reader has read this stem",
+  "5fc1773297: no scene reader has read this stem",
+  "ed9ec5c1c9: no scene reader has read this stem",
+  "61cfccdd31: no scene reader has read this stem",
+  "28dee1079f: no scene reader has read this stem",
+  "54655ce5cf: no scene reader has read this stem",
+  "a371530835: no scene reader has read this stem",
+  "ba1b5ce932: no scene reader has read this stem"
+ ],
  "questions": {
-  "11f08b78c4": {
+  "db2c0c8c38": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(164>85)"
-   ],
-   "flag": []
-  },
-  "0703e20423": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(161>85)"
-   ],
-   "flag": []
-  },
-  "28cd7f52d5": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(160>85)"
-   ],
-   "flag": []
-  },
-  "2b4fa8a5ff": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(137>85)"
-   ],
-   "flag": []
-  },
-  "c8b54e7905": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(155>85)"
-   ],
-   "flag": []
-  },
-  "729ab64176": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(142>85)"
-   ],
-   "flag": []
-  },
-  "6bb5cca7e3": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(146>85)"
+    "voice: too_long(163>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): roman"
+    "root_echo: only the key shares with the stem the word root(s): rom, world"
    ]
   },
-  "0d2c0b4f8d": {
+  "e4f7b7c243": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(120>85)"
+    "voice: too_long(166>85)"
    ],
    "flag": []
   },
-  "1a55ee4233": {
+  "458272227e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(157>85)"
+    "voice: too_long(178>85)"
    ],
    "flag": []
   },
-  "4a1a73ab78": {
+  "5fc1773297": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(148>85)"
+    "voice: too_long(152>85)"
+   ],
+   "flag": []
+  },
+  "ed9ec5c1c9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(165>85)"
+   ],
+   "flag": []
+  },
+  "61cfccdd31": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(145>85)"
+   ],
+   "flag": []
+  },
+  "28dee1079f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(152>85)"
+   ],
+   "flag": []
+  },
+  "54655ce5cf": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(168>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): book"
+    "root_echo: only the key shares with the stem the word root(s): sold"
    ]
+  },
+  "a371530835": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(166>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): nation",
+    "tell:key_noun_leak: answer word 'nations' is in the stem and no distractor"
+   ]
+  },
+  "ba1b5ce932": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(168>85)"
+   ],
+   "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }

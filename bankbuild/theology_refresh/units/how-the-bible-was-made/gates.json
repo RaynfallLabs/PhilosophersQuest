@@ -1,50 +1,60 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "6758ecc76c: no scene reader has read this stem",
+  "e3816dff8b: no scene reader has read this stem",
+  "8233f1abe0: no scene reader has read this stem",
+  "189aba78df: no scene reader has read this stem",
+  "538bbbcc5e: no scene reader has read this stem",
+  "f556ea06a0: no scene reader has read this stem",
+  "aac4c726ab: no scene reader has read this stem",
+  "294022d464: no scene reader has read this stem",
+  "a97a52c4ab: no scene reader has read this stem"
+ ],
  "questions": {
-  "7db8ef8ac4": {
+  "6758ecc76c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>85)"
+    "voice: too_long(163>85)"
    ],
    "flag": []
   },
-  "ab3ca0ea67": {
+  "e3816dff8b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(137>85)"
+    "voice: too_long(165>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): com"
+   ]
   },
-  "4acbd9e898": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(125>85)"
-   ],
-   "flag": []
-  },
-  "392ee76e62": {
+  "8233f1abe0": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(151>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): book"
+    "root_echo: only the key shares with the stem the word root(s): com, israel, peopl"
    ]
   },
-  "f04341e609": {
+  "189aba78df": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(161>85)"
+   ],
+   "flag": []
+  },
+  "538bbbcc5e": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(175>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): book"
-   ]
+   "flag": []
   },
   "f5a3dfa062": {
    "fail": [],
@@ -54,40 +64,42 @@
    ],
    "flag": []
   },
-  "a8200e610a": {
+  "f556ea06a0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(163>85)"
+    "voice: too_long(160>85)"
+   ],
+   "flag": []
+  },
+  "aac4c726ab": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(182>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): said"
+    "root_echo: only the key shares with the stem the word root(s): hebrew"
    ]
   },
-  "7562391a59": {
+  "294022d464": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(186>85)"
+    "voice: too_long(130>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): bibl"
+   ]
   },
-  "c809038232": {
+  "a97a52c4ab": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(138>85)"
-   ],
-   "flag": []
-  },
-  "46b0b0c9f7": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(150>85)"
+    "voice: too_long(153>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

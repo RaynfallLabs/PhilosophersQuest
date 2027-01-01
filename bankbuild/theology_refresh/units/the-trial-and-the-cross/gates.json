@@ -1,48 +1,81 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "8a6f154679: no scene reader has read this stem",
+  "1d67b1dea0: no scene reader has read this stem",
+  "6a34edae2d: no scene reader has read this stem",
+  "4a791fbee2: no scene reader has read this stem",
+  "0d7a89df5f: no scene reader has read this stem",
+  "fbf248785f: no scene reader has read this stem",
+  "96c5858bf9: no scene reader has read this stem",
+  "6d69670d8b: no scene reader has read this stem",
+  "932464afc4: no scene reader has read this stem",
+  "2f4f170a91: no scene reader has read this stem"
+ ],
  "questions": {
-  "cfb73cca32": {
+  "8a6f154679": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(180>85)"
+    "voice: too_long(175>85)"
    ],
    "flag": []
   },
-  "e9ab6bd0ea": {
+  "1d67b1dea0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(140>85)"
+    "voice: too_long(150>85)"
    ],
    "flag": []
   },
-  "a262d211bf": {
+  "6a34edae2d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(164>85)"
+    "voice: too_long(156>85)"
    ],
    "flag": []
   },
-  "ab66618f97": {
+  "4a791fbee2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(153>85)"
+    "voice: too_long(163>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): death"
+   ]
   },
-  "2b30c5fd32": {
+  "0d7a89df5f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(131>85)"
+    "voice: too_long(166>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): left"
+   ]
+  },
+  "fbf248785f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(157>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): com"
+   ]
+  },
+  "96c5858bf9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(176>85)"
    ],
    "flag": []
   },
-  "9e47c9b00d": {
+  "6d69670d8b": {
    "fail": [],
    "warn": [],
    "info": [
@@ -50,38 +83,24 @@
    ],
    "flag": []
   },
-  "a508697da5": {
+  "932464afc4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(174>85)"
+    "voice: too_long(160>85)"
    ],
    "flag": []
   },
-  "ea38bc2dd2": {
+  "2f4f170a91": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(167>85)"
    ],
-   "flag": []
-  },
-  "ec61c82214": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(120>85)"
-   ],
-   "flag": []
-  },
-  "c28827c522": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(151>85)"
-   ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): eaten, passov, supp"
+   ]
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }
