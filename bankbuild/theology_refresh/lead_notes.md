@@ -62,6 +62,9 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
   at the river crossing. The 9th-grade unit may tell both in its stems, and asks for the next thing (what the bargain cost him). The 6th-grade stem tells why she cursed them too, so do not key that either.
 - `fate-and-courage`: `the-wolf-fenrir` (6th grade) keys why the gods did not kill the wolf (they would not stain their holy places). Tell it there in a stem
   if it is needed, and ask what the gods' choice says about fate.
+- `the-death-of-baldr` (7th grade): `the-wolf-fenrir` (6th) tells in a stem that no enemy might be killed on holy ground, and keys it as the reason the wolf
+  was spared. Baldr may still ask why nobody struck the killer down there and then, but the key must be the next thing (what the gods did in their grief, or
+  who was sent to Hel), unless the two read as plainly different questions.
 
 ## For the pick (which of the ten to leave out)
 - `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.

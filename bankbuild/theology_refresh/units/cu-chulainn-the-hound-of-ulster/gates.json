@@ -1,15 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "a79d6617b9: no scene reader has tried these choices: ['He threw the ball for it, and struck it from behind', 'He hit the ball at its head, and cracked its skull', 'He stunned it with the ball, and broke its neck with the stick']",
-  "d101bfcd8d: no scene reader has tried these choices: ['To bring him a hound from over the sea, fiercer than the first', 'To serve the smith for life, and follow at his heels like a hound', \"To work for the smith, in the hound's collar, until he had paid\"]",
-  "fa85e916b4: no scene reader has tried these choices: [\"That he would sooner die young than give back a king's gift\", 'That fame was nothing to him, if he could keep Ulster safe', 'That he would prove the druid wrong, and be famous and old']",
-  "2c408bee10: no scene reader has read this stem",
-  "a5b70b4277: no scene reader has read this stem",
-  "5449b6aa6e: no scene reader has read this stem",
-  "a6ad5bd3df: no scene reader has tried these choices: ['That the meat on the fire was not dog, but mutton', 'That Culann the smith had sent them to meet him', 'That his mother had once sat and eaten with them']",
-  "fd64790eb3: no scene reader has read this stem",
-  "1a82103752: no scene reader has read this stem"
+  "95e7b1085a: no scene reader has read this stem",
+  "b5f0d3bc95: no scene reader has read this stem"
  ],
  "questions": {
   "a79d6617b9": {
@@ -36,11 +29,11 @@
    ],
    "flag": []
   },
-  "2c408bee10": {
+  "95e7b1085a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(104>70)"
+    "voice: too_long(108>70)"
    ],
    "flag": []
   },
@@ -52,11 +45,11 @@
    ],
    "flag": []
   },
-  "5449b6aa6e": {
+  "b5f0d3bc95": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(97>70)"
+    "voice: too_long(91>70)"
    ],
    "flag": []
   },
@@ -93,5 +86,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 2
 }

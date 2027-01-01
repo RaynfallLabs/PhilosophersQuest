@@ -1,0 +1,91 @@
+{
+ "unit": "idunns-apples",
+ "questions": {
+  "c1876d79fd": {
+   "verdict": "pass",
+   "why": "'Hoary and old' in the text. Slowly, with the years, and in the face: two fair signs of age.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal1-10.htm",
+    "https://www.voluspa.org/gylfaginning21-30.htm"
+   ]
+  },
+  "107ea02acf": {
+   "verdict": "pass",
+   "why": "The nut in his claws is in the text; no choice makes her a bird, which some later books do.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal1-10.htm",
+    "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm"
+   ]
+  },
+  "4a22140f67": {
+   "verdict": "pass",
+   "why": "The shavings, the fire and the eagle that could not stop are in the text, and the stem no longer gives away the nut.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal1-10.htm"
+   ]
+  },
+  "587253c01c": {
+   "verdict": "pass",
+   "why": "Her term was that they make her laugh, which she thought they could not do. The other three are in no version.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal1-10.htm"
+   ]
+  },
+  "7471e316b8": {
+   "verdict": "pass",
+   "why": "Freyr himself tells Skirnir to woo her, and the price is the sword that fights of itself.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm"
+   ]
+  },
+  "fa704c38bc": {
+   "verdict": "pass",
+   "why": "Cats, love and the tears of red gold are all Freyja's in Snorri; Frigg rides with Odin to the same funeral.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.voluspa.org/gylfaginning21-30.htm",
+    "https://www.voluspa.org/gylfaginning41-50.htm"
+   ]
+  },
+  "b879e8bfbc": {
+   "verdict": "pass",
+   "why": "Thin: the stem never said what was wrong with the nights. But 'neither of them could sleep' is not in the old text: only Skadi's verse says it. Njord's says that the mountains were hateful to him and the wolves' howling ugly; his lost sleep turns up only in a modern joke interview. So the stem gives each his own trouble, and the repeat goes out of the context.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "It did not work, and each made up a verse about the nights in the other's home.",
+     "new": "It did not work. He had no good nights in the mountains, she could not sleep by the sea, and each made up a verse to say why."
+    },
+    {
+     "where": "context",
+     "old": "Skadi said that she could not sleep by the sea, for a gull woke her every morning.",
+     "new": "Skadi said that a gull woke her every morning."
+    }
+   ],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning21-30.htm",
+    "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm",
+    "https://norse-mythology.org/tales/the-marriage-of-njord-and-skadi/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "It did not work, and each made up a verse about the nights in the other's home.",
+     "new": "It did not work. He had no good nights in the mountains, she could not sleep by the sea, and each made up a verse to say why."
+    },
+    {
+     "where": "context",
+     "old": "Skadi said that she could not sleep by the sea, for a gull woke her every morning.",
+     "new": "Skadi said that a gull woke her every morning."
+    }
+   ],
+   "was": "6901bc8db1"
+  }
+ }
+}

@@ -150,7 +150,7 @@
    "tier": 2,
    "topic": "idunns-apples",
    "strand": "norse",
-   "question": "Njord, the Norse god of the sea, had his home on the shore. His wife, Skadi, was a giant's daughter who hunted on skis, and hers was high in the mountains. Each of them wanted to live at home, so they agreed to take turns. They spent nine nights in the mountains, and then some nights by the sea. It did not work, and each made up a verse about the nights in the other's home. In the end she went back to live in the mountains. What was it that they could not stand?",
+   "question": "Njord, the Norse god of the sea, had his home on the shore. His wife, Skadi, was a giant's daughter who hunted on skis, and hers was high in the mountains. Each of them wanted to live at home, so they agreed to take turns. They spent nine nights in the mountains, and then some nights by the sea. It did not work. He had no good nights in the mountains, she could not sleep by the sea, and each made up a verse to say why. In the end she went back to live in the mountains. What was it that they could not stand?",
    "answer": "He hated the howling of wolves, and she the screaming of gulls",
    "choices": [
     "He hated the howling of wolves, and she the screaming of gulls",
@@ -158,7 +158,7 @@
     "He hated the smoke in her hall, and she the smell of his fish",
     "He hated the dark of her forests, and she the damp of his shore"
    ],
-   "context": "Njord said that the wolves sounded ugly to him after the song of the swans. Skadi said that she could not sleep by the sea, for a gull woke her every morning. Neither of them had done anything wrong, but he belonged to the sea and she to the snow.",
+   "context": "Njord said that the wolves sounded ugly to him after the song of the swans. Skadi said that a gull woke her every morning. Neither of them had done anything wrong, but he belonged to the sea and she to the snow.",
    "facts": [
     "F22",
     "F23",
@@ -230,10 +230,6 @@
    "old_hash": "587253c01c",
    "why": "Judge, medium: sleep was dead, and people sing in mourning. The choices are now four things that a grieving daughter would not do among her father's killers. Stem and key unchanged."
   },
-  "6901bc8db1": {
-   "old_hash": "a167bd1f41",
-   "why": "Judge, medium: 'by the sea she could not sleep' picked the key and shut out the other three. It is in the context now. 'A verse about the nights in the other's home' (both verses speak of the nights) is the one clause that leans toward the key. Cliffs and boats, which the scene reader ruled out, gave way to dark and damp."
-  },
   "7471e316b8": {
    "old_hash": "9f4d9a6a4b",
    "why": "Fact-check error: Freyr did not send for Skirnir; his father Njord did. 'He told his servant Skirnir to go and ask for her.' Nothing else changed."
@@ -241,6 +237,10 @@
   "fa704c38bc": {
    "old_hash": "89fb23ca12",
    "why": "Scene reader, gap, and judge, high: nothing pointed to cats rather than wolves, swans or stags. The question is turned round: it tells the cats, the prayers for love and the tears of gold (all in Snorri) and asks the name, among goddesses whom readers mix up. Odin's wife is in the stem, so Frigg is kept out by a clause."
+  },
+  "b879e8bfbc": {
+   "old_hash": "a167bd1f41",
+   "why": "Judge, medium: 'by the sea she could not sleep' picked the key and shut out the other three. It is in the context now. 'A verse about the nights in the other's home' (both verses speak of the nights) is the one clause that leans toward the key. Cliffs and boats, which the scene reader ruled out, gave way to dark and damp."
   }
  },
  "added": {},

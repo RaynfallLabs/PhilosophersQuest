@@ -5,7 +5,7 @@
    "tier": 2,
    "topic": "the-wolf-fenrir",
    "strand": "norse",
-   "question": "The Norse gods had been warned that the wolf Fenrir would do them great harm. His father was Loki, who lived among them and made trouble for them. Even so, they brought the wolf up in their own home. Every day they saw how much he grew, and they were afraid of him. But somebody had to feed him. How was it done?",
+   "question": "The Norse gods had been warned that the wolf Fenrir would do them great harm. Even so, they brought him up in their own home. Every day they saw how much he grew, and they were afraid of him. But somebody had to feed him, and the gods were not all equally brave. How was it done?",
    "answer": "One of the gods took him his meat, for no other god dared to",
    "choices": [
     "The gods took turns with his meat, for nobody would go twice",
@@ -181,15 +181,15 @@
    "tier": 2,
    "topic": "the-wolf-fenrir",
    "strand": "norse",
-   "question": "The Norse gods had managed to tie up the wolf Fenrir at last. He was a son of Loki, who lived among them, and he had grown up in Asgard, their own home, where their halls and shrines stood. All the prophecies said that he would do them terrible harm. Now he was bound fast and could not get free. In the old book that tells the tale, the listener asks what anybody would ask: why did the gods not kill the wolf while they had him tied? What is he told?",
+   "question": "The Norse gods had managed to tie up the wolf Fenrir at last. He was a son of Loki, who lived among them, and he had grown up in Asgard, their own home, where their halls and shrines stood. On such ground, by Norse custom, not even an enemy might be killed. But all the prophecies said that this wolf would do them terrible harm, and now he was bound fast. In the old book that tells the tale, the listener asks what anybody would ask: why did the gods not kill the wolf while they had him tied? What is he told?",
    "answer": "They would not stain their holy places with his blood",
    "choices": [
     "They were afraid of what Loki, his father, would do",
-    "They were sure that he would never get free again",
+    "They had no weapon that could cut through his hide",
     "They would not stain their holy places with his blood",
-    "They knew that fate would come true, whatever they did"
+    "They had raised him, and could not bear to kill him"
    ],
-   "context": "The Norse had holy ground on earth as well: one saga tells of a chieftain who kept a hill so holy that neither man nor beast might be killed on it. The tale does not say why the gods did not take the wolf somewhere else and kill him there.",
+   "context": "The Norse had holy ground on earth as well: one saga tells of a chieftain who kept a hill so holy that neither man nor beast might be killed on it. The wolf was tied on an island in a lake, and the tale does not say why that was holy ground too.",
    "facts": [
     "F1",
     "F3",
@@ -225,10 +225,6 @@
   }
  ],
  "revised": {
-  "b9022b9040": {
-   "old_hash": "a984fe095c",
-   "why": "Scene reader, gap, and judge, high: the father living among the gods made 'Loki brought the meat' as good as the key, and the stem never said that the gods were afraid. It now says so, and all four choices are ways in which frightened gods might do it, each with its reason. The context names the god, so that the reader is not left asking."
-  },
   "968f83594a": {
    "old_hash": "74b3862c3d",
    "why": "Fact-check, uncertain, and judge, low: Snorri calls Baldr the wisest of the gods, so 'the wisest of them' is now 'famous for his wisdom'. Nothing else changed."
@@ -257,13 +253,17 @@
    "old_hash": "2d1815f55a",
    "why": "Scene reader, gap, and judge, high: the key stopped one step short of what every reader wants to know. The laugh is now told, and the lost hand is keyed here and nowhere else. Each wrong choice takes up a clause (the one who did not laugh, the pledge, the promise). That the gods would not untie him, and that he bit it off then, is in Gylfaginning 25."
   },
-  "48f7887e5b": {
-   "old_hash": "7922e07ffb",
-   "why": "Fact-check error: 'could hardly move' is against the text (bound, he thrashed about and tried to bite). Scene reader, gap, and judge, high: 'brought him up themselves' and 'iron had not held him' fed two wrong choices, and the oath came from nowhere. Both clauses are out, and each wrong choice now takes up something that the stem tells. The context says plainly what the tale leaves open."
-  },
   "530ab4517d": {
    "old_hash": "530ab4517d",
    "why": "Judge, medium: one clause ('foretold that he would be their ruin') shut out two choices at once. He now gets loose in all four. Context: 'the doom of the gods', as the fact-checker asked, since a few gods live on. Stem and key unchanged."
+  },
+  "12d780d737": {
+   "old_hash": "a984fe095c",
+   "why": "Scene reader, gap, and judge, high: the father living among the gods made 'Loki brought the meat' as good as the key, and the stem never said that the gods were afraid. It now says so, and all four choices are ways in which frightened gods might do it, each with its reason. The context names the god, so that the reader is not left asking."
+  },
+  "b870bec870": {
+   "old_hash": "7922e07ffb",
+   "why": "Fact-check error: 'could hardly move' is against the text (bound, he thrashed about and tried to bite). Scene reader, gap, and judge, high: 'brought him up themselves' and 'iron had not held him' fed two wrong choices, and the oath came from nowhere. Both clauses are out, and each wrong choice now takes up something that the stem tells. The context says plainly what the tale leaves open."
   }
  },
  "added": {},

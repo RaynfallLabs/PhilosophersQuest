@@ -1,0 +1,168 @@
+{
+ "unit": "the-wolf-fenrir",
+ "questions": {
+  "968f83594a": {
+   "verdict": "pass",
+   "why": "'Famous for his wisdom' is true of Odin and no longer takes Baldr's title. The wolf is foretold as Odin's slayer; Thor falls to the serpent, Loki and Heimdall to each other.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.voluspa.org/gylfaginning51-54.htm"
+   ]
+  },
+  "d91fa7ee83": {
+   "verdict": "pass",
+   "why": "The thought is the wolf's own in the text. None of the new wrong choices is in Snorri, and each has something behind it.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm"
+   ]
+  },
+  "5f2b670a23": {
+   "verdict": "pass",
+   "why": "All four choices now speak of all three things; the text's proof is that there are none to be found.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm"
+   ]
+  },
+  "113d2fbc7d": {
+   "verdict": "pass",
+   "why": "Both halves of the key are in both translations (no fame in so slender a thread; craft and guile), and the gods did try the ribbon with their hands before he spoke.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm"
+   ]
+  },
+  "c9dd0bf364": {
+   "verdict": "pass",
+   "why": "His own reason in both translations ('impugn my courage'; 'accuse me of cowardice'). Force, food and friends are in no version.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm"
+   ]
+  },
+  "a85895f177": {
+   "verdict": "pass",
+   "why": "'Not their chief, nor the strongest' keeps out Odin and Thor, and victory in battle and the saying on brave men are Tyr's in the text.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.voluspa.org/gylfaginning21-30.htm"
+   ]
+  },
+  "5891d4b147": {
+   "verdict": "pass",
+   "why": "The laugh is told and the hand is asked. The gods would not free him, and he bit it off.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.voluspa.org/gylfaginning21-30.htm"
+   ]
+  },
+  "530ab4517d": {
+   "verdict": "pass",
+   "why": "He lies there until Ragnarok, when all bonds break. In no version read does Loki free him or the rock wear away.",
+   "mend": [],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.voluspa.org/gylfaginning51-54.htm"
+   ]
+  },
+  "12d780d737": {
+   "verdict": "pass",
+   "why": "Thin: nothing pointed to one brave god, and the clause on Loki made readers ask why the father did not feed him. One clause now says that the gods were not all equally brave (Snorri: Tyr alone dared; he is the most daring), and the clause on Loki goes (48f7887e5b still tells whose son the wolf was). Tyr is named only in the context, and no other stem tells the feeding.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "His father was Loki, who lived among them and made trouble for them. Even so, they brought the wolf up in their own home.",
+     "new": "Even so, they brought him up in their own home."
+    },
+    {
+     "where": "question",
+     "old": "But somebody had to feed him.",
+     "new": "But somebody had to feed him, and the gods were not all equally brave."
+    }
+   ],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.voluspa.org/gylfaginning21-30.htm",
+    "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "His father was Loki, who lived among them and made trouble for them. Even so, they brought the wolf up in their own home.",
+     "new": "Even so, they brought him up in their own home."
+    },
+    {
+     "where": "question",
+     "old": "But somebody had to feed him.",
+     "new": "But somebody had to feed him, and the gods were not all equally brave."
+    }
+   ],
+   "was": "b9022b9040"
+  },
+  "b870bec870": {
+   "verdict": "pass",
+   "why": "Gap: 'all the prophecies said' fed the fate choice, 'could not get free' fed the other, and the custom was not told. The custom is now in the stem and bears out in three places: a man who killed in the temple at Gaular was made accursed and had to leave Norway, 'because it was sanctuary' (Egil's Saga 49); nobody could avenge Baldr on the spot, 'so great a sanctuary' (Gylfaginning 49); nothing might be killed on Thorolf's hill (Eyrbyggja 4). It says 'enemy', not 'blood', because animals were sacrificed in temples, and so as not to hand over the words of the key. Both rivals that the stem fed are replaced (pity, and a hide that no weapon cuts: neither is in Snorri, and Vidar does kill him in the end). Context: the wolf was tied on an island, so 'somewhere else' was misleading.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "All the prophecies said that he would do them terrible harm. Now he was bound fast and could not get free.",
+     "new": "On such ground, by Norse custom, not even an enemy might be killed. But all the prophecies said that this wolf would do them terrible harm, and now he was bound fast."
+    },
+    {
+     "where": "choices",
+     "old": "They were sure that he would never get free again",
+     "new": "They had no weapon that could cut through his hide"
+    },
+    {
+     "where": "choices",
+     "old": "They knew that fate would come true, whatever they did",
+     "new": "They had raised him, and could not bear to kill him"
+    },
+    {
+     "where": "context",
+     "old": "The tale does not say why the gods did not take the wolf somewhere else and kill him there.",
+     "new": "The wolf was tied on an island in a lake, and the tale does not say why that was holy ground too."
+    }
+   ],
+   "sources": [
+    "https://www.voluspa.org/gylfaginning31-40.htm",
+    "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm",
+    "https://www.voluspa.org/egil49.htm",
+    "https://www.voluspa.org/gylfaginning41-50.htm",
+    "https://sagadb.org/eyrbyggja_saga.en",
+    "https://www.voluspa.org/gylfaginning51-54.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "All the prophecies said that he would do them terrible harm. Now he was bound fast and could not get free.",
+     "new": "On such ground, by Norse custom, not even an enemy might be killed. But all the prophecies said that this wolf would do them terrible harm, and now he was bound fast."
+    },
+    {
+     "where": "choices",
+     "old": "They were sure that he would never get free again",
+     "new": "They had no weapon that could cut through his hide"
+    },
+    {
+     "where": "choices",
+     "old": "They knew that fate would come true, whatever they did",
+     "new": "They had raised him, and could not bear to kill him"
+    },
+    {
+     "where": "context",
+     "old": "The tale does not say why the gods did not take the wolf somewhere else and kill him there.",
+     "new": "The wolf was tied on an island in a lake, and the tale does not say why that was holy ground too."
+    }
+   ],
+   "was": "48f7887e5b"
+  }
+ }
+}
