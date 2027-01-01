@@ -89,3 +89,10 @@ had nothing behind them in the scene: finding out who was worst, and punishing e
 key shared "first" with the saying; "leave it to the teacher" is a printed reading), Q2 ("told nobody" is not in Genesis).
 
 Kinds: cases of today 5 (Q2, Q3, Q5, Q7, Q9), the story 5 (Q1, Q4, Q6, Q8, Q10). No twin.
+
+
+## Added at the revision (2027-01-01)
+- F34. Daniel tells the king that he has lifted himself up against the Lord of heaven; God has numbered his kingdom and brought it to an end; he is weighed and found wanting; that night he is slain. Daniel 5:22-30. https://biblehub.com/web/daniel/5.htm . Old commentators call it a sentence and not a warning, and none has him offered a choice that night: https://biblehub.com/commentaries/daniel/5-29.htm , /5-30.htm . Not to be offered: "he only laughed at it" (Jamieson-Fausset-Brown has him make light of it), or "he paid for what other kings had done" (Isaiah 14:21 and Jeremiah 27:7 come near it).
+- F35. The feet, part iron and part clay, are weak by what they are made of: Ellicott and Barnes on Daniel 2:42, https://biblehub.com/commentaries/daniel/2-42.htm . That a man looking up at the gold "might never have thought to look down" is the stem's own remark, put as a "might", and is not in the text.
+- F36. "They, when they heard it, being convicted by their conscience, went out one by one ... even to the last." John 8:9. So nobody without fault was left to throw. https://biblehub.com/web/john/8.htm
+- F37. Roman soldiers' right to press men into carrying is the usual reading of Matthew 5:41; some read the second mile as a peaceful way to resist (Walter Wink), and older commentators as going quietly and not stirring up a quarrel. https://biblehub.com/commentaries/matthew/5-41.htm . So no wrong choice speaks of keeping the peace or of obeying those in charge. "Love your enemies" is three verses on (5:44).
