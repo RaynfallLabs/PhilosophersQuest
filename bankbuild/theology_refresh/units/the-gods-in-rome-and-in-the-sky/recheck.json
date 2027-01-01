@@ -56,7 +56,30 @@
     "https://www.theoi.com/Text/AratusPhaenomena.html"
    ]
   },
-  "bb8cf44914": {
+  "7986e5dbe5": {
+   "verdict": "pass",
+   "why": "Sound: Aratus says that men tell it so (Orion flees at the western verge when the Scorpion rises in the east), and Hyginus that one sets as the other rises. One tell: the three wrong choices all had 'all night', and the key did not. One of them now has the shape of the key. The two are never up together, so it stays wrong.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "all night to keep the Scorpion off",
+     "new": "when the Scorpion comes near"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/AratusPhaenomena.html",
+    "https://www.theoi.com/Gigante/GiganteOrion.html"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "all night to keep the Scorpion off",
+     "new": "when the Scorpion comes near"
+    }
+   ],
+   "was": "7986e5dbe5"
+  },
+  "8482591fbb": {
    "verdict": "pass",
    "why": "'The god who lived farthest away' was as good a reason as the key for the farthest planet. In its place stands a near miss from the family; every old teller found makes Uranus his father, or says nothing (one broken line of Hyginus could be read otherwise). So that the brother can be shut out from the stem, three words say that Saturn is an older god than Jupiter: farther out is further back, and a brother is no step back. The stem still does not say that Saturn was Jupiter's father.",
    "mend": [
@@ -87,32 +110,17 @@
      "new": "and Saturn, an older god, was king before him."
     }
    ],
-   "was": "543de17f9f"
-  },
-  "7986e5dbe5": {
-   "verdict": "pass",
-   "why": "Sound: Aratus says that men tell it so (Orion flees at the western verge when the Scorpion rises in the east), and Hyginus that one sets as the other rises. One tell: the three wrong choices all had 'all night', and the key did not. One of them now has the shape of the key. The two are never up together, so it stays wrong.",
-   "mend": [
+   "was": "543de17f9f",
+   "late_mend": [
     {
-     "where": "choices",
-     "old": "all night to keep the Scorpion off",
-     "new": "when the Scorpion comes near"
+     "where": "question",
+     "old": "In the stories Jupiter is the king of the gods, and Saturn, an older god, was king before him.",
+     "new": "In the stories Jupiter is the king of the gods, and he took the throne from Saturn, his own father."
     }
    ],
-   "sources": [
-    "https://www.theoi.com/Text/AratusPhaenomena.html",
-    "https://www.theoi.com/Gigante/GiganteOrion.html"
-   ],
-   "mended": [
-    {
-     "where": "choices",
-     "old": "all night to keep the Scorpion off",
-     "new": "when the Scorpion comes near"
-    }
-   ],
-   "was": "7986e5dbe5"
+   "was_late": "bb8cf44914"
   },
-  "3d934301c7": {
+  "8a2c6aac77": {
    "verdict": "pass",
    "why": "'Would make her love the boy' fitted as well as the key, since the stem has just said that she hated him. The new choice stands in no old or modern telling found, and it leaves 'born to die one day' without an answer, which only the key has.",
    "mend": [
@@ -132,7 +140,15 @@
      "new": "make the boy forget his human mother"
     }
    ],
-   "was": "3d934301c7"
+   "was": "3d934301c7",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "She was the queen of the gods, and she hated a baby named Hercules. His mother was a human woman, so he was born to die one day, like anyone else.",
+     "new": "She was the queen of the gods, and she hated a baby named Hercules, for he was her husband's son by a human woman. A child of a human mother was born to die one day, like anyone else."
+    }
+   ],
+   "was_late": "3d934301c7"
   }
  }
 }
