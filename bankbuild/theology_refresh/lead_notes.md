@@ -83,6 +83,7 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `the-gods-under-the-hills` (T4): Brigid is left to this lesson; `francis-of-assisi-and-the-monks` does not tell her.
 - `words-from-greek-myth`: a question on the rule of Procrustes is spare in its `facts.md` (not gated), to bring in if one of the ten fails.
 - `pride-before-a-fall`: two spares in its `facts.md` (Babel; the ring of Polycrates), not gated; the amber question is its lightest.
+- **Norse lessons (snorri-and-the-eddas, fate-and-courage, two-ends-of-the-world), ruling on the judge:** every replacement is taken: Snorri's death for 42d70aad80, the books coming home in 1971 for f7d739e4f3, Byrhtwold for 0d4fe658b6, the signs and the fig tree for 4e1d8b19ba. In fate-and-courage the crossing at Maldon (ec123f42db) makes way for Gunnar's bowstring and Hallgerda's hair; the crossing is told in the card.
 
 ## For the pick (which of the ten to leave out)
 - `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.
