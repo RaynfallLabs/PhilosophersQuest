@@ -2,7 +2,7 @@
  "kind": "draft",
  "unit": [],
  "questions": {
-  "6b3dfbf370": {
+  "b1a1b63d11": {
    "fail": [],
    "warn": [],
    "info": [
@@ -10,21 +10,19 @@
    ],
    "flag": []
   },
-  "ee4c9d7db2": {
+  "deddecf103": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(123>85)"
+    "voice: too_long(119>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): stop"
-   ]
+   "flag": []
   },
-  "b4963a9270": {
+  "1afec9f26d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(124>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   },
@@ -36,43 +34,37 @@
    ],
    "flag": []
   },
-  "80d357cc46": {
-   "fail": [
-    "the stem leaks the answer: ('about', 'jesus')"
-   ],
+  "bf97dd4f7b": {
+   "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(124>85)"
+    "voice: too_long(120>85)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): fled, jesu, went"
+    "root_echo: only the key shares with the stem the word root(s): cam"
    ]
   },
-  "0ce251a37f": {
+  "9718a5a1cb": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(126>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): prophet, somebod"
-   ]
+   "flag": []
   },
-  "28deb4408a": {
+  "84cf482c5d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(144>85)"
+    "voice: too_long(145>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): call, unclean"
-   ]
+   "flag": []
   },
-  "144eab1b9c": {
+  "3ed9b69f48": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(123>85)"
    ],
    "flag": []
   },
@@ -84,16 +76,14 @@
    ],
    "flag": []
   },
-  "81204177d5": {
-   "fail": [
-    "length_budget: Total record cost 977 chars > tier 3 hard cap 976 (target 930 + 5%)"
-   ],
+  "9d1ac2112c": {
+   "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(135>85)"
+    "voice: too_long(127>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 2
+ "n_fail": 0
 }
