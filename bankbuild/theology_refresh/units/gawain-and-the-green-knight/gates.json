@@ -1,20 +1,29 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "38ee2fb42b: no scene reader has read this stem",
+  "f667697022: no scene reader has read this stem",
+  "f75813f349: no scene reader has read this stem",
+  "2063eed8c2: no scene reader has read this stem",
+  "51e9b39c32: no scene reader has read this stem",
+  "aa94caf1d5: no scene reader has read this stem",
+  "1f72bc81cc: no scene reader has read this stem",
+  "73a1517522: no scene reader has read this stem"
+ ],
  "questions": {
-  "90629f5fce": {
+  "38ee2fb42b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(104>70)"
+    "voice: too_long(106>70)"
    ],
    "flag": []
   },
-  "e65292db07": {
+  "f667697022": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(103>70)"
+    "voice: too_long(107>70)"
    ],
    "flag": []
   },
@@ -26,11 +35,11 @@
    ],
    "flag": []
   },
-  "db80879d5f": {
+  "f75813f349": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>70)"
+    "voice: too_long(96>70)"
    ],
    "flag": []
   },
@@ -42,7 +51,33 @@
    ],
    "flag": []
   },
-  "d07a4add80": {
+  "2063eed8c2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(109>70)"
+   ],
+   "flag": []
+  },
+  "51e9b39c32": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(100>70)"
+   ],
+   "flag": []
+  },
+  "aa94caf1d5": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(112>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): sash"
+   ]
+  },
+  "1f72bc81cc": {
    "fail": [],
    "warn": [],
    "info": [
@@ -50,42 +85,14 @@
    ],
    "flag": []
   },
-  "4253cb5680": {
+  "73a1517522": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>70)"
+    "voice: too_long(110>70)"
    ],
    "flag": []
-  },
-  "1b4277d030": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(119>70)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): castl, lord, trad"
-   ]
-  },
-  "a31f09588e": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(88>70)"
-   ],
-   "flag": []
-  },
-  "c068606d07": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(100>70)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): wear"
-   ]
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }
