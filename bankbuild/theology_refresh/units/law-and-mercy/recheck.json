@@ -1,0 +1,109 @@
+{
+ "unit": "law-and-mercy",
+ "notes": "Read together with the unchanged b62999f658 and de1d36e4a8: no stem tells another's key. That she was sent away unharmed is no key in 1f91fd78bf.",
+ "questions": {
+  "7c91aa6bae": {
+   "verdict": "pass",
+   "why": "Sound. Tractate 33.5: let her be punished, but not by sinners; let the law be fulfilled, but not by those who break it. He says none of the other three.",
+   "sources": [
+    "https://www.newadvent.org/fathers/1701033.htm",
+    "https://bible-api.com/john%208:2-11?translation=web"
+   ]
+  },
+  "1f91fd78bf": {
+   "verdict": "pass",
+   "why": "Sound. John 8:10-11, and Tractate 33.6: he condemned sins, and not man. Only the key is put right by 'sin no more'. 'The men who had asked him' is as fair as the Gospel is.",
+   "sources": [
+    "https://bible-api.com/john%208:2-11?translation=web",
+    "https://www.newadvent.org/fathers/1701033.htm"
+   ]
+  },
+  "ade43061c7": {
+   "verdict": "pass",
+   "why": "Sound. Mark 12:13-14 and Luke 20:20. Jerome, in the Catena, calls the question smooth and treacherous, a challenge to fear God rather than Caesar. No reader was found who says 'shame him into silence'.",
+   "sources": [
+    "https://bible-api.com/mark%2012:13-17?translation=web",
+    "https://bible-api.com/luke%2020:19-26?translation=web",
+    "https://www.ccel.org/ccel/aquinas/catena1.ii.xxii.html"
+   ]
+  },
+  "d4963f8051": {
+   "verdict": "pass",
+   "why": "Sound. Tertullian, On Idolatry 15: money to Caesar, yourself to God. The line on God's image now lets the reader reason.",
+   "sources": [
+    "https://www.newadvent.org/fathers/0302.htm",
+    "https://bible-api.com/mark%2012:13-17?translation=web"
+   ]
+  },
+  "e94363b87c": {
+   "verdict": "pass",
+   "why": "Sound. Calvin: little difference between manslaughter and not caring to relieve a person in distress, and a man sins also by neglecting his duty. Beth and Cora help, Dina could not, and Ana could. The synagogue's head is told fairly.",
+   "sources": [
+    "https://www.ccel.org/ccel/calvin/calcom32.ii.x.html",
+    "https://bible-api.com/mark%203:1-6?translation=web",
+    "https://bible-api.com/luke%2013:10-17?translation=web"
+   ]
+  },
+  "80da58a8b1": {
+   "verdict": "pass",
+   "why": "Sound. Mark 12:28-34, word for word in the context; the fire that shall not go out (Leviticus 6:12-13) and the two lambs a day (Numbers 28:3-4). A rabbi would know his own people in this teacher.",
+   "sources": [
+    "https://bible-api.com/mark%2012:28-34?translation=web",
+    "https://bible-api.com/leviticus%206:12-13?translation=web",
+    "https://bible-api.com/numbers%2028:3-6?translation=web"
+   ]
+  },
+  "906e47883f": {
+   "verdict": "pass",
+   "why": "Sound. Only Sam's choice was shortened, and it is the one boy who is exact in a small thing and does a great wrong. The king's words to his wife stand in Sotah 22b.",
+   "sources": [
+    "https://bible-api.com/matthew%2023:23-24?translation=web",
+    "https://www.sefaria.org/Sotah.22b"
+   ]
+  },
+  "f2305aac2d": {
+   "verdict": "pass",
+   "why": "The reader was left asking whether Jesus threw the stone, and had nothing to reason from about who he was. The stem now tells both: that Christians believe that he was God as well as man (said at the start, where his words are), and that he threw no stone and sent her away unharmed (John 8:11). It does not say that he never did wrong. 'Until then' also tells against the two fears that would have lasted. The context no longer says that he did not throw it; it gives Augustine's 'eyes of clemency' instead.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "In the Gospel of John, in the Bible, Jesus said it to some teachers of the law. They had brought him",
+     "new": "Jesus said it, in the Gospel of John in the Bible. Christians believe that he was God as well as man. Some teachers of the law had brought him"
+    },
+    {
+     "where": "question",
+     "old": "It looks as if the danger was over. But Augustine, a Christian bishop, said that by the words of Jesus himself she still had something to fear.",
+     "new": "He threw no stone, and sent her away unharmed. But until then, said Augustine, a Christian bishop, she still had something to fear, by the words of Jesus himself."
+    },
+    {
+     "where": "context",
+     "old": "and so he was the one man there who could have thrown the stone. He did not.",
+     "new": "so by his own rule he was the one man there who could have thrown the stone. Instead, said Augustine, he looked at her with mercy."
+    }
+   ],
+   "sources": [
+    "https://www.newadvent.org/fathers/1701033.htm",
+    "https://bible-api.com/john%208:2-11?translation=web",
+    "https://tcdp.readthedocs.io/projects/letters-of-ambrose/en/latest/letter_xxv.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "In the Gospel of John, in the Bible, Jesus said it to some teachers of the law. They had brought him",
+     "new": "Jesus said it, in the Gospel of John in the Bible. Christians believe that he was God as well as man. Some teachers of the law had brought him"
+    },
+    {
+     "where": "question",
+     "old": "It looks as if the danger was over. But Augustine, a Christian bishop, said that by the words of Jesus himself she still had something to fear.",
+     "new": "He threw no stone, and sent her away unharmed. But until then, said Augustine, a Christian bishop, she still had something to fear, by the words of Jesus himself."
+    },
+    {
+     "where": "context",
+     "old": "and so he was the one man there who could have thrown the stone. He did not.",
+     "new": "so by his own rule he was the one man there who could have thrown the stone. Instead, said Augustine, he looked at her with mercy."
+    }
+   ],
+   "was": "7bb0576ee8"
+  }
+ }
+}
