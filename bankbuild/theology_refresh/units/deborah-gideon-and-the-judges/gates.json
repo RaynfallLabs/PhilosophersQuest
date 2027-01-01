@@ -1,14 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "f7baa19482: no scene reader has tried these choices: [\"It would not last, and Sisera's king would soon be back\", 'The honor of it would go to his men, and not to him']",
-  "e2e1df6c37: no scene reader has read this stem",
-  "8ca25dad1d: no scene reader has read this stem",
-  "823c24d431: no scene reader has read this stem",
-  "04e16fddce: no scene reader has read this stem",
-  "5f43ebfefe: no scene reader has tried these choices: ['With so many, more of them would be killed than had to be']",
-  "98b3953482: no scene reader has read this stem",
-  "8e82bc250b: no scene reader has read this stem"
+  "14c1a19c38: no scene reader has read this stem"
  ],
  "questions": {
   "f7baa19482": {
@@ -75,11 +68,11 @@
    ],
    "flag": []
   },
-  "98b3953482": {
+  "14c1a19c38": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(152>85)"
+    "voice: too_long(149>85)"
    ],
    "flag": []
   },
@@ -92,5 +85,5 @@
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 1
 }

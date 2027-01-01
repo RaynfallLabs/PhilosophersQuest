@@ -1,0 +1,101 @@
+{
+ "unit": "saul-jonathan-and-david",
+ "questions": {
+  "01edb6d3b8": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 8:1-22; Samuel's warning has no other gods, no lost land and no bad sons in it.",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/8.htm"
+   ]
+  },
+  "e47137c07d": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 10:1-24; no reason is given for his hiding.",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/10.htm"
+   ]
+  },
+  "f3bb70005a": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 15:2-28; Samuel says nothing of mercy, enemy goods or what a gift cost.",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/15.htm"
+   ]
+  },
+  "67076aea82": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 19:11-17.",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/19.htm"
+   ]
+  },
+  "2bda573799": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 23:14-18.",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/23.htm"
+   ]
+  },
+  "2e87977636": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 24:2-20; God's anointed is his reason, and none of the three rivals is said there.",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/24.htm"
+   ]
+  },
+  "e6221ee20a": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 28:3-25; Samuel tells him of no pardon, capture or betrayal.",
+   "sources": [
+    "https://biblehub.com/web/1_samuel/28.htm"
+   ]
+  },
+  "be54318319": {
+   "verdict": "pass",
+   "why": "Sound: 2 Samuel 1:1-17. The stem told the reader of the lie, and not that David acted on the man's word. The text bears that out: 'your mouth has testified against you' (1:16), with no doubt shown; Josephus says that he had no room left to doubt it. 'Locked up until he told the truth' fitted a lie found out, and is now a mercy, which 'had not let anyone do it' tells against. The stem does not say that Saul was God's chosen king (2e87977636 keys it). In the context the man's own words condemn him (1:16), so that the stem is not said twice.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "David tore his clothes.",
+     "new": "David took the man at his word, and tore his clothes."
+    },
+    {
+     "where": "choices",
+     "old": "He had him locked up until he told the truth",
+     "new": "He forgave him, for Saul had been dying already"
+    },
+    {
+     "where": "context",
+     "old": "David asked, and took him at his own word.",
+     "new": "David asked. The man's own words had condemned him, he said."
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/2_samuel/1.htm",
+    "https://biblehub.com/2_samuel/1-16.htm",
+    "https://biblehub.com/commentaries/2_samuel/1-16.htm",
+    "https://biblehub.com/web/2_samuel/4.htm",
+    "https://biblehub.com/web/1_samuel/26.htm",
+    "https://lexundria.com/j_aj/7.1-7.6/wst"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "David tore his clothes.",
+     "new": "David took the man at his word, and tore his clothes."
+    },
+    {
+     "where": "choices",
+     "old": "He had him locked up until he told the truth",
+     "new": "He forgave him, for Saul had been dying already"
+    },
+    {
+     "where": "context",
+     "old": "David asked, and took him at his own word.",
+     "new": "David asked. The man's own words had condemned him, he said."
+    }
+   ],
+   "was": "07d5bb85f3"
+  }
+ }
+}

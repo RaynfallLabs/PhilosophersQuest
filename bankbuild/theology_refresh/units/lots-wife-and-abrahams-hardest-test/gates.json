@@ -1,21 +1,15 @@
 {
  "kind": "final",
  "unit": [
-  "567bb62ee3: no scene reader has read this stem",
-  "547e16873f: no scene reader has read this stem",
-  "eb9ded5c01: no scene reader has read this stem",
-  "845acfb10a: no scene reader has tried these choices: ['Doubting that such a day would ever come']",
-  "8fd2c211c8: no scene reader has tried these choices: ['He argued again, and set out only when God would not give way', \"He offered to die in his son's place, and set out when God said no\", 'He made no protest, and set out early in the morning', 'He asked God for a sign, and set out once he had seen it']",
-  "5afbb29347: no scene reader has read this stem",
-  "0f548b2f06: no scene reader has tried these choices: ['That he was fit to be the father of a great people', 'That he could not have brought himself to do it', 'That he would keep nothing back from God, not even his son']",
-  "a67184d83e: no scene reader has read this stem"
+  "1db7f87d7d: no scene reader has read this stem",
+  "eb9ded5c01: no scene reader has tried these choices: [\"God had made a promise to Lot's father, and kept it\"]"
  ],
  "questions": {
-  "567bb62ee3": {
+  "1db7f87d7d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(114>85)"
+    "voice: too_long(137>85)"
    ],
    "flag": []
   },
@@ -92,5 +86,5 @@
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 2
 }

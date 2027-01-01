@@ -1,0 +1,129 @@
+{
+ "unit": "lots-wife-and-abrahams-hardest-test",
+ "questions": {
+  "547e16873f": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 19:1-11; they wore themselves out trying to find the door. Ezekiel 16:49-50 as told.",
+   "sources": [
+    "https://ebible.org/engwebp/GEN19.htm",
+    "https://ebible.org/engwebp/EZK16.htm"
+   ]
+  },
+  "845acfb10a": {
+   "verdict": "pass",
+   "why": "Sound: Luke 17:22-33, said to the disciples. Vonnegut was underground, as the context now allows.",
+   "sources": [
+    "https://ebible.org/engwebp/LUK17.htm",
+    "https://en.wikipedia.org/wiki/Kurt_Vonnegut"
+   ]
+  },
+  "8fd2c211c8": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 22:3 tells no protest, no sign and no offer of himself.",
+   "sources": [
+    "https://ebible.org/engwebp/GEN22.htm"
+   ]
+  },
+  "5afbb29347": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 22:4-8.",
+   "sources": [
+    "https://ebible.org/engwebp/GEN22.htm"
+   ]
+  },
+  "0f548b2f06": {
+   "verdict": "pass",
+   "why": "Sound: Genesis 22:12, 'you have not withheld your son'. The blessing comes in the second call (22:16-18).",
+   "sources": [
+    "https://ebible.org/engwebp/GEN22.htm"
+   ]
+  },
+  "a67184d83e": {
+   "verdict": "pass",
+   "why": "Sound: he was bound (22:9); Rabbi Apple makes the very point of the key. The two names are as told.",
+   "sources": [
+    "https://ebible.org/engwebp/GEN22.htm",
+    "https://www.israelnationalnews.com/news/338356",
+    "https://en.wikipedia.org/wiki/Binding_of_Isaac"
+   ]
+  },
+  "1db7f87d7d": {
+   "verdict": "pass",
+   "why": "The gap is real: the stem never told Abraham's complaint (18:23), and 'for their sake' read as the reason already given. The stem now has him plead against the destruction, and ends with the complaint and with his 'Surely you wouldn't do such a thing' (18:25, NLT), so the question asks for the reason behind it. That God will destroy the city is not said outright in Genesis 18, so the stem does not say so. 'A few good people might turn the others' explained the numbers as well as the key did, and is out. In its place, pity for the wicked because God made them: a fair first guess, which the complaint (for the good) tells against. Neither Genesis, Genesis Rabbah 49 nor Tanchuma Vayera 8 gives him that plea.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "stood before God and pleaded for the city.",
+     "new": "stood before God and pleaded with him not to destroy the city."
+    },
+    {
+     "where": "question",
+     "old": "spare the whole place for their sake?",
+     "new": "spare the whole place?"
+    },
+    {
+     "where": "question",
+     "old": "What reason had he given God for sparing the city?",
+     "new": "Yet he had begun by asking whether God would sweep away the good along with the wicked. Surely God would not do such a thing, he said. What reason did he give?"
+    },
+    {
+     "where": "choices",
+     "old": "A few good people might turn the others from their ways",
+     "new": "God had made the wicked too, and ought to pity them"
+    }
+   ],
+   "sources": [
+    "https://ebible.org/engwebp/GEN18.htm",
+    "https://biblehub.com/genesis/18-25.htm",
+    "https://www.sefaria.org/api/texts/Bereishit_Rabbah.49?lang=en&context=0",
+    "https://www.sefaria.org/api/texts/Midrash_Tanchuma,_Vayera.8?lang=en&context=0"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "stood before God and pleaded for the city.",
+     "new": "stood before God and pleaded with him not to destroy the city."
+    },
+    {
+     "where": "question",
+     "old": "spare the whole place for their sake?",
+     "new": "spare the whole place?"
+    },
+    {
+     "where": "question",
+     "old": "What reason had he given God for sparing the city?",
+     "new": "Yet he had begun by asking whether God would sweep away the good along with the wicked. Surely God would not do such a thing, he said. What reason did he give?"
+    },
+    {
+     "where": "choices",
+     "old": "A few good people might turn the others from their ways",
+     "new": "God had made the wicked too, and ought to pity them"
+    }
+   ],
+   "was": "567bb62ee3"
+  },
+  "eb9ded5c01": {
+   "verdict": "pass",
+   "why": "Sound: 19:16 gives God's mercy and 19:29 gives Abraham, and the chapter ties neither Lot's welcome nor his warning to his rescue. But the stem opens with the welcome, and nothing in it shuts that reward out. A line that he had earned nothing would say more than Genesis does, so the choice goes instead. The new one is also a favor for somebody else's sake. No promise to Haran, Lot's father, is told in Genesis, in Genesis Rabbah 51 or in anything else found; the stem points to Abraham, who had begged.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Lot had taken the angels in, and had kept them safe",
+     "new": "God had made a promise to Lot's father, and kept it"
+    }
+   ],
+   "sources": [
+    "https://ebible.org/engwebp/GEN19.htm",
+    "https://www.sefaria.org/api/texts/Bereishit_Rabbah.51?lang=en&context=0"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Lot had taken the angels in, and had kept them safe",
+     "new": "God had made a promise to Lot's father, and kept it"
+    }
+   ],
+   "was": "eb9ded5c01"
+  }
+ }
+}
