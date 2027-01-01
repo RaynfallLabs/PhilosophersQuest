@@ -2,41 +2,35 @@
  "kind": "draft",
  "unit": [],
  "questions": {
-  "111015a9f4": {
+  "f6602d979e": {
    "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(101>70)"
-   ],
-   "flag": []
-  },
-  "809d8f2d33": {
-   "fail": [
-    "length_budget: Total record cost 817 chars > tier 2 hard cap 808 (target 770 + 5%)"
-   ],
    "warn": [],
    "info": [
     "voice: too_long(106>70)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): among"
-   ]
+   "flag": []
   },
-  "619c7ebe53": {
+  "e59f6b3997": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>70)"
+    "voice: too_long(100>70)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): nev"
-   ]
+   "flag": []
   },
-  "d7bdc9e48a": {
+  "24f4065b76": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(110>70)"
+    "voice: too_long(99>70)"
+   ],
+   "flag": []
+  },
+  "947e7c28b6": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>70)"
    ],
    "flag": []
   },
@@ -46,31 +40,17 @@
    "info": [
     "voice: too_long(102>70)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): greek"
-   ]
+   "flag": []
   },
-  "1d0621cf48": {
+  "42fd82b0c4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(93>70)"
+    "voice: too_long(88>70)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): back, cit"
-   ]
+   "flag": []
   },
-  "b217ad29d3": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(112>70)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): hector, patroclu"
-   ]
-  },
-  "b546874382": {
+  "2b8fa78617": {
    "fail": [],
    "warn": [],
    "info": [
@@ -78,22 +58,30 @@
    ],
    "flag": []
   },
-  "5caddc0efa": {
+  "a9a6ca713d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(94>70)"
+    "voice: too_long(98>70)"
    ],
    "flag": []
   },
-  "f918997388": {
+  "91043c8d66": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(87>70)"
+    "voice: too_long(102>70)"
+   ],
+   "flag": []
+  },
+  "1157e7c3db": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(80>70)"
    ],
    "flag": []
   }
  },
- "n_fail": 1
+ "n_fail": 0
 }

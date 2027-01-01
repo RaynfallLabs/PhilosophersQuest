@@ -1,0 +1,93 @@
+{
+ "unit": "ruth-and-samuel",
+ "questions": {
+  "8a65f2784b": {
+   "verdict": "pass",
+   "why": "Sound: Ruth 1:8-17. Her promise now answers Naomi's last words (1:15).",
+   "sources": [
+    "https://bible-api.com/ruth+1?translation=web"
+   ]
+  },
+  "4dce632b44": {
+   "verdict": "pass",
+   "why": "Sound: Ruth 2:2-23. It asks how she fed them, and the law is told in the context.",
+   "sources": [
+    "https://bible-api.com/ruth+2?translation=web"
+   ]
+  },
+  "0469eb043a": {
+   "verdict": "pass",
+   "why": "Sound: Ruth 2:5-12. What she had done for Naomi is told in the stem now.",
+   "sources": [
+    "https://bible-api.com/ruth+2?translation=web"
+   ]
+  },
+  "42a3058128": {
+   "verdict": "pass",
+   "why": "Context only, and sound: Deuteronomy 23:3, and Yevamot 76b on the men of Moab.",
+   "sources": [
+    "https://www.sefaria.org/api/v3/texts/Yevamot.76b?version=english",
+    "https://bible-api.com/ruth+4?translation=web"
+   ]
+  },
+  "37ae0ead80": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 1:9-17. The feast leads to two choices now.",
+   "sources": [
+    "https://bible-api.com/1%20samuel+1?translation=web"
+   ]
+  },
+  "ef3d1983a8": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 3:4-10. The stem asks for the boy's own words, and the key gives them.",
+   "sources": [
+    "https://bible-api.com/1%20samuel+3?translation=web"
+   ]
+  },
+  "04fc6b92e3": {
+   "verdict": "pass",
+   "why": "Sound: 1 Samuel 2:12-25 and 3:12-15. Thin because nothing said what more than scolding Eli could do. The mend says that he was the chief priest and his sons served under him; the commentators say that he should have put them out of their office. 'Gave to God' makes room for it.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Eli, the old priest.",
+     "new": "Eli, the old chief priest."
+    },
+    {
+     "where": "question",
+     "old": "were priests too, as",
+     "new": "were priests under him, as"
+    },
+    {
+     "where": "question",
+     "old": "the meat that people brought as gifts for God.",
+     "new": "the meat that people gave to God."
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/1%20samuel+2:12-36?translation=web",
+    "https://bible-api.com/1%20samuel+3?translation=web",
+    "https://biblehub.com/commentaries/1_samuel/3-13.htm",
+    "https://grokipedia.com/page/Eli_(biblical_figure)"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Eli, the old priest.",
+     "new": "Eli, the old chief priest."
+    },
+    {
+     "where": "question",
+     "old": "were priests too, as",
+     "new": "were priests under him, as"
+    },
+    {
+     "where": "question",
+     "old": "the meat that people brought as gifts for God.",
+     "new": "the meat that people gave to God."
+    }
+   ],
+   "was": "a52405a97b"
+  }
+ }
+}

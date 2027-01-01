@@ -1,0 +1,122 @@
+{
+ "unit": "samson-and-delilah",
+ "questions": {
+  "7f2e5d2ba7": {
+   "verdict": "pass",
+   "why": "Sound: Judges 14:5-9, 14. All four foods are in the lion and sweet, so the riddle no longer rules three of them out.",
+   "sources": [
+    "https://bible-api.com/judges+14?translation=web"
+   ]
+  },
+  "a5e094cb60": {
+   "verdict": "pass",
+   "why": "Sound: Judges 15:1-5. All four choices harm the harvest now.",
+   "sources": [
+    "https://bible-api.com/judges+15:1-8?translation=web"
+   ]
+  },
+  "0b6e73fbf2": {
+   "verdict": "pass",
+   "why": "Sound: Judges 16:4-5. No threat is told, and each lord promises the same silver.",
+   "sources": [
+    "https://bible-api.com/judges+16?translation=web",
+    "https://grokipedia.com/page/Delilah"
+   ]
+  },
+  "5509890b31": {
+   "verdict": "pass",
+   "why": "Sound: Judges 16:6-14. 'She soon knew it' is gone, and the stem says why he told her.",
+   "sources": [
+    "https://bible-api.com/judges+16?translation=web",
+    "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_V"
+   ]
+  },
+  "d810d9a181": {
+   "verdict": "pass",
+   "why": "Sound: Judges 16:15-17. The stem tells who had asked her, and 'In the Bible' shuts out Josephus.",
+   "sources": [
+    "https://bible-api.com/judges+16?translation=web",
+    "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_V"
+   ]
+  },
+  "35f0adb287": {
+   "verdict": "pass",
+   "why": "Sound: Judges 16:1-3. Ellicott calls it a very peculiar insult. 'In the Bible' shuts out Pseudo-Philo's fight at the gate (facts.md, F41).",
+   "sources": [
+    "https://bible-api.com/judges+16?translation=web",
+    "https://biblehub.com/commentaries/judges/16-3.htm"
+   ]
+  },
+  "718a927940": {
+   "verdict": "pass",
+   "why": "Sound: Judges 13:3-7 and Numbers 6:2-18; the key has no vow of Samson's own now. Thin because 'the time' was never named, which left the parents' thanks and the fight open. The mend says what it was (a promise to God, for a time), and not what the hair showed.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "sometimes let their hair grow long too, for a time. When the time was over, they cut it off",
+     "new": "sometimes made God a promise for a time, and let their hair grow until that time was over. Then they cut it off"
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/judges+13:1-25?translation=web",
+    "https://bible-api.com/numbers+6:1-21?translation=web",
+    "https://biblehub.com/commentaries/numbers/6-18.htm",
+    "https://grokipedia.com/page/Nazirite"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "sometimes let their hair grow long too, for a time. When the time was over, they cut it off",
+     "new": "sometimes made God a promise for a time, and let their hair grow until that time was over. Then they cut it off"
+    }
+   ],
+   "was": "6f42e66fc5"
+  },
+  "9e91a4f9ba": {
+   "verdict": "pass",
+   "why": "The key stands (Judges 16:28). Thin: the feast, the temple and the laughing point to their god as strongly as the blinding points to his eyes. To name both his people and their god in the stem would kill two rivals and leave only the weak one beside the key, so the god's rival is changed, and the stem says only that he said nothing of his people (true: the prayer names neither Israel nor Dagon; Poole remarks on it). The crowd on the roof goes, to make room. Not offered: that they had laughed at him, which is his motive in Josephus.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The temple was packed, with thousands more on the roof.",
+     "new": "The temple was packed."
+    },
+    {
+     "where": "question",
+     "old": "and to make him strong once more.",
+     "new": "and to make him strong once more. He said nothing of his people."
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to show that God was above their god",
+     "new": "He wanted to show them all how strong he was"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/judges/16-28.htm",
+    "https://biblehub.com/commentaries/judges/16-28.htm",
+    "https://bible-api.com/judges+16?translation=web",
+    "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_V",
+    "https://grokipedia.com/page/Samson"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The temple was packed, with thousands more on the roof.",
+     "new": "The temple was packed."
+    },
+    {
+     "where": "question",
+     "old": "and to make him strong once more.",
+     "new": "and to make him strong once more. He said nothing of his people."
+    },
+    {
+     "where": "choices",
+     "old": "He wanted to show that God was above their god",
+     "new": "He wanted to show them all how strong he was"
+    }
+   ],
+   "was": "1f7cb5f314"
+  }
+ }
+}
