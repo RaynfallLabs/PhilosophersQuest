@@ -1,52 +1,63 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "cb459e1003: no scene reader has read this stem",
+  "d2519d5d89: no scene reader has read this stem",
+  "1483e71674: no scene reader has read this stem",
+  "51f5a4d281: no scene reader has read this stem",
+  "9ac54fca66: no scene reader has read this stem",
+  "c7308aef8f: no scene reader has read this stem",
+  "90fdebabdf: no scene reader has tried these choices: ['Whether the gods would take any trouble for the dead']",
+  "b54c0a18af: no scene reader has read this stem",
+  "ec75baca3c: no scene reader has read this stem",
+  "e3a9c8cbe6: no scene reader has read this stem"
+ ],
  "questions": {
-  "c3bbe3a7ff": {
+  "cb459e1003": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(101>85)"
+    "voice: too_long(107>85)"
    ],
    "flag": []
   },
-  "e3699886c8": {
+  "d2519d5d89": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(97>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   },
-  "8fc4f6bf50": {
+  "1483e71674": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(108>85)"
+    "voice: too_long(106>85)"
    ],
    "flag": []
   },
-  "9309b53bab": {
+  "51f5a4d281": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(102>85)"
+    "voice: too_long(117>85)"
    ],
    "flag": []
   },
-  "a8fe151e9f": {
+  "9ac54fca66": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(73>70)"
+    "voice: too_long(98>85)"
    ],
    "flag": []
   },
-  "aea023a1e0": {
+  "c7308aef8f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(72>70)"
+    "voice: long(76>70)"
    ],
    "flag": []
   },
@@ -58,30 +69,30 @@
    ],
    "flag": []
   },
-  "ba3ce71666": {
+  "b54c0a18af": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(116>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   },
-  "638b1c4711": {
+  "ec75baca3c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(103>85)"
    ],
    "flag": []
   },
-  "604d3a229a": {
+  "e3a9c8cbe6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(97>85)"
+    "voice: too_long(109>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }

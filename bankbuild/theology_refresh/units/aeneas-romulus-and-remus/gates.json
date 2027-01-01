@@ -1,6 +1,15 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "2967a88729: no scene reader has read this stem",
+  "465327020a: no scene reader has read this stem",
+  "f974e53a11: no scene reader has read this stem",
+  "2dfd361e04: no scene reader has tried these choices: ['Why the slaves of Italy had once risen up against Rome', 'Why the last king of Rome had been driven out']",
+  "e38dec4278: no scene reader has read this stem",
+  "bf8ddb265c: no scene reader has read this stem",
+  "ca64bcc073: no scene reader has tried these choices: ['That nobody would ever laugh at him or at his city again']",
+  "17239effa0: no scene reader has read this stem"
+ ],
  "questions": {
   "01d71199b5": {
    "fail": [],
@@ -10,27 +19,27 @@
    ],
    "flag": []
   },
-  "ac86810aa8": {
+  "2967a88729": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(120>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
-  "57a606ca00": {
+  "465327020a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(105>85)"
+    "voice: too_long(115>85)"
    ],
    "flag": []
   },
-  "ba6cd5b5e0": {
+  "f974e53a11": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(109>85)"
+    "voice: too_long(127>85)"
    ],
    "flag": []
   },
@@ -40,21 +49,23 @@
    "info": [
     "voice: too_long(103>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): carthag"
+   ]
   },
-  "c48003eef1": {
+  "e38dec4278": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>85)"
+    "voice: too_long(117>85)"
    ],
    "flag": []
   },
-  "c3cd11bcd7": {
+  "bf8ddb265c": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(110>85)"
    ],
    "flag": []
   },
@@ -74,14 +85,14 @@
    ],
    "flag": []
   },
-  "1c343b55a5": {
+  "17239effa0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(114>85)"
+    "voice: too_long(123>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }
