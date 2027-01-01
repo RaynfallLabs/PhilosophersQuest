@@ -1,0 +1,180 @@
+{
+ "unit": "the-ring-wagner-and-tolkien",
+ "questions": {
+  "8b9d8064f7": {
+   "verdict": "revise",
+   "blind_pick": "Right: the cross on the coat. About 75% sure. 'How was he to know the place?' asks for a mark that can be seen in a battle, and only the cross marks a place.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The last but one sentence says what the answer is for. A cloak marks a man and not a spot, a plate protects, and nobody can point during a battle, so three choices fall by sense.",
+     "fix": "FULL REWRITE (1128 characters, stem and choices).\nSTEM: Siegfried could be hurt in only one place. In the Nibelungenlied, a long German poem of about 1200, he had killed a dragon and bathed in its blood, and after that no weapon could cut his skin. But a leaf had fallen between his shoulders, and the blood never touched the spot. Then his wife, Kriemhild, shamed her brother's queen in front of everyone, and the king's man Hagen swore that Siegfried would pay for it. Kriemhild did not know what he had sworn. News came of a war, and Hagen, who was her own kinsman, came to say goodbye. She begged him not to make her husband pay for what she had done. How could he keep such a man from being hurt, he asked? He would ride beside him and guard him. So she told him about the leaf, and with her own hands she sewed a small cross on Siegfried's coat, to show him the place. Now Hagen had what he had come for. What did he do next?\nKEY: He had word brought that there was peace, and they went hunting\nWRONG: He rode to the war behind Siegfried, and waited for the fighting / He sent Siegfried out ahead as a scout, and rode after him alone / He waited at the church door, where Siegfried would be unarmed\nCONTEXT: There had never been a war. Hagen had made it up, so that she would be afraid and tell him. In the forest Siegfried was the first to reach a spring. He laid down his weapons, and thirsty as he was, he would not drink until the king had drunk. When he bent down in his turn, Hagen drove a spear through the cross. Kriemhild had thought to save her husband, says the poem, and it was his death. The Norse told of the same hero, and called him Sigurd, but they have no leaf and no cross.\nWHY IT HOLDS: The cross is now told, and the deceit is asked, which is the part worth arguing about: he made up a war to get it. All four let him use the cross, and the first two wrong choices are what a reader expects after 'a war'. 'Now Hagen had what he had come for' is the one clue. Nibelungenlied, Adventures 15 and 16. The gates print a harmless note on no word of the key."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The order of the talk is wrong (factcheck.json). She speaks of her own fault first, and begs him not to make Siegfried pay for it; she tells of the leaf only when he asks how to guard him.",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "b782e4fee8": {
+   "verdict": "drop",
+   "blind_pick": "Right: look after Kriemhild. About 80% sure. 'Be true to somebody' and 'the king's sister' both point to her, and it is what any dying husband would ask.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "It falls to common decency. The stem gives her as the king's sister, and the key calls him a brother.",
+     "fix": "See the replacement."
+    },
+    {
+     "axis": "core",
+     "severity": "high",
+     "what": "THE ONE THAT MAKES WAY. The tale can be told without it, and the best-known scene of the poem had no question.",
+     "fix": "FULL REWRITE (1146 characters, stem and choices).\nSTEM: Two queens met at the door of a great church, and each of them meant to go in first. In the Nibelungenlied, a German poem of about 1200, Brunhild was the wife of King Gunther, and Kriemhild, his sister, was the wife of Siegfried. Brunhild had been so strong that she would marry only a man who could beat her. King Gunther could not, so Siegfried had done it for him, hidden under a magic cloak, and nobody had ever told her. Now she told Kriemhild to stand back, in front of everyone. Siegfried was only the king's servant, she said, for he had once told her so himself. It was Siegfried who had won her, and not the king, Kriemhild answered, and she walked in first. Afterward she showed her a ring and a belt that Siegfried had taken from her. Brunhild wept, and sent for her husband. Siegfried came too, and offered to swear that he had never boasted of it. They all waited to hear the king. What did he do?\nKEY: He said that Siegfried had done no wrong, and left it at that\nWRONG: He told his wife the truth, and begged her to forgive him / He made his sister beg the queen's pardon in front of them all / He sent Siegfried away, and told him never to come back\nCONTEXT: Gunther knew what had been done for him, and he did not say so. He told Siegfried that he need not even swear. So the queen had no answer, and Hagen, the king's man, found her weeping and promised her that Siegfried would pay for it. Siegfried had called himself the king's servant only to help him win her, and he had given the ring and the belt to his own wife. In the Norse tale the two women quarrel in a river, over which of them may stand farther up the stream.\nWHY IT HOLDS: The ring and the belt cannot well be the key: the stem of 35bde9a6e3 in sigurd-and-the-dragon (T3) tells that a ring betrayed the secret, and beside a cloak, a letter and a spear they would be picked at once. What the king says is the turn of the scene and the cause of the murder. Good sense goes to the confession or to punishing his sister; a coward's way out is the last thing that a fair-minded reader expects, and it is worth arguing at supper. Checked for this rewrite in Shumway, Adventures 10 and 14: Gunther says that Siegfried's innocence is well known to him and lets him off the oath, and nobody is punished. 'Hidden under a magic cloak' and 'taken from her' are all that is said of the night; the poem's own insult is much coarser and is left out. The river is in the Saga of the Volsungs, ch. 28 (facts.md of that lesson, F30)."
+    }
+   ]
+  },
+  "405bb47539": {
+   "verdict": "revise",
+   "blind_pick": "Right: they would sooner die. About 65% sure. It is the boldest answer, and the others are bargains.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Judge Hagen at home' and 'pay whatever she asked' are weak: she has the hall surrounded, and she is as rich as they are. Only 'leave it to Hagen' has any pull.",
+     "fix": "STEM: as drafted. FULL REWRITE (1078 characters, stem and choices).\nSTEM: Kriemhild had married Etzel, king of the Huns, once she saw that his fighting men would be hers to command. In the Nibelungenlied, a German poem of about 1200, a man named Hagen had murdered Siegfried, her first husband. Hagen served her three brothers, who were kings. The eldest had agreed to the murder, and none of them had punished it. Years later she asked them all to a feast at Etzel's hall. Hagen warned her brothers what she wanted, and then he came with them all the same. The two sides fell to fighting, and Hagen killed her little son. Her brothers fought on in the hall until they were worn out, and then they asked for peace. The youngest told her that he had always been true to her. Let them hand over Hagen, and nobody else, she said, and she would let the rest of them live. They were her brothers, after all, and children of one mother. What did they answer?\nKEY: They would all sooner die than give up one man\nWRONG: They would leave it to Hagen to go out to her or not / They would give her the eldest, who had agreed to it / They would hand him over, if he might die fighting\nCONTEXT: They had to die in any case, said the youngest, and he had never yet failed a friend. So she had the hall set on fire over their heads. Thousands were dead before it was over, and all three of her brothers were among them. In January 1943 Hermann Göring, one of Hitler's chief men, compared the German soldiers who were trapped at Stalingrad, in Russia, with the men in that burning hall.\nWHY IT HOLDS: The eldest had agreed to the murder, so to give him up is fair; to let Hagen choose, or to let him die fighting, is what decent men might do. All four now answer her exact offer."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: Göring did not hold them up as an example only; he compared the two (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "The lightest that is left in this lesson. Spare 2, Hagen and the priest, is the better question and is next in line for this place. I would keep this one for now, because it carries the loyalty that the whole second half turns on, and because f10fc685c9 (T4, the gods burn their own ships so that nobody can turn back) lies close to the boat.",
+     "fix": "IF THE LEAD WANTS THE BOAT, with the fact-checker's three repairs. FULL REWRITE (928 characters, stem and choices).\nSTEM: Hagen was taking an army to a feast, and he had warned them all not to go. In the Nibelungenlied, a German poem of about 1200, he came to the Danube in flood, and some wise women who were swimming there told him what was coming. Not one of them all would see home again, they said, but the king's priest. Hagen told nobody. He killed a ferryman who would not take them, and rowed the army over in the man's boat, one load after another. Out in the middle of the river he took hold of the priest, threw him in, and pushed him under when he tried to climb back. The others cried out at it, for the priest had done him no harm. The priest could not swim, but he came safe to the bank that they had left, and stood there shaking the water from his robe. What did Hagen do when the last of the army was across?\nKEY: He broke the boat to pieces\nWRONG: He told them all to turn back / He rowed back to get the priest / He asked the priest to pray for them\nCONTEXT: He had wanted to prove the women wrong, and now he knew that they were right. When his brother asked how they were to get home, he said that they never would, and that any coward who tried to run should drown there. Then he told the army what the women had said, and they rode on.\nWHY IT HOLDS: He has just learned that no one will come home, and the reader has to work out what such a man does with a boat. To turn back or to fetch the priest is good sense. Move the sentence about Göring to the context of 0bda727b68 in that case."
+    }
+   ]
+  },
+  "0bda727b68": {
+   "verdict": "revise",
+   "blind_pick": "Right: he killed her. About 50% sure. The king's cry leads there, and 'still sore from a blow that Hagen had given him' leads away. The best question of the German half.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'He was wearing Siegfried's own sword' while tied up: he had kept it, and she took it. The death of King Gunther, just before, is left out.",
+     "fix": "FULL REWRITE (1060 characters, stem and choices).\nSTEM: Hagen was Kriemhild's prisoner at last, tied up and alone. In the Nibelungenlied, a German poem of about 1200, he had murdered her husband, Siegfried, and sunk Siegfried's treasure in the Rhine. She had planned for years to make him pay for it, and had asked him here, to the hall of her second husband, King Etzel, to do it. He could go home alive, she said, if he gave back what he had taken from her. He told her that she would never see it. Siegfried's own sword, which Hagen had kept for himself, was there too. She drew it, and killed him with it herself. Hagen had been King Etzel's enemy, and had killed his little son. But the king cried out in grief, that the best of all fighters had died at the hands of a woman. Old Hildebrand, who was a famous fighter too, was standing there, still sore from a blow that Hagen had given him. What did Hildebrand do?\nKEY: He struck her dead with his sword, to avenge Hagen\nWRONG: He knelt to her, for keeping faith with Siegfried / He put the sword back into Hagen's dead hand / He led her away, before the king could do her any harm\nCONTEXT: He would not let it go unpunished, he said, whatever came of it. She had just had her last brother, King Gunther, put to death, to make Hagen speak. The poem ends with everyone in tears, and says that joy always turns to sorrow at the last. It does not say who was in the right. Another old poem, the Lament, takes her side: she had acted out of love for Siegfried, and if she could, she would have had no one killed but Hagen.\nWHY IT HOLDS: Only the facts are changed. The soreness, the promise to go home alive and the murdered child all speak for her, so the key still has to be argued for."
+    }
+   ]
+  },
+  "d7c0676e90": {
+   "verdict": "revise",
+   "blind_pick": "Right: he had no hope of love left. About 70% sure. Three had laughed at him, and then he cursed love.",
+   "issues": [
+    {
+     "axis": "detail",
+     "severity": "high",
+     "what": "The key is a reading and not in the text: Alberich never says that he had no hope. 'Forever' is not in the opera either (factcheck.json).",
+     "fix": "Ask for what he does next, which is told. See the full rewrite."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'That he had wanted their gold from the start' falls to 'he asked them what it was', but 'did not believe them' and 'could take up love again later' can be argued from his own words about getting pleasure by cunning.",
+     "fix": "FULL REWRITE (1070 characters, stem and choices).\nSTEM: A dwarf named Alberich came up out of the dark to the bottom of the Rhine, where the river's three daughters were playing. So begins The Ring of the Nibelung, four operas by the German composer Richard Wagner, first performed together in 1876. He begged each of the three in turn to love him, and each one let him come close, and then laughed at him and swam away. Then the sun lit up a lump of gold on a rock. It was theirs to guard, they told him. Whoever made it into a ring would have power without end, but only someone who gave up love and all its joys could do that. So they were not afraid for it, least of all with this dwarf, who was so mad for love. He cursed love, tore the gold from the rock and was gone. Down under the earth, where he lived among the other dwarfs, he made the ring. What did he do with its power there?\nKEY: He made slaves of his own people, and even of his brother\nWRONG: He had the river's daughters brought to him, and mocked them / He shut himself up with the gold, and let nobody come near / He had the dwarfs build him a hall greater than the gods' own\nCONTEXT: They used to make trinkets for their wives and laugh at the work, his brother says. Now they dig for him day and night, under a whip that they cannot see. He means to rule the gods next, and the whole world. The Norse tale has a dwarf and a cursed ring too, but nothing in it about giving up love. That was Wagner's. Wagner hated Jews, and wrote so, and people still argue over whether his dwarfs were meant to mock them.\nWHY IT HOLDS: A dwarf who was laughed at might well want the daughters, or be a miser, or build; that he turns on his own brother and his own people first is the surprise, and it is the point of the power that he paid for. Checked for this rewrite in Armour's Rhinegold, scene 3: once 'happy smiths' who made trinkets for their women, now driven without rest, his brother Mime 'bound as his slave', an unseen whip, and his threats to the gods."
+    },
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The context ('win the whole world with it') prints the key of 7aa2ffbb25.",
+     "fix": "Say only 'He means to rule the gods next, and the whole world', and put 7aa2ffbb25 before this one, or keep them far apart."
+    }
+   ]
+  },
+  "bc8ea72fd9": {
+   "verdict": "revise",
+   "blind_pick": "Right: what he himself most wanted. About 75% sure. 'A son whom he loved' and 'he gave in' build it.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "His wife never speaks of oaths and treaties. She argues from marriage, and from the shame of the gods (factcheck.json). The treaties are Wotan's own reason, told to Brunnhilde.",
+     "fix": "Done in the full rewrite given with this question."
+    },
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem gives the love, the order and the giving in, and the key only adds them up. 'Any of her sisters' falls to 'her sisters fled from his anger'.",
+     "fix": "FULL REWRITE (1115 characters, stem and choices).\nSTEM: Brunnhilde lay at the feet of her father, Wotan, the chief of the gods. In Richard Wagner's opera The Valkyrie, she carried out his will on the battlefield. Wotan had a son whom he loved, Siegmund, a mortal man, who had run off with another man's wife. Now he and the husband were going to fight. Wotan's own wife watched over marriage. If he took the side of such a man, she told him, people would laugh at the gods, and it would be the end of them. He gave in. He told Brunnhilde all his trouble, and ordered her to let Siegmund lose. She went, and then she held her shield over Siegmund instead. So Wotan came down and broke Siegmund's sword, and Siegmund was killed. She would be a goddess no longer, he told her now. She would lie asleep on a mountain, and belong to the man who woke her. She had only done what he himself most wanted, she answered. What did he say to that?\nKEY: That it was true, and that she must be punished all the same\nWRONG: That it was true, and that she might be a goddess again / That it was false, and that he had long stopped loving Siegmund / That it was false, and that she had loved Siegmund herself\nCONTEXT: She had done what he had longed to do, he said, and had not been free to do. He ruled by treaties, he had told her before, and they had made him their slave. So he kept to his sentence. But she begged him for one thing more, and he gave it to her: a ring of fire all around her, so that no coward could ever come near. Then he kissed her eyes shut.\nWHY IT HOLDS: Her defense is told, and his answer is asked. True or false, and mercy or none: each pair is balanced, so nothing but the sense of the scene decides. Worth arguing: can it be right to punish somebody for doing what you wished? Armour's Valkyrie, act 3: 'So thou hast done / What I yearned so greatly to do', and the sentence stands."
+    }
+   ]
+  },
+  "063d57b41f": {
+   "verdict": "revise",
+   "blind_pick": "Right: they burned. About 60% sure. 'Logs heaped high' points there, but 'free of the curse' was alive until the end.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap. Nobody tells what Wotan wants by now or why the logs are there, and his whisper promises that the gods would be freed. A careful reader answers 'free of the curse' and is not wrong by the stem.",
+     "fix": "FULL REWRITE (1134 characters, stem and choices).\nSTEM: Wotan, the chief of the gods, had stopped fighting against the end. In the last of four operas by Richard Wagner, he sat silent in his great hall in the sky, with the other gods around him, and with logs heaped high on every side. He had ordered it himself. His power was broken, and he no longer wished to rule. Only one thing still troubled him. Long ago he had tricked a dwarf out of a ring, which was made of gold stolen from the Rhine, and a curse on it brought death to whoever owned it. If the river got it back, he had whispered, the gods and the world would be free of the curse. His daughter Brunnhilde had it now. Her sister begged her to give it back, and she would not, for it was a gift from Siegfried, her husband. Then Siegfried was murdered for it. So she put it on, and rode her horse into his funeral fire, and the river rose over the ashes and took back its gold. What became of the gods?\nKEY: The logs caught fire, and they all burned with their hall\nWRONG: The flood put the fire out, and they lived on in their hall / Wotan burned with his hall, and the others were set free / The curse was gone, and Wotan was given back his power\nCONTEXT: The end of the gods no longer frightened him, Wotan had said, for it was what he wanted. Before she threw the torch, Brunnhilde sent his ravens home to tell him that it was near. In Wagner's first plan, in 1848, the gods were saved. Four years later he had changed his mind. He wrote the words as well as the music, and he gave the ring, the curse, the great hall and the people tunes of their own, so that the music can remind us of them when nobody is singing.\nWHY IT HOLDS: It says that he had stopped fighting the end and had ordered the logs himself, and it still gives the whisper, so the happy ending stays alive. That Wotan alone should burn is the new rival for anyone who sees the logs. Checked for this rewrite in Armour: the Norns and Waltraute in Twilight (the ash cut down at his order, the logs heaped round the hall, the whisper), and the Wanderer to Erda in Siegfried, act 3 (the end no longer dismays him, for he wills it)."
+    }
+   ]
+  },
+  "7aa2ffbb25": {
+   "verdict": "revise",
+   "blind_pick": "Right: master of the world. About 90% sure. 'One Ring to rule them all' prints it.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The quoted line says what the ring does. The stem has also told that the Norse ring is stolen, cursed and brings murder, so the other three are struck out one by one.",
+     "fix": "FULL REWRITE (1081 characters, stem and choices).\nSTEM: J.R.R. Tolkien was annoyed. The man who put his book The Lord of the Rings into Swedish had written that its ring was, in a way, the cursed ring of the old legend, which Richard Wagner had put into his operas. \"Both rings were round,\" Tolkien told his publisher, \"and there the resemblance ceases.\" Some readers have not quite believed him, for he and his friend C.S. Lewis had once sat down to read one of the operas in German. Still, a likeness proves nothing if both men could have found it in the old books. In the old Norse tale a ring makes gold for its owner, and that is all it can do. A dwarf puts a curse on it, and a man is murdered for the gold by his own son. Wagner's ring could be made only by someone who gave up love. Tolkien's hides whoever puts it on. And in both of these, the wise are afraid of what will happen if the one who made the ring gets it back. What could a doubter point to?\nKEY: Both can make their owner master of the world\nWRONG: Both can turn a man against his own family / Both can hide their owner from everyone's eyes / Both were made by someone who gave up love\nCONTEXT: In the Norse tales no ring has such power. But the doubter has not quite caught him. In the Nibelungenlied, a German poem of about 1200, a little golden rod lies among the hero's treasure, and it could make a man master of everyone in the world. Nobody in the poem ever uses it. Wagner may have taken the rod's power for his ring, and Tolkien may have gone to the same place for his.\nWHY IT HOLDS: The line is gone. Each wrong choice is true of one of the two rings and not of both, or is in the Norse tale as well, so the reader has to sort three rings. 'The wise are afraid' is the clue and does not name the power."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The Swedish translator wrote of the ring of the old legend, which Wagner used, and not of 'the ring in Wagner's operas' (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "09b085f797": {
+   "verdict": "drop",
+   "blind_pick": "Right: only the asker could know. About 75% sure. What is in a man's own pocket is known to nobody else.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "high",
+     "what": "THE SECOND THAT MAKES WAY. Its key is told in the context of 0d4fe658b6 (fate-and-courage), and nearly in 153b093efd (odin-hangs-on-the-tree). The scene reader found it thin, and 'Gollum took that for the next riddle' is not quite what the book says.",
+     "fix": "FULL REWRITE (982 characters, stem and choices).\nSTEM: A German publisher wanted to bring out The Hobbit in 1938. Hitler ruled Germany, and his party had taken the heroes of the old Northern tales as signs of what it called the \"Aryan\" race, which it set above all others. Jews were being shut out of German books and theaters. So the firm wrote to J.R.R. Tolkien, whose family name had come from Germany long ago, and asked him whether he was of Aryan descent. What it wanted to know was whether any of his forefathers were Jews. Tolkien had loved those old tales since he was a boy, and he was furious. He wrote two different answers, and sent both to his own publisher in England to choose from. One of them has been printed. If they were asking whether he had Jewish forefathers, he wrote, he could give them only one reply. What was it?\nKEY: He was sorry to say that he seemed to have none\nWRONG: He had several, and was proud of every one of them / He had none, and was ready to swear to it in court / He did not know, and would not ask to please them\nCONTEXT: \"I regret that I appear to have no ancestors of that gifted people,\" he wrote. It was probably the other letter that was sent. The Hobbit did not come out in German until 1957. He had taken the names of nearly all the dwarves in it, and of its wizard, from a list in an old Norse poem, the Voluspa. In 1941 he wrote to his son that he had a \"burning private grudge\" against Hitler, who had ruined and twisted the \"noble northern spirit\" that he himself had always loved.\nWHY IT HOLDS: Spare 3, with the fact-checker's repairs: 'asked him whether he was', and 'it was probably the other letter that was sent'. Most readers expect a defiant 'several, and proud of it', or a refusal. The regret is the wit of it, and it is told plainly, with no speech about it."
+    }
+   ]
+  },
+  "8735a37739": {
+   "verdict": "revise",
+   "blind_pick": "Right: he said that it was his. About 70% sure. 'The ring had a hold on anyone who kept it', and the film is known.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The stem builds the key: the hold, the pocket, 'nobody was in his way'. And it stops one step short of what people do tell at supper, that he failed and the ring was destroyed all the same.",
+     "fix": "FULL REWRITE (1058 characters, stem and choices).\nSTEM: In most old tales the hero sets out to win a treasure. J.R.R. Tolkien turned that around in The Lord of the Rings. His hero already had the treasure, a ring of great power, and his task was to throw it away. Only one fire could destroy it, the one where it was made, deep in the country of the enemy who had made it. The hero was a hobbit, one of a small and quiet people, and he took the task on himself. The ring had a hold on anyone who kept it. A creature named Gollum had owned it before him, and wanted nothing in the world but to have it back. The hobbit could have killed him once, and had let him live. Now he stood at the edge of the great fire at last, with one friend near him, and he could not do it. The ring was his, he said, and he put it on. And yet the ring was destroyed that same day. How did that happen?\nKEY: Gollum bit it off his hand, and fell into the fire with it\nWRONG: His friend pulled it off his hand, and threw it into the fire / Gollum begged him for it, until he threw it into the fire / His friend talked to him, until he threw it into the fire\nCONTEXT: Gollum had his treasure again, and danced for joy on the edge of the fire. So the pity that the hobbit had once shown him did what the hobbit himself could not do. A reader wrote to Tolkien about his hero's failure. It was no moral failure, he answered, for nobody could have held out at that moment. The enemy had never guessed what they meant to do. It did not enter his head that anyone who had such a ring would want to destroy it.\nWHY IT HOLDS: The failure is told, and the rescue is asked. Two choices give it to the friend and two to Gollum, and two are force and two are words. Readers who know the film will know it; so they will with the draft."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Throw it on the fire in his own house': he meant to throw it away from him, and found it back in his pocket.",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNTS: 0 ok, 8 revise, 2 drop (both replaced). Blind picks: 10 of 10 right, which is the trouble with this lesson: the stems build their keys.\nWHAT I REPLACED: b782e4fee8 by the two queens at the church door. 09b085f797 by Tolkien and the German publisher (spare 3). Five more keep their scene and ask for the next thing in it: 8b9d8064f7 (what Hagen did with the cross), d7c0676e90 (what the dwarf did with the ring), bc8ea72fd9 (what Wotan answered), 8735a37739 (how the ring was destroyed all the same), and 7aa2ffbb25 with new choices.\nTHE QUEENS: the lead offered what Kriemhild shows as the key. I key what the king says, because a T3 stem in sigurd-and-the-dragon tells of the ring already. For a parent's ease: a magic cloak, a contest, a ring and a belt, and no more.\nTHE GAP in 063d57b41f is closed: the end is what Wotan wants by now, and the logs are there by his order.\nSPARE 2 (the priest and the boat) is good and stands ready in full under 405bb47539. I would not bring it in now.\nLIGHTEST: as drafted, 09b085f797 and b782e4fee8. Left: 405bb47539, and the boat is the better question for its place.\nORDER: the two queens, 8b9d8064f7, 405bb47539, 0bda727b68; then Wagner; then Tolkien, with 7aa2ffbb25 away from d7c0676e90. After these changes three stems tell who killed Siegfried, and no question asks it.\nLEFT WITHOUT A QUESTION: the tunes for each person and thing, the dwarves' names from the Voluspa (now told in the new publisher context), Tolkien's dragon, and that the German poem has no gods in it.\nFAIRNESS: Wagner's hatred of Jews, Göring and the 'Aryan' letter stand as plain facts in few words.\nEvery new wording needs the usual fact check and scene reading. Nothing in the rewrites rests on memory alone."
+}
