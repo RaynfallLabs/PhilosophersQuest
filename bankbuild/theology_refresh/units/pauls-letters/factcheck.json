@@ -1,0 +1,566 @@
+{
+ "unit": "pauls-letters",
+ "questions": {
+  "76cf696004": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: what will not last is the gifts (prophecies, languages, knowledge), 1 Corinthians 13:8",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2013:1-13?translation=web",
+     "note": "The list also has knowledge, which the key's 'wonders' leaves out; harmless."
+    },
+    {
+     "claim": "Wrong choice 'The faith and the hope that people live by' is false",
+     "result": "error",
+     "source": "https://www.newadvent.org/fathers/220134.htm",
+     "note": "A well-known reading makes it TRUE. Chrysostom (Homily 34) says that faith and hope 'when the good things believed and hoped for have come, cease', and that only love goes on. Augustine says the same (On Christian Doctrine 1.38-39, https://www.newadvent.org/fathers/12021.htm: 'sight shall displace faith', 'hope shall be swallowed up'), and so do Poole, Gill, Henry, Bengel and Benson (https://biblehub.com/commentaries/1_corinthians/13-13.htm), and Fee and Bruce among the moderns (https://en.wikipedia.org/wiki/1_Corinthians_13). Others (Barnes, Meyer, Ellicott, Cambridge) hold that all three last. Paul writes only 'But now faith, hope, and love remain'. FIX: replace the choice, e.g. 'The teachers whom they had boasted of following' (1:12; nothing in 13:8-13 says that of them)."
+    },
+    {
+     "claim": "Context: 'Faith, hope and love last, he said'",
+     "result": "error",
+     "source": "https://bible-api.com/1%20corinthians%2013:1-13?translation=web",
+     "note": "Says more than the text, and settles a point on which readers differ. FIX: 'Now faith, hope and love remain, he wrote, and \"the greatest of these is love.\"'"
+    },
+    {
+     "claim": "Wrong choices 'husband and wife' and 'the quarrels' are not what 13:8 names",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2013:1-13?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Quotations: 13:4, 13:8 (love never fails; done away with; will cease), 13:13",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2013:1-13?translation=web",
+     "note": "Word for word the World English Bible."
+    },
+    {
+     "claim": "'Love never fails' set against an end: the sense of 'never fails'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1_Corinthians_13",
+     "note": "Read as 'never ends' (so the ESV), which the next lines bear out. The Greek word is 'falls', and Thiselton has 'never falls apart'; neither touches the key."
+    },
+    {
+     "claim": "Paul had already blamed them for envy and for boasting",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%203:1-5?translation=web",
+     "note": "3:3 'jealousy, strife, and factions'; 4:6-7 'puffed up against one another', 'why do you boast'."
+    },
+    {
+     "claim": "They were proud of the gifts, and others envied them",
+     "result": "uncertain",
+     "source": "https://www.newadvent.org/fathers/220129.htm",
+     "note": "Paul nowhere says it outright (1 Corinthians 14 has neither word). It is read out of 12:15-21 and 13:4. Chrysostom does say it: the possessors of the greater gifts 'were lifted up', the others 'were grieved, and envied'. FIX: 'It seems that they were proud of it, and that others envied them.'"
+    },
+    {
+     "claim": "'so the next words were meant for them'",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/1_corinthians/13-4.htm",
+     "note": "Barnes, Jamieson-Fausset-Brown, Pulpit and the Expositor's Greek Testament read 13:4 so."
+    },
+    {
+     "claim": "Read at a great many weddings, and not written for one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1_Corinthians_13",
+     "note": "'At a wedding people take that as a promise' is flat: 'many people take that'."
+    }
+   ]
+  },
+  "adfafc8a08": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Jon's giving is a contest, like the pride and envy in Corinth",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2013:1-13?translation=web",
+     "note": "Fits the stem's own account, and 13:4."
+    },
+    {
+     "claim": "None of the other three gives 'in the way that people did things in Corinth'",
+     "result": "uncertain",
+     "source": "https://etheses.durham.ac.uk/id/eprint/6245/1/6245_3600.PDF",
+     "note": "KIM is a real rival for a reader who knows the city. Gifts that put the other man in one's debt were the ordinary way of rich men in Roman Corinth (Chow's Durham thesis is on patronage there), and many scholars think that Paul refused the Corinthians' money for that reason (1 Corinthians 9; 2 Corinthians 11:7-9). RAY touches 2 Corinthians 9:7, 'not grudgingly or under compulsion', also written to Corinth. Only the stem's sentence on looking down and envying decides for Jon. FIX: ask 'Which one gave in the same spirit as the people whom Paul was writing to?', and give Kim another reason, e.g. 'Kim gave it because she never could say no when she was asked'."
+    },
+    {
+     "claim": "Those with the gift looked down on the others, who envied them",
+     "result": "uncertain",
+     "source": "https://www.newadvent.org/fathers/220129.htm",
+     "note": "Told as fact; Paul implies it (12:15-21; 13:4), and Chrysostom says it. FIX: 'It seems that those who had the gift looked down on the others, and that the others envied them.'"
+    },
+    {
+     "claim": "Nobody knew the languages",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2014:1-25?translation=web",
+     "note": "14:2 'no one understands'."
+    },
+    {
+     "claim": "Quotations from 13:1 and 13:3",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2013:1-13?translation=web",
+     "note": "Word for word; the stem leaves out 'if I give my body to be burned', and says nothing false by it."
+    },
+    {
+     "claim": "Context: some of the oldest copies have 'boast' at 13:3",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/1_Corinthians_13",
+     "note": "Papyrus 46, Sinaiticus, Alexandrinus and Vaticanus; most later copies have 'be burned'. It leans toward Jon, and is rightly kept for after the answer."
+    },
+    {
+     "claim": "Context: Augustine, 'pride feeds the hungry too, so that it may be praised'",
+     "result": "ok",
+     "source": "https://www.newadvent.org/fathers/170208.htm",
+     "note": "Homily 8 on 1 John, 9: 'Charity feeds the hungry, and so does pride: charity, that God may be praised; pride, that itself may be praised.'"
+    }
+   ]
+  },
+  "a51d647e7c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the eye (the great) needs the hand (the small), 12:21-22",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2012:12-31?translation=web",
+     "note": "'those members of the body which seem to be weaker are necessary.'"
+    },
+    {
+     "claim": "Wrong choices 'small need the great' and 'a body at war grows weak' are the Roman's own lessons",
+     "result": "ok",
+     "source": "https://fgh.perseids.org/read/latinLit/phi0914/phi001/perseus-eng3/2.32.5-2.33.1",
+     "note": "Livy 2.32: the belly feeds the members in return, the whole body wasted, and the quarrel of the parts was like the people's anger at the nobles. He speaks to the small only."
+    },
+    {
+     "claim": "Wrong choice 'all the same work' is false",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2012:12-31?translation=web",
+     "note": "12:17: 'If the whole body were an eye, where would the hearing be?'"
+    },
+    {
+     "claim": "The tale as told (hands, mouth, teeth; belly; walked out; made peace)",
+     "result": "ok",
+     "source": "https://fgh.perseids.org/read/latinLit/phi0914/phi001/perseus-eng3/2.32.5-2.33.1",
+     "note": "Livy has them waste away; 'too weak to move' is a fair plain word for it. Peace came on terms: the people got officers of their own."
+    },
+    {
+     "claim": "'For hundreds of years speakers used the picture of a body in much the same way'",
+     "result": "uncertain",
+     "source": "https://en.wikisource.org/wiki/Of_Clemency/Book_I",
+     "note": "Too flat. Most such speeches did keep the lower in their place (https://timothypauljones.substack.com/p/many-parts-yet-one-body-how-pauls), but Seneca, writing for Nero in Paul's own years, says that ruler and state are so joined that 'the one requires power, while the other requires a head' (On Clemency 1.4): the great need the rest too. FIX: 'Speakers often used the picture of a body in much the same way.' The question asks only what this Roman had not drawn, so the key stands."
+    },
+    {
+     "claim": "'Then Paul ... used it'; quotation 12:21",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2012:12-31?translation=web",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Context: 'when one member is honored ...'; the foot and the hand",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%2012:12-31?translation=web",
+     "note": "12:26, 12:15. Word for word but for a dropped 'Or'."
+    }
+   ]
+  },
+  "ede02e0fe5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: to live as Jews",
+     "result": "ok",
+     "source": "https://bible-api.com/galatians%202:11-16?translation=web",
+     "note": "2:14: 'why do you compel the Gentiles to live as the Jews do?'"
+    },
+    {
+     "claim": "Key's second half, 'or else to eat without him'",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/galatians/2-14.htm",
+     "note": "Not Paul's words, but the usual reading of 'compel'. Bengel: 'either follow the Jewish ritual, or be deprived of communion'; Vincent: 'Indirect compulsion exerted by Peter's example'."
+    },
+    {
+     "claim": "The three other choices are not what Paul charges him with",
+     "result": "ok",
+     "source": "https://bible-api.com/galatians%202:11-16?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "'He was afraid of them, says Paul'",
+     "result": "error",
+     "source": "https://bible-api.com/galatians%202:11-16?translation=web",
+     "note": "The last people named are 'the Greeks', so the sentence says that Peter was afraid of the Greeks. Paul: 'fearing those who were of the circumcision'. FIX: 'He was afraid of the men who had come, says Paul' or, nearer the text, 'He was afraid of those who kept the law'. The next 'them' (Chrysostom's) needs the same care."
+    },
+    {
+     "claim": "Chrysostom: Peter was afraid for them, that they might give up their faith",
+     "result": "uncertain",
+     "source": "https://www.newadvent.org/fathers/23102.htm",
+     "note": "True as far as it goes: 'his cause of fear was not his own danger', 'but their defection'. But the stem makes him say less than he does. To him the whole quarrel was arranged: Peter 'joins in the feint', 'Paul rebukes, and Peter submits', so that the others would learn from it. FIX: take him out of the stem, or add to the context: 'Chrysostom thought that the two had agreed on the scene beforehand, to teach the others. Augustine would not have it: the rebuke was real.' (Augustine: https://grokipedia.com/page/Incident_at_Antioch )"
+    },
+    {
+     "claim": "'As Paul tells it, Peter gave the Greeks no order of any kind'",
+     "result": "uncertain",
+     "source": "https://biblehub.com/commentaries/galatians/2-14.htm",
+     "note": "Paul does not deny an order; he tells of none. Meyer: not 'in any express demands'; but Poole and the Pulpit Commentary allow that he may have used words too. FIX: 'Paul does not tell of any order that Peter gave the Greeks.'"
+    },
+    {
+     "claim": "Antioch in Syria; men from the Jerusalem church; the other Jews followed; in front of everyone",
+     "result": "ok",
+     "source": "https://bible-api.com/galatians%202:11-16?translation=web",
+     "note": "The text has 'from James', who led the church in Jerusalem."
+    },
+    {
+     "claim": "Many Jews did not eat with people of other nations",
+     "result": "ok",
+     "source": "https://bible-api.com/acts%2011:1-3?translation=web",
+     "note": "Acts 11:3. 'Many' is right, since practice varied."
+    },
+    {
+     "claim": "Fairness: Jews and Greeks, law and custom",
+     "result": "ok",
+     "source": "https://bible-api.com/galatians%202:11-16?translation=web",
+     "note": "The food laws are called God's gift to the Jews, and nobody is mocked for keeping them."
+    },
+    {
+     "claim": "Context: Paul does not tell Peter's answer; one feast on June 29",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Feast_of_Saints_Peter_and_Paul",
+     "note": "Churches on the old calendar keep June 29 on what is now July 12; 'many of the Orthodox' covers it."
+    }
+   ]
+  },
+  "e9305cb00c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: each is to stay as he was (1 Corinthians 7:18, 20, 24)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%207:17-24?translation=web",
+     "note": "Plain in the text, and so read by nearly all (https://biblehub.com/commentaries/1_corinthians/7-18.htm)."
+    },
+    {
+     "claim": "1 Corinthians 9:20, 'To the Jews I became as a Jew'",
+     "result": "uncertain",
+     "source": "https://biblehub.com/commentaries/1_corinthians/9-20.htm",
+     "note": "Does not upset the key: commentators take it of his customs, and not of what he was. But he did change his own ways from place to place, and the Jewish Christians at Antioch 'live as the Gentiles do' (Galatians 2:14), so 'JUST what they had been before' is too strong. FIX: 'To stay what they already were'."
+    },
+    {
+     "claim": "The three other choices are false",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%207:17-24?translation=web",
+     "note": "'Circumcision is nothing' (7:19) comes near 'forget', but the orders on both sides of it are to remain."
+    },
+    {
+     "claim": "The teachers told them that they 'did not yet belong to the family of Abraham'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Epistle_to_the_Galatians",
+     "note": "Paul tells their demand (5:2-3; 6:12; and 4:21 for the law). What they said of Abraham is worked out from his answer (3:7, 3:29), and no source gives it. FIX: 'Other teachers had come and told them that faith was not enough. To belong to the family of Abraham, it seems, the men must be circumcised ...'"
+    },
+    {
+     "claim": "'Paul himself never stopped saying that he was a Jew'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/romans%2011:1-24?translation=web",
+     "note": "'Never' cannot be shown. Romans 11:1 'I also am an Israelite'; Galatians 2:15 'We, being Jews by nature'; Acts 22:3 'I am indeed a Jew'; but Philippians 3:7-8 counts such things as loss. FIX: 'But Paul himself went on calling himself a Jew.'"
+    },
+    {
+     "claim": "Quotation 3:28; 'Foolish Galatians'; Abraham's children already; most of them not Jews; Galatia now in Turkey",
+     "result": "ok",
+     "source": "https://bible-api.com/galatians%203:1-29?translation=web",
+     "note": "Word for word the World English Bible."
+    },
+    {
+     "claim": "Context: 7:18; slaves (7:21)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20corinthians%207:17-24?translation=web",
+     "note": "'Don't let that bother you, but if you get an opportunity to become free, use it.'"
+    },
+    {
+     "claim": "Context: 'Later some who were not Jews began to look down on those who were. They were branches, he told them'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/romans%2011:1-24?translation=web",
+     "note": "It is a warning in another letter, to Rome ('don't boast over the branches'), and the branches broken off are Jews who did not believe in Jesus. FIX: 'In his letter to Rome he warned those who were not Jews against looking down on those who were. They were branches, grafted in, and ...' The quotation is exact."
+    }
+   ]
+  },
+  "718ee34bad": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 'Take him in as a brother, and no longer as a slave' (Philemon 16-17)",
+     "result": "ok",
+     "source": "https://bible-api.com/philemon%201:8-22?translation=web",
+     "note": "'no longer as a slave, but more than a slave, a beloved brother'; 'receive him as you would receive me'. Paul's words, shortened."
+    },
+    {
+     "claim": "The three other choices are not in the letter",
+     "result": "ok",
+     "source": "https://bible-api.com/philemon%201:8-22?translation=web",
+     "note": "Paul offers to pay what he owes (18), and not to buy him."
+    },
+    {
+     "claim": "Burns: escaped early in 1854, seized in Boston May 24, sent back June 2; freedom bought February 1855",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Anthony_Burns",
+     "note": "The sale was on February 27, 1855, in Baltimore, by Leonard Grimes with Boston money (Stevens, https://docsouth.unc.edu/neh/stevens/stevens.html)."
+    },
+    {
+     "claim": "'Then his old church in Virginia put him out for having run away'",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/aia/part4/4h2917t.html",
+     "note": "The Church of Jesus Christ at Union, Fauquier County, October 20, 1855, for 'disobeying both the laws of God and man'. The order of events is right."
+    },
+    {
+     "claim": "'If he ever preached as Paul did, it told him, he should send every runaway home'",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/aia/part4/4h2917t.html",
+     "note": "Known from Burns's answer: 'when I shall come to preach like Paul, to send every runaway home to his master, as he did Onesimus to Philemon'."
+    },
+    {
+     "claim": "Burns's answer",
+     "result": "ok",
+     "source": "https://www.pbs.org/wgbh/aia/part4/4h2917t.html",
+     "note": "'Yes, indeed I would, if you would let me. I should love to send them back as he did, \"NOT NOW AS A SERVANT, but above a servant: A BROTHER\"'. He quotes 1 Corinthians 7:21 too, as the context says."
+    },
+    {
+     "claim": "Onesimus had run away, 'as most readers think'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Epistle_to_Philemon",
+     "note": "Rightly hedged; Callahan even doubts that he was a slave, and few follow him."
+    },
+    {
+     "claim": "'nowhere in the letter does Paul say outright that Philemon must set him free'; defenders of slavery used it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epistle_to_Philemon",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'readers still argue over whether a man can be taken in as a brother and be owned'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Epistle_to_Philemon",
+     "note": "That is not what readers argue over now. They argue over whether Paul was asking for his freedom without saying so. FIX: 'readers still argue over whether Paul was asking him, without saying so, to set Onesimus free.'"
+    },
+    {
+     "claim": "Context quotations: 17, 21, 22; could have ordered it (8-9, 14)",
+     "result": "ok",
+     "source": "https://bible-api.com/philemon%201:8-22?translation=web",
+     "note": "Word for word."
+    }
+   ]
+  },
+  "7d70f79e7c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Nora knows the good, wants it, and does the other",
+     "result": "ok",
+     "source": "https://bible-api.com/romans%207:12-25?translation=web",
+     "note": "7:15 'what I hate, that I do', and 7:19. 'hating it all the while' is fair to Paul's own word."
+    },
+    {
+     "claim": "Socrates: nobody does wrong knowingly; it is a mistake about the good",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0059/tlg022/perseus-eng2/357-362",
+     "note": "Protagoras 358: 'no one willingly goes after evil or what he thinks to be evil', and yielding is 'nothing but ignorance'; Meno 77-78: 'No one, then, Meno, desires evil'. He left no writings, so 'as Plato tells it' would be a gain, and is not needed."
+    },
+    {
+     "claim": "Omar, Lena and Pete are false",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0059/tlg022/perseus-eng2/357-362",
+     "note": "Omar is Socrates's own case. Lena did no wrong. Pete comes nearest ('I don't know what I am doing', and harm that he did not want), but ignorance is just what Socrates would say, and the question asks for the one hardest for him."
+    },
+    {
+     "claim": "Quotations 7:15 and 7:19; the law good (7:12, 16), delight in it (7:22)",
+     "result": "ok",
+     "source": "https://bible-api.com/romans%207:12-25?translation=web",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Context: readers do not agree who the 'I' is",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Romans_7",
+     "note": "Himself (the later Augustine, Luther, Calvin), a man under the law (Chrysostom), a speaking part (Origen), Adam, Israel or everyone. The stem has Paul speak as 'he', as the letter does, and the context sets it right."
+    },
+    {
+     "claim": "Context: Ovid's Medea",
+     "result": "ok",
+     "source": "https://feminaeromanae.org/Medea.html",
+     "note": "Metamorphoses 7.20-21: 'video meliora proboque, deteriora sequor'."
+    }
+   ]
+  },
+  "1b32d5173c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "'He had begged God three times, he said'; 'What had God told him?'; 'God' in the key, in a wrong choice and in the context",
+     "result": "error",
+     "source": "https://bible-api.com/2%20corinthians%2012:1-13?translation=web",
+     "note": "Paul wrote 'I begged THE LORD three times', and goes on 'that the power of Christ may rest on me'. Nearly every commentator takes 'the Lord' to be Jesus (Barnes, Meyer, Benson, Gill, Bengel, Cambridge; Calvin and Neander took it of God): https://biblehub.com/commentaries/2_corinthians/12-8.htm . FIX: 'the Lord' all through ('He had begged the Lord three times'; 'What had the Lord told him?'; 'That the Lord would free him of it ...'; context 'was the answer'). If room allows, in the context: 'Most readers think that by the Lord he meant Jesus.'"
+    },
+    {
+     "claim": "Key: power 'shows best in a helpless man' (12:9)",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/2_corinthians/12-9.htm",
+     "note": "'my power is made perfect in weakness'. Barnes: 'more completely manifested'; the New Living Translation has 'works best'; the Good News Bible 'is greatest when you are weak'. But Paul was weak and not helpless. Better: 'That the Lord's power works best in those who have little of their own'."
+    },
+    {
+     "claim": "The three other choices are false",
+     "result": "ok",
+     "source": "https://bible-api.com/2%20corinthians%2012:1-13?translation=web",
+     "note": "No promise of an end. Not a punishment: it was given 'that I should not be exalted excessively' (12:7). No Moses."
+    },
+    {
+     "claim": "2 Corinthians 10:10",
+     "result": "ok",
+     "source": "https://bible-api.com/2%20corinthians%2010:7-18?translation=web",
+     "note": "Word for word; the text has 'they say'."
+    },
+    {
+     "claim": "Other teachers came after Paul, and boasted",
+     "result": "ok",
+     "source": "https://bible-api.com/2%20corinthians%2011:1-33?translation=web",
+     "note": "10:14 (he came first), 11:4 'he who comes', 11:5, 11:18; people measured them against each other, 10:12."
+    },
+    {
+     "claim": "Beatings, shipwrecks, hunger; 'since so many were boasting, he would boast too'",
+     "result": "ok",
+     "source": "https://bible-api.com/2%20corinthians%2011:1-33?translation=web",
+     "note": "11:18, 23-27, 30."
+    },
+    {
+     "claim": "Great men had their victories carved in stone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Res_Gestae_Divi_Augusti",
+     "note": ""
+    },
+    {
+     "claim": "Nobody knows what the thorn was; the saying today",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Thorn_in_the_flesh",
+     "note": ""
+    },
+    {
+     "claim": "Glad to boast of the weakness; 'when I am weak, then am I strong'",
+     "result": "ok",
+     "source": "https://bible-api.com/2%20corinthians%2012:1-13?translation=web",
+     "note": "12:9-10, word for word."
+    }
+   ]
+  },
+  "c7438f6ac2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 'I have always done my best, and that must count for something' is thinking of wages",
+     "result": "ok",
+     "source": "https://bible-api.com/romans%204:1-8?translation=web",
+     "note": "Romans 4:4: 'not counted as grace, but as something owed'."
+    },
+    {
+     "claim": "The key is fair to Catholic, Orthodox and Protestant readers",
+     "result": "ok",
+     "source": "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_2/iii_merit.html",
+     "note": "All three own that forgiveness is not earned. Catechism 2010: 'no one can merit the initial grace of forgiveness'. Orthodox (John Breck, https://oca.org/reflections/fr.-john-breck/salvation-is-indeed-by-grace ): 'salvation is by grace' and not by our works. Catholics do hold that good deeds count afterward (2010-2011), so the stem's words 'of being forgiven' must stay. Since the man in the key could be any decent person, say whose measure it is: 'Which of them, as Paul would see it, has slipped back ...?'"
+    },
+    {
+     "claim": "Wrong choice 'I can never pay him back, and I have given up trying'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/romans%204:1-8?translation=web",
+     "note": "He claims nothing, so he is not the key; but he still speaks of a debt to be paid, and a careful reader may call that wages too. FIX: 'I can never pay him back, and he has never asked me to.'"
+    },
+    {
+     "claim": "The other two are false",
+     "result": "ok",
+     "source": "https://bible-api.com/romans%2012:1-2?translation=web",
+     "note": "Living better because one is forgiven is Paul's own 'by the mercies of God' (12:1)."
+    },
+    {
+     "claim": "'Grace, in the Bible, is a gift that nobody has earned'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/romans%2011:1-24?translation=web",
+     "note": "That is Paul's use (4:4; 11:6); elsewhere the word can mean no more than favor, and to the Orthodox it is God's own power at work too. FIX: 'Grace, as Paul uses the word, is a gift that nobody has earned.'"
+    },
+    {
+     "claim": "'people on each side looked down on the other'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Epistle_to_the_Romans",
+     "note": "Gathered from Romans 2:17-23, 11:18 and 14:3, 10; Paul does not say it outright. FIX: 'and it seems that people on each side looked down on the other.'"
+    },
+    {
+     "claim": "Romans 3:23-24, 4:4, 11:6, 3:27",
+     "result": "ok",
+     "source": "https://bible-api.com/romans%203:19-31?translation=web",
+     "note": "Word for word. 11:6 is said of God's choosing of a remnant of Israel; the rule is general."
+    },
+    {
+     "claim": "Context: 'It is said with a good heart, and it may well be true. But it tells God what he owes.'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/romans%203:19-31?translation=web",
+     "note": "'It' may be read as 'that must count for something', which the next line denies. FIX: 'He says it with a good heart, and he may well have done his best. But to Paul that would be telling God what he owes.'"
+    },
+    {
+     "claim": "Context: the Joint Declaration of 1999",
+     "result": "ok",
+     "source": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html",
+     "note": "Paragraph 15, word for word; 37-39 on good works. Signed for the Lutheran World Federation; the Missouri Synod would not sign, so 'Catholics and most Lutherans' is more exact."
+    }
+   ]
+  },
+  "3a4a806e67": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 'Being sure of the truth, and leaving it at that' (James 2:19)",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/james/2-19.htm",
+     "note": "Ellicott: 'Assent, opinion, knowledge'; Cambridge: belief 'without love'; Barnes: it brings no good works. The demons do shudder, so they feel it; but nothing comes of it."
+    },
+    {
+     "claim": "The three other choices are false",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/james/2-19.htm",
+     "note": "No commentator speaks of faith grown cold or hidden; Barnes says that the demons are never shown 'as doubting'."
+    },
+    {
+     "claim": "Quotations: Romans 3:28; James 2:24, 2:19, 2:16",
+     "result": "ok",
+     "source": "https://bible-api.com/james%202:14-26?translation=web",
+     "note": "Word for word, commas and all."
+    },
+    {
+     "claim": "'Some readers think that James wrote to answer Paul'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epistle_of_James",
+     "note": "Ehrman and others; others make the letter older, or an answer to a misuse of Paul."
+    },
+    {
+     "claim": "Many Catholics and Protestants say that the two mean different things by 'faith'",
+     "result": "ok",
+     "source": "https://www.newadvent.org/cathen/13156a.htm",
+     "note": "Catholic Encyclopedia: in James no more than 'a firm conviction', and 'Of any contradiction ... there can be no question'; Calvin the same (Institutes 3.17.11). Do not cite the Joint Declaration for it: that lists James 2:14-26 once (9), and does not discuss it."
+    },
+    {
+     "claim": "Context: 'Paul had written of \"faith working through love.\"'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/galatians%205:1-15?translation=web",
+     "note": "The quotation is exact (5:6). But 'had written' makes Paul the earlier, which the stem leaves open and many dispute. FIX: 'Paul too writes of ...'"
+    },
+    {
+     "claim": "Context: Calvin, 'only an empty opinion, and not trust'",
+     "result": "ok",
+     "source": "https://www.ccel.org/ccel/calvin/institutes.v.xviii.html",
+     "note": "'an empty opinion altogether differing from true faith'."
+    },
+    {
+     "claim": "Context: Catholic teachers, faith without love is 'real but lifeless'",
+     "result": "ok",
+     "source": "https://www.papalencyclicals.net/councils/trent/sixth-session.htm",
+     "note": "Trent, session 6, canon 28: it condemns those who say that such faith, 'though it be not a lively faith', is not a true one; Catechism 1815 agrees."
+    },
+    {
+     "claim": "Context: Luther, 'an epistle of straw' beside Paul's",
+     "result": "ok",
+     "source": "https://thegospelcoalition.org/themelios/article/the-epistle-of-straw-reflections-on-luther-and-the-epistle-of-james",
+     "note": "1522 preface: 'compared to these others', which were John's Gospel and first letter and 1 Peter as well as Paul's."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All Bible lines were compared with the World English Bible by verse at bible-api.com. Every key stands. Two need a change of substance: 76cf696004 (a wrong choice is true in Chrysostom's and Augustine's reading) and 1b32d5173c ('God' where Paul has 'the Lord'); ede02e0fe5 needs a pronoun set right and Chrysostom told whole or left out. The rest are softenings. Not opened: Dionysius of Halicarnassus 6.86 (the page would not load) and Protagoras 352-357 (server error; 357-362 was read). Burns's letter was read at PBS, which prints it from Stevens, and compared with Stevens at docsouth.unc.edu. That Kim's kind of giving was usual in Corinth rests on a search summary of Chow's thesis, which was not read through."
+}
