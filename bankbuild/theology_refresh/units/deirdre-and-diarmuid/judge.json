@@ -1,0 +1,204 @@
+{
+ "unit": "deirdre-and-diarmuid",
+ "questions": {
+  "87b34da2a9": {
+   "verdict": "revise",
+   "blind_pick": "Right: Fergus turned on the king. 80 to 85% sure, as the last one standing: 'by the time Fergus heard, all was over' kills the first, 'no king came' the second, 'her hands tied' the third.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Each wrong choice has a clause in the stem that exists only to shut it out. A reader who strikes them off never has to think about Fergus.",
+     "fix": "Stem: \"On the day that Deirdre was born, in the old Irish tale, a druid named Cathbad told what would come of her. High kings would want her for her beauty, he said, and great harm would come to the land of Ulster because of her. The warriors wanted the child killed. Conchobar, king of Ulster, said no, and had her brought up in hiding, to marry her himself. But when she was grown she ran away to Scotland with Naoise, one of his own warriors. Then the king called the two of them home. They asked for Fergus, a man of honor, to come and fetch them, and Fergus swore that they would be safe. The king had Naoise killed all the same. When Fergus heard of it, he set fire to the king's own fort. Then he went away, and three thousand people went with him. So the druid's words came true. Where did Fergus lead them?\" Key: 'To the enemies of Ulster, to fight on their side'. Others: 'To Scotland, where Naoise had been out of reach'; 'To the forests of Ulster, to live there as outlaws'; 'To an empty coast, to build a kingdom of their own'. Context: \"The druid had said that high kings would ask for the girl. But the harm came from inside, after Ulster's own king had broken the promise that Fergus had made for him.\" WHY IT HOLDS: Fergus's anger is told, and the turn is where it takes him. 'Great harm would come to Ulster ... so the druid's words came true' is the pointer. Scotland is the nearest rival and falls to it, as do the forest and the empty coast, which would do Ulster no great harm. About 60 to 65%. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Context: 'The warriors had feared that other kings would come for the girl.' No text gives them this reason (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'In all that time no king came to Ulster to fight for her' was there only to spend a choice.",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "b55ab894b3": {
+   "verdict": "revise",
+   "blind_pick": "Right: a man in the three colors. 92% sure. Only the key uses black, red and white together, and two of the others are about death or blood.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem asks for a wish made of three colors, and one choice has three colors in it.",
+     "fix": "Stem: \"In the old Irish tale, Deirdre had been hidden away since the day she was born, for a druid had foretold that many men would die because of her. Nobody was allowed near her but the few people who brought her up. One winter day her foster father killed a calf outside in the snow, to cook it for her. A raven flew down and drank the blood. Deirdre stood looking at the black bird, the red blood and the white snow, and the three colors put a wish into her head. She told the woman who was with her what it was. Good luck to her, said the woman, for it was not far away. It was close by, inside the king's own walls, and from that wish came all the deaths that the druid had foretold. What had Deirdre wished for?\" Key: 'A man to love, with black hair, red cheeks and white skin'. Others: 'A daughter of her own, with black hair and red cheeks'; 'A black horse with a red bridle, to ride off over the snow'; 'A white wedding gown, sewn with threads of red and black'. Context: \"Hair like the raven, a cheek like the blood and a body like the snow, she said. The woman knew a man just like that. He was Naoise, a young warrior of the king's. Readers often think here of the queen in \"Snow White,\" who wishes for a daughter in the same three colors.\" WHY IT HOLDS: All four wishes are now made of the same colors. The daughter is the strongest rival, since the reader knows Snow White. It falls to 'close by, inside the king's own walls,' and to the deaths that the druid had foretold. The horse pulls those who see a girl shut in; the gown is for the king's own bride. About 65 to 70%. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'To her it was a lovely sight' is in none of the texts (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "ed7ddc9f9f": {
+   "verdict": "revise",
+   "blind_pick": "Right: ears of shame. 88% sure. 'Would risk his life for his good name' is shame said in other words, and weeping, cutting and bad news do not touch a good name.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The sentence on the warrior's good name hands over the key and shuts out the other three.",
+     "fix": "Stem: \"Naoise was a young warrior in the service of Conchobar, king of Ulster. One day Deirdre slipped out to speak to him. The king had kept her hidden all her life, to be his own wife. If she could choose between the two, she told Naoise, she would choose him. Naoise thought her beautiful, but he said no. Conchobar was his king, and a druid had foretold that men would die because of her. So she had come to a warrior, and he had given her a king and a druid for his reasons. Then, in the old Irish tale, Deirdre caught hold of him by both his ears, and said something about them. \"Go away from me, woman,\" he said, but it was too late. That same night he took her away with him, though he knew that harm would come of it. What had she said about his ears?\" Key: 'They would be ears of shame and mockery if he left her there'. Others: 'They would hear her weeping all his life if he left her there'; 'They would be cut off by the king if she told him of this day'; 'They would never hear good news again if he left her there'. Context: \"Once it had been said to his face, he could not live with it. His two brothers told him that harm would come of it. They also told him that he would not live in disgrace while they were alive, and they went away with him.\" WHY IT HOLDS: The sentence is gone. What points now is that he had refused out of loyalty and fear, and that after her words 'it was too late': they bind him by being said. Weeping is the nearest rival, and falls to that, for weeping is something that he would only hear later. About 65 to 70%. 'Cut off by the king' now hangs on her telling the king, which a frightened reader may believe. From memory, look it up: that his brothers said that he would not live in disgrace while they lived; and, if wanted for the card, that many scholars take her words as a kind of bond laid on him. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "scene.json calls this thin: the stem never says why his saying no would shame him. She had come to a warrior for help, and he had answered with a king and a druid.",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "cbbb2d602a": {
+   "verdict": "revise",
+   "blind_pick": "Right: he stayed and sent his sons on. 75% sure, worked out like a puzzle: the bond makes him stay, and the vow about food makes the brothers go on. No story is needed.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Each of the three others breaks one rule that the stem has just laid down (the bond, the vow, 'there and then'). It is a sum with one answer, and the trap, which is the part that people retell, is given away.",
+     "fix": "Stem: \"King Conchobar of Ulster had called the warrior Naoise and his two brothers home from Scotland. He had promised to forgive Naoise for running away with Deirdre, but he meant to have all three killed. They were to come straight to him, and to eat nothing in Ireland until they had eaten at his table. Fergus, a man of honor, had sworn that they would reach the king safely, and he was bringing them himself, with two of his own sons. In old Ireland a hero might be under a bond, a thing that he must never do, and he lost his honor if he did it. Fergus was under one, as later tellers explain, and the king knew what it was. So it was that Fergus had to stay behind for three days, red with anger. The brothers could not stay with him, and his sons went on with them. How had the king held him back?\" Key: 'He had him asked to a feast, for he might never refuse one'. Others: 'He had him asked for a story, for he might never refuse one'; 'He had him called to a fight, for he might never refuse one'; 'He had him called to a sickbed, for he might never refuse one'. Context: \"Now Fergus was out of the way, and had broken no bond. The brothers could not wait for him at a table where they might not eat. One of the sons was killed while he fought for them. The Irish word for such a bond is \"geis.\"\" WHY IT HOLDS: It keys the trap itself. A story, a fight and a sickbed are all things that a man of honor could be bound to. The brothers' vow to eat nothing until they reach the king is the pointer: they 'could not stay with him' because of it. A fight does not last three days, and a storyteller's guests could have stayed to hear. About 60%. 'As later tellers explain' has to stay. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'A man stopped them on the road' is in no text; they were asked in soon after they had landed (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "62c795f112": {
+   "verdict": "revise",
+   "blind_pick": "Right: to live with Eogan. About 65% sure. Sense drops 'Eogan must die' (he served the king) and then wavers between the guard and the key, and takes the crueler.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "'Eogan must stand guard over her day and night' is as cruel as the key and fits every word of the stem. No fact settles it.",
+     "fix": "Stem: \"For a whole year Deirdre never smiled, says the oldest telling of this Irish tale. She hardly ate or slept, and she sat with her head on her knees. Conchobar, king of Ulster, had long meant to marry her, but she had run away with a man named Naoise. So the king had Naoise killed, and took her into his own house. He had music played for her, and he spoke gently to her, and nothing that he did was any use. When the year was nearly over, he asked her what she hated the most of all that she could see. \"You,\" said Deirdre, \"and Eogan.\" Eogan was the man who had killed Naoise for him, with a spear. What did the king do with that answer?\" Key: 'He gave her to Eogan, to live with him for a year'. Others: 'He sent Eogan out of Ulster, and asked her again'; 'He married her the next day, though she wept at it'; 'He set her free, for she would never forgive him'. Context: \"The next day she stood in a chariot with Eogan, and the king made a joke about the looks that she gave them both. She did not live through that day. In later tellings she dies beside Naoise. Two famous Irish plays tell her story, \"Deirdre\" by W. B. Yeats and \"Deirdre of the Sorrows\" by J. M. Synge.\" WHY IT HOLDS: Four things that a king might do with such an answer, two hard and two soft. What points to the key is that she names both men at once, and that he has given up trying to please her. Marriage is the nearest rival and falls to 'all that she could see ... you': he already has her in his house. About 55%. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'By the end of the year he had had enough' gives the king a mood that the old text does not (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'She did not live to reach Eogan's house.' The chariot was not going there (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "1c1778a6a2": {
+   "verdict": "revise",
+   "blind_pick": "Right: a sleeping drink. 92% sure. She wants to speak unheard in a full hall, and only some are given the cup. Poison is too much, and a drink that binds or makes people forget is fairy stuff that nobody would choose.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The need is told ('with nobody to hear') and the cup is asked for. It is the plainest answer in the lesson.",
+     "fix": "Stem: \"All over Ireland there are old tombs built of a few great stones, with one flat stone on top, like a table. People call many of them \"Diarmuid and Grainne's Bed.\" In the old tale Grainne was to marry Finn, the chief of a great band of warriors. She ran away from him on the night of the wedding feast, and Diarmuid, one of his own men, went with her. Finn came after them, and it was years before he made peace. A friend who had magic of his own had given the two a rule for all that time. Where they cooked their food, they were not to eat it. By the story that is told at these stones, why did two people need so many beds?\" Key: 'They never dared to sleep twice in the same place'. Others: 'They left false beds behind them, to fool Finn'; 'They made a new home for each of their children'; 'They had a grave from each clan that loved them'. Context: \"Where they ate their food they were not to sleep, said the friend, and where they slept one night they were not to sleep the next. He was Aengus, one of the old gods, who had brought Diarmuid up. The tombs are far older than the story. They were built thousands of years ago for the dead.\" WHY IT HOLDS: This is a replacement. The cup is now told in the stem of 9cdaa0d0e3, where it is needed, and this place goes to the spare on the beds, which gives the lesson its one question on where the tale still lives. The friend's rule about food is the pointer: one rule about eating lets the reader guess the other, about sleeping. 'False beds' is the nearest rival and falls to it. About 65%. If the cup must keep its place, ask instead what Grainne wondered at when she saw Finn: that he had not asked for her for his son (F17). From memory, look it up: that the same story is told at so many of the tombs, and that their age is put at several thousand years. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "'With nobody to hear' is against every text: his friends are awake beside him (factcheck.json).",
+     "fix": "If the cup question is kept: 'and she made up her mind to speak to him that same night, without Finn or her father hearing.'"
+    }
+   ]
+  },
+  "9cdaa0d0e3": {
+   "verdict": "revise",
+   "blind_pick": "Right: go, though he would die. 75% sure, but not from this stem: three later questions say that he went. From this stem alone, 'stay, or he would die' fits as well.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "scene.json finds a gap here. 'It grieved him to say what he did' fits 'stay' as well as 'go,' and the stem leaves out what the other three friends had told him.",
+     "fix": "Stem: \"At her wedding feast, in the old Irish tale, Grainne sent around a golden cup that put the whole hall to sleep, all but Diarmuid and four of his friends. Then she asked Diarmuid to take her away from Finn, the man whom she was about to marry. He said no, for Finn was his chief and his friend. So she laid a bond on him, that he must take her out of that house before morning. A bond like that held a man even if he had never agreed to it, and he lost his honor if he broke it. Diarmuid asked his friends what he should do. Finn's own son and Finn's own grandson told him to go with her. The last of the four was a druid. He told him to go as well, though he could see that Diarmuid would die of it. Diarmuid wept as he said goodbye to them. Then he went out to Grainne. What did he tell her?\" Key: 'That she would have done better to choose Finn'. Others: 'That he had loved her ever since he first saw her'; 'That he would bring her back to Finn within a year'; 'That he would fight any man who spoke ill of her'. Context: \"It was a bad journey that she had come on, he said. Grainne had seen that Finn was older than her own father, and she said that it was a wonder he had not asked for her for his son. \"It is a pitiful man that would break his bonds,\" Finn's grandson had told Diarmuid.\" WHY IT HOLDS: All four friends' advice is told, the druid's foresight too, and the turn moves to what Diarmuid said when he came out to her. The sweet rival (he had loved her all along) is what a film would give him. It falls to his no, to Finn being his friend, and to his tears. 'Bring her back' is the loyal man's answer and falls to 'could see that Diarmuid would die of it.' About 50 to 55%. No other stem in the lesson tells it. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the four start with 'stay with Finn,' and the stems of the next three questions show that he went.",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "0522f8c83d": {
+   "verdict": "revise",
+   "blind_pick": "Right: she was not his wife. 65 to 70% sure. Sense drops 'set Grainne against Finn'; peace and food stay in play.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'That he had not eaten what was Finn's' is the key said as a figure: the bread stands for Grainne (factcheck.json).",
+     "fix": "Stem: \"Finn, the chief of a great band of warriors in Ireland, lost his bride on the night of the wedding feast. Her name was Grainne, and she laid a bond on Diarmuid, one of his men, to take her away out of that house. A man who broke such a bond lost his honor, so he went. He was sorry to do it, for Finn was his friend. Finn hunted the two of them from place to place, and Diarmuid fought the men who were sent to take him. But the bond had told him only to take her away, and in one thing he meant to keep faith with Finn. In one telling of the tale, he left bread behind him as a sign for Finn to find. It was whole, and not a piece had been broken off. What did the bread tell Finn?\" Key: 'That he had not taken Grainne for his wife'. Others: 'That he would never lift a hand against Finn'; 'That he still hoped to make peace with Finn'; 'That he had taken no food from Finn's house'. Context: \"Like the bread, Grainne had not been touched. Later in the same telling it was broken bread that he left. In an older telling the sign is meat and fish left uncooked.\" WHY IT HOLDS: The stem stands. Three new choices, each a way of keeping faith. Peace is the nearest rival and falls to 'whole, and not a piece had been broken off,' which says that a thing was left alone. 'Lift a hand' falls to his fighting Finn's men. 'Taken no food' is now plainly about food and no longer a figure, and falls to 'the bond had told him only to take her away.' About 60%. Nothing bodily is said, and nothing more should be. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'for by then she was his wife' is not said in that telling (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "5e45a965c0": {
+   "verdict": "revise",
+   "blind_pick": "Right: to bring about his death. 65% sure. 'Brave' and 'save the others' are weak, and 'to break his bond' fits the stem as well as the key does.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "scene.json finds a gap: why does Finn warn him off the hill if he wants him dead? 'To make him break his bond' is not shut out, and the boar is not said to be his death.",
+     "fix": "Stem: \"Years had passed since Grainne left Finn, the chief whom she was to marry, and ran away with his warrior Diarmuid. The two men had made peace. One morning Diarmuid followed the cry of a hound up a mountain, and found Finn there by himself. A wild boar was coming, said Finn, and it had killed thirty of his men. Diarmuid must leave the hill at once, for he was under a bond never to hunt a boar. It had been laid on him as a child, because of a curse that this boar should be his death. Diarmuid had never been told of it, and Finn had known for years. He asked for the loan of Finn's hound, and did not get it. Then Finn went off and left him there. \"You made this hunt for my death, Finn,\" said Diarmuid. He could still have gone down the hill, and he stayed. In the old Irish tale, what reason did he give?\" Key: 'If he was fated to die there, he could not turn aside'. Others: 'If Finn wanted him dead, he had no wish to live'; 'If he killed the boar, Finn would have to forgive him'; 'If he died there, all Ireland would know Finn's deed'. Context: \"He had also said that he would not leave the hill for fear of a boar. Grainne had begged him to take his best sword and spear that morning, and he had left them at home. He killed the boar, but it gave him his death wound.\" WHY IT HOLDS: The curse, the bond, Finn's silence and the hound that he would not lend are all told, and Diarmuid's charge against Finn is given. The turn is the harder thing, why he stayed. 'A curse that this boar should be his death' points to the key. 'No wish to live' is the nearest rival and falls to his asking for the hound: he meant to fight. Forgiveness falls to the peace already made. About 50%. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'it was foretold that this boar would kill him.' It was a curse laid on the boar, and no prophecy (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "3db2147ff2": {
+   "verdict": "revise",
+   "blind_pick": "Right: he came too late. About 60% sure. 'Would not drink' falls to his begging, 'lost its power' to 'anyone was healed,' and a grandson killing him feels like too much.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the three wrong choices are each shut out by one clause of the stem, so it comes down to two.",
+     "fix": "Stem: \"Diarmuid lay on a mountain with a deep wound from a wild boar, and he was dying. Finn, once his chief, came up and stood over him. Years before, Diarmuid had run away with Grainne, who was to have been Finn's wife. Now only Finn could save him, for anyone who drank water from Finn's two hands was healed, however badly he was hurt. Diarmuid begged him for a drink. There was a well nine steps away. Finn filled his hands, but on the way back he let the water run out. He went again, and he thought of Grainne, and again the water was gone. Then his own grandson Oscar swore that only one of the two of them would leave that hill alive, if the water did not come. Finn went a third time. What happened, in the old Irish tale?\" Key: 'He brought it at last, but Diarmuid died as he came up'. Others: 'He let it run out again, and Diarmuid died asking for it'; 'He fell and spilled it, and Diarmuid died without a drink'; 'He found the well dry, and Diarmuid died as he looked on'. Context: \"Finn had said that he could not carry the water so far. \"It was of your own will you let it from you,\" said Diarmuid. He had reminded Finn how he had saved him before. The warriors gave three great shouts of grief for him, and Oscar said that his own death would have been the smaller loss.\" WHY IT HOLDS: All four now end in his death, and the question is how the third trip failed. Spilling it again is the nearest rival and falls to Oscar's oath, which has changed things for Finn. The dry well falls to the two earlier trips. About 50%. The death stays in one plain clause. The new wrong choices and wording need the usual fact check."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The stem has him think of Grainne both times; only one telling has that (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'how often he had saved his life' should be 'how he had saved him before' (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Blind: 10 of 10 right. THE GAPS: Finn and the boar (5e45a965c0) and the druid's words (9cdaa0d0e3) are both closed by telling the missing part and moving the turn one step on. Naoise's ears (ed7ddc9f9f) was thin, and is closed. The last question's other three now all end in his death and are as sharp as the key. ONE REPLACEMENT: the cup (1c1778a6a2) is the plainest answer of the ten, so it moves into the stem of 9cdaa0d0e3 and its place goes to the beds of Diarmuid and Grainne. BALANCE: still five for Deirdre and five for Diarmuid. WITHIN THE LESSON: every later stem says that Diarmuid went and that he is dying, so no key may hang on either; none does now. Three keys are things said (ears, what he told her, why he stayed); all three are worded differently. OTHER FINALS: Cu Chulainn a6ad5bd3df tells of a ban, and that to refuse food is a disgrace. That helps a little with the feast, and is not enough to give it. Fergus on the other side is keyed by the cattle raid lesson in tier 5: that lesson should now only tell it. Love is told with nothing bodily, and each death has one plain clause. The budget holds (814 to 1,035), and the mechanical gates were run on a staged copy in memory, with no failures. How sure a blind reader would be of each rewrite is my own estimate; no second reader has tried them."
+}
