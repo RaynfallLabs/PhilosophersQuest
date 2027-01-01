@@ -1,0 +1,201 @@
+{
+ "unit": "hector-and-priam",
+ "questions": {
+  "d74e407af8": {
+   "verdict": "pass",
+   "why": "Sound. 6.435-437: \"thrice at this point came the most valiant\", and the wall still stands; 6.440-446, his shame.",
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad6.html"
+   ]
+  },
+  "df5440a85f": {
+   "verdict": "pass",
+   "why": "Sound. The blood is still on him (6.268) and the helmet comes off (6.466-475).",
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad6.html"
+   ]
+  },
+  "28e132c087": {
+   "verdict": "pass",
+   "why": "Sound. 22.296-305, and he says it before he draws his sword: \"in the working of some great deed for the hearing of men that are yet to be\".",
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad22.html"
+   ]
+  },
+  "d2eefedd60": {
+   "verdict": "pass",
+   "why": "Sound. 24.208-227: she would weep \"afar from him\", and he would clasp his son in his arms.",
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad24.html"
+   ]
+  },
+  "df9e56b456": {
+   "verdict": "pass",
+   "why": "Sound. 24.767-772: he would turn them \"by the gentleness of thy spirit and thy gentle words\".",
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad24.html"
+   ]
+  },
+  "752399fb24": {
+   "verdict": "pass",
+   "why": "6.416-419: what Achilles's soul \"had awe of\" was stripping the dead king, \"but he burnt him in his armour\"; the stem had the awe as the reason for the burning. Hector's words before the fight speak of giving the body back (22.256-259); of burial he speaks only as he dies, so the explanation is set right.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and he felt such awe of the dead king that he burned him in his fine armor,",
+     "new": "but awe kept him from robbing the dead king. He burned him in his fine armor,"
+    },
+    {
+     "where": "context",
+     "old": "Let the dead man's own people bury him, Hector had said.",
+     "new": "Let the dead man go home to his own people, Hector had said."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad6.html",
+    "https://www.theoi.com/Text/HomerIliad22.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and he felt such awe of the dead king that he burned him in his fine armor,",
+     "new": "but awe kept him from robbing the dead king. He burned him in his fine armor,"
+    },
+    {
+     "where": "context",
+     "old": "Let the dead man's own people bury him, Hector had said.",
+     "new": "Let the dead man go home to his own people, Hector had said."
+    }
+   ],
+   "was": "8bbce7d6e5"
+  },
+  "89103640e5": {
+   "verdict": "pass",
+   "why": "22.136-137: trembling took hold of him, \"neither dared he any more abide where he was\". Homer does not say that he forgot what he had settled, so the stem says what Homer says.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and all that he had settled went out of his head.",
+     "new": "and he no longer dared to do what he had settled."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad22.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and all that he had settled went out of his head.",
+     "new": "and he no longer dared to do what he had settled."
+    }
+   ],
+   "was": "c22fc438ae"
+  },
+  "ec64c6af73": {
+   "verdict": "pass",
+   "why": "Sound. 24.508-516 is in this order, with the white head and beard. The first line of the explanation slid from Homer's telling into Priam's own \"I\", and is set right.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "for he is as old as I am.",
+     "new": "for he was as old as Priam himself."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad24.html"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "for he is as old as I am.",
+     "new": "for he was as old as Priam himself."
+    }
+   ],
+   "was": "ec64c6af73"
+  },
+  "62a6417abb": {
+   "verdict": "pass",
+   "why": "24.657-670: the army is held back \"for such time as thou dost bid\", that is, until the funeral is over, and \"until then\" pointed at nothing. The front of the hut holds (24.673-676, \"in the fore-hall\").",
+   "mend": [
+    {
+     "where": "question",
+     "old": "no Greek would harm a Trojan until then.",
+     "new": "no Greek would harm a Trojan until it was over."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad24.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "no Greek would harm a Trojan until then.",
+     "new": "no Greek would harm a Trojan until it was over."
+    }
+   ],
+   "was": "edf610a69a"
+  },
+  "456ea06574": {
+   "verdict": "pass",
+   "why": "Sound. 6.232-236. \"They jumped down\" did not say from what; it was from their chariots.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "They jumped down and shook hands on it.",
+     "new": "They jumped down from their chariots and shook hands on it."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad6.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "They jumped down and shook hands on it.",
+     "new": "They jumped down from their chariots and shook hands on it."
+    }
+   ],
+   "was": "9f1bd13996"
+  }
+ },
+ "changed": {
+  "8bbce7d6e5": [
+   "explanation",
+   "stem"
+  ],
+  "c22fc438ae": [
+   "stem"
+  ],
+  "ec64c6af73": [
+   "explanation"
+  ],
+  "edf610a69a": [
+   "stem"
+  ],
+  "9f1bd13996": [
+   "stem"
+  ]
+ },
+ "reread": [
+  {
+   "was": "8bbce7d6e5",
+   "mended": "752399fb24",
+   "chars": 1041
+  },
+  {
+   "was": "c22fc438ae",
+   "mended": "89103640e5",
+   "chars": 1095
+  },
+  {
+   "was": "edf610a69a",
+   "mended": "62a6417abb",
+   "chars": 996
+  },
+  {
+   "was": "9f1bd13996",
+   "mended": "456ea06574",
+   "chars": 1129
+  }
+ ]
+}
