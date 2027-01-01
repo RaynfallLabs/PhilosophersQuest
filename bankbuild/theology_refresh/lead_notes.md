@@ -81,6 +81,7 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `the-wolf-fenrir`: 12d780d737 (who fed him) is the lightest, and a blind reader found it thin twice.
 - `cu-chulainn-the-hound-of-ulster`: fd64790eb3 and 1a82103752 both stand at the stone; if one must go, keep one of them.
 - `gawain-and-the-green-knight`: one stem helps with another question, so look at the pairs again once it is final.
+- `merlin-morgan-and-the-kitchen-boy`: aaeffc1994 (the false Excalibur) was thin to three readers, since Malory himself tells only that Morgan kept the case. Drop it first if one must go.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
