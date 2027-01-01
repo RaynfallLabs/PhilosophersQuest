@@ -70,3 +70,5 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
+- "any more" where it means "no longer" is British: "anymore". Known: `the-good-samaritan-and-the-prodigal-son` 25b9878665 (the key), `cain-abel-and-the-tower-of-babel`
+  (one question, one context), `thor-among-the-giants` (one question). Search the whole bank; "any more men" and the like stay two words.

@@ -1,6 +1,16 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "eb64f667e8: no scene reader has tried these choices: ['If the giant cried out, more giants might come running to help him', 'If the giant were found dead in the cave, his sons would hunt them', 'If the giant lived, he could be made to tell them the way home']",
+  "af1067af62: no scene reader has read this stem",
+  "b154b5e819: no scene reader has read this stem",
+  "4c843f938e: no scene reader has read this stem",
+  "7775e92d6e: no scene reader has read this stem",
+  "4b9e10e8e8: no scene reader has read this stem",
+  "fc384c6c6e: no scene reader has read this stem",
+  "34d105e3dc: no scene reader has read this stem",
+  "8d25715517: no scene reader has tried these choices: ['He wrecked the ship, and every man but Odysseus was lost', 'He blew the ship back, and the men had to herd cattle until they died']"
+ ],
  "questions": {
   "2fd4bcc4a1": {
    "fail": [],
@@ -18,31 +28,7 @@
    ],
    "flag": []
   },
-  "81511ae04f": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(106>70)"
-   ],
-   "flag": []
-  },
-  "8267da839a": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(103>70)"
-   ],
-   "flag": []
-  },
-  "15efc512de": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(103>70)"
-   ],
-   "flag": []
-  },
-  "d00bbe892a": {
+  "af1067af62": {
    "fail": [],
    "warn": [],
    "info": [
@@ -50,7 +36,15 @@
    ],
    "flag": []
   },
-  "49b5e6fe56": {
+  "b154b5e819": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(109>70)"
+   ],
+   "flag": []
+  },
+  "4c843f938e": {
    "fail": [],
    "warn": [],
    "info": [
@@ -58,19 +52,35 @@
    ],
    "flag": []
   },
-  "c01475cd86": {
+  "7775e92d6e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(96>70)"
+    "voice: too_long(113>70)"
    ],
    "flag": []
   },
-  "f567fd61b5": {
+  "4b9e10e8e8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(112>70)"
+    "voice: too_long(114>70)"
+   ],
+   "flag": []
+  },
+  "fc384c6c6e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(103>70)"
+   ],
+   "flag": []
+  },
+  "34d105e3dc": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(104>70)"
    ],
    "flag": []
   },
@@ -83,5 +93,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }
