@@ -120,6 +120,13 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `outlaws-and-kings`: f6795742ea names Eric Hobsbawm as the historian; two questions on old rolls (54efb1cd6a, 0f7f8be1fc), so leave out one of the two if the lesson must shrink.
 - `roland-el-cid-and-william-tell`: Roland has four; f79d732416 (Einhard) or 8a3c9f356a (Ganelon's trial) goes first.
 
+- The parables lesson has two questions on the poor man and the rich man (004a9d636c, 7ed653e0c1): leave out one. The sayings lesson: the extra mile (3d6f3dddca) is the weakest.
+- `words-from-greek-myth`: Nemesis (4b11a3f44e) and `pride-before-a-fall` both touch "too proud, and paying for it": keep them apart.
+- `what-the-norse-gods-left-us`: eleven questions; washing day (f143084b60) is the lightest. The Delphi lesson has three questions from one book of Plutarch's (c48f581490, 8d9cbb07c8, 043026baa3).
+- `what-the-garden-story-asks`: eleven questions. `job`: 9d72f95469 and then cfb1497ba2 are the lightest; 9d72f95469 and 5a5d678426 both tell the Accuser's charge. `law-and-mercy`: keep the three stems on the woman apart.
+- `the-trial-and-the-cross`: keep fa5e8b03ee (Barabbas) and 36a9ff97e3 (the changed charge) apart. `how-the-bible-was-made`: 189aba78df (the storm in two Gospels) rests on how readers hear two lines, and goes first.
+- STILL TO BE READ BLIND as they now stand: `the-trial-and-the-cross` 98205c2eb5 (the unbroken bones) and `how-the-bible-was-made` ff84a7f086 (the ivy). Put both units on the next reading sheet.
+
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
 - "any more" where it means "no longer" is British: "anymore". Known: `the-good-samaritan-and-the-prodigal-son` 25b9878665 (the key), `cain-abel-and-the-tower-of-babel`
