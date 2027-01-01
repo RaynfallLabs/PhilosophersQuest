@@ -75,6 +75,15 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - (Nothing waits for a blind reading by hand: the Grail 9b4058475f and the bronze snake b1df486ba1 were both read and are clear.)
 - `beowulf` holds eleven questions, since Unferth's jeer is a scene that every good teller has (ab97b13537).
 
+- `the-house-of-agamemnon` (T5): `pride-before-a-fall` (T4) tells why Agamemnon would not walk on the purple cloth, and keys his prayer that
+  no god be jealous. Here ask why Clytemnestra wanted him to walk on it, and do not key his fear again.
+- `what-the-norse-gods-left-us` (T4): `the-gods-in-rome-and-in-the-sky` keys the belief behind matching one people's gods with another's
+  ("they were the same gods"). Tell the matching of Tiw with Mars and Woden with Mercury, and ask the next thing.
+- `baptism-communion-and-the-creed` (T5): `holy-days` keys that Jesus rose on a Sunday and each Sunday is kept as a feast; do not key it again.
+- `the-gods-under-the-hills` (T4): Brigid is left to this lesson; `francis-of-assisi-and-the-monks` does not tell her.
+- `words-from-greek-myth`: a question on the rule of Procrustes is spare in its `facts.md` (not gated), to bring in if one of the ten fails.
+- `pride-before-a-fall`: two spares in its `facts.md` (Babel; the ring of Polycrates), not gated; the amber question is its lightest.
+
 ## For the pick (which of the ten to leave out)
 - `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.
 - `wise-king-solomon`: David has Solomon crowned (now f1623ea9ec) is the one to leave out.
