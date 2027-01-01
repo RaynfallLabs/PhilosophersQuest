@@ -268,6 +268,10 @@ question for BOTH before you hand in.
   needs the story. Change the choice, and take the clause out again.
 - **Do not ask "who was he?" when the stem holds nothing that tells one name from the next.** Who taught Cu Chulainn was asked three ways, and blind
   readers could only guess. Tell the name in the stem, and ask what happened or why.
+- **When the old book gives no reason, say so in the stem.** "Why did Lot hang back?" and "Why did Jael kill a man at peace with her house?" are the first
+  things that a reader asks. Genesis and Judges do not tell. A stem that says "the Bible does not say why" closes the question; a stem that is silent leaves
+  the reader hunting for a reason among the choices.
+- **Never carry a person through two sentences and then drop that person.** If the man with Saul's crown stands in the stem, the question is about him, or he goes.
 - **When a key names a motive, the stem must show that motive at work.** Gareth wanted to find out who would be his friend, and the stem spoke only of
   those who laughed at him, so four motives fitted. One clause on the two knights who were kind to him decides it.
 
