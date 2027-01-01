@@ -1,0 +1,496 @@
+{
+ "unit": "antigone",
+ "questions": {
+  "e5dc6a02ed": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: in Creon's eyes she gave Eteocles's enemy the same honor as him (514-522)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "He calls her service 'disrespectful to him' (514) and says that the dead man will complain 'if you honor him equally with the wicked one' (516); 'the good man craves a portion not equal to the evil's' (520). Storr: 'Why cast a slur on one by honoring one?' The stem asks what HE thought, so the key is his view and not the play's."
+    },
+    {
+     "claim": "'He was her brother, she told the king, by the same mother and the same father', said of Polynices and before Creon's question",
+     "result": "error",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/14484/pg14484.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "The words are turned around. 'A brother by the same mother and the same father' (513) is her ANSWER to Creon's question, and it is said of ETEOCLES. Campbell names him: 'Was not Eteocles thy brother too?' 'My own true brother from both parents' blood.' Fagles does too. Of Polynices she has said only that there is nothing shameful in respecting one's own flesh and blood (511). Fix: 'Then she buried Polynices too, and was caught. There was no shame, she told the king, in honoring her own flesh and blood. \"Was not he your brother too,\" Creon asked, \"who died in the opposite cause?\" He was, she said, by the same mother and the same father. What wrong did Creon think that she had done to Eteocles?'"
+    },
+    {
+     "claim": "Quotation: 'Was not he your brother too, who died in the opposite cause?' (512)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "Word for word. (The MIT text of Jebb has 'Was it not a brother, too, that died in the opposite cause?')"
+    },
+    {
+     "claim": "She 'had helped to lay Eteocles in his grave' (897-902)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "It holds, but by a reading. The Greek says only 'dear brother', with no name; she washed and dressed father, mother and brother with her own hands, and then turns to Polynices by name ('But now, Polyneices'). So the brother before him is Eteocles. Fagles writes the name in, and Knox's note says that it was added 'to remove a possible ambiguity'. In the prologue (23-25) it is Creon who has laid him in the earth. Closer to the text, and it shuts out the same wrong choice: 'had washed Eteocles and dressed him for his grave'."
+    },
+    {
+     "claim": "The wrong choices: blame for the war / weeping for one only / his name as an excuse",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://cts.perseids.org/read/greekLit/tlg0085/tlg004/perseus-eng2/1006-1053 ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml ; https://topostext.org/work/206",
+     "note": "None is in the scene. In the end of the Seven Against Thebes, the Phoenician Women and Hyginus 72 nobody charges her with any of them. (In the Seven both sisters mourn both brothers; in Hyginus Polynices is laid on Eteocles's own pyre.)"
+    },
+    {
+     "claim": "The quarrel, the army, the deaths, Creon's order and his reason (110-147, 170-206)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "Burning the city: 199-201. Birds and dogs: 205-206. That one brother held the throne and would not give it up: also Apollodorus 3.6.1."
+    },
+    {
+     "claim": "The dead found no rest without a grave, and the family owed them one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ancient_Greek_funeral_and_burial_practices"
+    },
+    {
+     "claim": "Context: the good man's share, the enemy who is no friend, and \"'Tis not my nature to join in hating, but in loving\" (520-523)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Sophocles/antigone.html ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "The last is Jebb word for word in the MIT text."
+    }
+   ]
+  },
+  "45eb191d94": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: owed to him, and she was forced to leave it undone (65-67)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.gutenberg.org/cache/epub/14484/pg14484.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "'Forced' is hers in every translation: 'I, therefore, will ask those below for pardon, since I am forced to this' (Perseus); 'seeing that force is put on me herein' (Jebb); 'I plead compulsion' (Storr); 'I am enforced in this' (Campbell); 'I'm forced, I have no choice' (Fagles). That it was owed is in her asking pardon, and in 78-79: 'I do them no dishonor', but she has no strength to defy the city."
+    },
+    {
+     "claim": "Wrong: more than he deserved",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "No line of hers says so, here or at 536-566. Only Creon says it."
+    },
+    {
+     "claim": "Wrong: a grave is only for the living",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "No; she means to ask pardon of 'those below'."
+    },
+    {
+     "claim": "Wrong: right, but her sister's duty and not her own",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "She never divides the duty. She says that the thing cannot be done ('you crave the impossible', 90; 'an impossible hunt', 92)."
+    },
+    {
+     "claim": "Parents, brothers, two women against men, obeying those in power (49-67)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "'Two women' is a fair plain English of 58-62: 'we two', and 'ours is a woman's nature'."
+    },
+    {
+     "claim": "Context: keep it secret / shout it aloud / foolish, but truly dear (84-99)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "Jebb: 'though thine errand is foolish, to thy dear ones thou art truly dear'; Storr: 'Yet to thy lovers thou art dear as ever'. Perseus has changed the line to 'to your loved ones your love is straight and true'. Both readings are held; the context follows Jebb and Storr."
+    }
+   ]
+  },
+  "8d4338bde1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: one death is enough, and Ismene should save herself (546-553)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "'My death will suffice' (547); 'Save yourself. I do not grudge your escape' (553). Storr: 'One death sufficeth. Wherefore should'st thou die?'"
+    },
+    {
+     "claim": "Creon meant at that moment to kill both",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "'She and her sister will not escape a doom most harsh' (488-489); both are led off under guard (577-581). He lets Ismene off only at 771, when the old men ask."
+    },
+    {
+     "claim": "'A gentler reason, and it asked nothing for herself'",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "Fair. The line before it, 'if I mock you, it is to my own pain' (551), is in the stem too, so nothing is left out that would be a second answer."
+    },
+    {
+     "claim": "Wrong: somebody must live to bury her",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "Nobody says it in the play."
+    },
+    {
+     "claim": "Wrong: Ismene chose more wisely",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "The nearest line is 557, 'One world approved your wisdom, another approved mine.' That sets the two side by side; it does not say that Ismene's was better."
+    },
+    {
+     "claim": "Wrong: Ismene young, with a husband waiting",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://en.wikipedia.org/wiki/Ismene ; https://pages.pomona.edu/~cmc24747/sources/statius/theb_8.htm",
+     "note": "No telling gives her one who is waiting. In Statius she is promised to Atys, who is killed in the war itself; in Mimnermus she has a lover, Theoclymenus, and Tydeus kills her."
+    },
+    {
+     "claim": "Context: 'Your choice was to live, it was mine to die' (555); Ismene let go because her hands had not touched the body (771)",
+     "result": "uncertain",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "Word for word, and true. But of all the lines in the lesson it is the one nearest to making a wish to die look noble, in a play where she later takes her own life. She is speaking of the penalty for the burial, so say so. Fix: '\"Your choice was to live, it was mine to die,\" Antigone told her. She had known the penalty when she buried him.' (448, 460.) Or leave the quotation out and keep: 'Each of them had made her choice, Antigone told her.'"
+    }
+   ]
+  },
+  "8d65a88b9e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no order of his was strong enough to overrule the unwritten laws of the gods (450-455)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "'Nor did I think that your decrees were of such force, that a mortal could override the unwritten and unfailing statutes given us by the gods.' Storr: 'The immutable unwritten laws of Heaven.'"
+    },
+    {
+     "claim": "Quotation: 'I knew it. How could I not? It was public.' (448)",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0011/tlg002/perseus-eng2/441-470",
+     "note": "Word for word."
+    },
+    {
+     "claim": "Wrong: not a law until the old men had agreed",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "False, and the stem shuts it out. The nearest thing comes later, at 504-509: these men think as she does, but fear locks their lips. She does not say that the order needed their consent."
+    },
+    {
+     "claim": "Wrong: it could not bind the child of his own sister",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "It is Creon who brings up 'my sister's child' (486), to say that it will not save her. She speaks of 'my mother's son' (466), her duty to the dead man, and claims nothing for herself."
+    },
+    {
+     "claim": "Wrong: given in the heat of anger",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "Not in her speech."
+    },
+    {
+     "claim": "The old men 'answered that such things were for the king to decide' (211-214)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "'The power is yours, I believe, to make use of every law whatsoever, both concerning the dead and all us who live.' Storr: 'Thy word is law.' They neither praise the order nor blame it, and the stem does not say that they did."
+    },
+    {
+     "claim": "'Whoever buried him would die, no matter who it was'",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Euripides/phoenissae.html",
+     "note": "'Whoever performs any of these rites' (35-36); to the old men, 'that is the wage for disobedience' (221). In Euripides the order says outright, even if it be 'some friend'."
+    },
+    {
+     "claim": "Dust; she made no excuse and did not beg (427-470)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "'But she made no denial of anything' (435)."
+    },
+    {
+     "claim": "Context: not of today or yesterday; she would sooner answer to the king (456-460)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html"
+    },
+    {
+     "claim": "Context: Anouilh's play in occupied Paris in 1944, and the quarrel over its side",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Antigone_(Sophocles_play) ; https://grokipedia.com/page/Antigone_(Anouilh_play) ; https://en.wikipedia.org/wiki/Antigone_(Anouilh_play)",
+     "note": "Theatre de l'Atelier, February 1944. Resistance people read Antigone as theirs, and friends of Vichy praised Creon."
+    }
+   ]
+  },
+  "c11c03e917": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: if his own kin may break the law, he must bear it from outsiders (659-660)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "'If I am to foster my own kin to spurn order, surely I will do the same for outsiders.' Jebb: 'needs must I bear with it in aliens'."
+    },
+    {
+     "claim": "Wrong: people would say that he had known of her plan",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "He suspects Ismene (489-494) and bribed guards (289-314). Nobody suspects him, and he never fears it."
+    },
+    {
+     "claim": "Wrong: her children would try for the throne",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://topostext.org/work/206",
+     "note": "In no telling. In Hyginus 72 Haemon and she have a son, whom Creon knows by a mark at the games; nothing is said of the throne."
+    },
+    {
+     "claim": "Wrong: his son would be giving the orders",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "The nearest lines are 726 ('schooled in wisdom by men of his' age) and 736 ('by the will of another than myself'). They come later, about Haemon's advice and the people's talk, and not as what would come of sparing her. The stem ties the reason to her being his niece, which shuts it out. Another rival is not among the choices: 'in no way can we let a woman defeat us' (678), which the stem gives as his pride."
+    },
+    {
+     "claim": "His pride: she is the man, not he, if she pays nothing for it (484-485)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt"
+    },
+    {
+     "claim": "She could have done nothing nobler (502-504); the niece, the marriage, the new king, the public order",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml"
+    },
+    {
+     "claim": "Context: Storr's lines; whoever the city appoints must be obeyed in small and great, just and unjust (666-667)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "'If thus I nurse rebellion in my house, / Shall not I foster mutiny without?' is word for word."
+    }
+   ]
+  },
+  "54d9cf21ca": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: his ways would suit a land where nobody else lived (739)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.gutenberg.org/cache/epub/14484/pg14484.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "So in five translations. Perseus: 'You would make a fine monarch in a desert'; Storr: 'As monarch of a desert thou wouldst shine'; Campbell: 'Nobly you'd govern as the desert's king'; Fagles: 'a splendid king you'd make of a desert island, you and you alone'. The point is the empty land, not the dry one."
+    },
+    {
+     "claim": "The order of the lines (726-739)",
+     "result": "error",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "The stem puts Creon's 'Did a city not belong to the man who ruled it?' before 'That is no city which belongs to one man.' In the play Haemon's line comes first (737), Creon answers it with the question (738), and the desert answers that (739). The desert then reads better too. Fix: 'Was he to be taught sense by a boy, Creon asked him, and were the people to tell him how to rule? \"That is no city which belongs to one man,\" said Haemon. Did a city not belong to its ruler, Creon asked. His father, said Haemon, would make a fine king in a desert. What did he mean?'"
+    },
+    {
+     "claim": "Wrong: a hard heart where nothing grows",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "He never speaks of his father's heart; the talk is of whose the city is."
+    },
+    {
+     "claim": "Wrong: a crown worth little with nobody to share it",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "'Fine' tells against 'worth little'. He does mean that his father would rule alone, so this is the closest rival, but sharing the crown is not spoken of."
+    },
+    {
+     "claim": "Wrong: early mistakes made where they did no harm",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html",
+     "note": "At 735 Haemon does say that his father has spoken like a child, so the age joke runs both ways; but it is not what the desert means."
+    },
+    {
+     "claim": "The people's grief and their fear (690-700); the trees (712-714)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt"
+    },
+    {
+     "claim": "Context: the woman's slave (756); the stiffest iron (474-476)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "'Said the same thing about him' is the writer's comparison, and it is fair."
+    }
+   ]
+  },
+  "3287efe42f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the food lets him say that he did not cause her death (773-776, 885-890)",
+     "result": "uncertain",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.gutenberg.org/cache/epub/14484/pg14484.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "Right in substance, and the other three are false. Knox's note in the Fagles edition says that if she starved 'there would literally be no blood on anyone's hands'. But it makes Creon a little worse than the play does. The reason that he gives for the food is the CITY: 'so that all the city may escape defilement' (Perseus), 'that the city may avoid a public stain' (Jebb); Campbell, pollution 'o'ertaking the whole city'. Of himself he speaks only later: 'our hands are clean'. A fairer key: 'To keep the guilt of her death off him and his city'."
+    },
+    {
+     "claim": "Stoning was the first order (35-36)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "'Death by public stoning among the entire city.' The change is at 772-776. Knox: 'contrary to Creon's first decision'."
+    },
+    {
+     "claim": "'Just enough and no more'",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "'Only as much as piety requires'; 'With food no more than to avoid the taint'."
+    },
+    {
+     "claim": "Wrong: to keep her alive until an oracle was asked",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "No oracle is asked in this play."
+    },
+    {
+     "claim": "Wrong: her offering to the dead, as at a tomb",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "The lines that follow (777-780) have her praying to Hades, 'the only god she worships', but that is Creon's mockery, and the food has no part in it. It is set out for her, and the play gives its reason. 'As at a tomb' is a custom that the pupil may know, but it is not the use here."
+    },
+    {
+     "claim": "Wrong: to show that he was sorry",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml"
+    },
+    {
+     "claim": "A murder stains the killer and may spread to the city",
+     "result": "ok",
+     "source": "https://uen.pressbooks.pub/mythologyunbound/chapter/miasma/ ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf"
+    },
+    {
+     "claim": "Context: 'to die or to live on in such a home as she chose' (885-888)",
+     "result": "uncertain",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "It can be read as if she chose the home. The text: 'let her decide whether she wishes to die or to live entombed in such a home'. Fix: 'When she was led away he told his men to leave her there alone. She could choose, he said, whether to die or to live on shut up in such a home.'"
+    },
+    {
+     "claim": "Quotations: 'that the city may avoid a public stain'; 'Our hands are clean'",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Sophocles/antigone.html ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "Both word for word in Jebb (the second goes on: 'as touching this maiden')."
+    }
+   ]
+  },
+  "34e1e0c832": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a corpse kept up in the daylight, a living girl put down in a grave (1066-1073)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.gutenberg.org/cache/epub/14484/pg14484.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "All five: 'You have thrust below one of those of the upper air ... while you detain in this world that which belongs to the infernal gods, a corpse.'"
+    },
+    {
+     "claim": "He had robbed the gods below, and wronged the gods above as well",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.gutenberg.org/cache/epub/14484/pg14484.txt",
+     "note": "So Jebb ('a violence done to them by thee'), Perseus and Fagles, and Knox's note. In Storr and Campbell the line on the gods above (1072-1073) says only that even they have no share in the dead. But all have the Furies of Hades AND of the gods lie in wait for him (1075), so the stem holds."
+    },
+    {
+     "claim": "Wrong: he had honored one dead man with a funeral, and put another to shame",
+     "result": "uncertain",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "It is true of what Creon did, and the stem itself tells it. It is false only as what the PROPHET says: he never speaks of Eteocles (998-1032, 1064-1090). The stem must say so. Fix, before the question: 'Of the brother who had his grave, the prophet said not a word.'"
+    },
+    {
+     "claim": "Wrong: he had passed judgment on a dead man, and on his own family too",
+     "result": "uncertain",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "Also true of Creon, and it can be argued for. Tiresias does say 'In the dead you have no part' (1072), and Creon himself has set the Zeus who guards kinship at naught (487, 658), which would be a wrong to a god above. Change the choice. One that is false in every telling read here: 'He had taken gold from the temples above, and gifts from the graves below'."
+    },
+    {
+     "claim": "Wrong: he had fed the altars of one set of gods and not the other",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "All the altars are fouled, and the gods in general take no offerings (1016-1020)."
+    },
+    {
+     "claim": "The prophet had never told the city a false thing; the fires; the bribe; what he kept back (1005-1020, 1035-1063, 1091-1094)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml"
+    },
+    {
+     "claim": "Context: a child of his own, 'a corpse for corpses'; all men make mistakes (1023-1027, 1066-1067)",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Sophocles/antigone.html ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "The quotation is Jebb word for word. The gentler words did come first."
+    }
+   ]
+  },
+  "d4f5542864": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he gave her brother a funeral before he went to the cave (1196-1205)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf ; https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)",
+     "note": "They prayed to Hecate and Pluto, washed what was left of him with pure water, burned it on fresh-cut branches, and heaped a high mound of his native earth. 'Afterwards we turned away' to the cave. 'Funeral' is a fair word for it."
+    },
+    {
+     "claim": "'He had stopped' ... 'on the way'",
+     "result": "uncertain",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "The play has no stop on a road to the cave. He went first 'to the furthest part of the plain', where the body lay, and after that turned to the cave. Fix: end the stem 'When he came to the cave, Antigone was already dead. What had he done first?' and begin the four choices 'He had gone to ...': 'hold a funeral for her brother' / 'look for his son and bring him too' / 'take back his order before the people' / 'tell the queen what he meant to do'."
+    },
+    {
+     "claim": "'Free the girl, they told him, and THEN raise a tomb' (1100-1101)",
+     "result": "uncertain",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.gutenberg.org/cache/epub/14484/pg14484.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "The girl does come first in every version, but 'then' stands in Perseus alone. Jebb, Storr, Campbell and Fagles have 'and'. Fix: 'Free the girl, they told him, and raise a tomb for the dead man, and be quick about it.'"
+    },
+    {
+     "claim": "Does anyone in the play say why he did it in that order?",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf ; https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)",
+     "note": "Nobody does, and the context says so. With 'then' gone, say: 'The old men had named the girl first. Sophocles does not say why he went to the dead man first.'"
+    },
+    {
+     "claim": "Wrong: his son / the order taken back / the queen",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "He finds his son by the voice from the cave (1206-1218). The queen hears the news from the Messenger (1183-1191). No public taking back is told."
+    },
+    {
+     "claim": "Afraid; 'I will obey'; terrible to yield; axes; he shut her in and will let her out (1095-1112)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt"
+    },
+    {
+     "claim": "Context: Haemon and the queen died; the blame; 'no more than a dead man' (1221-1243, 1301-1325)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "'This guilt can never be fastened onto any other mortal.' He also says that some god struck him (1272-1275), which the context need not tell. The deaths are told in bare clauses, as they should be."
+    }
+   ]
+  },
+  "96a8e86c58": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: she said that she would hate her sister, who told her not to try what could not be done (92-94)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt ; https://www.law.berkeley.edu/wp-content/uploads/2023/04/Antigone-Fagles.pdf",
+     "note": "'If you mean that, you will have my hatred'; Jebb, 'thou wilt have hatred from me'; Storr, 'forbear, or I shall hate thee soon'. She has said it once already, at 86-87. It is a threat with an 'if', and 'said that she would hate her' is fair."
+    },
+    {
+     "claim": "Haemon's man who thinks that he alone is wise is found empty (707-709)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml"
+    },
+    {
+     "claim": "The other three are in the play, and in that form",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "The dust laid again (409-431; she denied neither burial, 434-435); owning to it without begging (441-470); grief that she goes unwed (813-816, 867, 876)."
+    },
+    {
+     "claim": "Could another of the four be the better likeness?",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+     "note": "No. In the three, nobody near to her is asking her to think again. The dust is stubborn, but the stem's picture is of anger at one who reasons with you, and only the key has that."
+    },
+    {
+     "claim": "The old men weep, grant her reverence some praise, and blame her self-will (801-805, 853-856, 872-875)",
+     "result": "ok",
+     "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml ; http://classics.mit.edu/Sophocles/antigone.html ; https://www.gutenberg.org/cache/epub/31/pg31.txt",
+     "note": "'Your self-willed disposition is what has destroyed you.' They say as well that no ruler can let his power be defied, and that she may be paying for her father's deeds; leaving that out is no unfairness."
+    },
+    {
+     "claim": "Context: Hegel",
+     "result": "ok",
+     "source": "https://stockton.edu/hellenic-studies/documents/chs-summaries/lardinois94.pdf",
+     "note": "'Both are right in defending a principle, but both wrong in being 1-sided.' The context's line is plain and true."
+    },
+    {
+     "claim": "Context: Mandela",
+     "result": "uncertain",
+     "source": "https://fass.open.ac.uk/sites/fass.open.ac.uk/files/files/A105/PrepareA105_The%20Island%20Reading2.pdf ; https://barabarajiwa.blogspot.com/2012/04/creon-king-of-thebes.html",
+     "note": "The reading sets out the page from Long Walk to Freedom (Abacus, 1994, pp. 540-541). The quotation is word for word: 'for a leader must temper justice with mercy'. He did write that he had played Creon on Robben Island. But 'Creon had forgotten' is not Mandela's; he wrote that Creon 'will not listen' and that 'his inflexibility and blindness ill become a leader'. Fix: 'Nelson Mandela wrote that he had once played Creon in prison on Robben Island. Creon would not listen to anyone, he wrote, and \"a leader must temper justice with mercy.\" Antigone, he wrote, was \"in her own way, a freedom fighter.\"'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Read: Jebb (Perseus and MIT), Storr and Campbell on Gutenberg, and Fagles with Knox's notes, all round each scene; the end of the Seven Against Thebes, the Phoenician Women, Hyginus 72 and Apollodorus 3.6-7. No other telling makes a wrong choice right, since every stem names Sophocles. Jebb's own commentary would not open, so the notes on the food and on line 899 are Knox's. Anouilh's play was read about, not read. DARK PARTS: every death is a bare clause, with no method, and none is praised. One line comes near to failing: 'Your choice was to live, it was mine to die' (context of 8d4338bde1); see the fix. FAIRNESS: Creon comes off a little worse than in the play in 3287efe42f (he gives the city's safety as his reason); see the fix. His case is well put in e5dc6a02ed and c11c03e917. Antigone is not wronged. MISSING SCENE: how it ends for Creon, with son and wife dead and nobody to blame but himself, is one of the best known turns of the play and stands only in a context. Ismene meanwhile has two questions, and a part in the key of a third. Spare 2 in facts.md is sound: bribed guards and bribed prophet (289-314, 1035-1063), woman's slave (756), himself at the end (1261-1269, 1317-1325, 1339-1346). No choice may name a god or fate (1272-1275, 1345-1346), and none does. If it comes in, the lightest of the ten is d4f5542864: the order of the two tasks is a small thing beside the end, and the spare's stem could tell that he gave way too late. Spare 1 (trees and iron) is true to 474-476 and 712-714 but asks the same scene as 54d9cf21ca, and the context there already makes its point; leave it out."
+}
