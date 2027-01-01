@@ -145,7 +145,7 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `two-ends-of-the-world` dea64d272a (the fig tree) was read blind after its last mend, and was clear.
 - `antigone` 992ada3c20 (Haemon) read blind again and clear.
 - `fate-and-courage`: three questions on Maldon and Njal's Saga each side; the two questions on Gunnar of Iceland (fbb3d5caf2 first, then ecee1dfa67) in that order if the order can be set.
-- Mended after their last blind reading, and STILL TO BE READ BLIND on the next sheet: `the-ring-wagner-and-tolkien` 35f2411f70 (how Hagen got him away from his men), `the-cattle-raid-of-cooley` c207332d71 (the milk) and 093ec18f35 (the beaten queen).
+- Mended after their last blind reading, and STILL TO BE READ BLIND on the next sheet: `the-ring-wagner-and-tolkien` 72021b3c4e (how Hagen got him away from his men) and `the-cattle-raid-of-cooley` 5b097dd36e (the milk); 093ec18f35 (the beaten queen) was read and clear.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.

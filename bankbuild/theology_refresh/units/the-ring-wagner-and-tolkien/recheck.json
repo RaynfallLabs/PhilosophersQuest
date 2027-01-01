@@ -180,7 +180,7 @@
    ],
    "was": "f9fc42fca5"
   },
-  "35f2411f70": {
+  "72021b3c4e": {
    "verdict": "pass",
    "why": "Thin: riding to the war fitted the stem better than the key. The stem now says that the riders were Hagen's own doing, that there was no war, and that a thousand of Siegfried's own men were to ride with him (Adventure 15). The old choice 'He rode to the war behind Siegfried' was also half true, and so would be 'he rode out behind him all the same': Hagen did ride out close to him, to look at the cross, before he sent the word of peace. In its place he leaves the deed to the strangers. Poison still has no use for a cross, and a church door is no secret place.",
    "mend": [
@@ -265,11 +265,26 @@
    "late_mend": [
     {
      "where": "question",
-     "old": "Hagen, her own kinsman, came to say goodbye, and she begged him",
-     "new": "Hagen, Kriemhild's own kinsman, came to say goodbye, and she begged him"
+     "old": "with a thousand of his own men around him",
+     "new": "with a thousand of his own men"
+    },
+    {
+     "where": "question",
+     "old": "he had bathed in the blood of a dragon",
+     "new": "he had bathed in a dragon's blood"
+    },
+    {
+     "where": "question",
+     "old": "Now Hagen had what he had come for.",
+     "new": "Now Hagen had what he had come for, and no more use for a war."
+    },
+    {
+     "where": "context",
+     "old": " Now he had no more use for it.",
+     "new": ""
     }
    ],
-   "was_late": "348d93bc9d"
+   "was_late": "35f2411f70"
   }
  }
 }
