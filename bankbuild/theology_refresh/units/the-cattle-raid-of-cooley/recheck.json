@@ -36,79 +36,6 @@
     "https://celt.ucc.ie/published/T301035.html"
    ]
   },
-  "157989e653": {
-   "verdict": "pass",
-   "why": "Thin: nothing said that the old woman was the Morrigan, or that he had not known her, and the threat was told twice in two forms. Both are mended; her own sentence gives the threat. The eel threw him down and a sword cut him until the ford ran red, so that milk does not make them even. 'He could never hate a woman' had nothing against it: in its place a second choice begins with 'If he had known who she was', so that the stem's new clause does not point to the key, and 'never' stands in a wrong choice too. In the later telling nobody whom he wounded got well without his help.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "and she had loved him ever since she heard of his deeds.",
-     "new": "and she loved him for his deeds."
-    },
-    {
-     "where": "question",
-     "old": "she came against him, as an eel around his feet, then as a gray wolf, and then as a red cow. He wounded her each time. She would carry those wounds, he had told her, until she was given a blessing. Later,",
-     "new": "she came against him. As an eel she threw him down, and a sword cut him badly. Then she was a gray wolf, and then a red cow. He wounded her each time, and the wounds did not heal. Later,"
-    },
-    {
-     "where": "question",
-     "old": "one of her hurts was healed. \"But you",
-     "new": "one of her hurts was healed. It was the Morrigan again, and he had not guessed it. \"But you"
-    },
-    {
-     "where": "choices",
-     "old": "She had paid for it with her milk, and now they were even",
-     "new": "She had paid for it with milk, and he would never grudge it"
-    },
-    {
-     "where": "choices",
-     "old": "He could never hate a woman who had given him a drink",
-     "new": "If he had known who she was, he would have begged her pardon"
-    },
-    {
-     "where": "context",
-     "old": "In the later telling of this war she tricks him out of three blessings in the same way.",
-     "new": "In the later telling she comes to him because nobody whom he had wounded ever got well without his help."
-    }
-   ],
-   "sources": [
-    "https://celt.ucc.ie/published/T301012.html",
-    "https://celt.ucc.ie/published/T301035.html"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "and she had loved him ever since she heard of his deeds.",
-     "new": "and she loved him for his deeds."
-    },
-    {
-     "where": "question",
-     "old": "she came against him, as an eel around his feet, then as a gray wolf, and then as a red cow. He wounded her each time. She would carry those wounds, he had told her, until she was given a blessing. Later,",
-     "new": "she came against him. As an eel she threw him down, and a sword cut him badly. Then she was a gray wolf, and then a red cow. He wounded her each time, and the wounds did not heal. Later,"
-    },
-    {
-     "where": "question",
-     "old": "one of her hurts was healed. \"But you",
-     "new": "one of her hurts was healed. It was the Morrigan again, and he had not guessed it. \"But you"
-    },
-    {
-     "where": "choices",
-     "old": "She had paid for it with her milk, and now they were even",
-     "new": "She had paid for it with milk, and he would never grudge it"
-    },
-    {
-     "where": "choices",
-     "old": "He could never hate a woman who had given him a drink",
-     "new": "If he had known who she was, he would have begged her pardon"
-    },
-    {
-     "where": "context",
-     "old": "In the later telling of this war she tricks him out of three blessings in the same way.",
-     "new": "In the later telling she comes to him because nobody whom he had wounded ever got well without his help."
-    }
-   ],
-   "was": "592ac0bcd3"
-  },
   "977f650535": {
    "verdict": "pass",
    "why": "Thin: 'did not count him as a brother anymore' would have taken away his one reason. The new choice is borne out by his refusal, and would not send him to the river. The tale says that Medb spoke to stir up strife, and nowhere has Cu Chulainn say what she claims; the explanation says so.",
@@ -185,7 +112,7 @@
    ],
    "was": "8d129eab8b"
   },
-  "d52280676d": {
+  "093ec18f35": {
    "verdict": "pass",
    "why": "Thin: a safe way home was no clear favor. The tale bears more than was asked: Cu Chulainn himself had been killing her men from midday until sunset, and only then does she cover the retreat. She has to stop on the way, and so she is alone. The burial gives way to a choice that her pride would suggest. The tale gives no reason why he grants it, and the explanation says so.",
    "mend": [
@@ -226,7 +153,101 @@
      "new": "\"I grant it,\" said Cu Chulainn, and the tale does not say why."
     }
    ],
-   "was": "23cf0463c7"
+   "was": "23cf0463c7",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "She had stayed at the back to cover them, and then she had had to stop for a while by herself.",
+     "new": "She had stayed at the back to cover them, and so she was the last of all."
+    },
+    {
+     "where": "choice",
+     "old": "That he tell nobody how he had found her",
+     "new": "That he leave Ulster, and come to serve her"
+    }
+   ],
+   "was_late": "d52280676d"
+  },
+  "c207332d71": {
+   "verdict": "pass",
+   "why": "Thin: nothing said that the old woman was the Morrigan, or that he had not known her, and the threat was told twice in two forms. Both are mended; her own sentence gives the threat. The eel threw him down and a sword cut him until the ford ran red, so that milk does not make them even. 'He could never hate a woman' had nothing against it: in its place a second choice begins with 'If he had known who she was', so that the stem's new clause does not point to the key, and 'never' stands in a wrong choice too. In the later telling nobody whom he wounded got well without his help.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and she had loved him ever since she heard of his deeds.",
+     "new": "and she loved him for his deeds."
+    },
+    {
+     "where": "question",
+     "old": "she came against him, as an eel around his feet, then as a gray wolf, and then as a red cow. He wounded her each time. She would carry those wounds, he had told her, until she was given a blessing. Later,",
+     "new": "she came against him. As an eel she threw him down, and a sword cut him badly. Then she was a gray wolf, and then a red cow. He wounded her each time, and the wounds did not heal. Later,"
+    },
+    {
+     "where": "question",
+     "old": "one of her hurts was healed. \"But you",
+     "new": "one of her hurts was healed. It was the Morrigan again, and he had not guessed it. \"But you"
+    },
+    {
+     "where": "choices",
+     "old": "She had paid for it with her milk, and now they were even",
+     "new": "She had paid for it with milk, and he would never grudge it"
+    },
+    {
+     "where": "choices",
+     "old": "He could never hate a woman who had given him a drink",
+     "new": "If he had known who she was, he would have begged her pardon"
+    },
+    {
+     "where": "context",
+     "old": "In the later telling of this war she tricks him out of three blessings in the same way.",
+     "new": "In the later telling she comes to him because nobody whom he had wounded ever got well without his help."
+    }
+   ],
+   "sources": [
+    "https://celt.ucc.ie/published/T301012.html",
+    "https://celt.ucc.ie/published/T301035.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and she had loved him ever since she heard of his deeds.",
+     "new": "and she loved him for his deeds."
+    },
+    {
+     "where": "question",
+     "old": "she came against him, as an eel around his feet, then as a gray wolf, and then as a red cow. He wounded her each time. She would carry those wounds, he had told her, until she was given a blessing. Later,",
+     "new": "she came against him. As an eel she threw him down, and a sword cut him badly. Then she was a gray wolf, and then a red cow. He wounded her each time, and the wounds did not heal. Later,"
+    },
+    {
+     "where": "question",
+     "old": "one of her hurts was healed. \"But you",
+     "new": "one of her hurts was healed. It was the Morrigan again, and he had not guessed it. \"But you"
+    },
+    {
+     "where": "choices",
+     "old": "She had paid for it with her milk, and now they were even",
+     "new": "She had paid for it with milk, and he would never grudge it"
+    },
+    {
+     "where": "choices",
+     "old": "He could never hate a woman who had given him a drink",
+     "new": "If he had known who she was, he would have begged her pardon"
+    },
+    {
+     "where": "context",
+     "old": "In the later telling of this war she tricks him out of three blessings in the same way.",
+     "new": "In the later telling she comes to him because nobody whom he had wounded ever got well without his help."
+    }
+   ],
+   "was": "592ac0bcd3",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "each time one of her hurts was healed.",
+     "new": "each time one of her hurts healed."
+    }
+   ],
+   "was_late": "74540bd998"
   }
  }
 }

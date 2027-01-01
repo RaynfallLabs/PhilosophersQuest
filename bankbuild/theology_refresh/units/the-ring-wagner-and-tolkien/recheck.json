@@ -52,89 +52,6 @@
     "https://en.wikipedia.org/wiki/One_Ring"
    ]
   },
-  "473671643c": {
-   "verdict": "pass",
-   "why": "Thin: riding to the war fitted the stem better than the key. The stem now says that the riders were Hagen's own doing, that there was no war, and that a thousand of Siegfried's own men were to ride with him (Adventure 15). The old choice 'He rode to the war behind Siegfried' was also half true, and so would be 'he rode out behind him all the same': Hagen did ride out close to him, to look at the cross, before he sent the word of peace. In its place he leaves the deed to the strangers. Poison still has no use for a cross, and a church door is no secret place.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "he had killed a dragon and bathed in its blood, and after that no weapon could cut his skin. But a leaf had fallen between his shoulders, and the blood never touched the spot.",
-     "new": "he had bathed in the blood of a dragon, and no weapon could cut his skin. But a leaf had lain between his shoulders, and the blood never touched the spot."
-    },
-    {
-     "where": "question",
-     "old": "shamed her brother's queen in front of everyone.",
-     "new": "shamed her brother's queen before everyone."
-    },
-    {
-     "where": "question",
-     "old": "if he knew. Kriemhild heard nothing of this. Then riders whom nobody knew brought news of a war. Hagen, who was her own kinsman,",
-     "new": "if he knew. So he had strangers ride in with news of a war, and there was no war at all. Siegfried was ready to ride, with a thousand of his own men around him. Kriemhild knew nothing of the plot. Hagen, her own kinsman,"
-    },
-    {
-     "where": "question",
-     "old": "How could he keep him from being hurt, he asked? He would ride beside him. So she told him about the leaf, and with her own hands she sewed a small cross on Siegfried's coat, to show him the place.",
-     "new": "How could he guard him, he asked? So she told him about the leaf, and with her own hands she sewed a small cross on Siegfried's coat, to show him the place."
-    },
-    {
-     "where": "choices",
-     "old": "He rode to the war behind Siegfried, and waited for the fighting",
-     "new": "He told the strangers where to strike, and left it to them"
-    },
-    {
-     "where": "choices",
-     "old": "He put poison in Siegfried's wine that night, before they left",
-     "new": "He put poison in Siegfried's wine that same night"
-    },
-    {
-     "where": "context",
-     "old": "There had never been a war. Hagen had made it up, so that she would be afraid and tell him. In the forest",
-     "new": "Hagen had made up the war so that she would be afraid, and would tell him. Now he had no more use for it. In the forest"
-    }
-   ],
-   "sources": [
-    "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
-    "https://www.gutenberg.org/files/7321/7321-h/7321-h.htm"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "he had killed a dragon and bathed in its blood, and after that no weapon could cut his skin. But a leaf had fallen between his shoulders, and the blood never touched the spot.",
-     "new": "he had bathed in the blood of a dragon, and no weapon could cut his skin. But a leaf had lain between his shoulders, and the blood never touched the spot."
-    },
-    {
-     "where": "question",
-     "old": "shamed her brother's queen in front of everyone.",
-     "new": "shamed her brother's queen before everyone."
-    },
-    {
-     "where": "question",
-     "old": "if he knew. Kriemhild heard nothing of this. Then riders whom nobody knew brought news of a war. Hagen, who was her own kinsman,",
-     "new": "if he knew. So he had strangers ride in with news of a war, and there was no war at all. Siegfried was ready to ride, with a thousand of his own men around him. Kriemhild knew nothing of the plot. Hagen, her own kinsman,"
-    },
-    {
-     "where": "question",
-     "old": "How could he keep him from being hurt, he asked? He would ride beside him. So she told him about the leaf, and with her own hands she sewed a small cross on Siegfried's coat, to show him the place.",
-     "new": "How could he guard him, he asked? So she told him about the leaf, and with her own hands she sewed a small cross on Siegfried's coat, to show him the place."
-    },
-    {
-     "where": "choices",
-     "old": "He rode to the war behind Siegfried, and waited for the fighting",
-     "new": "He told the strangers where to strike, and left it to them"
-    },
-    {
-     "where": "choices",
-     "old": "He put poison in Siegfried's wine that night, before they left",
-     "new": "He put poison in Siegfried's wine that same night"
-    },
-    {
-     "where": "context",
-     "old": "There had never been a war. Hagen had made it up, so that she would be afraid and tell him. In the forest",
-     "new": "Hagen had made up the war so that she would be afraid, and would tell him. Now he had no more use for it. In the forest"
-    }
-   ],
-   "was": "8fd8e81a00"
-  },
   "4fad4f2604": {
    "verdict": "pass",
    "why": "Thin: 'the gods and the world would be free' read as a promise of life. The stem now says that he no longer wished to rule or to live (he touches the apples of youth no more, and waits only for 'the downfall'), that the wise woman Erda had foretold the gods' doom, that he had the logs heaped up and then called the gods to sit beside him, and how the ring came to Siegfried (he drew it from her hand while he was under a potion). With a day of doom foretold, 'lived on in their hall' and 'given back his power' were dead, so a flood and a doom that never came stand there. 'Flames', since only the key shared 'fire' with the stem. That she throws the torch into Wotan's hall is in her last words.",
@@ -262,6 +179,97 @@
     }
    ],
    "was": "f9fc42fca5"
+  },
+  "35f2411f70": {
+   "verdict": "pass",
+   "why": "Thin: riding to the war fitted the stem better than the key. The stem now says that the riders were Hagen's own doing, that there was no war, and that a thousand of Siegfried's own men were to ride with him (Adventure 15). The old choice 'He rode to the war behind Siegfried' was also half true, and so would be 'he rode out behind him all the same': Hagen did ride out close to him, to look at the cross, before he sent the word of peace. In its place he leaves the deed to the strangers. Poison still has no use for a cross, and a church door is no secret place.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "he had killed a dragon and bathed in its blood, and after that no weapon could cut his skin. But a leaf had fallen between his shoulders, and the blood never touched the spot.",
+     "new": "he had bathed in the blood of a dragon, and no weapon could cut his skin. But a leaf had lain between his shoulders, and the blood never touched the spot."
+    },
+    {
+     "where": "question",
+     "old": "shamed her brother's queen in front of everyone.",
+     "new": "shamed her brother's queen before everyone."
+    },
+    {
+     "where": "question",
+     "old": "if he knew. Kriemhild heard nothing of this. Then riders whom nobody knew brought news of a war. Hagen, who was her own kinsman,",
+     "new": "if he knew. So he had strangers ride in with news of a war, and there was no war at all. Siegfried was ready to ride, with a thousand of his own men around him. Kriemhild knew nothing of the plot. Hagen, her own kinsman,"
+    },
+    {
+     "where": "question",
+     "old": "How could he keep him from being hurt, he asked? He would ride beside him. So she told him about the leaf, and with her own hands she sewed a small cross on Siegfried's coat, to show him the place.",
+     "new": "How could he guard him, he asked? So she told him about the leaf, and with her own hands she sewed a small cross on Siegfried's coat, to show him the place."
+    },
+    {
+     "where": "choices",
+     "old": "He rode to the war behind Siegfried, and waited for the fighting",
+     "new": "He told the strangers where to strike, and left it to them"
+    },
+    {
+     "where": "choices",
+     "old": "He put poison in Siegfried's wine that night, before they left",
+     "new": "He put poison in Siegfried's wine that same night"
+    },
+    {
+     "where": "context",
+     "old": "There had never been a war. Hagen had made it up, so that she would be afraid and tell him. In the forest",
+     "new": "Hagen had made up the war so that she would be afraid, and would tell him. Now he had no more use for it. In the forest"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+    "https://www.gutenberg.org/files/7321/7321-h/7321-h.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "he had killed a dragon and bathed in its blood, and after that no weapon could cut his skin. But a leaf had fallen between his shoulders, and the blood never touched the spot.",
+     "new": "he had bathed in the blood of a dragon, and no weapon could cut his skin. But a leaf had lain between his shoulders, and the blood never touched the spot."
+    },
+    {
+     "where": "question",
+     "old": "shamed her brother's queen in front of everyone.",
+     "new": "shamed her brother's queen before everyone."
+    },
+    {
+     "where": "question",
+     "old": "if he knew. Kriemhild heard nothing of this. Then riders whom nobody knew brought news of a war. Hagen, who was her own kinsman,",
+     "new": "if he knew. So he had strangers ride in with news of a war, and there was no war at all. Siegfried was ready to ride, with a thousand of his own men around him. Kriemhild knew nothing of the plot. Hagen, her own kinsman,"
+    },
+    {
+     "where": "question",
+     "old": "How could he keep him from being hurt, he asked? He would ride beside him. So she told him about the leaf, and with her own hands she sewed a small cross on Siegfried's coat, to show him the place.",
+     "new": "How could he guard him, he asked? So she told him about the leaf, and with her own hands she sewed a small cross on Siegfried's coat, to show him the place."
+    },
+    {
+     "where": "choices",
+     "old": "He rode to the war behind Siegfried, and waited for the fighting",
+     "new": "He told the strangers where to strike, and left it to them"
+    },
+    {
+     "where": "choices",
+     "old": "He put poison in Siegfried's wine that night, before they left",
+     "new": "He put poison in Siegfried's wine that same night"
+    },
+    {
+     "where": "context",
+     "old": "There had never been a war. Hagen had made it up, so that she would be afraid and tell him. In the forest",
+     "new": "Hagen had made up the war so that she would be afraid, and would tell him. Now he had no more use for it. In the forest"
+    }
+   ],
+   "was": "8fd8e81a00",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "Hagen, her own kinsman, came to say goodbye, and she begged him",
+     "new": "Hagen, Kriemhild's own kinsman, came to say goodbye, and she begged him"
+    }
+   ],
+   "was_late": "348d93bc9d"
   }
  }
 }
