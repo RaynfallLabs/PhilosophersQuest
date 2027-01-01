@@ -72,7 +72,7 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
   "killed by his own brother Hodr, who had not meant to do it". Odin's whisper to his dead son belongs to `odin-hangs-on-the-tree`.
 - `the-quest-for-the-holy-grail` 5ecde9b420 (what Galahad asked for): read as a parent of a 12-year-old would, "that he might die now" is too bare for a young man who has
   everything. Key it as the tellers mean it: that he might leave this world now and be with God. The stem may say that he had nothing left to wish for on earth.
-- `forty-years-in-the-desert` b1df486ba1 (the bronze snake; the choice about touching it is out) still wants a blind reading: add the unit to the next `scene` or `reread` round by hand. (The Grail, 9b4058475f, was read and is clear.)
+- (Nothing waits for a blind reading by hand: the Grail 9b4058475f and the bronze snake b1df486ba1 were both read and are clear.)
 - `beowulf` holds eleven questions, since Unferth's jeer is a scene that every good teller has (ab97b13537).
 
 ## For the pick (which of the ten to leave out)
