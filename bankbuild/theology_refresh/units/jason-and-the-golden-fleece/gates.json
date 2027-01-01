@@ -1,28 +1,38 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "af0983fe20: no scene reader has read this stem",
+  "62fbef9bdf: no scene reader has read this stem",
+  "dd0132af0a: no scene reader has read this stem",
+  "3b54e65075: no scene reader has tried these choices: ['Watch for an eagle, and see if it flew by on their right-hand side', 'Throw a gold cup into the sea, and see if it floated back to them']",
+  "f08c720ae4: no scene reader has read this stem",
+  "7ec3f23728: no scene reader has read this stem",
+  "3757009078: no scene reader has read this stem",
+  "ee995eaf13: no scene reader has read this stem",
+  "9aeb5e29eb: no scene reader has read this stem"
+ ],
  "questions": {
-  "605e258f87": {
+  "af0983fe20": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(88>70)"
+    "voice: too_long(108>70)"
    ],
    "flag": []
   },
-  "29d3df4e82": {
+  "62fbef9bdf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(79>70)"
+    "voice: too_long(114>70)"
    ],
    "flag": []
   },
-  "d418eeb8ef": {
+  "dd0132af0a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(72>70)"
+    "voice: too_long(113>70)"
    ],
    "flag": []
   },
@@ -40,25 +50,35 @@
    "info": [
     "voice: too_long(77>70)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): rock"
+   ]
   },
-  "b01b40c30f": {
+  "f08c720ae4": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(89>70)"
+    "voice: too_long(105>70)"
    ],
    "flag": []
   },
-  "212cd11906": {
+  "7ec3f23728": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(98>70)"
+    "voice: too_long(106>70)"
    ],
    "flag": []
   },
-  "dc653acf9e": {
+  "3757009078": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(107>70)"
+   ],
+   "flag": []
+  },
+  "ee995eaf13": {
    "fail": [],
    "warn": [],
    "info": [
@@ -66,22 +86,14 @@
    ],
    "flag": []
   },
-  "3b082d23de": {
+  "9aeb5e29eb": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(78>70)"
-   ],
-   "flag": []
-  },
-  "ce53b83262": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(84>70)"
+    "voice: too_long(79>70)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }
