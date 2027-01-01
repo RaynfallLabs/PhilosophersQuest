@@ -1,0 +1,561 @@
+{
+ "unit": "angels-and-demons",
+ "questions": {
+  "c2518bafba": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: mal'akh means a messenger; Genesis 32:1 (angels) and 32:3 (the men) have the same Hebrew noun, Strong's 4397",
+     "result": "ok",
+     "source": "https://biblehub.com/text/genesis/32-3.htm",
+     "note": "Also https://biblehub.com/text/genesis/32-1.htm . NIV, ESV, NRSV, KJV and JPS 1917 all have 'messengers' in 32:3."
+    },
+    {
+     "claim": "'Angel' comes from Greek angelos, which means the same (messenger, envoy); the root of mal'akh means 'to send'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Angel"
+    },
+    {
+     "claim": "Jacob cheated his brother, who meant to kill him, and fled (27:41-43); he was away twenty years (31:38, 41); the angels of God met him on the way home (32:1), and then he sent ahead to Esau (32:3)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": "Also /web/genesis/27.htm and /web/genesis/31.htm."
+    },
+    {
+     "claim": "'English Bibles use one word there for the angels and another for the men'",
+     "result": "uncertain",
+     "source": "https://www.chabad.org/library/bible_cdo/aid/8227/jewish/Chapter-32.htm",
+     "note": "Flat, and there is an exception: the Chabad English Bible has 'Jacob sent angels ahead of him to his brother', after Rashi, who says 'literally angels' (Genesis Rabbah 75:4). So one old Jewish reading says that they were not men at all. Nearly all Bibles, and Gill, the Pulpit Commentary and Keil, take them for men. Fix: 'Most English Bibles use one word there for the angels and another for the men.'"
+    },
+    {
+     "claim": "'still afraid of his brother' before he sends the men",
+     "result": "uncertain",
+     "source": "https://biblehub.com/web/genesis/32.htm",
+     "note": "Genesis tells his fear only AFTER the men come back (32:7 'Then Jacob was greatly afraid'; 32:11 'I fear him'). When he sends them it says only that he hopes to 'find favor in your sight' (32:5). Wording that holds: 'Twenty years later he was on his way home, and hoped that his brother would forgive him.'"
+    },
+    {
+     "claim": "Wrong choices guard, guide, soldier: no source gives any of them as the meaning of mal'akh or angelos",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Angel",
+     "note": "Jacob does call the angels 'God's army' (32:2), but that is another Hebrew word; the stem rightly leaves it out."
+    },
+    {
+     "claim": "Context: they came back and said that Esau was coming with four hundred men (32:6)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/32.htm"
+    }
+   ]
+  },
+  "b201d3b0a1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'We shall surely die, because we have seen God' (Judges 13:22); the belief that no one sees God and lives (Exodus 33:20)",
+     "result": "ok",
+     "source": "https://biblehub.com/judges/13-22.htm",
+     "note": "WEB, KJV, ESV, NRSV, NIV and JPS agree. Ellicott, Gill, Keil and the Pulpit Commentary give the same reason: https://biblehub.com/commentaries/judges/13-22.htm"
+    },
+    {
+     "claim": "'A stranger told his wife, and then told him as well, that they would have a son'",
+     "result": "error",
+     "source": "https://biblehub.com/web/judges/13.htm",
+     "note": "The stranger tells only the wife that she will have a son (13:3, and her report in 13:7). He comes a second time to her, when Manoah is not there (13:9), and she runs to fetch her husband (13:10). To Manoah he says only 'I am' (the man who spoke to your wife) and that she must keep what he told her (13:11-14). Fix: 'A stranger told his wife that they would have a son. When he came again, she ran to fetch Manoah.'"
+    },
+    {
+     "claim": "'and to hear an angel was to hear God himself'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Angel_of_the_Lord",
+     "note": "Not in this passage. Manoah's word is SEEN, not heard, and here the angel speaks of God as another ('offer it to Yahweh', 13:16). It is true of other stories: the angel speaks as God in Genesis 22 and Exodus 3, and in Judges 6:14-16 Yahweh speaks where the angel stood. Fix: 'Now Manoah knew that the stranger had been the angel of God, who in some of the old stories speaks as God himself.' In the context, say 'in some of these stories'."
+    },
+    {
+     "claim": "Order: he asks the stranger to stay and eat; the stranger will not eat, and says to offer it to God; then he asks the name, and is not told",
+     "result": "uncertain",
+     "source": "https://biblehub.com/web/judges/13.htm",
+     "note": "The stem puts the name (13:17-18) before the offering (13:16), and does not say that he would not eat. Better in the text's order: 'Manoah asked him to stay and eat. He would not eat, and told them to offer the food to God. Manoah asked him his name, and he would not give it.'"
+    },
+    {
+     "claim": "'They took him for a prophet': she calls him 'a man of God' (13:6), and Manoah did not know that he was the angel (13:16)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/judges/13.htm",
+     "note": "She adds that his face was 'like the face of the angel of God'; the stem need not say so."
+    },
+    {
+     "claim": "He goes up in the flame, they fall on their faces (13:20), then Manoah knows (13:21); his wife's answer (13:23)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/judges/13.htm"
+    },
+    {
+     "claim": "Wrong choices: the forbidden name, an ordinary man, no blessing asked",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/judges/13-22.htm",
+     "note": "No commentator gives any of them as his reason. The name is 'incomprehensible' (WEB) or 'secret' (KJV), which is not said to be forbidden."
+    },
+    {
+     "claim": "'Angels in the Bible often begin with Do not be afraid' (Luke 1:13, 1:30, 2:10; Matthew 28:5; Daniel 10:12; Tobit 12:17)",
+     "result": "ok",
+     "source": "https://www.esv.org/Gn26.24%3BDn10.12%3BLk1.13%3BLk1.30"
+    },
+    {
+     "claim": "Context: Gideon and 'Don't be afraid. You shall not die' (Judges 6:22-23); the son was Samson (13:24)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/judges/6.htm"
+    }
+   ]
+  },
+  "a82758bc34": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the cherubim on the curtain stand guard against entry, as in Eden",
+     "result": "ok",
+     "source": "https://www.crossway.org/articles/what-does-the-bible-say-about-cherubim/",
+     "note": "Duguid, Millar, Schreiner and Sklar (ESV Expository Commentary): on the veil they are 'symbolically standing guard to prevent illicit entry', and in Eden 'appointed to bar the way back into God's presence'. Jay Sklar alone says the same and sends the reader to Gordon Wenham, 'Sanctuary Symbolism in the Garden of Eden Story' (https://www.crossway.org/articles/why-was-the-tabernacle-so-intricate-exodus-2531/). Wenham's own text could not be opened. 'Many readers' holds."
+    },
+    {
+     "claim": "The curtain: the veil between the holy place and the most holy, with cherubim (Exodus 26:31-33)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/exodus/26.htm",
+     "note": "Woven in, not sewn on: 'woven into it' (NIV), 'skillfully worked into it' (ESV, NRSV); Cambridge and Pulpit say woven. 'Worked into the cloth' is right. The inner tent curtains had cherubim too (26:1), and the door screen had none (26:36)."
+    },
+    {
+     "claim": "The incense altar stood before the veil, and incense was burned every morning and every evening (Exodus 30:6-8)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/exodus/30.htm",
+     "note": "'Came up to that curtain' holds, since the altar stood 'before the veil'. In Exodus the priest named is Aaron; later the priests drew lots for it (Luke 1:9), so 'a priest' holds."
+    },
+    {
+     "claim": "Cherubim and the flaming sword that turned every way (Genesis 3:24)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/3.htm",
+     "note": "They guard 'the way to the tree of life'; 'on the road back to it' is fair."
+    },
+    {
+     "claim": "The tent was for God to be among his people (Exodus 25:8)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/exodus/25.htm"
+    },
+    {
+     "claim": "Wrong choice: God would keep harm away",
+     "result": "ok",
+     "source": "https://biblehub.com/q/Cherubim_s_role_in_veil_design.htm",
+     "note": "Cherubim are said to protect the holy place, never the priest. Gill reads them as angels who serve; others as the sign of God's throne or presence. Neither is a choice."
+    },
+    {
+     "claim": "Wrong choice: God saw everything he did",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cherub",
+     "note": "The nearest rival. Some read the EYES of Ezekiel's and Revelation's creatures as 'all-seeing vigilance', but nobody was found who says it of the curtain, and the stem ties the reading to Eden. Keep the words 'Read in that way'."
+    },
+    {
+     "claim": "Wrong choice: he must die one day, as Adam had",
+     "result": "ok",
+     "source": "https://biblehub.com/q/Why_choose_cherubim_for_Exodus_veil.htm",
+     "note": "Nobody reads the curtain so. (Leviticus 16:2 says that he would die if he went IN at the wrong time, which is the key's own point.)"
+    },
+    {
+     "claim": "Context: only the high priest, once a year (Leviticus 16:2, 34); Ezekiel's four wings and four faces, lion and eagle among them (1:6, 10)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/leviticus/16.htm",
+     "note": "Also https://biblehub.com/web/ezekiel/1.htm"
+    },
+    {
+     "claim": "Context: the winged babies revived in Italy from Cupid and Roman child figures, and later called cherubs; about two thousand years after Ezekiel (about 593 BC to the 1420s)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Putto"
+    }
+   ]
+  },
+  "478881988e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Michael puts his sword back into its sheath",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Castel_Sant%27Angelo",
+     "note": "'sheathing his sword as a sign of the end of the plague of 590'. The same on Grokipedia, Michael (archangel)."
+    },
+    {
+     "claim": "'People have called the building the Castle of the Holy Angel ever since'",
+     "result": "error",
+     "source": "https://it.wikipedia.org/wiki/Castel_Sant%27Angelo",
+     "note": "Not ever since 590. The building was called Adrianeum until the 11th century and Castrum Crescentii from 974 into the 15th; popes' letters have Castrum Sancti Angeli only from the 11th. A chapel of Michael on top is told of before the vision is (Ado of Vienne, died 875). Italian Wikipedia also repeats the tradition that the name came in 590. Fix: 'The building is called the Castle of the Holy Angel to this day, and a bronze Michael on the roof still shows what Gregory saw.'"
+    },
+    {
+     "claim": "The story is told of the year 590, and how old the oldest telling is",
+     "result": "ok",
+     "source": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/gargano-comes-to-rome-castel-santangelos-historical-origins/95C64700CC3FCC66209BA3E07C4B0F04",
+     "note": "Louis Shwartz (2013), as quoted in search results (the full text is closed): 'The first mention of St Gregory's angelic vision dates to the mid-thirteenth century'; earlier lives tell the procession with no angel. Gregory of Tours, who lived then, has no angel. The stem says 'an old story', which holds. Worth a clause in the context: 'The story was first written down more than six hundred years later.'"
+    },
+    {
+     "claim": "Gregory was chosen as pope and not yet made pope",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pope_Gregory_I",
+     "note": "Chosen after Pelagius II died in February 590; the procession is put on April 25; consecrated September 3. The Golden Legend has him consecrated before the angel comes. 'Had chosen as their new pope' holds in both."
+    },
+    {
+     "claim": "The plague was taken for God's anger",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_Plague_of_590",
+     "note": "The sheathed sword was read as God's wrath turned back. The words of Gregory's sermon in Gregory of Tours 10.1 could not be opened."
+    },
+    {
+     "claim": "'In the Bible he goes to war with the devil, and throws him out of heaven'",
+     "result": "uncertain",
+     "source": "https://biblehub.com/web/revelation/12.htm",
+     "note": "Michael and his angels make war on the dragon, and the dragon 'was thrown down' (12:7-9). The text does not say who threw him. Closer: 'In the Bible he and his angels go to war with the devil, who is thrown out of heaven.'"
+    },
+    {
+     "claim": "A great round tomb by the river; a bronze Michael there now (Verschaffelt, 1753)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Castel_Sant%27Angelo"
+    },
+    {
+     "claim": "Wrong choices: a broken arrow, spread wings, poured water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Michael_(archangel)",
+     "note": "No telling of Rome has them. Michael turns back an arrow at Monte Gargano and a river at Chonae, which are other stories."
+    },
+    {
+     "claim": "Context: he wipes the blood from the sword first",
+     "result": "ok",
+     "source": "https://www.christianiconography.info/goldenLegend/gregory.htm",
+     "note": "Golden Legend: he 'made clean a sword all bloody, and put it into the sheath'. Pedro Tafur (15th century) too."
+    },
+    {
+     "claim": "Context: David, the plague and the angel's sword (1 Chronicles 21:14-16, 27)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/1_chronicles/21.htm"
+    },
+    {
+     "claim": "Context: Michael as patron of soldiers and police among Catholics",
+     "result": "ok",
+     "source": "https://www.catholic.org/saints/saint.php?saint_id=308"
+    }
+   ]
+  },
+  "b463c63933": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: he would not be able to speak",
+     "result": "ok",
+     "source": "https://biblehub.com/luke/1-20.htm",
+     "note": "Luke 1:20 in every version."
+    },
+    {
+     "claim": "Key and choice 2: 'until it all came true'",
+     "result": "error",
+     "source": "https://biblehub.com/web/luke/1.htm",
+     "note": "1:20 says 'until the day that these things will happen', and his speech came back on the eighth day, when the child was named (1:59-64). By then not ALL of it had come true: the stem itself says that the son would turn many people back to God, which came some thirty years later. Gill and Bengel take the day as that of the naming. Fix, in both choices: 'He would not be able to speak until the day it happened' and 'He would have to stay in the Temple until the day it happened'; or 'until the promise came true' in both."
+    },
+    {
+     "claim": "'Zechariah and his wife had prayed for a child'",
+     "result": "error",
+     "source": "https://biblehub.com/commentaries/luke/1-13.htm",
+     "note": "Luke speaks of his prayer alone: 'your request has been heard, and your wife, Elizabeth, will bear you a son' (1:13). Nothing says that she prayed, and Meyer, Ellicott, Benson and the Pulpit Commentary take the prayer as one for the saving of Israel. Fix: 'Zechariah and his wife had no child, and both of them had grown old. His prayer had been heard, said the angel: they would have a son, who would turn many people back to God.'"
+    },
+    {
+     "claim": "Order: in to burn incense, people praying outside, angel at the altar, 'Don't be afraid', the son, 'How can I be sure?', 'I am Gabriel', the penalty for not believing (1:9-20)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/luke/1.htm"
+    },
+    {
+     "claim": "Wrong choice: 'He would not live to see his son grow up'",
+     "result": "uncertain",
+     "source": "https://www.newadvent.org/fathers/0847.htm",
+     "note": "Gabriel says no such thing, so it is not the answer. But in a well-known old Christian book, the Protevangelium of James (22-24), Herod's men kill Zechariah while John is a small child in hiding, so there it is true that he did not live to see it. Safer: 'He would not be able to see until the day it happened' (the blindness that came on Paul), which also pairs with the key."
+    },
+    {
+     "claim": "Wrong choices: kept in the Temple (he went home, 1:23); a son born to others",
+     "result": "ok",
+     "source": "https://biblehub.com/web/luke/1.htm"
+    },
+    {
+     "claim": "Context: signs (1:22), the name after his father (1:59), the tablet and 'His name is John' (1:63), his voice (1:64), Gabriel to Mary in the sixth month (1:26)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/luke/1.htm"
+    }
+   ]
+  },
+  "b87405995e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: both asked to die. Tobit: 'Command my spirit to be taken from me' (3:6). Sarah: 'Command that I be released from the earth' (3:13)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB03.htm",
+     "note": "NRSVue agrees: https://www.biblegateway.com/passage/?search=Tobit+3&version=NRSVUE . Sarah adds that if it does not please God to kill her, he should pity her and let her hear no more reproach (3:15), so 'did not give it to them' is right."
+    },
+    {
+     "claim": "On the same day, in two cities: Nineveh, and Ecbatana in Media (3:7)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB03.htm"
+    },
+    {
+     "claim": "The quarrel with his wife (over a young goat, 2:11-14), just before his prayer; he was blind (2:10), and 58 to 66 years old (14:2)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB02.htm",
+     "note": "Also https://ebible.org/eng-web/TOB14.htm"
+    },
+    {
+     "claim": "Seven husbands, each killed by the demon; the maids said that she had killed them herself (3:8)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB03.htm",
+     "note": "WEB: 'you strangle your husbands'; NRSVue: 'You are the one who kills your husbands!'"
+    },
+    {
+     "claim": "Both captives far from their land (Tobit 1:2, 1:10; Sarah's 'land of my captivity', 3:15)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB01.htm"
+    },
+    {
+     "claim": "Raphael sent to heal them both (3:16-17); the name means 'God heals' or 'God has healed'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Raphael_(archangel)"
+    },
+    {
+     "claim": "Wrong choice: to be taken home to their own land",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit+3&version=NRSVUE",
+     "note": "Neither asks it. Both name the captivity and ask for nothing about it."
+    },
+    {
+     "claim": "Wrong choice: to be told what they had done wrong",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB03.htm",
+     "note": "Tobit asks God not to punish him for his sins (3:3), and owns to them; Sarah says that she is innocent (3:14). Neither asks to be told."
+    },
+    {
+     "claim": "Wrong choice: to see their enemies punished",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB03.htm"
+    },
+    {
+     "claim": "Context: 'better to die than to live' (3:6, NRSVue), Raphael as patron of travelers, the blind and the sick",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Raphael_(archangel)"
+    }
+   ]
+  },
+  "7b6f1ac290": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: he had come to charge the priest (to accuse him)",
+     "result": "ok",
+     "source": "https://biblehub.com/zechariah/3-1.htm",
+     "note": "Zechariah 3:1: 'to accuse him' (NIV, ESV, NRSV, NASB, JPS); 'to be his adversary' (WEB); 'to resist him' (KJV)."
+    },
+    {
+     "claim": "Key: 'with the wrong HE had done'",
+     "result": "error",
+     "source": "https://www.sefaria.org/api/texts/Rashi_on_Zechariah.3?context=0",
+     "note": "The text never says what the charge was. Rashi: 'because his sons were married to gentile women'; the Talmud (Sanhedrin 93a) says that he did not reprove them. Keil, Barnes, MacLaren and the Cambridge Bible add or prefer the sins of the whole people, or of his office. 'Your iniquity' in 3:4 does allow a wrong of his own, as one reading. Fix for the key: 'To stand up as in court, and accuse the priest', or 'To accuse the priest, and speak against him'."
+    },
+    {
+     "claim": "'The satan' with 'the' before it, a title, in Job 1-2 and Zechariah 3; without it in 1 Chronicles 21:1",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Satan",
+     "note": "'Some of the older books' holds."
+    },
+    {
+     "claim": "He stands before God along with the angels ('God's sons', Job 1:6)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/job/1.htm"
+    },
+    {
+     "claim": "The high priest in filthy clothes before God's angel, the satan at his right hand, God's rebuke, clean clothes (3:1-5)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/zechariah/3.htm",
+     "note": "Yahweh speaks the rebuke (3:2). The order for clean clothes comes from 'he' (3:4), most simply the angel, who speaks for God. 'God rebuked the satan, and clean clothes were brought for the priest' is exact."
+    },
+    {
+     "claim": "'It was like a court of law'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Zechariah_3",
+     "note": "'Prosecuting counsel in the heavenly court'; the right hand is the accuser's place (Psalm 109:6)."
+    },
+    {
+     "claim": "Wrong choice: to tempt the priest",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/zechariah/3-1.htm",
+     "note": "Nobody reads this scene so. The Talmud (Bava Batra 16a) gives the satan tempting and killing as his other works, but not here."
+    },
+    {
+     "claim": "Wrong choice: to carry the priest away to be punished",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/zechariah/3-1.htm"
+    },
+    {
+     "claim": "Wrong choice: 'To take the place that the priest had before God'",
+     "result": "uncertain",
+     "source": "https://biblehub.com/commentaries/zechariah/3-1.htm",
+     "note": "Nobody says that he wanted the place for himself, but Keil and Delitzsch say that he accused the priest in order to have him put OUT of his office, and the KJV's 'resist him' is read as hindering his work. Say it so that only the false part is left: 'To be made high priest in his place'."
+    },
+    {
+     "claim": "Context: the Hebrew word; the dirty clothes as wrong taken away (3:4); no goat's horns or hooves in the Bible; artists and Pan",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pan_(god)",
+     "note": "'Much of Satan's traditional iconography is apparently derived from Pan.' Grokipedia, Satan, calls it likely."
+    }
+   ]
+  },
+  "273a840d8b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'I will ascend above the heights of the clouds! I will make myself like the Most High!' (Isaiah 14:14)",
+     "result": "ok",
+     "source": "https://biblehub.com/isaiah/14-14.htm",
+     "note": "The five boasts (14:13-14): go up into heaven; a throne above the stars of God; sit on the mountain of assembly; climb above the clouds; be like the Most High."
+    },
+    {
+     "claim": "Luke 10:18: 'I saw Satan having fallen like lightning from heaven', said to the seventy, with no cause given",
+     "result": "ok",
+     "source": "https://biblehub.com/web/luke/10.htm"
+    },
+    {
+     "claim": "Some Christians joined it to Isaiah 14",
+     "result": "ok",
+     "source": "https://www.newadvent.org/fathers/04121.htm",
+     "note": "Tertullian first (about 207, Against Marcion 5.11: the devil 'once said' these words, https://www.newadvent.org/fathers/03125.htm), then Origen (On First Principles 1.5.5), who sets Isaiah 14 beside Luke 10:18."
+    },
+    {
+     "claim": "The song mocks a king of Babylon who laid the nations low and is among the dead (14:4-20), and names no angel",
+     "result": "ok",
+     "source": "https://biblehub.com/web/isaiah/14.htm"
+    },
+    {
+     "claim": "'How you have fallen from heaven', and the morning star; Latin lucifer",
+     "result": "ok",
+     "source": "https://biblehub.com/isaiah/14-12.htm",
+     "note": "NIV 'morning star', ESV and NRSV 'Day Star', WEB 'shining one'."
+    },
+    {
+     "claim": "Wrong choice: put out the sun and shine alone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lucifer",
+     "note": "Not in the song. In the myths set beside it (Athtar; Gunkel's Helal) the star wants the high god's throne, or to rise above the other stars, and the sun's light makes him fade. No telling has him put out the sun."
+    },
+    {
+     "claim": "Wrong choices: God would never dare; his name remembered longer than the stars",
+     "result": "ok",
+     "source": "https://biblehub.com/web/isaiah/14.htm",
+     "note": "Neither is there. The song says the opposite of the second: his line 'will not be named forever' (14:20), and God will cut off 'name and remnant' (14:22)."
+    },
+    {
+     "claim": "Context: 'John Calvin said that it was about the king, and nobody else'",
+     "result": "error",
+     "source": "https://ccel.org/ccel/calvin/calcom13.xxi.i.html",
+     "note": "Calvin says that it is not about Satan (that reading 'has arisen from ignorance') and speaks of 'the king of the Babylonians', but on 14:18 he adds that the prophet describes 'not a single man, but a whole dynasty'. Fix: 'John Calvin said that it was about the king of Babylon, and not about Satan at all.'"
+    },
+    {
+     "claim": "Context: brought down to the pit (14:15); in most Jewish teaching Satan is no rebel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Satan"
+    }
+   ]
+  },
+  "bc327b2461": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: many spirits. 'My name is Legion, for we are many' (Mark 5:9); 'for many demons had entered into him' (Luke 8:30)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/mark/5.htm",
+     "note": "Also https://biblehub.com/web/luke/8.htm"
+    },
+    {
+     "claim": "Order in Mark 5:6-9: he runs and bows (6), begs not to be tormented (7), for Jesus had said 'Come out' (8), then the name is asked (9)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/mark/5.htm"
+    },
+    {
+     "claim": "The tombs, the chains, the crying out night and day, the stones (5:3-5)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/mark/5.htm"
+    },
+    {
+     "claim": "A legion: the largest unit of the Roman army, five or six thousand men",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roman_legion",
+     "note": "5,280 men and 120 more in the early empire; old writers say about 6,000."
+    },
+    {
+     "claim": "Rome ruled that part of the world then",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Decapolis",
+     "note": "The Ten Cities had some self-rule under Roman protection, within the province of Syria; Gadara went back to Syria after Herod's death. 'Ruled that part of the world' holds."
+    },
+    {
+     "claim": "Wrong choice: the army of Rome would come to punish Jesus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Exorcism_of_the_Gerasene_demoniac",
+     "note": "Some scholars do hear Rome's army in the name (Warren Carter, Lau, Fergus King), as a picture of Rome's grip on the land. None says that it threatens Jesus with soldiers, and Mark gives the meaning himself."
+    },
+    {
+     "claim": "Wrong choice: he had been a soldier, and had run away",
+     "result": "ok",
+     "source": "https://www.accesson.kr/jbas/v.2/1/18/59444",
+     "note": "King (2026) calls the man a 'victim of some form of military trauma', which is not a soldier who ran. Only the abstract could be read."
+    },
+    {
+     "claim": "Wrong choice: the spirit would fight Jesus, and never give way",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/mark/5-9.htm",
+     "note": "Gill pictures the demons as an army at war with Christ, and the Expositor's Greek Testament calls the legion an emblem of 'irresistible power', so the choice leans on a real reading; but 'for we are many' is the given meaning, and they have already begged. 'And never give way' must stay."
+    },
+    {
+     "claim": "Context: they left the man (5:13)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/mark/5.htm"
+    }
+   ]
+  },
+  "602a83a57c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: they begged him to leave their region (Mark 5:17; Luke 8:37; Matthew 8:34)",
+     "result": "ok",
+     "source": "https://biblehub.com/mark/5-17.htm",
+     "note": "All versions agree, and all three Gospels."
+    },
+    {
+     "claim": "The pigs rush down the steep bank and drown (5:13); the keepers run and tell it in town and country (5:14); the man sits dressed and in his right mind, and the people are afraid (5:15)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/mark/5.htm",
+     "note": "He is beside Jesus, 'at Jesus' feet', in Luke 8:35. Matthew has two men and no name; the stem does not clash with the story as Mark and Luke tell it."
+    },
+    {
+     "claim": "Wrong choice: to take the man away with him",
+     "result": "ok",
+     "source": "https://biblehub.com/web/mark/5.htm",
+     "note": "The near one. It is the man himself who begs to go with Jesus (5:18), and Jesus says no. The townspeople never ask it, and the stem asks what THEY asked."
+    },
+    {
+     "claim": "Wrong choice: to pay the owners for the pigs",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/mark/5-17.htm",
+     "note": "No Gospel and no commentator says so, though several give the loss as their reason."
+    },
+    {
+     "claim": "Wrong choice: to stay, in case the evil came back",
+     "result": "ok",
+     "source": "https://biblehub.com/web/mark/5.htm"
+    },
+    {
+     "claim": "Context: 'very much afraid' (Luke 8:37); the lost pigs, and fear of losing more (Cambridge Bible, Jamieson-Fausset-Brown, Matthew Henry)",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/mark/5-17.htm"
+    },
+    {
+     "claim": "Context: the man begs to go along, and is told to go home and tell what God has done (Mark 5:18-19; Luke 8:38-39)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/luke/8.htm"
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key names the wrong thing: all ten turn on what the text or the named story says. The errors are in wording. (1) Two keys say more than the text: 'until it ALL came true' (Zechariah) and 'the wrong HE had done' (the satan). (2) Stem or context details to mend: Manoah was not told of the son himself; only Zechariah's prayer is spoken of; the castle was not called after the angel 'ever since' 590; Calvin did not say 'nobody else'. Not opened in full: Shwartz's article on the castle (closed; its sentence on the mid-thirteenth century was read in search results), Wenham on Eden, Gregory's sermon in Gregory of Tours 10.1, and King on Mark 5 (abstract only). Quoted passages were read in the World English Bible, and the key verse of questions 1, 2, 3, 5, 6, 7, 8 and 10 in a second translation too."
+}
