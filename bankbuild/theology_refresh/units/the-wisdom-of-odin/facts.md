@@ -1,0 +1,100 @@
+# Fact sheet: The Wisdom of Odin (T4, 8th grade, meaning unit, Norse)
+
+## The poem, turn by turn (my words, after Bellows, Thorpe, Bray and Larrington)
+It begins at a door. Before a man goes in, he should look about him, for he cannot know where an enemy is sitting. A guest has come: where is he to sit? His knees are frozen, so he needs a fire; then food and dry clothes; then water, a towel and a welcome, and good manners from him in return. Good sense is the best load on a long road, and too much ale is the worst. A heron hovers over men who drink, and steals their wits. It caught Odin too. Drink, but in measure. A fool does best to keep quiet, since nobody can tell that he knows nothing unless he talks too much. A guest must move on, for the man who was loved is loathed if he sits too long. A small house of one's own is better than begging. The road to a good friend is straight, however far; go often, for brush and grass grow where nobody walks. Be wise, but not too wise: the man who knows too much is seldom glad, and he is happier not to see his fate. The living man can still get a cow. The lame man rides, the handless man herds, the deaf man fights; a corpse is no use to anyone. Cattle die, kinsmen die, you will die; a name well earned does not, and neither does the judgment on each dead man.
+The Norns: three maidens by the well under the great ash set the laws and the length of lives. Snorri adds that they water the tree each day, that there are many more of them, and that one comes to every child that is born.
+
+## Facts
+Texts. BELLOWS: The Poetic Edda, 1923, https://www.gutenberg.org/cache/epub/73533/pg73533.txt (Hovamol, Voluspo). THORPE: 1866, https://www.gutenberg.org/files/14726/14726-h/14726-h.htm. BRAY: 1908, https://sites.pitt.edu/~dash/havamal.html. LARRINGTON: 2014, https://germanicmythology.com/PoeticEdda2/LarringtonHavamal.html (read to check the sense; not quoted). ANDERSON: The Younger Edda, 1879, https://www.gutenberg.org/files/18947/18947-h/18947-h.htm. Verse numbers are Bellows's; the others differ by one or two toward the end.
+
+- F1. The Havamal ("the words of the High One", who is Odin) is a collection of advice, and Odin is its speaker. Most scholars take it for several pieces put together, and not for one man's poem; it is usually dated to the 900s, and it stands in one Icelandic manuscript of about 1270. https://grokipedia.com/page/Hávamál ; https://en.wikipedia.org/wiki/Hávamál ; Bellows, introduction
+- F2. Its first part (to about verse 79) is called the guest's part: how to behave as a guest and a traveler. https://en.wikipedia.org/wiki/Gestaþáttr
+- F3. Before a man goes in, he should look round at every doorway, for he cannot know where enemies are sitting in the seats inside. Verse 1 in all four; https://en.wikipedia.org/wiki/Gestaþáttr
+- F4. "Hail to the giver! a guest has come; / Where shall the stranger sit?" Verse 2, Bellows.
+- F5. A man who has come in with frozen knees needs fire; then food and clothes, when he has come over the mountains; at the meal, water, a towel and a welcome. In return he is to act wisely and well (Bellows), or to be good-mannered and talk and listen (Larrington, Thorpe). Verses 3-4.
+- F6. "Growl not at guests, nor drive them from the gate" (Bray 134; Bellows 135, Thorpe 137). Nor is a guest or a wanderer to be mocked, for those who sit inside often do not know what kind of man has come (Bellows 132-133; Thorpe 134).
+- F7. A guest should go, and not stay forever in one place: "Love becomes loathing if long one sits / By the hearth in another's home." Verse 35, Bellows; the same in Thorpe, Bray and Larrington. The Bible has a saying near it: "Let your foot be seldom in your neighbor's house, lest he be weary of you, and hate you." Proverbs 25:17, https://biblehub.com/web/proverbs/25.htm
+- F8. No better load can a man carry on the road than good sense; it is better than wealth in a strange place. Verse 10. The worst provision is too much ale. Verse 11.
+- F9. The more a man drinks, the less he is master of his mind. Verse 12. "Shun not the mead, but drink in measure." Verse 19, Bellows (Thorpe: hold the cup, yet drink moderately; Larrington: do not hold on to the cup, drink in moderation).
+- F10. The heron of forgetfulness hovers over ale drinking and steals men's minds; Odin was bound in its feathers in Gunnlod's house. Verse 13. (Gunnlod was a giant's daughter.)
+- F11. He was very drunk at the wise Fjalar's; the best of drinking is when a man brings his wits home again. Verse 14. Bellows; Thorpe, Bray and Larrington: when a man gets his wits back.
+- F12. For a witless man among others it is best to be silent: nobody can tell that he knows nothing, unless he talks too much. Verse 27 in all four.
+- F13. He thinks that he knows everything while he sits in his corner, but he has no answer when men question him. Verse 26. Given a drink, he shows at once what his mind is like. Verse 17.
+- F14. A man who wants to be called wise should ask and answer. Verse 63 (Bellows, Larrington; also verse 28).
+- F15. With a friend whom he trusts, a man should share his thoughts, exchange gifts, and go to see him often. Verse 44 in all four.
+- F16. Go to see him often, for brush and tall grass (Bellows: brambles and waving grass) grow on the road that nobody walks. Verse 119 (Bray 118, Thorpe 121).
+- F17. The way to a false friend is crooked though he lives on the road; the way to a good one is straight though he lives far off. Verse 34. (So no wrong choice speaks of a crooked path.)
+- F18. Better a house of one's own, though it is small: every man is master at home. Two goats and a poor roof are better than begging. Verse 36 in all four. (The roof is patched in Bellows, thatched or of withies elsewhere: "a roof of branches" is mine.)
+- F19. The heart bleeds in a man who must beg for his food at every meal. Verse 37.
+- F20. It is better to live than to lie a corpse; the living man gets the cow. Verse 70.
+- F21. A fire blazed for a rich man, and he lay dead outside his own door. Verse 70. The translators differ on the fire (Bellows: his pyre; Bray: the fire in his hall; Thorpe: a fire that burns his goods; Larrington: blazing for him while he is dead outside). The stem says only that it blazed for him, and that it could not warm him, as he lay outside.
+- F22. The lame man rides, the handless man drives the herd, the deaf man fights and does well; blind is better than burned (on a pyre); nobody has any use for a corpse. Verse 71 in all four. The poem is hard on the coward (16, 48), the miser (48), the greedy (20) and the sleeper (58, 59), but it calls none of them useless. Bray's page, read for this.
+- F23. Cattle die, kinsmen die, and so does a man himself; but fame never dies for the man who has earned a good one. Verse 77 (76 in the others).
+- F24. Cattle die, kinsmen die, a man dies; "one thing which never dies, the judgment passed on each one dead" (Thorpe 77); Bray, "the doom on each one dead"; Larrington, each dead man's reputation; Bellows 78, "the fame of a dead man's deeds". EACH is the point: a good man's or a bad man's. "That people pass" is my gloss, from "reputation" and "fame".
+- F25. Almost the same words on cattle and kinsmen end the Hakonarmal, Eyvind's poem on the fall of Hakon the Good, king of Norway, in the 900s. Which borrowed from which is not settled. https://en.wikipedia.org/wiki/Hákonarmál
+- F26. Three maidens, mighty in wisdom, come from the dwelling (or the water) under the tree: "Laws they made there, and life allotted / To the sons of men, and set their fates." Voluspo 20, Bellows. Their names are Urd, Verdandi and Skuld.
+- F27. The Norns who live by Urd's well take water from it every day, and the clay that lies around it, and sprinkle the ash, so that its branches do not wither or rot. Gylfaginning, Anderson ch. VII. The ash is the greatest of trees, and its branches spread over the whole world.
+- F28. There are more Norns, who come to every man when he is born, to shape his life: some of the kin of the gods, some of the elves, some of the dwarfs. Same chapter; Fafnismal 13; https://en.wikipedia.org/wiki/Norns ; https://grokipedia.com/page/Norns
+- F29. The king (Gylfi, called Gangleri) objects: "If the norns rule the fortunes of men, then they deal them out exceedingly unevenly": some are rich and honored, others have little; some live long, others not. He is told: "Good norns and of good descent shape good lives", and when men are weighed down with misfortune, "the evil norns are the cause of it". Same chapter, Anderson.
+- F30. Three verses begin alike: a man should be fairly wise, never too wise. Verses 54-56. The wise man's heart is seldom glad, if he is all too wise. Verse 55.
+- F31. Let no man know his fate beforehand, for then his mind is freest from care. Verse 56 in all four.
+- F32. The gods were under fate too, and Odin could not undo what the Norns had settled. https://grokipedia.com/page/Norns ; https://norse-mythology.org/gods-and-creatures/others/the-norns/ . In other poems he asks the giant Vafthrudnir, and a dead seeress, what is to come (Vafthruthnismol; Baldrs Draumar; both in Bellows).
+- F33. For the spare. Nornagest: three women who tell fortunes come to his cradle; the youngest Norn has been pushed off her seat, and says "the boy shall live no longer than that candle burns which is alight beside him". The eldest puts it out, and tells his mother not to light it until the last day of his life. He carries it in the frame of his harp, tells King Olaf that he is three hundred years old, and dies as it goes out. Kershaw, Stories and Ballads of the Far Past, ch. XI-XII, https://gutenberg.org/files/33471/33471-h/33471-h.htm ; https://en.wikipedia.org/wiki/Norna-Gests_þáttr
+
+## Versions, and where the outline and the text part
+- Three Norns or many: the old poem has three, Snorri has both. The stem says that it is Snorri's telling; the context gives the poem's.
+- The brief asks for the poem's word on fate and on being too wise: it is one turn of the poem (verses 54-56), so one question carries both, and that nobody, not even Odin, can change what is settled stands in its stem.
+- What a guest needs, and in what order, is told in the stem of Q2; what he owes is asked. What the Norns do at the well is told in the stem of Q9, as color: it is easy to guess (a rotting tree, holy water), and the answer to the king's complaint is not.
+- Good sense as the best load on the road is told in Q3. The three names of the Norns are not asked and are not given.
+- What the poem says of women's promises (84, and of men's, 91) is left out, as the brief says.
+- "Odin" speaks; "the poem says" is used for the single verses, since scholars do not take it for one hand's work.
+
+## Mistakes that students make (the wrong choices)
+- The door verse is about manners, or about being no trouble to a poor house.
+- A guest keeps his welcome by being useful or polite. The poem says that time alone will end it.
+- Vikings praised the man who drank the most; or a wise poem must praise the man who drinks nothing.
+- "Better silent" means that he will learn something, or that he should be modest.
+- A friendship dies of a quarrel, or of somebody new.
+- The small house is better because one should be content with little.
+- The useless man is the lazy one or the coward: a moral where the poem has none.
+- The judgment on each dead man is the gods' judgment.
+- A hard life has been earned, or is given to those who can bear it.
+
+## Spare (not in the draft, not gated)
+"Three women who could tell the future came to see a newborn boy, says an Icelandic tale. Two of them promised him great good luck. But the crowd had pushed the youngest of them, a Norn, off her seat, and in her anger she said that he would live no longer than the candle beside his cradle. The oldest put it out at once. She gave it to his mother, and told her not to light it until the last day of his life. He carried it for three hundred years, hidden in his harp. Then it was lit at the court of King Olaf, and he lay down, and died as it went out. What does the tale show about the word of a Norn?" Key: "It can be put off, but it cannot be taken back". Wrong: "It can be undone by someone older and wiser"; "It has power only over those who believe in it"; "It harms the one who says it in anger". F33. It is the first to bring in if one of the ten fails, and it would do best in the place of Q9 or Q10.
+
+## In the retelling (the sentence that each question asks about)
+- Q1: "Look before you go in: you never know where an enemy is sitting."
+- Q2: "And then go home. They loved you on the first night; wait and they will hate you."
+- Q3: "Drink, he says, but bring your wits home with you."
+- Q4: "If you have no sense, keep quiet, and nobody will know."
+- Q5: "Go and see your friend, or the grass will grow over the path."
+- Q6: "Two goats and a hut, and nobody to beg from: that is better."
+- Q7: "The lame man can ride, the deaf man can fight. A dead man is no use to anyone."
+- Q8: "Cattle die, kinsmen die, and you will die; but what they say of you does not."
+- Q9: "Why is life unfair? Because there are good Norns and bad ones."
+- Q10: "Do not ask what is coming. You will sleep better."
+
+## Self-check
+Column (0) was written from the stem alone. (a) is a bright 12-year-old who has never heard of the poem.
+
+| Q | (0) left open by the stem; other explanations | (a) his guess, and why | (b) wrong choices that a clause contradicts | (c) what only the key has | (d) the mistake behind each wrong choice, and why it is false | (e) retelling |
+|---|---|---|---|---|---|---|
+| 1 the door | Would they let him in? "Must never drive a stranger from the gate". Who is in there? "Some may have come in from the road". Is it a bad house? Nothing says so | The key, from strangers and corners; or the robber, since he must not rush | "Too little food" half falls to the rule on strangers; a corner would not show it | "Enemy", the one danger that comes from a person inside; the robber is a danger too | Manners about seats / care for a poor house / fear of being mistaken. Verse 1 gives one reason only (F3) | Yes |
+| 2 the guest | Has he done wrong? "The whole house takes a liking to him". Is food short? Not said, and "nothing more than time" is the cause | Work, since a guest should earn his keep; or the key, from "time" | None outright. Work, a seat given up and a polite question do not stop "time" | "Tired of him" is near "hated"; no word is shared | Usefulness / courtesy / asking leave, which a polite farmer would answer with no. No verse says any of them (F7; Bray read for it) | Yes |
+| 3 ale | Is drinking wrong? "Take the cup". How much is too much? When the heron has the wits | The man who drank nothing, the good boy's answer; or the key, if he holds both halves | "Drank nothing" falls to "should take the cup": the one spent choice, and its second half is the key's own | Nothing: each half of it stands in a rival or is set against one | The strict moral / the Viking who can hold his drink (legs, not wits) / drinking to forget, which is the heron's own work (F9-F11) | Yes |
+| 4 the fool | Is he a fool? He "knows nothing about motors". Will somebody ask him? Perhaps, and the advice is the same. Why not learn? "What to do there", and it is tomorrow | "Say straight out that he has come to learn", the honest answer; it is the better man's choice, and not the poem's | "Say straight out": then he "gives himself away", and he "hopes that they will go on thinking so" | "Shut", against "does not say a word"; the thought is that it worked once | Agreeing with the clever one / honesty / a show of hard words, which is how such a man is found out (F12) | Yes |
+| 5 the path | Did they quarrel? "Sure that so good a friend will keep". Did one of them visit? "Each of them", and "always work to do at home" | The key, from two men who stay at home; or the one man's tracks, since somebody always does more | One man's tracks: "each of them" is sure, so neither goes | Brush and grass: a wild thing among three man-made ones. Read and left, since the image is the point | The one-sided friend / two proud men / a new friend. The crooked path is not offered, since verse 34 has it (F16, F17) | Yes |
+| 6 the hut | Is the rich man unkind? He offers. Would he refuse? "He need only ask". Why say no, then? That is the question | "I have all that I need", the moral of most such tales | None outright: "they are all good ones" | Having nobody to ask; "ask" and "beg" are in the stem, and the key has neither word | Contentment / habit / the rich man's worries, each a reason from another tale. The poem has begging (F18, F19) | Yes |
+| 7 the useless man | Why is a blind man better off than "one other"? Who lay outside the door? A man whom fire "could not warm" | The lazy man, since the list is of people who work; or the key, from the man at the door | None outright: nothing in the stem speaks of lazy, greedy or frightened men | "Dead" has the man at the door behind it; the rich man pulls toward "greedy" | Three morals, and the poem has none here. It is hard on all three elsewhere, and calls none of them useless (F22) | Yes |
+| 8 the name | Who judges? "People". Whom? "Each man". Did he want a good name? "He never cared" | "The gods will call him to account", from "judgment" and "dead"; or the key | "The gods": it is the judgment "that people pass" | "Bad"; "good name" is in a rival as well | The judgment of the dead, as in church / a late regret (he never wanted one) / a debt that falls on the family (F24) | Yes |
+| 9 the Norns | Can a Norn be blamed? The king does so. Why many kinds? "Not all of one family" | "Hard lives to those who are able to bear them", which people do say; or the parents | "The same to each child": she "settles what its life will be", and one "dies young" | "Good or bad", from "not all of one family"; all four begin with the Norns | A comfort / a debt of the parents / everyone makes his own luck. The book has one answer (F29) | Yes |
+| 10 too wise | Why would it make him sad? "Not even Odin had the power to change this thing". Could a man use it? Not if it cannot be changed | The key, or "what people say of him", which hurts most at his age | None outright. Talk, a false friend and the gods' favor can all be changed, and the stem says that this cannot | It looks ahead; the others are about what people or gods think now | Gossip / false friends (the poem wants a man to know them: 45, 46) / the gods' favor. Verse 56 names fate (F31) | Yes |
+
+Weakest by this table: Q1 (a door, strangers, corners: many will think of an enemy) and Q5 (the image answers the stem closely). Both are core and both are kept: Q1's rivals are each what a polite reader says, and in Q5 each path is a
+way in which friendships do end. Rewritten after the check: Q1 (its first stem had feuds in it, and they gave the enemy away), Q2 (one rival was to pay, and verse 42 says to return a gift for a gift), Q4 (turning the talk to what he knew would have served him just as well),
+Q6 (it first asked why the hut is better, and nothing ruled out being content), Q8 (it first asked what never dies, which most people can finish for themselves; that is told now, and the next verse is asked), Q9 (it first asked what the Norns do with the water; and the key was the only choice
+that did not begin with the Norns), Q10 (it first asked for the reason, and "his heart is seldom glad" gave it back).
+
+Read together: no stem tells another's key. Q3 says that ale takes the wits and Q4 that a man can give himself away, and neither helps with the other. Q9 says that a Norn settles each life; Q10 does not name them in its stem, and asks what a man should not know. Q1's stem says that guests
+are not driven away, and Q2 asks what the guest does then. Kinds: a reason 2 (Q1, Q6), what the poem would have him do 2 (Q2, Q4), which man 2 (Q3, Q7), an image 1 (Q5), what he understood 1 (Q8), an answer given 1 (Q9), a thing named 1 (Q10). One modern scene (Q4). No twin.
