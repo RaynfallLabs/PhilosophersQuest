@@ -56,6 +56,7 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `wise-king-solomon`: the ark question may keep its trivia twin (the trivia question is about a film and asks the name).
 
 ## For the pick (which of the ten to leave out)
+- `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (draft hash 1ea5075b04) is the one to leave out: its stem tells why Helen was not hers to give.
 - `wise-king-solomon`: David has Solomon crowned (now f1623ea9ec) is the one to leave out.
 - `saint-nicholas-saint-george-and-saint-christopher`: leave out the patron-of-travelers question (the heavy-child stem
   gives its key away) and one of the two on Martin's cloak (the dream's stem gives the first one's key away).

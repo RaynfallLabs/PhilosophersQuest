@@ -1,0 +1,578 @@
+{
+ "unit": "the-rage-of-achilles",
+ "questions": {
+  "f6602d979e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: she held him by the heel, and the water never reached it",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/StatiusAchilleid1A.html",
+     "note": "Statius, Achilleid 1.268 (Thetis: 'I fortified thee with the stern waters of Styx'), with the translator's note: 'all except the left heel by which she held him'. Hyginus, Fabulae 107: the heel 'was said to be vulnerable'."
+    },
+    {
+     "claim": "The tale is told by tellers long after Homer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Achilles%27_heel",
+     "note": "Statius, 1st century AD, is the earliest that survives; the Iliad has no dipping and no weak spot."
+    },
+    {
+     "claim": "No weapon could cut him where the water had touched",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/StatiusAchilleid1A.html",
+     "note": "Statius: 'make his fair limbs impenetrable to steel'."
+    },
+    {
+     "claim": "Thetis, a sea goddess, had married a mortal, and the child was mortal",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "Apollodorus 3.13.5-6: she tried to burn away the mortal part that he had from his father."
+    },
+    {
+     "claim": "Wrong: a leaf on his back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nibelungenlied",
+     "note": "Siegfried's story, never told of Achilles."
+    },
+    {
+     "claim": "Wrong: she kept his face dry for fear that he would drown",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Achilles%27_heel",
+     "note": "No telling found that says so."
+    },
+    {
+     "claim": "Wrong: his father cried out, and the chest stayed dry",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "Peleus cries out in the fire story (3.13.6), which has no water and no dry chest. No telling joins him to the Styx."
+    },
+    {
+     "claim": "Context: 'Homer never tells of the river'",
+     "result": "error",
+     "source": "https://www.theoi.com/Text/HomerIliad15.html",
+     "note": "Not true as it reads. Homer does not tell of the DIPPING, but he names the Styx more than once: in Iliad 15.37 Hera swears by 'the down-flowing water of Styx'. FIX: 'Homer never tells of the dipping.'"
+    },
+    {
+     "claim": "Context: in Homer a spear makes his arm bleed",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad21.html",
+     "note": "Iliad 21.166-167, Asteropaeus: 'he smote the right forearm of Achilles a grazing blow, and the black blood gushed forth'."
+    },
+    {
+     "claim": "Context: the leaf belongs to Siegfried, a German hero who bathed in a dragon's blood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nibelungenlied",
+     "note": "Nibelungenlied: the leaf lay between his shoulder blades."
+    }
+   ]
+  },
+  "e59f6b3997": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: jewels and weapons set out; he took the weapons",
+     "result": "ok",
+     "source": "https://topostext.org/work/206",
+     "note": "Hyginus, Fabulae 96: 'women's trinkets in the fore-court of the palace, and among them a shield and a spear'; he 'seized shield and spear'. The same trick in Ovid, Met. 13 (https://www.theoi.com/Text/OvidMetamorphoses13.html) and Statius 1.709-885."
+    },
+    {
+     "claim": "A prophet said that Troy could not be taken without him",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "Apollodorus 3.13.8: 'Calchas declared that Troy could not be taken without him'. He was nine years old, so 'the boy' is right."
+    },
+    {
+     "claim": "His mother knew that he would die, and had him hidden as a girl among a king's daughters",
+     "result": "ok",
+     "source": "https://topostext.org/work/206",
+     "note": "Hyginus 96; also Apollodorus 3.13.8. Lycomedes of the island Scyros."
+    },
+    {
+     "claim": "The king denied it and let Odysseus search; nobody could tell which one he was",
+     "result": "ok",
+     "source": "https://topostext.org/work/206",
+     "note": "Hyginus 96: 'The King denied that he was there, but gave them permission to search the palace'; 'they couldn't discover which one he was'."
+    },
+    {
+     "claim": "Condition: 'he kept the secret'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/StatiusAchilleid1B.html",
+     "note": "True as far as the Greeks and the court are concerned. In Statius one of the king's daughters, Deidamia, 'and she alone', had learned it. No change needed."
+    },
+    {
+     "claim": "Raised to hunt and to fight",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "Chiron raised him on the insides of lions and wild swine (3.13.6); Statius 1A has the hunting and the training."
+    },
+    {
+     "claim": "Wrong: the name, the race, the apple",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Achilles",
+     "note": "Looked for in Hyginus, Apollodorus, Ovid, Statius, Grokipedia and Wikipedia: every telling has the weapons, or the trumpet, or both. None has these."
+    },
+    {
+     "claim": "Context: trumpet blown as if enemies came; the girls ran; he took shield and spear",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/StatiusAchilleid1B.html",
+     "note": "Hyginus 96 (trumpet, clash of arms, shield and spear); Statius 1.875-885 (the gifts are scattered and the girls flee)."
+    },
+    {
+     "claim": "Context: Homer does not tell this tale; later tellers do",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Achilles",
+     "note": "In the Iliad he is fetched from his father's house."
+    }
+   ]
+  },
+  "24f4065b76": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a name that people would never forget",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad9.html",
+     "note": "Iliad 9.410-416: 'my renown shall be imperishable'."
+    },
+    {
+     "claim": "Leaders came to his tent and found him with a lyre, singing of warriors' deeds",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad9.html",
+     "note": "Iliad 9.185-189: 'delighting his soul with a clear-toned lyre'; 'the glorious deeds of warriors'. Odysseus, Ajax and Phoenix."
+    },
+    {
+     "claim": "He had talked of going home",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Iliad 1.169: 'Now, therefore, I shall go back to Phthia' (Butler)."
+    },
+    {
+     "claim": "His mother told him of two lives: home and old age, or Troy and death",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad9.html",
+     "note": "Iliad 9.410-416."
+    },
+    {
+     "claim": "Wrong: a place among the gods after his death",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad9.html",
+     "note": "Not in the speech that the stem tells. In the later Aethiopis Thetis carries his body to the White Island (https://www.theoi.com/Text/EpicCycle.html), but the stem says 'In Homer's poem' and asks about these two lives, so it stays wrong."
+    },
+    {
+     "claim": "Wrong: a crown for his son; a long life for his father",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad9.html",
+     "note": "Neither is in the speech."
+    },
+    {
+     "claim": "Quotation: 'My name will live for ever' and 'my name will die'",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.9.ix.html",
+     "note": "Word for word in Samuel Butler's translation: 'I shall not return alive but my name will live for ever: whereas if I go home my name will die'. The context gives each to the right life."
+    },
+    {
+     "claim": "Context: 'That day he leaned toward going home'",
+     "result": "error",
+     "source": "https://classics.mit.edu/Homer/iliad.9.ix.html",
+     "note": "Wrong in two ways. It is NIGHT: the leaders sup and then come to him, and go to bed afterward (Iliad 9.65-66, 9.712-713; Book 8 ends with the Trojan fires burning in the dark). And his answer changes as he talks: to Odysseus, he will sail in the morning; to Phoenix, 'at daybreak we will consider whether to remain or go'; to Ajax, he will not fight until Hector reaches his own tents and ships, so he is staying. FIX: 'At first he said that he would sail home in the morning.'"
+    },
+    {
+     "claim": "Context: he chose the short life only when his dearest friend was killed",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html",
+     "note": "Iliad 18.98-121: 'for my fate, I will accept it'; 'now let me win glorious renown'."
+    }
+   ]
+  },
+  "947e7c28b6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: to show Achilles which of them was the greater man",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Iliad 1.185-187: 'so that you will understand how much mightier I am than you, and another may shrink from declaring himself my equal'. (He also did not want to be the only leader without a prize, 1.118-120; no wrong choice offers that.)"
+    },
+    {
+     "claim": "The army gave prizes of honor; Briseis was its gift to Achilles",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Iliad 1.162, 1.276: 'the sons of the Achaeans gave me'."
+    },
+    {
+     "claim": "Apollo's plague; the priest's daughter had to go back; he wanted another prize at once",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Iliad 1.93-120: 'provide me with a prize of honour forthwith'."
+    },
+    {
+     "claim": "Achilles called him greedy before the whole army",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Iliad 1.122: 'most covetous of all', in the assembly."
+    },
+    {
+     "claim": "'promised him three times as much when Troy fell'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Iliad 1.127-129: 'recompense you three and fourfold'. Not false, but the line says more: 'three or four times as much' is closer."
+    },
+    {
+     "claim": "Wrong: to marry her, since he had loved her",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad19.html",
+     "note": "He swears that he never laid a hand on her (Iliad 19.258-263; also 9.132-134)."
+    },
+    {
+     "claim": "Wrong: to give her to Apollo",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "The plague ends when the priest's daughter goes home; Briseis is for himself."
+    },
+    {
+     "claim": "Wrong: to punish Achilles for keeping more than his share",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "It is Achilles who complains of the king's larger share (1.163-168)."
+    },
+    {
+     "claim": "Context: he would learn who was the stronger, and nobody else would dare to talk as an equal",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.1.i.html",
+     "note": "Iliad 1.185-187, both translations."
+    },
+    {
+     "claim": "Context: 'Achilles did most of the fighting, and the best of the prizes went to the king'",
+     "result": "uncertain",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "The poem gives this as Achilles's own angry complaint (1.163-168: 'The brunt of furious battle do my hands undertake', 'your prize is far greater'), not as the teller's fact. FIX: 'Achilles said that he did most of the fighting, and that the best of the prizes always went to the king.'"
+    }
+   ]
+  },
+  "9891120c40": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: help the Trojans win, so that Agamemnon would see his mistake",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Iliad 1.407-412: help the Trojans and pen the Greeks in by their ships, that Agamemnon 'may know his blindness'."
+    },
+    {
+     "claim": "Achilles swore that he would not fight for the Greeks any more",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.1.i.html",
+     "note": "A fair summary. The oath's own words are that 'a longing for Achilles will come upon the sons of the Achaeans' (1.240) and that they 'shall not find him' (Butler). In 1.298 he says that he will not fight for the girl's sake."
+    },
+    {
+     "claim": "He went and sat by his ships, then called his mother",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.1.i.html",
+     "note": "Iliad 1.306, 1.329-330 ('sitting by his tent and his ships'), 1.348-356 (he prays to her from the shore)."
+    },
+    {
+     "claim": "She had saved Zeus when other gods wanted to tie him up",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Iliad 1.396-406: Hera, Poseidon and Athena; she fetched Briareus."
+    },
+    {
+     "claim": "Wrong: lightning; a good wind; bad dreams",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "None is in the prayer. Zeus does send Agamemnon a false dream in Book 2, but by his own plan, and not to win back the prize."
+    },
+    {
+     "claim": "Context: Zeus nodded; the Greeks were driven back to their ships",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad8.html",
+     "note": "Iliad 1.524-530; Book 8 (driven back to the ditch before the ships, the Trojans camped on the plain)."
+    },
+    {
+     "claim": "Context: Agamemnon offers Briseis back with gold and horses; Achilles refuses",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad9.html",
+     "note": "Iliad 9.114-161 and 9.307-429."
+    }
+   ]
+  },
+  "42fd82b0c4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: not to chase the enemy to the city walls",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad16.html",
+     "note": "Iliad 16.91-94: do not 'lead on unto Ilios, lest one of the gods that are for ever shall come down'; 'right dearly doth Apollo, that worketh afar, love them'."
+    },
+    {
+     "claim": "Wrong choice: 'Fight alone against Hector, the best of the enemy'",
+     "result": "error",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html",
+     "note": "THIS CHOICE IS TRUE IN HOMER. In Iliad 18.13-14 Achilles, before he hears the news, recalls what he told Patroclus: he 'bade him come back again to the ships ... and not to fight amain with Hector' (Murray). Butler: he was to return 'as soon as he had driven back those that were bringing fire against them' and 'not join battle with Hector' (https://classics.mit.edu/Homer/iliad.18.xviii.html). The speech in Book 16 does not name Hector in the warning, but it also says 'be not thou fain apart from me to war against the war-loving Trojans'. So a good reader could defend this choice. FIX: change the choice, and keep Hector out of it. One that fits the row: 'Show mercy to any enemy who begged for his life' (Achilles says nothing of it in Book 16; it is what Agamemnon tells Menelaus in Iliad 6.55-60, https://www.theoi.com/Text/HomerIliad6.html)."
+    },
+    {
+     "claim": "Wrong: take orders from the king",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.16.xvi.html",
+     "note": "Achilles is bitter about the king in this speech, but gives no such order."
+    },
+    {
+     "claim": "Wrong: stop to take gold and armor",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.16.xvi.html",
+     "note": "Not in the speech. It is Nestor who says it, to the whole army (Iliad 6.66-71)."
+    },
+    {
+     "claim": "Patroclus came in tears and begged to lead Achilles's soldiers; the Trojans were about to burn the ships",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad16.html",
+     "note": "Iliad 16.1-45, 16.80-82; the first ship burns at 16.122-124."
+    },
+    {
+     "claim": "Context: save the ships and turn back",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad16.html",
+     "note": "Iliad 16.87-96."
+    },
+    {
+     "claim": "Context: 'But Patroclus was winning, and he forgot'",
+     "result": "uncertain",
+     "source": "https://www.theoi.com/Text/HomerIliad16.html",
+     "note": "Homer does not say that he forgot. He was 'greatly blinded in heart, fool that he was', and had he kept the word of Achilles he would have lived (16.684-687); Butler: 'in the pride and foolishness of his heart'. FIX: 'But Patroclus was winning, and he did not obey.' (The grade note also says 'forgets'.)"
+    },
+    {
+     "claim": "Context: Apollo struck him from behind and left him dazed, and Hector killed him, under the walls",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad16.html",
+     "note": "Iliad 16.786-829. Euphorbus wounds him with a spear between the two; leaving him out is fair in a short context. The fight was 'around the Scaean gates' (18.453) and 'beneath the wall of the Trojans' (17.403-404)."
+    }
+   ]
+  },
+  "2b8fa78617": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Patroclus had worn Achilles's armor, and now Hector had it",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.18.xviii.html",
+     "note": "Iliad 18.130-132: 'your armour is in the hands of the Trojans; Hector bears it in triumph upon his own shoulders'. Hector strips it and puts it on, 17.125 and 17.186-197 (https://www.theoi.com/Text/HomerIliad17.html)."
+    },
+    {
+     "claim": "The winner stripped the loser and kept what he had on",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad7.html",
+     "note": "Iliad 7.77-83: 'let him spoil me of my armour and bear it to the hollow ships'."
+    },
+    {
+     "claim": "His mother says that he will die soon after Hector; he does not care",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.18.xviii.html",
+     "note": "Iliad 18.95-99: 'I would die here and now, in that I could not save my comrade'."
+    },
+    {
+     "claim": "She agreed that he was right to go, but he must wait for her until sunrise",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html",
+     "note": "Iliad 18.128-137: 'it is in truth no ill thing to ward utter destruction from thy comrades'; 'do thou not enter into the turmoil of Ares until thine eyes shall behold me again'; she comes back at sunrise."
+    },
+    {
+     "claim": "Wrong: the men had to rest; one more night to beg Zeus",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html",
+     "note": "Neither is in her words."
+    },
+    {
+     "claim": "Wrong: he had to bury Patroclus first",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html",
+     "note": "The opposite: 'I will not give thee burial till I have brought hither the armour and the head of Hector' (18.334-335)."
+    },
+    {
+     "claim": "Context: he had begged for the loan of it so that the Trojans would take him for Achilles",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad16.html",
+     "note": "Iliad 16.40-43: 'in hope that the Trojans may take me for thee'."
+    },
+    {
+     "claim": "Context: Hephaestus made a new set in one night",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad19.html",
+     "note": "She leaves at evening, he works (18.468-617), and at dawn she 'came to the ships bearing gifts from the god' (19.1-3)."
+    },
+    {
+     "claim": "Context: Homer's Achilles needs armor like any other man",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad21.html",
+     "note": "Iliad 21.568-570: his flesh 'may be pierced with the sharp bronze'; 18.192: 'No other man know I whose glorious armour I might don'."
+    }
+   ]
+  },
+  "a9a6ca713d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: sweeter than honey, and it spreads in a man's chest like smoke",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html",
+     "note": "Iliad 18.109-110: 'sweeter far than trickling honey', 'waxeth like smoke in the breasts of men'. Butler: 'sweeter than drops of honey', 'like smoke'."
+    },
+    {
+     "claim": "He had sat by his ships, no use to anyone",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html",
+     "note": "Iliad 18.104: 'a profitless burden upon the earth' (Butler: 'a bootless burden')."
+    },
+    {
+     "claim": "He wished that anger were gone from the world; it can drive even a wise man wild",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html",
+     "note": "Iliad 18.107-108: 'So may strife perish from among gods and men', and anger that sets a man on, 'how wise soever he be'."
+    },
+    {
+     "claim": "The king offered him gold, and he would not give up his anger",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad9.html",
+     "note": "Iliad 9.114-161, 9.307-429, 9.678-679: he 'is not minded to quench his wrath'."
+    },
+    {
+     "claim": "Wrong: the forge, bronze, the sea",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.18.xviii.html",
+     "note": "None of these pictures is in the speech in either translation."
+    },
+    {
+     "claim": "Context: the first word of the Iliad in Greek is 'rage'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Menin, 'wrath' or 'rage': 'The wrath sing, goddess, of Peleus' son, Achilles'. Also https://grokipedia.com/page/Iliad ."
+    },
+    {
+     "claim": "Context: he gave up the quarrel, but a new rage had hold of him",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad19.html",
+     "note": "Iliad 18.112 ('let be as past and done'), 19.67 ('Now verily make I my wrath to cease'), and 19.364-367, his rage against the Trojans."
+    }
+   ]
+  },
+  "91043c8d66": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: they weep for him, and then they let their grief end",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad24.html",
+     "note": "Iliad 24.46-49: 'when he hath wept and wailed for him he maketh an end; for an enduring soul have the Fates given unto men'."
+    },
+    {
+     "claim": "Someone even dearer, a brother or a son",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad24.html",
+     "note": "'one dearer even than was this, a brother, that the selfsame mother bare, or haply a son'."
+    },
+    {
+     "claim": "A great funeral for the friend",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad23.html",
+     "note": "Iliad 23: the pyre, the barrow and the games."
+    },
+    {
+     "claim": "He lay awake and wept, and each dawn dragged Hector around the grave",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad24.html",
+     "note": "Iliad 24.1-18: behind the chariot, three times around the barrow of Patroclus."
+    },
+    {
+     "claim": "He would not let Hector's family bury him",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad22.html",
+     "note": "Iliad 22.352-354; 23.182-183: not 'to the fire to feed upon, but to dogs'."
+    },
+    {
+     "claim": "Even an enemy was owed a grave",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad7.html",
+     "note": "Iliad 7.408-410: 'to dead corpses should no man grudge ... the speedy consolation of fire'; also 7.79-80."
+    },
+    {
+     "claim": "Many of the gods grew angry",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad24.html",
+     "note": "Iliad 24.23-30: all but Hera, Poseidon and Athena pitied Hector; 24.113-114: 'the gods are angered with him'. 'Many' is right."
+    },
+    {
+     "claim": "Wrong: leave it to the gods; give thanks for the years; live as he would have wished",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Homer/iliad.24.xxiv.html",
+     "note": "None is in Apollo's speech in either translation."
+    },
+    {
+     "claim": "Context: no pity; rage on a body that could feel nothing",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad24.html",
+     "note": "Iliad 24.44 'lost all pity'; 24.54 'senseless clay'."
+    },
+    {
+     "claim": "Context: Zeus sent word, and he gave Hector back",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad24.html",
+     "note": "Iliad 24.104-140: 'So let it be; whoso bringeth ransom, let him bear away the dead'."
+    }
+   ]
+  },
+  "1157e7c3db": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: an arrow from a distance, which Apollo guided",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses12.html",
+     "note": "Ovid, Met. 12.604-606: 'guided with his hand the fatal shaft'. Apollodorus, Epitome 5.3: 'shot with an arrow in the ankle by Alexander and Apollo at the Scaean gate' (https://www.theoi.com/Text/ApollodorusE.html)."
+    },
+    {
+     "claim": "Paris killed him, at a gate of Troy",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/ApollodorusE.html",
+     "note": "Also Iliad 22.359-360, and the Aethiopis ('killed by Paris and Apollo'). Other versions: in Hyginus 107 Apollo takes Paris's shape; in Quintus of Smyrna 3 Apollo shoots alone. 'as the Greeks told it' and the gate shut these out."
+    },
+    {
+     "claim": "No man had ever beaten Achilles",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses12.html",
+     "note": "Ovid calls him the man 'who overcame the mighty'. No telling of a defeat was found."
+    },
+    {
+     "claim": "Hector told Paris that he had good looks and no courage",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad3.html",
+     "note": "Iliad 3.44-45: 'a comely form is his, while there is no strength in his heart nor any valour'."
+    },
+    {
+     "claim": "Wrong: a stone that Ares pushed; a covered pit",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Achilles",
+     "note": "In no telling found."
+    },
+    {
+     "claim": "Wrong: a spear from behind, while Aphrodite hid him",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/DictysCretensis4.html",
+     "note": "The one other weapon found is a SWORD: in Dictys, Deiphobus holds Achilles in the temple of Apollo and Paris stabs him. No spear, no Aphrodite, and not at the gate. She does hide Paris in mist, but from Menelaus (Iliad 3.380-382). The choice is wrong in every version found."
+    },
+    {
+     "claim": "Context: the dying Hector tells him that Paris and Apollo will kill him at the gate",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad22.html",
+     "note": "Iliad 22.359-360: 'when Paris and Phoebus Apollo shall slay thee, valorous though thou art, at the Scaean gate'."
+    },
+    {
+     "claim": "Context: later tellers say that the arrow struck the one place where he could be hurt",
+     "result": "ok",
+     "source": "https://topostext.org/work/206",
+     "note": "Hyginus 107: 'on the heel which was said to be vulnerable'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The pages were read through the fetch tool, which gives short quotations only, so line numbers are close rather than exact. Every quotation in the questions was found word for word or is a fair plain rendering. The one error that touches the answers is in 42fd82b0c4: Iliad 18.13-14 makes the Hector choice true. facts.md: F21 and F23 should record Iliad 18.13-14, and F23's 'He is mistaken' is about Hector's guess only; F2 quotes Hyginus 107 as 'which alone is said to have been vulnerable', but the page reads 'which was said to be vulnerable' (no question uses the wording)."
+}
