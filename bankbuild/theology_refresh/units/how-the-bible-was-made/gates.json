@@ -1,0 +1,93 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "7db8ef8ac4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(128>85)"
+   ],
+   "flag": []
+  },
+  "ab3ca0ea67": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(137>85)"
+   ],
+   "flag": []
+  },
+  "4acbd9e898": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(125>85)"
+   ],
+   "flag": []
+  },
+  "392ee76e62": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(151>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): book"
+   ]
+  },
+  "f04341e609": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(175>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): book"
+   ]
+  },
+  "f5a3dfa062": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(150>85)"
+   ],
+   "flag": []
+  },
+  "a8200e610a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(163>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): said"
+   ]
+  },
+  "7562391a59": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(186>85)"
+   ],
+   "flag": []
+  },
+  "c809038232": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(138>85)"
+   ],
+   "flag": []
+  },
+  "46b0b0c9f7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(150>85)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 0
+}
