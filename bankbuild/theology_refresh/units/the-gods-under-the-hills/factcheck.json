@@ -1,0 +1,643 @@
+{
+ "unit": "the-gods-under-the-hills",
+ "questions": {
+  "3995aa3264": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the cloud was smoke from the ships they had burned",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300011.html",
+     "note": "Stokes: they 'burnt their barques at once'; 'the smoke and the mist that came from the vessels filled the neighbouring land and air'; 'Therefore it was conceived that they had arrived in clouds of mist.' Gray's translation agrees."
+    },
+    {
+     "claim": "Book of Invasions: dark clouds, a mountain, three days without sun, no ships",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/lebor4.html",
+     "note": "'In this wise they came, in dark clouds'; 'on the mountains of Conmaicne Rein'; 'a darkness over the sun for three days and three nights'. 'Without ships' stands in the poem there, not in the prose."
+    },
+    {
+     "claim": "Book of Invasions: four treasures, with the cauldron that left nobody hungry",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Four_Treasures_of_the_Tuatha_D%C3%A9_Danann",
+     "note": "True of a later, enlarged version of the book only. The first version names the stone alone. The Second Battle and Keating have all four ('No company ever went away from it unsatisfied'). The stem may stand."
+    },
+    {
+     "claim": "They burned the ships so that they should not think of going back",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300010.html",
+     "note": "Gray: 'at once burned their boats so that they would not think of fleeing to them.'"
+    },
+    {
+     "claim": "'a great dark cloud over the land that day, says this teller'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300011.html",
+     "note": "Fair, but his words are smoke and mist, and 'clouds of mist'. He does not say 'dark'."
+    },
+    {
+     "claim": "WRONG: mist, which their druids had called up to hide the ships",
+     "result": "error",
+     "source": "https://celt.ucc.ie/published/T100054/text020.html",
+     "note": "Too near to another old telling. Keating's History (1630s), which also has the SHIPS and the BURNING, says that after burning them 'they put of mist of druidism around them for the space of three days', so that the Fir Bolg could not see them. So a reader who knows Keating, or a retelling after him, can defend this choice: 'another old book' with ships is his book too. Gregory also has them come in a mist. FIX: replace the choice. Suggested: 'A storm, which had chased their ships all the way to the shore'. No telling read gives the people of Danu a storm (the storm belongs to the sons of Mil)."
+    },
+    {
+     "claim": "WRONG: smoke from burning woods; dust from the army",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300011.html",
+     "note": "In no telling read (Second Battle, Book of Invasions, Keating, Gregory)."
+    },
+    {
+     "claim": "CONTEXT: spear, sword that no enemy escaped, stone that cried out under the true king",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300010.html",
+     "note": "All three are in the opening of the Second Battle."
+    }
+   ]
+  },
+  "c2e6afe809": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Dian Cecht killed his son with a sword",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'He flung a sword on the crown of his son's head'. Miach healed the first three wounds; 'Then he struck the fourth blow and cut out the brain so that Miach died.' FOUR blows, all with the sword; Gregory the same."
+    },
+    {
+     "claim": "A king must be whole in body",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300010.html",
+     "note": "Gray: 'not eligible for kingship after his hand had been cut off'. Gregory: 'it was a law' that 'no man that was not perfect in shape should be king.'"
+    },
+    {
+     "claim": "A silver hand that moved like a living one",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300011.html",
+     "note": "'a hand of silver with the motion of every hand therein' (Credne the brazier helped)."
+    },
+    {
+     "claim": "Miach set the hand that had been cut off",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300011/text033.html",
+     "note": "Stokes: 'the hand which had been struck off'. Gregory: 'Nuada's own hand that had been struck off'. Squire has it dug up. Gray says only 'He went to the hand', and other tellings speak of an arm, so the stem follows the best-known reading."
+    },
+    {
+     "claim": "'joint to joint and sinew to sinew'; nine days",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300010.html",
+     "note": "'joint to joint of it, and sinew to sinew'; 'in nine days and nights'. Stokes: 'thrice three days and nights'."
+    },
+    {
+     "claim": "WRONG: cut the living hand off again; claimed the work; bowed and gave up healing",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "In no telling read. In the Fate of the Children of Tuireann Miach heals the king with his brother and is not killed there, but the stem says 'in the old tale'."
+    },
+    {
+     "claim": "CONTEXT: could not bear to be beaten at his own craft",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "The Second Battle says only that the cure 'seemed evil' to him. Gregory gives the reason: 'vexed when he saw his son doing a better cure than himself'. Wikipedia (Miach): 'out of jealousy'."
+    },
+    {
+     "claim": "CONTEXT: 365 herbs, the sister, the mixing",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'three hundred and sixty-five, according to the number of his joints and sinews'. Nobody knows their cures 'unless the Holy Spirit should teach them afterwards'."
+    }
+   ]
+  },
+  "58f9a38a7d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he made a poem that mocked Bres for his hospitality",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300010.html",
+     "note": "'The next day he arose, and he was not thankful'; then the satire; 'that is the first satire that was made in Ireland.'"
+    },
+    {
+     "claim": "No grease on the knives, no ale on the breath",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'their knives were not greased by him, and however often they visited him their breaths did not smell of ale.'"
+    },
+    {
+     "claim": "Dark little house, no fire, no bed, three small dry cakes",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'a cabin narrow, black, dark, wherein there was neither fire nor furniture nor bed'; 'Three small cakes, and they dry, were brought to him on a little dish.'"
+    },
+    {
+     "claim": "The enemies taxed every house",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'there was not a smoke from a roof in Ireland that was not under tribute to them' (the Fomorians)."
+    },
+    {
+     "claim": "The most handsome; king after Nuada lost his hand",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Gregory: 'the most beautiful of all their young men'. The Second Battle gives the tie with the Fomorians as the reason; the stem gives none, rightly."
+    },
+    {
+     "claim": "From that hour everything went wrong; in the end he lost the throne",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'Naught save decay was on Bres from that hour' (Gray: 'only blight'). Afterward they asked for the kingship back and he gave it up. The boils on his face are in Grokipedia and modern retellings, not in the old text; the stem does not have them."
+    },
+    {
+     "claim": "WRONG: praise of Nuada; an oath of silence; begging from door to door",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "In no telling read."
+    },
+    {
+     "claim": "CONTEXT: no food, no milk, no shelter in the dark, and the same luck for Bres",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Gregory: 'Without food ready on a dish; without milk enough for a calf to grow on'; the poem ends by wishing it on Bres."
+    },
+    {
+     "claim": "CONTEXT: a king who put up with satire could lose his standing; feared for hundreds of years",
+     "result": "ok",
+     "source": "https://www.rte.ie/brainstorm/2025/0401/1504619-irish-medieval-poet-conchobhar-ruadh-mac-con-midhe-satire-exile",
+     "note": "'A king who tolerated a satire could lose his status.' The article's own case is of the 1400s."
+    }
+   ]
+  },
+  "95d6119788": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: had the king one man who was master of all those crafts?",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "Ask the king 'whether he has a single man who possesses all these arts, and if he has I will not enter Tara.'"
+    },
+    {
+     "claim": "STEM: 'If the answer was yes, he said, he would go away again'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Second Battle: 'I will not enter Tara'. Gregory: 'I will not ask to come into Teamhair.'"
+    },
+    {
+     "claim": "STEM: 'Each time the doorkeeper could name a man who was already inside'",
+     "result": "error",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "Not each time. To the sorcerer he names nobody: 'We have sorcerers already. Many are our wizards and our folk of might.' For the cupbearer he gives a list of several. FIX: 'Each time the doorkeeper said that they had one already.'"
+    },
+    {
+     "claim": "The crafts, in order",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "Wright, smith, champion, harper, hero, poet and historian, sorcerer, leech, cupbearer, brazier. The stem leaves out the hero; the rest stand in order."
+    },
+    {
+     "claim": "Nuada's feast at Tara; nobody comes in without a skill",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'no one without an art enters Tara.' 'that the king could use' is the writer's addition, and harmless."
+    },
+    {
+     "claim": "WRONG: chess; better than Lugh; which of them was best",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "None is asked in the Second Battle or in Gregory. The chess comes after, and the king orders it."
+    },
+    {
+     "claim": "CONTEXT: tried at the game board, won every game, man of every art, thirteen days",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'he won all the stakes'; 'Samildanach'; 'the king rose up before him till thirteen days had ended.' Gregory: 'every game that was played, Lugh won it'; he sat in the king's place so that all might hear his advice."
+    },
+    {
+     "claim": "CONTEXT: 'was given the seat kept for the wisest'",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "Nobody gives it to him: he 'sat down in the sage's seat, for he was a sage in every art.' Closer wording: 'and he took the seat kept for the wisest.'"
+    }
+   ]
+  },
+  "2942bebd90": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: to Balor's daughter in the tower",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Birog 'dressed him in a woman's clothes, and brought him across the sea in a blast of wind, to the tower where Ethlinn was.' At the door she asked shelter for 'a high queen'."
+    },
+    {
+     "claim": "The eye had the power of death in it; the grandson was foretold",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'a Druid foretold one time that it was by his own grandson he would get his death.'"
+    },
+    {
+     "claim": "Twelve women; no man, no man's name",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'he bade them never to let her see a man or hear the name of a man.'"
+    },
+    {
+     "claim": "The cow was Cian's and her milk never ran dry",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'Cian had a wonderful cow, the Glas Gaibhnenn, and her milk never failed.' His brother Samthainn was holding her halter when Balor tricked him out of it. The stem's 'belonged to' is right."
+    },
+    {
+     "claim": "The druid: no cow while Balor lived, for nobody would go near the eye",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'so long as Balor lived, the cow would never be brought back'."
+    },
+    {
+     "claim": "WRONG: the field, to milk the cow and lead her off",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Not in Gregory."
+    },
+    {
+     "claim": "WRONG: Balor's house, to serve at his table and kill him",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/57858/pg57858-images.html",
+     "note": "Not in Gregory. But in Larminie's folk tale 'The Gloss Gavlen' (1893) Kian does serve in Balar's house as cook and storyteller, though not to kill him. The stem names Gregory, so the choice is safe; do not take her name out."
+    },
+    {
+     "claim": "WRONG: Balor's wife, to learn how to put out the eye",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Not in Gregory, and in no other telling read."
+    },
+    {
+     "claim": "CONTEXT: she loved him; the baby fell from the cloth; the woman druid saved him; he was Lugh",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'the pin dropped out, and the child slipped from the cloth into the water'; 'he was brought away by Birog of the Mountain'."
+    },
+    {
+     "claim": "The Tory Island folk tale differs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Balor",
+     "note": "Cow's owner MacKineely, three babies, killed at a forge. 'In Lady Gregory's telling' covers it."
+    }
+   ]
+  },
+  "cf72110d6d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: it drove the eye out through the back of his head, so that it faced his own army",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300010.html",
+     "note": "'Lug cast a sling stone at him which carried the eye through his head, and it was his own host that looked at it.' 'Through the back of his head' is Gregory's wording for her spear cast; fair here."
+    },
+    {
+     "claim": "Opened only in battle; four men and a handle",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'Four men used to lift up the lid of the eye with a polished handle' (Gray: 'polished ring')."
+    },
+    {
+     "claim": "An army that looked at it could not stand against a few",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'though they were many thousands in number they could not resist a few warriors.'"
+    },
+    {
+     "claim": "Balor wants to see who is talking",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'that I may see the babbler who is conversing with me.'"
+    },
+    {
+     "claim": "STEM: 'Balor's whole army was looking on'",
+     "result": "uncertain",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "The text has 'while his own army looked on'. 'Whole' is the writer's. FIX: 'Balor's own army was looking on.'"
+    },
+    {
+     "claim": "WRONG: the eye put out and the weak made strong",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "In no telling read. (In a Sligo tale the eye is put out, but nobody is made strong by it.)"
+    },
+    {
+     "claim": "WRONG: the eye on the ground, held up by Lugh",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Balor",
+     "note": "In no telling read. Later tales have him cut off the HEAD and set it on a rock or in a tree. 'In the oldest full telling' keeps those out."
+    },
+    {
+     "claim": "WRONG: the lid crushed the four men",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "In no telling read."
+    },
+    {
+     "claim": "CONTEXT: 'Many of Balor's men died there'",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T300010.html",
+     "note": "The old text has 27, and not by the eye: Gray, 'He fell on top of the Fomorian host so that twenty-seven of them died under his side'; Stokes, 'thrice nine of them died beside it'. It is Gregory who says that they 'died when they looked at it'. After the key, 'many died there' reads as if the eye killed them. FIX: 'Twenty-seven of Balor's men died as he fell on them, and soon the rest were being driven back to the sea.'"
+    },
+    {
+     "claim": "CONTEXT: driven back to the sea",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T300010.html",
+     "note": "'the battle broke, and the Fomoire were driven to the sea.'"
+    },
+    {
+     "claim": "CONTEXT: the window, the druids, the poison smoke",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/2maghtured.html",
+     "note": "'when his father's druids were concocting charms, he came and looked' at the window, and the fumes reached the eye. Gregory: 'he looked in, and the smoke of the poisonous spells'. 'When Balor was young' is inferred; 'Once' would be safer."
+    }
+   ]
+  },
+  "13dd72334c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: all of Ireland under the ground",
+     "result": "ok",
+     "source": "https://iso.ucc.ie/Mesca-ulad/Mesca-ulad-text.html",
+     "note": "Mesca Ulad: 'he divided Eriu in two parts, and gave the part of Eriu that was under ground to the Tuatha De Danaan', the other to the sons of Miled."
+    },
+    {
+     "claim": "The sharing was left to Amergin, poet and judge, a son of Mil",
+     "result": "ok",
+     "source": "https://iso.ucc.ie/Mesca-ulad/Mesca-ulad-text.html",
+     "note": "'Eriu was left to the partition of Amargin Glunmar, son of Miled; for he was a king-poet, and a king-judge.' The text does not say who asked him; neither does the stem."
+    },
+    {
+     "claim": "His people were cleverer; he tricked the gods",
+     "result": "ok",
+     "source": "https://iso.ucc.ie/Mesca-ulad/Mesca-ulad-text.html",
+     "note": "'their sagacity circumvented the Tuatha De Danaan, so that' the sharing was left to him. The text says 'circumvented', never 'trick'; Wikipedia: 'cleverly allotted'. Fair."
+    },
+    {
+     "claim": "The newcomers came from Spain, fought the gods and beat them",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Mesca Ulad: 'the sons of Miled of Spain'. The battle is in the Book of Invasions and Gregory (Tailltin)."
+    },
+    {
+     "claim": "Other tellings of the sharing",
+     "result": "ok",
+     "source": "https://www.sacred-texts.com/neu/celt/rac/rac08.htm",
+     "note": "In other texts the Dagda, later Bodb Dearg or Manannan, gives out the mounds among the gods. In the Book of Invasions the sons of Mil split Ireland north and south between themselves. None conflicts with 'in one old telling'."
+    },
+    {
+     "claim": "WRONG: under the water; dusk to dawn; the small islands",
+     "result": "ok",
+     "source": "https://iso.ucc.ie/Mesca-ulad/Mesca-ulad-text.html",
+     "note": "In no telling read does Amergin give them any of these."
+    },
+    {
+     "claim": "CONTEXT: they spoiled the grain and the milk until the Irish made friends",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Mythology_of_All_Races/Volume_3/Celtic/Chapter_2",
+     "note": "'to prevent this in future they made friends with Dagda'."
+    },
+    {
+     "claim": "CONTEXT: 'in later tales these gods are called the people of the mounds, or the fairies'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Aos_S%C3%AD",
+     "note": "'People of the mounds' is not a late name: medieval texts use it for the same people, and a writer of the 600s already calls the mound folk 'earthly gods'. Only 'fairies' is late. FIX: 'The tales call these gods the people of the mounds, and in time they became the fairies.'"
+    }
+   ]
+  },
+  "7e8d4b070d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: fairies had a home in it and would harm him",
+     "result": "ok",
+     "source": "https://rte.ie/brainstorm/2025/0903/1531549-folklore-fairy-belief-ireland",
+     "note": "Forts 'left untouched for fear of upsetting them'; 'Disturbing any fairy property was off limits.' Schools' Collection entries tell of men who died after cutting a lone bush."
+    },
+    {
+     "claim": "The rings were farmhouse banks, over a thousand years old",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fairy_fort",
+     "note": "'enclosed farmsteads', mostly about AD 400 to 900; some 45,000 recorded."
+    },
+    {
+     "claim": "Some mounds are graves older than the pyramids",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Newgrange",
+     "note": "About 3100 BC; 'older than Stonehenge and the Egyptian pyramids'; 'Burnt and unburnt human bones'."
+    },
+    {
+     "claim": "'the good people', and the name not said for fear of being heard",
+     "result": "ok",
+     "source": "https://rte.ie/brainstorm/2025/0903/1531549-folklore-fairy-belief-ireland",
+     "note": "'The Good People'; people 'so feared upsetting them that they were reluctant to refer to them by name'; they were thought to be always listening."
+    },
+    {
+     "claim": "WRONG: saints had blessed it",
+     "result": "ok",
+     "source": "https://duchas.ie/en/cbes/4922068/4849596/4954553",
+     "note": "Trees at holy wells WERE left alone for a saint's sake (St Patrick's Tree). But this one stands in a ring, there is no well, and nobody feared to name a saint. The stem shuts it out; keep the clause on the name."
+    },
+    {
+     "claim": "WRONG: witches met in it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Fairy_fort",
+     "note": "No source read gives witches a ring or a lone thorn."
+    },
+    {
+     "claim": "WRONG: his forefathers lay in it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Aos_S%C3%AD",
+     "note": "Some lore ties the fairies to the dead, and some rings were used to bury unbaptized babies. But 'the good people' with an unspoken name are the fairies, and the stem says that the graves were forgotten. Safe as it stands; never cut 'The farmers had long forgotten that.'"
+    },
+    {
+     "claim": "CONTEXT: illness, lost cattle; the fear saved thousands of sites",
+     "result": "ok",
+     "source": "https://rte.ie/brainstorm/2025/0903/1531549-folklore-fairy-belief-ireland",
+     "note": "'one reason why Ireland has so many well-preserved archaeological remains.' Grokipedia (Fairy fort) has illness, crop failure, death, and a farmer's dead horses."
+    }
+   ]
+  },
+  "dcbea7c11b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: fresh flowers and leaves of summer",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/nera.html",
+     "note": "'Take fruits of summer with thee,' said the woman; 'he took wild garlic with him and primrose and golden fern.' The text says 'fruits', but the three are plants in leaf and flower, so the key is fair."
+    },
+    {
+     "claim": "He saw the hall burned and the people killed, and followed the host into the mound",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/nera.html",
+     "note": "'The dun was burnt before him, and he beheld a heap of heads of their people'; 'He went after the host then into the cave of Cruachan.'"
+    },
+    {
+     "claim": "The woman: not yet, but it will come true next Samhain unless he warns them",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/nera.html",
+     "note": "'That will come true', unless he told his friends; 'Tell them to be on their guard at Halloween coming'."
+    },
+    {
+     "claim": "The mounds stood open",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/nera.html",
+     "note": "'for the fairy-mounds of Erinn are always opened about Halloween.'"
+    },
+    {
+     "claim": "Days inside, the same night outside, the same pot",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/nera.html",
+     "note": "'it had seemed to him three days and three nights'; 'They are still round the same cauldron'."
+    },
+    {
+     "claim": "'How will it be believed?'",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/nera.html",
+     "note": "'How will it be believed of me, that I have gone into the sid?' said Nera."
+    },
+    {
+     "claim": "WRONG: a burned beam; a gold cup; a lock of hair",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/nera.html",
+     "note": "None is in the tale. The hall had not burned. A crown is taken from the mound, but only when it is sacked at the end."
+    },
+    {
+     "claim": "CONTEXT: the king believed him and struck first",
+     "result": "ok",
+     "source": "https://www.maryjones.us/ctexts/nera.html",
+     "note": "Nera stays with them to the end of the year; then 'the men of Connaught' and the exiles 'went into the sid, and destroyed the sid.' So it was about a year later; 'and struck first' holds."
+    }
+   ]
+  },
+  "05ec93fbcc": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: that heaven might have no place for him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stingy_Jack",
+     "note": "He 'was not allowed into Heaven'. Heaven refuses him in every telling read. St Peter in a Kilkenny telling: 'I won't let you in', 'you did not wish your paradise when you got the chance'."
+    },
+    {
+     "claim": "At least two printed tellings",
+     "result": "ok",
+     "source": "https://www.history.com/articles/history-of-the-jack-o-lantern-irish-origins",
+     "note": "(1) History.com: coin, then a fruit tree with a cross in the bark; ten years; God will not have him; coal; turnip. (2) Ruth Edna Kelley, The Book of Hallowe'en (1919): 'barred from all hope of heaven' and 'locked out of hell'. (3) Dublin Penny Journal, 1836: an angel, three wishes, a sycamore. (4) Schools' Collection: Cork (a purse) and Kilkenny (an apple tree)."
+    },
+    {
+     "claim": "The promise is never to take his soul",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stingy_Jack",
+     "note": "Wikipedia and Grokipedia: for good. History.com and others: ten years at the tree. The stem says 'In this telling'."
+    },
+    {
+     "claim": "The tree, the last apple, the cross in the bark",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stingy_Jack",
+     "note": "Crosses cut in the tree (Grokipedia, History.com) or set round it (Wikipedia). Tellings say 'one apple'; 'one last apple' is the writer's, and harmless."
+    },
+    {
+     "claim": "The coal from hell, the turnip",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Stingy_Jack",
+     "note": "'a single glowing ember', put in a carved turnip. The 1836 telling has no carved turnip."
+    },
+    {
+     "claim": "How old the story is",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jack-o%27-lantern",
+     "note": "In print from 1836; nothing older was found. The name is older (1660s, a night watchman or a marsh light). The stem claims no age: keep it so."
+    },
+    {
+     "claim": "WRONG: a promise ends with death; the Devil makes him a servant; the cross punished",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Stingy_Jack",
+     "note": "In no telling read."
+    },
+    {
+     "claim": "The dead abroad on Halloween; turnip faces with a light",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samhain",
+     "note": "Hollowed turnips with grotesque faces; the dead said to come home. The National Museum of Ireland has a cast of one from Donegal."
+    },
+    {
+     "claim": "CONTEXT: pumpkins; All Hallows' Eve; Samhain; scholars disagree",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Samhain",
+     "note": "Rogers for a strong tie; Hutton and others more doubtful."
+    }
+   ]
+  },
+  "f9b91495cf": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: some of the goddess's story was borrowed from the saint's",
+     "result": "ok",
+     "source": "https://newlinesmag.com/essays/brigid-irelands-antiestablishment-saint/",
+     "note": "'Borrowed' is fair. Elva Johnston: the saint's life was 'used as the biography of Brigid-the-goddess'. Lisa Bitel, as Clare Downham reports her: the goddess's name was 'invented after the real St Brigit lived' (bridekirkparish.org.uk). Grokipedia calls Bitel's view 'reverse syncretism'. NOTE: the Bitel line in facts.md F45 ('casting a saint as a goddess') is about the writers of the saint's Life, and does not prove the key; cite these instead."
+    },
+    {
+     "claim": "Cormac's Glossary, about 900: a goddess whom poets worshiped",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brigid",
+     "note": "'the goddess whom poets' used to worship; written by Christian scribes."
+    },
+    {
+     "claim": "STEM: 'nothing that we have about the goddess is as old as that'",
+     "result": "uncertain",
+     "source": "https://www.ucc.ie/en/smg/newsevents/brigit-saint-or-goddess.html",
+     "note": "True of anything written in Ireland: the first mention is of the 800s. But altars of the Roman age in Britain name Brigantia, whose name is the same at root, and scholars such as the writer of the UCC page take her and Brigid back to one older being. Downham answers that nothing shows Brigantia in Ireland. FIX: 'and nothing written in Ireland about the goddess is as old as that.'"
+    },
+    {
+     "claim": "STEM: 'She led a house of Christian nuns nearly four hundred years before that book'",
+     "result": "uncertain",
+     "source": "https://www.ria.ie/node/98536",
+     "note": "The date holds (she is said to have died about 525). But it is told as plain fact, and the Dictionary of Irish Biography says that 'it is uncertain whether she existed as a person' (read in search results; the page itself refused). FIX: 'She is said to have led a house of Christian nuns'."
+    },
+    {
+     "claim": "The saint's life written down before 700",
+     "result": "ok",
+     "source": "https://newlinesmag.com/essays/brigid-irelands-antiestablishment-saint/",
+     "note": "Cogitosus, about 675."
+    },
+    {
+     "claim": "The older view: goddess first, kept as a saint",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brigid",
+     "note": "Common since the Celtic Revival; still held by some, so 'for a long time many scholars said' is right."
+    },
+    {
+     "claim": "WRONG: a real queen; the churchmen hid it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brigid",
+     "note": "No scholar read holds either as the lesson of the oldest books."
+    },
+    {
+     "claim": "WRONG: the saint's parents had named her after the goddess",
+     "result": "ok",
+     "source": "https://www.bridekirkparish.org.uk/second-st-bridget-s-lecture",
+     "note": "Popular books say it, and Downham reads the glossary as saying that the NAME came from a goddess. But it puts the goddess first, which these scholars do not. Safe while the question says 'these scholars'."
+    },
+    {
+     "claim": "CONTEXT: 'Most historians think that the saint was a real woman'",
+     "result": "error",
+     "source": "https://www.ria.ie/node/98536",
+     "note": "Not safe. Wikipedia says that historians of the period find her 'likely to have been a historical person', and Johnston is sure of it. But the Dictionary of Irish Biography calls it uncertain, and another reference text says that 'most scholars regard her as a ghost personality' in the goddess's place (both read in search results only). FIX: 'Many historians today think that the saint was a real woman, though some have doubted it.'"
+    },
+    {
+     "claim": "CONTEXT: her father's sword to a beggar; rush crosses; February 1",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Brigid_of_Kildare",
+     "note": "The sword is in both of the earliest biographies; crosses 'woven from rushes'; the day falls on Imbolc, the old start of spring."
+    }
+   ]
+  }
+ },
+ "unit_notes": "How it was read: every text was read through WebFetch, which hands back short quotations, so a quoted line is exact only as far as that tool gives it. The Irish words behind the translations were not checked. The full 1836 Dublin Penny Journal story, Ellis's poem and Squire's chapter could not be opened, and are known here from articles about them. Small things for the card: (1) Say that the tale of Jack is told to explain the lantern. Do not say that the lantern or its name comes from it, as the grade_note of 05ec93fbcc does: the name is in print from the 1660s, the tale from 1836. (2) Gray and Stokes differ on what killed the 27 men (Balor's body, or the stone)."
+}
