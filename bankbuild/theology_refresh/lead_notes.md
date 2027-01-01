@@ -72,6 +72,8 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
   "killed by his own brother Hodr, who had not meant to do it". Odin's whisper to his dead son belongs to `odin-hangs-on-the-tree`.
 - `the-quest-for-the-holy-grail` 5ecde9b420 (what Galahad asked for): read as a parent of a 12-year-old would, "that he might die now" is too bare for a young man who has
   everything. Key it as the tellers mean it: that he might leave this world now and be with God. The stem may say that he had nothing left to wish for on earth.
+- `sigurd-and-the-dragon` 2c252f00a2 (the sword; late mend: "broke on Odin's own spear") still wants a blind reading: add the unit to the next `scene` or `reread` round by hand.
+- `beowulf` holds eleven questions, since Unferth's jeer is a scene that every good teller has (ab97b13537).
 
 ## For the pick (which of the ten to leave out)
 - `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.
@@ -107,3 +109,4 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
 - "any more" where it means "no longer" is British: "anymore". Known: `the-good-samaritan-and-the-prodigal-son` 25b9878665 (the key), `cain-abel-and-the-tower-of-babel`
   (one question, one context), `thor-among-the-giants` (one question). Search the whole bank; "any more men" and the like stay two words.
+- `odin-hangs-on-the-tree` 5382f9284a (the tree's name) out first; the-children-of-lir 12da305ac9 (was a9b604f340, Oisin's reason) lightest; the-kingdom-splits-in-two 194785ad1d (the army sent home) lightest.
