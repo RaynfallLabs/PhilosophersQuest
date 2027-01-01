@@ -1,0 +1,530 @@
+{
+ "unit": "who-told-the-myths",
+ "questions": {
+  "cd043f0393": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the same tale, nearly three times as long (Mumin 2,294 lines, Avdo 6,313)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Avdo_Me%C4%91edovi%C4%87",
+     "note": "6,313 / 2,294 = 2.75. The two counts also stand in the account at https://note.com/reading_monkey/n/nd9bda2b362c7?hl=en, which cites Lord. Lord's own chapter page at chs.harvard.edu comes back empty, so the counts were not read in Lord himself."
+    },
+    {
+     "claim": "The other singer was Mumin Vlahovljak of Plevlje; the song was Beciragic Meho; Avdo said that he had never heard it; he was not told that he would be asked",
+     "result": "ok",
+     "source": "https://formethods.substack.com/p/how-the-singer-sang-his-tales",
+     "note": "Lord is quoted there at length: 'Without telling Avdo that he would be asked to sing the song himself when Mumin had finished it,' Parry set Mumin to singing. It was Parry's test, as the stem says; Wikipedia gives it to Lord, and Lord's own text is against that."
+    },
+    {
+     "claim": "Avdo's own words: 'he thought that he could sing it better'",
+     "result": "uncertain",
+     "source": "https://www.lrb.co.uk/the-paper/v43/n19/thomas-jones/left-with-a-can-opener",
+     "note": "Lord wrote 'he thought that he MIGHT sing it better' (so quoted in the London Review of Books and in the page above). The stem has no quotation marks, so the sense holds, but 'might' is his word. FIX: 'but he thought that he might sing it better.'"
+    },
+    {
+     "claim": "'how a poem of fifteen thousand lines, like Homer's Iliad, could have been made by people who did not write'",
+     "result": "error",
+     "source": "https://www.lrb.co.uk/the-paper/v43/n19/thomas-jones/left-with-a-can-opener",
+     "note": "This tells Parry's belief as a known fact. He held that the Iliad and the Odyssey were composed orally, and went to Yugoslavia for evidence of it; later scholars think that he may have taken it too far. FIX: 'He believed that Homer's Iliad, a poem of more than fifteen thousand lines, had been made by people who did not write, and he wanted to know how that could be done.'"
+    },
+    {
+     "claim": "Avdo was the best singer whom Parry found, a farmer, and could not read",
+     "result": "ok",
+     "source": "https://mpc.chs.harvard.edu/intro",
+     "note": "'a peasant farmer'; 'Does he know how to read or write?' 'No, brother!'; 'none could equal Avdo, our Yugoslav Homer.' He had been a butcher in his youth (Wikipedia, LRB) and was a farmer when Parry met him. 'Farmer' holds."
+    },
+    {
+     "claim": "Some of his songs ran to more than twelve thousand lines",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Avdo_Me%C4%91edovi%C4%87",
+     "note": "Two did: 13,331 and about 12,311."
+    },
+    {
+     "claim": "They sang in the coffee houses to a one-stringed fiddle",
+     "result": "ok",
+     "source": "https://www.lrb.co.uk/the-paper/v43/n19/thomas-jones/left-with-a-can-opener",
+     "note": "'a single-stringed instrument held between the knees and played with a bow.' Two strings are known only in the far north-west (Wikipedia, Gusle)."
+    },
+    {
+     "claim": "Wrong choices: word for word; half forgotten; cut down",
+     "result": "ok",
+     "source": "https://formethods.substack.com/p/how-the-singer-sang-his-tales",
+     "note": "All false: 'the song lengthened, the ornamentation and richness accumulated.'"
+    },
+    {
+     "claim": "Context: more of what the people in the tale felt; whether one man made Homer's poems is still argued",
+     "result": "ok",
+     "source": "https://formethods.substack.com/p/how-the-singer-sang-his-tales",
+     "note": "'the human touches of character ... imparted a depth of feeling that had been missing in Mumin's version.'"
+    }
+   ]
+  },
+  "cf03a8f590": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the name fills what is left of the line",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Milman_Parry",
+     "note": "Parry, 1928, as Wikipedia gives him: the added names had less to do with the story than with 'the amount of material to be fitted into the remainder of the hexameter verse.' That is the key almost word for word. 'Seems to decide' is the right strength."
+    },
+    {
+     "claim": "The two Greek lines are Iliad 1.84 and 1.121",
+     "result": "ok",
+     "source": "https://el.wikisource.org/wiki/%CE%99%CE%BB%CE%B9%CE%AC%CF%82/%CE%91",
+     "note": "1.84 ton d' apameibomenos prosephe / podas okys Achilleus; 1.121 ton d' emeibet' epeita / podarkes dios Achilleus. The first has the longer opening and the shorter name, the second the shorter opening and the longer name, just as the stem and the context say. Murray: 'In answer to him spoke swift-footed Achilles' and 'In answer to him spoke swift-footed brilliant Achilles.'"
+    },
+    {
+     "claim": "The writer's two English lines have six beats each",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "Read aloud: THEN in / AN-swer / TO him / SPOKE swift- / FOOT-ed a- / CHIL-les (6), and THEN he / AN-swered / HIM, swift- / FOOT-ed / BRIGHT a- / CHIL-les (6). Both hold, and the lengths match the Greek (7 syllables and 6; 5 and 7)."
+    },
+    {
+     "claim": "He is called swift-footed on a day when he only sits beside his ships",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "1.488-491: 'he in his wrath sat beside his swift-faring ships ... swift-footed Achilles.'"
+    },
+    {
+     "claim": "Wrong choices: praise; what he is doing; the last name given",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "All false for this pair. Some scholars hold that an epithet can suit its place, but none of them says so of these two lines, which say the same thing; and he is 'swift-footed' at 1.58, 1.84 and again at 1.148, so he is not simply given a new name each time."
+    },
+    {
+     "claim": "Is the key told too plainly by the stem?",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "No: the stem gives six beats and the two lines, and the reader must still set the longer opening beside the shorter name. It is close, so nothing more should be added."
+    },
+    {
+     "claim": "Context: 'Homer has names of several lengths for each of his heroes'",
+     "result": "uncertain",
+     "source": "https://ecommons.cornell.edu/server/api/core/bitstreams/0e3da6a6-ef98-4af1-b974-bf0999b0da83/content",
+     "note": "'Each' is too flat: what was found says only that for each measure there is as a rule one name with its epithet, and no page opened says that every hero has several. FIX: 'for his chief heroes.'"
+    },
+    {
+     "claim": "Context: the ships on the beach are 'swift' too",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad1.html",
+     "note": "1.488, 'swift-faring ships'; they stand in rows on the beach at 14.30-36."
+    }
+   ]
+  },
+  "f4ada3b475": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the singer told it just as it happened",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerOdyssey8.html",
+     "note": "8.487-491, Murray: 'for well and truly dost thou sing of the fate of the Achaeans, all that they wrought and suffered ... as though haply thou hadst thyself been present, or hadst heard the tale from another.' At 8.496-498 he asks for the horse, 'if thou dost indeed tell me this tale aright.' The Greek of 489 is 'kata kosmon', in due order, and the next line makes the sense plain."
+    },
+    {
+     "claim": "Stem: 'nobody ever came to them'",
+     "result": "error",
+     "source": "https://www.theoi.com/Text/HomerOdyssey8.html",
+     "note": "Nausicaa says only 'no other mortals have dealings with us' (6.204-205), and her father says otherwise: 'no man soever who comes to my house, abides here long in sorrow for lack of sending' (8.31-33), and 'we give safe convoy to all men' (8.566). FIX: 'Its people lived far out in the sea, they said, and had no dealings with other men.' It still shuts out the thought that they had heard the news from Troy."
+    },
+    {
+     "claim": "He did not tell his name; cloak over his head; wept; the islanders were delighted",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerOdyssey8.html",
+     "note": "8.83-95; only the king saw it. His name comes at 9.19."
+    },
+    {
+     "claim": "A cut of his own meat; praised above all men; the Muse or Apollo",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerOdyssey8.html",
+     "note": "8.474-488: 'verily above all mortal men do I praise thee, whether it was the Muse, the daughter of Zeus, that taught thee, or Apollo.'"
+    },
+    {
+     "claim": "Wrong choices: the tears; the joy; the glory",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerOdyssey9.html",
+     "note": "None is praised in this speech. But soon after (9.3-11) he tells the king that nothing is finer than when joy holds a whole people and they sit listening to a singer. That is a different speech, and 'everyone' is false since he wept, so the choice stays wrong. Keep 'everyone' in it, and keep the stem's words on the Muse and Apollo, which fix the speech."
+    },
+    {
+     "claim": "Context: 'Nobody else in the hall could have known that'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerOdyssey8.html",
+     "note": "Right in sense: he alone had been at Troy. Clearer: 'He was the only man in the hall who could know that.'"
+    },
+    {
+     "claim": "Context: Homer asks the Muses for the same before the list of ships",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad2.html",
+     "note": "2.484-486: 'ye are goddesses and are at hand and know all things,' and men hear only a rumor."
+    },
+    {
+     "claim": "Context: 'So the old poets began by calling on them'",
+     "result": "uncertain",
+     "source": "https://www.theoi.com/Text/HomerIliad2.html",
+     "note": "One reason, and the one that Homer gives; the Muses were asked for a fine song too (Theogony 104). FIX: 'That is one reason why the old poets began by calling on them.'"
+    }
+   ]
+  },
+  "bbcf1bbc4d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The Muses' words, the insult, the staff, the voice, the order to sing of the gods",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html",
+     "note": "Theogony 22-34, Evelyn-White, word for word as the stem quotes them: 'mere bellies'; 'we know how to speak many false things as though they were true; but we know, when we will, to utter true things.'"
+    },
+    {
+     "claim": "Key: 'They had told one poet the truth, and the other a lie'",
+     "result": "uncertain",
+     "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B18A1EC1D06B38953A921C3968651111/9781316678541c1_p17-51_CBO.pdf/hesiod-and-the-poetics-of-lyric.pdf",
+     "note": "The lines say what the Muses CAN do, and not what they did; by the same words both poets might have been told false things. Scholars read them as a blow at Homer, or at other poets on the birth of the gods, or as a claim to authority (the Cambridge chapter, seen in search extracts only). So the flat past is too much. FIX, stem: 'Going by what the Muses said to Hesiod, how might that have come about?' Key: 'They might have told one poet the truth, and the other a lie', with the other three choices in the same form ('They might have ...')."
+    },
+    {
+     "claim": "Aphrodite: a daughter of Zeus in Homer; from the sea before Zeus was born in Hesiod",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad5.html",
+     "note": "Iliad 5.312 (daughter of Zeus) and 5.370-371 (her mother Dione); Theogony 188-206, and Zeus is born only at 453 and after."
+    },
+    {
+     "claim": "Wrong choice: 'left each of the poets to make up his own tale'",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html",
+     "note": "Some modern readers take 'false things like true ones' for the poet's own invention. The stem's 'By what the Muses said' and 'breathed a voice into him' keep it wrong; do not drop either."
+    },
+    {
+     "claim": "Wrong choices: one part of the truth each; less for a shepherd",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HesiodTheogony.html",
+     "note": "Neither is said; the two births cannot both be true."
+    },
+    {
+     "claim": "The oldest poem that puts the gods all in order",
+     "result": "ok",
+     "source": "https://www.worldhistory.org/Theogony/",
+     "note": "Search extracts of this page and of users.pfw.edu/dfleming/HesiodTheogony1.pdf call it the oldest surviving Greek account of its kind. Grokipedia goes only as far as 'one of the earliest surviving.' It holds with 'that we have'."
+    },
+    {
+     "claim": "Context: hitting at Homer, or a warning to expect a story unlike that of one's own town",
+     "result": "ok",
+     "source": "https://theconversation.com/the-ancient-greeks-had-alternative-facts-too-they-were-just-more-chill-about-it-131815",
+     "note": "Both are given by scholars (the first in the Cambridge chapter above)."
+    },
+    {
+     "claim": "Context: Herodotus on Homer and Hesiod",
+     "result": "ok",
+     "source": "https://www.uvm.edu/~bsaylor/classics/hdt.2.50.html",
+     "note": "2.53. He gives it as his own opinion; 'said' is fair."
+    }
+   ]
+  },
+  "a4df4f1998": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the blame was to fall on Medea and not on Corinth",
+     "result": "ok",
+     "source": "https://diotima-doctafemina.org/translations/greek/hypotheses-and-selected-scholia-to-euripides-medea/",
+     "note": "Scholion on line 9: 'A story is prevalent among scholars, which Parmeniskos also sets forth, that Euripides, upon receipt of five talents from the Corinthians, transferred to Medea the charge of murdering the children.' Aelian, Varia Historia 5.21, has it too. The stem rightly calls it a tale."
+    },
+    {
+     "claim": "Seven boys and seven girls of the best families, every year, to make up for the children",
+     "result": "ok",
+     "source": "https://diotima-doctafemina.org/translations/greek/hypotheses-and-selected-scholia-to-euripides-medea/",
+     "note": "Scholion on line 264 (Parmeniscus): an oracle told them to atone, and 'every year seven boys and seven girls of the most notable citizen families among the Corinthians' spend a year in the goddess's precinct."
+    },
+    {
+     "claim": "Context: in other old tellings the people of Corinth killed the children, in the temple",
+     "result": "ok",
+     "source": "https://diotima-doctafemina.org/translations/greek/hypotheses-and-selected-scholia-to-euripides-medea/",
+     "note": "Parmeniscus: the women of Corinth, at the altar of Hera Akraia. Creophylus: the kin of Creon, who then blamed Medea. Pausanias 2.3.6: stoned by the Corinthians. There is another old telling, Eumelus in Pausanias 2.3.11: Medea hid each child in Hera's temple, thinking to make it immortal, and failed. No wrong choice rests on it. 'In some other old tellings' would be safer still."
+    },
+    {
+     "claim": "Medea poisons the bride and kills her two sons with a sword; he left her for the king's daughter",
+     "result": "ok",
+     "source": "https://classics.mit.edu/Euripides/medea.html",
+     "note": "'Come, take the sword'; the poisoned robe and crown."
+    },
+    {
+     "claim": "A festival of Dionysus with a prize; the play came last of the three",
+     "result": "ok",
+     "source": "https://diotima-doctafemina.org/translations/greek/hypotheses-and-selected-scholia-to-euripides-medea/",
+     "note": "Hypothesis: 'Euphorion won first prize, Sophocles second, and Euripides third.'"
+    },
+    {
+     "claim": "Wrong choices: pity for the king; mourning in Athens; the prize for a play about Corinth",
+     "result": "ok",
+     "source": "https://diotima-doctafemina.org/translations/greek/hypotheses-and-selected-scholia-to-euripides-medea/",
+     "note": "No source gives any of these."
+    },
+    {
+     "claim": "Was Euripides the first to have Medea do it?",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Medea_(play)",
+     "note": "Not settled (Neophron). The question does not say that he was."
+    }
+   ]
+  },
+  "2275e09974": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a poet should hide such things, and not show them",
+     "result": "ok",
+     "source": "https://web.viu.ca/johnstoi/aristophanes/frogs.htm",
+     "note": "About 1052-1054, Johnston: 'No, it was there. But it's a poet's task to conceal disgrace, not put it on parade.' Rogers has the same sense."
+    },
+    {
+     "claim": "The order of what is said",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7998/7998-h/7998-h.htm",
+     "note": "Women and slaves speak (948-950); Seven Against Thebes (1021-1022); never a woman in love (1043-1044); the harm to the city (1049-1051); Phaedra (1052); the answer (1053-1056). The stem keeps it."
+    },
+    {
+     "claim": "Who died in the Phaedra play",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Frogs",
+     "note": "Phaedra and her stepson Hippolytus, in Euripides's Hippolytus. 'Both of them' is the two just named, and right."
+    },
+    {
+     "claim": "Wrong choices: end them well; leave the story as it is; show them punished",
+     "result": "ok",
+     "source": "https://livingpoets.dur.ac.uk/w/index.php/Plutarch,_On_how_the_young_man_should_listen_to_the_poets_4.19e",
+     "note": "Aeschylus says none of them in the play. He goes on that poets must 'say useful things' (1056, Johnston), which is near to the first but speaks of no changed ending. 'Show such things punished in the end' is close to what EURIPIDES is said to have answered about his Ixion (Plutarch 19e: he did not take him off the stage before he had nailed him to the wheel). It is not Aeschylus's answer, so the choice stays wrong."
+    },
+    {
+     "claim": "Context: children have a teacher, and grown men the poets",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7998/7998-h/7998-h.htm",
+     "note": "'For boys a teacher at school is found, but we, the poets, are teachers of men.'"
+    },
+    {
+     "claim": "Context: Dionysus judges; he came for Euripides and took Aeschylus home",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Frogs",
+     "note": ""
+    }
+   ]
+  },
+  "22040e6a69": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: they might take words out, but must put none in",
+     "result": "ok",
+     "source": "https://livingpoets.awh.durham.ac.uk/w/index.php/Vita_Servii",
+     "note": "Servius's Life of Virgil: Augustus had Tucca and Varius correct the poem by this rule, to take out what was too much and to add nothing, and so we find half-finished verses such as 'hic cursus fuit.' It is in SERVIUS ONLY. The older life (Suetonius and Donatus) has no such rule from Augustus: there Virgil leaves his writings to the two friends on condition that they publish nothing that he would not have published, and Varius brings the poem out at Augustus's request with a few slight corrections. The context's 'an old note on the poem' is right, and must stay."
+    },
+    {
+     "claim": "The rule in Jerome's Chronicle",
+     "result": "ok",
+     "source": "https://www.tertullian.org/fathers/jerome_chronicle_03_part2.htm",
+     "note": "NOT FOUND: the page is cut off before the year. The question does not name Jerome, so nothing rests on it. Do not name him."
+    },
+    {
+     "claim": "Eleven years",
+     "result": "ok",
+     "source": "https://livingpoets.awh.durham.ac.uk/w/index.php/Vita_Servii",
+     "note": "Servius has eleven. The English of the older life on the Fordham page has twelve. Eleven may stand."
+    },
+    {
+     "claim": "Three years more; he called for the poem to burn it; nobody brought it",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+     "note": "'after devoting three entire years to the sole work of improving his poem'; 'constantly called for his book-boxes, intending to burn the poem himself.' He had also asked Varius before he left Italy, and Varius refused. 'If his friends had done as he asked' therefore holds."
+    },
+    {
+     "claim": "Augustus's letters, half joking and half threatening",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+     "note": "'entreating, and even jocosely threatening letters,' from his Cantabrian campaign."
+    },
+    {
+     "claim": "Stuck places left and passed over",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+     "note": "'that he might not check the flow of his thought, he left some things unfinished.'"
+    },
+    {
+     "claim": "Four opening lines not in it today",
+     "result": "ok",
+     "source": "https://livingpoets.awh.durham.ac.uk/w/index.php/Vita_Servii",
+     "note": "'Ille ego qui quondam ...', four lines before 'Arma virumque'. The older life has it from the grammarian Nisus. Many scholars doubt that they are Virgil's; 'people said' covers it."
+    },
+    {
+     "claim": "More than fifty other lines stop short, some after two or three words",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Aeneid",
+     "note": "'roughly 57'. 'disce omnis' (2.66) has two words and 'hic cursus fuit' (1.534) three."
+    },
+    {
+     "claim": "Wrong choices: finish and mark; change nothing; cut the unfinished lines",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/pwh/suet-vergil.asp",
+     "note": "All false: 'even leaving the incomplete lines just as they were,' and others 'tried to finish, but failed.'"
+    }
+   ]
+  },
+  "e3a7665835": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he had seen something forbidden, and had not meant to",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/Latin/OvidTristiaBkTwo.php",
+     "note": "Tristia 2.103-106, Kline: 'Why did I see anything? Why make my eyes guilty? Why was a mischief, unwittingly, known to me? Actaeon, unaware, saw Diana unclothed: none the less he became his own hounds' prey.' Also 3.5.49-50: 'my unknowing eyes saw an offence.'"
+    },
+    {
+     "claim": "Actaeon's fault was none",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses3.html",
+     "note": "Metamorphoses 3.141-142: the crime was Fortune's and not his. He strays in a wood that he does not know, and is changed before he can speak."
+    },
+    {
+     "claim": "Wrong choice: 'and had told of it'",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/Latin/OvidTristiaBkThree.php",
+     "note": "False by his own word: he told a friend all his secrets 'except that one that ruined me' (3.6.11-14). Modern guesses that he kept silent when he should have spoken do not fit this choice either."
+    },
+    {
+     "claim": "Wrong choices: 'after he was warned'; 'seen nothing at all'",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/Latin/OvidTristiaBkThree.php",
+     "note": "He speaks of no warning, and he says again and again that he saw."
+    },
+    {
+     "claim": "He was fifty; a poem and a mistake; the emperor's wound",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/Latin/OvidTristiaBkFour.php",
+     "note": "Tristia 4.10.95-98: ten Olympic victors since his birth, which he counts as fifty years. Tristia 2.207-210: 'two charges, carmen et error ... I'm not important enough to re-open your wound, Caesar.'"
+    },
+    {
+     "claim": "'for the rest of his life'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Exile_of_Ovid",
+     "note": "No term was set, and no pardon came; he died there. It holds as what happened. If the sentence is touched: 'sent him away, and never let him come back.'"
+    },
+    {
+     "claim": "Context: 'Most people today know the old stories in the way that he told them, with a smile'",
+     "result": "uncertain",
+     "source": "https://content.ucpress.edu/title/9780520394858/ovidsmetamorphosesexcerpt.pdf",
+     "note": "Too flat. A University of California Press excerpt says that Ovid did more than Hesiod and Homer to fix what we call Greek mythology (seen in a search extract; the file itself would not open). No source says 'most people', and the story just told, of Actaeon, is not told with a smile. FIX: 'Many of the old stories are best known today as he told them, often with a smile.'"
+    }
+   ]
+  },
+  "b98fbe36ed": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a tomb, and they said that he was buried in it",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html",
+     "note": "Lines 8-9, Mair: 'Cretans are ever liars. Yea, a tomb, O Lord, for thee the Cretans builded; but thou didst not die, for thou art for ever.'"
+    },
+    {
+     "claim": "He asks Zeus himself",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html",
+     "note": "Yes: 'did these or those, O Father, lie?'"
+    },
+    {
+     "claim": "'So the poet has to judge for himself. The Cretans always lie, he says.'",
+     "result": "uncertain",
+     "source": "https://www.loebclassics.com/view/callimachus-hymns_hymn_i_zeus/1921/pb_LCL129.19.xml",
+     "note": "Most readers, the Loeb introduction among them, take the line as the poet's own answer, so 'he says' can be defended. But it is an old saying given to the Cretan seer Epimenides, it follows a question put to Zeus, and one commentary asks whether Zeus himself is speaking (search extracts). The poem does not say. Wording that holds either way: 'So how is the poet to judge? \"Cretans always lie,\" says the hymn.'"
+    },
+    {
+     "claim": "Some say Crete, and others Arcadia; each had a holy mountain",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Pausanias8C.html",
+     "note": "Ida or Dicte, and Lycaeum (hymn, 4-7; Pausanias 8.38.2 and 8.38.7)."
+    },
+    {
+     "claim": "Made to be sung while wine was poured",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html",
+     "note": "'At libations to Zeus.' So the poem says; whether it was ever sung so is not known. 'speaks as if wine were being poured out to him' would be safe."
+    },
+    {
+     "claim": "No holy book, and no priest whose word would settle it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ancient_Greek_religion",
+     "note": "'without a centralized creed, sacred scripture'; priests 'without doctrinal authority.' It holds."
+    },
+    {
+     "claim": "Wrong choice: a cradle",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/CallimachusHymns1.html",
+     "note": "Line 47 of this same hymn has the baby Zeus laid in a golden cradle in Crete. The poet believes that, so it cannot give the Cretans away, and the choice is wrong; but it is the closest. It may stay."
+    },
+    {
+     "claim": "Wrong choice: a throne",
+     "result": "ok",
+     "source": "https://digi.ub.uni-heidelberg.de/diglit/cook1925bd2_2/0102",
+     "note": "Porphyry, Life of Pythagoras 17, tells of a throne spread each year for Zeus in the cave on Ida, beside the tomb. Nobody judged from it, and a throne does not make a god mortal, so it is wrong as an answer."
+    },
+    {
+     "claim": "Context: the Cretans went on showing the tomb",
+     "result": "ok",
+     "source": "https://digi.ub.uni-heidelberg.de/diglit/cook1925bd2_2/0102",
+     "note": "Cicero, On the Nature of the Gods 3.53: his tomb 'is shown in that island.'"
+    },
+    {
+     "claim": "Context: a hopeless task to count the peoples",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Pausanias4B.html",
+     "note": "Pausanias 4.33.1."
+    }
+   ]
+  },
+  "ad46495330": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a spear scratches his arm, and the dark blood runs out",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad21.html",
+     "note": "21.166-167, Murray: 'with the other he smote the right forearm of Achilles a grazing blow, and the black blood gushed forth.'"
+    },
+    {
+     "claim": "Stem: the Iliad 'never speaks of the river'",
+     "result": "error",
+     "source": "https://www.theoi.com/Text/HomerIliad15.html",
+     "note": "False as it stands, since the stem has just named the river Styx, and the Iliad names it more than once: 'the down-flowing water of Styx, which is the greatest and most dread oath for the blessed gods' (15.37-38), and again at 14.271. What it never tells is the dipping. FIX: 'and it never says that she dipped him. The oldest book we have that does is by Statius ...'"
+    },
+    {
+     "claim": "No old poem before Statius tells of it",
+     "result": "ok",
+     "source": "https://austriaca.at:443/0xc1aa5576 0x0024c999.pdf",
+     "note": "C. Harrauer, 'Why Styx?', Wiener Studien 123 (2010), 167-175, as a search extract gives her: the motif is found neither in literature before Statius nor in the art of archaic, classical and Hellenistic times, and Statius probably made it up (the file itself would not open). Wikipedia: 'None of the sources before Statius make any reference to this general invulnerability.' Hyginus 107, of uncertain date, has an arrow in 'the heel which was said to be vulnerable', and no river (https://topostext.org/work/206). An older tale has his mother use fire. The stem's 'the oldest book we have' holds."
+    },
+    {
+     "claim": "Statius tells of the river",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/StatiusAchilleid1A.html",
+     "note": "1.133-134, 1.268-270 ('would I had wholly!') and 1.480. He never names the heel, and the stem gives the heel only to 'most people'."
+    },
+    {
+     "claim": "Would another scene among the choices settle it?",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad18.html",
+     "note": "No. His mother's tears (18.94-96), the missiles of Apollo (21.277-278) and the two fates (9.410-416) are all in the Iliad, and all fit a man who can die by the heel."
+    },
+    {
+     "claim": "Some eight hundred years after Homer",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Achilles'_heel",
+     "note": "Homer in the 8th century BC, Statius in the 1st AD. It holds."
+    },
+    {
+     "claim": "Context: Midas's daughter is in no old telling; Hawthorne, 1851",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/32242/32242-h/32242-h.htm",
+     "note": "'a little daughter, whom nobody but myself ever heard of'; the preface is dated July 15, 1851 (some catalogs give 1852). Wikipedia's account of Midas has only sons in the old writers. No older telling of the daughter was found."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold; the errors are in stems and contexts. Would a fourteen-year-old care? cd043f0393: yes, the best story of the ten; cf03a8f590: hardly: this is the one that only tests what a scholar found (Parry's rule); f4ada3b475: yes; bbcf1bbc4d: yes: goddesses who say that they lie; a4df4f1998: yes, very much; 2275e09974: yes: the same quarrel as over films; 22040e6a69: yes for the burning, less for the rule itself; e3a7665835: yes; b98fbe36ed: yes, for the joke of a god's tomb; ad46495330: yes: detective work on a story that he knows. If one must go, let it be cf03a8f590, though it answers a core item of the outline. Not opened: Lord's own chapter (the Harvard page is empty; his words were read as others quote them at length), and Jerome's entry (page cut off). Most pages were read through a tool that returns short extracts, so quoted lines were checked as extracts of the named translation. Where a note says 'search extract', the page itself was not read."
+}
