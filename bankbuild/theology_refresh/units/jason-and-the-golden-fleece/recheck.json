@@ -1,0 +1,185 @@
+{
+ "unit": "jason-and-the-golden-fleece",
+ "questions": {
+  "62fbef9bdf": {
+   "verdict": "pass",
+   "why": "Hera as an old woman, the snow, the torrents, and Jason who carries her on his shoulders: Argonautica 3.66-74. Nobody else was willing, and the sandal stayed in the mud: Hyginus 13. The sandal given away is gone, and the roaring streams point to the river.",
+   "sources": [
+    "https://www.theoi.com/Text/ApolloniusRhodius3.html",
+    "https://topostext.org/work/206"
+   ]
+  },
+  "dd0132af0a": {
+   "verdict": "pass",
+   "why": "The altar, the stepmother's trick, and the ram that crossed the sky over land and sea: Apollodorus 1.9.1. The ram that swam, which one teller has, is no longer offered.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus1.html",
+    "https://www.theoi.com/Text/ApolloniusRhodius2.html"
+   ]
+  },
+  "3b54e65075": {
+   "verdict": "pass",
+   "why": "The dove, and the order to turn back if she dies, since it is better to yield to the gods: Argonautica 2.317-345. Phineus names no eagle, cup or calm sea. The tail feathers and the stern are right (2.549-606).",
+   "sources": [
+    "https://www.theoi.com/Text/ApolloniusRhodius2.html"
+   ]
+  },
+  "f08c720ae4": {
+   "verdict": "pass",
+   "why": "He scared the bulls off over the plain, threw a boulder, and crouched unseen behind his shield, and the men leaped on each other like hounds (Argonautica 3.1340-1376). Medea had said to cast it unseen. No rival is in any telling.",
+   "sources": [
+    "https://www.theoi.com/Text/ApolloniusRhodius3.html",
+    "https://www.theoi.com/Text/Apollodorus1.html"
+   ]
+  },
+  "ee995eaf13": {
+   "verdict": "pass",
+   "why": "Not loathing, and not love for the bride, but comfort, and royal brothers for his sons (Medea 547-597). What it cost them to be strangers is in the stem, and the king's order is gone.",
+   "sources": [
+    "https://classics.mit.edu/Euripides/medea.pl.txt"
+   ]
+  },
+  "9aeb5e29eb": {
+   "verdict": "pass",
+   "why": "She counts Jason among the three who are to die, then chooses what will hurt him most, and kills the boys. Euripides is named, and the context says that others differ. The oath is out of the stem, and the piece of the Argo is told as in the play.",
+   "sources": [
+    "https://classics.mit.edu/Euripides/medea.pl.txt",
+    "https://www.theoi.com/Text/Apollodorus1.html"
+   ]
+  },
+  "d328a0b0dc": {
+   "verdict": "pass",
+   "why": "The stem said that the king did not touch Jason, and never what might have held him back. No old teller found gives a reason in so many words, so none is claimed: the stem now puts two true things beside it. Jason was the nephew of Pelias (Diodorus 4.40; Valerius Flaccus 1; Apollodorus 1.9, a half-brother's son), and he had come to share the king's banquet. The key is Argonautica 1.15-17.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "But he did not lay a hand on Jason. He told him to go and fetch",
+     "new": "But Jason was his brother's son, and his guest, and the king did not touch him. He sent him to fetch"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/ApolloniusRhodius1.html",
+    "https://www.theoi.com/Text/DiodorusSiculus4C.html",
+    "https://www.theoi.com/Text/ValeriusFlaccus1.html",
+    "https://www.theoi.com/Text/Apollodorus1.html",
+    "https://grokipedia.com/page/Pelias"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "But he did not lay a hand on Jason. He told him to go and fetch",
+     "new": "But Jason was his brother's son, and his guest, and the king did not touch him. He sent him to fetch"
+    }
+   ],
+   "was": "af0983fe20"
+  },
+  "cc84b9f528": {
+   "verdict": "pass",
+   "why": "The stem told of the betrayal and not of its cost, so secrecy and mercy for her father fitted as well. Now it says that she would have to leave his house for good: she forsakes her native land (Argonautica 3.1131-1136), asks how she could come into her father's sight (4, her speech to Jason), and in Euripides cannot turn to the house that she left. The oath is Apollodorus 1.9.23.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "But to do it she would have to betray her own father.",
+     "new": "But to do it she would have to betray her own father, and leave his house for good."
+    },
+    {
+     "where": "question",
+     "old": "and she could bring him through",
+     "new": "and could bring him through"
+    },
+    {
+     "where": "question",
+     "old": "she said that she would help Jason only if he swore her an oath first",
+     "new": "she would help only if he swore her an oath first"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus1.html",
+    "https://www.theoi.com/Text/ApolloniusRhodius3.html",
+    "https://www.theoi.com/Text/ApolloniusRhodius4.html",
+    "https://classics.mit.edu/Euripides/medea.pl.txt"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "But to do it she would have to betray her own father.",
+     "new": "But to do it she would have to betray her own father, and leave his house for good."
+    },
+    {
+     "where": "question",
+     "old": "and she could bring him through",
+     "new": "and could bring him through"
+    },
+    {
+     "where": "question",
+     "old": "she said that she would help Jason only if he swore her an oath first",
+     "new": "she would help only if he swore her an oath first"
+    }
+   ],
+   "was": "7ec3f23728"
+  },
+  "57d428a190": {
+   "verdict": "pass",
+   "why": "The lie was only hinted at, the eyes turned away led to a wrong choice, and 'Why?' could ask for her reason. Ovid: she feigned a quarrel with her husband, and put herbs of no potency in the water. He blames neither their eyes nor the king's sleep, and nothing had run out. In the context, Jason asks her to punish Pelias, and both are driven out: Apollodorus 1.9.27.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "She had quarreled with Jason, she told them, and they took her in.",
+     "new": "She pretended that she had quarreled with Jason, and they took her in."
+    },
+    {
+     "where": "question",
+     "old": "as he slept, with their eyes turned away, and Medea",
+     "new": "as he slept, and Medea"
+    },
+    {
+     "where": "question",
+     "old": "But he stayed dead. Why?",
+     "new": "But he stayed dead. What had gone wrong with the magic?"
+    },
+    {
+     "where": "context",
+     "old": "The quarrel was a lie too. Medea flew",
+     "new": "Ovid's Medea flew"
+    },
+    {
+     "where": "context",
+     "old": "In other tellings she and Jason were driven out of the country, and they went to live in Corinth.",
+     "new": "In another old telling, Jason had asked her to make the king pay for his crimes, and both of them were driven out of the country. They went to live in Corinth."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/OvidMetamorphoses7.html",
+    "https://www.theoi.com/Text/Apollodorus1.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "She had quarreled with Jason, she told them, and they took her in.",
+     "new": "She pretended that she had quarreled with Jason, and they took her in."
+    },
+    {
+     "where": "question",
+     "old": "as he slept, with their eyes turned away, and Medea",
+     "new": "as he slept, and Medea"
+    },
+    {
+     "where": "question",
+     "old": "But he stayed dead. Why?",
+     "new": "But he stayed dead. What had gone wrong with the magic?"
+    },
+    {
+     "where": "context",
+     "old": "The quarrel was a lie too. Medea flew",
+     "new": "Ovid's Medea flew"
+    },
+    {
+     "where": "context",
+     "old": "In other tellings she and Jason were driven out of the country, and they went to live in Corinth.",
+     "new": "In another old telling, Jason had asked her to make the king pay for his crimes, and both of them were driven out of the country. They went to live in Corinth."
+    }
+   ],
+   "was": "3757009078"
+  }
+ }
+}

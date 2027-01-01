@@ -1,0 +1,112 @@
+{
+ "unit": "persephone-and-the-land-of-the-dead",
+ "questions": {
+  "6edd71eec4": {
+   "verdict": "pass",
+   "why": "The Sun tells Demeter that Zeus gave the girl to Hades (Hymn 77-79), and nobody had told her the truth (44-46). The nap is gone. No telling has a bribe, a bet, or a Zeus who is afraid of Hades.",
+   "sources": [
+    "https://www.theoi.com/Text/HomericHymns1.html"
+   ]
+  },
+  "9c67ff6c61": {
+   "verdict": "pass",
+   "why": "Demeter would have robbed the gods of their gifts and sacrifices, had Zeus not seen it (Hymn 310-313). Zeus sees it before he sends them to beg, and the stem now has that order. That people honor the gods is told, so the key no longer comes from nowhere.",
+   "sources": [
+    "https://www.theoi.com/Text/HomericHymns1.html"
+   ]
+  },
+  "8ea1bcce1d": {
+   "verdict": "pass",
+   "why": "She comes up when the earth blooms with the flowers of spring, and has the rest of the year with her mother (Hymn 398-403; 441-447). Each rival is a yearly bargain now, and none is in any telling.",
+   "sources": [
+    "https://www.theoi.com/Text/HomericHymns1.html",
+    "https://www.theoi.com/Text/OvidMetamorphoses5.html"
+   ]
+  },
+  "7aee139d25": {
+   "verdict": "pass",
+   "why": "The coin is the boatman's fare, and Lucian's joke is told rightly (Charon and Menippus). All four choices stand at the river now. No Greek telling has a bridge with a keeper, a river god who is paid, or a chariot sent for the dead.",
+   "sources": [
+    "https://www.theoi.com/Khthonios/Kharon.html",
+    "https://ftp.theoi.com/Text/LucianDialoguesDead1.html"
+   ]
+  },
+  "5bfd651ae2": {
+   "verdict": "pass",
+   "why": "The unburied roam the bank for a hundred years, and Orontes and Leucaspis were drowned with their ship (Aeneid 6.325-336). The key is not built by the stem now. The tomb and the name of the place are right (6.378-381).",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid6.html"
+   ]
+  },
+  "595494ed62": {
+   "verdict": "pass",
+   "why": "'Wounded fighting for their country' is what Virgil says. The two roads, the triple wall, the river of flames, and the sun and stars of their own are all there (Aeneid 6.540-551; 637-665).",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid6.html"
+   ]
+  },
+  "9b0db24cc5": {
+   "verdict": "pass",
+   "why": "Both old errors are gone: souls take the lives of animals too, and Plato himself speaks of the river of Forgetfulness at the end. Er is the messenger, and he alone is kept from drinking.",
+   "sources": [
+    "https://classics.mit.edu/Plato/republic.11.x.html"
+   ]
+  },
+  "812a167e4e": {
+   "verdict": "pass",
+   "why": "'One thing to her in secret, against her will' sounded like something far worse than food, and nothing told of a law. Demeter asks 'by what trick' he beguiled her, and gives the rule that whoever has tasted food there must go back (Hymn 393-404). Ovid has the rule too, as decreed by the Fates. He gave her the seed secretly (371-374). No ring, shadow or oath is in the Hymn.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "But he did not mean to lose his queen, and before she left he did one thing to her in secret, against her will.",
+     "new": "But he meant to keep her. His land had a law of its own, and before she left he secretly used it to trick her."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomericHymns1.html",
+    "https://www.theoi.com/Text/OvidMetamorphoses5.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "But he did not mean to lose his queen, and before she left he did one thing to her in secret, against her will.",
+     "new": "But he meant to keep her. His land had a law of its own, and before she left he secretly used it to trick her."
+    }
+   ],
+   "was": "3ebb551a42"
+  },
+  "cdf6a279fd": {
+   "verdict": "pass",
+   "why": "The run halfway home and the false sleep fitted as well as the key. Now the trick begins as soon as the dead arrive, which is what Hesiod says: he fawns on those who go in, and devours those he catches going out (Theogony 769-773). A new choice takes the place of the run halfway home: no passage on the dog has one head that is gentle while another bites, or any head that does other than the rest.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "It had \"a cruel trick\" to play on the dead. What was it?",
+     "new": "It had \"a cruel trick\" to play on the dead, and the trick began as soon as they arrived. What was it?"
+    },
+    {
+     "where": "choices",
+     "old": "It let each of them run halfway home, and then dragged him back",
+     "new": "One of its heads licked each of them, and then the next one bit him"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HesiodTheogony.html",
+    "https://www.theoi.com/Ther/KuonKerberos.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "It had \"a cruel trick\" to play on the dead. What was it?",
+     "new": "It had \"a cruel trick\" to play on the dead, and the trick began as soon as they arrived. What was it?"
+    },
+    {
+     "where": "choices",
+     "old": "It let each of them run halfway home, and then dragged him back",
+     "new": "One of its heads licked each of them, and then the next one bit him"
+    }
+   ],
+   "was": "b769647953"
+  }
+ }
+}

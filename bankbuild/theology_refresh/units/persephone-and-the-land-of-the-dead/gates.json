@@ -1,15 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "6edd71eec4: no scene reader has tried these choices: ['He had given her to Hades, and told her mother nothing', 'He had taken gold from Hades later, to say nothing', 'He had lost her to Hades in a bet, and lied to her mother']",
-  "9c67ff6c61: no scene reader has read this stem",
-  "3ebb551a42: no scene reader has read this stem",
-  "8ea1bcce1d: no scene reader has tried these choices: ['Persephone had to stay below, and was sending flowers to her mother', 'Demeter had forgiven Hades again, as she had to do once a year']",
-  "7aee139d25: no scene reader has tried these choices: ['To pay the keeper of the bridge, who let nobody cross for nothing', 'To pay the god of the river, who would hold the water back for him', 'To pay Hades, who would send his chariot to fetch him over']",
-  "5bfd651ae2: no scene reader has read this stem",
-  "b769647953: no scene reader has read this stem",
-  "595494ed62: no scene reader has read this stem",
-  "9b0db24cc5: no scene reader has read this stem"
+  "812a167e4e: no scene reader has read this stem",
+  "cdf6a279fd: no scene reader has read this stem"
  ],
  "questions": {
   "6edd71eec4": {
@@ -30,11 +23,11 @@
    ],
    "flag": []
   },
-  "3ebb551a42": {
+  "812a167e4e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(103>70)"
+    "voice: too_long(104>70)"
    ],
    "flag": []
   },
@@ -62,11 +55,11 @@
    ],
    "flag": []
   },
-  "b769647953": {
+  "cdf6a279fd": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(61>55)"
+    "voice: long(70>55)"
    ],
    "flag": []
   },
@@ -95,5 +88,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 2
 }
