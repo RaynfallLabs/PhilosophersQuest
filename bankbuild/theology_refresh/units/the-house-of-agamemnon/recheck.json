@@ -1,0 +1,124 @@
+{
+ "unit": "the-house-of-agamemnon",
+ "questions": {
+  "edc4389f3a": {
+   "verdict": "pass",
+   "why": "IA 1211-1275: the mad desire of the host to sail, and the daughters in Argos killed with him and with her.",
+   "sources": [
+    "http://classics.mit.edu/Euripides/iphi_aul.html"
+   ]
+  },
+  "76474c80bc": {
+   "verdict": "pass",
+   "why": "IA 98-107, 607-612, 1532-1618: the false wedding, the gifts, the deer, and her doubt.",
+   "sources": [
+    "http://classics.mit.edu/Euripides/iphi_aul.html"
+   ]
+  },
+  "0f35e4f385": {
+   "verdict": "pass",
+   "why": "Sound. 918-949: he will not be fawned on like a barbarian; the gods are honored thus; Priam, 'if he had achieved your triumph'; the sandals. It is a small thing beside the cloth itself, so it is the one to leave out.",
+   "sources": [
+    "https://www.theoi.com/Text/AeschylusAgamemnon.html"
+   ]
+  },
+  "4909ba666d": {
+   "verdict": "pass",
+   "why": "1095-1129, 1242-1252: Thyestes's children, the bull and the cow, 'lull your speech', 'What man is he'.",
+   "sources": [
+    "https://www.theoi.com/Text/AeschylusAgamemnon.html"
+   ]
+  },
+  "7e640f742a": {
+   "verdict": "pass",
+   "why": "Eum. 604-608, 657-666: not of one blood; the nearest tie; the nurse of the seed; Athena as the proof.",
+   "sources": [
+    "https://www.theoi.com/Text/AeschylusEumenides.html"
+   ]
+  },
+  "f6f96da79e": {
+   "verdict": "pass",
+   "why": "Eum. 34-38 (hands and knees), 690-699 (fear), 752-753, 795-796 (not defeated), 990-991 (the good in those terrible faces).",
+   "sources": [
+    "https://www.theoi.com/Text/AeschylusEumenides.html"
+   ]
+  },
+  "a6c333bc38": {
+   "verdict": "pass",
+   "why": "'That curse' had never been named. The stem now tells, early and far from the question, that his father had murdered his own brother's children (1583-1602), that one death had led to another (1338-1342), and that the old men speak of a curse in the house (1565-1566). No son was named, so 'a pardon from her son' fell at once; the old men have just threatened her with exile, and she never asks for their pardon (1410-1425, 1567-1576), so that stands in its place. The key's words are not in the new sentences.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "so that his warships could sail. The old men loved their king.",
+     "new": "so that his warships could sail. Long before that, his father had murdered his own brother's children. One death had led to another, and the old men called it a curse on the house. But they loved their king."
+    },
+    {
+     "where": "choices",
+     "old": "A pardon from her son for killing his father",
+     "new": "A pardon from the old men for killing their king"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/AeschylusAgamemnon.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "so that his warships could sail. The old men loved their king.",
+     "new": "so that his warships could sail. Long before that, his father had murdered his own brother's children. One death had led to another, and the old men called it a curse on the house. But they loved their king."
+    },
+    {
+     "where": "choices",
+     "old": "A pardon from her son for killing his father",
+     "new": "A pardon from the old men for killing their king"
+    }
+   ],
+   "was": "f9c7d3821d"
+  },
+  "4b1d6275cb": {
+   "verdict": "pass",
+   "why": "Sound. 'The place that belonged to a son' rests on a custom that nobody has heard of; a prince's gold is a thing that a reader can weigh, and it does not answer her cry that nobody else could have cut the lock. The dream, the lock, the footprints, the snare and the cloth: LB 164-234; no gold is told of anywhere. Euripides's Electra answers all three proofs (513-546).",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "It was laid in the place that belonged to a son",
+     "new": "It was tied with gold, like a gift from a prince"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/AeschylusLibation.html",
+    "http://classics.mit.edu/Euripides/electra_eur.html"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "It was laid in the place that belonged to a son",
+     "new": "It was tied with gold, like a gift from a prince"
+    }
+   ],
+   "was": "4b1d6275cb"
+  },
+  "6a86587d01": {
+   "verdict": "pass",
+   "why": "Sound. The Furies were said only to hunt, so 'their own old trade' did not yet say blood for blood. They mean to drink his blood and drag him down below (264-268), and follow a killer until he goes beneath the earth (334-340): 'to death' says it. The blessings stand in the play's order (937-987).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "to hunt down people who had shed the blood of their own family.",
+     "new": "to hunt to death anyone who had shed the blood of his own family."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/AeschylusEumenides.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "to hunt down people who had shed the blood of their own family.",
+     "new": "to hunt to death anyone who had shed the blood of his own family."
+    }
+   ],
+   "was": "22a06262ab"
+  }
+ }
+}

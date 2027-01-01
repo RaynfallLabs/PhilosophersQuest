@@ -1,15 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "edc4389f3a: no scene reader has read this stem",
-  "76474c80bc: no scene reader has read this stem",
-  "0f35e4f385: no scene reader has read this stem",
-  "4909ba666d: no scene reader has read this stem",
-  "f9c7d3821d: no scene reader has read this stem",
-  "4b1d6275cb: no scene reader has read this stem",
-  "7e640f742a: no scene reader has read this stem",
-  "f6f96da79e: no scene reader has read this stem",
-  "22a06262ab: no scene reader has read this stem"
+  "a6c333bc38: no scene reader has read this stem",
+  "4b1d6275cb: no scene reader has tried these choices: ['It was tied with gold, like a gift from a prince']"
  ],
  "questions": {
   "edc4389f3a": {
@@ -44,11 +37,11 @@
    ],
    "flag": []
   },
-  "f9c7d3821d": {
+  "a6c333bc38": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(173>85)"
+    "voice: too_long(200>85)"
    ],
    "flag": []
   },
@@ -84,14 +77,14 @@
    ],
    "flag": []
   },
-  "22a06262ab": {
+  "6a86587d01": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(143>85)"
+    "voice: too_long(144>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 2
 }
