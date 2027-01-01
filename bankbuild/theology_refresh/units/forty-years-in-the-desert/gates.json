@@ -1,15 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "8293972327: no scene reader has tried these choices: ['They drove them out of the camp, to live by themselves']",
-  "f17bdd222f: no scene reader has read this stem",
-  "3982dd949f: no scene reader has read this stem",
-  "9ee5241874: no scene reader has tried these choices: ['He struck the loudest of the rebels with the staff']",
-  "b1df486ba1: no scene reader has read this stem",
-  "6c060bccff: no scene reader has read this stem",
-  "856f468fce: no scene reader has read this stem",
-  "3e9eea1713: no scene reader has tried these choices: ['Time enough to teach the people all that he knew', 'A promise that God would speak to the people himself']",
-  "686f4e896b: no scene reader has tried these choices: ['One day in the land, and then he must come back to die', 'A sight of the people going over the river before he died']"
+  "b1df486ba1: no scene reader has tried these choices: ['Anyone who had been bitten could touch it and be well again']",
+  "41894d705e: no scene reader has read this stem"
  ],
  "questions": {
   "8293972327": {
@@ -20,19 +13,19 @@
    ],
    "flag": []
   },
-  "f17bdd222f": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(133>85)"
-   ],
-   "flag": []
-  },
-  "3982dd949f": {
+  "4d65a8a7e7": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(135>85)"
+   ],
+   "flag": []
+  },
+  "b61159839d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
@@ -62,11 +55,11 @@
    ],
    "flag": []
   },
-  "856f468fce": {
+  "41894d705e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(133>85)"
+    "voice: too_long(146>85)"
    ],
    "flag": []
   },
@@ -86,7 +79,7 @@
    ],
    "flag": []
   },
-  "686f4e896b": {
+  "de74d5d50d": {
    "fail": [],
    "warn": [],
    "info": [
@@ -95,5 +88,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 2
 }
