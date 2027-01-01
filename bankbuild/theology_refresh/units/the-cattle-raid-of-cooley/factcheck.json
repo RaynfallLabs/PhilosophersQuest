@@ -1,0 +1,590 @@
+{
+ "unit": "the-cattle-raid-of-cooley",
+ "questions": {
+  "c56ef5b627": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Which telling: the later one (Book of Leinster) only",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "The older form has no talk in bed and no counting; it opens with the army. Nothing in it speaks against the scene."
+    },
+    {
+     "claim": "Key: he would not belong to a woman",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "'He had been a calf of one of Medb's cows'; 'he deemed it unworthy of him to be counted as a woman's property', so he took his place among the king's cows. Dunn: he 'deemed it no honour to be in a woman's possession'. The bull was indeed born to one of her own cows."
+    },
+    {
+     "claim": "The talk: better off since she married; rich already; a man living on his wife's property",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "'I was well-off before marrying you'; 'for you are a man dependent on a woman's marriage-portion'. Dunn: 'a man dependent upon a woman's maintenance is what thou art'."
+    },
+    {
+     "claim": "The counting, in order; equal; 'not a penny'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "The least valuable things first (pails, tubs), then rings, clothes, sheep, horses, swine, cattle; equal at each count. 'As if she owned not a penny of possessions.'"
+    },
+    {
+     "claim": "Old Irish law: an insult was paid for, and a great man was paid more than a small one",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Early_Irish_law",
+     "note": "Yes. Honour-price covers 'injuries, insults, or killings', and ran from seven cumals for a king to one or less for the lower freemen. The same rule by rank: https://en.wikipedia.org/wiki/Early_Irish_law ."
+    },
+    {
+     "claim": "'A man who lived on his wife's riches was paid by her rank, and not by his own'",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T102030.html",
+     "note": "True as the rule, but the law text has exceptions: he 'is paid honour-price in accordance with his wife's status if she holds all the property', unless he has a higher property qualification in his own right, or is 'more godly, more high-born or more estimable than she'. O Corrain says the same (https://celt.ucc.ie/marriage_ei.html). Medb says it of Ailill herself in the tale: he has no claim to honour-price for an insult but the claim that she has. FIX: 'But a man who lived on his wife's riches was, as a rule, paid by her rank, and not by his own.'"
+    },
+    {
+     "claim": "Wrong choices: so small a herd; a stronger bull; to be sold",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Only the one reason is given, in O'Rahilly and in Dunn. None of these is in either."
+    },
+    {
+     "claim": "Context: a husband not mean, not jealous, not afraid; she is open-handed and brave",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "'A husband without meanness, without jealousy, without fear', each with its reason. She sends for Mac Roth, who names the brown bull in Ulster."
+    }
+   ]
+  },
+  "59c7bd9aa0": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Which telling: the later one only",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "The older form has no embassy for a loan. Nothing in it speaks against the scene."
+    },
+    {
+     "claim": "Key: she had been sure from the start that asking would not be enough",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "'There is no necessity to smooth the knots, Mac Roth, for it was certain' that 'he would not be given freely if he were not given by force, and he shall so be given'. Dunn: 'There is no need to polish knots over such affairs as that, macRoth; for it was known'. 'From the start' is our own addition; the text says 'it was certain' or 'it was known'. Closer: 'It had been plain all along that asking would not be enough'."
+    },
+    {
+     "claim": "The offer: a year's loan, fifty heifers; land and a chariot if he comes himself",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Also the bull back again, and Medb's 'intimate friendship'."
+    },
+    {
+     "claim": "The owner's joy and the bursting seams",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16464/pg16464.txt",
+     "note": "Dunn has him leap for joy so that the seams of his flock-bed split; O'Rahilly: 'in his pleasure he shook himself so that the seams of the flock-beds beneath him burst asunder'."
+    },
+    {
+     "claim": "What each messenger says",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "First: a generous man, in whose house we are. Second: his king is more generous, yet it is a great act of generosity to give nine messengers such a bull. A third comes up: 'if the bull were not given willingly, he would be given perforce'. The stem's shortening is fair."
+    },
+    {
+     "claim": "Who tells the owner",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "The butler (Dunn: the steward), who brings in food and drink, hears it, and goes to Daire."
+    },
+    {
+     "claim": "'In the morning the owner swore that the queen would never have the bull by fair means'",
+     "result": "error",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "He swears the same NIGHT, as soon as the servant tells him, in O'Rahilly and in Dunn. In the morning the messengers ask to be taken to the bull, and he refuses; Mac Roth pleads that drunken talk should not be heeded. FIX: 'A servant heard it, and told his master, who swore that the queen would never have the bull by fair means. In the morning he would not give him up. So they went home with nothing, and their leader told her how it had come about.'"
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "None is said by her. The excuse of drink is Mac Roth's, made to Daire and not by Medb. She offers no higher price."
+    },
+    {
+     "claim": "Context: she calls up the armies of the rest of Ireland",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "At once after this speech she sends to her seven sons, to the sons of Magu, and to Cormac and Fergus, the exiles of Ulster. The text speaks of the armies of the four great provinces once the march is under way, so the sentence is fair."
+    }
+   ]
+  },
+  "d76739d270": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Which telling: the older one, and of this champion (Nad Crantail)",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "The later form has the stakes, the birds and the boast, but no beard, no lamb and no 'I am not Cu Chulainn' in this episode. There the false beard is for another champion, Loch, who will not fight a beardless boy; Medb's women tell Cu Chulainn to put on one of blackberry juice. So 'in one old telling' is right and needed."
+    },
+    {
+     "claim": "Key: he has a false beard put on, and meets the man",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'Smear a false beard on me. The champion refuses to fight with me since I am beardless.' Faraday: 'I cannot get the warrior to fight me without a beard.' 'It was done for him.' Asked of his driver, Laeg. This version does not say what it was made of."
+    },
+    {
+     "claim": "The lamb and the beardless boy",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/14391/pg14391.txt",
+     "note": "Faraday: 'I cannot bring the head of a little lamb to camp; I will not take the head of a beardless boy.' O'Rahilly turns the first half differently, with the same sense."
+    },
+    {
+     "claim": "'I am not Cu Chulainn at all.' 'Go around the hill to him.'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Word for word in O'Rahilly; Faraday: 'It is not I at all. Go to him round the hill.'"
+    },
+    {
+     "claim": "He sent word that he 'would not run from anyone'",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "The text has: 'he shall find me waiting there and I shall not flee from him'. FIX: 'and would not run from him.' The boast reaches him through Fiacha, sent by Fergus, and he answers through Fiacha."
+    },
+    {
+     "claim": "One man a day is better than a hundred every night, 'her side said'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Ailill in the older form, Medb in the later: both are 'her side'."
+    },
+    {
+     "claim": "Seventeen",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "In this very telling: Fergus, 'At the present time he is seventeen years old.' Also in the later one."
+    },
+    {
+     "claim": "Wrong choices: a friend with a beard; from behind; to the camp",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "None in O'Rahilly's or Faraday's older form, nor in the later one."
+    },
+    {
+     "claim": "Context: 'Later in the same telling the camp laughs at him again because he has no beard'",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'Again' is not right: the first time the camp laughed because he was said to have run, and only the champion spoke of the beard. In the scene, women tell him that he is jeered at in the camp. FIX: 'Later in the same telling he is laughed at in the camp because he has no beard.' The grass and the spell are as told: 'they all thought that he had a beard.'"
+    }
+   ]
+  },
+  "5c447ca8a2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Which telling: the older one",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "The king's daughter and the last two speeches stand only there (and in Dunn, who borrows them). In the later form she comes unasked, as herself, to destroy him, and the milking ends without any talk. 'In one old Irish telling' is right."
+    },
+    {
+     "claim": "Key and the two last lines",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "O'Rahilly: 'But you told me that I should never get healing from you.' 'Had I known that it was you, I should never have healed you.' Faraday: 'You told me I should not have healing from you for ever.' 'If I had known it was you, I would not have healed you ever.'"
+    },
+    {
+     "claim": "Does he bless her knowing it?",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "In neither form. In the older he says that he did not know; in the later he is 'maddened by thirst', and nothing says that he knows her."
+    },
+    {
+     "claim": "The king's daughter: she loves him for his fame; a bad time; no meeting with a woman in this strife",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'I fell in love with you on hearing your fame'; 'It is not a good time at which you have come to us'; 'it is not easy for me to meet a woman while I am in this strife.'"
+    },
+    {
+     "claim": "The three shapes and their order",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Threatened and done in the order eel, gray she-wolf, hornless red heifer. In the later form: a white heifer with red ears, a black eel, a russet she-wolf. The stem follows the older, which it names."
+    },
+    {
+     "claim": "'Nothing but a blessing would heal her, he had told her, and she would never have one from him'",
+     "result": "error",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "The second half is not in his threats. Three times he says only: 'you shall suffer that blemish until you get a judgment blessing.' That it would never be from him stands only in her own words at the end, which the stem gives anyway. FIX: 'She would carry those wounds, he had told her, until she was given a blessing.'"
+    },
+    {
+     "claim": "The old woman: lame, half blind, milking; he is tired and thirsty; three drinks, three blessings, three cures",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "O'Rahilly: one-eyed and half blind; Faraday: 'blind and lame'. 'In great weariness', he asks for a drink; the thirst is spelled out in the later form. Head, eye and leg are healed, one for each drink."
+    },
+    {
+     "claim": "Wrong choices: would have healed her if asked; even; could never hate her",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Not in either form, nor in Faraday or Dunn. The first is against his own words."
+    },
+    {
+     "claim": "Context: 'the one thing that he had sworn not to give her'",
+     "result": "error",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "He swears nothing. FIX: 'and then she had gotten out of him, by a trick, the healing that she was never to have from him.'"
+    },
+    {
+     "claim": "Context: she offered help; the fall and the wound; the later telling has the three blessings",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'I shall help you in it.' 'It is not for a woman's body that I have come.' The eel throws him down, and Loch wounds him with the sword. The later form has the three drinks and blessings."
+    }
+   ]
+  },
+  "51868f0c87": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Which telling: the older one",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "In the later form Medb wins him with drink, gifts and pledges, and reports no word of Cu Chulainn's. 'In one old Irish telling' is right and needed."
+    },
+    {
+     "claim": "Key: that Ferdiad was sure to fall by his hand",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "O'Rahilly: 'he thought you should fall by his choicest feat of arms'. Faraday: he 'would not think it too much that you should fall by him as the first fruits of his prowess'. Dunn: 'he would not think it too much if thou shouldst fall by his hands'. 'Sure to fall' is a fair plain sense; the nearest would be 'That he would think nothing of it if Ferdiad fell by his hand'."
+    },
+    {
+     "claim": "Why he comes: the poets and their mockery",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Older: 'who might satirise him and disgrace him and put him to shame'. Later: 'he deemed it better to fall by shafts of valour and prowess and bravery' than by satire."
+    },
+    {
+     "claim": "What he is offered, and when he refuses",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "A chariot, land free of tax, a brooch, and her daughter as 'your wedded wife'. Then: 'you will keep them yourself if I am to go and fight with my foster-brother.' The order in the stem is right."
+    },
+    {
+     "claim": "'As if she had not heard him', making trouble",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'As if she had not heard Fer Diad at all', to stir up strife between them. She speaks to her own people."
+    },
+    {
+     "claim": "Wrong choice: that Ferdiad would do anything for gold",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Neither form has Medb say it, and neither man says it of the other at the ford."
+    },
+    {
+     "claim": "Wrong choice: that Ferdiad had never been his friend",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Not in either form. At the ford both own the old friendship; Cu Chulainn only recalls that Ferdiad once served him as a pupil."
+    },
+    {
+     "claim": "Wrong choice: that he had sworn to change sides",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Nowhere."
+    },
+    {
+     "claim": "Context: 'never found weakness or cowardice in me, day or night'; first man at the ford",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Both as told."
+    },
+    {
+     "claim": "Context: he was 'not the man whom he would have chosen to meet'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'I vow that he is not the one we would prefer to meet', and he gives the reason: 'not through fear of him indeed, but rather because of our great love for him.' That half-line would make a better ending for the context."
+    }
+   ]
+  },
+  "05ace4ebc9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Which telling: the later one only",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "The older form has one meeting at the ford, with no count of days, no evenings, no kisses and no herbs. Dunn follows the later. Nothing in the older speaks against the key. 'In the later telling of the old Irish tale' would be exact."
+    },
+    {
+     "claim": "Kisses, horses, fire",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "'Put an arm around the other's neck and kissed him thrice.' 'That night their horses were in one paddock and their charioteers at one fire.' The weapons go to the drivers first."
+    },
+    {
+     "claim": "Who sends what to whom",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Herbs: from Cu Chulainn, 'an equal amount was sent westwards by him across the ford to Fer Diad'. Food: from Ferdiad, 'an equal portion was sent northwards from him', because 'the purveyors of food to Fer Diad were more numerous'."
+    },
+    {
+     "claim": "Key: the reason for the herbs",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "'Lest the men of Ireland should say, if Fer Diad fell by him', that it was because of the advantage that he had in healing. Dunn gives the same reason."
+    },
+    {
+     "claim": "They did the same the next night",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Yes; on the second night it is spells and charms rather than herbs, shared in the same way."
+    },
+    {
+     "claim": "Wrong choices: grateful; until Ulster came; forgiven",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "The tale gives one reason for the herbs and one for the food; none of these."
+    },
+    {
+     "claim": "Context: 'for both men knew that one of them would die in the morning'",
+     "result": "error",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Only Ferdiad is said to know it, and what he knows is that one of them would fall that day, or both; it is told of the fourth morning. Cu Chulainn's knowledge is not told. Same in Dunn. FIX: 'On the third evening they parted without a kiss, two sad and tired men. Their horses did not stand in one field that night, and their drivers did not sit at one fire. Ferdiad came early in the morning, for he knew that one of them would die that day, or both.'"
+    }
+   ]
+  },
+  "d993fe1f06": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: they had been a game",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16464/pg16464.txt",
+     "note": "Dunn: 'All was play, all was sport, / Till came Ferdiad to the ford!' O'Rahilly, later form: 'Game was all and sport was all until it came to my meeting with Fer Diad on the ford', and four times 'All was play and sport compared with my meeting with Fer Diad on the ford'. It is in the OLDER form too: 'All was play and sport until I met with Fer Diad at the ford.' So the key holds in every form."
+    },
+    {
+     "claim": "Does the lament call the other fights anything else?",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16464/pg16464.txt",
+     "note": "No. In prose too: 'every combat and battle I have fought seems a game and a sport to me.' No dream, duty or burden in either form."
+    },
+    {
+     "claim": "'One of them had thrown nine sharp stakes at him, and he had danced on the point of each'",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Nine in the older form; in the later, 'thrice nine spits of holly'. The stem's three days, and the fourth, stand only in the later. To be right in both, drop the number. FIX: 'One of them had thrown sharp stakes at him, one after another, and he had danced on the point of each as it flew, and had gone on catching birds.' The dance and the birds are in both: 'sprang on to the top of that stake but it did not hinder him in his fowling'."
+    },
+    {
+     "claim": "Three days, and he dies on the fourth",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "The later form, Dunn and https://grokipedia.com/page/Ferdiad . The older counts no days."
+    },
+    {
+     "claim": "Carried over the river; he sinks down; the driver; 'what good to get up'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "North over the ford, so that the victory should be on the Ulster side; he faints beside him. 'Arise now for the men of Ireland will come to attack us.' 'What avails it me to arise now.'"
+    },
+    {
+     "claim": "Wrong choices: duty, dream, burden",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "None of the words, or the thought, is in the laments."
+    },
+    {
+     "claim": "Context: the mountain and the shade",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/16464/pg16464.txt",
+     "note": "Dunn: 'Yesterday, a mountain's size-- / He is but a shade to-day!' O'Rahilly: 'Yesterday he was huge as a mountain, today only his shadow remains.'"
+    },
+    {
+     "claim": "Context: taken away to be healed; could not fight for a long time",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "A few men of Ulster take him to the rivers to be washed and healed; he lies wounded until the last battle."
+    }
+   ]
+  },
+  "8ae80009e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he had promised to run from Cu Chulainn one day",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'I have promised to do that.' 'Begone then.' 'I agree, for you refused to encounter me when you were pierced with wounds.' Later form: 'you promised that you would flee before me when I should be wounded', and 'That has befallen me indeed.'"
+    },
+    {
+     "claim": "What they had agreed",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Older: 'Retreat a step from me, Cu Chulainn.' 'You in turn will retreat before me.' 'Even so indeed.' He went back 'so that on the day of the great battle Fergus might retreat before him'. In the later form it is Fergus who offers the exchange. The context follows the older."
+    },
+    {
+     "claim": "Does he go for that reason and no other?",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Yes. He goes at once on being reminded, and neither form gives another reason."
+    },
+    {
+     "claim": "The king's jeer",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Older: 'drove you into exile to dwell with wolves and foxes'. Later: 'drove you to dwell with deer and hare and fox'."
+    },
+    {
+     "claim": "The tail and the cat",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'I shall go over you as a tail goes over a cat.' Older form only (Dunn borrows it); the later has the mill, the woodbine and the hawk."
+    },
+    {
+     "claim": "Three thousand; others follow; the battle is lost",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'Fergus and his division of three thousand went away.' 'The men of Leinster and the men of Munster went away too.' Nine divisions are left, and Cu Chulainn beats the last at sunset. In the later form all the men of Ireland turn with Fergus."
+    },
+    {
+     "claim": "He 'hated to run from any man'; her whole army saw it",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "'I am loath to do that, to flee before one man on the Foray of Cuailnge.' 'In the presence of the men of Ireland.'"
+    },
+    {
+     "claim": "Wrong choices: old lands; the queen would cheat him; strong enough to kill him",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "None in either form."
+    },
+    {
+     "claim": "Context: 'Go after him, Fergus!'; too lively; until his turn comes around",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Word for word in the older form."
+    },
+    {
+     "claim": "Context: the king's son takes his arm; the tops of three hills",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "'Grasped him by the arm' in the older form, clasped him in his arms in the later. In both forms he is TOLD to strike the hills instead. 'So he struck' may stand."
+    }
+   ]
+  },
+  "c93c9a7cad": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: when he was home again his heart burst",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Later form: in his own land he turns his back to the hill, 'and his heart broke like a nut in his breast'. Dunn the same. In the OLDER form he dies at Druim Tairb 'between Ulster and Ui Echach', on his way, with no word of his heart. So the stem must name the later telling."
+    },
+    {
+     "claim": "'She had sent the brown bull off to her own country before it began'",
+     "result": "error",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Wrong. In the later form (and Dunn) she sends him as the army flees, AFTER Fergus has gone: 'Then Medb covered the retreat of the men of Ireland and she sent the Donn Cuailnge around to Cruachu', so that he at least would get there as she had promised. In the older form he is taken 'in the morning after the battle'. https://en.wikipedia.org/wiki/T%C3%A1in_B%C3%B3_C%C3%BAailnge also puts it after the battle. FIX: 'In the later telling of the Irish tale she lost the last battle. But as her army fled, she had the brown bull sent around to her own fort, and so she had what she came for.'"
+    },
+    {
+     "claim": "Three bellows, all day, all night, the morning",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "'He bellowed loudly three times.' They fight till night; then people could only listen. In the older form there is no bellow at the fort, and they fight a day and a night."
+    },
+    {
+     "claim": "'The men wanted to stop him, but Fergus told them to let him go where he liked'",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "The later form, which the rest of the stem follows, has the men not knowing which of the two it was, and Fergus says: 'leave him alone if it is the Findbennach Ai, and if it is Donn Cuailnge, leave him his triumph.' In the older form the men come on to KILL him, and Fergus 'insisted that he should go wherever he pleased'. FIX: 'In the morning one of them came past the queen's fort, with what was left of the other on his horns. It was the brown one. Let him have his triumph, said Fergus, a great warrior, and nobody stopped him.'"
+    },
+    {
+     "claim": "Wrong choice: he never found his home, and went wild in the hills",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "False in both. But in the older form he does die short of home, which is one more reason to name the later telling."
+    },
+    {
+     "claim": "Wrong choices: hidden by his old owner; sent for again",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Neither form."
+    },
+    {
+     "claim": "Context: he turned on the women and children of his own country",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "'Great slaughter on them', before he dies. Later form and Dunn."
+    },
+    {
+     "claim": "Context: 'and their herds were equal'",
+     "result": "error",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "Our own reckoning: no form counts the herds again. FIX: 'So neither the queen nor her husband had a great bull anymore.'"
+    },
+    {
+     "claim": "Context: peace, and seven years",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "Older form only: 'For seven years after that no one was killed between them in Ireland.' FIX: 'In the older telling they made peace with Ulster, and for seven years nobody on either side was killed.'"
+    },
+    {
+     "claim": "Context: places named for the pieces",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301012.html",
+     "note": "In both forms."
+    }
+   ]
+  },
+  "5f44ed6147": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'That he does not believe it, and that parts of it are for fools'",
+     "result": "error",
+     "source": "https://celt.ucc.ie/published/G301035.html",
+     "note": "Too strong. The Latin: 'Sed ego qui scripsi hanc historiam aut uerius fabulam quibusdam fidem in hac historia aut fabula non accommodo' = there are certain things in it that he does not believe. And he goes on that some of it is like the truth ('quaedam similia uero, quaedam non'), which the context itself tells. O'Rahilly: 'give no credence to the various incidents related in it'; https://anglandicus.blogspot.com/2018/01/the-tain-bo-cuailnge-12th-century-review.html : 'do not give credence to certain things'. FIX: 'That he does not believe all of it, and that parts of it are for fools'."
+    },
+    {
+     "claim": "The blessing in Irish",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/G301035.html",
+     "note": "'Bendacht ar cech oen mebraigfes go hindraic Tain amlaid seo & na tuillfe cruth aile furri.' O'Rahilly: 'A blessing on every one who shall faithfully memorise the Tain as it is written here and shall not add any other form to it.' The stem's words are fair."
+    },
+    {
+     "claim": "What stands first, and where",
+     "result": "ok",
+     "source": "https://codecs.vanhamel.nl/Book_of_Leinster_colophon_to_the_T%C3%A1in_b%C3%B3_C%C3%BAailnge",
+     "note": "'Finit', then the blessing in Irish, then the Latin, in the Book of Leinster, p. 104b, second half of the 12th century. Not in the older form, which ends 'Finit. Amen.'"
+    },
+    {
+     "claim": "'A man of the Church'",
+     "result": "uncertain",
+     "source": "https://anglandicus.blogspot.com/2018/01/the-tain-bo-cuailnge-12th-century-review.html",
+     "note": "Likely, not certain: he is not named. Padraig O Neill (Celtica 23, 1999) takes him for a churchman, probably the head of a writing room or a monastery school. The chief scribe of the book was an abbot, but at least six hands wrote it (https://grokipedia.com/page/Book_of_Leinster), and no source read says which wrote the Tain. FIX: 'a man, most likely of the Church, came to the end'."
+    },
+    {
+     "claim": "Did one man write both notes?",
+     "result": "ok",
+     "source": "https://codecs.vanhamel.nl/Book_of_Leinster_colophon_to_the_T%C3%A1in_b%C3%B3_C%C3%BAailnge",
+     "note": "Not settled by any source read. The stem gives the blessing to nobody, which is right. Keep it so."
+    },
+    {
+     "claim": "Wrong choices: parts left out; a curse; sorry to stop",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/G301035.html",
+     "note": "Nothing of these in either note."
+    },
+    {
+     "claim": "Context: demons, poets, likely and not, 'for the delectation of foolish men'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301035.html",
+     "note": "O'Rahilly word for word. If the key takes 'not all of it', the context needs no change."
+    },
+    {
+     "claim": "Context: the poets had lost the tale; the ghost of Fergus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fergus_mac_R%C3%B3ich",
+     "note": "The poets knew only parts, and the ghost told it to ONE of them, at his grave. 'Told it to them again' is loose. FIX: 'came and told it again to one of them.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "The two old forms (older = Book of the Dun Cow and Yellow Book of Lecan; later = Book of Leinster) differ as each first check says. Read through WebFetch in short pieces: O'Rahilly of both at CELT, Faraday 1904, Dunn 1914; the two notes at the end also in the original (CELT G301035). SPARE 1 (Fergus at the river): holds for the older form, and must say 'In the older telling': the wine, 'Go after him, Fergus!' from all, and the key are there word for word. The later form has no wine, and there Medb cries 'Pursue him', and he answers that he will not chase him farther and that they should not belittle the flight that he put him to. All three wrong choices are false in both. 'In the great battle' is the teller's word and not Fergus's: say only 'and he would do the same for Cu Chulainn one day'. It cannot stand with 8ae80009e1: its stem tells that key, and that context tells its key. SPARE 3 (the three hills): needs mending. In BOTH forms he is told to strike the hills (by Cormac, and in the older also by Conall Cernach). 'Had waited for years' and 'for one man's wrong' are not in the text. Wording that holds (later form): 'The king's own son had left Ulster with Fergus, and was fighting on the same side. He threw his arms around Fergus, and begged him to think of the honor of Ulster, and not to destroy his own people. Fergus told him to get away. He could not live, he said, if he did not strike his three great blows that day. Then strike something else, said the young man, and your anger will pass. What did Fergus strike?' Key: 'The tops of three hills, which he cut off'. If it is used, the last two sentences of the context of 8ae80009e1 must go, for they tell it. SPARE 4 (the boy who stared): holds after two repairs. Before the hair, Cu Chulainn cuts the turf from under his feet (both forms), and in the older form also cuts his clothes off without a scratch, so 'What did he do to him?' has more than one true answer. Say: 'First he cut the turf from under his feet, so that he fell on his back with it on top of him. Go home, he said, but he would not. What did Cu Chulainn do next?' (later form), or name the clothes too (older). And Fergus had promised to protect him only 'provided that you do not provoke a quarrel': put that in. Foster son of Medb: older form; the later has 'a stripling of the household of Medb and Ailill'. The wooden weapons: older form. Key right in both: shaved as with a razor, and no blood. Change the choice of the chariot: Fergus drags the body home behind one. LIGHTEST: d76739d270 (the false beard): a joke, and a small thing in the tale. d993fe1f06 is the thinnest in clues, but it is the best-known line, and it is in both forms: keep it. PAIRS: no stem or context tells another question's key. 05ace4ebc9 should stand before d993fe1f06, which tells who won. BEST-KNOWN SCENES WITHOUT A QUESTION: how Cu Chulainn kills Ferdiad, with the spear cast from the foot; and Cu Chulainn finding Medb helpless after the battle and sparing her (both forms; in the later he will not strike from behind, and lets her army go home under his protection), which is in no stem or context. The ghost of Fergus is only in a context."
+}
