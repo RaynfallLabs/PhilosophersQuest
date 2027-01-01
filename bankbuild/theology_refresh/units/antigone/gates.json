@@ -1,91 +1,98 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "bf82e5c6ac: no scene reader has read this stem",
+  "4088d9e170: no scene reader has read this stem",
+  "6629f80bd9: no scene reader has read this stem",
+  "76eaf71003: no scene reader has read this stem",
+  "266c87d337: no scene reader has read this stem",
+  "fac51f2753: no scene reader has read this stem",
+  "b37c75f52a: no scene reader has read this stem",
+  "74614389b2: no scene reader has read this stem",
+  "2c8587cdcb: no scene reader has read this stem",
+  "52ecff17b7: no scene reader has read this stem"
+ ],
  "questions": {
-  "e5dc6a02ed": {
+  "bf82e5c6ac": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(161>85)"
+    "voice: too_long(174>85)"
    ],
    "flag": []
   },
-  "45eb191d94": {
+  "4088d9e170": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(131>85)"
+    "voice: too_long(153>85)"
    ],
    "flag": []
   },
-  "8d4338bde1": {
+  "6629f80bd9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(155>85)"
+    "voice: too_long(158>85)"
    ],
    "flag": []
   },
-  "8d65a88b9e": {
+  "76eaf71003": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(138>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): god"
-   ]
-  },
-  "c11c03e917": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(149>85)"
+    "voice: too_long(140>85)"
    ],
    "flag": []
   },
-  "54d9cf21ca": {
+  "266c87d337": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(147>85)"
+    "voice: too_long(151>85)"
    ],
    "flag": []
   },
-  "3287efe42f": {
+  "fac51f2753": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(134>85)"
+    "voice: too_long(146>85)"
    ],
    "flag": []
   },
-  "34e1e0c832": {
+  "b37c75f52a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(152>85)"
+    "voice: too_long(136>85)"
    ],
    "flag": []
   },
-  "d4f5542864": {
+  "74614389b2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(170>85)"
+    "voice: too_long(153>85)"
    ],
    "flag": []
   },
-  "96a8e86c58": {
+  "2c8587cdcb": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(150>85)"
+    "voice: too_long(173>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): told"
-   ]
+   "flag": []
+  },
+  "52ecff17b7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(166>85)"
+   ],
+   "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }
