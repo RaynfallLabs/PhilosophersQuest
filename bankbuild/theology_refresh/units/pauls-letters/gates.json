@@ -1,16 +1,35 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "19a058d086: no scene reader has read this stem",
+  "58678155fa: no scene reader has read this stem",
+  "e5b48beab2: no scene reader has read this stem",
+  "bd89ae8907: no scene reader has read this stem",
+  "723df998ff: no scene reader has read this stem",
+  "f4e382a9a1: no scene reader has read this stem",
+  "7d70f79e7c: no scene reader has tried these choices: ['Nora meant to be gentle with her brother, and heard herself shouting at him again']",
+  "0390430fec: no scene reader has read this stem",
+  "c87eddbdd6: no scene reader has read this stem",
+  "683742fe68: no scene reader has read this stem"
+ ],
  "questions": {
-  "76cf696004": {
+  "19a058d086": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(146>85)"
+    "voice: too_long(178>85)"
    ],
    "flag": []
   },
-  "adfafc8a08": {
+  "58678155fa": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(166>85)"
+   ],
+   "flag": []
+  },
+  "e5b48beab2": {
    "fail": [],
    "warn": [],
    "info": [
@@ -18,41 +37,29 @@
    ],
    "flag": []
   },
-  "a51d647e7c": {
+  "bd89ae8907": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(163>85)"
+    "voice: too_long(165>85)"
    ],
    "flag": []
   },
-  "ede02e0fe5": {
+  "723df998ff": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(164>85)"
+   ],
+   "flag": []
+  },
+  "f4e382a9a1": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(174>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): jew"
-   ]
-  },
-  "e9305cb00c": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(188>85)"
-   ],
    "flag": []
-  },
-  "718ee34bad": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(166>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): slav"
-   ]
   },
   "7d70f79e7c": {
    "fail": [],
@@ -62,32 +69,30 @@
    ],
    "flag": []
   },
-  "1b32d5173c": {
+  "0390430fec": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(155>85)"
+    "voice: too_long(176>85)"
    ],
    "flag": []
   },
-  "c7438f6ac2": {
+  "c87eddbdd6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(152>85)"
+    "voice: too_long(172>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): count, don, someth"
-   ]
+   "flag": []
   },
-  "3a4a806e67": {
+  "683742fe68": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(151>85)"
+    "voice: too_long(171>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }
