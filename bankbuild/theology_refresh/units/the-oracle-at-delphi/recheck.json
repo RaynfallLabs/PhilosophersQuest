@@ -79,7 +79,7 @@
     "https://lexundria.com/hdt/1.55-1.56/mcly"
    ]
   },
-  "59c1a76d56": {
+  "f0473455ff": {
    "verdict": "pass",
    "why": "The reader's thin is mended. The custom is told at the start: the hymn has people bring whole herds when they come 'to seek oracles', and those who asked at Delphi had to bring an offering. 'He promised them no wonder' is true of his whole answer in the hymn, which speaks only of what people will bring. Neither line says sheep or food.",
    "mend": [
@@ -110,7 +110,15 @@
      "new": "and called them foolish for worrying. He promised them no wonder. What did he say"
     }
    ],
-   "was": "398fa0aa18"
+   "was": "398fa0aa18",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "He promised them no wonder.",
+     "new": "He promised them no miracle."
+    }
+   ],
+   "was_late": "59c1a76d56"
   }
  }
 }
