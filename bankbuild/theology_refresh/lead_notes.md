@@ -66,6 +66,9 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
   was spared. Baldr may still ask why nobody struck the killer down there and then, but the key must be the next thing (what the gods did in their grief, or
   who was sent to Hel), unless the two read as plainly different questions.
 
+- `the-stories-in-paint-and-stone` (T4): what the friends did when Jesus said that one of them would betray him ("Is it I?") is keyed in
+  `the-last-supper-and-the-garden`. The painting question must key the picture (which moment Leonardo chose, or how he marks Judas), and not the friends' question.
+
 ## For the pick (which of the ten to leave out)
 - `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.
 - `wise-king-solomon`: David has Solomon crowned (now f1623ea9ec) is the one to leave out.
