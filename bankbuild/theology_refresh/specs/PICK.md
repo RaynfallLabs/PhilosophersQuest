@@ -21,7 +21,7 @@ The brief tells you how many questions to leave out in each strand. They come fr
    - A generic label, venue or bare number as the answer where a named person, thing or deed was there to ask (the Wonder Pattern).
 4. **Least central.** Among questions that are all sound, leave out the ones furthest from the goal: an obscure detail before a core fact of the grade, a curiosity before the idea every kid should know.
 
-Keep every unit at no fewer than 6 questions: a card has to teach a unit, and a unit of 4 is thin. Spread the cuts over the units rather than hollowing one out, unless rule 1 or 2 calls for it.
+Keep every unit at no fewer than 7 questions: a card has to teach a unit, and a unit of 5 is thin. Spread the cuts over the units rather than hollowing one out, unless rule 1 or 2 calls for it.
 
 **Output.** Write `bankbuild/theology_refresh/pick_T<n>.json`:
 ```json
