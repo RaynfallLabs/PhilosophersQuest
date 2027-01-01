@@ -1,0 +1,488 @@
+{
+ "unit": "holy-days",
+ "questions": {
+  "6bce70df70": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: by the rule built on 'me', each person at the table is to see himself as one who came out of Egypt",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Mishnah_Pesachim.10.5",
+     "note": "In each generation a person must see himself as if he had come out of Egypt; the proof given is Exodus 13:8. The Haggadah repeats it: https://www.sefaria.org/Pesach_Haggadah,_Magid,_Rabban_Gamliel's_Three_Things"
+    },
+    {
+     "claim": "The quoted words 'for me when I came out of Egypt' (Exodus 13:8)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Exodus+13%3A3-9&version=WEB",
+     "note": "World English Bible: 'It is because of that which Yahweh did for me when I came out of Egypt.'"
+    },
+    {
+     "claim": "The line comes 'near the end' of the story",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Haggadah",
+     "note": "Rabban Gamliel's three things, where the rule stands, close the telling (Magid), before the first psalms. The same verse is also used early on, in the answers to the wicked child ('for me', and not for him) and to the child who does not know how to ask. The stem says 'near the end', so it points to the right place."
+    },
+    {
+     "claim": "Context: 'The line says \"for me,\" they pointed out, and not \"for my forefathers.\"'",
+     "result": "error",
+     "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Pesachim.10.5?version=english",
+     "note": "The old teachers did not say this. In the Hebrew Mishnah the verse is quoted and nothing is added: 'forefathers' is not there. The words 'and not: for my forefathers' are the modern translator's explanation (they stand outside the bold type that marks the translation). The Haggadah does not set 'me' against the forefathers either: it says that God freed not only our ancestors, but us too along with them. FIX, first two sentences of the context: 'In every generation, those teachers said, a person must see himself as if he had come out of Egypt himself, and they gave the words \"for me\" as their proof. God freed not only their forefathers, the book for the night adds, but them as well.' (fact F3 needs the same change.)"
+    },
+    {
+     "claim": "The youngest child asks the questions",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Passover_Seder",
+     "note": "By custom the youngest who can; the Mishnah (10:4) says the son. Grokipedia, Passover Seder, says the same."
+    },
+    {
+     "claim": "Wrong choice: only reading out the words of Moses",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Exodus+13%3A3-9&version=WEB",
+     "note": "Moses does speak the verse (13:3), but he tells each father to say it of himself, and the rule says the same. Shut out by 'going by their rule'."
+    },
+    {
+     "claim": "Wrong choice: speaking for our forefathers",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Pesach_Haggadah,_Magid,_Rabban_Gamliel's_Three_Things",
+     "note": "The Haggadah says that it was not only the ancestors who were freed, but we too."
+    },
+    {
+     "claim": "Wrong choice: a warning that any of us could be made a slave again",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Passover_Seder",
+     "note": "The Haggadah does say elsewhere that in every generation enemies rise up against the Jews, but that passage speaks of being destroyed and saved, stands earlier, and is not built on the word 'me'. The stem ties the answer to the rule made out of 'me', so it cannot be defended."
+    },
+    {
+     "claim": "Context: bitter herb, often horseradish, for the bitter lives of the slaves",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Mishnah_Pesachim.10.5",
+     "note": "Exodus 1:14; horseradish: Wikipedia and Grokipedia, Passover Seder."
+    }
+   ]
+  },
+  "488146b4e2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a wrong done to another person is not cleared until that person has been appeased",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Mishnah_Yoma.8.9",
+     "note": ""
+    },
+    {
+     "claim": "The day clears away wrongs done to God for those who repent",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Mishnah_Yoma.8.8",
+     "note": "Repentance alone clears light wrongs; for grave ones it holds the punishment off until Yom Kippur comes and atones."
+    },
+    {
+     "claim": "The fast runs 'from one evening to the next'; the holiest day; in the fall",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Yom_Kippur",
+     "note": "About 25 hours, sunset to nightfall; Leviticus 23:32 'from evening to evening'. September or October."
+    },
+    {
+     "claim": "Wrong choice: ate forbidden food",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Mishneh_Torah,_Repentance.2.9",
+     "note": "Maimonides' own example of a wrong between a person and God, cleared by repentance and Yom Kippur."
+    },
+    {
+     "claim": "Wrong choice: stayed away from prayer",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Yoma.86a",
+     "note": "A duty to God left undone: forgiven as soon as he repents. Nothing has to be done first."
+    },
+    {
+     "claim": "Wrong choice: 'used God's name in anger, day after day'",
+     "result": "uncertain",
+     "source": "https://www.sefaria.org/Mishneh_Torah,_Repentance.2.9",
+     "note": "It can be defended three ways. (1) In anger at whom? Maimonides names cursing another person, in the same passage, as a wrong to a person, for which one must go to him first. (2) Yoma 86a says that for profaning God's name not even repentance and Yom Kippur clear a man, only death; that is a public disgrace to God and not plain swearing, but the two lie close. (3) The commandment itself says that God will not hold him guiltless who misuses his name (Exodus 20:7), and the page debates it. FIX: 'The one who never thanked God for the good things he had'. That is a duty to God left undone, which repentance clears (Yoma 86a). Do not swap in Sabbath work or eating on a fast of the Torah: Yoma 86a says that for the gravest of these suffering must finish the work. Do not swap in a broken vow: a vow has to be undone first."
+    },
+    {
+     "claim": "Context: asks three times with friends, then need not ask again, and the one who refuses is in the wrong",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Mishneh_Torah,_Repentance.2.9",
+     "note": "He goes himself, then with three friends, a second and a third time; then the one who will not forgive is the sinner. (A man's own teacher is the one exception: no change needed.)"
+    }
+   ]
+  },
+  "c50bc695f6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the noise is to wipe out the name",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Shulchan_Arukh,_Orach_Chayim.690.17",
+     "note": "The gloss of Isserles: children draw Haman or write his name on wood or stones and strike them together to blot it out, and the noise in the synagogue came from this."
+    },
+    {
+     "claim": "Jewish children in France in the Middle Ages wrote the name on two stones and knocked them together at the name",
+     "result": "ok",
+     "source": "https://seforimblog.com/?p=156",
+     "note": "Sefer HaManhig (about 1204) tells it of the children of France and Provence, with 'the name of the wicked shall rot'; the Orhot Hayyim (its author died about 1330) adds the blotting out of Amalek; Abudirham in Spain repeats the custom with a midrash on wiping Amalek even from wood and stones. Also https://www.jta.org/2014/03/07/lifestyle/on-purim-answering-to-a-higher-grogger and Grokipedia, Purim. Most say 'smooth' stones; 'flat' is in Grokipedia. Either holds."
+    },
+    {
+     "claim": "Wrong choice: 'To keep it alive, so that nobody forgets what he did'",
+     "result": "uncertain",
+     "source": "https://www.biblegateway.com/passage/?search=Deuteronomy+25%3A17-19&version=WEB",
+     "note": "As an account of what the stones do to the name it is false, and no source gives it. But the law behind the custom says both: remember what Amalek did, blot out his memory, and do not forget. The second half of this choice is half of that law. FIX: 'To keep it alive for as long as the book is read'. That leaves only the claim about the name, which is plainly false."
+    },
+    {
+     "claim": "Context: 'The Bible told Israel to blot out the name of Amalek'",
+     "result": "uncertain",
+     "source": "https://www.biblegateway.com/passage/?search=Deuteronomy+25%3A17-19&version=WEB",
+     "note": "The Bible's word is 'memory' ('blot out the memory of Amalek from under the sky'); 'name' is the later law book's wording. FIX: 'The Bible told Israel to blot out the memory of Amalek, an old enemy, and Haman was counted as one of his line.'"
+    },
+    {
+     "claim": "Wrong choices: a warning to men like him; a joke, so that nobody is afraid",
+     "result": "ok",
+     "source": "https://outorah.org/p/40649",
+     "note": "Other reasons given for the noise: to curse and disgrace a wicked name, to show dislike at hearing it, to keep the children awake, to take part in the joy of the day. None of them is a warning to men like Haman, and disgracing is not joking away fear. Both are shut out by 'what the stones did' to a written name."
+    },
+    {
+     "claim": "Haman, the king of Persia, Esther",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Esther+3%3A8-13&version=WEB",
+     "note": ""
+    },
+    {
+     "claim": "Context: the name on the soles of shoes; others think the noise spoils the reading",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Purim",
+     "note": "Spanish and Portuguese Jews count it an improper interruption."
+    }
+   ]
+  },
+  "33d64f641c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: in holy things one goes up and does not go down",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Shabbat.21b",
+     "note": "One of two reasons given there for Hillel's way; the elder in Sidon who followed Hillel gave it as his own reason. The other reason, that the lights count the days that have come, is told in the context and is not a choice."
+    },
+    {
+     "claim": "Shammai from eight down to one, Hillel from one up to eight",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Shabbat.21b",
+     "note": ""
+    },
+    {
+     "claim": "Holy bread moved from a marble table to a gold one, and never set on marble again",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Mishnah_Menachot.11.7",
+     "note": "Two tables in the porch: new bread on the marble one on the way in; then the gold table inside all week; then the gold table in the porch on the way out, because one goes up in holy things and not down. Mishnah Shekalim 6:4 tells it in the same way in the translation read. Marble comes first in both, so the stem's order is right."
+    },
+    {
+     "claim": "The oil for one day burned for eight, when the Temple had been won back",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Shabbat.21b",
+     "note": "As the Talmud tells it: one sealed jar, enough for one day, burned for eight. The books of Maccabees do not have it (Grokipedia, Hanukkah). OPTIONAL, to say whose story it is: 'and, as the Talmud tells it, oil enough for one day burned in its lamp for eight'."
+    },
+    {
+     "claim": "Wrong choices: small and without show; the best that people have; carried on to the end",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Shabbat.21b",
+     "note": "None is given as a reason. 'Without show' runs against the custom, for the lights are set where the street can see them. 'The best' is a real idea in Jewish law, but it does not fit bread set on marble first, nor lights that grow."
+    },
+    {
+     "claim": "Context: the helper candle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hanukkah",
+     "note": ""
+    }
+   ]
+  },
+  "f470cccd1a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the people had slept late, and Moses had to wake them",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Shir_HaShirim_Rabbah.1.12.2",
+     "note": "The night was short and the sleep was pleasant; God came early; Moses woke them and led them out. Pirkei de-Rabbi Eliezer 41 says the same (https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.41). In the Magen Avraham (494) it is God who had to wake them. Both are 'an old Jewish story', so the key holds."
+    },
+    {
+     "claim": "Nobody was there to meet God, with thunder and trumpet",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Shir_HaShirim_Rabbah.1.12.2",
+     "note": "The midrash sets Isaiah 50:2 beside it: 'Why have I come and there is no man?'"
+    },
+    {
+     "claim": "'Those who sit and read all night say that they are making up for it.'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Tikkun_Leil_Shavuot",
+     "note": "Told as the one reason, and it is the second. The Magen Avraham (https://www.sefaria.org/Magen_Avraham.494.1) gives the Zohar's account of the pious of old first, and then the sleeping as the plain reason. Many give the Zohar's reason: they are dressing the bride, the Torah, for her wedding in the morning. FIX: 'Some of those who sit and read all night say that they are making up for it.' OPTIONAL in the context: 'Others say that they are dressing a bride for her wedding, and the bride is God's law.'"
+    },
+    {
+     "claim": "'On one night in early summer'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Shavuot",
+     "note": "In this century it falls between May 15 and June 14, which is late spring by the calendar. Grokipedia does say 'early summer'. FIX: 'On one night late in spring'."
+    },
+    {
+     "claim": "Fifty days after Passover; kept as the day when God gave the law",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shavuot",
+     "note": "Fifty days from the first day of Passover. The Bible itself calls it a harvest feast and does not tie it to Sinai; the rabbis did. The stem says 'Jews keep it in memory of', which holds."
+    },
+    {
+     "claim": "Wrong choices: a quarrel; lost in the dark; gone for food",
+     "result": "ok",
+     "source": "https://www.sefaria.org/Rashi_on_Exodus.19.2",
+     "note": "No version found has any of them. Rashi says that Israel camped there as one man with one mind, without the quarrels of other camps; Exodus 19:17 has Moses lead them out to the foot of the mountain where they were camped. Neither midrash, nor Wikipedia, nor Grokipedia tells of another mishap."
+    },
+    {
+     "claim": "Context: Christians keep their own Pentecost 'fifty days after Easter'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Pentecost",
+     "note": "It is seven weeks, 49 days, after Easter Sunday; it is the fiftieth day only if Easter itself is counted. FIX: 'Christians keep their own Pentecost on the fiftieth day, counting from Easter Sunday itself.'"
+    },
+    {
+     "claim": "Context: Pentecost means 'fiftieth'; Acts 2",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Acts+2%3A1-4&version=WEB",
+     "note": ""
+    }
+   ]
+  },
+  "5a4251f21b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "The two guesses (the sun feast; nine months from March 25), neither proved",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Date_of_the_birth_of_Jesus",
+     "note": "Also Grokipedia, Christmas, which leans to the counting, and https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/how-december-25-became-christmas/"
+    },
+    {
+     "claim": "'The two guesses do not fit together, and the scholars still argue.'",
+     "result": "error",
+     "source": "https://www.livescience.com/why-christmas-celebrated-december-25",
+     "note": "Some scholars say that they do fit. Philipp Nothaft of Oxford says that both may be true, and holds that the counting together with Christian talk of the sun explains it best (read in search results; the page itself refused). Susan Roll calls the two a false choice (by way of McGowan, Biblical Archaeology). FIX: 'The scholars still argue, and some of them think that there may be truth in both. Yet there is one thing that both guesses take for granted.'"
+    },
+    {
+     "claim": "Key: 'That nobody had kept a record of the day he was born'",
+     "result": "uncertain",
+     "source": "https://www.newadvent.org/cathen/03724b.htm",
+     "note": "Neither side says that the Church had a record, so the sense is right. But old writers did claim that one had been kept: Justin and Tertullian pointed to the Roman census papers, and Chrysostom, preaching about 386, said that anyone could look them up in Rome. Nobody is known to have seen them. 'Nobody had kept' is thus more than both sides grant. FIX, key and choice: 'That the Church had no record of the day he was born'. OPTIONAL in the context: 'Later a famous preacher, John Chrysostom, said that census papers in Rome would show the day, but nobody is known to have seen them.'"
+    },
+    {
+     "claim": "Rome kept December 25 by the 300s",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Christmas",
+     "note": "336, in the Roman calendar of 354. 'By the year 336' would be closer."
+    },
+    {
+     "claim": "The Gospels give no day or season",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Date_of_the_birth_of_Jesus",
+     "note": ""
+    },
+    {
+     "claim": "Context: Clement, about 200, knew of some who said May and others April",
+     "result": "ok",
+     "source": "https://www.newadvent.org/cathen/03724b.htm",
+     "note": "May 20; and April 19 to 21, as the sources reckon it."
+    },
+    {
+     "claim": "Wrong choices: coldest part of the year; kept every year by the first Christians; to replace a Roman feast",
+     "result": "ok",
+     "source": "https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/how-december-25-became-christmas/",
+     "note": "Neither guess needs a winter birth. Both begin from a Church that had no such feast in its first two centuries. The last belongs to one guess only."
+    }
+   ]
+  },
+  "e52a442976": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: three, from the three gifts",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Biblical_Magi",
+     "note": "'The chief cause' of the number; the same in Grokipedia, Biblical Magi, and Biblical Archaeology. The stem says 'most likely', which is right."
+    },
+    {
+     "claim": "Matthew never says how many, and does not call them kings",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Matthew+2%3A1-12&version=WEB",
+     "note": "'Wise men from the east', in the plural, and no number. They ask in Jerusalem, find the child in Bethlehem with Mary, kneel, and give three gifts."
+    },
+    {
+     "claim": "Spain, the evening of January 5, candy thrown",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cavalcade_of_Magi",
+     "note": "The kings and their pages both throw it."
+    },
+    {
+     "claim": "Syrian Christians used to count twelve",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Biblical_Magi",
+     "note": "'Often number twelve' in Syriac Christianity; not all of their books agree. OPTIONAL: 'Christians in Syria often counted twelve.'"
+    },
+    {
+     "claim": "Wrong choices: places in the story; the child's family; great kings of Israel",
+     "result": "ok",
+     "source": "https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/witnessing-the-divine/",
+     "note": "Other meanings given to the three: the Trinity, three ages of man, three parts of the world, and the kings of Psalm 72 (Tarshish, Sheba and Seba, who are not kings of Israel). None is a choice."
+    },
+    {
+     "claim": "Context: paintings under Rome with two and with four",
+     "result": "ok",
+     "source": "https://www.biblicalarchaeology.org/daily/biblical-topics/new-testament/witnessing-the-divine/",
+     "note": "Peter and Marcellinus has two; Domitilla has four. The oldest of all, in Priscilla, has three, so do not say that the oldest differ. The context does not."
+    },
+    {
+     "claim": "Context: called kings long after Matthew; Orthodox Epiphany marks the baptism; the cross in the water",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Epiphany_(holiday)",
+     "note": "Tertullian, about 200, says 'like kings'; common by 500."
+    }
+   ]
+  },
+  "99dd0ee52b": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Sunday is left out, for he rose on a Sunday",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Lent",
+     "note": "Six Sundays within the 46 days are not counted, since they recall the rising. US Catholic bishops: 'If Sundays are excluded from the count, the season lasts forty days' (https://www.usccb.org/resources/why-lent-40-days)."
+    },
+    {
+     "claim": "'In most Western churches ... it ends on the day before Easter.'",
+     "result": "error",
+     "source": "https://www.usccb.org/resources/why-lent-40-days",
+     "note": "Not for Catholics, who are most of the Western Christians: 'The season of Lent lasts from Ash Wednesday until the evening of Holy Thursday.' The fasting goes on to Easter, but the season has ended. Lutherans, Anglicans and Methodists end it on the Saturday (Wikipedia, Lent). The count of 46 is right for Ash Wednesday to Holy Saturday. FIX: 'In most Western churches it begins on Ash Wednesday, when a priest marks people's foreheads with ash. Rosa counts the days on a calendar, from Ash Wednesday to the day before Easter, and there are forty-six.'"
+    },
+    {
+     "claim": "Rosa may have her candy on Sundays, her grandmother says",
+     "result": "ok",
+     "source": "https://www.catholicculture.org/commentary/lenten-sacrifices-what-about-sundays/",
+     "note": "It holds as the grandmother's word. The US bishops, asked about this very thing, say that what one gives up is not ruled by the Church but by each person's conscience, and that it often does more good if kept on Sundays too. Also https://www.catholic.com/qa/do-we-fast-on-sundays-in-lent . OPTIONAL in the context, for 'Not every family takes the day off': 'Some families keep on through the Sundays too, and the Catholic Church leaves that to each person.'"
+    },
+    {
+     "claim": "'Many churches leave one day of each week out'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lent",
+     "note": "Western churches do; the Orthodox count the Sundays in their forty. 'Many' holds."
+    },
+    {
+     "claim": "Wrong choices: Friday, Saturday, Thursday",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Great_Lent",
+     "note": "Friday is the strictest day. Eastern churches ease Saturday as well as Sunday (Great Lent); the reason given is that it is the Sabbath (Orthodox Church in America, seen in search results), not the tomb, and the stem asks for the one day left out. No church found leaves out Thursdays."
+    },
+    {
+     "claim": "Context: ash from last year's palms; the words 'Remember that you are dust'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ash_Wednesday",
+     "note": "Genesis 3:19. Since 1969 a priest may say 'Repent, and believe in the Gospel' instead, so 'the priest often says' is safer than 'the priest says'."
+    }
+   ]
+  },
+  "ebf7fdbfd5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 'good' meant holy in the name Good Friday",
+     "result": "ok",
+     "source": "https://www.slate.com/blogs/browbeat/2014/04/18/why_is_good_friday_called_good_friday_the_etymology_and_origins_of_the_holiday.html",
+     "note": "The Oxford English Dictionary and Liberman, by way of Slate; Wikipedia, Grokipedia and https://www.wordorigins.org/big-list-entries/good-friday agree. The Oxford page itself could not be read."
+    },
+    {
+     "claim": "Good Wednesday",
+     "result": "ok",
+     "source": "https://www.slate.com/blogs/browbeat/2014/04/18/why_is_good_friday_called_good_friday_the_etymology_and_origins_of_the_holiday.html",
+     "note": "In the Oxford dictionary, for the Wednesday before Easter."
+    },
+    {
+     "claim": "Christmas as 'the good tide', the good time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Good_Friday",
+     "note": "Christmas or Shrovetide. Also https://www.dictionary.com/articles/good-friday-origin"
+    },
+    {
+     "claim": "'The Bible is still called \"the Good Book.\"' as one more case of the old meaning",
+     "result": "uncertain",
+     "source": "https://en.wiktionary.org/wiki/Good_Book",
+     "note": "Wikipedia and Dictionary.com put it here. But the name is not found before the 1700s (Wesley, 1775, in Wiktionary; 1801 in the Online Etymology Dictionary, from missionaries' talk), long after the Middle Ages, and no source read shows that it began with the old meaning. It also lends weight to the choice 'True, and worthy of trust'. FIX: cut the sentence. 'In all of these names' still has Good Friday, Good Wednesday and the good tide. OPTIONAL in the context: 'Some people hear the same old meaning in \"the Good Book,\" a name for the Bible.'"
+    },
+    {
+     "claim": "The other account: good because of what his death did",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Good_Friday",
+     "note": "Told in the stem as what many Christians say, and not a choice."
+    },
+    {
+     "claim": "Context: 'God's Friday' is a guess, and the old books show no sign of it",
+     "result": "ok",
+     "source": "https://www.slate.com/blogs/browbeat/2014/04/18/why_is_good_friday_called_good_friday_the_etymology_and_origins_of_the_holiday.html",
+     "note": "Liberman: out of the question. Zimmer: none of the dictionary's early examples suggest it. The old Catholic Encyclopedia and the United Methodist page still offer it, as a guess."
+    },
+    {
+     "claim": "Wrong choices: glad; sad; true",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Good_Friday",
+     "note": "No account gives any of them for these names. Sorrow is in the German name only."
+    },
+    {
+     "claim": "Context: Spanish and French 'Holy Friday', German 'Karfreitag'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Good_Friday",
+     "note": ""
+    }
+   ]
+  },
+  "d53464bafa": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he died at Passover, which comes at a full moon",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Date_of_Easter",
+     "note": "Easter is tied to Passover, and Passover begins on the 15th of a month of the moon, at or near the full moon (https://en.wikipedia.org/wiki/Passover)."
+    },
+    {
+     "claim": "The Gospels differ on the day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus",
+     "note": "Matthew, Mark and Luke have him die on the day of Passover; John on the day before (John 18:28; 19:14). 'At Passover' holds for both: do not change it to 'on Passover' or 'on the first day'."
+    },
+    {
+     "claim": "'The Gospels ... give no date for his death'",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Mark+14%3A12-16%3B+John+19%3A14&version=WEB",
+     "note": "True of a day of the month or a year. They do date it by the feast, and the next sentence of the stem leads to that."
+    },
+    {
+     "claim": "The rule, and the limits: late March to April 25",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Easter",
+     "note": "First Sunday after the first full moon on or after March 21, by the Church's own tables; March 22 to April 25."
+    },
+    {
+     "claim": "'Orthodox churches count by an older calendar'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Date_of_Easter",
+     "note": "Most do. The Orthodox Church of Finland keeps the Western date. FIX: 'Most Orthodox churches count by an older calendar, and their Easter is often later'. 'Often' is right: the two fall together in about three years of ten."
+    },
+    {
+     "claim": "Wrong choices: told his friends to look for him; the dark sky blamed on the moon; the moon left to choose",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Mark+14%3A1-2%3B+Luke+23%3A44-45&version=WEB",
+     "note": "No Gospel has the first two, and no source gives any of the three as the reason."
+    },
+    {
+     "claim": "Context: Passover begins in the middle of a month; Easter took its place from it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Date_of_Easter",
+     "note": "The Church later reckoned the moon for itself, apart from the Jewish calendar; the context does not say otherwise."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold in sense. No wrong choice is an explanation that a source gives for the custom; the weakest are 'used God's name in anger' (Yom Kippur) and 'so that nobody forgets what he did' (Purim), and both have a fix. Anything marked OPTIONAL is not needed for the question to be true. Seen only at second hand: the Oxford English Dictionary (by way of Slate, Wikipedia and Wordorigins), the Online Etymology Dictionary and the Live Science article (search results), the US bishops' question and answer on candy and Sundays (quoted by Catholic Culture and Catholic Answers), Sefer HaManhig, the Orhot Hayyim and Abudirham (by way of the Seforim Blog). Chrysostom's sermon was seen in the Catholic Encyclopedia and in search results, not in full."
+}
