@@ -134,6 +134,9 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `who-told-the-myths`: 8f8573a54a (the Muses give Hesiod his voice) helps 110c4a1f32 (the blind singer). If the order can be set, the singer comes first.
 - `the-house-of-agamemnon` 0f35e4f385 (whom she asked about on the purple cloth): the blind reader calls it a detail. The first to leave out of the ten.
 - `fate-and-courage`: the old retainer's speech at Maldon must have a question (facts.md, spare 1, with the choice 'To kill the man who had killed his lord' changed). Two Gunnars (8134d1bd90 and a8833dd8c4) are not to stand side by side.
+- `two-ends-of-the-world` dea64d272a (the signs and the fig tree, was d7c93a474c): thin at its last reading and mended ("for they would soon be set free"). STILL TO BE READ BLIND: put the unit on the next reading sheet.
+- `antigone` 992ada3c20 (Haemon) read blind again and clear.
+- `fate-and-courage`: three questions on Maldon and Njal's Saga each side; the two questions on Gunnar of Iceland (fbb3d5caf2 first, then ecee1dfa67) in that order if the order can be set.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
