@@ -111,3 +111,13 @@ both tell that he loves the king and that the sheriff is the king's officer; Q6 
 and Q8 about a name of 1262: neither tells the other's key. Q5 says "the good king" and does not name him.
 Kinds: the sign that told him 1 (Q1), reason 1 (Q2), turn 1 (Q3), the terms of a law 1 (Q4), why a story was changed 1 (Q5), what people believed 1 (Q6), what the evidence shows 3
 (Q7, Q8, Q9), what a change lets him say 1 (Q10). No twin.
+
+
+## Added at the revision round (2027-01-01)
+Looked up by the reviser; these back what is new in final.json.
+- F47. G 451-455: the prioress and Roger of Doncaster plan it together; "For the loue of a knyght ... That was her owne speciall". The gold (twenty pounds, and more whenever she likes) is from Child 120A, the text that this file calls A.
+- F48. Child 120B: Little John begs leave to burn the nuns' house; Robin never hurt a woman in all his life, "nor man in woman's company". https://www.boldoutlaw.com/rhbal/bal120b.html
+- F49. Munday: Robin is betrayed by his uncle, the Prior of York, and his steward, Warman, and all is put right when King Richard returns. https://robinhoodlegend.com/downfall-robert-earl-huntington/
+- F50. Hobsbawm, Bandits, ch. 3: the noble robber cannot be in real conflict with the fount of justice; in the Robin Hood stories the king acts on the word of evil counselors. He does not say in so many words what country people believed. That the ruler was thought just, and the harm laid on his officers, is from https://en.wikipedia.org/wiki/Na%C3%AFve_monarchism
+- F51. Robin Hood and the Monk (Child 119A): Little John wins five shillings, and Robin calls him a liar and strikes him; the monk knows Robin in the church; the king's seal; wine with the sheriff; Robin freed by night; the king: "Litul John has begyled vs bothe", "He is trew to his maister", Robin is bound to him for ever, speak no more of it; "a gode turne for an euyll"; he will not be master; he had killed the monk on the road. Another outlaw, Much, helps (and kills the page), so "with nobody's help" is not offered.
+- F52. Names in the rolls: Alexander Robehod, 1272, wanted for theft; Robert Robehod, 1294, accused of stealing sheep; William, son of Robert the smith, 1261, called William Robehod in 1262 (found by David Crook). https://www.mercian-as.co.uk/robehod.html , after J. C. Holt

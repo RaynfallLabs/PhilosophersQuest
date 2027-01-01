@@ -114,3 +114,16 @@ Look at together: Q2 tells that the queen of Ireland healed him, which leans on 
 - Eilhart's poem and the Norse saga: I found no free English text. What is said of them above comes from reference pages and is used in no key.
 - Britannica could not be opened. Beroul was read in the old scan, where the line numbers are rough.
 - Weston does not say which poet her last page comes from. She names Ulrich of Turheim once, for another scene, so the stem says only "the old German poems".
+
+
+## Added at the revision round (2027-01-01)
+Looked up by the reviser; these back what is new in final.json.
+- F36. Bedier, ch. 2: "Vers quelle terre ? je ne sais, mais là peut-être où je trouverai qui me guérisse"; he may be harper, huntsman and vassal again. No word of God judging or healing him. https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier
+- F37. Gottfried (Kline, Part V): the queen brings her daughter to hear him play; a priest had told her that he was learned; he is to teach the girl, and teaches her books as well as music; it takes less than half a year; her FATHER called for her when guests came; he leaves by saying that he has a wife at home. https://www.poetryintranslation.com/PITBR/German/TristanPartV.php
+- F38. Gottfried (Kline, Part VI): the queen fears that "that wretched man" who would wed her daughter will bring endless disgrace. She speaks of no war, and does not suspect love. https://www.poetryintranslation.com/PITBR/German/TristanPartVI.php
+- F39. Bedier, ch. 3: healed by Iseult, he leaves with no promise to return; he swears to die or bring back the queen with the golden hair. Same page as F36.
+- F40. Bedier, ch. 14, the fairy bell: he cuts off the giant Urgan's hand (no death is told) for Duke Gilain, and asks for the dog; whoever hears the bell forgets his sorrow. Iseult: he could have kept it and been happy; while he suffers, she will suffer too. She takes the bell off and throws it into the sea, and keeps the dog. Belloc's English and the French agree. Gottfried (Kline, Part X): she breaks the bell, for she will not be joyful without him. No text says that she feared to forget him.
+- F41. Gottfried (Kline, Part VII): they confess their love; the voyage is happy, "Yet not completely free from care"; Brangane says that the drink will be the death of both; he calls it the sweetest poison, and would welcome such a death from Iseult for ever. https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php
+- F42. Bedier, ch. 6: he bends over the spring, sees "l'image du roi" in the water, and cannot stop the chips. He also hears the arrow being set to the string, so no sound is offered as a wrong choice. Same page as F36.
+- F43. Thomas (Kline, Part XVI): she hears it all through the wall, hides it, and tends him; he lives on only for the queen; she tells him that her brother's ship is coming and that its sail is black. He: "God save Iseult, and I"; "For I can cling to life no longer"; "Since you come not to me, my love". No grief of hers is told there. Bedier, ch. 19: she cries out over the body, "affolée par le mal qu'elle avait causé". https://www.poetryintranslation.com/PITBR/German/TristanPartXVI.php ; F36
+- F44. Weston, vol. 2, the end: it was "by no will of their own"; "then had I given Iseult to thee for wife."
