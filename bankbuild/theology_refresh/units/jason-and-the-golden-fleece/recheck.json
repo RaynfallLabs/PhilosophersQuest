@@ -47,32 +47,6 @@
     "https://www.theoi.com/Text/Apollodorus1.html"
    ]
   },
-  "d328a0b0dc": {
-   "verdict": "pass",
-   "why": "The stem said that the king did not touch Jason, and never what might have held him back. No old teller found gives a reason in so many words, so none is claimed: the stem now puts two true things beside it. Jason was the nephew of Pelias (Diodorus 4.40; Valerius Flaccus 1; Apollodorus 1.9, a half-brother's son), and he had come to share the king's banquet. The key is Argonautica 1.15-17.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "But he did not lay a hand on Jason. He told him to go and fetch",
-     "new": "But Jason was his brother's son, and his guest, and the king did not touch him. He sent him to fetch"
-    }
-   ],
-   "sources": [
-    "https://www.theoi.com/Text/ApolloniusRhodius1.html",
-    "https://www.theoi.com/Text/DiodorusSiculus4C.html",
-    "https://www.theoi.com/Text/ValeriusFlaccus1.html",
-    "https://www.theoi.com/Text/Apollodorus1.html",
-    "https://grokipedia.com/page/Pelias"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "But he did not lay a hand on Jason. He told him to go and fetch",
-     "new": "But Jason was his brother's son, and his guest, and the king did not touch him. He sent him to fetch"
-    }
-   ],
-   "was": "af0983fe20"
-  },
   "cc84b9f528": {
    "verdict": "pass",
    "why": "The stem told of the betrayal and not of its cost, so secrecy and mercy for her father fitted as well. Now it says that she would have to leave his house for good: she forsakes her native land (Argonautica 3.1131-1136), asks how she could come into her father's sight (4, her speech to Jason), and in Euripides cannot turn to the house that she left. The oath is Apollodorus 1.9.23.",
@@ -180,6 +154,40 @@
     }
    ],
    "was": "3757009078"
+  },
+  "d328a0b0dc": {
+   "verdict": "pass",
+   "why": "The stem said that the king did not touch Jason, and never what might have held him back. No old teller found gives a reason in so many words, so none is claimed: the stem now puts two true things beside it. Jason was the nephew of Pelias (Diodorus 4.40; Valerius Flaccus 1; Apollodorus 1.9, a half-brother's son), and he had come to share the king's banquet. The key is Argonautica 1.15-17.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "But he did not lay a hand on Jason. He told him to go and fetch",
+     "new": "But Jason was his brother's son, and his guest, and the king did not touch him. He sent him to fetch"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/ApolloniusRhodius1.html",
+    "https://www.theoi.com/Text/DiodorusSiculus4C.html",
+    "https://www.theoi.com/Text/ValeriusFlaccus1.html",
+    "https://www.theoi.com/Text/Apollodorus1.html",
+    "https://grokipedia.com/page/Pelias"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "But he did not lay a hand on Jason. He told him to go and fetch",
+     "new": "But Jason was his brother's son, and his guest, and the king did not touch him. He sent him to fetch"
+    }
+   ],
+   "was": "af0983fe20",
+   "late_mend": [
+    {
+     "where": "choices",
+     "old": "That the Fleece would keep its owner safe from the warning",
+     "new": "That the Fleece would make him the richest king in Greece"
+    }
+   ],
+   "was_late": "d328a0b0dc"
   }
  }
 }

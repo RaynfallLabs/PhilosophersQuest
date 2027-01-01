@@ -102,3 +102,9 @@ Texts: SKALD = Snorri's Skaldskaparmal (the Bragi-and-Aegir opening), and GYLF =
 
 Weakest before handing in: Q7. Its first draft had "weep" and "afraid" beside "laugh", and only the laugh was pleasant. Now all four are small things that a person in mourning cannot do.
 Q9's first draft had his boar as a wrong choice, but the stem of Q10 shows him still driving it; changed for Thor's belt.
+
+## Added at the revision (2026-12-31)
+- F38. How Idunn is carried: a nut in Snorri (F11). Guerber, Myths of the Norsemen (1909), has "a nut according to some accounts, or according to others, into a swallow", held in Loki's claws: https://gutenberg.org/files/28497/28497-h/28497-h.htm . So no wrong choice of the rescue makes her a bird.
+- F39. It is Njord who sends for Skirnir: "Then Njordr summoned to him Skirnir, Freyr's foot-page, and bade him go to Freyr". Only then does Freyr say "And now thou shalt go and woo her on my behalf". GYLF XXXVII, https://www.voluspa.org/gylfaginning31-40.htm
+- F40. Read again for the question that asks Freyja's name. Cats and love: "she drives her cats and sits in a chariot"; "it is good to call on her for furtherance in love", GYLF XXIV, https://www.voluspa.org/gylfaginning21-30.htm . Tears: her husband Od "went away on long journeys", she weeps for him, and "her tears are red gold", GYLF XXXV, https://www.voluspa.org/gylfaginning31-40.htm . At the funeral Frigg comes with Odin ("Frigg and the Valkyrs went with him, and his ravens"), and "Freyja drove her cats", GYLF XLIX, https://www.voluspa.org/gylfaginning41-50.htm . Frigg (Odin's wife), Sif (Thor's wife, with the golden hair) and Idunn (the apples) have neither cats nor tears of gold in Snorri; he names two lesser goddesses, Sjofn and Lofn, who also help in love, and neither is a choice.
+- F41. Both verses speak of the nights: Njord was "only nine nights" in the mountains; Skadi could not sleep on the sea's beds. GYLF XXIII (F23).

@@ -1,16 +1,27 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "b9022b9040: no scene reader has read this stem",
+  "968f83594a: no scene reader has read this stem",
+  "d91fa7ee83: no scene reader has tried these choices: ['If it holds me, they will just laugh and take it off', 'If I break it, the gods will make me one of them']",
+  "5f2b670a23: no scene reader has tried these choices: ['None of those three can be cut with a knife', 'None of those three weighs anything at all', 'None of those three will ever wear out', 'None of those three can be found anywhere']",
+  "113d2fbc7d: no scene reader has read this stem",
+  "c9dd0bf364: no scene reader has read this stem",
+  "a85895f177: no scene reader has read this stem",
+  "5891d4b147: no scene reader has read this stem",
+  "48f7887e5b: no scene reader has read this stem",
+  "530ab4517d: no scene reader has tried these choices: ['Until the dwarves who made the ribbon have all grown old and died', 'Until the river from his jaws has worn the great rock away']"
+ ],
  "questions": {
-  "a984fe095c": {
+  "b9022b9040": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(72>70)"
+    "voice: long(63>55)"
    ],
    "flag": []
   },
-  "74b3862c3d": {
+  "968f83594a": {
    "fail": [],
    "warn": [],
    "info": [
@@ -34,43 +45,45 @@
    ],
    "flag": []
   },
-  "ab4c2c9bbb": {
+  "113d2fbc7d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(85>70)"
+    "voice: too_long(84>70)"
    ],
    "flag": []
   },
-  "4c2b3c3f34": {
+  "c9dd0bf364": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(88>70)"
+    "voice: too_long(107>70)"
    ],
    "flag": []
   },
-  "9607e67ed9": {
+  "a85895f177": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(99>70)"
+    "voice: too_long(115>70)"
    ],
    "flag": []
   },
-  "2d1815f55a": {
+  "5891d4b147": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(81>70)"
+    "voice: too_long(102>70)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): god"
+   ]
   },
-  "7922e07ffb": {
+  "48f7887e5b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(85>70)"
+    "voice: too_long(92>70)"
    ],
    "flag": []
   },
@@ -83,5 +96,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }

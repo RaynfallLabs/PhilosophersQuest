@@ -1,6 +1,16 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "a79d6617b9: no scene reader has tried these choices: ['He threw the ball for it, and struck it from behind', 'He hit the ball at its head, and cracked its skull', 'He stunned it with the ball, and broke its neck with the stick']",
+  "d101bfcd8d: no scene reader has tried these choices: ['To bring him a hound from over the sea, fiercer than the first', 'To serve the smith for life, and follow at his heels like a hound', \"To work for the smith, in the hound's collar, until he had paid\"]",
+  "fa85e916b4: no scene reader has tried these choices: [\"That he would sooner die young than give back a king's gift\", 'That fame was nothing to him, if he could keep Ulster safe', 'That he would prove the druid wrong, and be famous and old']",
+  "2c408bee10: no scene reader has read this stem",
+  "a5b70b4277: no scene reader has read this stem",
+  "5449b6aa6e: no scene reader has read this stem",
+  "a6ad5bd3df: no scene reader has tried these choices: ['That the meat on the fire was not dog, but mutton', 'That Culann the smith had sent them to meet him', 'That his mother had once sat and eaten with them']",
+  "fd64790eb3: no scene reader has read this stem",
+  "1a82103752: no scene reader has read this stem"
+ ],
  "questions": {
   "a79d6617b9": {
    "fail": [],
@@ -26,27 +36,27 @@
    ],
    "flag": []
   },
-  "5667f9fbb3": {
+  "2c408bee10": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(104>70)"
+   ],
+   "flag": []
+  },
+  "a5b70b4277": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(105>70)"
+   ],
+   "flag": []
+  },
+  "5449b6aa6e": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(97>70)"
-   ],
-   "flag": []
-  },
-  "656b2f7498": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(95>70)"
-   ],
-   "flag": []
-  },
-  "24ffd3cfc3": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(107>70)"
    ],
    "flag": []
   },
@@ -66,22 +76,22 @@
    ],
    "flag": []
   },
-  "1cb9157cc6": {
+  "fd64790eb3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(95>70)"
+    "voice: too_long(100>70)"
    ],
    "flag": []
   },
-  "d7c442b674": {
+  "1a82103752": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(89>70)"
+    "voice: too_long(91>70)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }
