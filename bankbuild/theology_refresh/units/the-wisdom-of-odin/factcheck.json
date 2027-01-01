@@ -1,0 +1,488 @@
+{
+ "unit": "the-wisdom-of-odin",
+ "questions": {
+  "3792ab8be9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: verse 1 tells a man to look about before he goes in, and its only reason is that he cannot know where enemies are sitting inside ('little he knows where a foe may lurk', Bellows; the same in Bray, Larrington, Auden and Taylor).",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal1-5.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The next verse greets the guest, and asks where he is to sit.'",
+     "result": "error",
+     "source": "https://www.voluspa.org/havamal1-5.htm",
+     "note": "Verse 2 greets the HOSTS, not the guest: 'Gefendr heilir!', 'Hail to the giver!' (Bellows), 'Hail, ye Givers!' (Bray), 'Blessed be the givers!' (Larrington), 'Greetings to the host' (Auden and Taylor). Then it says that a guest has come in, and asks where he shall sit. Fix: 'The next verse wishes the people of the house well, says that a guest has come in, and asks where he is to sit.'"
+    },
+    {
+     "claim": "Stem: 'Farmers must never drive a stranger from the gate, it says.'",
+     "result": "uncertain",
+     "source": "https://www.voluspa.org/havamal131-135.htm",
+     "note": "The rule is there (verse 135 Bellows, 134 Bray: do not growl at a guest or drive him from the gate, and be good to the poor), but it is said to one man, Loddfafnir, and no farmers are named. Fix: 'A guest must never be driven from the gate, it says, so some of those people may have come in from the road, as he has.'"
+    },
+    {
+     "claim": "Stem: 'He should look into every corner first.'",
+     "result": "uncertain",
+     "source": "https://germanicmythology.com/PoeticEdda2/LarringtonHavamal.html",
+     "note": "The verse speaks of doorways (gattir) and of looking all round, not of corners: 'All the doorways, before one enters' (Larrington), 'spy round ... pry round' (Bray). Fix: 'He should stop, and look carefully all around him first.'"
+    },
+    {
+     "claim": "Wrong, best seats kept for greater men: verse 2 asks where the guest shall sit, but no verse ranks the seats or gives that as the reason to look round.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal1-5.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, too little food: the nearest are 33 (eat before you go visiting) and 67 (friends who ask him in only when he needs no meal). Neither stands at the door or is a reason to look round.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, taken for a robber if he rushes in: the nearest are 133 (those inside often cannot tell what kind of man has come), 6 (enter warily and quietly) and the last lines of 2, on a man in haste to try his luck. None says that he may be taken for a robber.",
+     "result": "ok",
+     "source": "https://germanicmythology.com/PoeticEdda2/LarringtonHavamal.html",
+     "note": ""
+    },
+    {
+     "claim": "It is the very first verse; the title means the words of the High One, and the High One is Odin.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/H%C3%A1vam%C3%A1l",
+     "note": ""
+    }
+   ]
+  },
+  "e99b53fbed": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: verse 35: a guest must go, and not stay forever in one place; the loved man is loathed if he sits too long on another man's bench. Bellows, Bray, Larrington, and Auden and Taylor all have it.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal31-35.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the poem says 'in what order': 'First comes a fire ... Then come food and dry clothes, and then water to wash in, a towel and a kind word.'",
+     "result": "uncertain",
+     "source": "https://germanicmythology.com/PoeticEdda2/LarringtonHavamal.html",
+     "note": "All the things are in verses 3 and 4, and they are named in this sequence, but the poem does not rank them: no 'first' and no 'then'. The water is for the man 'who comes to a meal' (4), so that he can wash BEFORE he eats (Auden and Taylor say so). The clothes are not called dry. Fix: 'goes through what such a man needs. He needs a fire, for his knees are frozen, and food and clothes. When he comes to the table, he needs water to wash in, a towel and a kind word.' If 'dry' stays, it is only a fair gloss."
+    },
+    {
+     "claim": "'Even a guest who was loved can come to be hated, and it takes nothing more than time': the verse gives no other cause than sitting too long.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal31-35.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, do some of the work: no verse tells a guest to work. The nearest are 41, 42, 44 and 46 (a gift for a gift) between friends, and 59 (rise early if you have few workers), said to the man on his own farm.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, give up his seat by the fire: no verse. Seats come only in 2 (where shall he sit?) and 35 (he has sat too long), and the cure in 35 is to go.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal31-35.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, ask whether he is in the way: no verse. 28 and 63 praise asking, but as the way to be thought wise. What the poem asks of a guest is good manners (4), listening (7), no mockery (31) and early bed (19).",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: Proverbs 25:17, 'Let your foot be seldom in your neighbor's house, lest he be weary of you, and hate you.'",
+     "result": "ok",
+     "source": "https://biblehub.com/proverbs/25-17.htm",
+     "note": ""
+    }
+   ]
+  },
+  "4f81095cfa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The poem does say to drink, in measure: verse 19, 'Shun not the mead, but drink in measure' (Bellows); 'Drink your mead, but in moderation' (Auden and Taylor); Larrington and Bray: do not hang on to the cup, but drink in moderation. So the man who drank nothing falls fairly to the stem.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal16-20.htm",
+     "note": "No change is needed. 'Take the cup' is freer than most translators; 'A man should drink his share at a feast, he says, but only so much' would hold in all of them."
+    },
+    {
+     "claim": "Key: the best drinking is the kind from which a man brings his wits back: verse 14.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal11-15.htm",
+     "note": "Bellows has him bring his wisdom home; Bray and Larrington have him get his wits back (the Norse is 'aftr of heimtir', fetches back). The context's 'brings his wits home with him again' is fair to both, and the key stands on verse 19 as well."
+    },
+    {
+     "claim": "Good sense is the best load on the road, and too much ale the worst provision: verses 10 and 11.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal11-15.htm",
+     "note": ""
+    },
+    {
+     "claim": "The heron of forgetfulness hovers over ale drinking and steals men's wits; Odin was bound in its feathers in Gunnlod's house, and was very drunk at Fjalar's: verses 13 and 14. Gunnlod is the daughter of the giant Suttung, and Fjalar here is taken as another name for him, so 'in a giant's house' holds. 'One night' is in Auden and Taylor only.",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, drank nothing: verses 11, 12 and 131 warn against too much ale, and that it is less good than men say, but no verse tells a man not to drink.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal11-15.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, drank more than anyone and still on his feet: the more he drinks, the less he is master of his mind (12). No verse praises a strong head.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal11-15.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, drank until no trouble was left on his mind: no verse praises it; it is the heron's own work (13).",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal11-15.htm",
+     "note": ""
+    }
+   ]
+  },
+  "ab63f9b11b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: verse 27: for a man without sense among others it is best to be silent, for nobody can tell that he knows nothing, unless he talks too much. All translations.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal26-30.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, 'Say straight out that he has come to learn'",
+     "result": "uncertain",
+     "source": "https://www.voluspa.org/havamal56-60.htm",
+     "note": "No verse tells a man to own up that he knows nothing, so the key stands. But other verses lean this way: a man seems wise if he can ask and answer (28); to be called wise he must ask and answer (63); men grow wise by talk and stay dull by silence (57; Bellows, 'the stupid by their stillness'); a man with little to say is called a fool (103 Bellows, 101 Bray). The stem asks what 'the poem' would tell him, and the whole poem says both things, as the context admits. Tie the question to the one verse. Fix for the last sentence: 'What does that verse say is best for such a man to do there?'"
+    },
+    {
+     "claim": "Wrong, agree with whoever knows the most: no verse says it. 24 and 25 laugh at the man who takes flattery for friendship, and 124 (Bellows; 123 Bray) is against the one who only says what pleases.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, hard words looked up: no verse; 19 and 29 say to speak to the purpose or be still, and that much talk is foolish talk.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal26-30.htm",
+     "note": ""
+    },
+    {
+     "claim": "Verse 30 bears the key out: a man often seems wise if he is asked nothing. So does 5 (the one who knows nothing is laughed at among the wise).",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal26-30.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the man who wants to be called wise should ask questions and answer them: verse 63.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal61-65.htm",
+     "note": ""
+    }
+   ]
+  },
+  "e5910fb423": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: verse 119 (118 Bray, 121 Thorpe): go often to see a friend whom you trust, for brush and tall grass grow on the road that nobody walks ('brambles ... and waving grass', Bellows; 'Grass and brambles grow quickly / Upon the untrodden track', Auden and Taylor).",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal116-120.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: thoughts shared, gifts exchanged and frequent visits: verse 44.",
+     "result": "ok",
+     "source": "https://germanicmythology.com/PoeticEdda2/LarringtonHavamal.html",
+     "note": ""
+    },
+    {
+     "claim": "'He warns that even a friendship like this one can be lost': the verse gives the picture and leaves the meaning to be seen; every translator reads it so.",
+     "result": "ok",
+     "source": "https://ragweedforgestore.com/pages/the-havamal",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, it turns off halfway to a new friend: the nearest is 34, where the way to a BAD friend is a long detour (Bellows, 'crooked and far'), though he lives close by, and the way to a good one is straight. That is about false friends, not neglected ones, and no new friend is in it.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal31-35.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, one man's tracks: no verse. Wrong, a wall that each built half: no verse; the nearest is 121, never be the first to break with a friend.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Gifts between friends: 41 names weapons and clothes, so a fine knife fits.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    }
+   ]
+  },
+  "d44bb14145": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: verses 36 and 37: one's own house is better, though small, for each man is master at home; two goats and a poor roof are better than begging; the heart bleeds in the man who must beg for his food at every meal.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal36-40.htm",
+     "note": ""
+    },
+    {
+     "claim": "'A roof of branches': Larrington has a roof of twigs, Bray of bark, Bellows a patched one. Fair.",
+     "result": "ok",
+     "source": "https://germanicmythology.com/PoeticEdda2/LarringtonHavamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, 'I have all that I need here': no verse gives it as the reason for the small house.",
+     "result": "ok",
+     "source": "https://germanicmythology.com/PoeticEdda2/LarringtonHavamal.html",
+     "note": "No change is needed. Nearest: 69 (no man is wholly wretched; some have sons, some kin, some wealth enough) and 95 (no sickness is worse than to have nothing to be content with). So the poem does prize content elsewhere; the context line is safest as 'It does not praise him here for being content with little.'"
+    },
+    {
+     "claim": "Wrong, sleep: no verse on sleeping better at home. 23 (the fool lies awake with his worries), 19 (early bed) and 74 (glad of the night if he has food enough) say other things.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, thieves: no verse. 131 says to beware of being tricked by thieves, and 78 (77 Bray) that wealth goes in the blink of an eye, and 40 (39 Bellows) that foes may get what was saved for friends, but none of them is set beside the small house, and none says that a rich man fears thieves.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal131-135.htm",
+     "note": ""
+    }
+   ]
+  },
+  "95764d44f6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: verse 71: nobody has any use for a corpse ('nytr manngi nas').",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal71-75.htm",
+     "note": ""
+    },
+    {
+     "claim": "The lame man rides a horse, the handless man drives the herd, the deaf man fights and does well: verse 71, each with his own work.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal71-75.htm",
+     "note": ""
+    },
+    {
+     "claim": "'Even a man who is blind is better off than one other': blind is better than burned, which means a dead man burned on his pyre (Bray and Auden and Taylor say pyre).",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "The rich man: verse 70: a fire blazed for him, and he lay dead outside the door. Bellows makes the fire his pyre, Bray his hearth, Larrington leaves it open; the stem fits all three.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal66-70.htm",
+     "note": "No change is needed. Auden and Taylor read it otherwise: the fire warms the rich man, and somebody else's corpse lies at his door. The Norse does not say whose body it is; Bellows, Bray and Larrington take it as his own."
+    },
+    {
+     "claim": "The living man may still get a cow: verse 70.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal66-70.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, lazy: 58 and 59 (the sleeper wins nothing) are hard on him, but do not call him useless.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal56-60.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, greedy: 20 and 21 (the glutton), 40 and 48 (the miser): mocked or pitied, not useless.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal16-20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, afraid: 16 and 48 (the coward fears everything, and old age kills him all the same): not useless.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal16-20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Is any living man called useless? No: 133 (132 Bray) says that nobody is so bad that he is worth nothing. The nearest to the contrary is 50, on the man whom nobody loves: why should he live long? He is not among the choices.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal131-135.htm",
+     "note": "No change is needed. If a line is wanted for the context: 'No living man is so bad, it says elsewhere, that he is good for nothing.'"
+    }
+   ]
+  },
+  "c75e9e5976": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The first verse (76; 77 in Bellows): cattle die, kinsmen die, you die, but the fame never dies of the man who has earned a good one.",
+     "result": "ok",
+     "source": "https://germanicmythology.com/PoeticEdda2/LarringtonHavamal.html",
+     "note": ""
+    },
+    {
+     "claim": "The next verse (77; 78 in Bellows) begins with the same words, and what never dies is 'domr um daudan hvern', the judgment on EACH dead man. 'Each' takes in the bad man too, so the key holds.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'the judgment that people pass on each man who is dead'",
+     "result": "uncertain",
+     "source": "https://vishvasa.github.io/AgamaH/AryaH/germanic/articles/pre-christian-religions/21_Ethics",
+     "note": "'That people pass' is not in the verse; it is the usual reading, and is told here as what the poem says. Larrington has the reputation of each dead man, and the scholars' handbook The Pre-Christian Religions of the North (ch. 21) also reads domr as reputation. But Viktor Rydberg held that it is the gods' judgment on the dead at Urd's well (see the next check), and two translations give good fame only: 'The fame of a dead man's deeds' (Bellows), 'The glory of the great dead' (Auden and Taylor). Fix: 'But what never dies, it says this time, is the judgment on each man who is dead, and most readers take that to mean the name that he leaves among the living.'"
+    },
+    {
+     "claim": "Wrong, 'That the gods will call him to account when he is dead'",
+     "result": "uncertain",
+     "source": "https://groups.google.com/g/alt.religion.asatru/c/6sBli26YECw",
+     "note": "False in the usual reading, and no verse of the poem speaks of it, but it is just what Rydberg made of this verse in the 1800s, and it can still be met with today (aryaakasha.com, 2020). The stem must go on shutting it out; the wording in the check above does that, and says whose reading it is."
+    },
+    {
+     "claim": "Wrong, too late for him to earn a good name: no verse; he is alive, and he never wanted one.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, his kinsmen will have to pay: no verse. Kin come in 72, where a son raises the memorial stone.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal71-75.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Hakonarmal, on King Hakon the Good of Norway, who fell in battle about 961, has 'Cattle die, kinsmen die' in its last stanza. Which poem borrowed is not settled, and the context does not say.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/H%C3%A1konarm%C3%A1l",
+     "note": ""
+    }
+   ]
+  },
+  "ef5aee5e57": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Gylfaginning 15: good Norns of good family shape good lives, and when men fall into misfortune, evil Norns are the cause.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Norns",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'But there are many more Norns than three, he says. One comes to each child when it is born, and settles what its life will be.'",
+     "result": "uncertain",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": "Snorri has them in the plural: there are more Norns, 'those who come to each child that is born, to appoint his life'. He does not say that each child gets one, and in the tales several come together (First Lay of Helgi; Nornagest). Fix: 'They come to each child when it is born, and settle what its life will be.'"
+    },
+    {
+     "claim": "The three live in a hall under the ash by Urd's well, and the branches spread over the whole world: chapter 15.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Every day they take water from the well, with the clay that lies around it, and pour it over the ash, so that its branches do not wither or rot: chapter 16. Leaving the clay out is fair.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Three kinds of kin: gods, elves, dwarfs: chapter 15, with Fafnismal 13 behind it.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": ""
+    },
+    {
+     "claim": "The complaint: King Gylfi, calling himself Gangleri, says that they share very unevenly: some have a good life and riches, others little property or praise; some live long, others not.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": "No change is needed. Snorri has 'little', where the stem has 'nothing'; 'another has little and dies young' is nearer."
+    },
+    {
+     "claim": "Wrong, hard lives to those able to bear them; the life that the parents have earned; the same to each, and people do the rest: none is in Snorri or in the poems on the Norns. 'Of good family' in the answer is said of the Norns, not of the child's parents, and the king's complaint shuts out the third.",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Norns",
+     "note": ""
+    },
+    {
+     "claim": "Context: the older poem (Voluspa 20) has three, who made laws and allotted life to the sons of men.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Norns",
+     "note": "No change is needed. The verse has lives chosen and fates set, not only 'how long'; 'and settled people's lives' is nearer."
+    }
+   ]
+  },
+  "8626a05c88": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: verse 56: let no man know his fate beforehand, for then his mind is freest from care ('Let no man the fate before him see', Bellows; the same in Bray and Larrington).",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal56-60.htm",
+     "note": ""
+    },
+    {
+     "claim": "Three verses (54, 55, 56) open with the same words: a man should be fairly wise, never too wise.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal51-55.htm",
+     "note": ""
+    },
+    {
+     "claim": "The heart of a man who is too wise is seldom glad: verse 55.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal51-55.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'The Norse believed that not even Odin had the power to change this thing.'",
+     "result": "ok",
+     "source": "https://vishvasa.github.io/AgamaH/AryaH/germanic/articles/pre-christian-religions/35_Fate",
+     "note": "Borne out. John Lindow (Berkeley), in The Pre-Christian Religions of the North, ch. 35: 'the gods, like everyone else, are subject to fate', and the tale of Baldr shows 'how impossible it would be to reverse fate'. Grokipedia (Norns) says it of Odin by name. One other lesson has Odin and his valkyries settle who falls in battle, and in Gautreks saga he and Thor hand out a hero's fate, so a sharp student may object. If the sentence is ever touched, this cannot be disputed: 'Odin knew this thing about himself, and not even he could change it' (Vafthrudnismal 52-53: the wolf will kill him)."
+    },
+    {
+     "claim": "Wrong, what people say behind his back: 24 and 25 laugh at the fool who does NOT notice that they speak ill of him.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, which friends would fail him: 25 and 62 pity the man who finds too late that few will speak for him, and 45 and 46 take it that he knows whom not to trust. No verse says that it is better not to know.",
+     "result": "ok",
+     "source": "https://www.voluspa.org/havamal61-65.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong, what the gods think of him: no verse.",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/havamal.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Norns settle a life at birth (Gylfaginning 15).",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Odin asks a giant what is to come, his own death included (Vafthrudnismal 44-53), and wakes a dead seeress to ask of Baldr (Baldrs draumar).",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+     "note": "No change is needed. Only one giant is asked; 'asks a giant and a dead woman what is to come' is exact."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Read for this check: the poem in Bellows (1923), Bray (1908), Larrington (2014) and Auden and Taylor, with the Norse text beside Bellows, and Thorpe for verse 2; and Gylfaginning 15 and 16 in Brodeur. Larrington was read to verse 103 only (the page used lacks 119 and 131-137), so those verses rest on Bellows, Bray, and Auden and Taylor. D. A. H. Evans's commentary could not be opened. Verse numbers are Bellows's unless it is said otherwise. WHO SPEAKS: 'a poem in which the god Odin tells people how to live' is fair to the poem as it stands: its title and last verse give it to the High One. Scholars take it for several pieces put together. In the guest's part only 13 and 14 are plainly Odin's own voice, and verses 119 and 135 stand in a part where the counsel is given to one Loddfafnir (Bellows takes him for a wandering singer who claims to quote Odin). So nothing need change in the ten stems, but one context should say it once; the door's would do: 'The poem is called the Havamal, the words of the High One, and the High One is Odin, though scholars think that it was put together from several older pieces.' No wrong choice of the thirty is said by any verse. The nearest are 'say that he has come to learn' (28, 57, 63, 103) and 'the gods will call him to account' (Rydberg's reading of 77); both are marked with wording that settles them."
+}
