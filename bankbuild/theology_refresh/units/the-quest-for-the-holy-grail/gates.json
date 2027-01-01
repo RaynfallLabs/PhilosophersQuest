@@ -1,21 +1,15 @@
 {
  "kind": "final",
  "unit": [
-  "98d62f2c15: no scene reader has read this stem",
-  "d18f6820c6: no scene reader has read this stem",
-  "98cceaf832: no scene reader has read this stem",
-  "895c7f55db: no scene reader has read this stem",
-  "152dd8e3e5: no scene reader has read this stem",
-  "484ea239c6: no scene reader has read this stem",
-  "ff3c3890cc: no scene reader has read this stem",
-  "3b0b276e52: no scene reader has read this stem"
+  "91a12d75bc: no scene reader has read this stem",
+  "8f856a8a49: no scene reader has read this stem"
  ],
  "questions": {
-  "98d62f2c15": {
+  "91a12d75bc": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(125>85)"
+    "voice: too_long(150>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): night"
@@ -45,11 +39,11 @@
    ],
    "flag": []
   },
-  "895c7f55db": {
+  "19a01ecdb6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(131>85)"
+    "voice: too_long(135>85)"
    ],
    "flag": []
   },
@@ -61,11 +55,11 @@
    ],
    "flag": []
   },
-  "484ea239c6": {
+  "8f856a8a49": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(118>85)"
+    "voice: too_long(135>85)"
    ],
    "flag": []
   },
@@ -94,5 +88,5 @@
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 2
 }

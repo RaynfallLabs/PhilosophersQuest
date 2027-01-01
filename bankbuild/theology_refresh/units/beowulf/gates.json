@@ -1,16 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "c265d49e81: no scene reader has read this stem",
-  "9c23733e62: no scene reader has read this stem",
-  "9813692bcd: no scene reader has read this stem",
-  "f4a3f8d6c7: no scene reader has read this stem",
-  "741c73ab7a: no scene reader has read this stem",
-  "bae3c9e79b: no scene reader has read this stem",
-  "e01df792f0: no scene reader has read this stem",
-  "e784936f54: no scene reader has read this stem",
-  "cd1a63db3e: no scene reader has read this stem",
-  "ab97b13537: no scene reader has read this stem"
+  "bc9fcfdc8f: no scene reader has read this stem"
  ],
  "questions": {
   "c265d49e81": {
@@ -71,13 +62,15 @@
    ],
    "flag": []
   },
-  "e784936f54": {
+  "bc9fcfdc8f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(130>85)"
+    "voice: too_long(143>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): young"
+   ]
   },
   "8813495cff": {
    "fail": [],
@@ -104,5 +97,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 1
 }
