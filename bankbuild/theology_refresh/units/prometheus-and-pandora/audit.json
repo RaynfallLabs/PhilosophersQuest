@@ -1,0 +1,28 @@
+{
+ "unit": "prometheus-and-pandora",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "2c19a62bd3",
+   "rule": 7,
+   "severity": "low",
+   "what": "\"all gifts\", because",
+   "fix": "\"all gifts,\" because"
+  },
+  {
+   "where": "5ead98bf99",
+   "rule": 7,
+   "severity": "low",
+   "what": "\"forethought\", or thinking ahead, and Epimetheus means \"afterthought\".",
+   "fix": "\"forethought,\" or thinking ahead, and Epimetheus means \"afterthought.\""
+  },
+  {
+   "where": "968e05608e",
+   "rule": 7,
+   "severity": "low",
+   "what": "\"Pandora's box\".",
+   "fix": "\"Pandora's box.\""
+  }
+ ],
+ "applied": true
+}

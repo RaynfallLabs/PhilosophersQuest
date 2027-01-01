@@ -24,7 +24,7 @@
    "tier": 1,
    "topic": "robin-hood",
    "strand": "legend",
-   "question": "Robin Hood was not always an outlaw. In a famous book, he was a young man walking through Sherwood Forest with his bow. Some foresters, the men who guarded the forest, made fun of him. He bet them that he could hit the finest deer in a herd far away. They were sure that he would miss. He killed it with one arrow. They would not pay him, and one of them said that by law he should lose his ears. Even a lord needed leave to hunt there. Whose deer had he killed?",
+   "question": "Robin Hood was not always an outlaw. In a famous book, he was a young man walking through Sherwood Forest with his bow. Some foresters, the men who guarded the forest, made fun of him. He bet them that he could hit the finest deer in a herd far away. They were sure that he would miss. He killed it with one arrow. They would not pay him, and one of them said that by law he should lose his ears. Even a lord needed permission to hunt there. Whose deer had he killed?",
    "answer": "The king's, for he kept that forest for himself",
    "choices": [
     "The king's, for he kept that forest for himself",
@@ -215,10 +215,6 @@
    "old_hash": "c3462f3ad8",
    "why": "Judge low: 'he had to leave England' fell to the stem, which has him hiding in an English forest. The stem is unchanged."
   },
-  "82d6e295bc": {
-   "old_hash": "edabd8027c",
-   "why": "Judge medium: the bow and the bet were dead choices, and the two live ones began alike. The question now asks whose deer it was, with four owners. The judge's rival 'it was spring, when the deer had their young' is not used: in Pyle's book it IS spring. New clause to lean on: even a lord needed leave to hunt there."
-  },
   "f1cab5f876": {
    "old_hash": "f1cab5f876",
    "why": "Judge low: dishes to eat from are not a present. The stem is unchanged."
@@ -250,6 +246,10 @@
   "f80f2fd676": {
    "old_hash": "bc220b3650",
    "why": "Fact-check ERROR in the context: Robin did not ride, he and his men went on foot. Judge medium: the key was the same fact as d8d43130ed's. The question now asks how they got away, a core item that was only told. A poor friend is the first guess; a hundred and forty men with enemies behind them, which the song tells, points to walls."
+  },
+  "5f313fccef": {
+   "old_hash": "edabd8027c",
+   "why": "Judge medium: the bow and the bet were dead choices, and the two live ones began alike. The question now asks whose deer it was, with four owners. The judge's rival 'it was spring, when the deer had their young' is not used: in Pyle's book it IS spring. New clause to lean on: even a lord needed leave to hunt there."
   }
  },
  "added": {},
