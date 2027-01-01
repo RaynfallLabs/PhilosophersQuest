@@ -1,0 +1,560 @@
+{
+ "unit": "deirdre-and-diarmuid",
+ "questions": {
+  "87b34da2a9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Fergus turned on the king and led men over to his enemies",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "Oldest telling: 'Emain was burned by Fergus'; he goes to Ailill and Medb; 'Three thousand was the number of those exiled.' Leahy, Keating, Lady Gregory and Grokipedia (Fergus) agree."
+    },
+    {
+     "claim": "Cathbad foretold that kings would want her and that harm would come to Ulster because of her",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'Concerning whom high kings will ask'; 'The Ulstermen will suffer during your lifetime'; he also names 'the exile of Fergus from the Ulstermen', so the key is the prophecy's own fulfillment."
+    },
+    {
+     "claim": "He spoke on the day that she was born",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "He speaks at the feast before the birth, and again to the child: 'Afterwards the girl was born', 'O Derdriu, you will destroy much.' Keating has the birth and the prophecy at one feast."
+    },
+    {
+     "claim": "The warriors wanted the child killed; the king said no and had her brought up hidden, to marry her",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'Let the girl be slain,' said the warriors. 'she will be the woman who will be in my company.' Keating: 'so that she may become my wife'."
+    },
+    {
+     "claim": "STEM: 'In all that time no king came to Ulster to fight for her'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "True in every telling read (Book of Leinster, Keating, Joyce, Lady Gregory): no king brings an army to Ulster. But the king of Scotland DOES want her, sends his steward to court her in secret, and his men gather to kill the brothers, who flee to an island. The sentence holds; it may look to a reader who knows the tale as if the writer had forgotten him. Safer, and it still shuts the wrong choice out: 'The king of Scotland wanted her too, and they had to flee from him, but no king ever came to Ulster to fight for her.'"
+    },
+    {
+     "claim": "They asked for Fergus as their safeguard",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'let Fergus come for us as surety and Dubthach and Cormac mac Conchobuir.'"
+    },
+    {
+     "claim": "Deirdre brought to the king with her hands tied; Fergus heard of it afterward",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'her hands were bound behind her back'; Fergus, who had stayed behind at the feasts, acts when he is told."
+    },
+    {
+     "claim": "WRONG: Fergus fell at Naoise's side",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "False: it was his SON Fiachu who threw himself over Naoise (Keating: died with him; later tellings: his son Illan dies). Fergus lived."
+    },
+    {
+     "claim": "WRONG: the king of Scotland sailed over with an army",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "False in every telling read; his men threaten the brothers in Scotland only."
+    },
+    {
+     "claim": "WRONG: Deirdre set fire to the king's hall",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "False: Fergus burns it. So too in Synge ('I have destroyed Emain')."
+    },
+    {
+     "claim": "CONTEXT: Fergus burned the king's fort, and three thousand went with him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/5678/pg5678.txt",
+     "note": "'Fergus set Emain on fire'; 'three thousand stout men went with them.' Grokipedia (Fergus) the same."
+    },
+    {
+     "claim": "CONTEXT: 'The warriors had feared that other kings would come for the girl'",
+     "result": "error",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "No text gives the warriors this reason. In the oldest telling they say only 'Let the girl be slain'; in Joyce they are troubled because 'much of woe will befall Ulaid and Erin in general on her account'. That kings would ask for her is the DRUID's word (Wikipedia has him say that kings would go to war over her). Fix: 'The druid had said that high kings would ask for the girl. But the harm came from inside, after Ulster's own king had broken the promise that Fergus had made for him.'"
+    }
+   ]
+  },
+  "b55ab894b3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: she wished for a man with raven hair, cheeks like blood and skin like snow",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'Beloved would be the one man on whom might be yonder three colors': 'hair like the raven, and a cheek like blood, and a body like snow.' Leahy, Keating, Joyce and Wikipedia agree."
+    },
+    {
+     "claim": "Hidden since birth; only the people who brought her up were let in",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'no person ever was allowed into that court except her foster father and her foster mother and Leborcham.'"
+    },
+    {
+     "claim": "Her foster father killed a calf on the snow to cook it for her; a raven drank the blood",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'skinning a weaned (?) calf on snow outside in the winter to cook it for her'; 'a raven drinking the blood on the snow'. Joyce says that her tutor had killed it for dinner, and that the raven lighted down."
+    },
+    {
+     "claim": "STEM: 'to her it was a lovely sight'",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "Not in the Book of Leinster (Hull or Leahy), Keating or Joyce: she says only that she would love a man with the three colors. It is put in to shut out the choice about death. Wording that holds: 'Deirdre stood looking at the black bird, the red blood and the white snow, and the three colors put a wish into her head. She told the woman who was with her what it was.'"
+    },
+    {
+     "claim": "STEM: 'Luck was with her, said the woman, for it was not far away. It was close by, inside the king's own walls'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'Dignity and fortune to you! ... He is not far from you. He is inside near to you.' The first words are a blessing and not a remark, so 'Good luck to you, said the woman, it is not far away' is nearer; a modern retelling for libraries has 'You're in luck'."
+    },
+    {
+     "claim": "WRONG: to be as free as the raven",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "No telling read has it. In Synge's play she does say that she wants 'my freedom on the edges of the hills', but to the king and not over the raven, and there too the raven, snow and blood are the man's. The stem ('inside the king's own walls') shuts it out."
+    },
+    {
+     "claim": "WRONG: to be dead like the calf / to see the druid's blood",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "In no telling read."
+    },
+    {
+     "claim": "CONTEXT: he was Naoise, a young warrior of the king's; Snow White's mother wishes for a daughter in the same three colors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snow_White",
+     "note": "The woman names 'Noisiu son of Uisliu'. Joyce: he was among the king's knights."
+    }
+   ]
+  },
+  "ed7ddc9f9f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: ears of shame and mockery if he left her there",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'These are two ears of shame and of derision, unless you take me away with you.' Leahy: 'Two ears of shame and of mockery'. Grokipedia quotes the same."
+    },
+    {
+     "claim": "She slipped out to speak to him, and said that she would choose him before the king",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'I would choose between the two of you, and I would take a young bullock like you.'"
+    },
+    {
+     "claim": "He thought her beautiful, but refused because of the king and the prophecy",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'Fair is the heifer that goes past me'; 'You have the bull of the province', the king; 'By no means!', because of Cathbad's prophecy."
+    },
+    {
+     "claim": "They left the same night, knowing that harm would come",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'Evil will ensue'; 'They set out that night'."
+    },
+    {
+     "claim": "WRONG choices (hear her weeping; cut off by the king; never hear good news)",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "In no telling read. Later tellers leave the ears out (Lady Gregory, Joyce), or have him afraid of the king (Keating: 'with reluctance, as he feared Conchubhar'), but none puts these words in her mouth, and the stem says 'in the old Irish tale'."
+    },
+    {
+     "claim": "CONTEXT: 'Go away from me, woman'; the brothers' words; they went with him",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'Go away from me, O woman'; 'you shall not be under disgrace as long as we shall be alive.'"
+    }
+   ]
+  },
+  "cbbb2d602a": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: he stayed for the feast and sent his sons on with the brothers",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "'I will send with them to Emain Macha my two sons, Illan the Fair and Buinni the Red.' Lady Gregory the same. In the oldest telling one son, Fiachu, goes on and Fergus stays."
+    },
+    {
+     "claim": "The king promised to receive them as friends and meant to kill them",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "'planned to allure them back to Ulaid that he might kill them'."
+    },
+    {
+     "claim": "They were to come straight to him and eat nothing in Ireland before his food",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "'direct to Emain, that they may not eat food in Erin till they eat of mine.' In the oldest telling the brothers say it themselves."
+    },
+    {
+     "claim": "The bond never to refuse a feast, 'as later tellers explain'; the king knew of it; three days; his anger",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "'one of Fergus's obligations was never to refuse an invitation to a banquet'; 'a three-days banquet'; 'his face waxed all over a crimson red'. The oldest telling has the feasts 'by the counsel of Conchobor' and no bond, so the words 'later tellers' are right and must stay. Joyce's note says that to refuse such a bond costs a man his honor."
+    },
+    {
+     "claim": "STEM: 'a man stopped them on the road'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "In Joyce they land near Barach's own house and he asks Fergus in there; Lady Gregory has Borach too. Nobody stops them on a road. Wording that holds: 'Then, soon after they had landed, a man asked Fergus to come in, there and then, to a feast of three days.'"
+    },
+    {
+     "claim": "WRONG: he stayed and had the brothers wait for him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "False: Deirdre begs them to wait on Rathlin till the feast is over, and the brothers refuse, 'for they deemed it would be a mark of cowardice'. Lady Gregory the same. It is her advice and not what Fergus did."
+    },
+    {
+     "claim": "WRONG: sent his sons to the feast / went on and came back later",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "In no telling read."
+    },
+    {
+     "claim": "CONTEXT: one son was killed fighting for the brothers",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "Illan, by Conall. The other, Buinni, was bought by the king. In the Book of Leinster and Keating it is Fiachu or Fiachaidh."
+    },
+    {
+     "claim": "CONTEXT: what a geis is",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Geis",
+     "note": ""
+    }
+   ]
+  },
+  "62c795f112": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: she must go and live with Eogan for a year",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'You shall be, indeed, a year with Eogan.' Wikipedia the same. Keating has no question, but he too sends her to Eogan."
+    },
+    {
+     "claim": "A year without a smile, little food or sleep, her head on her knees; he tried to win her over",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'did not smile a laughing smile'; the food, the sleep and the knee are there, and he brings musicians and speaks gently to her."
+    },
+    {
+     "claim": "'What do you see that you hate most?' 'You, and Eogan'",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'You, to be sure,' and Eogan mac Durthacht."
+    },
+    {
+     "claim": "Eogan had killed Naoise with a spear, for the king",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'Eogan welcomed them with a thrust of the great spear into Noisiu'. In the later telling (Joyce, Lady Gregory) another man, Maine, kills him with a sword, and she has no year with the king: the stem's 'the oldest telling' is needed and must stay."
+    },
+    {
+     "claim": "STEM: 'By the end of the year he had had enough'",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "The old text gives the king no mood: 'What do you see that you hate most?' said Conchobor, and no more. The anger is the summarizers' (Wikipedia: 'angered by Deirdre's continuing coldness'). Wording that holds: 'When the year was nearly over, he asked her what she hated the most of all that she could see.' If the lead wants the pointer, 'and nothing that he did was any use' is in the text."
+    },
+    {
+     "claim": "WRONG: Eogan stands guard / Eogan must die / she must stay till she smiles",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "In no telling read."
+    },
+    {
+     "claim": "CONTEXT: the next day in the chariot with Eogan, and the king's joke",
+     "result": "ok",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "'a sheep's eye between two rams'. Neither the joke nor her death is in the stem or the key."
+    },
+    {
+     "claim": "CONTEXT: 'She did not live to reach Eogan's house'",
+     "result": "uncertain",
+     "source": "https://celt.ucc.ie/published/T301020B.html",
+     "note": "In the oldest telling she had been 'brought beside Eogan' the day before, and the chariot was going to the assembly of Macha, not to his house. Keating has her on the way to Eogan. 'She did not live through that day' holds in both."
+    },
+    {
+     "claim": "CONTEXT: in later tellings she dies beside Naoise; the plays of Yeats and Synge",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "'she fell beside the body of Naisi and died immediately.' Synge: into the grave beside him. Plays: https://en.wikipedia.org/wiki/Deirdre"
+    }
+   ]
+  },
+  "1c1778a6a2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: a drink that put them all to sleep",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "All who drank 'fell into the same heavy sleep'. The older text (maryjones.us): a stupor of deep sleep. Wikipedia: 'a sleeping potion'."
+    },
+    {
+     "claim": "She had agreed to marry Finn; she found him older than her father; she wondered that he had not asked for her for his son",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'If he is a fitting son-in-law for you, why would he not be a fitting husband for me?'; 'It is a great wonder it was not for Oisin Finn asked me ... than a man that is older than my father.' No text says outright that she had never seen him; 'before she had taken a good look at him' is fair."
+    },
+    {
+     "claim": "The golden cup; Finn first, then the king, the queen and the guests; Diarmuid and a few friends passed over",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'the great golden cup that held drink for nine times nine men'; Oisin, Osgar, Caoilte, Diarmuid and Diorraing do not drink. In the older text the order is Finn, Cormac, his wife, Cairbre."
+    },
+    {
+     "claim": "STEM: she would speak to him 'that same night, with nobody to hear'",
+     "result": "error",
+     "source": "https://maryjones.us/ctexts/f15.html",
+     "note": "Not in any text, and against all of them: his friends are awake beside him. In the older text she asks Oisin first, in the same place, and then Diarmuid; and Diarmuid at once asks the four for advice. Fix: 'and she made up her mind to speak to him that same night, without Finn or her father hearing.' (She asks him to take her away 'before the awaking of Finn'.) That also keeps the reason for the cup."
+    },
+    {
+     "claim": "WRONG: bound them to let her go / would kill them by morning / made them forget the day",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "In no telling read; they wake in the morning and Finn hunts her."
+    },
+    {
+     "claim": "Why she liked him: nothing said",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Lady Gregory has the love spot seen under his cap; the older text has a hurling match that she had watched; Grokipedia has the love spot. The stem rightly gives no reason."
+    },
+    {
+     "claim": "CONTEXT: she asked him to take her away before they woke",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'will you bring me away out of this house to-night?'"
+    }
+   ]
+  },
+  "9cdaa0d0e3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: go with her, though he would die because of it",
+     "result": "ok",
+     "source": "https://maryjones.us/ctexts/f15.html",
+     "note": "Diorruing: 'I tell thee to follow Grainne, though thy death will come of it, and I grieve for it.' Lady Gregory: 'although you will get your death by it, and that is bad to me.' Joyce has the same foresight."
+    },
+    {
+     "claim": "He refused at first, for she was promised to Finn",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'I will not meddle with the woman that is promised to Finn.'"
+    },
+    {
+     "claim": "The bond: to take her out of the house that night",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'I put you under Druid bonds, to bring me out of this house to-night before the awaking of Finn.'"
+    },
+    {
+     "claim": "Four friends: Finn's son (Oisin), grandson (Oscar), Caoilte, and last Diorraing, a druid",
+     "result": "ok",
+     "source": "https://maryjones.us/ctexts/f15.html",
+     "note": "The order is right. Diorraing himself is the druid: 'that man is a druid and a skilful man of science'; Lady Gregory: 'Diorraing the Druid'. (Daire Duanach, another man at the feast, is a druid too.)"
+    },
+    {
+     "claim": "WRONG: 'stay with Finn' (two choices); 'Finn would soon forgive him'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "All four tell him to follow her (Grokipedia agrees). Oisin warns him to keep out of Finn's hands; nobody speaks of forgiveness."
+    },
+    {
+     "claim": "CONTEXT: 'It is a pitiful man that would break his bonds,' said the grandson",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Osgar: 'for it is a pitiful man that would break his bonds.' The older text: 'a sorry wretch that fails to keep his taboos'."
+    },
+    {
+     "claim": "CONTEXT: he wept; a bad journey; better to have chosen Finn",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'every tear he shed was of the size of a mountain berry'; 'It is a bad journey you are come on, Grania.'"
+    }
+   ]
+  },
+  "0522f8c83d": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: that he had not taken Grainne for his wife",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'Diarmuid left unbroken bread after him, as a sign to Finn he had kept his faith with him', just after 'it is not as a wife I will bring you, but I will keep my faith to Finn.' The older text says it outright of its own token: 'that he had not sinned with Grainne'."
+    },
+    {
+     "claim": "'In one telling' the sign is whole bread",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Lady Gregory. The older text and Joyce have no bread, so 'in one telling' must stay."
+    },
+    {
+     "claim": "WRONG: 'That he had not eaten what was Finn's'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Said as a figure, it is the key over again: the bread stands for Grainne, and she was to have been Finn's (the context itself says 'Like the bread, Grainne had not been touched'). A good reader can defend it. Replace it, for example with 'That he had not stolen any food from Finn's men'."
+    },
+    {
+     "claim": "WRONG: had not set Grainne against Finn / had not lost hope of making peace",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "In no telling read."
+    },
+    {
+     "claim": "Finn hunted them from place to place; Diarmuid fought the men sent after him; Finn was his friend",
+     "result": "ok",
+     "source": "https://maryjones.us/ctexts/f15.html",
+     "note": ""
+    },
+    {
+     "claim": "CONTEXT: 'Later in the tale the bread that he left was broken, for by then she was his wife'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'it was broken bread he left after him' is there, after the quarrel over Ciach the Fomor, but that chapter never says that she was now his wife; the reader is left to see it. Children come only two chapters later. The older text has no broken bread. Wording that holds: 'Later in the same telling it was broken bread that he left.'"
+    },
+    {
+     "claim": "CONTEXT: in an older telling, meat and fish left uncooked",
+     "result": "ok",
+     "source": "https://maryjones.us/ctexts/f15.html",
+     "note": "'a spit of flesh uncooked' and 'seven salmon uncooked'."
+    },
+    {
+     "claim": "CONTEXT: never long in one place; old tombs called their bed",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Pursuit_of_Diarmuid_and_Gr%C3%A1inne",
+     "note": "Aengus warns them not to eat where they cook, nor sleep where they eat, nor rise where they lie down (Lady Gregory). The tombs: Wikipedia and Grokipedia."
+    }
+   ]
+  },
+  "5e45a965c0": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: that Finn had planned it to bring about his death",
+     "result": "ok",
+     "source": "https://maryjones.us/ctexts/f15.html",
+     "note": "'it is to slay me that thou hast made this hunt, O Finn.' Lady Gregory: 'you made this hunt for my death, Finn.' Joyce: 'I fear me ... hoping that it would lead to my death.' He says it after Finn has gone away."
+    },
+    {
+     "claim": "The hound's cry in the night; he goes up in the morning; Finn there alone",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "It woke him three times; Finn was 'without any one at all in his company'."
+    },
+    {
+     "claim": "The hound found the boar's track; thirty men killed that morning",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'one of our hounds that was loose beside us, came on the track of a wild boar'; the older text: 'thirty warriors of the fian were slain by him this morning'."
+    },
+    {
+     "claim": "The bond never to hunt a boar; Diarmuid had not known; Finn had known for years",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "'I knew not of those conjurations hitherto' (older text). Finn was there when it was laid: 'for well do I remember it' (Joyce); the older text has him tell the whole story."
+    },
+    {
+     "claim": "He would not leave for fear of the boar; Finn went and left him alone",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'I will not leave the hill through fear of him'; 'He went away then and left Diarmuid alone on the top of the hill.'"
+    },
+    {
+     "claim": "WRONG: to make him break his bond",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Not what he says in any text, and Finn has just told him of the bond and told him to go. It is the nearest of the three (readers often say that Finn used the bond against him), so the question must go on asking what Diarmuid SAID."
+    },
+    {
+     "claim": "WRONG: to see if he was brave / to have him save the others",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "In no telling read."
+    },
+    {
+     "claim": "CONTEXT: 'for it was foretold that this boar would kill him'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "All three texts have a curse and not a prophecy: the steward turned his dead son into this boar and bound it to bring Diarmuid to his death, with a life no longer than his (Lady Gregory, Book Six, ch. 1; Joyce; the older text). Aengus then laid the bond to protect him. Wording that holds: 'The bond had been laid on him for his own good when he was a child, because a curse had been put on this boar that it should be his death.'"
+    },
+    {
+     "claim": "CONTEXT: laid when he was a child",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+     "note": "A small child in Aengus's house; Lady Gregory: 'the child Diarmuid'."
+    },
+    {
+     "claim": "CONTEXT: the best sword and spear left at home; he killed the boar and got his death wound",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "She begged him to take the Mor-alltach and the Gae Dearg; he took the lesser two. He kills it with the hilt."
+    }
+   ]
+  },
+  "3db2147ff2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: he brought it, but Diarmuid died as he came up",
+     "result": "ok",
+     "source": "https://maryjones.us/ctexts/f15.html",
+     "note": "'as he came up the life parted from the body of Diarmuid.' Lady Gregory: 'as he reached him the life went out of his body.' Joyce: before Finn had got half-way. Wikipedia: 'too late'. No text read says that he was late on purpose the third time. Grokipedia's summary stops at two spills; the texts all have the third."
+    },
+    {
+     "claim": "Finn's hands heal whoever drinks from them",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "Since he won his knowledge at the Boyne. Joyce: any wound."
+    },
+    {
+     "claim": "The well nine steps away",
+     "result": "ok",
+     "source": "https://maryjones.us/ctexts/f15.html",
+     "note": "'but nine paces from thee'; Lady Gregory: 'not nine footsteps'."
+    },
+    {
+     "claim": "STEM: he thought of Grainne BOTH times",
+     "result": "uncertain",
+     "source": "https://maryjones.us/ctexts/f15.html",
+     "note": "Only Lady Gregory has the thought on the first trip ('the thought of Grania came on him'). In the older text and in Joyce he spills the first and says that he cannot carry it, and thinks of Grainne on the SECOND trip only. Wording that holds in all three: 'Finn filled his hands, but on the way back he let the water run out. He went again, and he thought of Grainne, and again the water was gone.'"
+    },
+    {
+     "claim": "Oscar's oath, after the second time and before the third",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "'there will not leave this hill but yourself or myself.'"
+    },
+    {
+     "claim": "WRONG: would not drink it / it had lost its power / spilled again and Oscar killed him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "In no telling read: he begs for it, he dies before it comes, and Finn outlives him."
+    },
+    {
+     "claim": "CONTEXT: Finn said that he could not carry it so far; 'It was of your own will you let it from you'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "The quotation is Lady Gregory's. 'So far' is in Joyce; Lady Gregory has only that 'he was not able to bring it'."
+    },
+    {
+     "claim": "CONTEXT: reminded Finn how he had saved him; three great shouts; Oscar's words",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14465/14465-h/14465-h.htm",
+     "note": "He names two rescues (Dearc's house and the House of the Quicken Trees), so 'how he had saved him before' is safer than 'how often'. The shouts and Oscar's words are there."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys stand in the texts. Both 'error' verdicts are on one clause each (a motive given to the warriors in the context of 87b34da2a9; 'with nobody to hear' in the stem of 1c1778a6a2). Texts: Book of Leinster (Hull, CELT; Leahy in part), Keating, Joyce, Lady Gregory (both books; her Deirdre on a mirror of sacred-texts.com, which refuses automated reading), Synge, a modern retelling from Libraries Ireland (https://www.librariesireland.ie/sites/default/files/media/file-uploads/2018-10/Deirdre-and-Naoise-English-text.pdf), Grokipedia (https://grokipedia.com/page/Deirdre, https://grokipedia.com/page/Fergus_mac_R%C3%B3ich, https://grokipedia.com/page/The_Pursuit_of_Diarmuid_and_Gr%C3%A1inne) and Wikipedia. The older Pursuit was read at maryjones.us, which names no translator; I did not find a page that is marked as O'Grady's, and wording quoted from it may differ from his. The pages were read through a tool that returns short quotations and not whole pages, so 'in no telling read' means that no telling asked about showed it. Yeats's play was not read."
+}
