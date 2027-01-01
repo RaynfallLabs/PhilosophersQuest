@@ -1,6 +1,17 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "6e42f4411c: no scene reader has tried these choices: ['Servants everywhere would begin to talk back to their masters']",
+  "72cc04968a: no scene reader has tried these choices: ['She must use her place to help the Jews whenever she could']",
+  "b2c9a2ceb7: no scene reader has read this stem",
+  "745aaf7bdb: no scene reader has read this stem",
+  "c69a08243f: no scene reader has read this stem",
+  "a6c83cda81: no scene reader has read this stem",
+  "057dfb07db: no scene reader has read this stem",
+  "5be19abfc2: no scene reader has tried these choices: [\"Set Mordecai on the king's own throne for a day, and stand before him\"]",
+  "16b457b37e: no scene reader has read this stem",
+  "eeb3b102e9: no scene reader has read this stem"
+ ],
  "questions": {
   "6e42f4411c": {
    "fail": [],
@@ -18,7 +29,15 @@
    ],
    "flag": []
   },
-  "8ec2c8a73a": {
+  "b2c9a2ceb7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(123>85)"
+   ],
+   "flag": []
+  },
+  "745aaf7bdb": {
    "fail": [],
    "warn": [],
    "info": [
@@ -26,35 +45,27 @@
    ],
    "flag": []
   },
-  "3c64857f0e": {
+  "c69a08243f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(90>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
-  "99c8b9f3c2": {
+  "a6c83cda81": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(122>85)"
+    "voice: too_long(129>85)"
    ],
    "flag": []
   },
-  "fe48006ac2": {
+  "057dfb07db": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
-   ],
-   "flag": []
-  },
-  "a841dbcd7b": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(102>85)"
+    "voice: too_long(106>85)"
    ],
    "flag": []
   },
@@ -66,22 +77,22 @@
    ],
    "flag": []
   },
-  "93c5937d7f": {
+  "16b457b37e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(97>85)"
+    "voice: too_long(110>85)"
    ],
    "flag": []
   },
-  "f297e1c3d5": {
+  "eeb3b102e9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)"
+    "voice: too_long(120>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }
