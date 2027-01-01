@@ -1,0 +1,560 @@
+{
+ "unit": "the-gods-in-rome-and-in-the-sky",
+ "questions": {
+  "04f50c17ee": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the belief behind both was that they were the same gods under other names",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg089/perseus-eng3/67",
+     "note": "Plutarch, Isis and Osiris 67 (Babbitt): 'Nor do we think of the gods as different gods among different peoples'; he compares them with the sun and the moon. Caesar himself adds that the Gauls have 'about the same opinion' of these gods as other nations (6.17, 'eandem fere quam reliquae gentes habent opinionem', https://www.thelatinlibrary.com/caesar/gall6.shtml ). Scholars call it interpretatio graeca or romana (https://en.wikipedia.org/wiki/Interpretatio_graeca)."
+    },
+    {
+     "claim": "Stem: the Romans had 'hardly a story' of their own about Jupiter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jupiter_(god)",
+     "note": "'A dominant line of scholarship has held that Rome lacked a body of myths in its earliest period'; Grokipedia has 'limited narratives'. There is one good Roman tale (King Numa bargains with Jupiter, and the shield falls from the sky: Ovid, Fasti 3), so 'hardly' is right and 'no story' would be wrong. Keep the word 'hardly'."
+    },
+    {
+     "claim": "Stem: Caesar says that the Gauls prayed most of all to Mercury, and also to Mars and Jupiter",
+     "result": "ok",
+     "source": "https://dcc.dickinson.edu/caesar/book-6/chapter-6-17",
+     "note": "6.17: Mercury most; after him Apollo, Mars, Jupiter, Minerva. Two are left out, and the stem does not say that the list is whole."
+    },
+    {
+     "claim": "Stem: 'the Gauls used none of those names'",
+     "result": "uncertain",
+     "source": "https://dcc.dickinson.edu/caesar/book-6/chapter-6-17",
+     "note": "The editors of 6.17 say that the Gaulish gods 'had no such names', so the sense is right for Caesar's day. But it is a flat count, and under Roman rule the Gauls did write Mercury and Mars on their altars. Fix: 'Those are Roman gods, and the Gauls had names of their own for the gods that they prayed to.' It also gives the reader the key's ground more fairly."
+    },
+    {
+     "claim": "Wrong: weaker than Rome's gods",
+     "result": "ok",
+     "source": "https://dcc.dickinson.edu/caesar/book-6/chapter-6-17",
+     "note": "Caesar says nothing of the kind, and it would explain neither case."
+    },
+    {
+     "claim": "Wrong: they had all come from Rome in the first place",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Interpretatio_graeca",
+     "note": "No Roman writer found who says so. The Romans knew that the Greeks were older, and some gods (Apollo) came to Rome from them."
+    },
+    {
+     "claim": "Wrong: only stories, free for anyone to use",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg089/perseus-eng3/67",
+     "note": "Some learned Romans did hold that the poets' tales were only tales, but that is a belief about the tales. Caesar reports worship, and the question asks what lies behind BOTH. Safe as worded."
+    },
+    {
+     "claim": "Context: Pliny 'spoke of gods who have \"different names to different peoples\"'",
+     "result": "uncertain",
+     "source": "https://www.thelatinlibrary.com/pliny.nh2.html",
+     "note": "The words are there (Natural History 2.15, 'nomina alia aliis gentibus'), but not the thought. Pliny is scoffing: weak mankind has cut up the godhead into parts, each man worshiping what he needs most, 'and so' there are different names among different peoples, and gods without number. It is no witness for 'the same gods'. Fix, with a witness that is: 'The Greek writer Plutarch said that there are not different gods among different peoples. He compared them to the sun and the moon, which \"are called by different names by different peoples.\"'"
+    },
+    {
+     "claim": "Context: Jupiter and Zeus go back to one old name for a sky father; not every Roman god had a Greek twin; some pairs were not much alike",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Interpretatio_graeca",
+     "note": "Janus and Terminus 'had no Greek equivalent'; Ares and Mars are its example of an uneven pair."
+    }
+   ]
+  },
+  "522d809afc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'A pig, a sheep and a bull were led ... around the edge of the land'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Suovetaurilia",
+     "note": "Not in the rite that Cato writes down. In On Farming 141 the victims are 'suovitaurilia lactentia', sucklings: a young pig, a LAMB and a CALF. The full-grown boar, ram and bull belonged to the great public rites. Cato's words 'suovitaurilibus lactentibus' stand at https://www.thelatinlibrary.com/cato/cato.agri.html . Fix: 'A young pig, a lamb and a calf were led around the land.'"
+    },
+    {
+     "claim": "Stem: 'all the way around the edge of the land'",
+     "result": "uncertain",
+     "source": "https://www.thelatinlibrary.com/cato/cato.agri.html",
+     "note": "Cato: they are to be 'led or carried around' farm, field and ground, 'over whatever part you think best' (quota ex parte sive circumagi sive circumferenda censeas). Wikipedia says 'around the boundaries'. 'Led around his land' is what the text gives, and the clue still works."
+    },
+    {
+     "claim": "Stem: 'Then they were killed ..., and the farmer prayed to him'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Suovetaurilia",
+     "note": "Other way around: wine to Janus and Jupiter, then the prayer to Mars, then the killing ('be honored by the offering of these sucklings'). Fix: 'Then the farmer prayed to Mars for good crops, for healthy animals and for everyone in his house, and they were killed as a gift to him.'"
+    },
+    {
+     "claim": "Stem: he prayed for crops, animals and household",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/cato/cato.agri.html",
+     "note": "'fruges, frumenta, vineta virgultaque'; 'pastores pecuaque salva servassis'; 'mihi domo familiaeque nostrae'."
+    },
+    {
+     "claim": "Key: by standing guard over the land and keeping harm out",
+     "result": "uncertain",
+     "source": "https://www.thelatinlibrary.com/cato/cato.agri.html",
+     "note": "True of the prayer: Mars is to keep off, ward off and turn away ('prohibessis defendas averruncesque') sickness, barrenness, ruin and bad weather. But 'How did he THINK that a god of war could help' asks for Cato's reason, and he gives none. The link (a warrior, so a guard) is the scholars', and it was argued over: Rose and Hermansen held that Mars was first a god of the fields; Dumezil answered that he is a fighter who guards them, and the Encyclopedia of Religion agrees (https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mars-1). Turcan still sees a 'productive role' in this very prayer (https://en.wikipedia.org/wiki/Mars_(mythology)). Ask what is in the text, and no dispute touches it. Fix: last sentence 'What did he ask a god of war to do for a farm?' Key: 'To stand guard over the land, and keep harm out'. Wrong: 'To win the farm more land from the neighbors around it'; 'To turn the blood of the three animals into rich soil'; 'To bring the men home from the army in time for harvest'."
+    },
+    {
+     "claim": "Wrong: more land / blood into soil / men home from the army",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/cato/cato.agri.html",
+     "note": "None is in the prayer, and no source found gives any of them."
+    },
+    {
+     "claim": "Stem: Ares loved bloodshed, and few Greek cities built him a temple",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ares",
+     "note": "'In mainland Greece and the Peloponnese, only a few places are known to have had a formal temple and cult of Ares.' One survey thinks they were commoner than is said, and his cult was wide in southern Asia Minor; 'few Greek cities' stands."
+    },
+    {
+     "claim": "Stem: Mars was held in honor next to Jupiter; 'Father Mars'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mars_(mythology)",
+     "note": "'second only to Jupiter in importance'; second in the oldest three, Jupiter, Mars, Quirinus (https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mars-1). 'Mars pater' is Cato's own word."
+    },
+    {
+     "claim": "Stem: Cato, a farmer who had been a soldier, about 2,200 years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cato_the_Elder",
+     "note": "The book is of about 160 BC. He is best known as a statesman, which the stem need not say."
+    },
+    {
+     "claim": "Context: asked to keep away sickness, bad weather and ruin; March, farming and the armies' season",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mars_(mythology)",
+     "note": "'traditionally began and ended the season for both military campaigning and farming'."
+    }
+   ]
+  },
+  "b962cba2bf": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'The Greeks and Romans gave the planets to their gods by the way they look'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Planet",
+     "note": "No old writer that I found says so, and the scholars say otherwise. Naming planets after gods 'was almost certainly borrowed from the Babylonians by the ancient Greeks', and the Romans had it from the Greeks: Nergal's star became that of Ares, Nabu's that of Hermes. Hyginus 2.42 gives another reason for Mercury (he 'established the months', not his speed), and another for Mars's star (https://topostext.org/work/207). A classicist calls the 'fast, red' account made up, and has found no Greek or Roman writer who ties the red of Mars to blood (https://kiwihellenist.blogspot.com/2021/08/mercury-isnt-named-mercury-because-its.html). Pliny does call Mercury the swiftest, and the Greeks did call Mars's star 'the fiery one', so the names FIT, but the reason is not theirs. Fix: 'The planets have the names of Roman gods, and the names seem to suit them. The one that moves the fastest is called Mercury, like the god who carried messages. The red one is called Mars, like the god of war.' Nothing else in the question needs to change."
+    },
+    {
+     "claim": "Stem: Mercury runs around the sky the fastest",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Planetae",
+     "note": "Pliny calls it the swiftest of them. True also of the real orbit."
+    },
+    {
+     "claim": "Stem: Herschel, in England, 1781; beyond Saturn; wanted to name it for King George",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uranus",
+     "note": "Georgium Sidus, 'George's Star'."
+    },
+    {
+     "claim": "Stem: 'so faint and so slow that nobody had known it for a planet before'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uranus",
+     "note": "It had been seen and put down as a star (Flamsteed, 1690, '34 Tauri'). The stem's words are careful and right."
+    },
+    {
+     "claim": "Key: he was the father of Saturn; Bode's own reason",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uranus",
+     "note": "Bode, 1782: the name should follow the old stories, so that the planet would not 'stand out as different from the other planets', and just as Saturn was the father of Jupiter, the new planet should be named after the father of Saturn."
+    },
+    {
+     "claim": "Wrong: another son of Saturn",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uranus",
+     "note": "Uranus is Saturn's father in every teller."
+    },
+    {
+     "claim": "Wrong: the slowest of the gods / a god whom no one had seen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uranus",
+     "note": "Neither is in Bode's argument, and no old story says it."
+    },
+    {
+     "claim": "Context: almost seventy years before all agreed; the Roman name is Caelus; a Greek name, unlike its neighbors",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Uranus",
+     "note": "The British almanac changed over in 1850. Its neighbors are Saturn and Neptune."
+    }
+   ]
+  },
+  "1e6b23d5a7": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: nobody can get in to the other gods but through him",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidFasti1.html",
+     "note": "Fasti 1.171-174 (Frazer): 'It is that through me, who guard the thresholds, you may have access to whatever gods you please.' Macrobius gives the same reason (Saturnalia 1.9, by way of https://en.wikipedia.org/wiki/Janus), so it is not Ovid's fancy only."
+    },
+    {
+     "claim": "Stem: wine and incense to Janus first, whatever god he prayed to, Jupiter included",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidFasti1.html",
+     "note": "Ovid: 'while I propitiate other divinities, do I bring incense and wine first of all to thee?' Wine to Janus also comes first in Cato's own rites."
+    },
+    {
+     "claim": "Stem: two faces, as every door looks in and out",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidFasti1.html",
+     "note": "Janus's own answer: every door has two fronts."
+    },
+    {
+     "claim": "Stem: the Greeks had no god like him",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidFasti1.html",
+     "note": "Ovid says so as he begins (1.89-90); Grokipedia and Wikipedia agree."
+    },
+    {
+     "claim": "Stem: he comes to Ovid at home on New Year's Day",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidFasti1.html",
+     "note": "Ovid sits with his tablets, the HOUSE grows brighter, and he is there; it stands under the first of January."
+    },
+    {
+     "claim": "Wrong: sees both ways, and tells the gods who is lying",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidFasti1.html",
+     "note": "He says that he sees East and West at once, but as the answer to another question (why two faces), and there is nothing about liars."
+    },
+    {
+     "claim": "Wrong: looks back and ahead, and knows what will be granted",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Janus",
+     "note": "Others say of him that he sees the past and the future. Nobody gives it as the reason for the first gift, and Janus does not say it here."
+    },
+    {
+     "claim": "Wrong: he has the first month, and so the first gift",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidFasti1.html",
+     "note": "The nearest thing in the poem is his NEXT answer: kind words are said on his first day because omens lie in beginnings. That is about words and the day, and not about the gift. Others (Cicero, Varro) say that he has to do with beginnings, but none found says 'the first month'. Since the stem asks what Janus says, it is closed."
+    },
+    {
+     "claim": "Context: he sits at heaven's gate, and Jupiter goes in and out by his leave",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidFasti1.html",
+     "note": "1.125-126."
+    },
+    {
+     "claim": "Context: March, June, July and August",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Roman_calendar",
+     "note": "Ovid himself gives three accounts of June, so 'as most people say' is right."
+    }
+   ]
+  },
+  "8ec62643fb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'Her temple ... had no statue of her inside, only a fire'",
+     "result": "error",
+     "source": "https://topostext.org/work/139",
+     "note": "No statue of her is right (Ovid, Fasti 6.295-298, https://www.theoi.com/Text/OvidFasti6.html). 'Only a fire' is not. Dionysius 2.66 says that holy things known only to the priests and the Vestals were kept there too. Ovid in the same poem puts the image of Minerva from Troy (the Palladium) in Vesta's care, and Livy 26.27 has 'that image which Fate had decreed to be the pledge ... of Roman dominion' in her temple beside the fire (http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0144%3Abook%3D26%3Achapter%3D27). So the temple held another thing on which Rome's safety hung. Fix: 'Her temple in the middle of Rome had no statue of her. What it had was a fire, and that fire was the hearth of the whole city.'"
+    },
+    {
+     "claim": "Key: as long as it burned, Rome itself would not fall",
+     "result": "uncertain",
+     "source": "https://topostext.org/work/139",
+     "note": "The belief is well attested, the other way around. Dionysius 2.67.5: the Romans dread the fire's going out above all misfortunes, and take it for 'an omen that portends the destruction of the city'. Nobody found says that the burning fire was a PROMISE that Rome could not fall (that was said of the Palladium). Modern writers do put it so ('believed to guarantee ... the enduring strength of Rome', https://en.wikipedia.org/wiki/Sacred_fire_of_Vesta ; 'its extinction would bring imminent disaster to the city', https://en.wikipedia.org/wiki/Temple_of_Vesta). Wording that holds to the letter: 'What did the Romans believe that it meant when that fire went out?' Key: 'That Rome itself would come to ruin'. Wrong: 'That fires would break out all over Rome'; 'That people in Rome would go hungry'; 'That a sickness would come to Rome'."
+    },
+    {
+     "claim": "Stem: Livy: one night in the war with Hannibal it went out; no sign from the gods but carelessness; the Vestal whipped by order of the chief priest",
+     "result": "ok",
+     "source": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0144%3Abook%3D28%3Achapter%3D11",
+     "note": "28.11, 206 BC: 'merely the result of human carelessness'; flogged by order of P. Licinius, the Pontifex Maximus."
+    },
+    {
+     "claim": "Stem: it frightened people far more than the lightning that had struck their temples that year",
+     "result": "ok",
+     "source": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0144%3Abook%3D28%3Achapter%3D11",
+     "note": "'a much more terrifying experience than all the portents'. Among these were Jupiter's temple at Tarracina, one at Satricum, and those of Ceres, Salus and Quirinus at Rome, all struck by lightning."
+    },
+    {
+     "claim": "Stem: 'Every Roman house had its hearth'",
+     "result": "uncertain",
+     "source": "https://www.thecollector.com/insulae-roman-apartments/",
+     "note": "A flat word. Many of the city's people lived in rented rooms, which seldom had a kitchen. Fix: 'A Roman house had its hearth'."
+    },
+    {
+     "claim": "Stem: taken as a little girl; thirty years without marrying",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vestal_Virgin",
+     "note": "Six to ten years old. Dionysius 2.67 and Plutarch, Numa 10, have the thirty years."
+    },
+    {
+     "claim": "Wrong: no house would burn / nobody would go hungry",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Vestal_Virgin",
+     "note": "No Roman says it of the fire."
+    },
+    {
+     "claim": "Wrong: no sickness would come",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Vestal_Virgin",
+     "note": "The nearest thing: plagues were at times blamed on a Vestal who had broken her vow (Urbinia, in a year of pestilence). That is about the woman and not the fire. Safe."
+    },
+    {
+     "claim": "Context: free to leave and marry, few did; a condemned man set free; about 394, Theodosius",
+     "result": "ok",
+     "source": "http://classics.mit.edu/Plutarch/numa_pom.html",
+     "note": "Plutarch: 'it saves his life, upon oath made that the meeting was an accidental one'. The date 394: https://grokipedia.com/page/Vestal_Virgin ."
+    }
+   ]
+  },
+  "43be3765c3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: nobody had been a slave when Saturn was king",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0062/tlg055/perseus-eng4/7",
+     "note": "Four old writers. Lucian, where the god himself speaks of his feast: 'When I was king, slavery was not.' Justin 43.1: 'no one was a slave in his reign', and slaves sit with their masters at the Saturnalia in memory of it (https://en.wikipedia.org/wiki/Saturnalia). Macrobius 1.7 (https://sententiaeantiquae.com/2017/12/25/the-history-of-saturnalia-part-iii-saturdnalia/). Plutarch, comparing Lycurgus and Numa: some say that it recalls the age 'when there was neither slave nor master' (https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0007.tlg006.perseus-eng2:1.5-2.1/text )."
+    },
+    {
+     "claim": "Stem: free speech, dice, the felt cap",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saturnalia",
+     "note": "Horace's 'December liberty'; gambling open to all, 'even slaves'; the cap worn by citizens and slaves alike."
+    },
+    {
+     "claim": "Stem: 'In many houses the master waited on his slaves at table'",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0062/tlg055/perseus-eng3/16-20",
+     "note": "Lucian's laws of the feast: 'When a rich man gives a banquet to his servants, his friends shall aid him in waiting on them.' The sources differ (some say that they ate together, or the slaves first), and 'in many houses' allows for that. Do not make it 'every house'."
+    },
+    {
+     "claim": "Stem: in December, for a few days",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saturnalia",
+     "note": "One day at first, seven by the first century BC, three to five by law later."
+    },
+    {
+     "claim": "Stem: Saturn, father of Jupiter, once king in Italy; no time so happy",
+     "result": "ok",
+     "source": "https://sententiaeantiquae.com/2017/12/25/the-history-of-saturnalia-part-iii-saturdnalia/",
+     "note": "Macrobius: his reign was held 'the happiest'."
+    },
+    {
+     "claim": "Wrong: every master had been kind",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0062/tlg055/perseus-eng4/7",
+     "note": "There were no masters. Nobody tells it so."
+    },
+    {
+     "claim": "Wrong: Saturn had been a slave",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saturn_(mythology)",
+     "note": "No. He came to Italy driven out by Jupiter, 'dethroned and fugitive', and his statue's feet were tied with wool, untied for the feast. A fugitive and a bound statue, but no writer found makes him a slave."
+    },
+    {
+     "claim": "Wrong: Saturn had waited on his own slaves",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0062/tlg055/perseus-eng4/7",
+     "note": "He had none."
+    },
+    {
+     "claim": "Context: all things in common; the Golden Age; nobody set free for good",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saturnalia",
+     "note": "Justin: nor 'had any private property'."
+    }
+   ]
+  },
+  "60f4ea668b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: that he could kill every beast there is",
+     "result": "ok",
+     "source": "https://www.theoi.com/Gigante/GiganteOrion.html",
+     "note": "Hesiod, Astronomy fr. 4: hunting in Crete, 'he threatened to kill every beast there was on earth', and Earth in anger sent up a great scorpion. Hyginus 2.26 tells the same. Ovid, Fasti 5, has the same boast and the same sender ('There is no wild beast, which I cannot master'), though there the scorpion goes for Latona and Orion steps in its way (https://www.theoi.com/Text/OvidFasti5.html)."
+    },
+    {
+     "claim": "No teller gives another boast",
+     "result": "ok",
+     "source": "https://www.theoi.com/Gigante/GiganteOrion.html",
+     "note": "All ten accounts on the page were looked through: every BOAST is this one. The other causes are deeds: he laid hands on Artemis or her robe (Aratus, Callimachus, Nonnus), challenged her at the discus (Apollodorus), was loved by Dawn (Homer), or Apollo tricked Artemis into shooting him (Istrus, in Hyginus 2.34)."
+    },
+    {
+     "claim": "Wrong: hunt on any land / live in the sea / throw a mountain into the sky",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orion_(mythology)",
+     "note": "He could walk on the sea, by his father's gift, and he heaped up a headland in Sicily, but neither is a boast, and neither angers Earth."
+    },
+    {
+     "claim": "Stem: a giant; out hunting; Earth a goddess and a mother",
+     "result": "ok",
+     "source": "https://www.theoi.com/Gigante/GiganteOrion.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: winter and summer evenings; the Scorpion low in the south with its red star",
+     "result": "ok",
+     "source": "https://earthsky.org/constellations/scorpius-heres-your-constellation/",
+     "note": "My own sum, 30 to 48 degrees north: the belt stands 41 to 59 degrees up at its highest, Antares 16 to 34."
+    },
+    {
+     "claim": "Stem: as the Scorpion comes up in the east, Orion goes down in the west",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AratusPhaenomena.html",
+     "note": "Aratus: 'at the rising of the Scorpion in the East Orion flees at the Western verge.' By my sum the belt is down before Antares is up at every latitude from 30 to 48 north, though the edges of the two share the sky for about an hour. The stem's words are right as they stand, and 'never in the sky together' would not be."
+    },
+    {
+     "claim": "Context: 'in two of them it is Artemis ... who shoots him or sends the scorpion'",
+     "result": "uncertain",
+     "source": "https://www.theoi.com/Gigante/GiganteOrion.html",
+     "note": "A wrong count. She kills him or sends the scorpion in at least five: Homer, Aratus, Apollodorus, Callimachus and Istrus, besides Nonnus. Fix: 'and in most of them it is Artemis', or 'in some of them'."
+    },
+    {
+     "claim": "Context: Jupiter set the scorpion in the sky as a lesson not to be too sure of oneself",
+     "result": "ok",
+     "source": "https://topostext.org/work/207",
+     "note": "Hyginus 2.26: 'as a lesson to men not to be too self-confident'."
+    }
+   ]
+  },
+  "a29577b1f5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'in the northern United States, as in Greece long ago, the Dipper goes around the North Star all night and never sets'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Pole_star",
+     "note": "Half true. That it never set in Greece long ago is right. That it went around the North Star there is not: the sky's turning point has moved since. In Homer's day and after, no bright star stood at the pole, and our North Star was some 12 to 16 degrees from it (my sum for 750 BC to Ovid's time), going around it like the rest. Fix: 'But in the northern United States the Dipper goes around the North Star all night and never sets. In Greece long ago it never set either.'"
+    },
+    {
+     "claim": "The Dipper never sets from the northern United States, and never did from ancient Greece",
+     "result": "ok",
+     "source": "https://earthsky.org/astronomy-essentials/what-are-circumpolar-stars/",
+     "note": "From 41 degrees north and up today. By my sum all seven stars stayed up north of about 26 to 30 degrees between 750 BC and Ovid's time, so from all of Greece and Rome; Aratus says that the Bears 'shun evermore the blue sea' (https://www.theoi.com/Text/AratusPhaenomena.html). In Greece NOW (Athens, 38 degrees) the end of the handle does dip, so 'long ago' must stay."
+    },
+    {
+     "claim": "Key: she had asked the ocean gods not to let the Bear in",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses2.html",
+     "note": "Metamorphoses 2.508-532: Juno goes to Tethys and Oceanus and asks them to keep the Seven Stars out of their waters, and 'the Gods of Ocean granted her request'. Fasti 2 agrees. (In Hyginus Tethys does it unasked; the stem names Ovid.)"
+    },
+    {
+     "claim": "Stem: Zeus took the shape of the goddess whom she served",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses2.html",
+     "note": "'Diana's form'. So also Amphis, Apollodorus and Nonnus; some told Apollodorus that it was Apollo's."
+    },
+    {
+     "claim": "Stem: Hera turned her into a bear",
+     "result": "ok",
+     "source": "https://www.theoi.com/Heroine/Kallisto.html",
+     "note": "In Ovid, Pausanias and two of the tellers in Hyginus. In Hesiod it is Artemis, and in Apollodorus Zeus himself, to hide her. Since the stem ends by naming Ovid, it may stand; 'In the best-known telling' near the start would make it plainer."
+    },
+    {
+     "claim": "The wrong done to her is told plainly and gently",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses2.html",
+     "note": "Ovid: 'she struggled to escape from his embrace', and 'how could she ... resist almighty Jove?' The stem puts the blame on Zeus, and the context clears her."
+    },
+    {
+     "claim": "Wrong: tied with a chain / set to guard / made afraid",
+     "result": "ok",
+     "source": "https://www.theoi.com/Heroine/Kallisto.html",
+     "note": "In none of the twelve accounts. The 'Bear-Watcher' is her son, and not she."
+    },
+    {
+     "claim": "Context: her son raised his spear, and Zeus set them both in the sky",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses2.html",
+     "note": "2.496-507; he was fifteen."
+    }
+   ]
+  },
+  "ba1769e605": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: for half of each trip she hangs with her head down",
+     "result": "ok",
+     "source": "https://topostext.org/work/207",
+     "note": "Hyginus 2.10: 'On account of her impiety, as the sky turns, she seems to be carried along lying on her back.' Aratus: she plunges headlong 'like a diver', for she was not to rival the sea nymphs unharmed (https://www.theoi.com/Text/AratusPhaenomena.html). So the old writers themselves call it her punishment. In the old figure her head points away from the pole, so she is head down in the lower half of the circle."
+    },
+    {
+     "claim": "Stem: she made enemies of the sea goddesses, and a monster nearly ate her daughter",
+     "result": "ok",
+     "source": "https://topostext.org/work/207",
+     "note": "2.10, the Nereids."
+    },
+    {
+     "claim": "Stem: an honor for the daughter, a punishment for the queen",
+     "result": "ok",
+     "source": "https://topostext.org/work/207",
+     "note": "2.11: Andromeda 'by the favour of Minerva'."
+    },
+    {
+     "claim": "Stem: in the northern United States she never sets; W and M",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassiopeia_(constellation)",
+     "note": "My sum: the five stars never set north of about 34 degrees. (In the old Greeks' sky they did set, which is what Aratus's diver is doing. The stem speaks only of the United States today.)"
+    },
+    {
+     "claim": "Wrong: passes the sea monster / farther from her daughter / shines less",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassiopeia_(constellation)",
+     "note": "The stars keep their places toward one another, and no teller has any of these."
+    },
+    {
+     "claim": "Context: high on fall evenings, low with the chair tipped over in spring",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cassiopeia_(constellation)",
+     "note": ""
+    }
+   ]
+  },
+  "dea02b6255": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: her milk would earn the boy a place among the gods",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Milk_of_Hera",
+     "note": "Of the star book called after Eratosthenes: the only way for a son of Zeus to have honors in heaven was to be nursed by Hera. The late farming book Geoponica tells it of Zeus with the same purpose, that the boy may become immortal (https://artsandculture.google.com/asset/HAEZ5Y1D4elJ0Q ), and so does Grokipedia. I could not open the star book itself in any language, only reports of it."
+    },
+    {
+     "claim": "Stem: Hermes carried the baby up, while Hera was asleep",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Milk_of_Hera",
+     "note": "Two old books put together. The purpose and Hermes are the star book's; that she slept is in Hyginus 2.43, which names no carrier and gives no purpose for Hercules (https://topostext.org/work/207). Modern tellers join them (https://pantheon.org/articles/h/heracles.html ), and Wikipedia has 'Zeus or Hermes', so 'In one story' may pass. But the reason asked for stands in one book only, and the stem should say so. Fix, last sentence: 'Why had Hermes done it, as an old Greek book about the stars tells it?'"
+    },
+    {
+     "claim": "Wrong: her milk would make her love the boy",
+     "result": "uncertain",
+     "source": "https://astro.swarthmore.edu/myth/Heracles.html",
+     "note": "No old writer found says it. But this modern page, just before the nursing, has 'Zeus tried to make Heracles and Hera get along', so a well-read student could defend it. The fix above closes it."
+    },
+    {
+     "claim": "Wrong: the last place she would look / would show that she was in the wrong",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Milk_of_Hera",
+     "note": "In no account. In the other story Athena brings the baby to an awake Hera, who does not know him (Diodorus 4.9), and no Milky Way comes of it."
+    },
+    {
+     "claim": "Stem: 'Milky Circle'; galaxy from the word for milk",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Galaxy",
+     "note": "galaxias kyklos."
+    },
+    {
+     "claim": "Stem: a human mother; Hera hated him; she pushed him away and the milk sprayed",
+     "result": "ok",
+     "source": "https://topostext.org/work/207",
+     "note": "2.43."
+    },
+    {
+     "claim": "Context: also told of the baby Hermes, or of another goddess's milk",
+     "result": "ok",
+     "source": "https://topostext.org/work/207",
+     "note": "2.43: Mercury, son of Maia; and Ops (Saturn's wife), with the stone."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is false. Four stems each carry one false sentence, all easy to mend without touching the key: the grown animals in Cato's rite (they were sucklings), the planets named 'by the way they look' (a modern account; the Greeks took the custom from Babylon), 'only a fire' in Vesta's temple, and the Dipper going around the North Star in ancient Greece. Two keys should be asked in the source's own terms: what Cato ASKS of Mars, and what the fire's GOING OUT meant. NOT OPENED: the star book called after Eratosthenes (chapter 44), Justin 43.1 and Macrobius in their own pages (read through Wikipedia and a translator's blog), and Thayer's site (its certificate fails). Dionysius, Livy, Cato, Caesar, Ovid, Hyginus, Aratus, Lucian and Plutarch were read on the pages cited. Sky sums are my own, from star positions carried back by the standard precession formula."
+}
