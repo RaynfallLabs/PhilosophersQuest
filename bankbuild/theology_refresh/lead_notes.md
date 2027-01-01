@@ -68,6 +68,8 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 
 - `the-stories-in-paint-and-stone` (T4): what the friends did when Jesus said that one of them would betray him ("Is it I?") is keyed in
   `the-last-supper-and-the-garden`. The painting question must key the picture (which moment Leonardo chose, or how he marks Judas), and not the friends' question.
+- `ragnarok`: `the-death-of-baldr` now keys that Loki had Baldr's blind brother throw the mistletoe. The stem on what becomes of Hodr (9507d41dbd) may not tell it:
+  "killed by his own brother Hodr, who had not meant to do it". Odin's whisper to his dead son belongs to `odin-hangs-on-the-tree`.
 
 ## For the pick (which of the ten to leave out)
 - `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.
@@ -96,6 +98,8 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `after-easter`: Peter's "nine o'clock in the morning" (now 78c6759768) is the lightest; doubting Thomas as a saying leans on the two Thomas scenes.
 - `the-first-christians`: the widows' food (1afec9f26d) is the lightest.
 - `the-road-to-damascus`: the crowd in Ephesus that did not know why it had come is the lightest (a joke, and a small thing in the story).
+- `the-death-of-baldr`: the launching of the ship (was a8fe151e9f) is the lightest. `aeneas-romulus-and-remus`: the promise to the runaways (764c91a7e5) is the lightest.
+- `the-martyrs`, `orpheus-echo-and-narcissus`, `arachne-atalanta-and-bellerophon`: no clear weakest; the two Pygmalion questions may not both be needed.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
