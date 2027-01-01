@@ -1,0 +1,644 @@
+{
+ "unit": "the-ring-wagner-and-tolkien",
+ "questions": {
+  "8b9d8064f7": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: she sews a small cross on his coat",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 15: 'With fine silk I'll sew a secret cross upon his vesture.' Same in Needler 904 and Armour. Hagen asks for a mark (903); the cross is her own idea."
+    },
+    {
+     "claim": "The dragon's blood, the linden leaf between the shoulders",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7321/7321-h/7321-h.htm",
+     "note": "Needler 899-902; the same in Shumway and Armour."
+    },
+    {
+     "claim": "She had shamed her brother's queen in front of everyone BEFORE this",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 14, at the church door, before the ladies and knights of both; then the ring and the girdle. Hagen's promise to the queen follows the same day."
+    },
+    {
+     "claim": "The order of the talk: 'He asked what there was to fear for such a man, and she told him about the leaf. Then he would ride close to Siegfried and guard him, he said.'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/files/7321/7321-h/7321-h.htm",
+     "note": "The order is the other way around in all three translations. Needler 893-904: she asks him not to make Siegfried pay for what SHE did to Brunhild (893-894); she would have no fear if he were not so bold (896); Hagen asks by what means he can keep him from being wounded, and offers THERE to guard him on horse and on foot (897); only then does she tell of the blood and the leaf (898-902); then he asks for the mark (903). He never asks what there is to fear. FIX, from 'Kriemhild knew nothing of that': 'Kriemhild was sorry for it, and she did not know what he had sworn. Hagen was her own kinsman, and when he came to say goodbye before a war, she begged him not to make her husband pay for what she had done. How could he keep such a man from being hurt, he asked? He would ride beside him and guard him. So she told him about the leaf. But in the middle of a battle, how was he to know the place? What did she do to help him?'"
+    },
+    {
+     "claim": "'Kriemhild knew nothing of that'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "True of the oath only. She does know that there is a grudge, and speaks of it first: 'Let him not suffer, if I have done to Brunhild aught.' As it stands the line makes her blinder than the poem does. The fix above mends it, and is the better story."
+    },
+    {
+     "claim": "Hagen is her kinsman, and the king's man",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "'Thou art my kinsman and I am thine.' He is the king's vassal and a kinsman of the whole house (also https://de.wikipedia.org/wiki/Nibelungenlied), so 'the king's man Hagen' beside 'her own kinsman' is fair."
+    },
+    {
+     "claim": "Wrong choices: showed him asleep; steel plate; red cloak",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "None is in any of the three translations, and none was found in the other tellings looked at (the Norse, the Thidrekssaga, Wagner, where, by the author's sheet, it is Brunnhilde who tells Hagen of his bare back)."
+    },
+    {
+     "claim": "Context: no war; the king then asks him to hunt",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7321/7321-h/7321-h.htm",
+     "note": "Needler 907-911: Hagen looks at the mark, sends two men with false news of peace, and Gunther asks him to hunt."
+    },
+    {
+     "claim": "Context: she thought it would save him, and it was his death; fine silk, her own hands",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "'She weened to save her knight, but 'twas done unto his death.' 'With thine own hand' is in Armour."
+    },
+    {
+     "claim": "Context: the Norse have no leaf and no cross",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sigurd",
+     "note": "Holds for the Eddas, the Saga of the Volsungs, and also the Norwegian Thidrekssaga, where he smears himself with the blood; no leaf is told there."
+    }
+   ]
+  },
+  "b782e4fee8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he asks the king to look after Kriemhild, his sister",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 16: 'let my dear love be commended to your grace and let it avail her that she be your sister'; 'protect her faithfully'. Needler 996-997; Armour: show it to my dear wife, stand by her."
+    },
+    {
+     "claim": "Does he ask for anything else?",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "No. He grieves for his son, who will be reproached for the murder (995), and says that his father and his men will wait long for him (997). Those are laments and not requests."
+    },
+    {
+     "claim": "'If there was still anyone to whom the king could be true'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/3636/3636-h/3636-h.htm",
+     "note": "Armour: 'if thou canst show truth to any on this earth, O King, show it to my dear wife.'"
+    },
+    {
+     "claim": "The king weeps, and is told that the doer has no need to",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "'There is no need that he should weep who hath done the damage.' Shumway says that the king 'bemoaned' his death; Armour and Siegfried's own answer have weeping. Needler 992."
+    },
+    {
+     "claim": "He reached the spring first, laid down his weapons, and waited for the KING to drink",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7321/7321-h/7321-h.htm",
+     "note": "Needler 976-979; Shumway: 'the hero drank not', though he was very thirsty, 'until the king had drunk'. It is Gunther and not Hagen."
+    },
+    {
+     "claim": "Hagen stabs him in the back as he bends to drink",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "'he pierced him through the cross.'"
+    },
+    {
+     "claim": "Hagen hated him and talked the king into it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 14: Gunther first says 'let him live', and then follows Hagen 'in evil wise'. Armour: 'Hagen is his foe evermore.'"
+    },
+    {
+     "claim": "He had fought the king's wars; married his sister; they crossed the Rhine to hunt",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "All in the poem. He tells them himself what his service has been worth."
+    },
+    {
+     "claim": "Wrong choices: be carried home; a sword in his hand; tell her that it was robbers",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "None is asked. He looks for his sword and does not find it, and beats Hagen down with his shield BEFORE the talk. The robbers are the lords' plan after he is dead."
+    },
+    {
+     "claim": "Context: no answer; robbers; the body at her door before church; she knew whose work it was",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventures 16-17. It is her chamberlain who comes on the body first, but the context says only what Hagen meant, which is right. 'Brunhild hath counseled this and Hagen hath done the deed.'"
+    },
+    {
+     "claim": "Context: the treasure sunk in the Rhine, her brothers angry, nothing done to him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 19: all say that he has done wrong; 'They did him naught.'"
+    }
+   ]
+  },
+  "405bb47539": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: they would all sooner die than give up one man",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 36. Gernot: if there were 'a thousand of us', they would all rather lie dead 'than give thee a single man as hostage'. Giselher: 'We all must die', and he has never failed a friend. Needler 2105-2106; Armour the same. Gunther gives no answer of his own, so 'they' is fair: two brothers speak, and Hagen's own brother Dankwart after them."
+    },
+    {
+     "claim": "Who asks for peace, and of whom",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7321/7321-h/7321-h.htm",
+     "note": "They ask King Etzel first (Gunther 2094, Gernot 2096), and he refuses; Kriemhild forbids that they be let out; then Giselher turns to her (2101-2102). 'They asked for peace' covers it."
+    },
+    {
+     "claim": "Her offer: Hagen alone; they are her brothers, of one mother",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/7321/7321-h/7321-h.htm",
+     "note": "Needler 2104: 'Born are ye of one mother / and brothers unto me'. Armour: 'if ye will deliver Hagen captive, I will grant your prayer, and let you live.'"
+    },
+    {
+     "claim": "The youngest had always been true to her",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Giselher: 'I was aye true to thee; never did I do thee wrong.'"
+    },
+    {
+     "claim": "'The eldest had agreed to the murder, and none of them had punished it'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Fair to all three. Gunther agreed; Gernot joined the counsel for his death (Adventure 14); Giselher spoke against it. After the murder none of them touched Hagen. The stem says of the eldest only what is sure."
+    },
+    {
+     "claim": "She married Etzel for his fighting men",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 20, her own thoughts: since Etzel has so many men-at-arms, she can do what she likes if she commands them; 'What if my dear husband's death might still be avenged?' Armour the same."
+    },
+    {
+     "claim": "Hagen warned the brothers, and came all the same; he killed her little son",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventures 24-25 and 33."
+    },
+    {
+     "claim": "Wrong choices: judge him at home; leave it to Hagen; pay for Siegfried",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "None is said in Adventure 36 in any of the three translations."
+    },
+    {
+     "claim": "Context: the hall set on fire; thousands dead; all three brothers among them",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventures 36-39."
+    },
+    {
+     "claim": "Context: Goering 'held up the men in that burning hall as an example to the German soldiers who were trapped at Stalingrad'",
+     "result": "uncertain",
+     "source": "https://de.wikipedia.org/wiki/Nibelungenlied",
+     "note": "The sources say that he COMPARED the trapped soldiers with them: 'der die Lage der deutschen Soldaten im Kessel von Stalingrad mit der Lage der Nibelungen im brennenden Saal verglich'. The English article says that he used the poem to 'celebrate the sacrifice' of that army. It was a speech to the armed forces in Berlin, sent out by radio on January 30, 1943; the day comes from accounts of the speech, and no page opened gives the day and the Nibelungs together (several give his other example, the Spartans at Thermopylae). FIX: 'In January 1943 Hermann Goering, one of Hitler's chief men, compared the German soldiers who were trapped at Stalingrad, in Russia, with the men in that burning hall.' (Keep the o with two dots in his name.)"
+    }
+   ]
+  },
+  "0bda727b68": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Hildebrand kills her with his sword, to avenge Hagen",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 39: it shall not profit her that she dared to slay him; whatever comes to himself, 'yet will I avenge bold Troneg's death.' Needler 2375-2377; Armour the same."
+    },
+    {
+     "claim": "She promises that he may go home alive",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "'If ye will give me back what ye have taken from me, then ye may still go home alive to Burgundy.' Needler 2367; Armour: 'ye may both win back alive'."
+    },
+    {
+     "claim": "The king's cry; he had been Hagen's enemy",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "'how lieth now dead at a woman's hands the very best of knights'; and he says that he had been his foe. Needler 2374."
+    },
+    {
+     "claim": "Hildebrand, sore from a blow of Hagen's",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 38: Hagen cut him through his mail; 'dealt me this wound in the hall'."
+    },
+    {
+     "claim": "'Hagen stood tied up in front of Kriemhild at last'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "She has had both men locked away apart, and she goes to him: 'Then the queen went to Hagen.' FIX: 'Hagen was Kriemhild's prisoner at last, tied up and alone.'"
+    },
+    {
+     "claim": "'He was wearing Siegfried's own sword'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "No translation says that he wears it, and he is bound. 'From the sheath she drew it, nor could he hinder her.' He had carried it ever since; at Etzel's hall he lays it across his knees in front of her (https://en.wikipedia.org/wiki/Nibelungenlied). FIX: 'Siegfried's own sword, which Hagen had kept for himself, was there too. She drew it, and killed him herself.'"
+    },
+    {
+     "claim": "Her brother Gunther, just killed on her order, is not named",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Hagen has sworn not to show the treasure while one of his lords lives; she says 'I'll make an end of this', has Gunther's head cut off, and brings it to him by the hair. Only then does he say that she will never see it. Hildebrand does not give it as a reason, so the KEY does not need it. But the context now says that she would have had no one killed but Hagen, and keeps silent about the brother; told so, the scene leans to her side more than the poem does. FIX, in the context, before the Lament: 'She had just had her last brother, King Gunther, put to death, to make Hagen speak.' (Leave Hagen's oath out: it would lean on the question about Gunnar and his brother's heart in fate-and-courage.)"
+    },
+    {
+     "claim": "Wrong choices: kneels; the sword in the dead hand; leads her away",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kriemhild",
+     "note": "False in every telling found. In the Thidrekssaga and the prose Heldenbuch it is Dietrich who kills her, but the stem names its poem."
+    },
+    {
+     "claim": "Context: everyone in tears; joy turns to sorrow; no verdict",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "'as joy doth ever end in sorrow at the last.'"
+    },
+    {
+     "claim": "Context: the Lament takes her side",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Nibelungenklage",
+     "note": "It calls her innocent, since she acted out of love for Siegfried, and says that she 'would have only killed Hagen' if it had been possible."
+    }
+   ]
+  },
+  "d7c0676e90": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: they failed to see that he had no hope of love left to give up",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "A fair reading, though no line says it outright. The maidens say that the gold is safe, since all that lives wants love, and least of all do they fear this lovesick dwarf. He then asks himself whether he could win the world, and says that if he cannot force love, he can get pleasure by cunning. The Schott libretto the same (https://archive.org/stream/rhinegoldprologu00wagn/rhinegoldprologu00wagn_djvu.txt). Wikipedia and Grokipedia both say that their mockery drove him to it."
+    },
+    {
+     "claim": "'only someone who gave up love FOREVER could do that'",
+     "result": "error",
+     "source": "https://archive.org/stream/rhinegoldprologu00wagn/rhinegoldprologu00wagn_djvu.txt",
+     "note": "Nobody in the scene says 'forever'. Armour has no such word in these lines, nor has the German: only one who gives up the power of love, and drives out its delight, can do it (https://www.opera-guide.ch/operas/das+rheingold/libretto/de/). It was put in to shut out the choice 'take up love again later'. FIX: 'but only someone who gave up love and all its joys could do that.' That choice stays false, for he curses love, and nobody in the scene speaks of taking it up again."
+    },
+    {
+     "claim": "Each of the three lets him come close, laughs, and leaves him",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "Woglinde, Wellgunde, Flosshilde in turn; the last even holds him, until her sisters laugh."
+    },
+    {
+     "claim": "He asks what the gold is; it is theirs to guard; power without end",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "Their father set them to guard it. The ring gives the world's wealth and measureless power."
+    },
+    {
+     "claim": "Wrong choice: had wanted the gold from the start",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "He does not know what it is, and asks."
+    },
+    {
+     "claim": "Wrong choices: take up love later; did not believe them",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "Neither is said. He curses love in earnest and acts on what they told him. What an opera-goer might say instead is that he had never wanted love at all, only pleasure; that is not among the choices. Do not add it."
+    },
+    {
+     "claim": "Four operas, first performed together in 1876",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Der_Ring_des_Nibelungen",
+     "note": "August 13-17, 1876, at Bayreuth. The first two had been given singly before, so 'together' is needed and is there."
+    },
+    {
+     "claim": "Context: giving up love is Wagner's own",
+     "result": "ok",
+     "source": "https://viking.ucla.edu/excerpts/volsungs/wagner.html",
+     "note": "The page on Wagner and the sagas gives the Norse ring wealth and a curse only; Alex Ross calls the price the ring's most important feature (seen in excerpts)."
+    },
+    {
+     "claim": "Context: 'people have argued EVER SINCE over whether his dwarfs were meant to mock them'",
+     "result": "error",
+     "source": "https://www.wikipedia.org/wiki/Wagner_controversies",
+     "note": "Too flat. That he hated Jews and wrote so is certain. But the reading of the dwarf Mime as a mocked Jew is traced back only as far as Gustav Mahler, who was of the next generation, and those who doubt it say that there is very little evidence that people of Wagner's own day heard it so (also the Cambridge Opera Journal on Mime). FIX: 'Wagner hated Jews, and wrote so, and people still argue over whether his dwarfs were meant to mock them.'"
+    }
+   ]
+  },
+  "bc8ea72fd9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: she had done what he himself most wanted",
+     "result": "ok",
+     "source": "https://archive.org/stream/valkyriefirstday00wagnuoft/valkyriefirstday00wagnuoft_djvu.txt",
+     "note": "She was not wise, she says, but she knew one thing, that he loved Siegmund; he who breathed this love into her had set her at Siegmund's side, and true to that will she defied his order. He answers that so she did what he had longed to do, and what need forced him not to do. Armour the same; https://en.wikipedia.org/wiki/Die_Walk%C3%BCre: she knew that this was Wotan's 'true desire'."
+    },
+    {
+     "claim": "'Wotan ruled by oaths and treaties, his own wife told him, and it would be the end of the gods if he took the side of such a man'",
+     "result": "error",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "His wife never speaks of treaties, in Armour or in the Schott libretto. She is the guardian of marriage. She argues from the broken marriage vow (and from brother and sister as lovers), and shows him that Siegmund is no free man, since Wotan gave him the sword. At the last she says that if her right is not avenged, people will laugh at the gods, and the gods will lose their power and be ruined. The treaties are Wotan's own words, to Brunnhilde afterward: by treaties he is lord, and now their slave. FIX: 'Wotan's own wife watched over marriage. If he took the side of such a man, she told him, people would laugh at the gods, and it would be the end of them. He gave in.' The treaties can go into the context, in his own mouth: 'He ruled by treaties, he had told her, and they had made him their slave.'"
+    },
+    {
+     "claim": "He told her all his trouble, and ordered her to let Siegmund lose",
+     "result": "ok",
+     "source": "https://archive.org/stream/valkyriefirstday00wagnuoft/valkyriefirstday00wagnuoft_djvu.txt",
+     "note": "Act 2: the long telling of the ring, the giants and his fear; then Siegmund must fall, and Hunding win."
+    },
+    {
+     "claim": "She shields Siegmund; Wotan's spear breaks the sword",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "Act 2, end. Siegmund HAD been told: moved by his love, she promises him the victory. The stem need not say so."
+    },
+    {
+     "claim": "She lies at his feet; no goddess any longer; the sisters have fled",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "Act 3, scenes 2-3, stage direction and sentence."
+    },
+    {
+     "claim": "Wrong choice: 'only made it a fair fight'",
+     "result": "ok",
+     "source": "https://archive.org/stream/valkyriefirstday00wagnuoft/valkyriefirstday00wagnuoft_djvu.txt",
+     "note": "She never says it, and it would not be true: her shield was help, and she had promised him the victory. Defended only by a reader who has not seen the scene, and the question asks what SHE said."
+    },
+    {
+     "claim": "Wrong choices: any of her sisters; never told why",
+     "result": "ok",
+     "source": "https://archive.org/stream/valkyriefirstday00wagnuoft/valkyriefirstday00wagnuoft_djvu.txt",
+     "note": "She says neither. She asks him at first what her hidden guilt is, which is another thing."
+    },
+    {
+     "claim": "Her other plea: pity",
+     "result": "ok",
+     "source": "https://archive.org/stream/valkyriefirstday00wagnuoft/valkyriefirstday00wagnuoft_djvu.txt",
+     "note": "She also says that Siegmund's grief and his love moved her. It is not among the choices. Keep it out."
+    },
+    {
+     "claim": "Context: the sleep, the man who wakes her, the fire that keeps cowards off, the kiss on the eyes",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "All in the last scene."
+    },
+    {
+     "claim": "Siegmund 'had run off with another man's wife'",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/48214/pg48214-images.html",
+     "note": "True, and softened: she is his twin sister as well, which is half of what Wotan's wife has against them."
+    }
+   ]
+  },
+  "063d57b41f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: their hall burned, and they burned with it",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/49507/pg49507-images.html",
+     "note": "Last stage direction: the hall appears in the sky with the gods and heroes in it, as Waltraute had told; bright flames seize on it; when the gods are completely hidden by the flames, the curtain falls. The second translation has the same (https://archive.org/stream/twilightofgodsth00wagn/twilightofgodsth00wagn_djvu.txt). No direction says in so many words that they die, but Brunnhilde has just announced the end of the gods, and the article on Wagner's text says that from 1852 the cycle had to end with 'the destruction by fire of both Valhalla and the gods' (https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen:_composition_of_the_text)."
+    },
+    {
+     "claim": "Is the fire their end in every version?",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen:_composition_of_the_text",
+     "note": "In every one from late 1852 on, the printed and the sung text included. In the draft of 1848 they live on, and the context says so."
+    },
+    {
+     "claim": "Wotan silent in the hall, his spear broken, the logs heaped around",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/49507/pg49507-images.html",
+     "note": "Act 1, Waltraute's telling: the wood of the world ash, piled around the hall."
+    },
+    {
+     "claim": "What he had whispered",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/49507/pg49507-images.html",
+     "note": "If the Rhine's daughters got the ring back, gods and world would be freed from the curse."
+    },
+    {
+     "claim": "Her sister begged for it, and she would not: Siegfried's gift",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/49507/pg49507-images.html",
+     "note": "His pledge of love. The sister comes unsent."
+    },
+    {
+     "claim": "She puts the ring on and rides into the fire; the river rises; its daughters have the ring",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/49507/pg49507-images.html",
+     "note": "Act 3, stage directions."
+    },
+    {
+     "claim": "Killed for a ring; Wotan had once taken it by a trick; a curse on its owners",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/49507/pg49507-images.html",
+     "note": "Hagen stabs him for it. Wotan's trick is in The Rhinegold, scenes 3-4."
+    },
+    {
+     "claim": "Wrong choices: free and at peace; drowned; lived on as people",
+     "result": "ok",
+     "source": "https://gutenberg.org/cache/epub/49507/pg49507-images.html",
+     "note": "All false in the opera. 'Free of the curse, and ruled in peace' is near the 1848 draft, but the stem names the last of the four operas."
+    },
+    {
+     "claim": "Context: the ravens sent home; 1848, and four years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen:_composition_of_the_text",
+     "note": "November and December 1852. Grokipedia gives other years in two places and disagrees with itself; the article on the text is the careful one."
+    },
+    {
+     "claim": "Context: he wrote the words too; tunes for things and people",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Der_Ring_des_Nibelungen",
+     "note": ""
+    }
+   ]
+  },
+  "7aa2ffbb25": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: it can make its owner master of the world",
+     "result": "ok",
+     "source": "https://viking.ucla.edu/excerpts/volsungs/wagner.html",
+     "note": "Norse magic rings 'possess the power to generate wealth' and carry curses; Wagner's 'also' lets its bearer rule the world. No Norse telling was found that gives Andvari's ring, or Odin's, such a power."
+    },
+    {
+     "claim": "The translator 'had written that its ring was, in a way, the ring in Richard Wagner's operas'",
+     "result": "error",
+     "source": "https://tolkiengateway.net/wiki/Letter_229",
+     "note": "Ohlmarks wrote that the Ring is in a certain way 'der Nibelungen Ring'. That is the ring of the Nibelungs, and the same sentence goes on, as Tolkien quotes it, to the ring 'which was originally forged by Volund the master-smith' and so through the old legend. Tolkien answers about the 'Nibelung' traditions. So the man meant the ring of the legend; many later writers have taken it for Wagner's, since that is nearly the title of his operas. (Read in search extracts of the letter; the page itself refuses the fetch.) FIX: 'The man who put his book The Lord of the Rings into Swedish had written that its ring was, in a way, the ring of the Nibelungs, the cursed ring of the old legend, which Richard Wagner had put into his operas.' The rest of the stem can stand."
+    },
+    {
+     "claim": "'Both rings were round, and there the resemblance ceases', to his publisher",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/One_Ring",
+     "note": "Letter 229, to Allen & Unwin, February 23, 1961. The words are exact; 'ceased' in some articles is a slip."
+    },
+    {
+     "claim": "He and Lewis read one of the operas in German",
+     "result": "ok",
+     "source": "https://sacnoths.blogspot.com/2009/03/proto-inklings.html",
+     "note": "Warren Lewis's diary, March 26, 1934, The Valkyrie: 'I reading in English and T and J in German.'"
+    },
+    {
+     "claim": "The Norse ring makes more gold; taken from a dwarf; a curse; a man killed by his own son",
+     "result": "ok",
+     "source": "https://viking.ucla.edu/excerpts/volsungs/wagner.html",
+     "note": "The power is in Snorri only (see units/sigurd-and-the-dragon/factcheck.json); the saga names no power at all. So 'the one power that the ring has' holds."
+    },
+    {
+     "claim": "Wrong choices are true of the Norse ring as well, and so prove nothing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/One_Ring",
+     "note": "Grief, the kin-killing and the taking by force are in all three."
+    },
+    {
+     "claim": "Some readers do not believe him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/One_Ring",
+     "note": "Alex Ross and others; Shippey stands between."
+    },
+    {
+     "claim": "Context: the little golden rod",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1151/1151-h/1151-h.htm",
+     "note": "Adventure 19: 'He who knew its nature, might well be master over any man in all the world.' It is not named again."
+    },
+    {
+     "claim": "Context: Wagner may have taken the power from the rod",
+     "result": "ok",
+     "source": "https://viking.ucla.edu/excerpts/volsungs/wagner.html",
+     "note": "Said there as likely. The same of Tolkien is a guess, and the 'may' must stay."
+    }
+   ]
+  },
+  "09b085f797": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: only the one who asked it could know the answer",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Vafthruthnismol",
+     "note": "Stanza 54: what Odin said in his son's ear before the burning. 55: no man can tell that. Bellows: 'unanswerable save by Othin himself'. Nobody else in the poem could know; the son is dead. For Bilbo: nobody saw what he had picked up. Medievalists.net sets the two side by side (https://www.medievalists.net/2015/04/riddles-in-the-dark-ages/): 'No one except Odin himself can know this.'"
+    },
+    {
+     "claim": "Each wagered his head; the false name; the giant knew his guest by the last question",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Vafthruthnismol",
+     "note": "Stanzas 8, 19, 55."
+    },
+    {
+     "claim": "'The giant answered everything until the last one' against fate-and-courage ('went straight on')",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Vafthruthnismol",
+     "note": "No clash of fact. 52-53: Odin asks of his own death and is told of the wolf; 54, the very next words, is the last question. Both lessons are right. The clash is only that the CONTEXT of 0d4fe658b6 says 'The next question was one that nobody but Odin could answer', which is this key. Change that sentence there, for example: 'With his next question Odin won, and the giant knew at last who was sitting there.'"
+    },
+    {
+     "claim": "The stakes, and the book since 1951",
+     "result": "ok",
+     "source": "https://americanliterature.com/author/jrr-tolkien/book/the-hobbit/chapter-5-riddles-in-the-dark",
+     "note": "He shows him the way out, or eats him. That is the text printed since 1951; in 1937 the prize was a present (this last from memory)."
+    },
+    {
+     "claim": "Bilbo's last question: did he mean to ask it?",
+     "result": "ok",
+     "source": "https://americanliterature.com/author/jrr-tolkien/book/the-hobbit/chapter-5-riddles-in-the-dark",
+     "note": "Not at first: he was talking to himself. Then he sees how Gollum takes it, and keeps to it. So 'had not meant to ask it' is half true of Bilbo and false of Odin, and cannot be what is the same. Clearer for a careful reader: 'Gollum took that for the next riddle, and Bilbo let him.'"
+    },
+    {
+     "claim": "Wrong choices: did not know the answer; the hearer knew who was asking",
+     "result": "ok",
+     "source": "https://americanliterature.com/author/jrr-tolkien/book/the-hobbit/chapter-5-riddles-in-the-dark",
+     "note": "Both askers knew. Only the giant learns who his guest is."
+    },
+    {
+     "claim": "'He guessed wrong'",
+     "result": "ok",
+     "source": "https://americanliterature.com/author/jrr-tolkien/book/the-hobbit/chapter-5-riddles-in-the-dark",
+     "note": "Three tries, all wrong, the last of them two guesses in one."
+    },
+    {
+     "claim": "Context: \"Not fair!\" said Gollum, and he went to fetch the thing'",
+     "result": "error",
+     "source": "https://americanliterature.com/author/jrr-tolkien/book/the-hobbit/chapter-5-riddles-in-the-dark",
+     "note": "He says 'Not fair!' when he HEARS the question, before he guesses, and not when he has lost. FIX: '\"Not fair!\" Gollum had said when he heard it. Now he went to fetch the thing that would help him kill Bilbo, and it was the very thing in Bilbo's pocket.'"
+    },
+    {
+     "claim": "Context: 'the names of his dwarves, and of his wizard'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Tolkien_and_the_Norse",
+     "note": "Twelve of the thirteen: Balin is not in the list. FIX: 'Tolkien took the names of nearly all the dwarves in the book, and of its wizard, from a list ...'"
+    },
+    {
+     "claim": "Context: the letter of 1941",
+     "result": "ok",
+     "source": "https://en.wikiquote.org/wiki/J._R._R._Tolkien",
+     "note": "Letter 45, to his son Michael, June 9, 1941: 'I have in this War a burning private grudge'; the 'noble northern spirit' ruined and perverted."
+    },
+    {
+     "claim": "He taught the old Norse poems; readers see the likeness",
+     "result": "ok",
+     "source": "https://podcasts.ox.ac.uk/old-norse",
+     "note": "Leeds and Oxford."
+    }
+   ]
+  },
+  "8735a37739": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he said that the ring was his, and put it on",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frodo_Baggins",
+     "note": "He 'loses the will to destroy the Ring, and puts it on, claiming it for himself.' His words, quoted elsewhere: 'The Ring is mine!'"
+    },
+    {
+     "claim": "'he meant to throw it on the fire in his own house, and then found that he had put it back in his pocket'",
+     "result": "uncertain",
+     "source": "https://www.sparknotes.com/lit/fellowship/section4/",
+     "note": "The book could not be opened. SparkNotes (seen in a search extract) has the pocket: he cannot bring himself to destroy it, and 'instead of throwing the Ring away, he unknowingly puts it back in his pocket'. That HE meant the fire in his house was not found on any page; summaries tell only that the WIZARD threw it there first, as a test, and it came out cool. As I remember the chapter, the stem is right, but I could not show it. WORDING THAT HOLDS: 'On the day when he learned what it was, he meant to throw it away from him, and then found that he had put it back in his pocket.' It also avoids a puzzle, since the stem has just said that only one fire could hurt the ring. If that is used, the grade note and closing.md ('at home') still fit."
+    },
+    {
+     "claim": "'nobody was in his way'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frodo_Baggins",
+     "note": "His friend is near; Gollum comes at him only after he has claimed it. (The film of 2003 is the same, from memory.)"
+    },
+    {
+     "claim": "Only the fire where it was made can destroy it; he took the task on himself",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/One_Ring",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: fell in after it; gave it to his friend; threw it in and wept",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frodo_Baggins",
+     "note": "All false, in book and film. It is Gollum who falls in with it."
+    },
+    {
+     "claim": "Context: Tolkien on the failure",
+     "result": "ok",
+     "source": "https://www.tolkienestate.com/letters/letter-to-eileen-elgar-september-1963/",
+     "note": "Letter 246, September 1963, to Mrs. Elgar: 'I do not think that Frodo's was a moral failure'; at the last moment the ring's pressure was past what anyone could resist. Letter 191 says that he 'failed' and that it was 'quite impossible for him to surrender the Ring'; 192, that it was 'clearly inevitable' (https://www.sheilaomalley.com/?p=334). So Tolkien does use the word 'failed', and the context's 'no moral failure' is exact."
+    },
+    {
+     "claim": "Context: Gollum bit it off, danced, fell; the hobbit had once spared him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Frodo_Baggins",
+     "note": "'takes pity on Gollum and spares his life.'"
+    },
+    {
+     "claim": "Context: it did not enter the enemy's head",
+     "result": "ok",
+     "source": "https://www.sheilaomalley.com/?p=254",
+     "note": "Auden's review, as the author cites it; it is Gandalf's argument at the council in Rivendell."
+    }
+   ]
+  }
+ },
+ "unit_notes": "HOW IT WAS READ: WebFetch gives short quotations and close paraphrase. The Nibelungenlied was opened scene by scene in Shumway and Needler, and in Armour for Adventures 14-16, 25, 36 and 39. Wagner: Armour for all three operas, and beside her the old Schott librettos at archive.org, which name no translator on the page (The Valkyrie is Jameson's by the library record). Tolkien's novel itself was not opened; The Hobbit's chapter 5 was. No key is wrong. THE ONES THAT MATTER: bc8ea72fd9 (his wife argues from marriage, never from treaties), 7aa2ffbb25 (the translator meant the ring of the old legend), 8b9d8064f7 (the order of the talk, and she speaks of her own fault first), d7c0676e90 ('forever' is not in the opera). The rest are a few words each. PAIRS: the CONTEXT of d7c0676e90 ('Could he win the whole world with it') gives away the key of 7aa2ffbb25. Write there 'Could he win everything with it', or keep them far apart. The key of 09b085f797 is told in the context of 0d4fe658b6 in fate-and-courage, and nearly in 153b093efd in odin-hangs-on-the-tree ('No man could answer that'). b782e4fee8, 405bb47539 and 0bda727b68 each tell who killed Siegfried, which no question asks. 8735a37739: trivia has the hobbit's name and the mountain, and no more. LIGHTEST: b782e4fee8, a dying man's courtesy, true and moving, but the tale can be told without it, and 'the king's sister' in the stem points to it. Next 09b085f797, because other lessons tell its key. LEFT WITHOUT A QUESTION: the best-known scene of the German poem, the two queens at the church door, who goes in first, and the ring and the belt. It stands here as one clause ('had shamed her brother's queen'). Of the outline's core these are told and not asked: the tune for each person and thing, the dwarves' names from the Voluspa, and his dragon. SPARE 2 (Hagen, the priest and the boat, Adventure 25) HOLDS, with three repairs. Key sound: when everyone and everything is over, Hagen breaks the boat and throws the pieces in the river (Shumway; Needler 1581; Armour). (a) 'He found a boat' is the LIE that Hagen tells the king. He killed the ferryman, who would not carry them, and took his boat. Say: 'He killed a ferryman who would not take them, and rowed the army over in the man's boat, one load after another.' (b) 'He had nothing against him': the brothers ask what the priest has done to him, and nobody can say; later he tells them that he wanted to drown the one man who was to get home, and so prove the women wrong (1588-1589). Say: 'The priest had done him no harm.' (c) The bank is right: he comes ashore on the side they had left, with God's help, for he could not swim, and shakes out his robe. In the context: he first tells his brother that they will never ride home, then that any coward who tried to run away should drown there; the women's words he tells the whole army a little later, on the far side, in Adventure 26. Context that holds: 'When his brother asked how they were to get home, he said that they never would, and that any coward who tried to run should drown there. Then he told the army what the women had said.' The wrong choices are false in all three. SPARE 3 (Tolkien and the German publisher) HOLDS, with two repairs. Letters 29 and 30, both July 25, 1938; the firm, Rutten & Loening, had written on July 22 (https://www.tolkienguide.com/guide/letters/33). It asked him to confirm that he was of Aryan descent ('arisch'), so 'asked him to say that he was' is a little strong: write 'asked him whether he was of Aryan descent'. He sent his publisher two drafts to choose from. Which was sent: the Tolkien Collector's Guide says the SHORTER one; the printed letter 30 is the longer one, the only draft that is left, so it was most likely never sent (also https://alasnotme.blogspot.com/2025/08/the-sad-tale-behind-tolkiens-famous.html). Older articles say that nobody knows. Keep 'One of them has been printed', and add to the context: 'It was probably the other one that was sent.' His words: 'I regret that I appear to have no ancestors of that gifted people' (https://lithub.com/on-the-time-j-r-r-tolkien-refused-to-work-with-nazi-leaning-publishers/). The Hobbit came out in German in 1957 (the same page, and flashbak.com): right."
+}
