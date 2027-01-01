@@ -1,0 +1,186 @@
+{
+ "unit": "who-was-king-arthur",
+ "questions": {
+  "1f475919f0": {
+   "verdict": "ok",
+   "blind_pick": "Right: the one who ruled all Britain. About 80% sure. The bigger the man, the harder he is to leave out. That is honest reasoning, and it is what historians do with this silence.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "With the hill (9bf38b5212) gone, this is the question that must carry what an honest historian can say about whether there was an Arthur. Its explanation stops at the silence of Gildas.",
+     "fix": "Keep stem, choices and key word for word. New CONTEXT: A man who tells how the Britons were saved might well pass over a captain. He could hardly pass over a king who had conquered half of Europe. So his silence counts heavily against the great king of the later books. It cannot settle whether there was an Arthur at all. Most historians today will not say that he lived, for nothing that we can be sure was written near his time speaks of him, and nobody can show that he did not. The Welsh had a reason of their own for the silence. Arthur had killed Gildas's brother, they said, and in his anger Gildas threw all that he had written about Arthur into the sea."
+    }
+   ]
+  },
+  "5375c3f0fb": {
+   "verdict": "revise",
+   "blind_pick": "Right: they sent home for more men. About 65% sure. The stem sets a riddle (lose every battle, win the land) and has just said that they came over the sea from Germany, so more men is the way out.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The riddle can be solved from the stem. Two choices are strained by it: 'does not tell how he died' shuts out the dead Arthur, and 'all the kings of Britain were in the fight' shuts out the kings who were paid. 'Beaten again and again' in the key only says over again what the stem has told.",
+     "fix": "FULL REWRITE (1012 characters, stem and choices).\nSTEM: The first book with Arthur's name in it that we can date was put together in Wales about 830, some three hundred years after the battles that it tells of. It does not call him a king. All the kings of Britain were in the fight, it says, and many men were nobler than he was, but it was Arthur who led them in battle. Twelve times he met the Saxons, who had come from over the sea, and twelve times he won. At Badon, the last of the twelve, more than nine hundred of them fell to him alone. And yet, by the time of the book, the children of those Saxons held the best part of the island. They hold it still, and are called the English. So the writer had something hard to explain. How could his people win all twelve battles, and lose the land? What had the Saxons done, by his account?\nKEY: The more they were beaten, the more men they sent home for\nWRONG: When Arthur was dead at last, they began the war again / They waited until the Britons fell to fighting each other / They kept out of Arthur's way, and fought where he was not\nCONTEXT: They kept sending to Germany for help, says the book, and their numbers grew, and in the end they brought over kings of their own. So the Britons of this book could be brave, and have God's help, and lose the land all the same. It does not even tell how Arthur died. There is a good deal of story in it already. In a list of wonders at the back stands a stone with the footprint of Arthur's dog. Anyone may carry it off, and the next day it is back in its place.\nWHY IT HOLDS: The key is now nearly the book's own sentence (History of the Britons 50: \"The more the Saxons were vanquished, the more they sought for new supplies of Saxons\"). 'From Germany' and 'lose every battle and win the land' no longer carry the reader to it. The fallen hero, the quarrel among the Britons and the clever enemy are what most people would say, and the first was the scene reader's own first thought. The one fair clue is that all twelve battles were won, so losing them cannot be the answer. Fact check the new wrong choice: the quarrels after Badon are in Gildas (26), and not in this book's account of how the Saxons grew."
+    }
+   ]
+  },
+  "f5c72295f5": {
+   "verdict": "revise",
+   "blind_pick": "Right: his own hair. About 70% sure. A comb and scissors are for hair, and 'strong enough' says whose.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'For the wedding' stands in the key and in the explanation as his words, and he does not say it of the comb (factcheck.json). 'Strong enough' is not his word either, and it gives the key away.",
+     "fix": "FULL REWRITE (1141 characters, stem and choices).\nSTEM: One of the oldest tales of Arthur that we have is in Welsh, and there is no Round Table in it, and no Lancelot. Arthur is the chief of a band of wonder-workers. One of them, Kay, can hold his breath under water for nine days, and make himself as tall as a tree. A young cousin came to Arthur for help, for he wanted to marry the daughter of a giant. The giant knew that he would die when she was married. So he asked for one thing after another that he thought nobody could get, and said that there could be no wedding without them. For one of them, Arthur and his men had to hunt a terrible boar. This boar had once been a king, and God had made him a beast for his sins. They chased him through Ireland and Wales and into Cornwall, and he killed many of them. From between his ears they snatched what they had come for, a comb and a pair of scissors. No others in the world would do, the giant had told them. What did he say that he needed them for?\nKEY: To put his own hair in order, rough as it was\nWRONG: To make his daughter's hair fine for her wedding / To cut off Arthur's hair, and his strength with it / To turn the boar back into the king he had been\nCONTEXT: No other comb in the world could do anything with it, he said. They brought it to him, and one of Arthur's men shaved him, a great deal too close. \"Is thy daughter mine now?\" asked the young man, and she was. The boar ran into the sea, and nobody ever learned where he went. This is the Arthur that the Welsh knew, a chief who goes out with his friends after giants, witches and a pig.\nWHY IT HOLDS: The wedding is no longer in the key, so nothing in it goes past the giant's own words: \"Throughout the world there is not a comb or scissors with which I can arrange my hair, on account of its rankness\" (read again for this report at gutenberg.org/files/5160). The bride's hair now pulls hard, for 'no wedding without them' is in the stem. The joke, that all those men died for a giant's toilet, stays."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "The bride is given the comb as a present, which nobody would ask of a boar hunt. Her hair is the real rival.",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "cde2f2b496": {
+   "verdict": "revise",
+   "blind_pick": "Right: to keep silent. About 75% sure. 'They may have the kings of the Saxons, he says. But ...' sets up a no, and 'come and read it' is killed by 'He does not say where anyone could see it'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The stem builds its key: the gift of the Saxon kings, then the 'But', then a question that can only end in 'not these'. Only the key forbids anything, and only the key needs the book that the stem has talked of for three sentences.",
+     "fix": "FULL REWRITE (1024 characters, stem and choices).\nSTEM: Geoffrey of Monmouth, a churchman who lived at Oxford, was the first to write down the whole life of King Arthur. That was in the 1130s, in a history of all the kings of Britain. His Arthur conquers one country after another, and beats the armies of Rome. Gildas and Bede, the old writers he had read, say nothing of Arthur, as Geoffrey admits himself. But Walter, another churchman there, had given him a very old book in the British tongue, he says, and he had only put it into Latin. No copy of that book has ever been found. Two other men, both of them well known, were writing the history of England just then: William of Malmesbury and Henry of Huntingdon. On his last page Geoffrey speaks to the two of them by name. He has some advice for them about the old kings of Britain. What is it?\nKEY: To keep silent, since they did not have the old book\nWRONG: To send to Walter for the old book, and judge for themselves / To trust the old book, and copy his history word for word / To ask the Welsh, who knew things that the old book left out\nCONTEXT: They might have the kings of the Saxons, he said. It was a bold thing to say to two such men. A few years later Henry was shown Geoffrey's history in France, and he took a good deal of it into his own work. Most people believed it for some four hundred years. Not everybody did. William of Newburgh wrote that Geoffrey had made up Arthur's wars, out of love of lying or to please the Britons. And Gerald of Wales told of a man who could see devils. They fled when the Gospel of John was laid on his chest. When Geoffrey's book was laid there in its place, more of them came back than before.\nWHY IT HOLDS: All four choices name the old book, so the word no longer marks the key. 'They may have the kings of the Saxons ... But' is gone from the stem, and so is 'He does not say where anyone could see it', which killed the best rival: to send for the book is what an honest man would offer. Geoffrey XII, last chapter, and factcheck.json for the rest. The devils of 5b9ff9e6a3 are kept here, where they cost one sentence or two."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'The old writers have nothing about it, as Geoffrey says himself': he names two, Gildas and Bede, and what he misses in them is Arthur, not the conquests (factcheck.json).",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "5b9ff9e6a3": {
+   "verdict": "drop",
+   "blind_pick": "Right: they came back, and more of them. About 85% sure. Devils love a lie, the Gospel drives them off, and then the one book is changed for the other. The stem has worked it out for me.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "high",
+     "what": "MAKES WAY for the tower and the two dragons, as the lead ruled. It tells for the second time about Geoffrey's old book, which cde2f2b496 asks. Gerald's devils go into the explanation of cde2f2b496.",
+     "fix": "FULL REWRITE (1143 characters, stem and choices).\nSTEM: A king's tower would not stand. So goes a tale in the History of the Britons, which was put together in Wales about 830. King Vortigern had let the Saxons into Britain, and now he was afraid of them. He had stone and timber brought to a hill in Wales, and in one night all of it was gone. This happened three times. His wise men told him to find a boy who had no father, to kill him, and to sprinkle his blood on the ground. Such a boy was brought. But he asked the wise men, in front of the king, what was hidden under that ground, and they did not know. He told the king to dig. There was a pool, and two dragons lay asleep in it, a red one and a white one. They woke, and began to fight. Afterward the boy told the king what they were. The red one was the Britons, and the white one was the Saxons. By the time that this was written down, the Saxons held the best part of the island. How had the fight ended?\nKEY: The red one was losing, and then it drove the white one out\nWRONG: The white one won, and the red one was never seen again / Neither one could win, and both of them went back to sleep / They killed each other, and after that the tower could stand\nCONTEXT: Three times the white one threw the other down. Then the red one, which had looked the weaker, got its strength back and drove the white one out. It was not what had happened so far. It was what the Britons of Wales hoped for: one day, said the boy, our people will rise and drive the Saxons back over the sea. His name was Ambrosius, he said, and the king had to build somewhere else. Three hundred years later Geoffrey of Monmouth took the tale into his own history, tower, dragons and all, and he wrote that the boy was also called Merlin. So Merlin came into the story of King Arthur. The red dragon is on the flag of Wales.\nWHY IT HOLDS: It can be reasoned out, and not from a slip: who is telling the tale, and what would they like to be true? The stem gives both halves, 'put together in Wales' and 'the Saxons held the best part of the island', and they pull opposite ways, so the white dragon is a fair guess. Read for this report: History of the Britons 40 to 42 (sourcebooks.fordham.edu/basis/nennius-full.asp: the stuff gone in one night, three times in all; 'a child born without a father'; two sleeping serpents, one white and one red; 'this was repeated thrice'; the red one, 'apparently the weaker of the two, recovering his strength, expelled the white one'; 'our people shall rise and drive away the Saxon race'; the king must leave the place), and Geoffrey VI.17 to 19 and VII.3 (Wikisource; 'Merlin, who was also called Ambrose'). The old book says serpents in the pool and dragons in the explaining; 'dragons' is fair. In Geoffrey, Merlin weeps and says that the red one's end is near, so no choice may let the boy weep.\nTHE OTHER WAY TO ASK IT, if Merlin should be in the question: end the stem after the boy's explaining with 'His own name was Ambrosius, he said. Three hundred years later Geoffrey of Monmouth wrote the first whole life of King Arthur, and he took this tale over, tower, dragons and all. But he had another use for the boy. Who was he, said Geoffrey?' KEY: He was Merlin. WRONG: He was Arthur himself / He was Arthur's father / He was the first of Arthur's knights. It is easier, for a strange wise boy in a tale of Arthur can hardly be anyone else, so I would not choose it."
+    },
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "Every sentence of the stem is a step to the key, and the key is also the only choice that makes things worse.",
+     "fix": "See the replacement."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "'Gerald does not say that Geoffrey lied': in his next book he does (factcheck.json).",
+     "fix": "The sentence goes with the question. Do not bring it back on the card."
+    }
+   ]
+  },
+  "e4b98c9d49": {
+   "verdict": "revise",
+   "blind_pick": "Right: not at once. About 80% sure. 'Lancelot walked on for two steps, and then he climbed in' is there for a reason, and his own guess about the cart is called a guess.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "Thin (scene.json): a stranger is not told who Lancelot is, nor that he and the queen love each other, so her anger comes out of nowhere.",
+     "fix": "FULL REWRITE (1110 characters, stem and choices).\nSTEM: King Arthur had no Lancelot until the French poets gave him one. In a poem that Chretien de Troyes wrote for a countess, Lancelot is a knight of Arthur's court, and he and Queen Guinevere love each other in secret. A stranger carried her off, and Lancelot rode straight after her. He had lost his horse when he met a dwarf driving a cart. Thieves and murderers were driven through the streets in such a cart, and a man who had ever ridden in one had lost his honor for good. If he came along, said the dwarf, he would soon learn what had become of the queen. Lancelot walked on beside it for two steps and got in, and after that people jeered at him wherever he came. To reach her he crawled over a bridge that was made of a sword, and then he fought the man who had taken her, and beat him. But the queen would not say one word to him, and he longed to die. When at last he dared to ask her why, what did she say that he had done wrong?\nKEY: He had not climbed into the cart at once\nWRONG: He had shamed her by riding in a thief's cart / He had let the man who took her go on living / He had let people find out that he loved her\nCONTEXT: Good sense told him to keep away from the cart, says the poem, and love told him to jump in, and for two steps he listened to good sense. That was enough. \"You showed you were loath to get in,\" said the queen, \"when you hesitated for two whole steps.\" Lancelot had been sure that the cart itself had shamed her. This is a new kind of knight, who lives for love. The same poem is the first in which we find the name Camelot, and it was Chretien again who brought in the Grail. Arthur, who had once beaten Rome, now mostly sits at home while his knights ride out.\nWHY IT HOLDS: The scene now says who the two are to each other, which the scene reader missed. Lancelot's own wrong guess moves to the explanation, so the cart's shame is alive again, and it is the best wrong answer there is, for he made it himself. The two steps stay, for without them the question would not be fair, but in the middle of a sentence. Checked for this report at gutenberg.org/files/831: 'The knight hesitated only for a couple of steps'; common sense 'bids him refrain from getting in', love is 'bidding him and urging him to mount at once'. The queen herself had stopped the fight, so the man who took her is false as an answer."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'It must be because he had been seen in the cart, he thought' rules out the best wrong answer, and the two steps have a sentence of their own. 'Too long on the way' falls to 'rode straight after her'.",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "74886af6c6": {
+   "verdict": "revise",
+   "blind_pick": "Right: nothing could please them for long. About 80% sure. The stem has just shown them leave the best of kings for another, and 'They loved a war better than peace' is ruled out by their own complaint.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The story told just before the question is the key in another form, and 'the same great fault' tells the reader to look back at it. All three wrong choices fall to that story.",
+     "fix": "FULL REWRITE (1092 characters, stem and choices).\nSTEM: Thomas Malory was a prisoner when he wrote the most famous English book about King Arthur, he says, and he asks his readers to pray that God will set him free. Outside, two families were fighting for the crown of England. One king had been driven out, and another sat in his place. Near the end of the book Arthur was away at a war, and Mordred, whom he had left to rule for him, took the crown. Arthur was the greatest king and knight in the world, says Malory, and it was he who had given many of his people their lands. Yet they went over to Mordred. With Arthur there was only war, they said, and with Mordred there was joy. Here Malory stopped his tale and spoke to his own readers. \"Lo ye all Englishmen,\" he wrote, \"see ye not what a mischief here was!\" Then he turned from the people in the tale to the English of his own day. What did he tell them?\nKEY: They had the same fault still, for nothing pleased them long\nWRONG: They had too many lords, and each one wanted to be king / They should keep a good king at home, and out of foreign wars / They should be true to the old king, and not to the new one\nCONTEXT: \"There may no thing please us no term,\" he wrote, and he wrote \"us,\" for he counted himself in. The knights in his book must swear never to do murder or treason, and to give mercy to any man who asks for it. Yet most scholars think that he was a knight who was charged with robbery and worse, and who spent years in prison. The old tales came to him from France and from England, and he made one book of them. It is from that book that most people who tell of Arthur in English have drawn ever since.\nWHY IT HOLDS: The stem no longer says that the English have a fault and asks which, straight after showing them changing kings. A reader now has to choose between four things that an old prisoner might well say in a civil war, and the two about kings are sharper for a reader who has followed the wars outside. Malory XXI.1, as read in factcheck.json. Fact check the three wrong choices against the same chapter: I know of none of them in it."
+    },
+    {
+     "axis": "core",
+     "severity": "low",
+     "what": "One of the three that could make way. I keep it: Malory in prison is a line of the map, and no other question has him.",
+     "fix": "Keep it, in the new form."
+    }
+   ]
+  },
+  "3eeb23afa0": {
+   "verdict": "revise",
+   "blind_pick": "Right: the skulls. About 75% sure. People say that he is alive, and only the skulls show that he is dead. A fair working-out.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Edward did not wrap all the bones or lay them before the altar himself: he wrapped Arthur's and his wife the queen's, and it was the tomb that was set there (factcheck.json). Knee bones were kept out too.",
+     "fix": "FULL REWRITE (973 characters, stem and choices).\nSTEM: King Edward I of England came to the abbey of Glastonbury at Easter in 1278, and had a tomb opened. About ninety years before, a few years after their church had burned down, the monks there had dug in their graveyard, and had said that they had found King Arthur and his queen. Now Edward had just beaten the prince of Wales in a war. The Welsh come from the old Britons, and it was said that Arthur was not dead, and would come back one day to lead his Britons again. With his own hands Edward wrapped Arthur's bones in silk, and his wife wrapped the bones of the queen, and the tomb was set before the high altar. But part of what was in it was kept out, where everyone could see it. Nobody can test any of it now, for it is all lost. Many historians think that Edward had the Welsh in mind that day. What was kept out?\nKEY: The two skulls, Arthur's and the queen's\nWRONG: The sword that had lain at Arthur's side / The crown that had been buried with him / The ring that the queen had worn\nCONTEXT: Anyone who came in could now look Arthur in the face, and see that he was dead. (Some knee bones were left out too, says one account.) It was for the devotion of the people, the monks said. Edward was fond of Arthur all the same. He held feasts with a Round Table, and when he had conquered Wales he carried off a crown that was called Arthur's. The monks had wanted Arthur found, for a great man's grave brings pilgrims, and pilgrims bring gifts. The kings wanted him great, and dead.\nWHY IT HOLDS: The key says the same as before, and the choices stand. The scene is the king's from the first line, so it no longer opens like the new question of the grave, and the two can share a lesson. The silk, the wife and the tomb are as factcheck.json has them (Easter 1278: F31). Avalon is taken out of the explanation, because it is the clue of the new question. The sword is what films would show, and the one clue is the last but one sentence: what would you show to people who say that he is alive?"
+    },
+    {
+     "axis": "clarity",
+     "severity": "low",
+     "what": "The stem tells of the monks, the fire, the pilgrims, Gerald and King Henry before it comes to its own scene.",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "f2ccb79e04": {
+   "verdict": "revise",
+   "blind_pick": "Right: the daughter in his arms. About 75% sure. The ladder and the loft are told for a reason, and it is the bravest deed of the four.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The husband is not dead in the loft. He lies in the room below, and the king sees him before he climbs (factcheck.json, and the lead's note). She does not ask the king in particular, and he holds the girl in one arm.",
+     "fix": "FULL REWRITE (1136 characters, stem and choices).\nSTEM: Mark Twain liked to laugh at kings. In a book of 1889 he sent Hank, a factory boss from Connecticut, back in time to the court of King Arthur, where Hank found a good deal of dirt and not much sense. He took the king on a journey, with both of them dressed as poor men, and Arthur was no use at it. Then they came to a silent hut. Inside lay a woman with smallpox, a deadly sickness that passes from one person to the next, and near her lay her husband. He had been dead for three hours. Their lord had thrown her three sons into his dungeon. Hank told the king to get out at once. It would be a shame for a king to know fear, said Arthur, and he stayed. The woman asked for someone to climb the ladder to the loft, and to bring her word of what was there. Hank turned to go, but the king was ahead of him. It was for what Arthur did next that Hank, who had laughed at him for so long, called him great. What did he do?\nKEY: He came down with her dying daughter on his arm\nWRONG: He stayed up there, and nursed the sick until they died / He came down, and told her gently that all of them were well / He came down, and swore that he would set her sons free\nCONTEXT: The girl was fifteen. He held her against his chest with one arm, and climbed down with the other. He was fighting death with no weapon, says Hank, and with nobody there to cheer. Twain had set out to laugh at the old tales, and in that hut he stops. Each age has made an Arthur of its own. In the poems of Tennyson he is the perfect gentleman. T. H. White, who wrote when a world war was coming, made him a boy whose teacher, Merlyn, turns him into a fish, so that he can learn from a hungry pike what it is to believe in nothing but power.\nWHY IT HOLDS: The husband lies where Twain puts him, and she asks for somebody and not for the king, which makes the king better still. All four choices now start from the loft, and each is a good and kindly deed, so 'the noblest one' no longer finds the key. The stem does not say that her daughters are up there. Twain, chapter 29, as read in factcheck.json."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Only the key uses the ladder, and only the key puts him in danger. To swear revenge and to pray cost him nothing.",
+     "fix": "Done in the full rewrite given with this question."
+    }
+   ]
+  },
+  "9bf38b5212": {
+   "verdict": "drop",
+   "blind_pick": "Right: a powerful man, and his name is lost. About 90% sure. A great hall means a great man, and 'No name was found' is the other half of the key.",
+   "issues": [
+    {
+     "axis": "core",
+     "severity": "high",
+     "what": "MAKES WAY. Of the three that could go (5b9ff9e6a3, 74886af6c6, 9bf38b5212) this and the devils are the lightest. What an honest historian can say about Arthur is kept twice: in 1f475919f0, with a fuller explanation, and in this replacement.",
+     "fix": "FULL REWRITE (1121 characters, stem and choices).\nSTEM: A monk of Glastonbury threw himself headlong into an open grave. It was about 1191, and the monks said that they had found King Arthur there, in a hollow oak deep in the ground, with his queen beside him. A lock of her golden hair was as fresh as ever, and the monk wanted to have it before anyone else. It fell to dust in his hand. Gerald of Wales wrote this down, and the abbot showed him a cross of lead that had been in the grave. \"Here lies entombed King Arthur,\" it said, \"with Guinevere his second wife, on the Isle of Avalon.\" Arthur is said to have lived about 500. But the name Avalon is in no book that is older than Geoffrey of Monmouth's, and he wrote in the 1130s. He had taken everything from a very old book, he said, and nobody has ever found it. In his history, Arthur is carried to Avalon to have his wounds healed. What do most historians think that the name on the cross shows?\nKEY: Whoever made the cross had already read Geoffrey's book\nWRONG: The very old book that Geoffrey spoke of was a true one / Geoffrey had seen the grave, and had kept it a secret / The cross was Arthur's own, and the bones were another man's\nCONTEXT: Nobody knows who made it, but most historians think that it was made not long before it was dug up. The monks' church had burned down a few years earlier, and a great man's grave brings pilgrims, and pilgrims bring gifts. Gerald himself had no doubt about the grave. He had traced the letters with his own hand. Hair is said never to rot, he wrote, but the monk had learned that everything in this world passes. The cross and the bones are lost, so nobody can test them now.\nWHY IT HOLDS: It keeps the best picture in the lesson, the monk and the hair, and asks the question that an honest historian asks: how old is this name? The first wrong choice is a real argument, and a believer would make it at once: the grave says Avalon, so Geoffrey's old book was right. What tells against it is only that the name stands nowhere before him, and a 9th grader has to weigh that. It is 'most historians think', so no verdict is ours. Read for this report: Gerald's two accounts (d.lib.rochester.edu/camelot/text/gerald-of-wales-arthurs-tomb.html: 'hurled himself headlong', 'crumbled into the thinnest dust', 'blond and beautiful' in one and 'yellow' in the other, the words of the cross, and 'I have traced the engraved letters'), and Geoffrey XI.2 ('carried thence to the isle of Avallon to be cured of his wounds'). Not in factcheck.json word for word, so look it up: that most historians date the cross to the time of the digging.\nTHE PLAIN WAY TO ASK SPARE 3, if the lead wants the hair itself as the key: stem as in facts.md, but 'Gerald of Wales wrote down what happened there' (he saw the cross and a shin bone, not the hair), and with his line that everything passes moved to the explanation, for it says the key. KEY: It fell to dust in his hand. It is the better story and the easier question: old things that fall to dust are in every film."
+    },
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The key is two sentences of the stem put together. The other three go further than any careful reader would go, so it falls to good sense, with no story needed.",
+     "fix": "See the replacement."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'Nobody can say more about the hill than that': Alcock himself said more for some years (factcheck.json).",
+     "fix": "Mended in the eleventh question that is given in unit_notes."
+    }
+   ]
+  }
+ },
+ "unit_notes": "COUNTS: 1 ok, 7 revise, 2 drop (both replaced). Blind picks: 10 of 10 right. I was sure of most of them for the wrong reason: the stems work the answer out.\nWHAT I REPLACED: 5b9ff9e6a3 (the devils) by the tower that would not stand and the two dragons. 9bf38b5212 (the hill) by the monk, the golden hair and the cross of lead. Three more keep their scene and get new choices, or ask for the next thing in it: 5375c3f0fb, 74886af6c6 and f2ccb79e04.\nWHERE I DIFFER FROM THE RULINGS: (1) The dragons: the boy is Ambrosius in the stem's book and Merlin in the explanation, as ruled, but I ask how the fight ended and not who the boy was. The form with Merlin is written out beside it. (2) Spare 3: I put the hair into the stem and ask about the name on the cross, so that this question carries the honest historian too. The plain form is described beside it. (3) Spare 1 (King Richard's sword) is not used. Any fair clue for it ('the kings of England counted Arthur among the kings before them') gives its key away, and without one it is a guess. (4) 74886af6c6 stays, because the map asks for Malory in prison.\nWHETHER THERE WAS AN ARTHUR: 1f475919f0 (stem and explanation) and the new question of the cross. Nothing in the lesson says that he lived, or that he did not.\nLIGHTEST LEFT: f5c72295f5, for a comb is for hair. It is the funniest in the lesson, so I would keep it. A better one stands ready, the hill in a mended form, as an eleventh or in its place:\nFULL REWRITE OF 9bf38b5212 (reserve).\nSTEM: Leslie Alcock and his helpers dug on a hill in the west of England for five summers, from 1966 on. People who lived near it had called it Camelot for more than four hundred years, so the newspapers and the television came too. Alcock found that an old fort on the hill had been made strong again about the year 500, near the time when Arthur is said to have fought. A great hall of timber had stood inside. There were pieces of jars that had come all the way from the eastern Mediterranean. Nothing that they found said whose hall it had been. Some people said that this settled it: there was no sign of Arthur, so there had never been an Arthur on that hill. An honest historian would not go so far. Why not?\nKEY: The lord who did live there has left no name either\nWRONG: The people who lived nearby had always called it Camelot / The hall and the jars were of just the right age for him / Arthur's name may have been taken away by his enemies\nCONTEXT: Some powerful man had held that hill, and nobody knows what he was called. So a missing name proves nothing, for Arthur or against him. Alcock himself believed in those years that there had been a real Arthur, a leader in war. Later he was tired of the whole matter. The name Camelot is in no book older than a French poem of the 1170s.\nWHY IT HOLDS: factcheck.json for every fact. Keep it well after e4b98c9d49, whose explanation has Camelot.\nORDER: 1f475919f0, 5375c3f0fb, f5c72295f5, the dragons, cde2f2b496, e4b98c9d49, the cross, 74886af6c6, 3eeb23afa0, f2ccb79e04. The dragons come after 5375c3f0fb, for their stem tells that the Saxons held the land. The cross comes after cde2f2b496, whose stem has the very old book, and it is kept away from Edward's tomb; neither gives the other's answer.\nGIVING AWAY, OTHER LESSONS: lancelot-guinevere-and-the-fall-of-camelot keys 'not dead, and will come again', and 3eeb23afa0 tells it, two tiers later: no harm. The same lesson tells that Arthur went to Avalon to be healed, which is what the question of the cross tells too. No lesson here has Vortigern, the two dragons, the lead cross or the skulls.\nLEFT WITHOUT A QUESTION: Tennyson, White's pike (both told), William of Newburgh (told in cde2f2b496), the sword that Richard gave away, Wolfram's Grail stone, and Uther at Tintagel, which is rightly left out. Avoid on the card: 'a book that nobody else ever saw', for Gaimar may have seen it.\nFAIRNESS: nothing that a parent would mind. The devils and the Gospel of John are told as Gerald's story, in two sentences. A boy is to be killed in the dragon tale, and is not. 'Love each other in secret' is all that is said of Lancelot and the queen.\nEvery new wording needs the usual fact check and scene reading."
+}
