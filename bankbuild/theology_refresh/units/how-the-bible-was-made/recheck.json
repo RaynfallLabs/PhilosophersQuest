@@ -91,7 +91,39 @@
    ],
    "was": "8233f1abe0"
   },
-  "d5d335883e": {
+  "9aa63f08a4": {
+   "verdict": "pass",
+   "why": "Foxe's words hold (\"We were better to be without God's laws than the pope's\"; \"a boy that driveth the plough\"), but the dinner was invented: he says only that Tyndale \"happened to be in the company of a certain divine\". Mended in the stem and in the one choice that leaned on it.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "tells of one dinner when a learned man was hard pressed. People would be better off without God's laws than without the pope's, he said.",
+     "new": "tells how Tyndale once pressed a learned man hard in an argument. People would be better off without God's laws than without the pope's, the man said."
+    },
+    {
+     "where": "choices",
+     "old": "A servant would read it aloud to them at that very table",
+     "new": "A servant would read it aloud at the knight's own table"
+    }
+   ],
+   "sources": [
+    "https://www.exclassics.com/foxe/foxe185.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "tells of one dinner when a learned man was hard pressed. People would be better off without God's laws than without the pope's, he said.",
+     "new": "tells how Tyndale once pressed a learned man hard in an argument. People would be better off without God's laws than without the pope's, the man said."
+    },
+    {
+     "where": "choices",
+     "old": "A servant would read it aloud to them at that very table",
+     "new": "A servant would read it aloud at the knight's own table"
+    }
+   ],
+   "was": "294022d464"
+  },
+  "fa5ca066f4": {
    "verdict": "pass",
    "why": "The gap is closed. Letter 112 (75 among Augustine's), 22: the plant needs no poles, \"as both gourds and ivy do\"; \"Aquila and the others\" have ivy; he put ivy \"that I might not differ from all other translators\". In his book on Jonah he followed the old translators, who put ivy \"because they had no other word to use\". Aquila was a convert to Judaism and Theodotion is counted a Jew; Jerome compared Aquila with the Hebrew (Letter 32) and leaned on Symmachus. The names stay out, since the old copies do not agree on who had ivy. No better question came out of it: what the plant was is a minute detail.",
    "mend": [
@@ -147,39 +179,30 @@
      "new": "He put ivy, he wrote, so as not to differ from all the other translators. They had used it, he said elsewhere, because they had no other word. So the man who had left the old Latin Bible behind for the sake of the truth"
     }
    ],
-   "was": "aac4c726ab"
-  },
-  "9aa63f08a4": {
-   "verdict": "pass",
-   "why": "Foxe's words hold (\"We were better to be without God's laws than the pope's\"; \"a boy that driveth the plough\"), but the dinner was invented: he says only that Tyndale \"happened to be in the company of a certain divine\". Mended in the stem and in the one choice that leaned on it.",
-   "mend": [
+   "was": "aac4c726ab",
+   "late_mend": [
     {
      "where": "question",
-     "old": "tells of one dinner when a learned man was hard pressed. People would be better off without God's laws than without the pope's, he said.",
-     "new": "tells how Tyndale once pressed a learned man hard in an argument. People would be better off without God's laws than without the pope's, the man said."
+     "old": "in Oea, a town in North Africa.",
+     "new": "in Oea, in North Africa."
     },
-    {
-     "where": "choices",
-     "old": "A servant would read it aloud to them at that very table",
-     "new": "A servant would read it aloud at the knight's own table"
-    }
-   ],
-   "sources": [
-    "https://www.exclassics.com/foxe/foxe185.htm"
-   ],
-   "mended": [
     {
      "where": "question",
-     "old": "tells of one dinner when a learned man was hard pressed. People would be better off without God's laws than without the pope's, he said.",
-     "new": "tells how Tyndale once pressed a learned man hard in an argument. People would be better off without God's laws than without the pope's, the man said."
+     "old": "or he would have had no one left to preach to.",
+     "new": "or be left with nobody to preach to."
     },
     {
-     "where": "choices",
-     "old": "A servant would read it aloud to them at that very table",
-     "new": "A servant would read it aloud at the knight's own table"
+     "where": "question",
+     "old": "It was a bush that stood up by itself, as no gourd or ivy does, and if",
+     "new": "It was a bush that stood up by itself, and if"
+    },
+    {
+     "where": "question",
+     "old": "A gourd was just as well known as ivy. Why,",
+     "new": "Ivy and gourds both climb, so ivy was no nearer to the bush, and it was no better known. Why,"
     }
    ],
-   "was": "294022d464"
+   "was_late": "d5d335883e"
   }
  },
  "changed": {

@@ -63,27 +63,6 @@
   "needs": "",
   "mended": "read before a small mend by the re-checker"
  },
- "8233f1abe0": {
-  "retell": "The four Gospels begin differently. Matthew's family list starts with Abraham, father of Israel. Luke's climbs back to Adam, the first man. Why did Luke go so far back?",
-  "guessed": [
-   "That Adam is thought of as the father of all people: 'the first man' gives it"
-  ],
-  "could_be": [
-   "That Jesus belongs to all people and not to Israel alone",
-   "That Jesus was truly human",
-   "That Jesus makes good what Adam did wrong",
-   "That Jesus came from God, who made Adam"
-  ],
-  "fits": {
-   "That Jesus came of a family older than that of any king": "could be if I am stubborn, but everybody comes of Adam, so it would show nothing",
-   "That Jesus was the heir of David, and so the rightful king": "no, because David is in both lists and that would be no reason to go on to Adam",
-   "That Jesus had come for all people, and not for Israel alone": "could be, and it fits best: Abraham is the father of Israel, and Adam of everybody",
-   "That Jesus was a plain man, with no king in his family": "no, because David is in Luke's list"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "189aba78df": {
   "retell": "In Mark the frightened friends ask Jesus if he does not care that they are dying. Matthew, who probably had Mark's book, has them say 'Save us, Lord!' What had he made out of Mark's line?",
   "guessed": [],
@@ -142,45 +121,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "aac4c726ab": {
-  "retell": "Jerome made a new Latin Bible from the Hebrew. In one town the people rioted because Jonah's plant was now ivy and not a gourd. Jerome said that it was really neither, but a bush whose Hebrew name nobody would know. So why did he write ivy?",
-  "guessed": [
-   "Which earlier men had worked from the Hebrew, and what they had written there: the stem only says he was not the first"
-  ],
-  "could_be": [
-   "Earlier translators from the Hebrew had written ivy",
-   "Ivy was the nearest plant that his readers would know",
-   "Ivy gives shade and climbs over things",
-   "He was guessing"
-  ],
-  "fits": {
-   "Ivy was what others who used the Hebrew had put": "could be: the stem says that he was not the first to work from the Hebrew, but it does not say what the others wrote",
-   "Ivy looked more like the real bush than a gourd did": "could be, though the bush stood up by itself and ivy climbs",
-   "Ivy was the word that the old Greek Bible had used": "no, because the gourd came from the old Bible, which was made from the Greek",
-   "Ivy was a plant that everyone in the West knew": "could be, and it is where the last lines lead me: the Hebrew name would have meant nothing to anyone, so he took a plant that they knew. To settle it, the stem must say that a gourd was every bit as well known, or that he was following somebody"
-  },
-  "left_asking": "Who were those others, and why follow them if he knew that ivy was wrong too? detail: yes",
-  "verdict": "gap",
-  "needs": "The last lines lead me to another answer: the Hebrew name would have meant nothing to anyone, so he took a plant that everyone in the West knew. Nothing in the stem rules that out, and the one hint at the right answer, 'he was not the first to work from the Hebrew', stands far back and does not say what the others had written. Add: 'A gourd was just as well known as ivy, and no nearer to the real bush. But Jews and Christians before him had put the Hebrew into Greek a second time, and he had their books on his desk.' A better question for this story: why did the people shout, or what did Jerome say that the plant really was?"
- },
- "294022d464": {
-  "retell": "Tyndale, a young priest, argues with churchmen at a knight's table. English Bibles were forbidden without a bishop's leave. A learned man says people would be better without God's laws than without the pope's. Tyndale swears that before many years he will bring something about. What?",
-  "guessed": [],
-  "could_be": [
-   "That a plowboy would know the Bible better than the learned man did",
-   "That the whole Bible would be in English",
-   "That the pope's laws would be ended in England"
-  ],
-  "fits": {
-   "A servant would read it aloud to them at that very table": "could be as the next turn, but it answers the man less well",
-   "A child would say his prayers in English, and not in Latin": "could be as the next turn, but the quarrel is about God's laws and not about prayers",
-   "A plowboy would know more of the Bible than that man did": "could be, and it fits best: it is the sharpest answer to a learned man who thinks little of God's laws",
-   "A beggar would hear it in English at every church door": "could be as the next turn, but it does not answer that man"
-  },
-  "left_asking": "none",
-  "verdict": "clear",
-  "needs": ""
- },
  "a97a52c4ab": {
   "retell": "Tyndale translated the New Testament and half the Old and was put to death for heresy. Seventy years later King James's fifty scholars spent seven years on a Bible with older ones before them. In 1998 two scholars measured how much of its New Testament was Tyndale's. What did they find?",
   "guessed": [],
@@ -196,6 +136,49 @@
    "Most of it was his, and in the very words that he had used": "could be, and it fits best: the surprise that a man killed for it should be in the king's own Bible"
   },
   "left_asking": "none",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "f1062885f9": {
+  "retell": "The four Gospels open differently. Matthew and Luke each give a family list for Jesus. Matthew goes from Abraham, father of Israel, down to Jesus. Luke goes up from Jesus past David and Abraham to Adam, the first man. What did Luke want to show by going on to Adam?",
+  "guessed": [
+   "That all people on earth are thought to come from Adam. 'The first man' nearly says it."
+  ],
+  "could_be": [
+   "That Jesus belongs to all people, not only to Israel",
+   "That Jesus was a real man like any other",
+   "That Jesus came to put right what Adam had done wrong",
+   "That Jesus came from God, who made Adam"
+  ],
+  "fits": {
+   "That Jesus had come for all people, and not for Israel alone": "could be, and it is the best fit: Abraham is the father of Israel, and Adam the first man of all",
+   "That Jesus was the heir of David, and so the rightful king": "no, because for that he could have stopped at David",
+   "That Jesus was a plain man, with no king in his family": "no, because David the king is in the list",
+   "That Jesus came of a family older than that of any king": "no, because every king comes from the first man too, so it would show nothing"
+  },
+  "left_asking": "none. detail: no",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "9aa63f08a4": {
+  "retell": "Tyndale, a young priest and tutor in a knight's house about 1522, argues with visiting churchmen. The Bible is in Latin and English versions need a bishop's leave. A learned man says people would be better off without God's laws than without the pope's. Tyndale gives a famous answer: if God lets him live, before many years he will bring something about. What?",
+  "guessed": [
+   "That the pope is the head of the Church. Ordinary schooling.",
+   "That Tyndale wanted the Bible in English. The stem never says so, but it tells of the ban right before."
+  ],
+  "could_be": [
+   "That plain people, even a farm boy, would know the Bible better than the learned man did",
+   "That there would be a Bible in English",
+   "That the pope's laws would have no more force in England",
+   "That the bishops would be made to give leave"
+  ],
+  "fits": {
+   "A plowboy would know more of the Bible than that man did": "could be, and it is the best fit: it is the only one that answers the learned man himself",
+   "A child would say his prayers in English, and not in Latin": "no, or barely: the talk is of God's laws and the Bible, not of prayers",
+   "A beggar would hear it in English at every church door": "could be: an English Bible for the poor would answer the man as well. A stem that said that Tyndale's answer was aimed at the man himself would settle it, but the four are all things that he could have said, and the famous saying is what is being asked for, so it is fair",
+   "A servant would read it aloud at the knight's own table": "could be: he lives in the knight's house, and the argument is at that table. The same word would settle it, and it is fair for the same reason"
+  },
+  "left_asking": "Did he live to do it? That is the next part of the story and not a hole in this one. detail: no",
   "verdict": "clear",
   "needs": ""
  }
