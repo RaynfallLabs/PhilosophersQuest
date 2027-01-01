@@ -1,0 +1,564 @@
+{
+ "unit": "orpheus-echo-and-narcissus",
+ "questions": {
+  "6241014d9e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she would grow old and die, as everyone must, and so be theirs",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.32-37: 'omnia debemur vobis ... haec quoque, cum iustos matura peregerit annos, iuris erit vestri'. Brookes More: 'when full of age she shall have lived the days of her allotted years'."
+    },
+    {
+     "claim": "'What he asked for was more a loan than a gift'",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/ovid/metamorphoses/various-translators/text/book-10",
+     "note": "A fair reading, and given in the teller's voice. 10.37 is 'pro munere poscimus usum': he asks for the use of her, not for her outright. Congreve (1717) says it openly: 'All our possessions are but loans from you', and 'the transient use of that'. Brookes More: 'possession of her few days as a boon'; Riley: 'the enjoyment of her I beg as a favour'. Kline alone has 'I ask this benefit as a gift', so the phrase must stay the teller's and never be put in quotation marks as Ovid's."
+    },
+    {
+     "claim": "A snake bit Eurydice soon after her wedding, and she died",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.8-10: 'nupta ... nova', bitten in the ankle while she walked in the grass. Ovid does not say on the wedding day; 'soon after' is right."
+    },
+    {
+     "claim": "The snake had stolen her young years, and he begged them to give those years back",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.24 'crescentesque abstulit annos'; 10.31 'properata retexite fata' (weave again the fate cut too soon)."
+    },
+    {
+     "claim": "He went down alive and sang before Hades and Persephone",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.13-17."
+    },
+    {
+     "claim": "The greatest singer in the Greek stories; wild animals and trees came to listen",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orpheus",
+     "note": "'The greatest of all poets and musicians' to the Greeks; the woods, beasts and stones follow him in Metamorphoses 11.1-2; 'moved stones and trees', Apollodorus 1.3.2."
+    },
+    {
+     "claim": "Wrong: he would come down himself one day and take her place",
+     "result": "ok",
+     "source": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Sym.:section=179d",
+     "note": "False. In Ovid he says that all come down in the end, himself too, but he offers no exchange. Plato blames him for just this: he had not the courage to die for her, as Alcestis did for her husband. No version has the offer."
+    },
+    {
+     "claim": "Wrong: with them for a part of every year",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "Persephone's bargain. In no version of Orpheus."
+    },
+    {
+     "claim": "Wrong: one year together, and then he brings her back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Orpheus_and_Eurydice",
+     "note": "In no version read (Ovid, Virgil, Apollodorus, Conon, Pausanias, Plato, Hyginus): the gift has a condition, never a term."
+    },
+    {
+     "claim": "Context: all of us are on our way to you, some sooner, some later; if not, he will not go home, and they may be glad of two deaths",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.32-34, 38-39 'nolle redire mihi: leto gaudete duorum'."
+    },
+    {
+     "claim": "Context: the dead wept, and the Furies, who had never wept before",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.41, 45-46 'tunc primum ... fama est Eumenidum maduisse genas'."
+    }
+   ]
+  },
+  "7ee5a5605a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Charon drove him off, and would not row him over again",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.72-73 'orantem frustraque iterum transire volentem portitor arcuerat'. Kline: 'the ferryman fended him off'; Riley: 'drove him away'. 'Iterum' shows that he had crossed once. Ovid says only 'the ferryman'; he is Charon, and Congreve names him. Virgil agrees: the ferryman of Orcus did not let him pass again."
+    },
+    {
+     "claim": "One condition: he must not look back at her on the way",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.50-52."
+    },
+    {
+     "claim": "Near the top, he was afraid of losing her, and longed to see her; he turned, and she was gone",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.55-57 'nec procul afuerunt telluris margine summae: hic, ne deficeret, metuens avidusque videndi flexit amans oculos, et protinus illa relapsa est'. 'Ne deficeret' is read in three ways (that she might flag, Riley; that she was no longer there, Kline; that he might lose her, Brookes More), and 'afraid of losing her' is fair to all. The order of events is right."
+    },
+    {
+     "claim": "He went back down to beg for her again",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.72 'orantem'; 10.74 'in ripa'. He is at the river bank."
+    },
+    {
+     "claim": "A river runs around the land of the dead, and Charon rows the dead across",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/VirgilGeorgics2.html",
+     "note": "The Styx in both poets."
+    },
+    {
+     "claim": "Wrong: rowed over, but Hades would not hear him a second time",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/VirgilGeorgics2.html",
+     "note": "He never gets across in Ovid or Virgil, and neither tells of a second hearing. No other ancient version has a second try."
+    },
+    {
+     "claim": "Wrong: Eurydice called to him across the water to go home and live",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/VirgilGeorgics2.html",
+     "note": "In no version. Her last word in Ovid is 'vale', said as she fell back (10.62)."
+    },
+    {
+     "claim": "Wrong: rowed over, but the dog stopped him",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/VirgilGeorgics2.html",
+     "note": "In no version. The dog comes only in the first descent, and is charmed."
+    },
+    {
+     "claim": "Context: seven days on the bank without food, only grief and tears to live on; then home to the mountains of Thrace",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.73-77 'cura dolorque animi lacrimaeque alimenta fuere'; Rhodope and Haemus."
+    }
+   ]
+  },
+  "bf054cc746": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: that he had loved her",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.60-61 'non est de coniuge quicquam questa suo (quid enim nisi se quereretur amatam?)': what could she complain of, but that she had been loved? Kline: 'except that she had been loved'. The key turns the passive round, which is right, for the complaint would be of her husband ('de coniuge')."
+    },
+    {
+     "claim": "She did not blame him; 'nobody would call it a fault'",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "The first is 10.60-61. The second is the teller's gloss on Ovid's question, and a fair one."
+    },
+    {
+     "claim": "The condition: not to look back until they were out in the light",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.51-52 'donec Avernas exierit valles'; Brookes More: 'up to the light'."
+    },
+    {
+     "claim": "Nearly there; he longed to see her and looked; at once she was drawn back, to die a second time; he reached and caught only air",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.55-60. The one who reaches may be he or she in the Latin ('infelix'); most take it of him."
+    },
+    {
+     "claim": "Wrong: that he had sung so well",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "Not in Ovid or Virgil."
+    },
+    {
+     "claim": "Wrong: that he was only human",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "Not in Ovid or Virgil. Virgil himself calls the slip one to be pardoned, but gives her no such complaint."
+    },
+    {
+     "claim": "Wrong: that he had given her hope",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "Not in Ovid or Virgil."
+    },
+    {
+     "claim": "Context: 'Farewell', so faintly that he could hardly hear it",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.62-63 'supremumque vale, quod iam vix auribus ille acciperet'."
+    },
+    {
+     "claim": "Context: Virgil's Eurydice asks what madness has ruined them both",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/VirgilGeorgics2.html",
+     "note": "Georgics 4: 'What madness, Orpheus, what dreadful madness has brought disaster alike upon you and me.'"
+    }
+   ]
+  },
+  "528f5f32f5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: they walk together, and it is safe for him to turn and look at her",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met11.shtml",
+     "note": "11.64-66 'hic modo coniunctis spatiantur passibus ambo ... Eurydicenque suam iam tuto respicit Orpheus'. Brookes More: 'looking back, safely'."
+    },
+    {
+     "claim": "He would love no other woman afterward, and some women were so angry about it that they killed him",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met11.shtml",
+     "note": "10.79-82 (he shunned women, and many grieved at being refused); 11.7 'en, hic est nostri contemptor!' Ovid's women are also in a Bacchic frenzy (11.3), but the scorn is the reason that they cry out. Other authors give other reasons (Conon: shut out of his rites; Hyginus: Bacchus's or Venus's anger), and the stem names Ovid only in its last sentence. It contradicts none of them in a way that touches the answer."
+    },
+    {
+     "claim": "His ghost went down, searched the fields of the good, found her and threw his arms around her",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met11.shtml",
+     "note": "11.61-63 'quaerensque per arva piorum invenit Eurydicen cupidisque amplectitur ulnis'."
+    },
+    {
+     "claim": "Wrong: even now he must not look at her face",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met11.shtml",
+     "note": "The reverse of 11.66."
+    },
+    {
+     "claim": "Wrong: they sit beside the queen, and he sings while all the dead listen",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Pausanias10B.html",
+     "note": "Not in Ovid, and nobody tells it of the two of them. Two near things, for the record: in Polygnotus's painting at Delphi Orpheus sits alone, with his lyre, by Persephone's grove (Pausanias 10.30.6), and in Aeneid 6 he plays for the blessed. The stem asks for Ovid and for both of them, so the choice is false."
+    },
+    {
+     "claim": "Wrong: they drank from the river of forgetting",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses11.html",
+     "note": "Not in Ovid's passage or in any other version."
+    },
+    {
+     "claim": "Context: side by side, or one ahead of the other",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met11.shtml",
+     "note": "11.64-65."
+    }
+   ]
+  },
+  "fd9e9e5102": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she had told Hera long stories while the other nymphs escaped",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.364-365 'illa deam longo prudens sermone tenebat, dum fugerent nymphae'. The Latin says long talk. 'Stories' has good company: 'endless tales' (Brookes More), 'subtle stories' (Addison, 1717). Kline: 'long conversations'. She did it knowingly ('prudens')."
+    },
+    {
+     "claim": "Zeus was with the nymphs in the hills, and Hera came to catch him",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.362-363 'cum deprendere posset sub Iove saepe suo nymphas in monte iacentis'. The stem puts it mildly for the grade."
+    },
+    {
+     "claim": "The punishment: never to speak first, nothing of her own, only the last words of another",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.357-361, 367-369 'in fine loquendi ingeminat voces'."
+    },
+    {
+     "claim": "She loved to talk",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.360 'garrula'."
+    },
+    {
+     "claim": "Wrong: she had boasted of her voice",
+     "result": "ok",
+     "source": "https://americanliterature.com/author/longus/book/daphnis-and-chloe/book-iii",
+     "note": "In no version. In Longus Pan envies her skill in music, but she makes no boast, and Hera is not in the tale."
+    },
+    {
+     "claim": "Wrong: she had told Hera what she saw Zeus doing",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidFasti2.html",
+     "note": "The reverse of Ovid's tale, and in no version of Echo. It is the crime of another nymph, Lara, in Ovid's Fasti 2, and there it is Jupiter who punishes her. It is false here, and a fair trap."
+    },
+    {
+     "claim": "Wrong: she had made the other nymphs laugh at Hera",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Echo_(mythology)",
+     "note": "In no version."
+    },
+    {
+     "claim": "Context: it happened many times; the tongue that had fooled her would have very little power",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.363 'saepe'; 3.366-367 'huius linguae, qua sum delusa, potestas parva tibi dabitur'."
+    }
+   ]
+  },
+  "617cf79ddd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: her grief wore her body away, little by little",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.395-398 'crescitque dolore repulsae; extenuant vigiles corpus miserabile curae ... in aera sucus corporis omnis abit; vox tantum atque ossa supersunt'."
+    },
+    {
+     "claim": "She still had a body when Hera punished her and when she met Narcissus",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.359 'corpus adhuc Echo, non vox erat'."
+    },
+    {
+     "claim": "She came out of the trees to put her arms around him; he said that he would rather die than be hers, and ran",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.388-391 'ante emoriar, quam sit tibi copia nostri'. He says it as he runs; the stem's order does no harm."
+    },
+    {
+     "claim": "Wrong: Hera took it too",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Echo_(mythology)",
+     "note": "In no version. In Ovid Hera takes only her free speech."
+    },
+    {
+     "claim": "Wrong: she leaped from a cliff",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Echo_(mythology)",
+     "note": "In no version."
+    },
+    {
+     "claim": "Wrong: the gods made her into wind",
+     "result": "ok",
+     "source": "https://americanliterature.com/author/longus/book/daphnis-and-chloe/book-iii",
+     "note": "In no version. In Longus she is torn apart by shepherds and Earth keeps her song; in Nonnus she flees Pan and is not changed."
+    },
+    {
+     "claim": "Context: hid her face in the leaves, lived in lonely caves, could not sleep; bones turned to stone; the voice was left",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.393-401 'vox manet, ossa ferunt lapidis traxisse figuram'."
+    }
+   ]
+  },
+  "a826454d98": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a face in a pool, and he did not know that it was his own",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.416-417, 430 'quid videat, nescit'. He finds out at 3.463. In one of Pausanias's two accounts (9.31.8) he goes to the spring for his dead twin sister's sake, but the stem names Ovid."
+    },
+    {
+     "claim": "Many loved him, and he turned every one away in his pride",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.353-355 'tam dura superbia'."
+    },
+    {
+     "claim": "One young man whom he had scorned lifted his hands and prayed that he might love, and not have the one he loved",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.403-405: 'aliquis despectus' is masculine, just after 'coetus viriles'; 'sic amet ipse licet, sic non potiatur amato!'"
+    },
+    {
+     "claim": "Nemesis, who humbles the proud, thought it a fair prayer and granted it",
+     "result": "ok",
+     "source": "https://www.theoi.com/Daimon/Nemesis.html",
+     "note": "3.406 'adsensit precibus Rhamnusia iustis'; Rhamnusia is Nemesis, 'the punisher of hubristic boasts'."
+    },
+    {
+     "claim": "Stem: 'Soon afterward, Narcissus was out hunting in the woods'",
+     "result": "uncertain",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "Ovid gives no time. He goes straight from the prayer to 'fons erat' (3.407), and then says that the boy, tired from hunting and the heat, lay down there (3.413-414). Brookes More and Kline have no word of time either. FIX: 'One day Narcissus was out hunting in the woods.'"
+    },
+    {
+     "claim": "Wrong: a voice among the trees",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "He is puzzled by Echo's voice (3.385), but he does not love it, and it comes before the prayer."
+    },
+    {
+     "claim": "Wrong: Artemis",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narcissus_(mythology)",
+     "note": "In no version."
+    },
+    {
+     "claim": "Wrong: a girl who was turned into a tree",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narcissus_(mythology)",
+     "note": "Daphne and Apollo. In no version of Narcissus."
+    },
+    {
+     "claim": "Context: 'He bent to kiss it, and later his tears broke it into ripples, and he begged it not to leave him. In time he understood whose face it was, and still he could not go.'",
+     "result": "error",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "The order is wrong. He kisses the water (3.427), then understands ('iste ego sum: sensi', 3.463), and only AFTER that do his tears trouble the pool (3.475-476) and he cries 'remane nec me, crudelis, amantem desere!' (3.477-478). Brookes More and Kline keep the same order, and it matters: he begs the image to stay although he knows that it is his own. FIX: 'He bent to kiss it, and could not. In time he understood whose face it was, and still he could not go. When his tears broke it into ripples, he begged it not to leave him.' The sentence on the land of the dead can stay as it is."
+    },
+    {
+     "claim": "Context: in the land of the dead he went on looking at himself in the river",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.504-505 'in Stygia spectabat aqua'."
+    }
+   ]
+  },
+  "71e506f412": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a flower with white petals and a yellow heart",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.509-510 'croceum pro corpore florem inveniunt foliis medium cingentibus albis': saffron yellow in the middle, white petals around it."
+    },
+    {
+     "claim": "The nymphs of woods and streams wept and made ready the fire; there was no body",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.505-509: naiads and dryads; 'rogum quassasque faces feretrumque parabant; nusquam corpus erat'."
+    },
+    {
+     "claim": "He forgot food and sleep, laid his head in the grass and died",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+     "note": "3.437-438, 502-503."
+    },
+    {
+     "claim": "'Something that still has his name'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Narcissus_(plant)",
+     "note": "True of the flower. Ovid himself does not name it, and the stem does not say that he does. (Scholars trace the word to Greek narke, numbness, and Pausanias 9.31.9 thinks the flower older than the boy; the stem claims neither.)"
+    },
+    {
+     "claim": "Wrong: a white bird with a long and bending neck",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Narcissus_(mythology)",
+     "note": "In no version of Narcissus."
+    },
+    {
+     "claim": "Wrong: a stone in the shape of a man lying down",
+     "result": "ok",
+     "source": "https://topostext.org/work/489",
+     "note": "In no version of Narcissus."
+    },
+    {
+     "claim": "Wrong: a spring of clear water that never runs dry",
+     "result": "uncertain",
+     "source": "https://www.theoi.com/Text/Pausanias9B.html",
+     "note": "False as an answer, since in no version does a spring take the place of his body. But the clue in the stem, 'something that still has his name', fits it in an old author: Pausanias 9.31.7, at Donacon near Thespiae, 'Here is the spring of Narcissus.' A reader who knows that could argue. FIX: put another thing in its place, such as 'A young tree with silver leaves' (found in no version that I read)."
+    },
+    {
+     "claim": "Context: the daffodil is one of its kind",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Narcissus_(plant)"
+    },
+    {
+     "claim": "Context: in Conon the flower first grew where his blood had run into the ground",
+     "result": "ok",
+     "source": "https://topostext.org/work/489",
+     "note": "Conon 24: 'The locals believe that the narcissus flower first sprang up on that ground where the blood of Narcissus was spilt.'"
+    }
+   ]
+  },
+  "4fbb305099": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a wife who was like his ivory woman",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.274-276 'sit coniunx, opto, non ausus eburnea virgo dicere, similis mea dixit eburnae'."
+    },
+    {
+     "claim": "He was too shy to ask for the ivory woman herself",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "'timide', 'non ausus' (10.274-275): he did not dare."
+    },
+    {
+     "claim": "Cyprus; he carved her from ivory and fell in love; kisses, talk, shells, flowers",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.247-249, 256, 260-261; the festival 'tota celeberrima Cypro', 10.270."
+    },
+    {
+     "claim": "Wrong: a wife who would make him forget her; a dream in which she spoke; a promise that no one would take her",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pygmalion_(mythology)",
+     "note": "None is in Ovid or in any other version. In Philostephanus the statue is one of Aphrodite, and that touches none of the three."
+    },
+    {
+     "claim": "Context: Aphrodite was at her own feast and knew what he meant; the flame leaped three times",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.277-279 'flamma ter accensa est'."
+    },
+    {
+     "claim": "Context: he went home and kissed the ivory woman, and her lips were warm",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.280-281 'dedit oscula: visa tepere est' (she seemed to be warm); Brookes More: 'some warmth from his lips'."
+    }
+   ]
+  },
+  "db234c0104": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: some women had shocked him, and he saw faults in all the rest",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.243-246 'quas quia Pygmalion aevum per crimen agentis viderat, offensus vitiis, quae plurima menti femineae natura dedit, sine coniuge caelebs vivebat'. The women are the Propoetides; the faults are laid to 'the female mind' as a whole, so 'all the rest' is fair. Riley: 'shocked at the vices which Nature had so plentifully imparted to the female disposition'. Mild enough for a 12-year-old, and it leaves out nothing that matters."
+    },
+    {
+     "claim": "He lived alone for many years, by his own choice",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.245-246 'caelebs vivebat thalamique diu consorte carebat'."
+    },
+    {
+     "claim": "He made her lovelier than any woman ever born; Aphrodite gave her life, and she became his wife",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.248-249 'qua femina nasci nulla potest'; 10.292-295."
+    },
+    {
+     "claim": "Wrong: a woman he had loved had died",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pygmalion_(mythology)",
+     "note": "In no version (Ovid, Philostephanus, Apollodorus 3.14.3)."
+    },
+    {
+     "claim": "Wrong: a prophet had warned him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pygmalion_(mythology)",
+     "note": "In no version."
+    },
+    {
+     "claim": "Wrong: a woman had refused him",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pygmalion_(mythology)",
+     "note": "In no version."
+    },
+    {
+     "claim": "Context: women on Cyprus living shameful lives; faults 'that he thought nature had given to women'",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/Latin/Metamorph10.php",
+     "note": "'The failings that nature gave the female heart' (Kline). In the Latin the clause is the teller's own statement; 'he thought' hands it to Pygmalion, who was offended by them, and so does not claim it for the game. Fair."
+    },
+    {
+     "claim": "Context: Ovid gives her no name; later writers called her Galatea",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pygmalion_(mythology)",
+     "note": "'At an unknown date, later authors'; the name is modern."
+    },
+    {
+     "claim": "Context: Shaw's play, a teacher who makes a poor flower girl talk like a duchess; My Fair Lady comes from it",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pygmalion_(play)"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ovid was read line by line in the Latin (Metamorphoses 3, 10 and 11) and against Brookes More, Kline, Riley (Book 10) and the 1717 translation. The wrong choices were checked against Virgil (Georgics 4, Aeneid 6), Plato (Symposium 179d), Apollodorus, Conon 24 and 45, Pausanias 9 and 10, Longus 3 and Hyginus (Fabulae; Astronomica 2.7). The Latin Library gives plain line numbers; translations are quoted in short pieces only. No commentary on 'usum' could be opened, so 'loan' rests on the Latin and on Congreve's 1717 version."
+}
