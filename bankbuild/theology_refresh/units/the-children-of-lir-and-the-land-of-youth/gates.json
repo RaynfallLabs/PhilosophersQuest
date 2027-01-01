@@ -1,8 +1,67 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "6f5b48f572: no scene reader has read this stem",
+  "baecd056f5: no scene reader has read this stem",
+  "be0bda0043: no scene reader has read this stem",
+  "a33ad5327a: no scene reader has read this stem",
+  "5049b44fff: no scene reader has read this stem",
+  "12da305ac9: no scene reader has read this stem",
+  "23acfcdd5e: no scene reader has read this stem",
+  "bd380be49b: no scene reader has read this stem",
+  "798ff6a494: no scene reader has read this stem",
+  "29df296e87: no scene reader has read this stem"
+ ],
  "questions": {
-  "09caf030d9": {
+  "6f5b48f572": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(133>85)"
+   ],
+   "flag": []
+  },
+  "baecd056f5": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(144>85)"
+   ],
+   "flag": []
+  },
+  "be0bda0043": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(136>85)"
+   ],
+   "flag": []
+  },
+  "a33ad5327a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(145>85)"
+   ],
+   "flag": []
+  },
+  "5049b44fff": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(130>85)"
+   ],
+   "flag": []
+  },
+  "12da305ac9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(136>85)"
+   ],
+   "flag": []
+  },
+  "23acfcdd5e": {
    "fail": [],
    "warn": [],
    "info": [
@@ -10,78 +69,34 @@
    ],
    "flag": []
   },
-  "b47b3fd11c": {
+  "bd380be49b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)"
+    "voice: too_long(131>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): cam, down"
+   ]
   },
-  "c5d9ad6cef": {
+  "798ff6a494": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(113>85)"
+    "voice: too_long(141>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): year"
+   ]
   },
-  "1e767291ce": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(125>85)"
-   ],
-   "flag": []
-  },
-  "2668b35184": {
+  "29df296e87": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(117>85)"
-   ],
-   "flag": []
-  },
-  "a9b604f340": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(132>85)"
-   ],
-   "flag": []
-  },
-  "e4816f3c3c": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(126>85)"
-   ],
-   "flag": []
-  },
-  "24ba8edc55": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(117>85)"
-   ],
-   "flag": []
-  },
-  "e425edd3d0": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(119>85)"
-   ],
-   "flag": []
-  },
-  "961abbe200": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(104>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }
