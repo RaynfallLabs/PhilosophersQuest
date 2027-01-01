@@ -1,0 +1,584 @@
+{
+ "unit": "roland-el-cid-and-william-tell",
+ "questions": {
+  "07d2754f82": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the archbishop says that the French will come back and bury them in churchyards, so that no wolf, pig or dog eats them",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "Laisse CXXXII: 'They'll bury each in some old minster-close, / No wolf nor swine nor dog shall gnaw our bones'; Old French 'aitres de musters' (churchyards). 'Holy ground, safe from the wolves' is a fair plain English."
+    },
+    {
+     "claim": "What else the archbishop promises: the king comes with vengeance; the French lift them on biers on pack horses; they weep for them",
+     "result": "ok",
+     "source": "https://www.tha.de/~harsch/gallica/Chronologie/11siecle/Roland/rol_ch03.html",
+     "note": "Lines 1744-1751. None of this is among the wrong choices, and the stem itself tells the vengeance."
+    },
+    {
+     "claim": "Wrong choices: the swords for their sons, care for wives and children, a song made for them",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/roland-ohag.asp",
+     "note": "None is in the speech, in Moncrieff (CXXXII), O'Hagan (CLII) or the Old French."
+    },
+    {
+     "claim": "Roland's reasons: shame for France and for his kin (and the loss of his own name)",
+     "result": "ok",
+     "source": "https://www.tha.de/~harsch/gallica/Chronologie/11siecle/Roland/rol_ch02.html",
+     "note": "Laisses LXXXIII-LXXXVIII."
+    },
+    {
+     "claim": "Sixty were left when he wanted to blow it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "Laisse CXXVII: 'Only three-score, whom God was pleased to spare.'"
+    },
+    {
+     "claim": "Oliver: courage without sense has killed the French",
+     "result": "ok",
+     "source": "https://www.tha.de/~harsch/gallica/Chronologie/11siecle/Roland/rol_ch03.html",
+     "note": "Laisse CXXXI, lines 1724-1726 (vasselage, folie, estultie, legerie)."
+    },
+    {
+     "claim": "Twenty thousand men; Oliver begs for the horn because Charles would hear and turn back",
+     "result": "ok",
+     "source": "https://www.tha.de/~harsch/gallica/Chronologie/11siecle/Roland/rol_ch02.html",
+     "note": "Laisse LXIII and LXXXIII ff."
+    },
+    {
+     "claim": "Context: his temples burst; Charles hears it many miles away (thirty leagues) and weeps over the field; 'Roland is brave and Oliver is wise'",
+     "result": "ok",
+     "source": "https://www.tha.de/~harsch/gallica/Chronologie/11siecle/Roland/rol_ch03.html",
+     "note": "Laisse CXXXIII, line 1758; tears and burial in CCV-CCXII."
+    }
+   ]
+  },
+  "e7988bd2c9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: at his trial Ganelon said that 'He had challenged one man openly'",
+     "result": "error",
+     "source": "https://www.tha.de/~harsch/gallica/Chronologie/11siecle/Roland/rol_ch06.html",
+     "note": "Wrong. Laisse CCLXXIII: 'Jo desfiai Rollant le poigneor / E Oliver e tuiz lur cumpaignun' (I defied Roland the fighter, and Oliver and all their companions); Moncrieff: 'To Oliver, and all their comrades too'. The same in the scene itself, XXIV. Fix: 'He had challenged Roland and his friends openly, and had done nothing against the king.' If 'this was revenge' stands before it, nothing else changes."
+    },
+    {
+     "claim": "KEY: Thierry says that whatever wrong Roland did to Ganelon, the king's service should have protected him",
+     "result": "ok",
+     "source": "https://www.tha.de/~harsch/gallica/Chronologie/11siecle/Roland/rol_ch06.html",
+     "note": "Laisse CCLXXVII: 'Que que Rollant a Guenelun forsfesist, / Vostre servise l'en doust bien guarir'; O'Hagan CCXXXIV: 'If Roland wronged Sir Gan in aught, / Your service had his safeguard wrought'. Thierry adds that Ganelon is a felon for betraying him and has broken his oath to the king; no wrong choice says that."
+    },
+    {
+     "claim": "Wrong choices: came home unhurt; all had chosen him; Roland took the threat for a joke",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "None is in Thierry's speech (CCLXXVII). Ganelon himself says in his defense that he kept himself safe on the errand (CCLXXIII), so that one is not the knight's point. Roland named him and the Franks agreed (XX)."
+    },
+    {
+     "claim": "Seven years in Spain; Saragossa alone holds out; two envoys beheaded; the king will not send Roland",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "Laisses I, XIV, XVIII-XX; the two heads again in XXXVII."
+    },
+    {
+     "claim": "Roland names his stepfather, the others agree, Ganelon threatens him before them all, and Roland laughs",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "Laisses XX-XXI. That he thinks it will be his death: XXIII, and again at the trial (Roland 'hated' him and decreed his death)."
+    },
+    {
+     "claim": "Ganelon told the enemy where to find Roland; Roland was put at the rear",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "XLIV-XLVII and LVIII. It was Ganelon himself who named him for the rear guard. The stem's 'was put' is true but leaves this out; 'Ganelon had him put at the rear' would be fuller."
+    },
+    {
+     "claim": "Most of the lords would have let him go",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "Laisses CCLXXV-CCLXXVI; only Thierry disagrees."
+    },
+    {
+     "claim": "Context: Thierry proved it in a fight, and Ganelon was put to death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Song_of_Roland",
+     "note": ""
+    }
+   ]
+  },
+  "6337f2de11": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: 'He wept over it as if it were a friend'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "The poem does not say that he wept over the sword. CLXXII: 'Within himself begins he to complain'; CLXXIII: 'Within himself he makes a plaint most sweet' (Old French 'pleindre', to lament; O'Hagan: 'His lamentation he inly made'). He weeps later, in CLXXVI, as he remembers his lands, France, his kin and Charles. Fix: 'He spoke to it, and mourned for it, as if it were a friend.'"
+    },
+    {
+     "claim": "Stem: 'Last of all he turned his face toward Spain'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "Not the last thing that he does. CLXXIV: he lies down, puts sword and horn beneath him, turns his head to the enemy, and then confesses his sins and holds up his glove to God; CLXXV-CLXXVI: he beats his breast, remembers, prays, offers the glove again, Gabriel takes it, and he dies. Fix: 'Then he turned his face toward Spain.'"
+    },
+    {
+     "claim": "KEY: so that Charles and all his men should say that he died a conqueror",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/roland-ohag.asp",
+     "note": "Laisse CLXXIV, lines 2360-2363; O'Hagan: 'That the gentle count a conqueror died'. 'A winner, and not a beaten man' is a fair plain English."
+    },
+    {
+     "claim": "Wrong choices: the way the enemy went; the sword kept safe; looking out for us",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "The poem gives one reason only, in CLXXIV, and Charles repeats it in CCIV."
+    },
+    {
+     "claim": "He was the last man alive on the field",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "Turpin dies in CLXV. A Saracen who had played dead gets up in CLXIX, and Roland kills him with the horn in CLXX. By CLXXI he is alone."
+    },
+    {
+     "claim": "The enemy heard the king's trumpets and fled into Spain",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "CLX-CLXI."
+    },
+    {
+     "claim": "He struck the rock again and again; the rock broke and the sword did not",
+     "result": "ok",
+     "source": "https://www.tha.de/~harsch/gallica/Chronologie/11siecle/Roland/rol_ch04.html",
+     "note": "CLXXI (ten blows), CLXXII, CLXXIII ('Plus en abat que jo ne vos sai dire': he cuts off more of it than the poet can say)."
+    },
+    {
+     "claim": "He feared that the enemy would get the sword, which had won many lands",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "CLXXII."
+    },
+    {
+     "claim": "'Roland had told his men that day to fight so well that nobody could ever sing a bad song about them'",
+     "result": "ok",
+     "source": "https://www.tha.de/~harsch/gallica/Chronologie/11siecle/Roland/rol_ch02.html",
+     "note": "LXXIX: 'let each man strike great blows', said in answer to Oliver, and meant for all."
+    },
+    {
+     "claim": "Context: Roland's boast at Aix, his face to the enemy's land",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "CCIV: he would not die in a foreign land before he had passed his men and his peers, his head turned to the enemy's country."
+    },
+    {
+     "claim": "Context: Roland's Breach, cut with the sword in one legend",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Roland%27s_Breach",
+     "note": ""
+    }
+   ]
+  },
+  "b5c09b59dd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: night was coming on, they scattered, and nobody knew where they were",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/einhard.asp",
+     "note": "Einhard ch. 9: they scattered in all directions under cover of approaching night, and it could not be avenged then, since there was no clue to where they had gone."
+    },
+    {
+     "claim": "Wrong choices: Christians too; the horses taken; lords held as hostages",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/einhard.asp",
+     "note": "Einhard gives none of them. The guards were killed to a man."
+    },
+    {
+     "claim": "Context: 'The Basques were Christians, as Charlemagne's men were'",
+     "result": "uncertain",
+     "source": "https://revistas.um.es/ayc/article/view/61961",
+     "note": "Too flat. Grokipedia calls them local Christians; Wikipedia (Battle of Roncevaux Pass) says that 'the Basques of the period were mainly pagans'; Roger Collins says that scholars have dated their conversion anywhere from the 4th to the 12th century. Fix: 'The Basques were not Muslims; how many of them were Christians yet, scholars do not agree.' Or leave the sentence out."
+    },
+    {
+     "claim": "Stem: 'the enemy was not a Muslim army'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sulayman_al-Arabi",
+     "note": "Einhard names only the Gascons (Basques). But the sons of Sulayman al-Arabi, a Muslim governor whom Charles was carrying off, are said to have attacked too and freed him, and some put this at the same pass, together with the Basques (also https://www.enciclopedia.cat/EC-GEC-0056712, which puts it between the Ebro and Pamplona). Wording that holds: 'but it was a smaller one, and Einhard, who lived at the king's court and wrote his life, names quite another enemy. The Basques, ...'"
+    },
+    {
+     "claim": "Stem: they 'fell on the wagons'",
+     "result": "uncertain",
+     "source": "https://sourcebooks.fordham.edu/basis/einhard.asp",
+     "note": "Einhard says baggage (the rear of the baggage train and its guard). No source read names wagons. Fix: 'fell on the baggage at the end of his army', and 'killed the men who guarded it'."
+    },
+    {
+     "claim": "Charles had torn down the walls of their city (Pamplona)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass",
+     "note": "Grokipedia is of two minds about how much was destroyed, but gives the razing of the walls too."
+    },
+    {
+     "claim": "One of the dead was named Roland",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/einhard.asp",
+     "note": "'Roland, Governor of the March of Brittany'."
+    },
+    {
+     "claim": "In the song God stops the sun until Charles has caught the enemy",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/391/pg391.txt",
+     "note": "CLXXIX-CLXXXI."
+    },
+    {
+     "claim": "About three hundred years before the song (778 to about 1100)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Song_of_Roland",
+     "note": "Composed between about 1040 and 1115."
+    },
+    {
+     "claim": "Context: 'The song was written down about the year 1100'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/The_Song_of_Roland",
+     "note": "The oldest copy is of about 1129 to 1165; about 1100 is when scholars think that the poem took this form. Fix: 'The song took its shape about the year 1100'."
+    },
+    {
+     "claim": "Context: many scholars think that the Crusade is why its enemies are Muslims",
+     "result": "ok",
+     "source": "https://library.unr.edu/places/knowledge-center/basque-library/projects/battle-of-rencesvals/the-battle-of-rencesvals/legend/shifting-enemies-from-basques-to-muslims-in-the-forest-of-rencesvals",
+     "note": "Some scholars date the poem before the Crusade; 'many' holds."
+    },
+    {
+     "claim": "Context: Oliver, Ganelon and the horn are in no record of Charles's own time",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Battle_of_Roncevaux_Pass",
+     "note": ""
+    }
+   ]
+  },
+  "df5118136e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: it was said that he had kept some of the king's gold",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6088/pg6088.txt",
+     "note": "Laisse IX: his man tells the two that he went for the tribute and kept the best, 'Therefore this accusation against him was addressed', and that he has 'two mighty coffers full of pure gold'. Poetry in Translation, lines 109-115, says the same."
+    },
+    {
+     "claim": "Another reason in the poem: the two say between themselves that he won great spoils in the land of the Moors",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/Spanish/ElCidPartI.php",
+     "note": "Lines 122-128. No wrong choice says it, so the key stands."
+    },
+    {
+     "claim": "Wrong choices: never told a lie; paid to go quietly; a treasure on his land",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6088/pg6088.txt",
+     "note": "None is in the poem. The king's letter forbids anyone to help him."
+    },
+    {
+     "claim": "Sent for the tribute of a Muslim king (Seville), he brought it home; enemies slandered him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "Book III, XVI. In the chronicle the charge that exiles him is another one (a raid on Toledo); the stem follows the poem and names it."
+    },
+    {
+     "claim": "Nobody may help him; no money left; chests of sand; cannot be seen with them",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6088/pg6088.txt",
+     "note": "Laisses I-IX."
+    },
+    {
+     "claim": "An oath not to open them for a year; six hundred marks, half silver and half gold",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/Spanish/ElCidPartI.php",
+     "note": "Lines 148-200."
+    },
+    {
+     "claim": "Later the two ask Minaya for their money; the poem never says that they are paid",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6088/pg6088.txt",
+     "note": "They kneel and say that they are ruined; he promises to tell the Cid."
+    },
+    {
+     "claim": "Context: in a chronicle he pays back all the money and asks them to forgive him the deceit of the sand",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "Book VI, XIII and XV: three hundred marks of gold and three hundred of silver."
+    },
+    {
+     "claim": "'Two moneylenders', and nothing of their faith",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6088/pg6088.txt",
+     "note": "As the framing note asks; the poem calls them Jews."
+    }
+   ]
+  },
+  "301e7c720e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: in exile he led the soldiers of the Muslim king of Saragossa, about 1081 to 1086",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Cid",
+     "note": "Al-Mutamin to 1085, then al-Mustain. Historia Roderici, chapters 7-24, as https://en.wikipedia.org/wiki/Historia_Roderici reports it."
+    },
+    {
+     "claim": "The poem leaves that service out",
+     "result": "ok",
+     "source": "https://www.encyclopedia.com/arts/culture-magazines/poem-cid",
+     "note": "In the poem Saragossa only pays him tribute. The introduction to Rose and Bacon's translation says the same."
+    },
+    {
+     "claim": "Wrong choice: made war on Alfonso to win his lands back",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/El_Cid",
+     "note": "Not in those five years. In 1092, in a later quarrel, he plundered La Rioja, which a count of Alfonso's held; the stem's 'the next five years or so' keeps that out, and must stay."
+    },
+    {
+     "claim": "Wrong choices: a prisoner; fought the Muslims alone",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Cid",
+     "note": "Neither is in the record. The second is near to what the poem tells."
+    },
+    {
+     "claim": "El Cid, from Arabic for 'my lord'; nobody knows who first called him so",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Cid",
+     "note": "First recorded as 'Meo Cidi' in a poem of 1147-1149."
+    },
+    {
+     "claim": "Exiled about 1081",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/El_Cid",
+     "note": ""
+    },
+    {
+     "claim": "Context: he beat Muslim and Christian lords for that king, and took the count of Barcelona prisoner",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/El_Cid",
+     "note": "Almenar 1082, Morella 1084; the count was held briefly."
+    },
+    {
+     "claim": "Context: he won Valencia and ruled Christians and Muslims",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/El_Cid",
+     "note": "1094."
+    }
+   ]
+  },
+  "bc2d247625": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Stem: they must 'ride out to fight with him in front'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "Not so in the chronicle. Book XI, V: Pero Bermudez is to bear the banner, the bishop rides on one side of the body and Gil Diaz leads the horse on the other, and Alvar Fanez orders the host and fights. VIII: the banner and five hundred knights go first, then the baggage, then the body with a hundred knights, then Jimena; IX: Alvar Fanez strikes the enemy. Fix: 'put his sword in his hand, and take him with them when they rode out to fight.' The dead man at the head of the charge is the later popular tale."
+    },
+    {
+     "claim": "KEY: neither she nor her women may cry out or lament for him, so that the Moors do not learn of his death",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "Book XI, V: 'that the Moors may not know of my death'."
+    },
+    {
+     "claim": "Wrong choice: ride beside him into the battle, dressed as a knight",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "No such order. She rides out behind the body with her company (VIII), and not into the fight or as a knight."
+    },
+    {
+     "claim": "Wrong choice: stay behind and burn the city if the battle was lost",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "No such order: all were to leave Valencia for Castile. In the records she held the city until May 1102, and parts of it were burned when it was given up (Grokipedia, El Cid), but that was no order of his."
+    },
+    {
+     "claim": "Wrong choice: marry the next leader",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "Not in the chronicle; she ends her life at Cardena."
+    },
+    {
+     "claim": "King Bucar, from Africa, beaten once before, comes with a great army",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "Book VIII, VI-VIII, and Book XI, VII."
+    },
+    {
+     "claim": "The body tied upright on the horse, the sword in his hand",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "Book XI, V: so that he 'cannot fall'."
+    },
+    {
+     "claim": "Context: people on the walls with trumpets, as if glad",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/8491/pg8491.txt",
+     "note": "Book XI, V and VII."
+    },
+    {
+     "claim": "Context: died in Valencia in 1099; Jimena held it nearly three years and took his body home",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/El_Cid",
+     "note": "July 10, 1099 to May 1102."
+    }
+   ]
+  },
+  "4991f6e2b6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the second arrow was for Gessler, if the first had struck the boy",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "Act III, scene 3: 'This second arrow I had aimed at you', if his hand had struck his child, and he would not have missed. Tschudi has the same."
+    },
+    {
+     "claim": "Wrong choices: as soon as my son was safe; for me; for your hat",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "None is in the play, Tschudi or the White Book as Wikipedia and the Swiss National Museum report them."
+    },
+    {
+     "claim": "The hat on the pole, to be bowed to; Tell passes with his son and does not bow",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "In the play he says that he had not thought of it; the stem gives no reason, which is right."
+    },
+    {
+     "claim": "Shoot, or both will die",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "'Or thou must shoot, or with thee dies the boy.'"
+    },
+    {
+     "claim": "He put the second arrow in his belt before he shot; 'the custom with all archers'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "Stage direction, and his first answer."
+    },
+    {
+     "claim": "Gessler promises him his life, whatever the answer",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "'Whate'er it be I promise thee thy life.'"
+    },
+    {
+     "claim": "Context: kept where neither sun nor moon will reach him; bound and put on the ship",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "Act III, scene 3."
+    }
+   ]
+  },
+  "fd64b6dfc6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he leaps to a flat shelf of rock and thrusts the boat off with his feet",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "Act IV, scene 1: 'I swung myself upon the flattened shelf'; 'And with my feet thrust off, with all my might'."
+    },
+    {
+     "claim": "Wrong choices: brought them to land and was let go; the boat broken and he swam; would not steer until Gessler swore",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "None is in the play. It is Gessler who offers ('I might consent to free thee from thy bonds'), and only from the ropes."
+    },
+    {
+     "claim": "One of Gessler's men says that Tell is strong and steers with more than common skill; Gessler has him untied",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "Act IV, scene 1."
+    },
+    {
+     "claim": "His bow lay near him; he bade the men row hard; he looked along the shore for a place to leap",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "'My bow and quiver lay astern beside the helm'; 'To find some point where I might leap to land'."
+    },
+    {
+     "claim": "Gessler's men thought that they would drown",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/6788/pg6788.txt",
+     "note": "'that we hover on the verge of death'."
+    },
+    {
+     "claim": "Context: Tell's Slab is shown today; he shot Gessler in the sunken road; the Swiss drove the governors out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Tell",
+     "note": "A chapel marks the rock."
+    }
+   ]
+  },
+  "9016e3fbdb": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: in 1653 'three of them went about dressed as Tell'",
+     "result": "error",
+     "source": "https://hls-dhs-dss.ch/de/articles/014515/2015-03-05/",
+     "note": "Not as Tell. The 'Three Tells' wore old costume and played the three legendary founders (Walter Furst, Arnold von Melchtal, Werner Stauffacher), whom people had come to mix up with Tell. Wikipedia (William Tell) says the same. Fix: 'In 1653 Swiss farmers rose against their own Swiss rulers, and three of them went about in old costume and were called the Three Tells.'"
+    },
+    {
+     "claim": "KEY: cruel rulers lose their right: the Swiss answer to the charge",
+     "result": "ok",
+     "source": "https://hls-dhs-dss.ch/de/articles/017474",
+     "note": "Historical Dictionary of Switzerland: the Confederates called it the lawful self-defense of good, plain farmers against the arbitrary rule of governors who no longer did a lord's duty to protect them."
+    },
+    {
+     "claim": "Stem: 'Nobles in other lands called the Swiss rebels who had turned on their rightful lords'",
+     "result": "uncertain",
+     "source": "https://hls-dhs-dss.ch/de/articles/017474",
+     "note": "The source gives the charge to the Habsburg side in the empire, and names a churchman of Zurich, Felix Hemmerli (about 1450): they had overturned the Christian order of ranks and destroyed the nobility. Fix: 'Friends of the dukes said that the Swiss had overturned the right order of things, and had turned on their rightful lords.'"
+    },
+    {
+     "claim": "Stem: 'Their forefathers had thrown off the dukes of Austria and the governors whom they sent'",
+     "result": "uncertain",
+     "source": "https://hls-dhs-dss.ch/de/articles/017474",
+     "note": "The cruel governors are part of the tradition, and the stem tells them as record. Fix: 'Their forefathers had thrown off the rule of the dukes of Austria.'"
+    },
+    {
+     "claim": "Wrong choices: bowmen could beat any army; one angry father; long ago",
+     "result": "ok",
+     "source": "https://hls-dhs-dss.ch/de/articles/017474",
+     "note": "None is the answer that the dictionary reports."
+    },
+    {
+     "claim": "No record of his own time names him; first written down about 1470 (the White Book of Sarnen, 1470 to 1474); the story is set a little after 1300",
+     "result": "ok",
+     "source": "https://hls-dhs-dss.ch/en/articles/017475/",
+     "note": "Tschudi gave the year 1307. Grokipedia mentions a ballad from before 1474, which 'about 1470' covers."
+    },
+    {
+     "claim": "A far older Danish book tells nearly the same tale of a Danish archer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Shooting_an_apple_off_one%27s_child%27s_head",
+     "note": "Saxo, Book 10: Toko, King Harald, the apple, and the arrows kept for the king."
+    },
+    {
+     "claim": "Most scholars think that he never lived",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/William_Tell",
+     "note": ""
+    },
+    {
+     "claim": "Context: a booklet of 1760 called it a Danish tale and was burned in Uri (Altdorf)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Tell",
+     "note": ""
+    },
+    {
+     "claim": "Context: in 2004 more than half of the Swiss who were asked believed in him",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/William_Tell",
+     "note": "58 in 100 of 620 people."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys stand, and no wrong choice is made true by a telling that was found. The errors are in stems (2, 3, 7) and in one context (10). Read through WebFetch, which gives short quotations and summaries: Moncrieff, O'Hagan and the Old French for Roland; Einhard ch. 9; Rose and Bacon and Poetry in Translation for the Poem of the Cid; Southey's Chronicle; Martin's Schiller. The Historia Roderici, the White Book and Tschudi were checked only as scholars report them. If the closing check of question 3 leans on 'last of all', it must lean on 'then' after the mend."
+}
