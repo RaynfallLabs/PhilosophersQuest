@@ -1,90 +1,98 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "7290d14924: no scene reader has read this stem",
+  "0cece06336: no scene reader has read this stem",
+  "893929a9e6: no scene reader has read this stem",
+  "9bc35c584b: no scene reader has read this stem",
+  "19e2826123: no scene reader has read this stem",
+  "ac00e01303: no scene reader has read this stem",
+  "66ae0cd400: no scene reader has read this stem",
+  "c9ee149f1e: no scene reader has read this stem",
+  "dd5fce25d0: no scene reader has read this stem",
+  "5161264572: no scene reader has read this stem"
+ ],
  "questions": {
-  "1313b83b96": {
+  "7290d14924": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(138>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
-  "2b179da40b": {
+  "0cece06336": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(92>85)"
+    "voice: too_long(113>85)"
    ],
    "flag": []
   },
-  "fd166e1744": {
+  "893929a9e6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(134>85)"
+    "voice: too_long(160>85)"
    ],
    "flag": []
   },
-  "aaa1dfa039": {
+  "9bc35c584b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(141>85)"
+    "voice: too_long(144>85)"
    ],
    "flag": []
   },
-  "6c7e122f39": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(135>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): peopl"
-   ]
-  },
-  "505ce85ce4": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(138>85)"
-   ],
-   "flag": []
-  },
-  "844341c3e9": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(105>85)"
-   ],
-   "flag": []
-  },
-  "6bd1f36a11": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(123>85)",
-    "voice: closer_long(23)"
-   ],
-   "flag": []
-  },
-  "3e016d1bb6": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(159>85)"
-   ],
-   "flag": []
-  },
-  "507fdad641": {
+  "19e2826123": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(136>85)"
    ],
    "flag": []
+  },
+  "ac00e01303": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
+   "flag": []
+  },
+  "66ae0cd400": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(111>85)"
+   ],
+   "flag": []
+  },
+  "c9ee149f1e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(120>85)"
+   ],
+   "flag": []
+  },
+  "dd5fce25d0": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(160>85)"
+   ],
+   "flag": []
+  },
+  "5161264572": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(150>85)"
+   ],
+   "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }

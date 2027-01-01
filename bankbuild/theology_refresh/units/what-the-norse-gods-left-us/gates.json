@@ -1,40 +1,69 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "0ebad55b84: no scene reader has read this stem",
+  "f143084b60: no scene reader has read this stem",
+  "c36b595ed1: no scene reader has read this stem",
+  "fdf15fceca: no scene reader has read this stem",
+  "5cd35a6676: no scene reader has read this stem",
+  "a1bd34e2ba: no scene reader has read this stem",
+  "345b7270b1: no scene reader has read this stem",
+  "6499403d45: no scene reader has read this stem",
+  "4c3f7af40a: no scene reader has read this stem",
+  "7e5ab5c9f0: no scene reader has read this stem",
+  "8eae7feb03: no scene reader has read this stem"
+ ],
  "questions": {
-  "b19ce8d9d8": {
+  "0ebad55b84": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(170>85)"
    ],
    "flag": []
   },
-  "bb1a96b707": {
+  "f143084b60": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(117>85)"
+    "voice: too_long(92>85)"
    ],
    "flag": []
   },
-  "5b0f6ae890": {
+  "c36b595ed1": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(134>85)"
+    "voice: too_long(129>85)"
    ],
    "flag": []
   },
-  "2b08f45ba3": {
+  "fdf15fceca": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(134>85)"
+    "voice: too_long(131>85)"
    ],
    "flag": []
   },
-  "cd702563ff": {
+  "5cd35a6676": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(138>85)"
+   ],
+   "flag": []
+  },
+  "a1bd34e2ba": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(127>85)",
+    "voice: closer_long(25)"
+   ],
+   "flag": []
+  },
+  "345b7270b1": {
    "fail": [],
    "warn": [],
    "info": [
@@ -42,41 +71,31 @@
    ],
    "flag": []
   },
-  "e6552458e5": {
+  "6499403d45": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(132>85)"
+    "voice: too_long(162>85)"
    ],
    "flag": []
   },
-  "5f8da719fc": {
+  "4c3f7af40a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(124>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): cross"
-   ]
-  },
-  "93ccbd8e88": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(150>85)"
+    "voice: too_long(133>85)"
    ],
    "flag": []
   },
-  "495bf366f8": {
+  "7e5ab5c9f0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(128>85)"
+    "voice: too_long(159>85)"
    ],
    "flag": []
   },
-  "23e58b7900": {
+  "8eae7feb03": {
    "fail": [],
    "warn": [],
    "info": [
@@ -85,5 +104,5 @@
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 11
 }
