@@ -1,0 +1,536 @@
+{
+ "unit": "snorri-and-the-eddas",
+ "questions": {
+  "51964bdc15": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Snorri warns the young poets not to drop the names of the gods from their poems",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "Brodeur, word for word: 'Yet one is not so to forget or discredit these traditions as to remove from poesy those ancient metaphors with which it has pleased Chief Skalds to be content'. Anderson: not 'so forgotten or disproved as to take away from poetry old periphrases'. Old Norse (voluspa.org, section 8): 'ekki er at gleyma eda osanna svá thessar frásagnir at taka úr skáldskapnum fornar kenningar'. So it is ONE warning with one end: the tales are not to be forgotten, nor called untrue, SO AS TO take the old kennings out of poetry. The key gives that end. He says 'kennings', not 'names of the gods'; since the stem's own example is 'the hair of Sif', the key is fair plain English."
+    },
+    {
+     "claim": "The other half: he warns Christians not to believe in heathen gods",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "'nor, on the other hand, ought Christian men to believe in heathen gods, nor in the truth of these tales otherwise than precisely as one may find here in the beginning of the book'. Anderson and the Old Norse agree."
+    },
+    {
+     "claim": "'one that a very strict Christian might make'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Skald",
+     "note": "Not Snorri's words, but fair, and the history bears it out: after the conversion, in the 11th century, Christian skalds used far fewer kennings, 'especially avoiding those referencing heathen deities'; in the 12th some brought them back as a literary habit."
+    },
+    {
+     "claim": "Wrong choices: devils; names used only to mock; calling people of old fools",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "None is in the passage. The one near miss would be 'to call the tales lies' ('discredit', 'osanna'), and that is not offered: do not let a repair bring it in."
+    },
+    {
+     "claim": "A poet said 'the hair of Sif' for gold, because dwarves had made golden hair for her",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": ""
+    },
+    {
+     "claim": "Snorri was a Christian, and one of the richest chiefs in Iceland; the book is of about 1220, for young poets",
+     "result": "ok",
+     "source": "https://becklectures.uvic.ca/visit_2003_olason_vesteinn_snorri_sturluson.html",
+     "note": "Vesteinn Olason: 'at one point the wealthiest leader in Iceland', 'a Christian, who had been raised and instructed at a seat of Christian learning'; the need to explain the kennings was the chief reason for the book. Date about 1220: Wikipedia and Grokipedia, Prose Edda."
+    },
+    {
+     "claim": "Context: 'Most of the tales of the Norse gods that are told today come from his book'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Prose_Edda",
+     "note": "No source counts them, and some of the best known (Thrym stealing the hammer, Odin hanging on the tree) stand in the other Edda and not in his. What the sources do say: 'the fullest and most detailed source for modern knowledge of Norse mythology'. Fix: 'His book is still the fullest that we have on the Norse gods.'"
+    }
+   ]
+  },
+  "8b1d842733": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: they wanted people to believe that they were the gods in the tales",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+     "note": "End of ch. 54: 'But the Aesir sat them down to speak together, and took counsel and recalled all these tales'; they gave 'these same names that were named before' to 'those men and places that were there', to the end that when long ages had passed men should not doubt that those Aesir 'that were but now spoken of, and these to whom the same names were then given, were all one'. Anderson agrees ('when a long time has elapsed, men should not doubt that those asas ... were all identical'). The purpose is in the text, so the key is no guess."
+    },
+    {
+     "claim": "The passage is Snorri's ('Nobody was to doubt, says Snorri')",
+     "result": "uncertain",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+     "note": "Brodeur prints a bracket just before this passage: 'Here Wilken closes his edition; Jonsson admits the following', and after 'he is the old Asa-Thor' another: 'All reject what follows' (Hector, Ulysses and Loki). So one editor ended the book before the key's sentence; Jonsson kept it, and Brodeur and Anderson print it. The stem rightly stops before the part that all reject. Fix, in the context only: 'Nobody was to doubt, says the book, that the men and the gods were the same.'"
+    },
+    {
+     "claim": "Stem: 'Was it their own doing, he wondered, or was it the gods they prayed to?'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+     "note": "Ch. 2: whether it 'might proceed from their own nature', or whether 'the divine powers which they worshipped might ordain such things'. A hair closer: 'Was it some power of their own, he wondered, or was it the gods they prayed to?'"
+    },
+    {
+     "claim": "Stem: he went in disguise; they knew that he was coming and got ready to trick his eyes; a great hall, three men on thrones; loud noise, no hall, an open plain; he went home and told it, and others after him",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+     "note": "'clad himself in the likeness of an old man'; 'having second sight, and they saw his journeying before ever he came, and prepared against him deceptions of the eye'; 'he stood out of doors on a level plain, and saw no hall there and no castle'."
+    },
+    {
+     "claim": "Stem: newcomers from Asia; one man was called Thor from then on",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Prologue",
+     "note": "'those men of Asia, who were called Aesir' (Prologue); 'There Thor was so named, and he is the old Asa-Thor' (Gylfaginning 54)."
+    },
+    {
+     "claim": "Wrong choices: that the king should not know them; the gods' favor; their sons",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+     "note": "None is in the text, and the clause on 'long ages' shuts them out."
+    },
+    {
+     "claim": "Context: Aesir taken to mean men of Asia, from Troy",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Prologue",
+     "note": "The Prologue puts Troy in 'Turkland', and Odin leaves from there. Some scholars think that the Prologue and the opening of Gylfaginning are not Snorri's in the form that we have (Wikipedia, Prose Edda), though most give them to him. 'The book takes the word to mean' would be safe against both."
+    },
+    {
+     "claim": "Context: every tale in this part is told by people who are fooling a king, and a Christian could write it without saying that he believed it",
+     "result": "ok",
+     "source": "https://becklectures.uvic.ca/visit_2003_olason_vesteinn_snorri_sturluson.html",
+     "note": "Vesteinn Olason: the author 'conceals himself behind his tale'."
+    }
+   ]
+  },
+  "a0f40b50ef": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Snorri's rule: poems spoken before the kings themselves or their sons",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/598/598-h/598-h.htm",
+     "note": "Laing, word for word: 'the songs which were sung in the presence of the chiefs themselves or of their sons'. So he does count the sons, and that choice is truly no answer."
+    },
+    {
+     "claim": "Quotation: 'That would be mockery, not praise.'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/598/598-h/598-h.htm",
+     "note": "Laing has exactly 'that would be mockery, not praise'."
+    },
+    {
+     "claim": "Stem: a skald praises most the man he is standing in front of; nobody would dare to tell of deeds that he and all who heard knew to be false",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/598/598-h/598-h.htm",
+     "note": "'although it be the fashion with skalds to praise most those in whose presence they are standing, yet no one would dare to relate to a chief what he, and all those who heard it, knew to be a false and imaginary, not a true account of his deeds'."
+    },
+    {
+     "claim": "Key: the poem spoken a hundred years later before a king of his family fails the rule",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/598/598-h/598-h.htm",
+     "note": "It follows from the rule without doubt: nobody present could know. In practice Snorri himself does use two poems of that kind, and says so in the same preface: Ynglingatal, made for King Rognvald about thirty of his forefathers, and Haleygjatal. So the words 'By his rule' are needed: never cut them."
+    },
+    {
+     "claim": "The paid skald and the skald who missed the battle pass the rule",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/598/598-h/598-h.htm",
+     "note": "Nothing in the preface is against either. The check is the listeners, not the skald's purse or what he himself saw; the chief and his men had been there."
+    },
+    {
+     "claim": "Stem: known by heart after three centuries; lives of the kings about 1230",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/598/598-h/598-h.htm",
+     "note": "Of the skalds of Harald (about 900): poems 'the people know by heart even at the present day'."
+    },
+    {
+     "claim": "Context: later on nearly all the court skalds were Icelanders",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Skald",
+     "note": "'from the second half of the 10th century, all known court skalds were from Iceland or the Orkney Islands'. 'One reason why so much was remembered' is the writer's inference; 'that may be one reason' would be safer."
+    },
+    {
+     "claim": "Context: historians still use the poems and argue over them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Skald",
+     "note": "'Their accuracy has been the subject of debate.'"
+    },
+    {
+     "claim": "The shorter preface to the saga of Olaf the Holy",
+     "result": "ok",
+     "source": "https://riviste.unimi.it/interfaces/article/download/18048/17712/58694",
+     "note": "Seen only in search extracts, not read: it too trusts verse, if it is rightly recited. Nothing in the question rests on it."
+    }
+   ]
+  },
+  "d122582315": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the gift was a shield",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "Brodeur XLVIII: the shield is 'periphrased in terms of Hrungnir's feet, since he stood upon his shield'; 'Blade of Hrungnir's Foot-Soles, as Bragi sang: Wilt hear, O Hrafnketill ...' with 'the Sole-Blade / Of Thrudr's thief'. Old Norse 'ilja blad': blad is a leaf or a blade. 'Leaf of the soles of the thief of Thrudr' is the rendering at https://en.wikipedia.org/wiki/Hrungnir . So 'leaf' holds."
+    },
+    {
+     "claim": "Stem: a king 'had SENT him' the gift, and the question 'What had the king sent to Bragi?'",
+     "result": "uncertain",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "The verse says GAVE: 'Ragnarr gave me the Ship-Moon, With many tales marked on it' (Brodeur XLI and XLIX); Wikipedia, Ragnarsdrapa: 'given to him by a certain Ragnar'. That it was sent, by the hand of Hrafnketill, is only a guess of the editors of the Corpus Poeticum Boreale (1883). Fix: 'A king had given him a gift with pictures on it' and 'What had the king given to Bragi?'"
+    },
+    {
+     "claim": "Stem: a runner called that Thor was coming from under the ground; the giant believed it; Thor came over the ground and threw the hammer from far off",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "Thjalfi: 'Thou standest unwarily, Giant, having the shield before thee'; Hrungnir 'thrust the shield under his feet and stood upon it'; Thor 'cast it at Hrungnir from afar off'."
+    },
+    {
+     "claim": "Stem: 'now there was nothing in front of the giant to stop it'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "True as it stands. The giant did throw his hone, which met the hammer in flight and burst, but the hammer was not stopped. Do not strengthen the sentence."
+    },
+    {
+     "claim": "The older poem's reason for the shield underfoot",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "Haustlong tells of no runner: the shield went under the giant's soles by the gods' decree and the will of the 'War-Valkyrs'. The stem follows Snorri, and the key is the same in both."
+    },
+    {
+     "claim": "Wrong choices: carpet, boots, helmet",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "No telling has any of them; 'nothing in front of the giant to stop it' shuts them out."
+    },
+    {
+     "claim": "Bragi is the oldest Norse poet whose verses we still have",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Skald",
+     "note": "'The earliest known skald from whom verses survive is Bragi Boddason', early 9th century."
+    },
+    {
+     "claim": "Context: thief of Thrud, Thor's daughter; no surviving tale of the theft",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%9Er%C3%BA%C3%B0r",
+     "note": "'there is no direct reference to this myth in any other source'; Snorri gives the duel another cause."
+    }
+   ]
+  },
+  "091e098d94": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: each filled his mouth, the same number of times",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "Brodeur, word for word: 'each should take as much as his mouth would hold, and all the same number of mouthfuls'. Anderson and the Old Norse ('munnfylli') agree."
+    },
+    {
+     "claim": "Gold is called 'the speech of giants'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "'mouth-tale of these giants', and in secret terms or in poetry 'Speech, or Word, or Talk, of these giants' (munntal; mal, ord, tal)."
+    },
+    {
+     "claim": "Olvaldi was very rich in gold; three sons, Thjazi, Idi and Gang; Thjazi stole Idunn",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "Snorri does not say which came first, the sharing or the theft. 'who later stole' is likely (Thjazi was killed when Idunn was fetched home), but 'the same Thjazi who stole the goddess Idunn' claims nothing."
+    },
+    {
+     "claim": "The sky as 'the skull of Ymir'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "'call it Skull of Ymir'."
+    },
+    {
+     "claim": "Wrong choices: naming, biting, saying how much",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "In no text."
+    },
+    {
+     "claim": "Context: 'A mouth is for speaking, and here it was full of gold'",
+     "result": "uncertain",
+     "source": "https://www.voluspa.org/skaldskaparmal1-10.htm",
+     "note": "It leaves out the link that Snorri's words have. He calls gold 'munntal', and the Norse 'tal' is both a count and talk (Wiktionary, tal: 'a talk, parley, or conversation'; 'a tale, number, or enumeration'); Anderson renders it 'mouth-number', Brodeur 'mouth-tale'. Fix: 'In Norse one word meant both a count and talk. So the brothers' count by the mouthful could be heard as talk, and gold became the speech of giants.'"
+    },
+    {
+     "claim": "Context: 'the best book that we have on the Norse gods'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Prose_Edda",
+     "note": "'the fullest and most detailed source'; 'fullest' would be closer than 'best'."
+    }
+   ]
+  },
+  "a3649b6ad8": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she shows that she knows what nobody has told her",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "Bellows, note on stanza 28: she speaks to Odin directly, 'intimating that, although he has not told her, she knows why he has come to her', and in effect says: 'I have proved my wisdom by telling of the past and of your own secrets; is it your will that I tell likewise of the fate in store for you?'"
+    },
+    {
+     "claim": "Quotations: 'Alone I sat when the Old One sought me'; 'I know where thine eye is hidden'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "Exact, but for Othin / Odin. In the manuscript the first line has SHE ('Ein sat hon uti'; Thorpe 'Alone she sat without'), and she turns to 'I' a moment later. 'says a wise woman' holds."
+    },
+    {
+     "claim": "Stem: he looked into her eyes; what did he want to ask; why was he testing her",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14726/14726-h/14726-h.htm",
+     "note": "Thorpe: 'Of what wouldst thou ask me? Why temptest thou me?'; Bellows: 'gazed in mine eyes'."
+    },
+    {
+     "claim": "Order: the eye, the well and the mead, then the rings and necklaces, then what is to come",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/codexregiusvoluspa.html",
+     "note": "So in the Codex Regius: 'Ein sat hon uti', 'alt veit ek Odinn hvar thu auga falt', then 'Valdi henni Herfodr hringa ok men'. In Bellows these are stanzas 28, 29 and 30 (facts.md calls the necklaces 29: it is 30). Hauksbok leaves the whole scene out; the stem does not say otherwise."
+    },
+    {
+     "claim": "'The poem does not give one word of his'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "No line of Odin's in Bellows or Thorpe."
+    },
+    {
+     "claim": "He had paid an eye for one drink",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+     "note": "Snorri tells the bargain (Gylfaginning 15). The poem only calls the eye the 'pledge' and says that Mimir drinks mead from it each morning. The stem tells the payment as what happened 'long before', and gives only the hiding place to the poem."
+    },
+    {
+     "claim": "He wanted to know how the world would end",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "The poem does not say it in so many words; Bellows reads it so ('the doom of the gods')."
+    },
+    {
+     "claim": "Wrong choices",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "She says nothing of the price being too high, of Mimir's ill will, or of getting the eye back. No reading found that says so."
+    },
+    {
+     "claim": "Context: the refrain, Baldr, the wolf, the green earth",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": ""
+    }
+   ]
+  },
+  "8e05b42d79": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: many readers take her for a dead woman who goes back to her grave",
+     "result": "ok",
+     "source": "https://hcmc.uvic.ca/~scancan/woolf_1_24.htm",
+     "note": "Woolf: the poem's 'final words, and comparison with the related poem Baldrs Draumar, strongly suggest that he has raised her from the dead'. Bellows: Odin calls on her, 'presumably bidding her rise from the grave', and at the end she 'sinks into the earth'. Wikipedia, Volva: 'an undead seeress'."
+    },
+    {
+     "claim": "Stem: 'The poem itself never says who the woman is, or where she has come from'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/V%C3%B6lusp%C3%A1",
+     "note": "Too flat. The stem's own first line has her say that giants gave her bread, and some readers find her name in the poem: Wikipedia says that it is 'given twice as Heidr' (stanza 22; Bellows thinks the name is only one that was often given to such women). Fix: 'The poem never says plainly who the woman is, or where she comes from.'"
+    },
+    {
+     "claim": "Stem: 'she ends with the words \"now must I sink\"'",
+     "result": "uncertain",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "Bellows prints 'but now must I sink', and says in his note that the manuscripts read 'must SHE'. Hauksbok: 'nu man hon sokkvaz'; Thorpe: 'Now she will descend'; Woolf: 'Now she sinks down'. Both old copies have it, not only some. Bellows adds that by its gender the line is hers and not the dragon's. Fix: 'But when she has told him everything, the poem ends with the words \"now must she sink.\"' In the context: 'She speaks of herself now as \"I\" and now as \"she.\"'"
+    },
+    {
+     "claim": "Quotation: 'I remember yet the giants of yore, who gave me bread in the days gone by'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "Stanza 2, exact."
+    },
+    {
+     "claim": "Stem: first giant, no sea, no earth or sky; end in fire and water; green again",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "Stanzas 3, 57 and 59."
+    },
+    {
+     "claim": "Wrong choices: the sea, a heavy heart, a bow",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "No edition or article opened reads the line so. A trance is the only rival, and it is rightly left for the context."
+    },
+    {
+     "claim": "Context: another poem, snow, rain, long dead",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14726/14726-h/14726-h.htm",
+     "note": "Lay of Vegtam: 'I have with snow been decked, by rain beaten, and with dew moistened: long have I been dead.'"
+    },
+    {
+     "claim": "Context: some think of a living woman who wakes from a trance",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/V%C3%B6lusp%C3%A1",
+     "note": "'the volva emerges from her trance'."
+    }
+   ]
+  },
+  "42d70aad80": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "A sword is called Heimdall's head; he was struck through with a man's head; told in the Song of Heimdall",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "Brodeur VIII: 'A sword is called Heimdallr's Head: for it is said that he was pierced by a man's head. The tale thereof is told in Heimdalar-galdr'. Old Norse (voluspa.org): 'lostinn mannshofdi i gegnum. Um that er kvedit i Heimdallar galdri'. 'Galdr' is a chant or spell; 'Song' is fair."
+    },
+    {
+     "claim": "Stem: 'here he says ONLY that ...'",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+     "note": "He says more: 'and ever since a head is called Heimdallr's Measure; a sword is called Man's Measure' (Faulkes: 'the head has been called Heimdall's doom: man's doom is an expression for sword'). In Gylfaginning 27 he also says that Heimdall's sword is called Head. Fix below."
+    },
+    {
+     "claim": "Stem: 'Nobody can say whose head it was, or WHY A SWORD SHOULD BE NAMED FOR IT'",
+     "result": "error",
+     "source": "https://www.voluspa.org/skaldskaparmal11-20.htm",
+     "note": "The second half is wrong: Snorri gives the reason in this very line. A man's head went through Heimdall as a sword goes through other men, and so a sword is his 'head', and a head is his doom. What is lost is the tale: whose head, who did it, and why. Fix for both: 'But here he says little more than this. Heimdall was struck through with a man's head, it is told in the Song of Heimdall, and the name comes from that. Then he goes on to the next thing. Today two lines of that song are left, and they are about something else. Nobody can say whose head it was, or how such a thing came about.'"
+    },
+    {
+     "claim": "Key: he took it for granted that anyone who wanted the whole tale could hear it",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Heimdalargaldr",
+     "note": "A fair reading, and not Snorri's word: he names the song and moves on. That he himself knew no more is just as possible, and no source opened settles it. 'seem' must stay. None of the wrong choices is made right by it."
+    },
+    {
+     "claim": "Two lines are left, on the nine mothers",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Heimdalargaldr",
+     "note": "'Only a single two-lined fragment survives', in Gylfaginning: 'I am of nine mothers the offspring, / Of sisters nine am I the son.'"
+    },
+    {
+     "claim": "Context: 'he did not see that this song needed saving too'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Heimdalargaldr",
+     "note": "Tells Snorri's mind as a fact. Fix: 'He saved a great deal, but not this song.'"
+    },
+    {
+     "claim": "Context: the nine mothers, 'and nobody can explain that either'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Heimdall",
+     "note": "Scholars do explain it, and disagree: many take them for the nine waves, the daughters of the sea giant Aegir. Fix: 'and scholars still argue over what that means'."
+    },
+    {
+     "claim": "Snorri tells foolish tales and tales in which the gods cheat; some poems are known only from his quotations",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ragnarsdr%C3%A1pa",
+     "note": "The wolf and the wall-builder (Gylfaginning); Ragnarsdrapa is kept only in his book."
+    }
+   ]
+  },
+  "f7d739e4f3": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The two lines, in Bellows's words",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "Stanza 65, exact: 'There comes on high, all power to hold, / A mighty lord, all lands he rules.'"
+    },
+    {
+     "claim": "In Hauksbok, not in the Codex Regius, not in Snorri",
+     "result": "ok",
+     "source": "https://www.germanicmythology.com/works/hauksbokvoluspa.html",
+     "note": "Hauksbok stanza 57: 'Tha kemr hinn riki at regin domi oflugr ofan sa er ollu raedr'. The Codex Regius text has no such stanza, and Bellows's note says the same. Gylfaginning 51-53 quotes the Voluspa many times, and no verse or sentence there has him. Codex about 1270, Hauksbok 1302-1310 or later: both after 1241."
+    },
+    {
+     "claim": "Stem: some readers think that a Christian put the lines in",
+     "result": "ok",
+     "source": "https://commons.princeton.edu/makingvikings/voluspa-entangled/other-beliefs-in-the-voluspa-christianity-and-the-strange-beings-of-the-land/",
+     "note": "Vesteinn Olason: 'modelled upon the image of the Christian God', a late addition; Patricia Terry: 'Christian connotations'; Woolf: the stanza 'attempts to Christianize the conclusion'; Bugge (Grokipedia, Voluspa)."
+    },
+    {
+     "claim": "Stem: 'Others think that people who still prayed to the old gods could have made them'",
+     "result": "uncertain",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "No scholar found who says this of THESE lines. Hermann Palsson and Dunn hold that the poem as a whole is pagan in spirit. Bellows says only that the suggestion of Christianity is unavoidable, but: 'It is not certain, however, that even this stanza refers to Christianity'. Wording that holds: 'Some readers think that a Christian put the two lines in. Others answer that this is not certain. The lines give the lord no name, and they may be older than that.' The question and the four finds then stand as they are."
+    },
+    {
+     "claim": "Key: the stone of about 900 would help the second group most",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christianization_of_Scandinavia",
+     "note": "It is the only find from before Iceland, Norway and Sweden were Christian. One hole: the key does not say WHERE the stone is, and the Danish leader Guthrum was baptized in England in 878 (https://en.wikipedia.org/wiki/Guthrum), so a stone found there could be a Christian's. Fix: 'A stone in Norway with the two lines on it in runes, cut about the year 900'."
+    },
+    {
+     "claim": "The other three finds",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo",
+     "note": "A copy of 1200 shows only that the lines were there 200 years after the conversion. Snorri's letter is not nothing: it would help the second group a little, since they too say that the lines are old, but he wrote 200 years too late to know. 'most' in the question covers it, and the context should say it: 'Snorri's letter would help them a little, but he too lived two hundred years too late to know.' The hymn points to Christian words."
+    },
+    {
+     "claim": "Context: a stone in Sweden, 1000s, Thor's foot through the boat, 'JUST as Snorri tells it'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Altuna_Runestone",
+     "note": "Date and picture hold. But the stone shows one foot, and in Snorri he 'plunged through the ship with BOTH feet' (Brodeur XLVIII). Fix: 'much as Snorri tells it'."
+    }
+   ]
+  },
+  "2e699b9436": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the poem is older than both books, and both writers knew it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Poetic_Edda",
+     "note": "The Prose Edda was likely written first; the two are 'at most, connected by a common source'; there is no evidence that Snorri knew the small book. 'both writers knew it' is fair, though the writer of the small book may have copied from older sheets."
+    },
+    {
+     "claim": "Stem: 'It is said to have lain in a farmhouse'",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/Poetic_Edda",
+     "note": "'nothing is known of its whereabouts until 1643'. Wikipedia too begins with the bishop. Grokipedia alone has 'a farmhouse in southern Iceland', with nothing behind it. Fix: 'Nobody knows where it had been before, and it did not say who had made it.' (The outline's 'turned up in a farmhouse' is the lead's own, and falls with it.)"
+    },
+    {
+     "claim": "Brynjolf, bishop, 1643; no name in the book",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Codex_Regius",
+     "note": "An untitled collection of poems with no poets' names. 'it did not say who had made it' is clearer than 'no name was written in it'."
+    },
+    {
+     "claim": "Stem: the bishop believed that it was an earlier book, and Snorri's source",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/General_Introduction",
+     "note": "Scholars had guessed at an older Edda behind Snorri's verses, by Saemund the Wise, a priest of the 12th century; the bishop labeled the book Saemund's Edda. Modern scholars reject it."
+    },
+    {
+     "claim": "Handwriting some thirty years after Snorri's death",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Codex_Regius",
+     "note": "About 1270, by its handwriting; Wikipedia: 'during the 1270s'."
+    },
+    {
+     "claim": "Snorri: 'As is told in the Voluspa'; the small book has it whole",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+     "note": "Brodeur ch. 4: 'As is told in Voluspa:'. Wikipedia, Voluspa: wholly preserved in the Codex Regius and Hauksbok."
+    },
+    {
+     "claim": "Snorri killed in his own cellar in 1241, on the order of the king of Norway",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Snorri_Sturluson",
+     "note": "'He fled to the cellar'; the king's 'secret letter with orders to kill or capture Snorri'. Vesteinn Olason: in his own home, 23 September 1241, on the king's orders."
+    },
+    {
+     "claim": "Wrong choices: Snorri made the poem; made up out of his lines; both books his",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Poetic_Edda",
+     "note": "No scholar found who holds any of them; the whole poem has much that Snorri never quotes."
+    },
+    {
+     "claim": "Context: sent to the king of Denmark; home in 1971 by ship, under guard; eight leaves gone, in the tale of Sigurd",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Codex_Regius",
+     "note": "1662; 21 April 1971, 'transported by ship, accompanied by a military escort'; eight leaves, between Sigrdrifumal and the broken lay of Sigurd (Grokipedia)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "LIGHTEST: 42d70aad80 (Heimdall's head): one obscure line, a key that is a reading of Snorri's silence, and the third question on a kenning (with d122582315 and 091e098d94). If one must go, it is this one; f7d739e4f3 (four made-up finds) is next. LEFT WITHOUT A QUESTION: the scene that a good teller would not leave out is his death. Five men found him in the cellar at Reykholt; Simon told Arni to strike; 'Thou shalt not strike,' said Snorri; 'Strike,' said Simon; Snorri said it a second time and was killed (https://harpahreins.com/kennsluvefir/forn/english/e_snorri/e_aevi/e_daudi.html , retelling the saga; last words also at Grokipedia, Snorri_Sturluson). It would stand well in place of 42d70aad80: a man whose heroes die with a verse or a joke on their lips dies saying that. Then the clause on the cellar in 2e699b9436 stays as it is. 'I will go home' (ut vil ek; Wikipedia, Snorri_Sturluson) is smaller and can go in the card. The three on their thrones are in 8b1d842733. The outline's 'why Iceland, of all places, wrote it down' has no question; I found no source that gives one sure reason, so leaving it to the card is right. ACROSS UNITS: a 5th-grade stem in thor-and-his-hammer tells outright that Hrungnir put his shield on the ground and stood on it, so a player who has met it has the answer to d122582315; the grade deeper (the riddle) is allowed, but do not set the two side by side. facts.md: F26's necklaces are Bellows stanza 30, not 29; F28's 'the manuscript has she' is true of both manuscripts; F40's farmhouse should go. NOT READ: Faulkes's Edda, the Uppsala Edda and the Finlay-Faulkes Heimskringla are free PDFs at vsnr.org, but the tools here could not show their text; the shorter preface to the saga of Olaf the Holy was seen only in extracts; Islendinga saga only in retellings. Lines of Brodeur, Bellows and Laing were proof-read against the page through the fetch tool."
+}
