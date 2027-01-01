@@ -1,0 +1,150 @@
+{
+ "unit": "ragnarok",
+ "questions": {
+  "f459da0566": {
+   "verdict": "revise",
+   "blind_pick": "Winters (right): 'the far North' wants the cold one. The other three are any farmer's bad years.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The four are well made, but 'in the far North' leans on the scale. The scene reader says so too: winters are 'the best: it is the far North', and drought is 'not so much in the far North'. A kid who never heard of Ragnarok gets it from the map.",
+     "fix": "Take the place out; the fear of hunger is what the scene needs: 'Most of them were farmers, and one bad year could mean hunger.' The choices can stay. Keep the North for the context."
+    }
+   ]
+  },
+  "0ee6a702df": {
+   "verdict": "revise",
+   "blind_pick": "Kill each other (right): 'axe-time, sword-time', and it is the saying about brothers turned upside down.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "The context is false: 'Before a single god has fallen'. Baldr and Hodr have died long before this, and this unit's own 9507d41dbd says so. factcheck.json has it as well. The question itself is good, and the proverb gives the key its bite.",
+     "fix": "End the context: 'Before the last battle has even begun, the tie that people trusted most has come apart.'"
+    }
+   ]
+  },
+  "da27d2064c": {
+   "verdict": "revise",
+   "blind_pick": "The ship (right): 'will come from over the sea', so they need one. Nails made me think of claws first, and that clause put me right.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'The enemies of the gods will come from over the sea' spells 'the ship that will bring the giants'. The same clause shuts out the claws (graves are not over the sea) and leaves the arrows with nothing to do, as closing.md itself says of all three.",
+     "fix": "Tell the ship, and ask for the strange thing that it is made of. Stem: 'At Ragnarok, the last battle of the Norse gods, the giants will come from over the sea in a ship named Naglfar. Gods and people would like that ship to be finished as late as possible, for what it is made of comes from the dead. So Snorri, whose book keeps the old tales, breaks off in the middle of the battle to give his readers some advice. There is one small thing that the living should do for anyone who dies, he says, and whoever forgets it helps to build the ship. What is it made of?' Choices (key first): 'The nails of the dead, which nobody had cut' / 'The hair of the dead, which nobody had cut' / 'The shoes of the dead, which nobody had taken off' / 'The bones of the dead, which nobody had burned'. The context stays, without its first sentence. The new wording needs the usual fact check."
+    }
+   ]
+  },
+  "5e5c992f7e": {
+   "verdict": "revise",
+   "blind_pick": "Rides at the head, for the wolf (right): he is the chief, and the god of warriors. The boldest of the four.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The last one standing. The stem says that the wolf 'will kill Odin himself', and two choices keep Odin away from the wolf (Thor goes; he stays on his seat). Those two are spent, and what is left is the charge that story sense wants. The scene is clear, and the turn is the right one to ask.",
+     "fix": "Put the wolf and Odin together in all four, each in a way that fits a wise and cunning god who knows what is coming. Choices (key first): 'He will ride out at the head of them all, straight for the wolf' / 'He will change his shape, so that the wolf will not know him' / 'He will go to the wolf alone, and offer his life for the others' / 'He will take the old bonds, and try to tie up the wolf once more'. The stem can stand. The new wording needs the usual fact check."
+    }
+   ]
+  },
+  "8132a7a7c7": {
+   "verdict": "revise",
+   "blind_pick": "Nine steps, then dead (right): the only choice with a number in it, and poison stands in the stem.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "The key is the one exact picture among three vague ones. Nobody makes up 'nine steps' for a wrong choice, and a careful player knows it.",
+     "fix": "Give the rivals pictures as sharp, and the number to one of them. Choices (key first): 'He will walk nine steps from it, and fall dead of its poison' / 'He will live nine more days, too weak to lift his hammer' / 'He will turn to help Odin, and be killed by the wolf' / 'He will go down with it, as it slides back into the sea'. The new wording needs the usual fact check."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "Context: 'The poem Voluspa says that he will fall without fear' hangs on one translation; others give the fearlessness to the serpent (factcheck.json).",
+     "fix": "'Snorri and the old poem Voluspa both give him just nine steps.'"
+    }
+   ]
+  },
+  "3a42d02d52": {
+   "verdict": "revise",
+   "blind_pick": "Steps on one jaw (right): it is a shoe, and one jaw is on the ground.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's gap is open. 'He will swallow Odin' does not say that Odin is gone for good, so pulling him out fits everything in the stem, and nothing says what Vidar wants.",
+     "fix": "Say both, and make the four choices four ways to kill the wolf, since the rescue is then spent. Stem: 'At Ragnarok, the last battle of the Norse gods, the wolf Fenrir will come with his jaws wide open, one on the ground and the other against the sky. He will swallow Odin, the chief of the gods, and that will be the end of Odin. But he has a son who will avenge him: Vidar, called the silent god, who wears one very thick shoe. It is made of all the bits of leather that people have cut from the toes and heels of their shoes and thrown away. In Snorri's telling, how will Vidar kill the wolf with it?' Choices (key first): 'He will step on one jaw with it, and tear the two apart' / 'He will ram it down the wolf's throat, and choke him' / 'He will stamp on the wolf's neck with it, and break it' / 'He will kick the wolf with it, over the edge of the earth'. No choice may speak of a sword or of the heart, for that is how the Voluspa has it. The new wording needs the usual fact check."
+    }
+   ]
+  },
+  "162661cdb1": {
+   "verdict": "revise",
+   "blind_pick": "Rises green (right): the opposite of 'the sea will close over it', and the hopeful one. Surtr's body came close, since the stem opens with a world made out of a giant.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. The stem opens with gods who made the world out of a giant's body, and ends with a giant and with some gods left: 'The stem leads me here.' Nothing in it shuts out the new world made from Surtr's body, or the new giant born of ice and fire, and he asks who makes the land green. That first sentence also gives away a 5th-grade key (`odin-and-the-nine-worlds`: 'They built the whole world out of it').",
+     "fix": "Drop the making of the world, and let the one who sees it all tell what comes next. Stem: 'In an old Norse poem a woman who can see what is to come tells the god Odin about Ragnarok, the last battle. Wolves will swallow the sun and the moon. Most of the gods will die, and Odin, who made the earth, will be one of them. Last of all Surtr, a giant from the land of fire, will burn everything, and the earth will sink into the sea. But she goes on, and tells him what she sees after that. What is it?' Choices (key first): 'The earth coming up out of the sea again, green' / 'Surtr alone, the lord of a world of fire' / 'The gods who are left, building a new earth' / 'Nothing but the sea, with no land and no light'. The new wording needs the usual fact check."
+    }
+   ]
+  },
+  "9507d41dbd": {
+   "verdict": "revise",
+   "blind_pick": "Comes back and lives with Baldr (right): the kindest one, and the stem has just excused him ('had fooled into it').",
+   "issues": [
+    {
+     "axis": "lane",
+     "severity": "medium",
+     "what": "lead_notes.md rules that this stem may not tell how Loki fooled the blind Hodr: that is now a key of `the-death-of-baldr`.",
+     "fix": "'Baldr, the best loved of the Norse gods, was killed by his own brother Hodr, who had not meant to do it. Another brother killed Hodr in revenge.' The blindness and Loki go out of the stem."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "All three rivals are spent. Two punish him for a guilt that the stem has just denied, and the third has Baldr wait to go free when the stem says that he comes back. What is left is the happy ending.",
+     "fix": "Choices (key first): 'He will come back too, and live with Baldr in their father's hall' / 'He will come back too, and serve Baldr until the killing is paid for' / 'He will stay below, for the dead must keep one of the two brothers' / 'He will stay below, and rule over the dead in the place of Hel'. None of these falls to 'had not meant to do it'. The new wording needs the usual fact check."
+    }
+   ]
+  },
+  "14fc66d895": {
+   "verdict": "revise",
+   "blind_pick": "The wood (right), only because the stem names a tree and says that nobody tells of its fall. From the fire alone I would have said the cave.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open: a wood is the last place to hide from a giant who sets fire to the land, and the stem does not say that this wood is the great tree. So the key looks like a mistake, and the answer only raises the real question, why it did not burn.",
+     "fix": "Ask for the great thing (there will be people again, and from whom), and leave the wood, the dew and the tree to the context. Stem: 'Ragnarok, the last battle of the Norse gods, will be the end of people as well. The fire giant Surtr will burn the land, and the sea will come over it. Yet the old tales say that one day there will be people everywhere again. Nobody will have to make them, as the gods made the first man and woman. Where will the new people come from?' Choices (key first): 'From a man and a woman who hid until it was over' / 'From the warriors who had lived in Odin's hall' / 'From the dead, when Hel has to give them back' / 'From the sons of the gods, and daughters of giants'. Do not say what the first two were made from, for that is a 5th-grade key. Context: 'Their names are Lif and Lifthrasir, and they hide in a wood, with the morning dew for food. Many scholars think that the wood is really the great ash tree that joins the worlds, which trembles but is never said to fall.' The new wording needs the usual fact check."
+    },
+    {
+     "axis": "detail",
+     "severity": "medium",
+     "what": "The four choices are told apart by a hiding place and by what was eaten there. The scene reader marks the dew a detail, and so does the retelling test: that two people lived is the story.",
+     "fix": "The new question above mends this as well."
+    }
+   ]
+  },
+  "b92c211188": {
+   "verdict": "revise",
+   "blind_pick": "The game (right): 'time to spare'. Only one of the four is a thing to pass the time with.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'In peace, nothing to fear, time to spare, and all the gold that they wanted' is a golden game described before it is asked for. The seats cannot lie in the grass, so only three are live.",
+     "fix": "Let the surprise stand: after all the weapons, a toy. Stem: 'When the last battle of the Norse gods is over, a few sons of the old gods will still be alive. Two of Thor's sons will have his hammer. They will all meet on the field where their fathers' home had stood, and where the gods had lived in peace when the world was young. They will sit down and talk about the wolf, the World Serpent and everything that has been. Then, in the grass, they will find something golden that the old gods left behind. What will it be?' Choices (key first): 'The pieces of a game that the old gods had played' / 'The helmet that Odin had worn to the last battle' / 'The ring that Odin had laid beside his dead son' / 'The horn that had called the gods to the battle'. The new wording needs the usual fact check."
+    },
+    {
+     "axis": "clarity",
+     "severity": "medium",
+     "what": "The scene reader's gap is open: cups and apples fit the first days as well, and he asks why it matters that they find it.",
+     "fix": "The stem above gives the field its past in one clause. Let the context say what it means for them: 'They had been the pieces of a game that the gods played in the first days, before there was any war.'"
+    }
+   ]
+  }
+ },
+ "unit_notes": "Blind: 10 of 10 right, which proves nothing; the reasons are the finding. Seven came from the stem's own words, two from the kindest or boldest choice, one (the jaw) from plain sense. CORE: each item has a question or stands in a stem, and facts.md says where; Freyr's sword is rightly left to `idunns-apples`, and the steersman is rightly called a detail. The scene reader's four holes (3a42d02d52, 162661cdb1, 14fc66d895, b92c211188) are all still open: the draft has not been changed since he read it. ONE TELLS ANOTHER: 9507d41dbd, 14fc66d895 and b92c211188 all show that life goes on, and 'in the grass' gives away the green earth of 162661cdb1. In any pick, 162661cdb1 and b92c211188 should not both stay unless the grass goes out of the stem ('on that field' will do). The stems of 5e5c992f7e and 3a42d02d52 both tell that the wolf kills Odin, and need to. For the lead: `fate-and-courage` will ask what the gods did, knowing the end; 5e5c992f7e keeps to the deed, so leave the meaning to that unit. Lightest: 14fc66d895 as it stands. Tone and plane are right throughout, and 'will' is kept well."
+}
