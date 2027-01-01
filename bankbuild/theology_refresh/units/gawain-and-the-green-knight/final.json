@@ -5,11 +5,11 @@
    "tier": 2,
    "topic": "gawain-and-the-green-knight",
    "strand": "legend",
-   "question": "A giant, green from his hair to his feet, rode into King Arthur's hall at the New Year's feast. Any knight who was bold enough might strike him once with an axe, he said, if he would take one blow back in a year. Gawain took up the dare. A year later he stood the blow, and lived. Then the giant, the Green Knight, told him who had been behind it all. It was Morgan le Fay, the king's own half sister. She had learned magic, and she had sent the giant to Arthur's hall. In the old poem, what was one thing that she wanted?",
-   "answer": "To find out if the knights were as good as their fame",
+   "question": "King Arthur's knights were famous everywhere for their courage. At the New Year's feast a giant, green all over, rode into Arthur's hall. Any knight bold enough might strike him once with an axe, he said, if he would take one blow back in a year. Gawain took up the dare. A year later he stood the blow, and lived. Then the giant, the Green Knight, told him who had been behind it all. It was Morgan le Fay, the king's own half sister. She had learned magic, and she had sent the giant to the feast. In the old poem, what was one thing that she wanted?",
+   "answer": "To find out if the knights were as good as people said",
    "choices": [
-    "To have the king take up the dare himself, and be killed",
-    "To find out if the knights were as good as their fame",
+    "To steal the king's gold while everyone watched the giant",
+    "To find out if the knights were as good as people said",
     "To win back a castle that the king had taken from her",
     "To make her own son a great knight, in Gawain's place"
    ],
@@ -158,12 +158,12 @@
    "tier": 2,
    "topic": "gawain-and-the-green-knight",
    "strand": "legend",
-   "question": "Sir Gawain had to let a giant, the Green Knight, strike him with an axe. On the way he rested in a castle, and made a bargain with its lord: every evening they would trade whatever each had won that day. He kept it for two days. On the third the lord's wife gave him a green sash, and he hid it. On the promised day he went out in the snow and bent his neck to the axe. The first blow stopped short as he flinched. He held still, and the second stopped too. The third cut his neck a little. In the old poem, why did that one cut him?",
+   "question": "Sir Gawain had to let a giant, the Green Knight, strike him with an axe. On the way he rested in a castle, and made a bargain with its lord: every evening they would trade what each had won that day. He kept it for two days. On the third the lord's wife gave him a green sash, and he hid it. On the promised day he bent his neck to the axe. The first blow stopped as he flinched. He held still, and the second stopped too. The third cut his neck a little. Each blow, the giant said, stood for one day of the bargain. In the old poem, why did the third one cut him?",
    "answer": "It was for the sash that he had hidden from the lord",
    "choices": [
     "It was for the sash that he had hidden from the lord",
     "It was for the flinch, when he should have held still",
-    "It was for the days that he had rested with the lord",
+    "It was a slip, for the axe was too heavy to stop",
     "It was meant to kill him, but he drew his head back"
    ],
    "context": "The two blows that stopped were for the two days on which he had kept the bargain. He had thought that the axe would test his courage. But the test was of his word, and it had begun in the castle, while he thought that he was only resting.",
@@ -243,10 +243,6 @@
    "old_hash": "4253cb5680",
    "why": "Scene gap: being the lord did not explain how he knew, since Gawain had told the lord nothing. The lady and the promise are in the stem, the reason he knew is in the key, and his own claim to the sash points to it. Morgan's purpose is out of the context, for it is the key of the new question."
   },
-  "aa94caf1d5": {
-   "old_hash": "1b4277d030",
-   "why": "Scene gap: the one small fault was never named, so the flinch was a second right answer; and the poem has no snow on the long ride and no kneeling (fact-check). The sash is named and the question asks why the third blow cut him. 'For the blow of a year before' is not offered, for the Green Knight does call the cut the promised blow."
-  },
   "1f72bc81cc": {
    "old_hash": "a31f09588e",
    "why": "Fact-check: one wrong choice was close to what he says a few lines later. Scene reader: nothing said whose sash it was or what was shameful. The stem now has the promise, the giver and his fear, and the blood in his face points to the key."
@@ -254,10 +250,14 @@
   "73a1517522": {
    "old_hash": "c068606d07",
    "why": "Scene reader: the broken promise was never told, so the sash was the mark of a shame that nobody could know. It is told now; 'never take it off' takes the place of 'wear', and nobody rides out to thank the giant. The judge's seat beside the king is not used: Gawain sat there already."
+  },
+  "98ed2dcdcb": {
+   "old_hash": "1b4277d030",
+   "why": "Scene gap: the one small fault was never named, so the flinch was a second right answer; and the poem has no snow on the long ride and no kneeling (fact-check). The sash is named and the question asks why the third blow cut him. 'For the blow of a year before' is not offered, for the Green Knight does call the cut the promised blow."
   }
  },
  "added": {
-  "38ee2fb42b": "Takes the place of 90629f5fce: who was behind it all, and why (F27, F34). The poem gives Morgan two reasons, so the stem asks for one thing that she wanted, and the context tells the other. No wrong choice touches the queen's fright."
+  "b614aea7d5": "Takes the place of 90629f5fce: who was behind it all, and why (F27, F34). The poem gives Morgan two reasons, so the stem asks for one thing that she wanted, and the context tells the other. No wrong choice touches the queen's fright."
  },
  "dropped": [
   {

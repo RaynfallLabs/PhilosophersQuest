@@ -1,23 +1,19 @@
 {
  "kind": "final",
  "unit": [
-  "38ee2fb42b: no scene reader has read this stem",
-  "f667697022: no scene reader has read this stem",
-  "f75813f349: no scene reader has read this stem",
-  "2063eed8c2: no scene reader has read this stem",
-  "51e9b39c32: no scene reader has read this stem",
-  "aa94caf1d5: no scene reader has read this stem",
-  "1f72bc81cc: no scene reader has read this stem",
-  "73a1517522: no scene reader has read this stem"
+  "b614aea7d5: no scene reader has read this stem",
+  "98ed2dcdcb: no scene reader has read this stem"
  ],
  "questions": {
-  "38ee2fb42b": {
+  "b614aea7d5": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(106>70)"
+    "voice: too_long(108>70)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): said"
+   ]
   },
   "f667697022": {
    "fail": [],
@@ -67,14 +63,14 @@
    ],
    "flag": []
   },
-  "aa94caf1d5": {
+  "98ed2dcdcb": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(112>70)"
+    "voice: too_long(118>70)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): sash"
+    "root_echo: only the key shares with the stem the word root(s): lord, sash"
    ]
   },
   "1f72bc81cc": {
@@ -94,5 +90,5 @@
    "flag": []
   }
  },
- "n_fail": 8
+ "n_fail": 2
 }
