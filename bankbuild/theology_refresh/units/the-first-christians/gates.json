@@ -1,0 +1,99 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "6b3dfbf370": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(136>85)"
+   ],
+   "flag": []
+  },
+  "ee4c9d7db2": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(123>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): stop"
+   ]
+  },
+  "b4963a9270": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(124>85)"
+   ],
+   "flag": []
+  },
+  "36e9689542": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(139>85)"
+   ],
+   "flag": []
+  },
+  "80d357cc46": {
+   "fail": [
+    "the stem leaks the answer: ('about', 'jesus')"
+   ],
+   "warn": [],
+   "info": [
+    "voice: too_long(124>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): fled, jesu, went"
+   ]
+  },
+  "0ce251a37f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(126>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): prophet, somebod"
+   ]
+  },
+  "28deb4408a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(144>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): call, unclean"
+   ]
+  },
+  "144eab1b9c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(132>85)"
+   ],
+   "flag": []
+  },
+  "9bfd38859b": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(121>85)"
+   ],
+   "flag": []
+  },
+  "81204177d5": {
+   "fail": [
+    "length_budget: Total record cost 977 chars > tier 3 hard cap 976 (target 930 + 5%)"
+   ],
+   "warn": [],
+   "info": [
+    "voice: too_long(135>85)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 2
+}
