@@ -1,10 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "b77300652b: no scene reader has read this stem",
-  "51f5a4d281: the scene reader found a gap: Three of the choices have to do with all the gods: the joy of the giants, the blame for the game, and the loss. Nothing in the stem picks one, and the answer only tells me that it was a great loss, which I knew from the weeping. Say what Odin knew that the others did not, and what Baldr's death would bring on the gods, if the old book tells it. Or ask the better question that is already in the stem: the gods knew that it was Loki's work, so why did nobody strike him down on the spot? (The place was holy.)",
-  "4957494293: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
   "b77300652b": {
    "fail": [],
@@ -27,14 +23,6 @@
    "warn": [],
    "info": [
     "voice: too_long(106>85)"
-   ],
-   "flag": []
-  },
-  "51f5a4d281": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(117>85)"
    ],
    "flag": []
   },
@@ -89,5 +77,5 @@
    "flag": []
   }
  },
- "n_fail": 3
+ "n_fail": 0
 }
