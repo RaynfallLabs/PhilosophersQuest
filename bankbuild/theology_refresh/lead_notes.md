@@ -95,6 +95,7 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `people-who-met-jesus`: Nicodemus (673f2d4457) is the lightest; the needle's eye (its stem) hints at the rich young man (33803b1838).
 - `after-easter`: Peter's "nine o'clock in the morning" (now 78c6759768) is the lightest; doubting Thomas as a saying leans on the two Thomas scenes.
 - `the-first-christians`: the widows' food (1afec9f26d) is the lightest.
+- `the-road-to-damascus`: the crowd in Ephesus that did not know why it had come is the lightest (a joke, and a small thing in the story).
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
