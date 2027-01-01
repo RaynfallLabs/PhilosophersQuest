@@ -1,0 +1,560 @@
+{
+ "unit": "the-quest-for-the-holy-grail",
+ "questions": {
+  "f513fbcf2c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: in Malory the Grail is the dish that Jesus ate from at his last supper (book 17, chapter 20)",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-20",
+     "note": "\"This is, said he, the holy dish wherein I ate the lamb on Sheer-Thursday.\" Sheer-Thursday is the Thursday of the last supper. So \"in Sir Thomas Malory's telling\" holds for the key. Elsewhere Malory says \"holy vessel\" and \"vessel of gold\" (11.2), never that it was anything else. 2.16 speaks of part of the blood of Jesus that Joseph brought to this land, and does not call it the Grail."
+    },
+    {
+     "claim": "Context: \"The holy dish,\" a voice calls it in Malory's book",
+     "result": "error",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-20",
+     "note": "It is not a voice. A man comes out of the Holy Vessel with \"all the signs of the passion of Jesu Christ, bleeding all openly\", and it is he who says \"wherein I ate the lamb\": Jesus himself. Fix: \"'The holy dish,' Jesus himself calls it in Malory's book, and in many other tellings it is a cup.\""
+    },
+    {
+     "claim": "Stem: Joseph of Arimathea sailed from the East to Britain and brought the Grail with him (said of \"the old tellers\")",
+     "result": "uncertain",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-10",
+     "note": "True of some old tellers and not of all, and \"sailed\" is the weak word. Malory 13.10: Joseph left Jerusalem with his kindred, came to Sarras, and \"by fortune they came into this land, that at that time was called Great Britain\"; no ship, and no Grail. 14.3 puts the Grail in this land in the time of Joseph's convert King Evelake, but does not say who brought it. In the French Estoire, Joseph and his son bring it and cross the sea on the son's under-tunic, not in a ship (https://timelessmyths.com/arthurian/age-of-chivalry/grail-legend/origin-of-the-grail/vulgate-history-of-the-grail). In Robert de Boron Joseph himself does not go: his kin take it (https://en.wikipedia.org/wiki/Joseph_of_Arimathea). Fix: \"Joseph of Arimathea, the man who had buried Jesus, came from the East to Britain with his family long before Arthur was born, and the Grail came with them.\" Keep \"The old tellers say\" in front of it, and keep Malory's name for the last sentence only."
+    },
+    {
+     "claim": "Stem: Joseph of Arimathea had buried Jesus",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=John+19%3A28-42&version=NIV",
+     "note": "John 19:38-42, with Nicodemus. Malory 13.10 says only that he took Jesus down from the cross."
+    },
+    {
+     "claim": "Stem: long before Arthur was born",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-20",
+     "note": "Joseph the bishop had been dead \"more than three hundred year to-fore\"."
+    },
+    {
+     "claim": "Stem: the knights \"rode for years\"",
+     "result": "uncertain",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-19",
+     "note": "Gawain vows \"a twelvemonth and a day, or more if need be\" (13.7); Lancelot is home after \"twelve months\" (17.17); Bors has ridden \"mo than a year and an half\" when he meets the other two (17.19), and is away some two years more. So years for the last three only. Fix: \"rode for a year and more\"."
+    },
+    {
+     "claim": "Stem: to a Christian knight nothing on earth could be holier",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-11-2",
+     "note": "A strong word, but fair in the story's own terms: King Pelles calls it \"the richest thing that any man hath living\"."
+    },
+    {
+     "claim": "Wrong choice: the bowl of the foot-washing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Holy_Grail",
+     "note": "Not in Wikipedia's or Grokipedia's list of what the tellers made of the Grail (dish, cup, stone, a head on a platter, a vase). A search for the claim found nobody who says it."
+    },
+    {
+     "claim": "Wrong choice: the cup of sour wine by the cross",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=John+19%3A28-42&version=NIV",
+     "note": "John 19:29 has a jar of sour wine. No teller makes that the Grail. The cup of some tellings caught blood at the cross or when the body was washed; it held no sour wine."
+    },
+    {
+     "claim": "Wrong choice: a wise man's gold dish",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Holy_Grail",
+     "note": "No teller found who says so, after two searches. (Malory's Grail is \"a vessel of gold\" in 11.2, so \"gold dish\" alone would not be false; the wise man is.)"
+    },
+    {
+     "claim": "Context: an old French poem says that Joseph caught the blood of Jesus in it before he buried him",
+     "result": "ok",
+     "source": "https://timelessmyths.com/arthurian/age-of-chivalry/grail-legend/origin-of-the-grail/joseph-of-arimathea",
+     "note": "Robert de Boron: when the body had been taken down and was being washed for burial. Others place it at the cross, which is before the burial too. Read in summaries only; no free translation of the poem was found."
+    },
+    {
+     "claim": "Context: in many other tellings it is a cup",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Idylls_of_the_King/The_Holy_Grail",
+     "note": "Tennyson: \"The cup, the cup itself, from which our Lord Drank at the last sad supper\"."
+    }
+   ]
+  },
+  "bb71ca65e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he whipped his horse and rode on",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartI.php",
+     "note": "Lines 487-634: a stone's throw off he looked back, saw her lying by the bridge \"in a faint, as though\" she were dead, and struck his horse on the croup and rode on."
+    },
+    {
+     "claim": "The three other choices (turned back; waited for word; took her along)",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartI.php",
+     "note": "None is in the poem. In Wolfram she dies after he has gone, and he does not turn back either (https://en.wikipedia.org/wiki/Parzival)."
+    },
+    {
+     "claim": "The first poem of the Grail, about 1180",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Holy_Grail",
+     "note": "Chretien's Perceval: \"between 1180 and 1191\". Wikipedia's article on the poem calls it the earliest recorded account of the quest."
+    },
+    {
+     "claim": "Both brothers killed as knights; the father died of grief; he was all that she had left",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartI.php",
+     "note": "Lines 359-486: \"Both in knightly contest died\"; \"Grief, for his son, killed your father\"; \"God had left naught else, you see\". The father had been maimed before, but grief is what killed him."
+    },
+    {
+     "claim": "She never let him hear that there were knights",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartI.php",
+     "note": "\"To guard you so well that never / Would you hear aught of it ever\"."
+    },
+    {
+     "claim": "He met five knights and took them for angels; King Arthur makes knights",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartI.php",
+     "note": "Lines 69-358: \"These are angels that now I see\"; \"King Arthur, he thus knighted me\". (From their noise alone he first took them for devils; the stem's \"so bright\" is the moment when he sees them.)"
+    },
+    {
+     "claim": "She wept and tried to keep him",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartI.php",
+     "note": "She \"kissed and embraced him, in tears\"; he stayed three days."
+    },
+    {
+     "claim": "Context: she died of grief, and he learned it later",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "His cousin tells him: \"For through you she died of grief.\" The hermit says it again (Part IV)."
+    },
+    {
+     "claim": "Context: that kind of angel kills everyone they meet; at the word \"knight\" she fainted",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartI.php",
+     "note": "\"Of those angels that folk bewail / Who slay all those, without fail\"; \"His mother fainted at the word\". The order is right: the angels first, then the word."
+    }
+   ]
+  },
+  "2aba11160a": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he had been taught that it was wrong to talk too much",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "Lines 3153-3344: he remembered the warning against \"speaking overmuch\", and \"refrained from questioning\". The warning: \"Talk not too much, nor too freely\" (Part I, lines 1593-1696). The teller then says that a man may be too silent as well. His cousin and the hermit later name a deeper cause, his sin against his mother; it is not among the choices, so the key stands alone."
+    },
+    {
+     "claim": "Stem and context: \"An OLD lord had made Perceval a knight\"",
+     "result": "error",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartI.php",
+     "note": "The poem never says that Gornemant is old. He is a \"gentleman\" in an ermine robe, \"most courteous\", with great skill at arms. Fix: \"A great lord had made Perceval a knight not long before\", and in the context \"That lord had warned him of it on the day that he made him a knight.\""
+    },
+    {
+     "claim": "The order: the lance, then the grail; again at every course; into another room",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "A squire with the white lance, two squires with candles, a maid with the grail, a maid with a silver plate. The grail is \"of pure gold, set with gems\", and the candles lose their light beside it. It goes \"From one room to another\", and passes again \"At every course that was served\". Leaving out the plate is no error."
+    },
+    {
+     "claim": "He longed to know why the lance bled and who was served",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "\"How this wonder had come about\"; \"Ask: whom, with it, one served?\""
+    },
+    {
+     "claim": "Nobody told him what it meant",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "Nobody speaks of it at the table. He learns whom the grail serves five years later, from the hermit (Part IV)."
+    },
+    {
+     "claim": "Wrong choice: bad luck to speak of blood at a meal",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "Not in the scene, nor in any other telling found."
+    },
+    {
+     "claim": "Wrong choice: tears in the king's eyes",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "No tears in Chretien. In Wolfram too he keeps quiet because of his teacher's advice \"to not be too curious\" (https://en.wikipedia.org/wiki/Parzival)."
+    },
+    {
+     "claim": "Wrong choice: he thought it was a dream",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "No dream in the scene. He sleeps only afterwards."
+    },
+    {
+     "claim": "Context: he meant to ask a servant in the morning; the castle was empty",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "He puts it off \"till the morning\", to ask a squire. Lines 3345-3409: the rooms are shut and nobody is there."
+    }
+   ]
+  },
+  "beb2221937": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the king would have been healed, and fit to rule his land",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "Lines 3520-3639: \"You'd have healed the crippled king, / Renewed the use of both his limbs, / And he'd have trod his realm again\". \"Great good\" is her phrase too: \"And great good would we have gained!\" The Ugly Maiden says the same at Arthur's court (lines 4579-4693)."
+    },
+    {
+     "claim": "Stem: Perceval had lost his way",
+     "result": "error",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "The poem never says so. He is riding to find his mother and comes to a river, \"swift and deep\", with no bridge and no ford. A man fishing from a boat offers him a bed: \"'Tis I will lodge you for the night.\" Fix: \"A young knight named Perceval had come to a river that he could not cross, and a man called the Fisher King took him in for the night.\""
+    },
+    {
+     "claim": "The king was sorry that he could not get up",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "\"Friend, be you not displeased if I / Cannot stand to greet you\"."
+    },
+    {
+     "claim": "The girl in the forest the next day is his cousin; she has him tell her everything; she calls him unlucky",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "\"I, your cousin germain\"; she asks about the lance, the grail, who carried them, and if he asked; \"Ah, Perceval, the unfortunate\"."
+    },
+    {
+     "claim": "Wrong choice: the grail would have been his, to take home to King Arthur",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "She names no gain for him at all. In later tellings he does become the Grail king (Manessier's Continuation: https://en.wikipedia.org/wiki/Perceval,_the_Story_of_the_Grail), but he does not take the grail home to Arthur, and the stem is tied to the poem of about 1180 and to the cousin's words."
+    },
+    {
+     "claim": "Wrong choices: the bleeding man alive again; safe from every sword",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "Neither is in her words, nor in any telling found."
+    },
+    {
+     "claim": "Context: a spear through both legs in a battle; he cannot ride or hunt, fishes from a boat, hence the name",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIII.php",
+     "note": "Lines 3410-3519: \"A javelin pierced both his thighs\"; he \"cannot mount a horse\"; \"Thus he's called the Fisher King\"."
+    },
+    {
+     "claim": "Context: he swore not to rest until he knew; five years later he was still on the road",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/French/DeTroyesPercevalPartIV.php",
+     "note": "The vow (lines 4694-4787 of Part III) is made at Arthur's court after the Ugly Maiden's rebuke, not to the cousin; the context does not say otherwise. \"Thus did he spend five years entire\" (Part IV)."
+    }
+   ]
+  },
+  "42915ae92d": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: this was the seat of Galahad, the high prince",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-4",
+     "note": "\"This is the siege of Galahad, the haut prince.\""
+    },
+    {
+     "claim": "Stem: one seat was always empty, every man who sat in it came to harm, \"and a silk cloth lay over it\"",
+     "result": "error",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-2",
+     "note": "The harm is right (13.4: \"there sat never none but he, but he were mischieved\"). The cloth is not an old custom, as the sentence makes it. It was laid there that same morning, because new writing had been found on the seat and Lancelot wanted it hidden till the right man came. Fix: \"Every man who had dared to sit in it had come to harm. That morning the knights had laid a silk cloth over it.\""
+    },
+    {
+     "claim": "Stem: \"Under it were letters of gold\"",
+     "result": "error",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-4",
+     "note": "The gold letters are the ones of the morning, and they said something else: \"letters newly written of gold which said: Four hundred winters and four and fifty accomplished after the passion of our Lord Jesu Christ ought this siege to be fulfilled\" (13.2). When the cloth is lifted, Malory says only that he \"found there letters that said thus\", with no gold. Fix: \"Under it were letters. What did they say?\" No choice repeats the morning's words, so there is no second right answer."
+    },
+    {
+     "claim": "At dinner on a holy day the doors and windows shut by themselves; an old man in white; nobody knew from where; a young knight with him",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-3",
+     "note": "Pentecost. \"All the doors and windows of the palace shut by themself\"; \"a good old man, and an ancient, clothed all in white\"; with \"a young knight, both on foot, in red arms\"."
+    },
+    {
+     "claim": "Brought up by nuns",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-1",
+     "note": "Twelve nuns: \"this child the which we have nourished\"."
+    },
+    {
+     "claim": "Led straight to the seat; lifted the cloth",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-4",
+     "note": "\"Anon he led him unto the Siege Perilous\"; \"the good man lift up the cloth\". He is given a robe first, which does not matter."
+    },
+    {
+     "claim": "Wrong choices: Arthur alone; dead by night; ten fights first",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-4",
+     "note": "None is in either set of letters. That others came to harm there is said by the knights, not by the writing."
+    },
+    {
+     "claim": "Context: he will win the Grail; he looks like Lancelot; the queen guesses; he was his son",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-4",
+     "note": "\"This is he by whom the Sangreal shall be enchieved\"; \"Many said unto the queen he resembled much unto Sir Launcelot\"; she says that Lancelot is his father. 17.22: \"my lord, Sir Launcelot, my father\"."
+    }
+   ]
+  },
+  "e9edaf4028": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: many would die, and they would never all meet there again",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-7",
+     "note": "\"They shall die many in the quest\"; \"when they depart from hence I am sure they all shall never meet more in this world\". 13.8: \"my true fellowship shall never meet here more again\"."
+    },
+    {
+     "claim": "He loved them as his life, and liked to have them with him",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-7",
+     "note": "\"I have loved them as well as my life\"; \"an old custom to have them in my fellowship\"."
+    },
+    {
+     "claim": "One evening the Grail passed under a white cloth, seen by nobody, and was gone",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-7",
+     "note": "\"Covered with white samite, but there was none might see it, nor who bare it\"."
+    },
+    {
+     "claim": "Gawain swore first, until he had seen it better; most others swore the same",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-7",
+     "note": "\"Till I have seen it more openly than it hath been seen here\"; \"they arose up the most part\". He adds that he will come back if he cannot succeed, which the stem does not deny."
+    },
+    {
+     "claim": "Tears; \"nearly killed him with that vow\"",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-8",
+     "note": "\"Ye have nigh slain me with the avow and promise that ye have made\" (13.7); \"the tears fell in his eyes\" (13.8), the same evening."
+    },
+    {
+     "claim": "Wrong choices: fight over it; the finder would be king; they loved the Grail better",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-8",
+     "note": "He says none of these in Malory. Tennyson's Arthur is angry that they swore at all, and says \"Many of you, yea most, Return no more\"; he names none of the three either (https://en.wikisource.org/wiki/Idylls_of_the_King/The_Holy_Grail)."
+    },
+    {
+     "claim": "Context: more than half never came home",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-17",
+     "note": "\"Many of the knights of the Round Table were slain and destroyed, more than half.\""
+    },
+    {
+     "claim": "Context: he asked Lancelot if it could be stopped; they had sworn",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-8",
+     "note": "The next morning: \"I would that this quest were undone, an it might be\"; \"so many worthy knights that then were sworn that they may not leave it in no manner of wise\"."
+    }
+   ]
+  },
+  "1ec19f42d2": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he would do none, for a knight's life was hard enough already",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-16",
+     "note": "\"I may do no penance; for we knights adventurous oft suffer great woe and pain.\""
+    },
+    {
+     "claim": "Stem: he and two FRIENDS killed seven brothers in one fight",
+     "result": "error",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-15",
+     "note": "The two were Gareth and Uwaine: \"Gawaine, Gareth, and Uwaine, had slain the seven brethren\". Gareth is Gawain's own youngest brother (https://en.wikipedia.org/wiki/Gareth), and another unit tells of his death. Fix: \"he and two other knights\"."
+    },
+    {
+     "claim": "The right hermit: he tells him that he has lived badly for years and that none like him shall reach it",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-16",
+     "note": "The unnamed hermit of 13.16, after the fight: \"ye have lived mischievously many winters\"; \"ye nor none such shall not attain, nor none in your fellowship\". The hermit Nacien of 16.3-5 is another man and another scene, and the stem does not mix them."
+    },
+    {
+     "claim": "He could still do penance",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-16",
+     "note": "\"Thou must do penance for thy sin.\" Gawain first asks what penance; the hermit says, such as I will give; then he refuses. No promise is asked."
+    },
+    {
+     "claim": "Wrong choices: if he were promised the Grail; a fair fight; his orders are Arthur's",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-16",
+     "note": "He says none of these here, nor to the second hermit (16.5: \"an I had leisure I would speak with you\")."
+    },
+    {
+     "claim": "Context: the hermit said no more",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-16",
+     "note": "\"And then he held his peace.\""
+    },
+    {
+     "claim": "Context: Galahad had beaten the same seven alone the day before, and killed none",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-16",
+     "note": "\"Sir Galahad himself alone beat them all seven the day to-fore, but his living is such he shall slay no man lightly.\" 13.15: they fled into the castle."
+    },
+    {
+     "claim": "Context: he rode for months, found almost nothing, and went home",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-16-1",
+     "note": "\"From Whitsuntide until Michaelmas\" without an adventure that pleased him, \"not the tenth part\" of what he was used to; home in 17.17."
+    }
+   ]
+  },
+  "b86120bd51": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he had done them for her sake and for praise, and not for God",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-20",
+     "note": "\"All my great deeds of arms that I have done, I did for the most part for the queen's sake\"; \"never did I battle all only for God's sake, but for to win worship and to cause me to be the better beloved\". \"Nearly all\" in the stem fits \"for the most part\"."
+    },
+    {
+     "claim": "Half asleep outside an old chapel he saw the Grail, and could not get up",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-18",
+     "note": "\"Half waking and sleeping\"; \"no power to rise\". 13.17: he could not get into the chapel, and lay down before the cross outside it."
+    },
+    {
+     "claim": "A voice told him to leave that holy place; he went weeping to a hermit in the morning",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-19",
+     "note": "\"Go thou from hence, and withdraw thee from this holy place\"; he \"departed sore weeping\"; he came to the hermitage by prime, the first hour of the day."
+    },
+    {
+     "claim": "He told what he had kept secret for years: he loved the queen",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-20",
+     "note": "\"This fourteen year I never discovered one thing\"; he says \"a queen\", without her name. The stem names her for the reader, which is right."
+    },
+    {
+     "claim": "Wrong choices: to hide the secret; to buy pardon; in anger, letting no enemy live",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-20",
+     "note": "None is in the confession. He adds only that he fought for her \"were it right or wrong\", and that he \"little or nought\" thanked God."
+    },
+    {
+     "claim": "Context: the quotation",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-13-20",
+     "note": "\"And never did I battle all only for God's sake\": word for word."
+    },
+    {
+     "claim": "Context: a hard penance",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-15-2",
+     "note": "A dead holy man's hair shirt next to his skin, no meat and no wine, and mass daily. (The first hermit gave him only \"such penance as he might do\".)"
+    },
+    {
+     "claim": "Context: the open door, the red cloth, a breath like fire, twenty-four days",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-15",
+     "note": "\"The Holy Vessel, covered with red samite\"; \"a breath, that him thought it was intermeddled with fire\". 17.16: \"four-and-twenty days\", as if dead. Malory adds that a voice had told him not to go in."
+    }
+   ]
+  },
+  "5ecde9b420": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: that he might die now, and live no longer in this world",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-22",
+     "note": "\"Now, blessed Lord, would I not longer live, if it might please thee, Lord.\" The lead's ruling wants the meaning in it: \"That he might leave this world now and be with God\". That holds: in 17.21 he prays \"that at what time he asked, that he should pass out of this world\", and gives the reason, \"my soul shall be in great joy to see the blessed Trinity every day\"."
+    },
+    {
+     "claim": "Stem: he had seen the Grail before, \"but never openly\"",
+     "result": "error",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-20",
+     "note": "Too strong. At the Grail castle the man who came out of the vessel told him \"now hast thou seen that thou most desired to see, but yet hast thou not seen it so openly as thou shalt see it in the city of Sarras\". Fix: \"He had seen the Grail before, but he had been promised that he would see it more openly still.\" Then \"he was shown it openly at last\" can stand."
+    },
+    {
+     "claim": "Three friends sailed with the Grail to a far city, which made him king",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-22",
+     "note": "Sarras (17.21). \"So they made Galahad king by all the assent of the holy city\". The voice chose the youngest of the three, so \"still young\" is right."
+    },
+    {
+     "claim": "A year later, early in the morning; he trembled; he thanked God",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-22",
+     "note": "\"At the year's end\" he \"arose up early\"; \"he began to tremble right hard\"; \"I thank thee, for now I see that that hath been my desire many a day\"."
+    },
+    {
+     "claim": "Wrong choices: the Grail for Lancelot; a hermit's life; home to Arthur",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-22",
+     "note": "He asks for none of them. For Lancelot he leaves only a greeting and the message to \"remember of this unstable world\". It is Perceval who becomes a hermit (17.23)."
+    },
+    {
+     "claim": "Context: farewell, prayer, death, angels",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-22",
+     "note": "He kissed Perceval and Bors, knelt and prayed, \"and then suddenly his soul departed to Jesu Christ\", and angels bore it up."
+    },
+    {
+     "claim": "Context: \"The old tellers call Galahad pure\"",
+     "result": "uncertain",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-16-3",
+     "note": "The sense is right, and the word was not found. Malory says \"a clean maiden\" (17.22), \"a maid and sinned never\" (13.16), and \"maidens clean and without spot\" (16.3); \"pure\" is in none of these chapters. It is Tennyson's Galahad who says \"Because my heart is pure\" (https://en.wikipedia.org/wiki/Galahad). Fix: \"Malory calls Galahad clean, and later tellers call him pure. They meant that he had done no wrong, and had given his love to God and never to a woman.\""
+    }
+   ]
+  },
+  "300bb7c1e2": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a hand reached out of heaven and took it away",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-22",
+     "note": "They \"saw come from heaven an hand, but they saw not the body\"; it took the vessel and the spear \"and so bare it up to heaven\"."
+    },
+    {
+     "claim": "Nobody since has dared to say that he has seen it",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-22",
+     "note": "\"Sithen was there never man so hardy to say that he had seen the Sangreal.\""
+    },
+    {
+     "claim": "It left Britain because the people no longer honored it",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-20",
+     "note": "\"For he is not served nor worshipped to his right by them of this land, for they be turned to evil living.\""
+    },
+    {
+     "claim": "Bors came home and told it; clerks wrote it in great books",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-23",
+     "note": "The king \"made great clerks to come afore him, that they should chronicle of the high adventures of the good knights\"."
+    },
+    {
+     "claim": "Wrong choices: the storm; dust",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Holy_Grail",
+     "note": "In no telling found. Tennyson's Grail \"was caught away to Heaven\" too, and Manessier's goes to heaven after Perceval's death."
+    },
+    {
+     "claim": "Wrong choice: a king in a far city locked it in his treasure house",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-22",
+     "note": "False as the end of the Grail. But it stands near a true thing: Galahad, as king of the far city, has \"a chest of gold and of precious stones\" made to cover the vessel. There is no treasure house and no lock, and the hand takes it a year later. If the choice is rewritten for another reason, \"a thief\" would be farther off than \"a king in a far city\"."
+    },
+    {
+     "claim": "Context: Galahad and Perceval were buried in that city; Bors alone came back",
+     "result": "ok",
+     "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-23",
+     "note": "Perceval lived a year and two months in a hermitage, and was buried beside his sister and Galahad. 17.20 foretells it: two die, one comes again."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys hold. The errors are in stems and contexts, and each has a fix of a few words. Malory was read chapter by chapter in Caxton's text at Standard Ebooks, and Chretien in Kline's translation, through WebFetch, which gives short quotations and not whole pages. The French Quest of the Holy Grail (Comfort's PDF) could not be read, and Robert de Boron, the Estoire, Wolfram and the Continuations were checked in summaries only. WebFetch saved that one PDF by itself in the session's tool-results folder; it was not opened. The key of 5ecde9b420 still has the wording from before the lead's ruling: change it to 'That he might leave this world now and be with God'."
+}
