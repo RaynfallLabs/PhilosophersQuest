@@ -104,9 +104,10 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `the-road-to-damascus`: the crowd in Ephesus that did not know why it had come is the lightest (a joke, and a small thing in the story).
 - `the-death-of-baldr`: the launching of the ship (was a8fe151e9f) is the lightest. `aeneas-romulus-and-remus`: the promise to the runaways (764c91a7e5) is the lightest.
 - `the-martyrs`, `orpheus-echo-and-narcissus`, `arachne-atalanta-and-bellerophon`: no clear weakest; the two Pygmalion questions may not both be needed.
+- `odin-hangs-on-the-tree` 5382f9284a (the tree's name) out first; the-children-of-lir 12da305ac9 (was a9b604f340, Oisin's reason) lightest; the-kingdom-splits-in-two 194785ad1d (the army sent home) lightest.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
 - "any more" where it means "no longer" is British: "anymore". Known: `the-good-samaritan-and-the-prodigal-son` 25b9878665 (the key), `cain-abel-and-the-tower-of-babel`
   (one question, one context), `thor-among-the-giants` (one question). Search the whole bank; "any more men" and the like stay two words.
-- `odin-hangs-on-the-tree` 5382f9284a (the tree's name) out first; the-children-of-lir 12da305ac9 (was a9b604f340, Oisin's reason) lightest; the-kingdom-splits-in-two 194785ad1d (the army sent home) lightest.
+- `the-quest-for-the-holy-grail` 895c7f55db quotes the letters on the seat in single marks; double marks, as everywhere else.
