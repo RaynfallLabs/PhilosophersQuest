@@ -1,22 +1,14 @@
 {
  "kind": "final",
  "unit": [
-  "46d35b5788: no scene reader has tried these choices: ['To speak with him face to face, as he had done with Moses']",
-  "d0ab806d3c: no scene reader has read this stem",
-  "18697e0ee4: no scene reader has read this stem",
-  "27add9a2c3: no scene reader has read this stem",
-  "dffa7c6dbf: no scene reader has read this stem",
-  "645a9be3c9: no scene reader has read this stem",
-  "0e3754b00d: no scene reader has read this stem",
-  "377f37e000: no scene reader has read this stem",
-  "6549d2880d: no scene reader has read this stem"
+  "37d2a798ce: no scene reader has read this stem"
  ],
  "questions": {
-  "46d35b5788": {
+  "70f724d053": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(70>55)"
+    "voice: too_long(79>70)"
    ],
    "flag": []
   },
@@ -28,11 +20,11 @@
    ],
    "flag": []
   },
-  "18697e0ee4": {
+  "37d2a798ce": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(78>70)"
+    "voice: too_long(102>70)"
    ],
    "flag": []
   },
@@ -95,5 +87,5 @@
    ]
   }
  },
- "n_fail": 9
+ "n_fail": 1
 }

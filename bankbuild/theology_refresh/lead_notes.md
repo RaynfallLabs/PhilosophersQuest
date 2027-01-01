@@ -50,8 +50,13 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `joseph-and-his-brothers`: Reuben was away when Joseph was sold (Genesis 37:29), so say "his brothers sold him", never
   "his ten brothers sold him".
 - `jacob-and-esau`: Genesis has no veil at the wedding; the later readers put it there. Do not tell it as part of the story.
+- `samson-and-delilah`: the judge's swap is allowed: the hair growing back (8cea09faf1) is told in the stem of the last
+  prayer, and the gates of Gaza take its place. Then the gates go out of the stem of 28f369aae4.
+- Priam's kind words to Helen on the wall (Iliad 3) are a key of `how-the-trojan-war-began`: `hector-and-priam` must not key them again.
+- `wise-king-solomon`: the ark question may keep its trivia twin (the trivia question is about a film and asks the name).
 
 ## For the pick (which of the ten to leave out)
+- `wise-king-solomon`: David has Solomon crowned (now f1623ea9ec) is the one to leave out.
 - `saint-nicholas-saint-george-and-saint-christopher`: leave out the patron-of-travelers question (the heavy-child stem
   gives its key away) and one of the two on Martin's cloak (the dream's stem gives the first one's key away).
 - `baby-moses-and-the-burning-bush`: the stem of e2f576285e gives away the key of cfdb20ed54 (the basket): leave one of the two out.

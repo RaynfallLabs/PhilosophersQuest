@@ -1,20 +1,28 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "f1623ea9ec: no scene reader has read this stem",
+  "633bb5da5b: no scene reader has read this stem",
+  "05a24640c9: no scene reader has read this stem",
+  "0686eb0112: no scene reader has read this stem",
+  "6b0179c3bf: no scene reader has read this stem",
+  "564534e54d: no scene reader has read this stem",
+  "ef468158e5: no scene reader has read this stem"
+ ],
  "questions": {
-  "e4fd2e061c": {
+  "f1623ea9ec": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(81>70)"
+    "voice: too_long(80>70)"
    ],
    "flag": []
   },
-  "e26477fbaa": {
+  "633bb5da5b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: long(70>55)"
+    "voice: too_long(93>70)"
    ],
    "flag": []
   },
@@ -34,19 +42,19 @@
    ],
    "flag": []
   },
-  "80d2b913da": {
+  "05a24640c9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(81>70)"
+    "voice: too_long(102>70)"
    ],
    "flag": []
   },
-  "3d005eb251": {
+  "0686eb0112": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(91>70)"
+    "voice: too_long(99>70)"
    ],
    "flag": []
   },
@@ -58,32 +66,32 @@
    ],
    "flag": []
   },
-  "f303ee6c16": {
+  "6b0179c3bf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(91>70)"
+    "voice: too_long(96>70)"
    ],
    "flag": []
   },
-  "36de51d106": {
+  "564534e54d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(92>70)"
+    "voice: too_long(98>70)"
    ],
    "flag": []
   },
-  "86d7496339": {
+  "ef468158e5": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(92>70)"
+    "voice: too_long(97>70)"
    ],
    "flag": [
-    "root_echo: only the key shares with the stem the word root(s): david"
+    "root_echo: only the key shares with the stem the word root(s): david, fath"
    ]
   }
  },
- "n_fail": 0
+ "n_fail": 7
 }

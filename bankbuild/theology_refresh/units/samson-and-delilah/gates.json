@@ -1,20 +1,29 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "6f42e66fc5: no scene reader has read this stem",
+  "7f2e5d2ba7: no scene reader has read this stem",
+  "a5e094cb60: no scene reader has read this stem",
+  "35f0adb287: no scene reader has read this stem",
+  "0b6e73fbf2: no scene reader has read this stem",
+  "5509890b31: no scene reader has read this stem",
+  "d810d9a181: no scene reader has read this stem",
+  "1f7cb5f314: no scene reader has read this stem"
+ ],
  "questions": {
-  "dc6d343358": {
+  "6f42e66fc5": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(101>70)"
+    "voice: too_long(107>70)"
    ],
    "flag": []
   },
-  "4eb95a72c6": {
+  "7f2e5d2ba7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(90>70)"
+    "voice: too_long(99>70)"
    ],
    "flag": []
   },
@@ -26,11 +35,11 @@
    ],
    "flag": []
   },
-  "64ae535bf5": {
+  "a5e094cb60": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(76>70)"
+    "voice: too_long(96>70)"
    ],
    "flag": []
   },
@@ -42,46 +51,48 @@
    ],
    "flag": []
   },
-  "28f369aae4": {
+  "35f0adb287": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(78>70)"
+    "voice: too_long(89>70)"
    ],
    "flag": []
   },
-  "bc1cdb348f": {
+  "0b6e73fbf2": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(95>70)"
+    "voice: too_long(99>70)"
    ],
    "flag": []
   },
-  "ba359b7991": {
+  "5509890b31": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(79>70)"
+    "voice: too_long(103>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): philistin"
+   ]
+  },
+  "d810d9a181": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(103>70)"
    ],
    "flag": []
   },
-  "8cea09faf1": {
+  "1f7cb5f314": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(84>70)"
-   ],
-   "flag": []
-  },
-  "29831a07ca": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(96>70)"
+    "voice: too_long(116>70)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 8
 }

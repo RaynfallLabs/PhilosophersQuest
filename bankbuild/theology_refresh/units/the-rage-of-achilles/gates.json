@@ -1,0 +1,99 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "111015a9f4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(101>70)"
+   ],
+   "flag": []
+  },
+  "809d8f2d33": {
+   "fail": [
+    "length_budget: Total record cost 817 chars > tier 2 hard cap 808 (target 770 + 5%)"
+   ],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): among"
+   ]
+  },
+  "619c7ebe53": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(109>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): nev"
+   ]
+  },
+  "d7bdc9e48a": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(110>70)"
+   ],
+   "flag": []
+  },
+  "9891120c40": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(102>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): greek"
+   ]
+  },
+  "1d0621cf48": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(93>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): back, cit"
+   ]
+  },
+  "b217ad29d3": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(112>70)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): hector, patroclu"
+   ]
+  },
+  "b546874382": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>70)"
+   ],
+   "flag": []
+  },
+  "5caddc0efa": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(94>70)"
+   ],
+   "flag": []
+  },
+  "f918997388": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(87>70)"
+   ],
+   "flag": []
+  }
+ },
+ "n_fail": 1
+}
