@@ -55,40 +55,6 @@
     "https://www.tertullian.org/fathers/evagrius_1_book1.htm"
    ]
   },
-  "39681c1f20": {
-   "verdict": "pass",
-   "why": "Thin: the live beasts pointed to their warmth, and nothing said what Francis cared about. Celano's Second Life, chapter 151: he would recall, not without tears, 'with what penury the poor Virgin was compassed about on that day'. That now stands in the stem. What the beasts were for is told in the context, in the words of the First Life (how the ox and ass stood by). No telling read has him wish to see them warm the child; a modern one has him wish to feel the cold.",
-   "sources": [
-    "https://archive.org/stream/cu31924101858318/cu31924101858318_djvu.txt",
-    "https://sourcebooks.web.fordham.edu/source/stfran-lives.asp",
-    "https://www.franciscanmedia.org/franciscan-spirit-blog/st-francis-makes-bethlehem-real/"
-   ],
-   "mend": [
-    {
-     "where": "question",
-     "old": "So Francis asked a friend named John",
-     "new": "Francis could not think without tears of how poor she had been that day. For the feast he asked a friend named John"
-    },
-    {
-     "where": "context",
-     "old": "Thomas of Celano, the brother who wrote it down, adds",
-     "new": "He wanted to see how the ox and the donkey had stood by, too. Thomas of Celano, the brother who wrote it down, adds"
-    }
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "So Francis asked a friend named John",
-     "new": "Francis could not think without tears of how poor she had been that day. For the feast he asked a friend named John"
-    },
-    {
-     "where": "context",
-     "old": "Thomas of Celano, the brother who wrote it down, adds",
-     "new": "He wanted to see how the ox and the donkey had stood by, too. Thomas of Celano, the brother who wrote it down, adds"
-    }
-   ],
-   "was": "d3acadba5c"
-  },
   "62f5942509": {
    "verdict": "pass",
    "why": "Sound: he put his sister with 'known and faithful virgins' and left home; she led such women in her old age. One mend: 'he was all the family that the girl had left' rules out an uncle before the reader has to think, so another family takes his place. No telling has it.",
@@ -132,6 +98,58 @@
     }
    ],
    "was": "120458f947"
+  },
+  "94a16783b7": {
+   "verdict": "pass",
+   "why": "Thin: the live beasts pointed to their warmth, and nothing said what Francis cared about. Celano's Second Life, chapter 151: he would recall, not without tears, 'with what penury the poor Virgin was compassed about on that day'. That now stands in the stem. What the beasts were for is told in the context, in the words of the First Life (how the ox and ass stood by). No telling read has him wish to see them warm the child; a modern one has him wish to feel the cold.",
+   "sources": [
+    "https://archive.org/stream/cu31924101858318/cu31924101858318_djvu.txt",
+    "https://sourcebooks.web.fordham.edu/source/stfran-lives.asp",
+    "https://www.franciscanmedia.org/franciscan-spirit-blog/st-francis-makes-bethlehem-real/"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "So Francis asked a friend named John",
+     "new": "Francis could not think without tears of how poor she had been that day. For the feast he asked a friend named John"
+    },
+    {
+     "where": "context",
+     "old": "Thomas of Celano, the brother who wrote it down, adds",
+     "new": "He wanted to see how the ox and the donkey had stood by, too. Thomas of Celano, the brother who wrote it down, adds"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "So Francis asked a friend named John",
+     "new": "Francis could not think without tears of how poor she had been that day. For the feast he asked a friend named John"
+    },
+    {
+     "where": "context",
+     "old": "Thomas of Celano, the brother who wrote it down, adds",
+     "new": "He wanted to see how the ox and the donkey had stood by, too. Thomas of Celano, the brother who wrote it down, adds"
+    }
+   ],
+   "was": "d3acadba5c",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "One of Francis's own brothers wrote it down about five years later.",
+     "new": "One of his followers wrote it down about five years later."
+    },
+    {
+     "where": "answer",
+     "old": "How hard a bed the child had to lie on",
+     "new": "How rough a bed the child had to lie on"
+    },
+    {
+     "where": "choice",
+     "old": "How warm the beasts had kept the child",
+     "new": "How dark it was when the child was born"
+    }
+   ],
+   "was_late": "39681c1f20"
   }
  }
 }
