@@ -70,6 +70,8 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
   `the-last-supper-and-the-garden`. The painting question must key the picture (which moment Leonardo chose, or how he marks Judas), and not the friends' question.
 - `ragnarok`: `the-death-of-baldr` now keys that Loki had Baldr's blind brother throw the mistletoe. The stem on what becomes of Hodr (9507d41dbd) may not tell it:
   "killed by his own brother Hodr, who had not meant to do it". Odin's whisper to his dead son belongs to `odin-hangs-on-the-tree`.
+- `the-quest-for-the-holy-grail` 5ecde9b420 (what Galahad asked for): read as a parent of a 12-year-old would, "that he might die now" is too bare for a young man who has
+  everything. Key it as the tellers mean it: that he might leave this world now and be with God. The stem may say that he had nothing left to wish for on earth.
 
 ## For the pick (which of the ten to leave out)
 - `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.
