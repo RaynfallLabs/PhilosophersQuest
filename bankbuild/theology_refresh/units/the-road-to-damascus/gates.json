@@ -1,15 +1,9 @@
 {
  "kind": "final",
  "unit": [
-  "e6be10843a: no scene reader has read this stem",
-  "6e91cf1949: no scene reader has read this stem",
-  "a57af5d844: no scene reader has read this stem",
-  "cc6abc0b6d: no scene reader has read this stem",
-  "4f886700d3: no scene reader has read this stem",
-  "f7a247c472: no scene reader has tried these choices: ['They thought that Paul himself was there in the theater', 'They had come to hear Paul, and meant him no harm', \"They could not agree on what to do with Paul's two friends\"]",
-  "534d1b651d: no scene reader has read this stem",
-  "ba0fcff653: no scene reader has read this stem",
-  "738f9d5602: no scene reader has read this stem"
+  "e6be10843a: no scene reader has tried these choices: ['When did I ask you to do this?']",
+  "310f688df5: no scene reader has read this stem",
+  "385ea4da53: no scene reader has read this stem"
  ],
  "questions": {
   "e6be10843a": {
@@ -52,7 +46,7 @@
    ],
    "flag": []
   },
-  "4f886700d3": {
+  "310f688df5": {
    "fail": [],
    "warn": [],
    "info": [
@@ -60,11 +54,11 @@
    ],
    "flag": []
   },
-  "f7a247c472": {
+  "385ea4da53": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(119>85)"
+    "voice: too_long(134>85)"
    ],
    "flag": []
   },
@@ -93,5 +87,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 3
 }

@@ -1,16 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "4b49e8d01a: no scene reader has read this stem",
-  "ac39adfb9b: no scene reader has read this stem",
-  "17c595c6f8: no scene reader has read this stem",
-  "83fa35842e: no scene reader has tried these choices: ['People who asked for proof, and did not hide their doubts', 'People who had seen him, and told others the truth of it', 'People who had gone on believing on the day that he died']",
-  "7dd2a7d251: no scene reader has read this stem",
-  "8adfffc3df: no scene reader has read this stem",
-  "d03f0cf8be: no scene reader has read this stem",
-  "4d2d88a0bb: no scene reader has read this stem",
-  "f5ec48c54c: no scene reader has tried these choices: ['Each one in the crowd heard a voice that he knew from home', 'Each one in the crowd heard news of the home he had left', 'Each one in the crowd heard every word, however far off he stood']",
-  "f143ac8f19: no scene reader has read this stem"
+  "f875406ed1: no scene reader has read this stem",
+  "f143ac8f19: no scene reader has tried these choices: ['He had been with them, and had seen no wine']"
  ],
  "questions": {
   "4b49e8d01a": {
@@ -69,11 +61,11 @@
    ],
    "flag": []
   },
-  "4d2d88a0bb": {
+  "f875406ed1": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(130>85)"
+    "voice: too_long(138>85)"
    ],
    "flag": []
   },
@@ -94,5 +86,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 2
 }

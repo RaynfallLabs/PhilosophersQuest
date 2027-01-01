@@ -1,15 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "c111a5721d: no scene reader has read this stem",
-  "1afec9f26d: no scene reader has tried these choices: ['Choose men whom they trusted, to see to the food', 'Give the widows their food first, before anyone else ate']",
-  "36e9689542: no scene reader has tried these choices: ['The prophets whom their fathers had killed, pointing down at them']",
-  "da17efde59: no scene reader has read this stem",
-  "ef9a00f163: no scene reader has read this stem",
-  "c9d1ee51d1: no scene reader has read this stem",
-  "7662bf3daa: no scene reader has read this stem",
-  "c2d0b39c74: no scene reader has tried these choices: ['She fell on her knees and thanked God before she let him in']",
-  "b667b0a348: no scene reader has read this stem"
+  "2b9b612884: no scene reader has read this stem",
+  "68472866b7: no scene reader has read this stem"
  ],
  "questions": {
   "b1a1b63d11": {
@@ -54,11 +47,11 @@
    ],
    "flag": []
   },
-  "ef9a00f163": {
+  "2b9b612884": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(141>85)"
+    "voice: too_long(140>85)"
    ],
    "flag": []
   },
@@ -70,11 +63,11 @@
    ],
    "flag": []
   },
-  "7662bf3daa": {
+  "68472866b7": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(143>85)"
+    "voice: too_long(136>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): peopl"
@@ -97,5 +90,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 2
 }

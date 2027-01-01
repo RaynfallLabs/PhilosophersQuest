@@ -1,0 +1,127 @@
+{
+ "unit": "after-easter",
+ "questions": {
+  "4b49e8d01a": {
+   "verdict": "pass",
+   "why": "Sound: Luke 24:13-32. The commentaries on 24:27 have him tell them of suffering first and then glory, and none has a teacher who never rules, a soldier against Rome, or no king at all.",
+   "sources": [
+    "https://biblehub.com/commentaries/luke/24-27.htm"
+   ]
+  },
+  "ac39adfb9b": {
+   "verdict": "pass",
+   "why": "Sound: Luke 24:28-35. The host broke the bread (Berakhot 46a), and the commentators name both the fed crowd and the last supper. No commentary has lamps, neighbors or a store of food.",
+   "sources": [
+    "https://biblehub.com/commentaries/luke/24-30.htm",
+    "https://halakhah.com/berakoth/berakoth_46.html"
+   ]
+  },
+  "17c595c6f8": {
+   "verdict": "pass",
+   "why": "Sound: John 20:24-25. No reader has him want to question Jesus, hear it from Mary, or walk with him. No other stem tells what he asked for: 83fa35842e says only 'the very proof', and 7dd2a7d251 only that he did not believe.",
+   "sources": [
+    "https://biblehub.com/commentaries/john/20-25.htm"
+   ]
+  },
+  "83fa35842e": {
+   "verdict": "pass",
+   "why": "Sound: John 20:26-29. No commentator has him bless the doubter, the witnesses or those who held on that day. Neither of the other two stems on Thomas speaks of people who never saw him.",
+   "sources": [
+    "https://biblehub.com/commentaries/john/20-29.htm"
+   ]
+  },
+  "7dd2a7d251": {
+   "verdict": "pass",
+   "why": "Sound: the saying is about wanting to see for oneself. Its two sister stems lean toward it, as the lead's note for the pick says, but neither explains the saying.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Doubting_Thomas"
+   ]
+  },
+  "8adfffc3df": {
+   "verdict": "pass",
+   "why": "Sound: John 21:15-17. The sheep question never tells what he asked three times.",
+   "sources": [
+    "https://biblehub.com/commentaries/john/21-15.htm"
+   ]
+  },
+  "d03f0cf8be": {
+   "verdict": "pass",
+   "why": "Sound: John 21:1-17. Every commentator reads it as the care of his people; none has the Temple, a war or another country.",
+   "sources": [
+    "https://biblehub.com/commentaries/john/21-15.htm"
+   ]
+  },
+  "f5ec48c54c": {
+   "verdict": "pass",
+   "why": "Sound: Acts 2:1-11. No commentator has news of home, a known voice or words heard from afar. The stem on the wine says only that they spoke out loud, so it does not give this key away.",
+   "sources": [
+    "https://biblehub.com/commentaries/acts/2-6.htm"
+   ]
+  },
+  "f875406ed1": {
+   "verdict": "pass",
+   "why": "The scene reader's thin place: the stem now shows the turn from their question to his work (Acts 1:7-8; Gill, MacLaren and the Cambridge Bible read it so), and the question asks for the work. The choice on driving out the Romans would be silly after that, so it goes; to guard his tomb is asked of his friends nowhere in Acts 1, and no commentator on the verse has it.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "It was not for them to know the time, he said. They must wait in Jerusalem until God gave them power, and he told them what it would be for.",
+     "new": "It was not for them to know the time, he said. He had other work for them. They must wait in Jerusalem until God gave them the power to do it, and he told them what the work was."
+    },
+    {
+     "where": "question",
+     "old": "What was the power to be for?",
+     "new": "What work had Jesus given them?"
+    },
+    {
+     "where": "choices",
+     "old": "To drive the Romans out of Israel for good",
+     "new": "To guard his tomb, and make it a holy place"
+    }
+   ],
+   "sources": [
+    "https://ebible.org/engwebp/ACT01.htm",
+    "https://biblehub.com/commentaries/acts/1-8.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "It was not for them to know the time, he said. They must wait in Jerusalem until God gave them power, and he told them what it would be for.",
+     "new": "It was not for them to know the time, he said. He had other work for them. They must wait in Jerusalem until God gave them the power to do it, and he told them what the work was."
+    },
+    {
+     "where": "question",
+     "old": "What was the power to be for?",
+     "new": "What work had Jesus given them?"
+    },
+    {
+     "where": "choices",
+     "old": "To drive the Romans out of Israel for good",
+     "new": "To guard his tomb, and make it a holy place"
+    }
+   ],
+   "was": "4d2d88a0bb"
+  },
+  "f143ac8f19": {
+   "verdict": "pass",
+   "why": "The scene reader's gap: the crowd could hear for itself how they spoke, so that choice goes. In its place stands Peter's own word for them, which nobody there could see for himself; no commentator on 2:15 has it. Not used: fasting, or the custom of a feast day, which many commentators do give as the reason behind the hour. Stem unchanged, and it does not name the time of day.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "No drunken man could speak so well of God",
+     "new": "He had been with them, and had seen no wine"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/commentaries/acts/2-15.htm"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "No drunken man could speak so well of God",
+     "new": "He had been with them, and had seen no wine"
+    }
+   ],
+   "was": "f143ac8f19"
+  }
+ }
+}
