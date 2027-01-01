@@ -1,0 +1,28 @@
+{
+ "unit": "the-quest-for-the-holy-grail",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "bb71ca65e4",
+   "rule": 7,
+   "severity": "low",
+   "what": "until a farm man told him",
+   "fix": "until a farmer told him"
+  },
+  {
+   "where": "ff3c3890cc",
+   "rule": 7,
+   "severity": "low",
+   "what": "He said good-bye to",
+   "fix": "He said goodbye to"
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "He said good-bye to",
+   "fix": "He said goodbye to"
+  }
+ ],
+ "applied": true
+}
