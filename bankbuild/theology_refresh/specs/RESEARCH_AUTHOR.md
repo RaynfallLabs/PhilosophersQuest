@@ -259,6 +259,13 @@ question for BOTH before you hand in.
   meant. If a kid can cross out two of them from the stem alone, change those two.
 - **One question must not answer another.** Both can come up in the same game: the stem of one may not tell the key of
   another in the unit.
+- **The key stops one step short.** The gods all laughed at the tied wolf "except the one whose hand was in his mouth": every
+  reader now wants to know if he bit it off. Tell the laugh, and ask the hand. If the answer only raises the real
+  question, key the real question.
+- **Which object, which god, which animal** is a small detail unless the stem says why it had to be that one. (Hermes gave
+  Odysseus "something": an herb, a ring, a cup? It changes nothing.) Hook it to a reason, or tell it and ask what came of it.
+- **A spent rival.** When a clause of the stem rules out each wrong choice in turn, the key is what is left, and nobody
+  needs the story. Change the choice, and take the clause out again.
 
 ## Lessons of the six shipped banks
 - **Do not say more than the source.** A flat word where the text says less ("every", "only", "never"); a
