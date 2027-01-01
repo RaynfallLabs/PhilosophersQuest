@@ -105,6 +105,7 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `the-death-of-baldr`: the launching of the ship (was a8fe151e9f) is the lightest. `aeneas-romulus-and-remus`: the promise to the runaways (764c91a7e5) is the lightest.
 - `the-martyrs`, `orpheus-echo-and-narcissus`, `arachne-atalanta-and-bellerophon`: no clear weakest; the two Pygmalion questions may not both be needed.
 - `odin-hangs-on-the-tree` 5382f9284a (the tree's name) out first; the-children-of-lir has nine questions (12da305ac9 dropped); the-kingdom-splits-in-two 194785ad1d (the army sent home) is swapped for how Kings judges a king; the-quest-for-the-holy-grail 484ea239c6 or its mended form lightest, and do not put 895c7f55db beside ff3c3890cc.
+- `psalms-proverbs-and-a-time-for-everything`: do not put 961cc84c48 (a time for everything; the key says that people cannot see God's whole plan) beside fb7614e697, which it helps. `forty-years-in-the-desert`: four keys are "what did he (or they) do next", so the lightest of those goes first. `angels-and-demons`: the cherubim on the curtain (a82758bc34) and the word "angel" (c2518bafba) are the lightest.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
