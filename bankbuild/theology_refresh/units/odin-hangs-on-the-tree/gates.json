@@ -1,14 +1,27 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "da04328ade: no scene reader has read this stem",
+  "5382f9284a: no scene reader has tried these choices: ['He had fed it with his own blood, as a rider feeds his horse', 'It had grown up over the grave of the first horse that he ever rode', 'It bent down and carried him home, when he had won all of the runes']",
+  "4f09026d44: no scene reader has read this stem",
+  "66eb629f1d: no scene reader has read this stem",
+  "acb3bb24f1: no scene reader has read this stem",
+  "886b0a2741: no scene reader has read this stem",
+  "df24e676b1: no scene reader has read this stem",
+  "153b093efd: no scene reader has read this stem",
+  "485aae126f: no scene reader has read this stem",
+  "0f39a8a423: no scene reader has read this stem"
+ ],
  "questions": {
-  "928612fe78": {
+  "da04328ade": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(96>85)"
+    "voice: too_long(107>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): odin"
+   ]
   },
   "5382f9284a": {
    "fail": [],
@@ -18,55 +31,7 @@
    ],
    "flag": []
   },
-  "4679edadf4": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(102>85)"
-   ],
-   "flag": []
-  },
-  "9bfa866b8f": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(93>85)"
-   ],
-   "flag": []
-  },
-  "1162110e05": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(118>85)"
-   ],
-   "flag": []
-  },
-  "127a0a3757": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: long(82>70)"
-   ],
-   "flag": []
-  },
-  "b6353d0fac": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(109>85)"
-   ],
-   "flag": []
-  },
-  "02cbb9f142": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(106>85)"
-   ],
-   "flag": []
-  },
-  "fbb2e6d9f1": {
+  "4f09026d44": {
    "fail": [],
    "warn": [],
    "info": [
@@ -74,14 +39,62 @@
    ],
    "flag": []
   },
-  "4b4001b48e": {
+  "66eb629f1d": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(110>85)"
+   ],
+   "flag": []
+  },
+  "acb3bb24f1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(116>85)"
+   ],
+   "flag": []
+  },
+  "886b0a2741": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(93>85)"
+   ],
+   "flag": []
+  },
+  "df24e676b1": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(114>85)"
+   ],
+   "flag": []
+  },
+  "153b093efd": {
    "fail": [],
    "warn": [],
    "info": [
     "voice: too_long(115>85)"
    ],
    "flag": []
+  },
+  "485aae126f": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(119>85)"
+   ],
+   "flag": []
+  },
+  "0f39a8a423": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(128>85)"
+   ],
+   "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 10
 }
