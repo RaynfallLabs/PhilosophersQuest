@@ -98,3 +98,10 @@ that did not begin with the Norns), Q10 (it first asked for the reason, and "his
 
 Read together: no stem tells another's key. Q3 says that ale takes the wits and Q4 that a man can give himself away, and neither helps with the other. Q9 says that a Norn settles each life; Q10 does not name them in its stem, and asks what a man should not know. Q1's stem says that guests
 are not driven away, and Q2 asks what the guest does then. Kinds: a reason 2 (Q1, Q6), what the poem would have him do 2 (Q2, Q4), which man 2 (Q3, Q7), an image 1 (Q5), what he understood 1 (Q8), an answer given 1 (Q9), a thing named 1 (Q10). One modern scene (Q4). No twin.
+
+
+## Added at the revision round (2027-01-01), each looked up on the web for a clause, choice or context that is new in final.json
+- F34. Old men are well spoken of in the same poem: "Scorn not ever the gray-haired singer" (Bellows 134), and "oft the counsel of the old is good" (Bray 133). The verse before it says that nobody is so bad as to be worth nothing. So "an old man" is safely wrong. https://www.voluspa.org/havamal131-135.htm ; https://sites.pitt.edu/~dash/havamal.html
+- F35. Odin himself falls in the last battle, and a giant tells him so: "The wolf shall fell the father of men" (Vafthruthnismol 53, Bellows). https://www.voluspa.org/vafthrudnismal51-55.htm
+- F36. In Snorri's book King Gylfi comes to three who sit in high seats, asks for a wise man, and has his questions about the gods answered. One of them gives him the answer on good and evil Norns. https://www.voluspa.org/gylfaginning1-10.htm ; https://www.voluspa.org/gylfaginning11-20.htm . That they are fooling him is keyed in another lesson, and is not said here.
+- F37. Odin asks the giant Vafthrudnir what is to come, and he wakes a dead seeress at her grave to ask about Balder's fate. The giant is renowned for his knowledge, but no text calls him "the wisest of the giants", so the stem says "famous for his wisdom". https://www.voluspa.org/vafthrudnismal1-5.htm ; https://en.wikipedia.org/wiki/Baldrs_draumar
