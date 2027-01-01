@@ -1,12 +1,22 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "ecc5808434: no scene reader has read this stem",
+  "9f75230752: no scene reader has tried these choices: ['They waited until evening, when the day of rest was over, and gathered then', 'They ate the last of the bread that they had carried out of Egypt']",
+  "8b650767bb: no scene reader has tried these choices: [\"To write God's words down for them, for they could not remember them all\"]",
+  "e883d37706: no scene reader has read this stem",
+  "185c554cff: no scene reader has tried these choices: ['By telling everyone that his neighbor had paid too much for it']",
+  "a15e16e0e0: no scene reader has read this stem",
+  "441bfa68b3: no scene reader has tried these choices: ['The people had made it themselves while he was asleep']",
+  "5f1bbc4901: no scene reader has tried these choices: ['He set the tablets down behind a rock, and told nobody of them']",
+  "389332837b: no scene reader has read this stem"
+ ],
  "questions": {
-  "fe3b5cae63": {
+  "ecc5808434": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(82>70)"
+    "voice: too_long(108>70)"
    ],
    "flag": []
   },
@@ -34,11 +44,11 @@
    ],
    "flag": []
   },
-  "a5b7a773e9": {
+  "e883d37706": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(77>70)"
+    "voice: too_long(100>70)"
    ],
    "flag": []
   },
@@ -50,11 +60,11 @@
    ],
    "flag": []
   },
-  "b5e699bf45": {
+  "a15e16e0e0": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(100>70)"
+    "voice: too_long(97>70)"
    ],
    "flag": []
   },
@@ -74,14 +84,14 @@
    ],
    "flag": []
   },
-  "5c664899ce": {
+  "389332837b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(89>70)"
+    "voice: too_long(92>70)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

@@ -45,7 +45,7 @@
    "tier": 1,
    "topic": "robin-hood",
    "strand": "legend",
-   "question": "Robin Hood robbed travelers on the forest roads, but he also prayed every day. In the longest of the old songs about him, he loved Mary, the mother of Jesus, above all others. The song calls her \"Our dear Lady.\" For her sake he made a rule. If one kind of person was in a group of travelers, he would do no harm to anyone in that group. Whom did he mean?",
+   "question": "Robin Hood robbed travelers on the forest roads, but he also prayed every day. He was quite ready to rob a rich monk, and he told his men to beat bishops and tie them up. But in the longest of the old songs about him, he loved Mary, the mother of Jesus, above all others. The song calls her \"Our dear Lady.\" For her sake he made a rule. If one kind of person was in a group of travelers, he would do no harm to anyone in that group. Whom did he mean?",
    "answer": "A woman",
    "choices": [
     "A priest",
@@ -53,11 +53,12 @@
     "A child",
     "A woman"
    ],
-   "context": "He had other rules too. His men must do no harm to a farmer at his plow. But they were to beat bishops and tie them up, and to keep the Sheriff of Nottingham in mind.",
+   "context": "He had other rules too. His men must do no harm to a farmer at his plow, or to a good working man whom they met in the forest. But they were to keep the Sheriff of Nottingham in mind.",
    "facts": [
     "F6",
     "F7",
     "F8",
+    "F11",
     "F32"
    ],
    "grade_note": "Whom he robbed and whom he left alone is the heart of what kind of outlaw he was."
@@ -66,20 +67,21 @@
    "tier": 1,
    "topic": "robin-hood",
    "strand": "legend",
-   "question": "The outlaw Robin Hood gave travelers a fine dinner in the forest, and then made them pay for it. In an old song, a knight said that he had only ten shillings. Robin's men looked in his bag, and it was so. Robin took nothing. Later a monk said that he had only a little money. Robin promised that if this was all, he would not take a penny. His men found eight hundred pounds, and Robin kept it. Why did he treat the two men so differently?",
+   "question": "The outlaw Robin Hood gave travelers dinner in the forest, then made them pay. In an old song, a knight said that he had only ten shillings. Later a monk with seven packhorses said he had about thirteen pounds. Robin promised each man that if this was all, he would take nothing. His men looked in the bags. The knight had ten shillings, and kept them. The monk had eight hundred pounds, and lost it. Why did Robin treat the two men so differently?",
    "answer": "The knight had told the truth, and the monk had not",
    "choices": [
-    "The knight's money was his own, and the monk's was the church's",
-    "The knight was a poor man, and the monk was a rich one",
+    "The knight was an old friend, and the monk a stranger",
+    "The knight ate only a little, and the monk ate a lot",
     "The knight had told the truth, and the monk had not",
-    "The knight was a brave fighter, and the monk was not"
+    "The knight could fight him, and the monk could not"
    ],
-   "context": "Robin had promised the monk what he had promised the knight: if a man told the truth about a thin purse, he could keep it. The monk had said twenty marks, which is about thirteen pounds.",
+   "context": "The monk had been warned: if he had more than he said, he would lose it. He had said twenty marks, which is about thirteen pounds. The knight had only heard of Robin before that day, and he told him that he had not had such a dinner for three weeks.",
    "facts": [
     "F9",
     "F10",
     "F11",
-    "F33"
+    "F33",
+    "F38"
    ],
    "grade_note": "It is the rule of Robin's table, and the turn that every telling of the sad knight hangs on."
   },
@@ -87,7 +89,7 @@
    "tier": 1,
    "topic": "robin-hood",
    "strand": "legend",
-   "question": "In an old song, a sad knight told the outlaw Robin Hood how he had lost his money. His son had killed two men, and it had cost the knight all that he had to save him. He still owed four hundred pounds to an abbot, the head of a rich house of monks. If he did not pay it by a certain day, the abbot would take his land. All his friends had left him. What did Robin do?",
+   "question": "In an old song, a sad knight told the outlaw Robin Hood how he had lost his money. His son had killed two men, and saving him from the law had cost the knight all that he had. He still owed four hundred pounds to an abbot, the head of a rich house of monks. If he did not pay it by a certain day, the abbot would take his land. All his friends had left him. Robin believed him, and had a store of money of his own. What did Robin do?",
    "answer": "He lent him all the money, to be paid back in a year",
    "choices": [
     "He robbed the abbot that night, and gave him the money",
@@ -100,7 +102,8 @@
     "F10",
     "F12",
     "F13",
-    "F14"
+    "F14",
+    "F39"
    ],
    "grade_note": "The knight and his debt are the longest story in the longest of the old songs about Robin Hood."
   },
@@ -168,7 +171,7 @@
    "tier": 1,
    "topic": "robin-hood",
    "strand": "legend",
-   "question": "The outlaw Robin Hood won the Sheriff of Nottingham's shooting match, in the longest of the old songs about him. But the match was a trap. Horns blew, and the sheriff's men attacked. Robin and his hundred and forty men fought their way out of the town. Little John was so badly hurt that he had to be carried, and their enemies were close behind. How did they get away?",
+   "question": "The outlaw Robin Hood won the Sheriff of Nottingham's shooting match, in the longest of the old songs about him. But the match was a trap. Horns blew, and the sheriff's men attacked. Robin and his hundred and forty men fought their way out. Little John was so badly hurt that he had to be carried, and their enemies were close behind. How did they get away?",
    "answer": "A knight whom Robin had once helped took them into his castle",
    "choices": [
     "An old woman whom Robin had once helped hid them in her house",
@@ -189,7 +192,7 @@
    "tier": 1,
    "topic": "robin-hood",
    "strand": "legend",
-   "question": "Robin Hood, the outlaw of old English songs, robbed travelers in Sherwood Forest, and people still use his name today. In Germany a court found a bank manager guilty of a crime, though she had not kept a penny for herself. The newspapers called her \"the Robin Hood banker.\" What had she done?",
+   "question": "Robin Hood, the outlaw of old English songs, robbed rich travelers in Sherwood Forest. People love him for what they say he did with the money, and they still use his name today. In Germany a court found a bank manager guilty of a crime, though she had not kept a penny for herself. The newspapers called her \"the Robin Hood banker.\" What had she done?",
    "answer": "Moved money from rich people to people in debt",
    "choices": [
     "Hidden rich people's money from the tax officers",
@@ -197,11 +200,12 @@
     "Let a gang of robbers into the bank at night",
     "Told the newspapers which rich people had cheated"
    ],
-   "context": "People say that Robin Hood took from the rich and gave to the poor. What she did was still a crime, and more than a million euros was never paid back. The oldest songs say little about giving to the poor, though the longest one ends by saying that he did poor men much good.",
+   "context": "People say that Robin Hood took from the rich and gave to the poor. The banker moved the money back when the people in debt could pay again, but some never could, and more than a million euros was lost. The oldest songs say little about giving to the poor, though the longest one ends by saying that he did poor men much good.",
    "facts": [
     "F26",
     "F27",
-    "F36"
+    "F36",
+    "F40"
    ],
    "grade_note": "\"A Robin Hood\" is a common saying, and this is the story inside it."
   }
@@ -215,18 +219,6 @@
    "old_hash": "edabd8027c",
    "why": "Judge medium: the bow and the bet were dead choices, and the two live ones began alike. The question now asks whose deer it was, with four owners. The judge's rival 'it was spring, when the deer had their young' is not used: in Pyle's book it IS spring. New clause to lean on: even a lord needed leave to hunt there."
   },
-  "954144ab11": {
-   "old_hash": "366378203c",
-   "why": "Judge high and scene reader gap: nothing set the bishops apart, and the song gives no reason for them. The question now asks the half of the rule for which the song gives the reason. 'Our dear Lady', the song's own name for Mary, points toward a woman rather than a child. 'The oldest long song' is now 'the longest of the old songs'."
-  },
-  "904c1edf68": {
-   "old_hash": "448552862e",
-   "why": "Judge high and scene reader thin: the stem never said that the knight told the truth or that Robin's men looked. Both are now told, with the promise to the monk, which settles it against poor and rich."
-  },
-  "7d44ee51f5": {
-   "old_hash": "d8d43130ed",
-   "why": "Fact-check uncertain, judge low: in the song the son killed a knight and a squire. 'A man' is now 'two men', and the grade note no longer says 'oldest long song'."
-  },
   "f1cab5f876": {
    "old_hash": "f1cab5f876",
    "why": "Judge low: dishes to eat from are not a present. The stem is unchanged."
@@ -239,13 +231,25 @@
    "old_hash": "93d06aee8b",
    "why": "Fact-check ERROR in the context: they did not come 'one by one' but three or four at a time (Golden Arrow, st. 24). Judge low: 'he said' had two men for one 'he'."
   },
-  "fdd74c851b": {
+  "15972d217e": {
+   "old_hash": "366378203c",
+   "why": "Judge high and scene reader gap: nothing set the bishops apart, and the song gives no reason for them. The question now asks the half of the rule for which the song gives the reason. 'Our dear Lady', the song's own name for Mary, points toward a woman rather than a child. 'The oldest long song' is now 'the longest of the old songs'. | repaired: A man who prays every day might as well spare a priest or a pilgrim. The stem now says what the song says of churchmen: he robs a rich monk, and tells his men to beat bishops and tie them up. So it is not holy people whom he spares, and 'Our dear Lady' is left to point to a woman. The bishops move out of the context."
+  },
+  "af46712bc1": {
+   "old_hash": "2bb462bb90",
+   "why": "Judge high (the last one standing): the stem listed hiding, robbing and disguises and then offered them. The list is gone; that she kept nothing for herself moves from the context into the stem, as the clause to lean on. | repaired: The stem said only that Robin Hood robbed travelers, so letting robbers in fitted. It now says that he robbed the rich, and that people love him for what they say he did with the money: that points to where her money went without saying it. The context answers the reader's question of how she thought it would end."
+  },
+  "9e1dc3b026": {
+   "old_hash": "448552862e",
+   "why": "Judge high and scene reader thin: the stem never said that the knight told the truth or that Robin's men looked. Both are now told, with the promise to the monk, which settles it against poor and rich. | repaired: The knight was poor and the monk was rich by the stem's own numbers, so that choice was a second right answer. It is gone. The stem now has Robin make the same promise to both men, although the monk comes with seven packhorses and does not look poor, so wealth is beside the point. The new wrong choices (an old friend, a small dinner, fear of a fighter) all fall to that promise: he would have taken nothing from the monk either."
+  },
+  "e7260edcdf": {
+   "old_hash": "d8d43130ed",
+   "why": "Fact-check uncertain, judge low: in the song the son killed a knight and a squire. 'A man' is now 'two men', and the grade note no longer says 'oldest long song'. | repaired: Nothing in the stem led to a loan. It now says that Robin believed the knight and had a store of money of his own, as the song tells, so he had no need to rob the abbot for it. How money could help a son who had killed two men is told in a clause (to save him from the law)."
+  },
+  "f80f2fd676": {
    "old_hash": "bc220b3650",
    "why": "Fact-check ERROR in the context: Robin did not ride, he and his men went on foot. Judge medium: the key was the same fact as d8d43130ed's. The question now asks how they got away, a core item that was only told. A poor friend is the first guess; a hundred and forty men with enemies behind them, which the song tells, points to walls."
-  },
-  "e677f0f230": {
-   "old_hash": "2bb462bb90",
-   "why": "Judge high (the last one standing): the stem listed hiding, robbing and disguises and then offered them. The list is gone; that she kept nothing for herself moves from the context into the stem, as the clause to lean on."
   }
  },
  "added": {},

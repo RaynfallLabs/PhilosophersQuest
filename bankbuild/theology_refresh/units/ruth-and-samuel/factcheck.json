@@ -1,0 +1,458 @@
+{
+ "unit": "ruth-and-samuel",
+ "questions": {
+  "888258c653": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'Your people will be my people, and your God my God' (1:16)",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Her husband died in Moab, then both sons (1:3-5); she set out with the two widows (1:6-7); she told them to go back, marry again, and that she was too old and had no more sons (1:8-13)",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Orpah kissed her and went; Ruth clung to her (1:14); Moab had its own god (1:15), Chemosh",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moab",
+     "note": ""
+    },
+    {
+     "claim": "'where you go, I will go; and where you stay, I will stay' (1:16)",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: keep her own god. Against 1:16",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: go home after Naomi's death. Against 1:17, 'Where you die, I will die, and there I will be buried'",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: never marry again. In no version; she marries Boaz (4:13)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ruth_(biblical_figure)",
+     "note": ""
+    },
+    {
+     "claim": "Context: the lines are used as a wedding reading; she says them to her mother-in-law",
+     "result": "ok",
+     "source": "https://rockmywedding.co.uk/ruth-1-16-17",
+     "note": ""
+    }
+   ]
+  },
+  "d6066bbbc6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: a forgotten sheaf, 'you shall not go again to get it. It shall be for the foreigner, for the fatherless, and for the widow' (Deuteronomy 24:19-21); the gleanings are for the poor and the foreigner (Leviticus 19:9-10; 23:22)",
+     "result": "ok",
+     "source": "https://bible-api.com/deuteronomy+24:14-22?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'They had nothing'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/ruth+4?translation=web",
+     "note": "Too flat. Naomi says that she came home 'empty' (1:21), but she has her dead husband's field to sell (4:3, 'is selling the parcel of land, which was our brother Elimelech's'), and Benson and Poole say that it was poverty that made her sell. FIX: 'They were very poor, and had no husband or son to work for them.'"
+    },
+    {
+     "claim": "It was harvest time (1:22); she gleaned after the reapers (2:3) until evening and took home about an ephah of barley (2:17-18)",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+2?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Nobody had hired her, and nobody called her a thief: she asks leave to glean (2:7), and Boaz welcomes her (2:8-9). Commentators differ on whether the owner's leave was needed; the question asks only what the law told a farmer",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/ruth/2-2.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the first sheaves to the poor before he ate. The first sheaf goes to the priest (Leviticus 23:10-14)",
+     "result": "ok",
+     "source": "https://bible-api.com/leviticus+23:10-22?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: as much as one person could carry. No such rule in the Bible or in the Mishnah's rules for the poor as Grokipedia gives them",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gleaning",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: work for the same pay. The hired man's law (Deuteronomy 24:14-15) is about paying him the same day, and is not the harvest law",
+     "result": "ok",
+     "source": "https://bible-api.com/deuteronomy+24:14-22?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Context: the corners left uncut (Leviticus 19:9; 23:22); the word gleaning; Ruth to the end of the barley and the wheat harvests (2:23)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gleaning",
+     "note": ""
+    }
+   ]
+  },
+  "4450744727": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he had been told all that she had done for her mother-in-law since her husband's death (2:11). Josephus gives the same reason, and so does Ruth Rabbah 5",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+2?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Moab an old enemy: Balaam hired to curse Israel, and King Eglon's eighteen years",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moab",
+     "note": ""
+    },
+    {
+     "claim": "'All the city was excited about them' when they came (1:19); that the talk went on is a fair reading, since Boaz had heard it all",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Boaz a rich man (2:1); stay in his field, the young men told not to touch her, drink their water (2:8-9); she bowed and asked why, 'since I am a foreigner' (2:10)",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+2?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: hungry strangers in Egypt. It is the reason in the law (Deuteronomy 24:22), and Boaz does not give it",
+     "result": "ok",
+     "source": "https://bible-api.com/deuteronomy+24:14-22?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Naomi had begged him. She has to ask that evening where Ruth had been (2:19)",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+2?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a dream that she would be his wife. Not in the text, in Josephus (5.9) or in Ruth Rabbah 5",
+     "result": "ok",
+     "source": "https://www.sefaria.org/api/v3/texts/Ruth_Rabbah.5?version=english",
+     "note": ""
+    },
+    {
+     "claim": "Context: father, mother and land left (2:11); 'a full reward' (2:12); stalks pulled out of the bundles for her (2:16); Naomi's question (2:19)",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+2?translation=web",
+     "note": ""
+    }
+   ]
+  },
+  "42a3058128": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Obed, then Jesse, then David (4:17, 21-22): Ruth is his great-grandmother. The last name in the book is David's",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+4?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "She asked Boaz to marry her (3:9) and he did (4:13); Naomi took the child in her arms (4:16)",
+     "result": "ok",
+     "source": "https://bible-api.com/ruth+3?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "David was king over all Israel, took the stronghold of Zion, 'and called it David's city' (2 Samuel 5:3-9)",
+     "result": "ok",
+     "source": "https://bible-api.com/2%20samuel+5:3-9?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Solomon is David's son (Matthew 1:6), so not a son of Jesse; Saul and Herod are not in her line",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+1:5-6?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'An Ammonite or a Moabite shall not enter into Yahweh's assembly' (Deuteronomy 23:3)",
+     "result": "ok",
+     "source": "https://bible-api.com/deuteronomy+23:3-8?translation=web",
+     "note": "True to the words of the verse. In Jewish law the ban is on the men of Moab only, and the Talmud settles it over Ruth and David themselves (Yevamot 76b: 'a Moabite man', but 'not a Moabite woman'; https://www.sefaria.org/Yevamot.76b). Worth a clause if there is room: 'Jewish teachers later said that the law had only ever meant the men.' Not an error."
+    },
+    {
+     "claim": "Context: Matthew names Ruth among the ancestors of Jesus (Matthew 1:5)",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+1:5-6?translation=web",
+     "note": ""
+    }
+   ]
+  },
+  "ff2fef26de": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'I will give him to Yahweh all the days of his life' (1:11). Josephus: she would consecrate her first son to the service of God",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=1%20Samuel%201%3A9-18&version=WEB",
+     "note": ""
+    },
+    {
+     "claim": "Two wives; Peninnah had children, sons and daughters (1:2, 4), and provoked Hannah until she wept (1:6-7); her husband loved her (1:5)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Every year they went up to Shiloh to sacrifice, where Eli's sons were priests (1:3); she stood there and prayed (1:9-11, 26)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: serve there herself; bring him each year; ask for no other child. None is in the vow; she goes home (1:19), leaves him there for good (1:22, 28) and has more children (2:21)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Context: weaned and brought to Eli (1:24-28); a little robe each year (2:19); three sons and two daughters more, which makes five (2:21)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+2:12-36?translation=web",
+     "note": ""
+    }
+   ]
+  },
+  "37ae0ead80": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'Eli thought she was drunk' (1:13). Josephus says the same",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "After they had eaten and drunk at Shiloh; Eli on his seat by the doorpost (1:9); she wept (1:10) and 'continued praying' (1:12); only her lips moved (1:13)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=1%20Samuel%201%3A9-18&version=WEB",
+     "note": ""
+    },
+    {
+     "claim": "A feast day: the yearly sacrifice (1:3-4). Poole: she had come from a feast where people ate and drank freely",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/1_samuel/1-13.htm",
+     "note": ""
+    },
+    {
+     "claim": "'People did not often pray in silence then'. Cambridge Bible: 'Silent prayer was not usual at the time'; Ellicott agrees",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/1_samuel/1-13.htm",
+     "note": ""
+    },
+    {
+     "claim": "Eli was old (2:22)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+2:12-36?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: out of her mind; a curse; pretending. In no version read; he speaks of wine only (1:14)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+1?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'How long will you be drunk?' is the WEB, word for word (1:14); her answer (1:15); 'Go in peace' (1:17)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=1%20Samuel%201%3A9-18&version=WEB",
+     "note": ""
+    },
+    {
+     "claim": "Context: Jewish teachers take rules of prayer from her, a quiet voice among them (Berakhot 31a)",
+     "result": "ok",
+     "source": "https://www.sefaria.org/api/v3/texts/Berakhot.31a?version=english",
+     "note": ""
+    }
+   ]
+  },
+  "58542b5d4b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: what Eli told him to say: 'Speak, for your servant hears.'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/1%20samuel+3?translation=web",
+     "note": "Eli's words (3:9) are 'Speak, Yahweh; for your servant hears' (NIV: 'Speak, LORD, for your servant is listening'). The key gives what the boy SAYS in 3:10, where he leaves the name out, and Gill remarks on it: he 'leaves out the word Lord, which Eli bid him use' (https://biblehub.com/commentaries/1_samuel/3-10.htm). The stem asks what Eli told him, so the quotation is one word short. FIX: key 'Speak, Lord, for your servant hears.' Or keep the key and end the stem: 'God called again. What did Samuel say this time?'"
+    },
+    {
+     "claim": "The boy served under Eli, whose eyes were dim (3:1-2); called, ran to Eli, 'Here I am; for you called me' (3:4-5); a second and a third time (3:6, 8); then Eli understood (3:8)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+3?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "The voice said his name and nothing more: 'Samuel!' (3:6), and 'as at other times, Samuel! Samuel!' (3:10)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+3?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Here I am. Send me.' is Isaiah's (Isaiah 6:8); 'Let it be done to me ...' is Mary's (Luke 1:38)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Isaiah%206%3A8%3B%20Luke%201%3A38&version=WEB",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Have mercy on me, for I am only a child.' Not in 1 Samuel 3",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+3?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Context: he did not yet know God (3:7); God called and he answered (3:10); a prophet, and all Israel knew it (3:20)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+3?translation=web",
+     "note": ""
+    }
+   ]
+  },
+  "1415357097": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: God will judge Eli's house for ever, 'for the iniquity which he knew', because of his sons, and he did not restrain them (3:12-14). Josephus agrees",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+3?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Eli calls him 'my son' (3:6, 16); two sons, both priests (1:3), took the meat of the offerings (2:13-16)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+2:12-36?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "In the morning he opened the doors, and was afraid to tell Eli (3:15)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+3?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Samuel a king; Samuel to tell the people. Not in the message (3:11-14)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+3?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: God would never speak at Shiloh again. Against 3:21, where he does",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+3?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Context: he knew and had not stopped them (3:13); he made Samuel tell all; 'Let him do what seems good to him' (3:17-18); both sons killed on one day (2:34; 4:11)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+4?translation=web",
+     "note": ""
+    }
+   ]
+  },
+  "39693ee53e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'so that he may go with us and save us from the hand of our enemies' (4:3 NIV; 'it' in the WEB). Benson: 'not doubting but the very presence of the ark would give them the victory'",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/1_samuel/4-3.htm",
+     "note": ""
+    },
+    {
+     "claim": "About four thousand killed (4:2); the elders ask why God has defeated them (4:3); no question put to God is told, and Benson blames them for it",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/1_samuel/4-3.htm",
+     "note": ""
+    },
+    {
+     "claim": "The ark held the tablets of the law, and went around Jericho (Joshua 6)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Ark_of_the_Covenant",
+     "note": ""
+    },
+    {
+     "claim": "The great shout, so that the earth rang (4:5); thirty thousand fell and the ark was taken (4:10-11)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+4?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the law inside would show their fault; men would die sooner than lose it; the priests would ask God. The elders say none of these, and no commentator on the page gives them",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/1_samuel/4-3.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'like a lucky charm': Pulpit Commentary, 'as a talisman or charm'; Gill, Keil and the Cambridge Bible say much the same, so 'many readers' is fair",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/1_samuel/4-3.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Eli fell from his seat at the words about the ark, and died (4:17-18)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+4?translation=web",
+     "note": ""
+    }
+   ]
+  },
+  "c20907b1db": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: sent back to Israel, not empty, with images of gold as a gift to its God (6:3-5, 8, 11-12)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+6?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Set beside Dagon in his temple (5:1-2); on his face (5:3); next morning head and hands broken off (5:4)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+5?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Sickness in Ashdod (5:6), then in Gath (5:8-9), then in Ekron (5:10-12)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+5?translation=web",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: sold back; a temple of its own; sunk at sea. In no version found (Wikipedia notes only the mice that the Septuagint adds)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Philistine_captivity_of_the_Ark",
+     "note": ""
+    },
+    {
+     "claim": "Context: the test, to see whether it was God or chance (6:9); two cows that had never worn a yoke, their calves shut up at home (6:7, 10); straight up the road, with the lords walking after them (6:12)",
+     "result": "ok",
+     "source": "https://bible-api.com/1%20samuel+6?translation=web",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "8 ok, 2 uncertain, 0 errors. Both are small wording repairs. Ruth 1-4 and 1 Samuel 1-6 read in the World English Bible (NIV beside it for 3:9-10 and 4:3), with Josephus, Antiquities 5.9-11, Ruth Rabbah 5, Talmud Berakhot 31a and Yevamot 76b, and the commentaries at BibleHub. For the card: Naomi still had a field to sell (Ruth 4:3), so she was poor but did not have nothing."
+}

@@ -1,6 +1,16 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "46d35b5788: no scene reader has tried these choices: ['To speak with him face to face, as he had done with Moses']",
+  "d0ab806d3c: no scene reader has read this stem",
+  "18697e0ee4: no scene reader has read this stem",
+  "27add9a2c3: no scene reader has read this stem",
+  "dffa7c6dbf: no scene reader has read this stem",
+  "645a9be3c9: no scene reader has read this stem",
+  "0e3754b00d: no scene reader has read this stem",
+  "377f37e000: no scene reader has read this stem",
+  "6549d2880d: no scene reader has read this stem"
+ ],
  "questions": {
   "46d35b5788": {
    "fail": [],
@@ -10,7 +20,23 @@
    ],
    "flag": []
   },
-  "3dc1293e4f": {
+  "d0ab806d3c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(106>70)"
+   ],
+   "flag": []
+  },
+  "18697e0ee4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(78>70)"
+   ],
+   "flag": []
+  },
+  "27add9a2c3": {
    "fail": [],
    "warn": [],
    "info": [
@@ -18,35 +44,19 @@
    ],
    "flag": []
   },
-  "5f3695af6f": {
+  "dffa7c6dbf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(75>70)"
+    "voice: too_long(80>70)"
    ],
    "flag": []
   },
-  "865647d758": {
+  "645a9be3c9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(93>70)"
-   ],
-   "flag": []
-  },
-  "e5f8875720": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(77>70)"
-   ],
-   "flag": []
-  },
-  "1f770661a4": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(98>70)"
+    "voice: too_long(101>70)"
    ],
    "flag": []
   },
@@ -58,30 +68,32 @@
    ],
    "flag": []
   },
-  "9128898cb4": {
+  "0e3754b00d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(85>70)"
+    "voice: too_long(103>70)"
    ],
    "flag": []
   },
-  "9e0e35d859": {
+  "377f37e000": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(98>70)"
+    "voice: too_long(105>70)"
    ],
    "flag": []
   },
-  "6be4d2d483": {
+  "6549d2880d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(86>70)"
+    "voice: too_long(94>70)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): god"
+   ]
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }

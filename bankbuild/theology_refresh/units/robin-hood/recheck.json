@@ -1,0 +1,132 @@
+{
+ "unit": "robin-hood",
+ "questions": {
+  "c3462f3ad8": {
+   "verdict": "pass",
+   "why": "Sound. An outlaw 'might be killed with impunity', and to feed or shelter him was a crime. No yearly fine, no jailing of his family and no freedom from trial is told of English outlawry. The rival that fell to the stem is gone.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Outlaw"
+   ]
+  },
+  "82d6e295bc": {
+   "verdict": "pass",
+   "why": "Sound. Pyle's Prologue: the bet, one arrow, 'the King's deer', the ears, no payment, the forester's shot, the outlawry. Nobles needed a royal license to hunt in a royal forest, and Sherwood was one. Four owners now, all live.",
+   "sources": [
+    "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+    "https://en.wikipedia.org/wiki/Royal_forest"
+   ]
+  },
+  "15972d217e": {
+   "verdict": "pass",
+   "why": "Sound. Gest 9-10: he loved Our dear Lady most of all, and would harm no company that any woman was in; 15: bishops beaten and bound. The song sets his love of Mary beside the rule and adds his fear of deadly sin; 'for her sake' is the usual reading. No priest, pilgrim or child is in the rule.",
+   "sources": [
+    "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+    "https://en.wikipedia.org/wiki/Robin_Hood",
+    "https://peterrobins.co.uk/ballads/items/117A.html"
+   ]
+  },
+  "f1cab5f876": {
+   "verdict": "pass",
+   "why": "Sound. Gest 149-204: Reynold Greenleaf, the cook and the silver, the hart and the herd, the supper on his own vessels, too sorrowful to eat, the green mantle, the oath; 296-298: he broke it. The new rival (jealous) is live and is not in the song.",
+   "sources": [
+    "https://gutenberg.org/files/28744/28744-h/28744-h.htm"
+   ]
+  },
+  "7e79f0adfb": {
+   "verdict": "pass",
+   "why": "Sound. Pyle: 'overpersuaded by his spirit to come to the butts'; David's warning makes Robin want the prize more. No spy, pardon or robbing of the winner is in the sheriff's plan. Robin's skill is now told in the stem.",
+   "sources": [
+    "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+    "https://en.wikisource.org/wiki/Robin_Hood_and_the_Golden_Arrow",
+    "https://boldoutlaw.com/rhbal/bal152.html"
+   ]
+  },
+  "10b60eaae8": {
+   "verdict": "pass",
+   "why": "Sound. Golden Arrow: the man in red wins, the sheriff says that Robin dared not come, a letter on an arrow is shot into Nottingham, he rages. 'Three or four at a time' is now right, and so is who was speaking.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Robin_Hood_and_the_Golden_Arrow",
+    "https://boldoutlaw.com/rhbal/bal152.html"
+   ]
+  },
+  "af46712bc1": {
+   "verdict": "pass",
+   "why": "Sound. The report: 7.6 million euros moved from rich customers to those in debt, none kept, found guilty at Bonn, moved back as a rule, 1.1 million lost. No tax fraud, robbers or word to the press. The closing line of the Gest and the silence of the early ballads are told fairly.",
+   "sources": [
+    "https://www.rte.ie/news/2009/1125/124640-germany",
+    "https://en.wikipedia.org/wiki/Robin_Hood",
+    "https://en.wikipedia.org/wiki/Gest_of_Robyn_Hode"
+   ]
+  },
+  "9e1dc3b026": {
+   "verdict": "pass",
+   "why": "The key is right (Gest 39-43, 243-247). But the monk does not say that he has 'only a little money': he says twenty marks, which is over thirteen pounds and far more than the knight had. Give his sum in pounds (the context has the marks); it also shows that the promise did not hang on being poor.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "said that he had only a little money.",
+     "new": "said he had about thirteen pounds."
+    }
+   ],
+   "sources": [
+    "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+    "https://en.wikipedia.org/wiki/Mark_(currency)",
+    "https://en.wikipedia.org/wiki/Gest_of_Robyn_Hode"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "said that he had only a little money.",
+     "new": "said he had about thirteen pounds."
+    }
+   ],
+   "was": "be57b0a144"
+  },
+  "e7260edcdf": {
+   "verdict": "pass",
+   "why": "Sound. Gest 52-81: two men killed, the lands pledged for four hundred pounds, the friends gone, the loan from Robin's own treasury for twelve months. No raid on the abbot, no capture, no place in the band. The mend only untangles 'all that he had to save him'.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and it had cost the knight all that he had to save him from the law.",
+     "new": "and saving him from the law had cost the knight all that he had."
+    }
+   ],
+   "sources": [
+    "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+    "https://en.wikipedia.org/wiki/Gest_of_Robyn_Hode"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and it had cost the knight all that he had to save him from the law.",
+     "new": "and saving him from the law had cost the knight all that he had."
+    }
+   ],
+   "was": "1153c20e96"
+  },
+  "f80f2fd676": {
+   "verdict": "pass",
+   "why": "The key is right (Gest 309-316), and the numbers and the wounded man are in the text. But 'out of the town' is not: the song sets the butts 'under the grene wode shawe' (284) and names no street or gate. Leave those words out.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "fought their way out of the town.",
+     "new": "fought their way out."
+    }
+   ],
+   "sources": [
+    "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+    "https://en.wikipedia.org/wiki/Gest_of_Robyn_Hode"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "fought their way out of the town.",
+     "new": "fought their way out."
+    }
+   ],
+   "was": "fdd74c851b"
+  }
+ }
+}
