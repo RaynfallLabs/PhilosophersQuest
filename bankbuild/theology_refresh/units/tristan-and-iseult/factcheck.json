@@ -1,0 +1,524 @@
+{
+ "unit": "tristan-and-iseult",
+ "questions": {
+  "7f339a23f6": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he hopes that the sea will carry him to someone who can heal him",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Bedier, ch. 2: 'Vers quelle terre ? je ne sais, mais là peut-être où je trouverai qui me guérisse.' Belloc: 'I would have the sea bear me far off alone, to what land no matter, so that it heal me of my wound.' The teller says it outright, so the key holds."
+    },
+    {
+     "claim": "'the other man's sword was poisoned' (the question follows Bedier)",
+     "result": "error",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "In Bedier it is not the sword. Ch. 2: 'les médecins connurent que le Morholt avait enfoncé dans sa chair un épieu empoisonné' (a spear; Belloc: a poisoned barb). The poisoned blade is Gottfried's, and is right in question 2. FIX: 'But the other man's weapon was poisoned.'"
+    },
+    {
+     "claim": "'It was good to see the sun, he told the king, and his heart was still bold'",
+     "result": "error",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "He does not say it to the king. Bedier brings the lines in with 'Il songeait' (he was thinking), and only afterward 'il supplia tant, que le roi Marc consentit à son désir' (he begged until the king agreed). The words themselves are right: 'Il est doux, pourtant, de voir le soleil, et mon cœur est hardi encore.' FIX: 'It was good to see the sun, he thought, and his heart was still bold.'"
+    },
+    {
+     "claim": "Wrong choice 1 (to die far out and spare his friends) is not Bedier's",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "It comes near: he knows that he must die, his friends flee the stench, and Gorvenal pushes the boat out as a seaman 'casts to the sea a beloved companion dead'. But what he hopes for is named, and it is healing. Eilhart's text could not be read on this point, so keep the words 'in Joseph Bedier's telling'."
+    },
+    {
+     "claim": "Wrong choices 3 (the Irish find him and leave Cornwall in peace) and 4 (the boat comes back as God's sign)",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Nothing of either in Bedier, nor in Gottfried (he goes on purpose for the cure)."
+    },
+    {
+     "claim": "Three people can still bear to sit with him; a hut by the shore; alone; no sail and no oars, since his arms could not use them; only the harp",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14244/14244-h/14244-h.htm",
+     "note": "King Mark, Gorvenal and Dinas of Lidan. 'a boat with neither sail nor oar'; 'For sails he could not lift, nor oar ply, nor sword wield'."
+    },
+    {
+     "claim": "No doctor in Cornwall could help",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "The doctors cannot save him and leave him to God's keeping, ch. 2."
+    },
+    {
+     "claim": "Context: seven days and nights; fishermen hear the harp at night and row to it; it was Ireland",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "'sept jours et sept nuits'; they hear it in the night, reach him at dawn, and bring him to Weisefort, whose lady is Iseult."
+    }
+   ]
+  },
+  "a856c88c47": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: in Gottfried, Morholt himself had told him that only his sister had the cure",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartIV.php",
+     "note": "Morolt in mid-fight: 'No physic, no physician can / Save you from dying, other than / Ireland's queen, Iseult the Elder', 'And she alone knows all the art'. In Part V Tristan remembers 'the cure Morolt had spoken of' and sails for that reason."
+    },
+    {
+     "claim": "The pause in the fight, Tristan already wounded, and the offer of peace if he gives in",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartIV.php",
+     "note": "Wounded in the thigh. If Tristan will 'grant the tribute due to me', Morolt will ask 'the queen, my sister', and offers friendship. Tristan: 'Will I yield for your sister or you.'"
+    },
+    {
+     "claim": "The tax is of sons",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartIV.php",
+     "note": "'No daughters though, but only sons', thirty of them. Nobody else will fight."
+    },
+    {
+     "claim": "The king of Ireland orders that anyone from Cornwall is to die",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartIV.php",
+     "note": "Gurmun has the coast watched for 'From Cornwall, any mortal being', 'Though that thing be woman or man', to be slain."
+    },
+    {
+     "claim": "Poorest clothes, a minstrel, the name Tantris; the queen pities and heals him and does not know him",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartV.php",
+     "note": "'the poorest clothes'; 'I was a minstrel'; 'My lady, I am called Tantris'; 'Yet who he was she did mistake'."
+    },
+    {
+     "claim": "Wrong choices: to be forgiven; to spy out a war; that she never turned a poor minstrel away",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartV.php",
+     "note": "None is there. His one aim is the cure; Salerno is the cover story; her kindness to the minstrel shows itself only after he has come. No other teller read gives one of these."
+    },
+    {
+     "claim": "Context: yield and my sister will heal you; Tan-tris / Tris-tan; the queen's daughter sees it",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVI.php",
+     "note": "'Forwards she spoke it as Tan-tris', 'Backwards she spoke it as Tris-tan'."
+    }
+   ]
+  },
+  "4f9eb20a0c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: the queen's fear for her daughter is that she would have to marry the steward",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVI.php",
+     "note": "The queen says it herself: 'But now I must fear for you also; / And truly daughter, far deeper / Is this sorrow than the former, / For I love naught as I love you. / Yet because of that wretched man, / Who would wed you'. She would rather give up the feud than have ill come of the duel over the steward's claim. It is neither the daughter's line nor the maid's: Brangane adds only that the guest can show up the steward's lies."
+    },
+    {
+     "claim": "She first holds her daughter back by her promise to the guest",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVI.php",
+     "note": "'My own pledge cannot be denied'; earlier 'No ill shall befall you, I give / You my solemn word, while I live.' Weston has the same: 'dost thou not remember how I am pledged to him?' (volume 1, https://archive.org/stream/storyoftristanan01gottuoft/storyoftristanan01gottuoft_djvu.txt)."
+    },
+    {
+     "claim": "The king's oath; the steward, a coward whom Iseult cannot bear, claims her with the head",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartV.php",
+     "note": "The king 'Swore by his royal oath'. The steward 'turned swiftly, and was gone', left his horse, came back to the dead beast and had the head fetched. Gottfried never uses the word coward, but shows it. Part VI: 'for he'll see me dead'."
+    },
+    {
+     "claim": "Iseult and her mother find the stranger by the dragon; he says that he killed it and can prove it",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVI.php",
+     "note": "They find the tongue on him: 'I took the tongue'."
+    },
+    {
+     "claim": "The bath, the chip and the skull, her mother's brother, and Iseult lifts the sword",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVI.php",
+     "note": "'as Tristan was yet sitting / In his bath, she grasped the blade'; the queen: 'My brother is dead, that is true'."
+    },
+    {
+     "claim": "Wrong choices: accused of murder by the steward; hunted by Tristan's family; haunted by what she had done",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVI.php",
+     "note": "No such fear in Gottfried or Weston. In Bedier it is Tristan's own words, with the golden hair, that stop her, and the mother has no part, so the named telling is needed and is there."
+    },
+    {
+     "claim": "Context: 'I love naught as I love you'; the dragon's mouth is opened at court and there is no tongue",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVI.php",
+     "note": "'So the dragon's head was opened'. The quotation is word for word from Kline."
+    }
+   ]
+  },
+  "32d7fa620f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he would not have it said that he was after the throne",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Two places carry it. Before the swallows come, he 'supportait à grand'honte le soupçon d'aimer son oncle à bon profit' (was ashamed to be suspected of loving his uncle for gain). Then to the king: 'les soupçons de ces seigneurs me honnissent', and he swears 'afin que vos barons connaissent si je vous aime d'amour loyal'."
+    },
+    {
+     "claim": "Wrong choice 2: 'He took the two birds for a sign that God had sent'",
+     "result": "error",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Too near to what Bedier's own Tristan says later. In the bath he tells Iseult of the two swallows and her hair: 'J'ai cru qu'elles venaient m'annoncer paix et amour. C'est pourquoi je suis venu te quérir par delà la mer.' (Belloc: 'I thought they brought me good will and peace, so I came to find you over-seas.') It is a plea for his life, he does not name God, and she later thinks it a lie, but a reader who knows the book can defend this choice. FIX: replace it, for example 'She had once healed him, and he wished to make her a queen' (she had healed him in Bedier, and he never gives that as a reason)."
+    },
+    {
+     "claim": "Wrong choice 1: he had loved Iseult since he first saw her",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Nothing of the kind. He remembers her, smiles and speaks. The only love he names is 'amour loyal' for the king, and the narrator says that he won her for the love of King Mark."
+    },
+    {
+     "claim": "Wrong choice 3: he had never yet left a dangerous thing to other men",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14244/14244-h/14244-h.htm",
+     "note": "He does speak of danger ('The search is perilous: never the less, my uncle, I would once more put my body and my life into peril for you'), but as a proof of loyalty, not as a boast or a habit. It stands as a wrong choice."
+    },
+    {
+     "claim": "'they were sure that Tristan had put him up to it'",
+     "result": "error",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Too strong. 'car ils le soupçonnaient d'avoir conseillé cette ruse': they suspected him. FIX: 'They saw through the trick, and they suspected that Tristan had put him up to it.'"
+    },
+    {
+     "claim": "'He thought that she could never be found'",
+     "result": "uncertain",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Bedier says that he looks for a king's daughter so far off 'que je puisse feindre, mais feindre seulement, de la vouloir pour femme': he wants only to pretend. Nearer to the text: 'He hoped that she could never be found.'"
+    },
+    {
+     "claim": "The swallows, the hair, and that he will have no other",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "'deux hirondelles ... entrèrent en se querellant'; 'J'ai choisi celle à qui fut ce cheveu d'or, et sachez que je n'en veux point d'autre.'"
+    },
+    {
+     "claim": "Mark has no children and means Tristan, his sister's son, to have the land; barons who hate him press the king to marry",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Four of them, Andret, Guenelon, Gondoïne and Denoalen."
+    },
+    {
+     "claim": "Men from Cornwall were hanged in Ireland",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "'Les mariniers saisis, il les pendait à des fourches.'"
+    },
+    {
+     "claim": "He swore to bring her to the king or die",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14244/14244-h/14244-h.htm",
+     "note": "'to die on the adventure or to bring back to this castle of Tintagel the Queen with that fair hair'."
+    },
+    {
+     "claim": "Context: she is ashamed and hurt when he hands her over, having thought that he came for her himself",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "'Iseut la Blonde frémissait de honte et d'angoisse'; she concludes that 'le beau conte du Cheveu d'or n'était que mensonge'. Belloc leaves this out, so cite the French."
+    }
+   ]
+  },
+  "71e1e8e5e4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY, first half: the drink was for King Mark and Iseult",
+     "result": "ok",
+     "source": "https://archive.org/stream/storyoftristanan02gottuoft/storyoftristanan02gottuoft_djvu.txt",
+     "note": "Weston's Gottfried: 'when Iseult and King Mark be come together, then do thou pour out the drink as if it were wine'. Kline VII: 'Once you know that Iseult and Mark / Are joined in true union together'. Bedier ch. 4: 'offer it to King Mark and to Iseult his queen'. Malory VIII.24: on the day that King Mark should wed."
+    },
+    {
+     "claim": "KEY, second half: 'for they would be married as strangers' given as the mother's reason",
+     "result": "error",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php",
+     "note": "No old teller gives this reason. Gottfried's queen says only what the drink does and that her own life hangs on her daughter; Bedier's says only what it does; Malory's says 'I undertake either shall love other the days of their life'. Modern readers supply different motives: 'meant to ensure Isolt's happiness with Mark' (https://d.lib.rochester.edu/camelot/theme/tristanisolt.html), or that she feared the girl would be unhappy with a much older king (https://timelessmyths.com/arthurian/age-of-chivalry/tristan-isolde). FIX: let the purpose be the one that the drink itself states. Key: 'Mark and Iseult, so that husband and wife would love each other'; and the rivals in the same shape: 'Mark and Tristan, so that king and heir would never fall out'; 'Tristan and Iseult, so that she would stop hating him'; 'Mark and Iseult's father, so that their lands would be at peace'. Or ask only which two it was for and when: 'Mark and Iseult, on the night of their wedding'."
+    },
+    {
+     "claim": "'was to sail to Cornwall in the morning ... That night her mother brewed a drink'",
+     "result": "error",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php",
+     "note": "Invented timing. Gottfried: while Tristan's men 'Were about this, and making ready' for the voyage. Bedier: 'Quand le temps approcha de remettre Iseut aux chevaliers de Cornouailles'. FIX: 'was to sail to Cornwall, to be married to its king ... While the ship was being made ready, her mother brewed a drink that looked like wine.'"
+    },
+    {
+     "claim": "'would love each other as long as they lived', told of 'the old tale'",
+     "result": "error",
+     "source": "https://timelessmyths.com/arthurian/age-of-chivalry/tristan-isolde",
+     "note": "True of Gottfried, Bedier, Thomas and Malory, not of all: three years in Beroul, and in Eilhart four years at full strength and weaker after (https://d.lib.rochester.edu/camelot/text/newell-essay-tristran.html). FIX: name a teller ('In Gottfried's telling, ...') or say 'in most of the old tellings'."
+    },
+    {
+     "claim": "Iseult had never seen Mark",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php",
+     "note": "'Journeying to wed some stranger, / Sailing now she knew not whither.'"
+    },
+    {
+     "claim": "She hated Tristan for killing her uncle; the lands were old enemies",
+     "result": "ok",
+     "source": "https://archive.org/stream/storyoftristanan02gottuoft/storyoftristanan02gottuoft_djvu.txt",
+     "note": "'since I hate thee'; 'Thou didst slay mine uncle.'"
+    },
+    {
+     "claim": "Given to Brangane in secret; nobody else to taste it",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php",
+     "note": "'Gave, speaking softly, to Brangwen'; Bedier 'dit secrètement à Brangien', 'que seuls ils puissent goûter ce breuvage'."
+    },
+    {
+     "claim": "Wrong choices: the other three pairs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Tristan_and_Iseult",
+     "note": "No teller has the mother mean it for any other two."
+    },
+    {
+     "claim": "Context: the wedding night; the flask looked like any other; Tristan and Iseult drank it at sea",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14244/14244-h/14244-h.htm",
+     "note": "Belloc: 'when the wedding night has come'; 'The sun was hot above them and they were athirst'. Gottfried: 'there was no sign / The bottle contained aught but wine'. In Bedier the ship lies at anchor by an island just then, so 'on the voyage' is safer than 'out at sea'."
+    }
+   ]
+  },
+  "27f6c37d74": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: Tristan's answer in Gottfried",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php",
+     "note": "'Whether life or death, / It poisons with the sweetest breath; / I know not how true death may be, / But this one suits me well indeed! / If my fair Iseult would, forever, / Bring me death in such a manner, ... I'd wish such death everlasting.' Weston: 'were it death or life, the poison was sweet! I know not what may come of it, but such death it pleaseth me well!' The key is a fair plain English of it."
+    },
+    {
+     "claim": "Wrong choices: die alone so that Iseult goes free; take death at his uncle's hands; look for a cure",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php",
+     "note": "He says none of these in Gottfried, and none in Bedier, where he answers 'Vienne donc la mort !'"
+    },
+    {
+     "claim": "A girl brings the flask, they take it for wine, and both drink",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php",
+     "note": "The youngest of the ladies, a child, sees it and shows it to Tristan; he gives it to Iseult, and then he drinks. Weston: 'she took the flask from its hiding-place, and brought it to Tristan'."
+    },
+    {
+     "claim": "He fights it for his honor and his loyalty, she for shame",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php",
+     "note": "'Honour then, and fair Loyalty'; 'For shame she felt, and he the same'."
+    },
+    {
+     "claim": "Brangane finds the flask empty and throws it into the sea; later she tells them, and calls it their death",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartVII.php",
+     "note": "'Saw the empty vial'; 'Hastened to drown it in the sea'; 'On both the pair of you bring death!' The order in the stem is Gottfried's."
+    },
+    {
+     "claim": "Context: he asks for no cure; they deceive the king with the maid's help; readers differ on how far the drink excuses them",
+     "result": "ok",
+     "source": "https://d.lib.rochester.edu/camelot/text/newell-essay-tristran.html",
+     "note": "Brangane's substitution on the wedding night follows at once in Part VII. That readers argue over the drink is shown by Newell and by Norris Lacy (https://d.lib.rochester.edu/camelot/theme/tristanisolt.html)."
+    }
+   ]
+  },
+  "ff0e47e75f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: Mark takes the words for himself, and she means Tristan",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Bedier, ch. 6: 'jamais je n'ai donné mon amour à nul homme, hormis à celui qui le premier m'a prise, vierge, entre ses bras.' Belloc: 'never went out my love to any man but he that first received me.' The king in the tree 'eut pitié et sourit doucement'. Bedier does not explain the double meaning, but it was Tristan, on the ship, and the king cannot know it. Beroul has the same oath (opening of his poem)."
+    },
+    {
+     "claim": "'A dwarf had told King Mark ... that his wife, Iseult, loved his nephew Tristan'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/files/14244/14244-h/14244-h.htm",
+     "note": "Not in Bedier, whom the question names. The barons told him: Andret, for the four of them, says 'Learn then that Tristan loves the Queen'. The dwarf Frocin, whom the barons fetch, tells only how to catch them: 'hang me high if you do not hear this night what converse Tristan holds' with the queen. FIX: 'Some of his barons had told King Mark of Cornwall that his wife, Iseult, loved his nephew Tristan. A dwarf promised him that he could hear the two of them together that very night, beside a spring. It was true that they met there, for a magic drink had bound them to each other before she was ever the king's wife.'"
+    },
+    {
+     "claim": "The pine above the spring, the bow, the bright moon; first Tristan and then Iseult sees him in the water",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14244/14244-h/14244-h.htm",
+     "note": "'climb into these branches and take with you your arrows and your bow'; 'had seen the image of the King'; 'she also saw the King's shadow in the fount'."
+    },
+    {
+     "claim": "She scolds him for asking her to come",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/14244/14244-h/14244-h.htm",
+     "note": "'what have you dared to do, calling me hither at such an hour?'"
+    },
+    {
+     "claim": "She calls on God to punish her if she lies",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "'Dieu le sait pourtant, et, si je mens, qu'il honnisse mon corps !' Belloc shortens it to 'God knows if I lie', so cite the French. Beroul: 'Qui sor mon cors mete flaele'."
+    },
+    {
+     "claim": "Wrong choices: always and that night; love and marriage; blaming Tristan and blaming the drink",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "No telling read gives the oath one of these meanings. She says 'never', and the drink is not spoken of."
+    },
+    {
+     "claim": "Context: the king makes peace with Tristan; he is angry with the dwarf, who flees",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "'Le roi Marc a fait sa paix avec Tristan'; Frocin reads in the stars that the king threatens him with death and flees to Wales. That the king climbs down is not said but must be so."
+    }
+   ]
+  },
+  "6dccad09b4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: they believe that he has gone for his men and will be back to take them",
+     "result": "ok",
+     "source": "https://archive.org/stream/leromandetristan00berouoft/leromandetristan00berouoft_djvu.txt",
+     "note": "Beroul, about lines 2089 to 2099: 'Il nos laissa por nos traïr', 'Seus ert, si est alé por gent', 'Prendre nos quide, voirement', 'Dame, fuion nos en vers Gales'. Governal fears that they will be taken 'Voiant le pueple' and burned, about 2117."
+    },
+    {
+     "claim": "The forester finds them in the hut of leaves; the king comes alone",
+     "result": "ok",
+     "source": "https://archive.org/stream/leromandetristan00berouoft/leromandetristan00berouoft_djvu.txt",
+     "note": "'Ge irai tot seus sor mon destrier', about line 1934."
+    },
+    {
+     "claim": "They lie in their clothes, a little apart, with the bare sword between them",
+     "result": "ok",
+     "source": "https://archive.org/stream/leromandetristan00berouoft/leromandetristan00berouoft_djvu.txt",
+     "note": "She in her shift and he in his breeches, about 1805 to 1810; 'La bouche o l'autre n'ert jostee', about 1997."
+    },
+    {
+     "claim": "The king takes it that they are not lovers, and cannot kill them",
+     "result": "ok",
+     "source": "https://archive.org/stream/leromandetristan00berouoft/leromandetristan00berouoft_djvu.txt",
+     "note": "'De fole amor corage n'ont', 'Ne ferrai nul. Endormi sont', about 2013."
+    },
+    {
+     "claim": "He wants them to know that he was there and had pity; gloves against the sun; the swords changed",
+     "result": "ok",
+     "source": "https://archive.org/stream/leromandetristan00berouoft/leromandetristan00berouoft_djvu.txt",
+     "note": "He will leave a 'demostrance' so that they shall know 'q'en a eu d'eus pité', about 2023; 'Covre des ganz mot bonement'; 'L'espee qui entre eus deus est / Souef oste, la soue i met', about 2049. He changes the rings too; leaving that out of the stem does no harm."
+    },
+    {
+     "claim": "Wrong choice 1, forgiven and wanted home",
+     "result": "ok",
+     "source": "https://archive.org/stream/leromandetristan00berouoft/leromandetristan00berouoft_djvu.txt",
+     "note": "Nobody says it when they wake. Pardon comes up only later, with the hermit. In Bedier too Tristan thinks of the king's mercy only in the next chapter, so 'when they woke' keeps the question safe."
+    },
+    {
+     "claim": "Wrong choices 2 (Iseult given up to Tristan) and 3 (a challenge)",
+     "result": "ok",
+     "source": "https://archive.org/stream/leromandetristan00berouoft/leromandetristan00berouoft_djvu.txt",
+     "note": "Neither is spoken at the waking. Tristan offers a combat himself, much later."
+    },
+    {
+     "claim": "Context: they flee toward Wales; each side misreads the other",
+     "result": "ok",
+     "source": "https://archive.org/stream/leromandetristan00berouoft/leromandetristan00berouoft_djvu.txt",
+     "note": "Bedier, ch. 9: 'ils s'enfuirent vers la terre de Galles'."
+    }
+   ]
+  },
+  "131ab26e5f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: she heard that he loved somebody else, and always had",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartXVI.php",
+     "note": "Tristan to Kaedin: 'Nor have I loved another, ever, / For I cannot love your sister', with his pledge to the queen. She hears each word ('every word rang in her head')."
+    },
+    {
+     "claim": "Her reason is in the text",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartXVI.php",
+     "note": "Thomas names anger and despair, and adds 'Where a woman loves the deepest, / There she'll take her vengeance soonest.' Grokipedia, Wikipedia and Newell on Eilhart say jealousy, which goes with the key. Bulfinch gives another reason (she wished to keep the cure in her own hands), so 'by the poet Thomas' must stay."
+    },
+    {
+     "claim": "Duke's daughter; never a real husband; the old wound; she does not complain",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartXIII.php",
+     "note": "'I have a wound in my right side / That with me doth ever abide'. She answers 'No blame / Is yours'."
+    },
+    {
+     "claim": "A poisoned spear; the room cleared, even of her; she wonders, and listens at the wall",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartXVI.php",
+     "note": "'Cleared of folk, for none might stay'; she 'Wondered what his plan might be' and 'listened by the outer wall'."
+    },
+    {
+     "claim": "The brother sails for England; white if she is on board, black if not",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartXVI.php",
+     "note": "'The looked-for coast of fair England'; 'Carry a black sail, show a white'."
+    },
+    {
+     "claim": "She goes on nursing him and hides it; the sail is white, she says black; he turns to the wall and dies",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartXVI.php",
+     "note": "'Concealed her ire, tended his need'; Kaedin 'hoisted a white sail'; 'the sail that it bears is black!'; 'turned his face to the wall'."
+    },
+    {
+     "claim": "Wrong choices: her father's land; blame for the wound; to be sent home",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartXVI.php",
+     "note": "None is said in Thomas or in Bedier, ch. 19."
+    },
+    {
+     "claim": "Context: Iseult of the White Hands, married partly for her name; the sails of Theseus",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/German/TristanPartXIII.php",
+     "note": "'For Iseult, and for her beauty'. The likeness to Theseus: https://en.wikipedia.org/wiki/Tristan_and_Iseult."
+    }
+   ]
+  },
+  "641bb6a176": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: he would have let Tristan marry her",
+     "result": "ok",
+     "source": "https://archive.org/stream/storyoftristanan02gottuoft/storyoftristanan02gottuoft_djvu.txt",
+     "note": "Weston, last page. The king 'spake, weeping': 'Alas Tristan, hadst thou but trusted in me, and told me all the truth, then had I given Iseult to thee for wife.'"
+    },
+    {
+     "claim": "Tristan's old servant tells him of the drink, and only then",
+     "result": "ok",
+     "source": "https://archive.org/stream/storyoftristanan02gottuoft/storyoftristanan02gottuoft_djvu.txt",
+     "note": "'there Kurwenal told Mark all', 'how it was by no will of their own but through the magic of the love' potion. Kurwenal is his teacher and companion as well as his man; 'old servant' will do."
+    },
+    {
+     "claim": "He had followed his wife over the sea and found them both dead",
+     "result": "ok",
+     "source": "https://archive.org/stream/storyoftristanan02gottuoft/storyoftristanan02gottuoft_djvu.txt",
+     "note": "'he took ship and pursued after her swiftly'; 'ere he came to shore at Arundel she lay dead beside Tristan'."
+    },
+    {
+     "claim": "Made from the old German poems",
+     "result": "ok",
+     "source": "https://archive.org/stream/storyoftristanan02gottuoft/storyoftristanan02gottuoft_djvu.txt",
+     "note": "Weston marks where Gottfried's poem ends, and names Ulrich of Turheim for one later scene. In Eilhart, by Newell's account, Mark would rather have given up his kingdom than lose them both (https://d.lib.rochester.edu/camelot/text/newell-essay-tristran.html), which agrees with the key. In Bedier he does not learn of the drink at all, so the named telling is needed."
+    },
+    {
+     "claim": "Wrong choices: the spell broken; sent back to Ireland; Tristan forgiven but not her",
+     "result": "ok",
+     "source": "https://archive.org/stream/storyoftristanan02gottuoft/storyoftristanan02gottuoft_djvu.txt",
+     "note": "Not said in Weston, nor in any other telling read."
+    },
+    {
+     "claim": "Context: tombs on either side of the chapel, a rose tree and a vine that nobody can part",
+     "result": "ok",
+     "source": "https://archive.org/stream/storyoftristanan02gottuoft/storyoftristanan02gottuoft_djvu.txt",
+     "note": "'by the tomb of Tristan he bade them plant a rose-tree, and by that of Iseult a vine'; 'so closely together that no man hereafter might separate them'."
+    },
+    {
+     "claim": "Context: in other tellings a briar that nobody can keep cut",
+     "result": "ok",
+     "source": "https://fr.wikisource.org/wiki/Le_Roman_de_Tristan_et_Iseut/Texte_entier",
+     "note": "Bedier, ch. 19: 'une ronce verte et feuillue'; it is cut down and grows again, and the king forbids anyone to cut it."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Texts read: Bedier in French (Wikisource) and in Belloc's English (Gutenberg); Gottfried and Thomas in Kline's translation, parts IV to VII, XIII and XVI; Weston, the end of volume 1 and volume 2; Beroul in Muret's edition (a rough scan, so line numbers are approximate); Malory VIII.24. The pages came through a reading tool that gives short excerpts, not through a full reading of each book. Not read: Eilhart's own text (only Newell's account of it) and the Norse saga; no verdict rests on them. Belloc's English softens or cuts Bedier (the oath under the pine, Iseult's shame when she is handed over), so cite the French there. If the repair of question 5 tells that the drink was for the wedding, look again at questions 6, 7 and 10, which must not give that away."
+}
