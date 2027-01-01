@@ -1,0 +1,113 @@
+{
+ "unit": "odin-hangs-on-the-tree",
+ "questions": {
+  "da04328ade": {
+   "verdict": "pass",
+   "why": "Sound. The stem no longer names the receiver. 'Myself to myself' is Havamal 138, and nobody gave him bread or horn (139). The context says 'hanged, or stabbed', so the single legend is not told as a custom.",
+   "sources": [
+    "https://www.voluspa.org/havamal136-140.htm"
+   ]
+  },
+  "5382f9284a": {
+   "verdict": "pass",
+   "why": "Sound. Odin is in all four now. The horse's grave, the blood as food and the ride home are in none of the readings of the name, and the horse that was tied there stays in the context.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yggdrasil"
+   ]
+  },
+  "4f09026d44": {
+   "verdict": "pass",
+   "why": "Sound. That he sat down under hanged men, and was called lord of the hanged, is in Ynglinga saga 7. The first sentence that gave the key away is in the context.",
+   "sources": [
+    "https://netutgafan.snerpa.is/snorri/yngl-sag.htm"
+   ]
+  },
+  "66eb629f1d": {
+   "verdict": "pass",
+   "why": "Sound. The lie is told and the truth is asked. They killed him and mixed his blood with honey. He answered every question, and no text has him shut up or sold. No other stem in the unit tells what the mead was made from.",
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal1-10.htm"
+   ]
+  },
+  "acb3bb24f1": {
+   "verdict": "pass",
+   "why": "Sound. What the stone does and what the nine men held are told, and the makers of the mead are out of the stem. The other three uses of the stone are not in Snorri.",
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal1-10.htm"
+   ]
+  },
+  "886b0a2741": {
+   "verdict": "pass",
+   "why": "Sound. The number of the vessels is in the context. 'Wine is both food and drink to him' is Snorri's. He emptied all three; no text has the horn, the spilling or the sleeping guard.",
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal1-10.htm",
+    "https://www.voluspa.org/gylfaginning31-40.htm"
+   ]
+  },
+  "df24e676b1": {
+   "verdict": "pass",
+   "why": "Sound. The 'true gift' that told the joke is gone, and so is the spitting. The share is the poetaster's in Snorri; the other three shares are in no text.",
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal1-10.htm"
+   ]
+  },
+  "153b093efd": {
+   "verdict": "pass",
+   "why": "Sound. Vafthrudnismal 54-55. All four are things that few but Odin could know, and the lost son points to the key. He asks the giant none of the other three.",
+   "sources": [
+    "https://www.voluspa.org/vafthrudnismal51-55.htm"
+   ]
+  },
+  "485aae126f": {
+   "verdict": "pass",
+   "why": "Sound. The cave and the giantess, the charge of stinginess, the bet, the dogs, the two fires and the eight nights are all in the prose of Grimnismal, which calls the charge a slander. The king is told of a sorcerer and not of Odin.",
+   "sources": [
+    "https://www.voluspa.org/grimnismal1-5.htm"
+   ]
+  },
+  "9c20ee81b3": {
+   "verdict": "pass",
+   "why": "The blind reader asked why Odin turned on him. Saxo, book 7: in return for the hard skin Harald promised Odin all the souls that his sword drove out of their bodies. That shows what Odin wanted of him, and it does not give the killing away, since the rival 'took his life as the price' gains most by it. 'Never says why' is true of Harald (book 8: Brun is unmoved and gives no reason) and of Sigmund in the Volsunga saga. Odin's hall is left out, because what he gathers the warriors for is a core item of valhalla-and-the-valkyries. Two small cuts keep it at 928 characters.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "for years, and then turns against him.",
+     "new": "for years, then turns against him, and never says why."
+    },
+    {
+     "where": "question",
+     "old": "that no steel could hurt him, and taught him to line up his army in the shape of a wedge.",
+     "new": "that no steel could hurt him, and in return Harald promised him the souls of all who fell to his sword. Odin also taught him to line up his army like a wedge."
+    },
+    {
+     "where": "question",
+     "old": "Then it came to him who his driver was, and he begged",
+     "new": "Then he guessed who his driver was, and begged"
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Danish_History/Book_VII",
+    "https://en.wikisource.org/wiki/The_Danish_History/Book_VIII",
+    "https://en.wikipedia.org/wiki/Harald_Wartooth"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "for years, and then turns against him.",
+     "new": "for years, then turns against him, and never says why."
+    },
+    {
+     "where": "question",
+     "old": "that no steel could hurt him, and taught him to line up his army in the shape of a wedge.",
+     "new": "that no steel could hurt him, and in return Harald promised him the souls of all who fell to his sword. Odin also taught him to line up his army like a wedge."
+    },
+    {
+     "where": "question",
+     "old": "Then it came to him who his driver was, and he begged",
+     "new": "Then he guessed who his driver was, and begged"
+    }
+   ],
+   "was": "0f39a8a423"
+  }
+ }
+}
