@@ -62,29 +62,6 @@
    ],
    "was": "915e092256"
   },
-  "ad520b221e": {
-   "verdict": "pass",
-   "why": "Mended as the lead asked: what the farmer wanted the hedge for is told, so a hedge that feeds the deer no longer fits. The glossary of the forests project at Oxford: cleared land might have only small ditches and low hedges, so that the deer could pass.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "If he did get leave to clear a field, he could plant a hedge around it. But",
-     "new": "If he did get leave to clear a field, he wanted a hedge around it, to keep beasts out of his wheat. He could plant one. But"
-    }
-   ],
-   "sources": [
-    "https://info.sjc.ox.ac.uk/forests/glossary.htm",
-    "https://ptes.org/hedgerow/a-history-of-hedgerows/"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "If he did get leave to clear a field, he could plant a hedge around it. But",
-     "new": "If he did get leave to clear a field, he wanted a hedge around it, to keep beasts out of his wheat. He could plant one. But"
-    }
-   ],
-   "was": "ef30abc45c"
-  },
   "f6795742ea": {
    "verdict": "pass",
    "why": "No historian whom I could open says outright what country people believed. Hobsbawm says it of the tales: the robber is no enemy of the king, the fount of justice, and the king hunts him on the word of evil counselors such as the sheriff; and he takes this picture of the robber for the country people's own. So the stem now says whose reading it is.",
@@ -236,6 +213,37 @@
     }
    ],
    "was": "0506f0e02f"
+  },
+  "ad520b221e": {
+   "verdict": "pass",
+   "why": "Mended as the lead asked: what the farmer wanted the hedge for is told, so a hedge that feeds the deer no longer fits. The glossary of the forests project at Oxford: cleared land might have only small ditches and low hedges, so that the deer could pass.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "If he did get leave to clear a field, he could plant a hedge around it. But",
+     "new": "If he did get leave to clear a field, he wanted a hedge around it, to keep beasts out of his wheat. He could plant one. But"
+    }
+   ],
+   "sources": [
+    "https://info.sjc.ox.ac.uk/forests/glossary.htm",
+    "https://ptes.org/hedgerow/a-history-of-hedgerows/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "If he did get leave to clear a field, he could plant a hedge around it. But",
+     "new": "If he did get leave to clear a field, he wanted a hedge around it, to keep beasts out of his wheat. He could plant one. But"
+    }
+   ],
+   "was": "ef30abc45c",
+   "late_mend": [
+    {
+     "where": "choice",
+     "old": "So full of leaves that the deer could feed on it",
+     "new": "So thorny that no deer would try to get through it"
+    }
+   ],
+   "was_late": "ad520b221e"
   }
  }
 }
