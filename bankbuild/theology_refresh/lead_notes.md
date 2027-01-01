@@ -55,6 +55,11 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - Priam's kind words to Helen on the wall (Iliad 3) are a key of `how-the-trojan-war-began`: `hector-and-priam` must not key them again.
 - `wise-king-solomon`: the ark question may keep its trivia twin (the trivia question is about a film and asks the name).
 - `odysseus-comes-home`: no stem may say that he came home with none of his ships or men; that is the key of 8d25715517 in `odysseus-and-the-monsters`.
+- `antigone`: `persephone-and-the-land-of-the-dead` keys that the unburied could not cross to the other dead. Antigone may say so in a stem, and
+  asks instead what the king's law and the sister each owed the dead.
+- `ragnarok`: `idunns-apples` keys Freyr's sword (what he gave away, and that it fought by itself); do not key it again.
+- `the-cattle-raid-of-cooley`: `cu-chulainn-the-hound-of-ulster` (6th grade) keys what Macha's curse did to the men of Ulster, and the bargain of one man at a time
+  at the river crossing. The 9th-grade unit may tell both in its stems, and asks for the next thing: why she cursed them, what the bargain cost him.
 
 ## For the pick (which of the ten to leave out)
 - `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.
