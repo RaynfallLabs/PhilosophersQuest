@@ -93,6 +93,8 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `queen-esther`: what was done for Mordecai (nothing) is the lightest.
 - `by-the-rivers-of-babylon`: Jeremiah's burned scroll (07f33f6fde) is the lightest; the question on the wall hints at the one on what Nehemiah asked for.
 - `people-who-met-jesus`: Nicodemus (673f2d4457) is the lightest; the needle's eye (its stem) hints at the rich young man (33803b1838).
+- `after-easter`: Peter's "nine o'clock in the morning" (now 78c6759768) is the lightest; doubting Thomas as a saying leans on the two Thomas scenes.
+- `the-first-christians`: the widows' food (1afec9f26d) is the lightest.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
