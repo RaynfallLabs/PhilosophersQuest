@@ -1,15 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "6ba4656fc9: no scene reader has read this stem",
-  "1d683b7eb5: no scene reader has read this stem",
-  "0e9418f154: no scene reader has read this stem",
-  "1049da9b8b: no scene reader has read this stem",
-  "a3649b6ad8: no scene reader has tried these choices: ['That wisdom always has to be paid for', 'That a god with one eye could not see everything', 'That it would be better for him not to know']",
-  "ee73d25c07: no scene reader has read this stem",
-  "1ebc6514c8: no scene reader has read this stem",
-  "eece8a966f: no scene reader has read this stem",
-  "c469754b47: no scene reader has read this stem"
+  "f05d9ab7d3: no scene reader has read this stem"
  ],
  "questions": {
   "6ba4656fc9": {
@@ -52,11 +44,11 @@
    ],
    "flag": []
   },
-  "a3649b6ad8": {
+  "f05d9ab7d3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(165>85)"
+    "voice: too_long(168>85)"
    ],
    "flag": []
   },
@@ -68,7 +60,7 @@
    ],
    "flag": []
   },
-  "1ebc6514c8": {
+  "c00aec2a89": {
    "fail": [],
    "warn": [],
    "info": [
@@ -93,5 +85,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 1
 }

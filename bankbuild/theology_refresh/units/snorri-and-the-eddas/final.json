@@ -115,10 +115,10 @@
    "tier": 5,
    "topic": "snorri-and-the-eddas",
    "strand": "norse",
-   "question": "\"Alone I sat when the Old One sought me,\" says a wise woman in the Voluspa, an old Norse poem. The Old One was Odin, the chief of the gods, and he wanted to know how the world would end. Long before, he had come to a well with wisdom in its water, and had paid for one drink of it with an eye. Now he looked into the woman's eyes. What did he want to ask her, she said, and why was he putting her to the test? The poem does not give one word of his. She went straight on: \"Odin, I know where thine eye is hidden.\" It lay deep in the well, she said, and every morning the keeper of the well drank his mead from it. Then Odin gave her rings and necklaces, and she spoke of what was to come. But he had not come to her about his eye. What had she shown him by speaking of it?",
+   "question": "\"Alone I sat when the Old One sought me,\" says a wise woman in the Voluspa, an old Norse poem. The Old One was Odin, the chief of the gods, and he wanted to know how the world would end. Long before, he had come to a well with wisdom in its water, and had paid for one drink of it with an eye. Now he looked into the woman's eyes. What did he want to ask her, she said, and why was he putting her to the test? The poem does not give one word of his. She went straight on: \"Odin, I know where thine eye is hidden.\" He had hidden it himself, deep in the well, she said, and every morning the keeper of the well drank his mead from it. Then Odin gave her rings and necklaces, and she spoke of what was to come. But he had not come to her about his eye. What had she shown him by speaking of it?",
    "answer": "That she knew things which nobody had told her",
    "choices": [
-    "That wisdom always has to be paid for",
+    "That she pitied him for what he had lost",
     "That a god with one eye could not see everything",
     "That she knew things which nobody had told her",
     "That it would be better for him not to know"
@@ -159,7 +159,7 @@
    "tier": 5,
    "topic": "snorri-and-the-eddas",
    "strand": "norse",
-   "question": "\"Do not strike!\" said Snorri Sturluson. He was the Icelander who wrote down the tales of the Norse gods, and the lives of the kings of Norway as well. In those lives a man can die with a joke. One of them pulls an arrow out of his own side, says that the king has fed his men well, leans back, and is dead. Now it was Snorri's own turn. The king of Norway had given orders that he was to be seized, or killed. His enemies came to his house in the night, and five of them found him in the cellar. One told another to strike. Snorri said that he must not. The man was told again, Snorri said the same again, and he never said anything more. We have this from a saga by his own nephew and pupil, who was not there. People who loved a great man have sometimes put a fine speech into his mouth that he never made. Suppose a reader thinks that the nephew did so here, to do his uncle honor. What is the best answer to him?",
+   "question": "\"Do not strike!\" said Snorri Sturluson. He was the Icelander who wrote down the tales of the Norse gods, and the lives of the kings of Norway as well. In those lives a man can die with a joke. One of them pulls an arrow out of his own side, says that the king has fed his men well, leans back, and is dead. Now it was Snorri's own turn. The king of Norway had given orders that he was to be seized, or killed. His enemies came to his house in the night, and five of them found him in the cellar. One told another to strike. Snorri said that he must not. The man was told again, Snorri said the same again, and he never said anything more. We have this from a saga that his own nephew and pupil wrote many years later. People who loved a great man have sometimes put a fine speech into his mouth that he never made. Suppose a reader thinks that the nephew did so here, to do his uncle honor. What is the best answer to him?",
    "answer": "The nephew would have made up nobler words than these",
    "choices": [
     "The nephew loved Snorri, and would tell no lies about him",
@@ -243,10 +243,6 @@
    "old_hash": "091e098d94",
    "why": "The context now gives the link that Snorri's words have: one Norse word meant both a count and talk. 'Later stole' gave an order of events that Snorri does not give."
   },
-  "a3649b6ad8": {
-   "old_hash": "a3649b6ad8",
-   "why": "Three choices answered nothing that was asked. They now take up the price, the one eye and the dark news. The judge's 'the keeper of the well had given his secret away' is not used, for nothing in the stem shut it out."
-  },
   "ee73d25c07": {
    "old_hash": "8e05b42d79",
    "why": "'He could even make the dead talk' handed over the key. Both old copies have 'must she': the stem now says that she speaks these words of herself. 'Never says who she is' is softened."
@@ -254,11 +250,15 @@
   "c469754b47": {
    "old_hash": "2e699b9436",
    "why": "'It is said to have lain in a farmhouse' had nothing behind it, and three choices fell at once. The stem now gives what the bishop believed, and asks for his mistake. Snorri's death and 1971 are told in other questions now, so both are out of this one."
+  },
+  "f05d9ab7d3": {
+   "old_hash": "a3649b6ad8",
+   "why": "Three choices answered nothing that was asked. They now take up the price, the one eye and the dark news. The judge's 'the keeper of the well had given his secret away' is not used, for nothing in the stem shut it out."
   }
  },
  "added": {
-  "1ebc6514c8": "Replaces Heimdall's head: Snorri's death, and how far to believe the nephew who wrote of it. Facts F43, F45, F46, F47.",
-  "eece8a966f": "Replaces the four made-up finds: the day in 1971 when the two books came home to Iceland. Facts F42, F44, F50, F51, F52, F53."
+  "eece8a966f": "Replaces the four made-up finds: the day in 1971 when the two books came home to Iceland. Facts F42, F44, F50, F51, F52, F53.",
+  "c00aec2a89": "Replaces Heimdall's head: Snorri's death, and how far to believe the nephew who wrote of it. Facts F43, F45, F46, F47."
  },
  "dropped": [
   {

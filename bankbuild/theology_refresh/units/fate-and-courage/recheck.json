@@ -1,0 +1,265 @@
+{
+ "unit": "fate-and-courage",
+ "questions": {
+  "7c81d0fa0a": {
+   "verdict": "pass",
+   "why": "Opened in two translations. Hagen: \"my hand shall never touch you in the fight\"; and \"E'en though complete thou slayest them from out Burgundian land\". Volker, another of the guests, promises the same peace. Gernot kills him with the sword that was his gift.",
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/1151/pg1151.txt",
+    "https://www.gutenberg.org/files/7321/7321.txt"
+   ]
+  },
+  "384c582a60": {
+   "verdict": "pass",
+   "why": "He now rides among them, as the poem has it, and Byrhtwold's speech is out of the context. Offa's reason is the key.",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Battle_of_Maldon",
+    "https://oldenglishpoetry.camden.rutgers.edu/battle-of-maldon/"
+   ]
+  },
+  "727daafd7a": {
+   "verdict": "pass",
+   "why": "The cook is gone, the poem is called one of two, and the snake is given to the saga. The key is stanza 28.",
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Atlakvitha_en_Gr%C3%B6nlenzka"
+   ]
+  },
+  "55ff14138b": {
+   "verdict": "pass",
+   "why": "Thin: an old man who speaks \"about himself\" could want to die in battle and not in his bed. His last words are of both: \"Here lies our lord\", and he means to lie beside him. The stem now says so. Nobody in the poem as we have it speaks of help, so the stem can say that too. Two rivals now have the lord in them (to guard him until help came; to carry him home, where the stem has him say that he would not go). The key loses its tender words, which no rival had and which the stem had not prepared; they stand in the context in his own words. \"Nobody there thinks so\" was a guess at their minds.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "one after another says why he will not leave.",
+     "new": "one after another says why he will not leave, and none of them says that help is coming."
+    },
+    {
+     "where": "question",
+     "old": "But he had one thing more to say, and it was about himself.",
+     "new": "But he had one thing more to say, about his dead lord and about himself."
+    },
+    {
+     "where": "choices",
+     "old": "To be the last of them still on his feet",
+     "new": "To guard his lord until help came"
+    },
+    {
+     "where": "choices",
+     "old": "To have a poet tell of him one day",
+     "new": "To carry his lord home again"
+    },
+    {
+     "where": "choices",
+     "old": "To lie beside the man he loved so well",
+     "new": "To fall there, and lie beside his lord"
+    },
+    {
+     "where": "context",
+     "old": "He does not say that they will win, and nobody there thinks so.",
+     "new": "He does not say that they will win, and nobody else there says it either."
+    }
+   ],
+   "sources": [
+    "https://oldenglishpoetry.camden.rutgers.edu/battle-of-maldon/",
+    "https://en.wikisource.org/wiki/The_Battle_of_Maldon"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "one after another says why he will not leave.",
+     "new": "one after another says why he will not leave, and none of them says that help is coming."
+    },
+    {
+     "where": "question",
+     "old": "But he had one thing more to say, and it was about himself.",
+     "new": "But he had one thing more to say, about his dead lord and about himself."
+    },
+    {
+     "where": "choices",
+     "old": "To be the last of them still on his feet",
+     "new": "To guard his lord until help came"
+    },
+    {
+     "where": "choices",
+     "old": "To have a poet tell of him one day",
+     "new": "To carry his lord home again"
+    },
+    {
+     "where": "choices",
+     "old": "To lie beside the man he loved so well",
+     "new": "To fall there, and lie beside his lord"
+    },
+    {
+     "where": "context",
+     "old": "He does not say that they will win, and nobody there thinks so.",
+     "new": "He does not say that they will win, and nobody else there says it either."
+    }
+   ],
+   "was": "219bcd2f0c"
+  },
+  "ecee1dfa67": {
+   "verdict": "pass",
+   "why": "Opened line by line: the scarcity, Malcolm the thrall sent to Kirkby to steal food, the guests, the slap and her words then, the hair in which she could hide herself, \"Does aught lie on it?\", \"My life lies on it\", the slap called to mind, \"a long while or a short\"; Thorwald and Glum each struck her, and Thiostolf, her foster-father, killed them both. One clause was loose: the saga says that she \"was glad to see Gunnar when he came home\", not that she was glad of his breaking the settlement.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and he had stayed, and his wife, Hallgerda, had been glad of it.",
+     "new": "and had turned back, and his wife, Hallgerda, had been glad to see him."
+    }
+   ],
+   "sources": [
+    "https://www.sagadb.org/brennu-njals_saga.en"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and he had stayed, and his wife, Hallgerda, had been glad of it.",
+     "new": "and had turned back, and his wife, Hallgerda, had been glad to see him."
+    }
+   ],
+   "was": "c29b3e0fb0"
+  },
+  "97bc8b5a7d": {
+   "verdict": "pass",
+   "why": "Read as clear. The poem has him say, after the crafty words and the spear: \"You have grown so old because you always practice treachery\" (\"With untruth art thou come to old age\"), and then that sailors told him of his father's death. The stem gives the sailors first but claims no order. \"Never once fought fair\" was narrower than the old words; the key is now nearer to them.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "never once fought fair",
+     "new": "always fought by treachery"
+    }
+   ],
+   "sources": [
+    "https://crab.rutgers.edu/users/rushing/HLIED.html",
+    "https://sourcebooks.web.fordham.edu/source/830hildebrandslied.asp"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "never once fought fair",
+     "new": "always fought by treachery"
+    }
+   ],
+   "was": "97bc8b5a7d"
+  },
+  "fbb3d5caf2": {
+   "verdict": "pass",
+   "why": "Thin: a fall from a horse is a bad sign in many old tales. In the saga, English and Icelandic, he says not one word about it, and speaks only of what he sees. The stem now says both. The warning would then be dead on sight, so another rival stands there: that he might never see his home again, which Njal's words in the stem speak against.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Then he said that he was going back, and would not leave at all.",
+     "new": "He said nothing about the fall. He spoke of what he saw from there, and he said that he was going back, and would not leave at all."
+    },
+    {
+     "where": "choices",
+     "old": "His horse's fall had been a warning not to sail",
+     "new": "He might never see his home again if he sailed"
+    }
+   ],
+   "sources": [
+    "https://www.sagadb.org/brennu-njals_saga.en",
+    "https://www.sagadb.org/brennu-njals_saga.is"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Then he said that he was going back, and would not leave at all.",
+     "new": "He said nothing about the fall. He spoke of what he saw from there, and he said that he was going back, and would not leave at all."
+    },
+    {
+     "where": "choices",
+     "old": "His horse's fall had been a warning not to sail",
+     "new": "He might never see his home again if he sailed"
+    }
+   ],
+   "was": "cbc8180acb"
+  },
+  "b4f371fd30": {
+   "verdict": "pass",
+   "why": "Thin: a reader could not see what the two were to each other. The saga tells it, when nobody is in danger yet (Dasent ch. 108, Icelandic ch. 109): \"Njal had taken as his foster-child, Thord, the son of Kari\"; \"Njall hafdi tekid til fosturs son Kara\". So the boy was being brought up in their house. That he slept in her bed is not in the saga. The stem now has the first, and also that he did not ask to fight, which is so: he speaks only of her promise, and lets her carry him to the bed.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "But her little grandson was not going to burn, she told the boy, and she would take him out. He would not go.",
+     "new": "But there was a small boy in the house, her grandson, whom she and Njal were bringing up. He was not going to burn, she told him, and she would take him out. He did not ask to fight beside the men, but he would not go."
+    }
+   ],
+   "sources": [
+    "https://www.sagadb.org/brennu-njals_saga.en",
+    "https://www.sagadb.org/brennu-njals_saga.is"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "But her little grandson was not going to burn, she told the boy, and she would take him out. He would not go.",
+     "new": "But there was a small boy in the house, her grandson, whom she and Njal were bringing up. He was not going to burn, she told him, and she would take him out. He did not ask to fight beside the men, but he would not go."
+    }
+   ],
+   "was": "4c0e4648a3"
+  },
+  "b78d5e94f4": {
+   "verdict": "pass",
+   "why": "Gap: nothing showed which part he minded most. The poem has him say it (stanza 40): \"Most evil it seems ... Not of my will shall I cheat with wiles / The heroes' maiden whom noblest I hold\"; Thorpe: \"To me that seems worst\". The stem now gives the clue of Oedipus, who most feared what he himself would do, and it is out of the context. The rival on living with the news was no part of the news: in its place is the one he loved turning against him, which Gripir does foretell (45, \"herself to avenge\") and which is done to him.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "In the end his own wife's brothers",
+     "new": "She would want revenge for it, and in the end his own wife's brothers"
+    },
+    {
+     "where": "question",
+     "old": "and he had said so. Which was it?",
+     "new": "and he had said so. In this he was like Oedipus, who had most feared what he himself would do. Which part was it?"
+    },
+    {
+     "where": "choices",
+     "old": "That he had to live on, and know it all",
+     "new": "That the one he loved would turn against him"
+    },
+    {
+     "where": "context",
+     "old": "though he would never do such a thing of his own will.",
+     "new": "though he would never of his own will cheat the woman whom he held the noblest of all."
+    },
+    {
+     "where": "context",
+     "old": "So he was like Oedipus in one thing. Each of them dreaded most what he himself would do. One ran from it, and the other rode to meet it, and it came to both.",
+     "new": "Oedipus ran from his fate, and Sigurd rode to meet it, and it came to both."
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Gripisspo",
+    "https://www.gutenberg.org/cache/epub/14726/pg14726.txt"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "In the end his own wife's brothers",
+     "new": "She would want revenge for it, and in the end his own wife's brothers"
+    },
+    {
+     "where": "question",
+     "old": "and he had said so. Which was it?",
+     "new": "and he had said so. In this he was like Oedipus, who had most feared what he himself would do. Which part was it?"
+    },
+    {
+     "where": "choices",
+     "old": "That he had to live on, and know it all",
+     "new": "That the one he loved would turn against him"
+    },
+    {
+     "where": "context",
+     "old": "though he would never do such a thing of his own will.",
+     "new": "though he would never of his own will cheat the woman whom he held the noblest of all."
+    },
+    {
+     "where": "context",
+     "old": "So he was like Oedipus in one thing. Each of them dreaded most what he himself would do. One ran from it, and the other rode to meet it, and it came to both.",
+     "new": "Oedipus ran from his fate, and Sigurd rode to meet it, and it came to both."
+    }
+   ],
+   "was": "bdfd74cfea"
+  }
+ }
+}
