@@ -1,0 +1,133 @@
+{
+ "unit": "how-the-trojan-war-began",
+ "questions": {
+  "ed890c6546": {
+   "verdict": "pass",
+   "why": "Sound: Hyginus 92 (kept out, and threw an apple through the door) and Apollodorus E.3.2. No telling read has a rival.",
+   "sources": [
+    "https://topostext.org/work/206",
+    "https://www.theoi.com/Text/ApollodorusE.html"
+   ]
+  },
+  "f3e4a7ad17": {
+   "verdict": "pass",
+   "why": "Sound: Lucian has Zeus say that the other two would hate him. No telling read has the oath, the prophecy or the anger.",
+   "sources": [
+    "https://www.theoi.com/Text/LucianDialoguesGods1.html",
+    "https://grokipedia.com/page/Judgement_of_Paris"
+   ]
+  },
+  "15e886e04a": {
+   "verdict": "pass",
+   "why": "Sound: Apollodorus 3.12.5. The stem says that the king did not mean the baby to live, and \"best-known telling\" shuts out the late farm versions.",
+   "sources": [
+    "https://www.theoi.com/Text/Apollodorus3.html"
+   ]
+  },
+  "798fb9aefa": {
+   "verdict": "pass",
+   "why": "Sound: Hyginus 92, Apollodorus E.3.2-3, and Lucian, where Paris himself objects that she is married.",
+   "sources": [
+    "https://topostext.org/work/206",
+    "https://www.theoi.com/Text/ApollodorusE.html",
+    "https://www.theoi.com/Text/LucianDialoguesGods1.html"
+   ]
+  },
+  "900258b95d": {
+   "verdict": "pass",
+   "why": "Sound: Apollodorus E.3.28-29 and Iliad 11.122-142. \"In one old telling\" covers the Cypria, where the envoys go later.",
+   "sources": [
+    "https://www.theoi.com/Text/ApollodorusE.html",
+    "https://www.theoi.com/Text/HomerIliad11.html",
+    "https://www.theoi.com/Text/EpicCycle.html"
+   ]
+  },
+  "896ced83fe": {
+   "verdict": "pass",
+   "why": "Sound: Marlowe's line on Helen. The context now says that the ships in the list add up to more than a thousand.",
+   "sources": [
+    "https://www.gutenberg.org/files/779/779-h/779-h.htm",
+    "https://en.wikipedia.org/wiki/Catalogue_of_Ships"
+   ]
+  },
+  "107e0136f1": {
+   "verdict": "pass",
+   "why": "Iliad 4.7-36 and 24.25-30 and Hyginus 92 bear out the key. Thin: the key spoke of enemies, and the stem had no war. The mend tells of the war and where it came from, and says no more of Helen than two other stems do. With Helen in the stem, \"no woman would love him\" was dead; the new rival takes up the line that nobody else in Troy had a part in it. It is false: Philoctetes shot Paris late in the war, and Troy was destroyed (Apollodorus E.5).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Nobody else in Troy had had any part in it.",
+     "new": "Her gift was Helen, a queen in Greece, and the Greeks brought an army to Troy to take her back. Nobody else in Troy had had any part in his choice."
+    },
+    {
+     "where": "choices",
+     "old": "They took away Paris's good looks, so that no woman would love him",
+     "new": "They had Paris killed, and left the rest of Troy alone"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad4.html",
+    "https://www.theoi.com/Text/HomerIliad24.html",
+    "https://topostext.org/work/206",
+    "https://www.theoi.com/Text/ApollodorusE.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Nobody else in Troy had had any part in it.",
+     "new": "Her gift was Helen, a queen in Greece, and the Greeks brought an army to Troy to take her back. Nobody else in Troy had had any part in his choice."
+    },
+    {
+     "where": "choices",
+     "old": "They took away Paris's good looks, so that no woman would love him",
+     "new": "They had Paris killed, and left the rest of Troy alone"
+    }
+   ],
+   "was": "62f859e665"
+  },
+  "3f0eb8e065": {
+   "verdict": "pass",
+   "why": "Iliad 3.146-175 bears out the key. Gap: taking sides in a war is not beginning it, and Paris fitted as well. The mend puts in how the Greeks said that it began (the Cypria; Apollodorus E.3.2): the goddesses' quarrel, and the promise of Helen. Paris stays a fair rival, for he chose, and he has her. To make room, the line that the tellers never agreed about her going moves to the context. A scene reader should read it again.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "The tellers never agreed whether she had gone gladly or been carried off. The Greeks came",
+     "new": "The Greeks came"
+    },
+    {
+     "where": "question",
+     "old": "In Homer's poem the gods took sides in this war, and came down to fight in it. One day Helen came up",
+     "new": "It all began, the Greeks told, when three goddesses quarreled over who was the most beautiful, and one promised Helen to Paris if he chose her. In Homer's poem, Helen came up"
+    },
+    {
+     "where": "context",
+     "old": "Helen blamed herself: she told the king that she wished she had died before she came to Troy.",
+     "new": "Helen blamed herself: she told the king that she wished she had died before she came to Troy. The tellers never agreed whether she had gone gladly or been carried off."
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad3.html",
+    "https://www.theoi.com/Text/EpicCycle.html",
+    "https://www.theoi.com/Text/ApollodorusE.html"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "The tellers never agreed whether she had gone gladly or been carried off. The Greeks came",
+     "new": "The Greeks came"
+    },
+    {
+     "where": "question",
+     "old": "In Homer's poem the gods took sides in this war, and came down to fight in it. One day Helen came up",
+     "new": "It all began, the Greeks told, when three goddesses quarreled over who was the most beautiful, and one promised Helen to Paris if he chose her. In Homer's poem, Helen came up"
+    },
+    {
+     "where": "context",
+     "old": "Helen blamed herself: she told the king that she wished she had died before she came to Troy.",
+     "new": "Helen blamed herself: she told the king that she wished she had died before she came to Troy. The tellers never agreed whether she had gone gladly or been carried off."
+    }
+   ],
+   "was": "737f8eacd4"
+  }
+ }
+}

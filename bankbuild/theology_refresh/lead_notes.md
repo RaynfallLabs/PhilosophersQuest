@@ -54,9 +54,10 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
   prayer, and the gates of Gaza take its place. Then the gates go out of the stem of 28f369aae4.
 - Priam's kind words to Helen on the wall (Iliad 3) are a key of `how-the-trojan-war-began`: `hector-and-priam` must not key them again.
 - `wise-king-solomon`: the ark question may keep its trivia twin (the trivia question is about a film and asks the name).
+- `odysseus-comes-home`: no stem may say that he came home with none of his ships or men; that is the key of 8d25715517 in `odysseus-and-the-monsters`.
 
 ## For the pick (which of the ten to leave out)
-- `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (draft hash 1ea5075b04) is the one to leave out: its stem tells why Helen was not hers to give.
+- `how-the-trojan-war-began`: the question on Menelaus asking for Helen back (now 900258b95d) is the one to leave out: its stem tells why Helen was not hers to give.
 - `wise-king-solomon`: David has Solomon crowned (now f1623ea9ec) is the one to leave out.
 - `saint-nicholas-saint-george-and-saint-christopher`: leave out the patron-of-travelers question (the heavy-child stem
   gives its key away) and one of the two on Martin's cloak (the dream's stem gives the first one's key away).
