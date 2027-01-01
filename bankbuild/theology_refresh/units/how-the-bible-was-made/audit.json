@@ -1,0 +1,35 @@
+{
+ "unit": "how-the-bible-was-made",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "a97a52c4ab",
+   "rule": 7,
+   "severity": "medium",
+   "what": "They took seven years over it.",
+   "fix": "It took them seven years."
+  },
+  {
+   "where": "f556ea06a0",
+   "rule": 7,
+   "severity": "low",
+   "what": "the Greek word that fitted it exactly",
+   "fix": "the Greek word that fit it exactly"
+  },
+  {
+   "where": "9aa63f08a4",
+   "rule": 7,
+   "severity": "low",
+   "what": "without a bishop's leave",
+   "fix": "without a bishop's permission"
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "and fitted what they had been taught",
+   "fix": "and fit what they had been taught"
+  }
+ ],
+ "applied": true
+}

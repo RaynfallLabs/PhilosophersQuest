@@ -171,27 +171,6 @@
   "needs": "",
   "mended": "read before a small mend by the re-checker"
  },
- "bf68093938": {
-  "retell": "The king had Naoise killed and took Deirdre, who sat grieving for a year. He asked her what she hated most, and she said 'You and Eogan', the man who did the killing. The king used her answer against her. I am asked what he did.",
-  "guessed": [
-   "Nothing that matters. That he wants to hurt her is clear from 'turned her answer against her'."
-  ],
-  "could_be": [
-   "he gave her to Eogan, to live with him",
-   "he made her ride between the two of them or eat with them both each day",
-   "he had her killed by Eogan"
-  ],
-  "fits": {
-   "He shut her away again, and let her see nobody at all": "no, because that would spare her the sight of the two men whom she hated",
-   "He married her the very next day, though she wept at it": "no, because he had taken her for himself already, and it uses only half of her answer",
-   "He gave her to Eogan, to live with him for a year": "could be, and it fits best: it uses the name that she gave him",
-   "He sent Eogan away for a year, and asked her once again": "no, because that is a kindness and does not turn her answer against her"
-  },
-  "left_asking": "What did Deirdre do then? I want to know it, but the answer stands by itself.",
-  "verdict": "clear",
-  "needs": "",
-  "mended": "read before a small mend by the re-checker"
- },
  "eb3a25232f": {
   "retell": "Diarmuid once ran off with Grainne, who was to marry his chief Finn. Years later they are at peace. One morning Diarmuid follows a hound's cry up a mountain and finds Finn alone. Finn says a boar that has killed thirty of his men is coming up and they should both go. Diarmuid says he will not leave a hill for fear of a boar. Then Finn tells him of an old curse: this boar will be his death, and he is bound never to hunt one. Diarmuid did not know; Finn did, and let the hunt go on anyway. Finn refuses him a hound and leaves. Diarmuid sees that Finn set the hunt up to kill him. He could still walk away, but he stays, and I am asked what reason he gives at this point.",
   "guessed": [
@@ -213,6 +192,27 @@
    "If he left, Finn would have the glory of killing it": "no, or hardly: Finn has said to leave the hill to the boar and has gone away himself, so he is not about to kill it. Finn's men are out after it, but the stem shows no rivalry over the kill."
   },
   "left_asking": "none that matters more. I do wonder who laid the curse and why, but I do not need it to follow why he stays. detail: no",
+  "verdict": "clear",
+  "needs": ""
+ },
+ "bf68093938": {
+  "retell": "The king of Ulster had Deirdre's man Naoise killed by Eogan and took her. She grieves for a year. He asks what she hates most; she says him and Eogan. He turns the answer against her.",
+  "guessed": [
+   "That he uses Eogan to hurt her."
+  ],
+  "could_be": [
+   "He gave her to Eogan",
+   "He said that she would spend the next year with Eogan",
+   "He made her live with both of them in turn",
+   "He had her killed by Eogan"
+  ],
+  "fits": {
+   "He sent Eogan away for a year, and asked her once again": "no, because that would please her and not turn her words against her",
+   "He gave her to Eogan, to live with him for a year": "could be, and it makes her answer into her punishment",
+   "He married her the very next day, though she wept at it": "could be as a cruelty, but it leaves Eogan out",
+   "He shut her away again, and let her see nobody at all": "could be as a cruelty, but it leaves Eogan out"
+  },
+  "left_asking": "none",
   "verdict": "clear",
   "needs": ""
  }

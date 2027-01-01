@@ -68,29 +68,6 @@
     "https://grokipedia.com/page/Easter"
    ]
   },
-  "dc73c4de75": {
-   "verdict": "pass",
-   "why": "Luke 23:34, word for word, and it is the only reason that he gives. The moral tell is gone: all four reasons are merciful. The scene reader asks what they did not know. The stem cannot say it without printing the key, so a sentence in the context does (so Bengel, Barnes, Gill and the Cambridge Bible).",
-   "mend": [
-    {
-     "where": "context",
-     "old": "for they don't know what they are doing,\" he said.",
-     "new": "for they don't know what they are doing,\" he said. Christians take this to mean that the men did not know who he was."
-    }
-   ],
-   "sources": [
-    "https://www.biblegateway.com/passage/?version=WEB&search=Luke+23%3A26-56",
-    "https://biblehub.com/commentaries/luke/23-34.htm"
-   ],
-   "mended": [
-    {
-     "where": "context",
-     "old": "for they don't know what they are doing,\" he said.",
-     "new": "for they don't know what they are doing,\" he said. Christians take this to mean that the men did not know who he was."
-    }
-   ],
-   "was": "dc73c4de75"
-  },
   "bb6eb11cf6": {
    "verdict": "pass",
    "why": "Luke 23:54-24:1 gives the Sabbath as what kept them, and the commentaries know of no law against going to a tomb; relatives visited in the first three days. But the scene reader is right that the rival about the law fits the stem word for word. 'A Saturday' gives the reader the fact that points to the day of rest, and does not print the key.",
@@ -116,6 +93,42 @@
     }
    ],
    "was": "6fc7b9f695"
+  },
+  "35843b8302": {
+   "verdict": "pass",
+   "why": "Luke 23:34, word for word, and it is the only reason that he gives. The moral tell is gone: all four reasons are merciful. The scene reader asks what they did not know. The stem cannot say it without printing the key, so a sentence in the context does (so Bengel, Barnes, Gill and the Cambridge Bible).",
+   "mend": [
+    {
+     "where": "context",
+     "old": "for they don't know what they are doing,\" he said.",
+     "new": "for they don't know what they are doing,\" he said. Christians take this to mean that the men did not know who he was."
+    }
+   ],
+   "sources": [
+    "https://www.biblegateway.com/passage/?version=WEB&search=Luke+23%3A26-56",
+    "https://biblehub.com/commentaries/luke/23-34.htm"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "for they don't know what they are doing,\" he said.",
+     "new": "for they don't know what they are doing,\" he said. Christians take this to mean that the men did not know who he was."
+    }
+   ],
+   "was": "dc73c4de75",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "Jesus had healed the sick and had done no crime.",
+     "new": "Jesus had healed the sick and had done no crime, but to the soldiers he was one more criminal."
+    },
+    {
+     "where": "choices",
+     "old": "They were only doing what they were told",
+     "new": "They had never done such a thing before"
+    }
+   ],
+   "was_late": "dc73c4de75"
   }
  }
 }

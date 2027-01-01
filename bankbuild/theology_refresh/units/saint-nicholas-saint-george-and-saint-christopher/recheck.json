@@ -8,14 +8,6 @@
     "https://www.stnicholascenter.org/who-is-st-nicholas/stories-legends/classic-sources/michael-the-archimandrite"
    ]
   },
-  "605f3e2174": {
-   "verdict": "pass",
-   "why": "Sound. The name that sounded like the answer is out of the choices. The scene reader calls it thin because two choices say 'Dutch'; that rival is a fair mistake and is false (the name is Saint Nicholas in Dutch, not a word for a giver), and the context gives Sinterklaas. A clause to close it would hand over the key, so none is given.",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Santa_Claus",
-    "https://en.wikipedia.org/wiki/Sinterklaas"
-   ]
-  },
   "a713632565": {
    "verdict": "pass",
    "why": "Sound. He 'refused orders to sacrifice to pagan gods' and was beheaded. No version read has him let go, helped to escape or sent to a desert. His refusal now stands in the stem, so the brave choice no longer picks the key.",
@@ -114,6 +106,22 @@
     }
    ],
    "was": "97bc7b67d8"
+  },
+  "605f3e2174": {
+   "verdict": "pass",
+   "why": "Sound. The name that sounded like the answer is out of the choices. The scene reader calls it thin because two choices say 'Dutch'; that rival is a fair mistake and is false (the name is Saint Nicholas in Dutch, not a word for a giver), and the context gives Sinterklaas. A clause to close it would hand over the key, so none is given.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Santa_Claus",
+    "https://en.wikipedia.org/wiki/Sinterklaas"
+   ],
+   "late_mend": [
+    {
+     "where": "choices",
+     "old": "It is Dutch, and means a giver of gifts",
+     "new": "It comes from an old English word for a gift"
+    }
+   ],
+   "was_late": "605f3e2174"
   }
  }
 }

@@ -1,0 +1,35 @@
+{
+ "unit": "the-trial-and-the-cross",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "96c5858bf9",
+   "rule": 1,
+   "severity": "low",
+   "what": "tells its reader at the start who Jesus is, the Son of God.",
+   "fix": "tells its reader at the start that Jesus is the Son of God."
+  },
+  {
+   "where": "36a9ff97e3",
+   "rule": 7,
+   "severity": "low",
+   "what": "without its leave",
+   "fix": "without its permission"
+  },
+  {
+   "where": "6d69670d8b",
+   "rule": 7,
+   "severity": "low",
+   "what": "In his best known lines",
+   "fix": "In his best-known lines"
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "In his best known lines",
+   "fix": "In his best-known lines"
+  }
+ ],
+ "applied": true
+}

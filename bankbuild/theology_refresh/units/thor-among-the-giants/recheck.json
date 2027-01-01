@@ -68,7 +68,7 @@
     "https://www.voluspa.org/gylfaginning41-50.htm"
    ]
   },
-  "19b570fac8": {
+  "936bf752b9": {
    "verdict": "pass",
    "why": "The stem never says what Thor is to giants, so the reader had to supply the king's reason to fear him. Snorri's list of names for Thor has 'Adversary and Slayer of Giants and Troll-Women', and the Hymir poem calls him 'slayer of giants'. 'Enemy' is used and not 'killer', which would hand over 'He feared'; an enemy might as well want him shamed, so that choice stays live. 'While the giants looked on' goes out for room: the sentence on the paw still shows them watching.",
    "mend": [
@@ -91,7 +91,20 @@
      "new": "He set the god Thor, the giants' great enemy, three contests in his castle. Thor failed at each, and was ashamed."
     }
    ],
-   "was": "8bf088fbe6"
+   "was": "8bf088fbe6",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "had been a magic trick, and that he had done far better than he knew.",
+     "new": "had been a magic trick. Why he told him at all, the tale does not say."
+    },
+    {
+     "where": "context",
+     "old": "The tale does not say why he told the truth at all. ",
+     "new": ""
+    }
+   ],
+   "was_late": "19b570fac8"
   }
  }
 }

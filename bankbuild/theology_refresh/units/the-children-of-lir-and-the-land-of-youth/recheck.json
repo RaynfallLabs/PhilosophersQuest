@@ -150,7 +150,41 @@
    ],
    "was": "baecd056f5"
   },
-  "757245a4b4": {
+  "4502195b80": {
+   "verdict": "pass",
+   "why": "Joyce: he put forth his strength, and 'with the great strain the golden saddle-girth broke'. The stem now puts the strain on the saddle. The frightened horse goes: no text says that it stood firm, and in the older poem it does take fright, once he is down. No telling found has his arm break. Needs a blind reader: a new choice.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He leaned far down from the saddle, took hold of the stone with one hand and flung it far away.",
+     "new": "He leaned far down, with only the saddle to hold him, took hold of the stone with one hand, and with all his strength he flung it far away."
+    },
+    {
+     "where": "choices",
+     "old": "His horse took fright at the shouting, and threw him",
+     "new": "The great weight broke his arm, and he slid down"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
+    "http://fionnmaccumhail.montystoryteller.org/lay-oisin-land-youth.html",
+    "https://duchas.ie/en/cbes/4922259/4865039"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He leaned far down from the saddle, took hold of the stone with one hand and flung it far away.",
+     "new": "He leaned far down, with only the saddle to hold him, took hold of the stone with one hand, and with all his strength he flung it far away."
+    },
+    {
+     "where": "choices",
+     "old": "His horse took fright at the shouting, and threw him",
+     "new": "The great weight broke his arm, and he slid down"
+    }
+   ],
+   "was": "bd380be49b"
+  },
+  "3a08cab414": {
    "verdict": "pass",
    "why": "After the riders at the Bann the swans meet none of their own people again in Joyce or Lady Gregory (only Ebric, a young man of the shore), so the stem says so, and it leans against the father at his feast. The context says plainly that the tale never tells where they had gone.",
    "mend": [
@@ -192,41 +226,15 @@
      "new": "but where all his people had gone, the tale never tells."
     }
    ],
-   "was": "be0bda0043"
-  },
-  "4502195b80": {
-   "verdict": "pass",
-   "why": "Joyce: he put forth his strength, and 'with the great strain the golden saddle-girth broke'. The stem now puts the strain on the saddle. The frightened horse goes: no text says that it stood firm, and in the older poem it does take fright, once he is down. No telling found has his arm break. Needs a blind reader: a new choice.",
-   "mend": [
+   "was": "be0bda0043",
+   "late_mend": [
     {
      "where": "question",
-     "old": "He leaned far down from the saddle, took hold of the stone with one hand and flung it far away.",
-     "new": "He leaned far down, with only the saddle to hold him, took hold of the stone with one hand, and with all his strength he flung it far away."
-    },
-    {
-     "where": "choices",
-     "old": "His horse took fright at the shouting, and threw him",
-     "new": "The great weight broke his arm, and he slid down"
+     "old": "Lir's people had magic of their own, and they did not grow old and die as others do. But another people had beaten them in war and held the land now, so they lived apart, hidden by magic.",
+     "new": "Lir's people did not grow old and die as others do, but they could be killed. Another people had beaten them in war and held the land now, so they lived apart, hidden by magic."
     }
    ],
-   "sources": [
-    "https://www.gutenberg.org/cache/epub/38041/pg38041.txt",
-    "http://fionnmaccumhail.montystoryteller.org/lay-oisin-land-youth.html",
-    "https://duchas.ie/en/cbes/4922259/4865039"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "He leaned far down from the saddle, took hold of the stone with one hand and flung it far away.",
-     "new": "He leaned far down, with only the saddle to hold him, took hold of the stone with one hand, and with all his strength he flung it far away."
-    },
-    {
-     "where": "choices",
-     "old": "His horse took fright at the shouting, and threw him",
-     "new": "The great weight broke his arm, and he slid down"
-    }
-   ],
-   "was": "bd380be49b"
+   "was_late": "757245a4b4"
   }
  }
 }

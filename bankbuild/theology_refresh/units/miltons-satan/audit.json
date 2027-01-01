@@ -1,0 +1,28 @@
+{
+ "unit": "miltons-satan",
+ "verdict": "flag",
+ "flags": [
+  {
+   "where": "f2a7daf566",
+   "rule": 7,
+   "severity": "medium",
+   "what": "Then they had made it up, and had wept",
+   "fix": "Then they had made peace, and had wept"
+  },
+  {
+   "where": "2774dc67ae",
+   "rule": 7,
+   "severity": "low",
+   "what": "C. S. Lewis",
+   "fix": "C.S. Lewis"
+  },
+  {
+   "where": "card",
+   "rule": 7,
+   "severity": "low",
+   "what": "C. S. Lewis",
+   "fix": "C.S. Lewis"
+  }
+ ],
+ "applied": true
+}

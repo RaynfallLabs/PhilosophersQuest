@@ -34,28 +34,6 @@
     "https://norse-mythology.org/gods-and-creatures/the-aesir-gods-and-goddesses/thor/"
    ]
   },
-  "456470757f": {
-   "verdict": "pass",
-   "why": "Sound. Thjalfi's warning, the shield under his feet, the lightning, the throw from afar and the clay man are all in the text; no bog, taunt or lost hammer is. One clause was loose: the giant's whetstone did meet the hammer in the air, so 'nothing in front of him' says too much. It was the shield that he lacked.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "So there was nothing in front of him when Thor threw his hammer",
-     "new": "So he had no shield in front of him when Thor threw his hammer"
-    }
-   ],
-   "sources": [
-    "https://www.voluspa.org/skaldskaparmal21-30.htm"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "So there was nothing in front of him when Thor threw his hammer",
-     "new": "So he had no shield in front of him when Thor threw his hammer"
-    }
-   ],
-   "was": "9bc28a8d66"
-  },
   "1fc4953dcb": {
    "verdict": "pass",
    "why": "The scene reader's gap stood: nothing said that a bone holds food, and the marrow is a small detail. It is told in the stem now, and the turn of the tale is asked. Every version read (Snorri, Hurstwic, Skjalden, the comics on the Wikipedia page) has both goats alive and one lame in a hind leg; in none does one stay dead, do both rise sound, or does a bone point to the boy. The first judge feared that a leg bone spells a lame leg: two of the new choices are goats fully healed and a goat lost for good, so that both are live.",
@@ -140,6 +118,36 @@
     }
    ],
    "was": "48e9f99fbf"
+  },
+  "78d6c5e163": {
+   "verdict": "pass",
+   "why": "Sound. Thjalfi's warning, the shield under his feet, the lightning, the throw from afar and the clay man are all in the text; no bog, taunt or lost hammer is. One clause was loose: the giant's whetstone did meet the hammer in the air, so 'nothing in front of him' says too much. It was the shield that he lacked.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "So there was nothing in front of him when Thor threw his hammer",
+     "new": "So he had no shield in front of him when Thor threw his hammer"
+    }
+   ],
+   "sources": [
+    "https://www.voluspa.org/skaldskaparmal21-30.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "So there was nothing in front of him when Thor threw his hammer",
+     "new": "So he had no shield in front of him when Thor threw his hammer"
+    }
+   ],
+   "was": "9bc28a8d66",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "put his shield down on the ground and stood on it",
+     "new": "put his shield down on the stony ground and stood on it"
+    }
+   ],
+   "was_late": "456470757f"
   }
  }
 }

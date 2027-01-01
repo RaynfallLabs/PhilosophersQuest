@@ -57,40 +57,6 @@
    ],
    "mend": []
   },
-  "b77300652b": {
-   "verdict": "pass",
-   "why": "Thin: 'it grew by itself, to the west of Odin's hall' makes the plant a stranger, and the law on oaths then fits the stranger as well as the young. The sentence and the choice are out. The new rival has the law behind it too, and what speaks against it is in the stem: even sicknesses swore. In Snorri venom swore as well. No telling found gives poison as her reason (they give too young, too small, too weak).",
-   "mend": [
-    {
-     "where": "question",
-     "old": "was never asked. It grew by itself, to the west of Odin's hall. Frigg had seen it",
-     "new": "was never asked. Frigg had seen it"
-    },
-    {
-     "where": "choices",
-     "old": "It was a stranger there, she thought, and its oath would not count",
-     "new": "It was poisonous, she thought, and its oath could not be trusted"
-    }
-   ],
-   "sources": [
-    "http://www.voluspa.org/gylfaginning41-50.htm",
-    "https://en.wikipedia.org/wiki/Viscum_album",
-    "https://en.wikipedia.org/wiki/Baldr"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "was never asked. It grew by itself, to the west of Odin's hall. Frigg had seen it",
-     "new": "was never asked. Frigg had seen it"
-    },
-    {
-     "where": "choices",
-     "old": "It was a stranger there, she thought, and its oath would not count",
-     "new": "It was poisonous, she thought, and its oath could not be trusted"
-    }
-   ],
-   "was": "cb459e1003"
-  },
   "4957494293": {
    "verdict": "pass",
    "why": "Thin: 'their enemies' was not explained, and a serpent or a wolf is an enemy too. The stem now names the giants (Snorri: they sent to Jotunheim), and all four choices can come from there. Without more, nothing chose between them, so the stem also tells that Thor took hold of his hammer in anger, which is in Snorri, and which fits best the one who did at the first try what he could not. None of the three new helpers is in Snorri, in the older poem on the funeral (Husdrapa) or in the retellings found.",
@@ -168,6 +134,48 @@
     }
    ],
    "was": "b54c0a18af"
+  },
+  "b77300652b": {
+   "verdict": "pass",
+   "why": "Thin: 'it grew by itself, to the west of Odin's hall' makes the plant a stranger, and the law on oaths then fits the stranger as well as the young. The sentence and the choice are out. The new rival has the law behind it too, and what speaks against it is in the stem: even sicknesses swore. In Snorri venom swore as well. No telling found gives poison as her reason (they give too young, too small, too weak).",
+   "mend": [
+    {
+     "where": "question",
+     "old": "was never asked. It grew by itself, to the west of Odin's hall. Frigg had seen it",
+     "new": "was never asked. Frigg had seen it"
+    },
+    {
+     "where": "choices",
+     "old": "It was a stranger there, she thought, and its oath would not count",
+     "new": "It was poisonous, she thought, and its oath could not be trusted"
+    }
+   ],
+   "sources": [
+    "http://www.voluspa.org/gylfaginning41-50.htm",
+    "https://en.wikipedia.org/wiki/Viscum_album",
+    "https://en.wikipedia.org/wiki/Baldr"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "was never asked. It grew by itself, to the west of Odin's hall. Frigg had seen it",
+     "new": "was never asked. Frigg had seen it"
+    },
+    {
+     "where": "choices",
+     "old": "It was a stranger there, she thought, and its oath would not count",
+     "new": "It was poisonous, she thought, and its oath could not be trusted"
+    }
+   ],
+   "was": "cb459e1003",
+   "late_mend": [
+    {
+     "where": "choices",
+     "old": "It was poisonous, she thought, and its oath could not be trusted",
+     "new": "It had no voice, she thought, and could not speak an oath"
+    }
+   ],
+   "was_late": "b77300652b"
   }
  }
 }

@@ -62,31 +62,6 @@
    ],
    "was": "438fd9ce41"
   },
-  "74010eab78": {
-   "verdict": "pass",
-   "why": "Sound. He 'offered himself for one without any lot' (Plutarch); no version read has a dare, a stowaway or a father who sends him. Scene reader (thin): the king sending him fits the stem. There is no room to shut it out there, but Plutarch 17 has the king beg him not to go, and the context now says so.",
-   "mend": [
-    {
-     "where": "context",
-     "old": "He told his father that he would kill the monster",
-     "new": "His father begged him not to go. Theseus told him that he would kill the monster"
-    }
-   ],
-   "sources": [
-    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0067%3Achapter%3D17",
-    "http://classics.mit.edu/Plutarch/theseus.html",
-    "https://topostext.org/work/206",
-    "https://grokipedia.com/page/Theseus"
-   ],
-   "mended": [
-    {
-     "where": "context",
-     "old": "He told his father that he would kill the monster",
-     "new": "His father begged him not to go. Theseus told him that he would kill the monster"
-    }
-   ],
-   "was": "74010eab78"
-  },
   "4ff96c9c28": {
    "verdict": "pass",
    "why": "Sound. He forgot in every version read, and none has a storm tear the white sail. The key's 'forgotten all about it' does not say what 'it' is, so it is put plainly.",
@@ -137,7 +112,45 @@
    ],
    "was": "ccda7c42db"
   },
-  "7970792d88": {
+  "45b222e329": {
+   "verdict": "pass",
+   "why": "Sound. He 'offered himself for one without any lot' (Plutarch); no version read has a dare, a stowaway or a father who sends him. Scene reader (thin): the king sending him fits the stem. There is no room to shut it out there, but Plutarch 17 has the king beg him not to go, and the context now says so.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "He told his father that he would kill the monster",
+     "new": "His father begged him not to go. Theseus told him that he would kill the monster"
+    }
+   ],
+   "sources": [
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0067%3Achapter%3D17",
+    "http://classics.mit.edu/Plutarch/theseus.html",
+    "https://topostext.org/work/206",
+    "https://grokipedia.com/page/Theseus"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "He told his father that he would kill the monster",
+     "new": "His father begged him not to go. Theseus told him that he would kill the monster"
+    }
+   ],
+   "was": "74010eab78",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "That was Theseus, a grown man, who had lately come to live with his father. When the ship left, he was on it.",
+     "new": "That was Theseus, a grown man. When the ship left, he was on it, though his father had begged him not to go."
+    },
+    {
+     "where": "context",
+     "old": "His father begged him not to go. Theseus told him",
+     "new": "Theseus told his father"
+    }
+   ],
+   "was_late": "74010eab78"
+  },
+  "26b02111f1": {
    "verdict": "pass",
    "why": "Sound, and the iron is gone. He stretched and cut in every version read (one bed or two); none has a bed that moves, changes by magic or is built again. Scene reader (thin): a trap or a spell fits too. A clause in the stem that the bed never changed would kill all three wrong choices, so the context says it.",
    "mend": [
@@ -161,7 +174,15 @@
      "new": "The bed stayed as it was, and the guests were made to fit it. Theseus made Procrustes lie down"
     }
    ],
-   "was": "7970792d88"
+   "was": "7970792d88",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "it fit every one of them from head to foot.",
+     "new": "it fit every one of them from head to foot. Yet the bed itself never grew longer or shorter by an inch."
+    }
+   ],
+   "was_late": "7970792d88"
   }
  }
 }

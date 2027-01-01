@@ -1,15 +1,6 @@
 {
  "unit": "the-sword-in-the-stone",
  "questions": {
-  "6d96915742": {
-   "verdict": "pass",
-   "why": "Sound. I.2: Merlin has the king swear before he names the child as his price; the king is made to look like the duke and enters a castle of the duke's. He asks for no gold, crown or land, and the king has all three already. The scene reader's thin spot (why Uther wanted to get in) stays by the lead's ruling: in Malory the whole reason is the duke's wife, and any other clause would hint at a false motive.",
-   "sources": [
-    "https://en.wikisource.org/wiki/Le_Morte_d'Arthur/Volume_I/Book_I/Chapter_I",
-    "https://en.wikisource.org/wiki/Le_Morte_d'Arthur/Volume_I/Book_I/Chapter_II",
-    "https://en.wikisource.org/wiki/Le_Morte_d'Arthur/Volume_I/Book_I/Chapter_III"
-   ]
-  },
   "d2f4a5ae72": {
    "verdict": "pass",
    "why": "Sound. 'Rightwise king born' (I.5); Merlin tells the kings that he is Uther's son, born in wedlock (I.8). Neither the letters nor anyone in I.5-8 makes it a test of heart, courage or trust. The lost child is now in the stem.",
@@ -128,6 +119,23 @@
     }
    ],
    "was": "2d28bb6d9e"
+  },
+  "9ebcd41582": {
+   "verdict": "pass",
+   "why": "Sound. I.2: Merlin has the king swear before he names the child as his price; the king is made to look like the duke and enters a castle of the duke's. He asks for no gold, crown or land, and the king has all three already. The scene reader's thin spot (why Uther wanted to get in) stays by the lead's ruling: in Malory the whole reason is the duke's wife, and any other clause would hint at a false motive.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Le_Morte_d'Arthur/Volume_I/Book_I/Chapter_I",
+    "https://en.wikisource.org/wiki/Le_Morte_d'Arthur/Volume_I/Book_I/Chapter_II",
+    "https://en.wikisource.org/wiki/Le_Morte_d'Arthur/Volume_I/Book_I/Chapter_III"
+   ],
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "for a reason of his own he wanted",
+     "new": "for love of the duke's wife he wanted"
+    }
+   ],
+   "was_late": "7e0baa4b17"
   }
  }
 }

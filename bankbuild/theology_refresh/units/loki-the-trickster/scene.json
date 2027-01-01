@@ -113,28 +113,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "84899d8778": {
-  "retell": "Loki bet his head that a dwarf's brother could not make three treasures as good as his. He lost, ran and was caught by Thor. The dwarf is about to cut off the head, and Loki finds a way out in the exact words of the bet.",
-  "guessed": [
-   "That the gods let such an argument stand"
-  ],
-  "could_be": [
-   "You may have the head, but the neck is not yours",
-   "I bet my head, but never said when you could take it",
-   "I never said which head",
-   "You may have my head, but you may not cut it off"
-  ],
-  "fits": {
-   "The dwarf could have the head, but nobody had said \"cut off\"": "could be, though it is weak, as nobody takes a head without cutting. Fair",
-   "The dwarf could have the head, but not one bit of the neck": "could be, and it makes the bet impossible to collect",
-   "The dwarf could have the head, but not one drop of the blood": "could be, by the same kind of trick. Fair, as the turn that is asked for",
-   "The dwarf could have the head, but nobody had said what day": "could be, but it would only put the cutting off. Fair"
-  },
-  "left_asking": "Did the dwarf let him go, then? It does not matter more than the question.",
-  "verdict": "clear",
-  "needs": "",
-  "mended": "read before a small fix of wording"
- },
  "3ca5050f9f": {
   "retell": "The gods promised a builder a terrible price for a wall if he finished in one winter with no man's help. Loki got them to allow the horse, and the horse did most of the work. With three days left it is nearly done, and the gods will kill Loki if the builder is paid. Loki can change shape, and he acts that night to stop the work.",
   "guessed": [
@@ -199,27 +177,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "276b76211f": {
-  "retell": "Loki, a giant's son, lives with the gods and keeps landing them in great trouble, so that they nearly kill him for it more than once. Yet they keep him, and are as often glad of him as sorry. The book says he did something each time once the trouble had come.",
-  "guessed": [
-   "That it is what he did that made them glad and let him stay; the stem lets me work that out."
-  ],
-  "could_be": [
-   "he got them out of it again with a clever trick",
-   "he talked his way out of the blame",
-   "he ran away until they forgot",
-   "he made them laugh"
-  ],
-  "fits": {
-   "He asked the giants, his own people, to help": "could be at a stretch, because he is a giant's son; but it does not use the slyness that the stem gives him",
-   "He gave their enemies gifts, to make peace": "no, because nothing in the stem speaks of gifts or peace",
-   "He fought beside Thor until it was over": "no, because the stem calls him sly and never a fighter",
-   "He thought up a way to get them out of it": "yes, because he is sly, and it is why the gods were as often glad of him as sorry"
-  },
-  "left_asking": "none; it explains why they kept him",
-  "verdict": "clear",
-  "needs": ""
- },
  "3c7bb36973": {
   "retell": "Loki, a giant's son, lives with the gods and keeps landing them in great trouble, so that they nearly kill him for it more than once. Yet they keep him, and are as often glad of him as sorry. The book says he did something each time once the trouble had come.",
   "guessed": [
@@ -241,5 +198,26 @@
   "verdict": "clear",
   "needs": "",
   "mended": "read before a small mend by the re-checker"
+ },
+ "84899d8778": {
+  "retell": "Loki bets his own head that a dwarf's brother cannot make three treasures as fine as the ones he has. He loses, runs, is caught by Thor, and the dwarf wants to cut off the head. Loki uses the exact wording of the bet to get out of it.",
+  "guessed": [
+   "That the loophole lies in the word 'head'."
+  ],
+  "could_be": [
+   "The head is yours but not the neck",
+   "I bet a head, but never said whose",
+   "I did not say when you could have it",
+   "You may have my head, but I did not say you could cut it off"
+  ],
+  "fits": {
+   "The dwarf could have the head, but nobody had said \"cut off\"": "could be by the exact words, but having a head must mean taking it off, so it is a feeble way out",
+   "The dwarf could have the head, but not one bit of the neck": "could be, and it is the best way out: a head cannot be cut off without touching the neck, and the bet named only the head",
+   "The dwarf could have the head, but not one drop of the blood": "could be by the exact words in the same manner; only the story settles it",
+   "The dwarf could have the head, but nobody had said what day": "could be, but it would only put off the day"
+  },
+  "left_asking": "What did the dwarf do to him then? That is the next part of the story, not a hole in this one.",
+  "verdict": "clear",
+  "needs": ""
  }
 }
