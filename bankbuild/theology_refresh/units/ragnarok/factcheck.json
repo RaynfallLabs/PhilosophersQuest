@@ -1,0 +1,464 @@
+{
+ "unit": "ragnarok",
+ "questions": {
+  "f459da0566": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: three winters in a row with no summer between, as the sign of the end in Snorri",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Gylfaginning 51: 'The first is this, that there shall come that winter which is called the Awful Winter'; 'three in succession, and no summer between.' Old Norse: 'Their vetur fara thrir saman og ekki sumar milli' (https://netutgafan.snerpa.is/snorri/gylf.htm)."
+    },
+    {
+     "claim": "The stem's 'They will be warned that the end is near'",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Snorri calls it the first of the 'great tidings', not a warning sent to anybody; as a plain word for a sign it is fair. He adds that three other winters of battles all over the world come before these three ('first shall come three other winters'), so the stem is right not to say 'first of all'."
+    },
+    {
+     "claim": "Wrong choices: dry summers, flooding springs, rotting autumns",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "None is in Gylfaginning 51. Voluspa 41 has only darkened sunshine and bad weather in the summers after (https://www.voluspa.org/voluspa41-45.htm); Hyndluljod 44 has a storming sea, then snow and wind (https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Hyndluljoth). The sea covers the land only at the end."
+    },
+    {
+     "claim": "Ragnarok means the doom of the gods; gods and enemies destroy each other",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ragnar%C3%B6k",
+     "note": "'Final destiny of the gods'. Grokipedia: 'fate (or doom) of the gods'."
+    },
+    {
+     "claim": "Most people in the far North were farmers, and a bad year could mean hunger",
+     "result": "ok",
+     "source": "https://eos.org/articles/food-security-lessons-from-the-vikings",
+     "note": "'Above all else Vikings were agriculturalists'; crop failure and famine are recorded for the sixth century."
+    },
+    {
+     "claim": "Context: Fimbulwinter, the mighty winter; snow from every side; no strength in the sun",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "'Snow shall drive from all quarters'; 'there shall be no virtue in the sun.' The name: https://en.wikipedia.org/wiki/Fimbulwinter"
+    },
+    {
+     "claim": "Context: some tie it to 536 and after",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Fimbulwinter",
+     "note": "'Might be related to the volcanic winter of 536'; 'Some people think' is rightly careful."
+    }
+   ]
+  },
+  "0ee6a702df": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: brothers will fight and kill each other",
+     "result": "ok",
+     "source": "https://mimisbrunnr.info/cv-st-43-45",
+     "note": "Voluspa 45: 'Broedhr muno beriaz ok at bonom verdhaz'. Bellows: 'Brothers shall fight and fell each other'; Vigfusson and Powell: 'shall fight and slay one another'."
+    },
+    {
+     "claim": "The words 'axe-time, sword-time'",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa41-45.htm",
+     "note": "Bellows's wording exactly."
+    },
+    {
+     "claim": "The proverb 'Bare is the back of a brotherless man', and what it means",
+     "result": "ok",
+     "source": "https://research-groups.usask.ca/icelanders/applications/applications-19.-on-the-paroemial-delineation-of-character-in-grettis-saga..php",
+     "note": "Grettir's saga 82 (Grettir says it as Illugi covers him with his shield); Njal's saga 152; a Latin parallel in Saxo. It means that a man with no brother has nobody to guard his back, as the stem says."
+    },
+    {
+     "claim": "Brothers were bound to avenge a killing",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Feud",
+     "note": "Vengeance by the kin was held a sacred duty; the kin could also take payment (wergild) instead. 'Bound to avenge him' is fair."
+    },
+    {
+     "claim": "A seeress tells it to Odin",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa1-5.htm",
+     "note": "Stanza 1 is spoken to Valfather, who is Odin; 28-29 address him again."
+    },
+    {
+     "claim": "Wrong choices: fall side by side; leave each other unavenged; part to save their own lives",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa41-45.htm",
+     "note": "None is in Voluspa 45 or Gylfaginning 51; the poem has sisters' sons breaking kinship and no man sparing another."
+    },
+    {
+     "claim": "Context: Snorri says it is out of greed, and fathers and sons will not spare each other",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "'Brothers shall slay each other for greed's sake, and none shall spare father or son.'"
+    },
+    {
+     "claim": "Context: 'Before a single god has fallen, the tie that people trusted most has come apart'",
+     "result": "error",
+     "source": "https://www.voluspa.org/voluspa31-35.htm",
+     "note": "FALSE. Baldr is a god, and he was killed long before this, and so was Hodr. The same poem tells both deaths in stanzas 32-33, before it comes to the brothers in 45, and Gylfaginning 49 tells Baldr's before 51. This unit's own question on Hodr and the unit the-death-of-baldr say so too. Fix: 'Before the last battle has even begun, the tie that people trusted most has come apart.' (True in both: in Snorri the killing of kin belongs to the winters, before Heimdall's horn.)"
+    }
+   ]
+  },
+  "da27d2064c": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the uncut nails go into the ship that brings the giants",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Naglfar is made of dead men's nails; a man who dies with unshorn nails 'adds much material' to it. In the flood it floats, the giant Hrym steers it, and he comes to the field with 'all the Rime-Giants'. Old Norse: 'ef madhur deyr med oskornum noglum'; 'Hrymur heitir jotunn er styrir Naglfari' (https://netutgafan.snerpa.is/snorri/gylf.htm)."
+    },
+    {
+     "claim": "Who is aboard and who steers, in each telling",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa51-55.htm",
+     "note": "Snorri: Hrym steers, the frost giants are with him, and the people of Hel follow Loki. Voluspa 50-51: Hrym comes from the east, Naglfar is loose, and a ship from the east carries the people of Muspell with Loki at the helm. Gylfaginning 43: Naglfar is the largest ship and Muspell owns it (https://www.voluspa.org/gylfaginning41-50.htm). 'The giants' is true in all of them, and the question names no steersman."
+    },
+    {
+     "claim": "The stem's 'long nails on his fingers and toes'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Naglfar",
+     "note": "Snorri says only 'unshorn nails'. Fingers and toes is how the handbooks (Wikipedia, Grokipedia) take it. It stands as 'he says', so 'with his nails uncut' would be closer to the text; not an error."
+    },
+    {
+     "claim": "The enemies of the gods come 'from over the sea'",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa51-55.htm",
+     "note": "The ship comes 'o'er the sea from the east'. (Surtr rides from the south, so it is not true of all of them, and the stem does not say all.)"
+    },
+    {
+     "claim": "Wrong choices: the serpent's scales; arrow points; claws of the dead",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Snorri has none of them. The people of Hel do come, with Loki, but nothing is said of claws or nails."
+    },
+    {
+     "claim": "Context: gods and people want it finished late; trimming nails puts off the end",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "The first half is Snorri's own. The second follows from it, and https://grokipedia.com/page/Naglfar reads it so."
+    }
+   ]
+  },
+  "5e5c992f7e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he rides out at the head of them all, straight for the wolf",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "'Odin rides first with the gold helmet and a fair birnie, and his spear.' Old Norse: 'Ridhur fyrstur Odhinn med gullhjalm' (https://netutgafan.snerpa.is/snorri/gylf.htm); he makes for the Fenris-Wolf. Voluspa 53: Odin goes to fight the wolf."
+    },
+    {
+     "claim": "He knew beforehand that the wolf would kill him",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning31-40.htm",
+     "note": "Gylfaginning 34: 'so say the prophecies, he shall be the slayer of Odin.' The seeress tells Odin himself in Voluspa 53 (https://www.voluspa.org/voluspa51-55.htm)."
+    },
+    {
+     "claim": "Most of the gods will die",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Gylfaginning 52 even says 'dead are all the gods'; 53 then names those who live (Vidar, Vali, Modi, Magni) and Baldr and Hodr, who come back; Voluspa 63 adds Hoenir. Odin, Thor, Freyr, Tyr and Heimdall fall by name."
+    },
+    {
+     "claim": "Heimdall, the watchman, blows his horn to wake the gods",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "'Blow mightily in the Gjallar-Horn, and awaken all the gods.' Voluspa 46."
+    },
+    {
+     "claim": "Warriors prayed to Odin for victory; he was the chief of the gods",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Odin",
+     "note": "The toast to Odin for victory (Ynglinga saga), and his name Father of Victory."
+    },
+    {
+     "claim": "Wrong choices: alone, for the others; sends Thor; stays on the high seat",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "All three go against the text: the gods and all the champions advance with him, Thor goes at his side, and he rides first. No telling has him send Thor against the wolf. (Loki once taunts Thor about fighting the wolf, Lokasenna 58, but nobody sends him.)"
+    },
+    {
+     "claim": "Context: Mimir's well, golden helmet, spear, the host behind him, Thor cannot help",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "'Odin shall ride to Mimir's Well and take counsel'; Thor 'can be of no avail to him' because of the Serpent. Voluspa 47 has Mimir's head instead of the well. 'One last time' is the writer's, and fair."
+    }
+   ]
+  },
+  "8132a7a7c7": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: nine steps, then dead of the poison",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Thor kills the Serpent, 'shall stride away nine paces from that spot', and falls dead because of the venom. Old Norse: 'stigur thadhan braut niu fet' (https://netutgafan.snerpa.is/snorri/gylf.htm). Voluspa 56: nine paces."
+    },
+    {
+     "claim": "He had met the serpent before and had not managed to kill it",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 48: 'men say that he struck off its head', but the teller thinks that it 'yet lives and lies in the encompassing sea'. Hymiskvida: it sinks back. Some older skalds seem to let him kill it then (https://en.wikipedia.org/wiki/J%C3%B6rmungandr), but it could not then come to Ragnarok. The unit thor-among-the-giants tells it the same way."
+    },
+    {
+     "claim": "The serpent lies round the world, comes up on the land beside the wolf, its brother, and blows poison over sky and sea",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "It 'advances up onto the land', is 'on one side of the Wolf', and sprinkles all the air and water. Both are Loki's children: Gylfaginning 34."
+    },
+    {
+     "claim": "Wrong choices: lives but weakened; pulled under the sea",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Against both tellings; Vafthrudnismal 51 also has him fall."
+    },
+    {
+     "claim": "Wrong choice: goes on to fight the wolf, and is killed by him",
+     "result": "ok",
+     "source": "https://www.voluspa.org/lokasenna56-60.htm",
+     "note": "False in every telling: no text has the wolf kill Thor. But know that half of it has a trace: in Lokasenna 58 Loki says that Thor will be less fierce 'to fight with the wolf', and one manuscript of Voluspa 55 reads 'against the wolf' where the other has the serpent (Bellows's note, https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo). It may stand, for the stem and both tellings say what kills him."
+    },
+    {
+     "claim": "Context: 'The poem Voluspa says that he will fall without fear'",
+     "result": "uncertain",
+     "source": "https://mimisbrunnr.info/cv-st-55-57",
+     "note": "This hangs on the translator. Bellows ('fearless he sinks') and Hollander give the fearlessness to Thor, and so does Neckel's text, which has 'okvidhinn'. The text printed at https://www.voluspa.org/voluspa56-60.htm has 'okvidhnum', which goes with the serpent, and Thorpe ('bowed by the serpent, who feared no foe') and Bray ('from the dragon who fears not shame') give it to the serpent. So the poem cannot be said flatly to call Thor fearless. Fix: 'Snorri and the old poem Voluspa both give him just nine steps.' Or leave the sentence out."
+    },
+    {
+     "claim": "Context: Modi and Magni live, and have the hammer",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Gylfaginning 53; Vafthrudnismal 51 (https://www.voluspa.org/vafthrudnismal51-55.htm)."
+    }
+   ]
+  },
+  "3a42d02d52": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he steps on one jaw with the shoe and tears the two apart",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "One foot on the lower jaw, with the shoe on it; one hand takes the upper jaw and tears the gullet apart, and that is the wolf's death. Vafthrudnismal 53: he cleaves the jaws."
+    },
+    {
+     "claim": "The wolf's jaws, one on the ground and the other against the sky; he swallows Odin",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "'The Wolf shall swallow Odin; that shall be his ending.'"
+    },
+    {
+     "claim": "Vidar is the silent god and has a thick shoe; he is the son of Odin",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning21-30.htm",
+     "note": "Gylfaginning 29: 'the silent god', 'He has a thick shoe.' Skaldskaparmal also calls it an iron shoe (https://www.voluspa.org/skaldskaparmal11-20.htm); the stem follows Gylfaginning 51, and says 'In Snorri's telling'."
+    },
+    {
+     "claim": "The shoe is made of the scraps cut from the toes and heels of shoes",
+     "result": "ok",
+     "source": "https://netutgafan.snerpa.is/snorri/gylf.htm",
+     "note": "'Thadh eru bjorar their er menn snidha ur skom sinum fyrir tam edha haeli'; gathered through all time."
+    },
+    {
+     "claim": "Wrong choices: props the jaws and pulls Odin out; chokes him; kicks out his teeth",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/V%C3%AD%C3%B0arr",
+     "note": "In no telling (Gylfaginning, Voluspa 54, Vafthrudnismal 53, Grimnismal 17, the Gosforth Cross). Odin is never brought out alive."
+    },
+    {
+     "claim": "Context: throw the scraps away to help the gods",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "'He who desires in his heart to come to the Aesir's help should cast those scraps away.'"
+    },
+    {
+     "claim": "Context: in Voluspa he drives a sword into the wolf's heart",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa51-55.htm",
+     "note": "Stanza 54: he thrusts his sword 'full to the heart', and his father is avenged."
+    }
+   ]
+  },
+  "162661cdb1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the earth rises out of the sea again, green",
+     "result": "ok",
+     "source": "https://mimisbrunnr.info/cv-st-58-60",
+     "note": "Voluspa 59: 'Rise all green from the waves again.' Gylfaginning 53: the earth comes up out of the sea, green and fair (https://www.voluspa.org/gylfaginning51-54.htm)."
+    },
+    {
+     "claim": "Odin and his brothers made the world of the first giant's body",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning1-10.htm",
+     "note": "Gylfaginning 6-8: Odin, Vili and Ve, Borr's sons, 'made of him the earth'. 'With their own hands' is the writer's picture, not in the text, and harmless."
+    },
+    {
+     "claim": "The first giant was born where ice met fire",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning1-10.htm",
+     "note": "Gylfaginning 5: 'when the breath of heat met the rime', life was quickened from the drops."
+    },
+    {
+     "claim": "Wolves will swallow both the sun and the moon",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": "Gylfaginning 51: one swallows the sun, the other seizes the moon. Gylfaginning 12: Moon-Hound 'shall swallow the moon'. Vafthrudnismal 46-47 gives the sun to Fenrir, also a wolf."
+    },
+    {
+     "claim": "Surtr burns the whole earth last of all, and the sea closes over it",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "'Then straightway shall Surtr cast fire over the earth and burn all the world.' Voluspa 57: 'earth sinks in the sea'."
+    },
+    {
+     "claim": "Wrong choices: made again from Surtr's body; a new giant from ice and fire; stays under the sea with the gods in the sky",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "None is in Gylfaginning 52-53 or Voluspa 59-66. The hall Gimle does stand in the sky, for good people, but the earth rises and the gods live on Ida-field."
+    },
+    {
+     "claim": "Context: unsown grain; the sun's daughter, born before the wolf took her",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Gylfaginning 53; Voluspa 62; Vafthrudnismal 47 (https://www.voluspa.org/vafthrudnismal46-50.htm)."
+    }
+   ]
+  },
+  "9507d41dbd": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hodr comes back too, and lives with Baldr in their father's hall",
+     "result": "ok",
+     "source": "https://mimisbrunnr.info/cv-st-61-63",
+     "note": "Voluspa 62: 'bua their Hodhr ok Baldr Hropts sigtoptir'. Bellows: 'Baldr and Hoth dwell in Hropt's battle-hall'; Hropt is Odin. Gylfaginning 53: Baldr and Hodr both come 'from Hel' (https://www.voluspa.org/gylfaginning51-54.htm; Old Norse: 'Baldur og Hodhur fra Heljar')."
+    },
+    {
+     "claim": "Hodr is blind, was fooled by Loki, and is the brother of Baldr",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning41-50.htm",
+     "note": "Gylfaginning 49: he stood outside the ring 'because he was blind'; Loki says 'I will direct thee where he stands'. Son of Odin: https://en.wikipedia.org/wiki/H%C3%B6%C3%B0r . In Saxo he is a human king who sees well, but Saxo has no Ragnarok."
+    },
+    {
+     "claim": "Another brother killed Hodr in revenge, and both went down to Hel",
+     "result": "ok",
+     "source": "https://www.voluspa.org/skaldskaparmal11-20.htm",
+     "note": "Vali is 'Foe and Slayer of Hodr'; Hodr is 'Companion of Hel, Foe of Vali'. Vali is a half-brother (his mother is Rind)."
+    },
+    {
+     "claim": "Wrong choices: must wander; stays below unforgiven; stays by his own choice",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "All false in both tellings. (Gylfaginning 28 says that the gods would rather not hear him named, but that is before the end.)"
+    },
+    {
+     "claim": "Context: Vali, one night old in the Voluspa",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa31-35.htm",
+     "note": "Stanza 32: 'one night old fought Othin's son.' The name Vali is given by Baldrs Draumar 11 (https://www.voluspa.org/baldrsdraumar11-14.htm) and Snorri; the sentence gives the poem only the age, so it is right."
+    },
+    {
+     "claim": "Context: Vali lives through it; all three sit down together and talk",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Gylfaginning 53: Vidar and Vali live; Modi and Magni come, then Baldr and Hodr, and they all sit down together and speak of what was. Vafthrudnismal 51 has Vali live too."
+    }
+   ]
+  },
+  "14fc66d895": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: they hide in a wood and live on the morning dew",
+     "result": "ok",
+     "source": "https://www.voluspa.org/vafthrudnismal41-45.htm",
+     "note": "Vafthrudnismal 45: 'In Hoddmimir's wood shall hide themselves Lif and Lifthrasir'; 'The morning dews for meat shall they have.' Gylfaginning 53: through Surtr's fire (https://www.voluspa.org/gylfaginning51-54.htm)."
+    },
+    {
+     "claim": "The end of nearly everyone on earth, and all later people come from these two",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Gylfaginning 52 has all mankind dead; 53 has these two hidden, and all the world peopled from them."
+    },
+    {
+     "claim": "The ash tree trembles, and no old teller says that it falls",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa46-50.htm",
+     "note": "Voluspa 47: 'Yggdrasil shakes'. Gylfaginning 51: 'the Ash of Yggdrasill shall tremble'. Nothing says that it falls. Thorpe's Voluspa 57 has the fire attack 'the all-nourishing tree', where others read 'life-feeding flame' (https://mimisbrunnr.info/cv-st-55-57); even there it does not fall. Fjolsvinnsmal: neither fire nor iron harms the tree Mimameidh (https://en.wikipedia.org/wiki/M%C3%ADmamei%C3%B0r)."
+    },
+    {
+     "claim": "The tree 'holds up the worlds'",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": "A modern way to put it. Snorri says that its limbs 'spread out over all the world' and that three roots hold the tree itself up. The unit odin-and-the-nine-worlds says that it joins the worlds together: 'that joins all the worlds together' would be nearer and would agree with it. Not an error."
+    },
+    {
+     "claim": "Wrong choices: a boat; a cave; Odin's hall with the gods' apples",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/L%C3%ADf_and_L%C3%ADf%C3%BErasir",
+     "note": "No telling or well-known theory has them. The one other theory is that the wood is a tree trunk, the world tree itself, which is no wrong choice here."
+    },
+    {
+     "claim": "Context: many scholars take the wood for the ash tree itself",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/L%C3%ADf_and_L%C3%ADf%C3%BErasir",
+     "note": "Simek; Larrington ('it is possible'); Bellows's note to Vafthrudnismal 45: probably Yggdrasil."
+    },
+    {
+     "claim": "Context: the giant's blood drowned all the giants but one, who got away by boat with his household",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning1-10.htm",
+     "note": "Gylfaginning 7: 'drowned all the race of the Rime-Giants, save that one'; he 'escaped with his household', and went upon his ship. The Old Norse word (ludhr) is disputed (https://en.wikipedia.org/wiki/Bergelmir), but 'ship' is Brodeur's word and the sense of the tale in Snorri."
+    }
+   ]
+  },
+  "b92c211188": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the golden pieces of the game that the old gods had played",
+     "result": "ok",
+     "source": "https://netutgafan.snerpa.is/snorri/gylf.htm",
+     "note": "Gylfaginning 53: 'Tha finna their i grasinu gulltoflur thaer er aesirnir hofdhu att.' Brodeur: 'golden chess-pieces'. Voluspa 61: 'gullnar toflor i grasi', which the gods had owned in the first days; most translators say 'golden tables' or 'tablets' (https://mimisbrunnr.info/cv-st-61-63). Either way they belong to the game."
+    },
+    {
+     "claim": "A few sons of the old gods live, and meet where their fathers' home had stood",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning51-54.htm",
+     "note": "Vidar, Vali, Modi, Magni, and Baldr and Hodr, on Ida-field, where Asgard was before. Hoenir, one of the old gods, lives in Voluspa 63; the stem does not say 'only', so it holds."
+    },
+    {
+     "claim": "The old gods lived there in peace, with time to play and all the gold they wanted",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa6-10.htm",
+     "note": "Voluspa 7-8: they met at Ithavoll; 'in their dwellings at peace they played at tables', 'Of gold no lack did the gods then know'. Gylfaginning 14: the Age of Gold."
+    },
+    {
+     "claim": "Wrong choices: golden apples; golden cups; golden seats",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": "Gylfaginning 14 gives the gods golden household goods, dishes and a hall with seats, gold inside and out, so they did have such things; but only the game pieces are found in the grass, in Snorri and in the poem."
+    },
+    {
+     "claim": "Context: the game is not known for certain, but was played on a board",
+     "result": "ok",
+     "source": "https://www.voluspa.org/voluspa6-10.htm",
+     "note": "Bellows's note: it is argued whether it was nearer chess or checkers. Most think of hnefatafl, a board game (https://en.wikipedia.org/wiki/Game_of_the_Gods)."
+    },
+    {
+     "claim": "Context: until three mighty giant women came out of the land of the giants",
+     "result": "ok",
+     "source": "https://mimisbrunnr.info/cv-st-7-9",
+     "note": "Voluspa 8: 'thriar kvomo thursa meyiar'; Bellows: 'giant-maids three', 'out of Jotunheim'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys and all thirty wrong choices hold in Snorri and in the poems. Both faults are in contexts: 0ee6a702df (Baldr and Hodr have already died, so a god HAS fallen) and 8132a7a7c7 (whether the poem calls Thor or the serpent fearless). facts.md F19 takes 'fearless' from Bellows alone and should say so. Small wordings that may be brought nearer to the texts, none an error: 'his nails uncut' for 'long nails on his fingers and toes' (da27d2064c); 'joins all the worlds together' for 'holds up the worlds' (14fc66d895). The translations were read on voluspa.org, mimisbrunnr.info and wikisource through a fetch tool that gives a page in short quotations, with the Old Norse of Gylfaginning from netutgafan.snerpa.is; Anderson's and Faulkes's chapters on Ragnarok were not read. The proverb was confirmed through the University of Saskatchewan's page, not in the sagas themselves."
+}
