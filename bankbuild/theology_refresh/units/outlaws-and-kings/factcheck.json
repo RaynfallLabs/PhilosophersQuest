@@ -1,0 +1,542 @@
+{
+ "unit": "outlaws-and-kings",
+ "questions": {
+  "1d9fa507aa": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: thick blood, then thin, told him that he was betrayed",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "Older song (Child 120A), sts. 17-18: 'And first it bled, the thicke, thicke bloode, / And afterwards the thinne, / And well then wist good Robin Hoode / Treason there was within.' The narrator says it outright."
+    },
+    {
+     "claim": "'A friend begged Robin to take fifty bowmen along. She was his own kin, said Robin, and she would not hurt him for all the world'",
+     "result": "error",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Two scenes are run into one. Will Scarlet only ADVISES it ('That I reade not ... without halfe a hundred of your best bowmen'), and Robin answers him that he may stay at home if he is afraid. The words about his kin ('The dame prior is my aunts daughter ... I know shee wold me noe harme this day, For all the world to winne') are said later, on the road, to people who weep for him ('presumably women', says Sidgwick). FIX: 'A friend told Robin to take fifty bowmen along, and he would not. On the way people wept for him. But she was his own kin, he told them, and she would not hurt him for all the world.'"
+    },
+    {
+     "claim": "She loved a knight who wanted him dead, and the two had made a plan",
+     "result": "ok",
+     "source": "https://peterrobins.co.uk/ballads/items/117A.html",
+     "note": "This is from the Gest, sts. 451-455 ('For the loue of a knyght, Syr Roger' ... 'They toke togyder theyr counsell Robyn Hode for to sle' ... 'By the pryoresse he lay'), and not from the Death song, whose torn copy gives no motive. It can stand, since the stem speaks of 'the old English songs'."
+    },
+    {
+     "claim": "Context: 'In this song the knight comes at him with a blade as well'",
+     "result": "error",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "The older song calls him only 'Red Roger', never a knight. That he is the Gest's Sir Roger of Doncaster is the usual reading, not the text. FIX: 'In this song a man called Red Roger comes at him with a blade as well, and Robin, weak as he is, kills him.'"
+    },
+    {
+     "claim": "Twenty pounds in gold; irons wrapped in silk; roll up the sleeve",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "120A, sts. 13-15: 'Twenty pound in gold'; 'a pair off blood-irons ... wrapped all in silke'; 'stripp thou vp thy sleeue'."
+    },
+    {
+     "claim": "Nobody in the house told him anything",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "True of the text as we have it. Half a page is lost after he tells Little John that he is doing badly, but he knows of the treason before the gap. The warnings he had came on the road and from Will Scarlet, not in the house."
+    },
+    {
+     "claim": "Wrong choices: shaking hand; black blood; white face at the gold",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm",
+     "note": "In none of the two songs, the Gest or Pyle. In Pyle the prioress is 'pale and trembling', but only afterward, before Little John, and there Robin learns of it because the blood does not stop."
+    },
+    {
+     "claim": "Context: the later song: locked in, three weak blasts, Little John breaks the locks",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "120B, sts. 8-12: 'two or three' locks."
+    }
+   ]
+  },
+  "1858af8ff1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: God would blame him",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "120A, Robin to Little John: 'If I shold doe any widow hurt, at my latter end, God,' he said, 'wold blame me.'"
+    },
+    {
+     "claim": "'If he hurt any woman now, at his end'",
+     "result": "uncertain",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "The older song says 'any WIDOW', not any woman. 'Woman' and 'fair maid' are the later song's words. The sense is not harmed, but the line is offered as what he said. FIX, if the lead wants it exact: 'If he did harm to any widow now, at his end, something would come of it.'"
+    },
+    {
+     "claim": "Later song: he had never hurt a woman and would not begin now",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "120B, sts. 15-16: he never hurt a woman in all his life, nor men in woman's company; he never hurt fair maid in all his time, nor shall it be at his end."
+    },
+    {
+     "claim": "Older song: he had just said that he hoped for the holy bread",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Just before Little John asks: 'For I may haue my houzle' (said over Red Roger's body), then 'I trust to God in heauen soe hye / My houzle will me bestand.' Housel is the communion bread."
+    },
+    {
+     "claim": "Little John asks leave to burn the house",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "120A: 'To set a fier within this hall, / And to burne vp all Churchlee'; 120B: Kirkley Hall and all their nunnery."
+    },
+    {
+     "claim": "Wrong choices: Little John punished; the songs would tell of nothing else; the nuns' prayers",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "None in 120A or B, the Gest or Pyle. In Pyle he asks since when Little John has thought of harming women."
+    },
+    {
+     "claim": "Context: torn copy, pages used by maids to light the fire",
+     "result": "ok",
+     "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm",
+     "note": "Sidgwick, after Percy, on the folio found in Humphrey Pitt's house: half a page is gone in several places."
+    },
+    {
+     "claim": "Context: 'even the cousin who has killed his master is spared'",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "Fair, but the song does not name her again: it says only that what he asked was readily granted (120B, st. 19)."
+    },
+    {
+     "claim": "'she had let him bleed until nothing could save him'",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "Right for the later song. In the older one Red Roger's stab helps to kill him; the stem need not say so."
+    }
+   ]
+  },
+  "f0dab8fd7e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the grave is to be dug where the arrow falls",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "120B, st. 16: he asks for his bent bow in his hand; a broad arrow he will let fly; where it is taken up, there shall his grave be dug. The same in Pyle and in Creswick."
+    },
+    {
+     "claim": "'Nobody in the old English songs could shoot like Robin Hood'",
+     "result": "error",
+     "source": "https://peterrobins.co.uk/ballads/items/119A.html",
+     "note": "Not so. In Robin Hood and the Monk, the oldest copy of any of the songs, Little John beats him at shooting ('Litull John seid he had won fiue shillings'), and that is why they quarrel. In Adam Bell, another old outlaw song, the king tells William of Cloudesley that he is the best archer he ever saw (Sidgwick's book, above). Only the Gest (st. 294) calls Robin 'euermore ... the best'. FIX: 'Few men in the old English songs could shoot like Robin Hood, and he had slept under the trees for many years.'"
+    },
+    {
+     "claim": "The arrow is in the later song only",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "120A has no arrow: he names the place himself ('beare me to yonder streete, / And there make me a full fayre graue'). NOTE: 'the two songs about his death' passes over the last stanzas of the Gest and Parker's True Tale; 'the later of two old songs about his death' is safer."
+    },
+    {
+     "claim": "Little John puts the bow into his hands",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "'give me my bent bow in my hand', said to Little John."
+    },
+    {
+     "claim": "Wrong choices: gold hidden; a chapel; the bow hung up",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "None in either song. He had built a chapel in Barnsdale (Gest, st. 440), but years before. His bow is to lie at his side in the grave, so 'hung up there' is false, though it comes near."
+    },
+    {
+     "claim": "Context: green turf, bow at his side, long and wide enough, 'Here lies bold Robin Hood'",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/rhbal/bal120b.html",
+     "note": "120B, sts. 17-18."
+    },
+    {
+     "claim": "Context: the stone, the ruined house, the earth never moved",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robin_Hood%27s_Grave",
+     "note": "Gough, 1786: a former landowner dug and found the earth beneath undisturbed; radar in 2015 found no sign of a burial. About 650 meters from the priory gatehouse. It was one landowner's digging, so 'a landowner who had it dug up found ...' is closer than 'people who dug'."
+    }
+   ]
+  },
+  "14a6a8cf8e": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: a low hedge that the deer could jump",
+     "result": "ok",
+     "source": "https://www.british-history.ac.uk/node/44223",
+     "note": "The rule is in the law and in the practice. Staffordshire Forest Pleas: an enclosure in a forest must be formed 'according to the assize of the forest', with 'parvo fossato et bassa haia' (a small ditch and a low hedge), and nothing might be enclosed to the harm of the beasts."
+    },
+    {
+     "claim": "What the low hedge was for",
+     "result": "ok",
+     "source": "https://essexfieldclub.org.uk/archivetext.php/s/006/o/0141",
+     "note": "Essex Field Club (read in search only; the page refuses a fetch): licenses were given on the understanding that the ditch or hedge was low enough for a doe with her fawn to get over with ease, about four feet at most. The Oxford forest glossary: licensed clearings were enclosed 'only with small ditches and hedges, to allow passage of deer' (https://info.sjc.ox.ac.uk/forests/glossary.htm)."
+    },
+    {
+     "claim": "A forest was land under the king's hunting law, with villages and fields in it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Royal_forest",
+     "note": "'any land within the boundary of the forest, even if it were freely owned'; villages, towns and fields in it were under the law."
+    },
+    {
+     "claim": "Perhaps a quarter of the country, about eight hundred years ago",
+     "result": "ok",
+     "source": "https://muse.jhu.edu/book/42780",
+     "note": "'an estimated one-fourth of the land area of England' at its height in the 1200s. Grokipedia gives a quarter and a third; Wikipedia a third of SOUTHERN England. 'Perhaps' covers it."
+    },
+    {
+     "claim": "He could not cut down his own trees or clear a new field without leave",
+     "result": "ok",
+     "source": "https://constitution.org/1-History/sech/sech_045.htm",
+     "note": "Charter of the Forest, 4: new clearings without the king's license are punished; Staffordshire Forest Pleas: freeholders might not cut even wood for the house without the foresters' view. NOTE: from 1217 (ch. 12) a free man might plow land OUTSIDE the woods on his own holding without leave. 'Clear a new field' means woodland, so it holds; 'clear a new field out of his woods' would be safest."
+    },
+    {
+     "claim": "He could not hurt a deer in his wheat",
+     "result": "ok",
+     "source": "https://gutenberg.org/ebooks/78499.txt.utf-8",
+     "note": "Cox: even at the edge of a forest his first duty was 'the non-disturbance of deer that he might find among his crops'. Killing one meant a heavy fine or a year and a day in prison (Charter, 10)."
+    },
+    {
+     "claim": "Wrong choices: shelter, food, the king's riders",
+     "result": "ok",
+     "source": "https://www.british-history.ac.uk/node/44223",
+     "note": "No such rule in the assize, the charter, the Staffordshire pleas or the glossary."
+    },
+    {
+     "claim": "Context: the watchdog's claws",
+     "result": "ok",
+     "source": "https://constitution.org/1-History/sech/sech_045.htm",
+     "note": "Charter, 6: three claws (toes) cut from a forefoot, without the ball; the fine was three shillings."
+    },
+    {
+     "claim": "Context: 'We live by our king's deer'",
+     "result": "ok",
+     "source": "https://peterrobins.co.uk/ballads/items/117A.html",
+     "note": "Gest, st. 377, Robin to the king in an abbot's dress: 'We lyve by our kynges dere'."
+    }
+   ]
+  },
+  "5d4c620921": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: a common man gets the better of great men, and is praised",
+     "result": "ok",
+     "source": "https://reynolds-news.com/2016/05/04/the-legend-of-robin-hood/",
+     "note": "Scholars do give this kind of reason. Basdeo: Munday 'was catering to a primarily aristocratic audience' and made Robin a loyal supporter of the established order. National Geographic: 'gentrified for new audiences', in plays 'staged for the upper classes'. Knight (in the LRB review) says that Robin no longer fights the sheriff's office or the abbeys, but only bad men. What 'troubled' them is an inference, and 'might have' says so."
+    },
+    {
+     "claim": "WRONG CHOICE 3: 'An outlaw makes a fool of the king, and is never punished'",
+     "result": "error",
+     "source": "https://peterrobins.co.uk/ballads/items/119A.html",
+     "note": "This IS in the old songs. In Robin Hood and the Monk Little John brings the king a false tale, gets his seal and a reward from him, and uses them to free Robin. The king: 'Litull John hase begyled the schereff, In faith so hase he me' and at last 'Speke no more of the mater, seid oure kyng, But John has begyled vs alle.' Nobody is punished. A great lord might well have been troubled by it. FIX: put in something that no song has: 'An outlaw beats the king in battle, and takes his throne'."
+    },
+    {
+     "claim": "Wrong choice 2: takes from the Church, and is not sorry",
+     "result": "ok",
+     "source": "https://archive.org/stream/downfallofrober00munduoft/downfallofrober00munduoft_djvu.txt",
+     "note": "True of the songs, but the stem shuts it out: the change did not touch it. The fifth rule in the Downfall: 'you never shall the poor man wrong, Nor spare a priest, a usurer, or a clerk.'"
+    },
+    {
+     "claim": "Wrong choice 4: tells the poor to rise up and take the lords' land",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/robages/robages2.html",
+     "note": "In no early song. Holt: Robin does not kill landowners or call for it; Keen came to grant that the songs hold little sign of a peasants' rising."
+    },
+    {
+     "claim": "'has bishops beaten'",
+     "result": "uncertain",
+     "source": "https://peterrobins.co.uk/ballads/items/117A.html",
+     "note": "He only ORDERS it (Gest, st. 15: 'These bisshoppes and these archebishoppes, Ye shall them bete and bynde'); no bishop is beaten in the oldest songs. FIX: 'He robs a rich monk, tells his men to beat bishops, and kills the Sheriff of Nottingham'."
+    },
+    {
+     "claim": "Yeoman, a free man but nobody of rank",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robin_Hood",
+     "note": "'neither a knight nor a peasant ... but something in between'."
+    },
+    {
+     "claim": "1598, Munday, two plays; uncle and steward; King Richard puts it right",
+     "result": "ok",
+     "source": "https://robinhoodlegend.com/downfall-robert-earl-huntington/",
+     "note": "Robert, Earl of Huntington; his uncle Gilbert de Hood, Prior of York, and his steward Warman, who becomes sheriff. Henslowe paid Munday in February 1598; Chettle probably helped with the second play. Richard returns at the end of the first and restores him."
+    },
+    {
+     "claim": "One of the plays was made ready for the queen's court",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Downfall_and_The_Death_of_Robert_Earl_of_Huntington",
+     "note": "Henslowe, November 25, 1598: Chettle is paid for mending a Robin Hood play for the court."
+    },
+    {
+     "claim": "Other scholars give another reason",
+     "result": "ok",
+     "source": "https://www.marxists.org/history/etol/newspape/isj2/1998/isj2-078/cox.htm",
+     "note": "Cox adds that lords and the crown were at odds over the forest laws; Knight explains the title by who owned Barnsdale; Renevey denies that Munday's Robin stops being a yeoman at heart. 'Some scholars' is right and must stay."
+    },
+    {
+     "claim": "Context: another writer of those years said that he was born plain and was made an earl",
+     "result": "uncertain",
+     "source": "https://boldoutlaw.com/robages/robages4.html",
+     "note": "Richard Grafton, 1569, nearly thirty years before, and he gives it as one of two reports: noble birth first, 'or rather as others write' of base stock and made an earl for his manhood and chivalry. FIX: 'A writer of thirty years before had heard it told that Robin was born a plain man and was made an earl for his courage.'"
+    }
+   ]
+  },
+  "1f8d7d2404": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: he would do them justice, if only he knew",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/330055_202308/bandits_djvu.txt",
+     "note": "Half of it is Hobsbawm's for these very tales: the noble robber 'is not the enemy of the king or emperor, who is the fount of justice, but only of the local gentry, clergy or other oppressors'; the king hunts Robin 'on the advice of evil counsellors such as the Sheriff of Nottingham', and 'naturally recognizes the outlaw's virtue'. 'If only he knew' is NOT in the parts I read; it is what is said of trust in rulers in general (https://en.wikipedia.org/wiki/Na%C3%AFve_monarchism : the harm is laid on lower officers, unknown to the leader). The idea is sound. SAFER KEY: 'He was just, and the wrong was done by his men'."
+    },
+    {
+     "claim": "'The robber makes war on the governor, and he honors the emperor'",
+     "result": "uncertain",
+     "source": "https://archive.org/stream/330055_202308/bandits_djvu.txt",
+     "note": "Hobsbawm has 'king or emperor' and 'local gentry, clergy or other oppressors', and no 'governor' in that chapter. Fair as a picture, but it reads like a quotation. FIX: 'The robber makes war on the lords and officers near at hand, and he honors the king or the emperor.' Then 'the governor's men' becomes 'such officers'."
+    },
+    {
+     "claim": "Context: 'the king forgives Robin as soon as they have met'",
+     "result": "error",
+     "source": "https://peterrobins.co.uk/ballads/items/117A.html",
+     "note": "Not as soon. In the Gest the king comes in an abbot's dress, is stopped, hands over forty pounds and gets half of it back, is feasted, watches the shooting and knocks Robin down; only then does Robin know his face and kneel, and the king pardons him if he will come to court (sts. 374-417). FIX: 'In the longest of the songs the king forgives Robin on the very day that they meet.'"
+    },
+    {
+     "claim": "He loves no man in the world so well as the king",
+     "result": "ok",
+     "source": "https://peterrobins.co.uk/ballads/items/117A.html",
+     "note": "St. 386: 'I loue no man in all the worlde So well as I do my kynge'."
+    },
+    {
+     "claim": "No harm to a farmer at his plow or an honest working man; kills the sheriff; enemies are abbots and the sheriff",
+     "result": "ok",
+     "source": "https://peterrobins.co.uk/ballads/items/117A.html",
+     "note": "Sts. 13-15 (the 'gode yeman' is given as an honest working man, as in the 5th-grade lesson) and 347-349. The bishops belong with the abbots."
+    },
+    {
+     "claim": "The sheriff is the king's own officer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sheriff_of_Nottingham",
+     "note": "Appointed by the king. The Gest does not use the words, but there he goes to London to complain to the king, and the king sends him home with orders to gather archers (sts. 322-326)."
+    },
+    {
+     "claim": "Wrong choices: unsafe to say; no power; too far away to matter",
+     "result": "ok",
+     "source": "https://archive.org/stream/330055_202308/bandits_djvu.txt",
+     "note": "None is Hobsbawm's reading. The ruler is far off, but he is honored as the source of justice."
+    },
+    {
+     "claim": "Context: the rebels of 1381",
+     "result": "ok",
+     "source": "https://www.worldhistory.org/Peasants'_Revolt/",
+     "note": "They swore loyalty to 'King Richard and the true Commons', blamed his ministers, and met him with their demands."
+    }
+   ]
+  },
+  "be2c824edb": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: his readers knew the songs already",
+     "result": "ok",
+     "source": "https://www.medievalists.net/2011/10/robin-hood-a-historiography/",
+     "note": "The usual reading: the line points to a strong tradition of Robin Hood tales before that date. National Geographic draws the same from it: the legend was widely known, whether people could read or not."
+    },
+    {
+     "claim": "Sloth cannot say his Paternoster rightly, but knows rhymes of Robin Hood",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/43660/43660-h/43660-h.htm",
+     "note": "B text, passus 5: 'I kan noght parfitly my pater-noster, / As the preest it syngeth; / But I kan rymes of Robyn Hood, / And Randolf erl of Chestre'. NOTE: the rhymes are also of Randolf, Earl of Chester; the stem need not say so."
+    },
+    {
+     "claim": "A priest for more than thirty years",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/43660/43660-h/43660-h.htm",
+     "note": "'I have be preest and parson / Passynge thritty wynter', some lines further on."
+    },
+    {
+     "claim": "He goes straight on and does not explain",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/43660/43660-h/43660-h.htm",
+     "note": "Next line: 'Ac neither of oure Lord ne of oure Lady ...' (he knows none about them)."
+    },
+    {
+     "claim": "About 1377, the oldest line found; no copy of a song nearly so old",
+     "result": "ok",
+     "source": "https://robinhoodlegend.com/piers-plowman/",
+     "note": "B text 1377: 'the earliest certain mention'. The oldest copies of songs are of about 1450 and after."
+    },
+    {
+     "claim": "Wrong choices: did not know him; the songs were new; unsafe to name an outlaw",
+     "result": "ok",
+     "source": "https://robinhoodlegend.com/piers-plowman/",
+     "note": "No scholar found who says any of these."
+    },
+    {
+     "claim": "Context: a churchman about thirty years later",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robin_Hood",
+     "note": "Dives and Pauper, 1405-1410: people would sooner hear tales and songs of Robin Hood than go to Mass."
+    }
+   ]
+  },
+  "4848343dad": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "KEY: such a man may be named after the one in the tales",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/realrob/realrob2.html",
+     "note": "Crook, who found the pair of entries in 1984, and Holt: the clerk called an outlaw by the name of the outlaw in the tales, and the later Robehods may be named in the same way."
+    },
+    {
+     "claim": "The two rolls: 1261 and 1262, the same man",
+     "result": "ok",
+     "source": "https://mercian-as.co.uk/robehod.html",
+     "note": "1261, the judges in Berkshire: William, son of Robert le Fevere (the smith), one of a gang of suspected robbers. Easter 1262, a roll of the exchequer: William Robehod, fugitive."
+    },
+    {
+     "claim": "It was the clerk who changed the name, and it was no family name",
+     "result": "ok",
+     "source": "https://mercian-as.co.uk/robehod.html",
+     "note": "The clerk 'had changed his name': a nickname and not a surname. Why he did it is not written."
+    },
+    {
+     "claim": "Other men in trouble with the law have such names later",
+     "result": "ok",
+     "source": "https://mercian-as.co.uk/robehod.html",
+     "note": "Alexander Robehod (theft, 1272), John Rabunhod (a killing, 1272), Gilbert Robehod (1286), Robert Robehod (sheep stealing, 1294)."
+    },
+    {
+     "claim": "Wrong choices: a large family; another man's crimes; made up by a clerk",
+     "result": "ok",
+     "source": "https://mercian-as.co.uk/robehod.html",
+     "note": "Nobody draws these from William's case. He is a real man in both rolls, with a father and a charge of his own."
+    },
+    {
+     "claim": "Context: two views",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/realrob/realrob2.html",
+     "note": "Dobson: it may have been a common nickname for criminals before a ballad made it a person. The other view, that the tale was known before 1262, is Crook's and Holt's."
+    }
+   ]
+  },
+  "626bcf2040": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "KEY: the page puts Robin at court before the king had met him",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/realrob/realrob2.html",
+     "note": "Holt: 'this one reference destroys the coincidence of detail which made Hunter's argument seem so attractive.'"
+    },
+    {
+     "claim": "The faded page: June 1323, a list of wages, a special lamp",
+     "result": "ok",
+     "source": "https://robinhoodlegend.com/?p=1161",
+     "note": "June 27, 1323 (National Archives E 101/379/6), 'barely visible', read by Holt under ultraviolet light; 'Robyn Hod' is among the porters, paid for June 5 to 18."
+    },
+    {
+     "claim": "Hunter, 1852; Edward II at Nottingham in November 1323; porter; wages from the next spring",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/realrob/realrob2.html",
+     "note": "Joseph Hunter, assistant keeper of public records; the porter's wages run from March 24 to November 22, 1324."
+    },
+    {
+     "claim": "The song: King Edward comes to Nottingham, meets Robin in the forest, takes him to court",
+     "result": "ok",
+     "source": "https://peterrobins.co.uk/ballads/items/117A.html",
+     "note": "Gest, sts. 353-417."
+    },
+    {
+     "claim": "Many people believed it",
+     "result": "ok",
+     "source": "https://robinhoodlegend.com/?p=1161",
+     "note": "'widely accepted' until Child attacked it."
+    },
+    {
+     "claim": "Wrong choices: another king; two men; the king far from Nottingham",
+     "result": "ok",
+     "source": "https://robinhoodlegend.com/?p=1161",
+     "note": "The page is from Edward II's own chamber accounts, names one Robyn Hod, and says nothing of November."
+    },
+    {
+     "claim": "Context: 'Nobody has found a line that ties any of them to Little John or to the sheriff'",
+     "result": "error",
+     "source": "https://robinhoodlegend.com/roberti-hod/",
+     "note": "Too flat, and wrong for the very man just named. The sheriff who had to answer for the goods of Robert Hod, the runaway of 1225, was Eustace of Lowdham, who had been deputy sheriff of Nottinghamshire and was later its sheriff. He has been proposed as the sheriff of the tales: Holt called it 'an even better proposal' than an earlier one, and Crook thinks that he may have been known as the sheriff of Nottingham in Robin's country (https://boldoutlaw.com/realrob/realrob2.html). It proves nothing, but it is a line that ties them. FIX: 'But no record shows that any of them was the man in the songs.'"
+    },
+    {
+     "claim": "Context: a Robert Hood on the run in a Yorkshire roll about a hundred years earlier",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/realrob/realrob2.html",
+     "note": "1225-26, 'Robert Hod, fugitive', goods worth 32s. 6d."
+    },
+    {
+     "claim": "Context: some scholars think that there was a real Robin, and some that there never was",
+     "result": "ok",
+     "source": "https://boldoutlaw.com/robint/knight1.html",
+     "note": "Crook (2020) looks for a real outlaw of the 1220s. Knight: 'I'm skeptical that there was a real Robin Hood.'"
+    }
+   ]
+  },
+  "29d0b4118e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "KEY: 'I fight the sheriff for the king's own sake'",
+     "result": "ok",
+     "source": "https://www.lrb.co.uk/v26/n14/wendy-doniger/female-bandits-what-next",
+     "note": "The review of Knight says the same: the move to the 1190s had 'the remarkable effect of reversing his political tendency', for Robin's enemies are now 'the enemies of a loyal lord'. In the Gest the king takes the sheriff's side."
+    },
+    {
+     "claim": "'In the later tales it is John who has the power in England, and the sheriff does what John tells him'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Sheriff_of_Nottingham",
+     "note": "Only in some: 'In other versions, the Sheriff answers to Prince John.' It is so in Munday's play (John orders Sheriff Warman about) and in most films, but in Howard Pyle's book the sheriff serves King Henry and complains to him (https://www.gutenberg.org/files/964/964-h/964-h.htm). FIX: 'In many of the later tales it is John who has the power in England, and the sheriff does what John tells him.'"
+    },
+    {
+     "claim": "A Scottish writer, 1521, King Richard's time",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robin_Hood",
+     "note": "John Major (Mair), Historia Majoris Britanniae, 1521: 'first proposed by John Major'. Earlier chroniclers had put Robin in the 1200s. One modern introduction says 'King John' instead, since Major's chapter runs over both reigns; the common account is Richard, and the stem may keep it."
+    },
+    {
+     "claim": "What else Major says",
+     "result": "ok",
+     "source": "https://d.lib.rochester.edu/teams/text/john-major-historia-majoris-brittaniae.html",
+     "note": "He robbed only the rich and is a protector of women and the poor (read in search only). The stem does not claim it. He gives the date as his own guess ('as I conceive') with no reason, as the context says."
+    },
+    {
+     "claim": "He loves the king best, named Edward, and yet he has killed the sheriff",
+     "result": "ok",
+     "source": "https://peterrobins.co.uk/ballads/items/117A.html",
+     "note": "Gest, st. 386, after sts. 347-349."
+    },
+    {
+     "claim": "Richard at war, then in prison; John tried to take the throne",
+     "result": "ok",
+     "source": "https://deremilitari.org/?p=1796",
+     "note": "Crusade and captivity, 1190-1194."
+    },
+    {
+     "claim": "Context: Nottingham Castle held for John, taken by force in 1194",
+     "result": "ok",
+     "source": "https://deremilitari.org/?p=1796",
+     "note": "March 25 to 28, 1194."
+    },
+    {
+     "claim": "Wrong choices: the king's leave for the deer; no king; true to whoever rules",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robin_Hood",
+     "note": "None fits a tale in which he is still hunted, Richard is still king, and the man in the king's place is John."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Method: texts read in passages through WebFetch (the site summarizes, so each quoted line was asked for by itself); Child 120A and B, the Gest and the Monk agree with what is quoted here. CROSS-QUESTION: Robin Hood and the Monk, the oldest copy of any song, is not in facts.md, and it upsets two stems: Little John out-shoots Robin in it (question 3) and fools the king unpunished in it (question 5, a wrong choice). The Gest and the two Death songs are mixed in question 1: the love for the knight is the Gest's, the bleeding is the Death song's. Not read: TEAMS texts (the site now sends readers elsewhere and refuses a fetch), Holt's and Crook's books, and the text of R. L. Green; a summary of Green has the last arrow and the grave as the key does, and a prioress who wants Marian's land, which question 1 does not key."
+}
