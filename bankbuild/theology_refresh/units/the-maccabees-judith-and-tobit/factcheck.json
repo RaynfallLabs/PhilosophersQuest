@@ -1,0 +1,620 @@
+{
+ "unit": "the-maccabees-judith-and-tobit",
+ "questions": {
+  "62143816f4": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he killed the man at the altar, and the officer as well. 1 Maccabees 2:24-25 (WEB): he 'ran and killed him upon the altar', and 'He killed the king's officer, who compelled men to sacrifice'. NRSVUE the same",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA02.htm",
+     "note": ""
+    },
+    {
+     "claim": "The same in Josephus (Antiquities 12.6.2): Mattathias kills the Jew who sacrificed, the king's officer Apelles and a few of his soldiers, and overthrows the altar. It adds to the key and does not go against it",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XII",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: lay down across the altar; cursed the man and drove him out; took the officer prisoner and had the gates shut. None is in 1 Maccabees 2, in Josephus or in the summary on Grokipedia",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1_Maccabees",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'Then another Jew of the town stepped up to the altar'",
+     "result": "uncertain",
+     "source": "https://www.biblegateway.com/passage/?search=1%20Maccabees%202&version=NRSVUE",
+     "note": "The text does not say that he was of the town. 2:23 has only 'a Jew came in the sight of all to sacrifice on the altar which was at Modin' (WEB), 'a Jew came forward in the sight of all' (NRSVUE). Fix: 'Then another Jew stepped up to the altar, in the sight of them all, to do as the king had ordered.'"
+    },
+    {
+     "claim": "Stem: what the officer promised, and the order of events. 2:15-18: the king's officers come to Modin; Mattathias is 'a ruler and an honorable and great man in this city'; he is to come first; he and his house will be counted among the king's friends, with silver, gold and many gifts. 2:19-22: he answers 'with a loud voice' that he will not. 2:23: then the other Jew comes",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA02.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a priest with five sons (2:1-5); he shook with anger (2:24: his zeal was kindled, he trembled, and 'vented his wrath')",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA02.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Antiochus ordered every Jew to give up God's laws and sacrifice to idols, on pain of death (1:41-51); 'the cities of Judah to sacrifice, city by city' (1:51)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA01.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'What he did next began a war'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/1_Maccabees",
+     "note": ""
+    },
+    {
+     "claim": "Context: he pulled down the altar (2:25), called on all who were zealous for the law to follow (2:27), fled to the mountains with his sons and left all that they had (2:28)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA02.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: likened to Phinehas (2:26). Numbers 25:6-13: Phinehas, grandson of Aaron the priest, killed two people with a spear in the days of Moses, and the plague sent for Israel's sin stopped",
+     "result": "ok",
+     "source": "https://biblehub.com/web/numbers/25.htm",
+     "note": ""
+    }
+   ]
+  },
+  "af2a887ee4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Sabbath was the reason. The text gives it in the people's own mouths: 'We won't come out. We won't do the word of the king, to profane the Sabbath day' (1 Maccabees 2:34). That line answers the call to come out; that the day also kept them from fighting is shown by 2:41 (from now on 'Whoever comes against us to battle on the Sabbath day, let's fight against him')",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA02.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key, told outright elsewhere: 2 Maccabees 6:11 (caught while keeping the seventh day in caves, 'their piety kept them from defending themselves', for the honor of that day); Josephus, Antiquities 12.6.2 (they would not break the honor owed to the Sabbath even in distress)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/2MA06.htm",
+     "note": ""
+    },
+    {
+     "claim": "Quotation: 'Let's all die in our innocence' stands word for word in the WEB (2:37); NRSVUE 'Let us all die in our innocence'",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA02.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: about a thousand killed. 2:38, 'in number a thousand souls of men' (WEB), 'to the number of a thousand persons' (NRSVUE); Josephus 'about a thousand'",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=1%20Maccabees%202&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: wives, children and cattle (2:30); tracked down (2:31-32); 'Come out and do according to the word of the king, and you will all live!' (2:33); no stone thrown, no hiding place blocked (2:36). They had gone there because they 'sought justice and judgment' and had broken the king's commandment (2:29, 31), so 'they meant to go on living by' the law is fair",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA02.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Their law forbade them to take a man's life, even in a war'. False: the law of Moses has rules for going to war (Deuteronomy 20), and the same book has the men who mourned these dead decide to fight on the Sabbath (2:41)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/deuteronomy/20.htm",
+     "note": "Nothing in the stem rules this choice out flat; only 'the seventh day of the week' points away from it, and the Ten Commandments and 'innocence' point toward it. If the lead wants it closed, this sentence is true and gives nothing away: 'The law of Moses tells how God's people are to go to war.' Do not write that they would have fought on any other day: the text does not say so in so many words."
+    },
+    {
+     "claim": "Wrong: only a priest may lead them to war. False: in Deuteronomy 20:2 a priest speaks to the army before battle, and does not have to lead it. Wrong: they had given the king their word. Not in 1 or 2 Maccabees or Josephus; they had broken his command (2:31)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/deuteronomy/20.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Mattathias and his friends mourned, said that if all did the same they would soon be destroyed from off the earth, and decided to fight whoever attacked them on the Sabbath (2:39-41)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA02.htm",
+     "note": ""
+    }
+   ]
+  },
+  "5d8755d4bb": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Judah was marching on the king's camp. 1 Maccabees 4:3-6: Judas 'heard of this, and he and the valiant men moved' to strike the king's army at Emmaus while part of it was away; Gorgias comes by night, finds nobody and looks in the mountains; at daybreak Judas is in the plain with 3,000 men. So he was on the march (or just arriving) while Gorgias searched. Josephus (12.7.4) says that he marched all night",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA04.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key wording: 'the camp that Gorgias had left'. Exact: he set out from the camp at Emmaus (4:1-4), and the rest of the army was still in it, as the stem says",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=1%20Maccabees%204&version=NRSVUE",
+     "note": "A hasty reader could take 'had left' to mean an empty camp. 'Marching to attack the big camp on the plain' says the same and cannot be misread; optional."
+    },
+    {
+     "claim": "Stem: 'to fall on Judah's camp while the men slept'",
+     "result": "uncertain",
+     "source": "https://www.biblegateway.com/passage/?search=1%20Maccabees%204&version=NRSVUE",
+     "note": "The text says that they moved out by night 'to fall upon the camp of the Jews and attack them suddenly' (4:2). Sleep is not mentioned. Fix: 'to fall on Judah's camp by surprise'."
+    },
+    {
+     "claim": "Stem: Judah had heard (4:3, 'Judas heard of this'); Gorgias's words, 'These men are running away from us' (4:5, WEB, word for word); he looked for them in the mountains (4:5)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA04.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 5,000 foot soldiers and 1,000 chosen horsemen by night (4:1); the camp near Emmaus 'in the plain country' (3:40); Judah's men without the armor and swords they wanted (4:6)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'The king sent a great army to crush them'. Lysias sent it, 40,000 foot and 7,000 horse, on the king's orders (3:34-39)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: rocks rolled down on Gorgias; the camp moved across a river; a dash to Jerusalem. None is in 1 Maccabees 4, in 2 Maccabees 8 (which has no night march and a battle with Nicanor), in Josephus or on Wikipedia's page on the battle",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Battle_of_Emmaus",
+     "note": ""
+    },
+    {
+     "claim": "Context: attack at daybreak, the king's men run (4:6-15); Gorgias's men look down from the mountain, see the smoke and Judah's army ready on the plain, and flee without a fight (4:19-22)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA04.htm",
+     "note": ""
+    }
+   ]
+  },
+  "e837caaba5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: Hanukkah means dedication. Brown-Driver-Briggs: 'dedication, consecration'; Strong: 'initiation, i.e. consecration'; Grokipedia: from a verb 'to dedicate', 'to consecrate' or 'to inaugurate'",
+     "result": "ok",
+     "source": "https://biblehub.com/hebrew/2598.htm",
+     "note": ""
+    },
+    {
+     "claim": "Key's gloss: 'giving something over to God'. It fits the altar, and the ceremony for a home as religious Jews explain it (ohr.edu: the house becomes an instrument for doing God's will, 'an abode for G-d')",
+     "result": "ok",
+     "source": "https://ohr.edu/3326",
+     "note": "In modern Hebrew the same phrase can be a plain housewarming (Grokipedia), and the verb also means to put a new thing to its first use. 'Dedication: setting something new apart for God' covers both a little better; optional."
+    },
+    {
+     "claim": "Wrong: deliverance, illumination, remembrance. No dictionary and no explanation found gives the word any of these meanings. The other explanations are 'they rested on the 25th', an acronym on the candles, and the kinship with chinuch, education; none makes another choice right. 'Lights' is Josephus's name for the feast (12.7.7) and not a meaning of the word",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hanukkah",
+     "note": ""
+    },
+    {
+     "claim": "Root explained as 'education': yes. The word for Jewish education, chinuch, is from the same root (Wikipedia; My Jewish Learning), and Grokipedia has 'training for a specific purpose'. No choice offers it, so keep it out of the choices in any later repair",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hanukkah",
+     "note": ""
+    },
+    {
+     "claim": "Stem: they pulled the altar down lest it be a reproach to them (1 Maccabees 4:45), built a new one of whole stones (4:47), lit the lamps (4:50). 2 Maccabees 10:3 also has a new altar and lamps",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA04.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: on the day of the first sacrifice on the new altar it was dedicated with songs, harps, lutes and cymbals (4:52-54), and they kept it eight days (4:56), to be kept every year (4:59)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=1%20Maccabees%204&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: sacrifices to a Greek king's gods on the Temple altar: an idol altar on top of it (1:54, 59); Antiochus reigned in 'the kingdom of the Greeks' (1:10); the Temple renamed for Zeus (2 Maccabees 6:2)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA01.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: kept every winter. It begins on 25 Kislev (in 2025, December 14 to 22). In some years it opens in the last days of November, but the plain word holds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Hanukkah",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the same word for the ceremony in a new home, hanukkat habayit. Deuteronomy 20:5 already speaks of a man who has built a new house and not dedicated it. ohr.edu ties the full service mainly to Sephardi Jews, so 'many of them' is right and 'all' would not be",
+     "result": "ok",
+     "source": "https://ohr.edu/3326",
+     "note": ""
+    },
+    {
+     "claim": "Context: the oil story is in the Talmud (Shabbat 21b), written down some 600 years later, and not in 1 or 2 Maccabees",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Hanukkah",
+     "note": ""
+    },
+    {
+     "claim": "Context: the stones put away 'until a prophet would come to give an answer' about them (4:46)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/1MA04.htm",
+     "note": ""
+    }
+   ]
+  },
+  "87519d4131": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he had set God a day. Judith 8:11-16: they swore to give up the town 'unless' the Lord helped within those days; 'who are you that you have tested God this day'; 'don't you pledge the counsels of the Lord our God!'. Douay 8:13, outright: 'You have set a time for the mercy of the Lord, and you have appointed him a day'",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%208&version=DRA",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'prayed to God for help, and done nothing himself'. Not in her speech in the WEB, NRSVUE or Douay. She tells them to wait for God and call on him (8:17), which is nearly the opposite",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT08.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'told them to hope in God, and had no hope himself'. Not in her speech in any of the three",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%208&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'let the children go thirsty for five days more'. She does not speak of the children; the people do (7:27)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%208&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'So they went home to wait'",
+     "result": "uncertain",
+     "source": "https://bible.usccb.org/bible/judith/7",
+     "note": "Only the women and children went home; the men went back to their posts on the walls and towers (7:32, WEB, NRSVUE and NAB). Fix: 'So the men went back to the walls, and the women and children went home, to wait.' Or shorter: 'So they went away to wait.'"
+    },
+    {
+     "claim": "Stem: 'Children were growing weak with thirst'. 7:22: the children were 'listless' (NRSVUE, NAB), 'discouraged' (WEB); it is the women and the young men who faint in the streets",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%207&version=NRSVUE",
+     "note": "Fair as it stands. Closer to the text, if the stem is being mended anyway: 'Women and young men were fainting with thirst in the streets of Bethulia, and the children had no strength left.'"
+    },
+    {
+     "claim": "Stem: the words of Uzziah (WEB Ozias). 7:30-31: 'Let us endure five more days', in which God 'will turn his mercy toward us'; 'But if these days pass, and no help comes to us', 'I will do what you say'",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT07.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Holofernes, his huge army and the springs (7:1-2, 7, 17); the people beg the rulers to give up (7:23-28); Judith a widow known for her wisdom (8:4, 29) who sends for Uzziah and the elders (8:10-11); God has power to defend them when he will, or to destroy them (8:15)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT08.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Uzziah owned that she was right. 8:28: nobody 'will deny your words' (WEB); 'All things which thou hast spoken are true' (Douay). He adds that the people had forced the oath on them (8:30). He asks her to pray for rain (8:31); she tells them to stand at the gate that night and not to ask (8:33-34), and asks for it to be opened (10:9)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT08.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: many readers take Judith and Tobit for tales. Grokipedia: Judith is 'overwhelmingly' treated as pious fiction by modern scholars, and Tobit is called a didactic folktale; some Catholic scholars still defend Judith as history (Wikipedia), so 'many' is right",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Book_of_Judith",
+     "note": ""
+    },
+    {
+     "claim": "Context: Catholic and Orthodox Bibles hold Judith, Tobit and the books of the Maccabees; they are not in the Hebrew Bible; Luther's Bible and the King James printed them in a section apart, and many later Protestant editions leave them out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Biblical_apocrypha",
+     "note": "One exception that the sentence can bear: the Ethiopian Orthodox Bible has books of Maccabees (Meqabyan) of its own."
+    }
+   ]
+  },
+  "dc126b0564": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: she was waiting for the people of the town to sin against God's law. Judith 11:11-18: short of food, they mean to eat what God's law forbids and what is set apart for the priests (11:12-13); on the day they do it they will be given to him (11:15); God 'will tell me when they have committed their sins' (11:17)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT11.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: a friend to open the gate; the townspeople to fight each other; the guards to leave the Temple. None is in Judith 11, in the Greek or in the NRSVUE, or in the later Jewish retellings as Wikipedia gives them",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%2011&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'so that the men there would look at her and not think'",
+     "result": "uncertain",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%2010&version=NRSVUE",
+     "note": "'And not think' is the writer's own. 10:4 gives her purpose: 'to deceive the eyes of all men who would see her' (WEB), 'to entice the eyes of all the men who might see her' (NRSVUE). Fix: 'she had put on her finest clothes and jewels, so that her looks would deceive every man who saw her'."
+    },
+    {
+     "claim": "Stem: what Achior had warned. He was the leader of the Ammonites, allies in the army (5:5; 7:17-18). While Israel did not sin, its God was with it (5:17); if there was no lawlessness in it, Holofernes should pass it by, 'lest their Lord defend them' (5:21)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT05.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Holofernes was furious, and had him thrown out of the camp. 6:10-13: his servants take Achior out of the camp, bind him, cast him down and leave him at the foot of the town's hill. The Greek gives the threats and no word for anger; the Douay (6:1) has Holofernes 'in a violent passion'",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%206&version=DRA",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he meant to go on to Jerusalem. 9:8, 13: the enemy 'intend to profane your sanctuary', and have plans against God's holy house and the top of Zion; she promises to lead him there (11:19)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT09.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: she told him that Achior's word was true (11:10, 'it is true'); she will stay with him, go out into the valley every night and pray, and God will tell her (11:17); then he can march out (11:18)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT11.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: she had come to kill him. She prays for his death by 'the deceit of my lips' (9:10), and tells the elders only that she will do a thing that will be remembered (8:32)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT09.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: a lie built upon a truth. Nothing in chapters 7 and 8 says that the town meant to eat holy food; she has prayed for a deceiving tongue; Grokipedia calls her story a deception",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Book_of_Judith",
+     "note": ""
+    },
+    {
+     "claim": "Context: it pleased the general (11:20); the guards were told not to stop her, and she went out each night (12:7); on the last night the two women went out 'to pray' as was their habit (13:10)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT12.htm",
+     "note": ""
+    }
+   ]
+  },
+  "7f9ab09d81": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: run to wake their leader, and see what she had done. Judith 14:3: they will rouse their captains and 'run together to Holofernes' tent', will not find him, and fear will fall on them. Douay 14:3-4: the watchmen must run to awake their prince, and the captains will find him without his head. So it went: 'Wake our lord up' (14:13)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%2014&version=DRA",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'The town had few fighting men, and the army on the plain below could have swept them away'",
+     "result": "error",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%207&version=NRSVUE",
+     "note": "An invented condition: no verse says how many fighting men the town had. What the text does say: the army had 170,000 foot soldiers and 12,000 horsemen (7:2), the people of Israel were terrified at the sight of it (7:4), and the enemy's officers held that Israel had 'no power nor might' for a battle (5:23). Fix: 'The army on the plain below had more than a hundred thousand men, and the people of the town had been terrified at the sight of it.'"
+    },
+    {
+     "claim": "Wrong: 'Hurry away from the springs, so that the town could drink'",
+     "result": "error",
+     "source": "https://ebible.org/eng-web/JDT14.htm",
+     "note": "Half true. She did want the enemy to hurry away: 'Fear will fall upon them, and they will flee before your face' (14:3), and Israel is to chase them (14:4). An army that flees leaves the springs. Only the purpose ('so that the town could drink') is not in the text, so a good reader of the story can defend this choice. Fix: replace it with a trick that is nowhere in the book: 'Watch the hillside, while other men set fire to the camp'."
+    },
+    {
+     "claim": "Wrong: 'Climb the hill after them, and be caught in a narrow place'. Not in 14:1-4 in the WEB, NRSVUE or Douay. Wrong: 'Take them for a great army, and send men to ask for peace'. The opposite happens: 'the slaves have been bold to come down against us to battle' (14:13)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Judith%2014&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: her orders. 14:2: when the sun comes up, take up weapons and go out of the city as if to go down to the plain, 'but you men shall not go down'. They went out to the slopes of the mountain (14:11), so 'stop on the hillside' is fair",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT14.htm",
+     "note": "Left out of the stem: she also had the head hung on the town wall (14:1, 11). That does no harm, but a reader who knows the story may miss it; one clause in the context would do: 'The head was hung on the town wall.'"
+    },
+    {
+     "claim": "Stem: home before sunrise (13:10-13, they make a fire for light); his trust (11:20-23; 12:7); his head cut off as he lay drunk (13:2, 8); nobody in the camp knew, for he was found only after the men went out (14:13-15)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT13.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Bagoas knocks, hears nothing, goes in and finds the body (14:14-15); terror, and the whole army flees with Israel after it (15:1-5)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/JDT15.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Caravaggio (about 1598-1599) and Artemisia Gentileschi painted her",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Judith_beheading_Holofernes",
+     "note": ""
+    }
+   ]
+  },
+  "684b5e85ee": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: taking the dead man away, to bury him. Tobit 2:4, 7: he leaves his dinner untasted, carries the body into a room until sunset, then digs a grave and buries it. The neighbors: 'he buries the dead again' (2:8 WEB), 'here he is again burying the dead!' (NRSVUE)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB02.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choices: looking for the killer; speaking out in the street; asking for money for the children. None is in Tobit 1 or 2 in the WEB, NRSVUE or Douay",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%202&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'Tobit got up, with his dinner untouched, and went out. His neighbors laughed at him'",
+     "result": "uncertain",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%202&version=NRSVUE",
+     "note": "In every version the neighbors speak after the burial, at night (2:7, then 2:8), and not as he goes out. Fix: 'Tobit got up, with his dinner untouched, and went out. When his neighbors heard what he had done, they laughed at him. He had run for his life for this, they said, and here he was doing it again. What had he done?' with the key 'Taken the dead man away, and buried him' and the other choices in the same tense. If the question stays as it is, 'Later his neighbors laughed at him' is enough."
+    },
+    {
+     "claim": "Stem: 'his son ran in with news'",
+     "result": "uncertain",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%202&version=NRSVUE",
+     "note": "Nobody runs in the text. Tobit had sent his son out to find a poor man to share the dinner, and the son came back with the news (2:2-3). Fix: 'when his son came back with news'."
+    },
+    {
+     "claim": "Stem: who told on him: 'one of the Ninevites' (1:19, both Greek forms); the Latin (Douay 1:22) has only 'it was told the king'. 'Somebody' fits them all",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB01.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Sennacherib killed many of the people of Israel in his anger, and the bodies were looked for and not found, since Tobit had buried them in secret (1:18); he fled, and all his goods were taken (1:19-20); home again under the next king (1:21-2:1)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB01.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the holiday is Pentecost, the feast of weeks (2:1); one of their people strangled and thrown out in the marketplace (2:3)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB02.htm",
+     "note": ""
+    },
+    {
+     "claim": "The neighbors' words, where the versions differ. Shorter Greek (WEB): they 'mocked', and he 'is no longer afraid to be put to death for this matter; and yet he fled away'. Longer Greek (NRSVUE): they 'laughed and said, Is he still not afraid?', he has been hunted down for this and ran away. Latin (Douay): they blamed him. The stem follows the longer form, and its sense holds in all three",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%202&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Context: hid the body till sunset and dug the grave himself (2:4, 7); slept by the wall of his courtyard that night, and sparrows' droppings left white films on his eyes (2:9-10)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB02.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: Jews call the care and burial of the dead a true kindness (chesed shel emet), 'because the deceased person can never reciprocate'",
+     "result": "ok",
+     "source": "https://www.chabad.org/library/article_cdo/aid/3107283/jewish/The-Best-Kept-Jewish-Secret.htm",
+     "note": ""
+    }
+   ]
+  },
+  "a868dad784": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: an angel, sent by God. Tobit 12:14-15: 'God sent me to heal you and Sarah your daughter-in-law'; 'I am Raphael, one of the seven holy angels'",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB12.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a prophet; a priest in hiding; a dead kinsman come back. None is in the book. The ghost belongs to the folktale of the Grateful Dead, a source that some scholars see behind the book and not a version of it. Tobit asks after his guide's family, but that is the name the angel gave",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Book_of_Tobit",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'The two of them offered the stranger half of everything'",
+     "result": "uncertain",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%2012&version=NRSVUE",
+     "note": "It was half of what had been brought home, and not half of all they owned: 'Take half of all that you have brought' (12:5 WEB), 'half of all that he brought back' (NRSVUE). Fix: 'The two of them offered the stranger half of all that Tobias had brought home.'"
+    },
+    {
+     "claim": "Stem: what the guide called himself. 5:12 (WEB): 'Azarias, the son of Ananias the great, of your kindred'; NRSVUE 5:5-13: an Israelite, a kinsman, who knows all the roads; the shorter Greek says 'I know the way well' (5:6). He is hired for a drachma a day (5:14)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%205&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Tobit blind (2:10) and poor ('we are made poor', 4:21), and the money left with Gabael in Media (4:1, 20)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB04.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he taught Tobias that smoke from the fish's heart and liver drives off a demon, and that the gall heals white films on the eyes (6:7-9); Tobias put the gall on his father's eyes, and he saw (11:11-14)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%206&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he told them to thank God, and not him. 12:6, 'Bless God, and give him thanks'; 12:18, 'I came not of any favor of my own, but by the will of your God'",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB12.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he had carried Tobit's prayers up to God (12:12, Tobit's and Sarah's)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%2012&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Context: one of the seven (12:15); both fell on their faces in fear (12:16); he only seemed to eat (12:19); Tobit to his weeping wife, 'a good angel will go with him' (5:21), while Tobias did not know that the man was an angel (5:5)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB05.htm",
+     "note": ""
+    }
+   ]
+  },
+  "c5d91854c3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he had them dig a grave for Tobias. Longer Greek (NRSVUE, NAB 8:9): Raguel gets up in the night, calls his servants, and they dig a grave. Douay 8:11: his servants go with him, about cockcrow. Shorter Greek (WEB 8:9): 'Raguel arose, and went and dug a grave', himself",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%208&version=NABRE",
+     "note": "'What did he have them do?' follows the longer form, which modern Bibles print; a reader of the WEB or King James will find him digging alone. The key is right in every form."
+    },
+    {
+     "claim": "Stem: why. 8:10, he may die, and then 'we will become an object of ridicule and derision' (NRSVUE), 'a laughingstock and an object of mockery' (NAB); 8:12, bury him 'without anyone knowing it'. The shorter Greek has the fear that he may die and the secrecy, without the mockery",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%208&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'he expected it all to end as it had before'. 8:10 has 'lest he also should die'; 8:16, 'what I feared did not happen' (NAB), 'it has not happened to me as I suspected' (WEB)",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB08.htm",
+     "note": "'He feared that it would all end as it had before' fits every version; optional."
+    },
+    {
+     "claim": "Wrong choices: guard the door with swords; hide Sarah in another house; hurry Tobias away. None is in Tobit 7 or 8 in the WEB, NRSVUE, NAB or Douay",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%207-8&version=DRA",
+     "note": ""
+    },
+    {
+     "claim": "Stem: seven husbands, each killed by the demon Asmodeus on the wedding night (3:8; 6:14; 7:11, 'all died on the night when they went in to her')",
+     "result": "ok",
+     "source": "https://ebible.org/eng-web/TOB03.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he 'asked to marry her'. 7:9: Tobias asks the guide to put it to her father, who hears of it; then Tobias himself will not eat or drink until it is settled (7:11)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%207&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Stem: her father told Tobias of the seven (7:10-11); the book does not say that he was told of the remedy. True of chapters 7 and 8 in the shorter Greek, the longer Greek and the Latin (where the angel tells him only not to be afraid)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%207-8&version=DRA",
+     "note": ""
+    },
+    {
+     "claim": "Stem: married that same evening, with her father's blessing (7:10-13, 'this night' in the NRSVUE)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%207&version=NRSVUE",
+     "note": ""
+    },
+    {
+     "claim": "Context: a maid with a lamp finds them both asleep (8:13; the lamp is in the longer Greek only); the demon fled from the smoke of the heart and liver (8:2-3); Raguel blesses God (8:15-17) and has the grave filled in before daybreak (8:18; the hour is in the longer Greek)",
+     "result": "ok",
+     "source": "https://www.biblegateway.com/passage/?search=Tobit%208&version=NRSVUE",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Read: 1 Maccabees 1-4, 2 Maccabees 6, 8, 10, Judith 5-15 and Tobit 1-8, 11, 12 in the World English Bible; the chapters that carry a key again in the NRSVUE, and in the New American Bible or the Douay where the versions could differ; Josephus, Antiquities 12.6.2 and 12.7.3-7. The texts came through a page reader that gives short quotations and close paraphrase, so the lines quoted here are exact as it gave them and the rest is paraphrase. Every key holds. The one real error is in 7f9ab09d81 (an invented condition, and a wrong choice that is half true). The six marked uncertain each add a small thing that the text does not have, and the fix is given. The Tobit of the WEB is the shorter Greek; the stems follow the longer Greek of the NRSVUE and NAB, which is a fair choice, and no key changes between them. 2 Maccabees 2:16-22 was read too: it calls the feast 'the purification' and names 'the dedication of the altar', and goes against nothing in the draft."
+}
