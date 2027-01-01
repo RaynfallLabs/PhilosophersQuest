@@ -1,0 +1,554 @@
+{
+ "unit": "beowulf",
+ "questions": {
+  "5c6c0815da": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: lines 86-90, he 'every day heard noise of revelry loud in the hall', with the harp and the singer, and endured it with pain ('earfoðlice'). Kirtlan I: he 'scarce could brook for a while that daily he heard loud joy in the hall'",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a hall greater than men had ever heard of (67-70), in which to share out with young and old all that God had given him (71-73)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": "Line 73 leaves out the common land and men's lives; 'everything' is the poem's own 'eall' before that exception, so it holds."
+    },
+    {
+     "claim": "Stem: Grendel lived in the dark, in moor and fen, shut out with the kin of Cain (87, 102-110)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'The poem tells of no wrong that the Danes had done him': no cause for the feud is given anywhere in 86-193; he would not make peace or take payment (154-158)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: thirty in their sleep. Lines 118-125, he found them asleep and 'from their rest seized thirty thanes'. Lines 1580-1584 tell it again: fifteen eaten as they slept, and fifteen more carried off",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: twelve years. Line 147, 'the space of twelve winters'",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: built on his hunting marsh. Not in the poem, in the 2007 film or in Gardner's novel; a search found no well-known retelling that says it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grendel_(novel)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the king's boast that no monster could break in. Not in the poem",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the gold had been his. Not in the poem; he would take no gold to end the feud (154-158). In Gardner's novel the dragon tells him to find gold and sit on it, and it is not said to be his",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grendel_(novel)",
+     "note": ""
+    },
+    {
+     "claim": "Context: the harp, the songs and the joy (88-90); the kin of Cain, driven away from mankind (106-110); a Christian poet",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beowulf",
+     "note": ""
+    }
+   ]
+  },
+  "c4830f25d4": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Context: 'Beowulf had laid his sword aside only to be fair'",
+     "result": "error",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": "'Only' is false. He gives pride and fairness together. Lines 433-440: Grendel in his recklessness does not care for weapons, so 'I scorn' to carry a sword or a shield, so that his lord Hygelac may be glad of him. Lines 677-683: he counts himself no weaker than Grendel, so he will not kill him with a sword, though he fully could, for Grendel does not know how to strike back at him. FIX: 'Beowulf had laid his sword aside out of pride, and to fight fair, for Grendel knew nothing of swords. It would have been no use to him anyway.'"
+    },
+    {
+     "claim": "Stem: 'Grendel used no weapon, so Beowulf would use none either, to be fair.'",
+     "result": "uncertain",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": "Half of the reason (see the check above): the poem's own word is that he scorns to. FIX: 'Grendel used no weapon, so Beowulf scorned to use one either.'"
+    },
+    {
+     "claim": "Key: 'No sword in the world could cut him'",
+     "result": "uncertain",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": "The poem says it in almost these words: lines 798-803, they did not know that none of the choicest irons on earth, no war-sword, would touch him (again at 987-990, as what everyone said). But at 1584-1590 Beowulf cuts off the dead Grendel's head with the giants' sword from under the lake, and question 5 is about that sword, so 'no sword in the world' is open to challenge. FIX that holds either way: 'None of their swords could cut him, not even the best'."
+    },
+    {
+     "claim": "Context: 'Grendel had put a spell on every blade, the poem says.'",
+     "result": "uncertain",
+     "source": "https://english.nsms.ox.ac.uk/oecoursepack/beowulf/notes/note804b.html",
+     "note": "Line 804 has 'forsworen'. Many read it as 'made useless by a spell' (Gummere XII 'safe, by his spells'; an old glossary; the Klaeber 4 editors), but the word usually means 'renounced', as Kirtlan XII has it, and the Dictionary of Old English argues against the spell. The Oxford note calls the meaning uncertain (that page would not open; read through a search summary, and the same split is at https://www.wordorigins.org/harmless-drudge/blogging-beowulf-fit-xii-lines-791-836). FIX: 'No blade on earth would touch him, the poem says, and many readers take it that he had put a spell on them all.'"
+    },
+    {
+     "claim": "Stem: warriors waited in the hall with swords, and in the morning the benches were smeared with blood (480-488)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Beowulf asks to cleanse Heorot with his own men (426-432); a warrior of the Geats, of southern Sweden",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Beowulf",
+     "note": ""
+    },
+    {
+     "claim": "Stem: his men drew their swords to defend his life, and meant to hew at Grendel on every side; 'they did not know' (794-801)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: only a Dane's sword. Not in the poem; the Danes who had waited with swords were killed (480-488)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: it was Beowulf they were hitting. Not in the poem; no blow of theirs falls on him",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: he would lose his honor if they helped. Not in the poem; he had asked to do it with his band (431-432)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "The charm in other tellings: in Gardner's novel the dragon makes Grendel proof against swords. This agrees with the key",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Grendel_(novel)",
+     "note": ""
+    }
+   ]
+  },
+  "0f3fd9a55a": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: lines 815-823, a great wound at the shoulder, the sinews burst, and he fled mortally hurt to the fen; 850-852, he laid down his life there",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the door gave way at once (721-722); he tore a sleeping warrior (740-745); he reached for the next man, who was awake (703-709) and caught hold of him (745-749)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he had never met a stronger hand-grip, was afraid, and wanted to flee to the fen (750-764)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: terror came on the North-Danes who heard him wail (782-788). Hrothgar and his men had left the hall (662-665), so 'outside' is right",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: he swore never to come back, and was let go. Not in the poem; Beowulf would not let him go alive (791-794)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Danes came in with spears. Not in the poem; Beowulf's own men struck at him, and with swords",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a broken neck, and dead on the floor. Not in the poem; he died in the fen. The 2007 film and Gardner's novel also have the arm off and a death elsewhere",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beowulf_(2007_film)",
+     "note": ""
+    },
+    {
+     "claim": "Context: hand, arm and shoulder under the roof (833-836; 926-927; 983); men followed his track to the mere, which welled with blood (837-849)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    }
+   ]
+  },
+  "8b908b2626": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: lines 1256-1278, an avenger still lived, Grendel's mother, who came 'to avenge her son's death'; 1339-1343, Hrothgar says that she avenged the feud and her kinsman",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: she seized one man and went to the fen (1294-1295); he was to Hrothgar 'the best-loved hero' (1296); he was killed in Heorot (1330-1331), so 'killed him, and ran back with him' holds",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a killing paid for in gold or with a life. Hrothgar settled such a feud with treasure for Beowulf's father (470-472); Grendel would not pay (154-158)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Grendel himself. He had died in the fen (850-852)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Grendel's sister. No sister in the poem, in the 2007 film or in Gardner's novel",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Grendel's_mother",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a human enemy of the king. Not in the poem",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: she was in haste to get out and save her life once she was found (1292-1293); Beowulf was not there, for he had another lodging (1299-1301); better to avenge a friend than to mourn much (1384-1385)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    }
+   ]
+  },
+  "40bea95d67": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: lines 1557-1569, among the war gear he saw an old sword, the work of giants, and struck with it",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'but he was thrown down on his back'",
+     "result": "uncertain",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": "Lines 1541-1547: he first flung her to the floor; she caught hold of him again, and 'weary in spirit, he stumbled, so that he was in a fall' (Slade; Gummere and Kirtlan also have him stumble and fall). Then she 'bestrode' him ('ofsæt'; some read 'set upon'). No line says that he was thrown, or that he lay on his back. FIX: 'He threw it away and trusted to his strong hands, but in the struggle he stumbled and fell.'"
+    },
+    {
+     "claim": "Wrong choice: 'He picked up his own sword again'",
+     "result": "uncertain",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": "False in the poem, as it should be, but the sword was not his own: Hrunting was lent to him by Unferth (1455-1472), and the context says so. FIX: 'He picked up the first sword again, and this time it cut'."
+    },
+    {
+     "claim": "Stem, the order of the fight: mail shirt (1441-1454); a hall where no water could harm him (1512-1517); war gear in it (1557); the sword would not bite, he threw it away and trusted to his hand-grip (1522-1534); the fall, the knife ('seax'), the mail saved him (1541-1553); he stood up again (1556); then the sword",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: he took the knife from the monster. Not in the poem",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: he broke the monster's neck with his bare hands. The neck bones were broken by the sword (1565-1568); his hands had failed him",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: it hung on the wall (1661-1663); it was greater than any other man could carry to battle (1560-1561)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'he cut off her head'. Lines 1565-1568 say only that the sword broke the neck bones and went right through; but Beowulf himself says it at 2138-2140, 'I cut off the head' of Grendel's mother, so it holds",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the sword was lent by Unferth, who had jeered at him at the feast over the swimming contest with Breca (499-528)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/981/981-h/981-h.htm",
+     "note": ""
+    }
+   ]
+  },
+  "b81c6fdd89": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: lines 1758-1768, 'do not pay heed to pride'; 'now is the glory of your strength for a while'. Hall: 'Beware of arrogance'",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "The link with his own life: 1769, 'So I the Ring-Danes a hundred seasons have ruled' (half-years, which is fifty years), kept them safe in war from many peoples, and counted no one under the sky his enemy (1769-1773); then the reversal came, when Grendel became his invader (1774-1778)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: praise before the company (1700-1709). 'Twelve years' comes from line 147 and not from the speech; the stem tells it as what happened, so it holds",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: not to rule alone, for a king needs friends in other lands. Not in this speech. He speaks of peace between the two peoples at the farewell (1855-1865), as something that Beowulf has brought about, and not as a warning. Heremod, who ended alone (1709-1724), is held up as a lesson in giving",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: not to let an enemy live. Not in the speech",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: not to wish to be king. Not in the speech; at 1845-1853 he says that the Geats could choose no better king",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: sickness or sword, fire, flood, blade, spear or old age (1761-1768); he kissed him and wept (1870-1873)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    }
+   ]
+  },
+  "e5fbbe7b7b": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: lines 2216-2219 and 2280-2289, a thief took a cup while the dragon slept, and it woke to find the theft",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: fifty winters (2208-2210); a stone mound (2213); the gold hidden by the last man of a people who had died (2231-2252)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": "Lines 3051-3075 tell it another way, with great princes who laid a curse on the gold long before. The stem follows the full account, so it holds."
+    },
+    {
+     "claim": "Stem: it lay there three hundred winters, and was 'not a bit better' for the gold (2270-2280)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: it burned the houses, and the king's own hall (2312-2327); Beowulf thought that he had bitterly angered God by breaking an old law (2327-2332)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the Geats had stopped their yearly gift. Not in the poem; nor in the 2007 film, where the dragon comes after a golden horn is brought back",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Beowulf_(2007_film)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: plowing farmers. Not in the poem",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: its young one killed. Not in the poem; no young are told of",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: a slave or servant (the page is damaged at 2223) fleeing blows; he gave the cup to his lord and asked for peace (2221-2231, 2280-2286); the footprint, the search, the wait for evening (2287-2306). 'A runaway' is safe",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    }
+   ]
+  },
+  "86ca673cbd": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: lines 2345-2354, he 'scorned' ('oferhogode') to go with a troop or a wide army, and had no fear, because he had come through many battles before. Wiglaf gives the same reason at 2642-2646: he meant to do it alone because he of all men had done the most deeds of glory",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'He was near his death, and wanted the young men to keep their lives'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/The_dragon_(Beowulf)",
+     "note": "Not in the poem: at 2529-2535 he says only 'await here on the barrow' to see which of the two will survive, and 'it is not your adventure', nor any man's but his. But the first half is true (2419-2424: his heart was sad, and fate was all too near), and Wikipedia reports that the fight has been read as altruism by some and recklessness by others, so a kind reader can defend this choice. 'Says the poem' in the stem does decide it. SAFER: 'A prophecy had said that he alone could kill it' (no prophecy is told in the poem)."
+    },
+    {
+     "claim": "Stem: a shield all of iron, since wood would not help against fire (2337-2341); eleven men, he being one of twelve (2401), with the thief as the thirteenth (2406-2409)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he told them to stay on the mound, and that it was no man's measure but his (2529-2535)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: he feared that the gold would set his men against one another. Not in the poem",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: he wanted his warriors at home in case other enemies came. Not in the poem; the fear of enemies comes after his death (2910 and on)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/981/981-h/981-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: no fear (2347-2354); he would win the gold or die (2535-2537); a sword this time, because of the fire and the poison, or he would have wrestled as with Grendel (2518-2524)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    }
+   ]
+  },
+  "8813495cff": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: lines 2633-2638, 'I recall that time, where we partook of mead', when they promised their lord in the beer-hall to repay him for the war gear if he ever had need",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he chose them from the army (2638-2639); helmets and swords were his gifts (2636-2638); they went to the wood to save their lives (2596-2599); ten of them (2847)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: it was the first time that the young man had gone into battle with his lord (2625-2627)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the king had saved the life of each of them. Nowhere in 2631-2660, nor elsewhere in the poem",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: their fathers had fought for the king and never run. Not in the speech. Before it, Wiglaf remembers the home and the rights that the king gave him, such as his father had held (2606-2608); his father Weohstan had fought on the Swedish side (2611-2619)",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the dragon would hunt them next. Not in the speech",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: he would rather the fire took him with his lord, and it was not fitting to carry their shields home unless they first killed the foe (2650-2656); the ten came out ashamed (2845-2850); 'death is better for liegemen all than a life of shame' (2890-2891)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/981/981-h/981-h.htm",
+     "note": ""
+    }
+   ]
+  },
+  "d8848958b0": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: lines 3077-3083. Gummere: 'At the mandate of one, oft warriors many sorrow must suffer'; 'That guardian of gold he should grapple not, urged we, but let him lie where he long had been'. Hall: 'Not to go to the guardian of the gold-hoard'. Kirtlan: 'Nor could we teach the dear lord' to let it stay",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/981/981-h/981-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Who the 'one' is ('anes willan', 3077): the king, which the next lines explain. Murtaugh reads it so; no source was found that takes it as the thief or the dragon",
+     "result": "ok",
+     "source": "https://jemne.org/issues/11/ba1.php",
+     "note": "Scholars do disagree on whether Wiglaf is blaming the king or only mourning him (Neidorf 2018 argues for the second). The key tells what was done and passes no judgment, so it holds on both readings. The advice is told nowhere earlier in the poem; it stands on Wiglaf's word."
+    },
+    {
+     "claim": "Stem: the two killed it together (2694-2711; Gummere 'So had they killed it, kinsmen both'), and its bite in his neck had poisoned him (2691-2693, 2711-2715)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/981/981-h/981-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: for fifty winters no king of the peoples around had dared to attack (2732-2736; the king's own words)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/50742/50742-h/50742-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the Swedes are feared (Hall: 'For truce or for truth trust I but little'; Gummere: 'the Swedish folk will seek us home'), as are the Franks and Frisians; women will walk in foreign lands (3016-3019)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/16328/16328-h/16328-h.htm",
+     "note": "The one who says it of the Swedes is the messenger who brings the news. 'People said' is loose but not wrong."
+    },
+    {
+     "claim": "Wrong: the king had chosen to die so that his people could live. Not Wiglaf's meaning. Nearest: the dying king says that he has traded his life for the gold, for his people's need (2797-2801). The stem has the people about to suffer",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/981/981-h/981-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the king of the Swedes, for his own glory. Not in the poem; the messenger names old feuds",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/981/981-h/981-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: God sent the dragon as a punishment. Beowulf himself feared that he had angered God (2327-2332); Wiglaf does not say it",
+     "result": "ok",
+     "source": "https://heorot.dk/beowulf-rede-text.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: the fire, the mound on the headland, the gold laid in it, 'useless to men as of yore it was' (3137-3168); kindest to his people and keenest for praise (3180-3182)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/981/981-h/981-h.htm",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Read for this check: the Old English with Slade's facing translation for lines 64 to about 2709 (the page would not open beyond that), and Gummere, Hall and Kirtlan for the rest, all by short passages. Line numbers after 2709 were not seen on a page; they follow the writer's fact sheet and the usual numbering, and the words were checked in the translations. Heaney's and Tolkien's translations could not be read, and the 2005 film was not checked. Questions 2 and 5 touch: the giants' sword of question 5 later cuts off the dead Grendel's head, which is why the key of question 2 should speak of the men's own swords."
+}
