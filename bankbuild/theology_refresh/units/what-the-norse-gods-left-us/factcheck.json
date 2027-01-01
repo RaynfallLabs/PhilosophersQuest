@@ -1,0 +1,650 @@
+{
+ "unit": "what-the-norse-gods-left-us",
+ "questions": {
+  "b19ce8d9d8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: Mercury's day was given to Woden, who is Odin (Old English Wodnesdaeg for the Latin dies Mercurii). Of the three rivals, none has a weekday in the matching.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+     "note": ""
+    },
+    {
+     "claim": "Why Odin for Mercury: the leading of the dead. Birley holds that the match has little to do with Mercury the messenger and comes from his work as guide of the dead. Others add magic and knowledge, cunning, eloquence, trade, travel, and the hat and staff.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Odin",
+     "note": "The stem does not say that the dead are the ONLY reason, and it names the quick wits as well, so it holds. Do not add a sentence that makes the dead the one reason."
+    },
+    {
+     "claim": "'They did not give the king's day to the highest of their gods.'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Odin",
+     "note": "True of the old tales, where Odin is chief; not sure for every place and time. In the great temple at Uppsala (Adam of Bremen, 1000s) Thor sat in the middle and was called the mightiest. Fix, which also settles the next check: 'In the old tales Thor is not the chief of the gods. Yet the king's day went to him, because he made the thunder, as Jupiter did. It was what a god did that counted, and not how high he stood.'"
+    },
+    {
+     "claim": "'It was a god's work that counted, scholars say, and not his rank.'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Odin",
+     "note": "Scholars rest each match on shared works and signs (thunder for Jupiter and Thor: Grokipedia, Names of the days of the week), and the Odin article says that the ranks of Mercury and Odin may have been very different. I found no scholar who lays it down as a rule, so 'scholars say' is a little too much. Leave those two words out, as in the fix above: it then stands as a plain conclusion from Thor's case."
+    },
+    {
+     "claim": "Mercury: messenger of the gods, winged hat, quick and clever, and guide of the souls of the newly dead",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mercury_(mythology)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, Loki: looked at closely. Modern writers set Loki beside Hermes as a trickster, but neither Grokipedia nor Wikipedia (Mercury, Odin, Interpretatio germanica) gives any old people or any scholar who matched him with Mercury for the week. In the tales he is no regular messenger and leads no souls.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Interpretatio_germanica",
+     "note": "He is the strongest rival for a fair reader (quick, clever, sent on errands), and the last and longest clue, the dead, is what shuts him out. Keep that clue last."
+    },
+    {
+     "claim": "Wrong choices, Heimdall (watchman with a horn) and Baldr (killed, and kept among the dead): true of them, and neither has Mercury's day",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+     "note": ""
+    },
+    {
+     "claim": "Key: 'who brought men killed in battle to his hall'",
+     "result": "ok",
+     "source": "https://www.voluspa.org/gylfaginning11-20.htm",
+     "note": "Snorri: all who fall in battle are his adopted sons, and he gives them places in Valhalla. The valkyries do the fetching in most tellings, so 'who took men killed in battle into his hall' is the safer verb; not an error as it stands."
+    },
+    {
+     "claim": "Context: Wednesday is Woden's day; Tuesday Tyr for Mars; Friday Frigg for Venus",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+     "note": ""
+    },
+    {
+     "claim": "Context: Odense comes from Odins ve, Odin's holy place",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Odense",
+     "note": ""
+    }
+   ]
+  },
+  "bb1a96b707": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: lordag (Swedish, Danish, Norwegian) and laugardagur (Icelandic) come from Old Norse laugardagr, washing day, or bath day (laug, bath)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+     "note": ""
+    },
+    {
+     "claim": "The name holds no god, Norse or Roman",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saturday",
+     "note": "An old guess (Grimm and others) tied Saturday to Loki, and a few have derived the Norse name from the god Lodur. Modern dictionaries do not follow it; 'washing day' is the usual derivation. The stem holds."
+    },
+    {
+     "claim": "Tuesday to Friday are named for gods of the English and the Norse; Saturday is still Saturn's",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saturday",
+     "note": ""
+    },
+    {
+     "claim": "The monk: an unknown Benedictine of St Albans, writing about 1220 to 1258, more than 200 years after the events. 'A monk in England, writing long afterward' holds, and it is right not to name him: John of Wallingford probably only owned the book.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/John_of_Wallingford_(d._1258)",
+     "note": ""
+    },
+    {
+     "claim": "He says that the Danes combed their hair every day and bathed every Saturday (sabbatis balneare), and changed their clothes often",
+     "result": "ok",
+     "source": "https://fakehistoryhunter.net/2026/07/16/viking-hygiene-wallingford/",
+     "note": ""
+    },
+    {
+     "claim": "'won too many Englishwomen'",
+     "result": "uncertain",
+     "source": "https://fakehistoryhunter.net/2026/07/16/viking-hygiene-wallingford/",
+     "note": "Kinder than the Latin. He says that they lay in wait for the chastity of married women (insidiabantur) and kept (detinebant) noblemen's daughters as so-called concubines. Older translations make it seduction; some readers now take it as force. 'Won' settles it as charm. Fix that holds either way, and is fit for the age: 'complained that the Danes who had settled there went after Englishwomen, married ones too, and that their habits helped them.' Then 'and he blamed it on their habits' goes out."
+    },
+    {
+     "claim": "Wrong choices: dancing, feasting, giving gifts. None is in the name or in the monk's list.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saturday",
+     "note": ""
+    },
+    {
+     "claim": "Context: he did not mean it as praise (he calls such things frivolous)",
+     "result": "ok",
+     "source": "https://fakehistoryhunter.net/2026/07/16/viking-hygiene-wallingford/",
+     "note": ""
+    },
+    {
+     "claim": "Context: combs are among the commonest finds of the Viking period",
+     "result": "ok",
+     "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-people/appearance/",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Scholars think that the English kept Saturn because none of the old gods seemed much like him'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Saturday",
+     "note": "The usual view, given as 'possibly' or 'apparently'; Grokipedia adds the Latin calendars of the Church. 'Many scholars think' is a shade better."
+    },
+    {
+     "claim": "Context: Christmas in Scandinavia is still jul (Icelandic jol), after the old midwinter feast",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Yule",
+     "note": ""
+    }
+   ]
+  },
+  "5b0f6ae890": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a level stroke would run along the grain, and so be hard to read",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runes",
+     "note": "The same article gives a second reason, splitting, which the context tells. A paper in the Journal of Historical Sociolinguistics (2015, seen in search results) says that lines along the grain 'would easily disappear'."
+    },
+    {
+     "claim": "Wrong choice: 'It would make the letters look too much like Roman ones'",
+     "result": "error",
+     "source": "https://historiska.se/en/explore-history/history-hub/the-first-runes/",
+     "note": "A careful museum comes too near to it. The Swedish History Museum says that the angular design was for wood, and that it may also have served to set the runes apart from the rounded letters of the Roman script. It speaks of curves and not of level strokes, but a reader who knows it could defend this choice. Fix: change it, for instance to 'It would be taken for a mark between two words'. (Carvers marked off words with dots and small crosses, as on Tola's own stone, and no source gives this as a reason.)"
+    },
+    {
+     "claim": "'one kind of stroke is almost never seen in them, and that is a level one'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Runes",
+     "note": "Too strong for the early ones. The article says that early inscriptions frequently have variant shapes with level strokes, and that runes written in books have them as well. Fix: 'But one kind of stroke is rare in them, and that is a level one'. 'Keep away from it' in the question then still holds."
+    },
+    {
+     "claim": "How sure scholars are of the reason",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Runes",
+     "note": "It is the common view, and an inference: the 2015 paper calls it 'often assumed', and some old alphabets that were cut in other things (the early Latin of the Duenos inscription) keep away from level strokes too. 'Scholars think' stands at the start of the stem, but the question itself asks it flat. Fix: 'Why, as many scholars think, did the people who made the runes keep away from it?' and 'Many scholars think' in the second sentence."
+    },
+    {
+     "claim": "The grain ran the length of the piece and the letters stood upright across it",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runes",
+     "note": ""
+    },
+    {
+     "claim": "Nearly all straight strokes, since a curve is hard to cut",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Runes",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, across the grain: false, since a level stroke runs the way the grain runs",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runes",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, joined to the next letter: no source gives it as a reason (carvers even joined runes on purpose, in bind runes)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runes",
+     "note": ""
+    },
+    {
+     "claim": "Context: a cut along the grain can split the wood",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runes",
+     "note": ""
+    },
+    {
+     "claim": "Context: hundreds of sticks with runes from Bergen; 'Gyda tells you to go home' (B149)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bryggen_inscriptions",
+     "note": "About 670 inscriptions, mostly on pine. They are of the Middle Ages, after the change of faith: no claim in the context goes against that."
+    }
+   ]
+  },
+  "2b08f45ba3": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "The stone at Gripsholm (So 179): Tola had it raised in memory of her son Harald, Ingvar's brother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ingvar_runestones",
+     "note": ""
+    },
+    {
+     "claim": "He went far for gold and died in the south, in Serkland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ingvar_runestones",
+     "note": "The stone says 'they' of Harald and his companions; the stem's 'he' is fair."
+    },
+    {
+     "claim": "About three thousand rune stones in the lands of the Norse",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runestone",
+     "note": ""
+    },
+    {
+     "claim": "Most of them name the one who raised the stone, then the dead: nearly all the late ones, which are most of them, follow one pattern",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runestone",
+     "note": ""
+    },
+    {
+     "claim": "A few begin with the dead: the Rok stone, 'In memory of Vamod stand these runes'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/R%C3%B6k_runestone",
+     "note": ""
+    },
+    {
+     "claim": "Many stood by roads and bridges, and not always at the grave",
+     "result": "ok",
+     "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/power-and-aristocracy/rune-stones/",
+     "note": ""
+    },
+    {
+     "claim": "Key: the stones did honor to the living too, as many scholars see it. Birgit Sawyer: memorials to the living sponsors as well as the dead. The Swedish History Museum calls the stones a kind of advertising. The Runestone article: hundreds were carved to advertise the raiser's own achievements.",
+     "result": "ok",
+     "source": "https://historiska.se/en/explore-history/history-hub/runes/",
+     "note": "Sawyer's main point is another: nearly every stone reflects who inherits, and she reads them as public documents on family and property (review, timeshighereducation.com). No choice offers that, so the key has no rival in it. Never add one on land or inheritance."
+    },
+    {
+     "claim": "Wrong choices: letters to the dead; where the living wanted to lie; bad luck. None found in any source; the last is shut out by the stones that begin with the dead.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runestone",
+     "note": ""
+    },
+    {
+     "claim": "Context: Jarlabanke had stones raised in memory of himself while alive (five with nearly the same words)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jarlabanke_Runestones",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'gave food to the eagle' is on the stone, a poets' phrase for killing enemies",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Ingvar_runestones",
+     "note": ""
+    }
+   ]
+  },
+  "cd702563ff": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: he left his name only to say that he was there, as people do at the top of a mountain",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+     "note": "Scholars treat it as plain graffiti. It holds once the mason is shut out (below)."
+    },
+    {
+     "claim": "'a name can still be read: Halfdan'",
+     "result": "uncertain",
+     "source": "https://sites.nd.edu/manuscript-studies/?p=6200",
+     "note": "Only part of the name is clear: the end, '-ftan', which Elisabeth Svardstrom took to be Halfdan. (Grokipedia says 'the name'.) Fix: 'but the end of a name can still be read, and it must have been Halfdan.'"
+    },
+    {
+     "claim": "'Scholars think that he was one of the guards, and that the rest of the line said no more than that he had cut these runes'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+     "note": "Both are likely and not settled: he 'may have been' a guard, and the line 'may have followed' the common form 'So-and-so carved these runes'. Grokipedia allows a traveler. Fix: 'Scholars think that he was probably one of the guards, and that the rest of the line probably said no more than that he had cut these runes.'"
+    },
+    {
+     "claim": "Wrong choice: 'A mason who cuts his name into a stone wall that he has built'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+     "note": "A careful reader can defend it: 'So-and-so cut these runes' is the way a carver signs his work. Nothing in the stem says that Halfdan had no hand in the building. Fix, from a sure fact (the church was finished in 537): say 'High up in the greatest church of the city, which was already hundreds of years old, there is a marble rail.' Then he made nothing there but the scratch itself."
+    },
+    {
+     "claim": "Wrong choices: the soldier marks what he owns; the family remembers a dead man. Neither fits.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Runic_inscriptions_in_Hagia_Sophia",
+     "note": ""
+    },
+    {
+     "claim": "The marble rail (parapet) is in the upper gallery; date 800s to 1000s, and many say the 1000s: 'about a thousand years ago' holds",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Runic_inscriptions_in_Hagia_Sophia",
+     "note": ""
+    },
+    {
+     "claim": "The emperor's guard of hired soldiers from the north, mostly Norse at first, later mostly English: 'many of them were Norse' holds",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Varangian_Guard",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The line says that he had been there, and that is all'",
+     "result": "error",
+     "source": "https://sites.nd.edu/manuscript-studies/?p=6200",
+     "note": "It does not say that. What is left is a piece of a name, and the rest was probably 'carved these runes'. 'Halfdan was here' is a modern gloss. Fix: 'All that the line can tell us is that he had been there, and had a knife and some time.' or, plainer, 'All that we can learn from the line is that he was there and cut it.'"
+    },
+    {
+     "claim": "Context: the old tomb in Orkney (Maeshowe) has more than thirty Norse runic inscriptions; 'Ingigerth is the most beautiful of women'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maeshowe",
+     "note": ""
+    }
+   ]
+  },
+  "e6552458e5": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the hammers as an answer to the crosses, a sign of one's own faith beside another",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mj%C3%B6lnir",
+     "note": "Grokipedia: many scholars read the rise of the pendants as a counter-sign to the cross. Wikipedia and a Sydney paper say the same, as likely."
+    },
+    {
+     "claim": "'many scholars' is fair, and 'it is a guess from the dates'",
+     "result": "ok",
+     "source": "https://www.medievalists.net/2010/11/thors-hammer-in-norway-a-symbol-of-reaction-against-the-christian-cross/",
+     "note": "It is the usual view. Sigurd Grieg doubted it (in Norway the hammers are older than the crosses, district by district); Jorn Staecker (1999) says that the hammer expressed much more than the meeting with Christianity."
+    },
+    {
+     "claim": "Most small hammers worn at the neck are of the 900s and soon after",
+     "result": "ok",
+     "source": "https://openjournals.library.sydney.edu.au/SSR/article/view/11966",
+     "note": "The paper: the vast majority are of the late 900s and early 1000s. The iron rings with several hammers on them are older (700s to 900s), but they are not hammers on a cord at the neck, so the stem holds. Do not shorten it to 'hammers'."
+    },
+    {
+     "claim": "'In those same years more and more Christians, priests and traders among them, were coming to live in the towns of the Norse, and some of them wore a small cross.'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Christianization_of_Scandinavia",
+     "note": "Half the picture. Priests and a few Christians had been in the towns since about 829; what grew in the 900s was the number of Scandinavians who were themselves baptized and wore a cross (so the Sydney paper: more Scandinavians were wearing crosses at that time). Fix: 'In those same years there were more and more Christians in the towns of the Norse, priests, traders, and neighbors who had been baptized, and some of them wore a small cross.'"
+    },
+    {
+     "claim": "Wrong choice: 'With priests speaking against Thor, people wanted to remember him'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Mj%C3%B6lnir",
+     "note": "Too near the key. The common view is a reaction to the coming of the Church, and a fair reader can take this as the same thing said another way; only 'remember' is wrong. Fix: 'With Christian smiths in the towns, people could have small metal things made at last'. That is false: a workshop at Ribe in Denmark was casting small figures, wheels, swords and shields in the early 800s (archaeology.org, Jan/Feb 2022)."
+    },
+    {
+     "claim": "Wrong choice: people took the cross for Thor's hammer",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Heimskringla/Hakon_the_Good%27s_Saga",
+     "note": "Not a view of why hammers were worn. Snorri has one scene near it: when King Hakon crossed himself over the cup, Earl Sigurd told the angry farmers that it was the sign of the hammer. That is an excuse for one king, and hides nothing here. Seen in search results only."
+    },
+    {
+     "claim": "Wrong choice: riches thought to come from the cross: in no source",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mj%C3%B6lnir",
+     "note": ""
+    },
+    {
+     "claim": "Context: some scholars say that the hammer was worn mainly for Thor's protection; no wrong choice says so",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Mj%C3%B6lnir",
+     "note": ""
+    },
+    {
+     "claim": "Context: hammers and crosses found together (graves at Birka)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mj%C3%B6lnir",
+     "note": ""
+    },
+    {
+     "claim": "Context: the Kobelev hammer from Lolland, 900s: 'Hmar x is', this is a hammer",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mj%C3%B6lnir",
+     "note": ""
+    }
+   ]
+  },
+  "5f8da719fc": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The soapstone mold from Trend in Himmerland, Jutland: places for two crosses and one hammer",
+     "result": "ok",
+     "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/",
+     "note": ""
+    },
+    {
+     "claim": "'about a thousand years ago' (900s)",
+     "result": "ok",
+     "source": "https://sites.pitt.edu/~dash/thor.html",
+     "note": "The museum's page gives no date; the Pittsburgh page says tenth century."
+    },
+    {
+     "claim": "'was dug up in Denmark'",
+     "result": "uncertain",
+     "source": "https://sites.pitt.edu/~dash/thor.html",
+     "note": "Every source that I could open says only 'found'. I did not find how. Fix: 'was found in Denmark'."
+    },
+    {
+     "claim": "Key: he expected to find buyers for both. The museum: with it he could make just the amulets that a customer wanted, for followers of both faiths.",
+     "result": "ok",
+     "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: he trusted in both himself",
+     "result": "ok",
+     "source": "https://scalar.usc.edu/works/the-viking-world/a-mold-for-religious-amulets",
+     "note": "Looked for, and no museum or scholar says this of the smith. The University of Southern California page calls the mold a case of mixed faiths, but it speaks of the community, and presumes even that. The stem's 'only what it can really show' shuts it out."
+    },
+    {
+     "claim": "Wrong choices: only hammers until he became a Christian; did not care what a man wore: the stone shows neither",
+     "result": "ok",
+     "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/",
+     "note": ""
+    },
+    {
+     "claim": "The change of faith took a long time",
+     "result": "ok",
+     "source": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/",
+     "note": ""
+    },
+    {
+     "claim": "Context: Helgi the Lean believed in Christ, but called on Thor for sea voyages (Book of Settlements)",
+     "result": "ok",
+     "source": "https://hurstwic.org/library/heroes/text/helgi.htm",
+     "note": "For voyages and hard times. 'An old book says' is right."
+    }
+   ]
+  },
+  "93ccbd8e88": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: both sides promised to keep his law before he spoke it. Saga of Njal, ch. 101: he asks Christians and heathens whether they will hold to the laws that he utters; all say yes; he takes an oath and pledges; then he speaks the law.",
+     "result": "ok",
+     "source": "https://sagadb.org/brennu-njals_saga.en",
+     "note": ""
+    },
+    {
+     "claim": "The key in the oldest source, Ari ch. 7: after the speech 'both sides agreed that everyone should have the same law, the one he decided to proclaim'; only then was the law spoken",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/History_of_Christianity_in_Iceland",
+     "note": "So both sources bear the key out. Ari has the agreement and no oath; the saga has the oath and pledges."
+    },
+    {
+     "claim": "Each side declared itself out of one law with the other, and they came close to fighting",
+     "result": "ok",
+     "source": "https://wevikings.com/library/islendingabok-eng/",
+     "note": ""
+    },
+    {
+     "claim": "Thorgeir the lawspeaker was still heathen; a day and a night under his cloak, without a word; then he called them to the Law Rock",
+     "result": "ok",
+     "source": "https://wevikings.com/library/islendingabok-eng/",
+     "note": "In the saga of Njal he lies there one whole day. The stem follows Ari, who is older."
+    },
+    {
+     "claim": "If we tear the law apart we tear the peace apart",
+     "result": "ok",
+     "source": "https://wevikings.com/library/islendingabok-eng/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, weapons: the heathens came armed (Ari), and no source has the weapons laid down",
+     "result": "ok",
+     "source": "https://wevikings.com/library/islendingabok-eng/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice, sons as hostages: King Olaf of Norway was holding Icelanders, chieftains' sons among them, that year. Not Thorgeir, and not in Iceland.",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Christianization_of_Iceland",
+     "note": "The stem asks what Thorgeir did, so it stays false. The saga's 'pledges' are promises and not persons."
+    },
+    {
+     "claim": "Wrong choice, six men from each side to judge with him: in no source",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Translation:%C3%8Dslendingab%C3%B3k",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'It was the leader of the Christians who had left the matter to him.'",
+     "result": "uncertain",
+     "source": "https://wevikings.com/library/islendingabok-eng/",
+     "note": "Hall of Sida was no leader of the whole party (Gizur and Hjalti led the mission). The Christians had asked him to speak their law, and he made a bargain with Thorgeir to speak it instead. In the saga he gave him three marks of silver. Fix: 'It was the man whom the Christians had chosen to speak their law who left the matter to him. The saga says that he paid him three marks of silver for it.' The payment is best told, since a class will hear of it, and whether it was a bribe is open."
+    },
+    {
+     "claim": "Context: everyone to be baptized; decided against his own gods",
+     "result": "ok",
+     "source": "https://wevikings.com/library/islendingabok-eng/",
+     "note": ""
+    },
+    {
+     "claim": "Context: nobody knows what he did under the cloak; more than one explanation (an old rite, or thinking it over)",
+     "result": "ok",
+     "source": "https://www.christianitytoday.com/history/issues/issue-63/iceland-althings-work-to-good.html",
+     "note": ""
+    }
+   ]
+  },
+  "495bf366f8": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: offerings in secret were allowed; three years' outlawry if witnesses came forward",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Translation:%C3%8Dslendingab%C3%B3k",
+     "note": ""
+    },
+    {
+     "claim": "The key in the saga of Njal, ch. 101: outlawry if such things are proved openly, and blameless if they are done by stealth",
+     "result": "ok",
+     "source": "https://sagadb.org/brennu-njals_saga.en",
+     "note": ""
+    },
+    {
+     "claim": "Everyone baptized; one law for all; each side to have its own way in something",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Translation:%C3%8Dslendingab%C3%B3k",
+     "note": ""
+    },
+    {
+     "claim": "'So people might go on eating horse meat, which the Church forbade.'",
+     "result": "uncertain",
+     "source": "https://sagadb.org/brennu-njals_saga.en",
+     "note": "So in Ari, the oldest account. The saga of Njal has him forbid horse meat, and punish it only when it is done openly. Fix: name the source once: 'He ruled, says the oldest account, that everyone on the island should be baptized ...'. The key is the same in both."
+    },
+    {
+     "claim": "The leaving of babies outdoors to die, left out of the stem",
+     "result": "uncertain",
+     "source": "https://en.wikisource.org/wiki/Translation:%C3%8Dslendingab%C3%B3k",
+     "note": "Ari names it BEFORE the horse meat, as the other old law that was to stand. To tell of horse meat alone makes the bargain look kinder than it was. One clause in the context puts it right: 'One thing more stayed lawful for a time, and it was a cruel one: a family could still leave a newborn baby outdoors to die.'"
+    },
+    {
+     "claim": "Wrong choices: as much to the Church; only bread and ale; born before the law: in neither source",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Translation:%C3%8Dslendingab%C3%B3k",
+     "note": ""
+    },
+    {
+     "claim": "No king, no police; a wrong was punished only if somebody took it up",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Icelandic_Commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Context: three years away from Iceland",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Icelandic_Commonwealth",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'The rule lasted only a few years'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/History_of_Christianity_in_Iceland",
+     "note": "Ari says 'a few winters later'; the usual date for the end of it is 1016, about sixteen years, when King Olaf II of Norway pressed for it. Fix: 'The rule lasted less than twenty years'."
+    },
+    {
+     "claim": "Context: no open worship for more than nine hundred years; the society founded in 1972, recognized in 1973, first open sacrifice that August",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/%C3%81satr%C3%BAarf%C3%A9lagi%C3%B0",
+     "note": ""
+    }
+   ]
+  },
+  "23e58b7900": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "The stone: in memory of Gorm his father and Thyra his mother; 'that Harald who won for himself all of Denmark and Norway and made the Danes Christian'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Jelling_stones",
+     "note": ""
+    },
+    {
+     "claim": "'He came to be called Bluetooth': the byname is first written down about 1140, long after his death",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Harald_Bluetooth",
+     "note": ""
+    },
+    {
+     "claim": "Key: they brought together what had been apart. Kardach: Harald was famous for uniting Scandinavia, just as they meant to unite the PC and cellular industries.",
+     "result": "ok",
+     "source": "https://www.bluetooth.com/about-us/bluetooth-origin/",
+     "note": ""
+    },
+    {
+     "claim": "Wrong choice: 'Each of them turned people from an old way to a new one'",
+     "result": "uncertain",
+     "source": "https://gizmodo.com/bluetooth-is-named-after-a-medieval-king-who-may-have-h-1671450657",
+     "note": "Not his reason, but he comes near it. In his own telling he read that 'Harald had united Denmark and Christianized the Danes!', and it occurred to him that this would make a good codename. He never says that the radio would change people's ways. Fix, to hold the question to his stated words: 'What did he say that the king and the radio had in common?'"
+    },
+    {
+     "claim": "Wrong choices: a message over a great distance (the radio reached across a room); beating every rival (the firms met to agree on one)",
+     "result": "ok",
+     "source": "https://blog.snapeda.com/?p=7050",
+     "note": ""
+    },
+    {
+     "claim": "In the 1990s each company had a radio plan of its own (Ericsson, Intel, Nokia); they met in 1996 to agree on one",
+     "result": "ok",
+     "source": "https://blog.snapeda.com/?p=7050",
+     "note": ""
+    },
+    {
+     "claim": "Kardach had been reading about Harald and had seen a picture of the stone; he proposed the name until a better one was found",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Bluetooth",
+     "note": "The sources put it in 1996 or 1997; the stem gives no year, which is right. Sven Mattisson of Ericsson first told him of Harald."
+    },
+    {
+     "claim": "Context: 'Kardach wrote, \"just as we intended to unite the PC and cellular industries.\"'",
+     "result": "uncertain",
+     "source": "https://www.bluetooth.com/about-us/bluetooth-origin/",
+     "note": "The words are right, but the page gives them as said by him later, and not as written. Fix: 'Kardach said'."
+    },
+    {
+     "claim": "Context: no better name was found in time; the sign joins the runes for H and B",
+     "result": "ok",
+     "source": "https://www.bluetooth.com/about-us/bluetooth-origin/",
+     "note": ""
+    },
+    {
+     "claim": "Context: he boasted a little; he never ruled more than a part of Norway himself",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Harald_Bluetooth",
+     "note": "Grokipedia: the claim is likely exaggerated, and his own hold was mainly in the southeast. Wikipedia: his hold on Norway was tenuous and short."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong. Two questions have an error: the runes (a wrong choice that the Swedish History Museum half supports) and Halfdan (the context says what the line does not say; the mason is open). The rest are wordings that say a little more than the sources do. Ari was read in two translations (Wikisource, wevikings.com), the saga of Njal in Dasent's at sagadb.org. Not opened: the Uppsala University page on runes (404), Staecker's article (abstract only), Kardach's own column in EE Times (no answer), Sawyer's book (abstract and a review). How the mold was found could not be learned."
+}
