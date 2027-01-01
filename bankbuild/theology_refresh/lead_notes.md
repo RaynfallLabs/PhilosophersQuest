@@ -77,6 +77,10 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `abraham-and-sarah`: the laugh is keyed twice (Sarah laughs at the tent door; what the name Isaac means): leave the first one out.
 - `cain-abel-and-the-tower-of-babel`: two questions on the mixed-up language (what God did; what the story explains): keep both only if neither tells the other.
 - `loki-the-trickster`: two stems tell the key of ea94b7ffa5: leave that one out, or the two that tell it.
+- the Jacob unit: other stems there hint at 51b93b2eb2; look at them together.
+- `the-wolf-fenrir`: 12d780d737 (who fed him) is the lightest, and a blind reader found it thin twice.
+- `cu-chulainn-the-hound-of-ulster`: fd64790eb3 and 1a82103752 both stand at the stone; if one must go, keep one of them.
+- `gawain-and-the-green-knight`: one stem helps with another question, so look at the pairs again once it is final.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
