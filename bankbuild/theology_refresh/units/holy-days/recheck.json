@@ -1,0 +1,126 @@
+{
+ "unit": "holy-days",
+ "questions": {
+  "abe83802ff": {
+   "verdict": "pass",
+   "why": "Sound: the rule and its proof from 'for me' stand in the Mishnah, and the stem now says what the rule is about. Nobody tells it with the child as a guest of the slaves.",
+   "sources": [
+    "https://www.sefaria.org/api/v3/texts/Mishnah_Pesachim.10.5?version=english"
+   ]
+  },
+  "488146b4e2": {
+   "verdict": "pass",
+   "why": "Sound: the Mishnah has the day clear wrongs done to God, and not a wrong done to another person until he has been appeased. The man who made peace is the right trap, and never having thanked God is a wrong to God alone.",
+   "sources": [
+    "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8.9?version=english"
+   ]
+  },
+  "c50bc695f6": {
+   "verdict": "pass",
+   "why": "Sound: blot out 'the memory of Amalek' is the Bible's wording, and the choice on keeping the name alive is now plainly false.",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=Deuteronomy+25%3A17-19&version=WEB"
+   ]
+  },
+  "173e1c4e81": {
+   "verdict": "pass",
+   "why": "Sound: both schools, the rule that one goes up in holy things and not down, and the one day's oil that burned for eight are on one page of the Talmud. The new choice falls because the losing school changed the number every night too.",
+   "sources": [
+    "https://www.sefaria.org/api/v3/texts/Shabbat.21b?version=english"
+   ]
+  },
+  "251ff05d86": {
+   "verdict": "pass",
+   "why": "Sound: the prayer book's heading is 'The Epiphany, or the Manifestation of Christ to the Gentiles', and Augustine has the shepherds as Jews from nearby and the wise men as the first of the Gentiles, from afar. No reading found gives priests, children or far-off Jews.",
+   "sources": [
+    "https://recdss.org/collects-overview/epiphany/",
+    "https://churchlifejournal.nd.edu/articles/augustine-on-the-epiphany/"
+   ]
+  },
+  "29d06a3cee": {
+   "verdict": "pass",
+   "why": "Sound: Sunday is kept as the day of the rising, a 'little Easter', and has never been a fast; the bishops count forty with the Sundays left out. No explainer found gives any of the three wrong reasons.",
+   "sources": [
+    "https://www.catholicculture.org/commentary/are-sundays-part-lent/",
+    "https://www.usccb.org/resources/why-lent-40-days"
+   ]
+  },
+  "e054ecdbfe": {
+   "verdict": "pass",
+   "why": "Sound: 'good' meant holy, with Good Wednesday and the good tide beside it, and the bare altar and the silent bells are right. No account gives kindness or mercy for the name.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Good_Friday",
+    "https://www.slate.com/blogs/browbeat/2014/04/18/why_is_good_friday_called_good_friday_the_etymology_and_origins_of_the_holiday.html"
+   ]
+  },
+  "c963ddd9f4": {
+   "verdict": "pass",
+   "why": "Sound: Augustine sets the two days side by side, stone there and the hearts of men here, and the stem gives the reading as his; the context keeps Shavuot whole. One small mend: the friends had been told to wait in Jerusalem (Acts 1:4), so they were there on the feast, and not for it.",
+   "sources": [
+    "https://www.newadvent.org/fathers/1502.htm",
+    "https://www.biblegateway.com/passage/?search=Exodus+19%3A16-19%3B+Exodus+31%3A18%3B+Acts+1%3A4%2C12-15%3B+Acts+2%3A1-4%3B+Deuteronomy+25%3A17-19&version=WEB",
+    "https://www.sefaria.org/api/v3/texts/Deuteronomy.6.6?version=english"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "were together in Jerusalem for Shavuot.",
+     "new": "were together in Jerusalem on Shavuot."
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "were together in Jerusalem for Shavuot.",
+     "new": "were together in Jerusalem on Shavuot."
+    }
+   ],
+   "was": "b4016113a5"
+  },
+  "41104e5f5b": {
+   "verdict": "pass",
+   "why": "Sound: both guesses are needed only because the Bible gives no day, and no wrong choice is shared by both. The mend only makes the capital agree with the choice that says 'the Church'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Date_of_the_birth_of_Jesus"
+   ],
+   "mend": [
+    {
+     "where": "question",
+     "old": "Some say that the church chose it",
+     "new": "Some say that the Church chose it"
+    }
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Some say that the church chose it",
+     "new": "Some say that the Church chose it"
+    }
+   ],
+   "was": "3ad7a48586"
+  },
+  "e6949e4650": {
+   "verdict": "pass",
+   "why": "Sound: Jewish months begin near the new moon, and Passover comes at the full one. One mend in the context: 'took its place from the older one' could be read as if Easter had pushed Passover out.",
+   "sources": [
+    "https://grokipedia.com/page/Hebrew_calendar",
+    "https://en.wikipedia.org/wiki/Date_of_Easter"
+   ],
+   "mend": [
+    {
+     "where": "context",
+     "old": "and so their feast took its place from the older one.",
+     "new": "and so their feast took its place in the year from the older one."
+    }
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "and so their feast took its place from the older one.",
+     "new": "and so their feast took its place in the year from the older one."
+    }
+   ],
+   "was": "e6949e4650"
+  }
+ }
+}

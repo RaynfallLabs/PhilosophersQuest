@@ -1,16 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "5ae36f5a55: no scene reader has read this stem",
-  "8ecd067a7b: no scene reader has read this stem",
-  "4412f19bc1: no scene reader has read this stem",
-  "d3acadba5c: no scene reader has read this stem",
-  "037ce03237: no scene reader has read this stem",
-  "62f5942509: no scene reader has read this stem",
-  "120458f947: no scene reader has read this stem",
-  "9778e0be22: no scene reader has read this stem",
-  "5a4720d61d: no scene reader has read this stem",
-  "9250e35de9: no scene reader has read this stem"
+  "39681c1f20: no scene reader has read this stem",
+  "62f5942509: no scene reader has tried these choices: ['He found a rich family to bring her up as their own, and went']"
  ],
  "questions": {
   "5ae36f5a55": {
@@ -37,11 +29,11 @@
    ],
    "flag": []
   },
-  "d3acadba5c": {
+  "39681c1f20": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(164>85)"
+    "voice: too_long(180>85)"
    ],
    "flag": []
   },
@@ -61,11 +53,11 @@
    ],
    "flag": []
   },
-  "120458f947": {
+  "0d0a2996d8": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(172>85)"
+    "voice: too_long(176>85)"
    ],
    "flag": []
   },
@@ -94,5 +86,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 2
 }
