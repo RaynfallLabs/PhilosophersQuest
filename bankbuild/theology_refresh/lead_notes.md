@@ -82,6 +82,9 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `cu-chulainn-the-hound-of-ulster`: fd64790eb3 and 1a82103752 both stand at the stone; if one must go, keep one of them.
 - `gawain-and-the-green-knight`: one stem helps with another question, so look at the pairs again once it is final.
 - `merlin-morgan-and-the-kitchen-boy`: aaeffc1994 (the false Excalibur) was thin to three readers, since Malory himself tells only that Morgan kept the case. Drop it first if one must go.
+- `saul-jonathan-and-david`: the stem of 07d5bb85f3 (Saul and Jonathan dead) hints at the key of e6221ee20a (Endor). Keep both only if nothing better is lost.
+- `deborah-gideon-and-the-judges`: f7baa19482 (the honor will go to a woman) and 8ca25dad1d (Jael) help each other; the two on Jephthah's vow
+  (98b3953482, 8e82bc250b) tell one scene, so keep one.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
