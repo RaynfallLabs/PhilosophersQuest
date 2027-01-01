@@ -1,0 +1,35 @@
+{
+ "unit": "outlaws-and-kings",
+ "verdict": "clean",
+ "flags": [
+  {
+   "where": "ad520b221e",
+   "rule": 7,
+   "severity": "low",
+   "what": "unless the king's men gave him leave",
+   "fix": "unless the king's men gave him permission"
+  },
+  {
+   "where": "ad520b221e",
+   "rule": 7,
+   "severity": "low",
+   "what": "If he did get leave to clear a field",
+   "fix": "If he did get permission to clear a field"
+  },
+  {
+   "where": "b9924326ac",
+   "rule": 7,
+   "severity": "low",
+   "what": "A stone in a wood near",
+   "fix": "A stone in the woods near"
+  },
+  {
+   "where": "0f7f8be1fc",
+   "rule": 7,
+   "severity": "low",
+   "what": "It fitted the song so well",
+   "fix": "It fit the song so well"
+  }
+ ],
+ "applied": true
+}

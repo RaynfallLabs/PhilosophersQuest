@@ -84,27 +84,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "78e72f08fc": {
-  "retell": "Judith has cut off the enemy general's head in the night and come home. Nobody in the camp knows. The enemy is huge. She tells her people to go out armed at sunrise as if to attack, but to stop on the hillside. I am asked what she wanted the enemy to do: run to wake Holofernes, find him dead, and panic.",
-  "guessed": [
-   "Nothing that matters"
-  ],
-  "could_be": [
-   "Go to wake their general, find him dead, and panic",
-   "Come up the hill into a trap",
-   "Run away at the sight of them",
-   "Draw up for battle and leave the camp and the springs empty"
-  ],
-  "fits": {
-   "Watch the hillside, while other men set fire to the camp": "no, or weakly: no other men are spoken of",
-   "Think that help had come to the town, and keep away from it": "no, or weakly: nothing says that she wanted them only to keep off",
-   "Climb the hill after them, and be caught in a narrow place": "could be, since they stop on the hillside; but it makes no use of the dead general that nobody has found",
-   "Run to their leader's tent, and find out what she had done": "could be: nobody in the camp knows yet. My pick"
-  },
-  "left_asking": "A small one: what would they do when they found him dead? I can see for myself that they would panic.",
-  "verdict": "clear",
-  "needs": ""
- },
  "add82feaca": {
   "retell": "A hired guide who says that he is a kinsman goes with Tobias to fetch his blind father's money. He teaches him to drive away a demon and cure blindness. When they offer him half, he says to thank God, and that it was he who carried Tobit's prayers up to God. I am asked who he was: an angel.",
   "guessed": [
@@ -168,29 +147,6 @@
   "verdict": "clear",
   "needs": ""
  },
- "77ee6e1e29": {
-  "retell": "Holofernes's army has a small Israelite town shut in. An ally told him these people cannot be beaten while they are true to God, and got thrown out. Judith dresses up and comes to his tent to kill him, but tells him the ally was right, and offers to pray each night until God says it is time to attack. I am to say what has to happen first.",
-  "guessed": [
-   "That her story to him is a lie, or a trick. 'She had come to kill him. But she told him' makes that plain.",
-   "Why she would want to go out every night. I guess it is her way of escape, but it is not what is asked."
-  ],
-  "could_be": [
-   "The people of the town would have to sin against God, break his law (my guess)",
-   "The people would have to give up praying or turn to other gods",
-   "Holofernes would have to bow to her God",
-   "The food or water would have to run out",
-   "She would have to be given a sign in a dream"
-  ],
-  "fits": {
-   "A holy day would come, when their law would not let them fight": "hardly: it would be a good time to attack, but the ally spoke of being true to God, and keeping a holy day is being true",
-   "A friend of hers in the town would open the gate": "no, because that has nothing to do with what the ally said, and it would not need God's word",
-   "The people in the town would break God's law": "could be, and it fits best: the ally said they could not be beaten while they were true to God, and she agreed with him",
-   "The priests in Jerusalem would stop praying for these people": "hardly: it is near to the idea, but the ally spoke of the people themselves"
-  },
-  "left_asking": "Why would these people break God's law just now? I suppose that they are starving behind their walls and will eat what they must not. It would be good to know, but the question stands without it.",
-  "verdict": "clear",
-  "needs": ""
- },
  "4720f834bf": {
   "retell": "Tobit is an Israelite captive in Nineveh. The king killed captives and left their bodies outside the wall. The bodies vanished, Tobit was blamed and fled and lost everything. Home again after the king's death, he leaves his holiday dinner because one of his people lies murdered in the marketplace. That night the neighbors laugh that he has done the same thing again. I am to say what he did.",
   "guessed": [
@@ -212,5 +168,51 @@
   "left_asking": "Why did it matter so much to him to bury a stranger that he risked his life for it twice? I can feel the answer from the bodies thrown outside the wall, so the question stands.",
   "verdict": "clear",
   "needs": ""
+ },
+ "cbded93b9c": {
+  "retell": "Holofernes's army has a small Israelite town shut in. An ally told him these people cannot be beaten while they are true to God, and got thrown out. Judith dresses up and comes to his tent to kill him, but tells him the ally was right, and offers to pray each night until God says it is time to attack. I am to say what has to happen first.",
+  "guessed": [
+   "That her story to him is a lie, or a trick. 'She had come to kill him. But she told him' makes that plain.",
+   "Why she would want to go out every night. I guess it is her way of escape, but it is not what is asked."
+  ],
+  "could_be": [
+   "The people of the town would have to sin against God, break his law (my guess)",
+   "The people would have to give up praying or turn to other gods",
+   "Holofernes would have to bow to her God",
+   "The food or water would have to run out",
+   "She would have to be given a sign in a dream"
+  ],
+  "fits": {
+   "A holy day would come, when their law would not let them fight": "hardly: it would be a good time to attack, but the ally spoke of being true to God, and keeping a holy day is being true",
+   "A friend of hers in the town would open the gate": "no, because that has nothing to do with what the ally said, and it would not need God's word",
+   "The people in the town would break God's law": "could be, and it fits best: the ally said they could not be beaten while they were true to God, and she agreed with him",
+   "The priests in Jerusalem would stop praying for these people": "hardly: it is near to the idea, but the ally spoke of the people themselves"
+  },
+  "left_asking": "Why would these people break God's law just now? I suppose that they are starving behind their walls and will eat what they must not. It would be good to know, but the question stands without it.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
+ },
+ "1e8b677483": {
+  "retell": "Judith has cut off the enemy general's head in the night and come home. Nobody in the camp knows. The enemy is huge. She tells her people to go out armed at sunrise as if to attack, but to stop on the hillside. I am asked what she wanted the enemy to do: run to wake Holofernes, find him dead, and panic.",
+  "guessed": [
+   "Nothing that matters"
+  ],
+  "could_be": [
+   "Go to wake their general, find him dead, and panic",
+   "Come up the hill into a trap",
+   "Run away at the sight of them",
+   "Draw up for battle and leave the camp and the springs empty"
+  ],
+  "fits": {
+   "Watch the hillside, while other men set fire to the camp": "no, or weakly: no other men are spoken of",
+   "Think that help had come to the town, and keep away from it": "no, or weakly: nothing says that she wanted them only to keep off",
+   "Climb the hill after them, and be caught in a narrow place": "could be, since they stop on the hillside; but it makes no use of the dead general that nobody has found",
+   "Run to their leader's tent, and find out what she had done": "could be: nobody in the camp knows yet. My pick"
+  },
+  "left_asking": "A small one: what would they do when they found him dead? I can see for myself that they would panic.",
+  "verdict": "clear",
+  "needs": "",
+  "mended": "read before a small fix of wording"
  }
 }
