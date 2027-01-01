@@ -1,0 +1,204 @@
+{
+ "unit": "the-oracle-at-delphi",
+ "questions": {
+  "34f3944455": {
+   "verdict": "revise",
+   "blind_pick": "'Done people a service, and sent away all the same': the hunter says 'I meant no harm', and it is the only choice about a killer who was not to blame. Right, from the last three lines alone; it is also the longest choice by ten letters. By sense a kid crosses out all three others: 'meant to kill' gives the hunter a better complaint, and 'by his father' and 'came back in the end' do not answer a man who asks why.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "One clause, 'I meant no harm', points to the key and shuts out the other three. The reader matches a complaint to an answer and needs nothing of Apollo. It is also two scenes stapled together: the god's story, and then a hunter in Athens who has to be told at the same length.",
+     "fix": "Stem: \"A great serpent once held the place that the Greeks later called Delphi, and it killed people and their sheep. The god Apollo shot it dead with his arrows. He meant to have his oracle there, where people could ask a god what to do. He had done them a service, and one might expect him to begin at once. But as many of the Greeks told it, he had to leave the place and go far away first, and some said that his father, Zeus, had sent him. There he was made clean, and only then could he come back and speak at Delphi. In a book by Plutarch, a Greek writer who was a priest there, one man calls it absurd that a god should have to run off like that for shooting a beast. What belief of the Greeks lies behind the story?\" Key: 'Blood leaves a stain on the one who sheds it, even in a good cause'. Others: 'Whoever takes a home from another must first live without one'; 'The ghost of a beast follows its killer until he leaves the land'; 'A god must have his father's leave before he takes a place for his own'. Context: \"The stain came with the blood, even when no harm was meant, and the rules for washing it off were said to come from Delphi itself. The law of Athens saw it much the same way. A man whose spear had missed a deer and killed his friend had to leave the country for a time, and be made clean when he came home.\" One scene. 'He was made clean' is the one clause that leans to the key, and it does not say what had made him unclean. 'Zeus had sent him' gives the father's leave some weight, and 'leave the place' gives the other two theirs; none of the three explains why he had to be made clean. Do not offer 'even a god is punished for breaking a law': modern handbooks tell it as a punishment. From memory, look it up: that no old teller gives one of the three wrong beliefs as the reason."
+    },
+    {
+     "axis": "fact",
+     "severity": "high",
+     "what": "Checked false twice. Only one old writer (Aelian) has Zeus send him, and 'so his father, Zeus, sent him far away, as many of them told it' says many. In Athens the cleansing belongs to the homecoming, and not before it.",
+     "fix": "Both are mended in the rewrite above, in the checker's words; the Athenian law moves to the context and stands there in the right order."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context, checked false for the very city that the stem names: 'whoever had shed it and for whatever reason'. Athens held some killings to be free from taint.",
+     "fix": "'even when no harm was meant', as in the context above."
+    }
+   ]
+  },
+  "0209cbe385": {
+   "verdict": "revise",
+   "blind_pick": "'From the two ends of the earth': two birds 'that flew equally fast' and 'the very middle' are a sum in geometry. Right, with no story. By sense a kid crosses out 'came back first' (equal birds come back together), 'straight up' (why two, and why equally fast?) and 'around the shore' (they would meet at the edge).",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'Equally fast' points to the key and shuts out the others in one stroke. Whoever can picture it has it, and the wonderful thing in the tale is what he worked out for himself.",
+     "fix": "Stem: \"In the oldest Greek stories the earth is flat and round, with the ocean running all around it. Zeus, the king of the gods, wanted to find something out. He took two eagles that flew equally fast, and set one at the east end of the earth and the other at the west end. He let them go at the same moment, and they flew toward each other until they met in the air. Below them was Delphi, on a mountainside in Greece. A white marble stone was set up there to mark the spot, and people came from far away to ask the god Apollo what they should do. What had Zeus wanted to find out?\" Key: 'Where the middle of the earth was'. Others: 'How wide the earth was from end to end'; 'Where his son Apollo should have a temple'; 'Which end of the earth was nearer to his home'. Context: \"The Greeks called the stone the navel of the earth, for a navel is in the middle of a body. Plutarch, a Greek writer, says that a wise man named Epimenides once asked the oracle itself if the story was true. The answer was so unclear that he gave up: if the earth has a middle, he said, the gods know where it is, and people do not.\" Turned around: the birds are told, and the reader has to see what they were for. The same famous fact is keyed (the middle of the earth), and three other purposes stay open until he weighs 'equally fast', 'at the same moment' and the stone that marks the spot. 'Navel' has to stay out of the stem. From memory, look it up: that nobody tells of the eagles as a search for a temple site. If someone does, use 'If the earth had an end on both sides'."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "The checker's find: a modern telling that many know lets both birds go from one place around the world in opposite directions until they meet. 'Around the shore of the ocean, and saw where they met' is that telling but for one word.",
+     "fix": "Gone in the rewrite. If the draft's question is kept, use his 'He let both go at once over the ocean, and saw which one found land first'."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "A scope item has no question: why the riches of every city stood there. This stem tells of the treasure houses and drops them.",
+     "fix": "Take the treasure houses out of this stem. See 0d587a5fac for a question that carries them."
+    }
+   ]
+  },
+  "a0563f7522": {
+   "verdict": "revise",
+   "blind_pick": "'Did not get his wish': 'since she could not be his wife' says it. Right. By sense a kid crosses out 'faster than a god' ('he was faster') and 'too late' (she begs to get away). The serpent stays, because the first sentence says that the games are held in memory of it.",
+   "issues": [
+    {
+     "axis": "two_right",
+     "severity": "high",
+     "what": "'A day when Apollo drove out a serpent': the stem itself ties the games to that day, and another old telling (Aelian) ties the laurel crown to it. 'By this story' saves the key by three words.",
+     "fix": "Stem: \"At the god Apollo's games at Delphi, in Greece, the winners were crowned with leaves of laurel. There was no laurel in the world at first, says the Roman poet Ovid, and he tells where it came from. Apollo had fallen in love with Daphne, the daughter of a river god. She loved to hunt in the woods, and she wanted no husband. She ran, and he ran after her, and he was faster. He had almost reached her when she begged her father to change her shape. Her feet took root, leaves covered her hair, and she was a laurel tree. When he kissed the bark, even the wood shrank away from him. She would be his tree, he said, and he would wear her leaves in his hair. By this story, what does the winner's crown call to mind?\" Key: 'A time when Apollo did not get his wish'. Others: 'A prayer of Daphne's that Apollo answered'; 'A promise to Apollo that Daphne broke'; 'A love that Daphne came to feel too late'. Context: as it stands. The serpent goes from the stem and from the choices. 'A prayer of Daphne's that Apollo answered' is a true slip (it was her father who answered), 'a promise broken' is Cassandra's story, and Ovid's own line on the wood that shrank from his kiss shuts out 'too late'. Keep 'says the Roman poet Ovid' and 'by this story'."
+    },
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "RESTATEMENT: 'since she could not be his wife' and 'did not get his wish' are one thing said twice, and 'faster than a god' is contradicted by the stem outright.",
+     "fix": "In the rewrite the words 'since she could not be his wife' are gone; he only says that she would be his tree, so the reader has to see that a winner's crown comes from a loss."
+    }
+   ]
+  },
+  "b590f94f8f": {
+   "verdict": "revise",
+   "blind_pick": "'The thought was the god's, and the words her own': 'not picked for her learning', 'nobody had ever taught her any art'. Right, from that alone. By sense a kid crosses out 'teaching her' (nobody had taught her anything), 'plain for farmers' (mistakes are not plainness) and 'for Homer' (then why these?).",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The clause on her schooling points to the key and shuts out 'the god was teaching her'; the other two do not explain a mistake. The stem tells half of Theon's answer and asks for that half.",
+     "fix": "Stem: \"The god Apollo led the Muses, the Greek goddesses of poetry and song. At Delphi he was believed to speak through a woman of the town, who was called the Pythia. She sat on a three-legged stool in the inmost room of his temple. Many of the old answers were in verse, and much of it was bad. In a book by Plutarch, a Greek writer who was a priest there, a visitor cannot understand that. Verses from such a god should be better than Homer's, he says, and these are full of mistakes. Theon, a friend of Plutarch's, answers him. The Pythia of their own day was a poor farmer's daughter, and nobody had ever taught her any art. The god lights up her mind and lets her see what is coming, he says. The voice, the words and the verses are all hers. By what Theon says, who is most like the Pythia?\" Key: 'A witness who tells a court what happened'. Others: 'A singer who is given a fine song and sings it badly'; 'A messenger who has learned a king's letter by heart'; 'A pupil who writes down what her teacher reads out'. Context: \"A witness has truly seen it, and has to find the words alone. How the god came to the Pythia was never settled: Greeks spoke of a breath out of the rock, of laurel leaves, and of a trance. In early times she was a young girl, and later a woman past fifty.\" Theon's answer is told, and put to work (the craft of this grade). Each choice is a way in which one mind can speak for another. The singer is the strong rival, since she too makes mistakes, and 'the voice, the words and the verses are all hers' tells against her: her song was given to her. From memory, look it up: that Theon's light in her soul is a sight of what is coming (chapter 7)."
+    },
+    {
+     "axis": "two_right",
+     "severity": "low",
+     "what": "The checker: in the same book Theon does say that the god later made his answers plain so that people could follow. It is his answer to another question.",
+     "fix": "Gone in the rewrite."
+    }
+   ]
+  },
+  "0fc1ed5dda": {
+   "verdict": "revise",
+   "blind_pick": "'The Greeks have peace': 'all that nobody has to ask anymore', and the stem opens with cities at war. Right. Without that sentence I should have taken 'no trouble is too small for a god', the kindest of the four. By sense a kid crosses out only 'all been answered long ago'.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "'He is thinking of all that nobody has to ask anymore' points to the key and shuts out two rivals by itself. The blind reader says so of each: it 'does not use the hint'.",
+     "fix": "Stem: \"Kings and cities used to send to Delphi, in Greece, when something terrible had happened or was about to. Cities at war asked the god Apollo how to win. Cities torn in two asked how to mend themselves, and people driven from their homes asked where to go. About 1,900 years ago the Greek writer Plutarch was a priest there, and by then the questions had become small. Should I marry? Should I make this voyage? Should I lend him the money? Cities asked about their crops and their herds. It looked as if the great days of the oracle were over. But in one of Plutarch's books his friend Theon says that he, for his part, is well content. He does not miss the old questions at all. What good thing does he see behind the small ones?\" Key: 'The Greeks are living in peace at last'. Others: 'Plain Greeks trust the god as kings once did'; 'The god has time now for the small troubles of the Greeks'; 'The old answers were so good that the Greeks still live by them'. Context: as it stands. The pointer is now 'he does not miss the old questions at all': it sends the reader back to what the old ones were about, and does not say that they are gone. 'Plain Greeks' and 'small troubles' speak only of the new ones. Do not offer 'nobody rules by force anymore' or 'a short answer is enough': Theon says both."
+    }
+   ]
+  },
+  "b29b3caaf5": {
+   "verdict": "revise",
+   "blind_pick": "'The people of his temple': 'no king could hurt the god', so somebody else could be hurt. Right, by a step outside the stem; it is also the longest choice. By sense a kid crosses out nothing for certain; he leans to the key as the kindest, or to 'think again' as the wisest.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The blind reader's thin spot. The stem shows nobody at Delphi but the god, so the people whom the key protects come from nowhere, and 'not as wise as a god' and 'think again' fit men who hate to hear no just as well.",
+     "fix": "Stem: \"The oracle at Delphi, in Greece, was famous for answers that were riddles. Some Greeks said that a riddle was a place to hide in. When things turned out otherwise, the oracle could always say that it had been misunderstood. Plutarch, a Greek writer who was a priest there, gives another reason in one of his books. In the old days, he says, the ones who came to ask were strong cities, and kings, and men who had seized power by force, and they did not like to hear the word no. The god Apollo did not hand them his answers himself. A woman of the town spoke for him, and priests looked after the place. He would not stay silent. So he had the truth told in a riddle, and those whom it concerned could still make it out, if they gave their minds to it. Why did he do that, by Plutarch's account?\" Key: 'To keep an angry king from harming the people of his temple'. Others: 'To show a proud king that he was not as wise as a god'; 'To let a proud king bring himself down by his own mistake'; 'To make a king send again, with richer gifts, for a plain answer'. Context: \"The god works through men and women who can be killed, Plutarch writes, and he has to look after them. So he bent the truth a little, the way that a ray of light is bent, and took the sharpness out of it.\" The woman and the priests now stand in the stem, in the place of 'no king could hurt the god', which did the reader's thinking for him. 'Those whom it concerned could still make it out' tells against a trap and against a show of wisdom. Nobody in Plutarch speaks of richer gifts."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "The checker: in another of his books on Delphi the same Theon says that the riddles set people thinking. 'To make a king think again' is too near to that.",
+     "fix": "Changed above to 'To make a king send again, with richer gifts, for a plain answer'. Do not bring in secrecy from enemies either: it is in this chapter."
+    },
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "Context: 'anyone who gave his mind to it could still find out'. Plutarch says nearly the opposite: others were meant not to understand.",
+     "fix": "'Those whom it concerned could still make it out', now in the stem; the context loses its last sentence."
+    }
+   ]
+  },
+  "c024ef8d6e": {
+   "verdict": "revise",
+   "blind_pick": "'An oracle that knew nothing might still have been right': it is the only choice that has to do with testing an oracle. Right. By sense a kid crosses out 'forgotten it' (a silly fear) and 'no offering' (this is a test, and not a feast). 'His officials would have known' stays alive.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Two of the four are dead on arrival, and the question turned upside down ('What would have been wrong with that?') asks for the sense of a test. A kid does not need to have met Croesus.",
+     "fix": "Stem: \"Croesus was the king of Lydia, in what is now Turkey, and he was famous for his riches. He was thinking of a war against Persia, and he wanted to ask a god about it first. But there were many oracles, places where a god was said to answer, and he did not know which of them to believe. So he sent messengers to several at once, some of them far across the sea, says the Greek writer Herodotus. On the hundredth day after they left him, each was to ask the same question: What is King Croesus doing now? When that day came, he did something very odd for a king. He cut up a tortoise and a lamb and boiled them together himself, in a bronze pot with a bronze lid. Why did he choose to do that?\" Key: 'A false oracle might have guessed a plainer thing'. Others: 'A god would be pleased by a meal that a king had cooked'; 'An oracle would see best what was done with fire and bronze'; 'A dream had shown it to him, and he took it for a sign'. Context: as it stands, without its sentence on the officials. Asks straight out for his reason, and gives him three that such a man in such a scene might have had: the cook is a king, the pot is of bronze, kings trust dreams. 'He did not know which of them to believe' is the one clause that tells against all three once it is weighed. From memory, look it up: that no teller gives him a dream, an offering or a humble deed here."
+    },
+    {
+     "axis": "two_right",
+     "severity": "medium",
+     "what": "Herodotus says that the thing was 'impossible to discover or to conceive of'. 'Discover' takes in the officials: a king on his throne has witnesses. The choice is half right, and only the context says why it does no harm.",
+     "fix": "Gone in the rewrite. Offer no choice about secrecy."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'No king of his day was richer': no old writer was found for it.",
+     "fix": "'He was famous for his riches', as above."
+    }
+   ]
+  },
+  "ee9e7887c2": {
+   "verdict": "revise",
+   "blind_pick": "'Which empire': 'a great empire' has no name, and 'he had not understood it'. Right. By sense a kid can argue for 'when' (he marched too soon) as long as nobody tells him that the war was lost.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The blind reader's thin spot. The stem never says that Croesus lost, the biggest thing in the story and his only reason to complain.",
+     "fix": "Stem: \"The Persians were growing stronger every year, and Croesus ruled the land next to theirs. He was the king of Lydia. Should he march against them before it was too late? He asked the oracle at Delphi, in Greece, where a priestess spoke for the god Apollo. He had tested it, and he was sure that it told the truth. The answer came back: if he marched against the Persians, he would destroy a great empire. Croesus was overjoyed, says the Greek writer Herodotus. He sent two gold coins to every man in Delphi, called up his army, and marched. He lost the war, and the king of Persia took him prisoner. Then he complained of that answer. He was wrong to complain, said the oracle, for he had not understood it. A wise man would have sent his messengers back to ask one thing more. What should he have asked?\" Key: 'Which empire it was going to be'. Others: 'How he could bring that empire down'; 'Who would rule that empire afterward'; 'When that empire was going to fall'. Context: as it stands. One sentence closes the gap: 'He lost the war, and the king of Persia took him prisoner.' The key and the choices stay as they are. They are good: all three wrong ones take it for granted, as he did, that the empire is Persia."
+    },
+    {
+     "axis": "fact",
+     "severity": "low",
+     "what": "'He trusted it more than any other': in Herodotus he held one more oracle to be as true.",
+     "fix": "'He was sure that it told the truth', as above."
+    },
+    {
+     "axis": "tell",
+     "severity": "low",
+     "what": "A bright kid gets this by wit. I let that stand: the riddle is the story, every retelling turns on it, and the reader has to do just what Croesus failed to do.",
+     "fix": "None needed."
+    }
+   ]
+  },
+  "5a67ee15bf": {
+   "verdict": "revise",
+   "blind_pick": "'His mother was a Mede, and his father was a Persian': the stem says that a mule is 'the foal of a donkey and a horse', and that the king of Persia has a grandfather among the Medes. Right. By sense a kid crosses out 'ridden into the city on a mule' (that does not make him one); 'strong' and 'stubborn' have nothing behind them.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "The clause that explains a mule by its parents points to the key and shuts out the other three, each of which speaks of a mule's habits. The riddle is solved before it is asked.",
+     "fix": "Stem: \"How long would his family rule? Croesus, the king of Lydia, in what is now Turkey, sent to ask the oracle at Delphi, where a priestess spoke for the god Apollo. When a mule is king of the Medes, she told him, then run away, and do not be ashamed to be called a coward. The Medes were a great people who lived to the east. Nothing that he had heard from the oracle pleased Croesus so much, says the Greek writer Herodotus, for how could a mule ever be a king? So he went to war with Persia, and he lost. But a mule had been on that throne already, the oracle told him then, and it was Cyrus, the king of Persia. Cyrus had a Persian for a father, and his mother was the daughter of the king of the Medes. He had made war on his own grandfather, and had taken the throne from him. What was it about a mule that the oracle had in mind?\" Key: 'Its parents are of two different kinds'. Others: 'It is stubborn, and it will not turn back'; 'It can carry more than a horse can'; 'It cannot have any young of its own'. Context: \"All four are true of mules. But a mule is the foal of a donkey and a horse, and Cyrus was the son of a Persian and a princess of the Medes. His father's people were ruled by the Medes at that time. Croesus had listened for an animal, and never thought of a man.\" Turned around: his parents are told, and the reader says what about a mule fits him. Every choice is true of mules, so sense alone shuts out none. War on his own grandfather gives 'stubborn' some weight, and two thrones give 'carries more' some. The gloss of the mule moves to the context, where it answers. From memory, look it up: that no old reader takes the mule as childless or as stubborn. Do not add 'a humble beast': Herodotus does say that the father was of lower rank."
+    }
+   ]
+  },
+  "0d587a5fac": {
+   "verdict": "revise",
+   "blind_pick": "'He did not trust him': 'he wished to find out if the answers there were true', and 'any honorable man would have been offended'. Right. By sense a kid crosses out 'sent servants' (kings do) and 'before he had given anything' (that offends no honorable man). 'So small a thing' stays for a moment.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "high",
+     "what": "RESTATEMENT: to ask a man a question only to see if he tells the truth IS to let him see that he is not trusted. The stem tells the deed and the key names it.",
+     "fix": "Stem: \"The god Apollo had a new temple at Delphi, where people could come and ask him what to do, and he needed men to look after it. In an old Greek hymn he saw a ship from Crete far out at sea. He leaped aboard in the shape of a huge dolphin, and brought it to the shore below the mountain. Then he told the sailors who he was. They would never see their homes again, he said, for they were to be his priests. They followed him up, singing. But when they saw the place, their leader was troubled. It was all rock, on a steep mountainside. No vines would grow there, and there was no good grass for sheep. He asked the god how they were going to live. Apollo smiled, and called them foolish for worrying. What did he say that they would live on?\" Key: 'The sheep that people would bring to him'. Others: 'The fish that he would send up from the sea'; 'The vines that he would make grow in the rock'; 'The little that holy men need to stay alive'. Context: \"They would never run out, he said, if each of them stood there all day with a knife in his hand. And so it was for a thousand years. Kings and cities brought gold and silver as well as sheep, and little treasure houses stood beside the road up to the temple.\" SWAP. This is the unit's lightest: the second question on the same test, from a book that the scope does not name, while 'why the riches of every city stood there' has none. The writer's own spare (F43) fills the place, from the oldest telling of all. Two wrong choices are wonders that a god in a dolphin's shape might well promise, the third is the holy answer, and all four take up a word of the scene. The words 'never see their homes again', 'foolish' and the knife are from my memory of the hymn (lines 440 to 540): look them up."
+    },
+    {
+     "axis": "core",
+     "severity": "medium",
+     "what": "Two questions of ten (this and c024ef8d6e) stand on the test of the oracles, and this one tells the other's purpose.",
+     "fix": "If the lead would sooner keep Xenophon, drop c024ef8d6e for the sailors, and mend this one: tell in the stem that he called the test itself a mistake, since men do not love those who mistrust them, and ask what he did to make up for it, or what the god did at first (he would not answer)."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten revise. One fault runs through nearly all: the stem lays out the clue and the key puts it into other words (the hunter, the eagles, the schooling, the peace, the mule, the test). The rewrites mostly TELL the half that a bright kid could work out and ask the next thing, or turn the question around (the eagles, the mule). Core: not asked, why the riches of every city stood there; asked twice, the test of the oracles. The swap at 0d587a5fac cures both. What Croesus took the answer to mean, what it meant, and the pyre are in the context of ee9e7887c2, which is enough, for philosophy owns Solon. Three questions come from one book of Plutarch's (b590f94f8f, 0fc1ed5dda, b29b3caaf5); they ask three different things, so they may stay. Giveaways across the ten: a0563f7522 and 34f3944455 both name the serpent, and with the rewrites only the second does. 5a67ee15bf says that he lost, and so does ee9e7887c2 now: neither names the empire that fell. Keep 'navel' out of every stem. All rewrites pass the staged gate (no FAIL) and are under 1,100 characters."
+}
