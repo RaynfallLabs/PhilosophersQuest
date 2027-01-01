@@ -1,15 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "c7aad42d35: no scene reader has read this stem",
-  "7622a05139: no scene reader has read this stem",
-  "9400e1f61f: no scene reader has read this stem",
-  "f46bccc9b9: no scene reader has tried these choices: ['She would be too weak from the birth to stand with her friends']",
-  "ed20f7c2b1: no scene reader has read this stem",
-  "1e9a6cea25: no scene reader has read this stem",
-  "6331013848: no scene reader has read this stem",
-  "7f9eccdd9d: no scene reader has read this stem",
-  "f0a2d6d217: no scene reader has read this stem"
+  "6b40e7278f: no scene reader has read this stem"
  ],
  "questions": {
   "c7aad42d35": {
@@ -44,11 +36,11 @@
    ],
    "flag": []
   },
-  "f46bccc9b9": {
+  "6b40e7278f": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(90>85)"
+    "voice: too_long(125>85)"
    ],
    "flag": []
   },
@@ -93,5 +85,5 @@
    "flag": []
   }
  },
- "n_fail": 9
+ "n_fail": 1
 }
