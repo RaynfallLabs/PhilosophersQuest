@@ -1,16 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "db2c0c8c38: no scene reader has read this stem",
-  "e4f7b7c243: no scene reader has read this stem",
-  "458272227e: no scene reader has read this stem",
-  "5fc1773297: no scene reader has read this stem",
-  "ed9ec5c1c9: no scene reader has read this stem",
-  "61cfccdd31: no scene reader has read this stem",
-  "28dee1079f: no scene reader has read this stem",
-  "54655ce5cf: no scene reader has read this stem",
-  "a371530835: no scene reader has read this stem",
-  "ba1b5ce932: no scene reader has read this stem"
+  "1759b322ac: no scene reader has read this stem",
+  "a01680283b: no scene reader has read this stem"
  ],
  "questions": {
   "db2c0c8c38": {
@@ -63,29 +55,31 @@
    ],
    "flag": []
   },
-  "28dee1079f": {
+  "1759b322ac": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(152>85)"
+    "voice: too_long(181>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): said"
+   ]
   },
-  "54655ce5cf": {
+  "a01680283b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(168>85)"
+    "voice: too_long(175>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): sold"
    ]
   },
-  "a371530835": {
+  "c91bb2622b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(166>85)"
+    "voice: too_long(169>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): nation",
@@ -101,5 +95,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 2
 }

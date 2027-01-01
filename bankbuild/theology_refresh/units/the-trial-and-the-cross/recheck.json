@@ -1,0 +1,320 @@
+{
+ "unit": "the-trial-and-the-cross",
+ "questions": {
+  "4a791fbee2": {
+   "verdict": "pass",
+   "why": "Sound. Deuteronomy 21:1-9 has the young cow (its neck is broken), the elders of the nearest town washing their hands over it, and the prayer. That the crowd understood: Cambridge (\"a Jewish custom which all would understand\"), Expositor's (\"all present fully understood\"), Meyer, Pulpit; so \"many readers\" holds.",
+   "sources": [
+    "https://bible-api.com/deuteronomy%2021:1-9?translation=web",
+    "https://biblehub.com/commentaries/matthew/27-24.htm"
+   ]
+  },
+  "0d7a89df5f": {
+   "verdict": "pass",
+   "why": "Sound. Angry with them: Gill (\"as one angry and displeased with them\"), MacLaren (\"revenged himself for weak compliance\"), and JFB and Pulpit much the same; so \"some readers\" holds. Nothing in John has the sign changed, taken down or added to.",
+   "sources": [
+    "https://bible-api.com/john%2019:12-22?translation=web",
+    "https://biblehub.com/commentaries/john/19-22.htm"
+   ]
+  },
+  "fbf248785f": {
+   "verdict": "pass",
+   "why": "Sound. Luke 23:35-43 has every line of the scene, the sign with it (23:38). No rival is in Luke or in a reader looked up.",
+   "sources": [
+    "https://bible-api.com/luke%2023:32-43?translation=web",
+    "https://biblehub.com/commentaries/luke/23-42.htm"
+   ]
+  },
+  "96c5858bf9": {
+   "verdict": "pass",
+   "why": "Sound. Mark 14:61, \"Are you the Christ, the Son of the Blessed?\", is the high priest's question, so \"asks Jesus if it is so\" holds, and 14:64 has him condemned for the answer. Mark 15:39 and 15:44-45: the centurion stood facing him, and it is he whom Pilate asks if Jesus is dead, so he had the charge of it.",
+   "sources": [
+    "https://bible-api.com/mark%2014:61-64?translation=web",
+    "https://bible-api.com/mark%2015:31-45?translation=web",
+    "https://biblehub.com/commentaries/mark/15-39.htm"
+   ]
+  },
+  "6d69670d8b": {
+   "verdict": "pass",
+   "why": "Sound. Only the boy's heart is changed by hearing of a love; the other three are Anselm's debt, the broken power of death and Irenaeus. Each is told at its best, and none is called wrong.",
+   "sources": [
+    "https://ccel.org/ccel/schaff/hcc5/hcc5.ii.xiv.vi.html",
+    "https://www.newadvent.org/fathers/0103500.htm"
+   ]
+  },
+  "36a9ff97e3": {
+   "verdict": "pass",
+   "why": "Sound. One small slip: Luke 23:2 names a third charge, \"perverting the nation\", ahead of the other two, so \"told him two things\" is mended.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "and told him two things.",
+     "new": "and said that he was leading the people astray."
+    },
+    {
+     "where": "question",
+     "old": "The second was not so, for",
+     "new": "The charge about the tax was not true, for"
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/luke%2023:1-5?translation=web",
+    "https://biblehub.com/commentaries/luke/23-2.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "and told him two things.",
+     "new": "and said that he was leading the people astray."
+    },
+    {
+     "where": "question",
+     "old": "The second was not so, for",
+     "new": "The charge about the tax was not true, for"
+    }
+   ],
+   "was": "8a6f154679"
+  },
+  "4a4ef168db": {
+   "verdict": "pass",
+   "why": "The task and the truth are now kept apart, as the scene reader asked, and the four choices are of one kind. John 18:37-38: \"that I should testify to the truth. Everyone who is of the truth listens to my voice\"; \"What is truth?\" \"A strange question from a judge\" is the one clue that leans to the key and not to the others (Gill calls Pilate the judge here). Scorn: Barnes, Gill, Geneva, Poole. Weariness or doubt: Cambridge, JFB, Vincent. A real wish to know: Chrysostom, and Matthew Henry (\"a good question\").",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He told Pilate the one thing that he had been born to do, and had come into the world to do. Everyone who was on the side of it, he said, listened to his voice. Pilate asked what it was, and then he walked out without waiting for the answer. People have talked about that question ever since. What had Jesus said that he had come to do?",
+     "new": "He had come into the world, he said, to speak for one thing, and everyone who was on the side of that thing listened to his voice. Pilate asked what such a thing was, and walked out without waiting for the answer. It was a strange question from a judge, and people have talked about it ever since. What had Jesus said that he had come to speak for?"
+    },
+    {
+     "where": "choices",
+     "old": "To teach people to live without kings",
+     "new": "Freedom"
+    },
+    {
+     "where": "choices",
+     "old": "To make rich and poor equal",
+     "new": "Love"
+    },
+    {
+     "where": "choices",
+     "old": "To be a witness to the truth",
+     "new": "The truth"
+    },
+    {
+     "where": "choices",
+     "old": "To bring his people and Rome to peace",
+     "new": "Peace"
+    },
+    {
+     "where": "context",
+     "old": "\"What is truth?\" said Pilate, and he went out",
+     "new": "Jesus had come, he said, to \"testify to the truth.\" \"What is truth?\" said Pilate, and he went out"
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/john%2018:28-40?translation=web",
+    "https://biblehub.com/commentaries/john/18-38.htm",
+    "https://www.newadvent.org/fathers/240184.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He told Pilate the one thing that he had been born to do, and had come into the world to do. Everyone who was on the side of it, he said, listened to his voice. Pilate asked what it was, and then he walked out without waiting for the answer. People have talked about that question ever since. What had Jesus said that he had come to do?",
+     "new": "He had come into the world, he said, to speak for one thing, and everyone who was on the side of that thing listened to his voice. Pilate asked what such a thing was, and walked out without waiting for the answer. It was a strange question from a judge, and people have talked about it ever since. What had Jesus said that he had come to speak for?"
+    },
+    {
+     "where": "choices",
+     "old": "To teach people to live without kings",
+     "new": "Freedom"
+    },
+    {
+     "where": "choices",
+     "old": "To make rich and poor equal",
+     "new": "Love"
+    },
+    {
+     "where": "choices",
+     "old": "To be a witness to the truth",
+     "new": "The truth"
+    },
+    {
+     "where": "choices",
+     "old": "To bring his people and Rome to peace",
+     "new": "Peace"
+    },
+    {
+     "where": "context",
+     "old": "\"What is truth?\" said Pilate, and he went out",
+     "new": "Jesus had come, he said, to \"testify to the truth.\" \"What is truth?\" said Pilate, and he went out"
+    }
+   ],
+   "was": "1d67b1dea0"
+  },
+  "fa5e8b03ee": {
+   "verdict": "pass",
+   "why": "The cost of freeing Jesus on his own word is now in the stem. John 19:12, \"If you release this man, you aren't Caesar's friend!\", which readers take as a threat to accuse him in Rome (Ellicott, Barnes, JFB, Meyer, Pulpit). That he hoped the people would free Jesus: Matthew Henry, Cambridge, Pulpit and Ellicott on Mark 15:9-10.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He was the governor, and he could have let Jesus go. But at Passover,",
+     "new": "He was the governor, and he could have let Jesus go. But the chief priests were the leading men of the city. They were calling for his death, and they could complain about Pilate to the emperor. Now at Passover,"
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/mark%2015:6-15?translation=web",
+    "https://biblehub.com/commentaries/john/19-12.htm",
+    "https://biblehub.com/commentaries/mark/15-10.htm",
+    "https://biblehub.com/commentaries/mark/15-9.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He was the governor, and he could have let Jesus go. But at Passover,",
+     "new": "He was the governor, and he could have let Jesus go. But the chief priests were the leading men of the city. They were calling for his death, and they could complain about Pilate to the emperor. Now at Passover,"
+    }
+   ],
+   "was": "6a34edae2d"
+  },
+  "932464afc4": {
+   "verdict": "pass",
+   "why": "The key is John's own thought: 3:14-16 ties the lifting up on the cross to eternal life for \"whoever believes in him\" (12:32-33 says that \"lifted up\" means his death), and so do 6:51 and 20:31. John 11:52 itself speaks of gathering, so the context now gives the line that the key stands on.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "his death would gather God's scattered children into one.",
+     "new": "his death would gather God's scattered children into one. In the same Gospel Jesus says that he must be lifted up, meaning on the cross, so that whoever believes in him may have eternal life."
+    },
+    {
+     "where": "context",
+     "old": "Christians have told of it in many ways. John of Damascus",
+     "new": "John of Damascus"
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/john%2011:47-53?translation=web",
+    "https://bible-api.com/john%203:14-16?translation=web",
+    "https://bible-api.com/john%2012:32-33?translation=web",
+    "https://biblehub.com/commentaries/john/11-52.htm"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "his death would gather God's scattered children into one.",
+     "new": "his death would gather God's scattered children into one. In the same Gospel Jesus says that he must be lifted up, meaning on the cross, so that whoever believes in him may have eternal life."
+    },
+    {
+     "where": "context",
+     "old": "Christians have told of it in many ways. John of Damascus",
+     "new": "John of Damascus"
+    }
+   ],
+   "was": "932464afc4"
+  },
+  "699d078ce8": {
+   "verdict": "pass",
+   "why": "The gap is closed: the burial is gone from stem and choices, \"the Lamb of God\" (John 1:29, 36) is in the stem, and it asks what the law is about. The lost ox is a real law (Deuteronomy 22:1-3) with no bone and no dead man in it. John does not say who the witness was (19:35, \"He who has seen has testified\"), so that clause is mended. The day: John 18:28, 19:14, 19:31. The lamb roasted whole: Exodus 12:8-9; no bone broken: 12:46. That John shows Jesus as the Passover lamb: Ellicott, Barnes, Poole, Meyer, Cambridge, Pulpit, Expositor's.",
+   "mend": [
+    {
+     "where": "question",
+     "old": " Nobody had come yet to bury him.",
+     "new": ""
+    },
+    {
+     "where": "question",
+     "old": "to say who had seen it",
+     "new": "to say that a man had seen it with his own eyes"
+    },
+    {
+     "where": "question",
+     "old": "Most readers think that he had an old law of Moses in mind. What is that law for?",
+     "new": "But early in his Gospel another man, John the Baptist, looked at Jesus and called him \"the Lamb of God,\" and most readers think that an old law of Moses is meant. What is that law about?"
+    },
+    {
+     "where": "choices",
+     "old": "How a man put to death is to be buried",
+     "new": "How a lost ox is to be given back"
+    },
+    {
+     "where": "context",
+     "old": "Early in his Gospel, John has another man named John, the Baptist, call Jesus \"the Lamb of God.\"",
+     "new": "Its blood on the doors had kept the people from death on their last night in Egypt, and John was showing, most readers think, that Jesus was for his followers what the lamb had been for Israel."
+    },
+    {
+     "where": "context",
+     "old": "before he dies, so they tell the day in another way, and some readers think",
+     "new": "before he dies, though some readers think"
+    },
+    {
+     "where": "context",
+     "old": "Some hear a psalm in the line as well:",
+     "new": "Some hear a psalm in the line:"
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/john%2019:31-38?translation=web",
+    "https://bible-api.com/john%201:35-37?translation=web",
+    "https://bible-api.com/exodus%2012:1-14?translation=web",
+    "https://bible-api.com/deuteronomy%2022:1-4?translation=web",
+    "https://biblehub.com/commentaries/john/19-36.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": " Nobody had come yet to bury him.",
+     "new": ""
+    },
+    {
+     "where": "question",
+     "old": "to say who had seen it",
+     "new": "to say that a man had seen it with his own eyes"
+    },
+    {
+     "where": "question",
+     "old": "Most readers think that he had an old law of Moses in mind. What is that law for?",
+     "new": "But early in his Gospel another man, John the Baptist, looked at Jesus and called him \"the Lamb of God,\" and most readers think that an old law of Moses is meant. What is that law about?"
+    },
+    {
+     "where": "choices",
+     "old": "How a man put to death is to be buried",
+     "new": "How a lost ox is to be given back"
+    },
+    {
+     "where": "context",
+     "old": "Early in his Gospel, John has another man named John, the Baptist, call Jesus \"the Lamb of God.\"",
+     "new": "Its blood on the doors had kept the people from death on their last night in Egypt, and John was showing, most readers think, that Jesus was for his followers what the lamb had been for Israel."
+    },
+    {
+     "where": "context",
+     "old": "before he dies, so they tell the day in another way, and some readers think",
+     "new": "before he dies, though some readers think"
+    },
+    {
+     "where": "context",
+     "old": "Some hear a psalm in the line as well:",
+     "new": "Some hear a psalm in the line:"
+    }
+   ],
+   "was": "2f4f170a91"
+  }
+ },
+ "changed": {
+  "8a6f154679": [
+   "stem"
+  ],
+  "1d67b1dea0": [
+   "choices",
+   "explanation",
+   "stem"
+  ],
+  "6a34edae2d": [
+   "stem"
+  ],
+  "932464afc4": [
+   "explanation"
+  ],
+  "2f4f170a91": [
+   "choices",
+   "explanation",
+   "stem"
+  ]
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "unit": "how-the-bible-was-made",
+ "questions": {
+  "6758ecc76c": {
+   "verdict": "pass",
+   "why": "Sound. Bava Batra 15a: Rabbi Judah (some say Rabbi Nehemiah) gives the last eight verses to Joshua; Rabbi Simeon asks if the scroll could have been \"missing a single letter\", and says that from there God \"dictated and Moses wrote with tears\". The two are not mixed up.",
+   "sources": [
+    "https://www.sefaria.org/Bava_Batra.15a",
+    "https://www.sefaria.org/api/v3/texts/Bava_Batra.15a?version=english"
+   ]
+  },
+  "189aba78df": {
+   "verdict": "pass",
+   "why": "Sound. Mark 4:38 and Matthew 8:25 word for word, with readers for each half; \"if that is so\" keeps the older tradition its place.",
+   "sources": [
+    "https://bible-api.com/mark%204:38?translation=web",
+    "https://bible-api.com/matthew%208:25?translation=web",
+    "https://biblehub.com/commentaries/mark/4-38.htm",
+    "https://biblehub.com/commentaries/matthew/8-25.htm"
+   ]
+  },
+  "538bbbcc5e": {
+   "verdict": "pass",
+   "why": "Sound. Eusebius 6.12: \"we, brethren, receive both Peter and the other apostles as Christ\", but such writings \"were not handed down to us\". He let it be read unread, borrowed a copy, and found much that was sound and some things added. He says nothing of the Greek, of what Peter saw or of other bishops.",
+   "sources": [
+    "https://www.newadvent.org/fathers/250106.htm"
+   ]
+  },
+  "f556ea06a0": {
+   "verdict": "pass",
+   "why": "Sound. Philo, Life of Moses 2.38-44: each word with its exact Greek fellow, an unseen prompter, and the yearly feast on Pharos, to which Jews and others cross. Soferim 1:7 gives the key. The other side among the Jewish teachers is in the context.",
+   "sources": [
+    "https://www.earlyjewishwritings.com/text/philo/book25.html",
+    "https://www.sefaria.org/Tractate_Soferim.1.7"
+   ]
+  },
+  "a97a52c4ab": {
+   "verdict": "pass",
+   "why": "Sound. Nielson and Skousen, 1998: about 84 in 100 words of the New Testament, by sampling. The Great Bible went over Tyndale and Matthew's Bible, and the Bishops' Bible over the Great Bible, so the line on the Bibles read in church holds.",
+   "sources": [
+    "https://rsc.byu.edu/prelude-restoration/words-fitly-spoken-tyndales-english-translation-bible",
+    "https://en.wikipedia.org/wiki/Great_Bible",
+    "https://grokipedia.com/page/King_James_Version"
+   ]
+  },
+  "e3816dff8b": {
+   "verdict": "pass",
+   "why": "Sound. 2 Chronicles 36:23 ends with \"let him go up\" and has no word on the law; Malachi 4:4 does (\"Remember the law of Moses\"), so the law choice is true of one page and false of \"each\". The stem shuts it out by telling what the king says, and the context now says it openly.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "In the Gospel of Matthew, Jesus says",
+     "new": "Grace's last page speaks of the law of Moses as well, but the king's order does not. In the Gospel of Matthew, Jesus says"
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/2%20chronicles%2036:20-23?translation=web",
+    "https://bible-api.com/malachi%204:4-6?translation=web"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "In the Gospel of Matthew, Jesus says",
+     "new": "Grace's last page speaks of the law of Moses as well, but the king's order does not. In the Gospel of Matthew, Jesus says"
+    }
+   ],
+   "was": "e3816dff8b"
+  },
+  "f1062885f9": {
+   "verdict": "pass",
+   "why": "Luke too shows Jesus as the heir of David (1:32, 3:31), and \"so far\" alone did not shut that out. The question now asks why he went on to Adam when he might have stopped at David. For all people: JFB (\"the parent stock of the whole human family\") and the IVP commentary.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "But many of them think that Luke had a reason to go back so far. What do they think that he wanted to show?",
+     "new": "But many of them think that Luke had a reason not to stop at David, or at Abraham. What do they think that he wanted to show by going on to Adam?"
+    }
+   ],
+   "sources": [
+    "https://bible-api.com/luke%203:23-38?translation=web",
+    "https://bible-api.com/luke%201:32?translation=web",
+    "https://biblehub.com/commentaries/luke/3-23.htm",
+    "https://www.biblegateway.com/resources/ivp-nt/Genealogy-Jesus"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "But many of them think that Luke had a reason to go back so far. What do they think that he wanted to show?",
+     "new": "But many of them think that Luke had a reason not to stop at David, or at Abraham. What do they think that he wanted to show by going on to Adam?"
+    }
+   ],
+   "was": "8233f1abe0"
+  },
+  "d5d335883e": {
+   "verdict": "pass",
+   "why": "The gap is closed. Letter 112 (75 among Augustine's), 22: the plant needs no poles, \"as both gourds and ivy do\"; \"Aquila and the others\" have ivy; he put ivy \"that I might not differ from all other translators\". In his book on Jonah he followed the old translators, who put ivy \"because they had no other word to use\". Aquila was a convert to Judaism and Theodotion is counted a Jew; Jerome compared Aquila with the Hebrew (Letter 32) and leaned on Symmachus. The names stay out, since the old copies do not agree on who had ivy. No better question came out of it: what the plant was is a minute detail.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "He was not the first to work from the Hebrew, but it was new in the West.",
+     "new": "Others before him, Jews among them, had put the Hebrew into Greek anew, and he worked with their books beside him."
+    },
+    {
+     "where": "question",
+     "old": "It was a bush that stood up by itself, and if he had given its Hebrew name, nobody would have known what it meant. Why, then,",
+     "new": "It was a bush that stood up by itself, as no gourd or ivy does, and if he had given its Hebrew name, nobody would have known what it meant. A gourd was just as well known as ivy. Why, then,"
+    },
+    {
+     "where": "question",
+     "old": "About the year 400 a bishop had it read out in church in Oea",
+     "new": "About the year 400 a bishop had Jerome's new Bible read out in church in Oea"
+    },
+    {
+     "where": "context",
+     "old": "He put ivy, he wrote, so as not to differ from all the other translators. So the man who had left everyone else's Bible behind for the sake of the truth",
+     "new": "He put ivy, he wrote, so as not to differ from all the other translators. They had used it, he said elsewhere, because they had no other word. So the man who had left the old Latin Bible behind for the sake of the truth"
+    }
+   ],
+   "sources": [
+    "https://www.newadvent.org/fathers/1102075.htm",
+    "https://www.johnsanidopoulos.com/2016/09/saint-jeromes-commentary-on-book-of_27.html",
+    "https://www.newadvent.org/fathers/3001032.htm",
+    "https://www.newadvent.org/cathen/07316a.htm",
+    "https://en.wikipedia.org/wiki/Aquila_of_Sinope",
+    "https://en.wikipedia.org/wiki/Theodotion",
+    "https://www.newadvent.org/fathers/1102071.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "He was not the first to work from the Hebrew, but it was new in the West.",
+     "new": "Others before him, Jews among them, had put the Hebrew into Greek anew, and he worked with their books beside him."
+    },
+    {
+     "where": "question",
+     "old": "It was a bush that stood up by itself, and if he had given its Hebrew name, nobody would have known what it meant. Why, then,",
+     "new": "It was a bush that stood up by itself, as no gourd or ivy does, and if he had given its Hebrew name, nobody would have known what it meant. A gourd was just as well known as ivy. Why, then,"
+    },
+    {
+     "where": "question",
+     "old": "About the year 400 a bishop had it read out in church in Oea",
+     "new": "About the year 400 a bishop had Jerome's new Bible read out in church in Oea"
+    },
+    {
+     "where": "context",
+     "old": "He put ivy, he wrote, so as not to differ from all the other translators. So the man who had left everyone else's Bible behind for the sake of the truth",
+     "new": "He put ivy, he wrote, so as not to differ from all the other translators. They had used it, he said elsewhere, because they had no other word. So the man who had left the old Latin Bible behind for the sake of the truth"
+    }
+   ],
+   "was": "aac4c726ab"
+  },
+  "9aa63f08a4": {
+   "verdict": "pass",
+   "why": "Foxe's words hold (\"We were better to be without God's laws than the pope's\"; \"a boy that driveth the plough\"), but the dinner was invented: he says only that Tyndale \"happened to be in the company of a certain divine\". Mended in the stem and in the one choice that leaned on it.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "tells of one dinner when a learned man was hard pressed. People would be better off without God's laws than without the pope's, he said.",
+     "new": "tells how Tyndale once pressed a learned man hard in an argument. People would be better off without God's laws than without the pope's, the man said."
+    },
+    {
+     "where": "choices",
+     "old": "A servant would read it aloud to them at that very table",
+     "new": "A servant would read it aloud at the knight's own table"
+    }
+   ],
+   "sources": [
+    "https://www.exclassics.com/foxe/foxe185.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "tells of one dinner when a learned man was hard pressed. People would be better off without God's laws than without the pope's, he said.",
+     "new": "tells how Tyndale once pressed a learned man hard in an argument. People would be better off without God's laws than without the pope's, the man said."
+    },
+    {
+     "where": "choices",
+     "old": "A servant would read it aloud to them at that very table",
+     "new": "A servant would read it aloud at the knight's own table"
+    }
+   ],
+   "was": "294022d464"
+  }
+ },
+ "changed": {
+  "e3816dff8b": [
+   "explanation"
+  ],
+  "8233f1abe0": [
+   "stem"
+  ],
+  "aac4c726ab": [
+   "explanation",
+   "stem"
+  ],
+  "294022d464": [
+   "choices",
+   "stem"
+  ]
+ }
+}
