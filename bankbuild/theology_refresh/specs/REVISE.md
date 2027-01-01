@@ -89,6 +89,8 @@ a gap or thin: in curing the tell, the writer had taken out the clause that the 
   dead body), and it must not say the key.
 - Where that clause would give the key away, do not leave the hole. Change the rival that fits, or tell the thing and
   ask what came of it.
+- **Read each stem once as a parent would.** No phrase may suggest something darker than what the tale tells. (A rewrite said that
+  Hades "did one thing to her in secret, against her will". It meant a seed to eat.)
 
 ## Lessons of the six shipped banks
 - **Do not say more than the source.** A flat word where the truth is "most" or "many" ("every",

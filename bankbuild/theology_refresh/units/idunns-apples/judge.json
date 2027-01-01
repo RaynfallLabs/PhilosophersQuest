@@ -1,0 +1,105 @@
+{
+ "unit": "idunns-apples",
+ "questions": {
+  "e0e72c3a05": {
+   "verdict": "revise",
+   "blind_pick": "Old and gray. I knew it; from the stem alone, sick or 'wild and cruel' ('they were themselves again') fits better.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open. 'A change coming over them' has no sign of age in it; a thing that comes from time to time and is cured by an apple sounds like a sickness, and 'themselves again' fits 'wild and cruel' best of all. The key comes from nowhere.",
+     "fix": "Give two signs that fit age and do not say it, and drop the choice that 'themselves again' feeds. Stem: \"Idunn was a goddess of the Norse, and she kept some wonderful apples in a box. Slowly, as the years went by, a change would come over the gods. Then they ate her apples, and they were themselves again. One day a giant carried her off, and the apples with her. Before long the gods could see the change in one another's faces. They called a council, and asked who had seen her last. What was happening to them?\" Choices (key first): \"They were growing old and gray\" / \"They were growing pale and sick\" / \"They were growing small and thin\" / \"They were growing sad and silent\"."
+    }
+   ]
+  },
+  "d1d40ba5a9": {
+   "verdict": "ok",
+   "blind_pick": "It stuck to him, and Loki to it. The snake was live; only the tale settles it.",
+   "issues": []
+  },
+  "38512682f7": {
+   "verdict": "ok",
+   "blind_pick": "The fine apples to compare. All four lies explain the wood and the apples; 'no others like them' points without telling.",
+   "issues": []
+  },
+  "b005ca4998": {
+   "verdict": "revise",
+   "blind_pick": "The nut. I knew it; nothing in the stem chooses a nut over a mouse, a ring or a feather.",
+   "issues": [
+    {
+     "axis": "detail",
+     "severity": "medium",
+     "what": "The deed is core, but the four choices are one deed with four objects, so the question asks which small thing it was. The author spec says that which object it was is a small detail unless the stem says why it had to be that one.",
+     "fix": "Let the choices be four different deeds, and the nut comes along with the right one. Keep the stem. Choices (key first): \"He turned her into a nut, and flew off with it in his claws\" / \"He turned her into a falcon too, and she flew beside him\" / \"He gave her the cloak to fly in, and stayed there in her place\" / \"He turned himself into a horse, and she rode home on his back\". The stem of 05371b6407 then has to change (see there)."
+    }
+   ]
+  },
+  "05371b6407": {
+   "verdict": "ok",
+   "blind_pick": "The burning shavings. The net was just as live; only the tale settles it.",
+   "issues": [
+    {
+     "axis": "other",
+     "severity": "low",
+     "what": "'He had made her small enough to carry' would give away the mended b005ca4998.",
+     "fix": "'He had used magic to bring the goddess Idunn with him, whom a giant had stolen.'"
+    }
+   ]
+  },
+  "37023a6048": {
+   "verdict": "ok",
+   "blind_pick": "By the feet. All four rules would make her choose wrong.",
+   "issues": []
+  },
+  "587253c01c": {
+   "verdict": "revise",
+   "blind_pick": "Laugh. Worked out: a mourner cannot do it, and a mischief maker can bring it about.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "Grief and 'the mischief maker' together spell a laugh. Sleep is dead (the scene reader says so), and people sing in mourning. The goat may not be told, so the question cannot move on to how he did it; the choices must carry it.",
+     "fix": "Keep the stem, and offer other small things that a grieving daughter in armor would never do among her father's killers. Choices (key first): \"Make her laugh\" / \"Make her kneel\" / \"Make her eat\" / \"Make her thank them\"."
+    }
+   ]
+  },
+  "a167bd1f41": {
+   "verdict": "revise",
+   "blind_pick": "Wolves and gulls. Worked out: 'could not sleep' means noise, and only one choice is about noise.",
+   "issues": [
+    {
+     "axis": "tell",
+     "severity": "medium",
+     "what": "'Skadi said that by the sea she could not sleep' picks the key and shuts out the other three at once (the scene reader used it against each of them).",
+     "fix": "Move that one clause into the context, where the gull that woke her every morning already stands, and let the stem read: 'It did not work, and each made up a verse about the other's home. In the end she went back to live in the mountains.' The choices can stay as they are: with the clause gone all four are live."
+    }
+   ]
+  },
+  "9f4d9a6a4b": {
+   "verdict": "revise",
+   "blind_pick": "The sword, since he will miss it in a battle. Spear, belt and cap were all live; only the tale settles it.",
+   "issues": [
+    {
+     "axis": "fact",
+     "severity": "medium",
+     "what": "The question is good. But Freyr did not send for Skirnir: his father did, to find out what was wrong with Freyr (the fact-checker's error, and it is in the stem).",
+     "fix": "'He told his servant Skirnir to go and ask for her.' Nothing else need change."
+    }
+   ]
+  },
+  "89fb23ca12": {
+   "verdict": "revise",
+   "blind_pick": "Cats. I knew it; a stranger can only guess, and would take swans for a goddess of love.",
+   "issues": [
+    {
+     "axis": "clarity",
+     "severity": "high",
+     "what": "The scene reader's gap is open: 'No farmer on earth would have thought of harnessing' them is as true of wolves, swans and stags. Which animal it was, with no reason given, is a guess; and the clue that the reader proposes (every farmer had them about the barn) would name the cat outright.",
+     "fix": "Turn it round: tell the cats and ask the name, with the goddess whom readers mix up with her among the choices. Stem: \"When the Norse gods gathered for a great funeral, each of them came in his own way. Odin had his two ravens with him. Heimdall, the watchman of the gods, rode a horse. One goddess came in a wagon, and it was pulled by two cats. People prayed to her for help in love. When her own husband was away on his long journeys, she wept for him, and her tears were red gold. Who was she?\" Choices (key first): \"Freyja\" / \"Frigg\" / \"Idunn\" / \"Sif\". Leave Freyr out of the stem (the two names are too alike), and the feather cloak too (b005ca4998 says whose it is). It is the unit's only name question, and it takes in her tears of gold."
+    }
+   ]
+  }
+ },
+ "unit_notes": "The best of the three units: one clear tale with its humor kept, four questions with nothing to mend, and rivals that are nearly all live. Gerd's threat is told plainly in a context, as the framing asks. Core told but not asked, and fairly so: what Loki had to promise, why Skadi came in armor and what she was offered, what the feather cloak does; whom she hoped for and whom she got stands only in a context. The fixes of b005ca4998 and 05371b6407 go together. If one is to be left out, a167bd1f41 is the lightest. All ten were picked right blind; two were worked out from the stem (587253c01c, a167bd1f41)."
+}
