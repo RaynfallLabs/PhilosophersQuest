@@ -126,7 +126,9 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `what-the-garden-story-asks`: eleven questions. `job`: 9d72f95469 and then cfb1497ba2 are the lightest; 9d72f95469 and 5a5d678426 both tell the Accuser's charge. `law-and-mercy`: keep the three stems on the woman apart.
 - `the-trial-and-the-cross`: keep fa5e8b03ee (Barabbas) and 36a9ff97e3 (the changed charge) apart. `how-the-bible-was-made`: 189aba78df (the storm in two Gospels) rests on how readers hear two lines, and goes first.
 - `the-trial-and-the-cross` 98205c2eb5 (the unbroken bones) was read blind as it now stands: clear. `how-the-bible-was-made` ff84a7f086 (the ivy) is still thin after three mends, and its reader calls the word a small thing beside the shouting in church: LEAVE IT OUT of the eight.
-- `hector-and-priam` 89103640e5 (Hector runs): one wrong choice was changed after the last reading (he kneels and prays to Zeus). STILL TO BE READ BLIND: put the unit on the next reading sheet.
+- `hector-and-priam` 3c4c6feaae (Hector runs; was 89103640e5): read blind and thin (why not go in at the gate?), so the stem now says that it was too late to go in. STILL TO BE READ BLIND once more: put the unit on the next reading sheet.
+- `the-house-of-agamemnon` 0f35e4f385 (whom she asked about on the purple cloth): the blind reader calls it a detail. The first to leave out of the ten.
+- `fate-and-courage`: the old retainer's speech at Maldon must have a question (facts.md, spare 1, with the choice 'To kill the man who had killed his lord' changed). Two Gunnars (8134d1bd90 and a8833dd8c4) are not to stand side by side.
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.
