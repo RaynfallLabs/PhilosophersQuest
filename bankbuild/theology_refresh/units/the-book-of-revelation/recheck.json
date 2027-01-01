@@ -1,14 +1,6 @@
 {
  "unit": "the-book-of-revelation",
  "questions": {
-  "db2c0c8c38": {
-   "verdict": "pass",
-   "why": "Sound. Revelation 4:1-2 as told, and the reading is given to the scholars who hold it. Christians who take the book as promise are not told that they are wrong.",
-   "sources": [
-    "https://bible-api.com/revelation%204:1-2?translation=web",
-    "https://grokipedia.com/page/Book_of_Revelation"
-   ]
-  },
   "458272227e": {
    "verdict": "pass",
    "why": "Sound. Ian Paul, Revelation, pp. 145-146, as quoted: \"the protection of vines and olive trees allowed those who owned them to continue to make a profit\", and the order lets \"the economic imbalance that exists\" have \"its full effect\". He adds that everybody used oil and wine, and the question does not call them luxuries.",
@@ -209,6 +201,22 @@
     }
    ],
    "was": "a371530835"
+  },
+  "db2c0c8c38": {
+   "verdict": "pass",
+   "why": "Sound. Revelation 4:1-2 as told, and the reading is given to the scholars who hold it. Christians who take the book as promise are not told that they are wrong.",
+   "sources": [
+    "https://bible-api.com/revelation%204:1-2?translation=web",
+    "https://grokipedia.com/page/Book_of_Revelation"
+   ],
+   "late_mend": [
+    {
+     "where": "context",
+     "old": "and how much is still to come.",
+     "new": "and how much is still to come. \"Armageddon,\" which people now say for any last great battle, comes from this book too: it is the place where the kings of the earth gather for war."
+    }
+   ],
+   "was_late": "db2c0c8c38"
   }
  },
  "changed": {

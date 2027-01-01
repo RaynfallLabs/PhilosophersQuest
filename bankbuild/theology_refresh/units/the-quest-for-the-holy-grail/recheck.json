@@ -98,6 +98,43 @@
    ],
    "was": "484ea239c6"
   },
+  "9b4058475f": {
+   "verdict": "pass",
+   "why": "The stem now says what made the supper count: he gave them bread and wine, told them to do the same in memory of him (Luke 22:19), and many Christians call it the holiest part of their worship. The words 'his body and his blood' are left out on purpose: they are the key of a question of the same grade in the-last-supper-and-the-garden. The bowl stands no closer, since it is the supper that is done again. Small leak left alone: five other stems of the lesson call the Grail 'a holy cup or dish', and only the key here has a dish.",
+   "mend": [
+    {
+     "where": "question",
+     "old": ", and Christians remember that supper in church to this day.",
+     "new": ". He gave them bread and wine, and told them to do the same in memory of him. Christians do it in church to this day, and many call it the holiest part of their worship."
+    }
+   ],
+   "sources": [
+    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-20",
+    "https://www.biblegateway.com/passage/?search=Luke%2022%3A14-20%2CMatthew%2026%3A26-29&version=NRSVUE",
+    "https://www.biblegateway.com/passage/?search=Luke%2022%3A14-20%2CJohn%2013%3A1-5%2CJohn%2019%3A28-30&version=NRSVUE"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": ", and Christians remember that supper in church to this day.",
+     "new": ". He gave them bread and wine, and told them to do the same in memory of him. Christians do it in church to this day, and many call it the holiest part of their worship."
+    }
+   ],
+   "was": "98d62f2c15",
+   "late_mend": [
+    {
+     "where": "question",
+     "old": "That night he washed his friends' feet and ate with them. He gave them bread and wine,",
+     "new": "That night he sat down to eat with his friends. He gave them bread and wine,"
+    },
+    {
+     "where": "choice",
+     "old": "The bowl in which he washed his friends' feet",
+     "new": "The lamp that lit their way to the garden"
+    }
+   ],
+   "was_late": "e90ba8b129"
+  },
   "5b552b71e3": {
    "verdict": "pass",
    "why": "The cup has its name in the stem, so a reader who has never met it can join the two; the key calls it a treasure and does not echo the name. The letters stand in double marks. Merlin made the table and said that its knights would know the truth of the Grail (XIV.2); the knights say that by this one it will be won (XIII.4).",
@@ -152,59 +189,12 @@
    "was": "895c7f55db",
    "late_mend": [
     {
-     "where": "question",
-     "old": "the Holy Grail, a cup or dish from the days of Jesus, and the most precious thing in all the land.",
-     "new": "the Holy Grail, a holy cup or dish from the days of Jesus. He had made that seat for the one knight who would be better than all the others."
-    },
-    {
-     "where": "question",
-     "old": "Letters on it said, \"This is the seat of Galahad, the high prince.\"",
-     "new": "Letters on it said that it was the seat of Galahad."
-    },
-    {
-     "where": "choice",
-     "old": "He was the one who would win that great treasure",
-     "new": "He was the one who would win the Holy Grail"
+     "where": "choices",
+     "old": "He was the one who would win the Holy Grail",
+     "new": "He was the one who would win the Grail"
     }
    ],
-   "was_late": "19a01ecdb6"
-  },
-  "9b4058475f": {
-   "verdict": "pass",
-   "why": "The stem now says what made the supper count: he gave them bread and wine, told them to do the same in memory of him (Luke 22:19), and many Christians call it the holiest part of their worship. The words 'his body and his blood' are left out on purpose: they are the key of a question of the same grade in the-last-supper-and-the-garden. The bowl stands no closer, since it is the supper that is done again. Small leak left alone: five other stems of the lesson call the Grail 'a holy cup or dish', and only the key here has a dish.",
-   "mend": [
-    {
-     "where": "question",
-     "old": ", and Christians remember that supper in church to this day.",
-     "new": ". He gave them bread and wine, and told them to do the same in memory of him. Christians do it in church to this day, and many call it the holiest part of their worship."
-    }
-   ],
-   "sources": [
-    "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur/text/chapter-17-20",
-    "https://www.biblegateway.com/passage/?search=Luke%2022%3A14-20%2CMatthew%2026%3A26-29&version=NRSVUE",
-    "https://www.biblegateway.com/passage/?search=Luke%2022%3A14-20%2CJohn%2013%3A1-5%2CJohn%2019%3A28-30&version=NRSVUE"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": ", and Christians remember that supper in church to this day.",
-     "new": ". He gave them bread and wine, and told them to do the same in memory of him. Christians do it in church to this day, and many call it the holiest part of their worship."
-    }
-   ],
-   "was": "98d62f2c15",
-   "late_mend": [
-    {
-     "where": "question",
-     "old": "That night he washed his friends' feet and ate with them. He gave them bread and wine,",
-     "new": "That night he sat down to eat with his friends. He gave them bread and wine,"
-    },
-    {
-     "where": "choice",
-     "old": "The bowl in which he washed his friends' feet",
-     "new": "The lamp that lit their way to the garden"
-    }
-   ],
-   "was_late": "e90ba8b129"
+   "was_late": "5b552b71e3"
   }
  }
 }

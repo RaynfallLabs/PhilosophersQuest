@@ -1,11 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "f996fb1b3e: no scene reader has read this stem",
-  "757245a4b4: no scene reader has read this stem",
-  "12da305ac9: the scene reader found a gap: His 'gladly' comes straight after the offer of no death and a crown, and the stem opens with his friends dying in battle, so 'he would rather live forever than die in battle' and 'nothing left for him in Ireland' both fit what I was told. That he took her hand first could be only good manners. It needs: 'He said not a word about the crown, or about living for ever', and that his father was still alive, so that he had something to leave behind.",
-  "4502195b80: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
   "6f5b48f572": {
    "fail": [],
@@ -23,11 +18,11 @@
    ],
    "flag": []
   },
-  "757245a4b4": {
+  "3a08cab414": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(140>85)"
+    "voice: too_long(137>85)"
    ],
    "flag": []
   },
@@ -44,14 +39,6 @@
    "warn": [],
    "info": [
     "voice: too_long(130>85)"
-   ],
-   "flag": []
-  },
-  "12da305ac9": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(136>85)"
    ],
    "flag": []
   },
@@ -92,5 +79,5 @@
    "flag": []
   }
  },
- "n_fail": 4
+ "n_fail": 0
 }

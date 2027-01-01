@@ -1,9 +1,6 @@
 {
  "kind": "final",
- "unit": [
-  "253e4fcac6: no scene reader has read this stem",
-  "61897f7fa6: no scene reader has read this stem"
- ],
+ "unit": [],
  "questions": {
   "209fa45c21": {
    "fail": [],
@@ -77,14 +74,16 @@
    ],
    "flag": []
   },
-  "61897f7fa6": {
+  "a8bbaeeb2e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(202>85)"
+    "voice: too_long(195>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): good"
+   ]
   }
  },
- "n_fail": 2
+ "n_fail": 0
 }

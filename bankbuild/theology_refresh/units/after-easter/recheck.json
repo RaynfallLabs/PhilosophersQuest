@@ -1,13 +1,6 @@
 {
  "unit": "after-easter",
  "questions": {
-  "4b49e8d01a": {
-   "verdict": "pass",
-   "why": "Sound: Luke 24:13-32. The commentaries on 24:27 have him tell them of suffering first and then glory, and none has a teacher who never rules, a soldier against Rome, or no king at all.",
-   "sources": [
-    "https://biblehub.com/commentaries/luke/24-27.htm"
-   ]
-  },
   "ac39adfb9b": {
    "verdict": "pass",
    "why": "Sound: Luke 24:28-35. The host broke the bread (Berakhot 46a), and the commentators name both the fed crowd and the last supper. No commentary has lamps, neighbors or a store of food.",
@@ -122,6 +115,21 @@
     }
    ],
    "was": "f143ac8f19"
+  },
+  "4b49e8d01a": {
+   "verdict": "pass",
+   "why": "Sound: Luke 24:13-32. The commentaries on 24:27 have him tell them of suffering first and then glory, and none has a teacher who never rules, a soldier against Rome, or no king at all.",
+   "sources": [
+    "https://biblehub.com/commentaries/luke/24-27.htm"
+   ],
+   "late_mend": [
+    {
+     "where": "context",
+     "old": "\"Christ\" was a word for the promised king.",
+     "new": "\"Christ\" was the Greek word for the promised king, and \"Messiah\" is the Hebrew one."
+    }
+   ],
+   "was_late": "4b49e8d01a"
   }
  }
 }

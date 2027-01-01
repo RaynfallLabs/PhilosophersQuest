@@ -4,9 +4,12 @@ date: 2026-05-13
 subject: theology
 in_game_action: praying (threshold mode)
 style_verdict: CIVILIZATIONAL + MYTHOLOGICAL — sacred traditions as story, history, and shaping force
+status: SUPERSEDED 2027-01-01 — replaced by the grade-aligned bank (bankbuild/theology_refresh/, PIPELINE.md §17.6); this design is history
 ---
 
 # Subject: Theology + Mythology
+
+> **SUPERSEDED (2027-01-01).** The 2,488-question ladder bank of 345 topics that this page describes is retired. The live bank is grade-aligned: tier = school grade (T1 5th ... T5 9th), 1,000 questions, 200 a tier, in 125 one-tier units of great stories. The Bible is about two fifths of it; the Greek, Norse and Irish stories, King Arthur, Robin Hood and the other old legends are the rest, and all are told on the same plane. Islam, Hinduism and Buddhism are not in it (history, philosophy and geography teach them). The live design is `bankbuild/theology_refresh/` (README.md, config.json, story_plan.py, specs/) and PIPELINE.md §17.6. The old bank and cards are archived in `bankbuild/theology/_pre_refresh_backup/`.
 
 The bank covers **theology and mythology together** because the line between them is artificial. Christianity, Norse religion, Greek religion, and the world's other major faiths and mythological traditions are all serious attempts by humans to make sense of the cosmos, the divine, and the moral order. The bank teaches kids about these traditions as the **rich, story-saturated, civilization-shaping forces they are** — without privileging any one as metaphysically true.
 

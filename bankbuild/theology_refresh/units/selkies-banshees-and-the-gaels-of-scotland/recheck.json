@@ -1,13 +1,6 @@
 {
  "unit": "selkies-banshees-and-the-gaels-of-scotland",
  "questions": {
-  "8626005a7b": {
-   "verdict": "pass",
-   "why": "The tale from Iceland: she speaks her lines before she throws herself into the sea, with seven children in the sea and seven on land. No husband of hers in the sea is named.",
-   "sources": [
-    "https://sites.pitt.edu/~dash/type4080.html"
-   ]
-  },
   "5b33e5af67": {
    "verdict": "pass",
    "why": "The songs are in the Orkney tale. The foreign women in boats of skin are MacRitchie's reading.",
@@ -122,6 +115,21 @@
     }
    ],
    "was": "c17db54acd"
+  },
+  "8626005a7b": {
+   "verdict": "pass",
+   "why": "The tale from Iceland: she speaks her lines before she throws herself into the sea, with seven children in the sea and seven on land. No husband of hers in the sea is named.",
+   "sources": [
+    "https://sites.pitt.edu/~dash/type4080.html"
+   ],
+   "late_mend": [
+    {
+     "where": "context",
+     "old": "In a tale from Orkney, off Scotland, the seal wife goes back",
+     "new": "In a tale from Orkney, off Scotland, where the seal people are called selkies, the seal wife goes back"
+    }
+   ],
+   "was_late": "8626005a7b"
   }
  }
 }

@@ -6,6 +6,8 @@ subject: theology
 
 # Theology + Mythology strategy taxonomy
 
+> **SUPERSEDED (2027-01-01).** This is the taxonomy of the May 2026 ladder bank. The live bank follows `bankbuild/theology_refresh/config.json` (strands, voice, stance) and PIPELINE.md §17.6.
+
 The bank covers **theology and mythology together** — Christianity, Norse, Greek, and other world traditions as the rich, story-saturated, civilization-shaping forces they are. Top billing goes to Christianity (3/8) because of its **civilizational impact** on the modern world, not because the bank privileges its truth-claims.
 
 Three priorities:

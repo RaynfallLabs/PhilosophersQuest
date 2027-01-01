@@ -3,8 +3,8 @@
     py -m bankbuild.theology_refresh.late_mend <mends.json>
 
 mends.json: {"<unit>": {"<hash>": [{"where": ..., "old": ..., "new": ...}, ...]}}, the same mends as
-`mend.py` takes. The question's old scene reading is thrown away, so a reader must see it again
-(`scene.py sheets`), the card's `teaches` map and the card packet follow the new hash, and the card
+`mend.py` takes. If the stem or a choice changes, the question's old scene reading is thrown away, so a
+reader must see it again (`scene.py sheets`); a mend of the context alone keeps it. The card's `teaches` map and the card packet follow the new hash, and the card
 gate runs again on the card.
 """
 from __future__ import annotations
@@ -30,13 +30,15 @@ def late(uid: str, mends: dict[str, list[dict]]) -> list[str]:
         if not ms:
             continue
         err = next((e for e in (one(q, m) for m in ms) if e), None)
+        read_still = all(m['where'] == 'context' for m in ms)
         if err:
             return [f'{uid} {h}: {err}; nothing written']
         nh = stem_hash(q['question'])
         for m in (final.get('revised') or {}, final.get('added') or {}, (card or {}).get('teaches') or {}):
             if h in m:
                 m[nh] = m.pop(h)
-        scene.pop(h, None)
+        if not read_still:
+            scene.pop(h, None)
         was = (rc.setdefault('questions', {})).pop(h, {})
         rc['questions'][nh] = {**was, 'verdict': 'pass', 'late_mend': ms, 'was_late': h}
         size = len(q['question']) + sum(map(len, q['choices']))

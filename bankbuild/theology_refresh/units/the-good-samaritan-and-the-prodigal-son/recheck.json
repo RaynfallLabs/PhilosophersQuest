@@ -15,14 +15,6 @@
     "https://biblehub.com/web/luke/10.htm"
    ]
   },
-  "ce1bbd78a1": {
-   "verdict": "pass",
-   "why": "Sound: Luke 15:12-13. The cruelty is given as what many readers say, which is right, since one scholar does not agree.",
-   "sources": [
-    "https://biblehub.com/web/luke/15.htm",
-    "https://en.wikipedia.org/wiki/Parable_of_the_Prodigal_Son"
-   ]
-  },
   "25b9878665": {
    "verdict": "pass",
    "why": "Sound: Luke 15:15-19. The early share, the spending and the plan are told, and his own reason is keyed.",
@@ -169,6 +161,22 @@
     }
    ],
    "was": "f1d87f4821"
+  },
+  "ce1bbd78a1": {
+   "verdict": "pass",
+   "why": "Sound: Luke 15:12-13. The cruelty is given as what many readers say, which is right, since one scholar does not agree.",
+   "sources": [
+    "https://biblehub.com/web/luke/15.htm",
+    "https://en.wikipedia.org/wiki/Parable_of_the_Prodigal_Son"
+   ],
+   "late_mend": [
+    {
+     "where": "context",
+     "old": "His father said nothing of it, and gave him what he wanted.",
+     "new": "His father said nothing of it, and gave him what he wanted. He is known as the prodigal son, and \"prodigal\" means someone who spends and wastes all that he has."
+    }
+   ],
+   "was_late": "ce1bbd78a1"
   }
  }
 }

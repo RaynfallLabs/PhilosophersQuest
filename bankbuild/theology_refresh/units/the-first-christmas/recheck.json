@@ -112,32 +112,6 @@
    ],
    "was": "4389ee0115"
   },
-  "dac4e45364": {
-   "verdict": "pass",
-   "why": "Matthew 2:1-2: 'we saw his star' is all that they say. No angel, dream or traveler brings the news there, and the dream comes only at 2:12. The scene reader is right that nothing says why a star should mean a king. The belief goes into the stem as 'a sign', which fits the star, the angel and the dream alike, so that it is no tell.",
-   "mend": [
-    {
-     "where": "question",
-     "old": "They learned that a king had been born to the Jews,",
-     "new": "Many people in those days believed that a sign marked the birth of a great king. These men learned that a king had been born to the Jews,"
-    }
-   ],
-   "sources": [
-    "https://www.biblegateway.com/passage/?version=WEB&search=Matthew+2%3A1-23",
-    "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
-    "https://grokipedia.com/page/Star_of_Bethlehem",
-    "https://grokipedia.com/page/Biblical_Magi",
-    "https://www.newadvent.org/fathers/0806.htm"
-   ],
-   "mended": [
-    {
-     "where": "question",
-     "old": "They learned that a king had been born to the Jews,",
-     "new": "Many people in those days believed that a sign marked the birth of a great king. These men learned that a king had been born to the Jews,"
-    }
-   ],
-   "was": "3b44d08311"
-  },
   "b00d41889a": {
    "verdict": "pass",
    "why": "Matthew 2:1-6 bears it out, and the name is one that everyone knows. Herod's crown from Rome and the three sons are right. The scene reader is right that the stem never says that the child is Jesus, the one thing a reader could work from. A sentence says so, without having Herod or the wise men know the name.",
@@ -174,6 +148,40 @@
     }
    ],
    "was_late": "20c957fdd2"
+  },
+  "dac4e45364": {
+   "verdict": "pass",
+   "why": "Matthew 2:1-2: 'we saw his star' is all that they say. No angel, dream or traveler brings the news there, and the dream comes only at 2:12. The scene reader is right that nothing says why a star should mean a king. The belief goes into the stem as 'a sign', which fits the star, the angel and the dream alike, so that it is no tell.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "They learned that a king had been born to the Jews,",
+     "new": "Many people in those days believed that a sign marked the birth of a great king. These men learned that a king had been born to the Jews,"
+    }
+   ],
+   "sources": [
+    "https://www.biblegateway.com/passage/?version=WEB&search=Matthew+2%3A1-23",
+    "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
+    "https://grokipedia.com/page/Star_of_Bethlehem",
+    "https://grokipedia.com/page/Biblical_Magi",
+    "https://www.newadvent.org/fathers/0806.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "They learned that a king had been born to the Jews,",
+     "new": "Many people in those days believed that a sign marked the birth of a great king. These men learned that a king had been born to the Jews,"
+    }
+   ],
+   "was": "3b44d08311",
+   "late_mend": [
+    {
+     "where": "context",
+     "old": "The wise men knelt to the child and gave",
+     "new": "The wise men, who are also called the Magi, knelt to the child and gave"
+    }
+   ],
+   "was_late": "dac4e45364"
   }
  }
 }

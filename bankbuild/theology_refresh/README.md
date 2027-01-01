@@ -5,7 +5,7 @@ economics: a new theology bank where each tier is a school grade (T1 = 5th grade
 replace the 2,488-question ladder bank of 345 topics. The template is `bankbuild/PIPELINE.md` 17 to
 17.5; the scripts are forked from `bankbuild/economics_refresh/`.
 
-**STATUS: FULL BUILD** (from 2026-12-31). Brandon read the five sample units and answered "Build the rest". The
+**STATUS: BUILT** (2027-01-01): 125 units, 1,252 finished questions, 1,000 picked, `data/questions/theology.json` written on the branch. It goes into main only on Brandon's word. Brandon read the five sample units and answered "Build the rest". The
 outlines of the other 120 lessons are in `outlines/t1.py` ... `t5.py`; `_briefs/map_units_build.py` joins them to
 `story_plan.py` and writes `units.json`. Ask him before any merge, version bump, tag or push.
 

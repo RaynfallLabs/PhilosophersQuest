@@ -60,14 +60,6 @@
     "https://www.biblegateway.com/passage/?version=WEB&search=Luke+24%3A1-43"
    ]
   },
-  "ddc9f7d95f": {
-   "verdict": "pass",
-   "why": "Easter keeps the rising from the dead, and is the chief feast of the Christian year. The Ascension has its own feast, and the burial belongs to the Friday. The two rivals that could not follow a death on a Friday are gone.",
-   "mend": [],
-   "sources": [
-    "https://grokipedia.com/page/Easter"
-   ]
-  },
   "bb6eb11cf6": {
    "verdict": "pass",
    "why": "Luke 23:54-24:1 gives the Sabbath as what kept them, and the commentaries know of no law against going to a tomb; relatives visited in the first three days. But the scene reader is right that the rival about the law fits the stem word for word. 'A Saturday' gives the reader the fact that points to the day of rest, and does not print the key.",
@@ -129,6 +121,22 @@
     }
    ],
    "was_late": "dc73c4de75"
+  },
+  "ddc9f7d95f": {
+   "verdict": "pass",
+   "why": "Easter keeps the rising from the dead, and is the chief feast of the Christian year. The Ascension has its own feast, and the burial belongs to the Friday. The two rivals that could not follow a death on a Friday are gone.",
+   "mend": [],
+   "sources": [
+    "https://grokipedia.com/page/Easter"
+   ],
+   "late_mend": [
+    {
+     "where": "context",
+     "old": "Christians say that he broke the power of death,",
+     "new": "Christians call it the Resurrection. They say that he broke the power of death,"
+    }
+   ],
+   "was_late": "ddc9f7d95f"
   }
  }
 }
