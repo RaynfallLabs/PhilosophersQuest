@@ -1,0 +1,88 @@
+{
+ "unit": "sisyphus-and-the-punished",
+ "questions": {
+  "7ebb5e4087": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.theoi.com/Text/Pausanias2A.html"
+   ],
+   "mend": []
+  },
+  "19df5e5d78": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://topostext.org/work/866"
+   ],
+   "mend": []
+  },
+  "6d6de3cf14": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://topostext.org/work/866"
+   ],
+   "mend": []
+  },
+  "906db8a2d3": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0162:book=P.:poem=2"
+   ],
+   "mend": []
+  },
+  "1bd4b835f4": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.theoi.com/Text/ApollodorusE.html"
+   ],
+   "mend": []
+  },
+  "f17299005e": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://topostext.org/work/206",
+    "https://www.theoi.com/Text/Apollodorus2.html"
+   ],
+   "mend": []
+  },
+  "ce5763a7e8": {
+   "verdict": "pass",
+   "why": "Thin: the stolen years stand in the stem ('he lived until he was old'), so that choice fits beside the key. Replaced by something that Hades might want and that the stem does not speak of. The old note gives one reason, that he could not flee again, and no telling found has Hades parting him from his family. The stem now says that the task has no end, which is how a stone can hold a man.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Then he has to begin again.",
+     "new": "Then he has to begin again, and there is no end to it."
+    },
+    {
+     "where": "choices",
+     "old": "To make him pay back all the years that he had stolen",
+     "new": "To keep him apart from his wife and children forever"
+    }
+   ],
+   "sources": [
+    "https://topostext.org/work/866",
+    "https://en.wikipedia.org/wiki/Sisyphus",
+    "https://mythopedia.com/topics/sisyphus/"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Then he has to begin again.",
+     "new": "Then he has to begin again, and there is no end to it."
+    },
+    {
+     "where": "choices",
+     "old": "To make him pay back all the years that he had stolen",
+     "new": "To keep him apart from his wife and children forever"
+    }
+   ],
+   "was": "f5229f6a5c"
+  }
+ }
+}

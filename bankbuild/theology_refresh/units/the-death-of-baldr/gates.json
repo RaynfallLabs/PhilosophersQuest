@@ -1,23 +1,16 @@
 {
  "kind": "final",
  "unit": [
-  "cb459e1003: no scene reader has read this stem",
-  "d2519d5d89: no scene reader has read this stem",
-  "1483e71674: no scene reader has read this stem",
-  "51f5a4d281: no scene reader has read this stem",
-  "9ac54fca66: no scene reader has read this stem",
-  "c7308aef8f: no scene reader has read this stem",
-  "90fdebabdf: no scene reader has tried these choices: ['Whether the gods would take any trouble for the dead']",
-  "b54c0a18af: no scene reader has read this stem",
-  "ec75baca3c: no scene reader has read this stem",
-  "e3a9c8cbe6: no scene reader has read this stem"
+  "b77300652b: no scene reader has read this stem",
+  "51f5a4d281: the scene reader found a gap: Three of the choices have to do with all the gods: the joy of the giants, the blame for the game, and the loss. Nothing in the stem picks one, and the answer only tells me that it was a great loss, which I knew from the weeping. Say what Odin knew that the others did not, and what Baldr's death would bring on the gods, if the old book tells it. Or ask the better question that is already in the stem: the gods knew that it was Loki's work, so why did nobody strike him down on the spot? (The place was holy.)",
+  "4957494293: no scene reader has read this stem"
  ],
  "questions": {
-  "cb459e1003": {
+  "b77300652b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(107>85)"
+    "voice: too_long(97>85)"
    ],
    "flag": []
   },
@@ -45,11 +38,11 @@
    ],
    "flag": []
   },
-  "9ac54fca66": {
+  "4957494293": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(98>85)"
+    "voice: too_long(121>85)"
    ],
    "flag": []
   },
@@ -69,13 +62,15 @@
    ],
    "flag": []
   },
-  "b54c0a18af": {
+  "0dca29ed76": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(125>85)"
+    "voice: too_long(124>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): loki"
+   ]
   },
   "ec75baca3c": {
    "fail": [],
@@ -94,5 +89,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 3
 }

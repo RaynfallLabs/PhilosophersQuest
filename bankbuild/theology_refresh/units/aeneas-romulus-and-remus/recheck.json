@@ -1,0 +1,85 @@
+{
+ "unit": "aeneas-romulus-and-remus",
+ "questions": {
+  "2967a88729": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid2.html"
+   ],
+   "mend": []
+  },
+  "465327020a": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid2.html"
+   ],
+   "mend": []
+  },
+  "f974e53a11": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid4.html"
+   ],
+   "mend": []
+  },
+  "2dfd361e04": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid4.html"
+   ],
+   "mend": []
+  },
+  "e38dec4278": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.theoi.com/Text/VirgilAeneid6.html"
+   ],
+   "mend": []
+  },
+  "bf8ddb265c": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://cts.perseids.org/read/latinLit/phi0914/phi001/perseus-eng3/1.5.6-1.7.3"
+   ],
+   "mend": []
+  },
+  "17239effa0": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://cts.perseids.org/read/latinLit/phi0914/phi001/perseus-eng3/1.13.1-1.13.8"
+   ],
+   "mend": []
+  },
+  "ca64bcc073": {
+   "verdict": "pass",
+   "why": "Thin: Remus jumped 'to make fun of him', so the choice about laughing fits the scene as well as the key. Replaced by a saying about the birds. In Livy, Plutarch 10 and Ovid, Romulus's words over his brother are about the walls (and in Ovid a farewell), never about the birds.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "That nobody would ever laugh at him or at his city again",
+     "new": "That twelve birds were worth more than six, and that was settled"
+    }
+   ],
+   "sources": [
+    "https://cts.perseids.org/read/latinLit/phi0914/phi001/perseus-eng3/1.5.6-1.7.3",
+    "https://www.theoi.com/Text/OvidFasti4.html",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0061%3Achapter%3D10"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "That nobody would ever laugh at him or at his city again",
+     "new": "That twelve birds were worth more than six, and that was settled"
+    }
+   ],
+   "was": "ca64bcc073"
+  }
+ }
+}
