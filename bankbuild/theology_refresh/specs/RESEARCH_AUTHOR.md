@@ -275,6 +275,9 @@ question for BOTH before you hand in.
 - **For a Bible story, look for each wrong choice in the later Jewish and Christian tellings too** (the Greek Esther, Josephus, the Talmud and the Midrash,
   Rashi, the old commentaries). Haman's charge that the Jews paid no taxes, and Nathan's story as a reminder of David's poor days, were both offered as
   wrong, and both are old and honored readings.
+- **A wrong choice must not be true in another scene of the same book.** In the lessons on Jesus, half of the wrong choices were things that he says or does
+  elsewhere in the Gospels (he washes feet, he turns water into wine, he asks God to forgive his killers). A child who knows the book would pick them, and be
+  right about the book. Search the whole book for each wrong choice before you use it.
 - **When the better-known half of a scene is easy to guess from the scene itself, tell it, and ask what happened next.** The stem that tells half and then asks
   for that same half is the commonest fault in the Bible lessons: the ruined city, the perfume for a burial, the teacher who washes feet. Tell why he washed
   them, and ask what Peter said then.
