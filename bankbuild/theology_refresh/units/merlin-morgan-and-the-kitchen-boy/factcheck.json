@@ -1,0 +1,548 @@
+{
+ "unit": "merlin-morgan-and-the-kitchen-boy",
+ "questions": {
+  "dd68e7a7fa": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: IV.1, the king says 'put away by your crafts that misadventure'; 'Nay, said Merlin, it will not be.' He had just said that 'for all his crafts he should be put in the earth quick' (alive), so nothing he could do would stop it",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "'Nay, said Merlin, it will not be' stands word for word in the Gutenberg text too",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/files/1251/1251-h/1251-h.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he tells the king that he will not last long, and will be put in the earth alive; the king tells him to use his crafts. Grokipedia: he 'foretells his own entrapment but fails to avert it'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Merlin",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the king would die in his place; magic only for the king's needs; lived long enough and ready to go. None is in IV.1, which gives no reason beyond 'it will not be'. T. H. White's Merlyn could not be read; the stem names Malory",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "Context: the king 'should miss him', 'Yet had ye lever than all your lands to have me again'; 'so he departed from the king'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_I",
+     "note": "Small point of order, no error: in the text he says this just BEFORE the king's advice and the 'Nay', not after. See unit_notes."
+    }
+   ]
+  },
+  "561d46d129": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: IV.5, Merlin tells Bagdemagus to leave his labour, 'for all was in vain', for 'he might never be holpen but by her that put him there'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_V",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he would be with Nimue always; she was 'ever passing weary of him', and 'afeard of him because he was a devil's son'; she 'made Merlin good cheer till she had learned of him all manner thing that she desired'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "People said that his father was a devil: Uwaine, 'men saith that Merlin was begotten of a devil'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XIII",
+     "note": ""
+    },
+    {
+     "claim": "Stem: she made him go under the stone 'to let her wit of the marvels there', worked so that he never came out, and left him",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a knight heard him 'make great dole' and tried the stone; 'leave his labour' shows him at work on it",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_V",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: only King Arthur could lift it. Not in Malory; a hundred men could not",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_V",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: only his voice was left, for he had died. In IV.5 he is alive, and can still be helped by one person. (Caxton's heading to IV.1 says 'and there died', and he dies in the tomb in the French Post-Vulgate and the Prophecies of Merlin; neither touches the scene in the stem, which names Malory)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lady_of_the_Lake",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: only Nimue's death could break the magic. Not in Malory, and not found in another version",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_V",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'an hundred men might not lift it up' (IV.5); he never came out 'for all the craft he could do'; she made him swear to do no enchantment on her, before the journey (IV.1)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_I",
+     "note": ""
+    }
+   ]
+  },
+  "4408dd31d5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: IV.8, the sword that the girl brought was 'counterfeit, and brittle, and false', while a dwarf had brought Accolon Excalibur and its scabbard",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_VIII",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'King Arthur had to fight a knight whom he did not know' (and 'the stranger', all through)",
+     "result": "error",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_X",
+     "note": "Accolon was no stranger to him. He was a knight 'of the court of King Arthur' (IV.10), and had chased the hart and boarded the ship with Arthur and King Uriens just before (IV.6). What is true: neither man knew WHO the other was in the fight (Arthur has to ask his name in IV.10; 'thou knewest not my person', IV.11). Fix: 'King Arthur had to fight a knight, and did not know who he was. Helmets hid their faces, and the other man did not know that he was fighting the king.' Then 'the other knight' for 'the stranger' in the stem, the key and the choice on armor."
+    },
+    {
+     "claim": "The other knight did not know the king: he was told only that he would fight 'with a knight' (IV.8); 'I knew not you' (IV.11)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XI",
+     "note": ""
+    },
+    {
+     "claim": "Helmets: both men wear helms in the fight (IV.9), and Arthur has to pull Accolon's off (IV.10). That they hid the faces is plain sense; Malory does not say it",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_X",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a girl came 'right as Arthur was on horseback': 'Morgan le Fay sendeth here your sword for great love'; he believed it",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_VIII",
+     "note": ""
+    },
+    {
+     "claim": "Arthur trusted Morgan: 'more have I trusted her than mine own wife and all my kin after'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XI",
+     "note": ""
+    },
+    {
+     "claim": "She knew magic ('a great clerk of necromancy', I.2) and wanted him dead (II.11, IV.11)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_I/Chapter_II",
+     "note": ""
+    },
+    {
+     "claim": "Half sister, daughter of Igraine and the Duke of Cornwall",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Morgan_le_Fay",
+     "note": ""
+    },
+    {
+     "claim": "'His sword bit not steel as it was wont to do'; 'at every stroke that Accolon struck he drew blood on Arthur'. (A few lines earlier: 'for the most part, every stroke'. The flat 'every blow' has the text behind it)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_IX",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a spell on Excalibur; a spell on Arthur's armor; armor that Excalibur could not cut. None is in IV.8-11; Arthur himself guesses that his sword was changed, and that the other man has Excalibur",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_IX",
+     "note": ""
+    },
+    {
+     "claim": "Context: Arthur gave Morgan the scabbard to keep, and she loved Accolon (II.11)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_II/Chapter_XI",
+     "note": ""
+    },
+    {
+     "claim": "Context: she sent Accolon the real sword and scabbard (IV.8), and would have made him king and been his queen (IV.11)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XI",
+     "note": ""
+    }
+   ]
+  },
+  "0c4556498e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 'by the damosel's enchantment the sword Excalibur fell out of Accolon's hand to the earth'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_X",
+     "note": ""
+    },
+    {
+     "claim": "Order of the fight: the lady of the lake comes into the field; Accolon's blows draw blood, and Excalibur makes him bold; Arthur's sword breaks at the cross and only the pommel and handle are left (all IV.9); Accolon tells him to yield, he refuses, and at a later stroke Excalibur falls (IV.10). The stem keeps to it",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_IX",
+     "note": ""
+    },
+    {
+     "claim": "'I had lever to die with honour than to live with shame'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_X",
+     "note": ""
+    },
+    {
+     "claim": "The lady is the one 'that put Merlin under the stone'; she came because 'she knew how Morgan le Fay had so ordained that King Arthur should have been slain that day'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_IX",
+     "note": ""
+    },
+    {
+     "claim": "'She had great pity that so good a knight and such a man of worship should so be destroyed'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_X",
+     "note": ""
+    },
+    {
+     "claim": "Accolon did not know that he was fighting the king: 'I knew not you'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XI",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: broken sword made whole; wounds closed; the other knight made to see who the king was. None is in the text: he wins with Excalibur, is healed afterwards by leeches (IV.12), and tells his name himself (IV.11)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XI",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Sir Arthur lightly leapt to it', and with it he beats Accolon; Accolon, told who he is, 'cried aloud, Fair, sweet lord, have mercy on me'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_X",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Arthur forgave him, and blamed his own half sister'",
+     "result": "uncertain",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XI",
+     "note": "More than the text says. Arthur grants 'mercy', but calls him a traitor in the same speech ('thou hast agreed to the death of my person, and therefore thou art a traitor; but I wite thee the less'). Neither IV.11 nor IV.12 has 'forgive', and when Accolon dies of his wounds Arthur sends the body to Morgan as a present. Fix: 'Arthur spared him, though he called him a traitor. He put more of the blame on his own half sister, Morgan le Fay, who had planned it all.'"
+    }
+   ]
+  },
+  "8aaee7f784": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'she let throw the scabbard in the deepest of the water so it sank'; Arthur looked, and 'it would not be found'. ('Let throw' can mean that she had it thrown; every retelling has her throw it, and the key may stand)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XIV",
+     "note": ""
+    },
+    {
+     "claim": "Where Excalibur was while he slept: 'in his right hand naked'. She could not take it without waking him, so she took the scabbard",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XIV",
+     "note": ""
+    },
+    {
+     "claim": "The place: an abbey of nuns. 'A house where he lay asleep' is vague, and true",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XIV",
+     "note": ""
+    },
+    {
+     "claim": "The ride: she came with forty horses ('his sister and her men'); Arthur 'spurred' after her; she 'rode a greater pace'; 'when she saw she might not escape, she rode unto a lake thereby'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XIV",
+     "note": ""
+    },
+    {
+     "claim": "Whoever wore it lost no blood, however badly hurt: Merlin, I.25 ('the scabbard is worth ten of the swords') and II.11",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_I/Chapter_XXV",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: she put it on; gave it back; hid it under a rock. None is in IV.14. She turns herself and her men into stones, but only after the scabbard is in the lake",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XIV",
+     "note": ""
+    },
+    {
+     "claim": "The French Post-Vulgate has the lake too, so no other version makes a wrong choice true",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Morgan_le_Fay",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'Whatsoever come of me, my brother shall not have this scabbard'; it was 'heavy of gold and precious stones'; Arthur has the sword still",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XIV",
+     "note": ""
+    }
+   ]
+  },
+  "27784ad481": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'put not on you this mantle till ye have seen more', nor let any knight of his wear it, 'till ye command the bringer thereof to put it upon her'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XVI",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'the richest mantle that ever was seen in that court', set with precious stones; 'in what thing she hath offended you, she will amend it at your own pleasure'; 'it pleased him much, but he said but little'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XV",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the lady of the lake, 'I must speak with you in private'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XVI",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Morgan had plotted to kill him (IV.11) and stolen from him (the scabbard, IV.14)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XIV",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: make her swear; burn a piece and watch the smoke; send it back for Morgan to wear. None is in IV.15-16",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XVI",
+     "note": ""
+    },
+    {
+     "claim": "Other versions: the Post-Vulgate has the same test with the messenger. Grokipedia gives the cloak to Guinevere, which the text of Malory does not bear out",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Morgan_le_Fay",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'It will not beseem me to wear a king's garment'; 'By my head ... ye shall wear it'; 'forth withal she fell down dead ... and burnt to coals'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_IV/Chapter_XVI",
+     "note": "No error, but 'was not fit for her' can be read as 'not good enough for her'. See unit_notes."
+    }
+   ]
+  },
+  "6dd8c1f67f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'that ye will give me meat and drink sufficiently for this twelvemonth'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "Stem: three gifts, one now and two 'this day twelvemonth'; asked his name, 'I cannot tell you'; large, long and broad in the shoulders",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Arthur liked him ('my heart giveth me to thee greatly') and said 'ask better, I counsel thee, for this is but a simple asking'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Kay, 'he is a villain born', for 'an he had come of gentlemen he would have asked of you horse and armour'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: a place in the stables; silver for his mother; coat and boots. None is in VII.1. He did not ask for work: the kitchen was Kay's idea",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "Context: Kay names him Beaumains, 'that is Fair-hands', and takes him to the kitchen; his hands were the fairest and largest that anyone had seen",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_I",
+     "note": ""
+    },
+    {
+     "claim": "Context: the other two gifts, 'to have this adventure of the damosel' and 'ye shall bid Launcelot du Lake to make me knight'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_III",
+     "note": ""
+    },
+    {
+     "claim": "Context: Lancelot the best of them all, 'he passed all other knights'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VI/Chapter_I",
+     "note": ""
+    }
+   ]
+  },
+  "4c52e6a908": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'thou shalt die but if this damosel that came with me pray me to save thy life'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_VIII",
+     "note": ""
+    },
+    {
+     "claim": "Stem: she came because 'here are called the noblest knights of the world'; the lady 'is besieged with a tyrant, so that she may not out of her castle'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_II",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the lady is her sister, and her own name is Linet (told only later, VII.13)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_XIII",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he asks for the quest and the king grants it; 'shall I have none but one that is your kitchen page?'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_III",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'thou stinkest all of the kitchen'; 'say to me what ye will, I will not go from you' (VII.5); again after the Black Knight, 'the smell of thy bawdy clothes' (VII.7)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_V",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the knight is 'in green, both his horse and his harness', loses, and begs for his life",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_VIII",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: Lynette says that she is sorry; the man calls him a true knight. Not in VII.8",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_VIII",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: the man fights for her sister. He offers to be his man, with thirty knights, and is told 'all this availeth thee not'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_VIII",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'I will never pray thee to save his life, for I will never be so much in thy danger' (danger = power, debt); then 'slay him not'; he frees the man 'at this damosel's request'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_VIII",
+     "note": ""
+    },
+    {
+     "claim": "Context: the same condition for the next one, the Red Knight: 'but if my damosel pray me to save thy life'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_X",
+     "note": ""
+    }
+   ]
+  },
+  "835bb313e6": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 'the more ye said the more ye angered me, and my wrath I wreaked upon them that I had ado withal. And therefore all the missaying that ye missaid me furthered me in my battle'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_XI",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'At last she was sorry, and asked him how he could put up with her so politely'",
+     "result": "uncertain",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_XI",
+     "note": "She does not ask. She says that she marvels what manner of man he is, for no woman ever treated a knight so shamefully, 'and ever courteously ye have suffered me', and answers it herself: that came only of noble blood. She begs him to forgive her after his reply, though she owns to the wrong before it. Fix: 'At last she was ashamed of it, and said that she wondered what kind of man he was, to put up with her so politely.'"
+    },
+    {
+     "claim": "Stem: grease ('bawdy of the grease and tallow', VII.5) and luck ('all that ever thou dost is but by misadventure, and not by prowess of thy hands', VII.6)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_VI",
+     "note": ""
+    },
+    {
+     "claim": "Stem: for days. Nights pass at VII.5-6, at the Green Knight's house (VII.9) and at the Red Knight's (VII.10)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_X",
+     "note": ""
+    },
+    {
+     "claim": "Stem: never a rude word back. In VII.5 to VII.10 his sharpest answer to her is 'always ye would have me a coward'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_VII",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: kept him from pride; took his mind off his fear; showed him his faults. None is in his answer. It does add that they 'caused me to think to show and prove myself at the end what I was', which is none of the three",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_XI",
+     "note": ""
+    },
+    {
+     "claim": "Context: 'a knight may little do that may not suffer a damosel'; 'With all my heart, said he, I forgive it you'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_XI",
+     "note": ""
+    }
+   ]
+  },
+  "5fee689c51": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key, in his own words: 'though I had meat in King Arthur's kitchen, yet I might have had meat enough in other places, but all that I did it for to prove and assay my friends, and that shall be known another day'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_XI",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Gareth of Orkney, son of King Lot, his mother King Arthur's sister, Gawain his brother; 'yet wot not King Arthur nor Sir Gawaine what I am'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_XIII",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he 'lay nightly as the boys of the kitchen did', for the whole twelvemonth; Kay mocks him, 'How liketh you my boy of the kitchen?'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_II",
+     "note": ""
+    },
+    {
+     "claim": "Stem: he told a lady later: he says it to Lynette",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_XI",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: how long his brother would take to know him; how much he could stand; whether the king would keep his word. Malory gives none of them; the king grants both gifts at once (VII.3)",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_III",
+     "note": ""
+    },
+    {
+     "claim": "Modern readers say that he hid his name to prove his worth by deeds alone; no wrong choice offers that, so none is made true",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gareth",
+     "note": ""
+    },
+    {
+     "claim": "Context: both gave him gold and clothes; Gawain's offer 'came of his blood, for he was nearer kin to him than he wist', Lancelot's 'of his great gentleness and courtesy'",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Le_Morte_d%27Arthur/Volume_I/Book_VII/Chapter_II",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Malory was read at Wikisource through the fetch tool, by chapter and short quotation (the tool gives quotations of about 120 characters, not whole chapters): I.2, I.25, II.11, IV.1, IV.5 to IV.16, VI.1, VII.1 to VII.3, VII.5 to VII.13 and VII.25. Six lines of Book IV were matched in the Gutenberg text as well. Only VII.4 (the fight with Lancelot) came back cut short, and no question rests on it: the knighting is in VII.5. VII.14 to VII.24 were not read, and nothing here comes from them. Two small wordings, not errors: (1) dd68e7a7fa, context: Merlin says that the king will miss him BEFORE the king's advice and the 'Nay'; 'He had told the king that he would miss him, and would rather have him back than keep all his lands' puts it right. (2) 27784ad481, context: 'The girl said that it was not right for her to wear a king's robe' cannot be misread."
+}
