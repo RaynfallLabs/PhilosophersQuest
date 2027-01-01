@@ -1,0 +1,138 @@
+{
+ "unit": "the-gods-in-rome-and-in-the-sky",
+ "questions": {
+  "02595f3132": {
+   "verdict": "pass",
+   "why": "Sound: Plutarch says in so many words that the gods are not different among different peoples, and the quotation is exact. No rival covers both the poets and Caesar.",
+   "sources": [
+    "https://cts.perseids.org/read/greekLit/tlg0007/tlg089/perseus-eng3/67",
+    "https://dcc.dickinson.edu/caesar/book-6/chapter-6-17"
+   ]
+  },
+  "5210e585f6": {
+   "verdict": "pass",
+   "why": "Sound: Mars is 'second only to Jupiter in importance', and in Cato's prayer he is asked to keep sickness, bad weather and ruin away. Nobody in it asks for land, for soldiers or for men to come home.",
+   "sources": [
+    "https://grokipedia.com/page/Mars_(mythology)",
+    "https://en.wikipedia.org/wiki/Mars_(mythology)",
+    "https://en.wikipedia.org/wiki/Suovetaurilia"
+   ]
+  },
+  "7d35826171": {
+   "verdict": "pass",
+   "why": "Sound: Janus says it of himself in Ovid (through me, who guard the thresholds, you may have access to whatever gods you please), and it is the only reason that he gives for the first gift. Later in the talk he says that omens wait upon beginnings, but that is about New Year's greetings, and says nothing of a forgotten door. Thieves and liars are nowhere in it.",
+   "sources": [
+    "https://www.theoi.com/Text/OvidFasti1.html"
+   ]
+  },
+  "78402ee910": {
+   "verdict": "pass",
+   "why": "Sound: few married, and the rest lived single to old age and death (Plutarch); most elected to remain in the order (Grokipedia). The will, the affairs without a guardian, the whipping and the chance meeting are all in Plutarch. Nobody has them go home or carry the fire away.",
+   "sources": [
+    "http://classics.mit.edu/Plutarch/numa_pom.html",
+    "https://grokipedia.com/page/Vestal_Virgin",
+    "https://en.wikipedia.org/wiki/Vestal_Virgin"
+   ]
+  },
+  "354e64ebd5": {
+   "verdict": "pass",
+   "why": "Sound: Justin has it that no one was a slave in that reign and that all things were common to all. Each rival needs a master or a slave, which the stem's last clause takes away.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saturnalia"
+   ]
+  },
+  "4443d9c4f1": {
+   "verdict": "pass",
+   "why": "Sound: Homer has Hera nursed and cherished by Oceanus and Tethys, and Ovid calls her their foster child; she asks them to keep the Bear out, and the gods of the sea say yes.",
+   "sources": [
+    "https://www.theoi.com/Text/HomerIliad14.html",
+    "https://www.thelatinlibrary.com/ovid/ovid.met2.shtml"
+   ]
+  },
+  "ba1769e605": {
+   "verdict": "pass",
+   "why": "Sound. In Greece the queen's head did dip to the horizon (Aratus, like a diver), which is near the choice with the cold sea, but the stem says that her stars never set. Her daughter is set near her, and the sky turns as one.",
+   "sources": [
+    "https://www.theoi.com/Text/AratusPhaenomena.html"
+   ]
+  },
+  "bb8cf44914": {
+   "verdict": "pass",
+   "why": "'The god who lived farthest away' was as good a reason as the key for the farthest planet. In its place stands a near miss from the family; every old teller found makes Uranus his father, or says nothing (one broken line of Hyginus could be read otherwise). So that the brother can be shut out from the stem, three words say that Saturn is an older god than Jupiter: farther out is further back, and a brother is no step back. The stem still does not say that Saturn was Jupiter's father.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "the god who lived farthest away",
+     "new": "the brother of Saturn"
+    },
+    {
+     "where": "question",
+     "old": "and Saturn was king before him.",
+     "new": "and Saturn, an older god, was king before him."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Uranus",
+    "https://theoi.com/Protogenos/Ouranos.html"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "the god who lived farthest away",
+     "new": "the brother of Saturn"
+    },
+    {
+     "where": "question",
+     "old": "and Saturn was king before him.",
+     "new": "and Saturn, an older god, was king before him."
+    }
+   ],
+   "was": "543de17f9f"
+  },
+  "7986e5dbe5": {
+   "verdict": "pass",
+   "why": "Sound: Aratus says that men tell it so (Orion flees at the western verge when the Scorpion rises in the east), and Hyginus that one sets as the other rises. One tell: the three wrong choices all had 'all night', and the key did not. One of them now has the shape of the key. The two are never up together, so it stays wrong.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "all night to keep the Scorpion off",
+     "new": "when the Scorpion comes near"
+    }
+   ],
+   "sources": [
+    "https://www.theoi.com/Text/AratusPhaenomena.html",
+    "https://www.theoi.com/Gigante/GiganteOrion.html"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "all night to keep the Scorpion off",
+     "new": "when the Scorpion comes near"
+    }
+   ],
+   "was": "7986e5dbe5"
+  },
+  "3d934301c7": {
+   "verdict": "pass",
+   "why": "'Would make her love the boy' fitted as well as the key, since the stem has just said that she hated him. The new choice stands in no old or modern telling found, and it leaves 'born to die one day' without an answer, which only the key has.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "make her love the boy who drank it",
+     "new": "make the boy forget his human mother"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Milk_of_Hera"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "make her love the boy who drank it",
+     "new": "make the boy forget his human mother"
+    }
+   ],
+   "was": "3d934301c7"
+  }
+ }
+}

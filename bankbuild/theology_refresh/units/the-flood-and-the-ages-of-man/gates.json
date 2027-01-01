@@ -1,23 +1,15 @@
 {
  "kind": "final",
  "unit": [
-  "3992471e08: no scene reader has read this stem",
-  "a2fad08457: no scene reader has read this stem",
-  "62ca19cdf4: no scene reader has read this stem",
-  "379719bac6: no scene reader has read this stem",
-  "adff6dcf00: no scene reader has read this stem",
-  "ec84f633bc: no scene reader has read this stem",
-  "bd0fb0a32a: no scene reader has tried these choices: ['The man owes his life to a god who worked against another']",
-  "9c42d79799: no scene reader has tried these choices: ['All the houses but their own had fallen down']",
-  "9083f9af33: no scene reader has read this stem",
-  "84e5852acf: no scene reader has read this stem"
+  "7e34fb159e: no scene reader has read this stem",
+  "2984388c0e: no scene reader has read this stem"
  ],
  "questions": {
-  "3992471e08": {
+  "7e34fb159e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(126>85)"
+    "voice: too_long(161>85)"
    ],
    "flag": [
     "root_echo: only the key shares with the stem the word root(s): iron"
@@ -73,11 +65,11 @@
    ],
    "flag": []
   },
-  "9c42d79799": {
+  "2984388c0e": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(147>85)"
+    "voice: too_long(164>85)"
    ],
    "flag": []
   },
@@ -98,5 +90,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 2
 }

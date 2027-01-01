@@ -162,12 +162,13 @@
   "fits": {
    "He runs all night with the Scorpion close behind him": "no, because one is seen in winter and the other in summer, so they are not side by side",
    "He goes down in the west when the Scorpion comes up": "could be, and it fits the two seasons",
-   "He holds up his club all night to keep the Scorpion off": "no, because they are not up together",
+   "He holds up his club when the Scorpion comes near": "no, because they are not up together",
    "He stands all night with one foot on the Scorpion": "no, because he is afraid of it, and they are not up together"
   },
   "left_asking": "none",
   "verdict": "clear",
-  "needs": ""
+  "needs": "",
+  "mended": "read before a small mend by the re-checker"
  },
  "4443d9c4f1": {
   "retell": "Zeus wronged Callisto by a trick; she had his child; his wife Hera turned her into a bear, and later Zeus made her the Great Bear in the stars. Hera, angry at the honor, goes to the ocean gods who brought her up and asks a favor, and they grant it. Stars bathe in the ocean when they set, but the Dipper never sets. I am asked what the favor was.",
@@ -210,5 +211,27 @@
   "left_asking": "Why did Hera hate a baby, and why would her milk do that for him? The stem does not say whose son he was, or that anything stood between him and heaven.",
   "verdict": "gap",
   "needs": "Say why she hated him and what stood in his way: 'She hated him because Zeus, her husband, was his father. And no son of Zeus by a human woman could live among the gods as he was born.' As it stands, 'her milk would make her love the boy' fits just as well, because the stem has just said that she hated him."
+ },
+ "bb8cf44914": {
+  "retell": "Most planets have the names of Roman gods that suit their look. Herschel found a new one in 1781 and wanted to name it for King George. Bode wanted an old-story name and picked it by the neighbors: Jupiter, king of the gods, then Saturn, who was king before him, and then the new planet beyond Saturn. He chose Uranus, Greek god of the sky. I am asked why Uranus belongs next in that row.",
+  "guessed": [
+   "That the row goes back in time, so the next one out should be whoever came before Saturn.",
+   "Whether the row is of kings or of fathers: I am not told that Saturn was Jupiter's father."
+  ],
+  "could_be": [
+   "He was king before Saturn.",
+   "He was Saturn's father (and Jupiter's grandfather).",
+   "The sky lies above and beyond everything, so its god goes farthest out."
+  ],
+  "fits": {
+   "He was the brother of Saturn": "could be, unless I hold hard to 'he went by its neighbors': the planet is the farthest one out and its god is the god of the sky, so this is a good reason too",
+   "He was the father of Saturn": "could be: the row goes back in time. But the stem speaks of who was king before whom, and never says that Saturn was Jupiter's father",
+   "He was the king to come after Jupiter": "no, because the row goes back from Jupiter to an older king, not forward",
+   "He was the eldest son of Saturn": "no, because the next one out should be older than Saturn, not younger"
+  },
+  "left_asking": "Was Saturn Jupiter's father too? If he was, the row is son, father, grandfather, and that is the point; the stem gives me only a row of kings.",
+  "verdict": "thin",
+  "needs": "Say that Saturn was Jupiter's father as well as the king before him: 'In the stories Jupiter is the king of the gods, and Saturn was his father, and was king before him.' Then the row is one of fathers, and 'the god who lived farthest away' no longer fits the farthest planet just as well.",
+  "mended": "read before a small mend by the re-checker"
  }
 }
