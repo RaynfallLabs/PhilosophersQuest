@@ -1,16 +1,7 @@
 {
  "kind": "final",
  "unit": [
-  "45bd6030bf: no scene reader has tried these choices: ['Leave the walls, and defend only the Temple of God']",
-  "2eb5985b4b: no scene reader has read this stem",
-  "92d043cbeb: no scene reader has read this stem",
-  "f6ed4c0ecf: no scene reader has read this stem",
-  "3fb637c0c3: no scene reader has tried these choices: ['To stop the dream from coming back, so that he could sleep']",
-  "09e062b5fe: no scene reader has read this stem",
-  "23c5781bc1: no scene reader has read this stem",
-  "b6e9e1c63e: no scene reader has read this stem",
-  "565c275032: no scene reader has read this stem",
-  "750f69daf8: no scene reader has read this stem"
+  "94b991df5d: no scene reader has read this stem"
  ],
  "questions": {
   "45bd6030bf": {
@@ -61,11 +52,11 @@
    ],
    "flag": []
   },
-  "23c5781bc1": {
+  "94b991df5d": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(115>85)"
+    "voice: too_long(120>85)"
    ],
    "flag": []
   },
@@ -94,5 +85,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 1
 }
