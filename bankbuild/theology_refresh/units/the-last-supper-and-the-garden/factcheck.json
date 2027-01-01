@@ -1,0 +1,614 @@
+{
+ "unit": "the-last-supper-and-the-garden",
+ "questions": {
+  "7557c350d5": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he turned over their tables and drove out the men who were buying and selling",
+     "result": "ok",
+     "source": "https://bible-api.com/mark+11:15-18?translation=web",
+     "note": "Mark 11:15; also Matthew 21:12, Luke 19:45, John 2:14-16."
+    },
+    {
+     "claim": "Wrong choice: asked the chief priests to move the doves and the money outside",
+     "result": "ok",
+     "source": "https://bible-api.com/john+2:13-19?translation=web",
+     "note": "In no Gospel. The nearest is John 2:16, 'Take these things out of here!', which is an order, and given to the dove sellers, not to the priests."
+    },
+    {
+     "claim": "Wrong choices: knelt and prayed until the court fell silent; paid for the doves and freed them",
+     "result": "ok",
+     "source": "https://bible-api.com/mark+11:15-18?translation=web",
+     "note": "In none of the four Gospels."
+    },
+    {
+     "claim": "A great feast, in the last week of his life (Mark)",
+     "result": "ok",
+     "source": "https://bible-api.com/mark+14:1-11?translation=web",
+     "note": "Passover, two days off at Mark 14:1. John sets the scene near the start of Jesus's work (2:13)."
+    },
+    {
+     "claim": "The sellers stood in the outer court",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Cleansing_of_the_Temple",
+     "note": "HOW SURE: no Gospel names the court; all say only 'in the temple'. The outer court is the plain consensus. Wikipedia (from the Lexham Bible Dictionary) says it flatly, Grokipedia says 'likely the Court of the Gentiles', and Gill, Benson, Cambridge, Pulpit and Expositor's agree (https://biblehub.com/commentaries/mark/11-15.htm). I found nobody who puts the market elsewhere. 'Court of the Gentiles' is a later name, and the stem rightly does not use it."
+    },
+    {
+     "claim": "That court was as far in as people of other nations could come to pray",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Temple_Warning_inscription",
+     "note": "The signs on the railing forbade a foreigner to go farther. That it was the nations' place of prayer is the commentators' reading of 'for all the nations' (Gill and Expositor's on Mark 11:17: https://biblehub.com/commentaries/mark/11-17.htm)."
+    },
+    {
+     "claim": "For a fee, the changers gave the coins that the Temple took",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Cleansing_of_the_Temple",
+     "note": "Tyrian shekels for the Temple tax. Gill names the fee (kolbon); the Pulpit Commentary speaks of a premium."
+    },
+    {
+     "claim": "The chief priests ran the Temple and let it go on",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/mark/11-15.htm",
+     "note": "Pulpit: 'the sin of the priests lay in permitting this buying and selling'. Mark himself does not say so."
+    },
+    {
+     "claim": "Known as a teacher who told people to love their enemies",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+5:43-48?translation=web",
+     "note": "Matthew 5:44 and Luke 6:27. It is not in Mark, but the stem does not say that it is."
+    },
+    {
+     "claim": "Context: the two sayings, the first 'in the words of a prophet'",
+     "result": "ok",
+     "source": "https://bible-api.com/isaiah+56:6-7?translation=web",
+     "note": "Mark 11:17. Isaiah 56:7; 'den of robbers' comes from Jeremiah 7:11."
+    },
+    {
+     "claim": "Context: the chief priests then looked for a way to have him killed",
+     "result": "ok",
+     "source": "https://bible-api.com/mark+11:15-18?translation=web",
+     "note": "Mark 11:18, with the scribes."
+    },
+    {
+     "claim": "Context: John adds a whip made out of cords",
+     "result": "ok",
+     "source": "https://bible-api.com/john+2:13-19?translation=web",
+     "note": "John 2:15. Optional: John tells it near the start of the story, so 'The Gospel of John, which tells it much earlier, adds a whip ...' would be fuller."
+    }
+   ]
+  },
+  "6802a833e1": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: to make him ready for his burial",
+     "result": "ok",
+     "source": "https://bible-api.com/john+12:1-8?translation=web",
+     "note": "John 12:7 (WEB) 'She has kept this for the day of my burial'; NLT 'She did this in preparation for my burial'. Matthew 26:12 'to prepare me for burial'; Mark 14:8. Vincent: the Greek word means the preparation for burial. True in every translation at https://biblehub.com/john/12-7.htm"
+    },
+    {
+     "claim": "Wrong choice: 'To honor him as God's chosen king'",
+     "result": "error",
+     "source": "https://biblehub.com/q/Mary_s_anointing_Jesus_mission_link.htm",
+     "note": "He does not say it, but it is a well-known Christian reading of this very act, which the lead's rule shuts out. That page: the act 'proclaims His kingship just days before His triumphal entry'. Grokipedia too ties the anointing to 'Messiah', the anointed one, and to kingship (https://grokipedia.com/page/Anointing_of_Jesus). A child taught this would be marked wrong. Fix: replace it with 'To make him clean for the Passover feast' (in no Gospel; people did purify themselves before the feast, John 11:55, so it tempts)."
+    },
+    {
+     "claim": "Wrong choice: 'To give God the best that she had'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Anointing_of_Jesus",
+     "note": "He does not say it, but it is the usual sermon on the scene (Grokipedia: 'total surrender and unwavering devotion'; Matthew Henry: 'the ointment of our best affections'). Safer: 'To ease his feet after the long road' (in no Gospel)."
+    },
+    {
+     "claim": "Wrong choice: 'To teach his friends how to give'",
+     "result": "ok",
+     "source": "https://bible-api.com/john+12:1-8?translation=web",
+     "note": "Not in John 12:7-8, Mark 14:6-9 or Matthew 26:10-13. In Mark and Matthew her deed will be told 'for a memorial of her'; nobody calls it a lesson in giving."
+    },
+    {
+     "claim": "Bethany, near Jerusalem; Lazarus at the table, raised from the dead; his sister Mary",
+     "result": "ok",
+     "source": "https://bible-api.com/john+11:1-18?translation=web",
+     "note": "John 12:1-3; 11:1-2, 11, 18 ('about fifteen stadia away')."
+    },
+    {
+     "claim": "Poured over his feet, wiped with her hair",
+     "result": "ok",
+     "source": "https://bible-api.com/john+12:1-8?translation=web",
+     "note": "John 12:3. In Matthew and Mark it is his head, and the woman has no name; the stem says 'In the Gospel of John'."
+    },
+    {
+     "claim": "Worth a year of a workman's pay",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Anointing_of_Jesus",
+     "note": "Three hundred denarii (John 12:5), a denarius being a day's wage."
+    },
+    {
+     "claim": "Judas kept the money, and asked why it was not sold for the poor",
+     "result": "ok",
+     "source": "https://bible-api.com/john+12:1-8?translation=web",
+     "note": "John 12:4-6; also 13:29."
+    },
+    {
+     "claim": "The order to arrest Jesus came before the supper",
+     "result": "ok",
+     "source": "https://bible-api.com/john+11:53-57?translation=web",
+     "note": "John 11:57, the verse just before 12:1: the chief priests and the Pharisees 'had commanded' that anyone who knew where he was should report it, 'that they might seize him'. 'Given orders for Jesus to be arrested' is a fair short form."
+    },
+    {
+     "claim": "He knew how that would end",
+     "result": "ok",
+     "source": "https://bible-api.com/john+12:23-36?translation=web",
+     "note": "John 12:23-24 and 32-33, 'signifying by what kind of death he should die'."
+    },
+    {
+     "claim": "Context: perfume on the dead; 'For you always have the poor with you ...'",
+     "result": "ok",
+     "source": "https://bible-api.com/john+19:38-42?translation=web",
+     "note": "John 19:40; the quotation is John 12:8 word for word (WEB)."
+    },
+    {
+     "claim": "Context: who complains in Matthew; Judas the thief in John",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:3-16?translation=web",
+     "note": "Matthew 26:8 has 'his disciples', so 'his friends complain' would be closer than 'several of his friends'. John 12:6."
+    }
+   ]
+  },
+  "a943585e8c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: they were afraid that the people would riot",
+     "result": "ok",
+     "source": "https://bible-api.com/mark+14:1-11?translation=web",
+     "note": "Mark 14:2 'because there might be a riot among the people'; Matthew 26:5; 21:46 'they feared the multitudes'; Mark 12:12; Luke 22:2."
+    },
+    {
+     "claim": "Premise: 'Why had they not simply sent the guards to seize him while he taught?' (the stem says only 'In the Bible')",
+     "result": "uncertain",
+     "source": "https://bible-api.com/john+7:32?translation=web",
+     "note": "In John they HAD: at an earlier feast 'the chief priests and the Pharisees sent officers to arrest him' as he taught in the Temple (7:28-32), and the officers came back without him (7:45-46). `people-who-met-jesus` tells this in the stem on Nicodemus, so the bank contradicts itself. True of the last week and of Mark. Fix: 'In the Gospel of Mark, in the Bible, Jesus taught in the Temple there every day that week ...', and end 'Why did they not simply send the guards to seize him while he taught there?' Everything else in the stem stands in Mark (11:18; 12:12, 37; 14:1-2, 10-11, 49, 54), except that Mark has one such story (12:1-12), so 'He told a story there against the chief priests'."
+    },
+    {
+     "claim": "Wrong choice: afraid that God had really sent him",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/26-5.htm",
+     "note": "No Gospel says it of the priests, and no commentator there. The crowd held him to be a prophet (Matthew 21:46). Gamaliel's 'fighting against God' (Acts 5:39) is later and is about the apostles."
+    },
+    {
+     "claim": "Wrong choice: would not have a man seized in God's house",
+     "result": "ok",
+     "source": "https://bible-api.com/acts+4:1-3?translation=web",
+     "note": "In no Gospel. They tried it there (John 7:30-32), and the captain of the Temple seized Peter and John there (Acts 4:1-3, in Solomon's porch, 3:11). John's own reason, 'his hour had not yet come', is not among the choices."
+    },
+    {
+     "claim": "Wrong choice: wanted a friend to accuse him first",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Judas_Iscariot",
+     "note": "In no Gospel. They look for false witnesses only after the arrest (Matthew 26:59). Judas tells them when and where he can be taken away from the crowd (Luke 22:6)."
+    },
+    {
+     "claim": "Taught every day in the Temple; crowds; stories against the priests",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+19:45-20:19?translation=web",
+     "note": "Luke 19:47-48; 20:19; Matthew 21:45."
+    },
+    {
+     "claim": "Guards of their own; they planned to take him in secret",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+22:1-23?translation=web",
+     "note": "Luke 22:4; Mark 14:54; Matthew 26:4 and Mark 14:1 'by deception' (NIV: 'secretly')."
+    },
+    {
+     "claim": "Judas, one of the twelve, came and offered; they were glad and promised money",
+     "result": "ok",
+     "source": "https://bible-api.com/mark+14:1-11?translation=web",
+     "note": "Mark 14:10-11; Luke 22:4-5."
+    },
+    {
+     "claim": "Context: 'I was daily with you in the temple teaching, and you didn't arrest me'",
+     "result": "ok",
+     "source": "https://bible-api.com/mark+14:43-50?translation=web",
+     "note": "Mark 14:49, word for word (WEB)."
+    },
+    {
+     "claim": "Context: what each Gospel gives as Judas's reason",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Judas_Iscariot",
+     "note": "Matthew 26:15; Luke 22:3; John 13:27; none in Mark."
+    }
+   ]
+  },
+  "cc255ad6e5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: do for one another what he had just done for them",
+     "result": "ok",
+     "source": "https://bible-api.com/john+13:1-20?translation=web",
+     "note": "John 13:14-15 'you also ought to wash one another's feet. For I have given you an example'."
+    },
+    {
+     "claim": "Wrong choice: 'Come before God as clean as they were that night'",
+     "result": "error",
+     "source": "https://biblehub.com/commentaries/john/13-8.htm",
+     "note": "He does not tell them to do this, but the washing as a cleansing is both in the text (John 13:8 'If I don't wash you, you have no part with me'; 13:10 'completely clean') and a very well-known Christian reading (Barnes, Henry, Poole, Gill, JFB; Adventists today), which the lead's rule shuts out. 'As clean as they were' is also untrue of Judas (13:10-11, 'not all of you'). Fix: 'Wash his feet in turn, as servants do for their master' (in no Gospel; Gill notes that a pupil was expected to wash his master's feet, so it tempts)."
+    },
+    {
+     "claim": "Wrong choice: let others serve them, and not be ashamed of it",
+     "result": "ok",
+     "source": "https://bible-api.com/john+13:1-20?translation=web",
+     "note": "Peter has to accept it once; Jesus draws no such rule from it, and Luke 22:26-27 points the other way."
+    },
+    {
+     "claim": "Wrong choice: honor the servants who did this work",
+     "result": "ok",
+     "source": "https://bible-api.com/john+13:1-20?translation=web",
+     "note": "In no Gospel. John 12:26 (the Father will honor whoever serves Jesus) is another matter."
+    },
+    {
+     "claim": "The night before he died; at supper; the towel; Peter's refusal; 'no part with me'; he gave in; Jesus sat down again",
+     "result": "ok",
+     "source": "https://bible-api.com/john+13:1-20?translation=web",
+     "note": "John 13:1-12. Peter's shock is a fair reading of 13:6 and 13:8."
+    },
+    {
+     "claim": "Washing guests' feet was a servant's work; roads and sandals",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/john/13-5.htm",
+     "note": "Barnes: 'uniformly the office of a servant'; Gill and Poole agree."
+    },
+    {
+     "claim": "They called him teacher and lord, and they were right",
+     "result": "ok",
+     "source": "https://bible-api.com/john+13:1-20?translation=web",
+     "note": "John 13:13."
+    },
+    {
+     "claim": "Context: the servant not greater than his lord; 'Lord, not my feet only ...'",
+     "result": "ok",
+     "source": "https://bible-api.com/john+13:1-20?translation=web",
+     "note": "John 13:16 and 13:9 (word for word, WEB)."
+    },
+    {
+     "claim": "Context: some churches still wash feet on the Thursday before Easter",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Maundy_(foot_washing)",
+     "note": "Catholics, Lutherans, Anglicans and others."
+    }
+   ]
+  },
+  "8a0c2c8723": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: his own body, which was given for them",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+22:1-23?translation=web",
+     "note": "Luke 22:19 'This is my body which is given for you.' A few old manuscripts of Luke (Codex Bezae) lack 'which is given for you' to the end of verse 20; nearly all Bibles print it, and Grokipedia says that the longer text is preferred (https://grokipedia.com/page/Last_Supper). No change needed."
+    },
+    {
+     "claim": "Wrong choice: 'Strength for the hard days that were coming'",
+     "result": "uncertain",
+     "source": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/vi_the_paschal_banquet.index.html",
+     "note": "He does not say it, but it is close to what many Christian children are taught about this bread: the Catholic Catechism calls it 'the bread for our pilgrimage' (1392) and says that as food 'restores lost strength, so the Eucharist strengthens our charity' (1394). By the lead's rule it should go. Fix: 'His thanks to them for all that they had done for him' (in no Gospel)."
+    },
+    {
+     "claim": "Wrong choice: God's sign that they would be free of Rome",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+22:1-23?translation=web",
+     "note": "In no Gospel. He speaks of God's Kingdom to come (22:16, 18), never of Rome."
+    },
+    {
+     "claim": "Wrong choice: the same bread that their people ate in Egypt",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Passover_Seder",
+     "note": "He does not say it. It is near to what is said of the bread at any Passover ('bread of affliction'), and the stem shuts it out with 'something new'. Keep those words."
+    },
+    {
+     "claim": "Passover, the foods that stand for parts of the story; Rome ruled; many hoped to be set free",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Passover_Seder",
+     "note": "For the hope: Luke 24:21; Acts 1:6."
+    },
+    {
+     "claim": "In Luke it is the Passover meal; how much he had wanted to eat it before he suffered; took, thanked, broke, passed around",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+22:1-23?translation=web",
+     "note": "Luke 22:15, 19. Luke has an earlier cup in 22:17-18, which the stem may leave out."
+    },
+    {
+     "claim": "Context: the cup after supper, his blood poured out for them",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+22:1-23?translation=web",
+     "note": "Luke 22:20."
+    },
+    {
+     "claim": "Context: 'Do this in memory of me,' told after the cup",
+     "result": "uncertain",
+     "source": "https://bible-api.com/luke+22:1-23?translation=web",
+     "note": "In Luke, the Gospel that the stem names, he says it of the BREAD, before the cup (22:19). Only Paul has it of the cup as well (1 Corinthians 11:25). Fix: put it first: '\"Do this in memory of me,\" he said of the bread. After supper he passed them a cup of wine, and spoke of it as his blood, poured out for them. Christians have shared bread and wine ever since.'"
+    },
+    {
+     "claim": "Context: Christians do not all agree on how his words are to be understood",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Last_Supper",
+     "note": "Catholic, Orthodox, Lutheran, Reformed and Baptist views differ."
+    }
+   ]
+  },
+  "3f4848f8f1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: they asked him one by one, 'Is it I?'",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:22?translation=kjv",
+     "note": "Matthew 26:22 KJV 'began every one of them to say unto him, Lord, is it I?'; WEB 'each began to ask him, \"It isn't me, is it, Lord?\"'; NIV 'one after the other'. The words 'one by one' stand in Mark 14:19. Vincent reads Matthew the same way: 'one after the other'. Fair for Matthew."
+    },
+    {
+     "claim": "What John 13 says instead",
+     "result": "ok",
+     "source": "https://bible-api.com/john+13:21-30?translation=web",
+     "note": "John 13:22: they 'looked at one another, perplexed about whom he spoke', and one of them asks who it is. Luke 22:23: they question among themselves which of them it was. Neither is among the choices, and the stem says 'In the Gospel of Matthew'."
+    },
+    {
+     "claim": "Wrong choice: 'They told him one by one, \"None of us would do it.\"'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/matthew+26:31-46?translation=web",
+     "note": "Not their answer here. But later the same night Peter swears 'I will not deny you', and 'all of the disciples also said likewise' (Matthew 26:35; Mark 14:31). That is about running away and not about betrayal, yet a child who knows it could defend this choice. Safer: 'They asked him one by one, \"How do you know?\"' (in no Gospel)."
+    },
+    {
+     "claim": "Wrong choice: 'Is it Judas?'",
+     "result": "ok",
+     "source": "https://bible-api.com/john+13:21-30?translation=web",
+     "note": "Nobody names him in any Gospel, and even when he goes out they do not understand (John 13:28-29)."
+    },
+    {
+     "claim": "Wrong choice: 'Leave the city tonight.'",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:20-29?translation=web",
+     "note": "In no Gospel at this supper. Luke 13:31 (some Pharisees, in another place) and John 11:8 (his friends, before he goes to Bethany) are other scenes and other words."
+    },
+    {
+     "claim": "The twelve at supper, who had left their homes and work; Judas had already agreed with the priests for money",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:3-16?translation=web",
+     "note": "Matthew 19:27; 26:14-16, before the supper."
+    },
+    {
+     "claim": "None of the other eleven knew it",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/26-22.htm",
+     "note": "Matthew shows it by their asking; John 13:28-29 says it. Pulpit: his character 'had never been discovered'."
+    },
+    {
+     "claim": "'One of you will betray me', as they were eating; he did not say which",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:20-29?translation=web",
+     "note": "Matthew 26:21. The word about the dish comes after they have asked (26:23)."
+    },
+    {
+     "claim": "Context: full of sorrow; some readers see self-doubt; Judas asked too, 'You said it'",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:20-29?translation=web",
+     "note": "Matthew 26:22, 25. Gill, Barnes and Pulpit give the reading."
+    }
+   ]
+  },
+  "0b2286bd23": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: that God would do as God wanted, and not as Jesus wanted",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:31-46?translation=web",
+     "note": "Matthew 26:39 'nevertheless, not what I desire, but what you desire'; also 26:42, Mark 14:36, Luke 22:42."
+    },
+    {
+     "claim": "Wrong choice: 'That God would forgive the men who were going to kill him'",
+     "result": "error",
+     "source": "https://bible-api.com/luke+23:33-35?translation=web",
+     "note": "Not in the garden, but Jesus does pray this in another scene: 'Father, forgive them, for they don't know what they are doing' (Luke 23:34, on the cross). The bank teaches it in `the-first-easter` ('he asked God to forgive the men who were killing him'). The lead's rule shuts it out. Fix: 'That God would show his enemies how wrong they were' (in no Gospel)."
+    },
+    {
+     "claim": "Wrong choice: that God would stay close beside him until it was all over",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:31-46?translation=web",
+     "note": "He never asks it. An angel strengthens him in Luke 22:43, and in John 16:32 he says that the Father is with him; neither is a prayer."
+    },
+    {
+     "claim": "Wrong choice: that God would make his death a quick one",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:31-46?translation=web",
+     "note": "In no Gospel."
+    },
+    {
+     "claim": "Gethsemane, a garden of olive trees just outside Jerusalem",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Gethsemane",
+     "note": "Matthew and Mark give the name, John 18:1 the garden, Luke the Mount of Olives."
+    },
+    {
+     "claim": "Which friends: three of them, asked to stay awake; 'sad enough to die'",
+     "result": "ok",
+     "source": "https://bible-api.com/mark+14:26-42?translation=web",
+     "note": "Peter and the two sons of Zebedee, James and John: Matthew 26:37-38; Mark 14:33-34. Luke and John do not pick out three."
+    },
+    {
+     "claim": "Three times he prayed, and three times he found them asleep",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:31-46?translation=web",
+     "note": "Matthew 26:39-45; Mark 14:35-41. In Luke (22:41-46) it is once, and John tells of no prayer there. The stem says only 'In the Bible', but the words quoted are Matthew's: 'In the Gospel of Matthew, in the Bible' would be exact (recommended)."
+    },
+    {
+     "claim": "He knew that he would be seized there that night and put to death",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:31-46?translation=web",
+     "note": "Matthew 26:2, 31, 45-46."
+    },
+    {
+     "claim": "By the cup he meant the suffering that was coming",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Agony_in_the_Garden",
+     "note": ""
+    },
+    {
+     "claim": "Context: the three quotations; Peter found asleep",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:31-46?translation=web",
+     "note": "Matthew 26:39-41, WEB."
+    }
+   ]
+  },
+  "c1912b9a92": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a hug given to show the bullies whom to follow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Kiss_of_Judas",
+     "note": "'An act appearing to be an act of friendship, which is in fact harmful to the recipient.' Wiktionary: 'Any act of treachery under the guise of kindness' (https://en.wiktionary.org/wiki/Judas_kiss)."
+    },
+    {
+     "claim": "Wrong choices: the player who leaves for money; the secret given away; peace with someone cruel",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/Judas_kiss",
+     "note": "The first two might earn the name 'a Judas', but neither has a show of kindness, which both definitions require; the third is a true kindness."
+    },
+    {
+     "claim": "Judas led armed men by night to the garden",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:47-56?translation=web",
+     "note": "Matthew 26:47; Mark 14:43; Luke 22:47. 'Garden' and the lanterns are John's (18:1-3), who has no kiss."
+    },
+    {
+     "claim": "The sign, 'Whoever I kiss, he is the one'; the greeting as teacher; the kiss; they seized him",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:47-56?translation=web",
+     "note": "Matthew 26:48-50; Mark 14:44-46 ('Rabbi')."
+    },
+    {
+     "claim": "Agreed with the chief priests for money",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:3-16?translation=web",
+     "note": "Matthew 26:14-16."
+    },
+    {
+     "claim": "Context: 'Judas, do you betray the Son of Man with a kiss?'",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+22:47-62?translation=web",
+     "note": "Luke 22:48, word for word (WEB)."
+    },
+    {
+     "claim": "Context: Judas's end as Matthew tells it",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+27:1-10?translation=web",
+     "note": "Matthew 27:3-5. Acts 1:18 tells it in another way; the context rightly says 'Matthew says'."
+    }
+   ]
+  },
+  "d469adac38": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: all who take up the sword will die by it",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:47-56?translation=web",
+     "note": "Matthew 26:52, in Matthew alone."
+    },
+    {
+     "claim": "Wrong choice: 'An enemy should be loved, and never hurt'",
+     "result": "error",
+     "source": "https://bible-api.com/matthew+5:43-48?translation=web",
+     "note": "Not his reason here, but 'love your enemies' is his own teaching in the same Gospel (Matthew 5:44; Luke 6:27), and the bank teaches it in `the-sermon-on-the-mount` and in question 1 of this unit. The lead's rule shuts it out. Fix: 'A better time to fight would come, and they should wait for it' (in no Gospel). Do not use 'one sword was no use against so many': Barnes and Ellicott read the verse much like that (https://biblehub.com/commentaries/matthew/26-52.htm)."
+    },
+    {
+     "claim": "Wrong choices: so holy a night; the servant had only done as he was told",
+     "result": "ok",
+     "source": "https://biblehub.com/commentaries/matthew/26-52.htm",
+     "note": "Neither is in a Gospel or in the commentaries on the verse. His other reasons, that the Scriptures must be fulfilled (Matthew 26:54) and the cup that the Father gave him (John 18:11), are not among the choices."
+    },
+    {
+     "claim": "Who the armed men were",
+     "result": "ok",
+     "source": "https://bible-api.com/john+18:1-12?translation=web",
+     "note": "Matthew 26:47: a crowd with swords and clubs, from the chief priests and elders. Mark 14:43: the same, and the scribes. Luke 22:52: chief priests, Temple captains and elders are there themselves. John 18:3: a detachment of soldiers, and officers from the chief priests and the Pharisees, with lanterns, torches and weapons. The stem follows Matthew and Mark; 'garden' is John's."
+    },
+    {
+     "claim": "A friend cut off the ear of the high priest's servant; John says Peter; Luke alone heals it",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+22:47-62?translation=web",
+     "note": "Matthew 26:51; Mark 14:47; Luke 22:50-51; John 18:10."
+    },
+    {
+     "claim": "In Matthew, whole armies of angels if he asked; he would not; the sword put away",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:47-56?translation=web",
+     "note": "Matthew 26:52-54, 'more than twelve legions'. John 18:11 also has the order to sheathe it, but not the saying."
+    },
+    {
+     "claim": "Context: 'live by the sword, die by the sword'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Live_by_the_sword,_die_by_the_sword",
+     "note": "Traced to Matthew 26:52."
+    },
+    {
+     "claim": "Context: 'Then the men took Jesus, and his friends left him there and ran'",
+     "result": "uncertain",
+     "source": "https://bible-api.com/matthew+26:47-56?translation=web",
+     "note": "The order is that of Luke (22:50-54) and John (18:10-12). In Matthew, whose scene is asked, and in Mark they seize him BEFORE the sword is drawn (Matthew 26:50-51; Mark 14:46-47), and only those two tell that the friends ran (26:56; 14:50). Fix: 'Then all his friends left him there and ran, and the men led Jesus away.'"
+    }
+   ]
+  },
+  "0117b13a95": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he went outside, and wept bitterly",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:57-75?translation=web",
+     "note": "Matthew 26:75; Luke 22:62. Mark 14:72: he wept. John tells of nothing that he did."
+    },
+    {
+     "claim": "Wrong choices: begged the others to fight; owned up and was seized; went in and stood beside Jesus",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+22:47-62?translation=web",
+     "note": "None is in any Gospel. In John 18:15 it is another disciple who goes in with Jesus, and that is before the denials."
+    },
+    {
+     "claim": "He would die with him first; 'before the rooster crowed ... three times'",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:31-46?translation=web",
+     "note": "Matthew 26:34-35; Luke 22:33-34; John 13:37-38. In Mark 14:30 the rooster crows twice. 'On the night of' fits all four."
+    },
+    {
+     "claim": "Followed a long way behind to the high priest's yard; sat among the guards by a fire",
+     "result": "ok",
+     "source": "https://bible-api.com/mark+14:43-72?translation=web",
+     "note": "Matthew 26:58; Mark 14:54; Luke 22:54-55."
+    },
+    {
+     "claim": "The servant girl, and 'he did not know the man'; a second time; then his speech, like a man from Galilee; he swore; the rooster",
+     "result": "ok",
+     "source": "https://bible-api.com/matthew+26:57-75?translation=web",
+     "note": "Luke 22:56-57 for the first denial (in Matthew 26:70 it is 'I don't know what you are talking about'); Matthew 26:71-74; Mark 14:70."
+    },
+    {
+     "claim": "Context: he remembered; in Luke Jesus turned and looked at him",
+     "result": "ok",
+     "source": "https://bible-api.com/luke+22:47-62?translation=web",
+     "note": "Luke 22:61."
+    },
+    {
+     "claim": "Context: Peter one of the first leaders of the Christians",
+     "result": "ok",
+     "source": "https://bible-api.com/acts+2:14-15?translation=web",
+     "note": "Acts 1:15 and 2:14, both read."
+    }
+   ]
+  }
+ },
+ "unit_notes": "All ten keys stand in the Gospels (World English Bible). None of the wrong choices is what Jesus or his friends say or do in the scene asked, so 'error' below means this: the choice is true of another Gospel scene, or is a well-known Christian reading, and the lead's rule for this unit shuts that out. Four such: the king (6802a833e1), being made clean (cc255ad6e5), 'forgive' (0b2286bd23), 'love your enemies' (d469adac38). Three weaker ones are 'uncertain': her best (6802a833e1), strength (8a0c2c8723), the vow (3f4848f8f1). One premise clashes with John 7:32 and with `people-who-met-jesus` (a943585e8c). Two contexts put things out of order (8a0c2c8723, d469adac38). Each fix was checked only against the Gospels; the length and tone of the new choices are for the writer. The two Acts verses in facts.md, now read: Acts 2:14 is right (Peter stands up with the eleven and speaks to the crowd). Acts 4:3 is right: 'they laid hands on them, and put them in custody'; that it was in the Temple comes from 3:11 (Solomon's porch) and 4:1 (the captain of the temple), so cite Acts 3:11 and 4:1-3 together."
+}
