@@ -1,0 +1,91 @@
+{
+ "kind": "draft",
+ "unit": [],
+ "questions": {
+  "a00644f210": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: long(78>70)"
+   ],
+   "flag": []
+  },
+  "cd81334e0c": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(115>85)"
+   ],
+   "flag": []
+  },
+  "8afed4e85e": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(98>85)"
+   ],
+   "flag": []
+  },
+  "122299f0f7": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(115>85)"
+   ],
+   "flag": []
+  },
+  "e79e788fc9": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(109>85)"
+   ],
+   "flag": []
+  },
+  "5bb3bb8ba8": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(122>85)"
+   ],
+   "flag": []
+  },
+  "c5b737d286": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(115>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): king"
+   ]
+  },
+  "22ba150683": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(90>85)"
+   ],
+   "flag": []
+  },
+  "659201c8ba": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(105>85)"
+   ],
+   "flag": []
+  },
+  "36b7acccf5": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(113>85)"
+   ],
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): heal"
+   ]
+  }
+ },
+ "n_fail": 0
+}
