@@ -1,0 +1,620 @@
+{
+ "unit": "don-quixote-and-the-end-of-knights",
+ "questions": {
+  "d331c6a886": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he called it a perfect helmet, and did not try it a second time",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "I, 1. Ormsby: 'not caring to try any more experiments with it, he passed it and adopted it as a helmet of the most perfect construction'. Jarvis: 'without caring to make a fresh experiment on it, he approved and looked upon it as a most excellent helmet'. Spanish: 'la diputó y tuvo por celada finísima de encaje'."
+    },
+    {
+     "claim": "The three wrong choices",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt",
+     "note": "None is in I, 1: he does not strike it again, no smith is named, and he does not go back to the old one. Note: in I, 21 he does mean to have the BASIN 'set to rights at the first village where there is a blacksmith'. That is another helmet, and it has a smith mend it, not judge it. The choice stays false here."
+    },
+    {
+     "claim": "The armor: his great-grandfather's, rusty and moldy, in a corner; he cleaned it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "'eaten with rust and covered with mildew'."
+    },
+    {
+     "claim": "'The helmet had no front to it'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "The text says that it was the wrong kind: 'no closed helmet, nothing but a simple morion' (Jarvis 'only a simple morion, or steel cap'; Spanish 'no tenían celada de encaje, sino morrión simple'). A morion is open at the face, so the sense is right, but 'had no front' sounds as if a piece were missing. Wording that holds: 'The helmet was an open one, with nothing to cover his face. So he spent a week making the front of one out of pasteboard ...'"
+    },
+    {
+     "claim": "A week's work; the first stroke undid it; the ease of it troubled him; iron bars inside",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "He gave it two slashes, 'the first of which undid in an instant what had taken him a week to do'; 'The ease with which he had knocked it to pieces disconcerted him somewhat'; 'fixing bars of iron on the inside'."
+    },
+    {
+     "claim": "Context: four days for the horse's name",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "'Four days were spent in thinking what name to give him.'"
+    },
+    {
+     "claim": "Context: 'As far as anyone knows, she never heard of it'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "What she never knew, in the text, is that he had once been in love with her: 'with whom he had been at one time in love, though, so far as is known, she never knew it nor gave a thought to the matter' ('ella jamás lo supo'). Put: 'so he chose a farm girl from a village nearby, whom he had once been in love with, and called her Dulcinea. As far as anyone knows, she had never noticed.'"
+    }
+   ]
+  },
+  "6e7824883c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: never to help him again, even if he saw him cut to pieces",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin02cervuoft/lifeexploitsofin02cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "I, 31. Ormsby: 'if you ever meet me again, though you may see them cutting me to pieces, give me no aid or succour, but leave me to my misfortune'. Jarvis: 'though you see they are beating me to pieces, do not succour nor assist me'. Spanish: 'no me socorra ni ayude'."
+    },
+    {
+     "claim": "The order: the man swears, and THEN Andres says that he will be skinned alive",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "The other way round in all three texts of I, 4. The boy is untied; the nine months are counted; the farmer says that he has no money with him; Andres says 'he would flay me like a Saint Bartholomew'; Don Quixote says 'He will do nothing of the kind', on condition that he swears (Jarvis: 'upon condition he swears to me, by the order of Knighthood'); and only then does the farmer swear. FIX: 'Don Quixote made the man untie him, and told him to pay every coin. Once they were alone, said Andres, his master would skin him alive. He would do no such thing, said Don Quixote. He had the man swear to it, and rode off, very pleased with himself.'"
+    },
+    {
+     "claim": "Does he ask for anything else first?",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin02cervuoft/lifeexploitsofin02cervuoft_djvu.txt",
+     "note": "Yes, for food, and the stem hides it a little. 'I have no faith in those oaths'; he would rather have something to help him on his way to Seville 'than all the revenges in the world', and asks for something to eat. It is Sancho who gives him the bread and cheese. Then, as he is leaving, comes the last request. FIX: 'Andres had no faith in that. All he asked for was something to eat on his journey, and he was given bread and cheese. Then, as he was leaving, he begged Don Quixote for one thing more. What was it?'"
+    },
+    {
+     "claim": "Wrong: the wages out of his own purse / to ride with him to the city",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin02cervuoft/lifeexploitsofin02cervuoft_djvu.txt",
+     "note": "He asks for neither, in I, 4 or in I, 31. The wages are only what Don Quixote promises to get from the farmer."
+    },
+    {
+     "claim": "Wrong: never to tell that story again",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin02cervuoft/lifeexploitsofin02cervuoft_djvu.txt",
+     "note": "Not there. He tells the end of it himself before them all."
+    },
+    {
+     "claim": "The oak, the nine months, 'skin him alive', rusty armor and a lance",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "'nine months at seven reals a month'. That the boy lost a sheep every day, so the farmer says, is left out of the stem; nothing hangs on it."
+    },
+    {
+     "claim": "Tied up again and beaten; the hospital",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin02cervuoft/lifeexploitsofin02cervuoft_djvu.txt",
+     "note": "I, 4 'such a flogging that he left him for dead'; I, 31 he has been in a hospital ever since. Jarvis has the same tree and the hospital too."
+    },
+    {
+     "claim": "Context: a dozen lashes or two, and then paid; the hard words; the man could not take it out on Don Quixote",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "'one or two dozen lashes', and he would then have loosed him and paid him."
+    },
+    {
+     "claim": "Context: 'ride away too soon'; the curse on all knights; he ran; the others held back their laughter",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin02cervuoft/lifeexploitsofin02cervuoft_djvu.txt",
+     "note": "'The mischief lay in my going away'; 'on whom and all the knights-errant that have ever been born God send his curse'; Don Quixote 'mightily chapfallen'."
+    }
+   ]
+  },
+  "2617c1e12e": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: nobody would trouble to steal a brass basin",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "I, 25, and it is the only reason that he gives. Ormsby: 'all the world would pursue me to rob me of it; but when they see it is only a barber's basin they do not take the trouble to obtain it'. Jarvis: 'all the world would persecute me, in order to take it from me'. Spanish: 'todo el mundo me perseguirá por quitármele ... no se curan de procuralle'."
+    },
+    {
+     "claim": "'Why was Don Quixote glad of that?'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "He calls it 'rare foresight' in the wizard (Jarvis 'a singular foresight'; 'rara providencia'). 'Glad' is fair. Closer: 'Why did Don Quixote think that this was so wise of him?'"
+    },
+    {
+     "claim": "Wrong: nobody runs away from a man in a brass basin",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt",
+     "note": "Nowhere near. He likes the barber to run, in I, 21, but gives no such reason."
+    },
+    {
+     "claim": "Wrong: nobody could say that he had stolen a helmet",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "Not in I, 21 or I, 25. In I, 44 the barber cries thief, at SANCHO and for the donkey's gear as well; Don Quixote answers that he won the helmet 'in fair war'. The choice stays false as a reason."
+    },
+    {
+     "claim": "Wrong: nobody but a true knight would see the gold",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "He never says it. The nearest is I, 45, and it says the opposite: because the others 'are not dubbed knights like myself', the enchantments of the place may have no power over them, and they may see things 'as they really and truly are'."
+    },
+    {
+     "claim": "The windmills: Sancho's line, the fall, 'had he not told him'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt",
+     "note": "I, 8: 'what we see there are not giants but windmills'; 'sweeping with it horse and rider'; 'did I not tell your worship ... they were only windmills?' The sentence in quotation marks is Ormsby's word for word."
+    },
+    {
+     "claim": "The wizard who is his enemy",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt",
+     "note": "'that same sage Friston who carried off my study and books' has turned the giants into mills 'in order to rob me of the glory of vanquishing them'. Jarvis has Freston."
+    },
+    {
+     "claim": "The wizard who is his friend",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "'the sage who is on my side'; Jarvis 'the sage, my friend'; 'del sabio que es de mi parte'."
+    },
+    {
+     "claim": "Won a brass basin from a barber; the helmet of a famous king; pure gold; he wears it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "I, 21: 'a brass basin'; 'of the purest gold', and somebody has melted down one half of it. The book calls it Mambrino's, and a pagan's; he is a Moorish king with a helmet of pure gold in Boiardo and Ariosto (https://en.wikipedia.org/wiki/Mambrino)."
+    },
+    {
+     "claim": "Sancho: people would think that he had lost his wits",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "I, 25: anyone who heard it must think that the man who says it has 'his brains addled'."
+    },
+    {
+     "claim": "Context: 'It was his own niece who had taught him to blame one'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "He had wizards in his head before that: in I, 5 he calls for 'the wise Urganda', and the niece herself tells that he used to drink water and say that 'the sage Esquife, a great magician and friend of his', had brought it. What he had from her in I, 7 is THIS one. FIX: 'It was from his own niece that he had heard of this one.'"
+    },
+    {
+     "claim": "Context: books burned, room walled up, to cure him; the wizard who flew off",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "I, 6 and 7. He came on a cloud; she says Munaton, and Don Quixote puts in the name Friston himself."
+    }
+   ]
+  },
+  "bcc99c6511": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a knight looks at how men suffer, and not at what they did to earn it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin02cervuoft/lifeexploitsofin02cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "I, 30. Ormsby: 'having regard to their sufferings and not to their rascalities'. Jarvis: 'to regard their sufferings alone, and not their crimes'. Spanish: 'poniendo los ojos en sus penas y no en sus bellaquerías'. 'To earn it' grants a little more than he does, since he says 'because of their faults or because of their misfortunes'. If you like it stricter: 'and not at the wrong that they have done'."
+    },
+    {
+     "claim": "Who tells on him, and the warning",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin02cervuoft/lifeexploitsofin02cervuoft_djvu.txt",
+     "note": "Sancho: 'he who did that deed was my master', and not for want of his telling him beforehand; they were all going there for 'being most notorious villains' (Jarvis)."
+    },
+    {
+     "claim": "The priest's words",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin02cervuoft/lifeexploitsofin02cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "End of I, 29: 'let the wolf loose among the sheep' (and the fox among the hens); 'quiso soltar al lobo entre las ovejas'. Jarvis has the same. He also claims that the freed men had robbed him, which is a trick of his to draw the two out; the stem is right to leave it out."
+    },
+    {
+     "claim": "Wrong: a knight forgives the men who hurt him, and so should a priest",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "Nothing of forgiving in the speech."
+    },
+    {
+     "claim": "Wrong: a man who is set free can mend his ways",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "Not in I, 30. In I, 22 he tells the guards that God will see to the wicked and the good, and that it is hard to make slaves of men whom God made free; he never says that they will mend."
+    },
+    {
+     "claim": "Wrong: a man who talks of wolves and sheep has never had to fight a wolf",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "No. He does say that whoever finds fault with it, 'saving the sacred dignity' of the priest, 'knows little about chivalry', and will feel his sword. No choice says that, and none should."
+    },
+    {
+     "claim": "The dozen men, the chain by the neck, the king's ships, what they had done",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt",
+     "note": "I, 22. The first joked that he had been too much in love (with a basket of linen), one old man wept and another spoke for him: 'some of them made a joke of it' is right."
+    },
+    {
+     "claim": "What he asks of them, and what they answer",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt",
+     "note": "To go to El Toboso and tell Dulcinea. Gines de Pasamonte, for all: they can only go singly, and must hide from the Holy Brotherhood (the road police, so 'the law' is fair). He offers some prayers in its place."
+    },
+    {
+     "claim": "Stones, robbed, and they ran",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt",
+     "note": "'began to rain such a shower of stones upon Don Quixote' (Jarvis); they strip him and Sancho of their coats and scatter."
+    },
+    {
+     "claim": "Context: throwing water into the sea",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin01cervuoft/lifeexploitsofin01cervuoft_djvu.txt",
+     "note": "Start of I, 23: 'to do good to boors is to throw water into the sea'; Jarvis 'to low fellows'. It is right after the stones."
+    },
+    {
+     "claim": "Context: Cervantes taken at sea, five years a slave in Algiers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Miguel_de_Cervantes",
+     "note": "26 September 1575, in the galley Sol, from Naples to Spain; freed 19 September 1580. He had been a soldier at Lepanto (1571)."
+    }
+   ]
+  },
+  "78cfe178c3": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: they were not as good or as wise as the poets made them",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "II, 3. Aeneas was not so pious as Virgil paints him, nor Ulysses so wise (Jarvis 'so prudent') as Homer describes him; 'no fue tan piadoso Eneas como Virgilio le pinta'. 'Good' for pious is fair."
+    },
+    {
+     "claim": "Who says what, and in what order",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "Right. Samson Carrasco: some would be glad if some of the countless cudgelings had been left out. Sancho: 'That's where the truth of the history comes in.' Don Quixote: they might fairly have been passed over ('pudieran callarlos por equidad'), since there is no need to write what brings the hero into contempt; then Aeneas and Ulysses. Samson: poet and historian. Sancho: his own shoulders."
+    },
+    {
+     "claim": "'They loved the windmills'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "Too flat. 'Opinions differ', says Samson: some hold to the windmills, others to the fulling mills, the sheep, the dead man, the galley slaves ('unos se atienen a la aventura de los molinos de viento'). FIX: 'Some liked the windmills best, which Don Quixote ... had taken for giants. But some wished ...'"
+    },
+    {
+     "claim": "Wrong: never struck at all, for the gods took care of them / beaten just as often, and the poets did not hide it / dead by then",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt",
+     "note": "None is said by anybody in II, 3. Nobody there speaks of gods, or of blows to Aeneas or Ulysses."
+    },
+    {
+     "claim": "The book is printed and everybody is reading it; the young man from the university",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "More than twelve thousand copies; children, the young, the grown and the old all have it, says Samson. He is home from Salamanca (II, 2)."
+    },
+    {
+     "claim": "1605 and ten years later; the people whom they meet have read the first",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Miguel_de_Cervantes",
+     "note": "1605 and 1615. The duke and the duchess 'had read the First Part of this history' (II, 30). 'The people whom they meet' is a little wide: 'many of the people'."
+    },
+    {
+     "claim": "Context: poets tell things as they ought to have been; Sancho's back",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "'no como fueron, sino como debían ser'. Sancho: nobody took the measure of his master's shoulders without doing the same for his whole body."
+    }
+   ]
+  },
+  "43a2d556e4": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he meant no harm to anyone, and a child could fool him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "II, 13. 'he has no thought of doing harm to anyone, only good to all'; 'a child might persuade him that it is night at noonday; and for this simplicity I love him as the core of my heart'. Spanish: 'no sabe hacer mal a nadie, sino bien a todos'; 'un niño le hará entender que es de noche en la mitad del día'; 'le quiero como a las telas de mi corazón'. Jarvis agrees."
+    },
+    {
+     "claim": "Wrong: he got up again after every beating, and was never sorry for himself",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt",
+     "note": "Not said in this talk. Sancho does not even praise his courage here; it is the other squire who calls HIS master valiant."
+    },
+    {
+     "claim": "Wrong: he had nobody else in the world",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt",
+     "note": "Not said here, nor to the duchess in II, 33, where he gives the village, the bread, his fondness and the donkey colts."
+    },
+    {
+     "claim": "Wrong: he had never yet broken a promise, so the island would come",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "He says that the island has been promised to him 'ever so many times', and never that his master keeps his promises."
+    },
+    {
+     "claim": "He knows that his master is mad",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "Said in the same talk: 'I well know, is more of a madman than a knight'; 'tiene más de loco que de caballero'."
+    },
+    {
+     "claim": "The other squire and his master",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://archive.org/stream/lifeexploitsofin03cervuoft/lifeexploitsofin03cervuoft_djvu.txt",
+     "note": "He wants to go home and bring up his children; 'Crazy but valiant', 'and more roguish than crazy or valiant'. 'Mine is not that' is Ormsby's word for word."
+    },
+    {
+     "claim": "Is another reason given in the same talk?",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "Yes, and it does no harm: Sancho says that the hope of another purse with a hundred ducats makes him bear his hardships. That is why he came OUT again, and not what he loves in his master. 'So he had left home and gone with him' (for the island) is I, 7."
+    },
+    {
+     "claim": "Context: the duchess; the pick and the shovel",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "II, 33: 'still madder and sillier than his master'; 'if I were wise I should have left my master long ago'; 'we're from the same village, I've eaten his bread, I'm fond of him'; 'except the pickaxe and shovel'. (Seen in Ormsby only.)"
+    }
+   ]
+  },
+  "205d7e1926": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the coins were in the cane",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "II, 45. It is broken open and ten gold crowns are found."
+    },
+    {
+     "claim": "Key: 'so the man had told no lie'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+     "note": "True of the oath, which was that he had given the coins back 'with his own hand' into the other's. But he had sworn so as to cheat, and he let the lender think that he had forgotten. Say what is exactly true: 'The coins were in the cane, so the oath was true, word for word'."
+    },
+    {
+     "claim": "Wrong: 'The cane was worth ten coins, so it would pay the debt'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "SANCHO SAYS NEARLY THIS. He gives the lender the cane and says 'now you are paid'. The lender asks, 'is this cane worth ten gold-crowns?' 'Yes,' says Sancho, 'or if not I am the greatest dolt in the world' ('Sí, o si no, yo soy el mayor porro del mundo'; Motteux 'Certainly'). A reader who knows the scene could pick it. FIX: 'The cane could be sold, and the money would go to pay the debt'."
+    },
+    {
+     "claim": "Wrong: he could walk without it / it was the lender's own",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+     "note": "Neither is in the text."
+    },
+    {
+     "claim": "'he swore before God'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "Not in the oath. 'Before God' is the LENDER's word, when he says that he will forgive the debt 'here and before God' if the other swears. FIX: 'He had put the ten coins back into the lender's own hand, he swore. Then he took his cane again and went off.'"
+    },
+    {
+     "claim": "The cane handed over, the cross",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+     "note": "He gives the lender the stick to hold while he swears. The cross is on Sancho's own rod of office, which he has asked him to lower: 'laid his hand on a cross' holds."
+    },
+    {
+     "claim": "What the lender says",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "That the other is an honest man and a good Christian, and that he himself must have forgotten how and when he was paid."
+    },
+    {
+     "claim": "How Sancho works it out; the finger on his nose",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "'the forefinger of his right hand on his brow and nose'. The man gave up the stick just while he swore, and asked for it back as soon as he had done."
+    },
+    {
+     "claim": "He had heard of such a case before",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "YES, and the question does not say so: 'besides he had himself heard the curate of his village mention just such another case' ('otro caso como aquél al cura de su lugar'). It does not touch the key. It is fair to tell it, in the context: 'He had seen when the cane changed hands, he said, and his village priest had once told of a case like it.'"
+    },
+    {
+     "claim": "He could not read; farm work; a town for an island; the first day",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "II, 45: he asks what is written on the wall, 'as he could not read'. The case follows his arrival on the same day."
+    },
+    {
+     "claim": "Context: 'called him a second Solomon'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "'looked upon their governor as another Solomon'; Motteux 'a second Solomon'. 'Took him for' is nearer than 'called him'."
+    },
+    {
+     "claim": "Context: about ten days; without a penny; the duke a fool",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "II, 53 has the seventh night in the story's own words, and 'ten days' in the steward's; 'about ten' is fair. 'without a farthing I came ... and without a farthing I go out'. II, 70: the duke AND the duchess 'were not two fingers' breadth removed from being something like fools themselves'. So: 'And the duke and his wife? They were not far from being fools themselves ...'"
+    }
+   ]
+  },
+  "b041bf147f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: she was the fairest still, and his weakness did not change that",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "II, 64: 'Dulcinea del Toboso is the fairest woman in the world, and I the most unfortunate knight on earth; it is not fitting that this truth should suffer by my feebleness'. Spanish: 'no es bien que mi flaqueza defraude esta verdad'."
+    },
+    {
+     "claim": "His voice; stunned; the lance at his face",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "'in a weak feeble voice as if he were speaking out of a tomb'; Motteux 'clapping the point of his lance to his face'. 'Dead ... unless you admit the conditions'."
+    },
+    {
+     "claim": "The terms",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+     "note": "If he will not say so and loses, he goes home for a year and touches no sword. (If he wins, he is to have the stranger's head, arms, horse and fame.)"
+    },
+    {
+     "claim": "Wrong: she must have the stranger for her knight now",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "Nobody says it, and no such term is made."
+    },
+    {
+     "claim": "Wrong: died with her name on his lips / only a farm girl, and he had made up the rest",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+     "note": "Neither is said in II, 64, nor later on the road home."
+    },
+    {
+     "claim": "Who the stranger is, and why",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+     "note": "Samson Carrasco, the young man of the village: all who know him feel pity, and he most of all ('lástima'); he hopes that he may be cured at home. He had tried three months before and been thrown, and in II, 15 he says that now it is revenge and not the cure that drives him. In II, 65 he gives the pity only. 'Who was sorry for him' holds."
+    },
+    {
+     "claim": "The better horse; the old man went down hard",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "The stranger's was the swifter; he lifted his lance on purpose and did not touch him with it."
+    },
+    {
+     "claim": "'He had hardly ever seen her'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "Holds for I, 25 (not four times in twelve years). In II, 9 he says that he has 'never once in my life seen the peerless Dulcinea'. Safer, and funnier: 'He had hardly ever seen her, if he had seen her at all'."
+    },
+    {
+     "claim": "Context: the two quotations and the rich man of the city",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "'Drive your lance home, sir knight, and take my life, since you have taken away my honour' (Ormsby, with American spelling). Don Antonio Moreno: 'may God forgive you the wrong you have done the whole world', 'the most amusing madman in it' ('el más gracioso loco')."
+    }
+   ]
+  },
+  "cc57acf362": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: to let himself die, with nobody killing him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "II, 74, word for word: 'la mayor locura que puede hacer un hombre en esta vida / es dejarse morir, sin más ni más, / sin que nadie le mate, ni otras manos le acaben que las de la melancolía'. So 'the maddest thing' is the Spanish; Ormsby has 'the foolishest thing a man can do in this life'. The Motteux on Gutenberg is an 1848 edition cut for young readers, and it leaves the sentence out."
+    },
+    {
+     "claim": "'\"I was mad, and now I am in my right mind,\" said the old man', and then Sancho's plea",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "The words are his ('Yo fui loco, y ya soy cuerdo'), but they are his ANSWER to Sancho, after the plea and after the birds' nests. Told first, they make Sancho seem to answer them. What he says BEFORE it is that he is Don Quixote no longer, and, in the will, 'when I was mad ... now that I am in my senses'. FIX, as reported speech, which holds for both places: 'He had been mad, said the old man in the bed, and now he was in his right mind.' It keeps the word that the key turns on."
+    },
+    {
+     "claim": "'People had laughed at him and beaten him wherever he went'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "Too flat: some were kind to him (Don Diego and his son in II, 18 'would most gladly be of service to him'). FIX: 'nearly everywhere he went'."
+    },
+    {
+     "claim": "Fever; the doctor; he sleeps and wakes sane",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+     "note": "Six days of fever; 'melancholy and depression were bringing him to his end'; he slept more than six hours."
+    },
+    {
+     "claim": "He hates the books; the will; he asks Sancho to forgive him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+     "note": "'Odious to me now are all the profane stories of knight-errantry'; 'Perdóname, amigo, de la ocasión que te he dado de parecer loco como yo'."
+    },
+    {
+     "claim": "Who is in the room",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "It is during the will: the notary, Sancho, Samson Carrasco (who speaks next) and 'the rest', who have come back in with the notary. The stem names only Sancho, and that is enough."
+    },
+    {
+     "claim": "Wrong: to believe a thing because it is in a book / to give up his name over one lost fight / to be sorry for the best days",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+     "note": "None is in the plea. He does say that if it is the lost fight that is killing him, the blame can go on the saddle; that is about dying of it, not about his name."
+    },
+    {
+     "claim": "Giants were windmills, armies were sheep",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "I, 8 and I, 18: 'I vow to God they are sheep and ewes you are charging!'"
+    },
+    {
+     "claim": "Context: shepherds, Dulcinea behind a bush, the saddle, the nests, the niece",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt ; https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+     "note": "All there. 'In last year's nests there are no birds this year' is Ormsby's. The niece has all that is left after the other gifts: 'left his niece most of what he had' would be nearer."
+    }
+   ]
+  },
+  "fb98a03ec2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he is in the right, and he does not give up",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/21700/pg21700.txt",
+     "note": "Don Juan 13, stanza 9, exactly: 'Of all tales 'tis the saddest—and more sad, / Because it makes us smile: his hero 's right, / And still pursues the right;—to curb the bad / His only object ...' / 'His guerdon: 'tis his virtue makes him mad!' The colon makes it the reason. 'Still' means 'goes on'."
+    },
+    {
+     "claim": "The quotations in the stem and the context",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/21700/pg21700.txt",
+     "note": "Word for word. The context takes two lines that stand a little apart, each in its own marks: fair."
+    },
+    {
+     "claim": "Is another reason given near it?",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/21700/pg21700.txt",
+     "note": "Stanza 8: the 'too true tale' shows 'how all such efforts fail'. Stanza 9 goes on that his adventures are 'a sorry sight', and the moral 'sorrier still'. Stanza 11: 'Cervantes smiled Spain's chivalry away'. So 'he loses' would be a true answer too; no choice says so, and none may."
+    },
+    {
+     "claim": "Wrong: he never finds out / he was a real knight once / he knows that he is mad",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/21700/pg21700.txt",
+     "note": "None is in Byron, and the last two are against the book."
+    },
+    {
+     "claim": "'Cervantes ... wanted his book to make a sad man laugh, and a merry man laugh more'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/996/pg996.txt",
+     "note": "In the preface it is a FRIEND who tells him to: 'the melancholy may be moved to laughter, and the merry made merrier still'. Then Cervantes says that he 'admitted their soundness', and made his preface out of them. Wording that holds: 'Miguel de Cervantes, who wrote it, tells in his preface how a friend advised him to make the sad man laugh, and the merry man laugh more, and he thought it good advice.'"
+    },
+    {
+     "claim": "'For a long time most of its readers did laugh'",
+     "result": "ok",
+     "source": "https://cambridge.org/core/product/identifier/CBO9781139055499A019/type/BOOK_PART ; https://www.timeshighereducation.com/books/a-reputation-made-tilting-at-windmills/180826.article ; https://www.abebooks.com/9780521142588/Romantic-Approach-Don-Quixote-Critical-052114258X/plp",
+     "note": "Borne out by three now. Anthony Close in the Cambridge History of Spanish Literature (2005): in the seventeenth century, in Spain and abroad, it was 'generally perceived as a robust, hilarious work of comedy'. The notice of his own book of 1978: 'Interpreted before 1800 as a burlesque of chivalric romances', then 'given a sentimentalised and seriously philosophical interpretation by the German Romantics'. The review of Russell says the same."
+    },
+    {
+     "claim": "'about two hundred years ago some readers began to find it a sad book'",
+     "result": "ok",
+     "source": "https://www.abebooks.com/9780521142588/Romantic-Approach-Don-Quixote-Critical-052114258X/plp ; https://www.gutenberg.org/cache/epub/21700/pg21700.txt",
+     "note": "From about 1800, in Germany first; Byron in 1823."
+    },
+    {
+     "claim": "'Readers have never agreed about Don Quixote'",
+     "result": "uncertain",
+     "source": "https://cambridge.org/core/product/identifier/CBO9781139055499A019/type/BOOK_PART ; https://www.abebooks.com/9780521142588/Romantic-Approach-Don-Quixote-Critical-052114258X/plp",
+     "note": "It quarrels with the stem's own 'for a long time most of its readers did laugh'. Say: 'Readers do not agree about Don Quixote.'"
+    },
+    {
+     "claim": "Context: Heine",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/37478/pg37478.txt",
+     "note": "He read it aloud in the court garden at Dusseldorf and wept, because the knight 'gained only ingratitude and cudgels'; as a youth he pushed the book aside; when he had 'ripened into manhood', 'I began to laugh at him', 'The fellow is a fool, said I.' He does not end there: later he half owns that he is a Don Quixote himself. 'Was on both sides in one lifetime' holds. 'As a grown man he laughed' could be 'As a young man he laughed'."
+    },
+    {
+     "claim": "Context: 'Those who laugh have the book on their side, and so do those who weep'",
+     "result": "ok",
+     "source": "https://cambridge.org/core/product/identifier/CBO9781139055499A019/type/BOOK_PART ; https://www.abebooks.com/9780521142588/Romantic-Approach-Don-Quixote-Critical-052114258X/plp",
+     "note": "No verdict, as the framing note asks."
+    }
+   ]
+  }
+ },
+ "unit_notes": "SUMMARY: all ten KEYS are right, each seen in Ormsby, and in the Spanish or a second translation as well. 3 ok, 5 error, 2 uncertain. No error touches a key. The one that matters most is a WRONG CHOICE in 205d7e1926 that Sancho all but says himself. The rest are one clause or two: 6e7824883c (order), 2617c1e12e (context), 78cfe178c3 ('They loved the windmills'), 205d7e1926 ('before God'), cc57acf362 (a line out of its place; 'wherever he went').\n\nTEXTS: Ormsby and the Spanish on Gutenberg; Jarvis, volumes 1 to 3 (archive.org), for I, 1, 4, 8, 21 to 23, 25, 29 to 31 and II, 3, 10, 13. Jarvis's fourth volume would not open, so II, 45, 53, 64, 65 and 74 were compared in Motteux (Gutenberg 35993), an edition of 1848 that is cut. II, 33, 59 and 70 were seen in Ormsby only. WebFetch gives back short quotations, not whole pages.\n\nCORRECT IN facts.md: F40 and the self-check of Q9: 'I was mad' does not come before Sancho's plea but after it. F11: the wizards were in his head before I, 7 (I, 5). F45: add that Heine does not end with the laugh. F2, F7, F8, F13, F19, F21, F25, F28 to F30, F33, F36, F44 stand word for word.\n\nSPARE 1 (the farm girl, I, 25 and II, 32): HOLDS, and is the best of them. 'I picture her in my imagination as I would have her to be'; 'pintola en mi imaginacion como la deseo'; Jarvis 'I represent her to my thoughts just as I wish her to be'. The three wrong choices are false everywhere (the dream of the cave, II, 23, is long after). Repairs: (a) ORDER: he says that he has not seen her four times in twelve years, and that she has perhaps not noticed, BEFORE Sancho cries out; it is how her name comes out. Say: 'He had seen her perhaps four times in twelve years, he had said, and perhaps she had never noticed. Then he named her father, and Sancho cried out.' (b) 'Did Sancho suppose that all the ladies in the poets' verses were real?' is right ('they only invent them for the most part'), but it leans toward the key; keep it only if a blind reader finds the stem too thin. (c) Context: in II, 32 the duchess asks whether she is a lady whom he made in his own head, and he says: 'God knows whether there be any Dulcinea or not in the world, or whether she is imaginary or not imaginary.' Right as written.\n\nSPARE 2 (Sancho gives it up, II, 53): HOLDS. 'a little barley for Dapple, and half a cheese and half a loaf for himself'; Motteux the same. Repairs: (a) 'when he had only the two of them to feed' is not what he says. It is: 'when I was with you and had no cares to trouble me except mending your harness and feeding your little carcass, happy were my hours'. Say: 'how happy he had been when he had nothing to think about but mending its harness and feeding it'. (b) 'They were sorry by then, for he had been a good governor' runs two things together: the jokers were sorry because he had fainted; the steward says that it grieves them to lose him, for his wit and his Christian ways. Say: 'It grieved them to lose him, they said now.' (c) 'Would he not stay?' It is the doctor who tries: he promises to let him eat all that he likes, and Sancho would as soon turn Turk. Tell it, for it shuts out the choice of the good dinner. (d) They offer him company for the road as well, so the two guards are a thing offered and not asked for: still false. (e) The paper: false; the steward wants an account of him, and he says that his going away naked is proof enough. (f) If it comes in, the context of 205d7e1926 must lose its sentence on coming without a penny. Do not set it beside 6e7824883c, which has bread and cheese too.\n\nSPARE 4 (the lie that came back, II, 10 and 33): HOLDS. The duchess: the girl 'was and is Dulcinea del Toboso', and Sancho, 'though he fancies himself the deceiver, is the one that is deceived'. Sancho: 'It must be all exactly the other way, as your ladyship says', since no such cunning trick could come out of his poor wit. The wrong choices are false. Repairs: (a) 'Sancho was to bring her': he was sent to ask whether his master might see her. Say: 'Sancho was to go to her, and ask whether he might come.' (b) 'He had no idea where she was': 'where to find her' (II, 9). (c) 'now he believed in them himself' holds for that talk; he says that he is now willing to believe what his master saw in the cave too.\n\nWHICH TO BRING IN: spare 1 first (what he made of a farm girl is in the core and has no question), then spare 4, where the servant catches the master's madness, which no question of the ten asks.\n\nLIGHTEST: 78cfe178c3. The scene is great (they hear that they are in print), but the key is a remark about two other books that a two-minute telling leaves out. If it goes, the printed book must still be told: 205d7e1926 can carry it with a true clause, 'a rich duke, who had read the first book about them, gave him a town for a joke' (II, 30). Or spare 3, whose key I also looked up in II, 59: 'I will not set foot in Saragossa', and he was on his way there. In spare 3, the two travelers are ABOUT to read a chapter when he hears his name. fb98a03ec2 is the next lightest, but it is in the core.\n\nGIVE-AWAYS: none outright. b041bf147f and cc57acf362 both tell of the lost fight and the year at home, and neither keys it. The windmills stand in four stems (2617c1e12e, 78cfe178c3, cc57acf362, fb98a03ec2): one of the last three could take the sheep or the inn. Spare 1 makes the last choice of b041bf147f ('he had made up all the rest') more tempting, and does not give the key away. Keep 6e7824883c and bcc99c6511 apart: two good deeds ill repaid.\n\nTHE CLAUSE THAT SAYS WHO HE IS: too much alike. 'Old gentleman' stands in eight of the ten, 'who had gone mad over (such) tales' in two, 'believed that he was one' or 'a knight' in three. True things to vary it with: 'close on fifty, and as lean as his horse' (I, 1: 'bordering on fifty', 'spare, gaunt-featured'; the horse 'a lean hack'); 'who had sold good farmland to buy books about knights' (I, 1); 'whom an innkeeper had made a knight, half for fun and half to be rid of him' (I, 3); 'who had read until his brains dried up, as the book puts it' (I, 1); 'whose friends had burned his books to cure him' (I, 6); 'who talked sense one moment and nonsense the next' (II, 18: 'at one moment sense, at another nonsense'). In bcc99c6511 his first line can stay; 43a2d556e4 and b041bf147f need it most.\n\nA BEST-KNOWN SCENE WITHOUT A QUESTION: the INN. It is told nowhere, not even in a context. In I, 2 and 3 he takes an inn for a castle and two girls at the door for noble ladies, guards his armor all night by the horse trough, and knocks down two carriers who move it to water their mules. The landlord, who is something of a joker, dubs him a knight to be rid of him, reading, 'as if he were repeating some devout prayer', from the book in which he keeps his accounts for straw and barley. Ormsby: 'reading from his account-book'; 'cut matters short and confer upon him at once the unlucky order of knighthood'. It would make a good question (what did the landlord read from?) or a clause in a stem. Second: the windmills, the best-known scene of all, are told whole in 2617c1e12e and not asked; the key there is the basin. That is a fair choice, since everybody knows the mills, but the lead should make it on purpose. Third: 'quixotic' and 'tilting at windmills' are left for the card."
+}
