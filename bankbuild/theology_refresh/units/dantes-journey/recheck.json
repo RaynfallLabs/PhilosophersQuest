@@ -1,0 +1,182 @@
+{
+ "unit": "dantes-journey",
+ "questions": {
+  "57ce56bbf9": {
+   "verdict": "pass",
+   "why": "Sound: \"The anguish of the people who are below here in my face depicts that pity which for terror thou hast taken\" (4.19-21), and \"among such as these am I myself\" (4.39). He shows no anger and no shame. Dante lived after Jesus, so Limbo does not wait for him.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_1/Canto_4"
+   ]
+  },
+  "32faeda0df": {
+   "verdict": "pass",
+   "why": "Sound: \"I bowed my face, and so long held it down\" (5.110) stands before his question to Francesca (5.118-120), and he falls \"even as a dead body falls\" (5.142). He scolds nobody, swears nothing, and asks Virgil for nothing.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_1/Canto_5"
+   ]
+  },
+  "418e085ff6": {
+   "verdict": "pass",
+   "why": "Sound, and only lightly changed: the key is the plain sense of \"hypocrite\" (Inferno 23.58-92: gilded without, leaden within, \"miserable hypocrites\").",
+   "sources": [
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_1/Canto_23"
+   ]
+  },
+  "a9f0ee808d": {
+   "verdict": "pass",
+   "why": "Sound: \"three winds proceeded forth therefrom. Thereby Cocytus wholly was congealed\" (34.51-52) is all that the poem says of what the wings do. Nothing lifts him, blows out a fire or carries a cry, so none of the three could be right.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_1/Canto_34"
+   ]
+  },
+  "9a9424d947": {
+   "verdict": "pass",
+   "why": "Sound. Dante was one of the six priors of Florence from June 1300, so \"had once helped to govern Florence\" holds.",
+   "sources": [
+    "https://grokipedia.com/page/Dante_Alighieri",
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_1/Canto_34"
+   ]
+  },
+  "c8b6e230f4": {
+   "verdict": "pass",
+   "why": "Sound: the shaking, the chill, the Gloria and the weeping that begins again are in Purgatory 20.127-144, in that order, and 21.55-70 gives the cause: a soul that \"feels itself pure,\" while the rest ask God to speed them upward soon.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_2/Canto_20",
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_2/Canto_21"
+   ]
+  },
+  "d07ec97a14": {
+   "verdict": "pass",
+   "why": "Sound: the veil, the child who runs to his mother, Virgil gone, and \"by another sword thou need'st must weep\" (30.31-57); then she tells how he fell away when she had died (30.121-138).",
+   "sources": [
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_2/Canto_30"
+   ]
+  },
+  "aa7f460416": {
+   "verdict": "pass",
+   "why": "Sound: \"Whence I, at the beginning, wept thereat\" (3.24) comes before he asks who they are (3.33), and \"Let us not speak of them, but look, and pass\" (3.51). One small mend: Virgil says that they lived without blame or praise; that they had never taken a side is what readers draw from it, so it now stands in a sentence of its own.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Virgil told him, for they had never taken a side.",
+     "new": "Virgil told him. They had never taken a side."
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_1/Canto_3"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Virgil told him, for they had never taken a side.",
+     "new": "Virgil told him. They had never taken a side."
+    }
+   ],
+   "was": "74f1aca93e"
+  },
+  "23f6bb5d5f": {
+   "verdict": "pass",
+   "why": "Thin: the key left out the half of the speech that set old men rowing. It now carries both: \"Ye were not made to live like unto brutes, but for pursuit of virtue and of knowledge\" (26.119-120). So it answers to \"he burned to know the world,\" and fame does not. The three rivals are made as long and as weighty. None is in the speech (26.112-120), which has neither fame, nor the gods, nor the way home. Two sentences are joined to make room, and \"good and bad in people\" becomes \"the best and the worst\" (the poem has vice and virtue), so that the stem does not share \"good\" with the key.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "They sailed on for five months. Then a storm sank them, and the sea closed over them all.",
+     "new": "After five months a storm sank them, and the sea closed over them all."
+    },
+    {
+     "where": "choices",
+     "old": "They were human beings, and not made to live as animals do",
+     "new": "They were not made to live like animals, but to seek what is good and true"
+    },
+    {
+     "where": "question",
+     "old": "and all that is good and bad in people.",
+     "new": "and the best and worst in people."
+    },
+    {
+     "where": "question",
+     "old": "but he knew who Ulysses was, the hero whom",
+     "new": "but he knew of Ulysses, the hero whom"
+    },
+    {
+     "where": "choices",
+     "old": "They would be sung of forever, if they went where no man had",
+     "new": "Their names would be sung forever, if they did what no man had ever dared"
+    },
+    {
+     "where": "choices",
+     "old": "The gods had a land for them out there, greener than their own",
+     "new": "The gods had a land for them out there, greener than the one they had left"
+    },
+    {
+     "where": "choices",
+     "old": "There was no way home for them now, and no way left but on",
+     "new": "There was no way home for them now, and no way left to go but straight on"
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_1/Canto_26"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "They sailed on for five months. Then a storm sank them, and the sea closed over them all.",
+     "new": "After five months a storm sank them, and the sea closed over them all."
+    },
+    {
+     "where": "choices",
+     "old": "They were human beings, and not made to live as animals do",
+     "new": "They were not made to live like animals, but to seek what is good and true"
+    },
+    {
+     "where": "question",
+     "old": "and all that is good and bad in people.",
+     "new": "and the best and worst in people."
+    },
+    {
+     "where": "question",
+     "old": "but he knew who Ulysses was, the hero whom",
+     "new": "but he knew of Ulysses, the hero whom"
+    },
+    {
+     "where": "choices",
+     "old": "They would be sung of forever, if they went where no man had",
+     "new": "Their names would be sung forever, if they did what no man had ever dared"
+    },
+    {
+     "where": "choices",
+     "old": "The gods had a land for them out there, greener than their own",
+     "new": "The gods had a land for them out there, greener than the one they had left"
+    },
+    {
+     "where": "choices",
+     "old": "There was no way home for them now, and no way left but on",
+     "new": "There was no way home for them now, and no way left to go but straight on"
+    }
+   ],
+   "was": "536598e7f8"
+  },
+  "6d5eefe5b7": {
+   "verdict": "pass",
+   "why": "Sound: \"all falsehood laid aside, make manifest thy vision utterly\" (17.127-128). He does not say to hide names, to wait, or to call it a dream. The key was the only choice with no \"but\" in it, which gave it away as the bold one; one rival now has \"and\" too.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Tell it all, but say that it was only a dream",
+     "new": "Tell it all, and say that it was only a dream"
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/Divine_Comedy_(Longfellow_1867)/Volume_3/Canto_17"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Tell it all, but say that it was only a dream",
+     "new": "Tell it all, and say that it was only a dream"
+    }
+   ],
+   "was": "6d5eefe5b7"
+  }
+ }
+}

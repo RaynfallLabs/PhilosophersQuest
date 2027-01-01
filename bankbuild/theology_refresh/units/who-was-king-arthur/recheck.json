@@ -1,0 +1,386 @@
+{
+ "unit": "who-was-king-arthur",
+ "questions": {
+  "1f475919f0": {
+   "verdict": "pass",
+   "why": "Sound, and unchanged since it was read and found clear. Only the explanation is new, and it holds: most specialists today do not take him for a real man, and nothing written near his time names him.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Historicity_of_King_Arthur"
+   ]
+  },
+  "b11d8e9fad": {
+   "verdict": "pass",
+   "why": "Sound: the queen blames him for two whole steps and for nothing else. She does not speak of the shame of the cart, of his letting her be carried off, or of their love being known.",
+   "sources": [
+    "https://www.poetryintranslation.com/PITBR/French/DeTroyesLancelotPartIII.php"
+   ]
+  },
+  "c974b3c023": {
+   "verdict": "pass",
+   "why": "Sound. The war ran from November 1276 to November 1277, so \"only the year before\" holds. The heads and the knee joints were kept out \"for the people's devotion,\" as the explanation says. That the king wrapped his and the queen hers was found only in William Howitt's retelling of 1862 (a search extract) and in the earlier fact-check; the Reading page has the two of them do it together.",
+   "sources": [
+    "https://ourresearch.reading.ac.uk/glastonburyabbeyarchaeology/digital/arthurs-tomb-c-1331/royal-connections/",
+    "https://clasmerdin.blogspot.com/2015/04/the-burial-cross-of-king-arthur.html",
+    "https://en.wikipedia.org/wiki/Conquest_of_Wales_by_Edward_I"
+   ]
+  },
+  "b0e9b6745b": {
+   "verdict": "pass",
+   "why": "Thin: nothing told against \"when Arthur was dead,\" the first thing that a reader thinks of. The clause put in is what the book says: \"while they were being defeated in all the battles, they were seeking assistance from Germany\" (56), and \"the more the Saxons were vanquished, the more they sought for new supplies\" (50). The book tells of no death of Arthur and of no new war after it. The three rivals are cut to the length of the key, which was the shortest by ten characters.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What had the Saxons done, by his account?",
+     "new": "It was going wrong, by his account, even while Arthur was still winning. What had the Saxons done?"
+    },
+    {
+     "where": "choices",
+     "old": "When Arthur was dead at last, they had begun the war again",
+     "new": "When Arthur was dead, they had begun the war again"
+    },
+    {
+     "where": "choices",
+     "old": "They had waited until the Britons began to fight each other",
+     "new": "They had waited until the Britons fought each other"
+    },
+    {
+     "where": "choices",
+     "old": "They had kept out of Arthur's way, and fought where he was not",
+     "new": "They had kept away from Arthur, and fought elsewhere"
+    }
+   ],
+   "sources": [
+    "https://sourcebooks.fordham.edu/basis/nennius-full.asp"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What had the Saxons done, by his account?",
+     "new": "It was going wrong, by his account, even while Arthur was still winning. What had the Saxons done?"
+    },
+    {
+     "where": "choices",
+     "old": "When Arthur was dead at last, they had begun the war again",
+     "new": "When Arthur was dead, they had begun the war again"
+    },
+    {
+     "where": "choices",
+     "old": "They had waited until the Britons began to fight each other",
+     "new": "They had waited until the Britons fought each other"
+    },
+    {
+     "where": "choices",
+     "old": "They had kept out of Arthur's way, and fought where he was not",
+     "new": "They had kept away from Arthur, and fought elsewhere"
+    }
+   ],
+   "was": "5f34fa6c9a"
+  },
+  "de17842dd3": {
+   "verdict": "pass",
+   "why": "Thin: the bride's hair fitted as well as the giant's. The young man takes her place. He is homely too, but an ordinary young man needs no comb that is the only one in the world, and the giant wants no wedding. It is false in the tale: Arthur himself had combed the young man's hair with a golden comb. The giant's own words were read again: \"Throughout the world there is not a comb or scissors with which I can arrange my hair, on account of its rankness.\" So the key gives his reason, and is no longer the shortest.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "No others in the world could do the work, the giant had told them.",
+     "new": "No other comb and scissors in the world could do the work, the giant had told them."
+    },
+    {
+     "where": "choices",
+     "old": "To make his daughter's hair fine for her wedding",
+     "new": "To make the young man neat for his wedding"
+    },
+    {
+     "where": "choices",
+     "old": "To put his own rough hair in order",
+     "new": "To put his own hair in order, rough as it was"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/files/5160/5160-h/5160-h.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "No others in the world could do the work, the giant had told them.",
+     "new": "No other comb and scissors in the world could do the work, the giant had told them."
+    },
+    {
+     "where": "choices",
+     "old": "To make his daughter's hair fine for her wedding",
+     "new": "To make the young man neat for his wedding"
+    },
+    {
+     "where": "choices",
+     "old": "To put his own rough hair in order",
+     "new": "To put his own hair in order, rough as it was"
+    }
+   ],
+   "was": "e95ef65cc6"
+  },
+  "0e2959b3d4": {
+   "verdict": "pass",
+   "why": "A gap: nothing said that the fight was a sign. The boy does say so (\"I will now unfold to you the meaning of this mystery\"), and he tells how it ends: \"at length, however, our people shall rise and drive away the Saxon race\" (42). With that in the stem, the white one's winning is a fair guess from the land that the Saxons held, and the Welsh who tell the tale are what tells against it. \"Never seen again\" fell at a touch, since the Welsh were there to write the book, so that choice is now the plain defeat. The book has a citadel whose stones vanish and not a tower (the tower is Geoffrey's), so the first line and the explanation are put right. A few clauses are shortened to make room.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "A king's tower would not stand.",
+     "new": "A king's fortress would not stay built."
+    },
+    {
+     "where": "question",
+     "old": "a book that was put together in Wales about 830",
+     "new": "a book made in Wales about 830"
+    },
+    {
+     "where": "question",
+     "old": "But he asked the wise men, in front of the king, what was hidden",
+     "new": "But he asked the wise men what was hidden"
+    },
+    {
+     "where": "question",
+     "old": "He had stone and timber brought to a hill in Wales, and in one night all of it was gone. This happened three times.",
+     "new": "Three times he had stone and timber brought to a hill in Wales, and each time all of it was gone in one night."
+    },
+    {
+     "where": "question",
+     "old": "to kill him, and to sprinkle his blood",
+     "new": "kill him, and sprinkle his blood"
+    },
+    {
+     "where": "question",
+     "old": "There was a pool, and two dragons lay asleep in it, a red one and a white one.",
+     "new": "In a pool lay two dragons asleep, a red one and a white one."
+    },
+    {
+     "where": "question",
+     "old": "by the time of the book. How had the fight gone?",
+     "new": "by the time of the book. The fight had shown, he said, how the long war of the two peoples would go, and how it would end. How had the fight gone?"
+    },
+    {
+     "where": "choices",
+     "old": "The white one won, and the red one was never seen again",
+     "new": "The white one won, and the red one had to leave the pool"
+    },
+    {
+     "where": "context",
+     "old": "put the tale into his own history, tower, dragons and all, and wrote",
+     "new": "put the tale into his own history, dragons and all, and wrote"
+    }
+   ],
+   "sources": [
+    "https://sourcebooks.fordham.edu/basis/nennius-full.asp",
+    "https://en.wikipedia.org/wiki/Flag_of_Wales"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "A king's tower would not stand.",
+     "new": "A king's fortress would not stay built."
+    },
+    {
+     "where": "question",
+     "old": "a book that was put together in Wales about 830",
+     "new": "a book made in Wales about 830"
+    },
+    {
+     "where": "question",
+     "old": "But he asked the wise men, in front of the king, what was hidden",
+     "new": "But he asked the wise men what was hidden"
+    },
+    {
+     "where": "question",
+     "old": "He had stone and timber brought to a hill in Wales, and in one night all of it was gone. This happened three times.",
+     "new": "Three times he had stone and timber brought to a hill in Wales, and each time all of it was gone in one night."
+    },
+    {
+     "where": "question",
+     "old": "to kill him, and to sprinkle his blood",
+     "new": "kill him, and sprinkle his blood"
+    },
+    {
+     "where": "question",
+     "old": "There was a pool, and two dragons lay asleep in it, a red one and a white one.",
+     "new": "In a pool lay two dragons asleep, a red one and a white one."
+    },
+    {
+     "where": "question",
+     "old": "by the time of the book. How had the fight gone?",
+     "new": "by the time of the book. The fight had shown, he said, how the long war of the two peoples would go, and how it would end. How had the fight gone?"
+    },
+    {
+     "where": "choices",
+     "old": "The white one won, and the red one was never seen again",
+     "new": "The white one won, and the red one had to leave the pool"
+    },
+    {
+     "where": "context",
+     "old": "put the tale into his own history, tower, dragons and all, and wrote",
+     "new": "put the tale into his own history, dragons and all, and wrote"
+    }
+   ],
+   "was": "919d5e4f46"
+  },
+  "416b38d52b": {
+   "verdict": "pass",
+   "why": "Sound: \"I advise them to be silent concerning the kings of the Britons, since they have not that book\" (XII, last chapter). That hardly any scholar now believes in the old book holds (\"no modern scholars take this claim seriously\"). Two small mends: he names the two men, and does not speak to them; and the key, the shortest of the four, says what they are to be silent about, as he does.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "Geoffrey speaks to the two of them by name. He has some advice for them about the old kings of Britain.",
+     "new": "Geoffrey names the two of them, and he has some advice for them about the old kings of Britain."
+    },
+    {
+     "where": "choices",
+     "old": "To keep silent, since they did not have the old book",
+     "new": "To keep silent about them, since they did not have the old book"
+    }
+   ],
+   "sources": [
+    "https://en.wikisource.org/wiki/Six_Old_English_Chronicles/Geoffrey%27s_British_History/Book_12",
+    "https://en.wikipedia.org/wiki/Historia_Regum_Britanniae"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "Geoffrey speaks to the two of them by name. He has some advice for them about the old kings of Britain.",
+     "new": "Geoffrey names the two of them, and he has some advice for them about the old kings of Britain."
+    },
+    {
+     "where": "choices",
+     "old": "To keep silent, since they did not have the old book",
+     "new": "To keep silent about them, since they did not have the old book"
+    }
+   ],
+   "was": "d82e2935e3"
+  },
+  "341997eb2d": {
+   "verdict": "pass",
+   "why": "Sound. The name Avalon stands first in Geoffrey, about 1136, more than six hundred years after 500, and scholars take the cross for late 12th-century work, so \"most historians\" and \"not long before it was dug up\" both hold. The key was the shortest choice by fifteen characters, so the three rivals are cut, with no change of sense.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "Arthur's own people had laid it there when they buried him",
+     "new": "Arthur's own people had buried it with him"
+    },
+    {
+     "where": "choices",
+     "old": "Geoffrey's very old book was real, and had told him of the grave",
+     "new": "Geoffrey's old book was real, and told of the grave"
+    },
+    {
+     "where": "choices",
+     "old": "Geoffrey had seen the cross, and had taken the name from it",
+     "new": "Geoffrey had seen the cross, and took the name from it"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Avalon",
+    "https://en.wikipedia.org/wiki/Glastonbury_Abbey",
+    "https://d.lib.rochester.edu/camelot/text/gerald-of-wales-arthurs-tomb.html"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "Arthur's own people had laid it there when they buried him",
+     "new": "Arthur's own people had buried it with him"
+    },
+    {
+     "where": "choices",
+     "old": "Geoffrey's very old book was real, and had told him of the grave",
+     "new": "Geoffrey's old book was real, and told of the grave"
+    },
+    {
+     "where": "choices",
+     "old": "Geoffrey had seen the cross, and had taken the name from it",
+     "new": "Geoffrey had seen the cross, and took the name from it"
+    }
+   ],
+   "was": "341997eb2d"
+  },
+  "1c17f12869": {
+   "verdict": "pass",
+   "why": "Thin: \"bring back the king\" and \"stay out of foreign wars\" were things that he might well have told them. The question now asks for the fault, and the four choices are four faults. To have driven out the rightful king is not offered, for it comes too near his own words (\"might not these Englishmen hold them content with him\"). Ingratitude is on the page too, and is not offered. XXI.1 was read again: nothing on lords who want to be king, on taking pay, or on a love of wars abroad. Against each there is a clause: it is the people he blames; Arthur had given many of them their lands; and war was what they complained of.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What did he tell them?",
+     "new": "What fault did he find in them?"
+    },
+    {
+     "where": "choices",
+     "old": "They had too many lords, and each one wanted to be king",
+     "new": "Each great lord wanted to be king himself"
+    },
+    {
+     "where": "choices",
+     "old": "They were no better, for nothing could please them for long",
+     "new": "Nothing could keep them pleased for long"
+    },
+    {
+     "where": "choices",
+     "old": "They should keep a good king at home, and out of foreign wars",
+     "new": "They were too fond of wars in other lands"
+    },
+    {
+     "where": "choices",
+     "old": "They ought to bring back the king whom they had driven out",
+     "new": "They would follow any man who paid them"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/files/1252/1252-h/1252-h.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What did he tell them?",
+     "new": "What fault did he find in them?"
+    },
+    {
+     "where": "choices",
+     "old": "They had too many lords, and each one wanted to be king",
+     "new": "Each great lord wanted to be king himself"
+    },
+    {
+     "where": "choices",
+     "old": "They were no better, for nothing could please them for long",
+     "new": "Nothing could keep them pleased for long"
+    },
+    {
+     "where": "choices",
+     "old": "They should keep a good king at home, and out of foreign wars",
+     "new": "They were too fond of wars in other lands"
+    },
+    {
+     "where": "choices",
+     "old": "They ought to bring back the king whom they had driven out",
+     "new": "They would follow any man who paid them"
+    }
+   ],
+   "was": "143e4f543b"
+  },
+  "a8aecce7d4": {
+   "verdict": "pass",
+   "why": "Sound: chapter 29. Her two daughters do lie in the loft (\"her sister ... here overhead\"), so \"where the rest of her family lay\" holds. \"On his arm\" is how one walks a lady in to dinner; he carries the girl on his breast, in one arm.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "He came down with her dying daughter on his arm",
+     "new": "He came down with her dying daughter held in one arm"
+    }
+   ],
+   "sources": [
+    "https://www.gutenberg.org/files/86/86-h/86-h.htm"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "He came down with her dying daughter on his arm",
+     "new": "He came down with her dying daughter held in one arm"
+    }
+   ],
+   "was": "a8aecce7d4"
+  }
+ }
+}

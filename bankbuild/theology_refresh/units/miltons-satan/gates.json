@@ -1,19 +1,11 @@
 {
  "kind": "final",
  "unit": [
-  "d19893c566: no scene reader has read this stem",
-  "2774dc67ae: no scene reader has read this stem",
-  "63da50ce5c: no scene reader has read this stem",
-  "2f6df6a758: no scene reader has read this stem",
-  "1cbb7805e4: no scene reader has read this stem",
-  "28db69dd45: no scene reader has read this stem",
-  "db0e3a693d: no scene reader has read this stem",
-  "03f979a07e: no scene reader has read this stem",
-  "adb7dbdd71: no scene reader has read this stem",
-  "f2a7daf566: no scene reader has read this stem"
+  "7192ba0840: no scene reader has read this stem",
+  "f6f3c454d9: no scene reader has read this stem"
  ],
  "questions": {
-  "d19893c566": {
+  "9a56aabead": {
    "fail": [],
    "warn": [],
    "info": [
@@ -61,11 +53,11 @@
    ],
    "flag": []
   },
-  "db0e3a693d": {
+  "7192ba0840": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(182>85)"
+    "voice: too_long(184>85)"
    ],
    "flag": []
   },
@@ -77,13 +69,15 @@
    ],
    "flag": []
   },
-  "adb7dbdd71": {
+  "f6f3c454d9": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(194>85)"
+    "voice: too_long(197>85)"
    ],
-   "flag": []
+   "flag": [
+    "root_echo: only the key shares with the stem the word root(s): snak"
+   ]
   },
   "f2a7daf566": {
    "fail": [],
@@ -94,5 +88,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 2
 }
