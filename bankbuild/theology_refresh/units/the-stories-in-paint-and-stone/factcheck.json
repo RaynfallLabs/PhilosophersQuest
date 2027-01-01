@@ -1,0 +1,524 @@
+{
+ "unit": "the-stories-in-paint-and-stone",
+ "questions": {
+  "fee3cc9afe": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the moment is the giving of life. The Vatican Museums: the focal point is the contact between the fingers, 'through which the breath of life is transmitted'. Wikipedia: God's arm imparts 'the spark of life'; Adam is 'already created' but 'inert'. Art in Context: 'the moment before God touches Adam'",
+     "result": "ok",
+     "source": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta/storie-centrali/creazione-di-adamo.html",
+     "note": "Grokipedia also says 'ensoulment', the gift of a soul. 'Bring Adam to life' covers both, so the key stands."
+    },
+    {
+     "claim": "Wrong: 'God is about to warn Adam about the tree'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/19332/pg19332.txt",
+     "note": "This is a known reading, and the oldest one. Ascanio Condivi, Michelangelo's own pupil, wrote of this very picture: 'God is seen with arm and hand stretched forth as if giving His commandments to Adam, what to do and what not to do' (Life of Michelangelo, Holroyd's translation). In Genesis 2:16-17 the one thing that Adam is told not to do is to eat from the tree. So this choice can be defended from a man who knew the painter. FIX: put in its place 'God is about to show Adam the animals, for him to name' (Genesis 2:19). Nobody reads the picture so, and there is no animal in it. The stem's list should then run: 'and after that came a garden, a forbidden tree, animals for him to name, and a wife made from his side.'"
+    },
+    {
+     "claim": "Wrong: 'God is about to make a wife for Adam'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/The_Creation_of_Adam",
+     "note": "Nobody says that this is the moment shown, and Michelangelo painted the making of Eve separately, in the next picture, with Adam asleep (https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling). But the young woman under God's left arm is traditionally taken for Eve, waiting to be made (Wikipedia; Grokipedia 'the prefigured Eve'; https://www.italianrenaissance.org/michelangelo-creation-of-adam/), and the stem hides her among the 'angels'. A reader who knows that could defend the choice. SAFER: put in its place 'God is about to lead Adam into the garden' (Genesis 2:8, 15). If the wife is kept, add to the context: 'The making of Eve is the next picture on the ceiling.'"
+    },
+    {
+     "claim": "Wrong: 'God is about to send Adam out of the garden'. The sending out is another picture on the same ceiling, with the tree, the serpent and both of them",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+     "note": ""
+    },
+    {
+     "claim": "Stem: one arm rests on his raised knee. 'Adam appears to lean on his right elbow while his left elbow rests on his left knee, which is propped up'",
+     "result": "ok",
+     "source": "https://artincontext.org/the-creation-of-adam-by-michelangelo",
+     "note": "One weaker page says the right knee. The stem names no side, which is right."
+    },
+    {
+     "claim": "Stem: the hand droops, as if he could hardly lift a finger. Walter Pater: he 'has hardly strength enough to lift his finger'; the drawing for it is a study of 'Adam's limp hand'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Creation_of_Adam",
+     "note": ""
+    },
+    {
+     "claim": "Stem: a great red cloak (Grokipedia 'flowing red mantle'; Wikipedia 'red cloth around God'), angels around him (Vatican Museums: 'supported by flying angels'), a small gap between the fingers",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Creation_of_Adam",
+     "note": ""
+    },
+    {
+     "claim": "Stem: dust, then the garden, the tree, and the wife made from his side; context: God breathed life into him (Genesis 2:7-22)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/genesis/2.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the gap read as the distance between God and man ('the unattainability of divine perfection by man'), or as the place of the spark",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Creation_of_Adam",
+     "note": ""
+    }
+   ]
+  },
+  "0d00da393c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: the frown and the far gaze are the evidence given. 'His brow is drawn, his neck tense'; he 'looks wary as he sizes up the giant Goliath before the battle has actually taken place'; 'furrowed brow, compressed lips, and an intense, focused gaze ... as if scanning for Goliath' (Grokipedia)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/David_(Michelangelo)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'He stands quite still, with most of his weight on one leg', offered as true of the statue but no evidence of the moment",
+     "result": "error",
+     "source": "https://grokipedia.com/page/David_(Michelangelo)",
+     "note": "The stance is itself given as evidence that he has not fought yet. Grokipedia: 'contrapposto pose, furrowed brow, and intense gaze suggest a moment of heightened tension and resolve prior to battle.' Wikipedia: the pose gives 'a sense of potential energy'. A study quoted at https://www.asc.ohio-state.edu/mcculloch.2/arch/david/David.htm takes the legs as proof: 'His right leg is tensed while the left one juts forward like that of a fencer.' Contrapposto is the standard word for weight on one leg. So two choices answer the question. FIX: put in its place 'His hair is thick, and curls all over his head'. It is true (the locks are cut deep: https://www.thehistoryofart.org/michelangelo/david/), and nobody takes it for evidence. 'All four things are true of the statue' then still holds."
+    },
+    {
+     "claim": "Wrong: the body of a strong young man; carved far bigger than life (5.17 m). Both true, and neither is given as evidence of the moment",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/David_(Michelangelo)",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the sling hangs over his shoulder (the left). Sources differ on which hand holds the stone; the stem does not say",
+     "result": "ok",
+     "source": "https://www.dailyartmagazine.com/david-by-michelangelo/",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Donatello and others of Florence showed David after the fight, with the head at his feet. Both of Donatello's Davids (marble, about 1408-9; bronze, about 1435-40) have it, and so has Verrocchio's",
+     "result": "ok",
+     "source": "https://www.vam.ac.uk/articles/donatellos-david",
+     "note": ""
+    },
+    {
+     "claim": "Stem: most say that he has not fought yet, and the missing head is one reason. Grokipedia: the other view is 'undermined by the absence of Goliath's head'; Howard Hibbard and the textbooks say before the battle",
+     "result": "ok",
+     "source": "https://uen.pressbooks.pub/arth2720/chapter/michelangelos-david/",
+     "note": ""
+    },
+    {
+     "claim": "Context: a few have argued that the fight has just ended, and that he is at rest",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/David_(Michelangelo)",
+     "note": "Grokipedia: some argue that 'the relaxed sling position and poised stance could imply post-victory contemplation'. Student slides name a director of the Accademia, Giuseppe Andreani, for it; I found no better source for the name, and the context rightly gives none."
+    }
+   ]
+  },
+  "b8e6804560": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: he leans back into shadow and clutches a small bag. Wikipedia: 'Leonardo instead has Judas lean back into shadow', 'clutching a small bag'. Grokipedia: 'isolated in shadow', a money bag in his right hand. Smarthistory: the bag in his right hand as he pulls away, his face in shadow",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'He bends low over his plate, and goes on with his supper'",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+     "note": "The second half is close to true. Wikipedia: 'Distracted by the conversation between John and Peter, Judas reaches for a different piece of bread.' The textbook at https://uen.pressbooks.pub/arth2720/chapter/leonardos-last-supper/ has him reach 'toward a plate beside Christ', as in Matthew 26:23. A reader who knows the painting could say that he goes on with his supper while the others start up. FIX: 'He bends low over his plate, and looks at nobody.' He leans back, so that is plainly false."
+    },
+    {
+     "claim": "Wrong: 'He points across the table, to put the blame on another'",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Last_Supper_(Leonardo)",
+     "note": "His left hand is stretched out over the table, toward the bread or the dish, and nobody reads it as pointing at a man. Those said to point are Thomas (one finger up) and Matthew."
+    },
+    {
+     "claim": "Wrong: 'He leans close to Jesus, and lays a hand on his arm'. He pulls away from Jesus. It is Peter who leans in, toward John, with a hand on his shoulder",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+     "note": ""
+    },
+    {
+     "claim": "The moment: Jesus has just said that one of them will betray him (Matthew 26:21; John 13:21), and he sits calm at the middle while they react",
+     "result": "ok",
+     "source": "https://artsandculture.google.com/story/explore-the-last-supper-royal-academy-of-arts/IQWBB2AzvHUmKQ?hl=en",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Judas had already taken money: 'They weighed out for him thirty pieces of silver' (Matthew 26:14-16)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/26.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: older painters often set Judas alone on the near side; Leonardo has everybody on one side",
+     "result": "ok",
+     "source": "https://smarthistory.org/leonardo-last-supper",
+     "note": "Smarthistory was read in a search result only (the page refuses the tool); Wikipedia says the same."
+    },
+    {
+     "claim": "Stem: 'he gave nobody a halo'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/The_Last_Supper_(Leonardo)",
+     "note": "True of the painting as it is: Leonardo 'omits halos for all figures, including Jesus'. But an early copy (Giampietrino, about 1520) is said to give halos to all but Judas, and some have wondered whether the wall once had them. Wording that holds: 'and nobody in it has a halo.'"
+    },
+    {
+     "claim": "Context: the only face in shadow (Royal Academy: 'the only apostle with his face in shadow'); the bag as his pay or as the group's purse (John 12:6); the window behind the head of Jesus",
+     "result": "ok",
+     "source": "https://biblehub.com/web/john/12.htm",
+     "note": "The overturned salt is plain in the old copies and lost on the wall. The stem rightly leaves it out."
+    }
+   ]
+  },
+  "8ba2266e8c": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: both hands are on the son's back. 'Spreading both hands across the worn cloth of his back'; Grokipedia: 'both hands gently on the son's shoulders and back'",
+     "result": "ok",
+     "source": "https://www.thehistoryofart.org/rembrandt/return-of-the-prodigal-son",
+     "note": "Wikipedia sets the left hand on the shoulder. 'He has laid both hands on his son's back and shoulders' would satisfy every source, but the key as it stands is fair."
+    },
+    {
+     "claim": "Wrong: 'He is raising one hand over his son, to bless him'",
+     "result": "uncertain",
+     "source": "https://www.thehistoryofart.org/rembrandt/return-of-the-prodigal-son",
+     "note": "No hand is raised, so what it describes is false. But the hands as a blessing are a known reading: the same page says that they can be read as 'steadying, blessing or feeling for the person who has come home'. SAFER: 'He is pointing to the door, to lead his son inside.'"
+    },
+    {
+     "claim": "Wrong: lifting him to his feet; bread in his hand. The son is on his knees, and no source sees any food",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/The_Return_of_the_Prodigal_Son_(Rembrandt)",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'he left out the robe, the ring and the feast'",
+     "result": "uncertain",
+     "source": "https://artincontext.org/the-return-of-the-prodigal-son-by-rembrandt-van-rijn/",
+     "note": "The son is in rags, and no source sees a ring, a robe for him or a feast. But the father himself wears a rich red cloak (Grokipedia 'a rich robe'; Art in Context 'red cloak envelops the ragged son'), so a reader who knows the picture will say that there is a fine robe in it. Wording that holds: 'In his picture nobody has brought the robe or the ring yet, and there is no feast.'"
+    },
+    {
+     "claim": "Stem: 'what light there is falls on the two of them'",
+     "result": "uncertain",
+     "source": "https://www.thehistoryofart.org/rembrandt/return-of-the-prodigal-son",
+     "note": "Most of it does (Grokipedia: one light 'illuminates the central embrace'), but the father, the son and those who watch 'receive different amounts of light', and one writer notes the light on the older brother's face. Wording that holds: 'and most of the light falls on the two of them.'"
+    },
+    {
+     "claim": "Stem: the son's face hidden; one shoe off",
+     "result": "ok",
+     "source": "https://www.thehistoryofart.org/rembrandt/return-of-the-prodigal-son",
+     "note": "His face is 'almost completely withheld': a little of one side can be seen. 'Almost hidden' would be exact. One foot is bare, 'with the empty shoe lying alongside it'."
+    },
+    {
+     "claim": "Stem: the parable (best robe, ring, shoes, feast; Luke 15:13-24), painted near the end of his life (about 1661-69; he died in 1669)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/luke/15.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the two hands unlike, one broad and one softer, a father's and a mother's; the tall man at the side with folded hands, usually taken for the older brother",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/The_Return_of_the_Prodigal_Son_(Rembrandt)",
+     "note": ""
+    }
+   ]
+  },
+  "588da6d2e1": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the wheel was built to put her to death. Golden Legend: an adviser had the emperor make 'four wheels of iron, environed with sharp razors', and an angel broke them. Grokipedia: 'large wheels armed with sharp iron spikes' that shattered",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp",
+     "note": "The legend has one wheel or four, by the teller. 'The emperor had wheels with spikes made' is right."
+    },
+    {
+     "claim": "Stem: Caravaggio's picture in Madrid. 'Richly dressed in robes befitting a princess', 'kneeling on a costly red damask cushion', 'looking directly at the viewer', 'the broken, spiked wheel'",
+     "result": "ok",
+     "source": "https://www.museothyssen.org/en/collection/artists/caravaggio/saint-catherine-alexandria",
+     "note": "The museum's study of the picture found that he drew the wheel whole and then painted over it to make the break, so 'a piece has broken out of it' is fair."
+    },
+    {
+     "claim": "Stem: in the legend she argued with the emperor's fifty wise men, and won",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Catherine_of_Alexandria",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'It stands for luck'. The wheel of Fortune is real in other pictures, but a search found no source that ties it to Catherine",
+     "result": "ok",
+     "source": "https://www.nationalgallery.org.uk/paintings/glossary/saint-catherine-of-alexandria",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: turned by slaves whom she set free; ran down a child whom she healed. Neither is in the Golden Legend, Grokipedia or the National Gallery's account",
+     "result": "ok",
+     "source": "https://sourcebooks.web.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'I will give to you the keys of the Kingdom of Heaven' (Matthew 16:19)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/16.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: beheaded with a sword, which is in the painting; Lawrence roasted on a gridiron, which is his sign",
+     "result": "ok",
+     "source": "https://www.nationalgallery.org.uk/paintings/glossary/st-lawrence",
+     "note": ""
+    }
+   ]
+  },
+  "84cca1f8a1": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key, first half: 'the most expensive pigment', 'more expensive than gold during the Renaissance'; in Florence 10 to 15 times the price of azurite",
+     "result": "ok",
+     "source": "https://www.webexhibits.org/pigments/indiv/history/ultramarine.html",
+     "note": "The sources set it beside gold leaf, which is not a color, and no source names a dearer paint."
+    },
+    {
+     "claim": "Key, second half: it 'was usually reserved for the mantle of the Virgin, a traditional gesture of honor on the patron's and painter's part'",
+     "result": "ok",
+     "source": "https://cool.culturalheritage.org/jaic/articles/jaic30-02-001_4.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the painter with the work diary is Neri di Bicci. For an altarpiece of 1466 he 'painted the mantle of the Virgin with ultramarine but used azurite for all the other blue areas'",
+     "result": "ok",
+     "source": "https://cool.culturalheritage.org/jaic/articles/jaic30-02-001_1.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'this pigment, like equally expensive gold leaf, was often specially supplied by the patron'",
+     "result": "ok",
+     "source": "https://cool.culturalheritage.org/jaic/articles/jaic30-02-001.html",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'It came from the land of the Bible, where she had lived'",
+     "result": "uncertain",
+     "source": "https://grokipedia.com/page/Ultramarine",
+     "note": "The stone is from Afghanistan, so the choice is false as to where it was dug. It is not plainly false as to how it came: merchants bought it 'from ports in Asia Minor and Syria' (Grokipedia), and one medieval name for it was 'azur d'Acre', blue of Acre, a port of the Holy Land (the Fitzwilliam Museum lists the name). No source gives this as the reason for Mary's cloak. SAFER: 'It was the color of the city's own flag, and she was its saint'. Florence's flag is red and white (https://en.wikipedia.org/wiki/Flag_of_Florence), so the reason is plainly false."
+    },
+    {
+     "claim": "Wrong: 'A priest had blessed it'; 'Poor women had worn that very blue in her own day'. A search found neither in any source. The dye and dress of her day are never given as the reason, and the Bible does not say what she wore",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marian_blue",
+     "note": "Some writers say that the blue stands for her humility, but none says that poor women wore it."
+    },
+    {
+     "claim": "The other reasons given: the sky and heaven, an empress's color in Byzantium, purity, the blue of Israel's tassels and of the cloth over the ark (Numbers 15:38; 4:6). None is offered as a wrong choice",
+     "result": "ok",
+     "source": "https://aleteia.org/2017/06/24/why-is-the-blessed-virgin-mary-always-wearing-blue/",
+     "note": ""
+    },
+    {
+     "claim": "Context: lapis lazuli from Afghanistan; could cost as much as gold; an empress's color (from about 500)",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Marian_blue",
+     "note": ""
+    }
+   ]
+  },
+  "c208dc2633": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'Moses didn't know that the skin of his face shone' (Exodus 34:29). The Greek Bible, the Aramaic Targums, most medieval Jewish teachers and the modern Bibles all read light or glory",
+     "result": "ok",
+     "source": "https://www.thetorah.com/article/moses-shining-or-horned-face",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the verb qaran is close to the noun qeren, 'horn'; the Latin has 'cornuta'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Horns_of_Moses",
+     "note": "Jerome himself took it as glory: 'glorified, or as it says in the Hebrew, horned' (on Ezekiel). The stem rightly does not call it a mistake."
+    },
+    {
+     "claim": "Stem: artists had given him horns for hundreds of years. First in eleventh-century England; Michelangelo's statue is of about 1513-15",
+     "result": "ok",
+     "source": "https://www.thetorah.com/article/moses-shining-or-horned-face",
+     "note": ""
+    },
+    {
+     "claim": "Stem: seated, long beard, two short horns, the tablets under his arm. Grokipedia: 'his right arm cradles the Tablets of the Law against his side' (another line there says the left; Freud, quoted in Wikipedia, says the right)",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Moses_(Michelangelo)",
+     "note": "The stem names no side, which is right."
+    },
+    {
+     "claim": "Stem: forty days with God; the people afraid to come near; he did not know (Exodus 34:28-30). Context: the veil, taken off when he went in to God (34:33-35)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/exodus/34.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: dark with anger; young again; deathly pale. None is in the surveys of readings. The modern minority view is skin hardened or disfigured (Propp), which is not offered. The anger belongs to the first coming down (Exodus 32)",
+     "result": "ok",
+     "source": "https://www.thetorah.com/article/moses-shining-or-horned-face",
+     "note": "The statue itself is often called wrathful, but the question asks what readers of the Hebrew say of his face."
+    },
+    {
+     "claim": "Context: Rashi says that the word is connected with 'horns', since light radiates and projects like a horn",
+     "result": "ok",
+     "source": "https://www.sefaria.org/api/texts/Rashi_on_Exodus.34.29?context=0&commentary=0",
+     "note": ""
+    }
+   ]
+  },
+  "dd99b54036": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: window 16 has 'Jonah vomited up by the Whale' over 'The Resurrection of Christ'. Three lists agree (the Short Account, the Rose Window table, the Warburg Institute)",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/26167/pg26167-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: window 15 has 'Joseph cast into the pit by his brethren' over the 'Burial of Christ'",
+     "result": "ok",
+     "source": "https://therosewindow.com/pilot/Cambridge-Kings/table.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: the scheme. 'The two lower pictures illustrate two scenes in the New Testament' and 'the two upper ones give types of these scenes'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/26167/pg26167-images.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'The lower row tells the story of Jesus'",
+     "result": "uncertain",
+     "source": "https://therosewindow.com/pilot/Cambridge-Kings/table.htm",
+     "note": "A little too flat. The first two windows and the last two tell of Mary (her birth, marriage, death and crowning), and windows 21 to 23 tell of the apostles in both rows. Wording that holds: 'The lower row mostly tells the story of Jesus.'"
+    },
+    {
+     "claim": "Wrong: Moses out of the river; Elijah woken by an angel. Neither is in any window. Moses is in windows 3 (burning bush) and 20 (the law), Elijah in 20 (taken up to heaven, over the Ascension)",
+     "result": "ok",
+     "source": "https://therosewindow.com/pilot/Cambridge-Kings/table.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: David with the giant's head. He is in window 8, 'The Triumph of David', over the entry into Jerusalem, and not over the Resurrection",
+     "result": "ok",
+     "source": "https://therosewindow.com/pilot/Cambridge-Kings/table.htm",
+     "note": "The other picture beside Jonah in window 16 is Tobias coming back to his mother, over Jesus appearing to Mary."
+    },
+    {
+     "claim": "Context: 'As Jonah was three days and three nights in the belly of the huge fish' (Matthew 12:40)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/matthew/12.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: other churches and books pair the two (the Biblia pauperum); Jonah is read on the afternoon of Yom Kippur, for 'God's willingness to forgive those who repent'",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Book_of_Jonah",
+     "note": ""
+    }
+   ]
+  },
+  "bf4393b1fe": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: as he is now, in heaven. Patriarch Daniel of Romania: the halo is 'the light of glory in the Kingdom of Heaven', and the background is golden 'to show us that the saints are in the unfading, uncreated, unending, eternal light of the Kingdom of Heaven'",
+     "result": "ok",
+     "source": "https://www.orthodoxianewsagency.gr/?p=394033",
+     "note": "An Orthodox study of the icon says that it must show the grace of 'the subject's transfigured state' (https://saet.ac.uk/Christianity/TheologyoftheIcon). A Catholic paper on the same icons: 'now in Heaven' (https://www.denvercatholic.org/windows-into-heaven-icons-arent-meant-to-look-real-and-thats-the-point)."
+    },
+    {
+     "claim": "Wrong: 'As he looked to those who knew him'",
+     "result": "error",
+     "source": "https://orthodoxartsjournal.org/the-pictorial-metaphysics-of-the-icon-abstraction-vs-naturalism-reconsidered/",
+     "note": "Orthodox teachers claim this as well. Saint John of Shanghai says that an icon must 'depict that which we see with our eyes, preserving the characteristics of the body's form', and show the spirit besides. The likeness is why the saint can be known and honored in it. So the choice is half true. FIX: say the likeness in the stem ('The painter has kept his high forehead and his short gray beard, so that people know him.'; for the features see https://russianicon.com/orthodox-iconography-of-saint-nicholas-the-wonderworker/), and make the choice 'As he was on an ordinary day of his life'. No Orthodox source says that, and the stem's 'nothing tells what day it is' goes against it."
+    },
+    {
+     "claim": "Wrong: in the hour of his death; as he came to the painter in a dream",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Icon",
+     "note": "There are old tales of saints seen in dreams and known by their icons, and a few icons are said to come from a vision, but nobody says it of icons in general."
+    },
+    {
+     "claim": "Stem: he faces forward, the book in one hand and the other raised to bless. The British Museum on one icon of him: a bearded half-length figure, 'holding a gospel in his left hand and blessing with his right'",
+     "result": "ok",
+     "source": "https://www.britishmuseum.org/collection/object/H_1998-1104-3",
+     "note": "Read in a search result only (the page refuses the tool). Many icons of him have small figures of Jesus and Mary in the corners, and an icon has the saint's name written on it. 'But only gold' is fair for one plain icon. 'But only gold, with his name written on it' would be exact."
+    },
+    {
+     "claim": "Stem: honor and not worship. 'True worship (latria) is reserved for God', and the honor passes to the one whom the icon shows",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Icon",
+     "note": ""
+    },
+    {
+     "claim": "Stem: flat and still on purpose, with no place or hour: 'time and space are suspended in eternity'",
+     "result": "ok",
+     "source": "https://www.orthodoxinsight.com/icons/iconrules2.html",
+     "note": ""
+    },
+    {
+     "claim": "Context: a window into heaven; gold as the light of God; other icons tell stories",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Icon",
+     "note": ""
+    }
+   ]
+  },
+  "25ebcafc07": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: 'you heard the voice of words, but you saw no form; you only heard a voice' (Deuteronomy 4:12), and 4:15 gives it as the reason for the care they must take",
+     "result": "ok",
+     "source": "https://biblehub.com/deuteronomy/4-12.htm",
+     "note": ""
+    },
+    {
+     "claim": "Wrong: 'Anything made by hand would burn up in so great a fire'",
+     "result": "uncertain",
+     "source": "https://biblehub.com/deuteronomy/4-24.htm",
+     "note": "Too near to a second reason in the same speech. A few lines on, Moses warns them again not to make a figure, 'For Yahweh your God is a devouring fire, a jealous God' (4:23-24). The choice says something else, but a student who knows the chapter could defend it. SAFER: 'Nobody in Israel knew how to carve wood or cut stone.' That is plainly false (Bezalel, Exodus 31:2-5: https://biblehub.com/web/exodus/31.htm), and no such reason is given."
+    },
+    {
+     "claim": "Wrong: an enemy could carry the figure off; no man had hands clean enough. Neither is in Deuteronomy 4",
+     "result": "ok",
+     "source": "https://biblehub.com/web/deuteronomy/4.htm",
+     "note": ""
+    },
+    {
+     "claim": "Stem: 'Nor does a synagogue ... have any picture or statue of God'",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Dura-Europos_synagogue",
+     "note": "Right for today. Two old synagogues had Bible scenes with God's hand in them: Dura-Europos (walls, about 244) and Beth Alpha (floor, sixth century: https://grokipedia.com/page/Beth_Alpha). A hand is not a figure of God, but one word makes it safe. Wording that holds: 'Nor does a synagogue today, where Jews pray, have any picture or statue of God.'"
+    },
+    {
+     "claim": "Stem: the Reformed churches took their pictures down about 500 years ago. Zurich in the 1520s ('Walls were whitewashed, images were removed and destroyed'), the Low Countries in 1566; many of them are still plain",
+     "result": "ok",
+     "source": "https://christianhistoryinstitute.org/magazine/article/urban-reformation-tearing-down-the-images",
+     "note": ""
+    },
+    {
+     "claim": "Stem: both point to this speech. Calvin quotes Deuteronomy 4:15 (Institutes 1.11.2), and so does Maimonides, 'For you did not see any image' (Foundations of the Torah 1:8)",
+     "result": "ok",
+     "source": "https://ccel.org/ccel/calvin/institutes/institutes.iii.xii.html",
+     "note": ""
+    },
+    {
+     "claim": "Stem: Moses was old, and the day was the day at the mountain that burned with fire (Deuteronomy 4:10-12)",
+     "result": "ok",
+     "source": "https://biblehub.com/web/deuteronomy/4.htm",
+     "note": ""
+    },
+    {
+     "claim": "Context: the quotation is the World English Bible's. The answer of Catholics and Orthodox is John of Damascus's: 'God the incorporeal and uncircumscribed was never depicted', but now he is 'seen clothed in flesh'. He quotes Deuteronomy 4:12 and 4:15 himself",
+     "result": "ok",
+     "source": "https://sourcebooks.fordham.edu/basis/johndamascus-images.asp",
+     "note": ""
+    }
+   ]
+  }
+ },
+ "unit_notes": "Four wrong choices can be defended from good sources and must go: 'warn Adam about the tree' (Condivi, Michelangelo's own pupil, read the picture so), 'stands still with his weight on one leg' (the stance is given as evidence), 'goes on with his supper' (Judas reaches for the bread or the dish), 'as he looked to those who knew him' (Orthodox teachers claim the likeness as well). Every key stands. Pages that would not open to the tool: Smarthistory, the British Museum, the Menil, Britannica; what is said of them comes from search results. The works were checked by description, and no picture was looked at. Any repaired sentence needs a fresh check."
+}
