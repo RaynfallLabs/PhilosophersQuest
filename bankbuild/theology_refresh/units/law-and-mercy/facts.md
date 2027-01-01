@@ -115,3 +115,22 @@ The woman: the trap Q1; who went first Q2; what he told her, both halves, Q3; th
 | 10 | Why a cloth? Told. Why a camel? "not to eat camels either." What is great? "justice, mercy, and faith." | Sam: he takes small care and does great harm. Fair, for the saying has to be worked out. | One: Ben (careless in the small thing, good in the great). | "punished"; "window." | Ben: the saying turned around. Leo: the speck and the beam. Max: giving to be seen. Each is from another saying, and the last two are his too. (F50, F51.) | Yes |
 
 Weakest at first and rewritten: Q1 (it asked for "the worse danger", which no reader could weigh), Q3 (a choice that the old law no longer held, which "sin no more" would answer as well), Q8 (the stem's "keeping" gave the key's "keep"; the line of the law does the pointing now, and a wrong choice has the word too), Q5 (the key was much the shortest), Q2 (a doubtful "missed the man").
+
+## Added at the revision (2027-01-01), each read on the web that day
+- F55: Augustine on the answer: "Let her, the sinner, be punished, but not by sinners"; "let the law be fulfilled, but not by the transgressors of the law." [T33] 5. He does not say that the law was set aside, that it was left to Rome, or that it was not meant for her. He does say there that Jesus turned the questioners' question back on themselves, and that he came to seek what was lost, so no choice says either.
+- F56: Augustine: when the men had gone, "she expected to be punished by Him in whom sin could not be found." [T33] 6. He names no fear that the men would come back, that others would carry out the law, or that the city would hear of it. The stem does not say that Jesus never sinned; the context gives it as what Christians believe.
+- F57: The four girls are made up for the question. Calvin's rule is F35: it bears on one who could help and does not.
+- F58: The teacher of the law to Jesus: to love God "with all the heart" and "to love his neighbor as himself, is more important than all whole burnt offerings and sacrifices." "When Jesus saw that he answered wisely," he said that he was "not far from God's Kingdom." Mark 12:32-34 [W], https://bible-api.com/mark%2012:28-34?translation=web . They are in the Temple: 11:27, 12:35.
+- F59: "Fire shall be kept burning on the altar continually; it shall not go out." Leviticus 6:13 [W], https://bible-api.com/leviticus%206:12-13?translation=web . One lamb in the morning and one at evening, every day: Numbers 28:3-4 [W], https://bible-api.com/numbers%2028:3-6?translation=web
+- F60: The prophets: "For I desire mercy, and not sacrifice; and the knowledge of God more than burnt offerings" (Hosea 6:6 [W], https://bible-api.com/hosea%206:6?translation=web); "to obey is better than sacrifice" (Samuel, 1 Samuel 15:22 [W], https://bible-api.com/1%20samuel%2015:22?translation=web). The Cambridge Bible says that the teacher gathers up their words (https://biblehub.com/commentaries/mark/12-33.htm).
+- F61: Ambrose to the judge, put right from the fact-check: "You see therefore both what power your commission gives you, and also whither mercy would lead you; you will be excused if you do it, and praised if you do it not." [AMB] He rests the power on the judge's office, and not on a law.
+
+Changed from the judge's rewrites, and why: 79ea55dcc4, "the man had gone free, and she had not" (she goes free as well); 22f3b4895b, Ana (she must not sound like a villain); 38a3a0398e, "one and the same commandment" (the teacher takes the two together as one thing, "is more important").
+
+In the retelling, of the changed questions:
+- Q1: "He never said that the law was wrong. He asked who was fit to carry it out."
+- Q2: "They had all gone, and the only one left was the one who could have thrown it."
+- Q3: "I do not condemn you. Now go, and do not do it again. You need both."
+- Q5: "Whose face is on the coin? And whose image is on you?"
+- Q7: "He asked them whether it was lawful to do good or to do harm, and he never said, or to do nothing."
+- Q9: "And the teacher said that it was worth more than everything on that altar."
