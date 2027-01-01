@@ -91,6 +91,8 @@ detail; the saints keep three lessons; the seven other old legends stay; the Bib
 - `king-david-and-his-sins`: the question on Uriah at the palace door leans on the one on what David hoped for; if one must go, drop the latter. The four
   Absalom stems hint at Nathan's warning.
 - `queen-esther`: what was done for Mordecai (nothing) is the lightest.
+- `by-the-rivers-of-babylon`: Jeremiah's burned scroll (07f33f6fde) is the lightest; the question on the wall hints at the one on what Nehemiah asked for.
+- `people-who-met-jesus`: Nicodemus (673f2d4457) is the lightest; the needle's eye (its stem) hints at the rich young man (33803b1838).
 
 ## Small wording to set right when the bank is built
 - `the-wonders-of-jesus` fd9f23e56a: "the other way round" is British; "the other way around". Look for "way round" in the whole bank.

@@ -275,6 +275,9 @@ question for BOTH before you hand in.
 - **For a Bible story, look for each wrong choice in the later Jewish and Christian tellings too** (the Greek Esther, Josephus, the Talmud and the Midrash,
   Rashi, the old commentaries). Haman's charge that the Jews paid no taxes, and Nathan's story as a reminder of David's poor days, were both offered as
   wrong, and both are old and honored readings.
+- **When the better-known half of a scene is easy to guess from the scene itself, tell it, and ask what happened next.** The stem that tells half and then asks
+  for that same half is the commonest fault in the Bible lessons: the ruined city, the perfume for a burial, the teacher who washes feet. Tell why he washed
+  them, and ask what Peter said then.
 - **Choices that answer the same question in the same shape.** If the scene is a charge, all four are charges; if it is a fear, four fears; if it is a small
   sound after great ones, four small things. The one of its own kind is the key, and everyone sees it.
 - **When a key names a motive, the stem must show that motive at work.** Gareth wanted to find out who would be his friend, and the stem spoke only of
