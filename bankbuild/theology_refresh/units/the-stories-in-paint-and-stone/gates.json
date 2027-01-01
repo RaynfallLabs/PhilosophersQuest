@@ -1,16 +1,8 @@
 {
  "kind": "final",
  "unit": [
-  "91981e560e: no scene reader has read this stem",
-  "0d00da393c: no scene reader has tried these choices: ['His hair is thick, and curls all over his head']",
-  "9638d691ef: no scene reader has read this stem",
-  "81c2f8626c: no scene reader has read this stem",
-  "ee4c41cb0e: no scene reader has read this stem",
-  "84cca1f8a1: no scene reader has tried these choices: [\"It was the color of the city's own flag, and she was its saint\"]",
-  "c208dc2633: no scene reader has tried these choices: ['It had grown very old']",
-  "7412e6135c: no scene reader has read this stem",
-  "10f1b9a2b0: no scene reader has read this stem",
-  "78e0650675: no scene reader has read this stem"
+  "4a4bf85e65: no scene reader has read this stem",
+  "ee4c41cb0e: no scene reader has tried these choices: ['She broke the wheel with the sword, and was burned to death for it']"
  ],
  "questions": {
   "91981e560e": {
@@ -29,11 +21,11 @@
    ],
    "flag": []
   },
-  "9638d691ef": {
+  "4a4bf85e65": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(153>85)"
+    "voice: too_long(161>85)"
    ],
    "flag": []
   },
@@ -94,5 +86,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 2
 }

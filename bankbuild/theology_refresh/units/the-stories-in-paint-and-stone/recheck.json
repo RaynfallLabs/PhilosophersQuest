@@ -1,0 +1,170 @@
+{
+ "unit": "the-stories-in-paint-and-stone",
+ "questions": {
+  "91981e560e": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta/storie-centrali/creazione-di-adamo.html"
+   ]
+  },
+  "0d00da393c": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+   ]
+  },
+  "84cca1f8a1": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flag_of_Florence"
+   ]
+  },
+  "c208dc2633": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.thetorah.com/article/moses-shining-or-horned-face",
+    "https://biblehub.com/web/exodus/34.htm"
+   ]
+  },
+  "7412e6135c": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://therosewindow.com/pilot/Cambridge-Kings/table.htm",
+    "https://www.gutenberg.org/cache/epub/26167/pg26167-images.html"
+   ]
+  },
+  "10f1b9a2b0": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://russianicon.com/orthodox-iconography-of-saint-nicholas-the-wonderworker/",
+    "https://grokipedia.com/page/Icon",
+    "https://www.orthodoxianewsagency.gr/?p=394033"
+   ]
+  },
+  "78e0650675": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/deuteronomy/4.htm"
+   ]
+  },
+  "4a4bf85e65": {
+   "verdict": "pass",
+   "why": "Thin: coins let fall, or a private smile, could each be the quiet sign, since the stem never said that Judas was hiding anything. It now says that only he knew whom Jesus meant, and that he was keeping it secret (John 13:22: the others were at a loss; he had told none of them). Two rivals are made plainly open, so that a man with a secret would do neither: he alone smiles, and he counts coins on the table. Judas does upset the salt by accident in the painting, so coins that fall were too near to a slip of the same kind. Six descriptions of the painting give no smile, no hidden face and no loose coins to Judas or to anyone else.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "But one of them knew already whom he meant. Judas had taken money to hand Jesus over to his enemies.",
+     "new": "Only one of them knew whom he meant. Judas had taken money to hand Jesus over to his enemies, and he was keeping it secret from the others."
+    },
+    {
+     "where": "choices",
+     "old": "He smiles to himself, while the others cry out",
+     "new": "He alone is smiling, while the others cry out"
+    },
+    {
+     "where": "choices",
+     "old": "He lets a few silver coins fall on the table",
+     "new": "He counts out a few silver coins on the table"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/john/13.htm",
+    "https://biblehub.com/web/matthew/26.htm",
+    "https://discoveringdavinci.com/works/paintings/last-supper/the-apostles.html",
+    "https://www.thecollector.com/leonardo-da-vinci-last-supper",
+    "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+    "https://grokipedia.com/page/The_Last_Supper_(Leonardo)",
+    "https://uen.pressbooks.pub/arth2720/chapter/leonardos-last-supper/",
+    "https://artsandculture.google.com/story/explore-the-last-supper-royal-academy-of-arts/IQWBB2AzvHUmKQ?hl=en"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "But one of them knew already whom he meant. Judas had taken money to hand Jesus over to his enemies.",
+     "new": "Only one of them knew whom he meant. Judas had taken money to hand Jesus over to his enemies, and he was keeping it secret from the others."
+    },
+    {
+     "where": "choices",
+     "old": "He smiles to himself, while the others cry out",
+     "new": "He alone is smiling, while the others cry out"
+    },
+    {
+     "where": "choices",
+     "old": "He lets a few silver coins fall on the table",
+     "new": "He counts out a few silver coins on the table"
+    }
+   ],
+   "was": "9638d691ef"
+  },
+  "81c2f8626c": {
+   "verdict": "pass",
+   "why": "Sound. The context now says who sees a father's hand and a mother's: Nouwen calls the softer one 'a mother's hand'.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "Nobody can be sure that Rembrandt meant it so.",
+     "new": "Henri Nouwen, a priest who wrote a whole book about the picture, was one who said so. Nobody can be sure that Rembrandt meant it."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Return_of_the_Prodigal_Son_(Rembrandt)",
+    "https://dish.andrewsullivan.com/2007/11/04/quote-for-the-2-17",
+    "https://spzh.eu/en/amp-news/91072-the-fathers-embrace-why-god-has-two-different-hands-in-rembrandts-painting"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "Nobody can be sure that Rembrandt meant it so.",
+     "new": "Henri Nouwen, a priest who wrote a whole book about the picture, was one who said so. Nobody can be sure that Rembrandt meant it."
+    }
+   ],
+   "was": "81c2f8626c"
+  },
+  "ee4c41cb0e": {
+   "verdict": "pass",
+   "why": "Thin: the stem never says that she was killed, so 'got away from the emperor' stood. Now she dies in all four, and 'often shown with the thing that killed him' settles it, for there is no fire in the picture. No telling has her burned (the wise men whom she won over were) or has her break the wheel with a sword: an angel breaks it, or a thunderbolt, or it breaks at her touch. The context now says what broke it, as the Golden Legend does.",
+   "mend": [
+    {
+     "where": "choices",
+     "old": "and got away from the emperor",
+     "new": "and was burned to death for it"
+    },
+    {
+     "where": "context",
+     "old": "and the wheel flew to pieces, so",
+     "new": "and an angel broke the wheel to pieces, so"
+    }
+   ],
+   "sources": [
+    "https://sourcebooks.web.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp",
+    "https://grokipedia.com/page/Catherine_of_Alexandria",
+    "https://en.wikipedia.org/wiki/Catherine_of_Alexandria",
+    "https://www.nationalgallery.org.uk/paintings/glossary/saint-catherine-of-alexandria",
+    "https://www.newadvent.org/cathen/03445a.htm",
+    "https://christianiconography.info/catherine.html",
+    "https://www.museothyssen.org/en/collection/artists/caravaggio/saint-catherine-alexandria",
+    "https://www.theartpostblog.com/en/?p=33021"
+   ],
+   "mended": [
+    {
+     "where": "choices",
+     "old": "and got away from the emperor",
+     "new": "and was burned to death for it"
+    },
+    {
+     "where": "context",
+     "old": "and the wheel flew to pieces, so",
+     "new": "and an angel broke the wheel to pieces, so"
+    }
+   ],
+   "was": "ee4c41cb0e"
+  }
+ }
+}
