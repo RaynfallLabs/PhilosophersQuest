@@ -1,0 +1,123 @@
+{
+ "unit": "robin-hoods-merry-men",
+ "questions": {
+  "f1b8aefb29": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: the stranger knocks Robin in: 'And tumbld him into the brook' (Child 125, st. 19); Robin owns that he has lost (st. 21). Pyle's Prologue has the same man fall in", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": ""},
+    {"claim": "They met 'in the middle of' a narrow bridge", "result": "uncertain", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": "The ballad says only 'They happend to meet on a long narrow bridge' (st. 7), and never where on it. FIX: 'met a stranger on a long, narrow bridge over a brook'."},
+    {"claim": "Neither would step back: 'And neither of them would give way' (st. 7). No reason is given there, and the stem gives none", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": ""},
+    {"claim": "Robin draws an arrow (st. 8); 'Thou talkst like a coward ... Have nought but a staff in my hand' (st. 10); Robin lays the bow by (st. 11)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": ""},
+    {"claim": "Robin 'cut a staff from an oak tree'", "result": "uncertain", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": "He 'stept to a thicket of trees, And chose him a staff of ground-oak' (st. 12): oak wood out of a thicket, with no tree cut. Small. FIX: 'went to a thicket and got himself a staff of oak'."},
+    {"claim": "They fight on the bridge (st. 13); Robin gets in the first hard blow, and the stranger says 'This must be repaid, I'll give you as good as you bring' (st. 15)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": ""},
+    {"claim": "Wrong choices: Robin wins; the bridge breaks; a draw with a handshake. None is in the ballad or in Pyle. Some modern films have Robin win, and Grokipedia says that each got one fall, or that it was a draw; no old text bears that out, and the stem names the ballad", "result": "ok", "source": "https://en.wikipedia.org/wiki/Little_John", "note": ""},
+    {"claim": "Context: the stranger laughs and asks where he is now (st. 20); Robin blows his horn and the men come (st. 22-23); they want to duck the stranger, and Robin stops them, 'He is a stout fellow, forbear' (st. 25); he offers him a place (st. 26-27)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": ""}
+   ]
+  },
+  "5d847a38b8": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: 'Tho he was calld Little, his limbs they were large, And his stature was seven foot high' (Child 125, st. 2; again st. 31, and st. 39: tall, and still called Little John)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": ""},
+    {"claim": "He gives his name as John Little (st. 28); William Stutely says 'His name shall be alterd ... And I will his godfather be' (st. 29); 'The words we'll transpose' (st. 33)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": ""},
+    {"claim": "Stem: a christening with 'plenty of strong ale', in the old ballad", "result": "uncertain", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": "At the christening the ballad has 'humming strong liquor' (st. 30, 34); 'ale' comes only in st. 37, of how the outlaws live. Ale at the christening is Pyle's. FIX: 'plenty of strong drink'."},
+    {"claim": "Context: 'The ballad calls him a pretty baby while the ale is poured'", "result": "error", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": "Nobody pours anything in the ballad: st. 30 is 'This pretty sweet babe they baptize'. The pot of ale poured over his head is Howard Pyle's (1883, Prologue, https://www.gutenberg.org/files/964/964-h/964-h.htm). FIX: 'The ballad calls him a \"pretty sweet babe\" as they christen him.'"},
+    {"claim": "Context: 'Robin's best friend and his second in command'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Little_John", "note": "'Chief lieutenant and second-in-command' is in Wikipedia and Grokipedia. 'Best friend' is in neither, except that Grokipedia says it of the Disney film. FIX: 'Little John became Robin's second in command'."},
+    {"claim": "He is in the very oldest songs: Robin Hood and the Monk (about 1450) and the Gest", "result": "ok", "source": "https://en.wikipedia.org/wiki/Robin_Hood_and_the_Monk", "note": ""},
+    {"claim": "Wrong choices: the oldest man with a long gray beard (false: 'For he was a lusty young man', st. 1); a priest (in no version; in Pyle one of the outlaws plays the priest, not he); the smallest man (false: st. 2, 31)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal125.html", "note": ""}
+   ]
+  },
+  "58ebd41234": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: 'And comming to the middle stream, There he threw Robin in: And chuse thee ... Whether thou wilt sink or swim' (Child 123 B, st. 19). Version A and Pyle have him thrown in too", "result": "ok", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": ""},
+    {"claim": "Robin had heard that the friar 'could beat him in a fight'", "result": "uncertain", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": "Will Scadlock says that he 'Will beat both him and thee' (st. 6), at a shooting match, and goes on 'Well can a strong bow draw; He will beat you and your yeomen, Set them all on a row' (st. 7). The text speaks of the bow and never of a fight. FIX: 'could beat him, and all his men too' (st. 7), with no 'in a fight'."},
+    {"claim": "He finds the friar walking by the water (st. 11), 'Broad sword and buckler by his side' (st. 12)", "result": "ok", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": ""},
+    {"claim": "The order of the crossings: 'Carry me over the water ... Or else thy life's forlorn' (st. 13); the friar does it without a word (st. 14), then makes Robin carry him (st. 15-16); Robin orders him again (st. 17); he says nothing until the middle (st. 18-19)", "result": "ok", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": ""},
+    {"claim": "Wrong choices: waits for Robin's sword; dips him as if to baptize him; turns back. In none of: ballad B, ballad A, the play of about 1560 (a summary of it), Pyle", "result": "ok", "source": "https://boldoutlaw.com/robspot/robinfriarplay.html", "note": ""},
+    {"claim": "Context: they got out and fought with swords for six hours: 'From ten oth' clock that day, Till four ith' afternoon' (st. 24), after Robin had shot all his arrows (st. 21-23)", "result": "ok", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": ""},
+    {"claim": "Context: 'Later tellers call this friar by the name that everyone knows, Friar Tuck'", "result": "uncertain", "source": "https://www.boldoutlaw.com/rhbal/bal123.html", "note": "'Later' cannot be shown. The play printed about 1560 tells this same scene and calls him Friar Tuck throughout, and the oldest copy of the ballad that we have is from the 1600s; the Percy copy, as old as any, has 'Friar Tuck' in its title. FIX: 'This ballad never gives his name, but other old tellings of the same fight call him Friar Tuck.'"}
+   ]
+  },
+  "b2148ceb46": {
+   "verdict": "error",
+   "checks": [
+    {"claim": "Key: 'Half a hundred good ban-dogs' come (Child 123 B, st. 31); 'The curtal dogs, so taught they were' (st. 34) gives 'that he had trained'. A ban-dog is a big guard dog kept tied up, such as a mastiff; two of them tear off Robin's cloak (st. 33). Version A has fifty too, Pyle four hounds", "result": "ok", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": "Ban-dog: https://en.wiktionary.org/wiki/bandog"},
+    {"claim": "Stem: six hours with swords (st. 24); three blasts asked for (st. 25) and allowed (st. 26); 'Half a hundred yeomen, with bows bent' (st. 27); three whistles asked for (st. 29) and allowed (st. 30); as many as Robin had: 'Here's for every man of thine a dog' (st. 32)", "result": "ok", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": ""},
+    {"claim": "Wrong choice: 'Monks from the abbey, with clubs'", "result": "uncertain", "source": "https://boldoutlaw.com/robspot/robinfriarplay.html", "note": "False in the ballad, which the stem names. But in the play of about 1560 no dogs come: the friar whistles up his own men, Cut and Bause, and calls for 'clubbes and staves' (the Rochester edition's note takes them for men, though the names sound like dogs; seen in a search result, for the page itself refused the fetch). They are not called monks. FIX: take out the clubs: 'Monks from the abbey, with swords'."},
+    {"claim": "Wrong choices: poor men whom he had fed; hawks. In no version found (Pyle's friar blows a hawk's whistle, and hounds come)", "result": "ok", "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm", "note": ""},
+    {"claim": "Context: the men shoot at the dogs, and the dogs catch the arrows: 'They kept their arrows in their mouth' (st. 34)", "result": "ok", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": ""},
+    {"claim": "Context: 'Robin had seen enough'", "result": "error", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": "It is the other way around. Little John shoots, 'Soon half a score of the friers dogs Lay dead upon the plain' (st. 37), and it is the FRIAR who calls a halt: 'Hold thy hand, good fellow, said the curtal frier, Thy master and I will agree' (st. 38). FIX: 'Then Little John shot ten of them, and the friar called for peace. Robin offered him gold every Sunday and new clothes on every holy day, if he would come and live with him.'"},
+    {"claim": "Context: Robin offers a gold coin (a noble) every Sunday and new clothes on holy days, 'If thou wilt go to fair Nottingham, And there remain with me' (st. 39-40)", "result": "ok", "source": "https://en.wikisource.org/wiki/Robin_Hood_and_the_Curtal_Friar", "note": "The stanzas do not name the speaker. Child's introduction gives the offer to Robin, and the words 'If thou wilt forsake fair Fountains Dale' can only be said to the friar, who has kept it for seven years (st. 41)."}
+   ]
+  },
+  "eef3457a76": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'Robin Hood pulld off the bishops coat, And put it upon Little John' (Child 138, st. 24); Little John calls the names (st. 25) and asks who gives the maid (st. 26)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal138.html", "note": "Wikipedia's page on Alan-a-Dale says that Robin himself wore the robe and married them: that is wrong, and the ballad and Wikipedia's page on the ballad both say Little John."},
+    {"claim": "Stem: 'she is now from me tane, And chosen to be an old knights delight' (st. 10); 'a wealthy knight, Which was both grave and old' (st. 18); 'The bride she shall chuse her own dear' (st. 19); 'you shall be married at this same time' (st. 22)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal138.html", "note": ""},
+    {"claim": "The bishop refuses: 'They shall be three times askt in the church, As the law is of our land' (st. 23). The banns were called three times so that anyone could name a reason against the marriage", "result": "ok", "source": "https://en.wikipedia.org/wiki/Banns_of_marriage", "note": ""},
+    {"claim": "Wrong choice: his archers take aim until the bishop gives in. Twenty-four bowmen come (st. 20-21), but no line has them aim at or threaten him; in Pyle swords are drawn, and Friar Tuck marries them", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal138.html", "note": ""},
+    {"claim": "Wrong choices: a bag of gold for the bishop (in no version; in Pyle the gold goes to the bride's father, and the bishop loses a gold chain); keeping everyone in for three days (in no version)", "result": "ok", "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm", "note": ""},
+    {"claim": "Context: 'The people began for to laugh; He askt them seven times in the church, Least three times should not be enough' (st. 25); Robin gives the bride away (st. 26); Alan had sworn to be his true servant (st. 13), and they go back to the greenwood (st. 27)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal138.html", "note": ""}
+   ]
+  },
+  "839aadf336": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: Marian is 'never mentioned in any of the earliest extant ballads'; Sidgwick's introduction says that she is not in the true ballads; her name is not found in the last two parts of the Gest", "result": "ok", "source": "https://en.wikipedia.org/wiki/Maid_Marian", "note": "Sidgwick: https://gutenberg.org/files/28744/28744-h/28744-h.htm"},
+    {"claim": "The oldest songs are more than five hundred years old (the Monk about 1450, the Potter about 1500, the Gest printed in the early 1500s, and made in the 1400s)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Robin_Hood", "note": ""},
+    {"claim": "She came from the May games, where Robin Hood was played too, and the two were joined by the 1500s", "result": "ok", "source": "https://en.wikipedia.org/wiki/Maid_Marian", "note": "Her name may come from an older French play about a shepherdess, Marion; that does not touch the key."},
+    {"claim": "The games were held every May 'to welcome the spring'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/May_Day", "note": "Wikipedia has May Day 'marking the beginning of summer'; the sources that I could open do not say spring (Britannica refused the fetch). The games also ran on into June (https://robinhoodlegend.com/festivities/). FIX: 'from the games and dances that English villages held in May, when the warm weather came'."},
+    {"claim": "Wrong choices: Little John, Will Scarlet (as Scathelocke) and the sheriff are all in the oldest songs. Friar Tuck and Alan-a-Dale are not, and are rightly not offered", "result": "ok", "source": "https://en.wikipedia.org/wiki/Robin_Hood", "note": ""},
+    {"claim": "Context: in some villages Marian was queen of the May games, and wore flowers (Grokipedia: Queen of the May, 'a garlanded figure presiding over village revels'); later writers made her Robin's love (Munday, 1598)", "result": "ok", "source": "https://grokipedia.com/page/Maid_Marian", "note": ""},
+    {"claim": "Context: Little John, Will Scarlet and the sheriff 'were in his story from the start'", "result": "uncertain", "source": "https://en.wikipedia.org/wiki/Robin_Hood", "note": "Songs of Robin Hood were sung by about 1377 (Piers Plowman), and those are lost, so nobody knows who was in them. FIX: 'are in the oldest songs that we have'."}
+   ]
+  },
+  "1c751376c3": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'When Marian did hear the voice of her love, Her self shee did quickly discover' (Child 150, st. 13). Robin's words in st. 12 are the first that either speaks in the ballad", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal150.html", "note": "He also says his own name in that call ('To range in the wood with bold Robin Hood', st. 12), but the ballad gives the voice as what she knew, and no wrong choice offers the name."},
+    {"claim": "Stem: forced to part, he goes to the greenwood (st. 6); she grieves for him (st. 7), dresses 'like a page' (st. 8), takes bow, sword and shield (st. 9); Robin 'himself had disguisd' (st. 10)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal150.html", "note": ""},
+    {"claim": "They fight 'At least an hour or more', and the blood runs from Robin's face (st. 11); he admires the page's valor (st. 10) and calls 'O hold thy hand' (st. 12)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal150.html", "note": "The same stanza says that Marian 'was wounded sore'. The stem tells only of Robin's wound; nothing in it is false."},
+    {"claim": "Wrong choices: her hair, his horn, a ring. None of the three is anywhere in the ballad", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal150.html", "note": ""},
+    {"claim": "Context: he asked the page to stop and to join his band, and not for mercy (st. 12; Wikipedia's 'asks for quarter' is wrong); she kisses him (st. 13); Little John goes to kill a deer (st. 15); the feast (st. 16)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal150.html", "note": ""},
+    {"claim": "'One of the later ballads': from the 1600s", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal150.html", "note": ""}
+   ]
+  },
+  "e2d2e43398": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'For good king Richard's sake ... I would not one penny take' (Child 151, st. 16); the feast of venison, fowl and fish (st. 20-21)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal151.html", "note": ""},
+    {"claim": "Stem: King Richard wants to see Robin and his men (st. 1); he and a dozen lords put on 'monk's weeds' (st. 2-3); Robin takes him for an abbot (st. 5) and his horse by the head (st. 6)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal151.html", "note": ""},
+    {"claim": "Robin's way of giving rich churchmen dinner and then taking their gold: the monk of St Mary's in the Gest, fourth fytte (about st. 217-247)", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": ""},
+    {"claim": "'But we are messengers from the king' (st. 7); 'For thou a traitor art' (st. 9); Robin: 'Nay, but that you are his messenger, I swear you lie in heart' (st. 9)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal151.html", "note": ""},
+    {"claim": "Wrong choices: half the gold to the king (in the Gest the halves go to the outlaws and back to the abbot; in Pyle fifty pounds are kept and fifty given back); a fight over the word; asking them to speak up for him (in the ballad it is the king who raises a pardon, st. 27). All false in this ballad", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal151.html", "note": ""},
+    {"claim": "Context: they drink the king's health (st. 22-23, the king too); after the feast and some shooting he says that he is the king (st. 31)", "result": "ok", "source": "https://www.boldoutlaw.com/rhbal/bal151.html", "note": ""}
+   ]
+  },
+  "c14504f1ce": {
+   "verdict": "uncertain",
+   "checks": [
+    {"claim": "Key: 'It was so strong a blow that he looked hard at the man's face'", "result": "uncertain", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": "The order of events is right: the blow nearly fells him, he says 'There is pith in thyn arme', and then 'Robyn behelde our comly kynge Wystly in the face' and kneels (Gest, about st. 408-410 in Sidgwick's count). The text does not say that he looked BECAUSE the blow was strong: 'so ... that' is ours. FIX: 'After that hard blow, he looked closely at the man's face, and knew him'. The context tells it rightly as it stands."},
+    {"claim": "Stem: the king in an abbot's clothes (about st. 372); whoever misses gives up his arrow and takes a blow on the head (398-400); Robin misses his last shot (403); he asks the abbot to strike (405), 'Smyte on boldely' (407)", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": ""},
+    {"claim": "The Gest is the longest of the old songs (456 stanzas)", "result": "ok", "source": "https://en.wikipedia.org/wiki/A_Gest_of_Robyn_Hode", "note": ""},
+    {"claim": "Wrong choice: the hood falls back, and he wears a crown. Not in the Gest. In Pyle the king throws back his cowl himself, after Sir Richard has known him, and there is no crown", "result": "ok", "source": "https://www.gutenberg.org/files/964/964-h/964-h.htm", "note": ""},
+    {"claim": "Wrong choice: 'The abbot would not hit him, for a king strikes no man in play'", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": "False, for he does hit him. But it sits near the text: at first he holds back, 'It falleth not for myn ordre ... To smyte no good yeman' (about st. 406), as a churchman and not as a king. Firmer: 'The abbot would not hit him at all, for a king strikes no man in play'."},
+    {"claim": "Wrong choice: a ring with the king's seal. No ring is in the Gest; the abbot had shown Robin the king's seal earlier, as a messenger, and Robin did not know him by it", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": ""},
+    {"claim": "Context: nearly knocked down; strength in that arm; he knelt, and so did all the outlaws (about st. 408-411); the king is Edward (st. 353, 384, 450); Richard came in from the 1500s on (Major 1521, Munday 1598)", "result": "ok", "source": "https://en.wikipedia.org/wiki/Robin_Hood", "note": ""}
+   ]
+  },
+  "bac6c6e773": {
+   "verdict": "ok",
+   "checks": [
+    {"claim": "Key: 'For all drede of Edwarde our kynge, Agayne wolde he not goo' (Gest, st. 450). Robin stays in the greenwood for twenty-two years. In Pyle too he goes back to the forest, but the stem names the longest of the old songs", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": ""},
+    {"claim": "The king grants mercy 'With that thou leve the grene wode ... And come home, syr, to my courte' (st. 413-415); Robin agrees (st. 416)", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": "The song has mercy for him and his men, and no word for 'everything'; 'forgave him and all his men' would be closer. Robin also says that if he does not like the king's service he will come back and shoot the deer (st. 417); the stem may leave that out, since it would tell the key."},
+    {"claim": "Twelve months and three at court (st. 433); a hundred pounds and his men's pay spent (433); only two men left (435); he watches young men shoot (436); 'Yf I dwele lenger with the kynge, Sorowe wyll me sloo' (438)", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": ""},
+    {"claim": "He asks to go to the chapel of Mary Magdalene that he made in Barnsdale (st. 440); 'Seven nyght I gyve thee leve' (443)", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": ""},
+    {"claim": "Wrong choices: back on the seventh day; a monk at the chapel; his old band led to court. In no version found", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": ""},
+    {"claim": "Context: birds singing (st. 445); a great hart shot (447); the horn, and seven score men who kneel (448-449); twenty-two years (450)", "result": "ok", "source": "https://gutenberg.org/files/28744/28744-h/28744-h.htm", "note": ""}
+   ]
+  }
+ },
+ "unit_notes": "How the ballads were read: the fetch tool would not copy a ballad out, so each line that a stem or key rests on was put to the page as an exact phrase, FOUND or NOT FOUND, with false phrases mixed in (it turned the false ones down). Lines quoted here with no other source were found in that way on the page named. Reached so: Child 117 (the Gest, in Sidgwick's edition at Gutenberg, parts 7 and 8 by phrase, part 4 by summary), 123 B (Wikisource), 125, 138, 150, 151 (boldoutlaw.com). All six were reached. Child 123 A was seen only through a summary of the Wikisource page. Sidgwick's stanza numbers can be one off from Child's. NOT reached: the text of the play of about 1560 (the Rochester/METS pages refused the fetch; known through boldoutlaw.com and a search result), and Britannica. Grokipedia is wrong on this unit in three places: one fall each on the bridge, seven dogs, and Marian known by her archery."
+}
