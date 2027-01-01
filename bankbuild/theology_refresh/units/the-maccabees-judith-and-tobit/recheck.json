@@ -1,0 +1,215 @@
+{
+ "unit": "the-maccabees-judith-and-tobit",
+ "questions": {
+  "700cac2115": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=1%20Maccabees%202%3A15-48&version=NRSVUE",
+    "https://ebible.org/eng-web/1MA02.htm"
+   ]
+  },
+  "9ba535ff34": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=Judith%207%3A1-8%3A36&version=NRSVUE"
+   ]
+  },
+  "78e72f08fc": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=Judith%2014%3A1-15%3A5&version=NRSVUE",
+    "https://www.biblegateway.com/passage/?search=Judith%207%3A1-8%3A36&version=NRSVUE"
+   ]
+  },
+  "add82feaca": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=Tobit%2012&version=NRSVUE",
+    "https://www.biblegateway.com/passage/?search=Tobit%205&version=NRSVUE"
+   ]
+  },
+  "51c38d8acc": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=Tobit%207%3A9-8%3A21&version=NRSVUE"
+   ]
+  },
+  "8556f10883": {
+   "verdict": "pass",
+   "why": "Two other reasons (God had not saved the thousand; the sin would be the king's) still fit the scene. The stem now points at the danger to come: a Sabbath every week, and soldiers who had seen that nobody would fight on it. It is told as a fact of the scene and not as the men's reason; Josephus has Mattathias say that the enemy would go on attacking on that day (Antiquities 12.6.2). \"Had seen\" and not \"knew\", since the thousand dead are what showed it. The key (2:40) draws the conclusion and does not say the sentence again. The blocked hiding places went out for room.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "They did not throw one stone, or block up the places where they were hiding, and about a thousand of them were killed.",
+     "new": "They did not throw one stone, and about a thousand of them were killed. A Sabbath comes every week, and the king's soldiers had now seen that people who kept the law would not lift a hand against them on that day."
+    },
+    {
+     "where": "question",
+     "old": "mourned for them with his men",
+     "new": "mourned for the dead with his men"
+    }
+   ],
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=1%20Maccabees%202%3A15-48&version=NRSVUE",
+    "https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XII",
+    "https://ebible.org/eng-web/2MA08.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "They did not throw one stone, or block up the places where they were hiding, and about a thousand of them were killed.",
+     "new": "They did not throw one stone, and about a thousand of them were killed. A Sabbath comes every week, and the king's soldiers had now seen that people who kept the law would not lift a hand against them on that day."
+    },
+    {
+     "where": "question",
+     "old": "mourned for them with his men",
+     "new": "mourned for the dead with his men"
+    }
+   ],
+   "was": "112ec78cd0"
+  },
+  "df7922a36f": {
+   "verdict": "pass",
+   "why": "The question is sound. Context only: Gorgias never comes back in the text; his men come out of the hills, see the smoke and flee (4:19-22).",
+   "mend": [
+    {
+     "where": "context",
+     "old": "When Gorgias came back and saw the smoke of his own camp, his men ran too, without a blow.",
+     "new": "When Gorgias's men came out of the hills and saw the smoke of their own camp, they ran too, without a blow."
+    }
+   ],
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=1%20Maccabees%204%3A1-61&version=NRSVUE"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "When Gorgias came back and saw the smoke of his own camp, his men ran too, without a blow.",
+     "new": "When Gorgias's men came out of the hills and saw the smoke of their own camp, they ran too, without a blow."
+    }
+   ],
+   "was": "df7922a36f"
+  },
+  "e837caaba5": {
+   "verdict": "pass",
+   "why": "The question is sound. Context only: Orthodox Bibles hold a third book of the Maccabees, so \"neither book\" is not exact.",
+   "mend": [
+    {
+     "where": "context",
+     "old": "is in neither book of the Maccabees.",
+     "new": "is in neither the First nor the Second Book of Maccabees."
+    }
+   ],
+   "sources": [
+    "https://grokipedia.com/page/Hanukkah",
+    "https://en.wikipedia.org/wiki/Books_of_the_Maccabees",
+    "https://www.biblegateway.com/passage/?search=1%20Maccabees%204%3A1-61&version=NRSVUE"
+   ],
+   "mended": [
+    {
+     "where": "context",
+     "old": "is in neither book of the Maccabees.",
+     "new": "is in neither the First nor the Second Book of Maccabees."
+    }
+   ],
+   "was": "e837caaba5"
+  },
+  "77ee6e1e29": {
+   "verdict": "pass",
+   "why": "The stem answered its own last question, since she waits for God to tell her. It now asks what would have to happen first, and the same four ideas are put in that form. \"In the town\" is left out of the question, since one choice is about the priests in Jerusalem. The key: 11:11-17 (God will tell her \"when they have committed their sins\"). No holy day, no open gate and no priests at prayer in Judith 11, in the Greek or in the Latin.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "What did she say that she was waiting for?",
+     "new": "What did she say would have to happen before God would give the word?"
+    },
+    {
+     "where": "choices",
+     "old": "For a friend of hers in the town to open the gate",
+     "new": "A friend of hers in the town would open the gate"
+    },
+    {
+     "where": "choices",
+     "old": "For a holy day, when their law would not let them fight",
+     "new": "A holy day would come, when their law would not let them fight"
+    },
+    {
+     "where": "choices",
+     "old": "For the people in the town to break God's law",
+     "new": "The people in the town would break God's law"
+    },
+    {
+     "where": "choices",
+     "old": "For the priests in Jerusalem to stop praying for these people",
+     "new": "The priests in Jerusalem would stop praying for these people"
+    }
+   ],
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=Judith%2011&version=NRSVUE",
+    "https://www.biblegateway.com/passage/?search=Judith%2011&version=DRA",
+    "https://ebible.org/eng-web/JDT11.htm",
+    "https://ebible.org/eng-web/JDT10.htm",
+    "https://www.biblegateway.com/passage/?search=Judith%205%3A17-6%3A13&version=NRSVUE"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "What did she say that she was waiting for?",
+     "new": "What did she say would have to happen before God would give the word?"
+    },
+    {
+     "where": "choices",
+     "old": "For a friend of hers in the town to open the gate",
+     "new": "A friend of hers in the town would open the gate"
+    },
+    {
+     "where": "choices",
+     "old": "For a holy day, when their law would not let them fight",
+     "new": "A holy day would come, when their law would not let them fight"
+    },
+    {
+     "where": "choices",
+     "old": "For the people in the town to break God's law",
+     "new": "The people in the town would break God's law"
+    },
+    {
+     "where": "choices",
+     "old": "For the priests in Jerusalem to stop praying for these people",
+     "new": "The priests in Jerusalem would stop praying for these people"
+    }
+   ],
+   "was": "73d16922ee"
+  },
+  "4720f834bf": {
+   "verdict": "pass",
+   "why": "The stem did not say where the bodies had been, so the missing bodies and the king's anger hung in the air. It now does (1:17, \"thrown out behind the wall of Nineveh\"). The text does not say who threw them there, so the king is not named as the one who did. That somebody buried them is still not said.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "put many of these captives to death. Later he had his men",
+     "new": "put many of these captives to death, and in that city their dead were thrown outside the wall and left there. Later he had his men"
+    }
+   ],
+   "sources": [
+    "https://www.biblegateway.com/passage/?search=Tobit%201%3A16-2%3A10&version=NRSVUE",
+    "https://www.biblegateway.com/passage/?search=Tobit%201&version=NABRE",
+    "https://www.biblegateway.com/passage/?search=Tobit%201%3A17-20&version=RSVCE",
+    "https://www.biblegateway.com/passage/?search=Tobit%201&version=DRA",
+    "https://ebible.org/eng-web/TOB02.htm"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "put many of these captives to death. Later he had his men",
+     "new": "put many of these captives to death, and in that city their dead were thrown outside the wall and left there. Later he had his men"
+    }
+   ],
+   "was": "8b5267360e"
+  }
+ }
+}

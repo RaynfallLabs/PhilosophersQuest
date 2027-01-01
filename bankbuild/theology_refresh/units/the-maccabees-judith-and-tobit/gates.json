@@ -1,16 +1,9 @@
 {
  "kind": "final",
  "unit": [
-  "700cac2115: no scene reader has read this stem",
-  "112ec78cd0: no scene reader has read this stem",
-  "df7922a36f: no scene reader has read this stem",
-  "e837caaba5: no scene reader has tried these choices: ['Deliverance: being saved by God from an enemy', 'Dedication: setting a thing apart for a holy use']",
-  "9ba535ff34: no scene reader has read this stem",
-  "73d16922ee: no scene reader has read this stem",
-  "78e72f08fc: no scene reader has read this stem",
-  "8b5267360e: no scene reader has read this stem",
-  "add82feaca: no scene reader has read this stem",
-  "51c38d8acc: no scene reader has read this stem"
+  "8556f10883: no scene reader has read this stem",
+  "77ee6e1e29: no scene reader has read this stem",
+  "4720f834bf: no scene reader has read this stem"
  ],
  "questions": {
   "700cac2115": {
@@ -21,11 +14,11 @@
    ],
    "flag": []
   },
-  "112ec78cd0": {
+  "8556f10883": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(143>85)"
+    "voice: too_long(163>85)"
    ],
    "flag": []
   },
@@ -53,11 +46,11 @@
    ],
    "flag": []
   },
-  "73d16922ee": {
+  "77ee6e1e29": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(157>85)"
+    "voice: too_long(162>85)"
    ],
    "flag": []
   },
@@ -69,11 +62,11 @@
    ],
    "flag": []
   },
-  "8b5267360e": {
+  "4720f834bf": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(166>85)"
+    "voice: too_long(180>85)"
    ],
    "flag": []
   },
@@ -94,5 +87,5 @@
    "flag": []
   }
  },
- "n_fail": 10
+ "n_fail": 3
 }

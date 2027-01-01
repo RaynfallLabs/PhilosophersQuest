@@ -1,0 +1,99 @@
+{
+ "unit": "what-the-parables-mean",
+ "questions": {
+  "e799e9cf3e": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/matthew/13.htm"
+   ]
+  },
+  "873faf5e44": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/matthew/13.htm",
+    "https://grokipedia.com/page/Parable_of_the_Mustard_Seed"
+   ]
+  },
+  "dadba09ff4": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/matthew/25.htm",
+    "https://biblehub.com/commentaries/matthew/25-26.htm"
+   ]
+  },
+  "5576ac3286": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/matthew/20.htm"
+   ]
+  },
+  "bf81769297": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/matthew/18.htm",
+    "https://biblehub.com/commentaries/matthew/18-35.htm"
+   ]
+  },
+  "834d8defed": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/luke/18.htm",
+    "https://biblehub.com/commentaries/luke/18-11.htm"
+   ]
+  },
+  "004a9d636c": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/luke/16.htm",
+    "https://biblehub.com/commentaries/luke/16-24.htm",
+    "https://grokipedia.com/page/Rich_man_and_Lazarus"
+   ]
+  },
+  "422043d122": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/matthew/25.htm",
+    "https://biblehub.com/commentaries/matthew/25-40.htm"
+   ]
+  },
+  "c4ea8b4757": {
+   "verdict": "pass",
+   "why": "",
+   "sources": [
+    "https://biblehub.com/web/matthew/25.htm",
+    "https://grokipedia.com/page/Parable_of_the_Ten_Virgins"
+   ]
+  },
+  "7ed653e0c1": {
+   "verdict": "pass",
+   "why": "The question is sound. Its stem had the rich man ask for \"Lazarus\", which is the clue that 004a9d636c turns on. In the text he says \"him\" here (16:27), so \"the beggar\" is as true and gives nothing away.",
+   "mend": [
+    {
+     "where": "question",
+     "old": "begged Abraham to send Lazarus to warn his five brothers",
+     "new": "asked Abraham to send the beggar to warn his five brothers"
+    }
+   ],
+   "sources": [
+    "https://biblehub.com/web/luke/16.htm",
+    "https://grokipedia.com/page/Rich_man_and_Lazarus"
+   ],
+   "mended": [
+    {
+     "where": "question",
+     "old": "begged Abraham to send Lazarus to warn his five brothers",
+     "new": "asked Abraham to send the beggar to warn his five brothers"
+    }
+   ],
+   "was": "e394d95911"
+  }
+ }
+}
