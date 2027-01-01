@@ -234,7 +234,7 @@ def test_anti_rote_lets_grade_aligned_low_tiers_ask_basics(tier, status):
     q = make_question(question="What is the chemical symbol for gold?", tier=tier)
     assert validate_anti_rote(q, subject="science").status == status
     # A bank that is not grade-aligned has no such pass at T1.
-    assert validate_anti_rote(q, subject="theology").status == GateStatus.FAIL
+    assert validate_anti_rote(q, subject="cooking").status == GateStatus.FAIL
 
 
 @pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
@@ -247,7 +247,7 @@ def test_anti_rote_philosophy_is_grade_aligned_and_names_its_thinkers(tier, stat
     who = make_question(question="Who wrote the line 'I think, therefore I am'?", tier=tier)
     assert validate_anti_rote(who, subject="philosophy").status in (GateStatus.NA, GateStatus.PASS)
     # Only philosophy: another bank's "Who wrote" still fails.
-    assert validate_anti_rote(who, subject="theology").status == GateStatus.FAIL
+    assert validate_anti_rote(who, subject="cooking").status == GateStatus.FAIL
 
 
 @pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
@@ -284,6 +284,18 @@ def test_anti_rote_history_is_grade_aligned(tier, status):
     assert validate_anti_rote(q, subject="history").status == status
     who = make_question(question="Who invented the cotton gin?", tier=4)
     assert validate_anti_rote(who, subject="history").status == GateStatus.FAIL
+
+
+@pytest.mark.parametrize("tier,status", [(1, GateStatus.NA), (2, GateStatus.NA),
+                                         (3, GateStatus.FAIL), (5, GateStatus.FAIL)])
+def test_anti_rote_theology_is_grade_aligned(tier, status):
+    """Theology is grade-aligned (2026-12-31): T1-T2 are the stories a 5th or
+    6th grader should know, and from T3 a bare lookup still fails. Theology is
+    no attribution bank: who told a story is asked with its scene."""
+    q = make_question(question="What is the name of Thor's hammer?", tier=tier)
+    assert validate_anti_rote(q, subject="theology").status == status
+    who = make_question(question="Who wrote the Divine Comedy?", tier=5)
+    assert validate_anti_rote(who, subject="theology").status == GateStatus.FAIL
 
 
 def test_anti_rote_pattern_list_in_sync_with_moral_vision_doc():

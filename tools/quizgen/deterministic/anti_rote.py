@@ -65,6 +65,7 @@ GRADE_ALIGNED_LOW_TIERS: dict[str, frozenset[int]] = {
     "geography": frozenset({1, 2}),
     "history": frozenset({1, 2}),
     "economics": frozenset({1, 2}),
+    "theology": frozenset({1, 2}),
 }
 
 # Banks whose point is attribution (who said, wrote or thought what): the
