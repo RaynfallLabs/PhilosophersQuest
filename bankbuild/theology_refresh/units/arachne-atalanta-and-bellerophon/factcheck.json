@@ -1,0 +1,512 @@
+{
+ "unit": "arachne-atalanta-and-bellerophon",
+ "questions": {
+  "67fa8cd0d9": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: be first among mortal weavers, and give way to the goddess",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.30-32: 'tibi fama petatur inter mortales faciendae maxima lanae; cede deae'."
+    },
+    {
+     "claim": "'She had no teacher, she said'",
+     "result": "error",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "Ovid does not have her say so. 6.23-25: 'scires a Pallade doctam. quod tamen ipsa negat tantaque offensa magistra \"certet\" ait \"mecum\"': she denies only that ATHENA taught her, and is offended at the thought of such a teacher. Brookes More: 'this she ever would deny'. FIX: 'The goddess had taught her nothing, she said, and Athena could come and try to beat her.' It shuts out the temple choice just as well."
+    },
+    {
+     "claim": "A poor wool dyer's daughter; nymphs of the hills and streams came to watch her",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.8-16: her father Idmon of Colophon dyed wool; her mother 'de plebe'; 'orta domo parva'. The nymphs left the vineyards of Mount Tmolus and the waters of the Pactolus."
+    },
+    {
+     "claim": "An old woman with a stick, Athena in disguise; age had taught her a few things",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.26-29: 'baculo quos sustinet'; 'seris venit usus ab annis'. Arachne answers her as a stranger (6.37-42), so she did not know her."
+    },
+    {
+     "claim": "Wrong: go to the temple and ask to be taught; weave the goddess a gift; put the loom away for a year",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "None of them is in the speech (6.28-33), nor in any other telling found (the Vatican Mythographer, Lucian, and the Attic tale of Arachne and her brother, which has no old woman)."
+    },
+    {
+     "claim": "Context: ask pardon, and Athena would give it; keep the advice for her daughters; why does she not come herself; 'the goddess was here already'",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.32-33 'veniam dabit illa roganti'; 6.39 'si qua tibi nurus est, si qua est tibi filia' (daughters, or sons' wives); 6.42-43 'cur non ipsa venit?' ... 'venit!'."
+    }
+   ]
+  },
+  "40eb2f427f": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: no fault at all, in any part of it",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.129-130: 'Non illud Pallas, non illud carpere Livor possit opus'. Brookes More: she 'could not find a fleck or flaw'."
+    },
+    {
+     "claim": "Athena's cloth: the gods on high thrones, and in the corners people punished for claiming to be their equals",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses6.html",
+     "note": "6.70-102: twelve gods; Rhodope and Haemus (took the gods' names), the Pygmy queen and Antigone of Troy (set themselves against Hera), Cinyras's daughters (Ovid does not say what they had done). Fair as a whole."
+    },
+    {
+     "claim": "Arachne's cloth: Zeus as a bull and as a swan, Poseidon as a horse, fooling women",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses6.html",
+     "note": "6.103-128: Europa, Leda; Poseidon as a bull, a ram, a horse and more."
+    },
+    {
+     "claim": "Ovid never says that Athena won",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arachne",
+     "note": "True: he names no winner. The First Vatican Mythographer, much later, does say that Arachne was beaten; the stem names Ovid, so the key is safe."
+    },
+    {
+     "claim": "Wrong: one broken thread; cheap wool; her own face on a kneeling woman",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses6.html",
+     "note": "None is in Ovid: both cloths have purple and gold thread (6.61-69), and Athena is not in Arachne's list of pictures."
+    },
+    {
+     "claim": "Context: Envy could have found nothing wrong; the goddess was angry that it was so good; she tore it up with its pictures of the gods doing wrong",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.130-131: 'doluit successu ... et rupit pictas, caelestia crimina, vestes'. Small wording, not an error: the translations say 'Envy itself' or 'even Envy' (Latin Livor is masculine), so 'Envy itself' is nearer than 'Envy herself'."
+    }
+   ]
+  },
+  "97fa5ad76d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: turned into a spider, always busy with its web",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.139-145: 'antiquas exercet aranea telas'. In the other old tellings too (the Attic tale, Lucian's Gout) she ends as a spider."
+    },
+    {
+     "claim": "Athena tore the cloth, and struck her on the head with a tool from the loom",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.131-133: the boxwood shuttle ('radium'), three or four times, on the forehead."
+    },
+    {
+     "claim": "Arachne put a noose around her own neck; Athena felt sorry for her and held her up",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.134-135: 'laqueoque animosa ligavit guttura: pendentem Pallas miserata levavit'."
+    },
+    {
+     "claim": "She would let her live, but it was still to be a punishment",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.136-138: 'vive quidem, pende tamen ... lexque eadem poenae ... dicta tuo generi serisque nepotibus esto'."
+    },
+    {
+     "claim": "Wrong: fingers of stone; made to forget weaving; a servant who wove for the gods",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Arachne",
+     "note": "None in Ovid or in any other telling found. In Ovid her fingers become the spider's legs (6.143), not stone."
+    },
+    {
+     "claim": "Context: to live and yet to hang, and all her children after her; the spider still spins her thread and works at her web",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.136-138, 144-145."
+    }
+   ]
+  },
+  "d4e63233fa": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he wanted sons, and had no use for a daughter",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "Apollodorus 3.9.2: exposed by her father 'because he desired male children'. Aelian 13.1 says the same: he wanted sons, not daughters."
+    },
+    {
+     "claim": "'her father, a Greek king'",
+     "result": "uncertain",
+     "source": "https://theoi.com/Heroine/Atalanta.html",
+     "note": "In the telling asked about (Apollodorus 3.9.2) he is Iasus, son of Lycurgus, and no old passage found calls him a king; it was his father Lycurgus who was king of Arcadia. Modern handbooks do say 'King Iasus' (Grokipedia) or 'a minor king' (Mythopedia). The key does not hang on it. FIX: 'her father had her left on a mountain to die' (drop 'a Greek king'), or 'her father, the son of a Greek king,'."
+    },
+    {
+     "claim": "She was left on a mountain",
+     "result": "ok",
+     "source": "https://theoi.com/Heroine/Atalanta.html",
+     "note": "The mountain is Aelian's (Mount Parthenion, 13.1); Apollodorus says only that she was exposed. The last sentence gives Apollodorus the reason and not the place, but it would be exact as: 'The Greek writer Apollodorus tells why her father had done it. What was his reason?'"
+    },
+    {
+     "claim": "A bear fed her; hunters found her and brought her up",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "3.9.2: 'a she bear came often and gave her suck', till hunters found her."
+    },
+    {
+     "claim": "She could outrun any man; she is the same Atalanta who hunted the boar",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "One person in Apollodorus: 3.9.2 tells of the bear, the boar hunt, the match with Peleus, and then the race, in that order. (Ovid keeps them apart: an Arcadian huntress in book 8, Schoeneus's daughter in book 10. The draft never says that Ovid's racer is the huntress, which is right.)"
+    },
+    {
+     "claim": "Some of the men thought it beneath them to hunt beside her",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus1.html",
+     "note": "1.8.2: Cepheus, Ancaeus and some others 'disdained to go hunting with a woman'."
+    },
+    {
+     "claim": "Hers was the first arrow to hit the boar",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus1.html",
+     "note": "1.8.2: Atalanta was the first to shoot it, in the back. Ovid 8.380-387 agrees: the spears of Echion and Jason miss, and her arrow draws the first blood."
+    },
+    {
+     "claim": "Wrong: a warning that she would be his death; his first child promised to a goddess; he did not believe he was her father",
+     "result": "ok",
+     "source": "https://theoi.com/Heroine/Atalanta.html",
+     "note": "No telling found has any of them. The only oracle about her is Ovid's, which she asks for herself, about marriage."
+    },
+    {
+     "claim": "Context: she found her parents again and her father wanted her to marry",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "3.9.2, after the boar hunt."
+    },
+    {
+     "claim": "Context: Meleager killed the boar and gave her the skin; his uncles took it, and he killed them",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus1.html",
+     "note": "1.8.2: the sons of Thestius, his mother's brothers. Ovid 8.425-444 names two, Plexippus and Toxeus."
+    }
+   ]
+  },
+  "ec6c857d93": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he threw down golden apples, and she left the track for them",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.664-678; so too Apollodorus 3.9.2, Hyginus 185 and Hesiod's Catalogue (the scraps quoted on theoi.com)."
+    },
+    {
+     "claim": "She set the race herself: the winner marries her, the losers die",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.568-572. In Hyginus 185 her father sets it; the stem names Ovid."
+    },
+    {
+     "claim": "She was sorry for him, and for the first time did not know whether she wanted to win",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.609-637: she doubts whether she would rather lose or win, pities his youth, and is touched by love for the first time without knowing it. 'For the first time' is a fair reading."
+    },
+    {
+     "claim": "He had seen how fast she was; Aphrodite came unseen by anyone else",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.575-590 he watches her run; 10.650 she is visible to him alone."
+    },
+    {
+     "claim": "Wrong: she stopped before the end, for she did not want him to die",
+     "result": "ok",
+     "source": "https://www.poetryintranslation.com/PITBR/Latin/Metamorph10.php",
+     "note": "The nearest of the three, but false. In Ovid she does linger beside him more than once when she could pass (10.661-662), but each time she 'left him behind against her will', and it is the apples that lose her the race. No old telling has her stop or give it up."
+    },
+    {
+     "claim": "Wrong: he called out that he loved her and she looked back; wings on his feet",
+     "result": "ok",
+     "source": "https://theoi.com/Heroine/Atalanta.html",
+     "note": "In no telling found."
+    },
+    {
+     "claim": "Context: three apples, one at a time; at the third she was unsure, and Aphrodite made her turn aside and made it heavy",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.664-678."
+    },
+    {
+     "claim": "Context: some tellers call him Melanion",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus3.html",
+     "note": "Apollodorus 3.9.2."
+    }
+   ]
+  },
+  "67a7e46e1f": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: he had gone off without giving her a word of thanks",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "10.681-683: 'nec grates inmemor egit, nec mihi tura dedit'. Hyginus 185 says the same."
+    },
+    {
+     "claim": "They lay together 'inside a holy place, the temple of another great goddess'",
+     "result": "error",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "Not in the temple. 10.691-695: 'prope templa recessus, speluncae similis ... religione sacer prisca': a dim, cave-like hollow NEAR Cybele's temple, holy from of old, where a priest had set wooden images of the old gods. Kline: 'Near the temple was a poorly lit hollow, like a cave'; Brookes More: 'Quite near the temple was a cave-like place'. FIX: 'in a holy cave close beside the temple of another great goddess'. The context line 'The temple was Cybele's' can then stay."
+    },
+    {
+     "claim": "'She made the two of them so wild with love'",
+     "result": "error",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "Ovid has the goddess angry at both ('meque ipsa exhortor in ambos', 10.685), but the longing seizes Hippomenes alone: 'intempestiva cupido occupat Hippomenen a numine concita nostro' (10.689-690). Brookes More and Kline say the same, and so does Hyginus 185. FIX: 'She filled him with so wild a longing that he and Atalanta lay in each other's arms in a holy cave close beside the temple of another great goddess.'"
+    },
+    {
+     "claim": "'The two of them set off for home'",
+     "result": "uncertain",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+     "note": "That is Hyginus 185 (he was taking her home), not Ovid, who says only that they were passing the temple in the woods and that the long journey made them wish to rest (10.686-688). The stem names Ovid. FIX: 'The two of them set off together on a long journey.'"
+    },
+    {
+     "claim": "He had prayed to Aphrodite, and she had come and shown him how",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.640-651."
+    },
+    {
+     "claim": "It was an insult to the other goddess, and she turned them both into lions",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.696-704, Cybele. Zeus does it in Apollodorus 3.9.2 and Hyginus 185; the stem names Ovid."
+    },
+    {
+     "claim": "Wrong: he said that his bride was lovelier; he told everyone that he won by speed alone; he promised a temple",
+     "result": "ok",
+     "source": "https://topostext.org/work/206",
+     "note": "None in Ovid, Hyginus or Apollodorus. Hyginus too gives only the forgotten thanks."
+    },
+    {
+     "claim": "Context: no thanks and no incense; Cybele's temple; the lions have worn her harness ever since",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.682-683; 10.696-704."
+    },
+    {
+     "claim": "Context: a god had warned her to run from marriage, or she would lose herself and still be alive",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses10.html",
+     "note": "10.564-566: 'fuge coniugis usum. nec tamen effugies teque ipsa viva carebis'. The god tells her flatly that she will not escape it; 'if she took a husband' softens that a little but is fair."
+    }
+   ]
+  },
+  "8abf36cc77": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: he set him a task that no one was likely to live through",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus2.html",
+     "note": "Apollodorus 2.3.1: he ordered him to kill the Chimera, believing that the beast would destroy him. Homer, Iliad 6.179, and every other telling send him against the Chimera."
+    },
+    {
+     "claim": "The queen wanted him, was refused, and told her husband that he had attacked her; the king believed her",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus2.html",
+     "note": "2.3.1 (Stheneboea); Iliad 6.160-166 (Anteia)."
+    },
+    {
+     "claim": "No man might kill a guest who had eaten at his table: the first king",
+     "result": "ok",
+     "source": "https://theoi.com/Text/DiodorusSiculus6.html",
+     "note": "Old and well attested: Diodorus, book 6 (first century BC), says that Proetus was 'unwilling to slay his guest'; Homer, Iliad 6.167, that 'his soul had awe of that'; Tzetzes gives the rule about those who have eaten together."
+    },
+    {
+     "claim": "'Now the custom held him back too': the king of Lycia",
+     "result": "uncertain",
+     "source": "https://topostext.org/work/860",
+     "note": "Of the texts read, only John Tzetzes (on Lycophron 17, twelfth century) says this: he 'too could not kill him because they had eaten together'. Homer and Apollodorus give no reason; Diodorus says only that he was unwilling; Hyginus (Fabulae 57) says that he admired the young man too much. Modern handbooks tell it Tzetzes's way without naming him. The stem gives it as plain fact. The key is safe in every version. FIX, if wanted: 'Now, says John Tzetzes, a Greek scholar of the Middle Ages, the custom held him back too.'"
+    },
+    {
+     "claim": "The letter was folded shut and asked for the death of its bearer; the king was the queen's father, in Lycia",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad6.html",
+     "note": "Iliad 6.168-170, 'graving in a folded tablet many signs and deadly'; Apollodorus 2.3.1 says outright that it asked for his death. That Bellerophon did not know is not in the texts, and the stem rightly does not say it."
+    },
+    {
+     "claim": "He feasted him for nine days before he read it",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad6.html",
+     "note": "6.174-177: nine days and nine oxen, and on the tenth day he asked for the token. So too Tzetzes."
+    },
+    {
+     "claim": "Wrong: sent on to a third king; sent home in a ship made to sink; the letter burned and he was told to leave",
+     "result": "ok",
+     "source": "https://www.theoi.com/Heros/Bellerophontes.html",
+     "note": "In no telling found (Homer, Apollodorus, Diodorus, Hyginus, Tzetzes)."
+    },
+    {
+     "claim": "Context: the Chimera breathed fire; one enemy after another; the king showed him the letter and gave him his daughter",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus2.html",
+     "note": "2.3.1-2: the Solymi, the Amazons, an ambush; then he wondered at his strength, showed him the letter and gave him Philonoe."
+    }
+   ]
+  },
+  "3a5e89737d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the lead melted in her fire and killed her from inside",
+     "result": "ok",
+     "source": "https://topostext.org/work/860",
+     "note": "Tzetzes on Lycophron 17: he put lead on his spear and thrust it into her fire-breathing mouth, 'the heat melted the lead and killed her'. The Dictionary of Greek and Roman Biography (theoi.com) tells it from Tzetzes in the same way."
+    },
+    {
+     "claim": "John Tzetzes is the right name for the lead",
+     "result": "ok",
+     "source": "https://www.theoi.com/Ther/Khimaira.html",
+     "note": "Homer, Hesiod, Pindar, Apollodorus and Hyginus have no lead. It is also cited from Eustathius on Homer, of the same century. Wikipedia's note adds Pseudo-Nonnus (sixth century), but that note is flagged there as doubtful and no text of his could be read. The stem does not call Tzetzes the first, so it stands. Grokipedia's 'lead-tipped arrows' in Apollodorus 2.3.2 are not in Apollodorus."
+    },
+    {
+     "claim": "She: a lion in front, a snake behind, a goat's head from the middle of her back; she breathed fire",
+     "result": "ok",
+     "source": "https://www.theoi.com/Ther/Khimaira.html",
+     "note": "Homer, Iliad 6.181-182; Hesiod, Theogony 319-325 (three heads); Apollodorus 2.3.1, where the middle head is the goat's and breathes the fire. Tzetzes speaks only of her fire-breathing mouth, as the stem does."
+    },
+    {
+     "claim": "Bellerophon had caught Pegasus and came at her from the sky",
+     "result": "ok",
+     "source": "https://www.theoi.com/Ther/HipposPegasos.html",
+     "note": "Pindar, Olympian 13 (Athena's bridle; he kills the Chimera from the air); Apollodorus 2.3.2."
+    },
+    {
+     "claim": "Wrong: it weighed down her head; it broke her teeth; it kept her fire off the spear",
+     "result": "ok",
+     "source": "https://topostext.org/work/860",
+     "note": "None in any telling. Modern books add that the lead choked her; that is not offered."
+    },
+    {
+     "claim": "Context: lead melts at a low heat, for a metal",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Lead",
+     "note": "327.5 C, 'relatively low' among metals. 'Soft and heavy' in the stem is right too."
+    },
+    {
+     "claim": "Context: in Apollodorus he shoots her from high in the air",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Apollodorus2.html",
+     "note": "2.3.2."
+    },
+    {
+     "claim": "Context: a foolish dream that can never come true is called a chimera",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/chimera",
+     "note": "'A foolish, incongruous, or vain thought'."
+    }
+   ]
+  },
+  "49c7d6e4e6": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he sent a fly to sting the horse, and it threw its rider",
+     "result": "ok",
+     "source": "https://topostext.org/work/860",
+     "note": "Tzetzes on Lycophron 17: Zeus, 'by sending a gadfly to this horse', threw him to the ground."
+    },
+    {
+     "claim": "John Tzetzes as the named teller",
+     "result": "ok",
+     "source": "https://chs.harvard.edu/qp-edward-lowry-iliad-6-201-did-bellerophon-wander-blindly/",
+     "note": "True, but he is not the oldest. The old notes on Homer (the B scholia on Iliad 6.155) already have Zeus send the gadfly, and the notes on Pindar are cited for it too. Pindar himself (Isthmian 7.44-47) has no fly and no act of Zeus: Pegasus throws his master. Tzetzes remains the best name here, since it is he who says that the fall left him blind. If wanted, the context could say: 'Older Greek notes on Homer tell of the fly too.'"
+    },
+    {
+     "claim": "Wrong: he struck the rider off with a thunderbolt",
+     "result": "ok",
+     "source": "https://www.theoi.com/Ther/HipposPegasos.html",
+     "note": "No old telling found has it: not Pindar, Hyginus (Astronomica 2.18: he looked down, took fright and fell), Nonnus (11.142; 28.167), the notes on Homer, or Tzetzes. The thunderbolt belongs to Pegasus afterward, who carries it for Zeus (Hesiod, Theogony 285-286). Of Euripides's lost Bellerophon only pieces are left."
+    },
+    {
+     "claim": "Wrong: the eagle tore the reins away; he took the horse's wings",
+     "result": "ok",
+     "source": "https://www.theoi.com/Ther/HipposPegasos.html",
+     "note": "In no telling found."
+    },
+    {
+     "claim": "He had won every fight, had a king's daughter for his wife, and grew too bold",
+     "result": "ok",
+     "source": "https://topostext.org/work/860",
+     "note": "Tzetzes: carried away by his success, he tried to ride up into the sky. That he was making for the home of the gods is Pindar's (Isthmian 7)."
+    },
+    {
+     "claim": "Context: a gadfly; blinded by the fall; he wandered over the plain where he landed",
+     "result": "ok",
+     "source": "https://chs.harvard.edu/qp-edward-lowry-iliad-6-201-did-bellerophon-wander-blindly/",
+     "note": "Tzetzes says blind; the B scholia say lame or maimed; Hyginus, Fabulae 57, a hip out of joint."
+    },
+    {
+     "claim": "Context: Homer does not tell of the ride, but has him end his days alone",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomerIliad6.html",
+     "note": "6.200-202: 'shunning the paths of men'. Homer never names Pegasus."
+    },
+    {
+     "claim": "Context: Pegasus went to live with Zeus",
+     "result": "ok",
+     "source": "https://www.theoi.com/Ther/HipposPegasos.html",
+     "note": "Hesiod, Theogony 284-286."
+    }
+   ]
+  },
+  "1f06b8397d": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: a rock on a mountain, with water always running over it",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.301-312: 'saxum est ... fixa cacumine montis liquitur, et lacrimas etiam nunc marmora manant'. A stone on Mount Sipylus in Homer (Iliad 24.614-617), Apollodorus 3.5.6, Hyginus 9 and Pausanias too."
+    },
+    {
+     "claim": "The women of Thebes burned incense to Leto and her two; Niobe, their queen, told them to stop; Leto had only two",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.157-202."
+    },
+    {
+     "claim": "Apollo and Artemis killed all her children with their arrows",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses6.html",
+     "note": "6.204-301. Ovid names Apollo for the sons and does not say who shot the daughters, but both gods fly down together (6.215-217). Homer: Apollo the sons, Artemis the daughters. Apollodorus spares one or two; the stem names Ovid."
+    },
+    {
+     "claim": "She sat down among the dead and did not get up again; she is weeping still",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.301-303 'orba resedit exanimes inter natos'; 6.310 'flet tamen'."
+    },
+    {
+     "claim": "Wrong: a spring, a gray bird, a tree",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Niobe",
+     "note": "No telling makes her any of these. The bird in that family is Aedon, her husband's brother's wife (the nightingale)."
+    },
+    {
+     "claim": "Context: a wind carried her to her own country and set her on a mountaintop",
+     "result": "ok",
+     "source": "https://www.thelatinlibrary.com/ovid/ovid.met6.shtml",
+     "note": "6.310-312."
+    },
+    {
+     "claim": "Context: Pausanias climbed up; near by only a rock, farther off a woman in tears with her head bowed",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/Pausanias1B.html",
+     "note": "1.21.3."
+    }
+   ]
+  }
+ },
+ "unit_notes": "No key is wrong, and no wrong choice is true in any old telling found. Two stems say something that Ovid, whom they name, does not: Arachne denies only that Athena taught her (67fa8cd0d9); and the two lovers lie in a holy cave near Cybele's temple, not in it, with the longing sent to Hippomenes alone (67a7e46e1f). Both 'uncertain' verdicts are on a detail of the stem with a one-clause fix. Fly and lead: the fly is older than Tzetzes (the B scholia on Iliad 6.155, as reported by Edward Lowry, Center for Hellenic Studies); the lead was found in no older text that could be read. A scholion naming Asclepiades for the ride was not readable, so nothing rests on it. Tzetzes was read in ToposText's machine translation; the Dictionary of Greek and Roman Biography agrees with it on both points. The facts sheet's line that the custom 'held the king of Lycia too' rests on Tzetzes alone among the old texts read."
+}
