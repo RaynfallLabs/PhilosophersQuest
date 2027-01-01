@@ -1,0 +1,596 @@
+{
+ "unit": "faust",
+ "questions": {
+  "af1bcfc652": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: 'Learn from him how to bear it like a man'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "IN BOTH FORMS (1604 and 1616), same words: 'What, is great Mephistophilis so passionate / For being deprived of the joys of heaven? / Learn thou of Faustus manly fortitude, / And scorn those joys thou never shalt possess.'"
+    },
+    {
+     "claim": "The order of the talk",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'This word \"damnation\" terrifies not him' (1616: 'not me') comes FIRST; then 'Tell me what is that Lucifer thy lord?', 'Was not that Lucifer an angel once?', 'And what are you that live with Lucifer?', 'Where are you damn'd?', 'How comes it, then, that thou art out of hell?', the answer, and then Faustus's retort. So 'as he had just said himself' is right, some lines before."
+    },
+    {
+     "claim": "What else he tells Mephistopheles in the same breath: does it make a wrong choice right?",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "NO. The next words are 'Go bear these tidings to great Lucifer: ... Say, he surrenders up to him his soul, / So he will spare him four and twenty years ... Go and return to mighty Lucifer, / And meet me in my study at midnight.' He does send the devil to Lucifer with a message, but the price in it IS a soul, so 'Ask Lucifer to take another price than a soul' is the very opposite. Keep the word 'another'. No wrong choice may ever say 'go back to Lucifer'."
+    },
+    {
+     "claim": "Wrong: 'Stop pretending' / 'Go back to God with him'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "Neither is said. He asks why so great a devil is so 'passionate' (moved), which takes the grief for real."
+    },
+    {
+     "claim": "Quotations: 'How comes it, then, that thou art out of hell?'; 'Why, this is hell, nor am I out of it'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "Word for word in both."
+    },
+    {
+     "claim": "He had seen the face of God and known the joys of Heaven; ten thousand hells; 'for they struck him with terror'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'Think'st thou that I, who saw the face of God ... Am not tormented with ten thousand hells'; 'O, Faustus, leave these frivolous demands, / Which strike a terror to my fainting soul!' In both."
+    },
+    {
+     "claim": "He had been an angel; he and Lucifer turned against God and were thrown down",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'Unhappy spirits that fell with Lucifer, / Conspir'd against our God with Lucifer'; Lucifer 'by aspiring pride and insolence; / For which God threw him from the face of heaven'."
+    },
+    {
+     "claim": "He had called up this devil by magic, and was ready to give himself to Hell",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt",
+     "note": "The devil says that the conjuring was only the occasion ('I came hither of mine own accord ... That was the cause, but yet per accidens'), which does not make the stem false. 'There is no chief but only Belzebub; / To whom Faustus doth dedicate himself.'"
+    },
+    {
+     "claim": "Written about 1592",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Doctor_Faustus_(play) ; https://en.wikipedia.org/wiki/Doctor_Faustus_(play)",
+     "note": "Grokipedia 'around 1592' (1588 to 1593); Wikipedia '1592 or 1593'."
+    },
+    {
+     "claim": "Context: the offer for twenty-four years; Hell a fable; 'Ay, think so still, till experience change thy mind'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "In both (1604 'Come, I think hell's a fable'; 1616 'I think hell's a fable'). It follows the signing."
+    }
+   ]
+  },
+  "bf7f9cf0bc": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'Was not his soul his own?'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "IN BOTH FORMS: 'Why shouldst thou not? is not thy soul thine own? / Then write again, FAUSTUS GIVES TO THEE HIS SOUL.' (Gutenberg's 1604 has the misprint 'shine own'.)"
+    },
+    {
+     "claim": "His questions in order",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "(1) 'What might the staying of my blood portend?' (2) 'Is it unwilling I should write this bill?' (3) 'Why streams it not, that I may write afresh?' (4) 'FAUSTUS GIVES TO THEE HIS SOUL: ah, there it stay'd!' (5) 'Why shouldst thou not?' (6) 'is not thy soul thine own?' The stem keeps the order and leaves out only (3)."
+    },
+    {
+     "claim": "'A deed of gift'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "Said twice: 'And write a deed of gift with thine own blood; / For that security craves great Lucifer. / If thou deny it, I will back to hell', and 'Write it in manner of a deed of gift'. Faustus uses the words too when he hands it over (1604)."
+    },
+    {
+     "claim": "Wrong: 'Had he not promised his soul already?'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "NEAR THE TEXT, though not as his answer to the blood. At the start of this same scene Faustus says to the devil: 'Already Faustus hath hazarded that for thee' (in both), and the devil answers 'But thou must bequeath it solemnly'. The stem itself half grants it ('would not take his word for it'). A reader who knows the scene can defend it. FIX: put another in its place, for instance 'Who would ever come to know of it?', for which I found no line in the scene."
+    },
+    {
+     "claim": "Wrong: 'Was it not only blood?' / 'Would he not have years to be sorry in?'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "Neither stands in the scene, in either form."
+    },
+    {
+     "claim": "'And he wrote on'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "He says 'Then write again', but he cannot until the fire comes: 'So, now the blood begins to clear again; / Now will I make an end immediately. [Writes.]' (1604). The context tells of the coals, so stem and context do not quite fit. FIX: 'It was enough for him, and he made up his mind to go on.'"
+    },
+    {
+     "claim": "Context: 'devils came in with a crown and rich clothes'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "WRONG in a small thing: 'DEVILS, who give CROWNS and rich apparel to FAUSTUS, dance, and then depart' (1604); 'giving crowns and rich apparel' (1616). FIX: 'Then devils came in with crowns and rich clothes for him'."
+    },
+    {
+     "claim": "Context: the coals, 'Homo, fuge', the order, and handing the paper over",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "Coals; he finishes ('this bill is ended'); 'Homo, fuge: whither should I fly?'; 'I'll fetch him somewhat to delight his mind'; the devils; then 'receive this scroll'. 'Homo, fuge' is 'Man, flee'."
+    },
+    {
+     "claim": "He had told himself that it was no use to think of Heaven",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'What boots it, then, to think of God or heaven? / Away with such vain fancies, and despair', alone, before the devil comes in."
+    }
+   ]
+  },
+  "9a041de0ad": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: who had made the world",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "IN BOTH FORMS. 'Well, I am answered. Tell me who made the world?' (1616 'Now tell me who made the world?')"
+    },
+    {
+     "claim": "The order, and the words",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'I will not.' / 'Sweet Mephistophilis, tell me.' / 'Move me not, for I will not tell thee.' / 'Villain, have I not bound thee to tell me any thing?' / 'Ay, that is not against our kingdom; but this is. Think thou on hell, Faustus, for thou art damned.' / 'Think, Faustus, upon God that made the world.' / 'Remember this.' [Exit.] The stem has it all in this order. THE QUOTATION 'Move me not, for I will not tell thee' is the 1604 form only; 1616 has 'Move me not, Faustus.'"
+    },
+    {
+     "claim": "What he had asked before, and the servant",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "How many heavens there are above the moon, whether they are one globe, whether the planets have one motion. 'These slender trifles Wagner can decide' (1616 'questions'). A few more questions on the spheres and eclipses come between this and 'who made the world', and the stem does not say otherwise."
+    },
+    {
+     "claim": "That the devil must tell him whatever he asked was in the bargain",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "In the offer to Lucifer, 'To tell me whatsoever I demand'. The written articles say only 'do for him, and bring him whatsoever'; but Faustus says 'have I not bound thee to tell me any thing?' and the devil says 'Ay'."
+    },
+    {
+     "claim": "Wrong: the world's end / where Hell was / what the devils feared",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "None is asked here. Where Hell is he did ask, just after the signing, and was told at length ('Under the heavens ... where we are is hell'); there the devil himself says 'when all the world dissolves'. So both are things that a devil does tell him."
+    },
+    {
+     "claim": "Context",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'Remember this' and the exit are in both. 'For he had known it all along' is a fair reading: he says it himself in the next breath."
+    }
+   ]
+  },
+  "32aa31221c": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: to torment the old man as hard as Hell could",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "IN BOTH FORMS: 'Torment, sweet friend, that base and crooked age, / That durst dissuade me from thy Lucifer, / With greatest torments that our hell affords.' (1616 'that base and aged man'.)"
+    },
+    {
+     "claim": "The order: angel and vial, comfort, left alone, the threat, signing again, the request",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "As in the stem, in both. 'I see an angel hovers o'er thy head, / And, with a vial full of precious grace, / Offers to pour the same into thy soul'; 'Leave me a while to ponder on my sins'; the old man goes 'with heavy cheer' (1616 'with grief of heart'); 'I do repent; and yet I do despair'; 'Thou traitor, Faustus, I arrest thy soul'; 'Revolt, or I'll in piece-meal tear thy flesh'; 'with my blood again I will confirm / My former vow'; 'Do it, then, quickly, with unfeigned heart'; 'Torment, sweet friend'."
+    },
+    {
+     "claim": "'Faustus begged his pardon'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "WRONG by a little: he does not ask the devil's own pardon. 'Sweet Mephistophilis, entreat thy LORD / To pardon my unjust presumption' (1616 adds 'I do repent I e'er offended him'). FIX: 'Faustus begged for Lucifer's pardon, and said that he would sign again in blood.'"
+    },
+    {
+     "claim": "'Friend' to the old man, and 'sweet friend' to the devil",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "1616 'O friend, I feel thy words to comfort my distressed soul'; 1604 'Ah, my SWEET friend'. So in the 1604 form both of them are 'sweet friend', about twenty lines apart, which is stronger still: the stem may say 'my sweet friend' of the old man if the lead likes. 'Now it was the devil whom' is right either way."
+    },
+    {
+     "claim": "'It was not too late'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "Not his words but their sense: 'Then call for mercy, and avoid despair'; in 1616 repentance will 'come too late' only if sin grows into nature. (The good angel's 'Never too late' is in another scene.)"
+    },
+    {
+     "claim": "That it was the time's end",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'Faustus, come; thine hour is almost come.'"
+    },
+    {
+     "claim": "The dagger left out",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "The devil gives him a dagger just before the vision of the angel. Leaving it out tells nothing false."
+    },
+    {
+     "claim": "Wrong: in peace / sign a paper / no angel",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "None is asked. The devil's reply ('I cannot touch his soul') shuts out the second."
+    },
+    {
+     "claim": "Context: 'His faith is great; I cannot touch his soul'; Helen; the serpent that tempted Eve",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "All in both. Helen 'may extinguish clean / Those thoughts that do dissuade me from my vow'. To the scholars: 'the serpent that tempted Eve may be saved, but not Faustus.' In 1604 the old man comes back after Helen, is set upon by devils, and defies them; in 1616 he does not come back."
+    }
+   ]
+  },
+  "eaf62b0969": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: when animals die nothing of them is left to suffer",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "IN BOTH FORMS: 'all beasts are happy, / For, when they die, / Their souls are soon dissolv'd in elements; / But mine must live still to be plagu'd in hell.'"
+    },
+    {
+     "claim": "Is 'they do not know', or anything of the kind, said too?",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "NO. I followed the speech line by line in both forms. He gives one reason, and it begins with 'For'. Nothing about what animals know, want or promise."
+    },
+    {
+     "claim": "The stars and midnight",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'Stand still, you ever-moving spheres of heaven, / That time may cease, and midnight never come'; 'The stars move still, time runs' ('still' meaning always)."
+    },
+    {
+     "claim": "A thousand years, a hundred thousand; no end; no soul",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'Let Faustus live in hell a thousand years, / A hundred thousand, and at last be sav'd! / O, no end is limited to damned souls! / Why wert thou not a creature wanting soul?' This comes after the half hour has struck, and the beasts come straight after it: the stem's order is right."
+    },
+    {
+     "claim": "'A sound magician is a mighty god'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt",
+     "note": "THE 1604 FORM ONLY; 1616 has 'A sound magician is a demigod'. 'Yet art thou still but Faustus, and a man' is in both."
+    },
+    {
+     "claim": "Context: emperor of the world; grapes; the horse; the books",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "'By him I'll be great emperor of the world' (both). Ripe grapes in January for the Duchess of Vanholt (both). The horse in the water, and the buyer left on 'a bottle of hay' (both). 'I'll burn my books!' after the stroke of twelve (both)."
+    }
+   ]
+  },
+  "bdab3c85f8": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'Beg a moment to stay, because it was so beautiful'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt ; https://www.gutenberg.org/cache/epub/14591/pg14591.txt",
+     "note": "'Werd ich zum Augenblicke sagen: / Verweile doch! du bist so schön! / Dann magst du mich in Fesseln schlagen, / Dann will ich gern zugrunde gehn!' Swanwick 'Linger awhile! so fair thou art!'; Taylor 'Ah, still delay - thou art so fair!'"
+    },
+    {
+     "claim": "What he says first, and the other ways to lose",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "HE NAMES THREE OTHER WAYS, just before the bet: 'Werd ich beruhigt je mich auf ein Faulbett legen' (lying down content on a bed of ease); 'Kannst du mich schmeichelnd je belügen, / Dass ich mir selbst gefallen mag' (being flattered until he is pleased with himself); 'Kannst du mich mit Genuss betrügen' (being fooled with pleasure). Then 'Die Wette biet ich!', 'Topp!', 'Und Schlag auf Schlag!', and only then the moment that is to stay. None of the three wrong choices is one of these, so there is NO SECOND KEY as the choices now stand. But the stem asks as if there were one way. FIX: 'In the words that everyone remembers, what would Faust have to do before the devil could say that he had won?' No choice may ever speak of rest, flattery or pleasure."
+    },
+    {
+     "claim": "Wrong: a little more time / God's help / a girl's love",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "None is a term. A girl is on his own list of worthless gifts ('Ein Mädchen, das an meiner Brust / Mit Äugeln schon dem Nachbar sich verbindet')."
+    },
+    {
+     "claim": "No number of years was set",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "None is named. The term is 'hier' (here, in this life) against 'drüben' (over there)."
+    },
+    {
+     "claim": "They shook on it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.dwds.de/wb/topp",
+     "note": "No stage direction, but the words are those of a handshake: DWDS on 'topp': 'Bekräftigung bei einer mit Handschlag besiegelten Abmachung'. 'Schlag auf Schlag' follows."
+    },
+    {
+     "claim": "He did not sell his soul; he signs with a drop of blood",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+     "note": "The soul is not named in the terms: the devil says 'Wenn wir uns drüben wiederfinden, / So sollst du mir das Gleiche tun', and Faust offers the bet instead. He DOES sign: 'Du unterzeichnest dich mit einem Tröpfchen Blut.' Better told than hidden: add to the context 'He did sign his name to it, with a drop of blood.' (In Part II the devil claims 'die hohe Seele, die sich mir verpfändet', the soul pledged to him.)"
+    },
+    {
+     "claim": "'Faust was sure that he could not lose'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "Not in so many words. It is fair from 'Was willst du armer Teufel geben?' and 'Ich habe mich nicht freventlich vermessen' (I have not boasted rashly)."
+    },
+    {
+     "claim": "Law, medicine, philosophy and religion; no wiser; the gold; the life after this",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+     "note": "'Philosophie, Juristerei und Medizin, / Und leider auch Theologie'; 'so klug als wie zuvor'; 'rotes Gold, das ohne Rast, / Quecksilber gleich, dir in der Hand zerrinnt'; 'Das Drüben kann mich wenig kümmern'."
+    },
+    {
+     "claim": "The old tale: twenty-four years",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Faust",
+     "note": "'24 years' of service."
+    },
+    {
+     "claim": "Context: new land 'for many thousands of people'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/2230/pg2230.txt ; https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VI",
+     "note": "WRONG: 'Eröffn' ich Räume vielen MILLIONEN'; Taylor 'To many millions let me furnish soil'. FIX: 'for many millions of people'. The same slip stands in facts.md (F24) and in spare 1."
+    },
+    {
+     "claim": "Context: his last words, and that readers argue",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2230/pg2230.txt ; https://www.cambridge.org/core/journals/pmla/article/fausts-pact-with-the-devil/288320956550DEEB89C425F082C643C6",
+     "note": "'Zum Augenblicke dürft' ich sagen: / Verweile doch, du bist so schön!' ('might' is right), then 'Geniess' ich jetzt den höchsten Augenblick', and he dies. Steinhauer, PMLA 1956: critical opinion on who won 'has been sharply divided'. Blind: Care, in the scene before."
+    }
+   ]
+  },
+  "5284396c83": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: 'They soon want only to rest, and he stirs them up'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt ; https://www.gutenberg.org/cache/epub/14591/pg14591.txt",
+     "note": "'Des Menschen Tätigkeit kann allzu leicht erschlaffen, / Er liebt sich bald die unbedingte Ruh; / Drum geb ich gern ihm den Gesellen zu, / Der reizt und wirkt und muss als Teufel schaffen.' Taylor 'Unqualified repose he learns to crave; / Whence, willingly, the comrade him I gave'. Hayward 'Man's activity is all too prone to slumber ... I am therefore glad to give him a companion.'"
+    },
+    {
+     "claim": "'... and he did not hold it against them'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "NOT IN THE TEXT. God says one line, 'Es irrt der Mensch, solang er strebt' (Swanwick 'Man still must err, while he doth strive'; Hayward 'Man is liable to error, whilst he is striving'), and nothing about holding it against anyone. It is also the clause that closing.md leans on. FIX, with what God does say, and in its order: 'Faust served him in confusion now, said God, but he would soon lead him into the light, just as a gardener can tell by the green leaves that there will be fruit. People go wrong as long as they strive, he said.' ('Wenn er mir auch nur verworren dient, / So werd ich ihn bald in die Klarheit führen', as Gutenberg prints it; Swanwick 'Though in perplexity he serves me now, / I soon will lead him where more light appears'.)"
+    },
+    {
+     "claim": "'In the first scene'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "Two pieces stand before it: the 'Zueignung' (a poem) and the 'Vorspiel auf dem Theater' (a talk between the manager, the poet and the clown). Wikipedia does call Heaven the first setting. FIX: 'Before the story itself begins, God and the devil talked about Faust in Heaven.'"
+    },
+    {
+     "claim": "The order of the scene",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+     "note": "Faust never content ('alle Näh und alle Ferne / Befriedigt nicht die tiefbewegte Brust'); into the light; the gardener; the devil offers a bet; leave as long as Faust lives; man errs as he strives; 'es sei dir überlassen'; he must stand ashamed and own it; never hated; of the spirits that deny the rogue troubles God least; man goes slack. The stem puts the leave after 'People go wrong', where God gives it the second time: right."
+    },
+    {
+     "claim": "'A good man knows the right way, even in the dark'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt ; https://www.gutenberg.org/cache/epub/14591/pg14591.txt",
+     "note": "'Ein guter Mensch in seinem dunklen Drange / Ist sich des rechten Weges wohl bewusst' (in his dark urge). Swanwick 'in his darkest aberration'; Taylor 'through obscurest aspiration'. A fair plain telling; 'even when he is groping in the dark' is nearer."
+    },
+    {
+     "claim": "The quotation at the start, and the riddle",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/14591/pg14591.txt ; https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "Taylor, word for word. 'Ein Teil von jener Kraft, / Die stets das Böse will und stets das Gute schafft.' 'Was ist mit diesem Rätselwort gemeint?'"
+    },
+    {
+     "claim": "Wrong: proud / forget to pray / tested",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "God gives one reason only. The nearest is the devil's own boast that Faust shall eat dust 'und mit Lust', which is his wish and not the good that God sees in him."
+    },
+    {
+     "claim": "Context: 'The devil complains of it himself'",
+     "result": "uncertain",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/14591/pg14591.txt",
+     "note": "The 'it' points at the wrong thing: just before stands God's gift of a companion, and the devil does not complain of that. He complains that his destroying comes to nothing: with waves, storms, shaking and fire, sea and land are quiet in the end; 'Wie viele hab ich schon begraben! / Und immer zirkuliert ein neues, frisches Blut.' FIX: 'The devil himself complains that his own work comes to nothing. He has buried people without number, he has tried storm and flood and fire, and fresh young blood keeps coming.'"
+    },
+    {
+     "claim": "Context: 'stirs, excites, and must, as devil, work'; Goethe on the Book of Job",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3023/pg3023.txt ; https://www.walden.org/sub-work/mfuller-conversations-with-goethe-1839-part-3/",
+     "note": "Swanwick word for word. To Eckermann, 18 January 1825: 'no fault to be found' with the likeness between the prologue of his Faust and 'that to the history of Job'."
+    }
+   ]
+  },
+  "7f1e1b47ac": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: gave herself to God to judge, and shrank from Faust",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt ; https://www.gutenberg.org/cache/epub/14591/pg14591.txt",
+     "note": "'Gericht Gottes! dir hab ich mich übergeben!' ... 'Heinrich! Mir graut's vor dir.' Swanwick 'Judgment of God! To thee my soul I give!' and 'Henry! I shudder now to look on thee!'; Taylor 'Judgment of God! myself to thee I give' and 'Henry! I shudder to think of thee.'"
+    },
+    {
+     "claim": "What she says at the sight of the devil, and after it",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "'Was steigt aus dem Boden herauf? / Der! der! Schick ihn fort! / Was will der an dem heiligen Ort? / Er will mich!' - Faust 'Du sollst leben!' - 'Gericht Gottes! dir hab ich mich übergeben!' - the devil to Faust 'Komm! komm! Ich lasse dich mit ihr im Stich.' - 'Dein bin ich, Vater! Rette mich! / Ihr Engel! Ihr heiligen Scharen, / Lagert euch umher, mich zu bewahren! / Heinrich! Mir graut's vor dir.' She also says 'Send him away', which the stem leaves out."
+    },
+    {
+     "claim": "The order of what comes before",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+     "note": "TWO THINGS ARE OUT OF ORDER. (1) 'Bin ich doch noch so jung, so jung! / Und soll schon sterben!' is said BEFORE she knows Faust, when she takes him for the headsman; only then 'Das war des Freundes Stimme! ... Ich bin frei!' (2) Faust says 'Du kannst! So wolle nur! Die Tür steht offen' FIRST, and her 'Ich darf nicht fort ... Was hilft es, fliehn? Sie lauern doch mir auf ... mit bösem Gewissen' is her ANSWER to it. FIX: 'At first she took him for the headsman. She was still so young, she said, and must she die? Then she knew Faust's voice, and was glad. The door was open, he said. She had only to want it. But they would be hunted, she said, and she would have a bad conscience wherever she went. Then, as it grew light, she saw who was standing there.' The key is not touched, and the refusal now leads to the devil at the door, as in the play."
+    },
+    {
+     "claim": "She could not pray when he was near, and hated him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+     "note": "Martha's Garden: 'Ist mir in tiefer innrer Seele verhasst'; 'Auch, wenn er da ist, könnt ich nimmer beten.' Swanwick 'Besides, when he is near, I ne'er could pray' (facts.md F27 leaves out 'Besides'). No one ever tells her that he is the devil."
+    },
+    {
+     "claim": "The jailer and the horses",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+     "note": "'Des Türners Sinne will ich umnebeln'; 'die Zauberpferde sind bereit'."
+    },
+    {
+     "claim": "She drowned her child, 'in her despair'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://grokipedia.com/page/Faust,_Part_One",
+     "note": "'Mein Kind hab ich ertränkt.' Faust himself says of her 'Im Elend! Verzweifelnd!'"
+    },
+    {
+     "claim": "Wrong: ran out with him / called the jailer / offered herself",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "She does none of these. The first is half right, since she does cry 'Rette mich!' to God; the running is false, and that is enough."
+    },
+    {
+     "claim": "Is it as gentle as it can be?",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+     "note": "Yes. The child has one clause, the execution one. The mother's death and the brother's are left out, and so is what the scene shows at length, that her mind is wandering. That may be told in half a sentence on the card, and is not needed here."
+    },
+    {
+     "claim": "Context: judged, saved, and the voice calling his name",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/3023/pg3023.txt ; https://www.gutenberg.org/cache/epub/14591/pg14591.txt",
+     "note": "Devil 'She now is judged!' - from above 'Is saved!' - the devil vanishes with Faust - a voice from within, dying away: 'Henry! Henry!'"
+    }
+   ]
+  },
+  "51ee28915b": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: that she might be the one to teach him",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2230/pg2230.txt ; https://americanliterature.com/author/johann-wolfgang-von-goethe/play/faust-part-2/act-v-mountain-gorges-forest-rock-desert ; https://www.poetryintranslation.com/PITBR/German/FaustIIActV.php",
+     "note": "'Vergönne mir, ihn zu belehren, / Noch blendet ihn der neue Tag.' Taylor 'Vouchsafe to me that I instruct him! / Still dazzles him the Day's new glare'. Kline 'Allow me to teach him, here, / The new light still blinds him so.' (Swanwick's Part II was not found as open text, so Kline is the second translation.)"
+    },
+    {
+     "claim": "Does she ask anything else of Mary?",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2230/pg2230.txt ; https://americanliterature.com/author/johann-wolfgang-von-goethe/play/faust-part-2/act-v-mountain-gorges-forest-rock-desert",
+     "note": "In her first speech, before this, only that Mary turn her face on her happiness: 'Neige, neige ... Dein Antlitz gnädig meinem Glück!' No wrong choice says that."
+    },
+    {
+     "claim": "She said yes to everything",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+     "note": "Part I, after the kiss in the summer house: 'Was so ein Mann nicht alles, alles denken kann! / Beschämt nur steh ich vor ihm da / Und sag zu allen Sachen ja. / Bin doch ein arm unwissend Kind.' Right, and a fine pairing."
+    },
+    {
+     "claim": "'Like one newly born'",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2230/pg2230.txt ; https://americanliterature.com/author/johann-wolfgang-von-goethe/play/faust-part-2/act-v-mountain-gorges-forest-rock-desert",
+     "note": "Taylor's word: 'he scarce divines / His heritage of new-born Being'. The German is 'Er ahnet kaum das frische Leben' (he hardly guesses at his fresh life). Nearer to both: 'But he hardly knew his new life yet, and the light of the new day still dazzled him.'"
+    },
+    {
+     "claim": "Is it his soul that is carried up, or only his immortal part?",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VI ; https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VII ; https://www.gutenberg.org/cache/epub/2230/pg2230.txt",
+     "note": "Both are said. The stage directions have 'the immortal part of Faust', twice; the devil has 'Die hohe Seele, die sich mir verpfändet', the soul. 'Angels carried Faust's soul away' holds."
+    },
+    {
+     "claim": "The devil says that he was robbed, and the order",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Act_V/VI ; https://www.gutenberg.org/cache/epub/2230/pg2230.txt",
+     "note": "'Mir ist ein grosser, einziger Schatz entwendet ... Die haben sie mir pfiffig weggepascht', at the end of the burial scene. The angels' song is in the scene after it."
+    },
+    {
+     "claim": "The angels' song",
+     "result": "ok",
+     "source": "https://americanliterature.com/author/johann-wolfgang-von-goethe/play/faust-part-2/act-v-mountain-gorges-forest-rock-desert ; https://www.gutenberg.org/cache/epub/2230/pg2230.txt",
+     "note": "Taylor word for word: 'Whoe'er aspires unweariedly / Is not beyond redeeming.' 'Wer immer strebend sich bemüht, / Den können wir erlösen.'"
+    },
+    {
+     "claim": "Wrong: his wife / be told what he did / live again",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2230/pg2230.txt",
+     "note": "She asks for none of them. 'Belehren' is to teach; that he should be told of his guilt is nowhere said, and she has just called him 'nicht mehr getrübt' (no longer troubled)."
+    },
+    {
+     "claim": "Context: 'Many readers think that Faust gets off too lightly'",
+     "result": "uncertain",
+     "source": "https://www.cambridge.org/core/journals/pmla/article/fausts-pact-with-the-devil/288320956550DEEB89C425F082C643C6 ; https://informahealthcare.com/doi/full/10.1080/09593683.2022.2027734",
+     "note": "The doubt is real, but no source has it in these words. Steinhauer (1956) reports critics for whom Faust is saved 'only by an act of grace', 'as by a deus ex machina'. Ritchie Robertson (2022) opens with 'Does Faust, in view of his crimes, deserve to be saved?' and answers that Heaven does not acquit him but begins to cleanse him (abstract seen in search results; the page itself refused me). FIX: 'Readers have asked ever since whether a man who did so much harm deserves to be saved.'"
+    },
+    {
+     "claim": "Context: Santayana, 'sinful to the end'",
+     "result": "uncertain",
+     "source": "https://gutenberg.org/cache/epub/35612/pg35612-images.html",
+     "note": "The words are his ('he was sinful to the end, and had been God's unwitting servant from the very beginning'), but he is no witness for 'too lightly': he goes on to call the blots on Faust's life 'helpful and necessary blots'. Set where it is, the quotation makes him a complainer. FIX: 'The philosopher George Santayana, who did not blame the play for it, wrote that he was \"sinful to the end.\"' Or leave him out."
+    },
+    {
+     "claim": "Context: he never asks to be forgiven",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2230/pg2230.txt ; https://www.gutenberg.org/cache/epub/2229/pg2229.txt ; https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Faust",
+     "note": "He curses the burning of the old couple's house ('Dem unbesonnenen wilden Streich, / Ihm fluch ich') and wishes that he had never been born. Encyclopaedia Britannica 1911: no signs of 'repentance'. 'Und du verzeihst die Freiheit, die ich nahm' (the garden) is about speaking to her in the street, before any wrong was done. 'Never asks to be forgiven for it' holds."
+    },
+    {
+     "claim": "Context: Mary's answer; Goethe on the key",
+     "result": "ok",
+     "source": "https://www.gutenberg.org/cache/epub/2230/pg2230.txt ; https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/chapter/209",
+     "note": "'Komm! hebe dich zu höhern Sphären! / Wenn er dich ahnet, folgt er nach.' Eckermann, 6 June 1831: the key to Faust's being saved; an ever higher and purer activity; eternal love from above."
+    }
+   ]
+  },
+  "58fe433319": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Cora",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/Faustian_bargain ; https://en.wikipedia.org/wiki/Faust",
+     "note": "Wiktionary: 'An agreement in which a person abandons his or her spiritual values or moral principles' for knowledge, wealth or other benefits. Wikipedia: giving up 'spiritual values for power, knowledge, or material gain'. A reporter who sells her silence fits. (Britannica, Cambridge and Merriam-Webster's own pages could not be opened.)"
+    },
+    {
+     "claim": "Wrong: Dan's loan",
+     "result": "uncertain",
+     "source": "https://en.wiktionary.org/wiki/Faustian_bargain ; https://www.merriam-webster.com/dictionary/Faustian",
+     "note": "Dictionaries give a SECOND, looser sense: Merriam-Webster (as quoted in search results; the page refused me) 'made or done for present gain without regard for future cost or consequences'; Wiktionary's second sense is the same. A man who takes money now and 'had to work for years to pay it all back' comes near to that. The stem's 'the best part of him' still tells against him. FIX, so that no one can plead the looser sense: 'Dan, a baker, borrowed money from a bank for a bigger shop, and paid it all back in ten years, as he had planned to do'."
+    },
+    {
+     "claim": "Wrong: Ana, Ben",
+     "result": "ok",
+     "source": "https://en.wiktionary.org/wiki/Faustian_bargain",
+     "note": "Ana strikes no bargain and keeps nothing. Ben gives time and effort, and no principle."
+    },
+    {
+     "claim": "'Faust has everything that he asked for' / 'The devil does not cheat him'",
+     "result": "error",
+     "source": "https://www.gutenberg.org/cache/epub/779/pg779.txt ; https://www.gutenberg.org/cache/epub/811/pg811.txt",
+     "note": "WRONG by Marlowe, and at odds with question 9a041de0ad. He asks who made the world, and is refused. He asks for a wife straight after signing, and is put off: 'Tut, Faustus, / Marriage is but a ceremonial toy; / And, if thou lovest me, think no more of it' (both forms). FIX: 'The devil serves him for all those years, as he had promised, and Faust has known the price from the start.' That shuts out Ana just as well. In closing.md change the words quoted against her."
+    },
+    {
+     "claim": "The real Faust: fortune-teller, about five hundred years ago",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Johann_Georg_Faust ; https://grokipedia.com/page/Johann_Georg_Faust ; https://de.wikipedia.org/wiki/Johann_Georg_Faust",
+     "note": "About 1480 (or 1466) to about 1541. Horoscopes, magic tricks, fortunes. Some scholars think that two men have been run together."
+    },
+    {
+     "claim": "He boasted that he could do all the miracles of Jesus",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Faust ; https://www.marxists.org/archive/bax/1887/11/faustus.htm",
+     "note": "The Abbot Trithemius, 20 August 1507: the miracles of Christ were 'not so marvellous but that he could do the same things as often as he pleased'. It is an enemy's report, and by hearsay. Safer: 'He boasted, it was said, that ...' Grokipedia's page leaves the boast out."
+    },
+    {
+     "claim": "One city drove him out, and another would not let him in",
+     "result": "ok",
+     "source": "https://de.wikipedia.org/wiki/Johann_Georg_Faust ; https://en.wikipedia.org/wiki/Johann_Georg_Faust",
+     "note": "Ingolstadt, 1528 (for fortune-telling); Nuremberg, 1532 (safe-conduct refused)."
+    },
+    {
+     "claim": "After his death people said that the devil had helped him",
+     "result": "ok",
+     "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Faust ; https://de.wikipedia.org/wiki/Johann_Georg_Faust",
+     "note": "Gast (1548): his dog and his horse were evil spirits, and the devil carried him off. The Zimmern chronicle and Melanchthon's circle: killed by the devil. Better still: 'that the devil had helped him, and had come for him in the end'."
+    },
+    {
+     "claim": "Context: Robert Johnson",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Robert_Johnson ; https://grokipedia.com/page/Robert_Johnson",
+     "note": "Told mostly long after he died (16 August 1938), and first of Tommy Johnson, who was no relation. No record that he told it himself. If there is room: 'though nobody knows that he ever said so himself'."
+    }
+   ]
+  }
+ },
+ "unit_notes": "SUMMARY: all ten KEYS are right. 3 ok, 6 error, 1 uncertain. Of the six errors four are one clause or less ('a crown', 'begged his pardon', 'many thousands', 'everything that he asked for'); the two that touch the working of a stem are 5284396c83 (a clause put into God's mouth) and 7f1e1b47ac (two things out of order). Read in this pass: Marlowe in both forms, line by line for the five scenes that carry keys; Goethe in German, with Swanwick (Part I) and Taylor (both parts), and Hayward and Brooks for the Prologue; Kline for Part II. WebFetch gives back short quotations, not whole pages.\n\nMARLOWE, 1604 (A) AND 1616 (B): the keys of all five Marlowe questions stand in BOTH. In A only: 'Move me not, for I will not tell thee' (B 'Move me not, Faustus') and 'A sound magician is a mighty god' (B 'a demigod'). A has 'Ah, my sweet friend' to the old man, B 'O friend'. A has 'This word damnation terrifies not him', B 'not me'.\n\nCORRECT IN facts.md: F24 'many thousands' is 'vielen Millionen' (many millions). F27 Swanwick has 'Besides, when he is near, I ne'er could pray'. F10 facts.md is right that A has 'my sweet friend'. F19 he names three other ways to lose, not two (add: being fooled with pleasure). The note on texts says that Hayward was not found: his prose Part I is at https://archive.org/stream/firstpartoffaust00goetuoft/firstpartoffaust00goetuoft_djvu.txt . The line 'beside Q6 and Q9 it gives nothing away' (spares) is wrong: spare 1's context tells the key of bdab3c85f8.\n\nSPARE 1 (the spades): HOLDS, and is the best-known scene that has no question. 'Wie das Geklirr der Spaten mich ergetzt!' Faust says it, coming out of the palace and feeling his way along the door-posts. The devil, half aloud and to himself: 'Man spricht, wie man mir Nachricht gab, / Von keinem Graben, doch vom Grab.' (Taylor 'They spake not of a moat, but of - a grave.') Graben has six letters and Grab four: 'shorter by two letters' is right. The devil has had the Lemures dig it ('Vertieft ein längliches Quadrat!', sink a long square). Repairs: (a) HIS AGE: I found no number in the play; the devil calls him 'der Greis'. A hundred is Goethe's word to Eckermann (6 June 1831). Say 'Goethe meant him to be a hundred years old by then'. (b) 'many thousands' must be 'many millions'. (c) 'That was the last great ditch, he thought' is not what he says: he thinks that he hears the crowd of his own workers, and then asks to be told every day how much longer the ditch has grown. Say 'That was the crowd of his own workers, he thought, and he told his overseer to bring more men, and to tell him every day how the ditch grew.' (d) 'A gap to let in the sea' is too near: a few lines before, the devil says, also to himself, that all the dams and walls are only a feast for the sea, and that it will end in ruin. Put 'A well for the new town' in its place. (e) HE DIES THERE: yes, at the end of his speech; he sinks back, and the Lemures take him and lay him on the ground (Taylor's stage direction). Say 'Then he sank back dead, and those who had dug the grave laid him on the ground.' (f) Its context tells the key of bdab3c85f8, so it must stand after that one, or the context must drop the moment that is to stay. Its stem does not.\n\nSPARE 2 (the half verses): HOLDS, and it brings back a part of the CORE that has no question (why learning was not enough for him). IN THE PLAY, both forms: 'Stipendium peccati mors est' / 'The reward of sin is death: that's hard.' Then 'Si peccasse negamus, fallimur, et nulla est in nobis veritas' / 'If we say that we have no sin, we deceive ourselves, and there is no truth in us' (A 'there's no truth in us'), 'we must die an everlasting death', 'Che sera, sera', 'Divinity, adieu!' THE NEXT WORDS: Romans 6:23 'but the gift of God is eternal life, through Jesus Christ our Lord'; 1 John 1:9 'If we acknowledge our sins, he is faithful and just, to forgive us our sins' (Geneva 1599; King James 'confess'). Critics say the same: Andrew Duxfield on the soliloquy, https://extra.shu.ac.uk/emls/si-16/duxfdrfs.htm (seen in search results). Repairs: (a) IS THERE ANOTHER GOOD ANSWER? Two wrong choices lean too near. 'He had read it in Latin, and mistaken what it said': he names Jerome's Bible, and the Latin that he reads is not Jerome's (Vulgate 'Stipendia enim peccati mors'; 'Si dixerimus quoniam peccatum non habemus'), so a scholar could defend it. 'He had gone to the old books, and not to the Gospels' comes near a real Protestant reading (the Law without the Gospel), and both passages are in the New Testament. Put in their place, for instance, 'He had trusted one book, when he had read a hundred' and 'He had looked only for what it says about magic'. 'He had taken words for the wicked as if they were for all' is safely false, since the second passage speaks of everybody. (b) 'Many of them could have told this great scholar what he had done' is a guess. What is known is that the English prayer book of 1559 had that same sentence of 1 John, word for word as Faustus has it, among those with which the minister might open the service (https://ccel.org/h/herbert/temple/MP1559GH.html), and it stops there too. Say 'Many of them knew how both passages go on.' (c) The stem leaves out the law, which he also casts off: no harm. (d) Context: the devil's turning of the pages is in B only, as it says.\n\nSPARE 4 (Theophilus): THE KEY HOLDS in all three tellings that I opened, but they differ on how the paper came back. Golden Legend (Caxton, https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume5.asp, Nativity of Our Lady): he would not be bishop, was put out by the new one, wrote 'an obligation with his blood', got his OFFICE back, repented; Mary came in a vision, gave him back the writing and laid it on his breast, and he died three days later. Wikipedia: forty days' fast, Mary angry, then thirty days more and pardon, then three days later the paper on his chest; it makes him bishop. Grokipedia: Mary fetches it out of Hell on the fortieth night. Repairs: (a) 'by night' and 'in a dream' are in none of them: say 'he went to a magician' and 'she appeared to him'. (b) 'Yet the devil still had the paper, and would not let him go. Three days after that' is Wikipedia's alone. Wording that holds in the first two: 'She came to him again, and he was forgiven. Yet the devil still had the paper. Then Theophilus woke, and something was lying on his chest.' (c) 'got his work back' is right by the Golden Legend and Grokipedia. (d) The blood is in all three. (e) Leaving out who the magician was is right.\n\nLIGHTEST: 9a041de0ad (who made the world). It is true and famous among readers of the play, but a two-minute telling does without it, and its stem all but says the answer ('any child who went to church could have answered', 'against the devils' own kingdom'). If one makes way, let it be this one, and bring in spare 2 or spare 1. 5284396c83 is the thinnest in its path once the invented clause is gone, but it holds the devil's best-known line.\n\nGIVE-AWAYS: (1) 51ee28915b tells in its stem that whoever never stops striving can be saved, which points at the key of 5284396c83 (the devil keeps people from resting): put 5284396c83 first. (2) 51ee28915b also tells that Gretchen is in Heaven, which helps 7f1e1b47ac: that one first. (3) The stem of 5284396c83 ('never content') helps bdab3c85f8 a little. (4) 58fe433319 ('everything that he asked for') flatly contradicts 9a041de0ad until it is mended. (5) Spare 1's context gives the key of bdab3c85f8. No other pair.\n\nOPENINGS: the first sentences are well varied. The second ones are not. 'In the play that Christopher Marlowe wrote in England about 1592' stands word for word in af1bcfc652 and eaf62b0969 and nearly so in 32aa31221c; 'twenty-four years of magic' stands in six stems; 'long play' and 'the German poet Goethe' in all four Goethe stems. Vary: 'in the most famous play about a man who sold his soul'; 'Marlowe, who was writing for the London stage when Shakespeare began'; 'Goethe worked at his Faust for most of his life'.\n\nLEFT WITHOUT A QUESTION: the spades and the grave (spare 1), the most famous irony in Goethe's play; the scholar in his study casting off his books (spare 2), which the scope names; and what Faustus does with all that power (the pope's dinner, the grapes, the horse of hay), also in the scope, told only in a context: a man who meant to be emperor of the world sells a horse made of hay. Helen's face is rightly left to the Trojan lesson."
+}
